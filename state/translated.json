@@ -350409,5 +350409,344 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "TaqManアレイカード、メタゲノム次世代シーケンシング、および標的型次世代シーケンシングを用いた中枢神経系感染症関連病原体のハイスループットスクリーニング：後方視的研究",
     "abstract_ja": "背景 中枢神経系（CNS）感染症は、多様な病原体を有し、臨床症状も多岐にわたるため、迅速かつ正確な病因診断が困難である。本研究では、臨床的にCNS感染症が疑われる患者の脳脊髄液（CSF）検体における病原体スペクトラムを特性評価し、CSFにおける病原体同定に対するメタゲノム次世代シーケンシング（mNGS）および標的次世代シーケンシング（tNGS）の検出性能を評価することを目的とした。方法 本研究では、CNS病原体の同定に、TaqMan Array Cards（TAC）スクリーニング、IlluminaベースのアンバイアスmNGS、およびOxford Nanopore Technologies（ONT）ベースのtNGSという、比較的独立した3つのワークフローを採用した。結果 本後方視的研究では、316検体の臨床CSF検体を解析した。TAC-qPCR戦略による全体的な病原体陽性率は24.68%であり、多菌種陽性検体は全検体の4.11%を占めた。さらに、代表的なCSF検体48検体（qPCR陽性25検体、qPCR陰性23検体）を用いて、mNGSとtNGSの病原体検出性能を比較した。qPCR陽性CSF検体におけるCNS病原体同定のmNGSおよびtNGSの感度は、それぞれ68.57%および65.71%であり、全体的な感度は同等であった。しかし、mNGSはtNGS（72.73%）よりも高い特異度（82.35%）を示した。アンバイアスmNGSは、qPCRパネルでカバーされていない病原体の同定を可能にする。例えば、ヒトパルボウイルスB19は複数の検体でmNGSにより検出され、その後qPCRによって確認された。対照的に、標的増幅の利点を活かすtNGSでは、病原体RPMが約692倍高く、宿主リードはわずか9.2%（mNGSでは89.0%）であり、検体から結果を得るまでのターンアラウンドタイムも大幅に短縮された（10時間対30時間）。しかし、tNGSには環境汚染細菌によるシグナルの上昇に起因する偽陽性のリスクがあった。TAC-qPCR、Illumina-mNGS、およびNanopore-tNGSを組み合わせた検査により、中枢神経系感染症の主要なウイルス、真菌、および細菌性病因物質を網羅する広範なCNS病原体スペクトラムが同定された。結論 TAC戦略は、大規模な検体コホートのハイスループットな予備的病原体スクリーニングを可能にし、アンバイアスmNGSワークフローは事前定義されたパネル外の稀な病原体や予期せぬ病原体の同定を可能にし、tNGSは堅牢な標的濃縮と検査ターンアラウンドタイムの大幅な短縮を実現する。したがって、最適なシーケンシング手法は、臨床的ニーズおよび疑われる病原体に応じて、症例ごとに選択されるべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1951587",
+    "title": "Distinct phenotypic and genetic features of <i>Stenotrophomonas maltophilia</i> complex from the oral cavity compared with those of blood-derived strains.",
+    "abstract": "Antimicrobial-resistant (AMR) bacteria are a global threat, and elucidating their epidemiological dynamics and colonization and transmission mechanisms is urgently needed. Stenotrophomonas maltophilia complex possesses intrinsic multidrug resistance and is associated with high-mortality infections, particularly in immunocompromised patients. In recent years, it has also been suggested that oral bacteria may serve as reservoirs for systemic infections; however, the specific phenotypes and genetic backgrounds of the S. maltophilia complex in the oral cavity remain unclear. In this study, the phenotypic and genomic characteristics of oral S. maltophilia complex isolates were compared with those of isolates derived from blood to clarify differences in adaptation strategies and pathogenicity based on the source. Fifty isolates (30 oral-derived, 20 blood-derived) were studied for genomic and phenotypic analysis. The oral S. maltophilia complex included seven species, including S. maltophilia (43.3%), while the blood S. maltophilia complex included five species, including S. maltophilia (40.0%). In particular, S. geniculate (20.0%) and S. pavanii (15.0%) were only isolated from the oral cavity and blood, respectively. Whole-genome comparative analysis showed no clear source-specific separation between oral- and blood-derived isolates based on core-genome phylogeny or accessory-gene presence/absence patterns. Phenotypic analyses revealed no significant differences in antimicrobial susceptibility, biofilm formation or zeta-potential among bacterial species. However, oral-derived strains had stronger growth ability, greater self-aggregation, aggregation with artificial saliva and coaggregation with S. mutans, greater swimming/swarming motility. Phylogenetic signal testing indicated that growth ability, biofilm formation and self-aggregation were constrained by core genome phylogeny. Electron microscopic observation confirmed the flagella of the isolates with high motility. These findings indicate that oral strains retain the genetic and phenotypic potential to cause opportunistic infection during immunosuppression, underscoring our understanding of their adaptation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951587",
+    "date": "2026-11-03",
+    "authors": "Nishihama S, Kitamura M, Kawada-Matsuo M, Kawayanagi T, Kashiyama S, Yanamoto S, Shiba H, Ohge H, Komatsuzawa H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047738",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774140",
+    "pmid": "43047738",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 654,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951587"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6078a95d164e7b9828c5e322d757c0a52d23e700667c6608ab50c34c099ce942",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c6d5be5d38f6b12de0bd64fe8be9a44eae33a1ee6bb9eadd42d0562fb10daa75",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口腔由来の<i>Stenotrophomonas maltophilia</i>複合体の、血液由来株とは異なる顕著な表現型および遺伝的特徴。",
+    "abstract_ja": "薬剤耐性（AMR）菌は世界的な脅威であり、その疫学的動態ならびに定着・伝播機構の解明が急務である。Stenotrophomonas maltophilia複合体は固有の多剤耐性を有し、特に免疫不全患者において高死亡率を伴う感染症に関連している。近年、口腔細菌が全身性感染症のリザーバーとなり得ることも示唆されているが、口腔内におけるS. maltophilia複合体の具体的な表現型や遺伝的背景は不明である。本研究では、口腔由来S. maltophilia複合体分離株と血液由来分離株の表現型およびゲノム特性を比較し、由来に基づく適応戦略と病原性の相違を明らかにした。50株（口腔由来30株、血液由来20株）を対象に、ゲノムおよび表現型解析を行った。口腔由来S. maltophilia複合体にはS. maltophiliaを含む7種（43.3%）が、血液由来S. maltophilia複合体にはS. maltophiliaを含む5種（40.0%）が認められた。特に、S. geniculate（20.0%）およびS. pavanii（15.0%）は、それぞれ口腔および血液からのみ分離された。全ゲノム比較解析の結果、コアゲノム系統樹や補助遺伝子の有無パターンに基づく口腔由来株と血液由来株の明確な由来別分離は認められなかった。表現型解析では、菌種間で抗菌薬感受性、バイオフィルム形成能、またはゼータ電位に有意な差は認められなかった。しかし、口腔由来株は増殖能がより強く、自己凝集性が高く、人工唾液との凝集およびS. mutansとの共凝集能に優れ、遊泳・群集運動性も高かった。系統シグナル検定の結果、増殖能、バイオフィルム形成能、および自己凝集性はコアゲノム系統樹によって制約されていることが示された。電子顕微鏡観察により、運動能の高い分離株の鞭毛が確認された。これらの知見は、口腔由来株が免疫抑制下において日和見感染を引き起こす遺伝的・表現型的潜在能力を保持していることを示しており、その適応に関する理解を深めるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2008840",
+    "title": "The bumble bee gut microbiota: ecological dynamics, functional roles and environmental responses.",
+    "abstract": "Bumble bees (Bombus spp.) are important pollinators in natural and agricultural ecosystems, but many species are increasingly exposed to interacting pressures including habitat alteration, climate change, pesticides, nutritional stress, and pathogens. The gut microbiota has emerged as a potentially important component of bumble bee biology, with evidence linking host-associated microorganisms to nutrition, immunity, and pathogen resistance. Bumble bees harbor a relatively simple and specialized gut community dominated by recurrent bacterial lineages including Snodgrassella, Gilliamella, Bombiscardovia, Bifidobacterium, and Lactobacillaceae, although substantial variation occurs at the strain and community levels. This review critically examines current knowledge of bumble bee gut microbiota composition, transmission, functional significance, and responses to environmental conditions. Particular attention is given to the strength of evidence supporting proposed microbial functions and to the distinction between taxonomic associations, predicted metabolic potential, and experimentally demonstrated effects on the host. Current evidence provides comparatively strong experimental support for microbiota-mediated resistance to intestinal pathogens and immune modulation, together with genomic and culture-based evidence for microbial specialization in carbohydrate metabolism. By contrast, proposed contributions to behavioral regulation, caste differentiation, detoxification, and host responses to environmental stressors remain less firmly established. Diet, captive rearing, pesticides, pollutants, habitat, and climatic conditions can alter gut microbial communities, but the functional consequences of these compositional changes remain poorly resolved. Recent advances in strain-resolved metagenomics, functional omics, and experimental microbiota manipulation provide new opportunities to address these limitations. Establishing when microbiota variation represents functional change rather than taxonomic restructuring alone will be essential for defining the contribution of gut microorganisms to bumble bee biology and for evaluating their potential relevance to pollinator health and management.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008840",
+    "date": "2026-11-02",
+    "authors": "Iorizzo M, Di Criscio D, Ganassi S, De Cristofaro A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042260",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13772885",
+    "pmid": "43042260",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 433,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008840"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ebf3f776f487e21821efbfc115df41acfba9abab0195578a5b5cb53bdffccafc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "88bc92b25fbc8f90f808491e3278bd6f2cf35370b07301e1a2e122b82c5db93e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルハナバチの腸内微生物叢：生態学的動態、機能的役割および環境応答",
+    "abstract_ja": "マルハナバチ（Bombus spp.）は、自然および農業生態系において重要な送粉者であるが、多くの種が、生息地の改変、気候変動、農薬、栄養ストレス、病原体といった相互に作用する圧力にますますさらされている。腸内微生物叢は、マルハナバチの生物学において潜在的に重要な構成要素として浮上しており、宿主関連微生物と栄養、免疫、および病原体抵抗性とを結びつける証拠が得られている。マルハナバチは、Snodgrassella、Gilliamella、Bombiscardovia、Bifidobacterium、およびLactobacillaceaeを含む反復的な細菌系統が優占する、比較的単純かつ特化した腸内コミュニティを保持しているが、菌株レベルおよびコミュニティレベルでは相当な変異が見られる。本総説では、マルハナバチの腸内微生物叢の組成、伝播、機能的意義、および環境条件への応答に関する現在の知見を批判的に検討する。特に、提案されている微生物機能を支持する証拠の強度と、分類学的関連性、予測される代謝能、および実験的に実証された宿主への影響との区別に重点を置く。現在の証拠は、腸内病原体に対する微生物叢介在性の抵抗性と免疫調節について、比較的強力な実験的裏付けを提供しているとともに、炭水化物代謝における微生物の特化に関するゲノムおよび培養に基づく証拠も提示している。対照的に、行動調節、カースト分化、解毒、および環境ストレス要因に対する宿主応答への寄与という提案事項については、まだ十分に確立されていない。食餌、飼育環境、農薬、汚染物質、生息地、および気候条件は腸内微生物コミュニティを変化させ得るが、これらの組成変化がもたらす機能的な帰結については依然として十分に解明されていない。菌株分解メタゲノミクス、機能オミクス、および実験的な微生物叢操作における最近の進展は、これらの限界に対処するための新たな機会を提供している。微生物叢の変異が、単なる分類学的再構成ではなく機能的な変化を表している場合を特定することは、マルハナバチの生物学における腸内微生物の寄与を定義し、送粉者の健康と管理に対する潜在的な関連性を評価する上で不可欠である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1963160",
+    "title": "Growth/toxin-producing temperatures and comprehensive genomic dissection of two toxigenic <i>Burkholderia gladioli</i> pv. <i>cocovenenans</i> strains isolated from dried <i>Auricularia auricula</i>.",
+    "abstract": "The foodborne pathogen Burkholderia gladioli pv. cocovenenans (B. cocovenenans) produces the lethal mitochondrial toxin bongkrekic acid (BA). To more accurately assess the toxin production levels of toxigenic strains, it is necessary to further optimize the culture conditions used during laboratory detection procedures. Here, we characterized the temperature-dependent growth and BA production of two BA-producing B. cocovenenans strains isolated from commercially available dried Auricularia auricula (A. auricula) in China, and examined their genomic relationships to previously reported strains. Across the discrete temperatures tested, both isolates showed the highest biomass at 31 °C and the highest measured BA levels at 37 °C, respectively. These observations are specific to the two isolates and the experimental conditions used; they should not be interpreted as species-wide temperature optima. Whole-genome sequencing, phylogenetic analysis, and average nucleotide identity (ANI) analysis showed that the isolates were closely related to outbreak-associated strains, including Co14, and both carried a bon biosynthetic gene cluster. However, BA levels in the original dry products and bacterial growth or BA production after rehydration were not assessed in this study. The findings therefore support further investigation of temperature-dependent BA production and the occurrence of toxigenic B. gladioli pv. cocovenenans in dried edible fungi, but do not by themselves establish the magnitude of consumer risk or demonstrate that current surveillance procedures underestimate it.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1963160",
+    "date": "2026-11-02",
+    "authors": "Tian P, Tang X, Zhao T, Duan G, Wang L, Wang W, Gan Y, Zhang H, Gu W, Nie S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041356",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771214",
+    "pmid": "43041356",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 665,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1963160"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4b05f4e862fa1cd7d7873bf5ebe8be80a66155cba435c22df6cfad8058672665",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dc311bc7ca0e36ea20a3a9ad6c7aabb6db5ce62b55d8a8be6c2483cce62ec4d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乾燥<i>Auricularia auricula</i>から単離された2種の毒素産生性<i>Burkholderia gladioli</i> pv. <i>cocovenenans</i>株の増殖・毒素産生温度および網羅的ゲノム解析",
+    "abstract_ja": "食中毒菌であるBurkholderia gladioli pv. cocovenenans（B. cocovenenans）は、致死性のミトコンドリア毒素であるボンクレキ酸（BA）を産生する。毒素産生株の毒素産生レベルをより正確に評価するには、研究室での検出手順で用いられる培養条件をさらに最適化する必要がある。本研究では、中国で市販されている乾燥Auricularia auricula（A. auricula）から分離された2株のBA産生B. cocovenenans株について、温度依存的な増殖とBA産生特性を明らかにするとともに、既報の株とのゲノム上の関連性を検討した。試験した個別の温度条件において、両分離株はそれぞれ31 °Cで最高のバイオマスを、37 °Cで最高の測定BAレベルを示した。これらの観察結果は2つの分離株および使用した実験条件に特有のものであり、種全体の至適温度として解釈されるべきではない。全ゲノム配列解析、系統解析、および平均ヌクレオチド同一性（ANI）解析により、これらの分離株はCo14を含むアウトブレイク関連株と近縁であり、いずれもボン生合成遺伝子クラスターを保有していることが示された。ただし、本研究では、元の乾燥製品中のBAレベル、および再水和後の細菌増殖またはBA産生については評価しなかった。したがって、本知見は、乾燥食用菌における温度依存的なBA産生および毒素産生性B. gladioli pv. cocovenenansの出現に関するさらなる調査を支持するものであるが、それ自体で消費者リスクの大きさを確定させるものでも、現在の監視手順がそのリスクを過小評価していることを示すものでもない。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1951686",
+    "title": "Plastic-film mulching and microbial inoculant jointly shape soil microbial community assembly during biological greenhouse solar disinfection.",
+    "abstract": "Plastic film mulching and microbial inoculants are widely used agronomic practices, yet their interactive effects on soil microbial communities remain unclear. A fully factorial field experiment (2 mulching levels × 5 inoculant treatments including Trichoderma, Bacillus, yeast, composite bioagent, and control; n = 3) was conducted, and bacterial (16S rRNA) and fungal (ITS) communities were characterized by amplicon sequencing. Bacterial and fungal communities responded oppositely to mulching. Mulching reduced bacterial Chao1 richness (-23.39%, p = 0.0029) and Shannon diversity (-8.50%, p = 0.011) uniformly across inoculants, but increased fungal PD (+46.48%, p = 0.0008), Shannon (+44.13%, p p p = 0.0070), with Bacillus mulch highest (279.67 ASVs) and yeast mulch lowest (111.67 ASVs). Significant mulching×inoculant interactions occurred for bacterial PD and fungal diversity indices (p ≤ 0.033). Mulching decreased Actinobacteriota and increased Gemmatimonadota in bacteria, and increased Ascomycota while decreasing Mortierellomycota in fungi. Bacterial β-diversity was structured by mulching (R 2 = 7.6-24.5%) and inoculant identity (R 2 = 15.5-29.6%) with no dispersion heterogeneity (p ≥ 0.10). Fungal β-diversity exhibited significant effects of both factors, but mulching increased within-group dispersion (p = 0.0001), indicating elevated spatial heterogeneity under plastic film. Plastic mulching imposes divergent selective pressures on soil bacteria and fungi, with inoculant effects contingent on mulching status, highlighting the need for integrated microbial management strategies in mulched soil disinfestation systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951686",
+    "date": "2026-10-30",
+    "authors": "Li P, Li S, Wang L, Ji L, Wang X, Jiang L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43101834",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13811578",
+    "pmid": "43101834",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 699,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951686"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9c01ed4f9fe3f588a0ef3440d6ea68feaf11b1ac23b84dd080affe2ab3ec97f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5f7b4d486368d20b0b5d80e8e6fcfd71d03caeb8e3dffb7a05ce9c9e6e7a8e28",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:38:31.548570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスチックフィルムマルチングと微生物接種剤は、生物学的温室太陽消毒における土壌微生物群集の形成を共同で制御する。",
+    "abstract_ja": "プラスチックフィルムマルチングと微生物接種剤は広く用いられている農学的手法であるが、土壌微生物群集に対する相互作用的な影響は依然として不明である。完全要因間圃場試験（マルチングレベル2段階 × 接種剤処理5種：トリコデルマ、バチルス、酵母、複合バイオエージェント、および対照；n = 3）を実施し、アンプリコンシーケンシングにより細菌（16S rRNA）および真菌（ITS）群集の特性解析を行った。細菌群集と真菌群集は、マルチングに対して相反する反応を示した。マルチングは、接種剤を問わず細菌のChao1リッチネス（-23.39%, p = 0.0029）およびシャノン多様性（-8.50%, p = 0.011）を一様に低下させた一方、真菌のPD（+46.48%, p = 0.0008）およびシャノン多様性（+44.13%, p p p = 0.0070）を上昇させた。その際、バチルスマルチングが最高値（279.67 ASVs）、酵母マルチングが最低値（111.67 ASVs）を示した。細菌のPDおよび真菌の多様性指標において、有意なマルチング×接種剤間の相互作用が認められた（p ≤ 0.033）。マルチングは細菌においてActinobacteriotaを減少させGemmatimonadotaを増加させ、真菌においてはAscomycotaを増加させMortierellomycotaを減少させた。細菌のβ多様性は、マルチング（R 2 = 7.6-24.5%）および接種剤の種類（R 2 = 15.5-29.6%）によって構造化されており、分散の不均一性は認められなかった（p ≥ 0.10）。真菌のβ多様性は両要因による有意な影響を示したが、マルチングにより群内分散が増加し（p = 0.0001）、プラスチックフィルム下での空間的不均一性の高まりが示された。プラスチックマルチングは土壌細菌と真菌に異なる選択圧を及ぼし、接種剤の影響はマルチングの状態に依存する。このことは、マルチング土壌の消毒システムにおける統合的な微生物管理戦略の必要性を浮き彫りにしている。"
   }
 ]
