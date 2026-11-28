@@ -349736,5 +349736,344 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬剤耐性の表現型状態変数：MIC分布エントロピーが集団の不均一性と表現型上不活性なゲノムリザーバーを浮き彫りにする。",
     "abstract_ja": "薬剤耐性サーベイランスでは、分離株を感受性、中間型、または耐性として報告し、ゲノムを耐性遺伝子のリストとして提示するが、いずれも集団が一様に野生型であるか、あるいは耐性を持つ少数派が存在するかを示すものではない。また、集団内の耐性の不均一性を符号化する最小発育阻止濃度（MIC）分布の形状を、いずれも考慮に入れていない。我々は、この分布のMiller-Madow補正済みShannonエントロピーを表現型状態変数として扱い、それが耐性ゲノム以外の情報を保持しているかを検討した。エントロピーは、固定された19ビンのMICラダーを用いて、1,612種-薬剤分布（欧州薬剤感受性試験委員会 [EUCAST]、252種）および11,259種-薬剤-年系列（Antimicrobial Testing Leadership and Surveillance [ATLAS]、241種、2004-2024年）について算出し、64種（6,382ゲノム）の耐性遺伝子アノテーション（Comprehensive Antibiotic Resistance Database）と対にした。エントロピーは、疫学的カットオフによって定義された非野生型分率（Spearman ρ = 0.72）とともに上昇し、共存するサブ集団を指標とした。50組の対になった種において、耐性遺伝子の含有量が表現型分布の複雑性の分散を説明した割合は2%未満であった（通常最小二乗法 R 2 = 0.014, p = 0.406）。この脱結合は最も再現性の高い特徴であり、系統学的補正（Pagel-λ 系統的一般化最小二乗法 p = 0.891）、メカニズム整合比較（プール R 2 = 0.002）、および145種の多元宇宙においても再現されたが、除外できたのは |r| ≥ 0.39 のみであった。MICが付与された33,862件のBacterial and Viral Bioinformatics Resource Centerゲノムにおいて、カタログ化された遺伝子が説明できたのは、分離株レベルのエントロピーのごく一部であった（中央値 20.7%、95%信頼区間 [CI] 18.5-25.2%）。したがって、集団のMIC複雑性はゲノムから再構成することはできず、残差は記述的ではあるが安定している。すなわち、14%の種が遺伝子含有量の予測を上回る複雑性を示し、16%は下回り、70%は整合性を維持しており、これにはESKAPEの全6種（Enterococcus, Staphylococcus, Klebsiella, Acinetobacter, Pseudomonas, Enterobacter）が含まれていた。エントロピーは推定量間で再現性があり（Spearman ρ ≥ 0.92）、ウォークフォワード検定（曲線下面積 [AUC] = 0.695, 95% CI 0.629-0.756）において、後の耐性サブ集団の出現を判別した。これはモメンタムベースライン（0.665）と類似していたが、レコードの中間点におけるホールドアウト分割でのエスカレーションは予測できなかった（AUC = 0.535, 95% CI 0.472-0.594）。したがって、MIC分布エントロピーは、耐性の表現型次元、ヘテロ耐性と整合する不均一性、およびブレイクポイントのカテゴリーや遺伝子数では見えないサイレントなゲノムリザーバーを解明するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2000915",
+    "title": "Comparative shotgun metagenomic analysis of the feline fecal microbiome in response to fresh, dry, and wet diets in a randomized crossover trial.",
+    "abstract": "Fresh (mildly cooked) cat foods are an increasingly popular alternative to conventional extruded dry and retorted wet diets, differing in their processing and formulation. While the gut microbiota play an important role in feline health and physiological functions, characterization of the gut microbiome in cats fed fresh diets and direct comparisons with dry and wet diets have not yet been performed. In this 42-day, 3 × 3 Latin square crossover trial, 15 healthy adult cats received commercial, chicken-based, complete fresh, dry, and wet diets in one of three randomized diet sequences. Each diet was fed for 14 days, with fecal samples collected on days 12-14 for shotgun metagenomic sequencing, followed by taxonomic and functional annotation. Shannon and Simpson indices were lower with the dry diet than with the other two diets (p p p p p p Collinsella, Bacteroides, and Blautia species were enriched and Prevotella species were depleted with the fresh compared with the dry diet, while Prevotella species were depleted with the fresh compared with the wet diet. The dry diet was associated with amino acid biosynthesis, bacterial cell envelope biosynthesis, and polysaccharide degradation; the fresh diet with amino acid degradation, lipid biosynthesis, and utilization of starch/glycogen, fructans, and host-associated glycans; and the wet diet shared functional similarities with the other two diets. The current study demonstrates differences in the feline fecal microbiome at the species level and in predicted functional profiles among fresh, dry, and wet diets, however health implications remain unclear before they can inform feeding recommendations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2000915",
+    "date": "2026-11-04",
+    "authors": "Tanprasertsuk J, Tate DE, Tarr DS, Shmalberg J, Honaker RW.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054341",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778071",
+    "pmid": "43054341",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 645,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2000915"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9fe8a4abd9b3b1bff6d5e23901bd9b6ed38c29554016dc703f22a0549de021e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66d597b9d44bc6017fdca9b5f5d77087c437c4f21b72e703c9e409f46bac886c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ランダム化クロスオーバー試験における、新鮮・乾燥・湿潤飼料に対するネコの糞便微生物叢の比較ショットガンメタゲノム解析",
+    "abstract_ja": "新鮮な（軽く調理された）キャットフードは、従来の押出成形ドライフードやレトルトウェットフードに代わる選択肢としてますます普及しており、その製造工程や配合が異なる。腸内細菌叢はネコの健康および生理機能において重要な役割を果たすが、新鮮な食事を与えられたネコにおける腸内マイクロバイオームの特性解析や、ドライフードおよびウェットフードとの直接的な比較はまだ行われていない。本42日間、3 × 3 ラテン方格クロスオーバー試験では、健康な成猫15頭に対し、市販のチキンベースの完全栄養食である新鮮な食事、ドライフード、およびウェットフードを、3つのランダム化された給餌順序のいずれかで与えた。各食事を14日間給餌し、12〜14日目に糞便サンプルを採取してショットガンメタゲノムシーケンシングを行い、続いて分類学的および機能的アノテーションを実施した。シャノン指数およびシンプソン指数は、他の2つの食事よりもドライフードで低値を示した（p p p p p p）。コリンセラ属、バクテロイデス属、およびブラウティア属の菌種はドライフードと比較して新鮮な食事で増加し、プレボテラ属の菌種は減少した。また、プレボテラ属の菌種はウェットフードと比較して新鮮な食事で減少した。ドライフードはアミノ酸生合成、細菌細胞包膜生合成、および多糖類分解に関連していた。新鮮な食事はアミノ酸分解、脂質生合成、ならびにデンプン／グリコーゲン、フルクタン、および宿主関連糖鎖の利用に関連していた。ウェットフードは他の2つの食事と機能的な類似性を示した。本研究は、新鮮な食事、ドライフード、およびウェットフード間において、種レベルのネコ糞便マイクロバイオームの差異および予測される機能的プロファイルの相違を実証したが、給餌上の推奨事項に反映させるには、健康への影響が依然として不明である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79004-8",
+    "title": "Increasing prevalence and expanding diversity of tet(X4)-carrying Salmonella in China.",
+    "abstract": "The plasmid-mediated tigecycline resistance gene tet(X4) threatens the efficacy of tigecycline. While prevalent in Escherichia coli across diverse ecological niches, its evolutionary trajectory in Salmonella remains underappreciated. Here, we conducted nationwide genomic surveillance of 42403 clinical nontyphoidal Salmonella isolates collected from diarrheal patients in China between 2014 and 2025, of which 102 were tet(X4)-positive. Although the overall prevalence remained low, detection showed a statistically significant upward trend over 2019-2025. Importantly, the newly accrued 2025 data were broadly consistent with short-term forecasts generated by the beta regression model, providing partial support for short-term trend consistency. Genomic analyses showed that tet(X4) remained concentrated in ST34 but was also detected in additional sequence types, including ST469, ST8971, ST11 and one isolate with an unassigned ST, across multiple provinces, indicating broader geographic representation and genetic diversification. Plasmid analyses likewise revealed broader replicon diversity, with the dominant IncHI1A/IncHI1B/IncFIA background accompanied by less frequent IncHI2/IncHI2A, IncI1(Alpha) and IncFIA/IncFIB/IncFIC. Phylogenetic analyses further revealed shared clustering of the dominant plasmid background across host species and bacterial genera, consistent with cross-host and cross-genus circulation.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79004-8",
+    "date": "2026-10-29",
+    "authors": "Li W, Yang T, Cui Q, Li B, Zhan L, Jiang X, Yan S, Liu L, Qin X, Liu Z, Ying L, Yu B, Qiao X, Huo X, Zhang M, Chen W, Lu X, Guo Y, Fu M, Shen Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43099039",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812494",
+    "pmid": "43099039",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 706,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1038/s41467-026-79004-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cf64c2687cac48bddf92198400c7d24841801c32989c35e40bb22c54972bcef0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d2cea381314ce57e4b91a63be5348a96f20078b2902930784426cd4273e14fa1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国におけるtet(X4)保有サルモネラ菌の有病率の上昇と多様性の拡大。",
+    "abstract_ja": "プラスミド媒介性のチゲサイクリン耐性遺伝子tet(X4)は、チゲサイクリンの有効性を脅かすものである。大腸菌（Escherichia coli）においては多様な生態的ニッチに広く分布している一方、サルモネラ属菌におけるその進化的軌跡は十分に認識されていない。本研究では、2014年から2025年にかけて中国の下痢患者から採取された臨床用非チフス性サルモネラ分離株42,403株を対象に全国的なゲノムサーベイランスを実施し、そのうち102株がtet(X4)陽性であった。全体的な有病率は低い水準に留まったものの、検出数は2019年から2025年にかけて統計的に有意な上昇傾向を示した。重要な点として、新たに得られた2025年のデータは、β回帰モデルによって生成された短期予測と概ね一致しており、短期的な傾向の一貫性を部分的に裏付ける結果となった。ゲノム解析の結果、tet(X4)は依然としてST34に集中していたが、ST469、ST8971、ST11、およびST未指定の分離株1株を含む追加の配列型においても検出され、複数の省にわたって分布しており、より広範な地理的分布と遺伝的多様化が示された。プラスミド解析においても同様に、より広範なレプリコン多様性が認められ、支配的なIncHI1A/IncHI1B/IncFIAの背景に対し、IncHI2/IncHI2A、IncI1(Alpha)、およびIncFIA/IncFIB/IncFICの頻度は低かった。系統解析では、宿主種および細菌属間で支配的なプラスミド背景が共通してクラスターを形成していることが明らかになり、宿主間および属間の循環と整合する結果が得られた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1968751",
+    "title": "Classical and mediterranean-modified ketogenic diets distinctly shape the gut microbiota composition and function in scopolamine-induced cognitive impairment model.",
+    "abstract": "BackgroundMild cognitive impairment (MCI) is associated with impaired cerebral glucose metabolism, and ketogenic diets may influence cognitive impairment (CI) via the gut-brain axis. We investigated whether classical ketogenic (KD) and Mediterranean-modified ketogenic diet (MMKD) differentially affect gut microbiome composition and function, as well as cognitive performance, in a rat model of scopolamine-induced CI.MethodsTwenty-eight male Wistar rats were assigned to a cognitively normal control group (CN), a scopolamine-induced CI group (SCOP) on standard diet, and two scopolamine-treated groups receiving either a classical KD (KD; 84% fat, 16% protein) or a MMKD (60% fat, predominantly olive oil, 30% protein, 10% carbohydrate, resveratrol, and inulin-supplemented) for 9 weeks. Spatial and recognition memory were assessed using the Morris Water Maze and Novel Object Recognition Test. Caecal microbiome composition and function were profiled by shotgun metagenomic sequencing. Short-chain fatty acid (SCFA) analysis was conducted from caecal contents of rats. Brain and hippocampal brain derived neurotrophic factor (BDNF) and phosphorylated cyclic AMP response element-binding (p-CREB) protein levels were evaluated by Western blotting.ResultsMMKD significantly improved spatial memory relative to other groups. MMKD had higher alpha diversity in the gut microbiome compared to the KD group. KD showed the most distinct gut microbiome profile, marked by enrichment of Bacteroides and Parabacteroides species and reduced carbohydrate and amino acid metabolism. MMKD was characterized by enrichment of lactic acid bacteria with elevated coenzyme A and pyrimidine biosynthesis. Moreover, MMKD was associated with higher SCFA levels compared to the KD group. No significant differences in brain or hippocampal BDNF or p-CREB protein levels were observed among groups.ConclusionThese findings show that KD and MMKD produce distinct gut microbiome compositional and functional signatures, with MMKD associated with higher microbial diversity, SCFA levels, and spatial learning performance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1968751",
+    "date": "2026-11-04",
+    "authors": "Ayten Ş, Koc F, Patangia D, Stanton C, Ross RP, Kayabaşı B, Dincer S, Saglam ASY, Bilici S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054893",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780372",
+    "pmid": "43054893",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 847,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1968751"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2e710480ad6e2d91ffec0afeb9f9285bc54d66b7ceea3583b73e32f51e5ed70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7324b8c278cacd87e58a89e078a8ff25d05c906cfd5bff3b9073898fd19d867e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "古典的および地中海式改変ケトジェニック食は、スコポラミン誘発性認知機能障害モデルにおいて、腸内細菌叢の組成と機能を顕著に変化させる。",
+    "abstract_ja": "背景軽度認知障害（MCI）は脳糖代謝の障害に関連しており、ケトジェニック食は腸脳軸を介して認知機能障害（CI）に影響を及ぼす可能性がある。本研究では、スコポラミン誘発性CIのラットモデルを用い、古典的ケトジェニック（KD）食および地中海式改良ケトジェニック（MMKD）食が、腸内細菌叢の組成と機能、ならびに認知機能に異なる影響を及ぼすかを検討した。方法28匹の雄Wistarラットを、認知機能正常対照群（CN）、標準食を投与したスコポラミン誘発性CI群（SCOP）、および古典的KD食（KD：脂肪84%、タンパク質16%）またはMMKD食（脂肪60%、主にオリーブオイル、タンパク質30%、炭水化物10%、レスベラトロールおよびイヌリン添加）を9週間投与した2つのスコポラミン投与群に割り付けた。空間記憶および認識記憶は、モリス水迷路および新規物体認識試験を用いて評価した。盲腸の腸内細菌叢の組成と機能は、ショットガンメタゲノムシーケンシングにより解析した。ラットの盲腸内容物から短鎖脂肪酸（SCFA）分析を行った。脳および海馬における脳由来神経栄養因子（BDNF）およびリン酸化サイクリックAMP応答エレメント結合（p-CREB）タンパク質のレベルをウェスタンブロッティングにより評価した。結果MMKDは、他の群と比較して空間記憶を有意に改善した。MMKDは、KD群と比較して腸内細菌叢のα多様性が高かった。KDは、Bacteroides属およびParabacteroides属の種の濃縮、ならびに炭水化物およびアミノ酸代謝の低下を特徴とする、最も顕著な腸内細菌叢プロファイルを示した。MMKDは、コエンザイムAおよびピリミジン生合成が亢進した乳酸菌の濃縮を特徴とした。さらに、MMKDはKD群と比較してSCFAレベルが高いことと関連していた。脳または海馬におけるBDNFまたはp-CREBタンパク質レベルについて、群間で有意な差は認められなかった。結論これらの知見は、KDおよびMMKDがそれぞれ異なる腸内細菌叢の組成的・機能的シグネチャーを示し、MMKDはより高い微生物多様性、SCFAレベル、および空間学習能力に関連していることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79285-z",
+    "title": "Overcoming circularity bias reveals a hidden linear DNA and RNA virosphere.",
+    "abstract": "Metagenomic sequencing has transformed our view of the global viral diversity, yet a fundamental bias limits our understanding of the diversity of complete viral genomes. Current quality assessment tools rely on identifying circular contigs, systematically underestimating the completeness of linear DNA and RNA viruses, thus leaving a large fraction of the virosphere uncharacterized. Here, we overcome this bias, by leveraging within-species genomic termini conservation across diverse metagenomic datasets. Applying this approach to the metaVR database, we recover and validate 1,585 conserved, complete linear viral genomes, representing a 21-fold increase in recognized linear completeness. Our results reveal previously uncovered complete monopartite RNA genomes and individual segments of multipartite viruses across 13 classes, alongside deeply branching viral dark matter. Furthermore, we expand the known physical boundaries of linear DNA viruses, by recovering intact megaphages up to 220 kb and distinguishing true complete genomes from highly transcribed operons. Ecological profiling reveals a strong enrichment of these reassigned as complete linear viruses in specific ecosystems, highlighting their ecological relevance. By enabling systematic recovery of complete linear genomes, this framework unlocks a previously hidden fraction of the virosphere and reshapes our understanding of viral diversity and evolution.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79285-z",
+    "date": "2026-10-26",
+    "authors": "Ghiotto G, Nayfach S, Roux S, Kyrpides NC.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43078856",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13796900",
+    "pmid": "43078856",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 456,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1038/s41467-026-79285-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a32c9471ecf9de64fb61e0a82fb1710a82cce78318754adf75fcdea3668d7539",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "747d8012570389f66e3ba02f6f32cef5ab5f09f9237adbe27923b83168b5a517",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:30:41.418009+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "循環性バイアスを克服することで、隠れた線形DNAおよびRNAウイルス圏が明らかになる。",
+    "abstract_ja": "メタゲノムシーケンシングは、世界的なウイルス多様性に対する我々の見方を一変させたが、根本的なバイアスが完全なウイルスゲノムの多様性に関する理解を制限している。現在の品質評価ツールは環状コンティグの同定に依存しており、線状DNAおよびRNAウイルスの完全性を系統的に過小評価しているため、ウイルス圏の大部分が未解析のままとなっている。本研究では、多様なメタゲノムデータセットにわたる種内ゲノム末端の保存性を活用することで、このバイアスを克服する。このアプローチをmetaVRデータベースに適用した結果、保存された完全な線状ウイルスゲノム1,585件を回収・検証し、認識される線状ゲノムの完全性が21倍に向上した。我々の結果から、13のクラスにわたる、これまで未発見であった完全な単部分RNAゲノムや、多部分ウイルスの個々のセグメント、さらには深く分岐したウイルスダークマターが明らかになった。さらに、最大220 kbに及ぶ完全なメガファージを回収し、真に完全なゲノムを高度に転写されたオペロンから区別することで、線状DNAウイルスの既知の物理的境界を拡張した。生態学的プロファイリングにより、これらの完全な線状ウイルスとして再分類された個体が特定の生態系において強く濃縮されていることが明らかになり、その生態学的な重要性が浮き彫りとなった。完全な線状ゲノムの系統的な回収を可能にすることで、本フレームワークはウイルス圏のこれまで隠れていた領域を解明し、ウイルスの多様性と進化に関する我々の理解を再構築する。"
   }
 ]
