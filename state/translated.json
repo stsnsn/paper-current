@@ -350075,5 +350075,339 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "循環性バイアスを克服することで、隠れた線形DNAおよびRNAウイルス圏が明らかになる。",
     "abstract_ja": "メタゲノムシーケンシングは、世界的なウイルス多様性に対する我々の見方を一変させたが、根本的なバイアスが完全なウイルスゲノムの多様性に関する理解を制限している。現在の品質評価ツールは環状コンティグの同定に依存しており、線状DNAおよびRNAウイルスの完全性を系統的に過小評価しているため、ウイルス圏の大部分が未解析のままとなっている。本研究では、多様なメタゲノムデータセットにわたる種内ゲノム末端の保存性を活用することで、このバイアスを克服する。このアプローチをmetaVRデータベースに適用した結果、保存された完全な線状ウイルスゲノム1,585件を回収・検証し、認識される線状ゲノムの完全性が21倍に向上した。我々の結果から、13のクラスにわたる、これまで未発見であった完全な単部分RNAゲノムや、多部分ウイルスの個々のセグメント、さらには深く分岐したウイルスダークマターが明らかになった。さらに、最大220 kbに及ぶ完全なメガファージを回収し、真に完全なゲノムを高度に転写されたオペロンから区別することで、線状DNAウイルスの既知の物理的境界を拡張した。生態学的プロファイリングにより、これらの完全な線状ウイルスとして再分類された個体が特定の生態系において強く濃縮されていることが明らかになり、その生態学的な重要性が浮き彫りとなった。完全な線状ゲノムの系統的な回収を可能にすることで、本フレームワークはウイルス圏のこれまで隠れていた領域を解明し、ウイルスの多様性と進化に関する我々の理解を再構築する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1961620",
+    "title": "Fish-derived <i>Loigolactobacillus coryniformis</i> LJR-37 enhances growth performance and disease resistance in tench in association with altered gut microbial ecology and predicted metabolic potential.",
+    "abstract": "IntroductionThe extensive use of antibiotics in aquaculture has intensified concerns regarding antimicrobial resistance and environmental sustainability, highlighting the need for effective probiotic alternatives. Therefore, this study aimed to isolate a fish-derived lactic acid bacterium from fish and evaluate its probiotic potential, growth-promoting effects, and protective effects against Aeromonas hydrophila (A. hydrophila) infection in tench.MethodsA fish-derived lactic acid bacterium, Loigolactobacillus coryniformis (L. coryniformis) LJR-37, was isolated from crucian carp and characterized using whole-genome sequencing and in vitro assays. Its in vivo effects were further investigated in tench (Tinca tinca) through a 28-day feeding trial, followed by an A. hydrophila challenge.ResultsGenome analysis and phenotypic assays demonstrated that LJR-37 possessed favorable probiotic traits, including in vitro survival under acidic and bile-salt conditions, antagonistic activity against A. hydrophila, and biofilm-forming ability. Moreover, LJR-37 showed no hemolytic activity, and genome-wide screening against the VFDB and CARD databases detected no sequence with high similarity to known virulence or acquired antibiotic resistance genes. Dietary supplementation with LJR-37 improved growth performance, preserved intestinal morphology, and enhanced digestive enzyme activity. Metagenomic analysis further showed that LJR-37 supplementation was associated with higher relative abundances of Lactobacillus-related taxa and lower relative abundances of opportunistic pathogens, including Aeromonas and Acinetobacter, and an altered predicted functional profile, with higher relative representation of carbohydrate utilization and biosynthesis pathways and lower relative representation of degradative pathways. Following the A. hydrophila challenge, fish receiving LJR-37 exhibited higher survival, attenuated inflammatory responses, enhanced immune function, and alleviated intestinal tissue damage.DiscussionCollectively, these findings indicate that the fish-derived probiotic LJR-37 promoted growth and may improve resistance to A. hydrophila, with these effects accompanied by changes in gut microbial composition and predicted functional potential. This study provides evidence at the level of association supporting the application of fish-derived probiotics as sustainable alternatives to antibiotics in aquaculture disease prevention.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1961620",
+    "date": "2026-11-04",
+    "authors": "Lin J, Liu S, Tang D, Zhu G, He Y, Xu N, Wang K, Sha W, Yin B, Dong W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054419",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778135",
+    "pmid": "43054419",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 848,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1961620"
+    ],
+    "translation": {
+      "title": {
+        "hash": "40b9682448732cbae46905d9caab36818be24c540ba01e23e525517a369cf208",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd41232e27984d982d92215048fe5099ed585d73cb23ee3050c0789b2108257b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "魚由来の<i>Loigolactobacillus coryniformis</i> LJR-37は、腸内微生物叢の動態変化および予測される代謝能と相まって、テンチの生育性能と病害抵抗性を向上させる。",
+    "abstract_ja": "はじめに水産養殖における抗生物質の広範な使用は、薬剤耐性と環境の持続可能性に関する懸念を増大させており、効果的なプロバイオティクス代替品の必要性を浮き彫りにしている。したがって、本研究では、魚類由来の乳酸菌を魚から単離し、そのプロバイオティクスとしての潜在能力、増殖促進効果、およびテンチにおけるAeromonas hydrophila（A. hydrophila）感染に対する防御効果を評価することを目的とした。方法魚類由来の乳酸菌であるLoigolactobacillus coryniformis（L. coryniformis）LJR-37をフナから単離し、全ゲノムシーケンシングおよびin vitroアッセイを用いて特性解析を行った。さらに、テンチ（Tinca tinca）を用いた28日間の給餌試験と、それに続くA. hydrophilaチャレンジにより、in vivoでの効果を検討した。結果ゲノム解析および表現型アッセイにより、LJR-37は、酸性および胆汁酸塩条件下でのin vitro生存能、A. hydrophilaに対する拮抗活性、およびバイオフィルム形成能を含む良好なプロバイオティクス特性を有することが示された。さらに、LJR-37は溶血活性を示さず、VFDBおよびCARDデータベースを用いたゲノムワイドスクリーニングにおいても、既知の病原性遺伝子や獲得抗生物質耐性遺伝子と類似性の高い配列は検出されなかった。LJR-37の飼料添加により、成長成績が向上し、腸管形態が維持され、消化酵素活性が亢進した。メタゲノム解析では、LJR-37の添加が、Lactobacillus関連分類群の相対存在量の増加、およびAeromonasやAcinetobacterを含む日和見病原体の相対存在量の減少、ならびに予測機能プロファイルの変化（炭水化物利用および生合成経路の相対的割合の増加と、分解経路の相対的割合の減少）に関連していることがさらに示された。A. hydrophilaチャレンジ後、LJR-37を投与された魚では、生存率の向上、炎症反応の減弱、免疫機能の亢進、および腸管組織損傷の軽減が認められた。考察総合的に、これらの知見は、魚由来プロバイオティクスLJR-37が成長を促進し、A. hydrophilaに対する耐性を向上させる可能性があり、これらの効果には腸内微生物組成の変化および予測される機能的潜在能力が伴うことを示している。本研究は、水産養殖における疾病予防において、抗生物質の持続可能な代替品として魚由来プロバイオティクスを適用することを支持する、関連性レベルのエビデンスを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79043-1",
+    "title": "Inter‑symbiont horizontal gene transfer and functional partitioning in globally sampled lichen metagenomes.",
+    "abstract": "Horizontal gene transfer (HGT) is a fundamental eco‑evolutionary process, yet its functional and symbiotic significance in lichens remains poorly understood. Here, using 197 high‑completeness eukaryotic metagenome-assembled genomes derived from 533 lichen-associated metagenomes sampled across six continents, we detect 1,882 putative HGT‑acquired genes among ~1.6 million predicted genes (~0.12%) across the major symbiotic partners, most of which were of bacterial origin. This dataset enables us to test two hypotheses: (H1) HGT-acquired genes exhibit partner-specific functional profiles consistent with functional differentiation between the major symbiotic partners, and (H2) inter‑symbiont HGT has occurred across the fungal-algal interface. Consistent with H1, putative HGT‑acquired genes in mycobionts show greater representation of functions related to cell wall/membrane/envelope biogenesis, transcription, and defense mechanisms, whereas putative HGT‑acquired genes in photobionts show greater representation of functions related to amino acid transport and metabolism, signal transduction, and translation. Consistent with H2, we detect 31 putative inter‑symbiont HGT-acquired genes (16 inferred from mycobionts to photobionts and 15 inferred from photobionts to mycobionts), including multiple photobiont genes inferred to encode RfeF transcription factors with putative mycobiont origin, suggesting a potential contribution of HGT to regulatory evolution. These findings are consistent with a potential role of HGT in functional specialization and potential gene flow across fungal-algal boundaries, offering insights into the eco‑evolutionary dynamics of symbiotic systems.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79043-1",
+    "date": "2026-10-21",
+    "authors": "Zhang Y, Hui J, Dal Grande F, Li Q, Chen P, Wang C, Taylor JW, Wei XL, Gao C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058146",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13785591",
+    "pmid": "43058146",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenome",
+        "metagenomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 474,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1038/s41467-026-79043-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9219b57ea0a0f25c8126aa2ff4306eaff6cade7db994e8a76b252798b5a381dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "076f935eac35b3c4cf2a28b0ccd90b87ba92b7e183ee8f1b9b52bee6c7f0a500",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "全球的にサンプリングされた地衣類メタゲノムにおける共生生物間の水平遺伝子伝達と機能分化",
+    "abstract_ja": "水平遺伝子伝達（HGT）は基礎的な生態進化プロセスであるが、地衣類におけるその機能的・共生的な意義については依然として十分に解明されていない。本研究では、6大陸で採取された533個の地衣類関連メタゲノムから構築した197個の高完全性真核生物メタゲノムアセンブリゲノムを用い、主要な共生パートナー間における約160万個の予測遺伝子（約0.12%）の中から、HGTによって獲得されたと考えられる遺伝子1,882個を検出した。その大部分は細菌由来であった。このデータセットにより、我々は2つの仮説を検証することが可能となった。(H1) HGT獲得遺伝子は、主要な共生パートナー間の機能的分化と整合する、パートナー特異的な機能プロファイルを示す。(H2) 菌類-藻類界面において、共生体間HGTが起こっている。H1と整合するように、菌共生体におけるHGT獲得候補遺伝子は、細胞壁・膜・包膜の生合成、転写、および防御機構に関連する機能の割合が高い。一方、光共生体におけるHGT獲得候補遺伝子は、アミノ酸輸送・代謝、シグナル伝達、および翻訳に関連する機能の割合が高い。H2と整合するように、我々は31個の共生体間HGT獲得候補遺伝子（菌共生体から光共生体へ推定されたもの16個、光共生体から菌共生体へ推定されたもの15個）を検出した。これには、菌共生体由来と考えられるRfeF転写因子をコードすると推定される複数の光共生体遺伝子が含まれており、規制進化に対するHGTの潜在的な寄与が示唆される。これらの知見は、機能的特化におけるHGTの潜在的な役割や、菌類-藻類境界を越えた潜在的な遺伝子流動と整合しており、共生系の生態進化ダイナミクスに関する知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1974338",
+    "title": "Exploratory integrated analysis of the microbiome and host transcriptome reveals correlations between the intratumoral microbiota and esophageal squamous cell carcinoma.",
+    "abstract": "BackgroundThe intratumoral microbiota can affect the occurrence, development, and prognosis of esophageal squamous cell carcinoma (ESCC) through various mechanisms. This study explored the relationship between key genes and key microorganisms in ESCC.MethodsA systematic multiomic integration pipeline was applied to analyze the transcriptomic and 16S rRNA sequencing data of cancerous and paracancerous tissues obtained from patients with ESCC. Differential expression analysis, protein-protein interaction networks, and machine learning algorithms were successively used to identify key host genes in ESCC. Notably, gene set enrichment analysis (GSEA) and immune infiltration analysis were employed to investigate relevant mechanisms. Subsequently, differential abundance analysis and machine learning were used to elucidate key intratumoral microorganisms. Finally, a combined multiomic analysis using the Data Integration Analysis for Biomarker discovery using Latent cOmponents (DIABLO) framework and Spearman correlation networks (CIRCOS) was employed to explore synergistic host-microbe associations.ResultsTNNC2, CTHRC1, MMP10, CGAS, IL18, SERPINE1, CCNA1, and POSTN were identified as key genes. GSEA revealed that key genes were mainly involved in the cell cycle, indicating that cell cycle disorders might affect the progression of ESCC. The enrichment scores of seven types of immune cells significantly changed during ESCC progression. Additionally, 14 differentially abundant microorganisms were detected, and four key microorganisms were identified: Lachnoanaerobaculum, Fusobacterium, Actinomyces, and Capnocytophaga. Among them, Lachnoanaerobaculum was associated with multiple key genes, including POSTN, MMP10, CTHRC1, and CGAS. Exploratory DIABLO analysis highlighted concordant variation of the selected transcriptomic and microbiomic features between ESCC and adjacent nontumor tissue tissues.ConclusionEight host genes and four microbial genera were identified as candidate ESCC-associated features. Given the small cohort and lack of independent validation, these findings should be considered preliminary and confirmation in larger independent cohorts is required.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974338",
+    "date": "2026-11-04",
+    "authors": "Yang K, He S, Wang Q, Jin D, Zhang Y, Que C, Lv H, Gou Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054407",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778129",
+    "pmid": "43054407",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 849,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974338"
+    ],
+    "translation": {
+      "title": {
+        "hash": "da21c80d0f795bbf9f2a78a8446d4fb70f64577528d430e724f5643049c5eaef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c97f8ca81fd02f3a9a94cc20a0e22c69646cd18f58028f84aa495825f8f5203",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロバイオームと宿主トランスクリプトームの探索的統合解析により、腫瘍内微生物叢と食道扁平上皮癌との相関が明らかになった。",
+    "abstract_ja": "背景腫瘍内微生物叢は、さまざまな機序を通じて食道扁平上皮癌（ESCC）の発生、進展、および予後に影響を及ぼし得る。本研究では、ESCCにおける主要遺伝子と主要微生物との関連性を検討した。方法ESCC患者から得られた癌組織および準癌組織のトランスクリプトームデータおよび16S rRNAシーケンシングデータを解析するため、系統的なマルチオミクス統合パイプラインを適用した。発現変動解析、タンパク質間相互作用ネットワーク、および機械学習アルゴリズムを順次用いて、ESCCにおける主要な宿主遺伝子を同定した。特に、遺伝子セットエンリッチメント解析（GSEA）および免疫浸潤解析を用いて、関連する機序を調査した。続いて、発現変動解析と機械学習を用いて、腫瘍内の主要微生物を解明した。最後に、Data Integration Analysis for Biomarker discovery using Latent cOmponents (DIABLO) フレームワークとスピアマン相関ネットワーク（CIRCOS）を用いた統合マルチオミクス解析を行い、宿主と微生物の相乗的な関連性を検討した。結果TNNC2、CTHRC1、MMP10、CGAS、IL18、SERPINE1、CCNA1、およびPOSTNが主要遺伝子として同定された。GSEAにより、主要遺伝子は主に細胞周期に関与していることが明らかになり、細胞周期の障害がESCCの進展に影響を及ぼす可能性が示された。7種類の免疫細胞のエンリッチメントスコアは、ESCCの進展に伴い有意に変化した。さらに、14種類の発現変動微生物が検出され、Lachnoanaerobaculum、Fusobacterium、Actinomyces、およびCapnocytophagaの4つの主要微生物が同定された。このうち、Lachnoanaerobaculumは、POSTN、MMP10、CTHRC1、およびCGASを含む複数の主要遺伝子と関連していた。探索的なDIABLO解析により、ESCCと隣接する非腫瘍組織との間で、選択されたトランスクリプトームおよびマイクロバイオームの特徴に一致した変動が認められた。結論8つの宿主遺伝子と4つの微生物属が、ESCC関連候補の特徴として同定された。コホート規模が小さく、独立した検証が行われていないため、これらの知見は予備的なものと考えるべきであり、より大規模な独立したコホートによる確認が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2001491",
+    "title": "High-throughput screening for central nervous system infection-associated pathogens using TaqMan array cards, metagenomic next-generation sequencing, and targeted next-generation sequencing: a retrospective study.",
+    "abstract": "BackgroundCentral nervous system (CNS) infections feature diverse pathogens and ambiguous clinical manifestations, which complicate rapid and accurate etiological diagnosis. This study aimed to characterize the pathogen spectrum in cerebrospinal fluid (CSF) specimens from patients with clinically suspected CNS infections and to evaluate the detection performance of metagenomic next-generation sequencing (mNGS) and targeted next-generation sequencing (tNGS) for pathogen identification in CSF.MethodsThis study employed three relatively independent workflows, namely TaqMan Array Cards (TAC) screening, Illumina-based unbiased mNGS, and Oxford Nanopore Technologies (ONT)-based tNGS, for the identification of CNS pathogens.ResultsIn this retrospective study, 316 clinical CSF specimens were examined. The overall pathogen-positive rate of TAC-qPCR strategy was 24.68%, and polymicrobial positive samples accounted for 4.11% of all samples. We further compared the pathogen detection performance of mNGS and tNGS using 48 representative CSF samples (25 qPCR-positive, 23 qPCR-negative). The sensitivities of mNGS and tNGS for identifying CNS pathogens among qPCR-positive CSF samples were 68.57 and 65.71%, respectively, indicating comparable overall sensitivity; however, mNGS achieved higher specificity (82.35%) than tNGS (72.73%). Unbiased mNGS enables the identification of pathogens not covered by the qPCR panel; for instance, Human parvovirus B19 was detected by mNGS in several samples and further confirmed by qPCR. By contrast, benefiting from targeted amplification, tNGS yielded approximately 692-fold higher pathogen RPM and only 9.2% host reads (versus 89.0% in mNGS), as well as a substantially shortened sample-to-answer turnaround time (10 h versus 30 h). However, tNGS carried a risk of false positives caused by elevated signals from environmental contaminant bacteria. Our combined TAC-qPCR, Illumina-mNGS and Nanopore-tNGS testing identified a broad spectrum of CNS pathogens covering the major viral, fungal and bacterial etiological agents of central nervous system infections.ConclusionThe TAC strategy enables high-throughput preliminary pathogen screening of large sample cohorts, while the unbiased mNGS workflow allows identification of rare or unexpected pathogens outside predefined panels, and tNGS achieves robust target enrichment and a greatly shortened testing turnaround time. Therefore, the optimal sequencing approach should be selected on a case-by-case basis according to clinical demands and suspected pathogens.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2001491",
+    "date": "2026-11-04",
+    "authors": "Jia X, Hu L, Wu M, Chen J, Tian D, Yi Z, Ling Y, Shen Y, Zhang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054138",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778097",
+    "pmid": "43054138",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 850,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2001491"
+    ],
+    "translation": {
+      "title": {
+        "hash": "57e4b285051f0010cdbbd51490728bb294ea85531fc8c939362d51ecb5765952",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e7b8c9bb452019441a25ca9684787a91760f843e2b91ec86bbf80add66e2fb5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:34:12.369646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TaqManアレイカード、メタゲノム次世代シーケンシング、および標的型次世代シーケンシングを用いた中枢神経系感染症関連病原体のハイスループットスクリーニング：後方視的研究",
+    "abstract_ja": "背景 中枢神経系（CNS）感染症は、多様な病原体を有し、臨床症状も多岐にわたるため、迅速かつ正確な病因診断が困難である。本研究では、臨床的にCNS感染症が疑われる患者の脳脊髄液（CSF）検体における病原体スペクトラムを特性評価し、CSFにおける病原体同定に対するメタゲノム次世代シーケンシング（mNGS）および標的次世代シーケンシング（tNGS）の検出性能を評価することを目的とした。方法 本研究では、CNS病原体の同定に、TaqMan Array Cards（TAC）スクリーニング、IlluminaベースのアンバイアスmNGS、およびOxford Nanopore Technologies（ONT）ベースのtNGSという、比較的独立した3つのワークフローを採用した。結果 本後方視的研究では、316検体の臨床CSF検体を解析した。TAC-qPCR戦略による全体的な病原体陽性率は24.68%であり、多菌種陽性検体は全検体の4.11%を占めた。さらに、代表的なCSF検体48検体（qPCR陽性25検体、qPCR陰性23検体）を用いて、mNGSとtNGSの病原体検出性能を比較した。qPCR陽性CSF検体におけるCNS病原体同定のmNGSおよびtNGSの感度は、それぞれ68.57%および65.71%であり、全体的な感度は同等であった。しかし、mNGSはtNGS（72.73%）よりも高い特異度（82.35%）を示した。アンバイアスmNGSは、qPCRパネルでカバーされていない病原体の同定を可能にする。例えば、ヒトパルボウイルスB19は複数の検体でmNGSにより検出され、その後qPCRによって確認された。対照的に、標的増幅の利点を活かすtNGSでは、病原体RPMが約692倍高く、宿主リードはわずか9.2%（mNGSでは89.0%）であり、検体から結果を得るまでのターンアラウンドタイムも大幅に短縮された（10時間対30時間）。しかし、tNGSには環境汚染細菌によるシグナルの上昇に起因する偽陽性のリスクがあった。TAC-qPCR、Illumina-mNGS、およびNanopore-tNGSを組み合わせた検査により、中枢神経系感染症の主要なウイルス、真菌、および細菌性病因物質を網羅する広範なCNS病原体スペクトラムが同定された。結論 TAC戦略は、大規模な検体コホートのハイスループットな予備的病原体スクリーニングを可能にし、アンバイアスmNGSワークフローは事前定義されたパネル外の稀な病原体や予期せぬ病原体の同定を可能にし、tNGSは堅牢な標的濃縮と検査ターンアラウンドタイムの大幅な短縮を実現する。したがって、最適なシーケンシング手法は、臨床的ニーズおよび疑われる病原体に応じて、症例ごとに選択されるべきである。"
   }
 ]
