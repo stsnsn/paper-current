@@ -349413,5 +349413,328 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ベリンジャー川ウイルス2：ベリンジャー川カミツキガメ（Myuchelys georgesi）における第2の新規病原性ニドウイルスの出現",
     "abstract_ja": "2015年、絶滅危惧IA類に指定されているベリンジャー川スナッピングタートル（Myuchelys georgesi；オーストラリア、ニューサウスウェールズ州）において大規模な個体数減少が発生し、その原因はサーペントウイルスであるベリンジャー川ウイルス（BRV）の循環に起因するとされた。それから10年後、我々は野生のベリンジャー川スナッピングタートルにおいて、同様に死亡例やさらなる個体数への影響を伴う2種類目の新規サーペントウイルス（以下、ベリンジャー川ウイルス2［BRV2］と呼ぶ）を同定したことを報告する。眼および涙腺の病変は疾患発生例間で一貫していたが、組織指向性ならびに内部の肉眼的・顕微鏡的病変の分布は、BRV感染とBRV2感染の間で異なっていた。我々はメタトランスクリプトーム解析手法を用いてBRV2の同定および特性解析を行った。系統解析の結果、BRVとBRV2はサーペントウイルス亜科（Serpentovirinae）（トバニウイルス科 Tobaniviridae、ニドウイルス目 Nidovirales）内において、独立したベリンジャー川ウイルスクレードを形成することが明らかになった。しかし、2015年に検出されたオリジナルのBRVとBRV2との間で、ウイルスゲノム全体で約70%の塩基同一性を示すほどの配列分岐が認められたことから、我々は、BRV2がアウトブレイクの観察期間中にBRVから直接出現したのではなく、ベリンジャー川の生態系内で最近発生した種間伝播（スピルオーバー）事象によって生じたものであることを提唱する。M. georgesiにおけるBRV2の出現は、ベリンジャー川ウイルスが依然として本種の保全に対する継続的な脅威であることを示唆しており、河川およびその野生生物に対する生物的・非生物的サーベイランスの継続的な取り組みの必要性を強調するものである。このようなサーベイランスは、河川生態系内におけるサーペントウイルスの起源、伝播、および出現要因に関する理解を深める一助となる可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1911184",
+    "title": "Identification and characterization of novel <i>Faecalibacterium prausnitzii</i> strains from infant gut microbiota with potential pharmabiotic applications.",
+    "abstract": "Faecalibacterium prausnitzii is a dominant commensal bacterium in the human gut, widely known for its production of bioactive metabolites and currently considered a potential pharmabiotic for the treatment of various human diseases. In this study, ten novel strains of Faecalibacterium prausnitzii were isolated from stool samples of Russian infants and characterized using whole genome sequencing and metabolomic analyses. Comparative genomic analysis revealed an open pangenome structure and significant strain-specific variability, reflecting the strains' high adaptive potential within the human host and confirming the heterogeneity of this species. Four isolates (MSK-01, MSK-05, MSK-07, MSK-09) exhibited elevated butyrate production, and MSK-01 additionally displayed enhanced formate synthesis. The previously developed catalog of genes with anti-inflammatory, immune, and neuromodulatory activity was used for in silico analysis and targeted annotation of sequenced genomes. In silico analysis confirmed the presence of genes associated with anti-inflammatory, antioxidant, and neuromodulatory metabolites. Strains MSK-07 and MSK-09 were selected as the top candidates for development as infant pharmabiotics. These results expand on previously described findings on the genetic diversity of Faecalibacterium prausnitzii and identify promising strains with high pharmabiotic potential for future human therapy. These findings allow us to proceed to the next stages of selection and development of pharmabiotics for microbiome correction.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1911184",
+    "date": "2026-11-04",
+    "authors": "Galanova OO, Akulinin MD, Troshina DA, Kovtun AS, Odorskaya MV, Reznikova DA, Bekker OB, Muravieva VV, Denisov P, Zhigalova KN, Izyumov RV, Gordeev AB, Bembeeva BO, Isaeva EL, Kuznetsova VA, Starodubtseva NL, Kukaev EN, Vatlin AA, Priputnevich TV, Danilenko VN, Sukhikh GT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43101364",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13810641",
+    "pmid": "43101364",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 423,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1911184"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be757094906ff9c97e8c9cc350cf0e0a31d2a822bc9de1386fd1a308326d08b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6e83612fb000f6030e4b4e968162875a2928b6d759dc47bdbf832050d40e432c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬生学的応用の可能性を有する、乳児腸内細菌叢由来の新規<i>Faecalibacterium prausnitzii</i>株の同定および特性解析",
+    "abstract_ja": "Faecalibacterium prausnitziiはヒト腸内の優占共生細菌であり、生理活性代謝物の産生で広く知られ、現在は様々なヒト疾患の治療に向けた潜在的なファーマバイオティクスとして注目されている。本研究では、ロシアの乳児の便検体からFaecalibacterium prausnitziiの新規株10株を分離し、全ゲノム配列解析およびメタボローム解析を用いて特性評価を行った。比較ゲノム解析の結果、オープンなパンゲノム構造と有意な株特異的変異が認められ、これらはヒト宿主内における各株の高い適応能を反映するとともに、本種の不均一性を裏付けるものであった。4株（MSK-01、MSK-05、MSK-07、MSK-09）では酪酸産生の亢進が認められ、さらにMSK-01ではギ酸合成の亢進も認められた。既報の抗炎症、免疫および神経調節活性を有する遺伝子カタログを、in silico解析および配列決定済みゲノムの標的アノテーションに用いた。in silico解析により、抗炎症、抗酸化および神経調節代謝物に関連する遺伝子の存在が確認された。MSK-07株およびMSK-09株は、乳児用ファーマバイオティクス開発の最有力候補として選定された。これらの結果は、Faecalibacterium prausnitziiの遺伝的多様性に関する既報の知見を拡充するものであり、将来のヒト治療に向けた高いファーマバイオティクス能を有する有望な株を同定したものである。これらの知見により、マイクロバイオーム是正のためのファーマバイオティクスの選抜および開発の次段階へと進むことが可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001818",
+    "title": "Divergent evolutionary trajectories of <i>Lactobacillus crispatus</i> and <i>Lactobacillus iners</i> in the Chinese vaginal microbiome.",
+    "abstract": "The vaginal microbiota is central to women's reproductive health, yet its population structure and evolutionary history remain underexplored in non-western populations. We conducted a multicentre study of 212 vaginal samples from women across six provinces in China to interrogate community composition, geographic stratification and strain-level evolution. Overall, Chinese vaginal communities displayed low alpha diversity and were most frequently dominated by Lactobacillus. Longitudinal sampling across menstrual cycles indicated that most participants maintained stable community state types, with a subset exhibiting state shifts, highlighting both resilience and context-dependent dynamics. Geographic analysis revealed a higher prevalence of Lactobacillus crispatus in northern regions. Strain-resolved genome reconstruction and phylogenomic analysis suggested that Chinese L. crispatus lineages cluster with western counterparts, consistent with a relatively recent introduction and expansion in China, potentially following China's accession to the World Trade Organization (WTO) in 2001. In contrast, Chinese Lactobacillus iners formed a divergent branch with markedly greater genetic diversity (40-fold higher than L. crispatus), supporting its status as an indigenous colonizer. Pangenome analysis indicated species-specific accessory functions consistent with local adaptation. Together, these findings delineate a geographically structured and evolutionarily distinct vaginal microbiome in Chinese women, with recent emergence of L. crispatus alongside long-standing, diverse L. iners lineages.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001818",
+    "date": "2026-11-01",
+    "authors": "Yang H, Huang Q, Zhou C, Hu L, He J, Lv L, Ge Y, Zhou Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071422",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13792553",
+    "pmid": "43071422",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 517,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1099/mgen.0.001818"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a912e032844a69bb42f87fec8ba42ad0e60d3b6d627cdf1b8a33a45f515323c7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dc16111f2d61cc88a9f333d3ec53091f033c38d1d759f22d51b132a795ec6d29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国の腟内微生物叢における<i>Lactobacillus crispatus</i>と<i>Lactobacillus iners</i>の分岐した進化経路",
+    "abstract_ja": "腟内微生物叢は女性の生殖健康において中心的な役割を担っているが、非欧米圏の集団におけるその個体群構造と進化史については十分に解明されていない。本研究では、中国の6つの省の女性から得られた212検体の腟検体を用いて多施設共同研究を実施し、コミュニティ組成、地理的階層化、および菌株レベルの進化について解析した。全体として、中国の腟内コミュニティはアルファ多様性が低く、Lactobacillusが支配的な割合が最も高かった。月経周期にわたる経時的サンプリングの結果、ほとんどの参加者が安定したコミュニティ状態型を維持していた一方で、一部の集団では状態の変化が認められ、レジリエンスと文脈依存的な動態の双方が浮き彫りとなった。地理的解析により、北部地域においてLactobacillus crispatusの出現頻度が高いことが明らかになった。菌株分解ゲノム再構築および系統ゲノム解析の結果、中国のL. crispatus系統は欧米の系統とクラスターを形成することが示唆され、これは中国への導入と拡大が比較的最近のことであり、2001年の中国の世界貿易機関（WTO）加盟後であった可能性と整合している。対照的に、中国のLactobacillus inersは著しく高い遺伝的多様性（L. crispatusの40倍）を持つ分岐枝を形成しており、在来の定着菌としての地位を裏付けている。パンゲノム解析では、局所適応に合致する種特異的な補助機能が示された。これらの知見を総合すると、中国女性の腟内マイクロバイオームは地理的に構造化され、進化的に区別されており、古くから存在する多様なL. iners系統に加えて、近年L. crispatusが出現したことが明らかになった。"
+  },
+  {
+    "id": "10.1038/s41467-026-79699-9",
+    "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+    "abstract": "Protein synthesis begins when ribosomes assemble into an active initiation complex. Here, authors reveal how IF1 and IF2 coordinate ribosome assembly and how GTP hydrolysis drives the final steps that prepare the ribosome for protein synthesis in bacteria.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79699-9",
+    "date": "2026-11-28",
+    "authors": "Gabriel Demo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-79699-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5907,
+    "collected_at": "2026-11-28T21:05:01.020394+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1038/s41467-026-79699-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a9cf090c1b226cee2879ed0ec0d71cee7109db2240e9e6b18d376249e7c9ad5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ecf7da020fe52250c790218ae21af344804fb10ae5d29c9ade2b42fc0434105b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌におけるIF1およびIF2駆動型翻訳開始の分子機構",
+    "abstract_ja": "タンパク質合成は、リボソームが活性型開始複合体へと集合することで始まる。本研究において著者らは、IF1とIF2がいかにしてリボソームの集合を協調させるか、また、GTP加水分解が細菌におけるタンパク質合成に向けてリボソームを準備する最終段階をどのように駆動するかを明らかにする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1976579",
+    "title": "A phenotypic state variable for antimicrobial resistance: MIC-distribution entropy exposes population heterogeneity and phenotypically quiet genomic reservoirs.",
+    "abstract": "Antimicrobial-resistance surveillance reports an isolate as susceptible, intermediate, or resistant, and a genome as a list of resistance genes; neither shows whether a population is uniformly wild-type or harbours a resistant minority. Both discard the shape of the minimum inhibitory concentration (MIC) distribution, which encodes within-population resistance heterogeneity. We treated the Miller-Madow-corrected Shannon entropy of that distribution as a phenotypic state variable and asked whether it carries information beyond the resistance genome. Entropy was computed on a fixed 19-bin MIC ladder for 1,612 species-drug distributions (European Committee on Antimicrobial Susceptibility Testing [EUCAST], 252 species) and 11,259 species-drug-year series (Antimicrobial Testing Leadership and Surveillance [ATLAS], 241 species, 2004-2024), paired with resistance-gene annotations (Comprehensive Antibiotic Resistance Database) for 64 species (6,382 genomes). Entropy rose with the non-wild-type fraction defined by epidemiological cut-offs (Spearman ρ = 0.72), indexing coexisting subpopulations. Across 50 paired species, resistance-gene content explained less than 2% of the variance in phenotypic distributional complexity (ordinary least squares R 2 = 0.014, p = 0.406). This decoupling was the most reproducible feature, recovered under phylogenetic correction (Pagel-λ phylogenetic generalised least squares p = 0.891), a mechanism-matched comparison (pooled R 2 = 0.002), and a 145-specification multiverse, although only |r| ≥ 0.39 could be excluded. In 33,862 Bacterial and Viral Bioinformatics Resource Center genomes with MICs, catalogued genes explained a minority of isolate-level entropy (median 20.7%, 95% confidence interval [CI] 18.5-25.2%). Population MIC complexity is therefore not reconstructable from the genome, and the residual is descriptive but stable: 14% of species expressed more complexity than their gene content predicts, 16% less, and 70% remained aligned, including all six ESKAPE species (Enterococcus, Staphylococcus, Klebsiella, Acinetobacter, Pseudomonas, Enterobacter). Entropy was reproducible across estimators (Spearman ρ ≥ 0.92) and discriminated later resistant-subpopulation emergence in walk-forward testing (area under the curve [AUC] = 0.695, 95% CI 0.629-0.756), similar to a momentum baseline (0.665), but did not forecast escalation in a hold-out split at the record's midpoint (AUC = 0.535, 95% CI 0.472-0.594). MIC-distribution entropy therefore resolves a phenotypic dimension of resistance, heterogeneity consistent with heteroresistance, and silent genomic reservoirs, that is invisible to breakpoint categories and gene counts.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1976579",
+    "date": "2026-11-04",
+    "authors": "Ulaganathan SB, Shreya C, Sivashanmugam K.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054159",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777957",
+    "pmid": "43054159",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 424,
+    "collected_at": "2026-11-28T20:54:44.169450+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1976579"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9a039b3db7863ade7727002aef14ee6933c9a9426053a1696860506dddd96f19",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9246f8017a14220578ccbdf6fd0b266d927f0827f361f114d3ff6329be0d266e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-28T21:26:56.501671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬剤耐性の表現型状態変数：MIC分布エントロピーが集団の不均一性と表現型上不活性なゲノムリザーバーを浮き彫りにする。",
+    "abstract_ja": "薬剤耐性サーベイランスでは、分離株を感受性、中間型、または耐性として報告し、ゲノムを耐性遺伝子のリストとして提示するが、いずれも集団が一様に野生型であるか、あるいは耐性を持つ少数派が存在するかを示すものではない。また、集団内の耐性の不均一性を符号化する最小発育阻止濃度（MIC）分布の形状を、いずれも考慮に入れていない。我々は、この分布のMiller-Madow補正済みShannonエントロピーを表現型状態変数として扱い、それが耐性ゲノム以外の情報を保持しているかを検討した。エントロピーは、固定された19ビンのMICラダーを用いて、1,612種-薬剤分布（欧州薬剤感受性試験委員会 [EUCAST]、252種）および11,259種-薬剤-年系列（Antimicrobial Testing Leadership and Surveillance [ATLAS]、241種、2004-2024年）について算出し、64種（6,382ゲノム）の耐性遺伝子アノテーション（Comprehensive Antibiotic Resistance Database）と対にした。エントロピーは、疫学的カットオフによって定義された非野生型分率（Spearman ρ = 0.72）とともに上昇し、共存するサブ集団を指標とした。50組の対になった種において、耐性遺伝子の含有量が表現型分布の複雑性の分散を説明した割合は2%未満であった（通常最小二乗法 R 2 = 0.014, p = 0.406）。この脱結合は最も再現性の高い特徴であり、系統学的補正（Pagel-λ 系統的一般化最小二乗法 p = 0.891）、メカニズム整合比較（プール R 2 = 0.002）、および145種の多元宇宙においても再現されたが、除外できたのは |r| ≥ 0.39 のみであった。MICが付与された33,862件のBacterial and Viral Bioinformatics Resource Centerゲノムにおいて、カタログ化された遺伝子が説明できたのは、分離株レベルのエントロピーのごく一部であった（中央値 20.7%、95%信頼区間 [CI] 18.5-25.2%）。したがって、集団のMIC複雑性はゲノムから再構成することはできず、残差は記述的ではあるが安定している。すなわち、14%の種が遺伝子含有量の予測を上回る複雑性を示し、16%は下回り、70%は整合性を維持しており、これにはESKAPEの全6種（Enterococcus, Staphylococcus, Klebsiella, Acinetobacter, Pseudomonas, Enterobacter）が含まれていた。エントロピーは推定量間で再現性があり（Spearman ρ ≥ 0.92）、ウォークフォワード検定（曲線下面積 [AUC] = 0.695, 95% CI 0.629-0.756）において、後の耐性サブ集団の出現を判別した。これはモメンタムベースライン（0.665）と類似していたが、レコードの中間点におけるホールドアウト分割でのエスカレーションは予測できなかった（AUC = 0.535, 95% CI 0.472-0.594）。したがって、MIC分布エントロピーは、耐性の表現型次元、ヘテロ耐性と整合する不均一性、およびブレイクポイントのカテゴリーや遺伝子数では見えないサイレントなゲノムリザーバーを解明するものである。"
   }
 ]
