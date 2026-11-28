@@ -488011,5 +488011,55 @@
     "related_dois": [
       "10.3390/antibiotics15111090"
     ]
+  },
+  {
+    "id": "10.1038/s41467-026-79699-9",
+    "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+    "abstract": "Protein synthesis begins when ribosomes assemble into an active initiation complex. Here, authors reveal how IF1 and IF2 coordinate ribosome assembly and how GTP hydrolysis drives the final steps that prepare the ribosome for protein synthesis in bacteria.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79699-9",
+    "date": "2026-11-28",
+    "authors": "Gabriel Demo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-79699-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5907,
+    "collected_at": "2026-11-28T21:05:01.020394+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1038/s41467-026-79699-9"
+    ]
   }
 ]

@@ -2163,6 +2163,13 @@
     ]
   },
   {
+    "name": "Cureus",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Current allergy and asthma reports",
     "scope": [
       "genomics",
@@ -2236,6 +2243,7 @@
   {
     "name": "Current issues in molecular biology",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -3230,6 +3238,7 @@
   {
     "name": "Food research international (Ottawa, Ont.)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -3314,6 +3323,14 @@
   {
     "name": "Functional plant biology : FPB",
     "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Fungal biology",
+    "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -3833,6 +3850,13 @@
     "name": "Infectious Disease Modelling",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Infectious disease reports",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -5906,6 +5930,14 @@
     ]
   },
   {
+    "name": "Marine life science & technology",
+    "scope": [
+      "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Marine pollution bulletin",
     "scope": [
       "ecology",
@@ -6528,6 +6560,7 @@
   {
     "name": "Molecules (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -7205,6 +7238,7 @@
   {
     "name": "Pathogens (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -7293,6 +7327,13 @@
   },
   {
     "name": "Pest management science",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "PHAGE (New Rochelle, N.Y.)",
     "scope": [
       "genomics",
       "microbiology"
@@ -8168,6 +8209,13 @@
     ]
   },
   {
+    "name": "Synthetic and systems biotechnology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Systematic and applied microbiology",
     "scope": [
       "ecology",
@@ -8521,6 +8569,13 @@
     "name": "Veterinary sciences",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Veterinary world",
+    "scope": [
       "genomics",
       "microbiology"
     ]
