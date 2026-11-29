@@ -496031,5 +496031,104 @@
     "related_dois": [
       "10.1099/mgen.0.001867"
     ]
+  },
+  {
+    "id": "10.1111/1462-2920.70464",
+    "title": "Cyanobacteria‐Based Seed Coatings Enhance Resource‐Use Efficiency, Yield and Quality Traits in Direct Seeded and Transplanted Rice",
+    "abstract": "Cyanobacterium‐based seed coatings improved rice germination, early seedling vigour, physiological traits and soil enzymatic activities in soil mesocosms. Field evaluation under direct‐seeded rice (DSR) and transplanted rice (TPR) systems demonstrated enhanced nutrient availability, translocation, remobilisation and grain nutrient accumulation. TPR achieved higher yields, whereas DSR showed enhanced nutrient‐use and metabolic efficiency. BF1‐4 performed best under DSR, while An‐Tr‐PW5 excelled under TPR, highlighting cyanobacterium‐based seed coatings as a scalable and ecologically sound technology for sustainable rice production.\n\nABSTRACT\nTo develop resource efficient strategies for rice crop, cyanobacteria‐based seed coatings were explored towards enhancing yield, quality and productivity in direct‐seeded (DSR) and transplanted (TPR) systems. Seed coatings comprised vermiculite‐paddy straw compost carrier mixed with cyanobacteria‐based consortia or biofilms, along with carboxymethyl cellulose as sticker. In mesocosm studies, cyanobacteria‐coated seeds (Cy) significantly enhanced germination, seedling vigour and soil enzymatic activities, compared to hydroprimed and carrier controls. Field evaluation with DSR showed that the cyanobacteria‐based consortium BF1‐4 achieved the highest nitrogen‐use efficiency (45.44 kg grain/kg N) and micronutrient availability and accumulation. In TPR, the Anabaena torulosa‐Trichoderma viride‐Providencia sp. (An‐Tr‐PW5) biofilm treatment recorded the highest yield (57.32 vs. 34.89 q/ha), with superior Zn and Fe remobilisation efficiencies. TPR recorded higher micronutrient remobilisation efficiency (Zn leaf‐to‐bran ratio: 5.30 vs. 0.81; Fe leaf‐to‐husk 0.75 vs. 0.64). Multivariate PCA and RDA revealed clustering of TPR‐Cy plots with yield traits and DSR‐Cy plots with metabolic and biochemical traits. DSR required 25% less irrigation, with 15.3% higher water‐use efficiency, while Cy‐treated plots showed 11%–12% higher total and irrigation water productivity than control. Overall, Cy‐seed coatings enhanced mean grain yield by 44%, demonstrating its potential as novel climate‐smart and ecologically sound strategy for DSR.\n\nCyanobacterium-based seed coatings improved rice germination, early seedling vigour, physiological traits and soil enzymatic activities in soil mesocosms. Field evaluation under direct-seeded rice (DSR) and transplanted rice (TPR) systems demonstrated enhanced nutrient availability, translocation, remobilisation and grain nutrient accumulation. TPR achieved higher yields, whereas DSR showed enhanced nutrient-use and metabolic efficiency. BF1-4 performed best under DSR, while An-Tr-PW5 excelled under TPR, highlighting cyanobacterium-based seed coatings as a scalable and ecologically sound technology for sustainable rice production.\n\nABSTRACT\nTo develop resource efficient strategies for rice crop, cyanobacteria-based seed coatings were explored towards enhancing yield, quality and productivity in direct-seeded (DSR) and transplanted (TPR) systems. Seed coatings comprised vermiculite-paddy straw compost carrier mixed with cyanobacteria-based consortia or biofilms, along with carboxymethyl cellulose as sticker. In mesocosm studies, cyanobacteria-coated seeds (Cy) significantly enhanced germination, seedling vigour and soil enzymatic activities, compared to hydroprimed and carrier controls. Field evaluation with DSR showed that the cyanobacteria-based consortium BF1-4 achieved the highest nitrogen-use efficiency (45.44 kg grain/kg N) and micronutrient availability and accumulation. In TPR, the Anabaena torulosa-Trichoderma viride-Providencia sp. (An-Tr-PW5) biofilm treatment recorded the highest yield (57.32 vs. 34.89 q/ha), with superior Zn and Fe remobilisation efficiencies. TPR recorded higher micronutrient remobilisation efficiency (Zn leaf-to-bran ratio: 5.30 vs. 0.81; Fe leaf-to-husk 0.75 vs. 0.64). Multivariate PCA and RDA revealed clustering of TPR-Cy plots with yield traits and DSR-Cy plots with metabolic and biochemical traits. DSR required 25% less irrigation, with 15.3% higher water-use efficiency, while Cy-treated plots showed 11%–12% higher total and irrigation water productivity than control. Overall, Cy-seed coatings enhanced mean grain yield by 44%, demonstrating its potential as novel climate-smart and ecologically sound strategy for DSR.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70464",
+    "date": "2026-11-29",
+    "authors": "Aditi Tayade, \nShreya Kumari, \nAkanksha Bhardwaj, \nYashbir Singh Shivay, \nSanjay Kumar Singh, \nPreeti Soni, \nDeepti Varsha, \nArun Kumar, \nRadha Prasanna",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70464?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5913,
+    "collected_at": "2026-11-29T10:31:01.827359+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1462-2920.70464"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70515",
+    "title": "Transgenerational Dynamics and Stability of Gut Microbiota in Root Voles (Microtus oeconomus) Across Five Generations of Dietary Fibre Intervention",
+    "abstract": "A five‐generation feeding trial in root voles revealed that high‐fibre intervention establishes stage‐specific compositional divergence, higher computational network robustness and enriched substrate‐transport gene orthologs during intermediate generations. However, deterministic dietary filtering progressively relaxes across successive closed captive generations. While late‐stage cohorts exhibit elevated lineage‐associated variation under captive breeding bottlenecks, terminal stochasticity metrics represent preliminary observational trends rather than verified ecological drift.\n\nABSTRACT\nDietary fibre is a primary deterministic driver shaping mammalian gut microbiota, yet how dietary interventions interact with transgenerational captive breeding dynamics in wild herbivores remains poorly understood. Here, we conducted a five‐generation feeding trial in root voles comparing a High‐fibre diet (H) with a standard Control diet (C). While overall α‐diversity remained stable across generations, high‐fibre intervention established significant compositional divergence and transiently elevated F/B ratios during mid‐stages (F2–F3), reflecting substrate‐driven physiological filtering. Null model analyses demonstrated that deterministic selection governed overall community assembly across generations, although deterministic constraints gradually relaxed across captive generations (F0–F3); elevated stochastic process metrics in terminal F4 represent preliminary observations constrained by captive demographic bottlenecks (N = 2 in HF4). Co‐occurrence network analysis revealed that the high‐fibre network exhibited greater topological robustness and reduced vulnerability under in silico node‐deletion simulations, anchored by modular hubs within Lachnospiraceae and Bacteroidales_S24‐7. Predictive functional profiling indicated putative enrichment in nutrient transport, chemotaxis and biofilm formation, alongside lower relative representation of antibiotic resistance gene orthologs. Collectively, our findings demonstrate that dietary substrate availability buffers microbial network architecture during intermediate captive generations, whereas long‐term captive rearing introduces progressive lineage‐associated variation, cautioning against overinterpreting terminal trends as directional ecological drift.\n\nA five-generation feeding trial in root voles revealed that high-fibre intervention establishes stage-specific compositional divergence, higher computational network robustness and enriched substrate-transport gene orthologs during intermediate generations. However, deterministic dietary filtering progressively relaxes across successive closed captive generations. While late-stage cohorts exhibit elevated lineage-associated variation under captive breeding bottlenecks, terminal stochasticity metrics represent preliminary observational trends rather than verified ecological drift.\n\nABSTRACT\nDietary fibre is a primary deterministic driver shaping mammalian gut microbiota, yet how dietary interventions interact with transgenerational captive breeding dynamics in wild herbivores remains poorly understood. Here, we conducted a five-generation feeding trial in root voles comparing a High-fibre diet (H) with a standard Control diet (C). While overall α-diversity remained stable across generations, high-fibre intervention established significant compositional divergence and transiently elevated F/B ratios during mid-stages (F2–F3), reflecting substrate-driven physiological filtering. Null model analyses demonstrated that deterministic selection governed overall community assembly across generations, although deterministic constraints gradually relaxed across captive generations (F0–F3); elevated stochastic process metrics in terminal F4 represent preliminary observations constrained by captive demographic bottlenecks (N = 2 in HF4). Co-occurrence network analysis revealed that the high-fibre network exhibited greater topological robustness and reduced vulnerability under in silico node-deletion simulations, anchored by modular hubs within Lachnospiraceae and Bacteroidales_S24-7. Predictive functional profiling indicated putative enrichment in nutrient transport, chemotaxis and biofilm formation, alongside lower relative representation of antibiotic resistance gene orthologs. Collectively, our findings demonstrate that dietary substrate availability buffers microbial network architecture during intermediate captive generations, whereas long-term captive rearing introduces progressive lineage-associated variation, cautioning against overinterpreting terminal trends as directional ecological drift.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70515",
+    "date": "2026-11-29",
+    "authors": "Baohui Yao, \nYan Zhang, \nYihong Wang, \nRuijun Wanyan, \nXinyang Chen, \nJian Xu, \nHuanHuan Lian, \nHuan Li, \nJiapeng Qu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70515?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5914,
+    "collected_at": "2026-11-29T10:31:01.827359+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1462-2920.70515"
+    ]
   }
 ]
