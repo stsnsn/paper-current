@@ -352381,5 +352381,223 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マンガンはヒトマクロファージにおけるウイルス逆転写を抑制することでHIV-1感染を制限する",
     "abstract_ja": "併用抗レトロウイルス療法の臨床的成功にもかかわらず、潜在的なウイルスリザーバーの残存、累積的な薬物毒性、および新たなウイルス耐性の出現により、ヒト免疫不全ウイルス1型（HIV-1）に対する新たな宿主指向性戦略が必要とされている。マンガン（Mn）は近年、自然抗ウイルス免疫の必須調節因子として注目されているが、ヒトHIV-1の初代標的細胞におけるその活性および作用機序は依然として十分に解明されていない。本研究では、HIV-1チャレンジに対する前処理または後処理後の、ヒト初代単球由来マクロファージ、樹状細胞、およびCD4+ T細胞におけるMnの抗ウイルス効果を評価した。その結果、Mnはヒト初代マクロファージにおいて用量依存的にHIV-1感染を抑制し、20 μMまたは25 μMでの前処理および後処理後、細胞形態に明らかな変化は見られず、それぞれ最大80%および90%の抑制を達成した。特筆すべきは、この抗ウイルス活性が細胞種特異的であり、マクロファージでは認められたが、ヒト初代樹状細胞やCD4+ T細胞では認められなかった点である。ウイルス複製サイクルの機序解析により、Mnが細胞内HIV-1逆転写を抑制することが明らかになったが、無細胞酵素アッセイにより、抗ウイルス濃度のMnはウイルス逆転写酵素の触媒活性を直接的に阻害しないことが確認された。さらに、選定した10種類の転写産物のmRNAプロファイリングにより、Mnが自然抗ウイルス防御および免疫調節に関連する複数の宿主遺伝子の持続的な発現を誘導することが示された。以上の知見を総合すると、逆転写がヒトマクロファージにおけるMn介在性HIV-1制限の主要なチェックポイントであることが特定され、Mnがウイルス酵素を直接的に阻害するのではなく、宿主指向性の抗ウイルス状態を促進することが示唆される。これは、抗HIV-1介入に向けた金属免疫学的経路のさらなる研究を支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769469",
+    "title": "Geomicrobiology of small primary and secondary lava caves at Capulin Volcano National Monument, NM, USA",
+    "abstract": "Several planetary bodies in our solar system, including Mars and the moon, have diverse volcanic landscapes that are thought to contain lava tubes and other caves. Lava caves on Earth are important analogs for evaluating the habitability and potential for life in these basalt-hosted subsurface environments. However, most prior studies have focused on large lava tubes, and little is known about the geomicrobiology of the many smaller caves that also occur in volcanic landscapes. In this study, we characterized the nature and occurrence of caves and cave-associated microbial communities in Capulin Volcano National Monument (CAVO), northeastern New Mexico. While we did not find remnants of any lava tubes within the Monument, we characterized microbial communities in several small primary and secondary lava caves. High-throughput 16S rRNA gene and transcript sequencing showed that the most abundant taxa on the walls of the small caves include Rubrobacter, Modestobacter, Deinobacterium, Crossiella, Archaea in the family \"Nitrososphaeraceae\", several cyanobacteria, and many populations that were unclassified at the genus and family level. Most of the abundant populations were present in both rRNA gene and rRNA transcript libraries, indicating that the majority of the cave-associated community members are active and growing rather than dead or dormant. Many of the microbial taxa in CAVO caves are known from larger lava tubes, although some more specialized lineages, such as those associated with trace gas oxidation in caves, were rare or absent. These findings indicate that small lava caves harbor widespread cave-associated microbial communities and may collectively represent an underappreciated habitat in volcanic landscapes.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769469",
+    "date": "2026-11-28",
+    "authors": "Hoberg, J. R., Baloun, A., Swift, J., Brown, A. R., Schneider, G. N., Seiser, P. E., Jones, D. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769469v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "archaea",
+        "cyanobacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5910,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.27.769469"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4463ad7948538adcab1b3b94b8418f420c662a103e87eb23947e4585488a2e8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b34d894d9de8e40c0b24cb347558b06da486897982fa49daf2345b02d26ff239",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "米国ニューメキシコ州カプリン火山国立記念物の小規模な一次および二次溶岩洞の微小地質学",
+    "abstract_ja": "火星や月を含む太陽系のいくつかの天体には、溶岩洞やその他の洞窟が存在すると考えられる多様な火山地形が見られる。地球上の溶岩洞は、玄武岩を基盤とするこうした地下環境における居住可能性や生命存在の可能性を評価する上で重要なモデルとなる。しかし、これまでの研究の多くは大規模な溶岩洞に焦点を当てており、火山地形に見られる数多くの小規模な洞窟の地球微生物学についてはほとんど解明されていない。本研究では、ニューメキシコ州北東部のカプリン火山国立記念物（CAVO）において、洞窟および洞窟関連微生物群集の性質と出現状況を明らかにした。同記念物内で溶岩洞の遺構は見出されなかったが、いくつかの小規模な一次および二次溶岩洞における微生物群集の特性評価を行った。ハイスループット16S rRNA遺伝子および転写産物シーケンシングの結果、小規模洞窟の壁面で最も豊富に存在する分類群には、Rubrobacter、Modestobacter、Deinobacterium、Crossiella、「Nitrososphaeraceae」科の古細菌、数種のシアノバクテリア、および属・科レベルで分類されていない多くの集団が含まれていた。豊富に存在する集団の大部分はrRNA遺伝子およびrRNA転写産物ライブラリの両方に認められ、洞窟関連群集のメンバーの大部分が、死滅または休眠状態ではなく、活発に増殖していることが示された。CAVOの洞窟に見られる微生物分類群の多くは大規模な溶岩洞から知られているが、洞窟内での微量ガス酸化に関連するものなど、より特化した系統は稀であるか、あるいは認められなかった。これらの知見は、小規模な溶岩洞に広範な洞窟関連微生物群集が存在しており、それらが総じて火山地形において過小評価されてきた生息環境である可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.11.25.767822",
+    "title": "Comparative genome-wide CRISPR-Cas9 screening reveals host factors for MHC-II-mediated influenza A virus infection",
+    "abstract": "Virus-host interactions during influenza A virus (IAV) infection are key determinants of interspecies transmission and disease progression. The identification of IAVs capable of using sialic acid and major histocompatibility complex class II (MHC-II) as entry receptors raises the question of whether alternative receptor usage is associated with distinct host factor requirements. Here, we conducted comparative genome-wide CRISPR-Cas9 loss-of-function screens in human lung epithelial cells displaying either sialic acid or MHC-II, using a dual receptor-specific H2N2 strain. Our approach identified known and novel host genes required for sialic acid- and MHC-II-mediated IAV infection and, by integrating both receptor-associated datasets, revealed host factors specific for the MHC-II-mediated infection route. Among these, we uncovered syntaxin-2, a SNARE protein involved in vesicle trafficking, as a host factor specifically required for MHC-II-mediated IAV entry. We additionally identified multiple components of the type I interferon signaling pathway and show that virus-induced interferon signaling influences cell proliferation during survival-based screening. This study systematically characterizes host factor requirements for IAV infection via sialic acid and MHC-II and suggests that alternative receptor usage is associated with distinct cellular dependencies.",
+    "journal": "",
+    "doi": "10.64898/2026.11.25.767822",
+    "date": "2026-11-28",
+    "authors": "Arroyo-Fernandez, L. M., Pache, L., Karakus, U., Glas, I., Martinez-Barragan, P., Stertz, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.767822v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5911,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.25.767822"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bc0fc87d18e884fc9459739cf67a5badf18f8ab1ff7a815e024b0a3b1bcc92bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8e59d39f19d85dc512b99812aaf3dcfda9e3166320840954b7fc74cca7ddbe78",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムワイドなCRISPR-Cas9スクリーニングの比較解析により、MHC-IIを介したA型インフルエンザウイルス感染の宿主因子が明らかになった。",
+    "abstract_ja": "A型インフルエンザウイルス（IAV）感染時のウイルス－宿主相互作用は、種間伝播と疾患進行の重要な決定要因である。シアル酸および主要組織適合性複合体クラスII（MHC-II）を侵入受容体として利用できるIAVの同定は、代替受容体の利用が異なる宿主因子要件と関連しているか否かという問いを提起する。本研究では、デュアル受容体特異的H2N2株を用い、シアル酸またはMHC-IIのいずれかを発現するヒト肺上皮細胞において、比較ゲノムワイドCRISPR-Cas9機能喪失スクリーニングを実施した。本手法により、シアル酸およびMHC-IIを介したIAV感染に必要な既知および新規の宿主遺伝子を同定し、両受容体関連データセットを統合することで、MHC-II介在性感染経路に特異的な宿主因子を明らかにした。このうち、小胞輸送に関与するSNAREタンパク質であるシンタキシン-2を、MHC-II介在性IAV侵入に特異的に必要な宿主因子として同定した。さらに、I型インターフェロンシグナル伝達経路の複数の構成要素を同定し、ウイルス誘導性インターフェロンシグナル伝達が生存ベースのスクリーニングにおける細胞増殖に影響を与えることを示した。本研究は、シアル酸およびMHC-IIを介したIAV感染に必要な宿主因子要件を系統的に特性評価し、代替受容体の利用が異なる細胞依存性に関連していることを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.11.23.768622",
+    "title": "Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids",
+    "abstract": "Plasmid-dependent phages (PDPs) exploit bacterial conjugation machinery to infect their hosts, yet their natural diversity and specificity for different conjugative plasmids remain poorly understood. Here, we extend Phage DisCo, a fluorescence-based differential plating assay, to enable the systematic and selective isolation of distinct groups of F-dependent phages. By combining RNase treatment with deletion of the bacterial tolA gene, we established screening conditions that distinguish single-stranded RNA phages, filamentous single-stranded DNA inoviruses, and phages with alternative infection requirements. Applying this approach to environmental samples, we established a collection of 27 plasmid-dependent inoviruses isolated using two divergent IncF conjugative plasmids, F and pED208, whose conjugation proteins share only 30-50% amino acid sequence identity. Strikingly, all 27 isolates infected bacteria carrying either plasmid, regardless of the plasmid used for their initial isolation. Whole-genome phylogenetic analysis revealed that phages recovered using F and pED208 were interspersed throughout the phylogeny rather than forming distinct plasmid-associated lineages. These findings demonstrate that naturally occurring F-dependent inoviruses comprise a diverse population capable of exploiting divergent conjugation systems, despite differences in their component proteins. Our results establish a selective approach for investigating plasmid-dependent phage diversity and highlight the importance of systematic culture-based isolation for understanding the diversity and host specificity of plasmid-dependent phages.",
+    "journal": "",
+    "doi": "10.64898/2026.11.23.768622",
+    "date": "2026-11-28",
+    "authors": "Githuku, E., Kumar, H. R., Mariano, R. T., Rokes, A. B., Lasek-Nesselquist, E., Owen, S. V.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768622v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5912,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.23.768622"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2064bb651ff6aa9dea626587ecdc3886918c1955d4ce4ab63be810cb22f933fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3b06299545d99808975998b1f815d7146484108321482b5704e5c7770835253c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:50:00.213334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミド依存性イノウイルスの系統的な発見は、異なるIncFプラスミドにわたる広範な感染性を浮き彫りにする。",
+    "abstract_ja": "プラスミド依存性ファージ（PDP）は、細菌の接合機構を利用して宿主に感染するが、異なる接合性プラスミドに対する本来の多様性と特異性については十分に解明されていない。本研究では、蛍光ベースの差次的プレートアッセイであるPhage DisCoを拡張し、F依存性ファージの異なるグループを系統的かつ選択的に単離できるようにした。RNase処理と細菌のtolA遺伝子の欠失を組み合わせることで、一本鎖RNAファージ、糸状一本鎖DNAイノウイルス、および代替的な感染要件を持つファージを区別するスクリーニング条件を確立した。この手法を環境試料に適用し、接合タンパク質のアミノ酸配列同一性が30～50%しか共有されていない2つの異なるIncF接合性プラスミド、FおよびpED208を用いて単離した27種類のプラスミド依存性イノウイルスのコレクションを確立した。驚くべきことに、27種類すべての分離株は、初期単離に使用したプラスミドに関わらず、いずれかのプラスミドを保持する細菌に感染した。全ゲノム系統解析により、FおよびpED208を用いて回収されたファージは、明確なプラスミド関連系統を形成するのではなく、系統樹全体に点在していることが明らかになった。これらの知見は、天然に存在するF依存性イノウイルスが、構成タンパク質に違いはあるものの、異なる接合系を利用できる多様な集団であることを実証している。本研究の結果は、プラスミド依存性ファージの多様性を調査するための選択的アプローチを確立するものであり、プラスミド依存性ファージの多様性と宿主特異性を理解する上での、系統的な培養ベースの単離の重要性を強調するものである。"
   }
 ]
