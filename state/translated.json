@@ -353207,5 +353207,76 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "毒素産生性<i>Clostridioides difficile</i>の潜在的リザーバーとしての院内土壌：中国の病院由来の臨床分離株とのゲノム比較",
     "abstract_ja": "背景。Clostridioides difficileは院内感染の主要な原因であり、抗菌薬関連下痢症や偽膜性大腸炎を引き起こす。その有病率は、入院患者および医療環境の双方において十分に報告されている。本研究では、One Healthフレームワークを採用し、院内土壌由来の毒素産生性および耐性を有するC. difficileの特性解析を行い、臨床株との遺伝的関連性を評価した。方法。2023年3月から10月にかけて、院内土壌から回収されたC. difficileの薬剤感受性プロファイルおよびゲノム疫学を特性解析するため、前向きコホート研究を実施した。系統解析を用いて、これらの株を、2022年6月から2024年6月の間に入院患者から得られた腸管由来の臨床C. difficile分離株と比較した。結果。667検体の土壌サンプルから、計13株の非重複（培養陽性の土壌サンプル1検体につき1コロニーを採取・シーケンシング）のC. difficile分離株が得られ、そのうち92.3%（12/13）が毒素産生性であった。これらの分離株はすべてメトロニダゾール、バンコマイシン、およびフィダキソマイシンに感受性を示した一方、エリスロマイシン（100.0%, 13/13）、クリンダマイシン（92.3%, 12/13）、およびテトラサイクリン（61.5%, 8/13）に対して高い耐性を示した。6種類の配列型（ST）が同定され、ST35が最も頻度が高く（4株）、次いでST54（3株）、ST42（2株）であった。コアゲノムSNP解析により、7株の臨床ST42分離株と、院内土壌由来の1株の土壌分離株T29Aとの間に密接な遺伝的関連性が認められた。さらに2組の株ペア（T68/s24041117およびT90/s24032211）では、SNP差が10未満かつ2超であった。同一クローン群内の土壌由来株および患者由来株は、同一の耐性遺伝子（例：ermBおよびtetM）を保有し、類似した耐性表現型およびトランスポゾンプロファイルを共有していた。結論。比較ゲノム解析により、院内土壌と臨床C. difficile分離株との間に密接な遺伝的関連性が示された。この類似性は、株の起源が共通していることを示すに過ぎず、院内土壌が潜在的な病原体リザーバーであることと整合するが、疫学的および縦断的なサンプリングデータが不完全であるため、方向性のある伝播を確定させることはできない。本研究の知見は、院内屋外環境におけるC. difficileのリザーバーに関する知見を広げるものであり、確定的な伝播経路を明らかにするためのさらなる縦断的疫学研究の必要性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001867",
+    "title": "Linear plasmid prevalence and linezolid resistance gene carriage in vancomycin-resistant <i>Enterococcus</i> in Canada from 2009-2024.",
+    "abstract": "The incidence of vancomycin-resistant Enterococcus (VRE) is rising in hospitals in Canada and resistance to last-resort antimicrobials, including linezolid complicates treatment options for multidrug-resistant isolates. Recent reports from around the globe indicate that both linezolid and vancomycin resistance genes can be co-carried and mobilized by linear plasmids (named pELF) in Enterococcus species, often on the same backbone. We aimed to investigate linezolid resistance and linear plasmid prevalence in VRE bloodstream infection isolates collected by the Canadian Nosocomial Infection Surveillance Program from 2009 to 2024. We found that screening for pELF linear plasmid ends in short reads was a reliable way to predict linear plasmid presence in large-scale surveillance data (100% accuracy on 85 reference samples). Almost half of the isolates in our collection were predicted to carry pELF plasmids (43.6%, 903/2070) and we found that this proportion has increased from 2018 (32.2%, 59/183) to 72% of isolates between 2021 and 2024 (2021 : 68.5% (115/168); 2022 : 71.6% (146/204); 2023 : 72.8% (166/228); 2024 : 71.6% (234/327)). This trend of increasing linear plasmid carriage is evident from 2018 to 2024 across the dominant emerging sequence types (ST80, ST17 and ST117). Linezolid resistance based on phenotypic antimicrobial susceptibility testing was low (1.0%, 21/2070). Using long-read sequencing, we characterized the linezolid-resistant isolates and confirmed pELF plasmid presence in 13/21 (61.9%) isolates. Six isolates harboured pELF plasmids encoding linezolid-resistance genes (optrA, cfr(D) and poxtA) and five of these also encoded vancomycin resistance genes (vanA). We compared these six plasmids to 39 public plasmid sequences and clustered them using MOB-suite and pling. Overall, this study provides further examples of the co-carriage of vancomycin and linezolid resistance genes on mobile linear plasmids and shows that linear plasmid prevalence is detectable and increasing across VRE in Canada.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001867",
+    "date": "2026-11-01",
+    "authors": "Lerminiaux N, McCracken M, Bartoszko J, Grewal G, Ahmed S, Johnstone J, Golding GR, Cnisp Vre Working Group.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071570",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13792552",
+    "pmid": "43071570",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 1453,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001867"
+    ],
+    "translation": {
+      "title": {
+        "hash": "874dfafb0ceabf979d6a2b2b05121ee3dec81522b002007d72f9a93a5bbfee9f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T11:01:05.310057+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fff2d4a38ad0880f6d3769352312047f03a1ec6cd8bd2fc4e37ef3ea0e2529d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T11:01:05.310057+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2009年から2024年にかけてのカナダにおけるバンコマイシン耐性<i>Enterococcus</i>の線状プラスミド保有率およびリネゾリド耐性遺伝子保有状況",
+    "abstract_ja": "カナダの病院においてバンコマイシン耐性Enterococcus（VRE）の発生率が上昇しており、リネゾリドを含む最終手段の抗菌薬への耐性が、多剤耐性分離株の治療選択肢を複雑にしている。世界各地からの最新の報告によれば、Enterococcus属菌において、リネゾリド耐性遺伝子とバンコマイシン耐性遺伝子の双方が、しばしば同一のバックボーン上で線状プラスミド（pELFと命名）によって共保有および動員され得ることが示されている。本研究では、カナダ院内感染サーベイランスプログラムが2009年から2024年にかけて収集したVRE血流感染症分離株におけるリネゾリド耐性および線状プラスミドの保有率を調査することを目的とした。その結果、ショートリードによるpELF線状プラスミドのスクリーニングが、大規模なサーベイランスデータにおける線状プラスミドの存在を予測する信頼性の高い手法であることが判明した（参照サンプル85検体で正解率100%）。収集した分離株のほぼ半数がpELFプラスミドを保有していると予測され（43.6%, 903/2070）、この割合は2018年（32.2%, 59/183）から、2021年から2024年にかけては分離株の72%に増加した（2021年：68.5% (115/168)、2022年：71.6% (146/204)、2023年：72.8% (166/228)、2024年：71.6% (234/327)）。このような線状プラスミド保有率の増加傾向は、2018年から2024年にかけて、主要な新興配列型（ST80, ST17およびST117）において顕著に認められる。表現型抗菌薬感受性試験に基づくリネゾリド耐性は低値であった（1.0%, 21/2070）。ロングリードシーケンシングを用いてリネゾリド耐性分離株の特性解析を行ったところ、21検体中13検体（61.9%）でpELFプラスミドの存在が確認された。6検体はリネゾリド耐性遺伝子（optrA, cfr(D) および poxtA）をコードするpELFプラスミドを保有しており、そのうち5検体はバンコマイシン耐性遺伝子（vanA）もコードしていた。これら6つのプラスミドを39種類の公開プラスミド配列と比較し、MOB-suiteおよびplingを用いてクラスタリングを行った。総じて、本研究は可動性線状プラスミドにおけるバンコマイシン耐性およびリネゾリド耐性遺伝子の共保有に関するさらなる事例を提示するとともに、カナダにおけるVREにおいて線状プラスミドの保有率が検出可能であり、かつ増加していることを示した。"
   }
 ]
