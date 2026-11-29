@@ -251,6 +251,13 @@
     ]
   },
   {
+    "name": "American journal of clinical and experimental urology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "American journal of clinical dermatology",
     "scope": [
       "genomics",
@@ -543,6 +550,13 @@
   },
   {
     "name": "Annual review of entomology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Annual review of genetics",
     "scope": [
       "genomics",
       "microbiology"
@@ -1957,6 +1971,20 @@
     ]
   },
   {
+    "name": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Clinical laboratory",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
     "scope": [
       "genomics",
@@ -2612,6 +2640,13 @@
     "name": "Ecology and evolution",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Ecology letters",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -3395,6 +3430,13 @@
   },
   {
     "name": "Genes and environment : the official journal of the Japanese Environmental Mutagen Society",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Genes, chromosomes & cancer",
     "scope": [
       "genomics",
       "microbiology"
@@ -4947,6 +4989,7 @@
   {
     "name": "Journal of fungi (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -5192,6 +5235,13 @@
     ]
   },
   {
+    "name": "Journal of medical entomology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of medical Internet research",
     "scope": [
       "genomics",
@@ -5321,6 +5371,14 @@
     ]
   },
   {
+    "name": "Journal of natural products",
+    "scope": [
+      "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of nephrology",
     "scope": []
   },
@@ -5418,6 +5476,13 @@
   },
   {
     "name": "Journal of periodontal research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of personalized medicine",
     "scope": [
       "genomics",
       "microbiology"
@@ -6487,6 +6552,13 @@
     ]
   },
   {
+    "name": "Molecular nutrition & food research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecular oncology",
     "scope": [
       "genomics",
@@ -7042,6 +7114,13 @@
   {
     "name": "Nutritional neuroscience",
     "scope": []
+  },
+  {
+    "name": "Nutrition research (New York, N.Y.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
   },
   {
     "name": "Nutrition reviews",
@@ -7700,6 +7779,7 @@
   {
     "name": "Proceedings. Biological sciences",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8280,6 +8360,13 @@
     ]
   },
   {
+    "name": "Toxics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Transactions of the Royal Society of Tropical Medicine and Hygiene",
     "scope": [
       "genomics",
@@ -8358,6 +8445,13 @@
   },
   {
     "name": "Transplant infectious disease : an official journal of the Transplantation Society",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Tree physiology",
     "scope": [
       "genomics",
       "microbiology"
@@ -8692,6 +8786,13 @@
     "name": "World journal of microbiology & biotechnology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Wound repair and regeneration : official publication of the Wound Healing Society [and] the European Tissue Repair Society",
+    "scope": [
       "genomics",
       "microbiology"
     ]

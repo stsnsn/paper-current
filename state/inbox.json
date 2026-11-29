@@ -495326,5 +495326,283 @@
     "related_dois": [
       "10.7759/cureus.118625"
     ]
+  },
+  {
+    "id": "10.64898/2026.11.28.769857",
+    "title": "Evidence of widespread balancing selection in a bacterial pangenome",
+    "abstract": "The vast majority of bacterial genes are only present within a subset of strains in a given species. Such accessory genes may have deleterious or neutral fitness effects and persist only transiently but alternatively might be maintained because they provide a fitness benefit. The adaptive role of accessory genes, and how selection shapes species pangenomes, remains under active debate. Here, we introduce a test that compares the synonymous nucleotide diversity of accessory genes against a neutral coalescent expectation conditioned on accessory gene frequency. Because synonymous variants accumulate approximately clock-like, synonymous diversity acts as a proxy for the time an accessory gene has spent in the pangenome. Discrepancies between observed synonymous diversity and that expected from gene frequency thus provide a signal of differing selective forces. Specifically, cases where synonymous diversity is higher than expected are consistent with long-term balancing selection, while accessory genes with lower than expected diversity indicate directional selection. We apply this test to the accessory genes from 260 representative Klebsiella pneumoniae genomes, excluding accessory genes that are likely to have been introduced multiple times. Of 4,071 accessory genes analysed, 1,174 (28.8%) had elevated diversity consistent with balancing selection and 30 (0.7%) had a deficit consistent with directional selection. Among others, we find evidence for balancing selection in genes previously experimentally shown to aid K. pneumoniae gut colonisation, as well as in CRISPR-Cas genes, and show directional selection for anti-phage defence system AbiE. Our approach provides the means to disentangle different modes of adaptive evolution that drive the maintenance of accessory genes.",
+    "journal": "",
+    "doi": "10.64898/2026.11.28.769857",
+    "date": "2026-11-28",
+    "authors": "Conradsen, C., Feil, E., Bayliss, S. C., Eyre-Walker, A., Vos, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769857v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5908,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.28.769857"
+    ]
+  },
+  {
+    "id": "10.64898/2026.11.27.769786",
+    "title": "Manganese Restricts HIV-1 Infection by Suppressing Viral Reverse Transcription in Human Macrophages",
+    "abstract": "Despite the clinical success of combination antiretroviral therapy, the persistence of latent viral reservoirs, cumulative drug toxicities, and emerging viral resistance necessitate novel host-directed strategies against human immunodeficiency virus type 1 (HIV-1). Manganese (Mn) has recently emerged as an essential regulator of innate antiviral immunity, yet its activity and mechanism of action across primary human HIV-1 target cells remain poorly defined. In this study, we evaluated the antiviral effects of Mn in primary human monocyte-derived macrophages, dendritic cells, and CD4+ T cells following pretreatment or post-treatment relative to HIV-1 challenge. We found that Mn inhibited HIV-1 infection in primary human macrophages in a dose-dependent manner, achieving up to 80% and 90% suppression following pretreatment and post-treatment at 20 uM or 25 uM, respectively, with no apparent changes in cell morphology. Strikingly, this antiviral activity was cell-type-specific, occurring in macrophages but not in primary dendritic cells or CD4+ T cells. Mechanistic mapping of the viral replication cycle revealed that Mn suppressed intracellular HIV-1 reverse transcription; however, cell-free enzymatic assays confirmed that Mn at antiviral concentrations did not directly inhibit viral reverse transcriptase catalytic activity. Furthermore, mRNA profiling of 10 selected transcripts demonstrated that Mn induced sustained expression of multiple host genes associated with innate antiviral defense and immune regulation. Together, these findings identify reverse transcription as a primary checkpoint of Mn-mediated HIV-1 restriction in human macrophages and suggest that Mn promotes a host-directed antiviral state rather than directly blocking viral enzymes, supporting further investigation of metalloimmunological pathways for anti-HIV-1 interventions.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769786",
+    "date": "2026-11-28",
+    "authors": "sui, H., wiscovitch-russo, R., Bruchey, W., Metz, J., Rupert, A., Laverdure, S., Imamichi, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769786v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5909,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.27.769786"
+    ]
+  },
+  {
+    "id": "10.64898/2026.11.27.769469",
+    "title": "Geomicrobiology of small primary and secondary lava caves at Capulin Volcano National Monument, NM, USA",
+    "abstract": "Several planetary bodies in our solar system, including Mars and the moon, have diverse volcanic landscapes that are thought to contain lava tubes and other caves. Lava caves on Earth are important analogs for evaluating the habitability and potential for life in these basalt-hosted subsurface environments. However, most prior studies have focused on large lava tubes, and little is known about the geomicrobiology of the many smaller caves that also occur in volcanic landscapes. In this study, we characterized the nature and occurrence of caves and cave-associated microbial communities in Capulin Volcano National Monument (CAVO), northeastern New Mexico. While we did not find remnants of any lava tubes within the Monument, we characterized microbial communities in several small primary and secondary lava caves. High-throughput 16S rRNA gene and transcript sequencing showed that the most abundant taxa on the walls of the small caves include Rubrobacter, Modestobacter, Deinobacterium, Crossiella, Archaea in the family \"Nitrososphaeraceae\", several cyanobacteria, and many populations that were unclassified at the genus and family level. Most of the abundant populations were present in both rRNA gene and rRNA transcript libraries, indicating that the majority of the cave-associated community members are active and growing rather than dead or dormant. Many of the microbial taxa in CAVO caves are known from larger lava tubes, although some more specialized lineages, such as those associated with trace gas oxidation in caves, were rare or absent. These findings indicate that small lava caves harbor widespread cave-associated microbial communities and may collectively represent an underappreciated habitat in volcanic landscapes.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769469",
+    "date": "2026-11-28",
+    "authors": "Hoberg, J. R., Baloun, A., Swift, J., Brown, A. R., Schneider, G. N., Seiser, P. E., Jones, D. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769469v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "archaea",
+        "cyanobacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5910,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.27.769469"
+    ]
+  },
+  {
+    "id": "10.64898/2026.11.25.767822",
+    "title": "Comparative genome-wide CRISPR-Cas9 screening reveals host factors for MHC-II-mediated influenza A virus infection",
+    "abstract": "Virus-host interactions during influenza A virus (IAV) infection are key determinants of interspecies transmission and disease progression. The identification of IAVs capable of using sialic acid and major histocompatibility complex class II (MHC-II) as entry receptors raises the question of whether alternative receptor usage is associated with distinct host factor requirements. Here, we conducted comparative genome-wide CRISPR-Cas9 loss-of-function screens in human lung epithelial cells displaying either sialic acid or MHC-II, using a dual receptor-specific H2N2 strain. Our approach identified known and novel host genes required for sialic acid- and MHC-II-mediated IAV infection and, by integrating both receptor-associated datasets, revealed host factors specific for the MHC-II-mediated infection route. Among these, we uncovered syntaxin-2, a SNARE protein involved in vesicle trafficking, as a host factor specifically required for MHC-II-mediated IAV entry. We additionally identified multiple components of the type I interferon signaling pathway and show that virus-induced interferon signaling influences cell proliferation during survival-based screening. This study systematically characterizes host factor requirements for IAV infection via sialic acid and MHC-II and suggests that alternative receptor usage is associated with distinct cellular dependencies.",
+    "journal": "",
+    "doi": "10.64898/2026.11.25.767822",
+    "date": "2026-11-28",
+    "authors": "Arroyo-Fernandez, L. M., Pache, L., Karakus, U., Glas, I., Martinez-Barragan, P., Stertz, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.767822v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5911,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.25.767822"
+    ]
+  },
+  {
+    "id": "10.64898/2026.11.23.768622",
+    "title": "Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids",
+    "abstract": "Plasmid-dependent phages (PDPs) exploit bacterial conjugation machinery to infect their hosts, yet their natural diversity and specificity for different conjugative plasmids remain poorly understood. Here, we extend Phage DisCo, a fluorescence-based differential plating assay, to enable the systematic and selective isolation of distinct groups of F-dependent phages. By combining RNase treatment with deletion of the bacterial tolA gene, we established screening conditions that distinguish single-stranded RNA phages, filamentous single-stranded DNA inoviruses, and phages with alternative infection requirements. Applying this approach to environmental samples, we established a collection of 27 plasmid-dependent inoviruses isolated using two divergent IncF conjugative plasmids, F and pED208, whose conjugation proteins share only 30-50% amino acid sequence identity. Strikingly, all 27 isolates infected bacteria carrying either plasmid, regardless of the plasmid used for their initial isolation. Whole-genome phylogenetic analysis revealed that phages recovered using F and pED208 were interspersed throughout the phylogeny rather than forming distinct plasmid-associated lineages. These findings demonstrate that naturally occurring F-dependent inoviruses comprise a diverse population capable of exploiting divergent conjugation systems, despite differences in their component proteins. Our results establish a selective approach for investigating plasmid-dependent phage diversity and highlight the importance of systematic culture-based isolation for understanding the diversity and host specificity of plasmid-dependent phages.",
+    "journal": "",
+    "doi": "10.64898/2026.11.23.768622",
+    "date": "2026-11-28",
+    "authors": "Githuku, E., Kumar, H. R., Mariano, R. T., Rokes, A. B., Lasek-Nesselquist, E., Owen, S. V.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768622v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5912,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.23.768622"
+    ]
   }
 ]
