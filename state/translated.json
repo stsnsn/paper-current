@@ -353574,5 +353574,319 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ブラジル温帯地域におけるデング熱のアウトブレイク増加は、ネッタイシマカの侵入および寄生レベルと関連している。",
     "abstract_ja": "デングウイルス（DENV）によって引き起こされるデング熱は、世界的に最も重大な蚊媒介性疾患の一つであり、媒介蚊であるネッタイシマカの亜熱帯および温帯地域への拡大に伴い、そのリスクが高まっている。2024年に世界で報告されたデング熱症例の70%をブラジルが占めており、最近では最南端のリオグランデ・ド・スル州において同ウイルスが風土病化している。本研究では、昆虫学的、疫学的、および環境データを統合し、補完的なゲノムデータを生成することで、2015年から2023年までのブラジル南部におけるDENVの動態を調査した。この期間、ネッタイシマカは州内の各自治体に拡大し、2020年以降、デング熱症例が著しく増加した。2023年までに、自治体のほぼ半数が人口10万人あたり年間20例以上の発生閾値を超え、風土病的な伝播が認められた。新たに得られた665件のDENVゲノムの解析結果は、年をまたいでウイルス系統が局所的に持続し、季節的なアウトブレイクを引き起こしていることと一致している。さらに、リオグランデ・ド・スル州内において、北西部および都市圏がウイルス拡散の主要な拠点であることが特定された。これらの知見は、デング熱の温帯地域への北から南への拡大を浮き彫りにしており、主に未感染のヒト集団におけるデング熱の負担を軽減するため、新たに風土病化した地域における媒介蚊の防除およびサーベイランスの強化が急務であることを強調している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1920512",
+    "title": "Multi-omics analysis reveals the anti-hyperlipidemic mechanism of 1,8-cineole from <i>Camphora longepaniculata</i> essential oil via gut microbiota and lipid metabolism modulation.",
+    "abstract": "BackgroundHigh-fat diet-induced hyperlipidemia exerts prominent impacts on human health and economic development. 1,8-cineole (CIN), the major component of Camphora longepaniculata essential oil, possesses bioactive properties. However, the lipid-lowering efficacy and molecular mechanisms of CIN remain insufficiently and systematically investigated.MethodsThis study assessed the effects of CIN on physiological indices and serum biochemical parameters in high-fat diet-fed mice. Metagenomic sequencing, transcriptomics, and untargeted metabolomics were further adopted to analyze CIN-induced changes in gut microbiota composition, hepatic gene expression, and serum metabolite profiles.ResultsThe results showed that CIN significantly decreased serum TG and LDL-C while increasing the level of HDL-C. In addition, CIN treatment was associated with a reduced Bacillota/Bacteroidota ratio, a restoration of the HFD-induced Bacteroidota shift and a modulation of Bacteroides at the genus and species level, modulation of hepatic expression of Fasn, Hmgcs1, Cyp4a14, and Acot1, and remodeling of serum metabolites involved in glycerophospholipid and linoleic acid metabolism.ConclusionThis study provides novel insights into the treatment of hyperlipidemia and validates the potential development of CIN as a functional food component.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1920512",
+    "date": "2026-11-04",
+    "authors": "Nan G, Yang J, Chen H, Tahri W, Fan Z, Zhang J, Yuan J, Xie T, Jiang S, Wei Q, Yang S, Liu L, Wu Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054198",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777939",
+    "pmid": "43054198",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1712,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1920512"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eb6784d5fd33ee695e89c244c8bf92d97aefb4a2e1fd3ccd82ab5c23c70e01f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eba8e5d23a2e71f8c0c707a69d58f07c8043ce68be73c04e6d88f3dded468740",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクス解析により、<i>Camphora longepaniculata</i>精油由来の1,8-シネオールが腸内細菌叢および脂質代謝調節を介して発揮する抗高脂血症作用が明らかになった。",
+    "abstract_ja": "背景高脂肪食誘発性高脂血症は、ヒトの健康および経済発展に顕著な影響を及ぼす。Camphora longepaniculata精油の主要成分である1,8-シネオール（CIN）は、生物活性を有する。しかしながら、CINの脂質低下効果および分子メカニズムについては、系統的な検討が十分に行われていない。方法本研究では、高脂肪食投与マウスにおけるCINが生理学的指標および血清生化学的パラメータに及ぼす影響を評価した。さらに、メタゲノムシーケンシング、トランスクリプトミクス、および非標的メタボロミクスを用いて、CIN誘発性の腸内細菌叢組成、肝遺伝子発現、および血清代謝物プロファイルの変化を解析した。結果CINは、血清TGおよびLDL-Cを有意に低下させる一方で、HDL-Cレベルを上昇させることが示された。また、CIN投与は、Bacillota/Bacteroidota比の低下、HFD誘発性のBacteroidotaシフトの回復、属および種レベルでのBacteroidesの調節、Fasn、Hmgcs1、Cyp4a14、およびAcot1の肝発現調節、ならびにグリセロリン脂質およびリノール酸代謝に関与する血清代謝物のリモデリングに関連していた。結論本研究は、高脂血症の治療に関する新たな知見を提供するとともに、機能性食品成分としてのCINの開発可能性を実証するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79030-6",
+    "title": "Mutualistic microbes linked to broader niches but reduced diversification.",
+    "abstract": "Mutualistic interactions are widely hypothesized to broaden ecological niches and promote diversification, yet evidence for this relationship at macroevolutionary scales remains limited. Here, we investigate how fungal seed endophytes (Epichloë) influence niche breadth and diversification across over 100 species of the globally-distributed grass genus Poa. Combining global-scale climate, environmental, phylogenetic, and symbiosis data, we construct species distribution models for suites of symbiotic and non-symbiotic plant species, and use phylogenetic comparative methods to assess the influence of these symbionts on niche breadth, niche breadth evolution, and diversification. Endophyte-positive species have ~1.4 times broader primary niche axes (most often associated with temperature tolerances), ~2.5 times larger geographic ranges, and >30 times faster rates of niche breadth evolution than non-symbiotic species. Endophytic plants also have significantly drier climate centroids, consistent with endophyte-mediated drought tolerance, while simultaneously showing constrained niche centroid evolution. Despite pronounced niche expansion, hidden state speciation and extinction models reveal two modes of diversification: endophytes decrease diversification rates in young lineages, and have a neutral effect in older lineages. Together, our results indicate that mutualists can be associated with broader niches without necessarily increasing diversification, highlighting a potential decoupling between niche expansion and diversification.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79030-6",
+    "date": "2026-10-24",
+    "authors": "Hay EM, Zenil-Ferguson R, Afkhami ME, Searcy CA.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43069193",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13789829",
+    "pmid": "43069193",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2075,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-79030-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0cfafb32750f45f5a5274f2d7bdbeb103f455e1e7d80da64d1d51dceae2371af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2235d038cc90d2c3fe98850ba6d3cca51c025f53b355cad7dd27260bd7fd52de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "より広範なニッチに結びついているが、多様化が抑制された相利共生微生物。",
+    "abstract_ja": "相利共生的な相互作用は、生態的ニッチを拡大し多様化を促進するという仮説が広く立てられているが、大進化スケールにおけるこの関係を示す証拠は依然として限られている。本研究では、世界的に分布するイネ科の属であるPoaの100種以上を対象に、菌類の種子内生菌（Epichloë）がニッチの幅と多様化にどのような影響を及ぼすかを調査した。全球規模の気候、環境、系統、および共生データを組み合わせて、共生植物および非共生植物の種群に関する種分布モデルを構築し、系統比較手法を用いて、これらの共生菌がニッチの幅、ニッチ幅の進化、および多様化に及ぼす影響を評価した。内生菌陽性種は、非共生種と比較して、一次ニッチ軸が約1.4倍広く（多くの場合、温度耐性に関連）、地理的分布域が約2.5倍広く、ニッチ幅の進化速度が30倍以上速い。また、内生植物は気候重心が有意に乾燥しており、これは内生菌を介した耐乾性と一致しているが、同時にニッチ重心の進化は限定的であった。顕著なニッチ拡大が見られる一方で、隠れ状態の種分化および絶滅モデルからは、2つの多様化様式が明らかになった。すなわち、内生菌は若い系統において多様化速度を低下させ、古い系統では中立的な影響を及ぼす。以上の結果を総合すると、相利共生生物は、必ずしも多様化を促進することなくより広いニッチと関連し得ることが示され、ニッチ拡大と多様化の間に潜在的な脱共役が存在することが浮き彫りとなった。"
+  },
+  {
+    "id": "10.1038/s41579-026-01400-0",
+    "title": "Smart phage design",
+    "abstract": "This Genome Watch explores how generative artificial intelligence can design functional bacteriophage genomes, and the possible applications of these approaches, as well as their current limitations.",
+    "journal": "Nature Reviews Microbiology",
+    "doi": "10.1038/s41579-026-01400-0",
+    "date": "2026-11-27",
+    "authors": "Mateus B. Fiamenghi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41579-026-01400-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nrmicro.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5916,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.nature.com/nrmicro.rss"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41579-026-01400-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3d381a03d747cf3a57fbad50b88d73d0e4c8a35e4b7edee6071824df843916c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e83a1d9540e2e96d74df6971b3016694a03e8b985b0e9dc3eb6dbb5b5c6e4f80",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スマートファージ設計",
+    "abstract_ja": "本Genome Watchでは、生成AIがいかにして機能的なバクテリオファージゲノムを設計できるか、またこうしたアプローチの潜在的な応用可能性と現状の限界について考察する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1930483",
+    "title": "Biosynthetic, genetic, taxonomic and functional diversity of glucose-dependent pyrroloquinoline quinone (PQQ) producing rhizobacteria.",
+    "abstract": "Pyrroloquinoline quinone (PQQ) is a versatile redox-active metabolite that exerts diverse physiological benefits across plant, animal and microbial systems. As PQQ biosynthesis is exclusive to bacteria, bioprospecting for efficient PQQ producers remains pivotal for ecological and future biotechnological investigations. The present study employed an integrated biochemical, genetic and phylogenetic approach to recover efficient PQQ-producing bacteria from rhizospheric soils. Using a dual selection strategy combining methanol utilization and phosphate (P) solubilisation, 80 rhizospheric isolates were screened to recover thirty PQQ producers, broadly classified as Firmicutes and Actinobacteria. Occurrence of key PQQ biosynthetic (pqqA, B, C, E) and glucose dehydrogenase-encoding genes supported the observed P-solubilizing potential. Substantial variability in PQQ yields across the isolates highlighted the putative influence of factors beyond genetic framework. Operational subcellular distribution indicated pre-dominant recovery of PQQ in the extracellular fraction. Under P-limitation, Glutamibacter nicotianae C2 exhibited the highest PQQ yield (~55.83 μg/ml), whereas Bacillus tequilensis D4 demonstrated highest biomass-normalized productivity (~339.7 μg/mg total protein); the yields being within the range reported for several industrially explored methylotrophic PQQ producing strains. Extracellular PQQ in representative isolates was confirmed using HR-LCMS/MS through detection of the precursor ion [M-H]- with m/z ~329.0051. Concurrent plant-beneficial traits including potassium solubilization, siderophore, indole-3-acetic acid and hydrogen cyanide production in B. tequilensis D4 suggest its potential for rhizospheric applications. Collectively, characterization of 30 rhizospheric PQQ-producers expands the current repertoire of reported PQQ-producing bacteria, highlights Gram-positive rhizobacteria as an underexplored source of PQQ producers, and provides a foundation for next-generation rhizosphere engineering and biomanufacturing applications.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1930483",
+    "date": "2026-11-04",
+    "authors": "Godhasara M, Takhtani L, Buch A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054038",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777927",
+    "pmid": "43054038",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1713,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1930483"
+    ],
+    "translation": {
+      "title": {
+        "hash": "73ddb7a585dbee94e3dd40cfc327f26e2d81eb9832fe2a0df5bdda00034cc2b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a1a53045484fb5d4ba375fd6758bffcd4c7a4b6a56731e678bd7303b346b8ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:48:48.018441+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グルコース依存性ピロロキノリンキノン（PQQ）産生根粒菌の生合成的、遺伝的、分類学的および機能的多様性",
+    "abstract_ja": "ピロロキノリンキノン（PQQ）は、植物、動物、および微生物系にわたって多様な生理学的利点をもたらす、汎用性の高い酸化還元活性代謝物である。PQQの生合成は細菌に特有のものであるため、効率的なPQQ産生菌のバイオプロスペクティングは、生態学的および将来的なバイオテクノロジー研究において引き続き極めて重要である。本研究では、生化学的、遺伝学的、および系統学的アプローチを統合的に用い、根圏土壌から効率的なPQQ産生細菌を回収した。メタノール利用とリン酸（P）可溶化を組み合わせた二重選択戦略により、80株の根圏分離株をスクリーニングし、フィルミクテス門およびアクチノバクテリア門に大別される30株のPQQ産生菌を回収した。主要なPQQ生合成遺伝子（pqqA, B, C, E）およびグルコース脱水素酵素遺伝子の存在は、観察されたP-可溶化能を裏付けるものであった。分離株間でのPQQ収量に大きなばらつきが見られたことは、遺伝的枠組みを超えた要因が影響を及ぼしている可能性を示唆している。細胞内分布の解析により、細胞外画分においてPQQが優先的に回収されることが示された。P制限条件下では、Glutamibacter nicotianae C2が最高のPQQ収量（~55.83 μg/ml）を示し、一方でBacillus tequilensis D4はバイオマス換算で最高の生産性（総タンパク質1 mgあたり~339.7 μg）を示した。これらの収量は、工業的に探索されてきたいくつかのメチル栄養性PQQ産生株で報告されている範囲内であった。代表的な分離株における細胞外PQQは、HR-LCMS/MSを用いて、m/z ~329.0051の前駆イオン[M-H]-の検出により確認された。B. tequilensis D4におけるカリウム可溶化、シデロフォア、インドール-3-酢酸およびシアン化水素の産生といった植物に有益な形質が併存していることは、根圏応用の可能性を示唆している。総じて、30株の根圏PQQ産生菌の特性解析は、報告されているPQQ産生細菌のレパートリーを拡充し、グラム陽性根圏細菌が十分に探索されていないPQQ産生源であることを浮き彫りにするとともに、次世代の根圏工学およびバイオ製造応用の基盤を提供するものである。"
   }
 ]
