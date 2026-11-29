@@ -507234,5 +507234,207 @@
     "related_dois": [
       "10.3390/biology15212026"
     ]
+  },
+  {
+    "id": "10.1111/1758-2229.70479",
+    "title": "Cultivar and Tree Age Are Associated With Rhizosphere Fungal Community Structure in Macadamia spp.",
+    "abstract": "Root exudates from different cultivars of Macadamia integrifolia selectively filter rhizosphere fungal communities, whose composition, diversity and metabolic function further shift along with tree development from young (5 years) to mature (8 years) stages, revealing a host‐driven and stage‐dependent assembly of the root mycobiome.\n\nABSTRACT\nRhizosphere fungal communities are crucial for plant nutrient acquisition, stress resistance and ecosystem functioning, but how they respond to the combined effects of plant cultivar and developmental stage remains unclear. To address this, we used high‐throughput sequencing to analyse the rhizosphere soil fungal communities of five Macadamia spp. cultivars (HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ) at 5 and 8 years of age. PERMANOVA indicated that cultivar (R2 = 0.32, p = 0.008) and tree age (R2 = 0.11, p = 0.012) were associated with community structure, with cultivar explaining a larger share of variation, while their interaction was not significant. Exploratory PICRUSt2 (ITS mode) predictions indicated that fungal metabolic potentials were primarily associated with biosynthesis and energy metabolism, and predicted pathway profiles differed among cultivar‐age combinations; however, the independent effect of tree age within the same cultivar remains to be tested. In summary, rhizosphere fungal community structure was associated with cultivar and tree age; alpha diversity did not differ significantly in global tests; and exploratory predictions suggested cultivar‐age‐associated differences in potential metabolic pathways, providing a basis for microbe management strategies targeted to specific cultivars and tree ages.\n\nRoot exudates from different cultivars of Macadamia integrifolia selectively filter rhizosphere fungal communities, whose composition, diversity and metabolic function further shift along with tree development from young (5 years) to mature (8 years) stages, revealing a host-driven and stage-dependent assembly of the root mycobiome.\n\nABSTRACT\nRhizosphere fungal communities are crucial for plant nutrient acquisition, stress resistance and ecosystem functioning, but how they respond to the combined effects of plant cultivar and developmental stage remains unclear. To address this, we used high-throughput sequencing to analyse the rhizosphere soil fungal communities of five Macadamia spp. cultivars (HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ) at 5 and 8 years of age. PERMANOVA indicated that cultivar (R\n2 = 0.32, p = 0.008) and tree age (R\n2 = 0.11, p = 0.012) were associated with community structure, with cultivar explaining a larger share of variation, while their interaction was not significant. Exploratory PICRUSt2 (ITS mode) predictions indicated that fungal metabolic potentials were primarily associated with biosynthesis and energy metabolism, and predicted pathway profiles differed among cultivar-age combinations; however, the independent effect of tree age within the same cultivar remains to be tested. In summary, rhizosphere fungal community structure was associated with cultivar and tree age; alpha diversity did not differ significantly in global tests; and exploratory predictions suggested cultivar-age-associated differences in potential metabolic pathways, providing a basis for microbe management strategies targeted to specific cultivars and tree ages.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70479",
+    "date": "2026-11-29",
+    "authors": "Huiping Zeng, \nChengmeng Zhang, \nLinan Kang, \nXingze Li, \nYaoyi Chen, \nGuixiang Yu, \nJiangmin Yang, \nFurong Li, \nHaibo Wu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70479?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5915,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1758-2229.70479"
+    ]
+  },
+  {
+    "id": "10.1038/s41579-026-01400-0",
+    "title": "Smart phage design",
+    "abstract": "This Genome Watch explores how generative artificial intelligence can design functional bacteriophage genomes, and the possible applications of these approaches, as well as their current limitations.",
+    "journal": "Nature Reviews Microbiology",
+    "doi": "10.1038/s41579-026-01400-0",
+    "date": "2026-11-27",
+    "authors": "Mateus B. Fiamenghi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41579-026-01400-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nrmicro.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5916,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.nature.com/nrmicro.rss"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41579-026-01400-0"
+    ]
+  },
+  {
+    "id": "10.1111/1751-7915.70482",
+    "title": "The One Component Regulator AmpR Modulates β‐Lactam Resistance and Virulence Control in Pseudomonas aeruginosa",
+    "abstract": "Purified AmpR protein is a dimer in solution and that it binds specifically to the promoter region of ampC involved in beta‐lactamase activity. In addition, attenuated responses in the cytokine response and Exotoxin A production of intestinal epithelial cells (IEC18) to P. aeruginosa infection are observed with the AmpR mutant strain, through the activation of the MAPK pathway. Taken together, our data suggest that this system guarantees a concerted regulation of beta‐lactamase activity and could be a pharmacological target to modulate the virulence of P. aeruginosa PAO1 infections.\n\nABSTRACT\nPseudomonas aeruginosa is an opportunistic pathogen distinguished by its high levels of intrinsic and acquired resistance to antibiotics, particularly β‐lactams. Moreover, it is a major cause of hospital acquired infections and is closely associated with chronic respiratory infections in patients with cystic fibrosis, where it plays a significant role in morbidity and mortality. In this clinical context, in Pseudomonas aeruginosa PAO1, the gene ampC is involved in the β‐lactamase pathway. The transcriptional regulator AmpR (PA4110) is divergently transcribed from ampC (PA4109), and its N‐terminal Helix Turn Helix (HTH) DNA binding domain shows high similarity to members of the LysR family of transcriptional regulators. To further understand the AmpR regulon, we generated a knockout mutant. This mutation did not affect bacterial growth but was associated with a marked reduction in biofilm formation and β‐lactamase production. Moreover, a decrease in expression from the ampC promoter was observed in the AmpR deficient strain, indicating that AmpR functions as a transcriptional activator of the ampC β‐lactamase gene. Furthermore, purified AmpR protein was shown to form dimers in solution, and Electrophoretic Mobility Shift Assay demonstrated that AmpR specifically binds to the ampC promoter (PampC). These results suggest that AmpR modulates transcription by interacting with ampC promoter DNA. Additionally, in co‐culture experiments with IEC18 intestinal epithelial eukaryotic cells, the ampR mutant showed reduced secretion of Exotoxin A through the reduction of Type III and Type VI secretion systems and elicited lower levels of the inflammatory cytokines IL‐6, IL‐10, and TNF‐α, acting via the MAPK signalling pathway. Taken together, by coordinating β‐lactamase expression, biofilm formation, secretion systems, and immune response, AmpR represents a potential target for biotechnological and antivirulence strategies aimed at controlling pathogenicity without affecting bacterial viability.\n\nPurified AmpR protein is a dimer in solution and that it binds specifically to the promoter region of ampC involved in beta-lactamase activity. In addition, attenuated responses in the cytokine response and Exotoxin A production of intestinal epithelial cells (IEC18) to P. aeruginosa infection are observed with the AmpR mutant strain, through the activation of the MAPK pathway. Taken together, our data suggest that this system guarantees a concerted regulation of beta-lactamase activity and could be a pharmacological target to modulate the virulence of P. aeruginosa PAO1 infections.\n\nABSTRACT\nPseudomonas aeruginosa is an opportunistic pathogen distinguished by its high levels of intrinsic and acquired resistance to antibiotics, particularly β-lactams. Moreover, it is a major cause of hospital acquired infections and is closely associated with chronic respiratory infections in patients with cystic fibrosis, where it plays a significant role in morbidity and mortality. In this clinical context, in Pseudomonas aeruginosa PAO1, the gene ampC is involved in the β-lactamase pathway. The transcriptional regulator AmpR (PA4110) is divergently transcribed from ampC (PA4109), and its N-terminal Helix Turn Helix (HTH) DNA binding domain shows high similarity to members of the LysR family of transcriptional regulators. To further understand the AmpR regulon, we generated a knockout mutant. This mutation did not affect bacterial growth but was associated with a marked reduction in biofilm formation and β-lactamase production. Moreover, a decrease in expression from the ampC promoter was observed in the AmpR deficient strain, indicating that AmpR functions as a transcriptional activator of the ampC β-lactamase gene. Furthermore, purified AmpR protein was shown to form dimers in solution, and Electrophoretic Mobility Shift Assay demonstrated that AmpR specifically binds to the ampC promoter (P\n   ampC\n). These results suggest that AmpR modulates transcription by interacting with ampC promoter DNA. Additionally, in co-culture experiments with IEC18 intestinal epithelial eukaryotic cells, the ampR mutant showed reduced secretion of Exotoxin A through the reduction of Type III and Type VI secretion systems and elicited lower levels of the inflammatory cytokines IL-6, IL-10, and TNF-α, acting via the MAPK signalling pathway. Taken together, by coordinating β-lactamase expression, biofilm formation, secretion systems, and immune response, AmpR represents a potential target for biotechnological and antivirulence strategies aimed at controlling pathogenicity without affecting bacterial viability.",
+    "journal": "Microbial Biotechnology",
+    "doi": "10.1111/1751-7915.70482",
+    "date": "2026-11-27",
+    "authors": "Ana Sánchez‐Jiménez, \nAna Rosa Márquez Blesa, \nNoelia Rodríguez Sillero, \nDiego Ceacero‐Heras, \nFermín Sánchez de Medina, \nOlga Martínez‐Augustin, \nAbdelali Daddaoua",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.70482?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17517915/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5917,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17517915/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1751-7915.70482"
+    ]
+  },
+  {
+    "id": "10.1111/1751-7915.70384",
+    "title": "Issue Information",
+    "abstract": "",
+    "journal": "Microbial Biotechnology",
+    "doi": "10.1111/1751-7915.70384",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.70384?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17517915/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5918,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17517915/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1751-7915.70384"
+    ]
   }
 ]

@@ -66,6 +66,14 @@
     ]
   },
   {
+    "name": "ACS environmental Au",
+    "scope": [
+      "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "ACS infectious diseases",
     "scope": [
       "genomics",
@@ -158,6 +166,13 @@
     ]
   },
   {
+    "name": "Advanced biomedical research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Advanced biotechnology",
     "scope": [
       "ecology",
@@ -231,6 +246,13 @@
   },
   {
     "name": "Allergy",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "American heart journal plus : cardiology research and practice",
     "scope": [
       "genomics",
       "microbiology"
@@ -938,6 +960,7 @@
     "name": "Biofilm",
     "scope": [
       "ecology",
+      "genomics",
       "microbiology"
     ]
   },
@@ -1050,6 +1073,13 @@
   },
   {
     "name": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biomedicines",
     "scope": [
       "genomics",
       "microbiology"
@@ -1181,6 +1211,13 @@
   },
   {
     "name": "Bio Systems",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biotech (Basel (Switzerland))",
     "scope": [
       "genomics",
       "microbiology"
@@ -1345,6 +1382,13 @@
   },
   {
     "name": "Brain research bulletin",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Brain sciences",
     "scope": [
       "genomics",
       "microbiology"
@@ -2193,6 +2237,7 @@
   {
     "name": "Cureus",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -2316,6 +2361,13 @@
     "name": "Current oncology reports",
     "scope": [
       "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Current oncology (Toronto, Ont.)",
+    "scope": [
+      "genomics",
       "microbiology"
     ]
   },
@@ -2917,6 +2969,13 @@
   },
   {
     "name": "European journal of haematology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "European journal of immunology",
     "scope": [
       "genomics",
       "microbiology"
@@ -3601,6 +3660,13 @@
     ]
   },
   {
+    "name": "GMS hygiene and infection control",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Gut microbes",
     "scope": [
       "genomics",
@@ -3616,6 +3682,13 @@
   },
   {
     "name": "Haematologica",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Harefuah",
     "scope": [
       "genomics",
       "microbiology"
@@ -3779,6 +3852,7 @@
   {
     "name": "IMA fungus",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -3969,6 +4043,14 @@
   {
     "name": "Insect molecular biology",
     "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Insects",
+    "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -4849,6 +4931,13 @@
     ]
   },
   {
+    "name": "The Journal of dairy research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of dairy science",
     "scope": [
       "genomics",
@@ -4924,6 +5013,7 @@
   {
     "name": "Journal of evolutionary biology",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -4945,6 +5035,13 @@
   },
   {
     "name": "The Journal of experimental medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of extracellular vesicles",
     "scope": [
       "genomics",
       "microbiology"
@@ -5743,6 +5840,13 @@
     ]
   },
   {
+    "name": "The journal of venomous animals and toxins including tropical diseases",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
     "scope": [
       "genomics",
@@ -6104,6 +6208,13 @@
     ]
   },
   {
+    "name": "Medicina (Kaunas, Lithuania)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Medicinal research reviews",
     "scope": [
       "ecology",
@@ -6120,6 +6231,13 @@
   },
   {
     "name": "Medicine and pharmacy reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Medicine international",
     "scope": [
       "genomics",
       "microbiology"
@@ -6623,6 +6741,13 @@
     ]
   },
   {
+    "name": "Molecular therapy. Advances",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecular therapy : the journal of the American Society of Gene Therapy",
     "scope": [
       "genomics",
@@ -6740,6 +6865,13 @@
   },
   {
     "name": "Nanoscale",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Nanoscale advances",
     "scope": [
       "genomics",
       "microbiology"
@@ -7463,6 +7595,13 @@
     ]
   },
   {
+    "name": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Photochemistry and photobiology",
     "scope": [
       "genomics",
@@ -7647,6 +7786,13 @@
   },
   {
     "name": "The plant pathology journal",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Plant phenomics (Washington, D.C.)",
     "scope": [
       "genomics",
       "microbiology"
@@ -8179,6 +8325,13 @@
     ]
   },
   {
+    "name": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Shock (Augusta, Ga.)",
     "scope": [
       "genomics",
@@ -8363,6 +8516,13 @@
     "name": "Toxics",
     "scope": [
       "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Toxins",
+    "scope": [
+      "ecology",
       "microbiology"
     ]
   },
@@ -8762,6 +8922,13 @@
     ]
   },
   {
+    "name": "Water science and technology : a journal of the International Association on Water Pollution Research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Wellcome open research",
     "scope": [
       "genomics",
@@ -8808,6 +8975,13 @@
     "name": "Yeast (Chichester, England)",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Yi chuan = Hereditas",
+    "scope": [
       "genomics",
       "microbiology"
     ]
