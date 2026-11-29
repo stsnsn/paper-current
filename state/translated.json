@@ -351082,5 +351082,333 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ジンバブエ・ハラレの下水における<i>Salmonella</i> Typhi、関連微生物群集およびAMR遺伝子の検出",
     "abstract_ja": "水・衛生・公衆衛生（WASH）インフラは、サルモネラ・エンテリカ血清型Typhii（S. Typhi）などの細菌性病原体の伝播制御において極めて重要である。下水中には、細菌性病原体や原生生物へと伝播し得る薬剤耐性遺伝子（ARG）を保有する複雑な細菌微生物群集が存在しており、これらの原生生物は病原体の伝播に寄与する細胞内ニッチを提供する可能性がある。本研究では、腸チフスが風土病となっているジンバブエのハラレにある下水処理場における微生物群集およびレジストームについて報告する。メタゲノムシーケンシングおよび定量PCR（qPCR）を用いたS. Typhiの検出を検討した。分類された58門の細菌から計3,239個のmiTag群が検出され、Pseudomonadotaが優占分類群であった。メタゲノムシーケンシングによるサルモネラの検出は、感度および特異性に欠けていた。一方、サルモネラ血清型を判別可能なプライマーを用いたqPCRにより、下水中でこれらの病原体が高い頻度で検出された。原生生物群集は多様であり、BigyraやFornicataなどの門を含む576分類群で構成されていた。流入水試料と放流水試料の間で、原生生物群集の多様性に差異が認められた。流入水試料と比較して放流水試料では、ARGにマッピングされるメタゲノム配列の有意な減少が認められ、その中には、腸チフスの第一選択治療として重要なクラスであるキノロン系抗菌薬への耐性を付与するARGの1,000倍の減少が含まれていた。本データは、原生生物と細菌性病原体との相互作用、ARGの伝播、および公衆への伝播の機会を低減する上で、WASHインフラが重要であることを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1983926",
+    "title": "Microbiota-derived deoxycholic and lithocholic acids attenuate diabetic kidney disease through suppression of podocyte ferroptosis via TGR5-SLC7A11 interaction.",
+    "abstract": "ObjectivesDiabetic kidney disease (DKD) is related to gut dysbiosis, yet the specific causative microbes remain unclear. This study integrated multi-omics, including 16S rRNA sequencing, metagenomics, and bile acid metabolomics on fecal samples from DKD patients and mice.MethodsParabacteroides goldsteinii (P. goldsteinii) was orally administered to DKD mice, with assessment of podocyte injury, glomerular function, renal inflammation, and gut barrier integrity.ResultsIn this study, we found a significant depletion of the gut commensal P. goldsteinii in both murine models and patients with DKD. Oral administration of P. goldsteinii ameliorated podocyte injury, glomerular dysfunction, renal inflammation, and gut barrier disruption in diabetic mice. The protective effects were mediated by microbially derived bile acids, deoxycholic acid (DCA) and lithocholic acid (LCA), which activate Takeda G protein-coupled receptor 5 (TGR5), with the combined treatment producing greater protective effects than either bile acid alone. Furthermore, inhibition of bile acid hydrolysis (BSH) activity blocked the production of DCA/LCA and eliminated the renal benefits of P. goldsteinii. Mechanistically, DCA and LCA inhibited ferroptosis by promoting the interaction between TGR5 and SLC7A11 in podocytes. This interaction may contribute to the preservation of SLC7A11 function and enhancement of cellular antioxidant capacity, thereby attenuating iron-dependent lipid peroxidation. Podocyte-specific knockdown of TGR5 abolished the renoprotection conferred by P. goldsteinii and DCA/LCA.ConclusionCollectively, our work identified a gut-kidney axis in which P. goldsteinii-derived bile acids regulated the TGR5-SLC7A11 macromolecular interaction to suppress podocyte ferroptosis, thereby attenuating DKD progression. These findings revealed a functional interaction between TGR5 and SLC7A11 and highlighted its regulation by microbial metabolites as a potential therapeutic mechanism for DKD.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1983926",
+    "date": "2026-11-03",
+    "authors": "Zheng GL, Yin AL, Lu XX, Liu HT, Yang MT, Zhu XX, Lin SB, Sun HJ, Lu QB.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047582",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773898",
+    "pmid": "43047582",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "metagenom",
+        "metagenomics",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1223,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1983926"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fcc6d3dd6261885613833fc741439ecc783f7149b2fc88b772c7f19701f21e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "58dcca3b1226fef216c114e3299108d09aa1a1cc05fa961ca1d7502864635c00",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物叢由来のデオキシコール酸およびリトコール酸は、TGR5-SLC7A11相互作用を介してポドサイトのフェロトーシスを抑制することで、糖尿病性腎症を軽減する。",
+    "abstract_ja": "目的糖尿病性腎臓病（DKD）は腸内細菌叢の乱れに関連しているが、具体的な原因微生物は依然として不明である。本研究では、DKD患者およびマウスの糞便検体を用い、16S rRNAシーケンシング、メタゲノミクス、および胆汁酸メタボロミクスを含むマルチオミクス解析を統合的に実施した。方法Parabacteroides goldsteinii（P. goldsteinii）をDKDマウスに経口投与し、ポドサイト障害、糸球体機能、腎炎症、および腸管バリアの完全性を評価した。結果本研究において、マウスモデルおよびDKD患者の双方で、腸内常在菌であるP. goldsteiniiの有意な減少が認められた。P. goldsteiniiの経口投与は、糖尿病マウスにおけるポドサイト障害、糸球体機能不全、腎炎症、および腸管バリアの破綻を改善した。これらの保護効果は、微生物由来の胆汁酸であるデオキシコール酸（DCA）およびリトコール酸（LCA）を介して発揮され、これらは武田Gタンパク質共役受容体5（TGR5）を活性化し、併用投与はいずれかの胆汁酸単独投与よりも大きな保護効果を示した。さらに、胆汁酸加水分解（BSH）活性を阻害すると、DCA/LCAの産生が遮断され、P. goldsteiniiによる腎保護効果が消失した。機序としては、DCAおよびLCAがポドサイトにおけるTGR5とSLC7A11の相互作用を促進することで、フェロトーシスを抑制した。この相互作用は、SLC7A11機能の維持および細胞の抗酸化能の増強に寄与し、それによって鉄依存性脂質過酸化を軽減させる可能性がある。ポドサイト特異的にTGR5をノックダウンすると、P. goldsteiniiおよびDCA/LCAによってもたらされる腎保護効果が消失した。結論総じて、本研究では、P. goldsteinii由来の胆汁酸がTGR5-SLC7A11の高分子間相互作用を調節してポドサイトのフェロトーシスを抑制し、それによってDKDの進行を軽減させるという腸管-腎臓軸を同定した。これらの知見は、TGR5とSLC7A11の機能的な相互作用を明らかにするとともに、微生物代謝物によるその調節が、DKDの潜在的な治療機序となり得ることを浮き彫りにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001886",
+    "title": "Functional genomics of Nile tilapia pond sediment isolates reveals two putative novel species with biosafety, probiotic-associated genomic profiles.",
+    "abstract": "Overuse of antibiotics in aquaculture drives antimicrobial resistance, motivating the search for safe, well-characterized alternatives. Here, we report the functional genomic characterization of six indigenous bacterial strains isolated from Nile tilapia earthen pond sediment and pre-selected for probiotic-relevant phenotypes. Whole-genome sequencing using Oxford Nanopore Technologies resolved five species across six strains: Priestia megaterium (PMUG01 and PMUG02), Lysinibacillus fusiformis (LFUG), Micrococcus yunnanensis (MYUG), Heyndrickxia sp. (HSNUG) and Kocuria sp. (KSNUG). Genome-based taxonomy via Type Strain Genome Server and whole-genome average nucleotide identity indicated two putative novel species, Kocuria crassamentum sp. nov. (KSNUG) and Heyndrickxia crassamentum sp. nov. (HSNUG), pending formal species validation. In silico biosafety assessment revealed no clinically relevant mobile antimicrobial resistance genes and no major virulence determinants. The lsaB gene was identified on a plasmid in the Priestia strains but did not confirm resistance phenotypically. Functional genomic profiling revealed lactonase- and acylase-like enzymes consistent with the measured quorum-quenching activity and 25-77 carbohydrate-active enzyme genes per strain supporting nutrient cycling and microbiome modulation. Biosynthetic gene cluster prediction identified 5-13 clusters per strain encoding antimicrobial compounds, including surfactin, fengycin and paeninodin. Additionally, 1-17 genomic islands per strain encoded stress-response and metabolic traits relevant to probiotic viability during feed processing and environmental fluctuations. Together, these genomes constitute a biosafety-confirmed genomic resource for the development of indigenous probiotic candidates in sustainable aquaculture.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001886",
+    "date": "2026-11-01",
+    "authors": "Rwezawula P, Mwanja WW, Vereecke N, Bossier P, Vanrompay D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076898",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795833",
+    "pmid": "43076898",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "average nucleotide identity",
+        "bacteria",
+        "bacterial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 897,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001886"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2f799ac31478c1167357a3135827fc72b743ee12d5515cbd778eb10ed8ff0298",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3e332f88bb09eb6a3d5d75233c9a555431668436eafc6f4f4946e8d4edd8e15c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ナイルティラピア池底堆積物分離株の機能ゲノミクスにより、バイオセーフティおよびプロバイオティクス関連のゲノムプロファイルを有する2つの推定新種が明らかになった。",
+    "abstract_ja": "水産養殖における抗生物質の過剰使用は薬剤耐性を助長しており、安全で特性が十分に解明された代替薬の探索を促している。本研究では、ナイルティラピアの土池底質から単離され、プロバイオティクスに関連する表現型に基づいて事前選別された6株の在来細菌株について、機能ゲノム特性解析の結果を報告する。Oxford Nanopore Technologiesを用いた全ゲノムシーケンシングにより、6株にわたる5種、すなわちPristia megaterium (PMUG01およびPMUG02)、Lysinibacillus fusiformis (LFUG)、Micrococcus yunnanensis (MYUG)、Heyndrickxia sp. (HSNUG)、およびKocuria sp. (KSNUG) が同定された。Type Strain Genome Serverおよび全ゲノム平均塩基同一性を用いたゲノムベースの分類学的解析により、正式な種の検証待ちの推定新種として、Kocuria crassamentum sp. nov. (KSNUG) および Heyndrickxia crassamentum sp. nov. (HSNUG) の2種が示された。in silicoバイオセーフティ評価では、臨床的に意義のある可動性薬剤耐性遺伝子および主要な病原性決定因子は認められなかった。lsaB遺伝子はPristia株のプラスミド上で同定されたが、表現型レベルでの耐性は確認されなかった。機能ゲノムプロファイリングにより、測定されたクオラム消失活性と一致するラクトナーゼおよびアシルラーゼ様酵素、ならびに栄養循環とマイクロバイオーム調節を支える1株あたり25～77個の糖質活性酵素遺伝子が明らかになった。生合成遺伝子クラスター予測では、サーファクチン、フェンギシン、パエニノジンを含む、抗菌化合物をコードする5～13個のクラスターが1株あたり同定された。さらに、1株あたり1～17個のゲノムアイランドが、飼料処理や環境変動時におけるプロバイオティクスの生存能に関連するストレス応答および代謝形質をコードしていた。これらのゲノムを総合すると、持続可能な水産養殖における在来プロバイオティクス候補の開発に向けた、バイオセーフティが確認されたゲノムリソースとなる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1111/mec.70679",
+    "title": "Natural pH Gradients Uncover Genomic and Transcriptomic Bases of Ocean Acidification Adaptation in the Marine Calcifier Paracentrotus lividus.",
+    "abstract": "Ocean acidification (OA) is reshaping marine environments at an unprecedented pace, yet whether and how populations can evolve tolerance-and through which molecular mechanisms-remains a central open question for predicting species persistence under future climate scenarios. Natural CO2 vent systems, where pH is chronically reduced by volcanic emissions, provide unique opportunities to study adaptive divergence under conditions that mirror future oceans. Here, we integrate population genomics, transcriptomics, and morphological data to dissect the molecular bases of adaptation to OA in Paracentrotus lividus, a marine calcifier inhabiting the Fuencaliente CO2 vent system (La Palma, Canary Islands). Using ddRADseq on 95 individuals sampled along a natural pH gradient (7.5-8.1), we identified 27,542 SNPs, including 232 candidate loci under pH-driven selection. Despite negligible differentiation at neutral loci-confirming high gene flow-loci under selection revealed strong divergence across the gradient, with enrichment in genes related to ion transport, biomineralization, and acid-base regulation. Transcriptomic analyses revealed pronounced constitutive divergence between ambient (pH 8.1) and vent (pH 7.5) populations, consistent with long-term molecular reprogramming of metabolic pathways. In contrast, acute experimental exposure of ambient individuals to low pH triggered a modest stress response centered on protein stabilization that did not converge with the constitutive transcriptional profile of vent-adapted individuals, underscoring the distinction between transient plasticity and evolved tolerance. Together, our results show that adaptive molecular divergence can emerge at fine spatial scales despite extensive gene flow, and that resilience to OA is driven mainly by evolved molecular reprogramming rather than short-term plasticity.",
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70679",
+    "date": "2026-11-01",
+    "authors": "Fernández-Vilert R, Arranz V, Martín-Huete M, Oleksiak MF, Crawford DL, González-Delgado S, Hernández JC, Pérez-Portela R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43081909",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798362",
+    "pmid": "43081909",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1270,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/mec.70679"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7ece50ddb737ad94a6a726f48c3c960a72091bd4613bffcf0e063863a5bf51f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7de9f21e11b5b25ad3a3db509466f9016e5e19e1922570a3a73947076f6292b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "天然のpH勾配が海洋石灰化生物Paracentrotus lividusにおける海洋酸性化適応のゲノムおよびトランスクリプトーム基盤を明らかにする。",
+    "abstract_ja": "海洋酸性化（OA）は、かつてない速度で海洋環境を変容させているが、個体群が耐性を獲得し得るか、またどのように獲得するのか、そしてどのような分子メカニズムを介してそれが起こるのかは、将来の気候シナリオ下における種の存続を予測する上で、依然として中心的な未解決課題である。火山噴火による排出物でpHが慢性的に低下している天然のCO2ベントシステムは、将来の海洋を反映した条件下で適応的分化を研究するための類まれな機会を提供する。本研究では、集団ゲノミクス、トランスクリプトミクス、および形態学的データを統合し、フエンカリエンテCO2ベントシステム（カナリア諸島ラ・パルマ島）に生息する海洋石灰化生物Paracentrotus lividusにおけるOA適応の分子基盤を解析した。天然のpH勾配（7.5-8.1）に沿って採取した95個体に対してddRADseqを用いた解析により、pH駆動型選択を受ける232の候補遺伝子座を含む27,542個のSNPを同定した。中性遺伝子座における分化は無視できる程度であり（高い遺伝子流動を裏付ける）、選択を受けている遺伝子座では勾配を横断する強い分化が認められ、イオン輸送、生物鉱物化、および酸塩基調節に関連する遺伝子の濃縮が観察された。トランスクリプトーム解析の結果、環境個体群（pH 8.1）とベント個体群（pH 7.5）の間に顕著な構成的分化が認められ、これは代謝経路の長期的な分子リプログラミングと一致していた。対照的に、環境個体を低pHに急性的に曝露させたところ、タンパク質安定化を中心とした緩やかなストレス応答が誘発されたが、これはベント適応個体の構成的転写プロファイルとは一致せず、一過性の可塑性と進化的耐性の相違を浮き彫りにした。以上の結果を総合すると、広範な遺伝子流動が存在するにもかかわらず、微細な空間スケールで適応的な分子分化が生じ得ること、およびOAに対する回復力は短期的な可塑性ではなく、主に進化的な分子リプログラミングによってもたらされることが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1111/1755-0998.70240",
+    "title": "OmicsNCyc: An Integrated Pipeline for Fast Analysis of Nitrogen Cycle Functional Genes With a Curated Database.",
+    "abstract": "High-throughput sequencing has greatly advanced our understanding of microbial nitrogen (N) cycle gene families in various ecosystems. However, current workflows for profiling N cycling genes often require multiple analytical steps, and the complexity of parameters hampers inexperienced users. Here, we developed OmicsNCyc, a powerful tool for rapid, accurate, and scalable N cycling gene analysis. With a single command, OmicsNCyc offers users full-pipeline analysis from raw sequencing reads to statistical summaries and visualization, while also supporting specific analyses of individual N cycling pathways, such as nitrification and denitrification. This flexibility is enabled by NCycTaxDB, a manually curated database that divides the N cycle into 6 functional modules encompassing 71 comprehensively annotated genes. Application of OmicsNCyc across diverse environments revealed that read-based approaches captured a substantial proportion of low-abundance genes that were not detected by assembly-based methods. In summary, OmicsNCyc is a useful tool for investigating microbially mediated N cycling processes, offering specific, comprehensive, and accurate analysis of metagenome and metatranscriptome data. OmicsNCyc is available at https://omicsncyc.shinyapps.io/omicsncyc/ and https://github.com/ZhangBaoshan668/OmicsNCyc-pipeline.",
+    "journal": "Molecular Ecology Resources",
+    "doi": "10.1111/1755-0998.70240",
+    "date": "2026-11-01",
+    "authors": "Zhang B, Kuang C, Liu X, Wang Z, Wu J, Hong Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43074523",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13793856",
+    "pmid": "43074523",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "gene",
+        "metagenom",
+        "metagenome",
+        "metatranscriptom",
+        "metatranscriptome",
+        "microbial",
+        "pipeline",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1273,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1755-0998.70240"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1495eb8f6f612d470de7974cc25763d708c1cb98cdb80b04f9234b426ae29017",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b8169105a3a7783aadd3a25294f2f15e7abf40470d56e4345c971bac71e544c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:38:26.603225+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "OmicsNCyc: キュレート済みデータベースを用いた窒素サイクル機能遺伝子の迅速解析のための統合パイプライン",
+    "abstract_ja": "ハイスループットシーケンシングにより、さまざまな生態系における微生物の窒素（N）循環遺伝子ファミリーに関する理解が大きく進展した。しかし、N循環遺伝子のプロファイリングにおける現在のワークフローでは、多くの場合、複数の解析工程が必要となり、パラメータの複雑さが経験の浅いユーザーにとって障壁となっている。そこで我々は、迅速かつ正確でスケーラブルなN循環遺伝子解析のための強力なツールであるOmicsNCycを開発した。OmicsNCycは、単一のコマンドで、生のシーケンシングリードから統計的要約、可視化に至るフルパイプライン解析をユーザーに提供すると同時に、硝化や脱窒といった個々のN循環経路の特定解析もサポートしている。この柔軟性は、Nサイクルを6つの機能モジュールに分割し、包括的にアノテーションされた71個の遺伝子を網羅する手動キュレーション済みデータベースであるNCycTaxDBによって実現されている。多様な環境においてOmicsNCycを適用した結果、リードベースのアプローチにより、アセンブリベースの手法では検出されなかった低存在量遺伝子の相当割合を捉えられることが明らかになった。要約すると、OmicsNCycは微生物を介したN循環プロセスを調査するための有用なツールであり、メタゲノムおよびメタトランスクリプトームデータの特定的、包括的、かつ正確な解析を提供する。OmicsNCycは、https://omicsncyc.shinyapps.io/omicsncyc/ および https://github.com/ZhangBaoshan668/OmicsNCyc-pipeline で利用可能である。"
   }
 ]
