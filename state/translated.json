@@ -353888,5 +353888,324 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "グルコース依存性ピロロキノリンキノン（PQQ）産生根粒菌の生合成的、遺伝的、分類学的および機能的多様性",
     "abstract_ja": "ピロロキノリンキノン（PQQ）は、植物、動物、および微生物系にわたって多様な生理学的利点をもたらす、汎用性の高い酸化還元活性代謝物である。PQQの生合成は細菌に特有のものであるため、効率的なPQQ産生菌のバイオプロスペクティングは、生態学的および将来的なバイオテクノロジー研究において引き続き極めて重要である。本研究では、生化学的、遺伝学的、および系統学的アプローチを統合的に用い、根圏土壌から効率的なPQQ産生細菌を回収した。メタノール利用とリン酸（P）可溶化を組み合わせた二重選択戦略により、80株の根圏分離株をスクリーニングし、フィルミクテス門およびアクチノバクテリア門に大別される30株のPQQ産生菌を回収した。主要なPQQ生合成遺伝子（pqqA, B, C, E）およびグルコース脱水素酵素遺伝子の存在は、観察されたP-可溶化能を裏付けるものであった。分離株間でのPQQ収量に大きなばらつきが見られたことは、遺伝的枠組みを超えた要因が影響を及ぼしている可能性を示唆している。細胞内分布の解析により、細胞外画分においてPQQが優先的に回収されることが示された。P制限条件下では、Glutamibacter nicotianae C2が最高のPQQ収量（~55.83 μg/ml）を示し、一方でBacillus tequilensis D4はバイオマス換算で最高の生産性（総タンパク質1 mgあたり~339.7 μg）を示した。これらの収量は、工業的に探索されてきたいくつかのメチル栄養性PQQ産生株で報告されている範囲内であった。代表的な分離株における細胞外PQQは、HR-LCMS/MSを用いて、m/z ~329.0051の前駆イオン[M-H]-の検出により確認された。B. tequilensis D4におけるカリウム可溶化、シデロフォア、インドール-3-酢酸およびシアン化水素の産生といった植物に有益な形質が併存していることは、根圏応用の可能性を示唆している。総じて、30株の根圏PQQ産生菌の特性解析は、報告されているPQQ産生細菌のレパートリーを拡充し、グラム陽性根圏細菌が十分に探索されていないPQQ産生源であることを浮き彫りにするとともに、次世代の根圏工学およびバイオ製造応用の基盤を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1963993",
+    "title": "Biofilm-mediated biodeterioration of LDPE strips by an Adriatic sea <i>Vibrio parahaemolyticus</i> strain.",
+    "abstract": "The natural degradation of macroplastics (MAPs), particularly polyethylene (PE), takes a long time and can lead to the persistence of microplastics (MPs) in the marine environment. In recent years, research has focused on alternative methods to traditional ones for plastic degradation, particularly biodegradation through microbial activity. This study aims to investigate the biofilm formation dynamics of a V. parahaemolyticus strain on low-density polyethylene (LDPE) strips and the resulting physicochemical alterations induced in the polymer over an 80-day laboratory incubation period. This strain named VPDOP1 was isolated through a targeted in situ colonization experiment on PE macroplastics in the Adriatic Sea. VPDOP1 strain was identified using matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS) and whole-genome sequencing (WGS). Its biodegradation potential was preliminarily assessed using the clear-zone method in a culture medium containing LDPE powder as the sole carbon source. Subsequently, VPDOP1's ability to form biofilms and the morphological changes on the LDPE strips were analyzed using scanning electron microscopy (SEM) after 40 and 80 days of incubation, while simultaneously assessing weight loss and chemical changes via Fourier-transform infrared spectroscopy (FTIR). Finally, VPDOP1's ability to produce hydrolytic enzymes such as amylase, gelatinase, and lipase was determined using a plate assay. The VPDOP1 strain produced lysis halos using the clear-zone method. After 40 and 80 days of incubation at 25 °C, a weight loss of 5.5 and 7.6%, respectively, was observed in the LDPE strips compared to the control. At the same time, SEM and FTIR analyses revealed morphological and chemical changes. VPDOP1 exhibited amylase, gelatinase, and lipase activity. This study provides timely and relevant evidence that a marine-derived V. parahaemolyticus strain can form biofilms on LDPE strips and induce measurable surface biodeterioration under laboratory conditions highlighting its promise for future studies on its potential to fully biodegrade marine plastic debris.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1963993",
+    "date": "2026-10-27",
+    "authors": "Di Lullo S, Pieralisi S, Rocchegiani E, Leoni F, Barchiesi F, Angelico G, Manuali E, Petruzzelli A, Gabucci C, Nardi S, Talevi G, Pittura L, Ottaviani D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43080834",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13793878",
+    "pmid": "43080834",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2017,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1963993"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be3f509fe72e3a0b5c4fe034de8c55f4708fd6e3344571b64240ff4fcd42683d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4fee2cfaba08e53f697c893ee448114de2e90afa04618bb2be78529b20639765",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アドリア海産<i>Vibrio parahaemolyticus</i>株によるLDPEストリップのバイオフィルム介在性生分解",
+    "abstract_ja": "マクロプラスチック（MAPs）、特にポリエチレン（PE）の自然分解には長い時間を要し、海洋環境においてマイクロプラスチック（MPs）が残留する原因となり得る。近年、プラスチック分解における従来の手法に代わる手法、特に微生物活性による生分解に着目した研究が進められている。本研究では、低密度ポリエチレン（LDPE）ストリップ上におけるV. parahaemolyticus株のバイオフィルム形成動態と、80日間の実験室インキュベーション期間にポリマーに誘発される物理化学的変化について調査することを目的とする。VPDOP1と命名された本株は、アドリア海のPEマクロプラスチックを対象とした標的型in situ定着実験を通じて単離された。VPDOP1株は、マトリックス支援レーザー脱離イオン化飛行時間型質量分析法（MALDI-TOF MS）および全ゲノムシーケンシング（WGS）を用いて同定された。その生分解能は、LDPE粉末を唯一の炭素源とする培養液を用いたクリアゾーン法により予備的に評価された。続いて、40日および80日のインキュベーション後、走査型電子顕微鏡（SEM）を用いてVPDOP1のバイオフィルム形成能およびLDPEストリップ上の形態変化を解析し、同時にフーリエ変換赤外分光法（FTIR）により重量減少および化学的変化を評価した。最後に、プレートアッセイを用いて、アミラーゼ、ゲラチナーゼ、リパーゼなどの加水分解酵素を産生するVPDOP1の能力を判定した。VPDOP1株は、クリアゾーン法により溶解ハローを形成した。25 °Cで40日および80日間インキュベーションした結果、対照区と比較してLDPEストリップにおいてそれぞれ5.5%および7.6%の重量減少が認められた。同時に、SEMおよびFTIR解析により形態的および化学的変化が明らかになった。VPDOP1はアミラーゼ、ゲラチナーゼ、およびリパーゼ活性を示した。本研究は、海洋由来のV. parahaemolyticus株がLDPEストリップ上にバイオフィルムを形成し、実験室条件下で測定可能な表面劣化を誘発し得ることを示す適時かつ有用な証拠を提供するものであり、海洋プラスチックごみを完全に生分解させる可能性に関する今後の研究への期待を高めるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78840-y",
+    "title": "Genome-wide mapping of genetic suppression events in Streptococcus pneumoniae.",
+    "abstract": "Historically, suppressor analysis has been a powerful tool for uncovering the functions of essential genes. In this study, we report Sup-seq, a transposon-sequencing technique with random DNA barcodes that enables genome-wide detection of genetic suppression. When applied to seven essential genes in Streptococcus pneumoniae, Sup-seq revealed 53 suppressors across various cellular pathways. These suppressors function through diverse mechanisms, such as gene inactivation, overexpression, or downregulation, depending on the locations and orientations of the transposon insertions. Our proof-of-concept experiments identified a previously uncharacterized transcriptional regulator that controls chaperone and ribosomal protein expression, as well as a mechanism that bypasses the requirement for acetate kinase for growth. Furthermore, we found that phosphatidylglycerol is conditionally essential in pneumococcus, revealing an unexpected link between phospholipid synthesis and potassium transport. These findings demonstrate that Sup-seq is a facile approach for providing mechanistic insights into the functions of essential genes. Additionally, Sup-seq can be adapted to other bacteria, aiding in the identification of new antimicrobial targets.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78840-y",
+    "date": "2026-10-22",
+    "authors": "Ng CJW, Zik JJ, Li Y, Price M, Chen JH, Guan X, Arkin AP, Deutschbauer AM, Sham LT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058102",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13785646",
+    "pmid": "43058102",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2128,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78840-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "329a65e8f1563810955c0e77735afba196613b2517f1821bca532e6097d7e410",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d1176090c692457f8c552127e877d46a12e721099d3ec68ee746af40660bf406",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肺炎球菌における遺伝的抑制事象のゲノムワイドマッピング",
+    "abstract_ja": "従来、抑制因子解析は必須遺伝子の機能解明のための強力なツールとなってきた。本研究では、ランダムなDNAバーコードを備え、ゲノムワイドな遺伝子抑制の検出を可能にするトランスポゾンシーケンシング技術Sup-seqについて報告する。肺炎球菌の7つの必須遺伝子にSup-seqを適用したところ、さまざまな細胞経路にわたる53個の抑制因子が明らかになった。これらの抑制因子は、トランスポゾン挿入部位や向きに応じて、遺伝子の不活性化、過剰発現、または発現低下といった多様な機構で機能する。我々の概念実証実験では、シャペロンおよびリボソームタンパク質の発現を制御する、これまで特性解析されていなかった転写調節因子や、増殖にアセテートキナーゼを必要としない機構を同定した。さらに、ホスファチジルグリセロールが肺炎球菌において条件的に必須であることを見出し、リン脂質合成とカリウム輸送との間の予期せぬ関連性を明らかにした。これらの知見は、Sup-seqが必須遺伝子の機能に関する機構的知見を得るための簡便な手法であることを示している。さらに、Sup-seqは他の細菌にも応用可能であり、新たな抗菌薬標的の同定に役立つ。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1928582",
+    "title": "Dual opposing regulatory axes of EnvZ/OmpR control biofilm-mediated tolerance and OmpF-dependent resistance to <i>β</i>-lactams in <i>Phytobacter diazotrophicus</i>.",
+    "abstract": "BackgroundPhytobacter diazotrophicus (P. diazotrophicus) is an infrequent opportunistic pathogen. Its biofilm-forming potential and the regulatory function of the EnvZ/OmpR two-component system linking biofilm formation and β-lactam resistance have yet to be elucidated. Herein, we confirmed biofilm production in P. diazotrophicus and generated envZ/ompR knockout mutants to dissect the dual regulatory roles of this two-component system.MethodsIn this study, biofilm formation was qualitatively and quantitatively evaluated through direct visual observation, Gram staining, scanning electron microscopy (SEM), and turbidity measurement. The minimum inhibitory concentrations (MICs) of 12 kinds of β-lactam antibiotics were determined using the MH agar plate dilution method. Gene deletion strains were constructed by homologous recombination. Quantitative reverse transcription PCR (qRT-PCR) and electrophoretic mobility shift assays (EMSA) were performed to explore the regulatory mechanism of the EnvZ/OmpR system. In addition, swimming motility assays were used to characterize biofilm-associated motility phenotypes, and ethidium bromide (EB) accumulation assays were applied to assess bacterial outer membrane permeability.ResultsP. diazotrophicus formed robust biofilms on coverslips at the air-liquid-solid interface when cultured in BHI medium, whereas biofilm formation was absent in LB medium. Relative to planktonic counterparts, biofilm-embedded cells displayed significantly elevated MICs to piperacillin, carbenicillin, and meropenem, demonstrating that biofilm matrices confer specific tolerance to these three β-lactams. Deletion of either envZ or ompR completely abolished biofilm formation compared with the wild type. qPCR assays confirmed marked transcriptional repression of csgD and fliC in the ΔompR mutant. EMSA assays further proved that OmpR directly interacts with the promoters of fliC and csgD. Consistent with this regulatory pattern, loss of fliC drastically compromised bacterial swimming motility, which is critical for biofilm assembly. In contrast to the biofilm-associated tolerance phenotype, the ΔenvZ and ΔompR mutants displayed increased resistance to eight other β-lactam agents. The MICs of the ΔenvZ and ΔompR mutants increased by 2-fold and 4-fold, respectively, for cefotaxime. Their MICs increased by 4-, 4-, 2-, 2-, 4-, 4-, and 2-fold against cefalotin, cefoxitin, cefuroxime, ceftazidime, cefepime, aztreonam, and ertapenem, respectively. Transcriptomic profiling revealed that four outer membrane porin genes (ompF, ompC, ompF2, phoE) were significantly downregulated upon ompR deletion. Single gene knockout validation showed that only the ΔompF mutant presented elevated MICs (4-, 8-, 4-, 16-, 4-, 2-, 8-, and 8-fold) to the above eight antibiotics; mutants lacking ompC, ompF2, or phoE exhibited no change in antimicrobial resistance. Additional EMSA results verified direct binding of OmpR to the promoter regions of ompF. EB accumulation assays revealed drastically reduced fluorescence intensity in the ΔompF mutant versus the wild type, confirming that OmpF governs outer membrane permeability.ConclusionThis study reveals a dual antagonistic regulatory mechanism of the EnvZ/OmpR system in modulating β-lactam resistance in clinical P. diazotrophicus. EnvZ/OmpR promotes biofilm formation via the csgD-fliC axis to enhance tolerance to three specific β-lactams, while it upregulates ompF to maintain outer membrane permeability and sensitize bacteria to other eight antibiotics. This study first revealed that OmpR directly regulated fliC expression. These findings clarify the molecular basis of heterogeneous β-lactam susceptibility and provide novel insights into clinical infection control of this rare pathogen.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1928582",
+    "date": "2026-10-26",
+    "authors": "Lin J, Chen W, Wang G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032100",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13760607",
+    "pmid": "43032100",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2050,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1928582"
+    ],
+    "translation": {
+      "title": {
+        "hash": "10c93687f702d63f0d02a5c9cab9247d4604d8bc2cd325d8167a43b4778835d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d6f7594a244e5ae9e43edd18fac48e10732a04eca9670672dfc8927ad2e40353",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Phytobacter diazotrophicus</i>におけるバイオフィルム介在性耐性およびOmpF依存性<i>β</i>-ラクタム系薬剤耐性を制御するEnvZ/OmpRの二重の相反する調節軸。",
+    "abstract_ja": "背景Phytobacter diazotrophicus (P. diazotrophicus) は、頻度の低い日和見性病原体である。そのバイオフィルム形成能と、バイオフィルム形成とβ-ラクタム系耐性を結びつけるEnvZ/OmpR二成分系の調節機能については、未だ解明されていない。本研究では、P. diazotrophicusにおけるバイオフィルム産生を確認し、envZ/ompRノックアウト変異株を作製することで、この二成分系の二重の調節的役割を解析した。方法本研究では、直接目視観察、グラム染色、走査型電子顕微鏡（SEM）、および濁度測定により、バイオフィルム形成を定性的および定量的に評価した。12種類のβ-ラクタム系抗菌薬の最小発育阻止濃度（MIC）は、MH寒天平板希釈法を用いて決定した。遺伝子欠損株は相同組換えにより作製した。EnvZ/OmpR系の調節機構を探索するため、定量的逆転写PCR（qRT-PCR）および電気泳動移動度シフトアッセイ（EMSA）を実施した。さらに、遊泳運動能アッセイを用いてバイオフィルム関連の運動性表現型を特性評価し、エチジウムブロマイド（EB）蓄積アッセイを用いて細菌の外膜透過性を評価した。結果P. diazotrophicusをBHI培地で培養したところ、気液固界面のカバーガラス上に強固なバイオフィルムを形成したが、LB培地ではバイオフィルム形成は認められなかった。プランクトン性株と比較して、バイオフィルム包埋細胞はピペラシリン、カルベニシリン、およびメロペネムに対するMICが有意に高く、バイオフィルムマトリックスがこれら3種類のβ-ラクタム系薬剤に対して特異的な耐性を付与することが示された。envZまたはompRのいずれかを欠損させると、野生型と比較してバイオフィルム形成が完全に消失した。qPCRアッセイにより、ΔompR変異株においてcsgDおよびfliCの顕著な転写抑制が確認された。EMSAアッセイにより、OmpRがfliCおよびcsgDのプロモーターと直接相互作用することがさらに証明された。この調節パターンと一致して、fliCの喪失はバイオフィルム形成に不可欠な細菌の遊泳運動能を著しく損なった。バイオフィルム関連の耐性表現型とは対照的に、ΔenvZおよびΔompR変異株は、他の8種類のβ-ラクタム系薬剤に対する耐性の亢進を示した。ΔenvZおよびΔompR変異株のMICは、セフォタキシムに対してそれぞれ2倍および4倍に上昇した。セファロチン、セフォキシチン、セフルオキシム、セフタジジム、セフェピム、アズトレオナム、およびエルタペネムに対するMICは、それぞれ4倍、4倍、2倍、2倍、4倍、4倍、および2倍に上昇した。トランスクリプトームプロファイリングにより、ompR欠損時に4つの外膜ポリン遺伝子（ompF、ompC、ompF2、phoE）が有意に発現低下していることが明らかとなった。単一遺伝子ノックアウト検証では、ΔompF変異株のみが上記8種類の抗菌薬に対してMICの上昇（4倍、8倍、4倍、16倍、4倍、2倍、8倍、および8倍）を示し、ompC、ompF2、またはphoEを欠損した変異株では抗菌薬耐性に変化は認められなかった。追加のEMSA結果により、OmpRがompFのプロモーター領域に直接結合することが検証された。EB蓄積アッセイでは、野生型と比較してΔompF変異株で蛍光強度が著しく低下しており、OmpFが外膜透過性を制御していることが確認された。結論本研究は、臨床型P. diazotrophicusにおけるβ-ラクタム系耐性の調節において、EnvZ/OmpR系が二重の拮抗的調節機構を持つことを明らかにした。EnvZ/OmpRは、csgD-fliC軸を介してバイオフィルム形成を促進し、3種類の特定のβ-ラクタム系薬剤に対する耐性を高める一方で、ompFをアップレギュレートして外膜透過性を維持し、他の8種類の抗菌薬に対する感受性を高める。本研究により、まずOmpRがfliCの発現を直接調節していることが明らかになった。これらの知見は、不均一なβ-ラクタム系感受性の分子基盤を解明し、この稀な病原体の臨床感染制御に新たな知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78850-w",
+    "title": "Divergent anaerobic fates of biodegradable plastics in landfill leachate.",
+    "abstract": "Biodegradable plastics (BPs) are increasingly promoted as sustainable alternatives to conventional polymers, yet their fate in landfills remains poorly understood. Here, we evaluated the anaerobic biodegradability of three BPs, polyhydroxybutyrate (PHB), poly(lactic acid) (PLA), and poly(butylene adipate-co-terephthalate) (PBAT), in landfill leachate under mesophilic conditions by quantifying carbon conversion to biogas. The BPs exhibited sharply contrasting degradation trajectories: PHB mineralized completely within 17 d, whereas PLA underwent substantial mineralization over 320 d (83.6%), extending beyond the well-established expectation of limited mesophilic degradation. In contrast, PBAT remained largely recalcitrant. Multi-omics analyses linked PHB and PLA depolymerization to the biofilm-polymer interface, with depolymerase transcription tracking their distinct degradation phases. Putative depolymerase homologs were widespread across recovered bacterial genomes, yet only a subset showed transcriptional support. This active fraction included multiple under-characterized lineages outside the taxonomic range of experimentally validated degrader genomes, revealing a marked disconnect between genomic potential and realized activity. Our findings show that anaerobic biodegradation outcomes in landfill leachate cannot be inferred from biodegradability labels or genomic potential alone, but emerge from polymer-specific depolymerization constraints and depolymerase transcription enriched at the biofilm-polymer interface.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78850-w",
+    "date": "2026-10-20",
+    "authors": "Choe S, Choi H, Moon H, Shin W, Park S, Park H, Lee JY, Yoon S, Konstantinidis KT, Lee C, Myung J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43052324",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13782478",
+    "pmid": "43052324",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1565,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78850-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f9881c3cc92f241f7d69eecaf8d85c1246cb92948f9dd8403caff288ad28e757",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2997dc4f26a93b9b5c3f3cb628dc6ebb73bc401e626538f832f00bfa951d1555",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:50:51.736240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "埋立地浸出液における生分解性プラスチックの分岐的な嫌気的運命",
+    "abstract_ja": "生分解性プラスチック（BPs）は、従来のポリマーに代わる持続可能な代替品としてますます推進されているが、埋立地におけるその運命については依然として十分に解明されていない。本研究では、中温条件下における埋立地浸出液中で、3種類のBPs（ポリヒドロキシ酪酸（PHB）、ポリ乳酸（PLA）、およびポリ(ブチレンアジペート-コ-テレフタレート）（PBAT））の嫌気的生分解性を、バイオガスへの炭素変換量を定量することで評価した。BPsは著しく対照的な分解軌跡を示した。PHBは17 日以内に完全に無機化したが、PLAは320 日間にわたって大幅な無機化（83.6%）が進み、中温での分解は限定的であるという既知の予想を上回る結果となった。対照的に、PBATは大部分が難分解性のままであった。マルチオミクス解析により、PHBおよびPLAの脱重合がバイオフィルム-ポリマー界面に関連していることが示され、脱重合酵素の転写がそれぞれの異なる分解相を追跡していた。推定される脱重合酵素ホモログは回収された細菌ゲノムに広く分布していたが、転写による裏付けが認められたのはその一部のみであった。この活性画分には、実験的に検証された分解者ゲノムの分類学的範囲外にある、十分に特性解析されていない複数の系統が含まれており、ゲノムの潜在能力と実際の活性との間に顕著な乖離があることが明らかになった。本研究の結果は、埋立地浸出液における嫌気的生分解の結果が、生分解性ラベルやゲノムの潜在能力のみから推論できるものではなく、ポリマー固有の脱重合制約と、バイオフィルム-ポリマー界面で濃縮された脱重合酵素の転写から生じるものであることを示している。"
   }
 ]
