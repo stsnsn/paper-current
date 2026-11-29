@@ -353278,5 +353278,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "2009年から2024年にかけてのカナダにおけるバンコマイシン耐性<i>Enterococcus</i>の線状プラスミド保有率およびリネゾリド耐性遺伝子保有状況",
     "abstract_ja": "カナダの病院においてバンコマイシン耐性Enterococcus（VRE）の発生率が上昇しており、リネゾリドを含む最終手段の抗菌薬への耐性が、多剤耐性分離株の治療選択肢を複雑にしている。世界各地からの最新の報告によれば、Enterococcus属菌において、リネゾリド耐性遺伝子とバンコマイシン耐性遺伝子の双方が、しばしば同一のバックボーン上で線状プラスミド（pELFと命名）によって共保有および動員され得ることが示されている。本研究では、カナダ院内感染サーベイランスプログラムが2009年から2024年にかけて収集したVRE血流感染症分離株におけるリネゾリド耐性および線状プラスミドの保有率を調査することを目的とした。その結果、ショートリードによるpELF線状プラスミドのスクリーニングが、大規模なサーベイランスデータにおける線状プラスミドの存在を予測する信頼性の高い手法であることが判明した（参照サンプル85検体で正解率100%）。収集した分離株のほぼ半数がpELFプラスミドを保有していると予測され（43.6%, 903/2070）、この割合は2018年（32.2%, 59/183）から、2021年から2024年にかけては分離株の72%に増加した（2021年：68.5% (115/168)、2022年：71.6% (146/204)、2023年：72.8% (166/228)、2024年：71.6% (234/327)）。このような線状プラスミド保有率の増加傾向は、2018年から2024年にかけて、主要な新興配列型（ST80, ST17およびST117）において顕著に認められる。表現型抗菌薬感受性試験に基づくリネゾリド耐性は低値であった（1.0%, 21/2070）。ロングリードシーケンシングを用いてリネゾリド耐性分離株の特性解析を行ったところ、21検体中13検体（61.9%）でpELFプラスミドの存在が確認された。6検体はリネゾリド耐性遺伝子（optrA, cfr(D) および poxtA）をコードするpELFプラスミドを保有しており、そのうち5検体はバンコマイシン耐性遺伝子（vanA）もコードしていた。これら6つのプラスミドを39種類の公開プラスミド配列と比較し、MOB-suiteおよびplingを用いてクラスタリングを行った。総じて、本研究は可動性線状プラスミドにおけるバンコマイシン耐性およびリネゾリド耐性遺伝子の共保有に関するさらなる事例を提示するとともに、カナダにおけるVREにおいて線状プラスミドの保有率が検出可能であり、かつ増加していることを示した。"
+  },
+  {
+    "id": "10.1111/1758-2229.70479",
+    "title": "Cultivar and Tree Age Are Associated With Rhizosphere Fungal Community Structure in Macadamia spp.",
+    "abstract": "Root exudates from different cultivars of Macadamia integrifolia selectively filter rhizosphere fungal communities, whose composition, diversity and metabolic function further shift along with tree development from young (5 years) to mature (8 years) stages, revealing a host‐driven and stage‐dependent assembly of the root mycobiome.\n\nABSTRACT\nRhizosphere fungal communities are crucial for plant nutrient acquisition, stress resistance and ecosystem functioning, but how they respond to the combined effects of plant cultivar and developmental stage remains unclear. To address this, we used high‐throughput sequencing to analyse the rhizosphere soil fungal communities of five Macadamia spp. cultivars (HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ) at 5 and 8 years of age. PERMANOVA indicated that cultivar (R2 = 0.32, p = 0.008) and tree age (R2 = 0.11, p = 0.012) were associated with community structure, with cultivar explaining a larger share of variation, while their interaction was not significant. Exploratory PICRUSt2 (ITS mode) predictions indicated that fungal metabolic potentials were primarily associated with biosynthesis and energy metabolism, and predicted pathway profiles differed among cultivar‐age combinations; however, the independent effect of tree age within the same cultivar remains to be tested. In summary, rhizosphere fungal community structure was associated with cultivar and tree age; alpha diversity did not differ significantly in global tests; and exploratory predictions suggested cultivar‐age‐associated differences in potential metabolic pathways, providing a basis for microbe management strategies targeted to specific cultivars and tree ages.\n\nRoot exudates from different cultivars of Macadamia integrifolia selectively filter rhizosphere fungal communities, whose composition, diversity and metabolic function further shift along with tree development from young (5 years) to mature (8 years) stages, revealing a host-driven and stage-dependent assembly of the root mycobiome.\n\nABSTRACT\nRhizosphere fungal communities are crucial for plant nutrient acquisition, stress resistance and ecosystem functioning, but how they respond to the combined effects of plant cultivar and developmental stage remains unclear. To address this, we used high-throughput sequencing to analyse the rhizosphere soil fungal communities of five Macadamia spp. cultivars (HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ) at 5 and 8 years of age. PERMANOVA indicated that cultivar (R\n2 = 0.32, p = 0.008) and tree age (R\n2 = 0.11, p = 0.012) were associated with community structure, with cultivar explaining a larger share of variation, while their interaction was not significant. Exploratory PICRUSt2 (ITS mode) predictions indicated that fungal metabolic potentials were primarily associated with biosynthesis and energy metabolism, and predicted pathway profiles differed among cultivar-age combinations; however, the independent effect of tree age within the same cultivar remains to be tested. In summary, rhizosphere fungal community structure was associated with cultivar and tree age; alpha diversity did not differ significantly in global tests; and exploratory predictions suggested cultivar-age-associated differences in potential metabolic pathways, providing a basis for microbe management strategies targeted to specific cultivars and tree ages.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70479",
+    "date": "2026-11-29",
+    "authors": "Huiping Zeng, \nChengmeng Zhang, \nLinan Kang, \nXingze Li, \nYaoyi Chen, \nGuixiang Yu, \nJiangmin Yang, \nFurong Li, \nHaibo Wu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70479?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5915,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1758-2229.70479"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fc1d265c067efb58211ae75da6473aa7da5c5e0dd158c02e314bef443202f733",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac256f170c8dc7cda61cff7b37cad8f7f0f7be35d17c0e2370a2588c4e90b925",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マカダミア属における栽培品種および樹齢と根圏菌群集構造の関連性",
+    "abstract_ja": "Macadamia integrifoliaの異なる栽培品種由来の根分泌物は、根圏真菌群集を選択的に濾過し、その組成、多様性、および代謝機能は、樹木の発達に伴い若齢期（5年）から成熟期（8年）にかけてさらに変化する。これにより、宿主主導かつ発達段階に依存した根マイコバイオームの構成が明らかとなった。\n\n要旨\n根圏真菌群集は、植物の養分獲得、ストレス耐性、および生態系機能において極めて重要であるが、植物栽培品種と発達段階の複合的な影響に対してどのように応答するかは依然として不明である。この課題に取り組むため、我々はハイスループットシーケンシングを用いて、5つのMacadamia属栽培品種（HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ）の根圏土壌真菌群集を5年齢および8年齢で解析した。PERMANOVA解析の結果、栽培品種（R2 = 0.32, p = 0.008）および樹木齢（R2 = 0.11, p = 0.012）が群集構造と関連しており、栽培品種が変動のより大きな割合を説明する一方で、両者の交互作用は有意ではなかった。探索的なPICRUSt2（ITSモード）予測では、真菌の代謝ポテンシャルは主に生合成およびエネルギー代謝に関連しており、予測されたパスウェイプロファイルは栽培品種と樹齢の組み合わせによって異なっていた。ただし、同一栽培品種内における樹木齢の独立した影響については、さらなる検証が必要である。要約すると、根圏真菌群集構造は栽培品種および樹木齢と関連しており、グローバル検定においてアルファ多様性に有意な差は認められなかった。また、探索的予測により、潜在的な代謝パスウェイに栽培品種と樹齢に関連した差異があることが示唆され、特定の栽培品種や樹木齢を標的とした微生物管理戦略の基礎となる知見が得られた。\n\nMacadamia integrifoliaの異なる栽培品種由来の根分泌物は、根圏真菌群集を選択的に濾過し、その組成、多様性、および代謝機能は、樹木の発達に伴い若齢期（5年）から成熟期（8年）にかけてさらに変化する。これにより、宿主主導かつ発達段階に依存した根マイコバイオームの構成が明らかとなった。\n\n要旨\n根圏真菌群集は、植物の養分獲得、ストレス耐性、および生態系機能において極めて重要であるが、植物栽培品種と発達段階の複合的な影響に対してどのように応答するかは依然として不明である。この課題に取り組むため、我々はハイスループットシーケンシングを用いて、5つのMacadamia属栽培品種（HiddenValleyA16, HiddenValleyA4, HAES816, Own Choice, TZ）の根圏土壌真菌群集を5年齢および8年齢で解析した。PERMANOVA解析の結果、栽培品種（R\n2 = 0.32, p = 0.008）および樹木齢（R\n2 = 0.11, p = 0.012）が群集構造と関連しており、栽培品種が変動のより大きな割合を説明する一方で、両者の交互作用は有意ではなかった。探索的なPICRUSt2（ITSモード）予測では、真菌の代謝ポテンシャルは主に生合成およびエネルギー代謝に関連しており、予測されたパスウェイプロファイルは栽培品種と樹齢の組み合わせによって異なっていた。ただし、同一栽培品種内における樹木齢の独立した影響については、さらなる検証が必要である。要約すると、根圏真菌群集構造は栽培品種および樹木齢と関連しており、グローバル検定においてアルファ多様性に有意な差は認められなかった。また、探索的予測により、潜在的な代謝パスウェイに栽培品種と樹齢に関連した差異があることが示唆され、特定の栽培品種や樹木齢を標的とした微生物管理戦略の基礎となる知見が得られた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1998134",
+    "title": "Molecular mechanisms of AcrVA-mediated Cas12a inhibition and their potential applications.",
+    "abstract": "CRISPR-Cas12a is widely used for genome editing because it is simple, efficient, and suitable for multiplex targeting. However, strong or prolonged Cas12a activity can increase unwanted cleavage at off-target sites. This problem is especially important when Cas12a is used in complex microbial communities, where unintended editing may affect non-target microorganisms or mobile genetic elements. Anti-CRISPR (Acr) proteins are natural inhibitors of CRISPR-Cas systems. Acr proteins targeting type V-A CRISPR-Cas12a systems are called AcrV proteins. Recent structural and biochemical studies have shown that AcrVA proteins inhibit Cas12a through highly different mechanisms. AcrVA1 induces cleavage of Cas12a-bound crRNA. AcrVA2 recognizes the nascent Cas12a polypeptide and promotes translation-dependent degradation of cas12a mRNA. AcrVA3 directly cleaves double-stranded DNA and indirectly reduces Cas12a activity. AcrVA4 allosterically blocks target DNA binding, whereas AcrVA5-AcrVA8 inhibit Cas12a by acetylating important lysine residues. These studies provide a structural basis for using AcrVA proteins as potential Cas12a off-switches. Importantly, AcrV proteins may reduce off-target effects by limiting the strength and duration of Cas12a activity after sufficient on-target editing has occurred. In this mini review, we summarize the structural mechanisms of AcrVA proteins and critically discuss the evidence and experimental requirements for their potential use in controlled Cas12a-based microbial engineering.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998134",
+    "date": "2026-11-04",
+    "authors": "Kang YJ, Park HH.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054559",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13778320",
+    "pmid": "43054559",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1711,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998134"
+    ],
+    "translation": {
+      "title": {
+        "hash": "304d409e718b8bc4b269815314a523cd6e8660b8b5a51fa7d06242397804e6d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4807fadf02b558a450a66b69d1dd7fe73369d292d20b58e785b07f77c2d207b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AcrVAを介したCas12a阻害の分子機構とその応用の可能性",
+    "abstract_ja": "CRISPR-Cas12aは、簡便かつ効率的で、多重ターゲティングに適しているため、ゲノム編集に広く用いられている。しかし、Cas12aの活性が強すぎる、あるいは持続すると、オフターゲット部位での不要な切断が増加することがある。この問題は、Cas12aが複雑な微生物群集で使用される場合に特に重要であり、意図しない編集が非標的微生物や可動性遺伝要素に影響を及ぼす可能性がある。抗CRISPR（Acr）タンパク質は、CRISPR-Casシステムの天然の阻害剤である。タイプV-A CRISPR-Cas12aシステムを標的とするAcrタンパク質は、AcrVタンパク質と呼ばれる。近年の構造解析および生化学的研究により、AcrVAタンパク質が極めて異なる機序でCas12aを阻害することが示されている。AcrVA1は、Cas12a結合型crRNAの切断を誘導する。AcrVA2は、新生Cas12aポリペプチドを認識し、cas12a mRNAの翻訳依存的分解を促進する。AcrVA3は、二本鎖DNAを直接切断し、間接的にCas12a活性を低下させる。AcrVA4は標的DNA結合をアロステリックに阻害する一方、AcrVA5-AcrVA8は重要なリシン残基をアセチル化することでCas12aを阻害する。これらの研究は、AcrVAタンパク質を潜在的なCas12aオフスイッチとして利用するための構造的根拠を提供する。重要な点として、AcrVタンパク質は、十分なオンターゲット編集が行われた後のCas12a活性の強度と持続時間を制限することで、オフターゲット効果を低減させる可能性がある。本ミニレビューでは、AcrVAタンパク質の構造的機序をまとめ、制御されたCas12aベースの微生物工学における潜在的な利用に向けたエビデンスと実験的要件について批判的に考察する。"
+  },
+  {
+    "id": "10.1111/1751-7915.70482",
+    "title": "The One Component Regulator AmpR Modulates β‐Lactam Resistance and Virulence Control in Pseudomonas aeruginosa",
+    "abstract": "Purified AmpR protein is a dimer in solution and that it binds specifically to the promoter region of ampC involved in beta‐lactamase activity. In addition, attenuated responses in the cytokine response and Exotoxin A production of intestinal epithelial cells (IEC18) to P. aeruginosa infection are observed with the AmpR mutant strain, through the activation of the MAPK pathway. Taken together, our data suggest that this system guarantees a concerted regulation of beta‐lactamase activity and could be a pharmacological target to modulate the virulence of P. aeruginosa PAO1 infections.\n\nABSTRACT\nPseudomonas aeruginosa is an opportunistic pathogen distinguished by its high levels of intrinsic and acquired resistance to antibiotics, particularly β‐lactams. Moreover, it is a major cause of hospital acquired infections and is closely associated with chronic respiratory infections in patients with cystic fibrosis, where it plays a significant role in morbidity and mortality. In this clinical context, in Pseudomonas aeruginosa PAO1, the gene ampC is involved in the β‐lactamase pathway. The transcriptional regulator AmpR (PA4110) is divergently transcribed from ampC (PA4109), and its N‐terminal Helix Turn Helix (HTH) DNA binding domain shows high similarity to members of the LysR family of transcriptional regulators. To further understand the AmpR regulon, we generated a knockout mutant. This mutation did not affect bacterial growth but was associated with a marked reduction in biofilm formation and β‐lactamase production. Moreover, a decrease in expression from the ampC promoter was observed in the AmpR deficient strain, indicating that AmpR functions as a transcriptional activator of the ampC β‐lactamase gene. Furthermore, purified AmpR protein was shown to form dimers in solution, and Electrophoretic Mobility Shift Assay demonstrated that AmpR specifically binds to the ampC promoter (PampC). These results suggest that AmpR modulates transcription by interacting with ampC promoter DNA. Additionally, in co‐culture experiments with IEC18 intestinal epithelial eukaryotic cells, the ampR mutant showed reduced secretion of Exotoxin A through the reduction of Type III and Type VI secretion systems and elicited lower levels of the inflammatory cytokines IL‐6, IL‐10, and TNF‐α, acting via the MAPK signalling pathway. Taken together, by coordinating β‐lactamase expression, biofilm formation, secretion systems, and immune response, AmpR represents a potential target for biotechnological and antivirulence strategies aimed at controlling pathogenicity without affecting bacterial viability.\n\nPurified AmpR protein is a dimer in solution and that it binds specifically to the promoter region of ampC involved in beta-lactamase activity. In addition, attenuated responses in the cytokine response and Exotoxin A production of intestinal epithelial cells (IEC18) to P. aeruginosa infection are observed with the AmpR mutant strain, through the activation of the MAPK pathway. Taken together, our data suggest that this system guarantees a concerted regulation of beta-lactamase activity and could be a pharmacological target to modulate the virulence of P. aeruginosa PAO1 infections.\n\nABSTRACT\nPseudomonas aeruginosa is an opportunistic pathogen distinguished by its high levels of intrinsic and acquired resistance to antibiotics, particularly β-lactams. Moreover, it is a major cause of hospital acquired infections and is closely associated with chronic respiratory infections in patients with cystic fibrosis, where it plays a significant role in morbidity and mortality. In this clinical context, in Pseudomonas aeruginosa PAO1, the gene ampC is involved in the β-lactamase pathway. The transcriptional regulator AmpR (PA4110) is divergently transcribed from ampC (PA4109), and its N-terminal Helix Turn Helix (HTH) DNA binding domain shows high similarity to members of the LysR family of transcriptional regulators. To further understand the AmpR regulon, we generated a knockout mutant. This mutation did not affect bacterial growth but was associated with a marked reduction in biofilm formation and β-lactamase production. Moreover, a decrease in expression from the ampC promoter was observed in the AmpR deficient strain, indicating that AmpR functions as a transcriptional activator of the ampC β-lactamase gene. Furthermore, purified AmpR protein was shown to form dimers in solution, and Electrophoretic Mobility Shift Assay demonstrated that AmpR specifically binds to the ampC promoter (P\n   ampC\n). These results suggest that AmpR modulates transcription by interacting with ampC promoter DNA. Additionally, in co-culture experiments with IEC18 intestinal epithelial eukaryotic cells, the ampR mutant showed reduced secretion of Exotoxin A through the reduction of Type III and Type VI secretion systems and elicited lower levels of the inflammatory cytokines IL-6, IL-10, and TNF-α, acting via the MAPK signalling pathway. Taken together, by coordinating β-lactamase expression, biofilm formation, secretion systems, and immune response, AmpR represents a potential target for biotechnological and antivirulence strategies aimed at controlling pathogenicity without affecting bacterial viability.",
+    "journal": "Microbial Biotechnology",
+    "doi": "10.1111/1751-7915.70482",
+    "date": "2026-11-27",
+    "authors": "Ana Sánchez‐Jiménez, \nAna Rosa Márquez Blesa, \nNoelia Rodríguez Sillero, \nDiego Ceacero‐Heras, \nFermín Sánchez de Medina, \nOlga Martínez‐Augustin, \nAbdelali Daddaoua",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.70482?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17517915/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5917,
+    "collected_at": "2026-11-29T19:23:56.997935+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17517915/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1751-7915.70482"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b20330ee5d1c419e5f5328dcd1761894138a2ef5f83a11a6e64bdbed287938f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "715ca937ccda8d8779c50e41ee662ec09d78a3ba7a8c1d07c0e86b05027ce3ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一構成因子調節因子AmpRがPseudomonas aeruginosaのβ-ラクタム耐性および病原性制御を調節する",
+    "abstract_ja": "精製されたAmpRタンパク質は溶液中で二量体を形成し、β-ラクタマーゼ活性に関与するampCのプロモーター領域に特異的に結合する。さらに、AmpR変異株では、MAPK経路の活性化を介して、P. aeruginosa感染に対する腸上皮細胞（IEC18）のサイトカイン応答およびエクソトキシンA産生の減弱が認められる。以上の結果を総合すると、本系はβ-ラクタマーゼ活性の協調的な調節を保証しており、P. aeruginosa PAO1感染の病原性を調節するための薬理学的標的となり得ることが示唆される。\n\n要旨\nPseudomonas aeruginosaは、抗生物質、特にβ-ラクタム系に対する高い内因性および獲得性耐性を特徴とする日和見病原体である。また、院内感染の主要な原因であり、嚢胞性線維症患者における慢性呼吸器感染症と密接に関連しており、罹患率および死亡率において重要な役割を果たしている。このような臨床的背景において、Pseudomonas aeruginosa PAO1では、ampC遺伝子がβ-ラクタマーゼ経路に関与している。転写調節因子AmpR（PA4110）はampC（PA4109）から分岐的に転写され、そのN末端ヘリックスターンヘリックス（HTH）DNA結合ドメインは、LysRファミリーの転写調節因子と高い類似性を示す。AmpRレギュロンをさらに解明するため、我々はノックアウト変異株を作製した。この変異は細菌の増殖には影響を及ぼさなかったが、バイオフィルム形成およびβ-ラクタマーゼ産生の著しい減少を伴っていた。さらに、AmpR欠損株ではampCプロモーターの発現低下が認められ、AmpRがampC β-ラクタマーゼ遺伝子の転写活性化因子として機能していることが示された。加えて、精製されたAmpRタンパク質は溶液中で二量体を形成することが示され、電気泳動移動度シフトアッセイにより、AmpRがampCプロモーター（PampC）に特異的に結合することが実証された。これらの結果は、AmpRがampCプロモーターDNAと相互作用することで転写を調節することを示唆している。さらに、IEC18腸上皮真核細胞を用いた共培養実験において、AmpR変異株はIII型およびVI型分泌系の低下を介してエクソトキシンAの分泌を減少させ、MAPKシグナル伝達経路を介して炎症性サイトカインであるIL-6、IL-10、およびTNF-αのレベルを低下させた。以上の結果を総合すると、AmpRはβ-ラクタマーゼの発現、バイオフィルム形成、分泌系、および免疫応答を協調させることで、細菌の生存能に影響を与えることなく病原性を制御することを目的としたバイオテクノロジーおよび抗病原性戦略の潜在的な標的となり得る。\n\n精製されたAmpRタンパク質は溶液中で二量体を形成し、β-ラクタマーゼ活性に関与するampCのプロモーター領域に特異的に結合する。さらに、AmpR変異株では、MAPK経路の活性化を介して、P. aeruginosa感染に対する腸上皮細胞（IEC18）のサイトカイン応答およびエクソトキシンA産生の減弱が認められる。以上の結果を総合すると、本系はβ-ラクタマーゼ活性の協調的な調節を保証しており、P. aeruginosa PAO1感染の病原性を調節するための薬理学的標的となり得ることが示唆される。\n\n要旨\nPseudomonas aeruginosaは、抗生物質、特にβ-ラクタム系に対する高い内因性および獲得性耐性を特徴とする日和見病原体である。また、院内感染の主要な原因であり、嚢胞性線維症患者における慢性呼吸器感染症と密接に関連しており、罹患率および死亡率において重要な役割を果たしている。このような臨床的背景において、Pseudomonas aeruginosa PAO1では、ampC遺伝子がβ-ラクタマーゼ経路に関与している。転写調節因子AmpR（PA4110）はampC（PA4109）から分岐的に転写され、そのN末端ヘリックスターンヘリックス（HTH）DNA結合ドメインは、LysRファミリーの転写調節因子と高い類似性を示す。AmpRレギュロンをさらに解明するため、我々はノックアウト変異株を作製した。この変異は細菌の増殖には影響を及ぼさなかったが、バイオフィルム形成およびβ-ラクタマーゼ産生の著しい減少を伴っていた。さらに、AmpR欠損株ではampCプロモーターの発現低下が認められ、AmpRがampC β-ラクタマーゼ遺伝子の転写活性化因子として機能していることが示された。加えて、精製されたAmpRタンパク質は溶液中で二量体を形成することが示され、電気泳動移動度シフトアッセイにより、AmpRがampCプロモーター（P\n   ampC\n）に特異的に結合することが実証された。これらの結果は、AmpRがampCプロモーターDNAと相互作用することで転写を調節することを示唆している。さらに、IEC18腸上皮真核細胞を用いた共培養実験において、AmpR変異株はIII型およびVI型分泌系の低下を介してエクソトキシンAの分泌を減少させ、MAPKシグナル伝達経路を介して炎症性サイトカインであるIL-6、IL-10、およびTNF-αのレベルを低下させた。以上の結果を総合すると、AmpRはβ-ラクタマーゼの発現、バイオフィルム形成、分泌系、および免疫応答を協調させることで、細菌の生存能に影響を与えることなく病原性を制御することを目的としたバイオテクノロジーおよび抗病原性戦略の潜在的な標的となり得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78978-9",
+    "title": "Increasing dengue outbreaks in temperate Brazil are associated with Aedes aegypti invasion and infestation levels.",
+    "abstract": "Dengue fever, caused by dengue virus (DENV), is one of the most significant mosquito-borne diseases globally, with increasing risk due to the expansion of Aedes vectors into subtropical and temperate zones. Brazil accounted for 70% of dengue cases reported worldwide in 2024, and the virus has recently become endemic in the southernmost state of Rio Grande do Sul. Here, we integrate entomological, epidemiological and environmental data and generate complementary genomic data to investigate DENV dynamics in Southern Brazil from 2015 to 2023. During this period, Aedes aegypti expanded across state municipalities, with a marked increase in dengue cases from 2020 onward. Nearly half of the municipalities surpassed the incidence threshold of ≥20 cases per 100,000 residents per year by 2023, indicating endemic transmission. Genomic analysis of 665 new DENV genomes is consistent with the local persistence of viral lineages across years, driving seasonal outbreaks. Moreover, Northwest and Metropolitan regions are identified as key hubs for viral spread within the Rio Grande do Sul state. These findings highlight the north-to-south expansion of dengue into temperate regions, emphasizing the urgent need for intensification of vector control and surveillance in newly endemic areas to mitigate dengue burden in a mostly naive human population.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78978-9",
+    "date": "2026-10-27",
+    "authors": "Bermann TL, Barbosa DAM, Gregianini TS, Godinho FM, Baethgen LF, Martiny FL, Möllmann EB, Ruivo AP, Dos Santos FM, Ferreira CDN, de Lima GB, Dezordi FZ, Amancio JGC, Bauermann M, Selayaran TM, Loreto ELDS, Naveca FG, Oliveira ALS, da Veiga ABG, Paiva MHS, Campos TL, Turchetto-Zolet AC, Bello G, Villela DAM, Bezerra MF, de Oliveira LFV, Maciel-de-Freitas R, Gräf T, Salvato RS, da Luz Wallau G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43078841",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13796833",
+    "pmid": "43078841",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2018,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78978-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d34290ac56e4f1c25bf97d3c5ace6267ca3769b9dfcb5e22a97074d226f6c0f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8a447ec5f1ceb2c818a607a593193fa7e64d99bb4da8091f9d51abd601850ab7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:45:18.527967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブラジル温帯地域におけるデング熱のアウトブレイク増加は、ネッタイシマカの侵入および寄生レベルと関連している。",
+    "abstract_ja": "デングウイルス（DENV）によって引き起こされるデング熱は、世界的に最も重大な蚊媒介性疾患の一つであり、媒介蚊であるネッタイシマカの亜熱帯および温帯地域への拡大に伴い、そのリスクが高まっている。2024年に世界で報告されたデング熱症例の70%をブラジルが占めており、最近では最南端のリオグランデ・ド・スル州において同ウイルスが風土病化している。本研究では、昆虫学的、疫学的、および環境データを統合し、補完的なゲノムデータを生成することで、2015年から2023年までのブラジル南部におけるDENVの動態を調査した。この期間、ネッタイシマカは州内の各自治体に拡大し、2020年以降、デング熱症例が著しく増加した。2023年までに、自治体のほぼ半数が人口10万人あたり年間20例以上の発生閾値を超え、風土病的な伝播が認められた。新たに得られた665件のDENVゲノムの解析結果は、年をまたいでウイルス系統が局所的に持続し、季節的なアウトブレイクを引き起こしていることと一致している。さらに、リオグランデ・ド・スル州内において、北西部および都市圏がウイルス拡散の主要な拠点であることが特定された。これらの知見は、デング熱の温帯地域への北から南への拡大を浮き彫りにしており、主に未感染のヒト集団におけるデング熱の負担を軽減するため、新たに風土病化した地域における媒介蚊の防除およびサーベイランスの強化が急務であることを強調している。"
   }
 ]
