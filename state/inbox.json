@@ -495604,5 +495604,432 @@
     "related_dois": [
       "10.64898/2026.11.23.768622"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001781",
+    "title": "Phylodynamics and genome-wide association studies reveal the expansion of modern <i>Streptococcus canis</i> in Germany.",
+    "abstract": "Streptococcus canis is a leading canine pathogen causing 22.4% of canine streptococcal infections. However, knowledge of factors contributing to S. canis expansion is limited. This study uses population genetics to structure a S. canis dataset of 598 isolates and identify genetic markers contributing to the success of each dominant lineage. The dataset is composed of canine, feline and bovine isolates primarily from Germany collected between the years 1996 and 2021. We performed multi-locus sequence typing (MLST) for an initial analysis and clustered the population with fastBAPS based on the whole genome. Dated phylogenies were inferred with BEAST and genome-wide association studies (GWAS) were conducted with Scoary. MLST showed that in Germany there are two dominant groups of canine S. canis, ST43 (n=75) and ST9 (n=51), which were grouped into BAPS-6 and BAPS-5, respectively. The BAPS-6 cluster emerged as early as 1988 with major expansion starting ~2004. We showed via GWAS that this cluster is associated with a putative Streptococcus anginosus derived integrative and conjugative element carrying a putative cysteine protease. Furthermore, the BAPS-5 cluster emerged ~1786 with a bovine/feline sub-cluster appearing ~1879. This sub-cluster is associated with a variant of the streptococcal lac operon, which appears to have resulted from an exchange with Streptococcus dysgalactiae. We present the largest population genetics study to date for S. canis where we show that its expansion is associated with genetic exchange with other streptococcal species leading to increased pathogenic potential (BAPS-6) or host adaptation (BAPS-5).",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001781",
+    "date": "2026-11-01",
+    "authors": "Aubry E, van Tonder AJ, Katsburg MMD, Wilson HJ, Lapschies AM, Foster G, Schwarz S, Semmler T, Soimala T, Indoung S, Lübke-Becker A, Waller A, Parkhill J, Fulde M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076611",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795372",
+    "pmid": "43076611",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1444,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001781"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001908",
+    "title": "Detection of eukaryotic micro-organisms in human clinical samples by shotgun metagenomics: read-based thresholds and determinants of performance.",
+    "abstract": "Bioinformatic detection thresholds for eukaryotic micro-organisms (fungi and parasites) remain largely undefined in human clinical shotgun metagenomics (SMg), limiting standardized implementation. We retrospectively compared SMg with standard of care (SoC) across 198 clinical samples from 187 patients to derive reads per million (RPM)-based detection thresholds for fungi and parasites across 5 major sample types. Total nucleic acids were sequenced (≥10 million reads per library) and processed with the MetaMIC® v2.2.1 pipeline. Read counts were normalized as RPM. SoC identified micro-organisms in 152/198 samples (76.8%), spanning 44 eukaryote genera and 57 species; all 46 SoC-negative samples were also negative by SMg. The overall genus-level F1-score was 0.84, with performance varying by sample type: blood and biological fluids achieved the highest concordance (F1=0.98 and 0.97, respectively). Microbial load was the principal determinant of SMg sensitivity, with quantification cycle (Cq) values (n=57) inversely correlating with RPM (Spearman's ρ=-0.66, P<0.001) and no false negatives at Cq<28.6. Receiver operating characteristic-derived optimal thresholds ranged from 0.06 RPM (faeces, Area Under the Curve [AUC] 0.91) to 0.57 RPM (tissue biopsies, AUC 0.90). A global threshold of 0.06 RPM yielded an AUC of 0.93 (95% confidence interval: 0.90-0.95; sensitivity 87.8%, specificity 90.7%). These results establish a quantitative, RPM-based framework for eukaryotic micro-organism detection in clinical metagenomics and a foundation for future multi-platform benchmarking studies.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001908",
+    "date": "2026-11-01",
+    "authors": "Ghelfenstein-Ferreira T, Angebault C, Demontant V, Boizeau L, Houze S, Rodriguez C, Botterel F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084348",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13804116",
+    "pmid": "43084348",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "metagenom",
+        "metagenomics",
+        "micro-organism",
+        "micro-organisms",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1445,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001908"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001883",
+    "title": "Culture-independent identification and serotyping of <i>Streptococcus pneumoniae</i> by targeted metagenomics in pleural fluid samples.",
+    "abstract": "Streptococcus pneumoniae is the leading cause of empyema and pneumonia in children and monitoring of effectiveness of polyvalent pneumococcal vaccines has been essential for controlling invasive pneumococcal disease (IPD) in children and elderly adults. Conventional serotyping of pneumococci has relied on Quellung reaction following laboratory culture; however, more recently whole-genome sequencing (WGS) has been implemented in many reference laboratories to enhance traditional typing. Pleural fluid samples from cases with empyema are often culture negative, limiting the utility of WGS and requiring PCR or 16S rRNA sequencing to detect S. pneumoniae. These molecular methods have limited sensitivity and capacity to characterize pneumococcus in clinical samples, especially in specimens with a low pathogen abundance. This study applied capture-based enrichment [(targeted next-generation sequencing (tNGS)] to identify and characterize S. pneumoniae directly from pleural fluid samples. A total of 50 pleural fluid samples were subjected to tNGS with a custom probe panel, including 39 known positive fluids collected from IPD cases between 2018 and 2025 in New South Wales, Australia. tNGS results were benchmarked against molecular-based serotyping. Our tNGS achieved 100% sensitivity and specificity in detecting S. pneumoniae. Serotyping results were concordant with PCR, and 95% (37/39) of S. pneumoniae PCR-positive pleural fluid cases could be serotyped using tNGS. Standard molecular methods, however, could only determine serotype in 56% (22/39) of samples. This tNGS enabled 39% improvement in ability to directly identify and serotype IPD-associated serotypes of S. pneumoniae in difficult-to-culture pleural fluids, which can significantly enhance laboratory surveillance of IPD as well as our understanding of vaccine effectiveness.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001883",
+    "date": "2026-11-01",
+    "authors": "Smith SAM, Rockett RJ, Oftadeh S, Tam KK, Payne M, Golubchik T, Sintchenko V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43043665",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777248",
+    "pmid": "43043665",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1446,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001883"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001901",
+    "title": "Large deletion variants in a <i>Plasmodium falciparum</i> ookinete protein gene and associations with different endemic populations and mosquito vectors.",
+    "abstract": "The Plasmodium falciparum PIMMS43 gene encodes an ookinete protein that is important for mosquito infection. Here, large indel variants within the coding sequence are identified and their frequencies in natural infections of humans and mosquitoes are investigated. Comparing long-read genome sequences in a small panel of P. falciparum strains and related species revealed a 150 bp deletion in the central part of the gene in several strains, including the standard 3D7 reference genome. Mapping of short-read genome sequence data from 524 P. falciparum infections from 9 different countries to full-length PIMMS43 showed that the 150 bp deletion and an alternative 90 bp deletion were common structural variants. Across African populations, the 150 bp deletion had a mean allele frequency of 32% and the 90 bp deletion had a mean frequency of 12%, with significant geographical variation. Targeted genotyping of 30 oocysts from naturally infected mosquitoes in Tanzania using nested PCR showed overall deletion-variant frequencies similar to those observed in human infections in the same country. Although sample size was limited, differences in the variant frequencies in oocysts from Anopheles gambiae and Anopheles funestus suggest potential vector-specific selection. The findings highlight the importance of surveying structural genomic variation and its potential role in parasite adaptation.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001901",
+    "date": "2026-11-01",
+    "authors": "Palmer S, Fogang B, Stewart LB, Chasseaud K, Kristan M, Anthony TG, Claessens A, Conway DJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084354",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805672",
+    "pmid": "43084354",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1449,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001901"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001870",
+    "title": "First outbreak of lumpy skin disease in Catalonia, Spain, 2025-2026.",
+    "abstract": "Lumpy skin disease (LSD) is an emerging cattle disease (classified as Category A) caused by lumpy skin disease virus (LSDV), with major impacts on the industry. Although historically confined to Africa, LSD has spread to the Middle East, Asia and Europe. Here, we report two LSDV genomes from the first outbreak detected in Catalonia, Spain, in October 2025. The genomes were assembled from high-throughput sequencing data generated from two homogenized skin nodules. Comparative phylogenetic analyses were performed using all available complete LSDV genomes and rpo30 gene sequences. These analyses placed the LSDV isolates detected in Spain within clade 1.2, subclade 1.2.3, closely related to the isolates recently reported in Sardinia, Italy. Our findings also support a connection between recent south-western Europe and central African strains, possibly through northern Africa, and highlight the need for more complete genomes to clarify the origins of and connections among recent LSDV outbreaks.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001870",
+    "date": "2026-11-01",
+    "authors": "Obregon-Gutierrez P, Correa-Fiz F, Fonseca-Rodríguez O, Cortey M, Cobos À, Riera C, Soler M, Ribas N, Domenes F, Pailler-García L, Domingo M, Majó N, Vidal E, Lorca-Oró C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43049526",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13781203",
+    "pmid": "43049526",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1450,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001870"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001866",
+    "title": "Hospital soil as a potential reservoir of toxigenic <i>Clostridioides difficile</i>: genomic comparison with clinical isolates from a Chinese hospital.",
+    "abstract": "Background. Clostridioides difficile is a major cause of hospital-acquired infections, leading to antibiotic-associated diarrhoea and pseudomembranous colitis. Its prevalence has been well-documented in both hospitalized patients and healthcare environments. This study adopted a One Health framework to characterize toxigenic and resistant C. difficile from hospital soil and evaluate their genetic relatedness to clinical strains.Methods. From March to October 2023, we conducted a prospective cohort study to characterize ‌antimicrobial susceptibility profiles‌ and ‌genomic epidemiology‌ of C. difficile recovered from hospital soil. Phylogenetic analysis was used to compare these strains with clinical C. difficile isolates of intestinal origin obtained from hospitalized patients between June 2022 and June 2024.Results. A total of 13 non-duplicate (1 single colony picked and sequenced per culture-positive soil sample) C. difficile isolates were obtained from 667 soil specimens, of which 92.3% (12/13) were toxigenic. All these isolates were susceptible to metronidazole, vancomycin and fidaxomicin, while with high resistance to erythromycin (100.0%, 13/13), clindamycin (92.3%, 12/13) and tetracycline (61.5%, 8/13). Six sequence types (STs) were identified, with ST35 being the most prevalent (four strains), followed by ST54 (three strains) and ST42 (two strains). Core-genome SNP analysis revealed the close genetic relatedness between seven clinical ST42 isolates and one soil isolate T29A from hospital soil. Two additional strain pairs (T68/s24041117 and T90/s24032211) exhibited SNP differences less than 10 but greater than 2. Soil- and patient-derived strains within the same clonal group carried identical resistance genes (e.g. ermB and tetM) and shared similar resistance phenotypes and transposon profiles.Conclusion. Comparative genomic analysis demonstrated close genetic relatedness between hospital soil and clinical C. difficile isolates. This similarity only indicates a shared strain origin and is consistent with hospital soil being a latent pathogen reservoir, yet it cannot confirm directional transmission due to incomplete epidemiological and longitudinal sampling data. Our findings expand knowledge of hospital outdoor environmental reservoirs of C. difficile and warrant further longitudinal epidemiological studies to clarify definite transmission routes.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001866",
+    "date": "2026-11-01",
+    "authors": "Jiang Y, Zheng L, Lv T, Duan S, Zhang Y, Ye G, Chen Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43102500",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13814328",
+    "pmid": "43102500",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1452,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001866"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001867",
+    "title": "Linear plasmid prevalence and linezolid resistance gene carriage in vancomycin-resistant <i>Enterococcus</i> in Canada from 2009-2024.",
+    "abstract": "The incidence of vancomycin-resistant Enterococcus (VRE) is rising in hospitals in Canada and resistance to last-resort antimicrobials, including linezolid complicates treatment options for multidrug-resistant isolates. Recent reports from around the globe indicate that both linezolid and vancomycin resistance genes can be co-carried and mobilized by linear plasmids (named pELF) in Enterococcus species, often on the same backbone. We aimed to investigate linezolid resistance and linear plasmid prevalence in VRE bloodstream infection isolates collected by the Canadian Nosocomial Infection Surveillance Program from 2009 to 2024. We found that screening for pELF linear plasmid ends in short reads was a reliable way to predict linear plasmid presence in large-scale surveillance data (100% accuracy on 85 reference samples). Almost half of the isolates in our collection were predicted to carry pELF plasmids (43.6%, 903/2070) and we found that this proportion has increased from 2018 (32.2%, 59/183) to 72% of isolates between 2021 and 2024 (2021 : 68.5% (115/168); 2022 : 71.6% (146/204); 2023 : 72.8% (166/228); 2024 : 71.6% (234/327)). This trend of increasing linear plasmid carriage is evident from 2018 to 2024 across the dominant emerging sequence types (ST80, ST17 and ST117). Linezolid resistance based on phenotypic antimicrobial susceptibility testing was low (1.0%, 21/2070). Using long-read sequencing, we characterized the linezolid-resistant isolates and confirmed pELF plasmid presence in 13/21 (61.9%) isolates. Six isolates harboured pELF plasmids encoding linezolid-resistance genes (optrA, cfr(D) and poxtA) and five of these also encoded vancomycin resistance genes (vanA). We compared these six plasmids to 39 public plasmid sequences and clustered them using MOB-suite and pling. Overall, this study provides further examples of the co-carriage of vancomycin and linezolid resistance genes on mobile linear plasmids and shows that linear plasmid prevalence is detectable and increasing across VRE in Canada.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001867",
+    "date": "2026-11-01",
+    "authors": "Lerminiaux N, McCracken M, Bartoszko J, Grewal G, Ahmed S, Johnstone J, Golding GR, Cnisp Vre Working Group.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071570",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13792552",
+    "pmid": "43071570",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 1453,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001867"
+    ]
   }
 ]
