@@ -354207,5 +354207,246 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "埋立地浸出液における生分解性プラスチックの分岐的な嫌気的運命",
     "abstract_ja": "生分解性プラスチック（BPs）は、従来のポリマーに代わる持続可能な代替品としてますます推進されているが、埋立地におけるその運命については依然として十分に解明されていない。本研究では、中温条件下における埋立地浸出液中で、3種類のBPs（ポリヒドロキシ酪酸（PHB）、ポリ乳酸（PLA）、およびポリ(ブチレンアジペート-コ-テレフタレート）（PBAT））の嫌気的生分解性を、バイオガスへの炭素変換量を定量することで評価した。BPsは著しく対照的な分解軌跡を示した。PHBは17 日以内に完全に無機化したが、PLAは320 日間にわたって大幅な無機化（83.6%）が進み、中温での分解は限定的であるという既知の予想を上回る結果となった。対照的に、PBATは大部分が難分解性のままであった。マルチオミクス解析により、PHBおよびPLAの脱重合がバイオフィルム-ポリマー界面に関連していることが示され、脱重合酵素の転写がそれぞれの異なる分解相を追跡していた。推定される脱重合酵素ホモログは回収された細菌ゲノムに広く分布していたが、転写による裏付けが認められたのはその一部のみであった。この活性画分には、実験的に検証された分解者ゲノムの分類学的範囲外にある、十分に特性解析されていない複数の系統が含まれており、ゲノムの潜在能力と実際の活性との間に顕著な乖離があることが明らかになった。本研究の結果は、埋立地浸出液における嫌気的生分解の結果が、生分解性ラベルやゲノムの潜在能力のみから推論できるものではなく、ポリマー固有の脱重合制約と、バイオフィルム-ポリマー界面で濃縮された脱重合酵素の転写から生じるものであることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78770-9",
+    "title": "Production of abundant defective viral genomes by an insect-specific alphavirus revealed by nanopore sequencing.",
+    "abstract": "Defective viral genomes (DVGs) shape virus-host interactions and evolution, yet remain poorly characterized in insect-specific viruses. Using Nanopore direct RNA sequencing (DRS), we profile full-length RNA species of Eilat virus (EILV), a mosquito-restricted alphavirus. We found that EILV produces abundant deletion-type DVGs far exceeding those seen in related arboviruses under identical conditions. These DVGs retain intact terminal sequences with conserved junction motifs. A modified DRS approach reveals widespread premature termination during EILV genomic RNA synthesis, linking DVG formation to reduced replicase processivity. Notably, a subset of DVGs is selectively replicated and packaged, accumulating over serial passages and interfering with parental virus replication. Our findings uncover an intrinsic, high DVG-generating capacity in EILV, linking low-processivity RNA synthesis with increased genomic plasticity. This suggests that elevated DVG production may be an adaptive mechanism, providing important insights into alphavirus evolution and replication fidelity in insect-specific RNA viruses.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78770-9",
+    "date": "2026-10-20",
+    "authors": "Tan L, Guo Z, Gu G, Liu X, Zhang Y, Shao Y, Chen W, Kim DY, Li R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43045701",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777808",
+    "pmid": "43045701",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1566,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78770-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "de55219f9e55ebd177656f660f53c1e9c6f75fe1989ae240b4d3899c551e7a09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "64b91591f51a0a6ee76e753753e1c31ec3489eae35edd279667a5e7edbe31e1e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ナノポアシーケンシングにより明らかになった、昆虫特異的アルファウイルスによる豊富な欠陥ウイルスゲノムの産生。",
+    "abstract_ja": "欠陥ウイルスゲノム（DVG）は、ウイルスと宿主の相互作用および進化を規定するが、昆虫特異的ウイルスにおいては依然として十分に解明されていない。本研究では、ナノポア直接RNAシーケンシング（DRS）を用いて、蚊に限定感染するアルファウイルスであるエイラットウイルス（EILV）の全長RNA種のプロファイル解析を行った。その結果、EILVは同一条件下において、近縁のアルボウイルスで見られるものを遥かに上回る量の欠失型DVGを産生することが判明した。これらのDVGは、保存された接合モチーフを持つ末端配列をそのまま保持している。改良型DRS手法により、EILVのゲノムRNA合成過程において広範な早期終止が生じることが明らかになり、DVGの形成がレプリケーゼのプロセス性の低下に関連していることが示された。特筆すべきは、DVGの一部が選択的に複製・パッケージングされ、連続的な継代過程で蓄積することで、親ウイルスの複製を妨げる点である。本研究の知見は、EILVに固有の高いDVG産生能が存在することを明らかにし、低プロセス性のRNA合成とゲノム可塑性の向上との関連性を示した。これは、DVG産生の亢進が適応機構である可能性を示唆しており、昆虫特異的RNAウイルスにおけるアルファウイルスの進化と複製忠実度に関する重要な知見を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78742-z",
+    "title": "Identification and genetic characterization of megabase-scale plasmids of Enterobacteriaceae.",
+    "abstract": "Humans and animals are ubiquitously colonized by Enterobacteriaceae, including both commensals and clinically significant pathogens. Here, we report 21 complete Enterobacteriaceae megaplasmid genomes of up to 1.58 Mbp in length spanning two major clades that are highly divergent from previously described plasmids. Of these, three were reconstructed from isolates of Escherichia coli and Shigella flexneri; others were potentially hosted by species of Citrobacter and Enterobacter. Related megabase-scale plasmids were detected in at least 400 infant and adult gut, and other microbiomes. Diverse Enterobacteriaceae hosts, conjugation machinery, and DNA modification patterns suggest that these elements are self-transmissible, with a broad host range. The plasmids encode multi-drug efflux systems and potential secreted effectors. Up to 208 tRNAs are encoded and include sequence variants that may counter tRNA-centric defense mechanisms. Overall, the vast plasmid coding capacity may broaden host range, increase competitiveness, control invasion by other elements, and counter programmed cell death.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78742-z",
+    "date": "2026-10-20",
+    "authors": "Guitor AK, Wang S, Tuck OT, Firek B, Mostacci N, Jauhal A, Chen LX, Dziegiel AH, Baker S, Duong VT, Mather AE, Corander J, Kantele A, Shenhav L, Hilty M, Morowitz MJ, Sachdeva R, Banfield JF.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43052325",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13782503",
+    "pmid": "43052325",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2190,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78742-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4f0228b07d9759f797c29b7036e442ec2ec1d40fa4cde615b2832a96726cb0fe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "40d84337937c8dddbb41950c204502dfdd3132071f1c96591bd8fe50c3ebc61d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌科のメガベーススケールプラスミドの同定および遺伝学的特性解析",
+    "abstract_ja": "ヒトおよび動物には、共生菌と臨床的に重要な病原体の双方を含む腸内細菌科（Enterobacteriaceae）が遍在的に定着している。本研究では、既報のプラスミドとは著しく異なる2つの主要なクレードにわたる、最大1.58 Mbpの長さを持つ21種類の完全な腸内細菌科メガプラスミドゲノムを報告する。このうち3種類はEscherichia coliおよびShigella flexneriの分離株から再構築されたものであり、その他はCitrobacter属およびEnterobacter属の種に保有されている可能性がある。関連するメガベーススケールのプラスミドは、少なくとも400箇所の乳幼児および成人の腸管、ならびにその他のマイクロバイオームで検出された。多様な腸内細菌科の宿主、接合機構、およびDNA修飾パターンは、これらのエレメントが自己伝播性を持ち、広範な宿主範囲を有することを示唆している。これらのプラスミドは、多剤排出系および潜在的な分泌エフェクターをコードしている。最大208種類のtRNAがコードされており、その中にはtRNA中心の防御機構に対抗し得る配列変異が含まれている。総じて、膨大なプラスミドコーディング能力は、宿主範囲を広げ、競争力を高め、他のエレメントによる侵入を制御し、プログラム細胞死に対抗し得ると考えられる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.21.760627",
+    "title": "Evidence for a central ecological function of predatory Myxococcota in soil ecosystems",
+    "abstract": "ABSTRACT  Myxococcota is a recently classified phylum including bacteria renowned for their predatory lifestyle. However, ecological functions of these bacteria remain under studied. Here, we examined the ecological position and potential impact of Myxococcota communities across diverse soil habitats using the global geographical collection of 16S microbial communities structured by the Earth Microbiome Project (EMP). First, we found that the abundance of Myxococcota varied greatly from 6.3% to 0.8% across 13 soil habitats. A deeper microbial analysis in two selected habitats showed that Myxococcota was highly abundant (4.9%) ranking 5 in field soil (a grassland planted with switchgrass) than in sand biofilter (an engineered system for water quality production, 1.3% and 11, resp.). Moreover, both Myxococcota and microbial communities displayed a significantly higher α-diversity in field soil than in sand biofilter environments, suggesting that diversity of Myxococcota seems to be associated with that of microbial communities in these habitats. Using co-occurrence network analysis, we found that Myxococcota exhibited a high eigenvector centrality (5.1%) and one hub taxon, Polyangiales, in field soil habitat. In contrast, Myxococcota centrality was less pronounced (1.1%) in the sand biofilter, where consistent negative correlations were also detected. Altogether, these results suggest that Myxococcota communities experienced beneficial interactions in field soil environment, whereas they may have faced competitive relationships in sand biofilter habitat. Overall, our findings provide further insights into the status of Myxococcota communities in soil environments, suggesting their fundamental roles in the structure of soil microbial communities. IMPORTANCE  Myxococcota is a bacterial phylum characterized by a predatory lifestyle in soil microbial ecosystems and exhibits a high genomic and metabolic diversity. However, the ecology of Myxococcota is understudied and remains an important challenge since several studies on predation mechanisms, regulation of microbial communities, or protection against soil-borne phytopathogens were mainly investigated on a subset of Myxococcota taxa under laboratory or greenhouse conditions. The current study showed that Myxococcota is taxonomically diverse in soil habitats. It can interact with distinct patterns of bacterial taxa and may be one of the most central drivers or hubs among microbial communities in soil environments. These findings would advance our understanding of Myxococcota diversity and ecology as well as their potential impact on regulating microbial communities in soil ecosystems which are important for developing crop protection strategies.",
+    "journal": "",
+    "doi": "10.64898/2026.10.21.760627",
+    "date": "2026-10-22",
+    "authors": "El Karkouri K, Perez-Lamarque B, Mignot T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348446",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1539,
+    "collected_at": "2026-11-29T19:13:39.206498+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.10.21.760627"
+    ],
+    "translation": {
+      "title": {
+        "hash": "82886809dfc31d3e509b0b046a4c8305f1a83d875375a25cbebdea0e51ca74bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2da3583cdea41df8c65ed09e8b3f93d6124477f7c2f7db87006bda240def4f1b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T19:53:54.590096+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "土壌生態系における捕食性粘液菌門の中心的な生態学的機能を示す証拠",
+    "abstract_ja": "要旨  ミクソコッカータ（Myxococcota）は、捕食性の生活様式で知られる細菌を含む、近年分類された門である。しかし、これらの細菌の生態学的機能については未だ十分に研究されていない。本研究では、Earth Microbiome Project (EMP) によって構築された16S微生物コミュニティの全球地理的コレクションを用い、多様な土壌生息環境におけるミクソコッカータ群集の生態学的位置付けと潜在的な影響を検討した。まず、13の土壌生息環境において、ミクソコッカータの存在量は6.3%から0.8%まで大きく変動することが判明した。選定した2つの生息環境における詳細な微生物解析の結果、ミクソコッカータは非常に豊富に存在し（4.9%）、砂質バイオフィルター（水質浄化のための工学的システム、それぞれ1.3%および11%）よりも圃場土壌（スイッチグラスが植栽された草地）において5番目に多く認められた。さらに、ミクソコッカータおよび微生物コミュニティの双方において、砂質バイオフィルター環境よりも圃場土壌で有意に高いα多様性が示され、ミクソコッカータの多様性がこれらの生息環境における微生物コミュニティの多様性と関連していることが示唆された。共起ネットワーク解析を用いた結果、圃場土壌生息環境においてミクソコッカータは高い固有ベクトル中心性（5.1%）を示し、単一のハブ分類群であるPolyangialesを有していた。対照的に、砂質バイオフィルターにおけるミクソコッカータの中心性はそれほど顕著ではなく（1.1%）、一貫した負の相関も検出された。総じて、これらの結果は、ミクソコッカータ群集が圃場土壌環境では有益な相互作用を示す一方で、砂質バイオフィルター生息環境では競争関係に直面した可能性があることを示唆している。全体として、本研究の知見は土壌環境におけるミクソコッカータ群集の現状に関するさらなる洞察を与えるものであり、土壌微生物コミュニティの構造におけるそれらの根本的な役割を示唆している。重要性  ミクソコッカータは、土壌微生物生態系における捕食性の生活様式を特徴とし、高いゲノムおよび代謝多様性を示す細菌門である。しかし、捕食機構、微生物コミュニティの調節、あるいは土壌伝染性植物病原体に対する防御に関するいくつかの研究が、主に実験室または温室条件下でのミクソコッカータの一部の分類群を対象に行われてきたため、その生態については研究が進んでおらず、依然として重要な課題となっている。本研究により、ミクソコッカータが土壌生息環境において分類学的に多様であることが示された。本門は異なる細菌分類群のパターンと相互作用し得るとともに、土壌環境における微生物コミュニティの最も中心的な駆動要因またはハブの一つである可能性がある。これらの知見は、ミクソコッカータの多様性と生態に関する理解を深めるとともに、作物保護戦略の策定において重要となる土壌生態系における微生物コミュニティの調節への潜在的な影響を明らかにするものである。"
   }
 ]
