@@ -33552,5 +33552,684 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細菌パンゲノムにおける広範なバランス選択の証拠",
     "abstract_ja": "細菌の遺伝子の大部分は、ある種内の一部の菌株にのみ存在する。こうしたアクセサリー遺伝子は、適応度に対して有害または中立的な影響を及ぼすことがあり、一時的にのみ存続する場合もあるが、一方で適応度上の利点をもたらすために維持されることもある。アクセサリー遺伝子の適応的役割、および選択が種パンゲノムをどのように形作るかについては、現在も活発な議論が続いている。本研究では、アクセサリー遺伝子の同義ヌクレオチド多様性を、アクセサリー遺伝子の頻度を条件とした中立的な石炭化期待値と比較する検定法を提案する。同義変異はほぼ時計のように蓄積するため、同義多様性はアクセサリー遺伝子がパンゲノムに存在した期間の代理指標として機能する。したがって、観測された同義多様性と遺伝子頻度から期待される多様性との乖離は、選択圧の違いを示すシグナルとなる。具体的には、同義多様性が期待値よりも高い場合は長期的な平衡選択と整合し、期待値よりも低い場合は方向性選択を示唆する。我々は、複数回導入された可能性が高いアクセサリー遺伝子を除外し、代表的な260個のKlebsiella pneumoniaeゲノムのアクセサリー遺伝子にこの検定を適用した。解析した4,071個のアクセサリー遺伝子のうち、1,174個（28.8%）は平衡選択と整合する高い多様性を示し、30個（0.7%）は方向性選択と整合する多様性の不足を示した。とりわけ、K. pneumoniaeの腸内定着を助けることが実験的に示されている遺伝子やCRISPR-Cas遺伝子において平衡選択の証拠を見出したほか、抗ファージ防御システムAbiEにおいて方向性選択を示した。本アプローチは、アクセサリー遺伝子の維持を駆動する異なる適応進化様式を解き明かす手段を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001781",
+    "title": "Phylodynamics and genome-wide association studies reveal the expansion of modern <i>Streptococcus canis</i> in Germany.",
+    "abstract": "Streptococcus canis is a leading canine pathogen causing 22.4% of canine streptococcal infections. However, knowledge of factors contributing to S. canis expansion is limited. This study uses population genetics to structure a S. canis dataset of 598 isolates and identify genetic markers contributing to the success of each dominant lineage. The dataset is composed of canine, feline and bovine isolates primarily from Germany collected between the years 1996 and 2021. We performed multi-locus sequence typing (MLST) for an initial analysis and clustered the population with fastBAPS based on the whole genome. Dated phylogenies were inferred with BEAST and genome-wide association studies (GWAS) were conducted with Scoary. MLST showed that in Germany there are two dominant groups of canine S. canis, ST43 (n=75) and ST9 (n=51), which were grouped into BAPS-6 and BAPS-5, respectively. The BAPS-6 cluster emerged as early as 1988 with major expansion starting ~2004. We showed via GWAS that this cluster is associated with a putative Streptococcus anginosus derived integrative and conjugative element carrying a putative cysteine protease. Furthermore, the BAPS-5 cluster emerged ~1786 with a bovine/feline sub-cluster appearing ~1879. This sub-cluster is associated with a variant of the streptococcal lac operon, which appears to have resulted from an exchange with Streptococcus dysgalactiae. We present the largest population genetics study to date for S. canis where we show that its expansion is associated with genetic exchange with other streptococcal species leading to increased pathogenic potential (BAPS-6) or host adaptation (BAPS-5).",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001781",
+    "date": "2026-11-01",
+    "authors": "Aubry E, van Tonder AJ, Katsburg MMD, Wilson HJ, Lapschies AM, Foster G, Schwarz S, Semmler T, Soimala T, Indoung S, Lübke-Becker A, Waller A, Parkhill J, Fulde M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076611",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795372",
+    "pmid": "43076611",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1444,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001781"
+    ],
+    "translation": {
+      "title": {
+        "hash": "496b28ce534eca1d185a28de3f7c5eeec4cde65213a0ed2a77cdc2adf9a5f6d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd7f371c79053e0df56b93e2592b56cc0c3621d49958c69d8ca127c529a470ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統動態解析およびゲノムワイド関連解析により、ドイツにおける現生<i>Streptococcus canis</i>の分布拡大が明らかになった。",
+    "abstract_ja": "Streptococcus canisは、イヌの連鎖球菌感染症の22.4%を占める主要なイヌ病原体である。しかし、S. canisの拡大に寄与する要因に関する知見は限られている。本研究では、集団遺伝学を用いて598株の分離株からなるS. canisデータセットを構造化し、各優占系統の成立に寄与した遺伝的マーカーを同定した。本データセットは、主にドイツで1996年から2021年にかけて収集されたイヌ、ネコ、およびウシの分離株で構成されている。初期解析として多遺伝子座シーケンスタイピング（MLST）を実施し、全ゲノムに基づきfastBAPSを用いて集団をクラスター化した。年代付き系統樹はBEASTを用いて推定し、ゲノムワイド関連解析（GWAS）はScoaryを用いて実施した。MLSTの結果、ドイツにはイヌS. canisの2つの優占グループ、ST43（n=75）とST9（n=51）が存在し、それぞれBAPS-6およびBAPS-5に分類された。BAPS-6クラスターは早くも1988年に出現し、2004年頃から大規模な拡大が始まった。GWASにより、このクラスターが、推定されるシステインプロテアーゼを有するStreptococcus anginosus由来の統合要素および接合要素に関連していることを示した。さらに、BAPS-5クラスターは1786年頃に出現し、ウシ/ネコのサブクラスターは1879年頃に現れた。このサブクラスターは連鎖球菌lacオペロンの変異体に関連しており、これはStreptococcus dysgalactiaeとの交換によって生じたと考えられる。我々は、S. canisに関するこれまでで最大規模の集団遺伝学的研究を提示し、本菌の拡大が他の連鎖球菌種との遺伝的交換に関連しており、それが病原性の亢進（BAPS-6）または宿主への適応（BAPS-5）をもたらしていることを示す。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001866",
+    "title": "Hospital soil as a potential reservoir of toxigenic <i>Clostridioides difficile</i>: genomic comparison with clinical isolates from a Chinese hospital.",
+    "abstract": "Background. Clostridioides difficile is a major cause of hospital-acquired infections, leading to antibiotic-associated diarrhoea and pseudomembranous colitis. Its prevalence has been well-documented in both hospitalized patients and healthcare environments. This study adopted a One Health framework to characterize toxigenic and resistant C. difficile from hospital soil and evaluate their genetic relatedness to clinical strains.Methods. From March to October 2023, we conducted a prospective cohort study to characterize ‌antimicrobial susceptibility profiles‌ and ‌genomic epidemiology‌ of C. difficile recovered from hospital soil. Phylogenetic analysis was used to compare these strains with clinical C. difficile isolates of intestinal origin obtained from hospitalized patients between June 2022 and June 2024.Results. A total of 13 non-duplicate (1 single colony picked and sequenced per culture-positive soil sample) C. difficile isolates were obtained from 667 soil specimens, of which 92.3% (12/13) were toxigenic. All these isolates were susceptible to metronidazole, vancomycin and fidaxomicin, while with high resistance to erythromycin (100.0%, 13/13), clindamycin (92.3%, 12/13) and tetracycline (61.5%, 8/13). Six sequence types (STs) were identified, with ST35 being the most prevalent (four strains), followed by ST54 (three strains) and ST42 (two strains). Core-genome SNP analysis revealed the close genetic relatedness between seven clinical ST42 isolates and one soil isolate T29A from hospital soil. Two additional strain pairs (T68/s24041117 and T90/s24032211) exhibited SNP differences less than 10 but greater than 2. Soil- and patient-derived strains within the same clonal group carried identical resistance genes (e.g. ermB and tetM) and shared similar resistance phenotypes and transposon profiles.Conclusion. Comparative genomic analysis demonstrated close genetic relatedness between hospital soil and clinical C. difficile isolates. This similarity only indicates a shared strain origin and is consistent with hospital soil being a latent pathogen reservoir, yet it cannot confirm directional transmission due to incomplete epidemiological and longitudinal sampling data. Our findings expand knowledge of hospital outdoor environmental reservoirs of C. difficile and warrant further longitudinal epidemiological studies to clarify definite transmission routes.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001866",
+    "date": "2026-11-01",
+    "authors": "Jiang Y, Zheng L, Lv T, Duan S, Zhang Y, Ye G, Chen Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43102500",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13814328",
+    "pmid": "43102500",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1452,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001866"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4514367249d2fa4937379f2fc8ceb4080a2ee6e0bdece3ec92063d62aba6fd16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf5cd5243a266f9dc6b931d77132200b6be1ec0a0581c4972e6678c27ab44bb6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "毒素産生性<i>Clostridioides difficile</i>の潜在的リザーバーとしての院内土壌：中国の病院由来の臨床分離株とのゲノム比較",
+    "abstract_ja": "背景。Clostridioides difficileは院内感染の主要な原因であり、抗菌薬関連下痢症や偽膜性大腸炎を引き起こす。その有病率は、入院患者および医療環境の双方において十分に報告されている。本研究では、One Healthフレームワークを採用し、院内土壌由来の毒素産生性および耐性を有するC. difficileの特性解析を行い、臨床株との遺伝的関連性を評価した。方法。2023年3月から10月にかけて、院内土壌から回収されたC. difficileの薬剤感受性プロファイルおよびゲノム疫学を特性解析するため、前向きコホート研究を実施した。系統解析を用いて、これらの株を、2022年6月から2024年6月の間に入院患者から得られた腸管由来の臨床C. difficile分離株と比較した。結果。667検体の土壌サンプルから、計13株の非重複（培養陽性の土壌サンプル1検体につき1コロニーを採取・シーケンシング）のC. difficile分離株が得られ、そのうち92.3%（12/13）が毒素産生性であった。これらの分離株はすべてメトロニダゾール、バンコマイシン、およびフィダキソマイシンに感受性を示した一方、エリスロマイシン（100.0%, 13/13）、クリンダマイシン（92.3%, 12/13）、およびテトラサイクリン（61.5%, 8/13）に対して高い耐性を示した。6種類の配列型（ST）が同定され、ST35が最も頻度が高く（4株）、次いでST54（3株）、ST42（2株）であった。コアゲノムSNP解析により、7株の臨床ST42分離株と、院内土壌由来の1株の土壌分離株T29Aとの間に密接な遺伝的関連性が認められた。さらに2組の株ペア（T68/s24041117およびT90/s24032211）では、SNP差が10未満かつ2超であった。同一クローン群内の土壌由来株および患者由来株は、同一の耐性遺伝子（例：ermBおよびtetM）を保有し、類似した耐性表現型およびトランスポゾンプロファイルを共有していた。結論。比較ゲノム解析により、院内土壌と臨床C. difficile分離株との間に密接な遺伝的関連性が示された。この類似性は、株の起源が共通していることを示すに過ぎず、院内土壌が潜在的な病原体リザーバーであることと整合するが、疫学的および縦断的なサンプリングデータが不完全であるため、方向性のある伝播を確定させることはできない。本研究の知見は、院内屋外環境におけるC. difficileのリザーバーに関する知見を広げるものであり、確定的な伝播経路を明らかにするためのさらなる縦断的疫学研究の必要性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001867",
+    "title": "Linear plasmid prevalence and linezolid resistance gene carriage in vancomycin-resistant <i>Enterococcus</i> in Canada from 2009-2024.",
+    "abstract": "The incidence of vancomycin-resistant Enterococcus (VRE) is rising in hospitals in Canada and resistance to last-resort antimicrobials, including linezolid complicates treatment options for multidrug-resistant isolates. Recent reports from around the globe indicate that both linezolid and vancomycin resistance genes can be co-carried and mobilized by linear plasmids (named pELF) in Enterococcus species, often on the same backbone. We aimed to investigate linezolid resistance and linear plasmid prevalence in VRE bloodstream infection isolates collected by the Canadian Nosocomial Infection Surveillance Program from 2009 to 2024. We found that screening for pELF linear plasmid ends in short reads was a reliable way to predict linear plasmid presence in large-scale surveillance data (100% accuracy on 85 reference samples). Almost half of the isolates in our collection were predicted to carry pELF plasmids (43.6%, 903/2070) and we found that this proportion has increased from 2018 (32.2%, 59/183) to 72% of isolates between 2021 and 2024 (2021 : 68.5% (115/168); 2022 : 71.6% (146/204); 2023 : 72.8% (166/228); 2024 : 71.6% (234/327)). This trend of increasing linear plasmid carriage is evident from 2018 to 2024 across the dominant emerging sequence types (ST80, ST17 and ST117). Linezolid resistance based on phenotypic antimicrobial susceptibility testing was low (1.0%, 21/2070). Using long-read sequencing, we characterized the linezolid-resistant isolates and confirmed pELF plasmid presence in 13/21 (61.9%) isolates. Six isolates harboured pELF plasmids encoding linezolid-resistance genes (optrA, cfr(D) and poxtA) and five of these also encoded vancomycin resistance genes (vanA). We compared these six plasmids to 39 public plasmid sequences and clustered them using MOB-suite and pling. Overall, this study provides further examples of the co-carriage of vancomycin and linezolid resistance genes on mobile linear plasmids and shows that linear plasmid prevalence is detectable and increasing across VRE in Canada.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001867",
+    "date": "2026-11-01",
+    "authors": "Lerminiaux N, McCracken M, Bartoszko J, Grewal G, Ahmed S, Johnstone J, Golding GR, Cnisp Vre Working Group.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071570",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13792552",
+    "pmid": "43071570",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 1453,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001867"
+    ],
+    "translation": {
+      "title": {
+        "hash": "874dfafb0ceabf979d6a2b2b05121ee3dec81522b002007d72f9a93a5bbfee9f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T11:01:05.310057+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fff2d4a38ad0880f6d3769352312047f03a1ec6cd8bd2fc4e37ef3ea0e2529d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T11:01:05.310057+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2009年から2024年にかけてのカナダにおけるバンコマイシン耐性<i>Enterococcus</i>の線状プラスミド保有率およびリネゾリド耐性遺伝子保有状況",
+    "abstract_ja": "カナダの病院においてバンコマイシン耐性Enterococcus（VRE）の発生率が上昇しており、リネゾリドを含む最終手段の抗菌薬への耐性が、多剤耐性分離株の治療選択肢を複雑にしている。世界各地からの最新の報告によれば、Enterococcus属菌において、リネゾリド耐性遺伝子とバンコマイシン耐性遺伝子の双方が、しばしば同一のバックボーン上で線状プラスミド（pELFと命名）によって共保有および動員され得ることが示されている。本研究では、カナダ院内感染サーベイランスプログラムが2009年から2024年にかけて収集したVRE血流感染症分離株におけるリネゾリド耐性および線状プラスミドの保有率を調査することを目的とした。その結果、ショートリードによるpELF線状プラスミドのスクリーニングが、大規模なサーベイランスデータにおける線状プラスミドの存在を予測する信頼性の高い手法であることが判明した（参照サンプル85検体で正解率100%）。収集した分離株のほぼ半数がpELFプラスミドを保有していると予測され（43.6%, 903/2070）、この割合は2018年（32.2%, 59/183）から、2021年から2024年にかけては分離株の72%に増加した（2021年：68.5% (115/168)、2022年：71.6% (146/204)、2023年：72.8% (166/228)、2024年：71.6% (234/327)）。このような線状プラスミド保有率の増加傾向は、2018年から2024年にかけて、主要な新興配列型（ST80, ST17およびST117）において顕著に認められる。表現型抗菌薬感受性試験に基づくリネゾリド耐性は低値であった（1.0%, 21/2070）。ロングリードシーケンシングを用いてリネゾリド耐性分離株の特性解析を行ったところ、21検体中13検体（61.9%）でpELFプラスミドの存在が確認された。6検体はリネゾリド耐性遺伝子（optrA, cfr(D) および poxtA）をコードするpELFプラスミドを保有しており、そのうち5検体はバンコマイシン耐性遺伝子（vanA）もコードしていた。これら6つのプラスミドを39種類の公開プラスミド配列と比較し、MOB-suiteおよびplingを用いてクラスタリングを行った。総じて、本研究は可動性線状プラスミドにおけるバンコマイシン耐性およびリネゾリド耐性遺伝子の共保有に関するさらなる事例を提示するとともに、カナダにおけるVREにおいて線状プラスミドの保有率が検出可能であり、かつ増加していることを示した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001870",
+    "title": "First outbreak of lumpy skin disease in Catalonia, Spain, 2025-2026.",
+    "abstract": "Lumpy skin disease (LSD) is an emerging cattle disease (classified as Category A) caused by lumpy skin disease virus (LSDV), with major impacts on the industry. Although historically confined to Africa, LSD has spread to the Middle East, Asia and Europe. Here, we report two LSDV genomes from the first outbreak detected in Catalonia, Spain, in October 2025. The genomes were assembled from high-throughput sequencing data generated from two homogenized skin nodules. Comparative phylogenetic analyses were performed using all available complete LSDV genomes and rpo30 gene sequences. These analyses placed the LSDV isolates detected in Spain within clade 1.2, subclade 1.2.3, closely related to the isolates recently reported in Sardinia, Italy. Our findings also support a connection between recent south-western Europe and central African strains, possibly through northern Africa, and highlight the need for more complete genomes to clarify the origins of and connections among recent LSDV outbreaks.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001870",
+    "date": "2026-11-01",
+    "authors": "Obregon-Gutierrez P, Correa-Fiz F, Fonseca-Rodríguez O, Cortey M, Cobos À, Riera C, Soler M, Ribas N, Domenes F, Pailler-García L, Domingo M, Majó N, Vidal E, Lorca-Oró C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43049526",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13781203",
+    "pmid": "43049526",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1450,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001870"
+    ],
+    "translation": {
+      "title": {
+        "hash": "700342f685751d349871a5ea2038b626ad09ec9ff462e7daae51329b463cc658",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "733a57880154b60698dea619f4f766487b88b995272fee8b6e3224e964cf5f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スペイン・カタルーニャ州における結節性皮膚疾患の初の集団発生、2025-2026年。",
+    "abstract_ja": "結節性皮膚病（LSD）は、結節性皮膚病ウイルス（LSDV）によって引き起こされる新興の牛疾病（カテゴリーAに分類）であり、産業に重大な影響を及ぼしている。歴史的にはアフリカに限定されていたが、LSDは中東、アジア、およびヨーロッパへと拡大している。本報では、2025年10月にスペインのカタルーニャ州で検出された初のアウトブレイク由来の2つのLSDVゲノムについて報告する。これらのゲノムは、均質化された2つの皮膚結節から得られたハイスループットシーケンシングデータを用いてアセンブルされた。利用可能なすべての完全なLSDVゲノムおよびrpo30遺伝子配列を用いて、比較系統解析を行った。これらの解析により、スペインで検出されたLSDV分離株は、イタリアのサルデーニャ島で最近報告された分離株と近縁なクレード1.2、サブクレード1.2.3に分類された。また、本知見は、最近の南西ヨーロッパ株と中部アフリカ株との間に、おそらく北アフリカを経由して存在する関連性を支持するものであり、近年のLSDVアウトブレイクの起源および相互関係を解明するために、より完全なゲノムが必要であることを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001883",
+    "title": "Culture-independent identification and serotyping of <i>Streptococcus pneumoniae</i> by targeted metagenomics in pleural fluid samples.",
+    "abstract": "Streptococcus pneumoniae is the leading cause of empyema and pneumonia in children and monitoring of effectiveness of polyvalent pneumococcal vaccines has been essential for controlling invasive pneumococcal disease (IPD) in children and elderly adults. Conventional serotyping of pneumococci has relied on Quellung reaction following laboratory culture; however, more recently whole-genome sequencing (WGS) has been implemented in many reference laboratories to enhance traditional typing. Pleural fluid samples from cases with empyema are often culture negative, limiting the utility of WGS and requiring PCR or 16S rRNA sequencing to detect S. pneumoniae. These molecular methods have limited sensitivity and capacity to characterize pneumococcus in clinical samples, especially in specimens with a low pathogen abundance. This study applied capture-based enrichment [(targeted next-generation sequencing (tNGS)] to identify and characterize S. pneumoniae directly from pleural fluid samples. A total of 50 pleural fluid samples were subjected to tNGS with a custom probe panel, including 39 known positive fluids collected from IPD cases between 2018 and 2025 in New South Wales, Australia. tNGS results were benchmarked against molecular-based serotyping. Our tNGS achieved 100% sensitivity and specificity in detecting S. pneumoniae. Serotyping results were concordant with PCR, and 95% (37/39) of S. pneumoniae PCR-positive pleural fluid cases could be serotyped using tNGS. Standard molecular methods, however, could only determine serotype in 56% (22/39) of samples. This tNGS enabled 39% improvement in ability to directly identify and serotype IPD-associated serotypes of S. pneumoniae in difficult-to-culture pleural fluids, which can significantly enhance laboratory surveillance of IPD as well as our understanding of vaccine effectiveness.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001883",
+    "date": "2026-11-01",
+    "authors": "Smith SAM, Rockett RJ, Oftadeh S, Tam KK, Payne M, Golubchik T, Sintchenko V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43043665",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777248",
+    "pmid": "43043665",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1446,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001883"
+    ],
+    "translation": {
+      "title": {
+        "hash": "54475cd98068b69c24ee101b64e790ca6a3702e34a675ccd08b3b5db85cd5ebd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7cfdf77cd8acfaed1ac32c7931af6a2b5ddb350a5d5c1092a5958032194e05b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胸水検体における標的メタゲノミクスを用いた<i>Streptococcus pneumoniae</i>の培養非依存的な同定および血清型判定",
+    "abstract_ja": "肺炎球菌（Streptococcus pneumoniae）は、小児における膿胸および肺炎の主要な原因であり、多価肺炎球菌ワクチンの有効性モニタリングは、小児および高齢者における侵襲性肺炎球菌感染症（IPD）の制御に不可欠であった。従来の肺炎球菌血清型判定は、研究室での培養後のクェルング反応に依存していたが、近年では、従来の型判定を補完するため、多くの参照検査施設で全ゲノムシーケンシング（WGS）が導入されている。膿胸症例の胸水検体は培養陰性となることが多く、WGSの有用性が制限されるため、S. pneumoniaeの検出にはPCRまたは16S rRNAシーケンシングが必要となる。これらの分子生物学的手法は、臨床検体、特に病原体量の少ない検体において、肺炎球菌を特性評価する感度と能力が限られている。本研究では、捕捉ベースの濃縮法［（標的次世代シーケンシング（tNGS）］を適用し、胸水検体から直接S. pneumoniaeを同定・特性評価した。計50検体の胸水に対し、カスタムプローブパネルを用いたtNGSを実施した。これにはオーストラリアのニューサウスウェールズ州において2018年から2025年の間にIPD症例から採取された、既知の陽性検体39検体が含まれていた。tNGSの結果を分子生物学的血清型判定と照合した。我々のtNGSは、S. pneumoniaeの検出において100%の感度および特異度を達成した。血清型判定の結果はPCRと一致し、S. pneumoniaeのPCR陽性胸水検体の95%（37/39）においてtNGSによる血清型判定が可能であった。一方、標準的な分子生物学的手法で血清型を判定できたのは、検体の56%（22/39）にとどまった。本tNGSにより、培養が困難な胸水におけるIPD関連のS. pneumoniae血清型を直接同定・判定する能力が39%向上し、IPDの検査サーベイランスおよびワクチン有効性の理解を大幅に強化することが可能となった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001901",
+    "title": "Large deletion variants in a <i>Plasmodium falciparum</i> ookinete protein gene and associations with different endemic populations and mosquito vectors.",
+    "abstract": "The Plasmodium falciparum PIMMS43 gene encodes an ookinete protein that is important for mosquito infection. Here, large indel variants within the coding sequence are identified and their frequencies in natural infections of humans and mosquitoes are investigated. Comparing long-read genome sequences in a small panel of P. falciparum strains and related species revealed a 150 bp deletion in the central part of the gene in several strains, including the standard 3D7 reference genome. Mapping of short-read genome sequence data from 524 P. falciparum infections from 9 different countries to full-length PIMMS43 showed that the 150 bp deletion and an alternative 90 bp deletion were common structural variants. Across African populations, the 150 bp deletion had a mean allele frequency of 32% and the 90 bp deletion had a mean frequency of 12%, with significant geographical variation. Targeted genotyping of 30 oocysts from naturally infected mosquitoes in Tanzania using nested PCR showed overall deletion-variant frequencies similar to those observed in human infections in the same country. Although sample size was limited, differences in the variant frequencies in oocysts from Anopheles gambiae and Anopheles funestus suggest potential vector-specific selection. The findings highlight the importance of surveying structural genomic variation and its potential role in parasite adaptation.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001901",
+    "date": "2026-11-01",
+    "authors": "Palmer S, Fogang B, Stewart LB, Chasseaud K, Kristan M, Anthony TG, Claessens A, Conway DJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084354",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805672",
+    "pmid": "43084354",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1449,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001901"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38e66cd8c352eb7a8360db0166b8e31c8b3753726a891f95df6896467c08c880",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dfd98c64bb1189ef08e6301642b10256d0266cc09875ae8785f25e1db216faea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Plasmodium falciparum</i>のオーキネートタンパク質遺伝子における大規模な欠失変異と、異なる流行集団および蚊媒介蚊との関連性。",
+    "abstract_ja": "Plasmodium falciparumのPIMMS43遺伝子は、蚊の感染に重要なオーキネートタンパク質をコードしている。本研究では、コーディング配列内の大規模なインデル変異を同定し、ヒトおよび蚊の自然感染におけるそれらの頻度を調査した。P. falciparumの少数の系統および近縁種におけるロングリードゲノム配列を比較した結果、標準的な3D7リファレンスゲノムを含む複数の系統において、遺伝子中央部に150 bpの欠失が認められた。9カ国から得られた524例のP. falciparum感染におけるショートリードゲノム配列データをフルレングスPIMMS43にマッピングしたところ、150 bpの欠失と別の90 bpの欠失が共通の構造変異であることが示された。アフリカの集団間では、150 bpの欠失の平均アレル頻度は32%、90 bpの欠失の平均頻度は12%であり、有意な地理的変異が認められた。タンザニアの自然感染蚊由来のオーシスト30個を対象に、ネストPCRを用いた標的ジェノタイピングを行ったところ、全体的な欠失変異の頻度は、同国のヒト感染で観察されたものと同様であった。サンプルサイズは限られていたが、Anopheles gambiaeおよびAnopheles funestus由来のオーシストにおける変異頻度の差異は、媒介生物特異的な選択の可能性を示唆している。本知見は、構造的ゲノム変異の調査の重要性と、寄生虫の適応におけるその潜在的な役割を浮き彫りにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001908",
+    "title": "Detection of eukaryotic micro-organisms in human clinical samples by shotgun metagenomics: read-based thresholds and determinants of performance.",
+    "abstract": "Bioinformatic detection thresholds for eukaryotic micro-organisms (fungi and parasites) remain largely undefined in human clinical shotgun metagenomics (SMg), limiting standardized implementation. We retrospectively compared SMg with standard of care (SoC) across 198 clinical samples from 187 patients to derive reads per million (RPM)-based detection thresholds for fungi and parasites across 5 major sample types. Total nucleic acids were sequenced (≥10 million reads per library) and processed with the MetaMIC® v2.2.1 pipeline. Read counts were normalized as RPM. SoC identified micro-organisms in 152/198 samples (76.8%), spanning 44 eukaryote genera and 57 species; all 46 SoC-negative samples were also negative by SMg. The overall genus-level F1-score was 0.84, with performance varying by sample type: blood and biological fluids achieved the highest concordance (F1=0.98 and 0.97, respectively). Microbial load was the principal determinant of SMg sensitivity, with quantification cycle (Cq) values (n=57) inversely correlating with RPM (Spearman's ρ=-0.66, P<0.001) and no false negatives at Cq<28.6. Receiver operating characteristic-derived optimal thresholds ranged from 0.06 RPM (faeces, Area Under the Curve [AUC] 0.91) to 0.57 RPM (tissue biopsies, AUC 0.90). A global threshold of 0.06 RPM yielded an AUC of 0.93 (95% confidence interval: 0.90-0.95; sensitivity 87.8%, specificity 90.7%). These results establish a quantitative, RPM-based framework for eukaryotic micro-organism detection in clinical metagenomics and a foundation for future multi-platform benchmarking studies.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001908",
+    "date": "2026-11-01",
+    "authors": "Ghelfenstein-Ferreira T, Angebault C, Demontant V, Boizeau L, Houze S, Rodriguez C, Botterel F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084348",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13804116",
+    "pmid": "43084348",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "metagenom",
+        "metagenomics",
+        "micro-organism",
+        "micro-organisms",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1445,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001908"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a091406936fb15d03d440c3876b6d9c11847650cfb81384a68d4d6529c2e47a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c27e21f484ed8b4a500d814132720ad86f0f1789a2bad6bd38cbc53de11b0066",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ショットガンメタゲノミクスによるヒト臨床検体中の真核微生物の検出：リードベースの閾値と性能決定要因",
+    "abstract_ja": "ヒト臨床ショットガンメタゲノミクス（SMg）において、真核微生物（真菌および寄生虫）のバイオインフォマティクス的な検出閾値は依然として大部分が未定義であり、標準化された実装を制限する要因となっている。本研究では、187例の患者から得られた198検体の臨床サンプルを対象に、SMgと標準治療（SoC）を後方視的に比較し、5つの主要なサンプルタイプにおける真菌および寄生虫の100万リードあたり（RPM）に基づく検出閾値を導出した。全核酸配列を決定し（ライブラリあたり1,000万リード以上）、MetaMIC® v2.2.1パイプラインを用いて処理した。リード数はRPMとして正規化した。SoCでは198検体中152検体（76.8%）で微生物が同定され、44の真核生物属、57種に及んだ。SoC陰性であった46検体はすべてSMgにおいても陰性であった。属レベルの全体的なF1スコアは0.84であり、性能はサンプルタイプによって異なり、血液および生体液で最も高い一致度（F1=0.98および0.97、それぞれ）が得られた。微生物負荷がSMgの感度の主決定要因であり、定量化サイクル（Cq）値（n=57）はRPMと逆相関し（スピアマンのρ=-0.66, P<0.001）、Cq<28.6では偽陰性は認められなかった。受信者動作特性から導出された最適閾値は、0.06 RPM（糞便、曲線下面積［AUC］0.91）から0.57 RPM（組織生検、AUC 0.90）の範囲であった。グローバル閾値を0.06 RPMとした場合、AUCは0.93（95%信頼区間：0.90-0.95；感度87.8%、特異度90.7%）となった。これらの結果は、臨床メタゲノミクスにおける真核微生物検出のための定量的なRPMベースのフレームワークを確立するものであり、今後のマルチプラットフォーム・ベンチマーク研究の基盤となるものである。"
+  },
+  {
+    "id": "10.1111/1462-2920.70464",
+    "title": "Cyanobacteria‐Based Seed Coatings Enhance Resource‐Use Efficiency, Yield and Quality Traits in Direct Seeded and Transplanted Rice",
+    "abstract": "Cyanobacterium‐based seed coatings improved rice germination, early seedling vigour, physiological traits and soil enzymatic activities in soil mesocosms. Field evaluation under direct‐seeded rice (DSR) and transplanted rice (TPR) systems demonstrated enhanced nutrient availability, translocation, remobilisation and grain nutrient accumulation. TPR achieved higher yields, whereas DSR showed enhanced nutrient‐use and metabolic efficiency. BF1‐4 performed best under DSR, while An‐Tr‐PW5 excelled under TPR, highlighting cyanobacterium‐based seed coatings as a scalable and ecologically sound technology for sustainable rice production.\n\nABSTRACT\nTo develop resource efficient strategies for rice crop, cyanobacteria‐based seed coatings were explored towards enhancing yield, quality and productivity in direct‐seeded (DSR) and transplanted (TPR) systems. Seed coatings comprised vermiculite‐paddy straw compost carrier mixed with cyanobacteria‐based consortia or biofilms, along with carboxymethyl cellulose as sticker. In mesocosm studies, cyanobacteria‐coated seeds (Cy) significantly enhanced germination, seedling vigour and soil enzymatic activities, compared to hydroprimed and carrier controls. Field evaluation with DSR showed that the cyanobacteria‐based consortium BF1‐4 achieved the highest nitrogen‐use efficiency (45.44 kg grain/kg N) and micronutrient availability and accumulation. In TPR, the Anabaena torulosa‐Trichoderma viride‐Providencia sp. (An‐Tr‐PW5) biofilm treatment recorded the highest yield (57.32 vs. 34.89 q/ha), with superior Zn and Fe remobilisation efficiencies. TPR recorded higher micronutrient remobilisation efficiency (Zn leaf‐to‐bran ratio: 5.30 vs. 0.81; Fe leaf‐to‐husk 0.75 vs. 0.64). Multivariate PCA and RDA revealed clustering of TPR‐Cy plots with yield traits and DSR‐Cy plots with metabolic and biochemical traits. DSR required 25% less irrigation, with 15.3% higher water‐use efficiency, while Cy‐treated plots showed 11%–12% higher total and irrigation water productivity than control. Overall, Cy‐seed coatings enhanced mean grain yield by 44%, demonstrating its potential as novel climate‐smart and ecologically sound strategy for DSR.\n\nCyanobacterium-based seed coatings improved rice germination, early seedling vigour, physiological traits and soil enzymatic activities in soil mesocosms. Field evaluation under direct-seeded rice (DSR) and transplanted rice (TPR) systems demonstrated enhanced nutrient availability, translocation, remobilisation and grain nutrient accumulation. TPR achieved higher yields, whereas DSR showed enhanced nutrient-use and metabolic efficiency. BF1-4 performed best under DSR, while An-Tr-PW5 excelled under TPR, highlighting cyanobacterium-based seed coatings as a scalable and ecologically sound technology for sustainable rice production.\n\nABSTRACT\nTo develop resource efficient strategies for rice crop, cyanobacteria-based seed coatings were explored towards enhancing yield, quality and productivity in direct-seeded (DSR) and transplanted (TPR) systems. Seed coatings comprised vermiculite-paddy straw compost carrier mixed with cyanobacteria-based consortia or biofilms, along with carboxymethyl cellulose as sticker. In mesocosm studies, cyanobacteria-coated seeds (Cy) significantly enhanced germination, seedling vigour and soil enzymatic activities, compared to hydroprimed and carrier controls. Field evaluation with DSR showed that the cyanobacteria-based consortium BF1-4 achieved the highest nitrogen-use efficiency (45.44 kg grain/kg N) and micronutrient availability and accumulation. In TPR, the Anabaena torulosa-Trichoderma viride-Providencia sp. (An-Tr-PW5) biofilm treatment recorded the highest yield (57.32 vs. 34.89 q/ha), with superior Zn and Fe remobilisation efficiencies. TPR recorded higher micronutrient remobilisation efficiency (Zn leaf-to-bran ratio: 5.30 vs. 0.81; Fe leaf-to-husk 0.75 vs. 0.64). Multivariate PCA and RDA revealed clustering of TPR-Cy plots with yield traits and DSR-Cy plots with metabolic and biochemical traits. DSR required 25% less irrigation, with 15.3% higher water-use efficiency, while Cy-treated plots showed 11%–12% higher total and irrigation water productivity than control. Overall, Cy-seed coatings enhanced mean grain yield by 44%, demonstrating its potential as novel climate-smart and ecologically sound strategy for DSR.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70464",
+    "date": "2026-11-29",
+    "authors": "Aditi Tayade, \nShreya Kumari, \nAkanksha Bhardwaj, \nYashbir Singh Shivay, \nSanjay Kumar Singh, \nPreeti Soni, \nDeepti Varsha, \nArun Kumar, \nRadha Prasanna",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70464?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5913,
+    "collected_at": "2026-11-29T10:31:01.827359+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1462-2920.70464"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5c7e9f8566a5abd19139d8a74e5b8afe75bc1c96e2763fc2279c832d4f669e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6adce6255bea57567f09c28b876caee22fbac4b2f866ca651dd99302e0bf5d1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シアノバクテリア由来の種子被覆剤は、直播および移植米における資源利用効率、収量および品質形質を向上させる",
+    "abstract_ja": "シアノバクテリアベースの種子コーティングは、土壌メソコスムにおいて、イネの発芽、初期苗活力、生理的形質、および土壌酵素活性を改善した。直播栽培（DSR）および移植栽培（TPR）システムを用いた圃場評価では、養分利用能、転流、再動員、および穀粒への養分蓄積の向上が認められた。TPRではより高い収量が得られた一方、DSRでは養分利用効率と代謝効率の向上が見られた。DSRではBF1-4が最良の成績を示し、TPRではAn-Tr-PW5が優れた性能を示したことから、シアノバクテリアベースの種子コーティングは、持続可能な稲作のための拡張可能で生態学的に健全な技術であることが示された。\n\n要旨\nイネ作物の資源効率の高い戦略を開発するため、直播栽培（DSR）および移植栽培（TPR）システムにおける収量、品質、および生産性の向上を目指し、シアノバクテリアベースの種子コーティングを検討した。種子コーティングは、バーミキュライトと稲わら堆肥キャリアにシアノバクテリアベースのコンソーシアムまたはバイオフィルムを混合し、ステッカーとしてカルボキシメチルセルロースを用いたものである。メソコスム研究において、シアノバクテリアコーティング種子（Cy）は、ハイドロプライミング処理およびキャリア対照区と比較して、発芽、苗活力、および土壌酵素活性を有意に向上させた。DSRを用いた圃場評価では、シアノバクテリアベースのコンソーシアムBF1-4が、最高の窒素利用効率（45.44 kg grain/kg N）ならびに微量栄養素の利用能および蓄積を達成した。TPRでは、Anabaena torulosa-Trichoderma viride-Providencia sp.（An-Tr-PW5）バイオフィルム処理が最高収量（57.32 vs. 34.89 q/ha）を記録し、ZnおよびFeの再動員効率においても優れていた。TPRでは、より高い微量栄養素再動員効率（Zn葉／稈比：5.30 vs. 0.81、Fe葉／籾殻比：0.75 vs. 0.64）が認められた。多変数PCAおよびRDAにより、TPR-Cyプロットは収量形質に、DSR-Cyプロットは代謝および生化学的形質にクラスターを形成することが明らかになった。DSRでは灌漑量が25%減少し、水利用効率が15.3%向上した一方、Cy処理区は対照区よりも総水量および灌漑水量の生産性が11%～12%高かった。全体として、Cy種子コーティングは平均穀粒収量を44%向上させ、DSRにおける新たな気候スマートかつ生態学的に健全な戦略としての可能性を示した。\n\nシアノバクテリアベースの種子コーティングは、土壌メソコスムにおいて、イネの発芽、初期苗活力、生理的形質、および土壌酵素活性を改善した。直播栽培（DSR）および移植栽培（TPR）システムを用いた圃場評価では、養分利用能、転流、再動員、および穀粒への養分蓄積の向上が認められた。TPRではより高い収量が得られた一方、DSRでは養分利用効率と代謝効率の向上が見られた。DSRではBF1-4が最良の成績を示し、TPRではAn-Tr-PW5が優れた性能を示したことから、シアノバクテリアベースの種子コーティングは、持続可能な稲作のための拡張可能で生態学的に健全な技術であることが示された。\n\n要旨\nイネ作物の資源効率の高い戦略を開発するため、直播栽培（DSR）および移植栽培（TPR）システムにおける収量、品質、および生産性の向上を目指し、シアノバクテリアベースの種子コーティングを検討した。種子コーティングは、バーミキュライトと稲わら堆肥キャリアにシアノバクテリアベースのコンソーシアムまたはバイオフィルムを混合し、ステッカーとしてカルボキシメチルセルロースを用いたものである。メソコスム研究において、シアノバクテリアコーティング種子（Cy）は、ハイドロプライミング処理およびキャリア対照区と比較して、発芽、苗活力、および土壌酵素活性を有意に向上させた。DSRを用いた圃場評価では、シアノバクテリアベースのコンソーシアムBF1-4が、最高の窒素利用効率（45.44 kg grain/kg N）ならびに微量栄養素の利用能および蓄積を達成した。TPRでは、Anabaena torulosa-Trichoderma viride-Providencia sp.（An-Tr-PW5）バイオフィルム処理が最高収量（57.32 vs. 34.89 q/ha）を記録し、ZnおよびFeの再動員効率においても優れていた。TPRでは、より高い微量栄養素再動員効率（Zn葉／稈比：5.30 vs. 0.81、Fe葉／籾殻比：0.75 vs. 0.64）が認められた。多変数PCAおよびRDAにより、TPR-Cyプロットは収量形質に、DSR-Cyプロットは代謝および生化学的形質にクラスターを形成することが明らかになった。DSRでは灌漑量が25%減少し、水利用効率が15.3%向上した一方、Cy処理区は対照区よりも総水量および灌漑水量の生産性が11%～12%高かった。全体として、Cy種子コーティングは平均穀粒収量を44%向上させ、DSRにおける新たな気候スマートかつ生態学的に健全な戦略としての可能性を示した。"
+  },
+  {
+    "id": "10.1111/1462-2920.70515",
+    "title": "Transgenerational Dynamics and Stability of Gut Microbiota in Root Voles (Microtus oeconomus) Across Five Generations of Dietary Fibre Intervention",
+    "abstract": "A five‐generation feeding trial in root voles revealed that high‐fibre intervention establishes stage‐specific compositional divergence, higher computational network robustness and enriched substrate‐transport gene orthologs during intermediate generations. However, deterministic dietary filtering progressively relaxes across successive closed captive generations. While late‐stage cohorts exhibit elevated lineage‐associated variation under captive breeding bottlenecks, terminal stochasticity metrics represent preliminary observational trends rather than verified ecological drift.\n\nABSTRACT\nDietary fibre is a primary deterministic driver shaping mammalian gut microbiota, yet how dietary interventions interact with transgenerational captive breeding dynamics in wild herbivores remains poorly understood. Here, we conducted a five‐generation feeding trial in root voles comparing a High‐fibre diet (H) with a standard Control diet (C). While overall α‐diversity remained stable across generations, high‐fibre intervention established significant compositional divergence and transiently elevated F/B ratios during mid‐stages (F2–F3), reflecting substrate‐driven physiological filtering. Null model analyses demonstrated that deterministic selection governed overall community assembly across generations, although deterministic constraints gradually relaxed across captive generations (F0–F3); elevated stochastic process metrics in terminal F4 represent preliminary observations constrained by captive demographic bottlenecks (N = 2 in HF4). Co‐occurrence network analysis revealed that the high‐fibre network exhibited greater topological robustness and reduced vulnerability under in silico node‐deletion simulations, anchored by modular hubs within Lachnospiraceae and Bacteroidales_S24‐7. Predictive functional profiling indicated putative enrichment in nutrient transport, chemotaxis and biofilm formation, alongside lower relative representation of antibiotic resistance gene orthologs. Collectively, our findings demonstrate that dietary substrate availability buffers microbial network architecture during intermediate captive generations, whereas long‐term captive rearing introduces progressive lineage‐associated variation, cautioning against overinterpreting terminal trends as directional ecological drift.\n\nA five-generation feeding trial in root voles revealed that high-fibre intervention establishes stage-specific compositional divergence, higher computational network robustness and enriched substrate-transport gene orthologs during intermediate generations. However, deterministic dietary filtering progressively relaxes across successive closed captive generations. While late-stage cohorts exhibit elevated lineage-associated variation under captive breeding bottlenecks, terminal stochasticity metrics represent preliminary observational trends rather than verified ecological drift.\n\nABSTRACT\nDietary fibre is a primary deterministic driver shaping mammalian gut microbiota, yet how dietary interventions interact with transgenerational captive breeding dynamics in wild herbivores remains poorly understood. Here, we conducted a five-generation feeding trial in root voles comparing a High-fibre diet (H) with a standard Control diet (C). While overall α-diversity remained stable across generations, high-fibre intervention established significant compositional divergence and transiently elevated F/B ratios during mid-stages (F2–F3), reflecting substrate-driven physiological filtering. Null model analyses demonstrated that deterministic selection governed overall community assembly across generations, although deterministic constraints gradually relaxed across captive generations (F0–F3); elevated stochastic process metrics in terminal F4 represent preliminary observations constrained by captive demographic bottlenecks (N = 2 in HF4). Co-occurrence network analysis revealed that the high-fibre network exhibited greater topological robustness and reduced vulnerability under in silico node-deletion simulations, anchored by modular hubs within Lachnospiraceae and Bacteroidales_S24-7. Predictive functional profiling indicated putative enrichment in nutrient transport, chemotaxis and biofilm formation, alongside lower relative representation of antibiotic resistance gene orthologs. Collectively, our findings demonstrate that dietary substrate availability buffers microbial network architecture during intermediate captive generations, whereas long-term captive rearing introduces progressive lineage-associated variation, cautioning against overinterpreting terminal trends as directional ecological drift.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70515",
+    "date": "2026-11-29",
+    "authors": "Baohui Yao, \nYan Zhang, \nYihong Wang, \nRuijun Wanyan, \nXinyang Chen, \nJian Xu, \nHuanHuan Lian, \nHuan Li, \nJiapeng Qu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70515?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5914,
+    "collected_at": "2026-11-29T10:31:01.827359+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/1462-2920.70515"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9b1eabff34a91a26311d2eb0c1678162cb8cba3fee34ca885c590f5528cdb4ac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08521f24dd29e47bdfd8f68ad7d3a9f334112a1c41c22b148e69b3b966993216",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:52:37.497737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食物繊維介入5世代にわたるアカネズミ（Microtus oeconomus）の腸内細菌叢の世代間動態と安定性",
+    "abstract_ja": "根ハタネズミを用いた5世代にわたる給餌試験により、高食物繊維介入が中間世代においてステージ特異的な組成の分化、計算ネットワークの頑健性の向上、および基質輸送遺伝子オルソログの濃縮をもたらすことが明らかとなった。しかし、決定論的な食事フィルタリングは、連続する閉鎖的な飼育世代を通じて漸次的に緩和される。飼育ボトルネック下では後期コホートにおいて系統関連変異が増大するものの、終末期の確率性指標は、検証された生態学的ドリフトではなく、予備的な観察傾向を示すものである。\n\n要旨\n食物繊維は哺乳類の腸内細菌叢を形成する主要な決定論的要因であるが、野生草食動物における世代を超えた飼育動態と食事介入がどのように相互作用するかについては、依然として十分に解明されていない。本研究では、根ハタネズミを用いて、高食物繊維食（H）と標準的な対照食（C）を比較する5世代の給餌試験を実施した。全体的なα多様性は世代間で安定していたが、高食物繊維介入により、中間ステージ（F2–F3）において有意な組成の分化と一過性のF/B比の上昇が認められ、これは基質駆動型の生理学的フィルタリングを反映していた。ヌルモデル解析の結果、決定論的選択が世代間の全体的な群集形成を支配していることが示されたが、決定論的制約は飼育世代（F0–F3）を通じて漸次的に緩和された。終末期F4における確率過程指標の上昇は、飼育個体群のボトルネック（HF4ではN = 2）によって制約された予備的な観察結果である。共起ネットワーク解析により、高食物繊維ネットワークは、LachnospiraceaeおよびBacteroidales_S24-7内のモジュールハブに支えられ、in silicoノード削除シミュレーションにおいてより高いトポロジカル頑健性と脆弱性の低減を示すことが明らかになった。予測機能プロファイリングでは、栄養輸送、走化性、およびバイオフィルム形成における推定的な濃縮が認められた一方で、抗生物質耐性遺伝子オルソログの相対的代表性は低下していた。総じて、本研究の知見は、中間的な飼育世代において食事性基質の利用可能性が微生物ネットワーク構造を緩衝する一方で、長期的な飼育は漸進的な系統関連変異をもたらすことを示しており、終末期の傾向を方向性のある生態学的ドリフトとして過剰に解釈することに警鐘を鳴らすものである。\n\n根ハタネズミを用いた5世代の給餌試験により、高食物繊維介入が中間世代においてステージ特異的な組成の分化、計算ネットワークの頑健性の向上、および基質輸送遺伝子オルソログの濃縮をもたらすことが明らかとなった。しかし、決定論的な食事フィルタリングは、連続する閉鎖的な飼育世代を通じて漸次的に緩和される。飼育ボトルネック下では後期コホートにおいて系統関連変異が増大するものの、終末期の確率性指標は、検証された生態学的ドリフトではなく、予備的な観察傾向を示すものである。\n\n要旨\n食物繊維は哺乳類の腸内細菌叢を形成する主要な決定論的要因であるが、野生草食動物における世代を超えた飼育動態と食事介入がどのように相互作用するかについては、依然として十分に解明されていない。本研究では、根ハタネズミを用いて、高食物繊維食（H）と標準的な対照食（C）を比較する5世代の給餌試験を実施した。全体的なα多様性は世代間で安定していたが、高食物繊維介入により、中間ステージ（F2–F3）において有意な組成の分化と一過性のF/B比の上昇が認められ、これは基質駆動型の生理学的フィルタリングを反映していた。ヌルモデル解析の結果、決定論的選択が世代間の全体的な群集形成を支配していることが示されたが、決定論的制約は飼育世代（F0–F3）を通じて漸次的に緩和された。終末期F4における確率過程指標の上昇は、飼育個体群のボトルネック（HF4ではN = 2）によって制約された予備的な観察結果である。共起ネットワーク解析により、高食物繊維ネットワークは、LachnospiraceaeおよびBacteroidales_S24-7内のモジュールハブに支えられ、in silicoノード削除シミュレーションにおいてより高いトポロジカル頑健性と脆弱性の低減を示すことが明らかになった。予測機能プロファイリングでは、栄養輸送、走化性、およびバイオフィルム形成における推定的な濃縮が認められた一方で、抗生物質耐性遺伝子オルソログの相対的代表性は低下していた。総じて、本研究の知見は、中間的な飼育世代において食事性基質の利用可能性が微生物ネットワーク構造を緩衝する一方で、長期的な飼育は漸進的な系統関連変異をもたらすことを示しており、終末期の傾向を方向性のある生態学的ドリフトとして過剰に解釈することに警鐘を鳴らすものである。"
   }
 ];
