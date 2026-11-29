@@ -351742,5 +351742,334 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "地球史におけるタンパク質の進化的酸化。",
     "abstract_ja": "大酸化イベント（GOE）および新原生代酸化イベント（NOE）期における地球の酸素化の証拠は、主に地質学的記録から得られている。本研究では、10億年という時間スケールにおけるタンパク質の炭素酸化数（Zc）の上昇を報告しており、これは多様なゲノムデータセットから得られた一貫した傾向である。統計的モデリングと熱力学的モデリングを組み合わせることで、この傾向を、地球の漸進的な酸素化や世俗的冷却を含む環境的駆動要因に結びつけた。この酸化傾向は、メタン生成菌や硫黄循環生物の現代ゲノムのアミノ酸組成、真核生物の植物層序学的遺伝子年代グループ、およびRubisco、ニトロゲナーゼ、チオレドキシン、3-イソプロピルリンゴ酸脱水素酵素（IPMDH）の再構築された祖先配列に認められる。主要なZcの上昇段階は概ねGOEと重複するが、完全に一致するわけではない。系統年代の不確実性や空間的な関連性の限定により、地球化学的プロキシとの直接的な比較は困難である。単細胞性（ただし多細胞性ではない）真核生物の遺伝子年代グループでは、NOE期頃にタンパク質Zcの第二の上昇が見られる。タンパク質酸化に関するこれらの広範なゲノムシグネチャーは、エネルギー最小化が代謝機能にわたるタンパク質配列の進化を導くという熱力学的仮説と整合している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1996037",
+    "title": "CRISPR/Cas in food microbial biotechnology: from genome editing to precision microbiology.",
+    "abstract": "CRISPR/Cas technologies have opened new opportunities for the precise genetic engineering of microorganisms relevant to food biotechnology. Their programmability enables targeted genome modification, transcriptional regulation, sequence-specific antimicrobial activity, and nucleic acid detection, offering new strategies to improve fermentation processes, microbial safety, and the functional properties of food-associated strains. However, experimental evidence varies considerably across microorganisms and applications, and successful genome editing does not necessarily translate into improved technological performance. This review examines recent advances in CRISPR/Cas-based engineering of starter cultures, probiotic strains, and production microorganisms, alongside emerging strategies for bacteriophage resistance, pathogen and biofilm control, and food diagnostics. Particular emphasis is placed on distinguishing applications experimentally validated in food-related settings from proof-of-concept studies conducted in laboratory or biomedical contexts. The review also evaluates the major barriers to industrial implementation, including strain-specific editing efficiency, genetic stability, process robustness, and validation in food matrices. It also considers the distinct biosafety and regulatory implications of production microorganisms removed or inactivated during processing versus viable engineered cultures retained in final products. By integrating advances in molecular engineering with evidence of functional performance and practical implementation requirements, this review highlights both the opportunities and current limitations of CRISPR/Cas technologies in food microbial biotechnology.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1996037",
+    "date": "2026-10-30",
+    "authors": "Juszczuk-Kubiak E, Piłka N, Zielińska E, Roszko M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032083",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13760134",
+    "pmid": "43032083",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "microbial",
+        "microbiology",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 945,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1996037"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3696b075cefeb9411f842486ddd3dd105452b80cb39032561cef77b84d0dc19b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0927bf95a09ee77c88eabb0ca2cf1bc2513f0b890b85c74f11398302d746d91f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食品微生物バイオテクノロジーにおけるCRISPR/Cas：ゲノム編集から精密微生物学へ。",
+    "abstract_ja": "CRISPR/Cas技術は、食品バイオテクノロジーに関連する微生物の精密な遺伝子工学的改変に新たな可能性を切り拓いた。そのプログラム可能性により、標的を絞ったゲノム改変、転写調節、配列特異的な抗菌活性、および核酸検出が可能となり、発酵プロセス、微生物安全性、および食品関連菌株の機能的特性を向上させる新たな戦略が提供されている。しかし、実験的根拠は微生物や応用分野によって大きく異なり、ゲノム編集の成功が必ずしも技術的性能の向上につながるとは限らない。本総説では、スターター培養物、プロバイオティクス菌株、および生産微生物のCRISPR/Casベースの工学的改変における最近の進展に加え、バクテリオファージ耐性、病原体およびバイオフィルム制御、ならびに食品診断のための新たな戦略について検討する。特に、食品関連の環境で実験的に検証された応用例と、研究室または生物医学的な文脈で実施された概念実証研究とを区別することに重点を置く。また、菌株特異的な編集効率、遺伝的安定性、プロセスの堅牢性、および食品マトリックスにおける検証など、産業実装における主要な障壁についても評価する。さらに、処理過程で除去または不活化された生産微生物と、最終製品に保持された生存可能な工学的培養物とでは、バイオセーフティおよび規制上の影響が異なる点についても考察する。分子工学の進展を、機能的性能の実証および実用的実装要件と統合することで、本総説は、食品微生物バイオテクノロジーにおけるCRISPR/Cas技術の機会と現状の限界の双方を明らかにする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79083-7",
+    "title": "Antibiotic contamination stimulates microbial methylmercury synthesis in rice paddies.",
+    "abstract": "Antibiotic residues are now widespread in agricultural soils, yet their influence on microbe-mediated mercury (Hg) transformations and associated risks is poorly understood. Here, we demonstrate that fluoroquinolone (FQ) antibiotics enhance the production of neurotoxic methylmercury (MeHg) in paddy soils by selectively altering microbial metabolic activity. In 40 paddy soils from China's major rice-growing regions, FQ addition at 10 mg kg-1 increased MeHg content by 2.9%-19.7% after 21 days of incubation. Metabolic inhibition and microcosm experiments revealed that this increase stemmed primarily from stimulated microbial Hg methylation, rather than inhibited MeHg demethylation. Sulfate-reducing bacteria (SRB) dominated this process since inhibiting sulfate reduction decreased FQ-induced Hg methylation by 31%-75%. Integrated microbiome and functional prediction based on soil microbial communities and metagenomic analyses of enriched SRB consortia further identified hgcA-carrying SRB as the key methylators. FQ exposure selectively suppressed competing microbial groups while promoting metabolically active, antibiotic-tolerant SRB, particularly those using the reductive acetyl-CoA pathway, thereby elevating Hg methylation activity without significantly changing methylator abundance or community structure. Together, these findings reveal that widespread antibiotic contamination amplifies Hg risks in soils via tolerant microbial communities, potentially representing a hidden yet critical link between emerging contaminants, heavy metals, and food safety.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79083-7",
+    "date": "2026-10-27",
+    "authors": "Li H, Li X, Zhang X, Tang W, Liu J, Yu RQ, Rensing C, Luo Y, Wang X, Xia J, Yang YN, Hu Y, Zhao HR, Liu Y, Wu M, Li C, Xiao L, Zhong H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43086252",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13809237",
+    "pmid": "43086252",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 998,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-79083-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "db336024c838e73c9e0d1b10b211037e86effe00b5c9162ce389ee4a64002051",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b58ecf9b136dfdaebb6370b788f93f575986c5394d7eabeaf57ccfe8757a1db",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗生物質汚染は、水田における微生物のメチル水銀合成を促進する。",
+    "abstract_ja": "現在、農業土壌には抗生物質の残留物が広く分布しているが、微生物を介した水銀（Hg）変換およびそれに伴うリスクへの影響については十分に解明されていない。本研究では、フルオロキノロン（FQ）系抗生物質が微生物の代謝活性を選択的に変化させることで、水田土壌における神経毒性のあるメチル水銀（MeHg）の産生を亢進させることを示す。中国の主要な稲作地域の水田土壌40地点において、FQを10 mg kg-1添加したところ、21日間の培養後にMeHg含有量が2.9%～19.7%増加した。代謝阻害およびマイクロコスム実験により、この増加は主に微生物によるHgメチル化の促進に起因するものであり、MeHg脱メチル化の阻害によるものではないことが明らかになった。硫酸塩還元菌（SRB）がこのプロセスを支配しており、硫酸塩還元を阻害するとFQ誘導性のHgメチル化が31%～75%減少した。土壌微生物群集および濃縮されたSRBコンソーシアムのメタゲノム解析に基づく統合的なマイクロバイオームおよび機能予測により、hgcA保有SRBが主要なメチル化菌としてさらに同定された。FQ曝露は、競合する微生物群を選択的に抑制する一方で、代謝活性が高く抗生物質耐性を持つSRB、特に還元的アセチルCoA経路を利用するSRBを促進し、これによりメチル化菌の存在量や群集構造を有意に変化させることなく、Hgメチル化活性を高めた。以上の知見を総合すると、広範な抗生物質汚染が耐性微生物群集を介して土壌中のHgリスクを増幅させ、新興汚染物質、重金属、および食品安全の間の、潜在的ではあるが極めて重要な関連性を表している可能性が明らかとなった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1931489",
+    "title": "Whole-genome sequencing-based characterization of antimicrobial resistance determinants and phenotype-genotype concordance in uropathogenic <i>Escherichia coli</i> isolates from ICU patients in Saudi Arabia.",
+    "abstract": "Escherichia coli is a leading cause of urinary tract infections (UTIs) and an important reservoir of antimicrobial resistance (AMR). Whole-genome sequencing (WGS) enables comprehensive characterization of bacterial population structure and AMR determinants; however, limited data are available on the ability of WGS-derived resistance determinants to predict phenotypic AMR among urinary E. coli isolates. This study aimed to characterize the population structure and AMR determinants of E. coli isolates recovered from urine samples of intensive care unit (ICU) patients at a tertiary-care hospital in Riyadh, Saudi Arabia, and to evaluate phenotype-genotype concordance at the individual antimicrobial level. A total of 36 non-duplicate uropathogenic E. coli (UPEC) isolates recovered from urine samples of ICU patients between 2024 and 2025 underwent phenotypic antimicrobial susceptibility testing (AST) and WGS using the DNBSEQ-G400 platform. Phenotypic non-susceptibility was highest to ampicillin (100%), followed by cefuroxime and cefotaxime (94.4% each). All isolates were susceptible to imipenem, meropenem, and tigecycline, while one isolate was intermediate to amikacin. Extended-spectrum β-lactamase (ESBL) production was detected in 88.9% of isolates, and 94.4% exhibited a multidrug-resistant (MDR) phenotype. Genomic analysis identified 17 sequence types (STs), with ST131 and ST1193 being the most frequent lineages. blaCTX-M genes were detected in 80.6% of isolates, predominantly blaCTX-M-15, and resistance-associated chromosomal mutations in the quinolone resistance-determining regions (QRDRs) were identified in 83.3%. Based on resistance determinants representing three or more antimicrobial categories, 97.2% of isolates exhibited a genotypic MDR profile. Overall phenotype-genotype concordance across individual antimicrobial agents was 90.9%, with high concordance for cefuroxime and cefotaxime (97.2% each), followed by gentamicin and levofloxacin (94.4% each), and low concordance for cefepime and norfloxacin (72.2% each). These findings demonstrate a high burden of AMR among genetically diverse E. coli isolates from a tertiary-care hospital in Riyadh and show that the ability of WGS-derived resistance determinants to predict phenotypic antimicrobial non-susceptibility varies across individual antimicrobial agents.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1931489",
+    "date": "2026-10-30",
+    "authors": "Almebairik N, Bukhari D, Alhumaidan O, Idrees E, Asiri H, Alanazi F, Alkarni M, Alarjani K, Almaarik B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032520",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13760493",
+    "pmid": "43032520",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1346,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1931489"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be14b59da9aee879efe9629df0b8d784ca67b140372a020c344dc5e77fdc415d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b044ed9b29a6b36a79ca2029f74773a04ee79177865ba0eff33778656fe32457",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "サウジアラビアのICU患者由来の尿路病原性<i>Escherichia coli</i>分離株における、全ゲノムシーケンシングに基づく薬剤耐性決定因子の特性解析および表現型・遺伝子型の一致性",
+    "abstract_ja": "大腸菌は尿路感染症（UTI）の主要な原因であり、薬剤耐性（AMR）の重要な保有源である。全ゲノム解析（WGS）により、細菌集団構造およびAMR決定因子の包括的な特性解析が可能となるが、尿中大腸菌分離株における表現型AMRを予測するWGS由来耐性決定因子の能力に関するデータは限られている。本研究は、サウジアラビア・リヤドの三次医療機関の集中治療室（ICU）患者の尿検体から回収された大腸菌分離株の集団構造およびAMR決定因子を特性解析し、個々の抗菌薬レベルにおける表現型と遺伝子型の一致度を評価することを目的とした。2024年から2025年にかけてICU患者の尿検体から回収された非重複の尿路病原性大腸菌（UPEC）分離株計36株を対象に、表現型抗菌薬感受性試験（AST）およびDNBSEQ-G400プラットフォームを用いたWGSを実施した。表現型非感受性はアンピシリンに対して最も高く（100%）、次いでセフルオキシムおよびセフォタキシムであった（それぞれ94.4%）。すべての分離株がイミペネム、メロペネム、およびチゲサイクリンに感受性を示した一方、1株はアミカシンに対して中間的な感受性を示した。広域β-ラクタマーゼ（ESBL）の産生は分離株の88.9%で検出され、94.4%が多剤耐性（MDR）表現型を示した。ゲノム解析により17種類の配列型（ST）が同定され、ST131およびST1193が最も頻度の高い系統であった。blaCTX-M遺伝子は分離株の80.6%で検出され、主にblaCTX-M-15であった。また、キノロン系耐性決定領域（QRDRs）における耐性関連染色体変異が83.3%で同定された。3つ以上の抗菌薬カテゴリーを代表する耐性決定因子に基づき、分離株の97.2%が遺伝子型MDRプロファイルを示した。個々の抗菌薬間における全体的な表現型と遺伝子型の一致度は90.9%であり、セフルオキシムおよびセフォタキシムで高い一致度（それぞれ97.2%）を示し、次いでゲンタマイシンおよびレボフロキサシン（それぞれ94.4%）となり、セフェピムおよびノルフロキサシン（それぞれ72.2%）では一致度が低かった。これらの知見は、リヤドの三次医療機関由来の遺伝的に多様な大腸菌分離株においてAMRの負荷が高いことを示しており、WGS由来耐性決定因子による表現型抗菌薬非感受性の予測能力が個々の抗菌薬によって異なることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78781-6",
+    "title": "A receptor switch between discoidin domain receptors underlies orthobunyavirus entry and host range.",
+    "abstract": "Orthobunyaviruses, an important group of arboviruses with broad vector and host ranges, pose a persistent global public health threat, yet their cellular entry and cross-species transmission remain poorly understood. Ebinur Lake virus (EBIV), a recently identified orthobunyavirus detected in multiple countries and hosts, demonstrates potential zoonotic and spillover relevance. Using a genome-wide CRISPR screen, we identify discoidin domain receptor 2 (DDR2) as an entry receptor for EBIV. Knockout and ectopic expression confirm that DDR2 promotes EBIV infectivity by facilitating viral binding and internalization. The discoidin (DS) domain of DDR2 directly interacts with EBIV particles at the Gc stalk region. A soluble DS decoy or anti-DDR2 DS antibody potently inhibits EBIV infection in cell lines and primary neural cells. The DS decoy or Ddr2 knockout protects mice from lethal EBIV challenge, significantly reducing viral loads. DDR2 homologs from diverse mammals and birds bind EBIV Gc and support infection, underscoring a broad host range. Notably, we demonstrate a receptor switch among phylogenetically related orthobunyaviruses: human-infecting Germiston virus (GERV) also utilizes DDR2, while Bozo virus (BOZOV) employs DDR1. These findings establish discoidin domain receptors as functional entry receptors for orthobunyaviruses, revealing a mechanism for broad host tropism and providing insights for antiviral strategies.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78781-6",
+    "date": "2026-10-23",
+    "authors": "Zhang Y, Wang F, Gao Z, Yang L, Zhou J, Wang X, Zhao Y, Huang D, Tian S, Guo H, Feng F, Zhan R, Hu Y, He Z, Cao S, Yuan Z, Xia H, Zhang R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058097",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13785576",
+    "pmid": "43058097",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1042,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78781-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "459810ba9bd3371e2acb4022b0b4e18a827b31616bd40ea6554f8020ec3eeadd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6725d81d2574a73ce253fe37a0a7029f24133af77082e63f2b892baffccc4f12",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:44:11.680452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ディスコイジンドメイン受容体間の受容体スイッチが、オルソブニャウイルスの侵入と宿主範囲を規定している。",
+    "abstract_ja": "広範な媒介生物および宿主範囲を有する重要なアルボウイルス群であるオルソブニヤウイルスは、世界的に持続的な公衆衛生上の脅威となっているが、その細胞内侵入および種間伝播については依然として十分に解明されていない。複数の国および宿主で検出され、近年同定されたオルソブニヤウイルスであるエビヌール湖ウイルス（EBIV）は、人獣共通感染およびスピルオーバーにおける潜在的な関連性を示している。ゲノムワイドCRISPRスクリーニングを用いて、我々はディスコイジンドメイン受容体2（DDR2）をEBIVの侵入受容体として同定した。ノックアウトおよび異所性発現により、DDR2がウイルスの結合と内部移行を促進することでEBIVの感染性を高めることが確認された。DDR2のディスコイジン（DS）ドメインは、Gcストーク領域においてEBIV粒子と直接相互作用する。可溶性DSデコイまたは抗DDR2 DS抗体は、細胞株および初代神経細胞においてEBIV感染を強力に抑制する。DSデコイまたはDdr2ノックアウトは、マウスを致死的なEBIVチャレンジから保護し、ウイルス量を有意に減少させる。多様な哺乳類および鳥類由来のDDR2ホモログはEBIV Gcに結合して感染を支持しており、広範な宿主範囲が浮き彫りとなった。特筆すべきは、系統的に近縁なオルソブニヤウイルス間で受容体の切り替えが見られることである。ヒトに感染するゲルミストンウイルス（GERV）もDDR2を利用する一方、ボゾウイルス（BOZOV）はDDR1を利用する。これらの知見は、ディスコイジンドメイン受容体がオルソブニヤウイルスの機能的な侵入受容体であることを立証し、広範な宿主指向性のメカニズムを明らかにするとともに、抗ウイルス戦略への知見を提供するものである。"
   }
 ]
