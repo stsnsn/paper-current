@@ -350748,5 +350748,339 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "プラスチックフィルムマルチングと微生物接種剤は、生物学的温室太陽消毒における土壌微生物群集の形成を共同で制御する。",
     "abstract_ja": "プラスチックフィルムマルチングと微生物接種剤は広く用いられている農学的手法であるが、土壌微生物群集に対する相互作用的な影響は依然として不明である。完全要因間圃場試験（マルチングレベル2段階 × 接種剤処理5種：トリコデルマ、バチルス、酵母、複合バイオエージェント、および対照；n = 3）を実施し、アンプリコンシーケンシングにより細菌（16S rRNA）および真菌（ITS）群集の特性解析を行った。細菌群集と真菌群集は、マルチングに対して相反する反応を示した。マルチングは、接種剤を問わず細菌のChao1リッチネス（-23.39%, p = 0.0029）およびシャノン多様性（-8.50%, p = 0.011）を一様に低下させた一方、真菌のPD（+46.48%, p = 0.0008）およびシャノン多様性（+44.13%, p p p = 0.0070）を上昇させた。その際、バチルスマルチングが最高値（279.67 ASVs）、酵母マルチングが最低値（111.67 ASVs）を示した。細菌のPDおよび真菌の多様性指標において、有意なマルチング×接種剤間の相互作用が認められた（p ≤ 0.033）。マルチングは細菌においてActinobacteriotaを減少させGemmatimonadotaを増加させ、真菌においてはAscomycotaを増加させMortierellomycotaを減少させた。細菌のβ多様性は、マルチング（R 2 = 7.6-24.5%）および接種剤の種類（R 2 = 15.5-29.6%）によって構造化されており、分散の不均一性は認められなかった（p ≥ 0.10）。真菌のβ多様性は両要因による有意な影響を示したが、マルチングにより群内分散が増加し（p = 0.0001）、プラスチックフィルム下での空間的不均一性の高まりが示された。プラスチックマルチングは土壌細菌と真菌に異なる選択圧を及ぼし、接種剤の影響はマルチングの状態に依存する。このことは、マルチング土壌の消毒システムにおける統合的な微生物管理戦略の必要性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "historical article",
+      "journal article"
+    ],
+    "id": "10.1016/j.cub.2026.10.021",
+    "title": "Simonetta Gribaldo.",
+    "abstract": "Simonetta Gribaldo did her undergraduate studies in Sicily, Italy and obtained her PhD in Rome in 2001. She then moved to Paris, France for her postdoctoral research. In 2005, she obtained a permanent position at Institut Pasteur, where she established her group at the Department of Microbiology. She is currently Full Professor and Head of the unit 'Evolutionary Biology of the Microbial Cell'. Her main research interests involve investigating key evolutionary transitions across the whole Tree of Life by merging in silico analyses with wet lab experimental approaches using newly developed models. Her recent work addresses key open questions concerning the evolution of bacterial and archaeal cell envelopes.",
+    "journal": "Current Biology",
+    "doi": "10.1016/j.cub.2026.10.021",
+    "date": "2026-11-01",
+    "authors": "Gribaldo S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43038964",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43038964",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 909,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1016/j.cub.2026.10.021"
+    ],
+    "translation": {
+      "title": {
+        "hash": "988a82fd0b4ea3f291341c5163322d68813199c0b77b59a8cc5c7739148439d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d65df61c6f08e7fa4623ae7a8185090afd54c3a7badd27a8deb7eb6a06af151",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シモネッタ・グリバルド。",
+    "abstract_ja": "シモネッタ・グリバルドは、イタリアのシチリア島で学部課程を修め、2001年にローマで博士号を取得した。その後、博士研究員としてフランスのパリへ赴いた。2005年にはパストゥール研究所に常勤職として着任し、微生物学部門で自身の研究グループを設立した。現在は正教授であり、「微生物細胞の進化生物学」ユニットの責任者を務めている。主な研究関心は、新たに開発されたモデルを用いたin silico解析とウェットラボでの実験手法を融合させ、生命の樹全体にわたる主要な進化的遷移を解明することにある。近年の研究では、細菌および古細菌の細胞包膜の進化に関する重要な未解決課題に取り組んでいる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1991560",
+    "title": "<i>Clavispora apidarum</i> f.a., sp. nov., a novel yeast species from the gut of a stingless bee (Hymenoptera - <i>Apidae</i>) producing a biosurfactant with antimicrobial activity.",
+    "abstract": "IntroductionInsect-associated yeasts represent a potential source of novel species and bioactive compounds. This study investigated the taxonomy and biosurfactant-producing potential of a yeast strain isolated from the gut of stingless bee.MethodsTwenty-seven yeast strains were isolated from insects that were collected from the garden of CSIR-Institute of Microbial Technology, Chandigarh, India. Identification and phylogenetic analyses were performed using D1/D2 domain sequences of the large subunit ribosomal RNA gene. Biosurfactant production was evaluated by surface tension measurement, FTIR, and LC-MS, while antimicrobial activity was assessed against selected bacteria.ResultsTwenty-six isolates belonged to previously described yeast species, whereas strain IIG-5WT represented a putative novel species related to the genus Clavispora. It exhibited 15.7-18.11% sequence divergence from the closely related described species. The closest undescribed relative, Candida sp. MD122, differed by 1.4%. Strain IIG-5WT produced a surface-active biosurfactant. LC-MS analysis revealed a peak at m/z 688, tentatively assigned to diacetylated acidic sophorolipid Ac2LS C18:1. The sophorolipid fraction demonstrated promising antimicrobial activity against selected Gram-positive and Gram-negative bacteria.ConclusionStrain IIG-5WT is proposed as Clavispora apidarum f.a., sp. nov. The holotype is CBS 16296T, with MTCC 12980T and KCTC 37022T as isotypes (MycoBank MB834100).",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1991560",
+    "date": "2026-11-04",
+    "authors": "Kumari A, Mihooliya KN, Prasad GS, Pinnaka AK.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054298",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778044",
+    "pmid": "43054298",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "bacteria",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1195,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1991560"
+    ],
+    "translation": {
+      "title": {
+        "hash": "61d447a1b8c9649807d776bafc3d959ce7ba491677b140697bacf144562d68c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "310ed02a0096eb0909add6fc8401366e2f16f5472f2484431b06b09173230c65",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Clavispora apidarum</i> f.a., sp. nov.：抗菌活性を有する生体界面活性剤を産生する、ハリナシバチ（膜翅目 - <i>Apidae</i>）の腸管由来の新規酵母種。",
+    "abstract_ja": "はじめに昆虫関連酵母は、新規種および生物活性化合物の潜在的な供給源となり得る。本研究では、ハリナシバチの腸管から単離した酵母株の分類学的特性およびバイオ界面活性剤産生能について検討した。方法インド・チャンディーガルのCSIR微生物技術研究所の庭園で採集した昆虫から、27株の酵母株を単離した。同定および系統解析は、大サブユニットリボソームRNA遺伝子のD1/D2ドメイン配列を用いて行った。バイオ界面活性剤産生能は表面張力測定、FTIR、およびLC-MSにより評価し、抗菌活性は選定した細菌を用いて評価した。結果26株の分離株は既報の酵母種に属していたが、株IIG-5WTはClavispora属に関連する推定新規種であった。本株は、近縁の既報種との間で15.7～18.11%の配列分岐を示した。最も近縁な未記載の近縁種であるCandida sp. MD122とは1.4%の差異が認められた。株IIG-5WTは表面活性バイオ界面活性剤を産生した。LC-MS解析によりm/z 688にピークが認められ、これは暫定的にジアセチル化酸性ソフォロリピドAc2LS C18:1に帰属された。このソフォロリピド画分は、選定したグラム陽性菌およびグラム陰性菌に対して有望な抗菌活性を示した。結論株IIG-5WTは、Clavispora apidarum f.a., sp. nov. として提案される。ホロタイプはCBS 16296Tであり、アイソタイプとしてMTCC 12980TおよびKCTC 37022Tが認められる（MycoBank MB834100）。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1099/ijsem.0.007348",
+    "title": "Taxonomic and genomic characterization of 18 novel <i>Deinococcus</i> species isolated from Antarctica.",
+    "abstract": "Deinococcus is a genus of bacteria widely known for their resistance to multiple stresses, including ionizing radiation, desiccation and oxidative stress. These extremophiles have been isolated from various environments, including hydrothermal vents, deserts, alpine and polar soils, radioactive sites, car air-conditioning systems and aquatic ecosystems. This study aimed to explore genomic properties of novel Deinococcus species isolated from Antarctica for their putative roles in the carbon and nitrogen cycles, environmental stress resistance and bioremediation. We discovered 18 novel species, which were shown to resist UV radiation and possess multiple genes involved in DNA repair systems for UV-induced damages. Their genomes also contain genes involved in the resistance against other environmental stresses, including extreme cold, heat shock, desiccation, oxidative stress, nutrient depletion, anaerobiosis, halogenated compounds and heavy metals. All studied strains possess the genes for anaplerotic carbon fixation and carbonic anhydrase for the uptake of CO2, enabling them to replenish tricarboxylic acid intermediates. In addition, most possess genes for light-harvesting xanthorhodopsin, enabling them to generate proton motive force from solar energy. Some functional roles, for example, dissimilatory nitrate reduction to ammonium and methanol oxidation, were found to be strain- or species-specific. Over 50% of genes were annotated as hypothetical proteins, indicating the possibility of novel genes in the genomes of these bacteria that contribute to various metabolic pathways essential for their survival in Antarctica. Metatranscriptomics is recommended for future studies to validate expressed metabolic properties of these Antarctic Deinococcus species.",
+    "journal": "International Journal of Systematic and Evolutionary Microbiology",
+    "doi": "10.1099/ijsem.0.007348",
+    "date": "2026-11-01",
+    "authors": "Too CC, Naranjo HD, van der Loos LM, Cnockaert M, Lebbe L, Willems A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43102498",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43102498",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metatranscriptom",
+        "metatranscriptomics"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 891,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/ijsem.0.007348"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c3708fe15b69dcf98a77155de912a5c696f6a666b6e66df32285d24f666ab1b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c550ca643177c4456ac8e899f36cee9a4fd188176f0181f68c4b9840fe5e5f80",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "南極から分離された18種の新規<i>Deinococcus</i>属菌の分類学的およびゲノム学的特性解析",
+    "abstract_ja": "デイノコッカス属は、電離放射線、乾燥、および酸化ストレスを含む多様なストレスに対する耐性で広く知られる細菌属である。これらの極限環境生物は、熱水噴出孔、砂漠、高山および極地の土壌、放射性汚染地、自動車のエアコンシステム、水圏生態系など、さまざまな環境から単離されてきた。本研究では、南極から単離された新規デイノコッカス属種のゲノム特性を、炭素・窒素循環、環境ストレス耐性、およびバイオレメディエーションにおける想定される役割の観点から調査することを目的とした。その結果、18種の新規種を発見し、これらの種が紫外線耐性を示し、紫外線誘発性損傷に対するDNA修復系に関わる複数の遺伝子を保有していることを明らかにした。また、それらのゲノムには、極寒、熱ショック、乾燥、酸化ストレス、栄養枯渇、嫌気状態、ハロゲン化化合物、および重金属を含む、他の環境ストレスに対する耐性に関わる遺伝子も含まれている。調査したすべての菌株は、アナプレロティック炭素固定のための遺伝子と、CO2取り込みのための炭酸脱水酵素を保有しており、これによりトリカルボン酸中間体の補充が可能となっている。さらに、ほとんどの菌株が光捕集型キサントロドプシンの遺伝子を保有しており、太陽エネルギーからプロトン駆動力を発生させることができる。一部の機能的役割（例えば、異化的な硝酸還元によるアンモニウム化やメタノール酸化）は、菌株または種特異的であることが判明した。遺伝子の50%以上が仮説上のタンパク質としてアノテーションされており、これは、南極での生存に不可欠なさまざまな代謝経路に寄与する新規遺伝子が、これらの細菌のゲノムに存在する可能性を示唆している。これらの南極産デイノコッカス属種の発現代謝特性を検証するため、今後の研究においてメタトランスクリプトミクスの活用が推奨される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001892",
+    "title": "Detection of <i>Salmonella</i> Typhi, associated microbial communities and AMR genes within wastewater in Harare, Zimbabwe.",
+    "abstract": "Water, sanitation and hygiene (WASH) infrastructure is critical to the control of transmission of bacterial pathogens, such as Salmonella enterica serotype Typhi (S. Typhi). Wastewater harbours a complex microbial community of bacteria that encode antimicrobial resistance genes (ARGs) capable of transfer to bacterial pathogens and protists which have the potential to provide an intracellular niche contributing to pathogen transmission. Here, we report the microbial communities and resistome within wastewater treatment plants in Harare, Zimbabwe, where typhoid fever is endemic. The detection of S. Typhi using metagenome sequence and quantitative PCR (qPCR) was investigated. A total of 3,239 miTag groups of bacteria from 58 classified phyla were detected, with Pseudomonadota as the dominant taxon. Salmonella detection in metagenome sequence lacked sensitivity and specificity. Instead, qPCR using primers that can discriminate between Salmonella serotypes detects these pathogens at high prevalence in wastewater. The protist community was diverse, comprising 576 taxa, including phyla, such as Bigyra and Fornicata. We detected a difference in protist community diversity in influent or effluent samples. A significant reduction in metagenome sequences that mapped to ARGs was observed in effluent compared to influent samples, including a 1,000-fold decrease in ARGs conferring resistance to quinolone antibiotics, a class important as a first-line treatment for typhoid fever. Our data highlight the importance of WASH infrastructure to decrease the opportunity for interaction between protists and bacterial pathogens, the transfer of ARGs and transmission to the public.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001892",
+    "date": "2026-11-01",
+    "authors": "Matthews M, Thilliez G, Muchesa P, Thomson NM, Jena F, Macharaga J, Savva GM, Baker DJ, Ansorge R, Özkurt E, Low R, Hall N, Hildebrand F, Manyembere G, Juru A, Mashe T, Kingsley RA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43097003",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13811599",
+    "pmid": "43097003",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "microbial",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 895,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001892"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b1adedaec34bd885e51c0a81a7c415b2e081292ab1ae541d1380a9d7780c880c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7ecabf56dad7c52b8583095b472666c4f7312c9a5959e16f5746f7b3ed25c2e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:35:45.807588+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジンバブエ・ハラレの下水における<i>Salmonella</i> Typhi、関連微生物群集およびAMR遺伝子の検出",
+    "abstract_ja": "水・衛生・公衆衛生（WASH）インフラは、サルモネラ・エンテリカ血清型Typhii（S. Typhi）などの細菌性病原体の伝播制御において極めて重要である。下水中には、細菌性病原体や原生生物へと伝播し得る薬剤耐性遺伝子（ARG）を保有する複雑な細菌微生物群集が存在しており、これらの原生生物は病原体の伝播に寄与する細胞内ニッチを提供する可能性がある。本研究では、腸チフスが風土病となっているジンバブエのハラレにある下水処理場における微生物群集およびレジストームについて報告する。メタゲノムシーケンシングおよび定量PCR（qPCR）を用いたS. Typhiの検出を検討した。分類された58門の細菌から計3,239個のmiTag群が検出され、Pseudomonadotaが優占分類群であった。メタゲノムシーケンシングによるサルモネラの検出は、感度および特異性に欠けていた。一方、サルモネラ血清型を判別可能なプライマーを用いたqPCRにより、下水中でこれらの病原体が高い頻度で検出された。原生生物群集は多様であり、BigyraやFornicataなどの門を含む576分類群で構成されていた。流入水試料と放流水試料の間で、原生生物群集の多様性に差異が認められた。流入水試料と比較して放流水試料では、ARGにマッピングされるメタゲノム配列の有意な減少が認められ、その中には、腸チフスの第一選択治療として重要なクラスであるキノロン系抗菌薬への耐性を付与するARGの1,000倍の減少が含まれていた。本データは、原生生物と細菌性病原体との相互作用、ARGの伝播、および公衆への伝播の機会を低減する上で、WASHインフラが重要であることを浮き彫りにしている。"
   }
 ]
