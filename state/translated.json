@@ -352888,5 +352888,324 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ショットガンメタゲノミクスによるヒト臨床検体中の真核微生物の検出：リードベースの閾値と性能決定要因",
     "abstract_ja": "ヒト臨床ショットガンメタゲノミクス（SMg）において、真核微生物（真菌および寄生虫）のバイオインフォマティクス的な検出閾値は依然として大部分が未定義であり、標準化された実装を制限する要因となっている。本研究では、187例の患者から得られた198検体の臨床サンプルを対象に、SMgと標準治療（SoC）を後方視的に比較し、5つの主要なサンプルタイプにおける真菌および寄生虫の100万リードあたり（RPM）に基づく検出閾値を導出した。全核酸配列を決定し（ライブラリあたり1,000万リード以上）、MetaMIC® v2.2.1パイプラインを用いて処理した。リード数はRPMとして正規化した。SoCでは198検体中152検体（76.8%）で微生物が同定され、44の真核生物属、57種に及んだ。SoC陰性であった46検体はすべてSMgにおいても陰性であった。属レベルの全体的なF1スコアは0.84であり、性能はサンプルタイプによって異なり、血液および生体液で最も高い一致度（F1=0.98および0.97、それぞれ）が得られた。微生物負荷がSMgの感度の主決定要因であり、定量化サイクル（Cq）値（n=57）はRPMと逆相関し（スピアマンのρ=-0.66, P<0.001）、Cq<28.6では偽陰性は認められなかった。受信者動作特性から導出された最適閾値は、0.06 RPM（糞便、曲線下面積［AUC］0.91）から0.57 RPM（組織生検、AUC 0.90）の範囲であった。グローバル閾値を0.06 RPMとした場合、AUCは0.93（95%信頼区間：0.90-0.95；感度87.8%、特異度90.7%）となった。これらの結果は、臨床メタゲノミクスにおける真核微生物検出のための定量的なRPMベースのフレームワークを確立するものであり、今後のマルチプラットフォーム・ベンチマーク研究の基盤となるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001883",
+    "title": "Culture-independent identification and serotyping of <i>Streptococcus pneumoniae</i> by targeted metagenomics in pleural fluid samples.",
+    "abstract": "Streptococcus pneumoniae is the leading cause of empyema and pneumonia in children and monitoring of effectiveness of polyvalent pneumococcal vaccines has been essential for controlling invasive pneumococcal disease (IPD) in children and elderly adults. Conventional serotyping of pneumococci has relied on Quellung reaction following laboratory culture; however, more recently whole-genome sequencing (WGS) has been implemented in many reference laboratories to enhance traditional typing. Pleural fluid samples from cases with empyema are often culture negative, limiting the utility of WGS and requiring PCR or 16S rRNA sequencing to detect S. pneumoniae. These molecular methods have limited sensitivity and capacity to characterize pneumococcus in clinical samples, especially in specimens with a low pathogen abundance. This study applied capture-based enrichment [(targeted next-generation sequencing (tNGS)] to identify and characterize S. pneumoniae directly from pleural fluid samples. A total of 50 pleural fluid samples were subjected to tNGS with a custom probe panel, including 39 known positive fluids collected from IPD cases between 2018 and 2025 in New South Wales, Australia. tNGS results were benchmarked against molecular-based serotyping. Our tNGS achieved 100% sensitivity and specificity in detecting S. pneumoniae. Serotyping results were concordant with PCR, and 95% (37/39) of S. pneumoniae PCR-positive pleural fluid cases could be serotyped using tNGS. Standard molecular methods, however, could only determine serotype in 56% (22/39) of samples. This tNGS enabled 39% improvement in ability to directly identify and serotype IPD-associated serotypes of S. pneumoniae in difficult-to-culture pleural fluids, which can significantly enhance laboratory surveillance of IPD as well as our understanding of vaccine effectiveness.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001883",
+    "date": "2026-11-01",
+    "authors": "Smith SAM, Rockett RJ, Oftadeh S, Tam KK, Payne M, Golubchik T, Sintchenko V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43043665",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777248",
+    "pmid": "43043665",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1446,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001883"
+    ],
+    "translation": {
+      "title": {
+        "hash": "54475cd98068b69c24ee101b64e790ca6a3702e34a675ccd08b3b5db85cd5ebd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7cfdf77cd8acfaed1ac32c7931af6a2b5ddb350a5d5c1092a5958032194e05b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胸水検体における標的メタゲノミクスを用いた<i>Streptococcus pneumoniae</i>の培養非依存的な同定および血清型判定",
+    "abstract_ja": "肺炎球菌（Streptococcus pneumoniae）は、小児における膿胸および肺炎の主要な原因であり、多価肺炎球菌ワクチンの有効性モニタリングは、小児および高齢者における侵襲性肺炎球菌感染症（IPD）の制御に不可欠であった。従来の肺炎球菌血清型判定は、研究室での培養後のクェルング反応に依存していたが、近年では、従来の型判定を補完するため、多くの参照検査施設で全ゲノムシーケンシング（WGS）が導入されている。膿胸症例の胸水検体は培養陰性となることが多く、WGSの有用性が制限されるため、S. pneumoniaeの検出にはPCRまたは16S rRNAシーケンシングが必要となる。これらの分子生物学的手法は、臨床検体、特に病原体量の少ない検体において、肺炎球菌を特性評価する感度と能力が限られている。本研究では、捕捉ベースの濃縮法［（標的次世代シーケンシング（tNGS）］を適用し、胸水検体から直接S. pneumoniaeを同定・特性評価した。計50検体の胸水に対し、カスタムプローブパネルを用いたtNGSを実施した。これにはオーストラリアのニューサウスウェールズ州において2018年から2025年の間にIPD症例から採取された、既知の陽性検体39検体が含まれていた。tNGSの結果を分子生物学的血清型判定と照合した。我々のtNGSは、S. pneumoniaeの検出において100%の感度および特異度を達成した。血清型判定の結果はPCRと一致し、S. pneumoniaeのPCR陽性胸水検体の95%（37/39）においてtNGSによる血清型判定が可能であった。一方、標準的な分子生物学的手法で血清型を判定できたのは、検体の56%（22/39）にとどまった。本tNGSにより、培養が困難な胸水におけるIPD関連のS. pneumoniae血清型を直接同定・判定する能力が39%向上し、IPDの検査サーベイランスおよびワクチン有効性の理解を大幅に強化することが可能となった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001901",
+    "title": "Large deletion variants in a <i>Plasmodium falciparum</i> ookinete protein gene and associations with different endemic populations and mosquito vectors.",
+    "abstract": "The Plasmodium falciparum PIMMS43 gene encodes an ookinete protein that is important for mosquito infection. Here, large indel variants within the coding sequence are identified and their frequencies in natural infections of humans and mosquitoes are investigated. Comparing long-read genome sequences in a small panel of P. falciparum strains and related species revealed a 150 bp deletion in the central part of the gene in several strains, including the standard 3D7 reference genome. Mapping of short-read genome sequence data from 524 P. falciparum infections from 9 different countries to full-length PIMMS43 showed that the 150 bp deletion and an alternative 90 bp deletion were common structural variants. Across African populations, the 150 bp deletion had a mean allele frequency of 32% and the 90 bp deletion had a mean frequency of 12%, with significant geographical variation. Targeted genotyping of 30 oocysts from naturally infected mosquitoes in Tanzania using nested PCR showed overall deletion-variant frequencies similar to those observed in human infections in the same country. Although sample size was limited, differences in the variant frequencies in oocysts from Anopheles gambiae and Anopheles funestus suggest potential vector-specific selection. The findings highlight the importance of surveying structural genomic variation and its potential role in parasite adaptation.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001901",
+    "date": "2026-11-01",
+    "authors": "Palmer S, Fogang B, Stewart LB, Chasseaud K, Kristan M, Anthony TG, Claessens A, Conway DJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084354",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805672",
+    "pmid": "43084354",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1449,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001901"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38e66cd8c352eb7a8360db0166b8e31c8b3753726a891f95df6896467c08c880",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dfd98c64bb1189ef08e6301642b10256d0266cc09875ae8785f25e1db216faea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Plasmodium falciparum</i>のオーキネートタンパク質遺伝子における大規模な欠失変異と、異なる流行集団および蚊媒介蚊との関連性。",
+    "abstract_ja": "Plasmodium falciparumのPIMMS43遺伝子は、蚊の感染に重要なオーキネートタンパク質をコードしている。本研究では、コーディング配列内の大規模なインデル変異を同定し、ヒトおよび蚊の自然感染におけるそれらの頻度を調査した。P. falciparumの少数の系統および近縁種におけるロングリードゲノム配列を比較した結果、標準的な3D7リファレンスゲノムを含む複数の系統において、遺伝子中央部に150 bpの欠失が認められた。9カ国から得られた524例のP. falciparum感染におけるショートリードゲノム配列データをフルレングスPIMMS43にマッピングしたところ、150 bpの欠失と別の90 bpの欠失が共通の構造変異であることが示された。アフリカの集団間では、150 bpの欠失の平均アレル頻度は32%、90 bpの欠失の平均頻度は12%であり、有意な地理的変異が認められた。タンザニアの自然感染蚊由来のオーシスト30個を対象に、ネストPCRを用いた標的ジェノタイピングを行ったところ、全体的な欠失変異の頻度は、同国のヒト感染で観察されたものと同様であった。サンプルサイズは限られていたが、Anopheles gambiaeおよびAnopheles funestus由来のオーシストにおける変異頻度の差異は、媒介生物特異的な選択の可能性を示唆している。本知見は、構造的ゲノム変異の調査の重要性と、寄生虫の適応におけるその潜在的な役割を浮き彫りにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001870",
+    "title": "First outbreak of lumpy skin disease in Catalonia, Spain, 2025-2026.",
+    "abstract": "Lumpy skin disease (LSD) is an emerging cattle disease (classified as Category A) caused by lumpy skin disease virus (LSDV), with major impacts on the industry. Although historically confined to Africa, LSD has spread to the Middle East, Asia and Europe. Here, we report two LSDV genomes from the first outbreak detected in Catalonia, Spain, in October 2025. The genomes were assembled from high-throughput sequencing data generated from two homogenized skin nodules. Comparative phylogenetic analyses were performed using all available complete LSDV genomes and rpo30 gene sequences. These analyses placed the LSDV isolates detected in Spain within clade 1.2, subclade 1.2.3, closely related to the isolates recently reported in Sardinia, Italy. Our findings also support a connection between recent south-western Europe and central African strains, possibly through northern Africa, and highlight the need for more complete genomes to clarify the origins of and connections among recent LSDV outbreaks.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001870",
+    "date": "2026-11-01",
+    "authors": "Obregon-Gutierrez P, Correa-Fiz F, Fonseca-Rodríguez O, Cortey M, Cobos À, Riera C, Soler M, Ribas N, Domenes F, Pailler-García L, Domingo M, Majó N, Vidal E, Lorca-Oró C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43049526",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13781203",
+    "pmid": "43049526",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1450,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001870"
+    ],
+    "translation": {
+      "title": {
+        "hash": "700342f685751d349871a5ea2038b626ad09ec9ff462e7daae51329b463cc658",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "733a57880154b60698dea619f4f766487b88b995272fee8b6e3224e964cf5f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スペイン・カタルーニャ州における結節性皮膚疾患の初の集団発生、2025-2026年。",
+    "abstract_ja": "結節性皮膚病（LSD）は、結節性皮膚病ウイルス（LSDV）によって引き起こされる新興の牛疾病（カテゴリーAに分類）であり、産業に重大な影響を及ぼしている。歴史的にはアフリカに限定されていたが、LSDは中東、アジア、およびヨーロッパへと拡大している。本報では、2025年10月にスペインのカタルーニャ州で検出された初のアウトブレイク由来の2つのLSDVゲノムについて報告する。これらのゲノムは、均質化された2つの皮膚結節から得られたハイスループットシーケンシングデータを用いてアセンブルされた。利用可能なすべての完全なLSDVゲノムおよびrpo30遺伝子配列を用いて、比較系統解析を行った。これらの解析により、スペインで検出されたLSDV分離株は、イタリアのサルデーニャ島で最近報告された分離株と近縁なクレード1.2、サブクレード1.2.3に分類された。また、本知見は、最近の南西ヨーロッパ株と中部アフリカ株との間に、おそらく北アフリカを経由して存在する関連性を支持するものであり、近年のLSDVアウトブレイクの起源および相互関係を解明するために、より完全なゲノムが必要であることを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001866",
+    "title": "Hospital soil as a potential reservoir of toxigenic <i>Clostridioides difficile</i>: genomic comparison with clinical isolates from a Chinese hospital.",
+    "abstract": "Background. Clostridioides difficile is a major cause of hospital-acquired infections, leading to antibiotic-associated diarrhoea and pseudomembranous colitis. Its prevalence has been well-documented in both hospitalized patients and healthcare environments. This study adopted a One Health framework to characterize toxigenic and resistant C. difficile from hospital soil and evaluate their genetic relatedness to clinical strains.Methods. From March to October 2023, we conducted a prospective cohort study to characterize ‌antimicrobial susceptibility profiles‌ and ‌genomic epidemiology‌ of C. difficile recovered from hospital soil. Phylogenetic analysis was used to compare these strains with clinical C. difficile isolates of intestinal origin obtained from hospitalized patients between June 2022 and June 2024.Results. A total of 13 non-duplicate (1 single colony picked and sequenced per culture-positive soil sample) C. difficile isolates were obtained from 667 soil specimens, of which 92.3% (12/13) were toxigenic. All these isolates were susceptible to metronidazole, vancomycin and fidaxomicin, while with high resistance to erythromycin (100.0%, 13/13), clindamycin (92.3%, 12/13) and tetracycline (61.5%, 8/13). Six sequence types (STs) were identified, with ST35 being the most prevalent (four strains), followed by ST54 (three strains) and ST42 (two strains). Core-genome SNP analysis revealed the close genetic relatedness between seven clinical ST42 isolates and one soil isolate T29A from hospital soil. Two additional strain pairs (T68/s24041117 and T90/s24032211) exhibited SNP differences less than 10 but greater than 2. Soil- and patient-derived strains within the same clonal group carried identical resistance genes (e.g. ermB and tetM) and shared similar resistance phenotypes and transposon profiles.Conclusion. Comparative genomic analysis demonstrated close genetic relatedness between hospital soil and clinical C. difficile isolates. This similarity only indicates a shared strain origin and is consistent with hospital soil being a latent pathogen reservoir, yet it cannot confirm directional transmission due to incomplete epidemiological and longitudinal sampling data. Our findings expand knowledge of hospital outdoor environmental reservoirs of C. difficile and warrant further longitudinal epidemiological studies to clarify definite transmission routes.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001866",
+    "date": "2026-11-01",
+    "authors": "Jiang Y, Zheng L, Lv T, Duan S, Zhang Y, Ye G, Chen Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43102500",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13814328",
+    "pmid": "43102500",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1452,
+    "collected_at": "2026-11-29T10:20:46.762914+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001866"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4514367249d2fa4937379f2fc8ceb4080a2ee6e0bdece3ec92063d62aba6fd16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf5cd5243a266f9dc6b931d77132200b6be1ec0a0581c4972e6678c27ab44bb6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T10:57:53.414342+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "毒素産生性<i>Clostridioides difficile</i>の潜在的リザーバーとしての院内土壌：中国の病院由来の臨床分離株とのゲノム比較",
+    "abstract_ja": "背景。Clostridioides difficileは院内感染の主要な原因であり、抗菌薬関連下痢症や偽膜性大腸炎を引き起こす。その有病率は、入院患者および医療環境の双方において十分に報告されている。本研究では、One Healthフレームワークを採用し、院内土壌由来の毒素産生性および耐性を有するC. difficileの特性解析を行い、臨床株との遺伝的関連性を評価した。方法。2023年3月から10月にかけて、院内土壌から回収されたC. difficileの薬剤感受性プロファイルおよびゲノム疫学を特性解析するため、前向きコホート研究を実施した。系統解析を用いて、これらの株を、2022年6月から2024年6月の間に入院患者から得られた腸管由来の臨床C. difficile分離株と比較した。結果。667検体の土壌サンプルから、計13株の非重複（培養陽性の土壌サンプル1検体につき1コロニーを採取・シーケンシング）のC. difficile分離株が得られ、そのうち92.3%（12/13）が毒素産生性であった。これらの分離株はすべてメトロニダゾール、バンコマイシン、およびフィダキソマイシンに感受性を示した一方、エリスロマイシン（100.0%, 13/13）、クリンダマイシン（92.3%, 12/13）、およびテトラサイクリン（61.5%, 8/13）に対して高い耐性を示した。6種類の配列型（ST）が同定され、ST35が最も頻度が高く（4株）、次いでST54（3株）、ST42（2株）であった。コアゲノムSNP解析により、7株の臨床ST42分離株と、院内土壌由来の1株の土壌分離株T29Aとの間に密接な遺伝的関連性が認められた。さらに2組の株ペア（T68/s24041117およびT90/s24032211）では、SNP差が10未満かつ2超であった。同一クローン群内の土壌由来株および患者由来株は、同一の耐性遺伝子（例：ermBおよびtetM）を保有し、類似した耐性表現型およびトランスポゾンプロファイルを共有していた。結論。比較ゲノム解析により、院内土壌と臨床C. difficile分離株との間に密接な遺伝的関連性が示された。この類似性は、株の起源が共通していることを示すに過ぎず、院内土壌が潜在的な病原体リザーバーであることと整合するが、疫学的および縦断的なサンプリングデータが不完全であるため、方向性のある伝播を確定させることはできない。本研究の知見は、院内屋外環境におけるC. difficileのリザーバーに関する知見を広げるものであり、確定的な伝播経路を明らかにするためのさらなる縦断的疫学研究の必要性を示唆している。"
   }
 ]
