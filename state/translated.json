@@ -352071,5 +352071,315 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ディスコイジンドメイン受容体間の受容体スイッチが、オルソブニャウイルスの侵入と宿主範囲を規定している。",
     "abstract_ja": "広範な媒介生物および宿主範囲を有する重要なアルボウイルス群であるオルソブニヤウイルスは、世界的に持続的な公衆衛生上の脅威となっているが、その細胞内侵入および種間伝播については依然として十分に解明されていない。複数の国および宿主で検出され、近年同定されたオルソブニヤウイルスであるエビヌール湖ウイルス（EBIV）は、人獣共通感染およびスピルオーバーにおける潜在的な関連性を示している。ゲノムワイドCRISPRスクリーニングを用いて、我々はディスコイジンドメイン受容体2（DDR2）をEBIVの侵入受容体として同定した。ノックアウトおよび異所性発現により、DDR2がウイルスの結合と内部移行を促進することでEBIVの感染性を高めることが確認された。DDR2のディスコイジン（DS）ドメインは、Gcストーク領域においてEBIV粒子と直接相互作用する。可溶性DSデコイまたは抗DDR2 DS抗体は、細胞株および初代神経細胞においてEBIV感染を強力に抑制する。DSデコイまたはDdr2ノックアウトは、マウスを致死的なEBIVチャレンジから保護し、ウイルス量を有意に減少させる。多様な哺乳類および鳥類由来のDDR2ホモログはEBIV Gcに結合して感染を支持しており、広範な宿主範囲が浮き彫りとなった。特筆すべきは、系統的に近縁なオルソブニヤウイルス間で受容体の切り替えが見られることである。ヒトに感染するゲルミストンウイルス（GERV）もDDR2を利用する一方、ボゾウイルス（BOZOV）はDDR1を利用する。これらの知見は、ディスコイジンドメイン受容体がオルソブニヤウイルスの機能的な侵入受容体であることを立証し、広範な宿主指向性のメカニズムを明らかにするとともに、抗ウイルス戦略への知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1972665",
+    "title": "From maternal microbial transmission to neonatal gut microbiota restoration: the potential and challenges of maternal fecal microbiota transplantation.",
+    "abstract": "Early-life gut microbiota establishment is a critical developmental process shaped by maternal microbial transmission and ecological succession. Microorganisms from the maternal gut, vagina, breast milk, skin, and oral cavity contribute to neonatal microbial acquisition, while strain-resolved studies increasingly support the maternal gut as an important reservoir of strains capable of persistent colonization in the infant intestine. This transmission can be disrupted by cesarean delivery, prematurity, perinatal antibiotic exposure, and neonatal intensive care, resulting in delayed acquisition of maternal commensals, altered microbial succession, and increased colonization by opportunistic microorganisms. Current restoration strategies, including probiotics, synbiotics, and vaginal microbiota seeding, can modify early microbial communities but do not fully reproduce the diversity, maternal specificity, and persistence of naturally transmitted maternal gut strains. Maternal fecal microbiota transplantation (FMT) has therefore emerged as a potential strategy to restore disrupted maternal gut-to-infant microbial transmission. Initial proof-of-concept and strain-resolved studies suggest that carefully screened maternal FMT can increase mother-to-infant strain sharing, promote recovery from cesarean-associated microbiota perturbations, and reduce colonization by potential pathogens. However, evidence for durable engraftment, functional benefits, clinical efficacy, and long-term safety remains limited. Future studies should prioritize rigorous donor screening, standardized intervention protocols, appropriate recipient selection, and longitudinal integration of strain-resolved metagenomics, metabolomics, immune profiling, and clinical outcomes. Maternal FMT remains investigational but provides a promising framework for precision early-life microbiota restoration.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1972665",
+    "date": "2026-10-29",
+    "authors": "Hu X, Ma G, Han J, Zhu L, He Y, Zhu D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022205",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13755860",
+    "pmid": "43022205",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1364,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.1972665"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ba3ee40f4824703ec41b6cc4ed40c9810d1dee5e9d5275ea14b5fbf23341b456",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "217456d1c9731d5cab67aca3303a722a484e80609284e0ad200cfe5985cc50a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "母体からの微生物伝播から新生児の腸内細菌叢の回復まで：母体糞便微生物叢移植の可能性と課題",
+    "abstract_ja": "生後早期における腸内細菌叢の確立は、母体からの微生物伝播と生態学的遷移によって形作られる極めて重要な発達過程である。母体の腸管、腟、母乳、皮膚、および口腔由来の微生物は新生児の微生物獲得に寄与しており、菌株分解研究によって、母体腸管が乳児の腸管内で持続的に定着可能な菌株の重要なリザーバーであることがますます裏付けられている。この伝播は、帝王切開、早産、周産期の抗菌薬曝露、および新生児集中治療によって阻害されることがあり、その結果、母体常在菌の獲得遅延、微生物遷移の変化、および日和見微生物による定着の増加を招く。プロバイオティクス、シンバイオティクス、および腟内細菌叢の播種を含む現在の回復戦略は、初期の微生物群集を改変することはできるが、自然伝播する母体腸管菌株の多様性、母体特異性、および持続性を完全に再現することはできない。したがって、母体糞便微生物叢移植（FMT）は、阻害された母体腸管から乳児への微生物伝播を回復させるための潜在的な戦略として浮上している。初期の概念実証および菌株分解研究では、慎重にスクリーニングされた母体FMTが、母子間の菌株共有を増加させ、帝王切開に伴う微生物叢の攪乱からの回復を促進し、潜在的な病原体による定着を減少させ得ることが示唆されている。しかし、持続的な生着、機能的利益、臨床的有効性、および長期的安全性に関するエビデンスは依然として限られている。今後の研究では、厳格なドナースクリーニング、標準化された介入プロトコル、適切なレシピエントの選定、ならびに菌株分解メタゲノミクス、メタボロミクス、免疫プロファイリング、および臨床転帰の縦断的な統合を優先すべきである。母体FMTは依然として研究段階にあるが、生後早期の精密な微生物叢回復のための有望な枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "meta-analysis",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78621-7",
+    "title": "Temporal strain-resolved metagenomics associates IBD dysbiosis with gastrointestinal inflammation.",
+    "abstract": "The gut microbiome in inflammatory bowel disease (IBD) is enriched in proinflammatory bacteria, yet defining a consistent dysbiotic signature is challenging, due to substantial variation between individuals and over time. We performed a high-resolution meta-analysis of 4,839 public metagenomes to disentangle the effects of IBD subtypes, inflammation, temporal, and individual variability. After accounting for temporal variation, we show that IBD-associated dysbiosis was characterized primarily by relative depletion of commensal bacteria rather than expansion of disease-associated taxa, together with increased microbiome variability both within and between individuals. Although 30% of species were IBD-associated, only 73% of these associations remained consistent across all timepoints. IBD-associated bacteria showed reduced persistence within hosts, increased strain loss and diminished strain engraftment. 8% of commensal species displayed strain-level associations with IBD that were independent of species-level changes, suggesting distinct ecological strategies for persistence. Finally, defining an inflammatory index, we demonstrated that inflammation explains much of the observed variation in microbial composition and abundance. Together, our findings indicate that inflammation associates and likely contributes to loss of commensals, thereby limiting microbiome recovery and resilience.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78621-7",
+    "date": "2026-10-21",
+    "authors": "Ansorge R, Romano S, Frioux C, Korcsmáros T, Yoou M, Juge N, Sidorczuk K, Hildebrand F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058101",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13785566",
+    "pmid": "43058101",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1076,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78621-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6e959a54e5433b46ceeeeafa3cead26c81ede1bb5aa05720dc131a2a8a900b25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ebe40700f2b0c40bd03d1567abfe49350c965ce43841210fbfab7a58c6e4aba4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "時間軸に沿ったストレイン解析によるメタゲノミクスは、IBDのディスバイオーシスと消化管炎症との関連を明らかにした。",
+    "abstract_ja": "炎症性腸疾患（IBD）における腸内マイクロバイオームは炎症促進性細菌に富んでいるが、個体間および経時的な変動が著しいため、一貫したディスバイオーシスのシグネチャーを定義することは困難である。我々は、IBDサブタイプ、炎症、経時的変動、および個体間変動の影響を切り分けるため、4,839件の公開メタゲノムを対象とした高解像度メタ解析を実施した。経時的変動を考慮した結果、IBD関連のディスバイオーシスは、疾患関連タクサの増殖ではなく、主に常在菌の相対的な減少によって特徴づけられ、同時に個体内および個体間のマイクロバイオームの変動性も増大していることが示された。種の30%がIBDに関連していたが、これらの関連性がすべての時点において一貫していたのは73%にとどまった。IBD関連細菌は、宿主内での持続性が低下し、菌株の喪失が増加し、菌株の定着が減弱していた。常在菌種の8%において、種レベルの変化とは独立した菌株レベルのIBD関連性が認められ、持続性のための異なる生態学的戦略があることが示唆された。最後に、炎症指標を定義し、炎症が観察された微生物組成および存在量の変動の多くを説明することを実証した。以上の知見を総合すると、炎症は常在菌の喪失に関連し、おそらくそれに寄与しており、それによってマイクロバイオームの回復とレジリエンスが制限されることが示される。"
+  },
+  {
+    "id": "10.64898/2026.11.28.769857",
+    "title": "Evidence of widespread balancing selection in a bacterial pangenome",
+    "abstract": "The vast majority of bacterial genes are only present within a subset of strains in a given species. Such accessory genes may have deleterious or neutral fitness effects and persist only transiently but alternatively might be maintained because they provide a fitness benefit. The adaptive role of accessory genes, and how selection shapes species pangenomes, remains under active debate. Here, we introduce a test that compares the synonymous nucleotide diversity of accessory genes against a neutral coalescent expectation conditioned on accessory gene frequency. Because synonymous variants accumulate approximately clock-like, synonymous diversity acts as a proxy for the time an accessory gene has spent in the pangenome. Discrepancies between observed synonymous diversity and that expected from gene frequency thus provide a signal of differing selective forces. Specifically, cases where synonymous diversity is higher than expected are consistent with long-term balancing selection, while accessory genes with lower than expected diversity indicate directional selection. We apply this test to the accessory genes from 260 representative Klebsiella pneumoniae genomes, excluding accessory genes that are likely to have been introduced multiple times. Of 4,071 accessory genes analysed, 1,174 (28.8%) had elevated diversity consistent with balancing selection and 30 (0.7%) had a deficit consistent with directional selection. Among others, we find evidence for balancing selection in genes previously experimentally shown to aid K. pneumoniae gut colonisation, as well as in CRISPR-Cas genes, and show directional selection for anti-phage defence system AbiE. Our approach provides the means to disentangle different modes of adaptive evolution that drive the maintenance of accessory genes.",
+    "journal": "",
+    "doi": "10.64898/2026.11.28.769857",
+    "date": "2026-11-28",
+    "authors": "Conradsen, C., Feil, E., Bayliss, S. C., Eyre-Walker, A., Vos, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769857v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5908,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.28.769857"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac227b97a77b683e6b902ce2fa7e8e141bdb0b5e182aeaa70510dc6376e0a6a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea78be922f8343dcce72320e0099b1d68ff04f9f5f18d400447a6542a1e06894",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌パンゲノムにおける広範なバランス選択の証拠",
+    "abstract_ja": "細菌の遺伝子の大部分は、ある種内の一部の菌株にのみ存在する。こうしたアクセサリー遺伝子は、適応度に対して有害または中立的な影響を及ぼすことがあり、一時的にのみ存続する場合もあるが、一方で適応度上の利点をもたらすために維持されることもある。アクセサリー遺伝子の適応的役割、および選択が種パンゲノムをどのように形作るかについては、現在も活発な議論が続いている。本研究では、アクセサリー遺伝子の同義ヌクレオチド多様性を、アクセサリー遺伝子の頻度を条件とした中立的な石炭化期待値と比較する検定法を提案する。同義変異はほぼ時計のように蓄積するため、同義多様性はアクセサリー遺伝子がパンゲノムに存在した期間の代理指標として機能する。したがって、観測された同義多様性と遺伝子頻度から期待される多様性との乖離は、選択圧の違いを示すシグナルとなる。具体的には、同義多様性が期待値よりも高い場合は長期的な平衡選択と整合し、期待値よりも低い場合は方向性選択を示唆する。我々は、複数回導入された可能性が高いアクセサリー遺伝子を除外し、代表的な260個のKlebsiella pneumoniaeゲノムのアクセサリー遺伝子にこの検定を適用した。解析した4,071個のアクセサリー遺伝子のうち、1,174個（28.8%）は平衡選択と整合する高い多様性を示し、30個（0.7%）は方向性選択と整合する多様性の不足を示した。とりわけ、K. pneumoniaeの腸内定着を助けることが実験的に示されている遺伝子やCRISPR-Cas遺伝子において平衡選択の証拠を見出したほか、抗ファージ防御システムAbiEにおいて方向性選択を示した。本アプローチは、アクセサリー遺伝子の維持を駆動する異なる適応進化様式を解き明かす手段を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769786",
+    "title": "Manganese Restricts HIV-1 Infection by Suppressing Viral Reverse Transcription in Human Macrophages",
+    "abstract": "Despite the clinical success of combination antiretroviral therapy, the persistence of latent viral reservoirs, cumulative drug toxicities, and emerging viral resistance necessitate novel host-directed strategies against human immunodeficiency virus type 1 (HIV-1). Manganese (Mn) has recently emerged as an essential regulator of innate antiviral immunity, yet its activity and mechanism of action across primary human HIV-1 target cells remain poorly defined. In this study, we evaluated the antiviral effects of Mn in primary human monocyte-derived macrophages, dendritic cells, and CD4+ T cells following pretreatment or post-treatment relative to HIV-1 challenge. We found that Mn inhibited HIV-1 infection in primary human macrophages in a dose-dependent manner, achieving up to 80% and 90% suppression following pretreatment and post-treatment at 20 uM or 25 uM, respectively, with no apparent changes in cell morphology. Strikingly, this antiviral activity was cell-type-specific, occurring in macrophages but not in primary dendritic cells or CD4+ T cells. Mechanistic mapping of the viral replication cycle revealed that Mn suppressed intracellular HIV-1 reverse transcription; however, cell-free enzymatic assays confirmed that Mn at antiviral concentrations did not directly inhibit viral reverse transcriptase catalytic activity. Furthermore, mRNA profiling of 10 selected transcripts demonstrated that Mn induced sustained expression of multiple host genes associated with innate antiviral defense and immune regulation. Together, these findings identify reverse transcription as a primary checkpoint of Mn-mediated HIV-1 restriction in human macrophages and suggest that Mn promotes a host-directed antiviral state rather than directly blocking viral enzymes, supporting further investigation of metalloimmunological pathways for anti-HIV-1 interventions.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769786",
+    "date": "2026-11-28",
+    "authors": "sui, H., wiscovitch-russo, R., Bruchey, W., Metz, J., Rupert, A., Laverdure, S., Imamichi, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769786v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5909,
+    "collected_at": "2026-11-29T02:14:15.181191+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.64898/2026.11.27.769786"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1723300f61321b39fe07b35733d21299388db614ebb8df07d4e3ea2a95954281",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5001a93c1f4d879c654a7ff7e38dd5d725a408e71cf29e37b63b75b6828a3864",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:47:15.611735+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マンガンはヒトマクロファージにおけるウイルス逆転写を抑制することでHIV-1感染を制限する",
+    "abstract_ja": "併用抗レトロウイルス療法の臨床的成功にもかかわらず、潜在的なウイルスリザーバーの残存、累積的な薬物毒性、および新たなウイルス耐性の出現により、ヒト免疫不全ウイルス1型（HIV-1）に対する新たな宿主指向性戦略が必要とされている。マンガン（Mn）は近年、自然抗ウイルス免疫の必須調節因子として注目されているが、ヒトHIV-1の初代標的細胞におけるその活性および作用機序は依然として十分に解明されていない。本研究では、HIV-1チャレンジに対する前処理または後処理後の、ヒト初代単球由来マクロファージ、樹状細胞、およびCD4+ T細胞におけるMnの抗ウイルス効果を評価した。その結果、Mnはヒト初代マクロファージにおいて用量依存的にHIV-1感染を抑制し、20 μMまたは25 μMでの前処理および後処理後、細胞形態に明らかな変化は見られず、それぞれ最大80%および90%の抑制を達成した。特筆すべきは、この抗ウイルス活性が細胞種特異的であり、マクロファージでは認められたが、ヒト初代樹状細胞やCD4+ T細胞では認められなかった点である。ウイルス複製サイクルの機序解析により、Mnが細胞内HIV-1逆転写を抑制することが明らかになったが、無細胞酵素アッセイにより、抗ウイルス濃度のMnはウイルス逆転写酵素の触媒活性を直接的に阻害しないことが確認された。さらに、選定した10種類の転写産物のmRNAプロファイリングにより、Mnが自然抗ウイルス防御および免疫調節に関連する複数の宿主遺伝子の持続的な発現を誘導することが示された。以上の知見を総合すると、逆転写がヒトマクロファージにおけるMn介在性HIV-1制限の主要なチェックポイントであることが特定され、Mnがウイルス酵素を直接的に阻害するのではなく、宿主指向性の抗ウイルス状態を促進することが示唆される。これは、抗HIV-1介入に向けた金属免疫学的経路のさらなる研究を支持するものである。"
   }
 ]
