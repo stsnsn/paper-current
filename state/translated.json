@@ -351410,5 +351410,337 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "OmicsNCyc: キュレート済みデータベースを用いた窒素サイクル機能遺伝子の迅速解析のための統合パイプライン",
     "abstract_ja": "ハイスループットシーケンシングにより、さまざまな生態系における微生物の窒素（N）循環遺伝子ファミリーに関する理解が大きく進展した。しかし、N循環遺伝子のプロファイリングにおける現在のワークフローでは、多くの場合、複数の解析工程が必要となり、パラメータの複雑さが経験の浅いユーザーにとって障壁となっている。そこで我々は、迅速かつ正確でスケーラブルなN循環遺伝子解析のための強力なツールであるOmicsNCycを開発した。OmicsNCycは、単一のコマンドで、生のシーケンシングリードから統計的要約、可視化に至るフルパイプライン解析をユーザーに提供すると同時に、硝化や脱窒といった個々のN循環経路の特定解析もサポートしている。この柔軟性は、Nサイクルを6つの機能モジュールに分割し、包括的にアノテーションされた71個の遺伝子を網羅する手動キュレーション済みデータベースであるNCycTaxDBによって実現されている。多様な環境においてOmicsNCycを適用した結果、リードベースのアプローチにより、アセンブリベースの手法では検出されなかった低存在量遺伝子の相当割合を捉えられることが明らかになった。要約すると、OmicsNCycは微生物を介したN循環プロセスを調査するための有用なツールであり、メタゲノムおよびメタトランスクリプトームデータの特定的、包括的、かつ正確な解析を提供する。OmicsNCycは、https://omicsncyc.shinyapps.io/omicsncyc/ および https://github.com/ZhangBaoshan668/OmicsNCyc-pipeline で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2017509",
+    "title": "Corneal epithelial signals remodel bacterial physiology and extracellular vesicle cargo in <i>Pseudomonas aeruginosa</i> and <i>Staphylococcus epidermidis</i>.",
+    "abstract": "Host-microbe communication at the ocular surface is bidirectional, yet the reciprocal effects of corneal epithelial signals on bacterial physiology remain poorly understood. Here, we investigated how corneal epithelial-derived exosomes and bacteria-epithelium co-culture influence Pseudomonas aeruginosa, a major opportunistic ocular pathogen, and Staphylococcus epidermidis, a common member of the ocular surface microbiota. Bacterial responses were assessed by transcriptomic and functional analyses, while bacterial extracellular vesicles released during epithelial interaction were characterized by proteomics and RNA sequencing. Corneal epithelial-derived exosomes reduced bacterial growth and increased epithelial adhesion in both species, while enhancing biofilm formation in P. aeruginosa. Bacteria-epithelium co-culture induced substantially broader responses than exposure to epithelial-derived exosomes alone. In P. aeruginosa, epithelial interaction reorganized quorum-sensing, motility, iron-acquisition, phenazine and biofilm-associated pathways, resulting in reduced motility and pyocyanin production, increased pyoverdine production and enhanced biofilm formation. In S. epidermidis, epithelial interaction was associated with reduced expression of several virulence factors associated with cytotoxicity and inflammatory responses, upregulation of genes associated with surface interaction and protein export, and decreased biofilm biomass. In both species, epithelial interaction also induced extensive remodeling of bacterial extracellular vesicle protein and RNA cargo, which did not simply mirror the corresponding intracellular bacterial profiles. These findings demonstrate that corneal epithelial signals actively drive species-specific bacterial adaptation and vesicular remodeling. Together with previous evidence of bacteria-to-epithelium signaling, they support a dynamic model of bidirectional interkingdom communication at the ocular surface.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2017509",
+    "date": "2026-11-02",
+    "authors": "Blanco-Agudín N, Ye S, González-Fernández S, Fernández-Vega I, Merayo-Lloves J, Quirós LM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041535",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771287",
+    "pmid": "43041535",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1244,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.2017509"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dab364b2424f15a3b4bd59756b112544275ba4ba4ef949e02c4d4c92154a1d9c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "074a87805592a8c89bc31e6716ec2ff5da438d9ca66fabc667420fbac04b9be7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "角膜上皮シグナルは、<i>Pseudomonas aeruginosa</i>および<i>Staphylococcus epidermidis</i>において、細菌の生理機能と細胞外小胞の積荷を再構築する。",
+    "abstract_ja": "眼表面における宿主と微生物のコミュニケーションは双方向的であるが、角膜上皮シグナルが細菌の生理機能に及ぼす相互作用については、依然として十分に解明されていない。本研究では、角膜上皮由来のエクソソームおよび細菌-上皮共培養が、主要な日和見性眼病原菌であるPseudomonas aeruginosaと、眼表面微生物叢の一般的な構成種であるStaphylococcus epidermidisにどのような影響を及ぼすかを検討した。細菌の応答はトランスクリプトーム解析および機能解析によって評価し、上皮相互作用中に放出される細菌細胞外小胞はプロテオミクスおよびRNAシーケンシングによって特性解析した。角膜上皮由来のエクソソームは、両種において細菌の増殖を抑制し上皮接着を亢進させる一方で、P. aeruginosaではバイオフィルム形成を促進した。細菌-上皮共培養は、上皮由来エクソソームへの曝露単独よりも著しく広範な応答を誘導した。P. aeruginosaでは、上皮相互作用によりクオラムセンシング、運動性、鉄獲得、フェナジンおよびバイオフィルム関連経路が再編成され、その結果、運動性とピューオシアニン産生の低下、ピューベルジン産生の増加、およびバイオフィルム形成の亢進が認められた。S. epidermidisでは、上皮相互作用は、細胞毒性および炎症応答に関連する複数の病原因子の発現低下、表面相互作用およびタンパク質輸送に関連する遺伝子の発現亢進、ならびにバイオフィルムバイオマスの減少と関連していた。両種において、上皮相互作用は細菌細胞外小胞のタンパク質およびRNAカーゴの広範なリモデリングも誘導したが、これは単に対応する細菌の細胞内プロファイルを反映したものではなかった。これらの知見は、角膜上皮シグナルが種特異的な細菌の適応および小胞リモデリングを積極的に駆動することを示している。細菌-上皮間シグナル伝達に関する先行研究の証拠と併せることで、これらは眼表面における双方向的な界間コミュニケーションの動的モデルを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001864",
+    "title": "Among major extraintestinal pathogenic <i>Escherichia coli</i> lineages, ST69 shows temporal virulence escalation through clinical convergence and independent chromosomal events.",
+    "abstract": "Extraintestinal pathogenic Escherichia coli (ExPEC) is a leading cause of bloodstream and urinary tract infections worldwide. Whether major ExPEC lineages increase their virulence gene content over time and whether such changes translate into greater clinical relevance remains unclear. We profiled virulence and antimicrobial resistance genes across five major ExPEC STs (ST10, ST69, ST73, ST95 and ST131; 2016-2025) using VFDB, VirulenceFinder, CARD and ResFinder. Mann-Kendall trend analysis identified significant virulence increases in ST69 (VFDB τ=+0.867, Pτ=+0.956, PP=0.004). Gene-level analysis showed increases in capsule-associated genes, P-fimbrial genes and the sat gene, which were also strongly enriched among clinically derived ST69 isolates. The group 2 capsule-associated repertoire increased in Cluster 3, including G2-unknown types (+22.2% points), K1 (+6.9% points) and K5 (+3.6% points), while the K54/K96 group 3 category declined by 38.1% points. Plasmid profiling and genomic plasticity analysis supported physically independent chromosomal events involving capsule and pap/sat loci. ST10 showed a contrasting mechanism: its virulence increase was driven primarily by expansion of a high-virulence cluster, while its resistance-gene decline was explained by regional sampling shifts rather than a biological trend. These findings demonstrate that ExPEC lineages can acquire greater clinical relevance through distinct evolutionary mechanisms, highlighting the need for lineage-specific surveillance that considers virulence alongside antimicrobial resistance and population structure.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001864",
+    "date": "2026-11-01",
+    "authors": "Mannan ABA, Hossain MA, Sultana M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43049524",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13781001",
+    "pmid": "43049524",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 902,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1099/mgen.0.001864"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1291aa04cceb94bf60e8a2f576bbe4b70b1935f915f468c721e1ab904319ad43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "910f9a22561a721abcee6e9e9d95cff47ce9290894db6fc1e9b2cbb252b4a36c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "主要な腸管外病原性<i>Escherichia coli</i>系統のうち、ST69は臨床的収束および独立した染色体事象を通じて、経時的な病原性の亢進を示す。",
+    "abstract_ja": "腸管外病原性大腸菌（ExPEC）は、世界的に血流感染症および尿路感染症の主要な原因となっている。主要なExPEC系統が経時的に病原性遺伝子の含有量を増加させるのか、またそのような変化が臨床的意義の向上につながるのかは依然として不明である。本研究では、VFDB、VirulenceFinder、CARD、およびResFinderを用いて、5つの主要なExPEC ST（ST10、ST69、ST73、ST95、ST131；2016-2025年）における病原性遺伝子および薬剤耐性遺伝子のプロファイル解析を行った。マン・ケンドール傾向解析により、ST69において有意な病原性の増加が認められた（VFDB τ=+0.867, Pτ=+0.956, PP=0.004）。遺伝子レベルの解析では、莢膜関連遺伝子、P-線毛遺伝子、およびsat遺伝子の増加が認められ、これらは臨床由来のST69分離株においても強く濃縮されていた。グループ2の莢膜関連レパトアはクラスター3において増加し、G2-不明型（+22.2%ポイント）、K1（+6.9%ポイント）、およびK5（+3.6%ポイント）が含まれていた一方、K54/K96グループ3カテゴリーは38.1%ポイント減少した。プラスミドプロファイリングおよびゲノム可塑性解析により、莢膜およびpap/sat遺伝子座が関与する物理的に独立した染色体事象が支持された。ST10では対照的なメカニズムが認められ、その病原性の増加は主に高病原性クラスターの拡大によってもたらされた一方、耐性遺伝子の減少は生物学的傾向ではなく地域的なサンプリングシフトによって説明された。これらの知見は、ExPEC系統が異なる進化メカニズムを通じてより高い臨床的意義を獲得し得ることを示しており、病原性と薬剤耐性および集団構造を併せて考慮した系統特異的なサーベイランスの必要性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1111/mec.70675",
+    "title": "Parallel Modifications Across Multiple Biological Levels Induced by Urban Environments in a Freshwater Fish.",
+    "abstract": "Urbanization drastically changes landscapes, resulting in habitat fragmentation and degradation and the loss of local biodiversity and ecosystem services. Yet, many species thrive in urban environments, with geographically separated populations showing similar responses to replicated environmental transitions over contemporary evolutionary timescales. However, little is known about the degree to which parallelism is present across multiple levels of biological organization in freshwater ecosystems. Here, we investigated three pairs of urban and rural populations of Gambusia affinis, a small-bodied freshwater fish found abundantly across an urbanization gradient, to examine patterns of adaptive evolution across levels of biological organization. We found that morphological parallelism in response to replicated environmental transitions was underlain by both genomic and epigenomic parallelism at the genome-wide level. However, the candidate loci and biological functions putatively associated with divergence between urban and rural populations were largely unique to individual population pairs. Finally, we found a possibly independent and complementary effect of genetic and epigenetic variation on repeated urban adaptation. Our findings suggest the complex molecular basis of rapid morphological adaptation to urban environments and provide insight into the role of contingency and determinism in adaptation to urbanization across organizational levels in freshwater ecosystems.",
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70675",
+    "date": "2026-11-01",
+    "authors": "Yang Z, Zhang Y, Zhao W, Hu J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43070107",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43070107",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1275,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1111/mec.70675"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b0b3994c7910a8369578b9b0f3da22ae33f6e6c1b629bdfcacbc280421b5baea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a730d7b98da0bfb596eb09951ce34167179f8cf9f269513f48d54960aff1d281",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "淡水魚における都市環境が誘発する複数の生物学的レベルにわたる並行的修飾",
+    "abstract_ja": "都市化は景観を劇的に変化させ、その結果、生息地の分断や劣化、ならびに地域の生物多様性と生態系サービスの喪失をもたらす。しかし、多くの種は都市環境において繁栄しており、地理的に分離した個体群は、現代の進化時間スケールにおける再現された環境遷移に対して同様の反応を示す。とはいえ、淡水生態系における生物学的組織化の複数のレベルにわたって、どの程度の平行性が存在するかについてはほとんど解明されていない。本研究では、都市化勾配に沿って豊富に分布する小型淡水魚であるGambusia affinisの都市および農村の3組の個体群を調査し、生物学的組織化のレベルにわたる適応進化のパターンを検討した。その結果、再現された環境遷移に対する形態学的な平行性の根底には、ゲノムワイドレベルでのゲノムおよびエピゲノムの両方の平行性が存在することが明らかになった。しかし、都市個体群と農村個体群の分岐に関連していると考えられる候補遺伝子座および生物学的機能は、その大部分が個々の個体群ペアに固有のものであった。最後に、遺伝的およびエピジェネティックな変異が、繰り返される都市適応に対して独立的かつ相補的な効果を及ぼしている可能性を見出した。本研究の知見は、都市環境への迅速な形態学的適応の複雑な分子基盤を示唆するとともに、淡水生態系における組織化レベルを横断した都市化への適応における偶然性と決定論の役割についての洞察を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78774-5",
+    "title": "Evolutionary oxidation of proteins in Earth's history.",
+    "abstract": "Evidence for Earth's oxygenation during the Great Oxidation Event (GOE) and Neoproterozoic Oxidation Event (NOE) comes primarily from the geological record. We report rising oxidation state of carbon (Zc) in proteins over billion-year timescales, a consistent trend recovered from diverse genomic datasets. Combining statistical and thermodynamic modeling, we link this trend to environmental drivers including Earth's progressive oxygenation and secular cooling. The oxidation trend appears in the amino acid composition of modern genomes from methanogens and sulfur-cycling organisms, phylostratigraphic gene age groups in eukaryotes, and reconstructed ancestral sequences for Rubisco, nitrogenase, thioredoxin, and 3-isopropylmalate dehydrogenase (IPMDH). Major Zc steps broadly overlap the GOE but do not exactly coincide with it; uncertainties in phylogenetic age and limited spatial associations complicate direct comparison with geochemical proxies. Gene age groups in unicellular, but not multicellular, eukaryotes show a second rise of protein Zc around the NOE. These widespread genomic signatures of protein oxidation are consistent with a thermodynamic hypothesis in which energy minimization directs protein sequence evolution across metabolic functions.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78774-5",
+    "date": "2026-10-28",
+    "authors": "Dick JM, Tan J, Jiang H, LaRowe DE.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43099019",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812059",
+    "pmid": "43099019",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogens"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 979,
+    "collected_at": "2026-11-29T02:04:00.339144+00:00",
+    "collected_date": "2026-11-29",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-29",
+    "related_dois": [
+      "10.1038/s41467-026-78774-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b065e1ddc46ce371eba5c43fa36fa82960ee8f6824093bdb7bf2d54dc1fb8db",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a374aa1ba230a58ffe1f97443d34e885f734591f0fc46ddc7ef1799792788b98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-29T02:41:28.637573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地球史におけるタンパク質の進化的酸化。",
+    "abstract_ja": "大酸化イベント（GOE）および新原生代酸化イベント（NOE）期における地球の酸素化の証拠は、主に地質学的記録から得られている。本研究では、10億年という時間スケールにおけるタンパク質の炭素酸化数（Zc）の上昇を報告しており、これは多様なゲノムデータセットから得られた一貫した傾向である。統計的モデリングと熱力学的モデリングを組み合わせることで、この傾向を、地球の漸進的な酸素化や世俗的冷却を含む環境的駆動要因に結びつけた。この酸化傾向は、メタン生成菌や硫黄循環生物の現代ゲノムのアミノ酸組成、真核生物の植物層序学的遺伝子年代グループ、およびRubisco、ニトロゲナーゼ、チオレドキシン、3-イソプロピルリンゴ酸脱水素酵素（IPMDH）の再構築された祖先配列に認められる。主要なZcの上昇段階は概ねGOEと重複するが、完全に一致するわけではない。系統年代の不確実性や空間的な関連性の限定により、地球化学的プロキシとの直接的な比較は困難である。単細胞性（ただし多細胞性ではない）真核生物の遺伝子年代グループでは、NOE期頃にタンパク質Zcの第二の上昇が見られる。タンパク質酸化に関するこれらの広範なゲノムシグネチャーは、エネルギー最小化が代謝機能にわたるタンパク質配列の進化を導くという熱力学的仮説と整合している。"
   }
 ]
