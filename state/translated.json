@@ -354760,5 +354760,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "温度的に異なる親系統の交雑個体におけるサンゴ幼体の保存されたトランスクリプトーム熱ストレス応答シグネチャー",
     "abstract_ja": "熱履歴のプロベナンシングは、異なる礁域のサンゴの選抜育種における親系統の選定指針となり得、気候レジリエンス向上のための介入策としても提案されてきた。しかし、結果として生じる熱ストレスへの子孫の応答、特に初期生活段階における応答の根底にある遺伝的・分子的メカニズムについては、依然として十分に解明されていない。本研究では、歴史的に温暖であったマーティン礁とより寒冷なデイヴィス礁の親コロニーを交配させることで、Acropora tersaの幼生および新加入個体を作製し、一塩基多型（SNP）ジェノタイピングを用いて礁域内および礁域間交配が遺伝的多様性に及ぼす影響を、リボ核酸シーケンシング（RNA-seq）を用いて熱ストレスに対する転写応答を評価した。ゲノムワイドSNP解析の結果、マーティン礁およびデイヴィス礁由来の親系統は分化が乏しく（FST = 0.008）、すべての幼生子孫群においても同程度のヘテロ接合性が認められた。熱ストレス（32°Cで36日間）に曝露され生存した新加入個体の宿主RNA-seq解析により、礁域内および礁域間の子孫群（それぞれn = 2および1）において保存されたストレス応答経路が活性化され、すべての子孫群にわたって7つの遺伝子型非依存的な熱応答遺伝子が検出された。発現変動および濃縮解析では、成長・シグナル伝達関連機能の抑制とともに、防御、タンパク質恒常性、細胞内輸送、および代謝プロセスの誘導が認められ、これはType A一般サンゴストレス応答と一致していた。以上の知見を総合すると、熱履歴のプロベナンシングを検証するために作製された礁域内および礁域間の子孫は、7つの遺伝子型非依存的な熱応答候補遺伝子を含む、概ね保存された宿主の熱ストレスに対する転写応答とともに、概ね同様の遺伝的多様性と弱い分化を示したことが示唆される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1877073",
+    "title": "Machine learning-driven prediction of antimicrobial resistance in <i>Staphylococcus aureus</i> using genomic and allelic signatures.",
+    "abstract": "IntroductionAntimicrobial resistance (AMR) in Staphylococcus aureus is a growing clinical threat, and machine learning (ML) offers a scalable approach to identifying allele-level resistance determinants.MethodsUsing a dataset of 300 clinical isolates, we trained and compared seven ML models - LSTM, CNN, Multi-Layer Perceptron (MLP), Decision Tree, XGBoost, Logistic Regression, and Stochastic Gradient Descent (SGD) - to predict resistance across six clinically important antibiotics from allele, locus-tag, and EggNOG-annotation features. Training-set class imbalance was corrected with SMOTE and all seven models were retrained under one identical pipeline.ResultsXGBoost achieved the strongest overall test-set performance (accuracy 95%, ROC AUC 0.9745, F1-score 0.9474), closely matched by Decision Tree (accuracy 95%, F1-score 0.9520). Both outperformed the deep-learning architectures (LSTM, CNN, MLP), which showed pronounced overfitting after class-imbalance correction. SHapley Additive exPlanations (SHAP) analysis identified \"cat__allele_Cluster_1015_Allele_8\" as the most influential feature; this association is hypothesis-generating and reflects statistical importance within this dataset, not a confirmed causal or biological mechanism.DiscussionThe genomic feature set was selected once, on the full isolate collection, by a prior SVM-RFE pipeline before the present train/test split, and no external, temporal, or multi-center validation dataset was used. Reported performance should therefore be read as an upper-bound, best-case estimate rather than a validated benchmark. These findings support ML, and ensemble methods such as XGBoost and Decision Tree in particular, as candidate components of future AMR surveillance and diagnostic pipelines, pending external and prospective validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1877073",
+    "date": "2026-11-04",
+    "authors": "Ghosh J, Kant R, Taneja J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054425",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778174",
+    "pmid": "43054425",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2431,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1877073"
+    ],
+    "translation": {
+      "title": {
+        "hash": "99e092042e61fcd8ab478b587e9eb66f3814bf3c46f9034430ecdac7d40e7803",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "45221e57a5a4264b29c6a9731e09107fe48977f97dba421057f169338556381f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムおよびアレルシグネチャーを用いた<i>Staphylococcus aureus</i>における薬剤耐性の機械学習による予測",
+    "abstract_ja": "はじめに黄色ブドウ球菌における薬剤耐性（AMR）は臨床上の脅威として深刻化しており、機械学習（ML）はアレルレベルの耐性決定因子を同定するためのスケーラブルなアプローチを提供する。方法300株の臨床分離株データセットを用い、7つのMLモデル（LSTM、CNN、多層パーセプトロン（MLP）、決定木、XGBoost、ロジスティック回帰、確率的勾配降下法（SGD））を学習・比較し、アレル、遺伝子座タグ、およびEggNOGアノテーションの特徴量から、臨床的に重要な6種類の抗菌薬に対する耐性を予測した。訓練セットのクラス不均衡はSMOTEで補正し、7つのモデルすべてを同一のパイプラインで再学習させた。結果XGBoostがテストセットにおいて最高の総合性能（正解率 95%、ROC AUC 0.9745、F1スコア 0.9474）を達成し、決定木（正解率 95%、F1スコア 0.9520）がそれに僅差で続いた。両モデルとも、クラス不均衡補正後に顕著な過学習を示した深層学習アーキテクチャ（LSTM、CNN、MLP）を上回った。Shapley加法説明（SHAP）解析により、「cat__allele_Cluster_1015_Allele_8」が最も影響力のある特徴量として特定された。この関連性は仮説生成的なものであり、本データセット内における統計的な重要性を反映したものであり、確定した因果的または生物学的メカニズムを示すものではない。考察ゲノム特徴量セットは、今回の訓練・テスト分割に先立ち、事前のSVM-RFEパイプラインによって全分離株コレクションに対して一度だけ選定されており、外部の時系列または多施設検証データセットは使用されていない。したがって、報告された性能は、検証済みのベンチマークではなく、上限値としての最良ケースの推定値として解釈されるべきである。これらの知見は、外部および前向き検証を待つ段階において、ML、特にXGBoostや決定木などのアンサンブル手法が、将来のAMRサーベイランスおよび診断パイプラインの候補構成要素となり得ることを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1111/mec.70672",
+    "title": "Natural History Insights Decode the Genomic and Sensory Architecture of Niche Expansion in the Papilio xuthus.",
+    "abstract": "Papilio xuthus provides an ideal system to investigate how subtropical insects track agricultural expansion into temperate regions, yet the genetic basis enabling this species to overcome combined cold and dry stresses while maintaining population connectivity remains poorly resolved. Here, we assemble a chromosome-level reference genome and, using 117 individuals, reconstruct demographic history and build a population-scale pan-genome to trace the molecular correlates of niche expansion. Demographic analyses revealed historical changes in effective population size and gene flow among regional populations. Adaptive differentiation at the northern range margin exhibits a modular architecture: beyond canonical stress-response genes, high-latitude populations display pronounced signatures of selection near lipid/cuticle-associated loci (e.g., FASN3) and genes implicated in thermosensation (e.g., Cirl), suggesting that shifts in cuticle-associated metabolism and sensory signalling may have contributed to temperate establishment, potentially via desiccation resistance and environmental cue processing. In parallel, a glutathione S-transferase locus exhibited a sex-associated genetic signal, although its functional relationship with chemical communication remains to be validated. At the pan-genome level, gene presence/absence variation (PAV) reveals pervasive co-occurrence and mutual-exclusivity patterns among metabolic genes, consistent with distributed functional redundancy as a potential buffer against environmental uncertainty. Together, these results outline a candidate genomic framework in which modular adaptation, sensory-mediated selection and distributed metabolic redundancy jointly shape range expansion, offering insights into insect range shifts across contemporary environmental gradients.",
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70672",
+    "date": "2026-11-01",
+    "authors": "Wu Y, Liu C, Guo K, Zhang B, Wang J, Dong Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43069687",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43069687",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2586,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1111/mec.70672"
+    ],
+    "translation": {
+      "title": {
+        "hash": "26661c451067bd7eedbeef1587bf049f38252ff3c9cd8b6c01431da8b582cab7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "74dc7dc52c92360e2595f07cfa48f05e1013ea317229d9482dcc38336e087578",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自然史の知見：Papilio xuthusにおけるニッチ拡大のゲノムおよび感覚構造の解明",
+    "abstract_ja": "Papilio xuthusは、亜熱帯性昆虫が温帯地域への農業拡大をどのように辿るかを調査する上で理想的な系であるが、本種が寒冷と乾燥の複合ストレスを克服しつつ個体群の連結性を維持することを可能にしている遺伝的基盤については、依然として十分に解明されていない。本研究では、染色体レベルのリファレンスゲノムをアセンブルし、117個体を用いて個体群史を再構築するとともに、個体群規模のパンゲノムを構築して、ニッチ拡大の分子的相関を追跡した。個体群解析により、地域個体群間における有効個体群サイズおよび遺伝子流動の歴史的な変化が明らかになった。北方分布域の縁辺部における適応的分化はモジュール構造を示しており、典型的なストレス応答遺伝子に加え、高緯度個体群では脂質／クチクラ関連遺伝子座（例：FASN3）や温度感知に関与する遺伝子（例：Cirl）の近傍で顕著な選択の痕跡が認められた。これは、クチクラ関連代謝および感覚シグナル伝達の変化が、おそらく乾燥耐性や環境シグナルの処理を介して温帯地域への定着に寄与した可能性を示唆している。並行して、グルタチオンS-トランスフェラーゼ遺伝子座は性に関連した遺伝的シグナルを示したが、その化学的コミュニケーションとの機能的な関係については検証が必要である。パンゲノムレベルでは、遺伝子存在・不在変異（PAV）により、代謝遺伝子間で広範な共起および相互排他性のパターンが認められ、これは環境の不確実性に対する潜在的な緩衝材としての分散型機能的冗長性と整合している。以上の結果を総合すると、モジュール適応、感覚介在型選択、および分散型代謝冗長性が共同して分布域拡大を形作るというゲノムフレームワークの候補が提示され、現代の環境勾配における昆虫の分布域移動に関する知見が得られる。"
+  },
+  {
+    "id": "10.1093/nargab/lqag145",
+    "title": "Estimation of splicing metrics for NMD-sensitive transcripts",
+    "abstract": "AbstractAlternative splicing is commonly quantified using the percent-spliced-in metric, which measures the relative abundances of alternatively spliced isoforms. However, some transcript isoforms are targeted by the nonsense-mediated mRNA decay (NMD) pathway, introducing a strong bias that leads to underestimation of their true splicing rates. To correct for this bias, we developed an analytical framework and a set of statistical models employing a linear fractional transformation that depends on a single parameter to capture the degradation rate of transcripts annotated as NMD targets relative to normal mRNA decay. Using Gaussian mixture models, we demonstrated a clear separation of splicing events into two classes, NMD-sensitive and NMD-evading, with the former exhibiting strong upregulation upon NMD inhibition and the latter showing little or no response. Moreover, NMD-evading events displayed higher coding potential and stronger translation signals both upstream and downstream of the stop codon, which are characteristic of NMD escape through translational readthrough. We further showed that incorporation of event-specific relative decay rates improves the interpretation of differential splicing patterns for transcripts annotated as NMD targets. In sum, our results provide a solid framework for corrected estimation of splicing metrics in NMD-targeted transcripts from short-read RNA sequencing data.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag145",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag145/9136177?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5924,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag145"
+    ],
+    "translation": {
+      "title": {
+        "hash": "532425494fd0e00829a4cb3790e429285a5b0bc5c55d6f34cae135c5e72f9b2f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "01a8ed996f8ac4b0de5727fd4d02d649016fa8edefad10339f73d69ce02013a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NMD感受性転写産物のスプライシング指標の推定",
+    "abstract_ja": "要旨 選択的スプライシングは一般に、選択的にスプライシングされたアイソフォームの相対的な存在量を測定するパーセント・スプライスド指標を用いて定量化される。しかし、一部の転写産物アイソフォームはナンセンス媒介性mRNA分解（NMD）経路の標的となり、これが強いバイアスをもたらして、真のスプライシング率の過小評価を招く。このバイアスを補正するため、我々は、NMD標的としてアノテーションされた転写産物の分解速度を通常のmRNA分解と比較して捉えるべく、単一のパラメータに依存する線形分数変換を用いた解析フレームワークと一連の統計モデルを開発した。ガウス混合モデルを用いることで、スプライシング事象をNMD感受性とNMD回避の2つのクラスに明確に分離できることを実証した。前者はNMD阻害時に強い発現上昇を示す一方、後者はほとんど、あるいは全く反応を示さなかった。さらに、NMD回避事象は、終止コドンの上流および下流の両方においてより高いコーディングポテンシャルとより強い翻訳シグナルを示しており、これは翻訳リードスルーによるNMD回避の特徴である。加えて、事象固有の相対分解率を組み込むことで、NMD標的としてアノテーションされた転写産物の選択的スプライシングパターンの解釈が改善されることを示した。総じて、我々の結果は、ショートリードRNAシーケンシングデータからNMD標的転写産物のスプライシング指標を補正して推定するための強固なフレームワークを提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1239",
+    "title": "CircaNet: a circadian biology atlas",
+    "abstract": "AbstractThe circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources—the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology.CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1239",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1239/9136175?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5919,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1239"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3f5c84e2933635f7dd9545268991beb04c1cc79eb07ff01f9f95206e8a38ad3e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e59a3bea5390223f67aab748f13a84f3d9129b196884a66a1b15d9bbba87ef43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:31:03.569683+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CircaNet：概日生物学アトラス",
+    "abstract_ja": "要旨 概日リズムは、組織や時間スケールを横断して生物学的プロセスを調整することで、生理的恒常性に寄与している。概日リズムの乱れは広範なヒト疾患との関連が指摘されており、概日機能の分子基盤を理解するための統合的なフレームワークの必要性が浮き彫りとなっている。この目的を達成するため、CircaNetは、公開リソースから収集したコアクロック構成要素および概日・日周リズムに関与する遺伝子を統合した、遺伝子中心の概日生物学アトラスとして設計されており、データの出所については明示的に記載されている。CircaNetは、Base、Integrative、Searchの3つのコアモジュールで構成されており、それぞれが独自に構築したパイプラインで解析されたデータを含むキュレート済みデータを提供している。Baseモジュールには、Gene Catalog、Gene Profile、Orthologsの3つのサブモジュールがある。Integrativeモジュールは、Variants、Structure、Rhythmicity、Network、Disease、Expressionの6つのサブモジュールで構成されている。Searchモジュールには、Simple、Comparative、Advanced searchの3つのサブモジュールがある。これらのモジュールは、リズム性遺伝子発現、遺伝的変異、分子間相互作用、共発現ネットワーク、疾患との関連、およびオーソログ関係にわたる情報を統合している。さらに、本リソースには集団レベルの変異頻度や、言語モデル、AlphaMissense、LLPSおよびIDRへの傾向に基づく予測を含む、変異の影響に関する計算科学的予測が組み込まれている。CircaNetは、概日生物学における候補遺伝子および変異の優先順位付けと仮説生成を支援する、FAIR準拠の付加価値知識リソースである。CircaNetは、以下にて無料で利用可能である：https://datascience.imtech.res.in/anshu/circanet"
   }
 ]
