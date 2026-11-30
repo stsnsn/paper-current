@@ -357093,5 +357093,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "真核DNA複製のライセンス供与に向けた起源配列と認識の進化",
     "abstract_ja": "本研究では、起源マッピングと構造解析を用いて、細胞がDNA複製の開始部位を選択するための異なる様式をどのように進化させてきたかを明らかにする。Yarrowia lipolyticaでは、ORCとCdc6がS. cerevisiaeとは異なる柔軟なDNA配列を共同で認識しており、これが配列特異的な酵母の起源と、配列依存性の低いヒトの起源との間の進化的な架け橋となっている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag819",
+    "title": "siRBench: a reproducible benchmark and reference models for siRNA efficacy prediction",
+    "abstract": "AbstractMotivationDifferences in data processing, model selection and evaluation impede comparisons of siRNA efficacy predictors.ResultssiRBench harmonizes 4,098 public in-vitro efficacy records and compares six siRNA predictors, frozen and fine-tuned TabPFN-3.5, simple baselines and five Agentomics-derived reference models. Grouped folds separate related targets and similar guides. Grouped Pearson correlations were 0.630/0.631 for TabPFN versus 0.593 for feature-matched ridge. Paired intervals supported improvement over ridge but did not separate TabPFN from siRNADiscovery, and fine-tuning added no clear grouped benefit. Exploratory comparisons of seven feature groups suggested a modest grouped benefit from flanking sequence, with uncertain HeLa transfer, and no clear improvement from added AGO2 or local structural features. These findings support feature-matched baselines and evaluation across targets and experimental contexts when developing new predictors.Availability and implementationhttps://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.Supplementary informationSupplementary methods and results accompany this article.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag819",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag819/9136458?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5940,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag819"
+    ],
+    "translation": {
+      "title": {
+        "hash": "07f9797029209a106261d5d641f5d85aabbb6838c83cd5152b9548cedfba4ec7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0ae92423c744fc373cfb7b3a7e5c053db784528d66320344bdc21cb377d07070",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "siRBench: siRNA有効性予測のための再現可能なベンチマークおよびリファレンスモデル",
+    "abstract_ja": "要旨動機データ処理、モデル選択、および評価における相違が、siRNA有効性予測因子の比較を妨げている。結果siRBenchは、4,098件の公開in-vitro有効性記録を統合し、6種類のsiRNA予測因子（凍結およびファインチューニング済みのTabPFN-3.5、単純なベースライン、およびAgentomics由来の5つの参照モデル）を比較した。グループ化されたフォールドにより、関連する標的と類似したガイドが区別された。グループ化されたピアソン相関係数は、TabPFNが0.630/0.631であったのに対し、特徴量マッチング済みリッジは0.593であった。対応のある区間はリッジに対する改善を支持したが、TabPFNとsiRNADiscoveryを区別するものではなく、ファインチューニングによる明確なグループ化された利点は認められなかった。7つの特徴量グループを用いた探索的比較では、フランキング配列による緩やかなグループ化された利点が示唆されたが、HeLa転移については不確実であり、AGO2や局所構造特徴量の追加による明確な改善は認められなかった。これらの知見は、新規予測因子を開発する際、特徴量マッチング済みのベースラインを用い、標的や実験条件を横断して評価を行うことを支持するものである。利用可能性および実装https://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.補足情報補足的な手法および結果が本論文に付随している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1956221",
+    "title": "Soil health characteristics and microbiome variability across diverse horticultural germplasm",
+    "abstract": "IntroductionUnderstanding the role of diverse horticultural plants in improving soil health and supporting beneficial microbes is essential for boosting farm productivity and profitability. We investigated the soil nutrient levels and microbial diversity under diverse crops.MethodsThis study encompasses eight distinct groups of plants, each characterized by specific environmental conditions. We measured the soil physicochemical properties and characterized the bacterial and fungal communities using 16S rRNA gene and ITS1 amplicon sequencing, respectively.ResultsThe soil nitrogen concentrations were significantly higher (0.47%) in cycad soils, while they were lowest (0.23%) in sugarcane soils. The phosphorus in sugarcane soil remained significantly higher (55 μg g−1) compared to the rest of the soil under different plant groups. Soil magnesium and sodium concentrations were maximum at 435 μg g−1 and 520 μg g−1, respectively, around coconut plants, followed by soil under banana, while the concentrations remained very low in mango and sugarcane field soil. The physicochemical properties of the soil, including pH and Cation Exchange Capacity (CEC), were consistent across sampling locations, with a mean pH of 8. Additionally, soil 16S and ITS1 amplicon sequencing analysis revealed the bacterial and fungal community compositions with Actinomycetota, Pseudomonadata, and Acidobacteriota being the dominant bacterial phyla and Ascomycota, the dominant fungal phylum. Soil physicochemical properties were examined for correlations with microbial compositions, and significant correlations were found between Actinomycetota and Methylomirabilata with Mg levels, revealing its potential for plant growth and soil health.DiscussionThese results highlight the need to select and use specific plant collections to boost productivity by improving soil health and supporting beneficial microbes in diverse tropical and subtropical cropping systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1956221",
+    "date": "2026-11-30",
+    "authors": "Sukhwinder Singh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1956221",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5950,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1956221"
+    ],
+    "translation": {
+      "title": {
+        "hash": "641c99b5256dc46c33c90639dcf1284b0aa7840c473dc36deeb489a63262b02e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f25abe4bbad0f099a16e630f4631f8205ac10678864d18cdc5e56844422224cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様な園芸遺伝資源における土壌健全性特性と微生物叢の多様性",
+    "abstract_ja": "はじめに多様な園芸植物が土壌の健全性向上および有益微生物の維持に果たす役割を理解することは、農場の生産性と収益性を高める上で不可欠である。本研究では、多様な作物栽培下における土壌養分レベルと微生物多様性について調査した。方法本研究では、それぞれ特定の環境条件を特徴とする8つの異なる植物群を対象とした。土壌の物理化学的特性を測定し、16S rRNA遺伝子およびITS1アンプリコンシーケンシングを用いて、それぞれ細菌群集および真菌群集の特性解析を行った。結果土壌窒素濃度は、ソテツ類の土壌で有意に高く（0.47%）、サトウキビ類の土壌で最も低かった（0.23%）。サトウキビ類の土壌におけるリン濃度は、他の植物群の土壌と比較して有意に高い値（55 μg g−1）を示した。土壌中のマグネシウムおよびナトリウム濃度は、ココヤシ類の土壌周辺でそれぞれ435 μg g−1および520 μg g−1と最大となり、次いでバナナ類の土壌で高かった一方、マンゴーおよびサトウキビの圃場土壌では濃度が極めて低いままであった。pHや陽イオン交換容量（CEC）を含む土壌の物理化学的特性は、サンプリング地点間で一貫しており、平均pHは8であった。さらに、土壌の16SおよびITS1アンプリコンシーケンシング解析により、細菌群集および真菌群集の組成が明らかになり、細菌ではActinomycetota、Pseudomonadata、Acidobacteriotaが、真菌ではAscomycotaが主要な門であることが示された。土壌の物理化学的特性と微生物組成との相関を検討したところ、ActinomycetotaおよびMethylomirabilataとMg濃度との間に有意な相関が認められ、植物の生育および土壌の健全性に対する潜在的な可能性が示された。考察これらの結果は、多様な熱帯および亜熱帯の作物栽培体系において、土壌の健全性向上と有益微生物の維持を通じて生産性を高めるため、特定の植物群を選定し利用する必要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1186/s40168-026-02596-2",
+    "title": "Donor microbiota pre-enhanced for inorganic nitrogen utilization capacity improves early growth in broilers via a gut-liver alanine axis",
+    "abstract": "Background\n                     Broilers constitute the most rapidly expanding source of animal protein globally. Intensive farming faces a core contradiction: stochastic early-life microbial colonization of the chick gut is inherently at odds with the demand for predictable and uniform weight gain. Newly hatched chicks depend on yolk sac nitrogen for intense tissue synthesis, yet intestinal microbiota lag severely in nitrogen transformation during natural succession, forming a key metabolic bottleneck. Although fecal microbiota transplantation (FMT) remodels gut flora, conventional FMT overlooks the transmissibility of donor metabolic functions. This study evaluated whether FMT with pre-enhanced donor inorganic nitrogen utilization capacity (IN-uc) transforms random chick gut colonization into a deterministic pattern that promotes body weight gain.\n                  \n                     Results\n                     Ex vivo preconditioning of donor cecal microbiota with L. plantarum JM113 markedly elevated IN-uc: L-glutamate (+ 68.5%) and ATP (+ 107.67%) increased, and nitrite decreased by 39.9%. Transplanting this functional microbiota into 1–14-days-old chicks significantly increased body weight from day 3 to 10. This intervention resulted in reduced α-diversity at day 7, with a non-significant downward trend observed at day 10, concurrent with enhanced IN‑uc. Mechanistically, improved IN-uc promoted intestinal alanine production, synchronously upregulating intestinal (LAT4, SNAT2, PAT1, y + LAT1) and hepatic (SNAT1, EAAT3) amino acid transporters. Elevated hepatic alanine aminotransferase activity and glycogen deposition are consistent with a gut-liver axis linking microbial nitrogen metabolism to host glycogenesis.\n                  \n                     Conclusions\n                     FMT with pre-amplified donor IN-uc reshapes early chick microbiota by targeting functional traits rather than simply recapitulating donor microbial diversity, conferring growth benefits via an alanine-dependent gut-liver metabolic axis. This study establishes a conceptual framework for shifting FMT from diversity transfer to functional transfer and provides a strategy for function-oriented microbiome regulation in intensive poultry production.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02596-2",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02596-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5959,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02596-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "00219b95211e53ba49d55f1c40f1a3d7a9efbbd60d5bf05efcc2a46ba6782f04",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c178ff06b5785ffc1818663e71cc8aa4fa4a400ab72d6711940852542b72be6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "無機窒素利用能を前強化したドナー微生物叢は、腸肝アラニン軸を介してブロイラーの初期成長を改善する。",
+    "abstract_ja": "背景\n                     ブロイラーは、世界的に最も急速に拡大している動物性タンパク質供給源である。集約的飼育には根本的な矛盾がある。すなわち、雛の腸管における確率的な初期期の微生物定着は、予測可能かつ均一な体重増加への要求と本質的に相容れない。孵化直後の雛は、活発な組織合成のために卵黄嚢の窒素に依存しているが、腸内微生物叢は自然な遷移過程における窒素変換において著しく遅れており、主要な代謝ボトルネックとなっている。糞便微生物叢移植（FMT）は腸内フローラを再構築するが、従来のFMTではドナーの代謝機能の伝達性が考慮されていない。本研究では、ドナーの無機窒素利用能（IN-uc）を予め増強させたFMTが、ランダムな雛の腸管定着を、体重増加を促進する決定論的なパターンへと転換させるかどうかを評価した。\n                  \n                     結果\n                     ドナー盲腸微生物叢をL. plantarum JM113でex vivo前処理したところ、IN-ucが著しく上昇した。L-グルタミン酸（+ 68.5%）およびATP（+ 107.67%）が増加し、亜硝酸塩は39.9%減少した。この機能性微生物叢を生後1～14日の雛に移植したところ、3日目から10日目にかけて体重が有意に増加した。この介入により、7日目にα-多様性の低下が認められ、10日目にはIN-ucの向上と並行して有意ではない低下傾向が観察された。機序的には、IN-ucの改善が腸管でのアラニン産生を促進し、腸管（LAT4, SNAT2, PAT1, y + LAT1）および肝（SNAT1, EAAT3）のアミノ酸トランスポーターを同時にアップレギュレートした。肝アラニンアミノトランスフェラーゼ活性の上昇およびグリコーゲン蓄積は、微生物の窒素代謝と宿主の糖新生を結びつける腸-肝軸と整合している。\n                  \n                     結論\n                     ドナーのIN-ucを予め増強させたFMTは、単にドナーの微生物多様性を再現するのではなく、機能的特性を標的とすることで雛の初期微生物叢を再構築し、アラニン依存的な腸-肝代謝軸を介して成長上の利点をもたらす。本研究は、FMTを多様性伝達から機能伝達へと転換させるための概念的枠組みを確立し、集約的な家禽生産における機能指向型の微生物叢調節戦略を提示するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1249",
+    "title": "The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation",
+    "abstract": "AbstractThe miRBase database provides names to novel microRNA sequences and catalogs and distributes microRNA annotations in animals, plants, and viruses. The latest release (v23.1) includes 46 603 hairpin microRNA loci, from 322 species, producing 74 463 mature microRNA sequences. We describe here updates and developments to the database and website, focussed on long-term sustainability. In order to reduce the curation burden of assigning names to microRNA discoveries, we have implemented a semi-automated naming pipeline, backed by curator review. We also describe an increase in small RNAseq datasets collected in miRBase, from 1491 in 33 species in the previous release to 5867 in 101 species. These datasets along with revised confidence criteria support a large increase in the proportion of microRNAs classified as high confidence annotations, from 9% to 29% of the database. These datasets have also supported the review and removal of over 950 dubious annotations from miRBase in the latest release. We outline website developments and collaborations to facilitate the sustainable maintenance of RNA databases, including sequence search and literature summaries (with RNAcentral) and family classifications (with Rfam). All miRBase data are publicly and freely available at https://mirbase.org/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1249",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1249/9136784?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "database",
+        "gene",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5935,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1249"
+    ],
+    "translation": {
+      "title": {
+        "hash": "863e372b3416ffeeb98f4e348da4fd71ec808dd76f8077cc1bb4d83d7614df3e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1a4661368f434a013f993b650c0303a5ab1ede745ff48c37c999da7ae7a23eb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:15:04.913643+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "miRBaseマイクロRNAデータベース：マイクロRNA遺伝子アノテーションの持続可能性と品質の向上",
+    "abstract_ja": "要旨 miRBaseデータベースは、新規マイクロRNA配列に名称を付与するとともに、動物、植物、およびウイルスにおけるマイクロRNAアノテーションのカタログ化と配布を行っている。最新リリース（v23.1）では、322種から46,603個のヘアピンマイクロRNA遺伝子座が収録されており、74,463個の成熟マイクロRNA配列が生成されている。本稿では、長期的な持続可能性に焦点を当て、データベースおよびウェブサイトの更新と進展について述べる。マイクロRNAの発見に対する名称付与のキュレーション負担を軽減するため、キュレーターによるレビューを基盤とした半自動化命名パイプラインを実装した。また、miRBaseに収集されたsmall RNAseqデータセット数が、前回リリースの33種1,491件から101種5,867件へと増加したことを報告する。これらのデータセットと改訂された信頼度基準により、高信頼度アノテーションとして分類されるマイクロRNAの割合が、データベース全体の9%から29%へと大幅に増加した。また、これらのデータセットは、最新リリースにおいてmiRBaseから950件以上の疑わしいアノテーションをレビューし削除することを可能にした。さらに、配列検索や文献要約（RNAcentralとの連携）、およびファミリー分類（Rfamとの連携）を含む、RNAデータベースの持続可能な維持管理を促進するためのウェブサイトの進展と連携について概説する。すべてのmiRBaseデータは、https://mirbase.org/ にて公開されており、無料で利用可能である。"
   }
 ]
