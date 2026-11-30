@@ -355907,5 +355907,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ARP8のリン酸化は、複製ストレス誘発性の染色体異常を防ぎ、ゲノムの完全性を維持する。",
     "abstract_ja": "要旨DNAの正確な複製には、ゲノムの完全性を維持するための厳格な調節が必要である。INO80クロマチンリモデリング複合体は、転写、DNA修復、および複製の調節において重要な役割を果たす。我々は以前、INO80複合体のサブユニットであるARP8のリン酸化が、トポイソメラーゼII阻害剤エトポシド処理後にATMおよびATRによって調節されることを報告した。ATM調節下のARP8リン酸化は、切断点クラスター領域におけるINO80および相同組換え修復タンパク質RAD51の蓄積を制限することで、11q23染色体転座を防止する。しかし、ATR調節下のARP8リン酸化の役割は不明なままであった。ここで我々は、複製ストレス下において、ATR調節下のARP8リン酸化がストールドフォークの回復を抑制することで染色体異常を防止し、S期チェックポイントを支持してアポトーシスを促進することを示す。対照的に、ARP8リン酸化欠損はS期停止を弱め、ヒドロキシ尿素処理後のストールドフォークの回復を加速させ、ストールドフォーク上の新生DNAにおける過剰なRAD51蓄積と関連している。この回復の加速にもかかわらず、ARP8リン酸化欠損細胞は、低用量のアピジコリン処理後に構造的染色体異常の増加を示す。以上の知見を総合すると、ARP8リン酸化は、複製ストレス誘発性の染色体異常を防止し、ゲノムの完全性を維持する上で多面的な役割を果たしていることが示唆される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1274",
+    "title": "ClusteredNR: a less redundant BLAST protein sequence database that gives faster and more informative results",
+    "abstract": "AbstractSequence similarity search using BLAST is a common task in biological studies. However, the exponential growth of NCBI’s popular protein sequence database, the non-redundant protein sequence database (nr), has negatively impacted the performance and sustainability of BLAST search services, resulting in slower searches, highly redundant and less informative hits. To address these issues, we developed the ClusteredNR database by grouping similar sequences together via clustering. The new database is less than half the size of the original nr database and searching this database is significantly faster and shows little or no loss of homolog detection sensitivity. Most importantly, this database significantly improves web BLAST experience for ordinary users by producing hits that are less redundant, more diverse in similarity level and broader in taxonomical spectrum. Capability to explore sequences from the original nr is also supported. ClusteredNR is now the default database for web protein BLAST at NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) and is freely downloadable to use with standalone BLAST tool (https://ftp.ncbi.nlm.nih.gov/blast/db).",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1274",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1274/9136165?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "database",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "clustering",
+          "database",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5922,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1274"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fde04bfa5e82e2571d120d2a52c6b088c13606c96d54e4cd20e7c777d3f1d567",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b52a62b2fca4639823ab4fb7394ed93afbbf4b2b956e2c03598287d2c468412f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ClusteredNR：より高速で情報量の多い結果を提供する、冗長性の低いBLASTタンパク質配列データベース",
+    "abstract_ja": "要旨BLASTを用いた配列類似性検索は、生物学的研究において一般的なタスクである。しかし、NCBIの普及しているタンパク質配列データベースである非冗長タンパク質配列データベース（NR）の指数関数的な規模拡大は、BLAST検索サービスの性能と持続可能性に悪影響を及ぼしており、その結果、検索速度の低下や、冗長性が高く情報量の少ないヒットの出現を招いている。これらの課題に対処するため、我々はクラスタリングによって類似配列をグループ化し、ClusteredNRデータベースを開発した。この新しいデータベースは元のNRデータベースの半分未満のサイズであり、検索速度は大幅に向上し、ホモログ検出感度の低下もほとんど、あるいは全く見られない。最も重要な点として、本データベースは、冗長性が低く、類似度レベルがより多様で、分類学的範囲がより広いヒットを生成することで、一般ユーザーにとってのウェブBLASTの利用体験を大幅に改善する。元のNRの配列を探索する機能もサポートされている。ClusteredNRは現在、NCBIのウェブタンパク質BLAST（https://blast.ncbi.nlm.nih.gov/Blast.cgi）のデフォルトデータベースとなっており、スタンドアロンのBLASTツール（https://ftp.ncbi.nlm.nih.gov/blast/db）で利用するために無料でダウンロード可能である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1171",
+    "title": "DrugCentral 2027: expanded drug annotations, predicted pharmacokinetic profiles, and improved data access",
+    "abstract": "AbstractDrugCentral (https://drugcentral.org) is an open-access, actively curated drug information resource integrating chemical, pharmacological, regulatory, and clinical information. DrugCentral 2027 contains 5116 active pharmaceutical ingredients, including 189 drugs newly added following FDA, EMA, and/or PMDA approvals through January 31, 2026. Mechanism-of-action targets, bioactivity data, off-patent status, pharmacological classifications, pharmaceutical products, and FAERS adverse-event signals were correspondingly updated. A major addition is an applicability-domain-aware layer of predicted pharmacokinetic and safety properties generated using AstraZeneca’s Predictive Insight Platform. Among 4228 structurally eligible drugs, 1784 have at least one retained model-derived prediction, yielding 30 610 confidence-annotated values; structure-derived PFAS alerts are available for all 4228 compounds. DrugCentral also introduces a retrieval-augmented conversational interface providing provenance-linked natural-language access to database content. Evaluation across 240 questions showed high answer faithfulness but category-dependent retrieval and correctness. Additional enhancements include cross-referencing with NCATS Inxight Drugs, integration of DrugRepoDb for clinical-trial-driven repurposing analyses, a FAIR/DRS-oriented REST API, graphical chemical-structure input, and modernized containerized deployment supporting interoperability within the NIH Common Fund Data Ecosystem.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1171",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1171/9136164?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5923,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1171"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dbd92905d4f3bc5c1510ea2e8da8fa8d202c1526d38f65f3190e759925cd1b82",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18a54f250432ca6ae51dfd588a9939d1344c26f46817e27f97709965524f7d44",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DrugCentral 2027：薬剤アノテーションの拡充、薬物動態プロファイルの予測、およびデータアクセスの改善",
+    "abstract_ja": "概要DrugCentral (https://drugcentral.org) は、化学的、薬理学的、規制的、および臨床的情報を統合した、オープンアクセスかつ能動的にキュレーションされる医薬品情報リソースである。DrugCentral 2027には5,116種類の活性医薬品成分が収録されており、そのうち1,794種類は、2026年1月31日までにFDA、EMA、および/またはPMDAの承認を受けて新たに追加されたものである。作用機序の標的、生物活性データ、特許切れ状況、薬理学的分類、医薬品、およびFAERSの有害事象シグナルが適宜更新された。主要な追加要素として、AstraZeneca社のPredictive Insight Platformを用いて生成された、適用領域を考慮した予測薬物動態および安全性特性レイヤーが導入された。構造的に適格な4,228種類の医薬品のうち、1,784種類について少なくとも1つのモデル由来の予測が保持されており、これにより30,610件の信頼度アノテーション付き値が得られた。構造由来のPFASアラートは、全4,228化合物で利用可能である。また、DrugCentralでは、データベースコンテンツへのプロベナンス紐付けによる自然言語アクセスを提供する、検索拡張型対話インターフェースが導入された。240件の質問を用いた評価の結果、回答の忠実性は高いものの、検索および正確性はカテゴリーに依存することが示された。その他の機能強化としては、NCATS Inxight Drugsとの相互参照、臨床試験に基づくリパーパス解析のためのDrugRepoDbの統合、FAIR/DRS指向のREST API、グラフィカルな化学構造入力、およびNIH Common Fundデータエコシステム内での相互運用性をサポートする近代化されたコンテナ化デプロイメントなどが挙げられる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1290",
+    "title": "Interplay with XRCC1 and DNA polymerase β underlies specific functions of PARP1 and PARP2 in base excision DNA repair",
+    "abstract": "AbstractPARP1 and PARP2 fulfil multiple functions in DNA repair, catalysing ADP-ribosylation of themselves, histones, and other proteins. Their enzymatic activities are regulated by XRCC1 and HPF1 through distinct mechanisms. Here, we show that XRCC1 inhibits the elongation stage of PARP1/PARP2-catalysed automodification and histone ADP-ribosylation in nucleosomes, cooperating with HPF1, and thus contributes to regulation of ADP-ribosylation-induced chromatin relaxation. The HPF1-dependent and independent automodification of PARP2 is most efficiently inhibited by XRCC1, suggesting its contribution to prolongated action of PARP2 at the damage site. PARP2 interacts with 1-nucleotide DNA gap located at low-accessible position of the nucleosome, strongly competing with DNA polymerase β, which in its turn stimulates PARP2 activity at the elongation stage of histone modification, suggesting cooperative function of the key base excision repair (BER) proteins in regulating relaxation of the nucleosome structure. PARP1 is in contrast to PARP2 more active in automodification than in histone ADP-ribosylation and is displaced by Polβ from the BER-specific DNA damage in different functional conditions. Our data highlight a primary role of PARP2 in coordinating production of the repair-competent nucleosome structure upon BER. A small positive impact of PARP1/PARP2-catalysed histone ADP-ribosylation on the gap-filling reaction indicates requirement for additional factors to overcome the nucleosome barrier upon processing BER DNA intermediates.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1290",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1290/9136168?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5932,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1290"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7db8bad93072536ffb5aaeb41c150005c8893326690afa583f72fae83b6a41a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a87d1487ffb11fefce51662ca6c48a32618a2046d2085ecfcd1643dffbe1d6e3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "XRCC1とDNAポリメラーゼβの相互作用が、塩基除去DNA修復におけるPARP1およびPARP2の特異的な機能の基盤となっている。",
+    "abstract_ja": "要旨：PARP1およびPARP2はDNA修復において複数の機能を担い、自身やヒストン、および他のタンパク質のADPリボシル化を触媒する。これらの酵素活性は、XRCC1およびHPF1によってそれぞれ異なる機序で調節されている。本研究では、XRCC1がヌクレオソームにおけるPARP1/PARP2触媒によるオートモジュレーションおよびヒストンADPリボシル化の伸長段階を阻害し、HPF1と協調的に作用することで、ADPリボシル化誘導性のクロマチン緩和の調節に寄与していることを示す。HPF1依存的および非依存的なPARP2のオートモジュレーションはXRCC1によって最も効率的に阻害され、損傷部位におけるPARP2の作用持続に寄与していることが示唆される。PARP2は、ヌクレオソームの低アクセス位にある1ヌクレオチドDNAギャップと相互作用し、DNAポリメラーゼβと強く競合する。一方、DNAポリメラーゼβはヒストン修飾の伸長段階においてPARP2活性を刺激することから、ヌクレオソーム構造の緩和調節において主要な塩基除去修復（BER）タンパク質が協調的に機能していることが示唆される。PARP1はPARP2とは対照的に、ヒストンADPリボシル化よりもオートモジュレーションにおいて活性が高く、異なる機能条件下ではPolβによってBER特異的なDNA損傷部位から置換される。本データは、BERに伴う修復能を有するヌクレオソーム構造の生成を協調的に制御する上で、PARP2が主要な役割を果たしていることを浮き彫りにしている。PARP1/PARP2触媒によるヒストンADPリボシル化がギャップ充填反応に及ぼすわずかな正の影響は、BER DNA中間体のプロセシングにおいてヌクレオソーム障壁を突破するために追加因子が必要であることを示している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1286",
+    "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program",
+    "abstract": "AbstractEBNA2 is an Epstein–Barr virus (EBV)-encoded oncoprotein essential for B-cell transformation and viral oncogenesis. As a master transcription factor, EBNA2 hijacks host machinery to regulate both viral and cellular gene expression; however, the underlying mechanisms remain incompletely understood. Using spatial multi-omics in an EBNA2-inducible system, we demonstrate that EBNA2 orchestrates multi-scale host chromatin organization to drive transcriptional reprogramming. In EBV-transformed lymphoblastoid cell lines (LCLs), EBNA2 maintains a global state of active host chromatin; its depletion triggers widespread A-to-B compartment transitions and disrupts topologically associating domains (TADs) and intra-TAD regulatory loops. Specifically, EBNA2 dynamically bridges distal enhancers to target promoters to regulate genes critical for oncogenesis—such as MYC—and genes involved in immune response. Mechanistically, we show that EBNA2 modulates the binding of the chromatin looping factor CTCF across the host genome. Rather than binding CTCF directly, EBNA2 remodels the local epigenome to stabilize a higher-order RBPJ–p300–CTCF complex, thereby driving targeted CTCF recruitment. Collectively, our findings elucidate the role of EBNA2 in reshaping host and viral 3D genomes to enforce a pro-tumorigenic program, providing a new paradigm for viral oncogenesis.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1286",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1286/9136167?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5933,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1286"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9339a7ad5188deb009d1cf498e31ef5139fdfbf10f19d15dc2b40a079368f1de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "353de5ed437163d730169aca4ed488a28ec43cffa7e73def5b190bf8bac1a56e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:41:57.918794+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主3次元ゲノムのウイルスによる乗っ取りが腫瘍形成促進プログラムを確立する",
+    "abstract_ja": "要旨EBNA2は、B細胞形質転換およびウイルス性発がんに必須のエプスタイン・バーウイルス（EBV）コード型オンコプロテインである。マスター転写因子として、EBNA2は宿主機構を乗っ取り、ウイルスおよび細胞の遺伝子発現の両方を調節するが、その根底にあるメカニズムは十分に解明されていない。我々は、EBNA2誘導系における空間的マルチオミクスを用いて、EBNA2がマルチスケールの宿主クロマチン構造を統括し、転写リプログラミングを駆動することを実証した。EBV形質転換リンパ芽球様細胞株（LCLs）において、EBNA2は宿主クロマチンのグローバルな活性状態を維持し、その枯渇は広範なA-to-Bコンパートメント遷移を誘発し、トポロジカル関連ドメイン（TAD）およびTAD内調節ループを破壊する。具体的には、EBNA2は遠位エンハンサーと標的プロモーターを動的に架橋し、MYCなどの発がんに重要な遺伝子や免疫応答に関与する遺伝子を調節する。機構的には、EBNA2が宿主ゲノム全体にわたってクロマチンルーピング因子CTCFの結合を調節することを示す。EBNA2はCTCFに直接結合するのではなく、局所エピゲノムをリモデリングして高次RBPJ–p300–CTCF複合体を安定化させ、それによって標的を絞ったCTCFの動員を駆動する。総じて、我々の知見は、腫瘍形成促進プログラムを強制するために宿主およびウイルスの3次元ゲノムを再形成するEBNA2の役割を解明するものであり、ウイルス性発がんの新たなパラダイムを提示するものである。"
   }
 ]
