@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T12:29:26.680310+00:00",
+  "updated_at": "2026-11-30T12:31:55.293814+00:00",
   "phase": "translating",
   "last_batch": {
-    "translated": 4,
+    "translated": 2,
     "cached": 0,
     "failed": 0,
     "deferred": 0,
     "skipped": 0,
-    "requests": 8
+    "requests": 4
   },
-  "pending": 2
+  "pending": 0
 }
