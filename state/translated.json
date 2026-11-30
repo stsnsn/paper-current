@@ -358193,5 +358193,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "IMEGN: リガンド-タンパク質親和性予測のための解釈可能なマルチエキスパート空間グラフネットワーク",
     "abstract_ja": "要旨動機正確なリガンド-タンパク質親和性予測には、疎な原子-残基間接触および静的な複合体構造における不確実性のモデリングが必要である。既存の手法では残基側鎖の幾何学的構造が十分に活用されていないことが多く、通常、構造に裏付けられた機構的説明を同時に生成することなく、数値的な親和性スコアを提示するにとどまっている。結果我々は、事前学習済みの分子表現と、側鎖を考慮した双方向クロスアテンションおよび摂動ベースのマルチエキスパート推論を組み合わせたマルチレベル幾何学的情報融合フレームワーク「IMEGN」を開発した。PDBbind、CASF-2013、CASF-2016、およびCSAR-HiQを用いた実験により、複数のベンチマークにおいて競争力のある性能が実証された。アブレーションスタディ、リガンド官能基の一致度解析、アテンションの可視化、およびケースレベルの機構的解釈を含む追加解析により、提案フレームワークが化学的に妥当な予測と構造と整合した説明を生成できることが示された。補助的な言語モジュールは、構造ベースの親和性予測と分子情報を統合して相互作用サマリーを生成し、解釈可能な分子コンテキストによって数値予測を拡張する。利用可能性と実装ソースコードおよびウェブサーバーは、https://github.com/D33sama/IMEGN および https://app.intelligent-drug-design.site で公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag881",
+    "title": "Covariate-Adjusted Tensor Classification in High Dimensions with Addressing Heterogeneity",
+    "abstract": "AbstractMotivationHigh-dimensional medical data, such as medical images and omics data, can be effectively represented as tensors (multidimensional arrays). Developing models for classifying categorical outcomes on the basis of these high-dimensional tensor predictors (e.g., image data), while adjusting for covariates (e.g., clinical data), is both a pressing need and a critical challenge in medical research. Despite the availability of several analytical approaches, critical problems remain unresolved. For instance, the complexity of medical data introduces heterogeneity in covariates, and the high cost of data collection often results in sample sizes smaller than the number of covariates.ResultsTo address the challenges of high dimensionality and covariate heterogeneity in tensor classification, we propose methods that incorporate principles from regularized discriminant analysis and ridge regression. The proposed methods are evaluated through simulation studies and demonstrated using real-world datasets derived from thoracic computed tomography images in breast cancer and colorectal cancer research.AvailabilityThe proposed ReCATCH method is implemented as an R package, publicly available at https://github.com/chungili/ReCATCH.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag881",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag881/9136452?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5946,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag881"
+    ],
+    "translation": {
+      "title": {
+        "hash": "68f09d775a232bf27d7aef7e8dcb75924ded5af1f20b803d7f179e8d2bcf921b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "53357f9ece3fa0173df4c2ef8f8b210faa880b8ff918177cbc96bcf3f781d218",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異質性に対処した高次元における共変量調整付きテンソル分類",
+    "abstract_ja": "要旨動機医学画像やオミクスデータなどの高次元医療データは、テンソル（多次元配列）として効果的に表現できる。これらの高次元テンソル予測変数（例：画像データ）に基づき、共変量（例：臨床データ）を調整しながらカテゴリカルな転帰を分類するモデルを開発することは、医学研究における喫緊の課題であると同時に、極めて重要な挑戦でもある。いくつかの解析手法が利用可能であるにもかかわらず、重大な問題が未解決のままである。例えば、医療データの複雑さは共変量の不均一性をもたらし、データ収集コストの高さから、サンプルサイズが共変量の数よりも小さくなることが多い。結果テンソル分類における高次元性と共変量の不均一性という課題に対処するため、正則化判別分析およびリッジ回帰の原理を取り入れた手法を提案する。提案手法をシミュレーション研究を通じて評価し、乳がんおよび大腸がん研究における胸部コンピュータ断層撮影画像から得られた実世界データセットを用いて実証する。利用可能性提案するReCATCH手法はRパッケージとして実装されており、https://github.com/chungili/ReCATCH で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2021587",
+    "title": "Characterization of Dematophora isolates from cacao-growing regions of Colombia: an integrative framework based on the joint analysis of morphological, spectral, and molecular data",
+    "abstract": "Black root rot, caused by Dematophora species, is an emerging threat to cacao (Theobroma cacao L.) production in tropical regions. Despite its growing importance, comprehensive characterization of the genus remains limited, and integrative multivariate approaches combining morphological, spectral, and molecular information have not yet been applied. In this study, Dematophora spp. isolates collected from cacao-growing regions in Colombia were characterized using morphological, spectral, and molecular datasets, and an integrative multivariate framework was evaluated to assess concordance and discriminatory contribution among these complementary data sources. Seventeen isolates were characterized using morphological, spectral, and molecular characteristics. Multiple factor analysis (MFA) and STATIS were used to evaluate the joint structure and contribution of each dataset, while PROCRUSTES analysis quantified the concordance among them. In addition, a supervised DIABLO multiblock analysis was performed to identify variables contributing to the discrimination of phylogenetic groups. To evaluate the influence of individual isolates on the observed concordance, a jackknife procedure was applied. Subsequently, the MFA, STATIS, PROCRUSTES, and DIABLO analyses were repeated, excluding the isolate Ros010, which resulted in a significant change in the correlations. Morphological characterization revealed five distinct phenotypic groups among the isolates. Spectral analysis using partial least squares discriminant analysis (PLS-DA) identified 40 wavelengths at 6 days post-inoculation with discriminant power capable of distinguishing among isolates. At the molecular level, two clusters were identified: Cluster A comprised 12 isolates corresponding to D. pepo, while Cluster B comprised four isolates corresponding to Dematophora sp. One isolate, Ros010, was phylogenetically distant from the obtained clusters. The integrative multivariate analysis revealed a joint structure with MFA and STATIS in which isolates formed two groups (A and B), while isolate Ros010 was divergent and formed a third, singleton group, indicating that phylogenetic differentiation was accompanied by detectable variation in morphological and spectral traits. This analysis without Ros010, clusters A and B remained unchanged. PROCRUSTES analysis showed that a substantial part of the structure was not shared among the datasets, indicated that each dataset captured distinct aspects of isolates. A supervised DIABLO multiblock analysis with and without Ros010 further identified key variables contributing to the discrimination of the groups obtained. These findings provide new morphological, spectral, and molecular insights into Dematophora species affecting cacao in Colombia and support the use of integrative multivariate approaches to improve the characterization of closely related fungal species.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2021587",
+    "date": "2026-11-30",
+    "authors": "Adriana González-Almario",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2021587",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5954,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2021587"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fc2fe622ff722a3f5284398bf86672362dbf0c9e8fd291359333a506e5639155",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b67977a9d87b24ed3dcd6180b9e9f3ab4214a04a68f696d45fbfa19edcb9e8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コロンビアのカカオ栽培地域におけるデマトフォラ分離株の特性解析：形態・分光・分子データの統合解析に基づく包括的枠組み",
+    "abstract_ja": "Dematophora属菌によって引き起こされる黒根腐病は、熱帯地域におけるカカオ（Theobroma cacao L.）生産にとって新たな脅威となっている。その重要性が高まっているにもかかわらず、本属の包括的な特性解析は依然として限定的であり、形態学的、分光学的、および分子生物学的情報を組み合わせた統合的な多変数アプローチはまだ適用されていない。本研究では、コロンビアのカカオ栽培地域から採取したDematophora属菌の分離株を、形態学的、分光学的、および分子生物学的データセットを用いて特性解析し、これらの相補的なデータソース間の一致性と識別寄与度を評価するための統合的な多変数フレームワークを検証した。17株の分離株を形態学的、分光学的、および分子生物学的特性を用いて特性解析した。各データセットの共通構造と寄与度を評価するために、多因子解析（MFA）およびSTATISを用い、それらの間の一致度を定量化するためにPROCRUSTES解析を行った。さらに、系統群の識別に寄与する変数を特定するため、教師ありDIABLOマルチブロック解析を実施した。個々の分離株が観察された一致性に及ぼす影響を評価するため、ジャックナイフ法を適用した。その後、分離株Ros010を除外してMFA、STATIS、PROCRUSTES、およびDIABLO解析を繰り返したところ、相関に有意な変化が認められた。形態学的特性解析により、分離株間に5つの明確な表現型グループが認められた。部分最小二乗判別分析（PLS-DA）を用いた分光解析では、接種後6日目において、分離株を識別可能な判別力を持つ40本の波長が特定された。分子生物学的レベルでは、2つのクラスターが同定された。クラスターAはD. pepoに対応する12株で構成され、クラスターBはDematophora sp.に対応する4株で構成されていた。分離株Ros010は、得られたクラスターから系統的に離れた位置にあった。統合的な多変数解析により、MFAおよびSTATISと共通の構造が認められ、分離株は2つのグループ（AおよびB）を形成していた一方、分離株Ros010は分岐して第3の単一グループを形成しており、系統的な分化に形態学的および分光学的形質の検出可能な変異が伴っていたことが示された。Ros010を除いたこの解析において、クラスターAおよびBに変化は見られなかった。PROCRUSTES解析の結果、構造の相当部分がデータセット間で共有されておらず、各データセットが分離株の異なる側面を捉えていることが示された。Ros010の有無による教師ありDIABLOマルチブロック解析により、得られたグループの識別に寄与する主要な変数がさらに特定された。これらの知見は、コロンビアのカカオに影響を与えるDematophora属菌に関する新たな形態学的、分光学的、および分子生物学的な知見を提供するとともに、近縁な真菌種の特性解析を改善するための統合的な多変数アプローチの活用を支持するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1304",
+    "title": "Discovery of translation regulatory features and cross-UTR interactions through precise mapping of mRNA ends and machine learning",
+    "abstract": "AbstractCis-regulatory elements within 5′ and 3′ untranslated regions (UTRs) are critical for controlling messenger RNA (mRNA) translation efficiency (TE) and stability, but their coordinated functions remain poorly understood due to their complexity and variability. Here, we combined polysome profiling and mRNA decay measurements with TIF-seq2 to determine TE and half-lives of transcript isoforms (TIFs) with precisely defined 5′ and 3′ ends. We extracted regulatory features, positional k-mers, secondary structure characteristics, and TE measurements to build a multifaceted input for machine learning (ML) modeling. The resulting models demonstrated strong predictive power and revealed several unexpected findings. Specifically, 3′UTR regulatory features had a greater influence on TE than 5′UTR features, and negative regulatory features were more prevalent than positive ones for both translation and stability. We identified and validated novel regulatory motifs in both UTRs, some with positional bias. Interestingly, AU-rich sequences in the 3′UTR, including the canonical polyA signal, were identified and validated as translation enhancers. Finally, we found and experimentally validated crosstalk between 5′ and 3′ UTRs through specific regulatory hubs. Together, these findings expand the understanding of translation regulation and suggest that UTR regulatory features evolve primarily to fine-tune inherently robust translation machinery for balanced protein expression.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1304",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1304/9136785?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5965,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1304"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1a37576f4e033538f52aa600613939c13767dc9c2d82ee89006509f849c5f531",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08811b0ca666807a75d6e71da663faf8fa7c404544e5780adc9b787b32741e6f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNA末端の精密マッピングと機械学習による翻訳調節機構およびUTR間相互作用の発見",
+    "abstract_ja": "要旨5′および3′非翻訳領域（UTR）内のCis調節エレメントは、メッセンジャーRNA（mRNA）の翻訳効率（TE）と安定性の制御に不可欠であるが、その複雑性と多様性のため、協調的な機能については十分に解明されていない。本研究では、ポリソームプロファイリングとmRNA分解測定をTIF-seq2と組み合わせ、5′および3′末端が精密に定義された転写産物アイソフォーム（TIF）のTEと半減期を決定した。調節特徴、位置的k-mer、二次構造特性、およびTE測定値を抽出し、機械学習（ML）モデリングのための多面的な入力を構築した。得られたモデルは高い予測能を示し、いくつかの予期せぬ知見を明らかにした。具体的には、3′UTRの調節特徴は5′UTRの特徴よりもTEに大きな影響を及ぼし、翻訳と安定性の双方において、負の調節特徴が正の調節特徴よりも多く認められた。両UTRにおいて新規の調節モチーフを同定・検証し、その一部には位置的な偏りが認められた。興味深いことに、正準ポリAシグナルを含む3′UTR内のAUリッチ配列が同定され、翻訳エンハンサーであることが検証された。最後に、特定の調節ハブを介した5′および3′UTR間のクロストークを発見し、実験的に検証した。これらの知見を総合すると、翻訳調節に関する理解が深まり、UTRの調節特徴は、本質的に堅牢な翻訳機構をバランスの取れたタンパク質発現に向けて微調整するために主に進化することが示唆される。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1962189",
+    "title": "Genome-guided characterization of Streptomyces sp. VITGV108: phylogenomic and biosynthetic potential",
+    "abstract": "Streptomyces species are prolific producers for structurally diverse secondary metabolite and remain one of the most valuable microbial resources for natural product discovery. In this study, whole-genome sequencing (WGS), functional annotation, comparative genomics and biosynthetic gene cluster (BGC) mining were performed for evaluating their taxonomic placement and potential for biosynthesis in endophytic strain Streptomyces sp. VITGV108. The draft assembly comprised of 7,886,803 bp gapped scaffold containing one scaffold and 41 contigs separated by 40 gaps, with a GC content of 72.6%, and an estimated sequencing depth of approximately 270 × . Genome annotation identified 6,771 protein-coding sequences (CDSs), 82 tRNA genes, 1 rRNA, 1 tmRNA, 44 non-coding RNAs (ncRNA), 5 CRISPR arrays and 5 pseudogenes, while BUSCO analysis indicated a genome completeness of 99.7%. KEGG pathway annotation identified 1,538 unique genes associated with 2,842 gene-pathway associations across 212 pathways. The annotations were distributed across KEGG functional categories, predominantly associated with carbohydrate and amino acid metabolism, cofactor and vitamin metabolism, energy metabolism, membrane transport, and signal transduction. Phylogenomic and comparative analyses indicated that VITGV108 is closely related to with Streptomyces rochei, with a direct ANI value of 98.81% and a dDDH d4 value of 90.10% against the Streptomyces rochei type strain JCM 4074T. Genomic mining using antiSMASH predicted 31 putative BGCs which include terpene, polyketide synthase (PKS), non-ribosomal peptide synthases (NRPS), siderophore/metallophore, indole, lanthipeptide/RiPP, ectoine, melanin and hybrid biosynthetic clusters. Several clusters exhibited high similarity to experimentally characterized BGCs encoding candicidin, streptothricin, desferrioxamine, coelichelin, coelibactin, SapB, albaflavenone, geosmin, hopene and ectoine. Collectively, these findings highlight VITGV108 as a genomically rich endophytic actinobacterium with considerable biosynthetic potential and provide a useful genomic resource for future studies of bioactive metabolite discovery.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1962189",
+    "date": "2026-11-30",
+    "authors": "John Godwin Christopher",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1962189",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5955,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1962189"
+    ],
+    "translation": {
+      "title": {
+        "hash": "62a02868b0c67b40e6db60128a36bd40f2b9dd69686e1573d19210c57dfda5b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "779de27d22360c21c0e98e08606e1434cab4d4358f41ae8c1c8c489d1c4ef983",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:26:31.922282+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Streptomyces sp. VITGV108のゲノムガイドに基づく特性解析：系統ゲノム学的および生合成的ポテンシャル",
+    "abstract_ja": "ストレプトマイセス属菌は、構造的に多様な二次代謝物を多量に産生し、天然物探索において最も価値のある微生物資源の一つであり続けている。本研究では、内生菌株Streptomyces sp. VITGV108における分類学的位置付けおよび生合成能を評価するため、全ゲノムシーケンシング（WGS）、機能アノテーション、比較ゲノミクス、および生合成遺伝子クラスター（BGC）マイニングを実施した。ドラフトアセンブリは、1つのスキャフォールドと40個のギャップで隔てられた41個のコンティグからなる7,886,803 bpのギャップ付きスキャフォールドで構成され、GC含量は72.6%、推定シーケンシング深度は約270 × であった。ゲノムアノテーションにより、6,771個のタンパク質コード配列（CDS）、82個のtRNA遺伝子、1個のrRNA、1個のtmRNA、44個の非コードRNA（ncRNA）、5個のCRISPRアレイ、および5個の擬似遺伝子が同定され、BUSCO解析ではゲノム完全性が99.7%であることが示された。KEGGパスウェイアノテーションでは、212のパスウェイにわたる2,842件の遺伝子-パスウェイ関連に関連付けられた1,538個の固有遺伝子が同定された。これらのアノテーションはKEGGの機能カテゴリーに分布しており、主に炭水化物およびアミノ酸代謝、補因子およびビタミン代謝、エネルギー代謝、膜輸送、およびシグナル伝達に関連していた。系統ゲノム解析および比較解析の結果、VITGV108はStreptomyces rocheiと近縁であり、Streptomyces rocheiのタイプ株JCM 4074Tに対して直接ANI値は98.81%、dDDH d4値は90.10%であった。antiSMASHを用いたゲノムマイニングにより、テルペン、ポリケチド合成酵素（PKS）、非リボソームペプチド合成酵素（NRPS）、シデロフォア/メタロフォア、インドール、ランティペプチド/RiPP、エクトイン、メラニン、およびハイブリッド生合成クラスターを含む31個の推定BGCが予測された。いくつかのクラスターは、カンジシジン、ストレプトトリシン、デスフェリオキサミン、コエリチェリン、コエリバクチン、SapB、アルバフラベノン、ゲオスミン、ホペネ、およびエクトインをコードする実験的に特性解析されたBGCと高い類似性を示した。総じて、これらの知見は、VITGV108が相当な生合成能を有するゲノム的に豊かな内生放線菌であることを浮き彫りにし、生物活性代謝物の探索に関する今後の研究にとって有用なゲノム資源を提供するものである。"
   }
 ]
