@@ -355625,5 +355625,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ClumPyCellsは、サイズバイアスを克服し、複雑な組織における空間的凝集を解消する。",
     "abstract_ja": "要旨組織微小環境における細胞の空間的配置は、発生、老化、恒常性、および疾患に不可欠な細胞間相互作用や細胞状態を規定する。空間オミクス技術は、複雑な組織構造内における各細胞の位置を精密にマッピングできるとともに、そのタンパク質含有量や転写多様性をプロファイリングすることも可能である。組織内における細胞の凝集、反発、あるいはランダム分布の空間的パターンを解析するために、さまざまな手法が開発されてきた。しかし、組織内における細胞形態の差異は、重大なバイアスをもたらす可能性がある。特に細胞サイズは考慮されておらず、細胞の凝集や分子特性を定量化する際に課題となる。こうした限界を克服するため、我々はClumPyCellsを提案する。これは、サイズ形態を補正しつつ、組織内における細胞およびマーカーの凝集を測定する統計的フレームワークである。ClumPyCellsを用いることで、干渉する細胞種や、目的とする空間的相関とは無関係な組織領域を除外し、細胞凝集の解釈が可能となる。我々は、メラノーマ、白血病、大腸がんを含む複数の腫瘍種、および空間トランスクリプトミクスやプロテオミクスなどの空間オミクス技術を用いてClumPyCellsの性能を実証するとともに、細胞サイズの差異が誤解釈にどのように寄与するかをベンチマークする。関心領域内における妨害となる細胞種を補正することで、ClumPyCellsは形態的な干渉を受けることなく、新たな組織パターンや構造を特定する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1257",
+    "title": "Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning",
+    "abstract": "AbstractThe global antibiotic resistome remains largely unexplored, not because antibiotic resistance genes (ARGs) are rare in the environment, but because many are evolutionarily distant from known ARGs. Current computational approaches primarily rely on sequence homology, and thus miss distant homologues. We develop GeoARG, a geometry-enhanced framework that integrates structural features with protein language models through knowledge distillation, enabling efficient large-scale screening using sequence input alone at inference. Across multiple benchmarks, GeoARG substantially improves the detection of remotely homologous ARGs, particularly under low sequence identity and incomplete inputs. Large-scale metagenomic analysis uncovers 1485 high-confidence ARG candidates that are highly divergent from known ARGs, expanding the phylogenetic and functional landscape of the resistome. Motif perturbation analyses further show that GeoARG predictions are sensitive to conserved functional regions in remote candidates. In vitro validation confirmed up to $\\gt $128-fold increases in minimum inhibitory concentrations for three unannotated metagenomic candidates. These results demonstrate that GeoARG enables reliable discovery of evolutionarily distant ARGs and expands the resistome. A public web server is available at https://ycclab.cuhk.edu.cn/GeoARG/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1257",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1257/9136179?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "inference",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5928,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1257"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae20b924871b8208be0ffb6683b935580ad8afa80ad1de23b9cf5756e82f8a7e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "afb7e9b4efb4ed6bebe90fa126802f1d8b13eea692f61a7452a7600aa7a2d93e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "幾何深層学習を用いたメタゲノムからの遠隔抗生物質耐性遺伝子の探索",
+    "abstract_ja": "要旨 世界的な抗生物質レジストームは依然として大部分が未解明のままである。これは、環境中において抗生物質耐性遺伝子（ARG）が稀だからではなく、多くのARGが既知のARGから進化的に遠く離れているためである。現在の計算手法は主に配列相同性に依存しており、そのため遠縁のホモログを見逃している。我々は、知識蒸留を通じて構造的特徴とタンパク質言語モデルを統合し、推論時に配列入力のみを用いて効率的な大規模スクリーニングを可能にする、幾何学的強化フレームワーク「GeoARG」を開発した。複数のベンチマークにおいて、GeoARGは遠隔相同ARGの検出を大幅に改善し、特に配列同一性が低く不完全な入力条件下でその効果を発揮した。大規模なメタゲノム解析により、既知のARGから大きく分岐した高信頼度のARG候補1,485件が同定され、レジストームの系統的・機能的ランドスケープが拡大した。モチーフ摂動解析により、GeoARGの予測が遠隔候補における保存された機能領域に敏感であることがさらに示された。in vitro検証では、アノテーションされていない3つのメタゲノム候補において、最小阻害濃度が最大$\\gt $128倍に増加することが確認された。これらの結果は、GeoARGが進化的に離れたARGの信頼性の高い発見を可能にし、レジストームを拡大させることを実証している。公開ウェブサーバーは https://ycclab.cuhk.edu.cn/GeoARG/ で利用可能である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1295",
+    "title": "An NHEJ-independent role for DNA-PKcs in ATR activation at DNA double-strand breaks",
+    "abstract": "AbstractDNA double-strand breaks (DSBs) are threats to genome integrity, and to mitigate this risk, cells activate the ataxia telangiectasia and Rad3-related (ATR) kinase, which halts cell cycle progression to allow time for repair. While ATR signaling during replication stress is well understood, how ATR is activated at DSBs remains unclear. Topoisomerase 2-binding protein 1 (TOPBP1) is a key activator of ATR, and activation is mediated by phosphorylation of TOPBP1 at serine 1131 (S1131). Previous work showed that the ataxia telangiectasia mutated (ATM) kinase phosphorylates TOPBP1 at S1131. ATM is primarily linked to the homologous-recombination-based repair of DSBs; however, the majority of cellular DSBs are repaired via the non-homologous end-joining (NHEJ) repair pathway, raising the question of how (or if) ATR is activated in an ATM-independent manner. Here, using Xenopus egg extracts, we demonstrate that DNA-dependent protein kinase catalytic subunit (DNA-PKcs) controls a pathway acting in parallel to ATM that promotes ATR signaling at DSBs. We show that, like ATM, DNA-PKcs phosphorylates TOPBP1 at S1131. DNA-PKcs is best known for orchestrating NHEJ, however, we find that its roles in NHEJ and ATR signaling are separable. Our findings reveal an alternative pathway for ATR activation in which DNA-PKcs directly couples DSB recognition to ATR signaling.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1295",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1295/9136178?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5929,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1295"
+    ],
+    "translation": {
+      "title": {
+        "hash": "04a67d35b6d0d6e3ed109f56f66f9c6b30269b75af0f9dd5de7791595fa5e500",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e524b22309a7a34924ddea536d01503ab3509595c5a5c5afc61742ca4b05ec48",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA二本鎖切断におけるATR活性化に対するDNA-PKcsのNHEJ非依存的な役割",
+    "abstract_ja": "要旨DNA二本鎖切断（DSB）はゲノムの完全性に対する脅威であり、このリスクを軽減するため、細胞は毛細血管拡張症およびRad3関連（ATR）キナーゼを活性化し、細胞周期の進行を停止させて修復のための時間を確保する。複製ストレス時のATRシグナル伝達については十分に解明されているが、DSBにおいてATRがどのように活性化されるかは依然として不明である。トポイソメラーゼ2結合タンパク質1（TOPBP1）はATRの主要な活性化因子であり、その活性化はTOPBP1のセリン1131（S1131）のリン酸化によって媒介される。先行研究により、毛細血管拡張症変異型（ATM）キナーゼがTOPBP1のS1131をリン酸化することが示されている。ATMは主に相同組換えに基づくDSB修復に関与しているが、細胞内のDSBの大部分は非相同末端結合（NHEJ）修復経路を介して修復されており、ATM非依存的にATRがどのように（あるいはそもそも）活性化されるのかという疑問が生じている。本研究では、ゼノパス卵抽出物を用いて、DNA依存性タンパク質キナーゼ触媒サブユニット（DNA-PKcs）がATMと並行して作用し、DSBにおけるATRシグナル伝達を促進する経路を制御することを実証する。我々は、ATMと同様にDNA-PKcsがTOPBP1のS1131をリン酸化することを示す。DNA-PKcsはNHEJの調節において最もよく知られているが、NHEJとATRシグナル伝達におけるその役割は分離可能であることが判明した。我々の知見は、DNA-PKcsがDSB認識をATRシグナル伝達に直接結びつけるという、ATR活性化の代替経路を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1296",
+    "title": "Change in DNA linking number during Xer recombination supports sequential antiparallel strand exchanges through a Holliday junction intermediate",
+    "abstract": "AbstractThe XerCD recombinase functions with accessory proteins PepA, ArcA, and ArgR at plasmid recombination sites such as psi and cer to ensure stable monomeric plasmid inheritance. Xer recombination acts only on directly repeated psi sites, and recombination produces a specific catenane of two product circles interlinked exactly four times. Here we measure the precise change in topological linkage that occurs during Xer recombination at psi. We use a DNA substrate with close-spaced psi sites that recombines to produce one circle of 398 bp and another of 3039 bp and demonstrate that the small circle is exclusively the −1 topoisomer. Using a purified topoisomer of the substrate, we show that Xer recombination proceeds with a linkage change (ΔLkrec) of +4. Similar experiments using a substrate with equally spaced psi sites agreed with this result. The measured linkage change is consistent with a reaction mechanism for tyrosine recombinases in which the sites align antiparallel prior to recombination and recombine via a Holliday junction intermediate. Four negative supercoils are converted to catenation nodes by strand exchange, providing an energetic driving force for the reaction. We compare this result to the mechanisms of serine recombinases and the recently discovered bridge RNA-guided recombinases.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1296",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1296/9136176?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5930,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1296"
+    ],
+    "translation": {
+      "title": {
+        "hash": "72b3d5bb18af0df54dab39e4f7b1b6e9d32009682399f945179196a512285f01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cbc1894ea133913cad98868f3e948337d2f08b2c98c2f42e4258231191cee1a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Xer組換えにおけるDNAリンキング数の変化は、ホリデイ接合中間体を介した逐次的な反平行鎖交換を支持する。",
+    "abstract_ja": "要旨 XerCD組換え酵素は、psiやcerなどのプラスミド組換え部位において、補助タンパク質PepA、ArcA、およびArgRと協調して機能し、安定した単量体プラスミドの継承を確保する。Xer組換えは直接的に反復するpsi部位にのみ作用し、組換えによって2つの産物円が正確に4回相互連結した特異的なカテナンが生成される。本研究では、psiにおけるXer組換え中に生じるトポロジカルリンケージの正確な変化を測定する。近接したpsi部位を持ち、組換えによって398 bpの円と3039 bpの円を生成するDNA基質を用い、小さい方の円が専ら−1トポイソマーであることを示す。基質の精製トポイソマーを用いて、Xer組換えが+4のリンケージ変化（ΔLkrec）を伴うことを明らかにする。等間隔のpsi部位を持つ基質を用いた同様の実験でも、この結果と一致した。測定されたリンケージ変化は、組換え前に部位が反平行に整列し、ホリデイ接合中間体を介して組換えが起こるというチロシン組換え酵素の反応機構と整合する。4つの負の超らせんが鎖交換によってカテナン結節へと変換され、反応のエネルギー駆動力となる。この結果を、セリン組換え酵素および最近発見されたブリッジRNA誘導型組換え酵素の機構と比較する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1302",
+    "title": "ARP8 phosphorylation prevents replication stress-induced chromosomal aberrations and preserves genome integrity",
+    "abstract": "AbstractAccurate replication of DNA requires stringent regulation to maintain genome integrity. The INO80 chromatin remodeling complex plays crucial roles in the regulation of transcription, DNA repair, and replication. Previously, we reported that phosphorylation of ARP8, a subunit of the INO80 complex, is regulated by ATM and ATR after treatment with the topoisomerase II inhibitor etoposide. ATM-regulated ARP8 phosphorylation prevents 11q23 chromosome translocations by restricting the accumulation of INO80 and the homologous recombination repair protein RAD51 at the breakpoint cluster region. However, the role of ATR-regulated ARP8 phosphorylation has remained unclear. Here, we show that, under replication stress, ATR-regulated phosphorylation of ARP8 prevents chromosomal aberrations by restraining stalled-fork recovery, supporting the S-phase checkpoint and promoting apoptosis. In contrast, ARP8 phosphorylation deficiency weakens S-phase arrest, accelerates stalled-fork recovery after hydroxyurea treatment, and is associated with excessive RAD51 accumulation on nascent DNA at stalled forks. Despite this accelerated recovery, ARP8-phosphorylation-deficient cells exhibit increased structural chromosomal aberrations after low-dose aphidicolin treatment. Together, our findings suggest that ARP8 phosphorylation plays a multifaceted role in preventing replication stress-induced chromosomal aberrations and preserving genome integrity.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1302",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1302/9136173?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5931,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1302"
+    ],
+    "translation": {
+      "title": {
+        "hash": "231b0fd53c718fefe9f1f73f662162c9eb4358cf87b64e264ab2143ae420c042",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1a1593d902728533ae60d787bd38016ba09287f1e58f353bb191f6f3353a3c81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:39:20.525564+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ARP8のリン酸化は、複製ストレス誘発性の染色体異常を防ぎ、ゲノムの完全性を維持する。",
+    "abstract_ja": "要旨DNAの正確な複製には、ゲノムの完全性を維持するための厳格な調節が必要である。INO80クロマチンリモデリング複合体は、転写、DNA修復、および複製の調節において重要な役割を果たす。我々は以前、INO80複合体のサブユニットであるARP8のリン酸化が、トポイソメラーゼII阻害剤エトポシド処理後にATMおよびATRによって調節されることを報告した。ATM調節下のARP8リン酸化は、切断点クラスター領域におけるINO80および相同組換え修復タンパク質RAD51の蓄積を制限することで、11q23染色体転座を防止する。しかし、ATR調節下のARP8リン酸化の役割は不明なままであった。ここで我々は、複製ストレス下において、ATR調節下のARP8リン酸化がストールドフォークの回復を抑制することで染色体異常を防止し、S期チェックポイントを支持してアポトーシスを促進することを示す。対照的に、ARP8リン酸化欠損はS期停止を弱め、ヒドロキシ尿素処理後のストールドフォークの回復を加速させ、ストールドフォーク上の新生DNAにおける過剰なRAD51蓄積と関連している。この回復の加速にもかかわらず、ARP8リン酸化欠損細胞は、低用量のアピジコリン処理後に構造的染色体異常の増加を示す。以上の知見を総合すると、ARP8リン酸化は、複製ストレス誘発性の染色体異常を防止し、ゲノムの完全性を維持する上で多面的な役割を果たしていることが示唆される。"
   }
 ]
