@@ -356245,5 +356245,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒトにおけるビタミンD応答に関連する候補調節ネットワークの縦断的トランスクリプトミクスおよび動的モデリング",
     "abstract_ja": "要旨内分泌シグナルは転写を協調させるが、ヒトにおけるその調節機構の構造は依然として十分に解明されていない。我々は、単群VitDPASビタミンD3介入試験において、経時的な末梢血単核球トランスクリプトミクス、薬物動態モデリング、および精選された遺伝子調節ネットワークを統合した。3回連続の補充サイクルにわたり、7つの時点において41名の被験者をサンプリングした。偽発見率（FDR）0.05未満において、初回ボーラス投与後に70個の遺伝子が発現変動を示したが、その後のボーラス投与ではこの閾値を満たす遺伝子は認められなかった。初期ベースラインとの比較により、28日目、56日目、および84日目において、それぞれ698個、2,137個、および2,619個の発現変動遺伝子が同定された。ネットワーク縮約により、11個の転写因子（TF）遺伝子、99個のTF間調節項、および18個のビタミンD入力項が得られた。コホートおよびレスポンダー群の平均発現量に対し、ヒル型常微分方程式を適合させた。各サイクル固有のモデルには、11個の独立したボーラス後平均発現値に基づいて較正された373個の調整可能なパラメータが含まれており、これにより一意に特定された速度論的メカニズムではなく、考えられるネットワークの実現形態が得られた。評価には、被験者の再サンプリング、独立コホートデータ、およびボーラス間比較を用いた。絶対発現レベルにおける密接な一致は、反応変化のさらなる評価を支持するものである。本フレームワークは、ビタミンDに関連する転写調節に関する定量的な仮説を導き出す。予測的および機序的な有用性を得るには、制約付きのパラメータ組み合わせ、反応変化の検証、およびより単純な参照モデルに対する改善の実証が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aem.01681-26",
+    "title": "Electron transfer to nitrogenase in <i>Paenibacillus polymyxa</i>.",
+    "abstract": "Nitrogenase requires low-potential electrons to reduce N2 to produce ammonia. The direct electron donors to nitrogenase are reduced ferredoxin (Fd) and flavodoxin (Fld). The enzymes that reduce Fd or Fld for N2 fixation mainly include pyruvate-flavodoxin (ferredoxin) oxidoreductase (PFOR), ferredoxin-NADP+ reductase (FNR), Rhodobacter nitrogen fixation protein complex (Rnf), and bifurcating electron transfer flavoprotein complex (Fix). Paenibacillus polymyxa is a model for studies of nitrogen fixation, but the pathways of electron transport to nitrogenase are unknown. In this study, we characterized the electron transport pathway to nitrogenase in P. polymyxa. Deletion analysis showed that among 15 genes encoding Fds, Fld, and Fd-/Fld-reducing enzymes, only cbiW gene and pfoAB operon decreased nitrogenase activity (31% and 37% relative to wild type, respectively). Triple deletion of cbiW and pfoAB led to a reduction of nitrogenase activity by 61%. Elemental analysis and ultraviolet-visible absorption spectroscopy revealed that the purified Fd protein encoded by cbiW is a [2Fe-2S] Fd. The purified Fd protein was able to substitute for Klebsiella NifF (Fld) to transfer electrons from pyruvate to Klebsiella nitrogenase in vitro. The pfoAB operon encodes PFOR, which is composed of two subunits. Klebsiella oxytoca NifJ (PFOR) was able to support nitrogen fixation in the ΔpfoAB mutant. These findings suggest that [2Fe-2S] Fd encoded by cbiW and PFOR encoded by the pfoAB operon constitute an electron transport pathway to Paenibacillus nitrogenase.ImportanceGram-positive and facultatively anaerobic Paenibacillus polymyxa is a model diazotroph whose nif (nitrogen fixation) genes encoding nitrogenase have been used for engineering yeast and plants. However, the pathway of electron transfer to Paenibacillus nitrogenase is unknown. In this study, we demonstrate that Fd encoded by cbiW and PFOR encoded by the pfoAB operon constitute an electron transport pathway to Paenibacillus nitrogenase. Fd encoded by cbiW is a [2Fe-2S] Fd, and PFOR encoded by the pfoAB operon is a heterodimer. In contrast, in many gram-negative diazotrophs, [4Fe-4S] Fds are widely used as electron donors to nitrogenase, and PFORs (NifJs) are homodimers. These results suggest that there may be some differences in the mechanisms of electron transfer to nitrogenase between gram-negative and gram-positive bacteria. The identified electron transport components in P. polymyxa will have great potential for use in engineering eukaryotes.",
+    "journal": "Applied and Environmental Microbiology",
+    "doi": "10.1128/aem.01681-26",
+    "date": "2026-10-22",
+    "authors": "Hao T, Hua C, Song R, Tu R, Li Y, Chen S, Yang W.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910936",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780356",
+    "pmid": "42910936",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 2757,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1128/aem.01681-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "50b58fde52b6e3509349210a9a8d87637c4309bfcee6838e4afcf49884852d51",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d601deb52649547337804e505bbb481aa3624efb78e5919e1d3407f67a9273e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Paenibacillus polymyxa</i>におけるニトロゲナーゼへの電子伝達。",
+    "abstract_ja": "ニトロゲナーゼは、N2を還元してアンモニアを生成するために低電位電子を必要とする。ニトロゲナーゼへの直接的な電子供与体は、還元型フェレドキシン（Fd）およびフラボドキシン（Fld）である。N2固定のためにFdまたはFldを還元する酵素には、主にピルビン酸-フラボドキシン（フェレドキシン）酸化還元酵素（PFOR）、フェレドキシン-NADP+還元酵素（FNR）、ロドバクター窒素固定タンパク質複合体（Rnf）、および二分型電子伝達フラビンタンパク質複合体（Fix）が含まれる。Paenibacillus polymyxaは窒素固定研究のモデル生物であるが、ニトロゲナーゼへの電子伝達経路は不明である。本研究では、P. polymyxaにおけるニトロゲナーゼへの電子伝達経路を特性解析した。欠失解析の結果、Fd、Fld、およびFd-/Fld還元酵素をコードする15個の遺伝子のうち、nifA遺伝子とpfoABオペロンのみがニトロゲナーゼ活性を低下させた（野生型比でそれぞれ31%および37%）。cbiWとpfoABの三重欠失により、ニトロゲナーゼ活性は61%低下した。元素分析および紫外可視吸収分光法により、cbiWがコードする精製Fdタンパク質は[2Fe-2S] Fdであることが明らかになった。精製Fdタンパク質は、in vitroにおいてKlebsiella NifF（Fld）の代替となり、ピルビン酸からKlebsiellaニトロゲナーゼへ電子を伝達することができた。pfoABオペロンは、2つのサブユニットからなるPFORをコードしている。Klebsiella oxytoca NifJ（PFOR）は、ΔpfoAB変異体において窒素固定を支持することができた。これらの知見は、cbiWがコードする[2Fe-2S] FdとpfoABオペロンがコードするPFORが、Paenibacillusニトロゲナーゼへの電子伝達経路を構成していることを示唆している。重要性グラム陽性かつ通性嫌気性のPaenibacillus polymyxaはモデルジアゾ栄養生物であり、そのニトロゲナーゼをコードするnif（窒素固定）遺伝子は、酵母や植物の工学的改変に利用されてきた。しかし、Paenibacillusニトロゲナーゼへの電子伝達経路は不明である。本研究では、cbiWがコードするFdとpfoABオペロンがコードするPFORが、Paenibacillusニトロゲナーゼへの電子伝達経路を構成することを実証した。cbiWがコードするFdは[2Fe-2S] Fdであり、pfoABオペロンがコードするPFORはヘテロ二量体である。対照的に、多くのグラム陰性ジアゾ栄養生物では、[4Fe-4S] Fdがニトロゲナーゼへの電子供与体として広く利用されており、PFOR（NifJ）はホモ二量体である。これらの結果は、グラム陰性菌とグラム陽性菌の間で、ニトロゲナーゼへの電子伝達機構に何らかの差異がある可能性を示唆している。P. polymyxaにおいて同定された電子伝達構成要素は、真核生物の工学的改変に利用される大きな可能性を秘めている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag890",
+    "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture",
+    "abstract": "AbstractMotivationStudying the three-dimensional (3D) structure of a genome, including chromatin loops and topologically associating domains (TADs), is essential for understanding genome organization and biological processes such as gene regulation and cellular development. The Hi-C protocol enables the study of 3D genome structure and organization. Chromatin structure changes dynamically over time, and modeling these continuous changes is crucial for understanding genome organization during development and disease progression. The high expense and impracticality of Hi-C profiling, particularly at intermediate time points, limit the analysis of dynamic genome organization. Therefore, a straightforward and cost-effective method for predicting Hi-C contact maps between experimentally observed time points is needed to address these limitations.ResultsIn this study, we developed HiCInterpolate, a 4D spatiotemporal interpolation architecture that uses Hi-C contact matrices from two observed time points to predict an intermediate Hi-C contact matrix through a deep-learning-based flow predictor, feature encoder, and decoder. In addition, HiCInterpolate supports downstream analysis of multiple 3D genomic features, including A/B compartments, chromatin loops, TADs, and 3D genome structures. Across multiple evaluation metrics and biological analyses, HiCInterpolate achieved consistently strong performance. Moreover, HiCInterpolate demonstrated its utility in elucidating the dynamics of 3D genome architecture during early mammalian development. Together, these results indicate that HiCInterpolate provides a robust computer-vision-based framework for high-resolution interpolation of intermediate Hi-C contact matrices and facilitates biologically meaningful downstream analyses.AvailabilityHiCInterpolate is publicly available at https://github.com/OluwadareLab/HiCInterpolate.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag890",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag890/9136461?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5937,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag890"
+    ],
+    "translation": {
+      "title": {
+        "hash": "351657f40580bbfec4292b87959f0ae4a433ca7c46ca9c8c59c4a671c02a30eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a31ef6a049ef5a50a706a50ad3a2f89a5d46c7e1a2795afc7c46968aca898150",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HiCInterpolate: 動的ゲノム構造のためのHi-Cデータの4次元時空間補間と解析",
+    "abstract_ja": "要旨クロマチンループやトポロジカル関連ドメイン（TAD）を含むゲノムの三次元（3D）構造を研究することは、ゲノムの構成や、遺伝子調節および細胞発生といった生物学的プロセスを理解する上で不可欠である。Hi-Cプロトコルにより、ゲノムの3D構造と構成の研究が可能となる。クロマチン構造は時間とともに動的に変化し、こうした連続的な変化をモデル化することは、発生過程や疾患進行におけるゲノム構成を理解する上で極めて重要である。Hi-Cプロファイリングは、特に中間時点におけるコストの高さと実用性の低さから、動的なゲノム構成の解析を制限する要因となっている。したがって、これらの限界を克服するためには、実験的に観測された時点間のHi-Cコンタクトマップを予測するための、簡便かつ費用対効果の高い手法が必要である。結果本研究では、2つの観測時点におけるHi-Cコンタクト行列を用い、深層学習ベースのフロー予測器、特徴量エンコーダ、およびデコーダを通じて中間時点のHi-Cコンタクト行列を予測する4D時空間補間アーキテクチャ「HiCInterpolate」を開発した。さらに、HiCInterpolateは、A/Bコンパートメント、クロマチンループ、TAD、および3Dゲノム構造を含む、複数の3Dゲノム特徴量のダウンストリーム解析をサポートしている。複数の評価指標および生物学的解析において、HiCInterpolateは一貫して高い性能を示した。また、HiCInterpolateは、哺乳類の初期発生過程における3Dゲノムアーキテクチャの動態を解明する上で有用であることが示された。以上の結果を総合すると、HiCInterpolateは、中間時点のHi-Cコンタクト行列の高解像度補間のための堅牢なコンピュータビジョンベースのフレームワークを提供し、生物学的に意義のあるダウンストリーム解析を促進することが示された。利用可能性HiCInterpolateは、https://github.com/OluwadareLab/HiCInterpolate で公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70504",
+    "title": "Coupling Between Diversity and Network Stability Shifts Across Trophic States in Bacterial Metacommunities of Subtropical Reservoirs",
+    "abstract": "Across 21 subtropical reservoirs, diversity–network stability relationships varied with trophic state, bacterial lifestyle and community assembly. A putative transition near TSI 50 separated positive diversity–stability coupling in free‐living communities in both seasons from non‐significant relationships under eutrophic conditions, while particle‐attached communities showed trophic‐state‐dependent and seasonally heterogeneous patterns. We therefore propose TSI 50 as a provisional monitoring benchmark.\n\nABSTRACT\nThe relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32–63) during wet and dry seasons. Diversity–network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic‐state transition near TSI 50. Below this transition, free‐living (FL) communities exhibited positive relationships between diversity and model‐based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom‐associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle‐attached (PA) communities exhibited trophic‐state‐dependent and seasonally heterogeneous diversity–network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity–network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.\n\nAcross 21 subtropical reservoirs, diversity–network stability relationships varied with trophic state, bacterial lifestyle and community assembly. A putative transition near TSI 50 separated positive diversity–stability coupling in free-living communities in both seasons from non-significant relationships under eutrophic conditions, while particle-attached communities showed trophic-state-dependent and seasonally heterogeneous patterns. We therefore propose TSI 50 as a provisional monitoring benchmark.\n\nABSTRACT\nThe relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32–63) during wet and dry seasons. Diversity–network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic-state transition near TSI 50. Below this transition, free-living (FL) communities exhibited positive relationships between diversity and model-based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom-associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle-attached (PA) communities exhibited trophic-state-dependent and seasonally heterogeneous diversity–network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity–network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70504",
+    "date": "2026-11-30",
+    "authors": "Xiaozhe Sun, \nJingyi Xiao, \nXiaoqin Li, \nLinchong Chen, \nDan He, \nLijuan Ren, \nXiufeng Zhang, \nQinglong L. Wu, \nBo‐Ping Han",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70504?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5961,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1111/1462-2920.70504"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aff57c898b959474712ae39ba1483aa02f189d40df84b80728e94f5dd8a1f849",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d6ac8e2eaaf8fc4b240a175792d89bc642ceec529511a740f0907b33cbf53c32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "亜熱帯貯留層の細菌メタコミュニティにおける栄養段階間の多様性とネットワーク安定性の連関の変化",
+    "abstract_ja": "21箇所の亜熱帯貯水池において、多様性とネットワーク安定性の関係は、栄養状態、細菌の生活様式、および群集形成によって異なっていた。TSI 50付近における推定的な遷移により、両季節の自由生活群集における多様性と安定性の正の連関が、富栄養条件下での有意ではない関係から分離された一方、粒子付着群集では栄養状態に依存し、かつ季節的に不均一なパターンが認められた。したがって、我々はTSI 50を暫定的なモニタリング基準として提案する。\n\n要旨\n生物多様性と生態学的安定性の関係は生態学における中心的な問いであるが、細菌の多様性がネットワーク安定性と正の相関を持つのか、またこの関係が富栄養化に伴ってどのように変化するのかは依然として不明である。我々は、湿潤期および乾潤期にわたり、広範な栄養勾配（栄養状態指数、TSI: 32–63）にわたる21箇所の亜熱帯貯水池において、細菌メタ群集を調査した。多様性とネットワーク安定性の連関は、栄養状態、細菌の生活様式、および群集形成プロセスによって異なっていた。セグメント回帰分析により、TSI 50付近での栄養状態による推定的な遷移が支持された。この遷移点より下では、自由生活（FL）群集において、両季節で多様性とモデルに基づく局所的ネットワーク安定性との間に正の関係が認められ、均質選択による相当な寄与が伴っていた。TSI≈50を超えると、この正の連関は弱まり、FLの多様性はネットワーク安定性と有意な関連を示さなくなった。同時に、Cylindrospermopsis CRJ1やLeptolyngbyaceae属を含むブルーム関連分類群は、富栄養条件下でより顕著になった。粒子付着（PA）群集では、栄養状態に依存し、かつ季節的に不均一な多様性とネットワーク安定性の関係が認められ、これは分散制限の増大や微小生息環境の不均一性と関連している可能性がある。我々は、多様性とネットワーク安定性の連関にシフトが生じる可能性を高めるための暫定的な基準として、TSI 50を提案する。モジュール性や中心化を含むネットワーク特性を栄養状態と併せてモニタリングすることは、微生物群集の再編成を検出するのに役立つ可能性がある。\n\n21箇所の亜熱帯貯水池において、多様性とネットワーク安定性の関係は、栄養状態、細菌の生活様式、および群集形成によって異なっていた。TSI 50付近における推定的な遷移により、両季節の自由生活群集における多様性と安定性の正の連関が、富栄養条件下での有意ではない関係から分離された一方、粒子付着群集では栄養状態に依存し、かつ季節的に不均一なパターンが認められた。したがって、我々はTSI 50を暫定的なモニタリング基準として提案する。\n\n要旨\n生物多様性と生態学的安定性の関係は生態学における中心的な問いであるが、細菌の多様性がネットワーク安定性と正の相関を持つのか、またこの関係が富栄養化に伴ってどのように変化するのかは依然として不明である。我々は、湿潤期および乾潤期にわたり、広範な栄養勾配（栄養状態指数、TSI: 32–63）にわたる21箇所の亜熱帯貯水池において、細菌メタ群集を調査した。多様性とネットワーク安定性の連関は、栄養状態、細菌の生活様式、および群集形成プロセスによって異なっていた。セグメント回帰分析により、TSI 50付近での栄養状態による推定的な遷移が支持された。この遷移点より下では、自由生活（FL）群集において、両季節で多様性とモデルに基づく局所的ネットワーク安定性との間に正の関係が認められ、均質選択による相当な寄与が伴っていた。TSI≈50を超えると、この正の連関は弱まり、FLの多様性はネットワーク安定性と有意な関連を示さなくなった。同時に、Cylindrospermopsis CRJ1やLeptolyngbyaceae属を含むブルーム関連分類群は、富栄養条件下でより顕著になった。粒子付着（PA）群集では、栄養状態に依存し、かつ季節的に不均一な多様性とネットワーク安定性の関係が認められ、これは分散制限の増大や微小生息環境の不均一性と関連している可能性がある。我々は、多様性とネットワーク安定性の連関にシフトが生じる可能性を高めるための暫定的な基準として、TSI 50を提案する。モジュール性や中心化を含むネットワーク特性を栄養状態と併せてモニタリングすることは、微生物群集の再編成を検出するのに役立つ可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025240",
+    "title": "Biofilm-derived Lactobacillus plantarum F5 metabolites protect against colitis through microbiome remodeling",
+    "abstract": "BackgroundInflammatory bowel disease is associated with epithelial barrier disruption, immune dysregulation, and gut microbial imbalance. The therapeutic potential of probiotic biofilm-derived metabolites remains poorly defined.MethodsWe isolated a biofilm-forming Lactobacillus plantarum strain, F5, and compared cell-free supernatants from biofilm (BF-F5 CFS) and planktonic (PL-F5 CFS) growth states. We assessed their in vitro antimicrobial activity and compared their effects in dextran sulfate sodium (DSS)-induced colitis in mice. Microbiome profiling, untargeted metabolomics, and fecal microbiota transplantation (FMT) were also performed.ResultsAlthough BF-F5 CFS exhibited stronger in vitro antimicrobial activity, both preparations comparably attenuated DSS-induced colitis in mice, reducing disease activity, preserving colon length and epithelial architecture, suppressing pro-inflammatory cytokine expression, and restoring tight-junction gene expression. Microbiome profiling revealed that F5 metabolites modulated DSS-disrupted communities, characterized by an increased relative abundance of Bacteroidaceae and a decreased relative abundance of Staphylococcaceae. Untargeted metabolomics further demonstrated culture-condition-associated differences in extracellular metabolites. Furthermore, FMT from BF-F5 CFS- or PL-F5 CFS-treated donors transferred donor-associated microbial features and reduced colitis severity in recipient mice.ConclusionCollectively, these findings in a mouse model indicate that biofilm-associated culture conditions of L. plantarum F5 are associated with distinct functional properties, and that gut microbiota remodeling may contribute to its protective effects against experimental colitis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025240",
+    "date": "2026-11-30",
+    "authors": "Xue Feng",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025240",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5947,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025240"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a8d4d087044f6b96b1f33c47ea0a56f1f26db32c6a8f7df5b9c6e2c30a2d06ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f31b4ada9cf9dae02a2849d1ce0d09ff32481c51563af7d2254950f59e7e89a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:04:47.575004+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バイオフィルム由来のLactobacillus plantarum F5代謝産物は、マイクロバイオームのリモデリングを介して大腸炎を予防する。",
+    "abstract_ja": "背景 炎症性腸疾患は、上皮バリアの破綻、免疫調節異常、および腸内細菌叢の不均衡に関連している。プロバイオティクスバイオフィルム由来代謝物の治療的可能性については、依然として十分に解明されていない。方法 バイオフィルム形成能を有するLactobacillus plantarum株F5を単離し、バイオフィルム（BF-F5 CFS）およびプランクトン（PL-F5 CFS）増殖状態における無細胞上清を比較した。これらのin vitro抗菌活性を評価し、マウスのデキストラン硫酸ナトリウム（DSS）誘発性大腸炎における効果を比較した。また、マイクロバイオームプロファイリング、非標的メタボロミクス、および糞便微生物移植（FMT）も実施した。結果 BF-F5 CFSはより強いin vitro抗菌活性を示したが、両調製物ともにマウスのDSS誘発性大腸炎を同程度に軽減し、疾患活動性を低下させ、結腸長および上皮構造を維持し、炎症性サイトカインの発現を抑制し、タイトジャンクション遺伝子の発現を回復させた。マイクロバイオームプロファイリングにより、F5代謝物がDSSによって破綻した微生物群集を調節しており、Bacteroidaceaeの相対存在量の増加とStaphylococcaceaeの相対存在量の減少が認められた。非標的メタボロミクスにより、細胞外代謝物において培養条件に関連した差異がさらに示された。さらに、BF-F5 CFSまたはPL-F5 CFS処理ドナーからのFMTは、ドナー関連の微生物学的特徴を移行させ、レシピエントマウスの大腸炎重症度を軽減した。結論 総じて、マウスモデルにおけるこれらの知見は、L. plantarum F5のバイオフィルム関連培養条件が特有の機能的特性を有していること、および腸内細菌叢のリモデリングが実験的大腸炎に対する保護効果に寄与している可能性があることを示している。"
   }
 ]
