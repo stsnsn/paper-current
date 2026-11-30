@@ -515257,5 +515257,1810 @@
     "related_dois": [
       "10.1099/mgen.0.001842"
     ]
+  },
+  {
+    "id": "10.1093/nar/gkag1249",
+    "title": "The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation",
+    "abstract": "AbstractThe miRBase database provides names to novel microRNA sequences and catalogs and distributes microRNA annotations in animals, plants, and viruses. The latest release (v23.1) includes 46 603 hairpin microRNA loci, from 322 species, producing 74 463 mature microRNA sequences. We describe here updates and developments to the database and website, focussed on long-term sustainability. In order to reduce the curation burden of assigning names to microRNA discoveries, we have implemented a semi-automated naming pipeline, backed by curator review. We also describe an increase in small RNAseq datasets collected in miRBase, from 1491 in 33 species in the previous release to 5867 in 101 species. These datasets along with revised confidence criteria support a large increase in the proportion of microRNAs classified as high confidence annotations, from 9% to 29% of the database. These datasets have also supported the review and removal of over 950 dubious annotations from miRBase in the latest release. We outline website developments and collaborations to facilitate the sustainable maintenance of RNA databases, including sequence search and literature summaries (with RNAcentral) and family classifications (with Rfam). All miRBase data are publicly and freely available at https://mirbase.org/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1249",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1249/9136784?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "database",
+        "gene",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5935,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1249"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1184",
+    "title": "EMBL’s European Bioinformatics Institute (EMBL-EBI) in 2026",
+    "abstract": "AbstractThe European Molecular Biology Laboratory's European Bioinformatics Institute (EMBL-EBI) is one of the world’s leading sources of public biomolecular data. Based at the Wellcome Genome Campus in Hinxton, UK, EMBL-EBI is one of six sites of the European Molecular Biology Laboratory (EMBL), Europe’s only intergovernmental life sciences organization. This overview summarizes the latest developments in services that EMBL-EBI data resources provide (https://www.ebi.ac.uk/services/) to scientific communities globally.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1184",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1184/9136783?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5936,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1184"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag890",
+    "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture",
+    "abstract": "AbstractMotivationStudying the three-dimensional (3D) structure of a genome, including chromatin loops and topologically associating domains (TADs), is essential for understanding genome organization and biological processes such as gene regulation and cellular development. The Hi-C protocol enables the study of 3D genome structure and organization. Chromatin structure changes dynamically over time, and modeling these continuous changes is crucial for understanding genome organization during development and disease progression. The high expense and impracticality of Hi-C profiling, particularly at intermediate time points, limit the analysis of dynamic genome organization. Therefore, a straightforward and cost-effective method for predicting Hi-C contact maps between experimentally observed time points is needed to address these limitations.ResultsIn this study, we developed HiCInterpolate, a 4D spatiotemporal interpolation architecture that uses Hi-C contact matrices from two observed time points to predict an intermediate Hi-C contact matrix through a deep-learning-based flow predictor, feature encoder, and decoder. In addition, HiCInterpolate supports downstream analysis of multiple 3D genomic features, including A/B compartments, chromatin loops, TADs, and 3D genome structures. Across multiple evaluation metrics and biological analyses, HiCInterpolate achieved consistently strong performance. Moreover, HiCInterpolate demonstrated its utility in elucidating the dynamics of 3D genome architecture during early mammalian development. Together, these results indicate that HiCInterpolate provides a robust computer-vision-based framework for high-resolution interpolation of intermediate Hi-C contact matrices and facilitates biologically meaningful downstream analyses.AvailabilityHiCInterpolate is publicly available at https://github.com/OluwadareLab/HiCInterpolate.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag890",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag890/9136461?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5937,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag890"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag863",
+    "title": "ASCEND: Scalable Two-tier Causal Discovery on High Dimensional Multi-omics Data",
+    "abstract": "AbstractMotivationBiological systems exhibit a hierarchical structure, characterised by directed flow from upstream regulators to downstream effects. Although this ordering provides a natural scaffold for causal inference, most causal discovery and regulatory network inference methods either ignore the tiered organisation or condition on all upstream variables, which quickly becomes infeasible for high-dimensional omics data.ResultsWe present ASCEND (Ancestral Scalable Causal discovEry via iNherited Descent), a constraint-based framework that leverages known two-tiered structure to enable genome-scale causal discovery. ASCEND maintains dynamically updated nearest-ancestor conditioning sets for each downstream variable, so that every conditional independence test conditions on a much smaller set of variables. We prove that ASCEND is sound and that the number of tests it performs is polynomial in the numbers of variables, unlike traditional constraint-based methods that scale exponentially with data dimension. In simulations against ten widely used gene regulatory network inference and causal discovery methods, ASCEND ranks ancestral relationships most accurately in all twelve benchmark settings with area under the precision-recall curve 0.88–0.97, and runs up to two orders of magnitude faster than the closest causal competitor. Applied to Drosophila and yeast multi-omic data, ASCEND recovers biologically coherent upstream regulators. Its directionality makes it particularly suited for integrating multi-omic data where upstream regulators (e.g., SNPs, DNA methylation sites) and downstream responses (e.g., gene expression) are measured jointly.Availability and implementationhttps://github.com/SparkAILab/Ascend ; archived at Zenodo, DOI 10.5281/zenodo.23377773. ASCEND is also available as the Bioconductor package causalASCEND (https://bioconductor.org/packages/causalASCEND).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag863",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag863/9136460?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5938,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag863"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag873",
+    "title": "Disentangle to Unify: Fusing Internal Data and External Semantics via Pathway Disentanglement for Imbalanced Multi-Omics",
+    "abstract": "AbstractMotivationMulti-omics integration supports cancer staging and prognostic assessment, but many representation disentanglement methods rely mainly on data-driven latent spaces and lack explicit biological structural constraints. As a result, cross-omics shared representations often remain abstract and difficult to link to pathway functions or tumor regulatory mechanisms. Moreover, limited use of external mechanistic priors and branch-level capacity discrepancies during fusion can restrict knowledge-guided learning and allow dominant omics branches to suppress weaker but complementary signals.ResultsWe propose PathDUET, a pathway-driven multi-omics disentanglement framework that jointly models internal omics signals, external pathway semantic knowledge, and imbalance-aware fusion. PathDUET maps mRNA, miRNA, DNA methylation, and copy number variation profiles into a unified KEGG pathway space, where cross-omics shared information is represented as pathway-level embeddings and omics-specific information is modeled through residual branches. It further constructs a pathway semantic memory from KEGG, MSigDB, and PubMed evidence using large language models, and retrieves sample-specific pathway semantics according to pathway activity. To reduce modality imbalance, PathDUET introduces a dynamic rebalancing mechanism driven by branch capacity gaps and contribution concentration. Evaluations on multiple cancer cohorts for clinical stage classification and survival-status classification show that PathDUET achieves strong overall predictive performance and reduces contribution imbalance in multi-branch fusion.AvailabilityThe source code is available at https://github.com/zppaper/PathDUET, and the PathDUET web platform is available at https://app.pathduet.com/.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag873",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag873/9136459?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5939,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag873"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag819",
+    "title": "siRBench: a reproducible benchmark and reference models for siRNA efficacy prediction",
+    "abstract": "AbstractMotivationDifferences in data processing, model selection and evaluation impede comparisons of siRNA efficacy predictors.ResultssiRBench harmonizes 4,098 public in-vitro efficacy records and compares six siRNA predictors, frozen and fine-tuned TabPFN-3.5, simple baselines and five Agentomics-derived reference models. Grouped folds separate related targets and similar guides. Grouped Pearson correlations were 0.630/0.631 for TabPFN versus 0.593 for feature-matched ridge. Paired intervals supported improvement over ridge but did not separate TabPFN from siRNADiscovery, and fine-tuning added no clear grouped benefit. Exploratory comparisons of seven feature groups suggested a modest grouped benefit from flanking sequence, with uncertain HeLa transfer, and no clear improvement from added AGO2 or local structural features. These findings support feature-matched baselines and evaluation across targets and experimental contexts when developing new predictors.Availability and implementationhttps://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.Supplementary informationSupplementary methods and results accompany this article.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag819",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag819/9136458?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5940,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag819"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag869",
+    "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis",
+    "abstract": "AbstractMotivationVoltage-gated ion channel (VGIC) annotation is constrained by limited curated labels and by mechanistic diversity beyond the canonical arginine-rich voltage-sensor paradigm, creating challenges for purely homology-based annotation of non-canonical or weakly homologous channels.ResultsVGICs-pred combines ProtT5 embeddings with an MLP classifier under cluster-aware homology control. Across five internal test splits, it achieves a mean MCC of 0.8216 and AUPRC of 0.8936, exceeding the BLAST top-hit baseline on both metrics. On the separately constructed 2026 UniProt discovery set, it achieves higher AUROC and AUPRC than BLAST (AUPRC 0.8719 vs. 0.8220), while BLAST retains higher specificity. Model-driven augmentation is associated with an approximately ten percentage-point increase in maximum feature-based F1-score across the respective optimal settings and yields smoother feature-selection performance curves.Exploratory CKSAAP/MRMD analysis recovers arginine-associated sequence patterns consistent with established voltage-sensing signatures and highlights tryptophan-containing amino acid pairs that are relatively depleted in VGIC-labelled sequences, providing testable hypotheses for further biological investigation.AvailabilityAll code and data are publicly available on GitHub https://github.com/gaozhiw/VGICs-pred.git and archived on Zenodo https://doi.org/10.5281/zenodo.24297507.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag869",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag869/9136457?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "method",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5941,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag869"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag846",
+    "title": "PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites",
+    "abstract": "AbstractMotivationThe malaria transmission cycle is temporally organized across three interacting biological systems: the parasite, vertebrate host, and mosquito vector. Rhythms in parasite development, host physiology, and vector behavior govern infection dynamics, transmission, and the efficacy of stage-specific antimalarial interventions. However, the molecular architecture linking these rhythms remains difficult to interrogate because time-resolved omics datasets are distributed across species, experimental paradigms, and analytical frameworks, lacking a unified resource for comparative analysis.ResultsWe developed PlasmoRhythm, a curated database integrating 67 transcriptomic, proteomic, and metabolomic datasets from 15 studies, encompassing 1,105 sampling events across Plasmodium species, mammalian hosts, and Anopheles vectors. Harmonized metadata and rhythmicity outputs from JTK_CYCLE, ARSER, Lomb–Scargle, and the meta2d function support interactive cross-study interrogation of molecular profiles. Dedicated modules enable the exploration of rhythmic virulence factors and antimalarial drug interactors, providing a unified framework for hypothesis generation across the malaria transmission cycle.AvailabilityPlasmoRhythm is freely accessible at https://project.iith.ac.in/cgntlab/PlasmoRhythm/Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag846",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag846/9136456?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5942,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag846"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag875",
+    "title": "Parameter-Efficient Multi-Modal Protein Representation Learning with CLASP",
+    "abstract": "AbstractEffectively integrating data modalities pertaining to proteins’ amino acid sequences, three-dimensional structures, and curated text-based descriptions of their biochemical and functional properties can lead to informative representations capturing different views of proteins. Here, we introduce CLASP, a parameter-efficient tri-modal framework that combines the strengths of geometric deep learning, large language models (LLMs), protein language models (pLMs), and contrastive learning to learn informative protein representations based on their structure, amino acid sequence, and text-based biochemical and functional descriptions. We show that CLASP enables accurate cross-modal classification and retrieval on protein clusters excluded from CLASP’s multimodal training, outperforming task-specific bimodal baselines and matching or exceeding substantially larger tri-modal models under a common evaluation protocol despite using approximately 300–400-fold fewer trainable parameters. CLASP embeddings also exhibit superior clustering by protein family, and its projected sequence embeddings improve nearest-neighbour Gene Ontology transfer relative to raw ProtT5 embeddings. Ablation studies further confirm that joint tri-modal training improves performance. CLASP also transfers directly to high-confidence AlphaFold structures without retraining. Our results highlight the power of integrating structural, sequential, and textual signals in a compact multimodal framework.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag875",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag875/9136455?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "amino acid",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "amino acid",
+          "framework",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5943,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag875"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag852",
+    "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell–Cell Communication",
+    "abstract": "AbstractMotivationCell–cell communication (CCC) is commonly inferred from ligand–receptor co-expression, an associational paradigm that cannot distinguish causal signaling from shared regulation or unmeasured confounding, which can lead to many false discoveries.ResultsWe propose MR-CCC, a Bayesian Mendelian randomization (MR) framework that uses cis-eQTLs as instruments for ligand and receptor expression and models receptor-modulated ligand effects through an interaction term. A spike-and-slab prior yields posterior inclusion probabilities; an efficient Gibbs sampler provides scalable inference. Benchmarked against associational and standard MR approaches, MR-CCC is the only method that both removes confounding-driven false positives (at most 4% of correctly specified nulls rejected, versus 100% for naive regression) and jointly estimates ligand main and receptor-modulated interaction effects; it retains more power than standard MR methods under the weak instruments typical of single-cell eQTL data, with its error rates quantified by simulation and a Bayesian false discovery rate reported for every real-data discovery set. Applied to 20 ordered cell-type pairs of the OneK1K cohort (836 triplets, 46 discoveries), MR-CCC identifies candidate causal signals, including opposite-sign IL-18 receptor-chain interactions in NK cells → monocytes signaling.Availability and implementationR/Rcpp source code and reproducibility scripts are at https://github.com/bitansa/MR-CCC (MIT license), archived on Zenodo (https://doi.org/10.5281/zenodo.23167575); the MRCCC R package (https://github.com/bitansa/MRCCC) has been submitted to Bioconductor.Supplementary informationSupplementary materials are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag852",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag852/9136454?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5944,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag852"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag888",
+    "title": "IMEGN: Interpretable Multi-Expert Spatial Graph Networks for Ligand-Protein Affinity Prediction",
+    "abstract": "AbstractMotivationAccurate ligand-protein affinity prediction needs modeling sparse atom–residue contacts and uncertainty in static complex structures. Existing methods often underuse residue side-chain geometry and typically provide numerical affinity scores without simultaneously generating structure-supported mechanistic explanations.ResultsWe developed IMEGN, a multi-level geometric information fusion framework that couples pretrained molecular representations with side-chain-aware bidirectional cross-attention and perturbation-based multi-expert inference. Experiments on PDBbind, CASF-2013, CASF-2016, and CSAR-HiQ demonstrate competitive performance across multiple benchmarks. Additional analyses, including ablation studies, ligand functional-group agreement analysis, attention visualization, and case-level mechanistic interpretation, indicate that the proposed framework can produce chemically plausible predictions and structure-consistent explanations. An auxiliary language module further integrates structure-based affinity predictions with molecular information to generate interaction summaries, extending numerical prediction with interpretable molecular context.Availability and ImplementationSource code and the web server are available at https://github.com/D33sama/IMEGN and https://app.intelligent-drug-design.site.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag888",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag888/9136453?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5945,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag888"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag881",
+    "title": "Covariate-Adjusted Tensor Classification in High Dimensions with Addressing Heterogeneity",
+    "abstract": "AbstractMotivationHigh-dimensional medical data, such as medical images and omics data, can be effectively represented as tensors (multidimensional arrays). Developing models for classifying categorical outcomes on the basis of these high-dimensional tensor predictors (e.g., image data), while adjusting for covariates (e.g., clinical data), is both a pressing need and a critical challenge in medical research. Despite the availability of several analytical approaches, critical problems remain unresolved. For instance, the complexity of medical data introduces heterogeneity in covariates, and the high cost of data collection often results in sample sizes smaller than the number of covariates.ResultsTo address the challenges of high dimensionality and covariate heterogeneity in tensor classification, we propose methods that incorporate principles from regularized discriminant analysis and ridge regression. The proposed methods are evaluated through simulation studies and demonstrated using real-world datasets derived from thoracic computed tomography images in breast cancer and colorectal cancer research.AvailabilityThe proposed ReCATCH method is implemented as an R package, publicly available at https://github.com/chungili/ReCATCH.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag881",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag881/9136452?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5946,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag881"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025240",
+    "title": "Biofilm-derived Lactobacillus plantarum F5 metabolites protect against colitis through microbiome remodeling",
+    "abstract": "BackgroundInflammatory bowel disease is associated with epithelial barrier disruption, immune dysregulation, and gut microbial imbalance. The therapeutic potential of probiotic biofilm-derived metabolites remains poorly defined.MethodsWe isolated a biofilm-forming Lactobacillus plantarum strain, F5, and compared cell-free supernatants from biofilm (BF-F5 CFS) and planktonic (PL-F5 CFS) growth states. We assessed their in vitro antimicrobial activity and compared their effects in dextran sulfate sodium (DSS)-induced colitis in mice. Microbiome profiling, untargeted metabolomics, and fecal microbiota transplantation (FMT) were also performed.ResultsAlthough BF-F5 CFS exhibited stronger in vitro antimicrobial activity, both preparations comparably attenuated DSS-induced colitis in mice, reducing disease activity, preserving colon length and epithelial architecture, suppressing pro-inflammatory cytokine expression, and restoring tight-junction gene expression. Microbiome profiling revealed that F5 metabolites modulated DSS-disrupted communities, characterized by an increased relative abundance of Bacteroidaceae and a decreased relative abundance of Staphylococcaceae. Untargeted metabolomics further demonstrated culture-condition-associated differences in extracellular metabolites. Furthermore, FMT from BF-F5 CFS- or PL-F5 CFS-treated donors transferred donor-associated microbial features and reduced colitis severity in recipient mice.ConclusionCollectively, these findings in a mouse model indicate that biofilm-associated culture conditions of L. plantarum F5 are associated with distinct functional properties, and that gut microbiota remodeling may contribute to its protective effects against experimental colitis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025240",
+    "date": "2026-11-30",
+    "authors": "Xue Feng",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025240",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5947,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025240"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995843",
+    "title": "Resistome and pathogenicity characteristics of bacteria from the human-glacier interface",
+    "abstract": "IntroductionGlacier ecosystems are increasingly recognized as hosting diverse microbial communities, including microorganisms carrying traits relevant to antimicrobial resistance and pathogenicity. This study assessed culturable bacteria isolated from multiple habitats of the Stubai Glacier system in the Austrian Alps using phenotypic and genomic approaches.MethodsA total of 38 isolates belonging to Proteobacteria, Actinobacteria, and Bacteroidota were characterized for temperature tolerance, hemolytic activity and antimicrobial susceptibility, with genomic screening performed on 37 isolates.ResultsMost isolates were psychrotolerant and unable to grow at 37 °C. Hemolytic activity was observed only in a small number of isolates as limited α-hemolysis. Antibiotic inhibition patterns were interpreted within an exploratory comparative framework, and 44.7% of isolates exhibited multidrug-resistant-like profiles. Reduced susceptibility was frequent for trimethoprim and β-lactams, whereas tetracycline and gentamicin remained highly effective. Whole-genome sequencing and genomic analysis revealed that resistance-associated annotations were dominated by broad-spectrum efflux- and transport-related genes, while genes linked to resistance to specific antibiotic compounds were less frequent.DiscussionOverall, most isolates exhibited limited pathogenicity-related traits under the conditions tested. The prevalence of resistance-associated genes, including systems with potential ecological functions, supports further investigation of the cryospheric resistome.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995843",
+    "date": "2026-11-30",
+    "authors": "Florian H. H. Brill",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995843",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5948,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995843"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009462",
+    "title": "Identification and characterization of light-inducible proteins involved in cercosporin production from Cercospora cf. flagellaris",
+    "abstract": "Cercospora cf. flagellaris causes Cercospora leaf blight (CLB) and purple seed stain (PSS) diseases in soybeans (Glycine max) in the southern US. It produces a non-host-specific phytotoxin known as cercosporin with a photosensitizing activity that can cause peroxidation of membrane lipids, leading to membrane breakdown and cell death. Cercosporin production in light-grown cultures of C. cf. flagellaris (previously identified as C. kikuchii) isolate MRL 6020 on complete medium was upregulated up to 6-fold when comparing to dark-grown cultures. So far, only the genes in the cercosporin toxin biosynthesis (CTB) cluster and several other genes have been reported to be involved in cercosporin biosynthesis. In order to identify additional genes involved in cercosporin production, two-dimensional gel electrophoresis (2-DGE) was employed to identify differentially expressed proteins in C. cf. flagellaris grown under continuous light compared to dark. Under light conditions, six proteins were upregulated, and two proteins were downregulated in C. cf. flagellaris. Two of the upregulated proteins were identified as hydroxynaphthalene reductase (HNR) and adenosylhomocysteinase (AHCY). Disruption mutants of Δhnr or Δahcy were produced through a homologous recombination approach, which showed drastic reduction in cercosporin production in vitro. The same phenotype of reduced cercosporin production was also reproduced when the light-grown cultures of wild type C. cf. flagellaris were treated with double stranded RNA targeting the AHCY or HNR gene, which independently confirmed the involvement of AHCY and HNR in the biosynthesis of cercosporin.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009462",
+    "date": "2026-11-30",
+    "authors": "Zhi-Yuan Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009462",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5949,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009462"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1956221",
+    "title": "Soil health characteristics and microbiome variability across diverse horticultural germplasm",
+    "abstract": "IntroductionUnderstanding the role of diverse horticultural plants in improving soil health and supporting beneficial microbes is essential for boosting farm productivity and profitability. We investigated the soil nutrient levels and microbial diversity under diverse crops.MethodsThis study encompasses eight distinct groups of plants, each characterized by specific environmental conditions. We measured the soil physicochemical properties and characterized the bacterial and fungal communities using 16S rRNA gene and ITS1 amplicon sequencing, respectively.ResultsThe soil nitrogen concentrations were significantly higher (0.47%) in cycad soils, while they were lowest (0.23%) in sugarcane soils. The phosphorus in sugarcane soil remained significantly higher (55 μg g−1) compared to the rest of the soil under different plant groups. Soil magnesium and sodium concentrations were maximum at 435 μg g−1 and 520 μg g−1, respectively, around coconut plants, followed by soil under banana, while the concentrations remained very low in mango and sugarcane field soil. The physicochemical properties of the soil, including pH and Cation Exchange Capacity (CEC), were consistent across sampling locations, with a mean pH of 8. Additionally, soil 16S and ITS1 amplicon sequencing analysis revealed the bacterial and fungal community compositions with Actinomycetota, Pseudomonadata, and Acidobacteriota being the dominant bacterial phyla and Ascomycota, the dominant fungal phylum. Soil physicochemical properties were examined for correlations with microbial compositions, and significant correlations were found between Actinomycetota and Methylomirabilata with Mg levels, revealing its potential for plant growth and soil health.DiscussionThese results highlight the need to select and use specific plant collections to boost productivity by improving soil health and supporting beneficial microbes in diverse tropical and subtropical cropping systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1956221",
+    "date": "2026-11-30",
+    "authors": "Sukhwinder Singh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1956221",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5950,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1956221"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009425",
+    "title": "Complete genome sequence and biosynthetic potential of Streptomyces ardesiacus WK-2 from coastal sediments of the East China Sea",
+    "abstract": "IntroductionCoastal sediments of the East China Sea remain sparsely sampled for cultivable actinomycetes, and genome-level resources for strains from this habitat are scarce.MethodsWe isolated 21 Streptomyces strains from coastal sediments of Meishan Island, Ningbo, China, and screened ethyl acetate extracts of cultures grown in two media against four bacterial indicator strains. Isolate WK-2, whose extracts inhibited Staphylococcus aureus, Vibrio parahaemolyticus and Dickeya dadantii, was selected for complete genome sequencing.ResultsIn this single-replicate preliminary screen, extracts of twelve isolates inhibited at least one indicator strain, and inhibition profiles differed between media. Hybrid PacBio and Illumina sequencing yielded a closed 7.75 Mb chromosome (72.6% G+C, 6,722 protein-coding sequences) and a 59.6 kb circular plasmid, and genome-based taxonomy assigned the strain to Streptomyces ardesiacus(99.32% ANI and 94.2% dDDH to S. ardesiacus NBRC 15402T). antiSMASH predicted 31 biosynthetic gene cluster (BGC) regions on the chromosome, spanning polyketide, nonribosomal peptide, terpene, RiPP and siderophore classes; 14 showed high similarity to characterized MIBiG reference clusters, whereas 17 lacked a close characterized counterpart. The angucyclinone WS-5995B was tentatively identified in the fermentation extract by accurate mass and UV absorption, and the type II polyketide synthase cluster BGC 15, which shares the minimal PKS and cyclase genes with the characterized WS-5995B locus, is proposed as a strong candidate for its biosynthesis. The nonribosomal peptide synthetase cluster BGC 11, which has no close characterized homolog, is predicted from its domain architecture to encode a lipopeptide-like product.DiscussionWS-5995B is unlikely to account for the observed antibacterial activity, and the active constituents remain unidentified. The closed genome of S. ardesiacus WK-2 provides a reference resource and a set of prioritized clusters for future biosynthetic investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009425",
+    "date": "2026-11-30",
+    "authors": "Liwei Liu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009425",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5951,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009425"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1940594",
+    "title": "Algal-based bioreactor technologies for sustainable removal of emerging pollutants from wastewater",
+    "abstract": "Water pollution from both human activity and natural processes encompasses a broad array of contaminants including pharmaceuticals, antibiotics, pesticides, heavy metals and industrial chemicals. Algal biotechnology has come to be viewed as a potentially very attractive biological route for the remediation of wastewater with the potential to deliver benefits in terms of nutrient recovery, biomass production and reduced need for external aeration. This review provides a critical assessment of algal based membrane bioreactor technologies for the treatment of wastewater with a particular focus on the removal of emerging contaminants and their potential for more general application to complex wastewaters. Microalgae have received a great deal of attention in this regard due to their ability to remove a wide range of contaminants via a variety of mechanisms (adsorption, biosorption, bioaccumulation and biodegradation) depending on the nature of the contaminant and the treatment conditions. In addition to the removal of emerging organic contaminants, algal based systems can be used for the removal of nutrients and for the treatment of wastewaters containing heavy metals and pathogens. Heavy metals are regarded as established environmental pollutants and their removal is a clear demonstration of the wider remediation capabilities of algal based systems rather than being an indicator of the presence of emerging contaminants. The algal biomass itself can also be used as a feedstock for the production of a range of value added products such as biofuels, biogas and other bioproducts. The photosynthetic production of oxygen may in certain circumstances lead to a reduction in the requirement for external aeration, though the extent of the benefit will be highly dependent on the design of the reactor and the operating conditions. Light availability, biomass concentration and reactor configuration are all key factors which will influence algal growth and hence treatment performance. While there have been significant advances in the areas of strain selection, bioflocculation and biomass immobilization, the issues of membrane fouling, biomass harvesting, energy requirements and economic viability remain key challenges. The review considers the environmental significance of emerging contaminants, the selection of appropriate microalgal species, the mechanisms of contaminant removal, reactor performance and the key technical and operational issues associated with algal based bioremediation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1940594",
+    "date": "2026-11-30",
+    "authors": "Priya Arunkumar",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1940594",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microalgae",
+        "microalgal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5952,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1940594"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006313",
+    "title": "The NAD-dependent glutamate dehydrogenase gene Mrgdh2 modulates pigment and citrinin biosynthesis in Monascus ruber M7",
+    "abstract": "IntroductionFilamentous fungi of the Monascus genus are widely used in Hongqu, a traditional fermented food with a history of more than 2,000 years in Asia. They produce various secondary metabolites, including Monascus pigments (MPs), extensively used in the food industry. Glutamate dehydrogenases (GDHs) catalyze the reversible interconversion of glutamate and α-ketoglutarate, linking nitrogen metabolism with central carbon metabolism and suggesting a potential association between glutamate metabolism and production of secondary metabolites. However, the biological role of GDHs in fungal development and secondary metabolite biosynthesis in Monascus remains unclear.MethodsTo bridge this gap, deletion and overexpression mutants of Mrgdh2, encoding an NAD+-dependent GDH, were constructed in Monascus ruber M7 to investigate its roles in growth, asexual reproduction, and the biosynthesis of MPs and citrinin (CIT).ResultsConidial production was reduced in ΔMrgdh2, whereas no significant difference was observed between the overexpression strain and the wild type. Compared with M. ruber M7, both Mrgdh2 mutants exhibited altered colony growth under different carbon and nitrogen conditions. During the middle to late growth stages, the intracellular yields of four yellow and two orange pigments increased to 1.12–2.25-fold and 2.48–5.04-fold of the wild-type levels, respectively. In ΔMrgdh2, extracellular CIT production increased to 1.24–3.54-fold of the wild-type level. These changes were accompanied by stage-dependent alterations in the expression of MP- and CIT-biosynthetic genes. Most MP biosynthetic genes were upregulated in both mutants, whereas CIT biosynthetic genes were substantially upregulated in ΔMrgdh2.DiscussionThese results demonstrate that Mrgdh2 influences fungal growth, asexual reproduction, and secondary metabolite biosynthesis. To our knowledge, this study provides the first functional characterization of Mrgdh2 in Monascus and suggests an association between primary glutamate metabolism and production of MP and CIT, highlighting a potential role of primary metabolism in regulating food-relevant secondary metabolites in Monascus species.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006313",
+    "date": "2026-11-30",
+    "authors": "Fusheng Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006313",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5953,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006313"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2021587",
+    "title": "Characterization of Dematophora isolates from cacao-growing regions of Colombia: an integrative framework based on the joint analysis of morphological, spectral, and molecular data",
+    "abstract": "Black root rot, caused by Dematophora species, is an emerging threat to cacao (Theobroma cacao L.) production in tropical regions. Despite its growing importance, comprehensive characterization of the genus remains limited, and integrative multivariate approaches combining morphological, spectral, and molecular information have not yet been applied. In this study, Dematophora spp. isolates collected from cacao-growing regions in Colombia were characterized using morphological, spectral, and molecular datasets, and an integrative multivariate framework was evaluated to assess concordance and discriminatory contribution among these complementary data sources. Seventeen isolates were characterized using morphological, spectral, and molecular characteristics. Multiple factor analysis (MFA) and STATIS were used to evaluate the joint structure and contribution of each dataset, while PROCRUSTES analysis quantified the concordance among them. In addition, a supervised DIABLO multiblock analysis was performed to identify variables contributing to the discrimination of phylogenetic groups. To evaluate the influence of individual isolates on the observed concordance, a jackknife procedure was applied. Subsequently, the MFA, STATIS, PROCRUSTES, and DIABLO analyses were repeated, excluding the isolate Ros010, which resulted in a significant change in the correlations. Morphological characterization revealed five distinct phenotypic groups among the isolates. Spectral analysis using partial least squares discriminant analysis (PLS-DA) identified 40 wavelengths at 6 days post-inoculation with discriminant power capable of distinguishing among isolates. At the molecular level, two clusters were identified: Cluster A comprised 12 isolates corresponding to D. pepo, while Cluster B comprised four isolates corresponding to Dematophora sp. One isolate, Ros010, was phylogenetically distant from the obtained clusters. The integrative multivariate analysis revealed a joint structure with MFA and STATIS in which isolates formed two groups (A and B), while isolate Ros010 was divergent and formed a third, singleton group, indicating that phylogenetic differentiation was accompanied by detectable variation in morphological and spectral traits. This analysis without Ros010, clusters A and B remained unchanged. PROCRUSTES analysis showed that a substantial part of the structure was not shared among the datasets, indicated that each dataset captured distinct aspects of isolates. A supervised DIABLO multiblock analysis with and without Ros010 further identified key variables contributing to the discrimination of the groups obtained. These findings provide new morphological, spectral, and molecular insights into Dematophora species affecting cacao in Colombia and support the use of integrative multivariate approaches to improve the characterization of closely related fungal species.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2021587",
+    "date": "2026-11-30",
+    "authors": "Adriana González-Almario",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2021587",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5954,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2021587"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1962189",
+    "title": "Genome-guided characterization of Streptomyces sp. VITGV108: phylogenomic and biosynthetic potential",
+    "abstract": "Streptomyces species are prolific producers for structurally diverse secondary metabolite and remain one of the most valuable microbial resources for natural product discovery. In this study, whole-genome sequencing (WGS), functional annotation, comparative genomics and biosynthetic gene cluster (BGC) mining were performed for evaluating their taxonomic placement and potential for biosynthesis in endophytic strain Streptomyces sp. VITGV108. The draft assembly comprised of 7,886,803 bp gapped scaffold containing one scaffold and 41 contigs separated by 40 gaps, with a GC content of 72.6%, and an estimated sequencing depth of approximately 270 × . Genome annotation identified 6,771 protein-coding sequences (CDSs), 82 tRNA genes, 1 rRNA, 1 tmRNA, 44 non-coding RNAs (ncRNA), 5 CRISPR arrays and 5 pseudogenes, while BUSCO analysis indicated a genome completeness of 99.7%. KEGG pathway annotation identified 1,538 unique genes associated with 2,842 gene-pathway associations across 212 pathways. The annotations were distributed across KEGG functional categories, predominantly associated with carbohydrate and amino acid metabolism, cofactor and vitamin metabolism, energy metabolism, membrane transport, and signal transduction. Phylogenomic and comparative analyses indicated that VITGV108 is closely related to with Streptomyces rochei, with a direct ANI value of 98.81% and a dDDH d4 value of 90.10% against the Streptomyces rochei type strain JCM 4074T. Genomic mining using antiSMASH predicted 31 putative BGCs which include terpene, polyketide synthase (PKS), non-ribosomal peptide synthases (NRPS), siderophore/metallophore, indole, lanthipeptide/RiPP, ectoine, melanin and hybrid biosynthetic clusters. Several clusters exhibited high similarity to experimentally characterized BGCs encoding candicidin, streptothricin, desferrioxamine, coelichelin, coelibactin, SapB, albaflavenone, geosmin, hopene and ectoine. Collectively, these findings highlight VITGV108 as a genomically rich endophytic actinobacterium with considerable biosynthetic potential and provide a useful genomic resource for future studies of bioactive metabolite discovery.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1962189",
+    "date": "2026-11-30",
+    "authors": "John Godwin Christopher",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1962189",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5955,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1962189"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1951010",
+    "title": "In situ-isolated synthetic community combined with polysaccharide-bacterial formulation enhances disease suppression and leaf chemical quality in tobacco",
+    "abstract": "Tobacco production is persistently constrained by soil diseases and quality deterioration, necessitating green and sustainable disease management strategies. In this study, we investigated the field effects of an in situ-isolated synthetic microbial community (SC) combined with polysaccharide-bacterial formulation (PB) composed of Enteromorpha prolifera polysaccharide and Bacillus amyloliquefaciens on disease suppression and leaf chemical quality in tobacco. Field trials demonstrated that PB–SC exhibited greater potential in suppressing disease incidence compared to PB or SC alone, and optimized the key chemical indicators including reducing sugars, total sugars, total alkaloids, and chlorine content. Besides, the application of PB and SC also increased the α-diversity of the microbial community and promoted the enrichment of key ASVs, including ASV530, ASV733, and ASV5780. And the abundances of ASV733 and ASV5780 showed potential associations with disease incidence and leaf chemical quality in tobacco. Collectively, these findings suggest that PB–SC offers a promising strategy for disease management and leaf chemical quality improvement in sustainable tobacco production, although the underlying mechanisms require further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951010",
+    "date": "2026-11-30",
+    "authors": "Yang Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1951010",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5956,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951010"
+    ]
+  },
+  {
+    "id": "10.1038/s41467-026-80203-6",
+    "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+    "abstract": "Using origin mapping and structure analysis, this study reveals how cells have evolved different ways to select where DNA replication begins. In Yarrowia lipolytica, ORC and Cdc6 jointly recognize flexible DNA sequences, different from S. cerevisiae, providing an evolutionary bridge between sequence-specific yeast origins and less sequence-dependent human origins.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80203-6",
+    "date": "2026-11-30",
+    "authors": "Bruce Stillman",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80203-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5957,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1038/s41467-026-80203-6"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02531-5",
+    "title": "Refined enterotyping reveals dysbiosis in global fecal metagenomes",
+    "abstract": "Background\n                        Enterotypes describe human fecal microbiomes grouped by similarity into clusters of microbial community composition, often associated with disease, medications, diet, and lifestyle. Numbers and determinants of enterotypes have been derived by diverse frameworks and applied to cohorts that often lack diversity or intercohort comparability.\n                     \n                        Results\n                        To overcome these limitations, we selected 16,772 fecal metagenomes collected from subjects aged 5 to 70 years across 38 countries to revisit the enterotypes using state-of-the-art fuzzy clustering and found robust clustering regardless of underlying taxonomy, consistent with previous findings. Quantifying the strength of enterotype classifications enriched the enterotype landscape, also reflecting some continuity of microbial compositions. As the classification strength was associated with the patient’s health status, we established an “enterotype dysbiosis score” (EDS) as a latent covariate for various diseases.\n                     \n                        Conclusion\n                        This global study confirms the enterotypes, reveals a dysbiosis signal within the enterotype landscape, and enables robust classification of metagenomes with an online “Enterotyper” tool, allowing reproducible analysis in future studies.\n                        \nVideo Abstract\n                     \n                        Graphical Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02531-5",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02531-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5958,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02531-5"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02596-2",
+    "title": "Donor microbiota pre-enhanced for inorganic nitrogen utilization capacity improves early growth in broilers via a gut-liver alanine axis",
+    "abstract": "Background\n                     Broilers constitute the most rapidly expanding source of animal protein globally. Intensive farming faces a core contradiction: stochastic early-life microbial colonization of the chick gut is inherently at odds with the demand for predictable and uniform weight gain. Newly hatched chicks depend on yolk sac nitrogen for intense tissue synthesis, yet intestinal microbiota lag severely in nitrogen transformation during natural succession, forming a key metabolic bottleneck. Although fecal microbiota transplantation (FMT) remodels gut flora, conventional FMT overlooks the transmissibility of donor metabolic functions. This study evaluated whether FMT with pre-enhanced donor inorganic nitrogen utilization capacity (IN-uc) transforms random chick gut colonization into a deterministic pattern that promotes body weight gain.\n                  \n                     Results\n                     Ex vivo preconditioning of donor cecal microbiota with L. plantarum JM113 markedly elevated IN-uc: L-glutamate (+ 68.5%) and ATP (+ 107.67%) increased, and nitrite decreased by 39.9%. Transplanting this functional microbiota into 1–14-days-old chicks significantly increased body weight from day 3 to 10. This intervention resulted in reduced α-diversity at day 7, with a non-significant downward trend observed at day 10, concurrent with enhanced IN‑uc. Mechanistically, improved IN-uc promoted intestinal alanine production, synchronously upregulating intestinal (LAT4, SNAT2, PAT1, y + LAT1) and hepatic (SNAT1, EAAT3) amino acid transporters. Elevated hepatic alanine aminotransferase activity and glycogen deposition are consistent with a gut-liver axis linking microbial nitrogen metabolism to host glycogenesis.\n                  \n                     Conclusions\n                     FMT with pre-amplified donor IN-uc reshapes early chick microbiota by targeting functional traits rather than simply recapitulating donor microbial diversity, conferring growth benefits via an alanine-dependent gut-liver metabolic axis. This study establishes a conceptual framework for shifting FMT from diversity transfer to functional transfer and provides a strategy for function-oriented microbiome regulation in intensive poultry production.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02596-2",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02596-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5959,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02596-2"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02593-5",
+    "title": "Temperature modulates bacterial-fungal interdependencies through interspecies riboflavin-associated electron transfer",
+    "abstract": "Background\n                     Understanding how microbial communities adapt to abiotic stress remains a fundamental challenge in microbial ecology. While microbial interactions are largely metabolically driven, the specific role of energy metabolism remains poorly characterized.\n                  \n                     Results\n                     Here, we investigated microbial dynamics in a temperature-gradient solid-state fermentation system, where temperature serves as the primary abiotic stressor. Metagenomic and co-occurrence network analyses revealed a marked increase in temperature-dependent interkingdom bacterial-fungal interactions. Transcriptomic profiling uncovered a tightly regulated, thermally responsive program of energy metabolism. Mfuzz clustering, weighted gene co-expression network analysis, and Kruskal–Wallis tests demonstrated that temperature shaped co-expression modules enriched in electron-transfer pathways, with bacteria and fungi displaying distinct yet complementary transcriptional responses. Electron transport measurements confirmed enhanced electrochemical activity during the thermophilic phase, driven by riboflavin-associated shuttling, consistent with strong upregulation of riboflavin biosynthesis and extracellular riboflavin. The functional role of riboflavin was further validated across 150 coculture pairs and was demonstrated in the Bacillus subtilis-Aspergillus oryzae interaction through mutant, complementation, and riboflavin supplementation analyses.\n                  \n                     Conclusion\n                     Collectively, our results suggest that elevated temperature enhances riboflavin-associated electron transfer and reinforces bacterial-fungal interactions through temperature-responsive energy metabolism, highlighting energy flow as a key driver of microbial organization under abiotic stress.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02593-5",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02593-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5960,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02593-5"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70504",
+    "title": "Coupling Between Diversity and Network Stability Shifts Across Trophic States in Bacterial Metacommunities of Subtropical Reservoirs",
+    "abstract": "Across 21 subtropical reservoirs, diversity–network stability relationships varied with trophic state, bacterial lifestyle and community assembly. A putative transition near TSI 50 separated positive diversity–stability coupling in free‐living communities in both seasons from non‐significant relationships under eutrophic conditions, while particle‐attached communities showed trophic‐state‐dependent and seasonally heterogeneous patterns. We therefore propose TSI 50 as a provisional monitoring benchmark.\n\nABSTRACT\nThe relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32–63) during wet and dry seasons. Diversity–network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic‐state transition near TSI 50. Below this transition, free‐living (FL) communities exhibited positive relationships between diversity and model‐based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom‐associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle‐attached (PA) communities exhibited trophic‐state‐dependent and seasonally heterogeneous diversity–network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity–network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.\n\nAcross 21 subtropical reservoirs, diversity–network stability relationships varied with trophic state, bacterial lifestyle and community assembly. A putative transition near TSI 50 separated positive diversity–stability coupling in free-living communities in both seasons from non-significant relationships under eutrophic conditions, while particle-attached communities showed trophic-state-dependent and seasonally heterogeneous patterns. We therefore propose TSI 50 as a provisional monitoring benchmark.\n\nABSTRACT\nThe relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32–63) during wet and dry seasons. Diversity–network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic-state transition near TSI 50. Below this transition, free-living (FL) communities exhibited positive relationships between diversity and model-based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom-associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle-attached (PA) communities exhibited trophic-state-dependent and seasonally heterogeneous diversity–network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity–network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70504",
+    "date": "2026-11-30",
+    "authors": "Xiaozhe Sun, \nJingyi Xiao, \nXiaoqin Li, \nLinchong Chen, \nDan He, \nLijuan Ren, \nXiufeng Zhang, \nQinglong L. Wu, \nBo‐Ping Han",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70504?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5961,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1111/1462-2920.70504"
+    ]
+  },
+  {
+    "id": "10.64898/2026.11.25.769095",
+    "title": "Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab",
+    "abstract": "Crimean-Congo hemorrhagic fever (CCHF) virus infection can result in a severe and deadly disease in humans. There are currently no specific countermeasures, so the virus has to be handled in a high-containment, Biosafety Level 4 (BSL-4) laboratory. This is limiting the research and some diagnostic assays to a few labs in the world.\n\nWe took advantage of our transcriptionally-competent virus-like particle system (tc-VLPs) for CCHFV to develop and optimize a micro-neutralization assay that can be used in BSL-2 conditions. The tc-VLPs express the structural proteins of the virus, but lack the viral genome: They are unable to produce new particles on their own, and can be safely used under BSL-2 conditions. Moreover, activity of the tc-VLPs can be detected by a luciferase assay, as they express a CCHFV-promoter-driven nanoluciferase reporter gene.\n\nHere, we describe the 3-day procedure to perform a CCHF tc-VLP micro-neutralization assay in a 96-well plate format. It is able to detect neutralizing antibodies in sera and in libraries of purified monoclonal antibodies, and to obtain a neutralization titer (NT50). This combination of a safe BSL-2 assay with a simple luminescence read-out may allow more laboratories to assess the presence of neutralizing antibodies in samples.\n\nKey words: Crimean-Congo hemorrhagic fever virus, CCHFV, Virus-like particles, VLP, Transfection, Neutralization, BSL-2",
+    "journal": "",
+    "doi": "10.64898/2026.11.25.769095",
+    "date": "2026-11-30",
+    "authors": "Devignot, S., Mirazimi, A., Weber, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769095v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5962,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.64898/2026.11.25.769095"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1270",
+    "title": "A convergent trans-regulatory program underlies shared splicing changes in splicing factor mutant cancers",
+    "abstract": "AbstractAberrant pre-mRNA splicing in cancers is often attributed to direct, cis effects of altered splicing factor (SF) function. Yet alternative splicing (AS) is also shaped in trans, by cellular stress responsive signaling pathways and RNA-binding protein (RBP) networks, whose role in disease-associated AS remains poorly understood. SF-mutant cancers (SF3B1, U2AF1, SRSF2) provide a tractable disease model to dissect such trans-effects on AS, as these mutant proteins induce distinct cis-acting splicing signatures. Thus, shared AS changes across mutation classes would reflect a common trans-regulatory perturbation. Analyzing transcriptomes from 395 patients with SF-mutant myeloid disorders, we identified a reproducible set of shared splicing alterations spanning all AS modes, predominantly retained introns. These events were bidirectional yet concordant across mutation classes, and mirrored splicing defects induced by SRSF1 depletion, specifically loss of SRSF1 phosphorylation. SF mutations induced SRSF1 hypophosphorylation by shifting AMPKα-AKT balance and disrupting the AKT-SRPK1-SRSF1 axis. Transcription-associated, R-loop-linked DNA damage response (DDR) emerged as an upstream contributor shifting this balance. Pharmacologic DDR activation recapitulated reduced AKT/SRPK1 activity, whereas alleviating DDR restored SRSF1 phosphorylation and partially corrected these defects in primary patient-derived SF-mutant cells. These results show that global cellular stresses converge on signaling pathways and RBP networks to reprogram cancer transcriptomes.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1270",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1270/9136787?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5963,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1270"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1292",
+    "title": "Structural landscape and dynamics of SARS-CoV-2 RNA genome circularization",
+    "abstract": "AbstractRNA viruses possess strictly conserved RNA segments that adopt local structures and act as regulatory cis-acting elements. In addition, long-range RNA–RNA interactions between distant parts of their genome provide additional layers of regulatory control. In SARS–CoV–2 (severe acute respiratory syndrome coronavirus 2), cross-linking experiments identified multiple long-range interactions within the genome, including the longest distant interaction between nucleotides in the 5′- and the 3′–terminal, untranslated regions (UTRs). Formation of this interaction requires opening of the 5′SL3 element in the 5′-UTR, which contains the transcription regulatory core sequence (TRS–L), and of the 3′SL3base element in the 3′-UTR. Here, we investigate the minimal sequence context required for formation of this long-range interaction. We determine the alternative secondary structures adopted by these elements, their thermodynamic stability, and the stability of individual base pairs. Furthermore, we quantify equilibrium populations and exchange kinetics between the circularization duplex and the alternative local structures. We investigate duplex formation with larger, native-like UTR constructs, determining populations similar to those of the minimal constructs. Finally, we demonstrate that circularization is substantially less favorable in subgenomic RNAs than in the genomic RNA, suggesting that genome circularization may contribute to discrimination between functions involving either genomic or subgenomic RNAs during the viral life cycle.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1292",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1292/9136786?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5964,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1292"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1304",
+    "title": "Discovery of translation regulatory features and cross-UTR interactions through precise mapping of mRNA ends and machine learning",
+    "abstract": "AbstractCis-regulatory elements within 5′ and 3′ untranslated regions (UTRs) are critical for controlling messenger RNA (mRNA) translation efficiency (TE) and stability, but their coordinated functions remain poorly understood due to their complexity and variability. Here, we combined polysome profiling and mRNA decay measurements with TIF-seq2 to determine TE and half-lives of transcript isoforms (TIFs) with precisely defined 5′ and 3′ ends. We extracted regulatory features, positional k-mers, secondary structure characteristics, and TE measurements to build a multifaceted input for machine learning (ML) modeling. The resulting models demonstrated strong predictive power and revealed several unexpected findings. Specifically, 3′UTR regulatory features had a greater influence on TE than 5′UTR features, and negative regulatory features were more prevalent than positive ones for both translation and stability. We identified and validated novel regulatory motifs in both UTRs, some with positional bias. Interestingly, AU-rich sequences in the 3′UTR, including the canonical polyA signal, were identified and validated as translation enhancers. Finally, we found and experimentally validated crosstalk between 5′ and 3′ UTRs through specific regulatory hubs. Together, these findings expand the understanding of translation regulation and suggest that UTR regulatory features evolve primarily to fine-tune inherently robust translation machinery for balanced protein expression.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1304",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1304/9136785?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5965,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1304"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1266",
+    "title": "DNA motif composition shapes NANOG–SOX2–OCT4 condensates through emergent transcription factor interactions",
+    "abstract": "AbstractDNA transcription is a complex process involving numerous factors that can assemble into phase-separated transcriptional condensates. However, how multiple transcription factors (TFs) collectively determine condensate organization and DNA recruitment remains unclear. Here, we use large-scale molecular dynamics simulations to investigate how three core TFs regulating pluripotency and early embryonic development—NANOG, OCT4, and SOX2—organize condensates during transcriptional condensate formation, encompassing TF condensation, association with nonspecific DNA (nsDNA), and binding to sequence-specific DNA (spDNA). In the absence of DNA, OCT4 was poorly incorporated into ternary condensates formed predominantly by NANOG and SOX2. Comparisons with binary condensates revealed that NANOG preferentially associated with SOX2 in the ternary system, weakening OCT4–SOX2 interactions and thereby reducing OCT4 incorporation. In the presence of nsDNA, interactions between the C-terminal domains of NANOG and SOX2 limited DNA accessibility, causing nsDNA to be excluded from dense NANOG–SOX2 clusters and instead localize to surrounding OCT4-enriched regions. By contrast, when sequence-specific TF–DNA interactions were included, DNA molecules remained within the condensate and OCT4 adopted a less dispersed distribution. Together, these results suggest that TF–DNA condensates adopt distinct molecular organizations depending on the local composition of DNA motifs, shaped by nonadditive interactions among TFs.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1266",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1266/9136389?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5966,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1266"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1281",
+    "title": "A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination",
+    "abstract": "AbstractProgrammed DNA elimination (PDE) is an exception to the paradigm of genome integrity, removing selected DNA sequences during development. PDE is observed in many metazoan species, but its molecular mechanisms and biological significance in most remain unknown. During PDE in the nematode Oscheius tipulae, DNA double-strand breaks (DSBs) are generated at subtelomeric regions, followed by the loss of DNA at chromosome ends and the healing of the DSBs by de novo telomere synthesis. DSBs occur at a 29-bp degenerate palindromic sequence for elimination (SFE) motif. Using genetics, we determined the sequence requirement for DSB generation and demonstrated that the conserved GGC/GCC sites are used for neotelomere formation. Introducing the SFE into a retained DNA region adjacent to a native SFE induces DNA cleavage, telomere healing, and loss of additional DNA between the two SFEs. Moreover, insertion of the SFE in the middle of the sex chromosome splits it into two functional somatic chromosomes, demonstrating that the function of the SFE is not necessarily constrained by its genomic location. Overall, our data show that the SFE motif is both necessary and sufficient for the generation of DSBs and healing of DSB ends via telomere addition, providing molecular insights into the mechanisms of metazoan PDE.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1281",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1281/9136388?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5967,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1281"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1269",
+    "title": "Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity",
+    "abstract": "AbstractTranscriptional control arises from the specific recognition of promoter DNA by transcription factors (TFs), forming the basis of cellular information processing and gene regulation. In synthetic biology, TF–promoter interactions are assembled into genetic circuits to program cellular behaviors. To ensure expected circuit performance, most synthetic genetic circuits rely on combinations of well-characterized and orthogonal transcriptional regulations. This reliance minimizes cross talk but constrains circuit complexity and information integration. Engineering transcriptional regulators with programmable or hybrid promoter-recognition properties, so that a single regulatory element can address multiple promoters, could therefore expand the design space of synthetic regulatory systems. However, it remains unclear whether hybrid functions can be created by mixing amino-acid sequences. Here, we show that a variational autoencoder (VAE) trained on LuxR-family DNA-binding domains can generate transcriptional activators with hybrid and partially novel promoter-recognition properties. By sampling intermediate regions of the VAE-learned latent space, we designed hybrid DNA-binding proteins that activate both the lux and las promoters. Sort-seq assays together with individual in vivo assays revealed that a subset of functional variants exhibited dual promoter activation while maintaining sequence-selective DNA recognition. Together, these results provide a data-driven strategy for exploring functional intermediate sequences between closely related proteins.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1269",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1269/9136387?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5968,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1269"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1278",
+    "title": "Emerging roles of Fanconi anemia proteins in R-loop homeostasis and genome stability",
+    "abstract": "AbstractFanconi anemia (FA) is a rare genetic disorder characterized by bone marrow failure, congenital abnormalities, and susceptibility to malignancies. The FA pathway comprises a network of proteins that coordinate DNA interstrand crosslinks repair, replication fork protection, checkpoint signaling, and recovery from replication-associated DNA damage. Emerging evidence suggests that FA and FA-associated factors also participate in regulating R-loops. Although R-loops are physiological intermediates in transcription, DNA repair, and telomere maintenance, their persistence can interfere with transcription and replication and contribute to genome instability. Members of the FA pathway and associated factors participate at distinct stages of R-loop metabolism, including R-loop formation, recruitment of R-loop-processing factors, direct processing of RNA–DNA hybrids, and protection or repair of replication intermediates generated by persistent R-loops. In this review, we discuss how FA and FA-associated factors regulate R-loops across various cellular contexts, including transcription, transcription–replication conflicts, DNA double-strand break repair, and telomere maintenance. We further discuss how R-loop dysregulation is linked to diseases such as FA and cancers and highlight opportunities and challenges for exploiting R-loop-associated mechanisms therapeutically.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1278",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1278/9136386?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5969,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1278"
+    ]
   }
 ]
