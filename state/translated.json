@@ -357366,5 +357366,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "miRBaseマイクロRNAデータベース：マイクロRNA遺伝子アノテーションの持続可能性と品質の向上",
     "abstract_ja": "要旨 miRBaseデータベースは、新規マイクロRNA配列に名称を付与するとともに、動物、植物、およびウイルスにおけるマイクロRNAアノテーションのカタログ化と配布を行っている。最新リリース（v23.1）では、322種から46,603個のヘアピンマイクロRNA遺伝子座が収録されており、74,463個の成熟マイクロRNA配列が生成されている。本稿では、長期的な持続可能性に焦点を当て、データベースおよびウェブサイトの更新と進展について述べる。マイクロRNAの発見に対する名称付与のキュレーション負担を軽減するため、キュレーターによるレビューを基盤とした半自動化命名パイプラインを実装した。また、miRBaseに収集されたsmall RNAseqデータセット数が、前回リリースの33種1,491件から101種5,867件へと増加したことを報告する。これらのデータセットと改訂された信頼度基準により、高信頼度アノテーションとして分類されるマイクロRNAの割合が、データベース全体の9%から29%へと大幅に増加した。また、これらのデータセットは、最新リリースにおいてmiRBaseから950件以上の疑わしいアノテーションをレビューし削除することを可能にした。さらに、配列検索や文献要約（RNAcentralとの連携）、およびファミリー分類（Rfamとの連携）を含む、RNAデータベースの持続可能な維持管理を促進するためのウェブサイトの進展と連携について概説する。すべてのmiRBaseデータは、https://mirbase.org/ にて公開されており、無料で利用可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag869",
+    "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis",
+    "abstract": "AbstractMotivationVoltage-gated ion channel (VGIC) annotation is constrained by limited curated labels and by mechanistic diversity beyond the canonical arginine-rich voltage-sensor paradigm, creating challenges for purely homology-based annotation of non-canonical or weakly homologous channels.ResultsVGICs-pred combines ProtT5 embeddings with an MLP classifier under cluster-aware homology control. Across five internal test splits, it achieves a mean MCC of 0.8216 and AUPRC of 0.8936, exceeding the BLAST top-hit baseline on both metrics. On the separately constructed 2026 UniProt discovery set, it achieves higher AUROC and AUPRC than BLAST (AUPRC 0.8719 vs. 0.8220), while BLAST retains higher specificity. Model-driven augmentation is associated with an approximately ten percentage-point increase in maximum feature-based F1-score across the respective optimal settings and yields smoother feature-selection performance curves.Exploratory CKSAAP/MRMD analysis recovers arginine-associated sequence patterns consistent with established voltage-sensing signatures and highlights tryptophan-containing amino acid pairs that are relatively depleted in VGIC-labelled sequences, providing testable hypotheses for further biological investigation.AvailabilityAll code and data are publicly available on GitHub https://github.com/gaozhiw/VGICs-pred.git and archived on Zenodo https://doi.org/10.5281/zenodo.24297507.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag869",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag869/9136457?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "method",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5941,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag869"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2d6fa3cfb279001736c0089e40bb9f2dc4bd552be9bd10bd618d82ed772afff4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5fe26454a6b18b26623476f8ccaa92b22d3c423b379c55a213cd7f171ac20884",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "VGICs-pred: 電位依存性イオンチャネルのアノテーションおよび探索的配列特徴解析のためのホモロジー制御型タンパク質言語モデル手法",
+    "abstract_ja": "要旨動機電圧依存性イオンチャネル（VGIC）のアノテーションは、限定的なキュレート済みラベルや、正準なアルギニンリッチ電圧センサーパラダイムを超えた機構的多様性によって制約されており、非正準または弱相同チャネルの純粋なホモロジーベースのアノテーションにおいて課題が生じている。結果VGICs-predは、クラスター認識型ホモロジー制御下で、ProtT5埋め込みとMLP分類器を組み合わせる。5つの内部テスト分割において、平均MCC 0.8216、AUPRC 0.8936を達成し、両指標においてBLASTのトップヒットベースラインを上回った。別途構築された2026年UniProtディスカバリーセットでは、BLASTよりも高いAUROCおよびAUPRCを達成した（AUPRC 0.8719 vs. 0.8220）一方、特異性はBLASTの方が依然として高かった。モデル駆動型の拡張は、それぞれの最適設定において特徴量ベースの最大F1スコアを約10パーセントポイント向上させ、より滑らかな特徴量選択の性能曲線をもたらした。探索的なCKSAAP/MRMD解析により、確立された電圧センシングシグネチャーと一致するアルギニン関連の配列パターンが復元され、VGICラベル付き配列において相対的に枯渇しているトリプトファン含有アミノ酸ペアが浮き彫りとなり、さらなる生物学的調査に向けた検証可能な仮説が提示された。利用可能性すべてのコードとデータは、GitHub https://github.com/gaozhiw/VGICs-pred.git で公開されており、Zenodo https://doi.org/10.5281/zenodo.24297507 にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009425",
+    "title": "Complete genome sequence and biosynthetic potential of Streptomyces ardesiacus WK-2 from coastal sediments of the East China Sea",
+    "abstract": "IntroductionCoastal sediments of the East China Sea remain sparsely sampled for cultivable actinomycetes, and genome-level resources for strains from this habitat are scarce.MethodsWe isolated 21 Streptomyces strains from coastal sediments of Meishan Island, Ningbo, China, and screened ethyl acetate extracts of cultures grown in two media against four bacterial indicator strains. Isolate WK-2, whose extracts inhibited Staphylococcus aureus, Vibrio parahaemolyticus and Dickeya dadantii, was selected for complete genome sequencing.ResultsIn this single-replicate preliminary screen, extracts of twelve isolates inhibited at least one indicator strain, and inhibition profiles differed between media. Hybrid PacBio and Illumina sequencing yielded a closed 7.75 Mb chromosome (72.6% G+C, 6,722 protein-coding sequences) and a 59.6 kb circular plasmid, and genome-based taxonomy assigned the strain to Streptomyces ardesiacus(99.32% ANI and 94.2% dDDH to S. ardesiacus NBRC 15402T). antiSMASH predicted 31 biosynthetic gene cluster (BGC) regions on the chromosome, spanning polyketide, nonribosomal peptide, terpene, RiPP and siderophore classes; 14 showed high similarity to characterized MIBiG reference clusters, whereas 17 lacked a close characterized counterpart. The angucyclinone WS-5995B was tentatively identified in the fermentation extract by accurate mass and UV absorption, and the type II polyketide synthase cluster BGC 15, which shares the minimal PKS and cyclase genes with the characterized WS-5995B locus, is proposed as a strong candidate for its biosynthesis. The nonribosomal peptide synthetase cluster BGC 11, which has no close characterized homolog, is predicted from its domain architecture to encode a lipopeptide-like product.DiscussionWS-5995B is unlikely to account for the observed antibacterial activity, and the active constituents remain unidentified. The closed genome of S. ardesiacus WK-2 provides a reference resource and a set of prioritized clusters for future biosynthetic investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009425",
+    "date": "2026-11-30",
+    "authors": "Liwei Liu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009425",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5951,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009425"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8454199b1027566da09c561fe5d192c917a911c78283fc10f215d3ba17c99abe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ab2bb09c50ec6db3a4bdf4289cf70e4f7d8646eaa45b5826d2ac840acc2a66fe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "東シナ海沿岸堆積物由来Streptomyces ardesiacus WK-2の全ゲノム配列と生合成能",
+    "abstract_ja": "はじめに東シナ海の沿岸堆積物における培養可能な放線菌のサンプリングは依然として少なく、本生息域由来の菌株に関するゲノムレベルのリソースも乏しい。方法中国寧波市梅山島の沿岸堆積物から21株のStreptomyces属菌株を単離し、2種類の培地で培養した培養物の酢酸エチル抽出液を4種類の細菌指標菌株に対してスクリーニングした。抽出液がStaphylococcus aureus、Vibrio parahaemolyticus、およびDickeya dadantiiを阻害した分離株WK-2を、全ゲノム配列決定の対象として選定した。結果この単一レプリカによる予備スクリーニングにおいて、12株の分離株の抽出液が少なくとも1種類の指標菌株を阻害し、阻害プロファイルは培地間で異なっていた。PacBioとIlluminaのハイブリッドシーケンシングにより、7.75 Mbの閉染色体（G+C 72.6%、タンパク質コード配列 6,722個）および59.6 kbの環状プラスミドが得られ、ゲノムに基づく分類学的解析により、本菌株はStreptomyces ardesiacus（S. ardesiacus NBRC 15402Tに対してANI 99.32%、dDDH 94.2%）に割り当てられた。antiSMASHにより、染色体上にポリケチド、非リボソームペプチド、テルペン、RiPP、およびシデロフォアクラスにわたる31個の生合成遺伝子クラスター（BGC）領域が予測された。このうち14個は特性解析済みのMIBiGリファレンスクラスターと高い類似性を示したが、17個は近縁な特性解析済みクラスターが存在しなかった。アングシクリノンWS-5995Bは、正確な質量分析および紫外吸収法により発酵抽出液中で暫定的に同定された。また、特性解析済みのWS-5995B遺伝子座と最小限のPKSおよびサイクラーゼ遺伝子を共有するタイプIIポリケチド合成酵素クラスターBGC 15が、その生合成の有力な候補として提案された。近縁な特性解析済みホモログを持たない非リボソームペプチド合成酵素クラスターBGC 11は、そのドメイン構造からリポペプチド様産物をコードすると予測される。考察WS-5995Bが観察された抗菌活性を担う可能性は低く、活性成分は未同定のままである。S. ardesiacus WK-2の閉ゲノムは、リファレンスリソースとして、また今後の生合成研究に向けた優先的なクラスター群として有用である。"
+  },
+  {
+    "id": "10.1186/s40168-026-02593-5",
+    "title": "Temperature modulates bacterial-fungal interdependencies through interspecies riboflavin-associated electron transfer",
+    "abstract": "Background\n                     Understanding how microbial communities adapt to abiotic stress remains a fundamental challenge in microbial ecology. While microbial interactions are largely metabolically driven, the specific role of energy metabolism remains poorly characterized.\n                  \n                     Results\n                     Here, we investigated microbial dynamics in a temperature-gradient solid-state fermentation system, where temperature serves as the primary abiotic stressor. Metagenomic and co-occurrence network analyses revealed a marked increase in temperature-dependent interkingdom bacterial-fungal interactions. Transcriptomic profiling uncovered a tightly regulated, thermally responsive program of energy metabolism. Mfuzz clustering, weighted gene co-expression network analysis, and Kruskal–Wallis tests demonstrated that temperature shaped co-expression modules enriched in electron-transfer pathways, with bacteria and fungi displaying distinct yet complementary transcriptional responses. Electron transport measurements confirmed enhanced electrochemical activity during the thermophilic phase, driven by riboflavin-associated shuttling, consistent with strong upregulation of riboflavin biosynthesis and extracellular riboflavin. The functional role of riboflavin was further validated across 150 coculture pairs and was demonstrated in the Bacillus subtilis-Aspergillus oryzae interaction through mutant, complementation, and riboflavin supplementation analyses.\n                  \n                     Conclusion\n                     Collectively, our results suggest that elevated temperature enhances riboflavin-associated electron transfer and reinforces bacterial-fungal interactions through temperature-responsive energy metabolism, highlighting energy flow as a key driver of microbial organization under abiotic stress.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02593-5",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02593-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5960,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02593-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c7c12571734448f2790ae1865c6f7ba1f51b8e91b20b3adc339ac145e15c631c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "413b5459e5e3a0a869cd23f03ffbe1c9685fbfcf6c185f52a667b86a5be8051b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "温度は、種間リボフラビン関連電子伝達を介して細菌と真菌の相互依存関係を調節する。",
+    "abstract_ja": "背景\n                     微生物群集が非生物的ストレスにどのように適応するかを解明することは、微生物生態学における根本的な課題であり続けている。微生物間の相互作用は主に代謝によって駆動されているが、エネルギー代謝の具体的な役割については十分に解明されていない。\n                  \n                     結果\n                     本研究では、温度を主要な非生物的ストレス要因とする温度勾配固体発酵系における微生物動態を調査した。メタゲノム解析および共起ネットワーク解析により、温度依存的な界間細菌・真菌間相互作用の顕著な増加が明らかになった。トランスクリプトームプロファイリングにより、厳密に制御された温度応答性のエネルギー代謝プログラムが明らかになった。Mfuzzクラスタリング、重み付き遺伝子共発現ネットワーク解析、およびKruskal–Wallis検定により、温度が電子伝達経路に富む共発現モジュールを形成し、細菌と真菌がそれぞれ異なるが相補的な転写応答を示すことが示された。電子伝達測定により、好熱相においてリボフラビン関連シャトル輸送に起因する電気化学的活性の亢進が確認され、これはリボフラビン生合成および細胞外リボフラビンの強力な発現上昇と一致していた。リボフラビンの機能的役割は、150組の共培養ペアにわたってさらに検証され、Bacillus subtilis-Aspergillus oryzae間の相互作用において、変異体、相補体、およびリボフラビン補充解析を通じて実証された。\n                  \n                     結論\n                     総じて、本研究の結果は、温度上昇がリボフラビン関連の電子伝達を促進し、温度応答性エネルギー代謝を通じて細菌・真菌間相互作用を強化することを示唆しており、非生物的ストレス下における微生物組織化の主要な駆動要因としてエネルギーフローを浮き彫りにしている。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/nar/gkag1184",
+    "title": "EMBL’s European Bioinformatics Institute (EMBL-EBI) in 2026",
+    "abstract": "AbstractThe European Molecular Biology Laboratory's European Bioinformatics Institute (EMBL-EBI) is one of the world’s leading sources of public biomolecular data. Based at the Wellcome Genome Campus in Hinxton, UK, EMBL-EBI is one of six sites of the European Molecular Biology Laboratory (EMBL), Europe’s only intergovernmental life sciences organization. This overview summarizes the latest developments in services that EMBL-EBI data resources provide (https://www.ebi.ac.uk/services/) to scientific communities globally.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1184",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1184/9136783?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5936,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1184"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8b41db58ba01c58557c1f1d7b81b15a7edb20ba3a5d5129863f598d9c4f20916",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4adcaf5c0fb0572cab72944f82079989a728ac8db13b737b705ed3240c13d2f6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:18:02.101916+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2026年のEMBL欧州バイオインフォマティクス研究所（EMBL-EBI）",
+    "abstract_ja": "要旨欧州分子生物学研究所の欧州バイオインフォマティクス研究所（EMBL-EBI）は、世界有数の公開生体分子データ提供元の一つである。英国ヒンクストンのウェルカム・ゲノム・キャンパスに拠点を置くEMBL-EBIは、欧州唯一の政府間生命科学機関である欧州分子生物学研究所（EMBL）の6つの拠点の一つである。本概要では、EMBL-EBIのデータリソースが世界中の科学コミュニティに提供しているサービス（https://www.ebi.ac.uk/services/）の最新動向についてまとめる。"
   }
 ]
