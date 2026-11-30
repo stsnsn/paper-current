@@ -355337,5 +355337,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CRISPR-Casシステムは、<i>Salmonella enterica</i>血清型Typhiおよび近縁の<i>Enterobacteriaceae</i>における多様な細胞内プロセスにおいて、調節モジュールとして機能する。",
     "abstract_ja": "CRISPR-Casシステムは従来、適応免疫機構と見なされてきたが、より広範な調節機能も担っていることを示す証拠が増えつつある。本研究では、Salmonella enterica serovar TyphiのType I-E CRISPR-Casシステムが、OmpRやTviAを含む主要な転写調節因子の発現を調節することを実証する。さらに、CRISPR-Casシステムは、ヒトマクロファージ内での細胞内複製、胆汁酸塩耐性、バイオフィルム形成、および運動性を含む、病原性に関連する重要な表現型を制御している。腸内細菌科の菌種間にわたる比較解析により、細菌の生理機能および病原性に対するCRISPR-Casの種特異的な寄与が明らかになった。Salmonella Typhimuriumでは、その役割は主に胆汁酸塩耐性に限定されているが、腸管出血性Escherichia coli（EHEC）では、さらに胆汁耐性、バイオフィルム形成、および運動性を調節する。対照的に、試験条件下において、Citrobacter rodentiumおよびEscherichia coli K-12では、検出可能なCRISPR-Cas依存的な調節機能は認められなかった。こうした相違はあるものの、CRISPR-Casシステムは、宿主への適応および病原性に関連する中核的な生理学的プロセスに一貫して影響を及ぼしている。総じて、本知見は、CRISPR-Casシステムが、宿主定着および環境適応に必要な形質を微調整することで、細菌の適応度および病原性ポテンシャルを高めるグローバルな調節モジュールとして機能するというモデルを支持するものである。この拡張された機能的パラダイムは、腸管病原体におけるCRISPR-Casの重要性を強調するものであり、その病原性への寄与がこれまで認識されていたよりも広範である可能性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1983858",
+    "title": "Species-specific gut microbiome responses to rodenticide exposure: restructuring in greenfinches but stability in pigeons.",
+    "abstract": "BackgroundRodent eradication on oceanic islands is essential for the conservation of endemic species. Although anticoagulant rodenticides (ARs) are widely used for rodent control, their potential impacts on non-target wildlife require careful evaluation. We focused on the gut microbiome as a non-invasive indicator of AR exposure. Here, we administered ARs to Oriental greenfinches (Chloris sinica minor) and rock dove (Columba livia) as surrogate species for the critically endangered Bonin greenfinch (Chloris kittlitzi) and red-headed wood pigeon (Columba janthina nitens) to evaluate gut microbiome responses to ARs exposure.ResultsIn Oriental greenfinches, AR administration altered gut microbial community composition, increased α diversity, and enriched several bile acid-associated bacteria, including Bacteroides, Prevotella, and Collinsella. In contrast, neither first- nor second-generation AR administration induced significant changes in gut microbial diversity or community composition in rock doves.ConclusionOur findings demonstrate species-specific gut microbiome responses to AR exposure. The consistent enrichment of bile acid-associated bacteria in Oriental greenfinches suggests that alteration in bile acid metabolism may represent a characteristic response to AR exposure. Gut microbiome analysis may therefore provide a useful non-invasive tool for evaluating the impacts of rodenticides on endangered island birds.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1983858",
+    "date": "2026-11-02",
+    "authors": "Ogasawara K, Koide M, Nakao R, Ikenaka Y, Nakayama SMM, Ishizuka M.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042266",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13772883",
+    "pmid": "43042266",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 2522,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1983858"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4235db71998da6ff14795f1593d8802da0550aeb48d4114e5e97dbf11c0a0670",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13f88f5845fdef10aedd2203a579414dc827d33753a0aec67590854bccc59862",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "殺鼠剤曝露に対する種特異的な腸内微生物叢の応答：アオジにおける再構成とハトにおける安定性",
+    "abstract_ja": "背景海洋島における齧歯類の根絶は、固有種の保全に不可欠である。抗凝固性齧歯類駆除剤（AR）は齧歯類の防除に広く用いられているが、非標的野生生物に及ぼし得る影響については慎重な評価が必要である。我々は、AR曝露の非侵襲的な指標として腸内マイクロバイオームに着目した。本研究では、絶滅危惧IA類のボニンミドリフウキンチョウ（Chloris kittlitzi）およびアカガシラキジバト（Columba janthina nitens）の代用種として、オリエントミドリフウキンチョウ（Chloris sinica minor）およびカワラバト（Columba livia）にARを投与し、AR曝露に対する腸内マイクロバイオームの応答を評価した。結果オリエントミドリフウキンチョウにおいて、AR投与は腸内微生物群集組成を変化させ、α多様性を増加させ、Bacteroides、Prevotella、およびCollinsellaを含む複数の胆汁酸関連細菌を増加させた。対照的に、カワラバトでは、第1世代および第2世代のいずれのAR投与においても、腸内微生物の多様性や群集組成に有意な変化は認められなかった。結論本研究の知見は、AR曝露に対する種特異的な腸内マイクロバイオーム応答を示すものである。オリエントミドリフウキンチョウにおいて胆汁酸関連細菌が一貫して増加したことは、胆汁酸代謝の変化がAR曝露に対する特徴的な応答である可能性を示唆している。したがって、腸内マイクロバイオーム解析は、絶滅危惧種の島嶼性鳥類に対する齧歯類駆除剤の影響を評価するための有用な非侵襲的ツールとなり得る。"
+  },
+  {
+    "id": "10.1093/nargab/lqag142",
+    "title": "3DChromoTwist: an interactive gamified framework for exploring Hi-C derived 3D chromosome structures",
+    "abstract": "AbstractReconstructing the three-dimensional (3D) structure of chromosomes provides important insights into spatial genome organization and its relationships with biological processes such as gene regulation and DNA replication. Hi-C generates interaction frequency matrices that quantify contacts between genomic loci. However, relating two-dimensional Hi-C interaction patterns to three-dimensional chromosome organization can be difficult to interpret, particularly for beginners and nonspecialists. Interactive manipulation and gamification of 3D genome structures provides a way to make these abstract spatial relationships easier to explore and understand. We present 3DChromoTwist, a web-based gamified framework for interactive exploration of Hi-C-derived 3D genome structure reconstruction. The platform provides a Hi-C-derived 3D chromosome structure as the reconstruction target, together with an initial configuration of genomic loci that users can manipulate during gameplay. Users move genomic loci and receive feedback as their structure becomes closer to the target, allowing them to directly explore how chromosome interaction patterns relate to 3D genome organization. 3DChromoTwist also captures structured gameplay trajectories for future analysis of human-guided reconstruction strategies and AI-assisted approaches to 3D genome modeling. 3DChromoTwist is available at https://3dchromotwist.oluwadarelab.com, with an option for voluntary participation in a University of North Texas-approved research study.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag142",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag142/9136169?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5926,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag142"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0fb03933895156d8abc3a16dd50bae74e43be56dccf34ec297ca5f4d5a5ac147",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0833d8bcd6769539f16eab0a248145cd7c4c22b2894418e59f1ffae554bc5faf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "3DChromoTwist: Hi-C由来の3次元染色体構造を探索するためのインタラクティブなゲーミフィケーション・フレームワーク",
+    "abstract_ja": "要旨 染色体の三次元（3D）構造を再構築することは、ゲノムの空間的構成や、遺伝子調節およびDNA複製といった生物学的プロセスとの関連性に関する重要な知見をもたらす。Hi-Cは、ゲノム遺伝子座間の接触を定量化する相互作用頻度行列を生成する。しかし、二次元のHi-C相互作用パターンを三次元の染色体構成に関連付けることは、特に初心者や非専門家にとって解釈が困難な場合がある。3Dゲノム構造のインタラクティブな操作とゲーミフィケーションは、これらの抽象的な空間的関係性をより容易に探索・理解するための手段となる。本稿では、Hi-C由来の3Dゲノム構造再構築をインタラクティブに探索するための、ウェブベースのゲーミフィケーション・フレームワーク「3DChromoTwist」を提案する。本プラットフォームは、再構築対象としてHi-C由来の3D染色体構造を提供するとともに、ユーザーがゲームプレイ中に操作可能なゲノム遺伝子座の初期構成を提供する。ユーザーはゲノム遺伝子座を移動させ、構造がターゲットに近づくにつれてフィードバックを受けることで、染色体の相互作用パターンが3Dゲノム構成とどのように関連しているかを直接探索できる。また、3DChromoTwistは、人間主導の再構築戦略やAI支援による3Dゲノムモデリング手法の今後の解析に向けて、構造化されたゲームプレイの軌跡を記録する。3DChromoTwistは https://3dchromotwist.oluwadarelab.com で利用可能であり、ノーステキサス大学が承認した研究への任意参加のオプションも用意されている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1233",
+    "title": "SCOPe: updates to the Structural Classification of Proteins–extended knowledgebase for agent-assisted research",
+    "abstract": "AbstractThe Structural Classification of Proteins–extended (SCOPe, https://scop.berkeley.edu) knowledgebase provides curated annotations of structural and evolutionary relationships among proteins, together with resources for analyzing their structures and sequences. Rapid adoption of artificial intelligence in scientific research suggests that agents powered by generative AI will soon be the vehicles for most biological research. We have therefore developed interfaces that enable agents to retrieve and interpret SCOPe evidence: an OpenAPI-compliant REST API, a Model Context Protocol server, and two installable agent skills. These resources connect research questions to SCOPe classifications, sequence alignments, structural confidence, and relevant caveats, supporting evidence-based hypotheses that researchers can inspect. We also newly provide sequence and structure comparisons between SCOPe domains and human AlphaFold models, and interfaces for investigating unclassified structures from the Protein Data Bank (PDB). Our latest periodic update, SCOPe 2.08-2026-08-16, formally classifies 117 189 PDB entries into 382 349 domains, and also annotates sequence and structural similarities between these domains and an additional 127 156 PDB entries and 23 391 human AlphaFold models.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1233",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1233/9136170?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "knowledgebase",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5921,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1233"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a9ba85f0710b2e3736eac84fc258be11f3d3e622d4a390af81b1d3e8620057c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "16d54430a2da7afc0703a781050621b6119453aaa033418d0dca855587199868",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SCOPe: タンパク質の構造分類の更新―エージェント支援研究のための拡張ナレッジベース",
+    "abstract_ja": "要旨タンパク質の構造分類――拡張版SCOPe（https://scop.berkeley.edu）ナレッジベースは、タンパク質間の構造的・進化的関係に関するキュレート済みアノテーションと、それらの構造および配列を解析するためのリソースを提供している。科学研究における人工知能の急速な導入は、生成AIを搭載したエージェントが間もなくほとんどの生物学的研究の手段となることを示唆している。そこで我々は、エージェントがSCOPeのエビデンスを取得・解釈することを可能にするインターフェース、すなわちOpenAPI準拠のREST API、Model Context Protocolサーバー、および2つのインストール可能なエージェントスキルを開発した。これらのリソースは、研究上の問いをSCOPeの分類、配列アライメント、構造的信頼度、および関連する注意点へと結びつけ、研究者が検証可能なエビデンスに基づく仮説を支援する。また、SCOPeドメインとヒトAlphaFoldモデルとの配列・構造比較、およびProtein Data Bank（PDB）の未分類構造を調査するためのインターフェースを新たに提供する。最新の定期アップデートであるSCOPe 2.08-2026-08-16では、117 189件のPDBエントリを382 349個のドメインに正式に分類し、さらにこれらのドメインと追加の127 156件のPDBエントリおよび23 391個のヒトAlphaFoldモデルとの間の配列・構造的類似性をアノテーションした。"
+  },
+  {
+    "id": "10.1093/nar/gkag1279",
+    "title": "ClumPyCells resolves spatial aggregation in complex tissues overcoming size biases",
+    "abstract": "AbstractThe spatial arrangement of cells within a tissue microenvironment shapes their interactions and cell states, which are essential for development, aging, homeostasis, and disease. Spatial-omics technologies can precisely map the location of each cell within complex tissue structures, while also profiling their protein content and transcriptional diversity. Various approaches have been developed to analyze spatial patterns of cell aggregation, repulsion, or random distribution within tissues. However, differences in cell morphology within a tissue can introduce significant bias. Cell size in particular is not accounted for and introduces challenges when quantifying the aggregation of cells or their molecular features. To overcome such limitations, we present ClumPyCells: a statistical framework that measures cell and marker aggregation within tissue while correcting for size morphology. ClumPyCells enables interpretation of cell aggregation, bypassing interfering cell types, or tissue regions unrelated to the desired spatial correlation. We demonstrate the capabilities of ClumPyCells across several tumor types, including melanoma, leukemia and colorectal cancer, and spatial-omics technologies, such as spatial transcriptomics and proteomics, while benchmarking how cell-size differences contribute to misinterpretations. By correcting for disruptive cell types within a region of interest, ClumPyCells will determine new tissue patterns and structures without morphological interference.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1279",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1279/9136180?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5927,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1279"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9f8ba839ea79dc05ed45da562530613f3190ab5ac547bb8216aeb59ec706d3dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "51fb113bb8c1debd62670085e27b0532761077c0634a94f928303174199894c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:36:47.951918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ClumPyCellsは、サイズバイアスを克服し、複雑な組織における空間的凝集を解消する。",
+    "abstract_ja": "要旨組織微小環境における細胞の空間的配置は、発生、老化、恒常性、および疾患に不可欠な細胞間相互作用や細胞状態を規定する。空間オミクス技術は、複雑な組織構造内における各細胞の位置を精密にマッピングできるとともに、そのタンパク質含有量や転写多様性をプロファイリングすることも可能である。組織内における細胞の凝集、反発、あるいはランダム分布の空間的パターンを解析するために、さまざまな手法が開発されてきた。しかし、組織内における細胞形態の差異は、重大なバイアスをもたらす可能性がある。特に細胞サイズは考慮されておらず、細胞の凝集や分子特性を定量化する際に課題となる。こうした限界を克服するため、我々はClumPyCellsを提案する。これは、サイズ形態を補正しつつ、組織内における細胞およびマーカーの凝集を測定する統計的フレームワークである。ClumPyCellsを用いることで、干渉する細胞種や、目的とする空間的相関とは無関係な組織領域を除外し、細胞凝集の解釈が可能となる。我々は、メラノーマ、白血病、大腸がんを含む複数の腫瘍種、および空間トランスクリプトミクスやプロテオミクスなどの空間オミクス技術を用いてClumPyCellsの性能を実証するとともに、細胞サイズの差異が誤解釈にどのように寄与するかをベンチマークする。関心領域内における妨害となる細胞種を補正することで、ClumPyCellsは形態的な干渉を受けることなく、新たな組織パターンや構造を特定する。"
   }
 ]
