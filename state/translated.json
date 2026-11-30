@@ -356820,5 +356820,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "中国における多剤耐性<i>Salmonella</i> Muensterのゲノム疫学解析により、IncHI2/IncHI2Aレプリコンプロファイルが対照的な、明確な耐性関連系統が明らかになった。",
     "abstract_ja": "背景。Salmonella enterica serovar Muenster (S. Muenster) は、アウトブレイク発生の可能性が認められている稀な非チフス性サルモネラ血清型であるが、中国におけるそのゲノム疫学および薬剤耐性背景は依然として十分に解明されていない。2025年8月、上海の三次小児紹介病院において2週間のうちに4例の小児S. Muenster感染症が確認され、地域内でのクラスター形成および地域間伝播の可能性が懸念された。方法。我々は、ヒト、食品、動物および環境由来の8,000件以上のゲノムを含む中国の現地サルモネラゲノムデータベースから導出された、より広範な中国ゲノムフレームワークを用いて、4例の小児分離株を調査した。小児分離株、福建省の地域比較分離株、および公開されているゲノムを含む計61件の中国S. Muensterゲノムを、コアゲノムSNP系統解析、薬剤耐性遺伝子検出、プラスミドレプリコンプロファイリング、およびIncHI2/IncHI2Aレプリコンの生リードマッピングを用いて解析した。結果。全ゲノムシーケンシングの結果、時間的に関連した4例は単一のゲノムクラスターを形成していなかった。上海の3例は、3～7個のコアゲノムSNPで異なる緊密な単系統クラスターを形成していた一方、江蘇省の分離株は24～26個のSNPで異なり、同一の最近の伝播クラスター外に属していた。集団レベルの解析により、中国の多剤耐性（MDR）S. Muensterは、対照的なIncHI2/IncHI2Aレプリコンプロファイルを持つ、異なる耐性関連ゲノム背景を有していることが明らかになった。Clade II-2/P1は、IncHI2/IncHI2Aレプリコンおよび関連するMDR決定因子の存在によって特徴づけられた。対照的に、Clade II-1/P4およびII-3/P3は、検出可能なIncHI2/IncHI2Aレプリコンが認められないにもかかわらず、MDR決定因子を保持していた。上海のクラスターは、検出可能なIncHI2/IncHI2Aレプリコンを欠くMDR系統であるClade II-1/P4に属していた。主要な病原性関連遺伝子カテゴリーは、解析したゲノム間で概ね保存されていた。結論。中国のMDR S. Muensterは、単一の耐性クローンによって代表されるのではなく、対照的なIncHI2/IncHI2Aレプリコンプロファイルを持つ、異なる耐性関連系統で構成されている。Clade II-1内での地域的な小児クラスターの発生は、検出可能なIncHI2/IncHI2Aレプリコンを欠くMDR系統が最近のヒトにおけるクラスター形成に関与している可能性を示しており、したがって継続的なゲノムサーベイランスが必要である。クラスター境界を定義し、江蘇省の症例を上海のクラスターから区別し、地域間伝播の過剰解釈を避けるためには、より広範な中国ゲノムサーベイランスフレームワークにおける文脈化が不可欠であった。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag873",
+    "title": "Disentangle to Unify: Fusing Internal Data and External Semantics via Pathway Disentanglement for Imbalanced Multi-Omics",
+    "abstract": "AbstractMotivationMulti-omics integration supports cancer staging and prognostic assessment, but many representation disentanglement methods rely mainly on data-driven latent spaces and lack explicit biological structural constraints. As a result, cross-omics shared representations often remain abstract and difficult to link to pathway functions or tumor regulatory mechanisms. Moreover, limited use of external mechanistic priors and branch-level capacity discrepancies during fusion can restrict knowledge-guided learning and allow dominant omics branches to suppress weaker but complementary signals.ResultsWe propose PathDUET, a pathway-driven multi-omics disentanglement framework that jointly models internal omics signals, external pathway semantic knowledge, and imbalance-aware fusion. PathDUET maps mRNA, miRNA, DNA methylation, and copy number variation profiles into a unified KEGG pathway space, where cross-omics shared information is represented as pathway-level embeddings and omics-specific information is modeled through residual branches. It further constructs a pathway semantic memory from KEGG, MSigDB, and PubMed evidence using large language models, and retrieves sample-specific pathway semantics according to pathway activity. To reduce modality imbalance, PathDUET introduces a dynamic rebalancing mechanism driven by branch capacity gaps and contribution concentration. Evaluations on multiple cancer cohorts for clinical stage classification and survival-status classification show that PathDUET achieves strong overall predictive performance and reduces contribution imbalance in multi-branch fusion.AvailabilityThe source code is available at https://github.com/zppaper/PathDUET, and the PathDUET web platform is available at https://app.pathduet.com/.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag873",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag873/9136459?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5939,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag873"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e98b546cd188ac24b7f973d873a67626ec249e7be30875f823d977ee00e99309",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d46e72ba05e41afb4e6b7bc3d13f1272e0af31dab45f170681f58aa4dcaccd25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "解きほぐしから統合へ：不均衡マルチオミクスにおけるパスウェイの解きほぐしによる内部データと外部セマンティクスの融合",
+    "abstract_ja": "要旨動機マルチオミクス統合はがんのステージングおよび予後評価を支援するが、多くの表現分離手法は主にデータ駆動型の潜在空間に依存しており、明示的な生物学的構造制約を欠いている。その結果、クロスオミクス間の共有表現は抽象的なままとなることが多く、パスウェイ機能や腫瘍調節機構との紐付けが困難である。さらに、外部の機構的事前知識の利用が限定的であることや、融合時のブランチレベルの容量差により、知識誘導型学習が制限され、支配的なオミクスブランチがより弱いが相補的なシグナルを抑制してしまうことがある。結果我々は、内部オミクスシグナル、外部パスウェイの意味的知識、および不均衡を考慮した融合を共同でモデル化する、パスウェイ駆動型マルチオミクス分離フレームワーク「PathDUET」を提案する。PathDUETは、mRNA、miRNA、DNAメチル化、およびコピー数変動プロファイルを統一的なKEGGパスウェイ空間にマッピングし、そこではクロスオミクス間の共有情報がパスウェイレベルの埋め込みとして表現され、オミクス固有の情報は残差ブランチを通じてモデル化される。さらに、大規模言語モデルを用いてKEGG、MSigDB、およびPubMedのエビデンスからパスウェイ意味記憶を構築し、パスウェイ活性に応じてサンプル固有のパスウェイ意味情報を取得する。モダリティ不均衡を軽減するため、PathDUETはブランチ容量のギャップと寄与度の集中に基づく動的リバランス機構を導入する。複数のがんコホートを用いた臨床ステージ分類および生存ステータス分類の評価により、PathDUETが全体として高い予測性能を達成し、マルチブランチ融合における寄与度の不均衡を低減することが示された。利用可能性ソースコードは https://github.com/zppaper/PathDUET で、PathDUETウェブプラットフォームは https://app.pathduet.com/ で公開されている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009462",
+    "title": "Identification and characterization of light-inducible proteins involved in cercosporin production from Cercospora cf. flagellaris",
+    "abstract": "Cercospora cf. flagellaris causes Cercospora leaf blight (CLB) and purple seed stain (PSS) diseases in soybeans (Glycine max) in the southern US. It produces a non-host-specific phytotoxin known as cercosporin with a photosensitizing activity that can cause peroxidation of membrane lipids, leading to membrane breakdown and cell death. Cercosporin production in light-grown cultures of C. cf. flagellaris (previously identified as C. kikuchii) isolate MRL 6020 on complete medium was upregulated up to 6-fold when comparing to dark-grown cultures. So far, only the genes in the cercosporin toxin biosynthesis (CTB) cluster and several other genes have been reported to be involved in cercosporin biosynthesis. In order to identify additional genes involved in cercosporin production, two-dimensional gel electrophoresis (2-DGE) was employed to identify differentially expressed proteins in C. cf. flagellaris grown under continuous light compared to dark. Under light conditions, six proteins were upregulated, and two proteins were downregulated in C. cf. flagellaris. Two of the upregulated proteins were identified as hydroxynaphthalene reductase (HNR) and adenosylhomocysteinase (AHCY). Disruption mutants of Δhnr or Δahcy were produced through a homologous recombination approach, which showed drastic reduction in cercosporin production in vitro. The same phenotype of reduced cercosporin production was also reproduced when the light-grown cultures of wild type C. cf. flagellaris were treated with double stranded RNA targeting the AHCY or HNR gene, which independently confirmed the involvement of AHCY and HNR in the biosynthesis of cercosporin.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009462",
+    "date": "2026-11-30",
+    "authors": "Zhi-Yuan Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009462",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5949,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009462"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb02db30d1fb7c962cb1508af4117c55fa06d93a2e22417485dc4cdb2c86f8bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6adb705097e5d8c758f0b1556f2e80d62451fad9bc12b4061ec8de2a6e0fa4b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Cercospora cf. flagellaris由来のセルコスポリン産生に関与する光誘導性タンパク質の同定と特性解析",
+    "abstract_ja": "Cercospora cf. flagellarisは、米国南部のダイズ（Glycine max）において、セルコスポラ葉枯病（CLB）および紫種斑病（PSS）を引き起こす。本菌は、非宿主特異的なフィトトキシンであるセルコスポリンを産生する。この物質は光感受性活性を有し、膜脂質の過酸化を引き起こして膜の崩壊と細胞死を誘発する。完全培地で暗所栽培したC. cf. flagellaris（以前はC. kikuchiiと同定されていた）分離株MRL 6020におけるセルコスポリン産生量は、明所栽培区と比較して最大6倍に亢進していた。これまでのところ、セルコスポリン毒素生合成（CTB）クラスター内の遺伝子およびその他の数個の遺伝子のみがセルコスポリン生合成に関与していることが報告されている。セルコスポリン産生に関与する追加の遺伝子を同定するため、連続光下で栽培したC. cf. flagellarisと暗所栽培区との間で発現変動タンパク質を同定する二次元ゲル電気泳動（2-DGE）法を用いた。明所条件下では、C. cf. flagellarisにおいて6種類のタンパク質が発現亢進し、2種類のタンパク質が発現低下した。発現亢進したタンパク質のうち2種類は、ヒドロキシナフタレン還元酵素（HNR）およびアデノシルホモシステイン酵素（AHCY）と同定された。相同組換え法によりΔhnrまたはΔahcyの破壊変異体を作製したところ、in vitroにおいてセルコスポリン産生の著しい減少が認められた。野生型C. cf. flagellarisの明所栽培区に対し、AHCYまたはHNR遺伝子を標的とした二本鎖RNAを処理した場合にも同様のセルコスポリン産生低下表現型が再現され、これによりセルコスポリン生合成におけるAHCYおよびHNRの関与が独立して確認された。"
+  },
+  {
+    "id": "10.1186/s40168-026-02531-5",
+    "title": "Refined enterotyping reveals dysbiosis in global fecal metagenomes",
+    "abstract": "Background\n                        Enterotypes describe human fecal microbiomes grouped by similarity into clusters of microbial community composition, often associated with disease, medications, diet, and lifestyle. Numbers and determinants of enterotypes have been derived by diverse frameworks and applied to cohorts that often lack diversity or intercohort comparability.\n                     \n                        Results\n                        To overcome these limitations, we selected 16,772 fecal metagenomes collected from subjects aged 5 to 70 years across 38 countries to revisit the enterotypes using state-of-the-art fuzzy clustering and found robust clustering regardless of underlying taxonomy, consistent with previous findings. Quantifying the strength of enterotype classifications enriched the enterotype landscape, also reflecting some continuity of microbial compositions. As the classification strength was associated with the patient’s health status, we established an “enterotype dysbiosis score” (EDS) as a latent covariate for various diseases.\n                     \n                        Conclusion\n                        This global study confirms the enterotypes, reveals a dysbiosis signal within the enterotype landscape, and enables robust classification of metagenomes with an online “Enterotyper” tool, allowing reproducible analysis in future studies.\n                        \nVideo Abstract\n                     \n                        Graphical Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02531-5",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02531-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5958,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s40168-026-02531-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "01ce7c99e5cbaca42dd58febf00b7d78e15f17374bbe4f7ddeec11087d02df33",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef37cb3cfc81fe3d7c6f54ba446e468328e9babc71033994e7b447e2c637186c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "精緻な腸内細菌叢型解析により明らかになった全身性糞便メタゲノムのディスバイオーシス",
+    "abstract_ja": "背景\n                        エンテロタイプとは、ヒトの糞便マイクロバイオームを微生物群集組成の類似性に基づいてクラスター化したものであり、多くの場合、疾患、薬剤、食事、ライフスタイルと関連している。エンテロタイプの数および決定要因は多様な枠組みによって導出され、多様性やコホート間の比較可能性に欠けることが多いコホートに適用されてきた。\n                     \n                        結果\n                        これらの限界を克服するため、我々は38カ国の5歳から70歳の被験者から収集した16,772件の糞便メタゲノムを選択し、最先端のファジィクラスタリングを用いてエンテロタイプを再検討した。その結果、基礎となる分類体系に関わらず頑健なクラスタリングが得られ、先行研究の知見と一致した。エンテロタイプ分類の強度を定量化することでエンテロタイプランドスケープが豊かになり、微生物組成の一定の連続性も反映された。分類強度が患者の健康状態と関連していたため、我々は様々な疾患の潜在共変量として「エンテロタイプ・ディスバイオーシススコア」（EDS）を策定した。\n                     \n                        結論\n                        本グローバル研究は、エンテロタイプを裏付けるとともに、エンテロタイプランドスケープにおけるディスバイオーシスのシグナルを明らかにした。また、オンラインツール「Enterotyper」を用いてメタゲノムの頑健な分類を可能にし、今後の研究における再現性のある解析を実現するものである。\n                        \nビデオ抄録\n                     \n                        グラフィカル抄録"
+  },
+  {
+    "id": "10.1038/s41467-026-80203-6",
+    "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+    "abstract": "Using origin mapping and structure analysis, this study reveals how cells have evolved different ways to select where DNA replication begins. In Yarrowia lipolytica, ORC and Cdc6 jointly recognize flexible DNA sequences, different from S. cerevisiae, providing an evolutionary bridge between sequence-specific yeast origins and less sequence-dependent human origins.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80203-6",
+    "date": "2026-11-30",
+    "authors": "Bruce Stillman",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80203-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5957,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1038/s41467-026-80203-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ccd4ea509fad311d0ceb69b9b5b08889fcbcccd98694c7c56b33a099a27539a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "17deb013e2430c172b8b8753cb2dd7ef46b6856861260314dea0799387707837",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:12:32.438554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "真核DNA複製のライセンス供与に向けた起源配列と認識の進化",
+    "abstract_ja": "本研究では、起源マッピングと構造解析を用いて、細胞がDNA複製の開始部位を選択するための異なる様式をどのように進化させてきたかを明らかにする。Yarrowia lipolyticaでは、ORCとCdc6がS. cerevisiaeとは異なる柔軟なDNA配列を共同で認識しており、これが配列特異的な酵母の起源と、配列依存性の低いヒトの起源との間の進化的な架け橋となっている。"
   }
 ]
