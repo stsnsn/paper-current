@@ -357650,5 +357650,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "2026年のEMBL欧州バイオインフォマティクス研究所（EMBL-EBI）",
     "abstract_ja": "要旨欧州分子生物学研究所の欧州バイオインフォマティクス研究所（EMBL-EBI）は、世界有数の公開生体分子データ提供元の一つである。英国ヒンクストンのウェルカム・ゲノム・キャンパスに拠点を置くEMBL-EBIは、欧州唯一の政府間生命科学機関である欧州分子生物学研究所（EMBL）の6つの拠点の一つである。本概要では、EMBL-EBIのデータリソースが世界中の科学コミュニティに提供しているサービス（https://www.ebi.ac.uk/services/）の最新動向についてまとめる。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag846",
+    "title": "PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites",
+    "abstract": "AbstractMotivationThe malaria transmission cycle is temporally organized across three interacting biological systems: the parasite, vertebrate host, and mosquito vector. Rhythms in parasite development, host physiology, and vector behavior govern infection dynamics, transmission, and the efficacy of stage-specific antimalarial interventions. However, the molecular architecture linking these rhythms remains difficult to interrogate because time-resolved omics datasets are distributed across species, experimental paradigms, and analytical frameworks, lacking a unified resource for comparative analysis.ResultsWe developed PlasmoRhythm, a curated database integrating 67 transcriptomic, proteomic, and metabolomic datasets from 15 studies, encompassing 1,105 sampling events across Plasmodium species, mammalian hosts, and Anopheles vectors. Harmonized metadata and rhythmicity outputs from JTK_CYCLE, ARSER, Lomb–Scargle, and the meta2d function support interactive cross-study interrogation of molecular profiles. Dedicated modules enable the exploration of rhythmic virulence factors and antimalarial drug interactors, providing a unified framework for hypothesis generation across the malaria transmission cycle.AvailabilityPlasmoRhythm is freely accessible at https://project.iith.ac.in/cgntlab/PlasmoRhythm/Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag846",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag846/9136456?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5942,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag846"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7cb0eaad1d6249350e7299606eefd7eaf665d7adb5303b78e9fb4616aa08dac5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3ab9cab250489227146edc89873c6045c321a0207cd11ae587297d3e50baa2a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PlasmoRhythm: マラリア関連リズム転写産物、タンパク質、および代謝物の包括的データベース",
+    "abstract_ja": "要旨動機マラリアの伝播サイクルは、寄生虫、脊椎動物宿主、および蚊媒介蚊という、相互に作用する3つの生物学的システムにわたって時間的に構成されている。寄生虫の発育、宿主の生理機能、および媒介蚊の行動におけるリズムが、感染動態、伝播、およびステージ特異的な抗マラリア介入の有効性を支配している。しかし、時間分解オミクスデータセットが種、実験パラダイム、および解析フレームワークにわたって分散しており、比較解析のための統一的なリソースが不足しているため、これらのリズムを結びつける分子構造の解析は依然として困難である。結果我々は、15の研究から得られた67のトランスクリプトーム、プロテオーム、およびメタボロームデータセットを統合したキュレート済みデータベース「PlasmoRhythm」を開発した。これにはマラリア原虫種、哺乳類宿主、およびハマダラカ媒介蚊にわたる1,105件のサンプリングイベントが含まれている。JTK_CYCLE、ARSER、Lomb–Scargle、およびmeta2d関数から得られた調和済みメタデータとリズム性出力により、分子プロファイルの研究間インタラクティブな解析が可能となる。専用モジュールにより、リズム性病原因子や抗マラリア薬相互作用因子の探索が可能となり、マラリア伝播サイクル全体にわたる仮説生成のための統一的なフレームワークが提供される。利用可能性PlasmoRhythmは、https://project.iith.ac.in/cgntlab/PlasmoRhythm/ で無料で利用可能である。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1940594",
+    "title": "Algal-based bioreactor technologies for sustainable removal of emerging pollutants from wastewater",
+    "abstract": "Water pollution from both human activity and natural processes encompasses a broad array of contaminants including pharmaceuticals, antibiotics, pesticides, heavy metals and industrial chemicals. Algal biotechnology has come to be viewed as a potentially very attractive biological route for the remediation of wastewater with the potential to deliver benefits in terms of nutrient recovery, biomass production and reduced need for external aeration. This review provides a critical assessment of algal based membrane bioreactor technologies for the treatment of wastewater with a particular focus on the removal of emerging contaminants and their potential for more general application to complex wastewaters. Microalgae have received a great deal of attention in this regard due to their ability to remove a wide range of contaminants via a variety of mechanisms (adsorption, biosorption, bioaccumulation and biodegradation) depending on the nature of the contaminant and the treatment conditions. In addition to the removal of emerging organic contaminants, algal based systems can be used for the removal of nutrients and for the treatment of wastewaters containing heavy metals and pathogens. Heavy metals are regarded as established environmental pollutants and their removal is a clear demonstration of the wider remediation capabilities of algal based systems rather than being an indicator of the presence of emerging contaminants. The algal biomass itself can also be used as a feedstock for the production of a range of value added products such as biofuels, biogas and other bioproducts. The photosynthetic production of oxygen may in certain circumstances lead to a reduction in the requirement for external aeration, though the extent of the benefit will be highly dependent on the design of the reactor and the operating conditions. Light availability, biomass concentration and reactor configuration are all key factors which will influence algal growth and hence treatment performance. While there have been significant advances in the areas of strain selection, bioflocculation and biomass immobilization, the issues of membrane fouling, biomass harvesting, energy requirements and economic viability remain key challenges. The review considers the environmental significance of emerging contaminants, the selection of appropriate microalgal species, the mechanisms of contaminant removal, reactor performance and the key technical and operational issues associated with algal based bioremediation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1940594",
+    "date": "2026-11-30",
+    "authors": "Priya Arunkumar",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1940594",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microalgae",
+        "microalgal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5952,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1940594"
+    ],
+    "translation": {
+      "title": {
+        "hash": "95326c4c089a2d6595003820509b9cd3f63735f18cb2b484d1d19e8194bd293e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea544fb467e5788c71c0a801b5fc17f5ea062e8b2a27a3e25e5db865aa757207",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "廃水からの新興汚染物質の持続的除去に向けた藻類ベースのバイオリアクター技術",
+    "abstract_ja": "人間活動および自然プロセスの双方に起因する水質汚染には、医薬品、抗生物質、農薬、重金属、工業用化学物質など、多岐にわたる汚染物質が含まれる。藻類バイオテクノロジーは、栄養塩の回収、バイオマス生産、および外部曝気の必要性低減といった利点をもたらし得る、廃水浄化のための極めて有望な生物学的手法として注目されるようになっている。本総説では、廃水処理における藻類ベースの膜生物反応器技術について、特に新興汚染物質の除去と、複雑な廃水へのより広範な適用可能性に焦点を当てて批判的な評価を行う。微細藻類は、汚染物質の性質や処理条件に応じて、多様なメカニズム（吸着、生物吸着、生物蓄積、生物分解）を通じて広範な汚染物質を除去できる能力を持つため、この点において大きな注目を集めている。新興有機汚染物質の除去に加え、藻類ベースのシステムは栄養塩の除去や、重金属および病原体を含む廃水の処理にも利用可能である。重金属は確立された環境汚染物質とみなされており、その除去は、新興汚染物質の存在を示す指標というよりも、むしろ藻類ベースのシステムが持つより広範な浄化能力を明確に示すものである。また、藻類バイオマス自体を、バイオ燃料、バイオガス、その他のバイオ製品といった一連の付加価値製品の原料として利用することも可能である。光合成による酸素生成は、状況によっては外部曝気の必要性を低減させる可能性があるが、その効果の程度は反応器の設計および運転条件に大きく依存する。光量、バイオマス濃度、および反応器の構成はいずれも、藻類の増殖、ひいては処理性能に影響を与える重要な要因である。菌株の選定、生物凝集、およびバイオマス固定化の分野では著しい進展が見られたものの、膜のファウリング、バイオマスの回収、エネルギー要件、および経済的実現可能性といった課題が依然として主要な課題として残っている。本総説では、新興汚染物質の環境上の重要性、適切な微細藻類種の選定、汚染物質除去のメカニズム、反応器の性能、および藻類ベースのバイオレメディエーションに関連する主要な技術的・運用上の課題について考察する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1270",
+    "title": "A convergent trans-regulatory program underlies shared splicing changes in splicing factor mutant cancers",
+    "abstract": "AbstractAberrant pre-mRNA splicing in cancers is often attributed to direct, cis effects of altered splicing factor (SF) function. Yet alternative splicing (AS) is also shaped in trans, by cellular stress responsive signaling pathways and RNA-binding protein (RBP) networks, whose role in disease-associated AS remains poorly understood. SF-mutant cancers (SF3B1, U2AF1, SRSF2) provide a tractable disease model to dissect such trans-effects on AS, as these mutant proteins induce distinct cis-acting splicing signatures. Thus, shared AS changes across mutation classes would reflect a common trans-regulatory perturbation. Analyzing transcriptomes from 395 patients with SF-mutant myeloid disorders, we identified a reproducible set of shared splicing alterations spanning all AS modes, predominantly retained introns. These events were bidirectional yet concordant across mutation classes, and mirrored splicing defects induced by SRSF1 depletion, specifically loss of SRSF1 phosphorylation. SF mutations induced SRSF1 hypophosphorylation by shifting AMPKα-AKT balance and disrupting the AKT-SRPK1-SRSF1 axis. Transcription-associated, R-loop-linked DNA damage response (DDR) emerged as an upstream contributor shifting this balance. Pharmacologic DDR activation recapitulated reduced AKT/SRPK1 activity, whereas alleviating DDR restored SRSF1 phosphorylation and partially corrected these defects in primary patient-derived SF-mutant cells. These results show that global cellular stresses converge on signaling pathways and RBP networks to reprogram cancer transcriptomes.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1270",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1270/9136787?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5963,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1270"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4bdf9bd8e28a3087a06b3af8b0d73e5e67576aa13b732ea3bb06293073c39406",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3a07ce0452fe80fd14efc660ce6d22bfc2c832eb75b6378dda750cfb7ace279",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スプライシング因子変異がんにおける共通のスプライシング変化の基盤となるのは、収束的なトランス調節プログラムである。",
+    "abstract_ja": "要旨 がんにおける異常なpre-mRNAスプライシングは、多くの場合、スプライシング因子（SF）機能の変化による直接的なシス効果に起因すると考えられている。しかし、選択的スプライシング（AS）は、細胞ストレス応答性シグナル伝達経路やRNA結合タンパク質（RBP）ネットワークによってもトランス的に制御されており、疾患関連ASにおけるこれらの役割は依然として十分に解明されていない。SF変異がん（SF3B1、U2AF1、SRSF2）は、これらの変異タンパク質がそれぞれ異なるシス作用性スプライシングシグネチャーを誘導するため、ASに対するこうしたトランス効果を解析するための扱いやすい疾患モデルとなる。したがって、変異クラス間で共通して認められるASの変化は、共通のトランス調節摂動を反映していると考えられる。SF変異性骨髄系疾患患者395例のトランスクリプトームを解析した結果、すべてのASモードにわたる再現性のある共通のスプライシング変化群を同定した。これらは主にイントロンの保持であった。これらの事象は双方向的でありながら変異クラス間で一致しており、SRSF1枯渇、具体的にはSRSF1のリン酸化喪失によって誘導されるスプライシング異常を反映していた。SF変異は、AMPKα-AKTバランスをシフトさせ、AKT-SRPK1-SRSF1軸を破綻させることで、SRSF1の低リン酸化を誘導した。転写関連のRループ連鎖型DNA損傷応答（DDR）が、このバランスをシフトさせる上流因子として浮上した。薬理学的なDDR活性化はAKT/SRPK1活性の低下を再現したが、DDRの緩和はSRSF1のリン酸化を回復させ、患者由来の初代SF変異細胞においてこれらの異常を部分的に是正した。これらの結果は、全般的な細胞ストレスがシグナル伝達経路やRBPネットワークに収束し、がんトランスクリプトームを再プログラミングすることを示している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag875",
+    "title": "Parameter-Efficient Multi-Modal Protein Representation Learning with CLASP",
+    "abstract": "AbstractEffectively integrating data modalities pertaining to proteins’ amino acid sequences, three-dimensional structures, and curated text-based descriptions of their biochemical and functional properties can lead to informative representations capturing different views of proteins. Here, we introduce CLASP, a parameter-efficient tri-modal framework that combines the strengths of geometric deep learning, large language models (LLMs), protein language models (pLMs), and contrastive learning to learn informative protein representations based on their structure, amino acid sequence, and text-based biochemical and functional descriptions. We show that CLASP enables accurate cross-modal classification and retrieval on protein clusters excluded from CLASP’s multimodal training, outperforming task-specific bimodal baselines and matching or exceeding substantially larger tri-modal models under a common evaluation protocol despite using approximately 300–400-fold fewer trainable parameters. CLASP embeddings also exhibit superior clustering by protein family, and its projected sequence embeddings improve nearest-neighbour Gene Ontology transfer relative to raw ProtT5 embeddings. Ablation studies further confirm that joint tri-modal training improves performance. CLASP also transfers directly to high-confidence AlphaFold structures without retraining. Our results highlight the power of integrating structural, sequential, and textual signals in a compact multimodal framework.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag875",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag875/9136455?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "amino acid",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "amino acid",
+          "framework",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5943,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag875"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7f87fad28662cc41dac2b7c74833f5a36ff2990b394b9f0b73a32e51e913cbe4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "97c8f9e720ce55b344ce504c9563843aeef8c44da2121b179834cd4446487193",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:20:57.040983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CLASPを用いたパラメータ効率の高いマルチモーダルタンパク質表現学習",
+    "abstract_ja": "要旨 タンパク質のアミノ酸配列、三次元構造、および精選されたテキストベースの生化学的・機能的特性の記述に関するデータモダリティを効果的に統合することで、タンパク質の多様な視点を捉えた情報量の多い表現が可能となる。本研究では、幾何学的深層学習、大規模言語モデル（LLM）、タンパク質言語モデル（pLM）、および対照学習の強みを組み合わせ、構造、アミノ酸配列、およびテキストベースの生化学的・機能的記述に基づいて情報量の多いタンパク質表現を学習する、パラメータ効率の高いトライモーダルフレームワークであるCLASPを提案する。CLASPを用いることで、CLASPのマルチモーダル学習から除外されたタンパク質クラスターに対しても正確なクロスモーダル分類および検索が可能となり、学習可能なパラメータ数が約300～400分の1であるにもかかわらず、共通の評価プロトコルにおいて、タスク特化型のバイモーダルベースラインを上回り、大幅に大規模なトライモーダルモデルと同等またはそれを上回る性能を示すことを実証した。また、CLASPの埋め込み表現はタンパク質ファミリーによるクラスタリングにおいて優れた性能を示し、その投影配列埋め込み表現は、生のProtT5埋め込み表現と比較して、最近傍のGene Ontology転移性能を向上させる。アブレーションスタディにより、共同トライモーダル学習が性能を向上させることがさらに確認された。さらに、CLASPは再学習を行うことなく、高信頼度のAlphaFold構造へ直接転移可能である。本研究の結果は、構造、配列、およびテキスト信号をコンパクトなマルチモーダルフレームワークに統合することの有効性を浮き彫りにしている。"
   }
 ]
