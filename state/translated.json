@@ -356524,5 +356524,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "バイオフィルム由来のLactobacillus plantarum F5代謝産物は、マイクロバイオームのリモデリングを介して大腸炎を予防する。",
     "abstract_ja": "背景 炎症性腸疾患は、上皮バリアの破綻、免疫調節異常、および腸内細菌叢の不均衡に関連している。プロバイオティクスバイオフィルム由来代謝物の治療的可能性については、依然として十分に解明されていない。方法 バイオフィルム形成能を有するLactobacillus plantarum株F5を単離し、バイオフィルム（BF-F5 CFS）およびプランクトン（PL-F5 CFS）増殖状態における無細胞上清を比較した。これらのin vitro抗菌活性を評価し、マウスのデキストラン硫酸ナトリウム（DSS）誘発性大腸炎における効果を比較した。また、マイクロバイオームプロファイリング、非標的メタボロミクス、および糞便微生物移植（FMT）も実施した。結果 BF-F5 CFSはより強いin vitro抗菌活性を示したが、両調製物ともにマウスのDSS誘発性大腸炎を同程度に軽減し、疾患活動性を低下させ、結腸長および上皮構造を維持し、炎症性サイトカインの発現を抑制し、タイトジャンクション遺伝子の発現を回復させた。マイクロバイオームプロファイリングにより、F5代謝物がDSSによって破綻した微生物群集を調節しており、Bacteroidaceaeの相対存在量の増加とStaphylococcaceaeの相対存在量の減少が認められた。非標的メタボロミクスにより、細胞外代謝物において培養条件に関連した差異がさらに示された。さらに、BF-F5 CFSまたはPL-F5 CFS処理ドナーからのFMTは、ドナー関連の微生物学的特徴を移行させ、レシピエントマウスの大腸炎重症度を軽減した。結論 総じて、マウスモデルにおけるこれらの知見は、L. plantarum F5のバイオフィルム関連培養条件が特有の機能的特性を有していること、および腸内細菌叢のリモデリングが実験的大腸炎に対する保護効果に寄与している可能性があることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aem.01064-26",
+    "title": "Local temperature and humidity are associated with proportion of antimicrobial-resistant <i>Escherichia coli</i> isolates in farm environments: considerations for on-farm surveillance.",
+    "abstract": "Evidence suggests that increased local temperatures are associated with higher prevalence of antimicrobial resistance (AMR) in environmental bacteria. This observational cohort study investigates associations between local climate and the proportion of antimicrobial-resistant Escherichia coli isolated from 2,766 farm environment samples from 53 English dairy farms. A non-linear Bayesian model that accounts for decreased test sensitivity at low E. coli abundance was used to estimate the proportion of antimicrobial-resistant E. coli from colony count data. A 20°C increase in local temperature was associated with a 5.0-fold increase in the proportion of streptomycin-resistant E. coli (95% credible interval [CI]: 1.03-33.0; absolute increase: 0.2%, 95% CI: 2.3 × 10-3%-1.2%). Weaker evidence suggested that increased temperatures were associated with increased proportions of tetracycline-resistant E. coli. Increasing relative humidity was associated with an increase in the proportion of amoxicillin-, streptomycin-, and tetracycline-resistant E. coli. A 32% increase in relative humidity (from 60% to 92%) was associated with a 4.7-fold increase in the proportion of amoxicillin-resistant E. coli (median; 95% CI: 1.4-15.7; absolute increase: 1.3%, 95% CI: 0.2%-3.5%). For amoxicillin and streptomycin, a synergistic effect where increasing both temperature and humidity was associated with increased proportions of antimicrobial-resistant E. coli was observed, with weak evidence of this effect observed for tetracycline. These findings highlight the importance of considering weather conditions, sample characteristics, and seasonality in livestock AMR surveillance. Associations between local weather conditions and the proportion of livestock E. coli exhibiting AMR suggest that climate change may influence the burden of One Health AMR.IMPORTANCEUnderstanding how environmental conditions are associated with variability in antimicrobial resistance (AMR) prevalence is critical for developing robust livestock AMR surveillance and anticipating the potential effects of climate change. The non-linear Bayesian modeling approach developed here adjusts for Escherichia coli abundance-associated variability in test sensitivity, enabling the influence of risk factors associated with the proportion of antimicrobial-resistant E. coli within samples to be more accurately estimated. Applying this approach to 2,766 fecal samples from 53 dairy farms in Southwest England indicated that the proportion of antimicrobial-resistant E. coli generally increased under warmer and wetter conditions. These findings suggest that environmental conditions can influence the prevalence of antimicrobial-resistant E. coli in dairy farm environments and demonstrate the importance of accounting for weather-related variability in livestock AMR surveillance. Adjusting for these associations in livestock AMR surveillance could improve the accuracy of modeling AMR trends and strengthen the assessment of climate-associated AMR risks.",
+    "journal": "Applied and Environmental Microbiology",
+    "doi": "10.1128/aem.01064-26",
+    "date": "2026-10-20",
+    "authors": "Vass L, Stanton E, Schubert H, Morley K, Puddy EF, Sánchez-Vizcaíno F, Gould VC, Mounsey O, Avison MB, Reyher KK, Dowsey AW.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42899717",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780300",
+    "pmid": "42899717",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 2758,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1128/aem.01064-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cab49cd24c1ff001f176f2ae30d2be23d67b68f8765f8420f977966e5a7f5ad2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "218394ea6f3cd90f02e24e7c3e8a7a27012365209aaf4b155c09a27b28957977",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "農場環境における抗菌薬耐性<i>Escherichia coli</i>分離株の割合と現地の気温・湿度との関連：農場内サーベイランスにおける検討事項",
+    "abstract_ja": "局所的な気温の上昇が、環境細菌における薬剤耐性（AMR）の有病率の上昇と関連していることが示唆されている。本観察コホート研究では、イングランドの酪農場53か所から採取した2,766検体の農場環境サンプルを用いて、局所的な気候と薬剤耐性大腸菌の割合との関連を調査した。大腸菌量が少ない場合の検査感度の低下を考慮した非線形ベイズモデルを用い、コロニー数データから薬剤耐性大腸菌の割合を推定した。局所気温の20°C上昇は、ストレプトマイシン耐性大腸菌の割合の5.0倍の増加と関連していた（95%信頼区間 [CI]: 1.03-33.0; 絶対増加量: 0.2%, 95% CI: 2.3 × 10-3%-1.2%）。より弱い根拠から、気温の上昇がテトラサイクリン耐性大腸菌の割合の増加と関連していることが示唆された。相対湿度の上昇は、アモキシシリン、ストレプトマイシン、およびテトラサイクリン耐性大腸菌の割合の増加と関連していた。相対湿度の32%上昇（60%から92%へ）は、アモキシシリン耐性大腸菌の割合の4.7倍の増加と関連していた（中央値; 95% CI: 1.4-15.7; 絶対増加量: 1.3%, 95% CI: 0.2%-3.5%）。アモキシシリンおよびストレプトマイシンについては、気温と湿度の両方の上昇が薬剤耐性大腸菌の割合の増加と関連する相乗効果が観察され、テトラサイクリンについても同様の効果が弱弱的に認められた。これらの知見は、家畜のAMRサーベイランスにおいて、気象条件、サンプル特性、および季節性を考慮することの重要性を強調するものである。局所的な気象条件とAMRを示す家畜大腸菌の割合との関連は、気候変動がワンヘルスAMRの負荷に影響を及ぼす可能性を示唆している。重要性環境条件が薬剤耐性（AMR）の有病率の変動とどのように関連しているかを理解することは、堅牢な家畜AMRサーベイランスを構築し、気候変動の潜在的な影響を予測する上で極めて重要である。本研究で開発した非線形ベイズモデリング手法は、大腸菌量に伴う検査感度の変動を調整しており、サンプル内の薬剤耐性大腸菌の割合に関連するリスク要因の影響をより正確に推定することを可能にする。この手法をイングランド南西部の酪農場53か所から採取した2,766検体の糞便サンプルに適用したところ、一般的に気温が高く湿度が高い条件下で薬剤耐性大腸菌の割合が増加することが示された。これらの知見は、環境条件が酪農場環境における薬剤耐性大腸菌の有病率に影響を及ぼし得ることを示唆しており、家畜AMRサーベイランスにおいて気象関連の変動を考慮することの重要性を示している。家畜AMRサーベイランスにおいてこれらの関連性を調整することで、AMR傾向のモデリング精度が向上し、気候関連のAMRリスク評価が強化される可能性がある。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag863",
+    "title": "ASCEND: Scalable Two-tier Causal Discovery on High Dimensional Multi-omics Data",
+    "abstract": "AbstractMotivationBiological systems exhibit a hierarchical structure, characterised by directed flow from upstream regulators to downstream effects. Although this ordering provides a natural scaffold for causal inference, most causal discovery and regulatory network inference methods either ignore the tiered organisation or condition on all upstream variables, which quickly becomes infeasible for high-dimensional omics data.ResultsWe present ASCEND (Ancestral Scalable Causal discovEry via iNherited Descent), a constraint-based framework that leverages known two-tiered structure to enable genome-scale causal discovery. ASCEND maintains dynamically updated nearest-ancestor conditioning sets for each downstream variable, so that every conditional independence test conditions on a much smaller set of variables. We prove that ASCEND is sound and that the number of tests it performs is polynomial in the numbers of variables, unlike traditional constraint-based methods that scale exponentially with data dimension. In simulations against ten widely used gene regulatory network inference and causal discovery methods, ASCEND ranks ancestral relationships most accurately in all twelve benchmark settings with area under the precision-recall curve 0.88–0.97, and runs up to two orders of magnitude faster than the closest causal competitor. Applied to Drosophila and yeast multi-omic data, ASCEND recovers biologically coherent upstream regulators. Its directionality makes it particularly suited for integrating multi-omic data where upstream regulators (e.g., SNPs, DNA methylation sites) and downstream responses (e.g., gene expression) are measured jointly.Availability and implementationhttps://github.com/SparkAILab/Ascend ; archived at Zenodo, DOI 10.5281/zenodo.23377773. ASCEND is also available as the Bioconductor package causalASCEND (https://bioconductor.org/packages/causalASCEND).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag863",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag863/9136460?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5938,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag863"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1a27c2aff9d2bb587f9e834e2022047d44febbc9f973415f1e4bb6f0173bf8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "772fcbe8c980b81de1134c12ee076ab97bff0d9bb370ce5d56ebb86c9b86257a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ASCEND: 高次元マルチオミクスデータにおけるスケーラブルな2層因果探索",
+    "abstract_ja": "要旨動機生物学的システムは、上流の調節因子から下流の効果へと向かう指向性フローを特徴とする階層構造を有している。この順序付けは因果推論のための自然な足場となるが、ほとんどの因果探索および調節ネットワーク推論手法は、この階層構造を無視するか、あるいはすべての上流変数を条件とする手法を採用しており、高次元オミクスデータにおいてはすぐに実行不可能となる。結果本稿では、既知の2階層構造を活用してゲノムスケールの因果探索を可能にする制約ベースのフレームワーク「ASCEND (Ancestral Scalable Causal discovery via iNherited Descent)」を提案する。ASCENDは、各下流変数に対して動的に更新される最近接祖先条件付けセットを保持するため、あらゆる条件付き独立性検定が、はるかに小規模な変数セットを条件として行われる。我々は、ASCENDが健全であること、および、データ次元に対して指数関数的にスケールする従来の制約ベース手法とは異なり、実行される検定数が変数数に対して多項式的であることを証明する。広く用いられている10種類の遺伝子調節ネットワーク推論および因果探索手法を用いたシミュレーションにおいて、ASCENDは12のベンチマーク設定すべてで祖先関係を最も正確に推定し（適合率-再現率曲線下面積 0.88–0.97）、最も近い因果探索競合手法よりも最大2桁高速に動作した。ショウジョウバエおよび酵母のマルチオミクスデータに適用したところ、ASCENDは生物学的に整合性のある上流調節因子を復元した。その指向性により、上流調節因子（例：SNP、DNAメチル化部位）と下流応答（例：遺伝子発現）が共同で測定されるマルチオミクスデータの統合に特に適している。利用可能性と実装https://github.com/SparkAILab/Ascend ; archived at Zenodo, DOI 10.5281/zenodo.23377773. ASCENDは、BioconductorパッケージのcausalASCEND (https://bioconductor.org/packages/causalASCEND) としても提供されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995843",
+    "title": "Resistome and pathogenicity characteristics of bacteria from the human-glacier interface",
+    "abstract": "IntroductionGlacier ecosystems are increasingly recognized as hosting diverse microbial communities, including microorganisms carrying traits relevant to antimicrobial resistance and pathogenicity. This study assessed culturable bacteria isolated from multiple habitats of the Stubai Glacier system in the Austrian Alps using phenotypic and genomic approaches.MethodsA total of 38 isolates belonging to Proteobacteria, Actinobacteria, and Bacteroidota were characterized for temperature tolerance, hemolytic activity and antimicrobial susceptibility, with genomic screening performed on 37 isolates.ResultsMost isolates were psychrotolerant and unable to grow at 37 °C. Hemolytic activity was observed only in a small number of isolates as limited α-hemolysis. Antibiotic inhibition patterns were interpreted within an exploratory comparative framework, and 44.7% of isolates exhibited multidrug-resistant-like profiles. Reduced susceptibility was frequent for trimethoprim and β-lactams, whereas tetracycline and gentamicin remained highly effective. Whole-genome sequencing and genomic analysis revealed that resistance-associated annotations were dominated by broad-spectrum efflux- and transport-related genes, while genes linked to resistance to specific antibiotic compounds were less frequent.DiscussionOverall, most isolates exhibited limited pathogenicity-related traits under the conditions tested. The prevalence of resistance-associated genes, including systems with potential ecological functions, supports further investigation of the cryospheric resistome.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995843",
+    "date": "2026-11-30",
+    "authors": "Florian H. H. Brill",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995843",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5948,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995843"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c06313e4ebb968248fad83711f69eca080a57fd13de7197f423fcc3aef2c9316",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0036b5417c910804f589c483bf1d2b26020fd78172306ab5f8cc21413724e13c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトと氷河の界面に生息する細菌のレジストームと病原性特性",
+    "abstract_ja": "はじめに氷河生態系は、薬剤耐性や病原性に関連する形質を有する微生物を含む、多様な微生物群集の生息地としてますます認識されるようになっている。本研究では、オーストリア・アルプスのシュトゥバイ氷河系の複数の生息地から分離された培養可能細菌を、表現型およびゲノム解析手法を用いて評価した。方法プロテオバクテリア綱、アクチノバクテリア綱、およびバクテロイデス綱に属する計38株の分離株について、温度耐性、溶血活性、および薬剤感受性の特性評価を行い、そのうち37株に対してゲノムスクリーニングを実施した。結果ほとんどの分離株は耐冷性を示し、37 °Cでは増殖できなかった。溶血活性は、少数の分離株において限定的なα-溶血としてのみ認められた。抗生物質の阻害パターンは探索的な比較枠組みの中で解釈され、分離株の44.7%が多剤耐性様プロファイルを示した。トリメトプリムおよびβ-ラクタム系薬剤では感受性の低下が頻繁に認められた一方、テトラサイクリンおよびゲンタマイシンは高い有効性を維持していた。全ゲノムシーケンシングおよびゲノム解析の結果、耐性関連アノテーションは広域スペクトルの排出・輸送関連遺伝子が支配的であり、特定の抗生物質化合物に対する耐性に関連する遺伝子は頻度が低かった。考察全体として、ほとんどの分離株は試験条件下において限定的な病原性関連形質を示した。生態学的機能を有する可能性のあるシステムを含む耐性関連遺伝子の存在は、氷圏レジストームのさらなる調査を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001842",
+    "title": "Genomic epidemiology of multidrug-resistant <i>Salmonella</i> Muenster in China reveals distinct resistance-associated lineages with contrasting IncHI2/IncHI2A replicon profiles.",
+    "abstract": "Background. Salmonella enterica serovar Muenster (S. Muenster) is an uncommon non-typhoidal Salmonella serovar with recognized outbreak potential, but its genomic epidemiology and antimicrobial-resistance backgrounds remain poorly characterized in China. In August 2025, four paediatric S. Muenster infections were identified within a 2-week period at a tertiary-care paediatric referral hospital in Shanghai, raising concern for a local cluster and possible cross-regional transmission.Methods. We investigated the four paediatric isolates within a broader Chinese genomic framework derived from the Chinese local Salmonella genome database comprising more than 8,000 genomes from human, food, animal and environmental sources. A total of 61 Chinese S. Muenster genomes, including the paediatric isolates, regional comparative isolates from Fujian Province and publicly available genomes, were analysed using core-genome SNP phylogeny, antimicrobial-resistance gene detection, plasmid replicon profiling and raw-read mapping of IncHI2/IncHI2A replicons.Results. Whole-genome sequencing showed that the four temporally associated cases did not form a single genomic cluster. The 3 Shanghai isolates formed a tight monophyletic cluster differing by 3-7 core-genome SNPs, whereas the Jiangsu isolate differed by 24-26 SNPs and fell outside the same recent transmission cluster. Population-level analysis revealed that Chinese multidrug-resistant (MDR) S. Muenster comprised distinct resistance-associated genomic backgrounds with contrasting IncHI2/IncHI2A replicon profiles. Clade II-2/P1 was characterized by the presence of IncHI2/IncHI2A replicons and associated MDR determinants. By contrast, Clades II-1/P4 and II-3/P3 retained MDR determinants despite the absence of detectable IncHI2/IncHI2A replicons. The Shanghai cluster belonged to Clade II-1/P4, an MDR lineage lacking detectable IncHI2/IncHI2A replicons. Major virulence-associated gene categories were broadly conserved across the analysed genomes.Conclusions. Chinese MDR S. Muenster is not represented by a single resistant clone but comprises distinct resistance-associated lineages with contrasting IncHI2/IncHI2A replicon profiles. The occurrence of a local paediatric cluster within Clade II-1 shows that MDR lineages lacking detectable IncHI2/IncHI2A replicons may be involved in recent human clustering and therefore warrant continued genomic surveillance. Contextualization within a broader Chinese genomic surveillance framework was essential for defining the cluster boundary, distinguishing the Jiangsu case from the Shanghai cluster and avoiding overinterpretation of cross-regional transmission.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001842",
+    "date": "2026-11-01",
+    "authors": "Ma R, Zhou Y, Chen F, Wang W, Cao J, Wang Y, Xu X, Liu Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071432",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43071432",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2766,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1099/mgen.0.001842"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0215c178e112f80cb1c5961574ae6dc7f70c4e91f0f67c90f86bced9c4b3f97b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18695727b40717bdf84fdeb76bfb409b1056cd6f6802b16d2ccfcf5e1d63f6be",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:08:54.144947+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国における多剤耐性<i>Salmonella</i> Muensterのゲノム疫学解析により、IncHI2/IncHI2Aレプリコンプロファイルが対照的な、明確な耐性関連系統が明らかになった。",
+    "abstract_ja": "背景。Salmonella enterica serovar Muenster (S. Muenster) は、アウトブレイク発生の可能性が認められている稀な非チフス性サルモネラ血清型であるが、中国におけるそのゲノム疫学および薬剤耐性背景は依然として十分に解明されていない。2025年8月、上海の三次小児紹介病院において2週間のうちに4例の小児S. Muenster感染症が確認され、地域内でのクラスター形成および地域間伝播の可能性が懸念された。方法。我々は、ヒト、食品、動物および環境由来の8,000件以上のゲノムを含む中国の現地サルモネラゲノムデータベースから導出された、より広範な中国ゲノムフレームワークを用いて、4例の小児分離株を調査した。小児分離株、福建省の地域比較分離株、および公開されているゲノムを含む計61件の中国S. Muensterゲノムを、コアゲノムSNP系統解析、薬剤耐性遺伝子検出、プラスミドレプリコンプロファイリング、およびIncHI2/IncHI2Aレプリコンの生リードマッピングを用いて解析した。結果。全ゲノムシーケンシングの結果、時間的に関連した4例は単一のゲノムクラスターを形成していなかった。上海の3例は、3～7個のコアゲノムSNPで異なる緊密な単系統クラスターを形成していた一方、江蘇省の分離株は24～26個のSNPで異なり、同一の最近の伝播クラスター外に属していた。集団レベルの解析により、中国の多剤耐性（MDR）S. Muensterは、対照的なIncHI2/IncHI2Aレプリコンプロファイルを持つ、異なる耐性関連ゲノム背景を有していることが明らかになった。Clade II-2/P1は、IncHI2/IncHI2Aレプリコンおよび関連するMDR決定因子の存在によって特徴づけられた。対照的に、Clade II-1/P4およびII-3/P3は、検出可能なIncHI2/IncHI2Aレプリコンが認められないにもかかわらず、MDR決定因子を保持していた。上海のクラスターは、検出可能なIncHI2/IncHI2Aレプリコンを欠くMDR系統であるClade II-1/P4に属していた。主要な病原性関連遺伝子カテゴリーは、解析したゲノム間で概ね保存されていた。結論。中国のMDR S. Muensterは、単一の耐性クローンによって代表されるのではなく、対照的なIncHI2/IncHI2Aレプリコンプロファイルを持つ、異なる耐性関連系統で構成されている。Clade II-1内での地域的な小児クラスターの発生は、検出可能なIncHI2/IncHI2Aレプリコンを欠くMDR系統が最近のヒトにおけるクラスター形成に関与している可能性を示しており、したがって継続的なゲノムサーベイランスが必要である。クラスター境界を定義し、江蘇省の症例を上海のクラスターから区別し、地域間伝播の過剰解釈を避けるためには、より広範な中国ゲノムサーベイランスフレームワークにおける文脈化が不可欠であった。"
   }
 ]
