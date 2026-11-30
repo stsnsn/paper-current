@@ -354448,5 +354448,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "土壌生態系における捕食性粘液菌門の中心的な生態学的機能を示す証拠",
     "abstract_ja": "要旨  ミクソコッカータ（Myxococcota）は、捕食性の生活様式で知られる細菌を含む、近年分類された門である。しかし、これらの細菌の生態学的機能については未だ十分に研究されていない。本研究では、Earth Microbiome Project (EMP) によって構築された16S微生物コミュニティの全球地理的コレクションを用い、多様な土壌生息環境におけるミクソコッカータ群集の生態学的位置付けと潜在的な影響を検討した。まず、13の土壌生息環境において、ミクソコッカータの存在量は6.3%から0.8%まで大きく変動することが判明した。選定した2つの生息環境における詳細な微生物解析の結果、ミクソコッカータは非常に豊富に存在し（4.9%）、砂質バイオフィルター（水質浄化のための工学的システム、それぞれ1.3%および11%）よりも圃場土壌（スイッチグラスが植栽された草地）において5番目に多く認められた。さらに、ミクソコッカータおよび微生物コミュニティの双方において、砂質バイオフィルター環境よりも圃場土壌で有意に高いα多様性が示され、ミクソコッカータの多様性がこれらの生息環境における微生物コミュニティの多様性と関連していることが示唆された。共起ネットワーク解析を用いた結果、圃場土壌生息環境においてミクソコッカータは高い固有ベクトル中心性（5.1%）を示し、単一のハブ分類群であるPolyangialesを有していた。対照的に、砂質バイオフィルターにおけるミクソコッカータの中心性はそれほど顕著ではなく（1.1%）、一貫した負の相関も検出された。総じて、これらの結果は、ミクソコッカータ群集が圃場土壌環境では有益な相互作用を示す一方で、砂質バイオフィルター生息環境では競争関係に直面した可能性があることを示唆している。全体として、本研究の知見は土壌環境におけるミクソコッカータ群集の現状に関するさらなる洞察を与えるものであり、土壌微生物コミュニティの構造におけるそれらの根本的な役割を示唆している。重要性  ミクソコッカータは、土壌微生物生態系における捕食性の生活様式を特徴とし、高いゲノムおよび代謝多様性を示す細菌門である。しかし、捕食機構、微生物コミュニティの調節、あるいは土壌伝染性植物病原体に対する防御に関するいくつかの研究が、主に実験室または温室条件下でのミクソコッカータの一部の分類群を対象に行われてきたため、その生態については研究が進んでおらず、依然として重要な課題となっている。本研究により、ミクソコッカータが土壌生息環境において分類学的に多様であることが示された。本門は異なる細菌分類群のパターンと相互作用し得るとともに、土壌環境における微生物コミュニティの最も中心的な駆動要因またはハブの一つである可能性がある。これらの知見は、ミクソコッカータの多様性と生態に関する理解を深めるとともに、作物保護戦略の策定において重要となる土壌生態系における微生物コミュニティの調節への潜在的な影響を明らかにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1186/s12864-026-13505-0",
+    "title": "A scan for repeat-mediated genomic disorders in clinical cases of male infertility.",
+    "abstract": "BackgroundGenomic disorders are diseases caused by recurrent genomic rearrangements arising from unstable genome architecture, most commonly through non-allelic homologous recombination (NAHR). While NAHR-mediated disorders are well established in neurodevelopmental disease, comparatively few have been described in male infertility beyond recurrent rearrangements of the Y chromosome azoospermia factor (AZF) region and deletions of DPY19L2 and SYCE1. To identify additional genomic disorders of spermatogenic failure, we performed copy number variant (CNV) analysis on whole-exome sequencing data from 1,608 clinically diagnosed cases of infertility and 644 normozoospermic controls recruited through an international multicenter study. Candidate variants were evaluated using manual inspection, PCR, and Oxford Nanopore whole-genome sequencing.ResultsWe observed an enrichment of rare deletions affecting infertility genes in cases and identified causal CNVs in 0.85% of patients, including rearrangements involving the AZF region, ADAD2, DMRT1, RBBP7, STRA8, and STX2. We describe two candidate genomic disorder loci on the X chromosome. The first, at Xp22.31 involves recurrent NAHR-mediated deletions of testis-expressed genes VCX and PUDP. The other, on Xp22.13 involves recurrent deletions and duplications of the known male infertility gene BEND2 and the testis expressed gene RAI2.ConclusionsThese findings expand the spectrum of structural variation contributing to male infertility and support an underappreciated role for recurrent genomic rearrangements in spermatogenic failure.",
+    "journal": "BMC Genomics",
+    "doi": "10.1186/s12864-026-13505-0",
+    "date": "2026-11-04",
+    "authors": "Akbari A, Riera-Escamilla A, Tasnim M, Vigh-Conrad KA, Castillo-Madeen H, Aston KI, Conrad DF.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43079238",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798820",
+    "pmid": "43079238",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2427,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1186/s12864-026-13505-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d8b0a90c80c2ec16838ad5f82abf426df72b60a004711bfe596769d1397898dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c81a391e4c715ad1a7e66ec2e91ec391d65ad2461e98c30b6d5dec917d425869",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "男性不妊症の臨床症例における反復性媒介ゲノム疾患のスクリーニング",
+    "abstract_ja": "背景ゲノム疾患とは、不安定なゲノム構造に起因する反復的なゲノム再編成によって引き起こされる疾患であり、最も一般的には非アレル性相同組換え（NAHR）を介して生じる。NAHR介在性疾患は神経発達障害において十分に確立されているが、男性不妊症においては、Y染色体無精子症因子（AZF）領域の反復的な再編成、およびDPY19L2およびSYCE1の欠失を除き、報告例は比較的少ない。精子形成不全のさらなるゲノム疾患を同定するため、国際多施設共同研究を通じて募集した、臨床的に診断された不妊症症例1,608例および正常精子症対照群644例の全エクソームシーケンシングデータを用いて、コピー数変異（CNV）解析を実施した。候補変異の評価には、手動検査、PCR、およびOxford Nanopore全ゲノムシーケンシングを用いた。結果不妊症関連遺伝子に影響を及ぼす希少欠失の濃縮が症例において認められ、患者の0.85%に原因となるCNVが同定された。これには、AZF領域、ADAD2、DMRT1、RBBP7、STRA8、およびSTX2に関わる再編成が含まれていた。我々は、X染色体上の2つのゲノム疾患候補遺伝子座について報告する。1つ目はXp22.31に位置し、精巣発現遺伝子であるVCXおよびPUDPのNAHR介在性反復欠失を伴う。もう1つはXp22.13に位置し、既知の男性不妊症関連遺伝子BEND2および精巣発現遺伝子RAI2の反復欠失および重複を伴う。結論これらの知見は、男性不妊症に寄与する構造的変異のスペクトラムを拡大するものであり、精子形成不全における反復的なゲノム再編成の、これまで十分に認識されてこなかった役割を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.cub.2026.10.035",
+    "title": "Rapid spread of nutritional Wolbachia symbionts across and within solitary bee species.",
+    "abstract": "Maternally inherited, intracellular bacteria of the genus Wolbachia are extremely widespread among arthropods. Their evolutionary success is owed to frequent host shifts and rapid subsequent spread within host populations, often facilitated by Wolbachia-induced reproductive manipulations. Theory suggests that often, Wolbachia spread may also be explained by fitness benefits, the nature of which have remained unclear. Here, we demonstrate that Wolbachia's success in many solitary bee species is strongly associated with the presence of a gene cassette enabling Wolbachia to synthesize biotin (vitamin B7). This ability is absent from almost all other Wolbachia strains but common among bee-associated strains. We show that Wolbachia occurs in up to 60% of all bee species and that strains carrying this rare genomic element have independently spread into numerous bee hosts recently. We further demonstrate that the presence of the biotin operon is associated with specialized diets in several bee species, suggesting a previously overlooked nutritional role of Wolbachia in this group of important pollinators. Overall, our results suggest that nutritional benefits provided by symbionts may represent a more widespread and important mechanism by which reproductive manipulators spread into new host species than previously appreciated.",
+    "journal": "Current Biology",
+    "doi": "10.1016/j.cub.2026.10.035",
+    "date": "2026-11-01",
+    "authors": "Preuß L, Tischer M, Andrews A, Theodorou P, Bleidorn C, Siozios S, Gerth M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43038963",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43038963",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2607,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1016/j.cub.2026.10.035"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d9cfbffe1cd9aaaa8a7822e05e05ae5a583d1b10b0ba8d81292787e76c273658",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0ec35fa71300fbc5b33d4c6285df82d8cc66519b63230ee3b0cb3fa4eb3ea22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単独性ハチ類の種間および種内における栄養共生ボルバキアの急速な拡散。",
+    "abstract_ja": "母系的に遺伝するWolbachia属の細胞内細菌は、節足動物の間で極めて広く分布している。その進化上の成功は、頻繁な宿主の移行と、それに続く宿主集団内での急速な拡散によるものであり、多くの場合、Wolbachia誘導性の生殖操作によって促進されている。Wolbachiaの拡散は、適応度上の利点によっても説明できるという説があるが、その性質は依然として不明である。本研究では、多くの単独性ハチ種におけるWolbachiaの成功が、Wolbachiaによるビオチン（ビタミンB7）合成を可能にする遺伝子カセットの存在と強く関連していることを実証する。この能力は、他のほぼすべてのWolbachia株には認められないが、ハチ関連株では一般的である。我々は、Wolbachiaがすべてのハチ種の最大60%に存在し、この希少なゲノム要素を保持する株が近年、数多くのハチ宿主へと独立して拡散したことを示す。さらに、ビオチンオペロンの存在がいくつかのハチ種における特化した食性に関連していることを実証し、これら重要な送粉者グループにおけるWolbachiaの、これまで見落とされていた栄養学的役割を示唆する。総じて、我々の結果は、共生生物が提供する栄養上の利点が、生殖操作因子が新たな宿主種へと拡散するメカニズムとして、従来考えられていたよりも広範かつ重要なものである可能性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2001147",
+    "title": "Evolution of membrane permeability in the life cycle of a bacterial culture.",
+    "abstract": "IntroductionBacterial membranes are dynamic interfaces that adapt to changing physiological and environmental conditions. Throughout the growth cycle of a bacterial culture, nutrient depletion and accumulation of metabolic byproducts impose progressively tighter environmental constraints. Bacteria respond through coordinated remodeling of the cell envelope, including changes in membrane lipid composition and protein abundance or activity. However, how these changes affect molecular transport across individual barriers of the Gram-negative cell envelope throughout the bacterial life cycle, and how they contribute to bacterial adaptation to antimicrobial stress, have yet to be characterized.MethodsWe employed time-resolved second-harmonic light scattering (SHS) to quantify the transport kinetics of malachite green (MG), a cationic antimicrobial compound, across the outer membrane (OM), peptidoglycan mesh (PM), and cytoplasmic membrane (CM) of living Escherichia coli throughout the lag, exponential, stationary, and death phases. Extracellular pH was monitored as a temporal indicator of environmental change, and complementary antimicrobial susceptibility assays were performed to examine phase-dependent responses to MG exposure.ResultsMG transport was highest in the lag and early exponential phases and declined progressively thereafter: transport across the CM decreased by more than three orders of magnitude from the lag phase to the death phase, whereas OM transport decreased by approximately 60-fold. In contrast, MG transport kinetics across the PM remained relatively stable across growth phases. Adsorption free energies at the membrane interfaces varied by less than 1 kcal/mol, suggesting that the transport changes were not primarily associated with altered interfacial adsorption energetics. Antimicrobial susceptibility, as measured by cell viability, decreased progressively from the lag phase to the death phase.DiscussionThe pronounced and barrier-specific changes in MG transport kinetics demonstrate that molecular transport across the bacterial envelope is a dynamic property that changes substantially throughout the bacterial life cycle. The strong suppression of OM and CM transport from the lag to death phases is consistent with growth-phase-dependent remodeling of OM porins and CM lipid composition reported in previous studies. The correlation observed between reduced MG transport and susceptibility to MG further suggests that, for antimicrobial compounds whose activity requires cellular entry, efficacy may decrease as transport rate decreases.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2001147",
+    "date": "2026-11-04",
+    "authors": "Hu XH, Mendelsohn F, Dai HL.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054894",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780369",
+    "pmid": "43054894",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2430,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2001147"
+    ],
+    "translation": {
+      "title": {
+        "hash": "22d2f875e1adc414f0dabcdf401f8cdaa6d3864f8cd89ecbf6352f5d5fd4371e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f8e169b81f9ee9b1abce61a45ab71956db4ba31107e466691de1352c400ffe20",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌培養のライフサイクルにおける膜透過性の変化",
+    "abstract_ja": "はじめに細菌膜は、変化する生理的・環境的条件に適応する動的な界面である。細菌培養の増殖サイクルを通じて、栄養塩の枯渇と代謝副産物の蓄積により、環境的制約は次第に厳しくなる。細菌は、膜脂質組成やタンパク質量・活性の変化を含む、細胞包膜の協調的なリモデリングを通じてこれに応答する。しかし、これらの変化が細菌のライフサイクル全体を通じてグラム陰性菌の細胞包膜の個々の障壁における分子輸送にどのような影響を及ぼし、また抗菌ストレスへの適応にどのように寄与するのかについては、未だ解明されていない。方法我々は、時間分解第二高調波光散乱（SHS）法を用い、生菌の大腸菌（Escherichia coli）の外膜（OM）、ペプチドグリカン網（PM）、および細胞質膜（CM）におけるカチオン性抗菌化合物であるマラカイトグリーン（MG）の輸送速度論を、ラグ期、対数増殖期、定常期、および死期にわたって定量した。環境変化の時間的指標として細胞外pHをモニタリングし、相依存的なMG曝露応答を調べるために相補的な抗菌薬感受性試験を実施した。結果MG輸送はラグ期および初期対数増殖期で最も高く、その後漸次的に低下した。CMを介した輸送はラグ期から死期にかけて3桁以上減少した一方、OM輸送は約60分の1に減少した。対照的に、PMを介したMG輸送速度論は、増殖段階を通じて比較的安定していた。膜界面における吸着自由エネルギーの変動は1 kcal/mol未満であり、輸送の変化が主に界面吸着エネルギーの変化に関連したものではないことが示唆された。細胞生存率で測定した抗菌薬感受性は、ラグ期から死期にかけて漸次的に低下した。考察MG輸送速度論における顕著かつ障壁特異的な変化は、細菌包膜を介した分子輸送が、細菌のライフサイクル全体を通じて大幅に変化する動的な特性であることを示している。ラグ期から死期にかけてのOMおよびCM輸送の著しい抑制は、先行研究で報告されている増殖段階依存的なOMポリンおよびCM脂質組成のリモデリングと一致している。MG輸送の減少とMG感受性との間に認められた相関は、細胞内への侵入を必要とする活性を持つ抗菌化合物において、輸送速度の低下に伴い有効性が低下する可能性をさらに示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1111/mec.70622",
+    "title": "Conserved Transcriptomic Heat Stress Response Signatures in Coral Recruits From Crosses of Thermally Distinct Broodstock.",
+    "abstract": "Thermal history provenancing can guide the choice of parental broodstock for selective breeding of corals from distinct reefs and has been proposed as an intervention for enhancing climate resilience. However, the genetic and molecular mechanisms underlying resultant offspring responses to heat stress, particularly during early life stages, remain poorly understood. Here, we generated Acropora tersa larvae and recruits by crossing parental colonies from the historically warmer Martin Reef and cooler Davies Reef and assessed the effects of within- and between-reef crosses on genetic diversity using single nucleotide polymorphism (SNP) genotyping and transcriptional responses to heat stress using ribonucleic acid sequencing (RNA-seq). Genome-wide SNP analyses showed that broodstock from Martin and Davies Reefs were weakly differentiated (FST = 0.008) and exhibited comparable heterozygosity, as did all larval offspring groups. Host RNA-seq analyses of surviving recruits exposed to heat stress (32°C for 36 days) revealed that the within- and between-reef offspring groups (n = 2 and 1 respectively) activated conserved stress-response pathways, with seven genotype-independent heat-responsive genes detected across all offspring groups. Differential expression and enrichment analyses showed induction of defence, protein homeostasis, intracellular transport, and metabolic processes alongside repression of growth- and signaling-related functions, consistent with the Type A General Coral Stress Response. Taken together, these findings indicate that within- and between-reef offspring generated to test thermal history provenancing exhibited broadly similar genetic diversity and weak differentiation alongside largely conserved host transcriptional responses to heat stress, including seven genotype-independent heat-responsive candidate genes.",
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70622",
+    "date": "2026-11-01",
+    "authors": "Edmunds RC, Macadam A, Morgans CA, McCutchan GA, Danhorn T, Laffy PW, Buerger P, van Oppen MJH, Quigley KM, Lamb AM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43069706",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13791240",
+    "pmid": "43069706",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2585,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1111/mec.70622"
+    ],
+    "translation": {
+      "title": {
+        "hash": "569fcbe4820bcc577eb8b9083e9d99871f5b4a2101f9d53bcf101f4858e02cf5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3386ca79e50b59b7e4d44ca4a3fe709c2a0454c059ce07ffbf1aa0f1e4c12a12",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:28:03.787577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "温度的に異なる親系統の交雑個体におけるサンゴ幼体の保存されたトランスクリプトーム熱ストレス応答シグネチャー",
+    "abstract_ja": "熱履歴のプロベナンシングは、異なる礁域のサンゴの選抜育種における親系統の選定指針となり得、気候レジリエンス向上のための介入策としても提案されてきた。しかし、結果として生じる熱ストレスへの子孫の応答、特に初期生活段階における応答の根底にある遺伝的・分子的メカニズムについては、依然として十分に解明されていない。本研究では、歴史的に温暖であったマーティン礁とより寒冷なデイヴィス礁の親コロニーを交配させることで、Acropora tersaの幼生および新加入個体を作製し、一塩基多型（SNP）ジェノタイピングを用いて礁域内および礁域間交配が遺伝的多様性に及ぼす影響を、リボ核酸シーケンシング（RNA-seq）を用いて熱ストレスに対する転写応答を評価した。ゲノムワイドSNP解析の結果、マーティン礁およびデイヴィス礁由来の親系統は分化が乏しく（FST = 0.008）、すべての幼生子孫群においても同程度のヘテロ接合性が認められた。熱ストレス（32°Cで36日間）に曝露され生存した新加入個体の宿主RNA-seq解析により、礁域内および礁域間の子孫群（それぞれn = 2および1）において保存されたストレス応答経路が活性化され、すべての子孫群にわたって7つの遺伝子型非依存的な熱応答遺伝子が検出された。発現変動および濃縮解析では、成長・シグナル伝達関連機能の抑制とともに、防御、タンパク質恒常性、細胞内輸送、および代謝プロセスの誘導が認められ、これはType A一般サンゴストレス応答と一致していた。以上の知見を総合すると、熱履歴のプロベナンシングを検証するために作製された礁域内および礁域間の子孫は、7つの遺伝子型非依存的な熱応答候補遺伝子を含む、概ね保存された宿主の熱ストレスに対する転写応答とともに、概ね同様の遺伝的多様性と弱い分化を示したことが示唆される。"
   }
 ]
