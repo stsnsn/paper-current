@@ -355040,5 +355040,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CircaNet：概日生物学アトラス",
     "abstract_ja": "要旨 概日リズムは、組織や時間スケールを横断して生物学的プロセスを調整することで、生理的恒常性に寄与している。概日リズムの乱れは広範なヒト疾患との関連が指摘されており、概日機能の分子基盤を理解するための統合的なフレームワークの必要性が浮き彫りとなっている。この目的を達成するため、CircaNetは、公開リソースから収集したコアクロック構成要素および概日・日周リズムに関与する遺伝子を統合した、遺伝子中心の概日生物学アトラスとして設計されており、データの出所については明示的に記載されている。CircaNetは、Base、Integrative、Searchの3つのコアモジュールで構成されており、それぞれが独自に構築したパイプラインで解析されたデータを含むキュレート済みデータを提供している。Baseモジュールには、Gene Catalog、Gene Profile、Orthologsの3つのサブモジュールがある。Integrativeモジュールは、Variants、Structure、Rhythmicity、Network、Disease、Expressionの6つのサブモジュールで構成されている。Searchモジュールには、Simple、Comparative、Advanced searchの3つのサブモジュールがある。これらのモジュールは、リズム性遺伝子発現、遺伝的変異、分子間相互作用、共発現ネットワーク、疾患との関連、およびオーソログ関係にわたる情報を統合している。さらに、本リソースには集団レベルの変異頻度や、言語モデル、AlphaMissense、LLPSおよびIDRへの傾向に基づく予測を含む、変異の影響に関する計算科学的予測が組み込まれている。CircaNetは、概日生物学における候補遺伝子および変異の優先順位付けと仮説生成を支援する、FAIR準拠の付加価値知識リソースである。CircaNetは、以下にて無料で利用可能である：https://datascience.imtech.res.in/anshu/circanet"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1954960",
+    "title": "Lymphoid and fetal tissue as diagnostic samples for pestivirus detection in semi-domesticated Eurasian tundra reindeer (<i>Rangifer tarandus tarandus</i>) in Norway.",
+    "abstract": "IntroductionSerological data have indicated presence of a potentially endemic pestivirus in global reindeer populations for several decades. However, a pestivirus is yet to be detected in natural reindeer populations, and information on clinical symptoms, pathogenesis, and epidemiology is therefore lacking. Our objective was to evaluate lymphoid and fetal tissue for the detection of pestivirus from Norwegian semi-domesticated reindeer. These tissues were selected based on evidence supporting their use for pestivirus detection in other host species and the absence of confirmed detection in our previous study of reindeer ear tissue.MethodsSpleen (n = 522), intestinal lymph node (n = 11), and fetal tissue (n = 112) samples were collected and analyzed using reverse transcription polymerase chain reaction (RT-PCR), a commercial BVDV Erns antigen-capture ELISA (ACE), three commercial quantitative BVDV PCR (RT-qPCR), and virus isolation.ResultsA virus \"Reindeer-508\" was successfully isolated and propagated from one spleen sample. Sequencing of the 5' untranslated region (5'UTR) and the nearly complete genome sequence consisting of 11,194 nucleotides, demonstrated closest similarity with the pronghorn antelope (Antilocapra americana) pestivirus (Orthopestivirus antilocaprae) with 76.10% and 61.56% similarity, respectively. The RT-qPCR and ACE assays did not detect the novel isolate.DiscussionThe detection of this novel virus underscores the need for further studies to define its characteristics, distribution, prevalence, pathogenicity, tissue tropism, and effects on reindeer health and reproduction, while evaluating the adequacy of current orthopestivirus detection methods and the potential relevance for surveillance programs in Fennoscandia.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1954960",
+    "date": "2026-11-04",
+    "authors": "Malmström E, Tryland M, Passler T, Becker A, Bull-Aurbakken S, Silvis S, Phillips R, Falkenberg S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054368",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778150",
+    "pmid": "43054368",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2432,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1954960"
+    ],
+    "translation": {
+      "title": {
+        "hash": "952866208b8755288ed0f6f0089703624ed599c9aa3811ae71ddfde0917fccd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "249a4193b9a6159af27ab6eaf2a4c54caa7fed16cf9012b08501bee8b1026c83",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ノルウェーの半家畜化されたユーラシアツンドラトナカイ（<i>Rangifer tarandus tarandus</i>）におけるペスチウイルス検出のための診断検体としてのリンパ組織および胎児組織",
+    "abstract_ja": "はじめに血清学的データにより、数十年にわたり世界的なトナカイ個体群において風土性である可能性のあるペスチウイルスの存在が示されてきた。しかし、野生のトナカイ個体群においてペスチウイルスは未だ検出されておらず、そのため、臨床症状、病態形成、および疫学に関する情報が不足している。本研究の目的は、ノルウェー産半家畜化トナカイのリンパ組織および胎児組織を用いて、ペスチウイルスの検出を評価することであった。これらの組織は、他の宿主種におけるペスチウイルス検出への利用を裏付ける根拠があること、および、我々の以前のトナカイ耳組織に関する研究において検出例が認められなかったことに基づいて選定された。方法脾臓（n = 522）、腸管リンパ節（n = 11）、および胎児組織（n = 112）の検体を採取し、逆転写ポリメラーゼ連鎖反応（RT-PCR）、市販のBVDV Erns抗原捕捉ELISA（ACE）、3種類の市販定量的BVDV PCR（RT-qPCR）、およびウイルス分離法を用いて解析した。結果1検体の脾臓からウイルス「Reindeer-508」の分離および増殖に成功した。5'非翻訳領域（5'UTR）および11,194ヌクレオチドからなるほぼ完全なゲノム配列のシーケンシングを行ったところ、プロングホーンアンテロープ（Antilocapra americana）ペスチウイルス（Orthopestivirus antilocaprae）とそれぞれ76.10%および61.56%の類似性が認められた。RT-qPCRおよびACEアッセイでは、この新規分離株は検出されなかった。考察この新規ウイルスの検出は、その特性、分布、有病率、病原性、組織指向性、ならびにトナカイの健康および繁殖への影響を解明するためのさらなる研究の必要性を強調するものであり、同時に、現行のオルソペスチウイルス検出法の妥当性と、フェノスカンジアにおけるサーベイランスプログラムへの潜在的な関連性を評価するものである。"
+  },
+  {
+    "id": "10.1093/nargab/lqag141",
+    "title": "Flexible-block sequence alignment for short tandem repeats",
+    "abstract": "AbstractAligning sequencing reads to short tandem repeats (STRs) is challenging: The number of repeat copies in a read often differs from the reference, and small changes inside and around the repeat can lead to many competing alignments. We introduce NW-flex, a simple extension of classical sequence alignment that addresses this problem. NW-flex takes a reference with a designated internal block and, while allowing that block to contract to any shorter substring, identifies the best-scoring alignment. Apart from this substring choice, the alignment obeys the usual substitution scoring and gap constraints. For STRs, we design the flexible block with enough repeat copies to accommodate any expected repeat count. The alignment then contracts the reference to match the read while the unique flanks remain fully constrained. In real and simulated reads, a conventional aligner favors the repeat length of the reference, and NW-flex does not. NW-flex requires a small modification to the Needleman–Wunsch/Gotoh algorithm, adds minimal computational overhead, and preserves optimality with respect to classical scoring. We provide open-source Python and Cython implementations, a set of worked examples, and notebooks that reproduce the figures and validate correctness against baseline alignments.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag141",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag141/9136174?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5925,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag141"
+    ],
+    "translation": {
+      "title": {
+        "hash": "369ee3f6c8f5d98cc5134a0e184161c763703eaba4b4370c70dbca2d6df826f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "63b78d8662f9fd7982ec528371bd6f8f1ae2ce0deae50cd56252e424f3323498",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "短タンデムリピートのフレキシブルブロック配列アライメント",
+    "abstract_ja": "要旨：シーケンシングリードを短タンデムリピート（STR）にアライメントすることは困難である。リード内のリピートコピー数はリファレンスと異なることが多く、リピート内部やその周辺におけるわずかな変化が、多数の競合するアライメントを生じさせる可能性がある。本稿では、この問題に対処するため、従来の配列アライメントを簡便に拡張したNW-flexを提案する。NW-flexは、指定された内部ブロックを持つリファレンスを受け取り、そのブロックが任意の短い部分文字列に縮約されることを許容しつつ、最高スコアとなるアライメントを特定する。この部分文字列の選択を除き、アライメントは通常の置換スコアリングおよびギャップ制約に従う。STRについては、想定されるあらゆるリピート数に対応できる十分なリピートコピー数を持つ柔軟なブロックを設計する。その後、アライメントは一意のフランクが完全に制約された状態で、リファレンスをリードに合わせて縮約する。実際のリードおよびシミュレーションリードにおいて、従来のアライマーはリファレンスのリピート長を優先するが、NW-flexはそうではない。NW-flexはNeedleman–Wunsch/Gotohアルゴリズムにわずかな修正を加えるのみで、計算オーバーヘッドは最小限に抑えられ、従来のスコアリングに対する最適性も維持される。本稿では、オープンソースのPythonおよびCython実装、一連の解説例、および図を再現しベースラインアライメントとの正しさを検証するノートブックを提供する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1224",
+    "title": "BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization",
+    "abstract": "AbstractGenome-scale metabolic models (GEMs) are generated at single-strain and pangenome scales, but comparative reuse is constrained by three barriers: inconsistent identifiers, heterogeneous protonation and charge conventions, and fragmented organization of related models. We present BiGG 2026, an interoperable repository that extends BiGG with a universal entity layer addressing each barrier. First, to resolve identifier inconsistency, metabolites and reactions are represented as universal entities that merge redundant previous BiGG identifiers under one canonical identifier while retaining them as searchable aliases, and anchor entries to external chemical and reaction references. Second, to make charge conventions explicit, universal metabolites group charge-specific components and universal reactions group proton-stoichiometry variants, preserving model-specific stoichiometry and compartmentalization. Third, to organize related models, taxonomically anchored collections span single-model, multi-strain, and pangenome-scale metabolic resource (panGEM) resources. The platform embeds MEMOTE reports and Escher maps, and links genes to genome assemblies. The current release hosts 4881 models, including three panGEMs: Lactobacillaceae (2377 strains), Escherichia coli (2313), and Clostridiaceae (97). By exposing identifier reconciliation, charge-state grouping, quality control, and visualization at the repository layer, BiGG 2026 supports comparative, cross-pipeline analysis, and panGEM-scale dissemination. It is open-source and freely available at bigg.bio, with a versioned API and bulk downloads.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1224",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1224/9136171?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "genome",
+        "quality control",
+        "visualization"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5920,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1224"
+    ],
+    "translation": {
+      "title": {
+        "hash": "403dfa39125ee0f4fe25652e1149256be26be6b6b09a95745259db1f5a54da01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bfc4bf528951f0592d1df6e4c3792c1cf61782630455debb0e58e02f16a49149",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BiGG 2026：整合済み識別子、明示的な代謝物電荷状態、分類学的コレクション、および統合的な品質管理と可視化を備えた、ゲノムスケール代謝モデルの相互運用可能なリポジトリ",
+    "abstract_ja": "抄録ゲノムスケールの代謝モデル（GEM）は、単一株およびパンゲノムスケールで生成されるが、比較利用は、識別子の不整合、プロトン化および電荷規約の不統一、ならびに関連モデルの断片的な構成という3つの障壁によって制約を受けている。本稿では、これらの障壁のそれぞれに対処するユニバーサルエンティティ層を備え、BiGGを拡張した相互運用可能なリポジトリ「BiGG 2026」を提案する。第一に、識別子の不整合を解消するため、代謝物と反応をユニバーサルエンティティとして表現し、重複する従来のBiGG識別子を一つの正準識別子の下に統合しつつ、検索可能なエイリアスとして保持し、エントリを外部の化学および反応リファレンスにアンカーする。第二に、電荷規約を明示化するため、ユニバーサル代謝物は電荷固有の成分をグループ化し、ユニバーサル反応はプロトン化学量論のバリアントをグループ化することで、モデル固有の化学量論とコンパートメント化を維持する。第三に、関連モデルを整理するため、分類学的にアンカーされたコレクションは、単一モデル、複数株、およびパンゲノムスケールの代謝リソース（panGEM）リソースを網羅する。本プラットフォームはMEMOTEレポートとEscherマップを組み込み、遺伝子をゲノムアセンブリに紐付ける。現在のリリースでは、Lactobacillaceae（2377株）、Escherichia coli（2313株）、Clostridiaceae（97株）の3つのpanGEMを含む4881個のモデルをホストしている。識別子の整合性確認、電荷状態のグループ化、品質管理、および可視化をリポジトリ層で提供することで、BiGG 2026は比較分析、クロスパイプライン解析、およびpanGEMスケールの普及を支援する。本リポジトリはオープンソースであり、bigg.bioにて無料で利用可能で、バージョン管理されたAPIと一括ダウンロードを提供している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1951679",
+    "title": "The CRISPR-Cas system functions a regulatory module in diverse cellular processes in <i>Salmonella enterica</i> serovar Typhi and related <i>Enterobacteriaceae</i>.",
+    "abstract": "The CRISPR-Cas systems have been traditionally viewed as adaptive immune mechanisms; however, increasing evidence indicates that they also perform broader regulatory functions. Here, we demonstrate that the Type I-E CRISPR-Cas system in Salmonella enterica serovar Typhi modulates the expression of key transcriptional regulators, including OmpR and TviA. Furthermore, the CRISPR-Cas system controls critical virulence-associated phenotypes including intracellular replication within human macrophages, bile salt resistance, biofilm formation, and motility. Comparative analyses across members of the Enterobacteriaceae family reveal species-specific contributions of CRISPR-Cas to bacterial physiology and virulence. In Salmonella Typhimurium, its role is largely restricted to bile salt resistance, whereas in enterohemorrhagic Escherichia coli (EHEC) it additionally regulates, bile resistance, biofilm formation and motility. In contrast, no detectable CRISPR-Cas-dependent regulatory function was observed in Citrobacter rodentium or Escherichia coli K-12 under the conditions tested. Despite these differences, CRISPR-Cas systems consistently influence core physiological processes associated with host adaptation and pathogenicity. Collectively, our findings support a model in which CRISPR-Cas systems function as global regulatory module that enhance bacterial fitness and pathogenic potential by fine-tuning traits required for host colonization and environmental adaptation. This expanded functional paradigm underscores the importance of CRISPR-Cas in enteric pathogens and suggests that its contribution to virulence may be more widespread than previously appreciated.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951679",
+    "date": "2026-11-03",
+    "authors": "Villasenor T, Hernandez VM, Aguirre-Partida E, Vazquez A, Rivera-Ramirez A, Hernandez-Lucas I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43048739",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777245",
+    "pmid": "43048739",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2473,
+    "collected_at": "2026-11-30T01:56:07.211079+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951679"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9a6371d500209032c588fa95436b5b8ea23e3898c67f6544fe18285681fd3841",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9b232c0a8f0dee92b5e8f70c647f3914a92e86e28da9ead3121dbc0c60dc13ca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:33:51.328267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CRISPR-Casシステムは、<i>Salmonella enterica</i>血清型Typhiおよび近縁の<i>Enterobacteriaceae</i>における多様な細胞内プロセスにおいて、調節モジュールとして機能する。",
+    "abstract_ja": "CRISPR-Casシステムは従来、適応免疫機構と見なされてきたが、より広範な調節機能も担っていることを示す証拠が増えつつある。本研究では、Salmonella enterica serovar TyphiのType I-E CRISPR-Casシステムが、OmpRやTviAを含む主要な転写調節因子の発現を調節することを実証する。さらに、CRISPR-Casシステムは、ヒトマクロファージ内での細胞内複製、胆汁酸塩耐性、バイオフィルム形成、および運動性を含む、病原性に関連する重要な表現型を制御している。腸内細菌科の菌種間にわたる比較解析により、細菌の生理機能および病原性に対するCRISPR-Casの種特異的な寄与が明らかになった。Salmonella Typhimuriumでは、その役割は主に胆汁酸塩耐性に限定されているが、腸管出血性Escherichia coli（EHEC）では、さらに胆汁耐性、バイオフィルム形成、および運動性を調節する。対照的に、試験条件下において、Citrobacter rodentiumおよびEscherichia coli K-12では、検出可能なCRISPR-Cas依存的な調節機能は認められなかった。こうした相違はあるものの、CRISPR-Casシステムは、宿主への適応および病原性に関連する中核的な生理学的プロセスに一貫して影響を及ぼしている。総じて、本知見は、CRISPR-Casシステムが、宿主定着および環境適応に必要な形質を微調整することで、細菌の適応度および病原性ポテンシャルを高めるグローバルな調節モジュールとして機能するというモデルを支持するものである。この拡張された機能的パラダイムは、腸管病原体におけるCRISPR-Casの重要性を強調するものであり、その病原性への寄与がこれまで認識されていたよりも広範である可能性を示唆している。"
   }
 ]
