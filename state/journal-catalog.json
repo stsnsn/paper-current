@@ -252,6 +252,13 @@
     ]
   },
   {
+    "name": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "American heart journal plus : cardiology research and practice",
     "scope": [
       "genomics",
@@ -4316,6 +4323,13 @@
     ]
   },
   {
+    "name": "Investigative ophthalmology & visual science",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "In vitro cellular & developmental biology. Animal",
     "scope": [
       "genomics",
@@ -5254,6 +5268,13 @@
   },
   {
     "name": "Journal of insect physiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of insect science (Online)",
     "scope": [
       "genomics",
       "microbiology"
@@ -6748,6 +6769,13 @@
     ]
   },
   {
+    "name": "Molecular therapy. Nucleic acids",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecular therapy : the journal of the American Society of Gene Therapy",
     "scope": [
       "genomics",
@@ -7572,6 +7600,20 @@
     ]
   },
   {
+    "name": "Pharmaceutics",
+    "scope": [
+      "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Pharmacogenetics and genomics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Pharmacogenomics",
     "scope": [
       "genomics",
@@ -7597,6 +7639,7 @@
   {
     "name": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8083,6 +8126,13 @@
   },
   {
     "name": "Reproduction (Cambridge, England)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Reproduction in domestic animals = Zuchthygiene",
     "scope": [
       "genomics",
       "microbiology"
@@ -8995,6 +9045,13 @@
   },
   {
     "name": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Zhonghua nei ke za zhi",
     "scope": [
       "genomics",
       "microbiology"

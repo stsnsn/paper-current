@@ -513815,5 +513815,835 @@
     "related_dois": [
       "10.1093/infdis/jiag346"
     ]
+  },
+  {
+    "id": "10.1093/nar/gkag1239",
+    "title": "CircaNet: a circadian biology atlas",
+    "abstract": "AbstractThe circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources—the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology.CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1239",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1239/9136175?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5919,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1239"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1224",
+    "title": "BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization",
+    "abstract": "AbstractGenome-scale metabolic models (GEMs) are generated at single-strain and pangenome scales, but comparative reuse is constrained by three barriers: inconsistent identifiers, heterogeneous protonation and charge conventions, and fragmented organization of related models. We present BiGG 2026, an interoperable repository that extends BiGG with a universal entity layer addressing each barrier. First, to resolve identifier inconsistency, metabolites and reactions are represented as universal entities that merge redundant previous BiGG identifiers under one canonical identifier while retaining them as searchable aliases, and anchor entries to external chemical and reaction references. Second, to make charge conventions explicit, universal metabolites group charge-specific components and universal reactions group proton-stoichiometry variants, preserving model-specific stoichiometry and compartmentalization. Third, to organize related models, taxonomically anchored collections span single-model, multi-strain, and pangenome-scale metabolic resource (panGEM) resources. The platform embeds MEMOTE reports and Escher maps, and links genes to genome assemblies. The current release hosts 4881 models, including three panGEMs: Lactobacillaceae (2377 strains), Escherichia coli (2313), and Clostridiaceae (97). By exposing identifier reconciliation, charge-state grouping, quality control, and visualization at the repository layer, BiGG 2026 supports comparative, cross-pipeline analysis, and panGEM-scale dissemination. It is open-source and freely available at bigg.bio, with a versioned API and bulk downloads.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1224",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1224/9136171?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "genome",
+        "quality control",
+        "visualization"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5920,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1224"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1233",
+    "title": "SCOPe: updates to the Structural Classification of Proteins–extended knowledgebase for agent-assisted research",
+    "abstract": "AbstractThe Structural Classification of Proteins–extended (SCOPe, https://scop.berkeley.edu) knowledgebase provides curated annotations of structural and evolutionary relationships among proteins, together with resources for analyzing their structures and sequences. Rapid adoption of artificial intelligence in scientific research suggests that agents powered by generative AI will soon be the vehicles for most biological research. We have therefore developed interfaces that enable agents to retrieve and interpret SCOPe evidence: an OpenAPI-compliant REST API, a Model Context Protocol server, and two installable agent skills. These resources connect research questions to SCOPe classifications, sequence alignments, structural confidence, and relevant caveats, supporting evidence-based hypotheses that researchers can inspect. We also newly provide sequence and structure comparisons between SCOPe domains and human AlphaFold models, and interfaces for investigating unclassified structures from the Protein Data Bank (PDB). Our latest periodic update, SCOPe 2.08-2026-08-16, formally classifies 117 189 PDB entries into 382 349 domains, and also annotates sequence and structural similarities between these domains and an additional 127 156 PDB entries and 23 391 human AlphaFold models.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1233",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1233/9136170?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "knowledgebase",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5921,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1233"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1274",
+    "title": "ClusteredNR: a less redundant BLAST protein sequence database that gives faster and more informative results",
+    "abstract": "AbstractSequence similarity search using BLAST is a common task in biological studies. However, the exponential growth of NCBI’s popular protein sequence database, the non-redundant protein sequence database (nr), has negatively impacted the performance and sustainability of BLAST search services, resulting in slower searches, highly redundant and less informative hits. To address these issues, we developed the ClusteredNR database by grouping similar sequences together via clustering. The new database is less than half the size of the original nr database and searching this database is significantly faster and shows little or no loss of homolog detection sensitivity. Most importantly, this database significantly improves web BLAST experience for ordinary users by producing hits that are less redundant, more diverse in similarity level and broader in taxonomical spectrum. Capability to explore sequences from the original nr is also supported. ClusteredNR is now the default database for web protein BLAST at NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) and is freely downloadable to use with standalone BLAST tool (https://ftp.ncbi.nlm.nih.gov/blast/db).",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1274",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1274/9136165?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "database",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "clustering",
+          "database",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5922,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1274"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1171",
+    "title": "DrugCentral 2027: expanded drug annotations, predicted pharmacokinetic profiles, and improved data access",
+    "abstract": "AbstractDrugCentral (https://drugcentral.org) is an open-access, actively curated drug information resource integrating chemical, pharmacological, regulatory, and clinical information. DrugCentral 2027 contains 5116 active pharmaceutical ingredients, including 189 drugs newly added following FDA, EMA, and/or PMDA approvals through January 31, 2026. Mechanism-of-action targets, bioactivity data, off-patent status, pharmacological classifications, pharmaceutical products, and FAERS adverse-event signals were correspondingly updated. A major addition is an applicability-domain-aware layer of predicted pharmacokinetic and safety properties generated using AstraZeneca’s Predictive Insight Platform. Among 4228 structurally eligible drugs, 1784 have at least one retained model-derived prediction, yielding 30 610 confidence-annotated values; structure-derived PFAS alerts are available for all 4228 compounds. DrugCentral also introduces a retrieval-augmented conversational interface providing provenance-linked natural-language access to database content. Evaluation across 240 questions showed high answer faithfulness but category-dependent retrieval and correctness. Additional enhancements include cross-referencing with NCATS Inxight Drugs, integration of DrugRepoDb for clinical-trial-driven repurposing analyses, a FAIR/DRS-oriented REST API, graphical chemical-structure input, and modernized containerized deployment supporting interoperability within the NIH Common Fund Data Ecosystem.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1171",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1171/9136164?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5923,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1171"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag145",
+    "title": "Estimation of splicing metrics for NMD-sensitive transcripts",
+    "abstract": "AbstractAlternative splicing is commonly quantified using the percent-spliced-in metric, which measures the relative abundances of alternatively spliced isoforms. However, some transcript isoforms are targeted by the nonsense-mediated mRNA decay (NMD) pathway, introducing a strong bias that leads to underestimation of their true splicing rates. To correct for this bias, we developed an analytical framework and a set of statistical models employing a linear fractional transformation that depends on a single parameter to capture the degradation rate of transcripts annotated as NMD targets relative to normal mRNA decay. Using Gaussian mixture models, we demonstrated a clear separation of splicing events into two classes, NMD-sensitive and NMD-evading, with the former exhibiting strong upregulation upon NMD inhibition and the latter showing little or no response. Moreover, NMD-evading events displayed higher coding potential and stronger translation signals both upstream and downstream of the stop codon, which are characteristic of NMD escape through translational readthrough. We further showed that incorporation of event-specific relative decay rates improves the interpretation of differential splicing patterns for transcripts annotated as NMD targets. In sum, our results provide a solid framework for corrected estimation of splicing metrics in NMD-targeted transcripts from short-read RNA sequencing data.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag145",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag145/9136177?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5924,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag145"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag141",
+    "title": "Flexible-block sequence alignment for short tandem repeats",
+    "abstract": "AbstractAligning sequencing reads to short tandem repeats (STRs) is challenging: The number of repeat copies in a read often differs from the reference, and small changes inside and around the repeat can lead to many competing alignments. We introduce NW-flex, a simple extension of classical sequence alignment that addresses this problem. NW-flex takes a reference with a designated internal block and, while allowing that block to contract to any shorter substring, identifies the best-scoring alignment. Apart from this substring choice, the alignment obeys the usual substitution scoring and gap constraints. For STRs, we design the flexible block with enough repeat copies to accommodate any expected repeat count. The alignment then contracts the reference to match the read while the unique flanks remain fully constrained. In real and simulated reads, a conventional aligner favors the repeat length of the reference, and NW-flex does not. NW-flex requires a small modification to the Needleman–Wunsch/Gotoh algorithm, adds minimal computational overhead, and preserves optimality with respect to classical scoring. We provide open-source Python and Cython implementations, a set of worked examples, and notebooks that reproduce the figures and validate correctness against baseline alignments.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag141",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag141/9136174?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5925,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag141"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag142",
+    "title": "3DChromoTwist: an interactive gamified framework for exploring Hi-C derived 3D chromosome structures",
+    "abstract": "AbstractReconstructing the three-dimensional (3D) structure of chromosomes provides important insights into spatial genome organization and its relationships with biological processes such as gene regulation and DNA replication. Hi-C generates interaction frequency matrices that quantify contacts between genomic loci. However, relating two-dimensional Hi-C interaction patterns to three-dimensional chromosome organization can be difficult to interpret, particularly for beginners and nonspecialists. Interactive manipulation and gamification of 3D genome structures provides a way to make these abstract spatial relationships easier to explore and understand. We present 3DChromoTwist, a web-based gamified framework for interactive exploration of Hi-C-derived 3D genome structure reconstruction. The platform provides a Hi-C-derived 3D chromosome structure as the reconstruction target, together with an initial configuration of genomic loci that users can manipulate during gameplay. Users move genomic loci and receive feedback as their structure becomes closer to the target, allowing them to directly explore how chromosome interaction patterns relate to 3D genome organization. 3DChromoTwist also captures structured gameplay trajectories for future analysis of human-guided reconstruction strategies and AI-assisted approaches to 3D genome modeling. 3DChromoTwist is available at https://3dchromotwist.oluwadarelab.com, with an option for voluntary participation in a University of North Texas-approved research study.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag142",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag142/9136169?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5926,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nargab/lqag142"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1279",
+    "title": "ClumPyCells resolves spatial aggregation in complex tissues overcoming size biases",
+    "abstract": "AbstractThe spatial arrangement of cells within a tissue microenvironment shapes their interactions and cell states, which are essential for development, aging, homeostasis, and disease. Spatial-omics technologies can precisely map the location of each cell within complex tissue structures, while also profiling their protein content and transcriptional diversity. Various approaches have been developed to analyze spatial patterns of cell aggregation, repulsion, or random distribution within tissues. However, differences in cell morphology within a tissue can introduce significant bias. Cell size in particular is not accounted for and introduces challenges when quantifying the aggregation of cells or their molecular features. To overcome such limitations, we present ClumPyCells: a statistical framework that measures cell and marker aggregation within tissue while correcting for size morphology. ClumPyCells enables interpretation of cell aggregation, bypassing interfering cell types, or tissue regions unrelated to the desired spatial correlation. We demonstrate the capabilities of ClumPyCells across several tumor types, including melanoma, leukemia and colorectal cancer, and spatial-omics technologies, such as spatial transcriptomics and proteomics, while benchmarking how cell-size differences contribute to misinterpretations. By correcting for disruptive cell types within a region of interest, ClumPyCells will determine new tissue patterns and structures without morphological interference.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1279",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1279/9136180?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5927,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1279"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1257",
+    "title": "Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning",
+    "abstract": "AbstractThe global antibiotic resistome remains largely unexplored, not because antibiotic resistance genes (ARGs) are rare in the environment, but because many are evolutionarily distant from known ARGs. Current computational approaches primarily rely on sequence homology, and thus miss distant homologues. We develop GeoARG, a geometry-enhanced framework that integrates structural features with protein language models through knowledge distillation, enabling efficient large-scale screening using sequence input alone at inference. Across multiple benchmarks, GeoARG substantially improves the detection of remotely homologous ARGs, particularly under low sequence identity and incomplete inputs. Large-scale metagenomic analysis uncovers 1485 high-confidence ARG candidates that are highly divergent from known ARGs, expanding the phylogenetic and functional landscape of the resistome. Motif perturbation analyses further show that GeoARG predictions are sensitive to conserved functional regions in remote candidates. In vitro validation confirmed up to $\\gt $128-fold increases in minimum inhibitory concentrations for three unannotated metagenomic candidates. These results demonstrate that GeoARG enables reliable discovery of evolutionarily distant ARGs and expands the resistome. A public web server is available at https://ycclab.cuhk.edu.cn/GeoARG/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1257",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1257/9136179?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "inference",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5928,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1257"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1295",
+    "title": "An NHEJ-independent role for DNA-PKcs in ATR activation at DNA double-strand breaks",
+    "abstract": "AbstractDNA double-strand breaks (DSBs) are threats to genome integrity, and to mitigate this risk, cells activate the ataxia telangiectasia and Rad3-related (ATR) kinase, which halts cell cycle progression to allow time for repair. While ATR signaling during replication stress is well understood, how ATR is activated at DSBs remains unclear. Topoisomerase 2-binding protein 1 (TOPBP1) is a key activator of ATR, and activation is mediated by phosphorylation of TOPBP1 at serine 1131 (S1131). Previous work showed that the ataxia telangiectasia mutated (ATM) kinase phosphorylates TOPBP1 at S1131. ATM is primarily linked to the homologous-recombination-based repair of DSBs; however, the majority of cellular DSBs are repaired via the non-homologous end-joining (NHEJ) repair pathway, raising the question of how (or if) ATR is activated in an ATM-independent manner. Here, using Xenopus egg extracts, we demonstrate that DNA-dependent protein kinase catalytic subunit (DNA-PKcs) controls a pathway acting in parallel to ATM that promotes ATR signaling at DSBs. We show that, like ATM, DNA-PKcs phosphorylates TOPBP1 at S1131. DNA-PKcs is best known for orchestrating NHEJ, however, we find that its roles in NHEJ and ATR signaling are separable. Our findings reveal an alternative pathway for ATR activation in which DNA-PKcs directly couples DSB recognition to ATR signaling.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1295",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1295/9136178?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5929,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1295"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1296",
+    "title": "Change in DNA linking number during Xer recombination supports sequential antiparallel strand exchanges through a Holliday junction intermediate",
+    "abstract": "AbstractThe XerCD recombinase functions with accessory proteins PepA, ArcA, and ArgR at plasmid recombination sites such as psi and cer to ensure stable monomeric plasmid inheritance. Xer recombination acts only on directly repeated psi sites, and recombination produces a specific catenane of two product circles interlinked exactly four times. Here we measure the precise change in topological linkage that occurs during Xer recombination at psi. We use a DNA substrate with close-spaced psi sites that recombines to produce one circle of 398 bp and another of 3039 bp and demonstrate that the small circle is exclusively the −1 topoisomer. Using a purified topoisomer of the substrate, we show that Xer recombination proceeds with a linkage change (ΔLkrec) of +4. Similar experiments using a substrate with equally spaced psi sites agreed with this result. The measured linkage change is consistent with a reaction mechanism for tyrosine recombinases in which the sites align antiparallel prior to recombination and recombine via a Holliday junction intermediate. Four negative supercoils are converted to catenation nodes by strand exchange, providing an energetic driving force for the reaction. We compare this result to the mechanisms of serine recombinases and the recently discovered bridge RNA-guided recombinases.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1296",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1296/9136176?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5930,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1296"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1302",
+    "title": "ARP8 phosphorylation prevents replication stress-induced chromosomal aberrations and preserves genome integrity",
+    "abstract": "AbstractAccurate replication of DNA requires stringent regulation to maintain genome integrity. The INO80 chromatin remodeling complex plays crucial roles in the regulation of transcription, DNA repair, and replication. Previously, we reported that phosphorylation of ARP8, a subunit of the INO80 complex, is regulated by ATM and ATR after treatment with the topoisomerase II inhibitor etoposide. ATM-regulated ARP8 phosphorylation prevents 11q23 chromosome translocations by restricting the accumulation of INO80 and the homologous recombination repair protein RAD51 at the breakpoint cluster region. However, the role of ATR-regulated ARP8 phosphorylation has remained unclear. Here, we show that, under replication stress, ATR-regulated phosphorylation of ARP8 prevents chromosomal aberrations by restraining stalled-fork recovery, supporting the S-phase checkpoint and promoting apoptosis. In contrast, ARP8 phosphorylation deficiency weakens S-phase arrest, accelerates stalled-fork recovery after hydroxyurea treatment, and is associated with excessive RAD51 accumulation on nascent DNA at stalled forks. Despite this accelerated recovery, ARP8-phosphorylation-deficient cells exhibit increased structural chromosomal aberrations after low-dose aphidicolin treatment. Together, our findings suggest that ARP8 phosphorylation plays a multifaceted role in preventing replication stress-induced chromosomal aberrations and preserving genome integrity.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1302",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1302/9136173?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5931,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1302"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1290",
+    "title": "Interplay with XRCC1 and DNA polymerase β underlies specific functions of PARP1 and PARP2 in base excision DNA repair",
+    "abstract": "AbstractPARP1 and PARP2 fulfil multiple functions in DNA repair, catalysing ADP-ribosylation of themselves, histones, and other proteins. Their enzymatic activities are regulated by XRCC1 and HPF1 through distinct mechanisms. Here, we show that XRCC1 inhibits the elongation stage of PARP1/PARP2-catalysed automodification and histone ADP-ribosylation in nucleosomes, cooperating with HPF1, and thus contributes to regulation of ADP-ribosylation-induced chromatin relaxation. The HPF1-dependent and independent automodification of PARP2 is most efficiently inhibited by XRCC1, suggesting its contribution to prolongated action of PARP2 at the damage site. PARP2 interacts with 1-nucleotide DNA gap located at low-accessible position of the nucleosome, strongly competing with DNA polymerase β, which in its turn stimulates PARP2 activity at the elongation stage of histone modification, suggesting cooperative function of the key base excision repair (BER) proteins in regulating relaxation of the nucleosome structure. PARP1 is in contrast to PARP2 more active in automodification than in histone ADP-ribosylation and is displaced by Polβ from the BER-specific DNA damage in different functional conditions. Our data highlight a primary role of PARP2 in coordinating production of the repair-competent nucleosome structure upon BER. A small positive impact of PARP1/PARP2-catalysed histone ADP-ribosylation on the gap-filling reaction indicates requirement for additional factors to overcome the nucleosome barrier upon processing BER DNA intermediates.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1290",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1290/9136168?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5932,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1290"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1286",
+    "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program",
+    "abstract": "AbstractEBNA2 is an Epstein–Barr virus (EBV)-encoded oncoprotein essential for B-cell transformation and viral oncogenesis. As a master transcription factor, EBNA2 hijacks host machinery to regulate both viral and cellular gene expression; however, the underlying mechanisms remain incompletely understood. Using spatial multi-omics in an EBNA2-inducible system, we demonstrate that EBNA2 orchestrates multi-scale host chromatin organization to drive transcriptional reprogramming. In EBV-transformed lymphoblastoid cell lines (LCLs), EBNA2 maintains a global state of active host chromatin; its depletion triggers widespread A-to-B compartment transitions and disrupts topologically associating domains (TADs) and intra-TAD regulatory loops. Specifically, EBNA2 dynamically bridges distal enhancers to target promoters to regulate genes critical for oncogenesis—such as MYC—and genes involved in immune response. Mechanistically, we show that EBNA2 modulates the binding of the chromatin looping factor CTCF across the host genome. Rather than binding CTCF directly, EBNA2 remodels the local epigenome to stabilize a higher-order RBPJ–p300–CTCF complex, thereby driving targeted CTCF recruitment. Collectively, our findings elucidate the role of EBNA2 in reshaping host and viral 3D genomes to enforce a pro-tumorigenic program, providing a new paradigm for viral oncogenesis.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1286",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1286/9136167?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5933,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1286"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1313",
+    "title": "Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans",
+    "abstract": "AbstractEndocrine signals coordinate transcription, but their regulatory organization in humans remains incompletely understood. We integrated longitudinal peripheral blood mononuclear cell transcriptomics, pharmacokinetic modeling, and a curated gene regulatory network in the single-arm VitDPAS vitamin D3 intervention study. Forty-one participants were sampled at seven time points across three successive supplementation cycles. At a false discovery rate (FDR) < 0.05, 70 genes were differentially expressed after the first bolus; none met this threshold after subsequent boluses. Comparisons with the initial baseline identified 698, 2137, and 2619 differentially expressed genes at days 28, 56, and 84, respectively. Network reduction yielded 11 transcription factor (TF) genes, 99 TF-to-TF regulatory terms, and 18 vitamin D input terms. Hill-type ordinary differential equations were fitted to cohort and responder-group mean expression. Each cycle-specific model contained 373 adjustable parameters calibrated against 11 independent post-bolus mean expression values, yielding possible network realizations rather than uniquely identified kinetic mechanisms. Evaluation used participant resampling, independent-cohort data, and inter-bolus comparisons. Close agreement in absolute expression levels supports further assessment of response changes. This framework generates quantitative hypotheses about vitamin D-associated transcriptional regulation. Predictive and mechanistic utility requires constrained parameter combinations, validation of response changes, and demonstrated improvements over simpler reference models.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1313",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1313/9136166?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5934,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1313"
+    ]
   }
 ]
