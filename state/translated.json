@@ -358467,5 +358467,273 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Streptomyces sp. VITGV108のゲノムガイドに基づく特性解析：系統ゲノム学的および生合成的ポテンシャル",
     "abstract_ja": "ストレプトマイセス属菌は、構造的に多様な二次代謝物を多量に産生し、天然物探索において最も価値のある微生物資源の一つであり続けている。本研究では、内生菌株Streptomyces sp. VITGV108における分類学的位置付けおよび生合成能を評価するため、全ゲノムシーケンシング（WGS）、機能アノテーション、比較ゲノミクス、および生合成遺伝子クラスター（BGC）マイニングを実施した。ドラフトアセンブリは、1つのスキャフォールドと40個のギャップで隔てられた41個のコンティグからなる7,886,803 bpのギャップ付きスキャフォールドで構成され、GC含量は72.6%、推定シーケンシング深度は約270 × であった。ゲノムアノテーションにより、6,771個のタンパク質コード配列（CDS）、82個のtRNA遺伝子、1個のrRNA、1個のtmRNA、44個の非コードRNA（ncRNA）、5個のCRISPRアレイ、および5個の擬似遺伝子が同定され、BUSCO解析ではゲノム完全性が99.7%であることが示された。KEGGパスウェイアノテーションでは、212のパスウェイにわたる2,842件の遺伝子-パスウェイ関連に関連付けられた1,538個の固有遺伝子が同定された。これらのアノテーションはKEGGの機能カテゴリーに分布しており、主に炭水化物およびアミノ酸代謝、補因子およびビタミン代謝、エネルギー代謝、膜輸送、およびシグナル伝達に関連していた。系統ゲノム解析および比較解析の結果、VITGV108はStreptomyces rocheiと近縁であり、Streptomyces rocheiのタイプ株JCM 4074Tに対して直接ANI値は98.81%、dDDH d4値は90.10%であった。antiSMASHを用いたゲノムマイニングにより、テルペン、ポリケチド合成酵素（PKS）、非リボソームペプチド合成酵素（NRPS）、シデロフォア/メタロフォア、インドール、ランティペプチド/RiPP、エクトイン、メラニン、およびハイブリッド生合成クラスターを含む31個の推定BGCが予測された。いくつかのクラスターは、カンジシジン、ストレプトトリシン、デスフェリオキサミン、コエリチェリン、コエリバクチン、SapB、アルバフラベノン、ゲオスミン、ホペネ、およびエクトインをコードする実験的に特性解析されたBGCと高い類似性を示した。総じて、これらの知見は、VITGV108が相当な生合成能を有するゲノム的に豊かな内生放線菌であることを浮き彫りにし、生物活性代謝物の探索に関する今後の研究にとって有用なゲノム資源を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1951010",
+    "title": "In situ-isolated synthetic community combined with polysaccharide-bacterial formulation enhances disease suppression and leaf chemical quality in tobacco",
+    "abstract": "Tobacco production is persistently constrained by soil diseases and quality deterioration, necessitating green and sustainable disease management strategies. In this study, we investigated the field effects of an in situ-isolated synthetic microbial community (SC) combined with polysaccharide-bacterial formulation (PB) composed of Enteromorpha prolifera polysaccharide and Bacillus amyloliquefaciens on disease suppression and leaf chemical quality in tobacco. Field trials demonstrated that PB–SC exhibited greater potential in suppressing disease incidence compared to PB or SC alone, and optimized the key chemical indicators including reducing sugars, total sugars, total alkaloids, and chlorine content. Besides, the application of PB and SC also increased the α-diversity of the microbial community and promoted the enrichment of key ASVs, including ASV530, ASV733, and ASV5780. And the abundances of ASV733 and ASV5780 showed potential associations with disease incidence and leaf chemical quality in tobacco. Collectively, these findings suggest that PB–SC offers a promising strategy for disease management and leaf chemical quality improvement in sustainable tobacco production, although the underlying mechanisms require further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951010",
+    "date": "2026-11-30",
+    "authors": "Yang Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1951010",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5956,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951010"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bcf44b1ec5f34ba851a43ef33df89e19bc13bbe8c450b24c6e1e85f377c00f40",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a269a2dbd89900016b33d5ba68bacd1b9d89388ff701bd8183685233b2c5e08a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "in situで単離した合成群落と多糖類－細菌製剤の併用により、タバコの病害抑制および葉の化学的品質が向上する。",
+    "abstract_ja": "タバコ生産は土壌病害や品質劣化によって恒常的な制約を受けており、環境に優しく持続可能な病害管理戦略が求められている。本研究では、Enteromorpha prolifera多糖類とBacillus amyloliquefaciensからなる多糖類・細菌製剤（PB）と、その場分離した合成微生物群集（SC）の組み合わせが、タバコの病害抑制および葉の化学的品質に及ぼす圃場での影響を検討した。圃場試験の結果、PB–SCはPBまたはSC単独と比較して病害発生を抑制する高い潜在能力を示し、還元糖、総糖、総アルカロイド、および塩素含有量を含む主要な化学指標を最適化することが実証された。さらに、PBおよびSCの施用は微生物群集のα多様性を増大させ、ASV530、ASV733、およびASV5780を含む主要なASVの濃縮を促進した。また、ASV733およびASV5780の存在量は、タバコの病害発生および葉の化学的品質と関連している可能性が示された。総じて、これらの知見は、基礎となるメカニズムについてはさらなる調査が必要であるものの、PB–SCが持続可能なタバコ生産における病害管理および葉の化学的品質向上のための有望な戦略となり得ることを示唆している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1266",
+    "title": "DNA motif composition shapes NANOG–SOX2–OCT4 condensates through emergent transcription factor interactions",
+    "abstract": "AbstractDNA transcription is a complex process involving numerous factors that can assemble into phase-separated transcriptional condensates. However, how multiple transcription factors (TFs) collectively determine condensate organization and DNA recruitment remains unclear. Here, we use large-scale molecular dynamics simulations to investigate how three core TFs regulating pluripotency and early embryonic development—NANOG, OCT4, and SOX2—organize condensates during transcriptional condensate formation, encompassing TF condensation, association with nonspecific DNA (nsDNA), and binding to sequence-specific DNA (spDNA). In the absence of DNA, OCT4 was poorly incorporated into ternary condensates formed predominantly by NANOG and SOX2. Comparisons with binary condensates revealed that NANOG preferentially associated with SOX2 in the ternary system, weakening OCT4–SOX2 interactions and thereby reducing OCT4 incorporation. In the presence of nsDNA, interactions between the C-terminal domains of NANOG and SOX2 limited DNA accessibility, causing nsDNA to be excluded from dense NANOG–SOX2 clusters and instead localize to surrounding OCT4-enriched regions. By contrast, when sequence-specific TF–DNA interactions were included, DNA molecules remained within the condensate and OCT4 adopted a less dispersed distribution. Together, these results suggest that TF–DNA condensates adopt distinct molecular organizations depending on the local composition of DNA motifs, shaped by nonadditive interactions among TFs.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1266",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1266/9136389?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5966,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1266"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a63c1be09eaa17db80d61baa5127ea5fe355a7ac889dbd27ec5a8ba1f5035e66",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "817cf0803fec1c8c852a37bf377906802b8bd10a8e7e279124bf33ee2ad97a32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNAモチーフ組成は、創発的な転写因子相互作用を介してNANOG–SOX2–OCT4凝縮体を形成する。",
+    "abstract_ja": "要旨DNA転写は、相分離した転写凝縮体を形成し得る多数の因子が関与する複雑なプロセスである。しかし、複数の転写因子（TF）が共同してどのように凝縮体の組織化とDNA動員を決定するのかは依然として不明である。本研究では、大規模分子動力学シミュレーションを用いて、多能性および初期胚発生を調節する3つのコアTFであるNANOG、OCT4、およびSOX2が、TF凝縮、非特異的DNA（nsDNA）との会合、および配列特異的DNA（spDNA）への結合を含む、転写凝縮体形成過程においてどのように凝縮体を組織化するのかを調査した。DNAが存在しない場合、OCT4は、主にNANOGとSOX2によって形成される三元凝縮体への取り込みが乏しかった。二元凝縮体との比較により、三元系においてNANOGが優先的にSOX2と会合し、OCT4–SOX2相互作用を弱めることで、OCT4の取り込みが減少することが明らかになった。nsDNAが存在する場合、NANOGとSOX2のC末端ドメイン間の相互作用がDNAのアクセス性を制限し、nsDNAが高密度なNANOG–SOX2クラスターから排除され、代わりに周囲のOCT4濃縮領域に局在した。対照的に、配列特異的なTF–DNA相互作用を含めた場合、DNA分子は凝縮体内に留まり、OCT4はより分散の少ない分布を示した。以上の結果を総合すると、TF–DNA凝縮体は、TF間の非加法的相互作用によって形成されるDNAモチーフの局所的組成に応じて、異なる分子組織化をとることが示唆される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1281",
+    "title": "A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination",
+    "abstract": "AbstractProgrammed DNA elimination (PDE) is an exception to the paradigm of genome integrity, removing selected DNA sequences during development. PDE is observed in many metazoan species, but its molecular mechanisms and biological significance in most remain unknown. During PDE in the nematode Oscheius tipulae, DNA double-strand breaks (DSBs) are generated at subtelomeric regions, followed by the loss of DNA at chromosome ends and the healing of the DSBs by de novo telomere synthesis. DSBs occur at a 29-bp degenerate palindromic sequence for elimination (SFE) motif. Using genetics, we determined the sequence requirement for DSB generation and demonstrated that the conserved GGC/GCC sites are used for neotelomere formation. Introducing the SFE into a retained DNA region adjacent to a native SFE induces DNA cleavage, telomere healing, and loss of additional DNA between the two SFEs. Moreover, insertion of the SFE in the middle of the sex chromosome splits it into two functional somatic chromosomes, demonstrating that the function of the SFE is not necessarily constrained by its genomic location. Overall, our data show that the SFE motif is both necessary and sufficient for the generation of DSBs and healing of DSB ends via telomere addition, providing molecular insights into the mechanisms of metazoan PDE.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1281",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1281/9136388?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5967,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1281"
+    ],
+    "translation": {
+      "title": {
+        "hash": "525b2c23606914c8517d1717f7970e96130c788bcf8c64d6837fb0660775a48d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b4400b879c589c52b8de719631ca50c8efd80905a286c95c6d356e6b7aee800",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プログラムされたDNA除去におけるDNA二本鎖切断およびテロメア修復の配列モチーフ",
+    "abstract_ja": "要旨プログラムドDNA除去（PDE）は、発生過程で選択されたDNA配列を除去するという、ゲノム完全性のパラダイムにおける例外である。PDEは多くの後生動物種で観察されるが、その分子機構および大部分の種における生物学的意義は依然として不明である。線虫Oscheius tipulaeにおけるPDEでは、サブテロメア領域でDNA二本鎖切断（DSB）が生成され、続いて染色体末端でDNAが喪失し、de novoテロメア合成によってDSBが修復される。DSBは、除去用デジェネレート・パリンドロミック配列（SFE）モチーフの29塩基で発生する。我々は遺伝学的手法を用いてDSB生成に必要な配列要件を決定し、保存されたGGC/GCC部位がネオテロメア形成に利用されることを実証した。天然のSFEに隣接する保持DNA領域にSFEを導入すると、DNA切断、テロメア修復、および2つのSFE間における追加DNAの喪失が誘導される。さらに、性染色体の中間にSFEを挿入すると、それが2つの機能的な体細胞染色体に分裂し、SFEの機能が必ずしもゲノム上の位置によって制約されるわけではないことが示された。総じて、我々のデータは、SFEモチーフがDSBの生成およびテロメア付加によるDSB末端の修復にとって必要十分であることを示しており、後生動物のPDE機構に関する分子レベルの知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1269",
+    "title": "Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity",
+    "abstract": "AbstractTranscriptional control arises from the specific recognition of promoter DNA by transcription factors (TFs), forming the basis of cellular information processing and gene regulation. In synthetic biology, TF–promoter interactions are assembled into genetic circuits to program cellular behaviors. To ensure expected circuit performance, most synthetic genetic circuits rely on combinations of well-characterized and orthogonal transcriptional regulations. This reliance minimizes cross talk but constrains circuit complexity and information integration. Engineering transcriptional regulators with programmable or hybrid promoter-recognition properties, so that a single regulatory element can address multiple promoters, could therefore expand the design space of synthetic regulatory systems. However, it remains unclear whether hybrid functions can be created by mixing amino-acid sequences. Here, we show that a variational autoencoder (VAE) trained on LuxR-family DNA-binding domains can generate transcriptional activators with hybrid and partially novel promoter-recognition properties. By sampling intermediate regions of the VAE-learned latent space, we designed hybrid DNA-binding proteins that activate both the lux and las promoters. Sort-seq assays together with individual in vivo assays revealed that a subset of functional variants exhibited dual promoter activation while maintaining sequence-selective DNA recognition. Together, these results provide a data-driven strategy for exploring functional intermediate sequences between closely related proteins.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1269",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1269/9136387?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5968,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1269"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aa038ac5b142b7bd71cdca207f31627edb4036cd7e902161219b360897a412bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4e92c3ec6f5e57c78e14b6d01f973f5fd78473b86b4335cb915860a669c90a9d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:29:53.403346+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA結合特異性を併せ持つ転写活性化タンパク質の生成AIによる設計",
+    "abstract_ja": "要旨転写制御は、転写因子（TF）によるプロモーターDNAの特異的認識に起因し、細胞の情報処理および遺伝子調節の基盤となっている。合成生物学において、TF-プロモーター相互作用は細胞挙動をプログラムするための遺伝子回路へと組み込まれる。期待される回路性能を確保するため、ほとんどの合成遺伝子回路は、十分に特性解析された直交的な転写調節の組み合わせに依存している。この依存性はクロストークを最小限に抑える一方で、回路の複雑性と情報統合を制約する。したがって、単一の調節エレメントが複数のプロモーターを制御できるよう、プログラム可能な、あるいはハイブリッドなプロモーター認識特性を持つ転写調節因子を設計できれば、合成調節システムの設計空間を拡大できる可能性がある。しかし、アミノ酸配列を混合することでハイブリッド機能を創出できるかは依然として不明である。本研究では、LuxRファミリーのDNA結合ドメインで学習させた変分オートエンコーダ（VAE）が、ハイブリッドかつ部分的に新規なプロモーター認識特性を持つ転写活性化因子を生成できることを示す。VAEが学習した潜在空間の中間領域をサンプリングすることで、luxおよびlasプロモーターの両方を活性化するハイブリッドDNA結合タンパク質を設計した。Sort-seqアッセイと個別のin vivoアッセイを組み合わせた結果、機能変異体のサブセットが、配列選択的なDNA認識を維持しつつ、二重のプロモーター活性化を示すことが明らかになった。これらの結果を総合すると、近縁タンパク質間の機能的な中間配列を探索するためのデータ駆動型戦略が提示される。"
   }
 ]
