@@ -356180,5 +356180,70 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "宿主3次元ゲノムのウイルスによる乗っ取りが腫瘍形成促進プログラムを確立する",
     "abstract_ja": "要旨EBNA2は、B細胞形質転換およびウイルス性発がんに必須のエプスタイン・バーウイルス（EBV）コード型オンコプロテインである。マスター転写因子として、EBNA2は宿主機構を乗っ取り、ウイルスおよび細胞の遺伝子発現の両方を調節するが、その根底にあるメカニズムは十分に解明されていない。我々は、EBNA2誘導系における空間的マルチオミクスを用いて、EBNA2がマルチスケールの宿主クロマチン構造を統括し、転写リプログラミングを駆動することを実証した。EBV形質転換リンパ芽球様細胞株（LCLs）において、EBNA2は宿主クロマチンのグローバルな活性状態を維持し、その枯渇は広範なA-to-Bコンパートメント遷移を誘発し、トポロジカル関連ドメイン（TAD）およびTAD内調節ループを破壊する。具体的には、EBNA2は遠位エンハンサーと標的プロモーターを動的に架橋し、MYCなどの発がんに重要な遺伝子や免疫応答に関与する遺伝子を調節する。機構的には、EBNA2が宿主ゲノム全体にわたってクロマチンルーピング因子CTCFの結合を調節することを示す。EBNA2はCTCFに直接結合するのではなく、局所エピゲノムをリモデリングして高次RBPJ–p300–CTCF複合体を安定化させ、それによって標的を絞ったCTCFの動員を駆動する。総じて、我々の知見は、腫瘍形成促進プログラムを強制するために宿主およびウイルスの3次元ゲノムを再形成するEBNA2の役割を解明するものであり、ウイルス性発がんの新たなパラダイムを提示するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1313",
+    "title": "Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans",
+    "abstract": "AbstractEndocrine signals coordinate transcription, but their regulatory organization in humans remains incompletely understood. We integrated longitudinal peripheral blood mononuclear cell transcriptomics, pharmacokinetic modeling, and a curated gene regulatory network in the single-arm VitDPAS vitamin D3 intervention study. Forty-one participants were sampled at seven time points across three successive supplementation cycles. At a false discovery rate (FDR) < 0.05, 70 genes were differentially expressed after the first bolus; none met this threshold after subsequent boluses. Comparisons with the initial baseline identified 698, 2137, and 2619 differentially expressed genes at days 28, 56, and 84, respectively. Network reduction yielded 11 transcription factor (TF) genes, 99 TF-to-TF regulatory terms, and 18 vitamin D input terms. Hill-type ordinary differential equations were fitted to cohort and responder-group mean expression. Each cycle-specific model contained 373 adjustable parameters calibrated against 11 independent post-bolus mean expression values, yielding possible network realizations rather than uniquely identified kinetic mechanisms. Evaluation used participant resampling, independent-cohort data, and inter-bolus comparisons. Close agreement in absolute expression levels supports further assessment of response changes. This framework generates quantitative hypotheses about vitamin D-associated transcriptional regulation. Predictive and mechanistic utility requires constrained parameter combinations, validation of response changes, and demonstrated improvements over simpler reference models.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1313",
+    "date": "2026-11-27",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1313/9136166?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5934,
+    "collected_at": "2026-11-30T02:06:27.750344+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1313"
+    ],
+    "translation": {
+      "title": {
+        "hash": "771269593f05c851a9dc0bdd5a2c4e49510ce92165b030bde6ce4fca941f15ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:44:41.343344+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33dd59789bda3163935ff43a3aae17ee1a276f74b5cd89938695849ef70d1180",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T02:44:41.343344+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトにおけるビタミンD応答に関連する候補調節ネットワークの縦断的トランスクリプトミクスおよび動的モデリング",
+    "abstract_ja": "要旨内分泌シグナルは転写を協調させるが、ヒトにおけるその調節機構の構造は依然として十分に解明されていない。我々は、単群VitDPASビタミンD3介入試験において、経時的な末梢血単核球トランスクリプトミクス、薬物動態モデリング、および精選された遺伝子調節ネットワークを統合した。3回連続の補充サイクルにわたり、7つの時点において41名の被験者をサンプリングした。偽発見率（FDR）0.05未満において、初回ボーラス投与後に70個の遺伝子が発現変動を示したが、その後のボーラス投与ではこの閾値を満たす遺伝子は認められなかった。初期ベースラインとの比較により、28日目、56日目、および84日目において、それぞれ698個、2,137個、および2,619個の発現変動遺伝子が同定された。ネットワーク縮約により、11個の転写因子（TF）遺伝子、99個のTF間調節項、および18個のビタミンD入力項が得られた。コホートおよびレスポンダー群の平均発現量に対し、ヒル型常微分方程式を適合させた。各サイクル固有のモデルには、11個の独立したボーラス後平均発現値に基づいて較正された373個の調整可能なパラメータが含まれており、これにより一意に特定された速度論的メカニズムではなく、考えられるネットワークの実現形態が得られた。評価には、被験者の再サンプリング、独立コホートデータ、およびボーラス間比較を用いた。絶対発現レベルにおける密接な一致は、反応変化のさらなる評価を支持するものである。本フレームワークは、ビタミンDに関連する転写調節に関する定量的な仮説を導き出す。予測的および機序的な有用性を得るには、制約付きのパラメータ組み合わせ、反応変化の検証、およびより単純な参照モデルに対する改善の実証が必要である。"
   }
 ]
