@@ -357923,5 +357923,275 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CLASPを用いたパラメータ効率の高いマルチモーダルタンパク質表現学習",
     "abstract_ja": "要旨 タンパク質のアミノ酸配列、三次元構造、および精選されたテキストベースの生化学的・機能的特性の記述に関するデータモダリティを効果的に統合することで、タンパク質の多様な視点を捉えた情報量の多い表現が可能となる。本研究では、幾何学的深層学習、大規模言語モデル（LLM）、タンパク質言語モデル（pLM）、および対照学習の強みを組み合わせ、構造、アミノ酸配列、およびテキストベースの生化学的・機能的記述に基づいて情報量の多いタンパク質表現を学習する、パラメータ効率の高いトライモーダルフレームワークであるCLASPを提案する。CLASPを用いることで、CLASPのマルチモーダル学習から除外されたタンパク質クラスターに対しても正確なクロスモーダル分類および検索が可能となり、学習可能なパラメータ数が約300～400分の1であるにもかかわらず、共通の評価プロトコルにおいて、タスク特化型のバイモーダルベースラインを上回り、大幅に大規模なトライモーダルモデルと同等またはそれを上回る性能を示すことを実証した。また、CLASPの埋め込み表現はタンパク質ファミリーによるクラスタリングにおいて優れた性能を示し、その投影配列埋め込み表現は、生のProtT5埋め込み表現と比較して、最近傍のGene Ontology転移性能を向上させる。アブレーションスタディにより、共同トライモーダル学習が性能を向上させることがさらに確認された。さらに、CLASPは再学習を行うことなく、高信頼度のAlphaFold構造へ直接転移可能である。本研究の結果は、構造、配列、およびテキスト信号をコンパクトなマルチモーダルフレームワークに統合することの有効性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag852",
+    "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell–Cell Communication",
+    "abstract": "AbstractMotivationCell–cell communication (CCC) is commonly inferred from ligand–receptor co-expression, an associational paradigm that cannot distinguish causal signaling from shared regulation or unmeasured confounding, which can lead to many false discoveries.ResultsWe propose MR-CCC, a Bayesian Mendelian randomization (MR) framework that uses cis-eQTLs as instruments for ligand and receptor expression and models receptor-modulated ligand effects through an interaction term. A spike-and-slab prior yields posterior inclusion probabilities; an efficient Gibbs sampler provides scalable inference. Benchmarked against associational and standard MR approaches, MR-CCC is the only method that both removes confounding-driven false positives (at most 4% of correctly specified nulls rejected, versus 100% for naive regression) and jointly estimates ligand main and receptor-modulated interaction effects; it retains more power than standard MR methods under the weak instruments typical of single-cell eQTL data, with its error rates quantified by simulation and a Bayesian false discovery rate reported for every real-data discovery set. Applied to 20 ordered cell-type pairs of the OneK1K cohort (836 triplets, 46 discoveries), MR-CCC identifies candidate causal signals, including opposite-sign IL-18 receptor-chain interactions in NK cells → monocytes signaling.Availability and implementationR/Rcpp source code and reproducibility scripts are at https://github.com/bitansa/MR-CCC (MIT license), archived on Zenodo (https://doi.org/10.5281/zenodo.23167575); the MRCCC R package (https://github.com/bitansa/MRCCC) has been submitted to Bioconductor.Supplementary informationSupplementary materials are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag852",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag852/9136454?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5944,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag852"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5153bba32d923ee1f3938b51103f8d20581d24d9e092c6ba72aedb021d800f67",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eafe855e56541e72accdb82c88ac6db7bc73f5368c15ae489aa8cdab497cab5c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MR-CCC: 因果的細胞間コミュニケーションのためのベイズ的メンデルランダム化",
+    "abstract_ja": "要旨細胞間コミュニケーション（CCC）は、一般にリガンド・受容体共発現から推定される。このアソシエーション・パラダイムでは、因果的なシグナル伝達と、共通の調節あるいは未測定の交絡を区別できず、多くの偽発見を招く可能性がある。結果我々は、シス-eQTLをリガンドおよび受容体発現のインストルメントとして用い、相互作用項を通じて受容体調節によるリガンド効果をモデル化するベイズ型メンデルランダム化（MR）フレームワーク「MR-CCC」を提案する。スパイク・アンド・スラブ事前分布により事後包含確率が得られ、効率的なギブスサンプラーによりスケーラブルな推論が可能となる。アソシエーション手法および標準的なMR手法と比較した結果、MR-CCCは、交絡に起因する偽陽性を排除し（正しく特定されたヌル仮説の最大4%が棄却されたのに対し、ナイーブ回帰では100%）、かつリガンド主効果と受容体調節による相互作用効果を同時に推定できる唯一の手法である。また、シングルセルeQTLデータに典型的な弱いインストルメント条件下においても、標準的なMR手法よりも検出力を維持しており、誤差率はシミュレーションによって定量化され、実データの各発見セットについてベイズ偽発見率が報告されている。OneK1Kコホートの20組の順序付き細胞型ペア（トリプレット836組、発見数46件）に適用したところ、MR-CCCは、NK細胞 → 単球シグナル伝達における符号が逆のIL-18受容体鎖相互作用を含む、因果的シグナル候補を同定した。利用可能性および実装R/Rcppソースコードおよび再現性スクリプトは https://github.com/bitansa/MR-CCC (MITライセンス) で提供されており、Zenodo (https://doi.org/10.5281/zenodo.23167575) にアーカイブされている。MRCCC Rパッケージ (https://github.com/bitansa/MRCCC) はBioconductorに提出済みである。補足情報補足資料はオンラインで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006313",
+    "title": "The NAD-dependent glutamate dehydrogenase gene Mrgdh2 modulates pigment and citrinin biosynthesis in Monascus ruber M7",
+    "abstract": "IntroductionFilamentous fungi of the Monascus genus are widely used in Hongqu, a traditional fermented food with a history of more than 2,000 years in Asia. They produce various secondary metabolites, including Monascus pigments (MPs), extensively used in the food industry. Glutamate dehydrogenases (GDHs) catalyze the reversible interconversion of glutamate and α-ketoglutarate, linking nitrogen metabolism with central carbon metabolism and suggesting a potential association between glutamate metabolism and production of secondary metabolites. However, the biological role of GDHs in fungal development and secondary metabolite biosynthesis in Monascus remains unclear.MethodsTo bridge this gap, deletion and overexpression mutants of Mrgdh2, encoding an NAD+-dependent GDH, were constructed in Monascus ruber M7 to investigate its roles in growth, asexual reproduction, and the biosynthesis of MPs and citrinin (CIT).ResultsConidial production was reduced in ΔMrgdh2, whereas no significant difference was observed between the overexpression strain and the wild type. Compared with M. ruber M7, both Mrgdh2 mutants exhibited altered colony growth under different carbon and nitrogen conditions. During the middle to late growth stages, the intracellular yields of four yellow and two orange pigments increased to 1.12–2.25-fold and 2.48–5.04-fold of the wild-type levels, respectively. In ΔMrgdh2, extracellular CIT production increased to 1.24–3.54-fold of the wild-type level. These changes were accompanied by stage-dependent alterations in the expression of MP- and CIT-biosynthetic genes. Most MP biosynthetic genes were upregulated in both mutants, whereas CIT biosynthetic genes were substantially upregulated in ΔMrgdh2.DiscussionThese results demonstrate that Mrgdh2 influences fungal growth, asexual reproduction, and secondary metabolite biosynthesis. To our knowledge, this study provides the first functional characterization of Mrgdh2 in Monascus and suggests an association between primary glutamate metabolism and production of MP and CIT, highlighting a potential role of primary metabolism in regulating food-relevant secondary metabolites in Monascus species.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006313",
+    "date": "2026-11-30",
+    "authors": "Fusheng Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006313",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5953,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006313"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3e3852b4fe93d52e84277539f4130d334b0b24212bc56d80537f8d6f6c57b70c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2452f8b5bae52779d6339320aa2920f04af0f7ef13779cdd77e716f9598bd568",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NAD依存性グルタミン酸脱水素酵素遺伝子Mrgdh2は、Monascus ruber M7における色素およびシトリニンの生合成を調節する。",
+    "abstract_ja": "はじめにMonascus属の糸状菌は、アジアで2,000年以上の歴史を持つ伝統的な発酵食品である紅渠（Hongqu）に広く用いられている。これらの菌は、食品産業で広く利用されるMonascus色素（MPs）を含む様々な二次代謝産物を産生する。グルタミン酸脱水素酵素（GDHs）は、グルタミン酸とα-ケトグルタル酸の可逆的な相互変換を触媒し、窒素代謝と中心炭素代謝を結びつけることで、グルタミン酸代謝と二次代謝産物の産生との間に潜在的な関連性があることを示唆している。しかし、Monascus属における菌の発育および二次代謝産物の生合成におけるGDHsの生物学的役割は依然として不明である。方法この知見の空白を埋めるため、NAD+依存性GDHをコードするMrgdh2の欠失および過剰発現変異体をMonascus ruber M7において作製し、増殖、無性生殖、およびMPsとシトリニン（CIT）の生合成における役割を検討した。結果ΔMrgdh2では分生子の産生が減少したが、過剰発現株と野生型との間に有意な差は認められなかった。M. ruber M7と比較して、両Mrgdh2変異体は異なる炭素および窒素条件下でコロニー増殖の変化を示した。増殖中期から後期にかけて、4種類の黄色色素および2種類の橙色色素の細胞内収量は、それぞれ野生型の1.12～2.25倍および2.48～5.04倍に増加した。ΔMrgdh2では、細胞外のCIT産生量が野生型の1.24～3.54倍に増加した。これらの変化に伴い、MPおよびCIT生合成遺伝子の発現にステージ依存的な変化が認められた。ほとんどのMP生合成遺伝子は両変異体で発現上昇していたが、CIT生合成遺伝子はΔMrgdh2において著しく発現上昇していた。考察これらの結果は、Mrgdh2が菌の増殖、無性生殖、および二次代謝産物の生合成に影響を与えることを示している。我々の知る限り、本研究はMonascus属におけるMrgdh2の初の機能的特性解析を行うものであり、一次グルタミン酸代謝とMPおよびCITの産生との関連性を示唆するとともに、Monascus属の種において食品に関連する二次代謝産物の調節に一次代謝が関与している可能性を強調するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1292",
+    "title": "Structural landscape and dynamics of SARS-CoV-2 RNA genome circularization",
+    "abstract": "AbstractRNA viruses possess strictly conserved RNA segments that adopt local structures and act as regulatory cis-acting elements. In addition, long-range RNA–RNA interactions between distant parts of their genome provide additional layers of regulatory control. In SARS–CoV–2 (severe acute respiratory syndrome coronavirus 2), cross-linking experiments identified multiple long-range interactions within the genome, including the longest distant interaction between nucleotides in the 5′- and the 3′–terminal, untranslated regions (UTRs). Formation of this interaction requires opening of the 5′SL3 element in the 5′-UTR, which contains the transcription regulatory core sequence (TRS–L), and of the 3′SL3base element in the 3′-UTR. Here, we investigate the minimal sequence context required for formation of this long-range interaction. We determine the alternative secondary structures adopted by these elements, their thermodynamic stability, and the stability of individual base pairs. Furthermore, we quantify equilibrium populations and exchange kinetics between the circularization duplex and the alternative local structures. We investigate duplex formation with larger, native-like UTR constructs, determining populations similar to those of the minimal constructs. Finally, we demonstrate that circularization is substantially less favorable in subgenomic RNAs than in the genomic RNA, suggesting that genome circularization may contribute to discrimination between functions involving either genomic or subgenomic RNAs during the viral life cycle.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1292",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1292/9136786?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5964,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/nar/gkag1292"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4d0c5b7ad7135cc495cbe3aab4d28c71f47ec0e91fbc33d69388af82302d13b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a127df994be4e266efbcac5016f41cdd007b5f14dbebfd1cadd976ad28ba3e23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SARS-CoV-2 RNAゲノムの環状化における構造的ランドスケープとダイナミクス",
+    "abstract_ja": "要旨RNAウイルスは、局所的な構造をとり、調節的なシス作用エレメントとして機能する、厳密に保存されたRNAセグメントを有している。さらに、ゲノムの離れた部位間における長距離RNA–RNA相互作用が、追加的な調節制御層を提供している。SARS–CoV–2（重症急性呼吸器症候群コロナウイルス2）において、架橋実験により、5′末端および3′末端の非翻訳領域（UTR）におけるヌクレオチド間の最長の遠隔相互作用を含む、ゲノム内の複数の長距離相互作用が同定された。この相互作用の形成には、転写調節コア配列（TRS–L）を含む5′-UTRの5′SL3エレメントと、3′-UTRの3′SL3baseエレメントの開環が必要である。本研究では、この長距離相互作用の形成に必要な最小配列コンテキストについて検討する。これらのエレメントがとる代替二次構造、それらの熱力学的安定性、および個々の塩基対の安定性を明らかにする。さらに、環状化デュプレックスと代替的な局所構造との間の平衡集団および交換速度論を定量化する。より大規模な天然様UTRコンストラクトを用いたデュプレックス形成を検討し、最小コンストラクトと同様の集団を同定する。最後に、サブゲノムRNAではゲノムRNAに比べて環状化が著しく不利であることを示し、ゲノム環状化が、ウイルスのライフサイクルにおいてゲノムRNAまたはサブゲノムRNAが関与する機能の判別に寄与している可能性を示唆する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag888",
+    "title": "IMEGN: Interpretable Multi-Expert Spatial Graph Networks for Ligand-Protein Affinity Prediction",
+    "abstract": "AbstractMotivationAccurate ligand-protein affinity prediction needs modeling sparse atom–residue contacts and uncertainty in static complex structures. Existing methods often underuse residue side-chain geometry and typically provide numerical affinity scores without simultaneously generating structure-supported mechanistic explanations.ResultsWe developed IMEGN, a multi-level geometric information fusion framework that couples pretrained molecular representations with side-chain-aware bidirectional cross-attention and perturbation-based multi-expert inference. Experiments on PDBbind, CASF-2013, CASF-2016, and CSAR-HiQ demonstrate competitive performance across multiple benchmarks. Additional analyses, including ablation studies, ligand functional-group agreement analysis, attention visualization, and case-level mechanistic interpretation, indicate that the proposed framework can produce chemically plausible predictions and structure-consistent explanations. An auxiliary language module further integrates structure-based affinity predictions with molecular information to generate interaction summaries, extending numerical prediction with interpretable molecular context.Availability and ImplementationSource code and the web server are available at https://github.com/D33sama/IMEGN and https://app.intelligent-drug-design.site.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag888",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag888/9136453?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5945,
+    "collected_at": "2026-11-30T11:43:13.611843+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1093/bioinformatics/btag888"
+    ],
+    "translation": {
+      "title": {
+        "hash": "773c11038aa6d0ccd7b50c31472b99eef7019a47e39d8464632a50d63b9e5ea4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "db660b4aac177519f7f09b5fc881c94fbc81b79a781aabbebee6e9562353c0e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-11-30T12:23:38.997818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "IMEGN: リガンド-タンパク質親和性予測のための解釈可能なマルチエキスパート空間グラフネットワーク",
+    "abstract_ja": "要旨動機正確なリガンド-タンパク質親和性予測には、疎な原子-残基間接触および静的な複合体構造における不確実性のモデリングが必要である。既存の手法では残基側鎖の幾何学的構造が十分に活用されていないことが多く、通常、構造に裏付けられた機構的説明を同時に生成することなく、数値的な親和性スコアを提示するにとどまっている。結果我々は、事前学習済みの分子表現と、側鎖を考慮した双方向クロスアテンションおよび摂動ベースのマルチエキスパート推論を組み合わせたマルチレベル幾何学的情報融合フレームワーク「IMEGN」を開発した。PDBbind、CASF-2013、CASF-2016、およびCSAR-HiQを用いた実験により、複数のベンチマークにおいて競争力のある性能が実証された。アブレーションスタディ、リガンド官能基の一致度解析、アテンションの可視化、およびケースレベルの機構的解釈を含む追加解析により、提案フレームワークが化学的に妥当な予測と構造と整合した説明を生成できることが示された。補助的な言語モジュールは、構造ベースの親和性予測と分子情報を統合して相互作用サマリーを生成し、解釈可能な分子コンテキストによって数値予測を拡張する。利用可能性と実装ソースコードおよびウェブサーバーは、https://github.com/D33sama/IMEGN および https://app.intelligent-drug-design.site で公開されている。"
   }
 ]
