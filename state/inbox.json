@@ -514645,5 +514645,617 @@
     "related_dois": [
       "10.1093/nar/gkag1313"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.ijppaw.2026.101320",
+    "title": "New species of the genus <i>Protospirura</i>, Seurat 1914 (Nematoda: Spirurida) parasitic in <i>Delomys dorsalis</i>, Hensel 1873 (Rodentia: Sigmodontinae) in the Atlantic Forest of Brazil.",
+    "abstract": "The present study describes a new species of the genus Protospirura, herein designated Protospirura dorsalis sp. nov., based on an integrative taxonomic approach. Specimens were collected from the rodent Delomys dorsalis in Itatiaia National Park, Brazil. Morphological characterization, based on light microscopy and scanning electron microscopy, revealed a combination of diagnostic features, including trilobed pseudolabia bearing two bifid denticles on the lateral lobe and one trifid and one bifid denticle on each submedian lobe, as well as a distinctive arrangement of caudal papillae. Molecular analyses were based on the 18S rRNA and MT-CO1 genes, and the sequences generated in this study were deposited in GenBank. Phylogenetic analyses using Maximum Likelihood and Bayesian Inference supported the distinctiveness of P. dorsalis sp. nov. from the other Protospirura taxa included in the analyses. The low intraspecific and higher interspecific genetic divergence observed for MT-CO1, together with the morphological and morphometric evidence, supports the recognition of P. dorsalis sp. nov. as a distinct species. The results highlight the importance of integrating morphological, morphometric, and molecular data for species delimitation in Protospirura, particularly given the limitations of molecular characterization for historical specimens and the need for accurately identified voucher material associated with molecular sequences. This study contributes to the knowledge of the diversity and systematics of helminths parasitizing Brazilian rodents.",
+    "journal": "International journal for parasitology. Parasites and wildlife",
+    "doi": "10.1016/j.ijppaw.2026.101320",
+    "date": "2026-11-09",
+    "authors": "Lemes DS, Machado AB, Andrade Silva BE, Vilela RDV, Junior AM, Luque JL, Simões RO.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43105697",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13813089",
+    "pmid": "43105697",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2725,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1016/j.ijppaw.2026.101320"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/microorganisms14112520",
+    "title": "Association Between Gut Microbiota Composition and Carotid Atherosclerosis in Asymptomatic Individuals Undergoing Brain Health Screening.",
+    "abstract": "The gut microbiota has been implicated in cardiovascular disease, but its association with subclinical carotid atherosclerosis (AS) and potential sex differences remain incompletely understood. Associations between gut microbiota composition and subclinical carotid AS were investigated in 82 asymptomatic Japanese adults (39 men, 43 women) undergoing brain health screening. Carotid AS was defined as maximum intima-media thickness (IMT) ≥ 1.1 mm, and gut microbiota composition was assessed by 16S rRNA gene sequencing. Multivariable differential abundance analysis was performed using MaAsLin 3, adjusting for age, body mass index as appropriate, hypertension, diabetes mellitus, and dyslipidemia in sex-stratified analyses. Phascolarctobacterium and Turicibacter in men, and Megasphaera, Streptococcus, Allisonella, Bacillus, and Ruthenibacterium in women were identified as candidate taxa associated with carotid AS status. Integrated models combining clinical factors with these microbial signatures showed areas under the receiver operating characteristic curve of 0.79 in men and 0.95 in women. These findings suggest that gut microbial signatures associated with subclinical carotid AS differ by sex and may provide complementary information for characterizing early vascular changes. Larger prospective studies with independent validation are required to confirm these exploratory findings.",
+    "journal": "Microorganisms",
+    "doi": "10.3390/microorganisms14112520",
+    "date": "2026-11-03",
+    "authors": "Watanabe M, Hatayama K, Masuyama H, Hatano T, Hattori N, Urabe T, Yamashiro K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43092383",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13806977",
+    "pmid": "43092383",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Bacillus",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2731,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3390/microorganisms14112520"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/microorganisms14112569",
+    "title": "Integrating Epidemiological Investigation and Whole-Genome Sequencing to Evaluate Suspected Healthcare-Associated Transmission of the <i>Corynebacterium jeikeium</i> Complex.",
+    "abstract": "Routine identification of Corynebacterium species can be challenging and may complicate investigation of suspected healthcare-associated transmission. We investigated a suspected cluster of blood culture isolates routinely identified as Corynebacterium jeikeium and retrospectively evaluated similarly identified isolates recovered at our hospital. After three patients in a hematology ward had blood cultures yielding C. jeikeium within approximately one month in 2024, pulsed-field gel electrophoresis (PFGE), environmental sampling, and follow-up surveillance were performed. We subsequently reviewed all blood culture isolates routinely identified as C. jeikeium from 2019 to 2025. Ten isolates from 10 unique patients underwent long-read whole-genome sequencing (WGS). Species identity was assessed by average nucleotide identity (ANI) against type-strain genomes, and genomic relatedness by core-genome phylogenetic and pairwise genome analyses. PFGE showed indistinguishable patterns for two cluster-associated isolates. No environmental isolate was identified as Corynebacterium spp., and no additional temporally associated cases were detected. WGS identified all 10 isolates as C. macclintockiae and did not support a single-clone transmission event; the two isolates with indistinguishable PFGE patterns were closely related but not genomically identical. However, direct or indirect transmission between the corresponding patients could not be excluded. These findings support integrating epidemiological investigation, accurate species identification, and high-resolution genomic analysis when evaluating suspected healthcare-associated transmission involving members of the C. jeikeium complex.",
+    "journal": "Microorganisms",
+    "doi": "10.3390/microorganisms14112569",
+    "date": "2026-11-06",
+    "authors": "Miyazaki H, Gotoh K, Okuno M, Miyake A, Okumiya K, Iwahashi J, Tashiro N, Horita R, Miura M, Yamamoto T, Kashiwagi T, Mizuochi T, Kawaguchi T, Nagafuji K, Igawa T, Ogura Y, Watanabe H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43092433",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13806768",
+    "pmid": "43092433",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_genome_method",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "average nucleotide identity"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2734,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3390/microorganisms14112569"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/antibiotics15111075",
+    "title": "First Report on Multi-Drug Resistant <i>Paraclostridium bifermentans</i> in Avian Faeces: A Comparative Analysis with Co-Resident <i>Clostridium perfringens</i>.",
+    "abstract": "Introduction: Poultry production can serve as an important reservoir of antimicrobial-resistant bacteria. Although surveillance commonly focuses on prevalent organisms such as Clostridium perfringens, less prevalent anaerobic spore-forming bacteria may also contribute to the antimicrobial resistance reservoir. This study characterised Paraclostridium bifermentans recovered from broiler chicken faeces and compared its antimicrobial resistance profiles with those of co-resident C. perfringens. Methods: Ninety-six pooled avian faecal samples were screened for P. bifermentans. Isolates were identified using biochemical testing and 16S rRNA gene sequencing. Antimicrobial susceptibility was assessed against five antibiotic classes, and selected antimicrobial resistance genes (ARGs) were detected using conventional PCR. Phenotypic resistance profiles were compared with those of 52 previously characterised C. perfringens isolates recovered from the same sampling population. Results: Six P. bifermentans isolates were recovered from 96 pooled samples (6.25%) and showed 99.9% 16S rRNA gene sequence similarity to reference P. bifermentans sequences. All six isolates were multi-drug-resistant, compared with 24/52 (46.15%) C. perfringens isolates (Fisher's exact test, p = 0.024). P. bifermentans showed significantly higher resistance to chloramphenicol (100% vs. 34.62%, p = 0.003) and clindamycin (100% vs. 46.15%, p = 0.024) than C. perfringens. Resistance genes were variably detected among the P. bifermentans isolates. All six isolates carried tet(A), while tet(W) was detected in 33.3%. The blaOXA gene was detected at 66.7%, and catIV and catII were detected in 66.7% and 33.3%, respectively. Phenotypic resistance was not consistently explained by the ARGs targeted in this study. Conclusions: The recovery of multi-drug-resistant P. bifermentans from broiler faeces indicates that this less frequently recovered organism may represent an under-recognised component of the antimicrobial resistance reservoir in the investigated poultry environment. However, the small number of isolates limits generalisation. Further studies using larger sample sizes and whole-genome or functional approaches are required to determine the diversity, genomic context, expression, and potential mobility of resistance determinants in P. bifermentans.",
+    "journal": "Antibiotics (Basel, Switzerland)",
+    "doi": "10.3390/antibiotics15111075",
+    "date": "2026-10-28",
+    "authors": "Ramatla T, Nkhebenyane J, Motlhaoloa T, Ntelekwane KG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43090114",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798879",
+    "pmid": "43090114",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2735,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3390/antibiotics15111075"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.jhazmat.2026.144138",
+    "title": "Legacy arsenic- and antimony-bearing gold mine waste shapes the microbial community of Giant Mine sulfate-rich wetlands, promoting metal(loid) cycling.",
+    "abstract": "Legacy As- and Sb-bearing wastes at mine sites contribute to long-term contamination of surrounding terrestrial and aquatic environments. The microbial communities in wetland sediments impacted by As- and Sb-rich fugitive tailings and airborne particles at the Giant gold mine were examined. Sediment and porewater samples were analyzed using aqueous and solid-phase geochemistry techniques, bulk As and S K-edge XANES, 16S rRNA gene amplicon sequencing, and functional predictions. Four wetland sediments were impacted by legacy mine wastes, but each location exhibits distinct geochemical conditions and microbial communities. Sediment porewaters were circumneutral and moderately oxidizing, with elevated SO42- and variable Fe, As, and Sb concentrations. Synchrotron-based XANES analyses show co-occurrence of mixed oxidized and reduced As and S species, indicating sediment redox heterogeneity. Microbial communities were dominated by Pseudomonadota, Bacteroidota, Thermodesulfobacteriota, Bacillota, Acidobacteriota, and Chloroflexota, with community structure varying with geochemical conditions. Metabolic functional predictions indicated element and metal(loid) cycling, demonstrating microbially mediated reactions within the wetland environments promote contaminant transformation, mobilization, and attenuation. Greater potential for sulfate reduction and sulfide generation was observed in sediments from the Foreshore Tailings Area and Northwest Tailings Containment Area, suggesting microbially mediated As and Sb immobilization as a potential bioremediation strategy at Giant Mine.",
+    "journal": "Journal of hazardous materials",
+    "doi": "10.1016/j.jhazmat.2026.144138",
+    "date": "2026-11-10",
+    "authors": "Jack HA, Ptacek CJ, Blowes DW.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43072186",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43072186",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 2739,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1016/j.jhazmat.2026.144138"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.24272/j.issn.2095-8137.2026.110",
+    "title": "Epigenome-informed prioritization of bivalent chromatin SNPs enhances genomic prediction robustness: a proof-of-concept study in Pacific white shrimp ( <i>Litopenaeus vannamei</i>).",
+    "abstract": "Genomic selection has become a powerful tool for accelerating genetic improvement in animal breeding, yet its broader application is often limited by high genotyping costs and reduced predictive reliability across populations. Functional genomic annotations offer a promising strategy to prioritize biologically meaningful variants and improve prediction robustness. Here, using Pacific white shrimp ( Litopenaeus vannamei) as a model, we conducted a proof-of-concept study integrating whole-genome resequencing and phenotypic data from 972 individuals. High-resolution epigenomic maps were generated by profiling four histone marks (H3K4me1, H3K4me3, H3K27me3, and H3K27ac) across multiple embryonic stages and adult muscle tissue using Cleavage Under Targets and Tagmentation (CUT&Tag), and were then used to guide single nucleotide polymorphism (SNP) prioritization for genomic prediction. Among the evaluated strategies, SNPs located in the muscle-specific bivalent promoter/enhancer (E6) state, which is characterized by the co-occurrence of active and repressive marks, consistently yielded the highest prediction accuracy. Notably, even at a moderate density (15k), E6-derived SNPs outperformed substantially larger genome-wide SNP sets. Importantly, in cross-population validation using an independent strain, the E6 SNP subset increased prediction accuracy by 47.62% (increasing from 0.21±0.05 to 0.31±0.04, P<0.05) relative to random subsets at equivalent density. These results demonstrate that epigenetic annotation-guided SNP prioritization can enhance prediction accuracy and robustness while reducing marker requirements, providing a practical framework for integrating functional genomic information into aquaculture breeding.",
+    "journal": "Zoological research",
+    "doi": "10.24272/j.issn.2095-8137.2026.110",
+    "date": "2026-11-01",
+    "authors": "Shi JL, Zhang YQ, Lu ZF, Sui MY, Yin MM, Mu M, Zhang DD, Bao ZM, Hu JJ, Zeng QF, Ye Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43036285",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43036285",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "epigenome",
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2750,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.24272/j.issn.2095-8137.2026.110"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/idr18060123",
+    "title": "An Orthogonal Computational Framework Identifies a Conserved RNA Motif in the SARS-CoV-2 Spike Gene.",
+    "abstract": "BackgroundStructured RNA elements in viral genomes are underexplored therapeutic targets, yet coding regions have not been systematically screened for conserved, structurally defined motifs.MethodsWe screened the SARS-CoV-2 spike coding sequence across eight major variants using a staged pipeline combining thermodynamic scanning, secondary-structure cross-validation between physics-based and deep-learning predictors, tertiary prediction across seven tools with decoy-controlled analogy searches, comparison with genome-wide chemical-probing data from three laboratories, and molecular dynamics simulation.ResultsThe screen identified three conserved, window-robust loci at functionally important spike regions: near the N343 glycosylation site (Region A), the E484 receptor-binding motif (Region B), and the S2' cleavage site (Region C). Only Region A satisfied all thermodynamic and structural criteria, with a dinucleotide-shuffle z-score of -3.39 (p = 0.020), near-identical secondary structure between RNAfold and MXfold2 (F1 = 0.99), and a best-supported tertiary fold from convergence of Boltz-2 and AlphaFold3 (TM-score_RNA = 0.53). In-cell chemical-probing supported Region A (F1 = 0.83-0.85; AUROC = 0.663-0.892), while Regions B and C failed. Probing data refined the predicted fold to a two-helix architecture with a flexible middle segment, and molecular dynamics of the 101 nt window revealed two individually stable domains (3' stem-loop RMSD = 2.58 ± 0.53 Å; 5' helix RMSD = 4.65 ± 1.30 Å) joined by a mobile hinge.ConclusionsRegion A is a conserved, structurally defined RNA element within the spike coding sequence, supported by several lines of evidence of differing independence. Its biological function and target-ligand compatibility remain unproven, and it warrants functional investigation as a previously underexplored RNA feature of a gene studied mainly at the protein level. The staged framework should be applicable to coding regions beyond SARS-CoV-2.",
+    "journal": "Infectious disease reports",
+    "doi": "10.3390/idr18060123",
+    "date": "2026-10-23",
+    "authors": "Dutta S, Thangappan J, Sardar S, Lee SG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43081549",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13797527",
+    "pmid": "43081549",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2755,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.3390/idr18060123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aem.01681-26",
+    "title": "Electron transfer to nitrogenase in <i>Paenibacillus polymyxa</i>.",
+    "abstract": "Nitrogenase requires low-potential electrons to reduce N2 to produce ammonia. The direct electron donors to nitrogenase are reduced ferredoxin (Fd) and flavodoxin (Fld). The enzymes that reduce Fd or Fld for N2 fixation mainly include pyruvate-flavodoxin (ferredoxin) oxidoreductase (PFOR), ferredoxin-NADP+ reductase (FNR), Rhodobacter nitrogen fixation protein complex (Rnf), and bifurcating electron transfer flavoprotein complex (Fix). Paenibacillus polymyxa is a model for studies of nitrogen fixation, but the pathways of electron transport to nitrogenase are unknown. In this study, we characterized the electron transport pathway to nitrogenase in P. polymyxa. Deletion analysis showed that among 15 genes encoding Fds, Fld, and Fd-/Fld-reducing enzymes, only cbiW gene and pfoAB operon decreased nitrogenase activity (31% and 37% relative to wild type, respectively). Triple deletion of cbiW and pfoAB led to a reduction of nitrogenase activity by 61%. Elemental analysis and ultraviolet-visible absorption spectroscopy revealed that the purified Fd protein encoded by cbiW is a [2Fe-2S] Fd. The purified Fd protein was able to substitute for Klebsiella NifF (Fld) to transfer electrons from pyruvate to Klebsiella nitrogenase in vitro. The pfoAB operon encodes PFOR, which is composed of two subunits. Klebsiella oxytoca NifJ (PFOR) was able to support nitrogen fixation in the ΔpfoAB mutant. These findings suggest that [2Fe-2S] Fd encoded by cbiW and PFOR encoded by the pfoAB operon constitute an electron transport pathway to Paenibacillus nitrogenase.ImportanceGram-positive and facultatively anaerobic Paenibacillus polymyxa is a model diazotroph whose nif (nitrogen fixation) genes encoding nitrogenase have been used for engineering yeast and plants. However, the pathway of electron transfer to Paenibacillus nitrogenase is unknown. In this study, we demonstrate that Fd encoded by cbiW and PFOR encoded by the pfoAB operon constitute an electron transport pathway to Paenibacillus nitrogenase. Fd encoded by cbiW is a [2Fe-2S] Fd, and PFOR encoded by the pfoAB operon is a heterodimer. In contrast, in many gram-negative diazotrophs, [4Fe-4S] Fds are widely used as electron donors to nitrogenase, and PFORs (NifJs) are homodimers. These results suggest that there may be some differences in the mechanisms of electron transfer to nitrogenase between gram-negative and gram-positive bacteria. The identified electron transport components in P. polymyxa will have great potential for use in engineering eukaryotes.",
+    "journal": "Applied and Environmental Microbiology",
+    "doi": "10.1128/aem.01681-26",
+    "date": "2026-10-22",
+    "authors": "Hao T, Hua C, Song R, Tu R, Li Y, Chen S, Yang W.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910936",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780356",
+    "pmid": "42910936",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 2757,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1128/aem.01681-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aem.01064-26",
+    "title": "Local temperature and humidity are associated with proportion of antimicrobial-resistant <i>Escherichia coli</i> isolates in farm environments: considerations for on-farm surveillance.",
+    "abstract": "Evidence suggests that increased local temperatures are associated with higher prevalence of antimicrobial resistance (AMR) in environmental bacteria. This observational cohort study investigates associations between local climate and the proportion of antimicrobial-resistant Escherichia coli isolated from 2,766 farm environment samples from 53 English dairy farms. A non-linear Bayesian model that accounts for decreased test sensitivity at low E. coli abundance was used to estimate the proportion of antimicrobial-resistant E. coli from colony count data. A 20°C increase in local temperature was associated with a 5.0-fold increase in the proportion of streptomycin-resistant E. coli (95% credible interval [CI]: 1.03-33.0; absolute increase: 0.2%, 95% CI: 2.3 × 10-3%-1.2%). Weaker evidence suggested that increased temperatures were associated with increased proportions of tetracycline-resistant E. coli. Increasing relative humidity was associated with an increase in the proportion of amoxicillin-, streptomycin-, and tetracycline-resistant E. coli. A 32% increase in relative humidity (from 60% to 92%) was associated with a 4.7-fold increase in the proportion of amoxicillin-resistant E. coli (median; 95% CI: 1.4-15.7; absolute increase: 1.3%, 95% CI: 0.2%-3.5%). For amoxicillin and streptomycin, a synergistic effect where increasing both temperature and humidity was associated with increased proportions of antimicrobial-resistant E. coli was observed, with weak evidence of this effect observed for tetracycline. These findings highlight the importance of considering weather conditions, sample characteristics, and seasonality in livestock AMR surveillance. Associations between local weather conditions and the proportion of livestock E. coli exhibiting AMR suggest that climate change may influence the burden of One Health AMR.IMPORTANCEUnderstanding how environmental conditions are associated with variability in antimicrobial resistance (AMR) prevalence is critical for developing robust livestock AMR surveillance and anticipating the potential effects of climate change. The non-linear Bayesian modeling approach developed here adjusts for Escherichia coli abundance-associated variability in test sensitivity, enabling the influence of risk factors associated with the proportion of antimicrobial-resistant E. coli within samples to be more accurately estimated. Applying this approach to 2,766 fecal samples from 53 dairy farms in Southwest England indicated that the proportion of antimicrobial-resistant E. coli generally increased under warmer and wetter conditions. These findings suggest that environmental conditions can influence the prevalence of antimicrobial-resistant E. coli in dairy farm environments and demonstrate the importance of accounting for weather-related variability in livestock AMR surveillance. Adjusting for these associations in livestock AMR surveillance could improve the accuracy of modeling AMR trends and strengthen the assessment of climate-associated AMR risks.",
+    "journal": "Applied and Environmental Microbiology",
+    "doi": "10.1128/aem.01064-26",
+    "date": "2026-10-20",
+    "authors": "Vass L, Stanton E, Schubert H, Morley K, Puddy EF, Sánchez-Vizcaíno F, Gould VC, Mounsey O, Avison MB, Reyher KK, Dowsey AW.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42899717",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780300",
+    "pmid": "42899717",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 2758,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1128/aem.01064-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001842",
+    "title": "Genomic epidemiology of multidrug-resistant <i>Salmonella</i> Muenster in China reveals distinct resistance-associated lineages with contrasting IncHI2/IncHI2A replicon profiles.",
+    "abstract": "Background. Salmonella enterica serovar Muenster (S. Muenster) is an uncommon non-typhoidal Salmonella serovar with recognized outbreak potential, but its genomic epidemiology and antimicrobial-resistance backgrounds remain poorly characterized in China. In August 2025, four paediatric S. Muenster infections were identified within a 2-week period at a tertiary-care paediatric referral hospital in Shanghai, raising concern for a local cluster and possible cross-regional transmission.Methods. We investigated the four paediatric isolates within a broader Chinese genomic framework derived from the Chinese local Salmonella genome database comprising more than 8,000 genomes from human, food, animal and environmental sources. A total of 61 Chinese S. Muenster genomes, including the paediatric isolates, regional comparative isolates from Fujian Province and publicly available genomes, were analysed using core-genome SNP phylogeny, antimicrobial-resistance gene detection, plasmid replicon profiling and raw-read mapping of IncHI2/IncHI2A replicons.Results. Whole-genome sequencing showed that the four temporally associated cases did not form a single genomic cluster. The 3 Shanghai isolates formed a tight monophyletic cluster differing by 3-7 core-genome SNPs, whereas the Jiangsu isolate differed by 24-26 SNPs and fell outside the same recent transmission cluster. Population-level analysis revealed that Chinese multidrug-resistant (MDR) S. Muenster comprised distinct resistance-associated genomic backgrounds with contrasting IncHI2/IncHI2A replicon profiles. Clade II-2/P1 was characterized by the presence of IncHI2/IncHI2A replicons and associated MDR determinants. By contrast, Clades II-1/P4 and II-3/P3 retained MDR determinants despite the absence of detectable IncHI2/IncHI2A replicons. The Shanghai cluster belonged to Clade II-1/P4, an MDR lineage lacking detectable IncHI2/IncHI2A replicons. Major virulence-associated gene categories were broadly conserved across the analysed genomes.Conclusions. Chinese MDR S. Muenster is not represented by a single resistant clone but comprises distinct resistance-associated lineages with contrasting IncHI2/IncHI2A replicon profiles. The occurrence of a local paediatric cluster within Clade II-1 shows that MDR lineages lacking detectable IncHI2/IncHI2A replicons may be involved in recent human clustering and therefore warrant continued genomic surveillance. Contextualization within a broader Chinese genomic surveillance framework was essential for defining the cluster boundary, distinguishing the Jiangsu case from the Shanghai cluster and avoiding overinterpretation of cross-regional transmission.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001842",
+    "date": "2026-11-01",
+    "authors": "Ma R, Zhou Y, Chen F, Wang W, Cao J, Wang Y, Xu X, Liu Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43071432",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43071432",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2766,
+    "collected_at": "2026-11-30T11:32:53.452446+00:00",
+    "collected_date": "2026-11-30",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-11-30",
+    "related_dois": [
+      "10.1099/mgen.0.001842"
+    ]
   }
 ]
