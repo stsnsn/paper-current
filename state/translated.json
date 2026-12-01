@@ -360934,5 +360934,304 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "シアノバクテリアOmp85の構造と機能から、Toc159/Toc90が葉緑体タンパク質輸送孔であることが明らかになった。",
     "abstract_ja": "葉緑体タンパク質取り込みチャネルToc75は、既知のすべてのOmp85タンパク質が排出機能を担うにもかかわらず、シアノバクテリアの外膜Omp85タンパク質から進化した。クラミドモナスToc75は、Toc90の膜貫通ドメインであるToc90M（高等植物のToc159に相当）とともに双眼状の複合体を形成するが、この構造がどのように生じ、取り込みにおいてどのように機能するのかは不明である。本研究では、シアノバクテリアOmp85のクライオ電子顕微鏡観察および変異解析により、外膜タンパク質の組み立てに関与する蓋付きの16-β-ストランドバレルと3つのPOTRAドメインが明らかになった。構造比較により、Toc75-Toc90M複合体はOmp85-基質組み立て中間体を反映しており、Toc90Mが実際に細菌Omp85の基質として機能し得ることが示された。典型的なOmp85システムは組み立て後に基質を放出するが、Toc75はバレル内に基本パッチを進化させ、Toc90Mを安定した側方孔として固定することで、前駆体タンパク質がそこから取り込まれるようにした。我々の知見は、細菌の排出システムが、基質を固定して取り込み経路を提供することで、葉緑体取り込みチャネルへと転換されたことを示している。このような安定した組み立ての必要性は、Omp85 POTRAドメインやTic236オルソログを含む祖先複合体の追加部位が、葉緑体タンパク質の取り込みを促進するために動員されたことを裏付けている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag882",
+    "title": "R²DI: A Representation-independent Architecture for Predictive Ecological Transition Modelling in Microbiomes",
+    "abstract": "AbstractMotivationGenome-resolved metagenomics enables microbial communities to be represented across complementary taxonomic and functional feature spaces, yet computational approaches for comparing how these representations respond to ecological perturbation remain limited. We developed R²DI (Resolution, Responsiveness, Deployability and Intelligence), a representation-independent architecture integrating probabilistic ecological-state prediction, controlled donor–recipient perturbation and uncertainty-aware transition analysis.ResultsR²DI was evaluated using two representations derived from the same urban microbiome resource: 1,104 genome-resolved species and 23 antimicrobial resistance–virulence (ARG–VF) functional mechanisms. The same computational framework reconstructed transition landscapes and quantified Ecological Transition Points (ETPs), Minimal Detectable Contamination (MDC), prediction entropy, directional asymmetry and canonical transition archetypes across both representations. Functional organization transitioned substantially earlier than taxonomic composition (mean ETP, 0.072 versus 0.403; P < 0.001), whereas MDC did not differ significantly between matched representations (P = 0.066). Transition uncertainty showed moderate cross-representation concordance, while ETP, MDC and pair-specific directional asymmetry were weakly concordant. Transition landscapes remained stable across balanced bootstrap resampling, environmental restriction and geographical scale. These findings show that a common predictive architecture can expose both shared and representation-dependent ecological responses, with functional reorganization preceding large-scale taxonomic transition under controlled perturbation.Availability and ImplementationR²DI source code, analysis-ready data and the complete analysis workflow are openly available at GitHub (https://github.com/SuleimanAminu/R2DI) and permanently archived in Zenodo (DOI: 10.5281/zenodo.21890252).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag882",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag882/9137554?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prediction",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6005,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag882"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93502988c2addc5ad6a9d6f3977feeee73568dfd83ad3a4b3f5f66c968550101",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b76c55b5c6921b6a873f011cdf5813eb235db0d17f087c436708948b4de70205",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "R²DI: マイクロバイオームにおける予測的生態遷移モデリングのための表現独立型アーキテクチャ",
+    "abstract_ja": "要旨動機ゲノム解析によるメタゲノミクスにより、微生物群集を相補的な分類学的および機能的特徴空間にわたって表現することが可能となったが、これらの表現が生態学的摂動に対してどのように応答するかを比較するための計算手法は依然として限られている。我々は、確率的な生態学的状態予測、制御されたドナー・レシピエント摂動、および不確実性を考慮した遷移解析を統合した、表現に依存しないアーキテクチャであるR²DI（Resolution, Responsiveness, Deployability and Intelligence）を開発した。結果R²DIは、同一の都市微生物叢リソースから得られた2つの表現、すなわち1,104種のゲノム解析済み種と23種類の薬剤耐性・病原性（ARG–VF）機能的メカニズムを用いて評価した。同一の計算フレームワークにより、両表現にわたって遷移ランドスケープを再構成し、生態学的遷移点（ETP）、最小検出可能汚染（MDC）、予測エントロピー、方向性非対称性、および正準遷移アーキタイプを定量化した。機能的組織化は分類学的組成よりも大幅に早期に遷移した（平均ETP：0.072 対 0.403; P < 0.001）一方、MDCは対応する表現間で有意な差は認められなかった（P = 0.066）。遷移の不確実性は表現間で中程度の一致を示したが、ETP、MDC、およびペア固有の方向性非対称性は弱い一致を示した。遷移ランドスケープは、バランスの取れたブートストラップ・リサンプリング、環境制限、および地理的スケールにわたって安定していた。これらの知見は、共通の予測アーキテクチャを用いることで、共有的な生態学的応答と表現依存的な生態学的応答の両方を明らかにでき、制御された摂動下では機能的再編成が大規模な分類学的遷移に先行することを示している。利用可能性と実装R²DIのソースコード、解析用データ、および完全な解析ワークフローは、GitHub (https://github.com/SuleimanAminu/R2DI) で公開されており、Zenodo (DOI: 10.5281/zenodo.21890252) に恒久的にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1916209",
+    "title": "Long-read whole-genome sequencing reveals antimicrobial resistance, virulence determinants, plasmid architechture and pangenome diversity in extensively drug-resistant Klebsiella pneumoniae",
+    "abstract": "IntroductionThe emergence of multidrug-resistant Klebsiella pneumoniae worldwide poses a major threat to treatment of hospital-acquired infections. To resolve the genomic basis of resistance in Indian clinical settings, we performed long-read whole-genome sequencing and closed genome assembly of six extensively drug-resistant (XDR) urinary isolates. Our objectives were to characterize AMR, virulence, and mobile genetic elements; place these isolates within the global phylogenetic framework of K. pneumoniae; and determine unique genomic signatures that may drive XDR phenotypes in Indian clinical settings.MethodsClinical K. pneumoniae isolates were isolated from urine samples of suspected urinary tract infection patients. A total of fifty-two isolates with preliminary MDR profile were subjected to antimicrobial susceptibility testing (AST), out of which only six isolates showing XDR profile were subjected to whole genome sequencing and further bioinformatic analysis. Analysis included genome annotation, plasmid reconstruction, resistance and virulence determination, CRSIPR -cassette identification, pangenome and phylogenomic analysis.ResultsAll genomes were of high quality (≥95% completeness) and confirmed as K. pneumoniae by ANI (98.75–98.92%), GGDC (91.40–92.90%), AAI (98.75–98.92%), and POCP (83.30–86.31%). Pangenome analysis with 72 globally distributed reference genomes identified 11,783 gene clusters, out of which 3,426 belonged to the core category, while 2,652 were singletons. 5,705 were accessory gene clusters, highlighting extensive genomic diversity and open pangenome architecture. Phylogenomic analysis placed four of the six isolates within ST-14 like global and ST-147/ST-231-like Asian lineages associated with OXA-type carbapenemases. These closed genomes enable high-resolution surveillance. We identified >20 plasmids (IncFII, IncFIA/FIB, IncHI1B, IncX3, ColRNAI) carrying diverse AMR genes. An IncFIB plasmid co-harbored blaNDM-5 and blaRSA1-1, a class A β-lactamase previously reported only from environmental sources. The chromosomal fosA5/fosA6 genes and the lipid A modification-related genes arnT and eptB were detected despite variable VITEK 2-reported fosfomycin results and apparent colistin susceptibility, underscoring the need for broth microdilution testing. Hybrid plasmids linking resistance and virulence were detected, and one strain (S146) revealed seven CRISPR-Cas loci. Key β-lactamase genes included plasmid-borne blaNDM-5 (Class B), blaOXA-181 (Class D), and widespread blaCTX-M-15 (Class A ESBL), with strain S106 specifically harboring four chromosomal blaCTX-M alleles. This combination confers broad resistance to nearly all β-lactam classes, posing serious therapeutic and epidemiological concerns.ConclusionHigh-quality, plasmid-resolved genomes provide rare, structurally precise insights into the evolution of XDR K. pneumoniae in India. These findings underscore the genomic plasticity and expansive resistance spectrum of uropathogenic K. pneumoniae and highlight the need for long-read genomic surveillance and functional phenotypic validation in AMR surveillance strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1916209",
+    "date": "2026-12-01",
+    "authors": "Dhiraj Dhotre",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1916209",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6024,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1916209"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e5ce89706f152bdd8af125b1e7f2e7cc3da8ab7d5e91f4da01032d4e58b24ef0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e3d8dd7c9d33e9efeef96d54c041ccb0c309a2ad3fb01ec0f461cbaa8b63eebe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ロングリード全ゲノムシーケンシングにより、広範薬剤耐性を有する肺炎桿菌における薬剤耐性、病原性決定因子、プラスミドアーキテクチャ、およびパンゲノム多様性が明らかになった。",
+    "abstract_ja": "はじめに 世界的に多剤耐性Klebsiella pneumoniaeが出現していることは、院内感染の治療にとって重大な脅威となっている。インドの臨床現場における耐性のゲノム基盤を解明するため、我々は広範薬剤耐性（XDR）を示す6株の尿路分離株に対し、ロングリード全ゲノムシーケンシングおよびクローズドゲノムアセンブリを実施した。本研究の目的は、AMR、病原性、および可動性遺伝要素を特性評価し、これらの分離株をK. pneumoniaeの世界的な系統学的枠組みの中に位置づけるとともに、インドの臨床現場においてXDR表現型を駆動し得る固有のゲノムシグネチャーを特定することであった。方法 尿路感染症が疑われる患者の尿検体から、臨床用K. pneumoniae分離株を分離した。予備的なMDRプロファイルが得られた計52株の分離株に対して薬剤感受性試験（AST）を実施し、そのうちXDRプロファイルを示した6株のみを対象に全ゲノムシーケンシングおよびさらなるバイオインフォマティクス解析を行った。解析には、ゲノムアノテーション、プラスミド再構築、耐性および病原性の判定、CRS-IPRカセット同定、パンゲノムおよび系統ゲノム解析が含まれた。結果 すべてのゲノムは高品質（完全性95%以上）であり、ANI（98.75–98.92%）、GGDC（91.40–92.90%）、AAI（98.75–98.92%）、およびPOCP（83.30–86.31%）によりK. pneumoniaeであることが確認された。世界的に分布する72のリファレンスゲノムを用いたパンゲノム解析により、11,783個の遺伝子クラスターが同定され、そのうち3,426個がコアカテゴリーに属し、2,652個がシングルトンであった。5,705個は補助遺伝子クラスターであり、広範なゲノム多様性とオープンなパンゲノム構造が浮き彫りとなった。系統ゲノム解析の結果、6株のうち4株が、OXA型カルバペネム耐性菌に関連するST-14様のグローバル系統およびST-147/ST-231様のアジア系統に位置づけられた。これらのクローズドゲノムにより、高解像度のサーベイランスが可能となる。我々は、多様なAMR遺伝子を保持する20種類以上のプラスミド（IncFII, IncFIA/FIB, IncHI1B, IncX3, ColRNAI）を同定した。あるIncFIBプラスミドは、環境由来でのみ報告されていたクラスAβ-ラクタマーゼであるblaNDM-5およびblaRSA1-1を共保有していた。VITEK 2で報告されたホスホマイシンの結果にばらつきがあり、見かけ上のコリスチン感受性が認められたにもかかわらず、染色体上のfosA5/fosA6遺伝子および脂質A修飾関連遺伝子であるarnTおよびeptBが検出され、ブロスマイクロダイリューション試験の必要性が強調された。耐性と病原性を結びつけるハイブリッドプラスミドが検出され、1株（S146）では7つのCRISPR-Cas遺伝子座が認められた。主要なβ-ラクタマーゼ遺伝子には、プラスミド保有のblaNDM-5（クラスB）、blaOXA-181（クラスD）、および広範に分布するblaCTX-M-15（クラスA ESBL）が含まれ、S106株は特に4つの染色体上blaCTX-Mアレルを保有していた。この組み合わせは、ほぼすべてのβ-ラクタム系に対する広範な耐性を付与するものであり、治療上および疫学的に深刻な懸念となる。結論 高品質でプラスミド分解能を有するゲノムは、インドにおけるXDR K. pneumoniaeの進化について、稀で構造的に精密な知見を提供する。これらの知見は、尿路病原性K. pneumoniaeのゲノム可塑性と広範な耐性スペクトルを浮き彫りにし、AMRサーベイランス戦略におけるロングリードゲノムサーベイランスおよび機能的表現型の検証の必要性を強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78795-0",
+    "title": "Molecular basis of coupled peptidoglycan synthesis by the FtsWIQLB divisome complex from Vibrio cholerae.",
+    "abstract": "Bacterial cell division requires synchronized synthesis of septal peptidoglycan by the glycosyltransferase FtsW and the transpeptidase FtsI within the divisome. How glycan polymerization and peptide crosslinking are coordinated within this assembly remains poorly understood. Here, we provide molecular insights into this coupling in the core divisome complex FtsWIQLB from Vibrio cholerae. By integrating a quantitative, native substrates-based dual-activity assay, cryo-EM, AlphaFold modeling, disulfide trapping, mass spectrometry, and chemical biology, we identify an inactive down and a putative active up conformation of FtsI with distinct interaction networks. We discover a coupling helix in FtsI that directly modulates FtsW processivity. Importantly, crosslinking requires a minimum glycan strand length, consistent with our model of coupling. Lastly, the lipid tail of lipid II is important for FtsW processivity, with short-tail analogs acting as inhibitors. Our findings suggest that substrate-driven conformational switching of FtsI spatially and temporally couples these essential enzymatic activities.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78795-0",
+    "date": "2026-10-22",
+    "authors": "Hao A, Okawa R, Katsuyama A, Ichikawa S, Lee SY.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058100",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13785650",
+    "pmid": "43058100",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3132,
+    "collected_at": "2026-12-01T19:13:32.508035+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41467-026-78795-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9f6d3754c1f2083e32fb93756dfa0323a4c07a599d756dee9fe22880fae68c90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "daea0f3b3a6bbcfeb64a7032af65bcd39635c3e10cc66397d8a08141ded31a0e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コレラ菌FtsWIQLB二量体複合体による共役ペプチドグリカン合成の分子基盤",
+    "abstract_ja": "細菌の細胞分裂には、ディビソーム内におけるグリコシル転移酵素FtsWとトランスペプチダーゼFtsIによる隔壁ペプチドグリカンの同期的な合成が必要である。この複合体において、糖鎖重合とペプチド架橋がどのように協調しているかについては、依然として十分に解明されていない。本研究では、Vibrio choleraeのコア・ディビソーム複合体FtsWIQLBにおけるこの共役に関する分子レベルの知見を提示する。定量的な天然基質ベースのデュアル活性アッセイ、クライオ電子顕微鏡法、AlphaFoldモデリング、ジスルフィド捕捉法、質量分析法、および化学生物学的手法を統合することで、異なる相互作用ネットワークを持つFtsIの不活性なダウンコンフォメーションと、活性を持つと考えられるアップコンフォメーションを同定した。また、FtsIにおいて、FtsWのプロセス能を直接的に調節する共役ヘリックスを発見した。重要な点として、架橋には最小の糖鎖長が必要であり、これは我々の共役モデルと一致している。最後に、脂質IIの脂質テイルがFtsWのプロセス能に重要であり、短テイルアナログが阻害剤として作用する。我々の知見は、FtsIの基質駆動型の立体構造スイッチングが、これら不可欠な酵素活性を空間的および時間的に共役させていることを示唆している。"
+  },
+  {
+    "id": "10.1038/s41579-026-01402-y",
+    "title": "Reply to ‘Rethinking microbial homogenization: dominance shifts, rare taxon detectability and the need for longitudinal designs’",
+    "abstract": "Reply to ‘Rethinking microbial homogenization: dominance shifts, rare taxon detectability and the need for longitudinal designs’",
+    "journal": "Nature Reviews Microbiology",
+    "doi": "10.1038/s41579-026-01402-y",
+    "date": "2026-12-01",
+    "authors": "Marcel G. A. van der Heijden",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41579-026-01402-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nrmicro.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6055,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.nature.com/nrmicro.rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41579-026-01402-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cbb2f1af239447a537e45bf844a88703fba6ef2688df760fb0fb12d24465e726",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cbb2f1af239447a537e45bf844a88703fba6ef2688df760fb0fb12d24465e726",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:53:38.091980+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "「微生物の均質化の再考：優位性の変化、希少分類群の検出可能性、および縦断的設計の必要性」への返信",
+    "abstract_ja": "「微生物の均質化の再考：優位性の変化、希少分類群の検出可能性、および縦断的設計の必要性」への返信"
   }
 ]
