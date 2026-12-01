@@ -360051,5 +360051,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "環境が選択する：草原の土壌原核生物に対する空間的・環境的影響の解明",
     "abstract_ja": "背景\n                土壌原核生物は陸上生態系において不可欠な存在であるが、空間的・環境的な影響が群集組成に重複したシグネチャーを残す可能性があるため、その形成における分散制限、環境選択、および生物間相互作用の相対的な役割を切り分けることは困難である。温帯草原におけるこれらの影響を調査するため、我々は入れ子設計を用いて、土壌および景観環境が異なるドイツの2地域から54個の土壌試料を採取した。4つの要因（地理的距離、土壌特性、植物群集組成、および植生特性）が、変異分画を通じてin situでこれらの群集をどのように構造化しているかを分析するとともに、一般化線形モデリング（GLM）と共通性解析を組み合わせることで、これらの要因の空間的変動が微生物DDRにどの程度寄与しているかを定量化した。最後に、空間分布解析を用いて、潜在的な微生物分散パターンをさらに解明した。\n              \n                結果\n                変異分画は原核生物の総β多様性の42%を説明し、植物群集組成と土壌物理化学的特性がそれぞれ変動の約36%と30%を占めた。しかし、地理的位置による固有の寄与は、総β多様性の約2%にとどまった。また、個々の土壌試料間のペアワイズ比較に基づき、明確な距離減衰関係（DDR）が観察され、地理的距離が2倍になるごとに群集の類似性は約5%低下した。共通性解析により、これら4つの要因の空間的変動が合わせて原核生物DDRの57.7%を説明していることが確認された。土壌物理化学的不均一性と地理的距離が最も強い寄与因子であり、分解された寄与の合計においてそれぞれ52.1%と38.7%を占めた。近接する試料間の群集類似性の低さは、土壌特性の顕著な差異と一致しており、微細スケールの非生物的フィルタリングが示唆された。空間分布解析では、ASVの存在量と分布域の大きさとの間に強い正の関係が認められ、優占ASVの分布は概ね広く、存在量-占有関係と一致していた。しかし、存在量の少ないASV（平均相対存在量0.1%未満）には、局所的に限定された分類群と広く分布する分類群の両方が含まれていることも判明した。\n              \n                結論\n                in situにおける微生物群集には植物群集組成が最も強い影響を及ぼした一方で、土壌物理化学的パラメータの空間的差異が微生物DDRに最も強く寄与していた。本研究は、生物的および非生物的要因がスケールを超えて土壌原核生物群集をいかに明確に構造化しているかを示し、広く分布する低存在量の微生物分類群のサブセットを明らかにすることで、空間的な土壌微生物群集形成を担う要因について、より精緻な視点を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag870",
+    "title": "MetaTracer: An alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads",
+    "abstract": "AbstractSummaryMetaTracer is a nucleotide alignment-based tool for metatranscriptomic analysis of complex bacterial communities that assigns sequence reads to both taxonomic groups and expressed genes in a single pass. Full nucleotide-level alignment improves accuracy relative to k-mer-based classifiers and preserves species-level resolution that is often lost in protein-based approaches. By retaining alignment coordinates and mapping reads directly to annotated genomic features, MetaTracer enables direct attribution of gene expression to specific microbial species. On simulated datasets, MetaTracer achieves high accuracy for both taxonomic and gene assignment. Applied to real dental plaque metatranscriptomic datasets, MetaTracer resolves species-specific transcriptional activity and detects reproducible differences in microbial gene expression between children with early childhood caries and healthy controls.Availability and implementationMetaTracer is implemented as a Python-based command line tool that depends on the mtsv-tools core engine, which is written in Rust. Both packages are open source under the MIT license and are available at github.com/FofanovLab/metatracer and github.com/FofanovLab/mtsv_tools. Versioned releases are archived at Zenodo (DOI: 10.5281/zenodo.18665766 and DOI: 10.5281/zenodo.18718002). Installation is supported via Bioconda.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag870",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag870/9162055?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6002,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag870"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0ad6bb16fb5099a8f39701477a042570b9c9089ecfea5ee678723b1d1b381033",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8c22530a45334b47779ceeffee1040e638841753dbd32e5f769bde96e85d347a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MetaTracer: 細菌メタトランスクリプトームリードの高解像度な分類学的・機能的割り当てのためのアライメントベースフレームワーク",
+    "abstract_ja": "要旨MetaTracerは、複雑な細菌群集のメタトランスクリプトーム解析を行うための、ヌクレオチドアライメントに基づくツールであり、単一パスで配列リードを分類群と発現遺伝子の両方に割り当てる。完全なヌクレオチドレベルのアライメントにより、k-merベースの分類器と比較して精度が向上し、タンパク質ベースの手法では失われがちな種レベルの解像度が維持される。アライメント座標を保持し、リードをアノテーション済みのゲノム特徴に直接マッピングすることで、MetaTracerは遺伝子発現を特定の微生物種に直接帰属させることを可能にする。シミュレーションデータセットにおいて、MetaTracerは分類群および遺伝子の割り当ての両方で高い精度を達成した。実際の歯科プラーク・メタトランスクリプトームデータセットに適用したところ、MetaTracerは種特異的な転写活性を解明し、早期う蝕を有する小児と健常対照群との間で、微生物遺伝子発現の再現性のある差異を検出した。利用可能性と実装MetaTracerは、Rustで記述されたmtsv-toolsコアエンジンに依存するPythonベースのコマンドラインツールとして実装されている。両パッケージはMITライセンスの下でオープンソースとなっており、github.com/FofanovLab/metatracer および github.com/FofanovLab/mtsv_tools で入手可能である。バージョン付きリリースはZenodoにアーカイブされている（DOI: 10.5281/zenodo.18665766 および DOI: 10.5281/zenodo.18718002）。インストールはBiocondaを通じてサポートされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2019925",
+    "title": "Abundance and carbon flow diverge between HNA and LNA prokaryotes across summer water layers in the northern South China Sea",
+    "abstract": "Marine warming and stratification alter the conditions under which microbes acquire resources and interact, yet how growth and grazing responses of different prokaryotic groups jointly affect carbon allocation remains poorly understood. We combined in situ observations and dilution experiments in surface and subsurface waters at five stations in the northern South China Sea during summer to compare the growth, grazing and carbon-flow contributions of high nucleic acid (HNA) and low nucleic acid (LNA) prokaryotes. HNA accounted for approximately half of the combined in situ abundance but, assuming equal cellular carbon content, contributed a median of 90.2% (range: 82.0–96.5%) of estimated production and 90.0% (84.6–94.1%) of estimated grazing loss. These disproportionate contributions reflected its faster measured turnover in the sampled summer communities. At all five stations, the estimated ratio of grazing mortality to gross growth was lower in subsurface than in surface waters for both groups. HNA growth was positively associated with dissolved inorganic nitrogen (DIN) across the transect, with the high-DIN coastal surface sample at A9 contributing strongly to this pattern, whereas LNA growth and grazing rates tended to increase with temperature in subsurface waters. Our findings show that microbial carbon flow can change without pronounced shifts in the relative abundance of prokaryotic groups.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2019925",
+    "date": "2026-12-01",
+    "authors": "Chen Hu",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2019925",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial",
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6038,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmars.2026.2019925"
+    ],
+    "translation": {
+      "title": {
+        "hash": "54aa0365feaf8f53c2b82f6859e0ca4241aa40b01a77de454174ca13fae6b82c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a03b644f7143efd04ac30eb6078e0a1d593d08c49179bd30a796265b96aab767",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "南シナ海北部の夏季水層におけるHNA原核生物とLNA原核生物の個体数および炭素フローの乖離",
+    "abstract_ja": "海洋の温暖化と成層化は、微生物が資源を獲得し相互作用する条件を変化させるが、異なる原核生物群の増殖および摂食応答が炭素配分にどのような共同的影響を及ぼすかについては、依然として十分に解明されていない。本研究では、夏季の南シナ海北部にある5つの観測地点において、表層水および亜表層水でのin situ観測と希釈実験を組み合わせ、高核酸（HNA）および低核酸（LNA）原核生物の増殖、摂食、および炭素フローへの寄与を比較した。HNAはin situの合計存在量の約半分を占めていたが、細胞内炭素含有量が等しいと仮定した場合、推定生産量の中央値90.2%（範囲：82.0–96.5%）、および推定摂食損失量の中央値90.0%（84.6–94.1%）に寄与していた。これらの不均衡な寄与は、サンプリングした夏季群集において測定されたターンオーバーがより速かったことを反映していた。5つの観測地点すべてにおいて、両群ともに、総増殖量に対する摂食死亡率の推定比は、表層水よりも亜表層水で低かった。HNAの増殖はトランセクト全域で溶存無機窒素（DIN）と正の相関を示し、A9地点の高DIN沿岸表層試料がこのパターンに強く寄与していた一方、LNAの増殖および摂食速度は亜表層水において温度とともに上昇する傾向があった。本研究の結果は、原核生物群の相対存在量に顕著な変化を伴わずに、微生物の炭素フローが変化し得ることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1991319",
+    "title": "Effects of acupuncture on gut microbial community structure and metabolic profiles in a rat model of insomnia: a metabolomics and 16S rRNA gene sequencing study",
+    "abstract": "BackgroundInsomnia is a common sleep disorder involving multisystem disturbances in neurotransmission, immune and inflammatory responses, energy metabolism, circadian rhythms, and the gut microbial ecosystem. Acupuncture may ameliorate insomnia, but its multisystem regulatory effects require further investigation.ObjectiveTo evaluate the effects of acupuncture in rats with p-chlorophenylalanine (PCPA)-induced insomnia and explore its potential biological pathways.MethodsForty male Sprague–Dawley rats were randomized into control (CON), model (MOD), acupuncture (AP), sham acupuncture, and estazolam groups (eight per group). The acupuncture group received acupuncture at Baihui (GV20) and bilateral Shenmen (HT7) and Sanyinjiao (SP6) once daily for 7 consecutive days. Behavioral testing assessed pentobarbital-induced sleep responses and open-field behavior. Serum lipids and cytokines, hippocampal neuroactive metabolites, and hypothalamic proteins were assessed in assay-specific subsets. Serum metabolomics and colonic 16S profiling included six animals per group in CON, MOD, and AP; cross-omics analyses used 18 reported paired observations.ResultsAcupuncture significantly shortened sleep latency, prolonged sleep duration, and attenuated hyperactivity and anxiety-like behavior. It also reduced serum triglyceride, IL-1β, IL-6, and TNF-α levels; increased hippocampal GABA and 5-HT concentrations; enhanced hypothalamic AMPKβ1 phosphorylation; and downregulated TLR4 and NF-κB protein expression. Serum metabolomics yielded exploratory group-associated patterns, predominantly involving lipid, amino acid, bile acid, and circadian rhythm-related processes, but no feature passed Benjamini–Hochberg false-discovery-rate correction at 0.05 in either pairwise comparison. Gut microbial community composition differed between the acupuncture and model groups, without a detected difference in α-diversity or multivariate dispersion. In 18 animals with paired microbiome and metabolome data, associations of Helicobacter and Monoglobus with a serum feature annotated as melatonin persisted at nominal p < 0.05 after group adjustment. None of the 100 group-adjusted genus–metabolite tests survived BH-FDR correction, and the metabolite identity requires confirmation. Direct individual-level associations with sleep, hippocampal, and inflammatory outcomes were not established.ConclusionAcupuncture-associated behavioral improvement was accompanied by neurochemical, inflammatory, metabolic, and microbial changes. These observations identify hypotheses for chemical and functional validation without establishing microbial mediation. The sham procedure differed in anatomical site and number of needle insertions, limiting acupoint-specific inference. Pentobarbital responses do not establish changes in spontaneous sleep architecture.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1991319",
+    "date": "2026-12-01",
+    "authors": "Min Tang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1991319",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6020,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1991319"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b57c782c76ae66ac3bcb839495396edf99c680e094a7112e2e0c9405d2330fed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "48d7c8d0f2b2508f83dfda3fc241a6d72b78ff19d312b0e2f34498ba851ef0b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "不眠症モデルラットにおける鍼治療が腸内細菌叢の構造および代謝プロファイルに及ぼす影響：メタボロミクスおよび16S rRNA遺伝子シーケンシングによる研究",
+    "abstract_ja": "背景不眠症は、神経伝達、免疫・炎症反応、エネルギー代謝、概日リズム、および腸内細菌叢のエコシステムにおける多系統障害を伴う一般的な睡眠障害である。鍼治療は不眠症を改善させる可能性があるが、その多系統調節効果についてはさらなる検討が必要である。目的p-クロロフェニルアラニン（PCPA）誘発性不眠症のラットにおける鍼治療の効果を評価し、その潜在的な生物学的経路を探索することである。方法雄Sprague–Dawleyラット40匹を、対照群（CON）、モデル群（MOD）、鍼治療群（AP）、擬似鍼治療群、およびエスタゾラム群に無作為に割り付けた（各群8匹）。鍼治療群には、百会（GV20）ならびに両側の神門（HT7）および三陰交（SP6）への鍼治療を、1日1回、7日間連続して実施した。行動試験では、ペントバルビタール誘発性の睡眠反応およびオープンフィールド行動を評価した。血清脂質およびサイトカイン、海馬の神経活性代謝物、および視床下部タンパク質を、アッセイ固有のサブセットを用いて評価した。血清メタボロミクスおよび結腸16Sプロファイリングには、CON、MOD、APの各群から6匹ずつを含めた。クロスオミクス解析では、報告された18組の対応観察値を用いた。結果鍼治療は、睡眠潜時を有意に短縮し、睡眠時間を延長させ、過活動および不安様行動を軽減した。また、血清トリグリセリド、IL-1β、IL-6、およびTNF-αレベルを低下させ、海馬のGABAおよび5-HT濃度を上昇させ、視床下部のAMPKβ1リン酸化を促進し、TLR4およびNF-κBタンパク質の発現を低下させた。血清メタボロミクスでは、主に脂質、アミノ酸、胆汁酸、および概日リズム関連のプロセスに関わる探索的な群関連パターンが認められたが、いずれのペアワイズ比較においても、0.05のBenjamini–Hochberg偽発見率補正を通過する特徴は認められなかった。腸内細菌叢の組成は鍼治療群とモデル群で異なっていたが、α多様性または多変数分散に差は検出されなかった。マイクロバイオームおよびメタボロームの対応データを有する18匹の動物において、メラトニンとアノテーションされた血清特徴量とHelicobacterおよびMonoglobusとの関連は、群調整後も名目上p < 0.05で維持された。群調整後の100件の属–代謝物検定はいずれもBH-FDR補正を通過せず、代謝物の同定には確認が必要である。睡眠、海馬、および炎症アウトカムとの直接的な個体レベルの関連性は確立されなかった。結論鍼治療に伴う行動改善には、神経化学的、炎症性、代謝的、および微生物学的な変化が伴っていた。これらの観察結果は、微生物介在性を確立することなく、化学的および機能的な検証のための仮説を提示するものである。擬似処置は解剖学的部位および針の刺入数が異なっていたため、経穴特異的な推論は限定的であった。ペントバルビタール反応は、自発的な睡眠構造の変化を立証するものではない。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag347",
+    "title": "High-accuracy hierarchical rRNA operon profiling resolves genomovar-level taxonomy and microdiversity using Nanopore sequencing",
+    "abstract": "AbstractThe ribosomal RNA (rRNA) operon is a universal marker for prokaryotic community profiling, but it is treated as a single, uniform taxonomic marker, which biases the diversity recovered. Analyzing 47,998 complete prokaryotic genomes, we demonstrate that the rRNA operon instead carries two separable signals with distinct evolutionary and ecological meaning. The concatenated 16S and 23S rRNA genes (16S23S) track whole-genome relatedness and provide the strongest discrimination at the genomovar level, whereas internal transcribed spacer (ITS) divergence is decoupled from genome relatedness and structured by the occurrence of transfer RNA genes. The ITS is therefore not a universal taxonomic marker but a secondary marker of intraspecific and intragenomic microdiversity. To recover both signals from complex communities, we developed UltraRes-rrn, a workflow that sequentially ultra-long DNA recovery and unique molecular identifier (UMI)–based consensus sequencing to recover full-length 16S–ITS–23S operon sequences at mean accuracies above 99.98%. Applied to full-scale partial denitrification–anammox reactors, the 16S23S resolved carbon-driven community turnover, while the ITS revealed higher intraspecies diversity under carbon-replete conditions, consistent with the coexistence of closely related ecotypes. Treated as a hierarchical marker and recovered at high accuracy by the UltraRes-rrn workflow, the rRNA operon enables cost-effective genomovar-level profiling and converts ITS variation from a source of inflated diversity into an interpretable ecological signal.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag347",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag347/9163751?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "prokaryotic",
+        "sequence",
+        "sequencing",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5998,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/ismeco/ycag347"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8a880e747edf9eb075b6348d138bb4f0b99fa162f094e8c66a7298b3d7bd7924",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "93c424055e6819a0de20534fc9097d917dbfc7a13ee0e7acf8c598c8273d6e7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:47:09.411856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高精度な階層的rRNAオペロンプロファイリングは、ナノポアシーケンシングを用いてゲノムバリアントレベルの分類体系と微小多様性を解明する。",
+    "abstract_ja": "要旨リボソームRNA（rRNA）オペロンは、原核生物群集プロファイリングにおける普遍的なマーカーであるが、単一かつ均一な分類学的マーカーとして扱われており、それが回収される多様性にバイアスをもたらしている。47,998件の完全な原核生物ゲノムを解析した結果、rRNAオペロンはむしろ、進化的および生態学的に異なる意味を持つ2つの分離可能なシグナルを保持していることを実証した。連結された16Sおよび23S rRNA遺伝子（16S23S）は全ゲノム間の関連性を追跡し、ゲノムバリアントレベルで最強の識別能を示す一方、内部転写スペーサー（ITS）の分岐はゲノム関連性から切り離されており、転移RNA遺伝子の出現によって構造化されている。したがって、ITSは普遍的な分類学的マーカーではなく、種内およびゲノム内マイクロダイバーシティの二次的マーカーである。複雑な群集からこれら両方のシグナルを回収するため、我々はUltraRes-rrnを開発した。これは、超長鎖DNAの回収と一意分子識別子（UMI）に基づくコンセンサスシーケンシングを順次行うことで、平均精度99.98%を超えるフルレングスの16S–ITS–23Sオペロン配列を回収するワークフローである。フルスケールの部分脱窒–アナモックス反応器に適用したところ、16S23Sは炭素駆動型の群集ターンオーバーを解明し、一方でITSは炭素充足条件下でより高い種内多様性を明らかにした。これは近縁なエコタイプの共存と整合している。階層的マーカーとして扱われ、UltraRes-rrnワークフローによって高精度で回収されたrRNAオペロンは、費用対効果の高いゲノムバリアントレベルのプロファイリングを可能にし、ITSの変異を多様性を過大評価させる要因から、解釈可能な生態学的シグナルへと転換する。"
   }
 ]
