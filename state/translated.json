@@ -363447,5 +363447,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "炎症性腸疾患に対するプロバイオティクスの工学的設計：設計原則とトランスレーショナルな課題",
     "abstract_ja": "炎症性腸疾患（IBD）の制御は依然として困難である。現行の治療法では、すべての患者において持続的な疾患制御が得られるわけではなく、中には全身性の副作用を伴うものもある。合成生物学は、プロバイオティクスを、局所の疾患シグナルを感知し、その場で治療分子を放出するプログラム可能な生体治療薬へと変換する道筋を提示している。しかし、これらのシステムを信頼性の高い臨床介入へと実用化することは、依然として大きな課題である。本総説では、最新の文献に基づき、シャーシ、センシング、およびエフェクターモジュールがどのように統合されているかを検討し、in vivoでの性能は、これらのモジュールがどの程度協調して機能するかに大きく依存すると論じる。CRISPRベースの編集技術や細胞表面工学の進展により、シャーシ株の遺伝的追跡可能性が拡大し、宿主との相互作用や安全性評価のための新たな戦略が可能となっており、中でもEscherichia coli Nissle 1917 (EcN) は最も広範に特性解析されている。炎症シグナルを感知する回路や、プロモーター強度、活性化閾値、およびフィードバックを調整する戦略に関する研究が行われてきた。これらのアプローチは治療出力の最適化に寄与する可能性があるが、その性能は具体的な構築物やコンテキストに依存する。粘膜バリア修復、免疫応答、酸化ストレス、あるいは腸内細菌叢を標的とした個々のエフェクターモジュールが、主に前臨床研究において調査されてきた。複数の出力を単一の株に統合することは、依然として新たな研究方向である。しかし、持続的なin vivo有効性は、遺伝的不安定性、代謝負荷、変動する腸管環境、および不確実な腸管持続性によって制限されている。本総説では、患者におけるエンジニアリング株の予測可能で制御された持続的な作用を、中心的なアンメットニーズとして特定する。design-to-translationフレームワークを確立することで、エンジニアリング株の比較、および動的回路、マルチストレイン・コンソーシアム、ならびに人工知能支援設計の優先順位付けのための基盤を提供する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag880",
+    "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding",
+    "abstract": "AbstractMotivationProtein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity.ResultsTo address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Through extensive experiments, we demonstrate that AminSFlow excels at generating suitable residue sequences for desired protein scaffolds and exhibits excellent performance in a variety of application scenarios.Availability and implementationThe source code of the proposed method are available at GitHub (https://github.com/alideroo/AminSFlow.)",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag880",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag880/9136713?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6018,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag880"
+    ],
+    "translation": {
+      "title": {
+        "hash": "881918c167b5b5e812ae3806b92c32a45d245374dd5b43270f8a92af1b9176c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "04e1aecb528d899a3325f80d92d7cb83a227ae9a6b1cd5583dc69818cbb46385",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AminSFlow: 滑らかな逆フォールディングのための位置認識型離散フローマッチングの構成",
+    "abstract_ja": "要旨動機タンパク質の逆フォールディングは、与えられたタンパク質骨格構造に適合するアミノ酸配列を生成することを目的とした、計算機タンパク質設計における基礎的なタスクである。しかし、タンパク質構造と配列の間には本質的に一対多の関係があるため、構造的な適合性を維持しつつ多様な配列を生成することは困難である。既存の自己回帰型および拡散ベースの手法によって逆フォールディングは進展してきたが、逐次的なデコーディングでは過去に生成された残基の修正が制限され、また均一な精緻化スケジュールでは残基位置間の不均一な構造的制約を十分に考慮できない可能性がある。こうした限界から、配列の多様性を維持しつつ位置認識型の配列精緻化を可能にする、より柔軟な生成フレームワークの開発が求められている。結果これらの課題に対処するため、我々はタンパク質骨格構造の逆フォールディングのための位置認識型離散フローマッチングフレームワークであるAminSFlowを提案する。本フレームワークは、残基固有の確率的更新を通じて、構造由来の配列事前分布を漸進的に精緻化する。学習時、AminSFlowは構造由来の配列事前分布と天然残基配列との間に離散確率パスを構築し、位置依存の補間スケジュールと適合性重み付き学習を用いる。推論時には、残基固有の更新確率が精緻化プロセスを調整し、ベルヌーイサンプリングによってトークンの修正に確率性が導入される。本手法は、生成される配列間の多様性を保持しつつ、不均一な残基制約に対応するように設計されている。広範な実験を通じて、AminSFlowが目的のタンパク質スキャフォールドに適した残基配列の生成に長けており、多様な応用シナリオにおいて優れた性能を発揮することを実証した。利用可能性と実装提案手法のソースコードはGitHub (https://github.com/alideroo/AminSFlow.) で公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2003775",
+    "title": "Alterations in gut microbiota associated with lymphocyte subsets, cytokines, and disease activity in ankylosing spondylitis",
+    "abstract": "BackgroundThis study investigated gut microbiota characteristics and their associations with lymphocyte subsets, cytokines, and disease activity in patients with ankylosing spondylitis (AS). Fecal DNA from 62 AS patients and 62 healthy controls (HCs) was subjected to 16S rRNA gene sequencing. The absolute numbers of peripheral lymphocyte subsets were detected by flow cytometry, while the serum levels of cytokines were tested by cytokine bead arrays.ResultsMicrobial diversity was significantly lower in AS patients than in HCs. At the phylum level, Proteobacteria and Patescibacteria were enriched, whereas Firmicutes, Fusobacteriota, and Verrucomicrobiota were depleted in AS patients. At the genus level, the abundance of Escherichia–Shigella was significantly increased, whereas beneficial genera such as Faecalibacterium, Prevotella, Agathobacter, Roseburia, and Dialister were decreased, with Enterobacterales identified as the most discriminant order. Correlation analyses demonstrated that specific taxa were closely linked to host immune and clinical status. Specifically, Agathobacter and Prevotella correlated positively with CD4+ T, Th1, Th2, and Th17 cells, whereas Escherichia–Shigella correlated negatively with Th2 cells. Furthermore, distinct gut taxa were significantly associated with both pro- and anti-inflammatory cytokines, including IL-2, IL-6, IL-17, and IL-10, as well as disease activity indicators, including ESR, CRP, and ASDAS-CRP scores.ConclusionAS patients exhibit significant gut microbial dysbiosis characterized by the expansion of opportunistic pathogens and the depletion of beneficial commensals. These microbial alterations correlate closely with immune imbalance and systemic inflammation, providing insights into the immunopathogenesis of AS.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003775",
+    "date": "2026-12-01",
+    "authors": "Hong-Yan Cai",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2003775",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Escherichia",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6037,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003775"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2a6e71fd3e80b0f73db4d6b85f306b680eeb4df7de8286a2fe9587fefefbf742",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2cc1c59b069961906c7d48dcd8a35e91f728e51928ae7a257216d71be4269450",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "強直性脊柱炎におけるリンパ球サブセット、サイトカイン、および疾患活動性と関連する腸内細菌叢の変化",
+    "abstract_ja": "背景本研究では、強直性脊柱炎（AS）患者における腸内細菌叢の特性と、リンパ球サブセット、サイトカイン、および疾患活動性との関連について検討した。AS患者62例および健常対照群（HC）62例の便DNAを用いて、16S rRNA遺伝子シーケンシングを実施した。末梢リンパ球サブセットの絶対数はフローサイトメトリーにより検出し、血清中のサイトカイン濃度はサイトカインビーズアレイを用いて測定した。結果微生物多様性は、HCと比較してAS患者で有意に低かった。門レベルでは、プロテオバクテリア門およびパテス細菌門が増加していた一方、フィルミクテス門、フソバクテリウム門、およびヴェルコミクロビオータ門は減少していた。属レベルでは、エシェリヒア属およびシゲラ属の存在量が有意に増加していた一方、ファエカリバクテリウム属、プレボテラ属、アガトバクター属、ロゼブリア属、およびディアリスター属などの有益属は減少しており、エンテロバクター目が最も識別性の高い目として同定された。相関解析により、特定の分類群が宿主の免疫状態および臨床状態と密接に関連していることが示された。具体的には、アガトバクター属およびプレボテラ属はCD4+ T細胞、Th1細胞、Th2細胞、およびTh17細胞と正の相関を示したが、エシェリヒア属およびシゲラ属はTh2細胞と負の相関を示した。さらに、異なる腸内分類群は、IL-2、IL-6、IL-17、およびIL-10を含む炎症促進性および抗炎症性サイトカインの双方、ならびにESR、CRP、およびASDAS-CRPスコアを含む疾患活動性指標と有意に関連していた。結論AS患者では、日和見病原体の増殖と有益共生菌の減少を特徴とする、有意な腸内細菌叢のディスバイオーシスが認められる。これらの微生物学的変化は、免疫バランスの乱れおよび全身性炎症と密接に相関しており、ASの免疫病態形成に関する知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag892",
+    "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings",
+    "abstract": "AbstractMotivationThe human genome is partitioned into topologically associating domains (TADs), whose boundary disruption is associated with cancer, neurological, and developmental disorders. Current methods for TAD boundary detection from Hi-C contact maps are limited to 1 kb–10 kb resolution, whereas epigenomic profiling technologies such as ChIP-seq capture functional DNA loci at 100–200 bp. We hypothesize that the patterns of epigenomic signals associated with regions in proximity to TAD boundaries can serve as embeddings for these genomic regions, defining their similarity. These embeddings, along with their positional relationships, can be effectively modeled using deep learning to achieve more precise boundary prediction.ResultsWe present EpiTADformer, a Transformer-based model that takes as input the transcriptional and histone modification signals of neighboring regions centered around TAD boundaries. We demonstrate that EpiTADformer outperforms feed-forward neural network, convolutional neural network (CNN), bidirectional long short-term memory (BiLSTM) network architectures, and established TAD calling methods. We prioritized transcription factors most attentive to TAD boundaries and determined Zinc Finger (Zf), the E26 transformation-specific (ETS), and the Basic Leucine Zipper (bZIP) motifs as defining boundary features. We uncovered previously unrecognized roles for ZZZ3 and UBTF in establishing TAD boundaries. These findings highlight epigenomic region embeddings and their positional relationships as a powerful framework for refining the epigenomic language of TAD domains and 3D genome organization.Availability and implementationCode and data are available at https://github.com/dozmorovlab/EpiTADformer and Zenodo https://doi.org/10.5281/zenodo.20439670.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag892",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag892/9136712?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6019,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag892"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4c51a925267c38ac54589503f6a68c6ddc6b6c1b9b86ff91b68be80be3097062",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "89d7eb5c6833e774fc80991dc34577284cc8c56434f771882c9bce3abd88ca9a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EpiTADformer: エピゲノムシグナル埋め込みを用いた高解像度TAD境界検出のためのTransformerベースモデル",
+    "abstract_ja": "要旨動機ヒトゲノムはトポロジカル関連ドメイン（TAD）に分割されており、その境界の破綻はがん、神経疾患、および発達障害に関連している。Hi-CコンタクトマップからTAD境界を検出する現行の手法は1 kb–10 kbの解像度に限定されているが、ChIP-seqなどのエピゲノムプロファイリング技術は100–200 bpの機能的DNA遺伝子座を捕捉する。我々は、TAD境界に近接する領域に関連するエピゲノムシグナルのパターンが、これらのゲノム領域の埋め込みとして機能し、それらの類似性を定義するという仮説を立てている。これらの埋め込みとその位置関係は、深層学習を用いて効果的にモデル化でき、より精密な境界予測が可能となる。結果我々は、TAD境界を中心とする隣接領域の転写およびヒストン修飾シグナルを入力とするTransformerベースのモデル「EpiTADformer」を提案する。EpiTADformerが、フィードフォワードニューラルネットワーク、畳み込みニューラルネットワーク（CNN）、双方向長短期記憶（BiLSTM）ネットワークアーキテクチャ、および確立されたTADコール手法を上回る性能を示すことを実証した。我々は、TAD境界に最も敏感な転写因子を優先し、Zinc Finger (Zf)、E26 transformation-specific (ETS)、およびBasic Leucine Zipper (bZIP) モチーフを境界を定義する特徴として特定した。また、TAD境界の形成におけるZZZ3およびUBTFの、これまで認識されていなかった役割を明らかにした。これらの知見は、エピゲノム領域の埋め込みとその位置関係が、TADドメインのエピゲノム言語および3次元ゲノム構造を精緻化するための強力なフレームワークであることを強調するものである。利用可能性および実装コードおよびデータは、https://github.com/dozmorovlab/EpiTADformer および Zenodo https://doi.org/10.5281/zenodo.20439670 で入手可能である。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.64898/2026.11.30.769686",
+    "title": "Three-Stage in vitro Approach to Screen Phage Efficacy across Surface-associated Growth States for Clinically Relevant Klebsiella pneumoniae",
+    "abstract": "Bacteriophages are increasingly explored as alternatives to antibiotics, yet their selection typically relies on in vitro assays using planktonic bacteria in an early growth phase, which may not reflect infection-relevant conditions. Many clinically relevant infections involve established, surface-associated, bacterial populations that produce a matrix, and phage efficacy may vary across diverse growth conditions. We developed a simple, robust, multi-step in vitro pipeline to evaluate bacteriophage activity across planktonic and biofilm-like growth states of Klebsiella pneumoniae. A collection of 81 phages was systematically tested against planktonic cells, early surface-associated growth and pre-incubated, slime-producing lawns. While all 81 phages exhibit lytic activity under planktonic conditions, only 35 of 81 (43%) retain activity across all three stages. This stepwise screening therefore reduced the number of candidate phages by more than half prior to downstream testing. Additional assessment in plastic surface-based biofilm assays shows heterogeneous and modest effects, with no clear separation between phage groups defined by our agar-based pipeline. Together these findings indicate that assays based on planktonic, early-growth-phase bacteria capture only part of the phage activity relevant to surface-associated growth, and support the incorporation of biofilm-like growth states into early-stage phage characterisation.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.769686",
+    "date": "2026-12-01",
+    "authors": "Selpiev, Z., Brunsch, T., Mahl, H., Leptihn, S., Loh, B.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769686v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6044,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.30.769686"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0800ff6bf194ef2d9d551f723bb8ae049f6b0c7bea253f9cf1ec3c33c23d15df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18b85bcd3f271ec20ba9a8ffc4a78634a8135a4f49bb03996287e43f3eef3683",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:12:45.352008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床的に重要な肺炎桿菌の表面関連増殖状態におけるファージ有効性スクリーニングのための3段階in vitroアプローチ",
+    "abstract_ja": "バクテリオファージは抗生物質の代替手段としてますます研究が進められているが、その選定は通常、増殖初期段階のプランクトン性細菌を用いたin vitroアッセイに依存しており、こうした条件は感染に関連する条件を反映していない可能性がある。臨床的に重要な感染症の多くは、マトリックスを産生する既知の表面関連細菌集団が関与しており、ファージの有効性は多様な増殖条件によって異なる場合がある。我々は、肺炎桿菌（Klebsiella pneumoniae）のプランクトン性およびバイオフィルム様増殖状態におけるバクテリオファージ活性を評価するため、簡便かつ堅牢な多段階in vitroパイプラインを開発した。81種類のファージを、プランクトン性細胞、初期の表面関連増殖状態、および事前インキュベーション済みのスライム産生コロニーに対して系統的に試験した。81種類すべてのファージがプランクトン性条件下で溶菌活性を示したが、3つの段階すべてにおいて活性を維持したのは81種類中35種類（43%）のみであった。したがって、この段階的なスクリーニングにより、後続の試験に先立って候補ファージの数が半数以上に減少した。プラスチック表面ベースのバイオフィルムアッセイによる追加評価では、効果にばらつきがあり限定的であり、我々の寒天ベースのパイプラインで定義されたファージ群間に明確な区別は認められなかった。これらの知見を総合すると、プランクトン性の初期増殖段階の細菌に基づくアッセイでは、表面関連増殖に関連するファージ活性の一部しか捕捉できないことが示され、初期段階のファージ特性解析にバイオフィルム様増殖状態を組み込むことが支持される。"
   }
 ]
