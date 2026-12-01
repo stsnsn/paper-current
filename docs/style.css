@@ -429,3 +429,18 @@ header nav .quiet:hover, .saved-button:hover {
 @media (max-width: 760px) {
   header nav .quiet, .saved-button { padding: 8px 9px; font-size: 12px; }
 }
+
+.pull-refresh-status {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: var(--ink);
+  color: white;
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+}

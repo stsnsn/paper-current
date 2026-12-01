@@ -1,0 +1,7 @@
+{
+  "name": "Paper Current",
+  "short_name": "Paper Current",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone"
+}
