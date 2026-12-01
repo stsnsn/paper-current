@@ -360631,5 +360631,308 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "横栄養性アメーバ類捕食者MayorellaがNaegleriaおよびAcanthamoebaのトロフォゾイトとシストを摂食する",
     "abstract_ja": "要旨プロティスタ動物の捕食者は微生物食物網の重要な調節因子であるが、その多くは比較的狭い栄養ニッチを占めると考えられている。本研究では、海洋および淡水環境から単離されたMayorella属（アメーボゾア）が、複数の栄養段階にわたる極めて広範な栄養幅を示すことを明らかにする。生細胞イメージングにより、細菌、藻類、渦鞭毛藻、珪藻、従属栄養性鞭毛虫、繊毛虫、および輪形動物を含む多細胞性餌生物の捕食が確認された。大型または糸状の餌生物は、摂取時に丸ごと、あるいは機械的に断片化した状態で取り込まれた。特筆すべきは、Mayorellaが自由生活性アメーバ（NaegleriaおよびAcanthamoeba）の栄養体とシストの両方を摂食し、シスト内容物を明確に消化していたことである。高密度培養では、大型餌生物の周囲に凝集が見られ、条件的共食いも認められた。マイクロプラスチック様粒子の摂取は、消化の証拠を伴わずに起こった。自由生活性アメーバまたは混合真核生物餌生物を含む培養では、細菌主体の培養と比較して、捕食細胞のサイズと個体群密度が著しく増加しており、これは餌生物の組成に伴う顕著な成長およびサイズ可塑性と一致している。これらの知見は、Mayorellaが多様な栄養段階および分類群にわたる餌生物を利用できる広範な栄養横断型捕食者であることを立証するとともに、自由生活性アメーバの能動的および耐性シスト段階の両方が関与する、これまで認識されていなかった捕食者－餌生物間の相互作用を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag898",
+    "title": "GENETH’OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets",
+    "abstract": "AbstractMotivationWe developed GENETH’OFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived protocols. It efficiently processes multiplexed libraries from different organisms, PCR orientations, and Cas nucleases with varying PAM specificities in a single run, all based on a simple user-specified datasheet containing sample metadata.AvailabilityGENETH’OFF is freely available at: https://github.com/gcorre/GENETHOFFSupplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag898",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag898/9138165?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6004,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag898"
+    ],
+    "translation": {
+      "title": {
+        "hash": "52cda2fa0682756a4faccc28ab6a3eea9119ab258b9b66886b4aca7a11185e99",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7a4049bca62ac0dc3acf6dde1fba424e7ebfa57c12987ee4fdf3943836a7663",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GENETH’OFF: CRISPR/Casオフターゲットのゲノムワイドプロファイリングのための柔軟なワークフロー",
+    "abstract_ja": "概要動機本研究では、GUIDE-Seq由来のプロトコルにおけるCRISPR/Cas9関連OFFターゲットのゲノム位置を包括的に解析するために設計された、柔軟な単一コマンドの汎用的Snakemakeワークフロー「GENETH’OFF」を開発した。本ワークフローは、サンプルメタデータを含むユーザー指定のシンプルなデータシートに基づき、異なる生物種、PCR方向、および異なるPAM特異性を持つCasヌクレアーゼ由来のマルチプレックスライブラリを、単一の実行で効率的に処理する。利用可能性GENETH’OFFは、https://github.com/gcorre/GENETHOFF にて無料で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2011443",
+    "title": "Chromid-associated genome architecture in the novel Novosphingobium paludis sp. nov.",
+    "abstract": "IntroductionNovosphingobium species are widely distributed across diverse environments and possess multipartite genomes containing chromids; however, the functional organization and evolutionary diversity of these replicons remain poorly understood.MethodsHere, we isolated a novel species, Novosphingobium paludis N-GS6-1T, from rice paddy soil and investigated its genome through comparative genomic analyses.ResultsThe genome comprises a chromosome and a chromid with distinct distributions of predicted functional genes. Genes associated with core cellular processes are predominantly located on the chromosome, whereas the chromid is enriched in specific metabolic gene categories, particularly auxiliary activity (AA)-family carbohydrate-active enzymes. Comparative genomic analyses revealed substantial variation in chromid synteny and the organization of motility-related gene clusters among Novosphingobium species. Phylogenetic analyses of chromid-associated ParB homologs further revealed diverse phylogenetic relationships, highlighting the heterogeneity of chromid-associated partitioning proteins within the genus. Both 16S rRNA gene-based and phylogenomic analyses supported the recognition of strain N-GS6-1T as a novel species within the genus Novosphingobium.DiscussionTogether, these findings reveal distinct genomic characteristics of the chromosome and chromid and provide new insights into the structural and evolutionary diversity of multipartite genomes in Novosphingobium.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2011443",
+    "date": "2026-12-01",
+    "authors": "Yiseul Kim",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2011443",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6022,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2011443"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f58de140e06a8f0cd5e3427e086b9d0ca6bf4f7952bec98adc73a8cc235263f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "77f6438b9dabf2f1f3a6e4dab4911c52a94f00d7343bb3acb48511bd5b959892",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新種 Novosphingobium paludis sp. nov. におけるクロミド関連ゲノム構造",
+    "abstract_ja": "はじめにNovosphingobium属の種は多様な環境に広く分布し、クロミドを含む多部構成ゲノムを有するが、これらのレプリコンの機能的構成や進化的多様性については十分に解明されていない。方法本研究では、水田土壌から新種Novosphingobium paludis N-GS6-1Tを単離し、比較ゲノム解析によりそのゲノムを調査した。結果ゲノムは染色体とクロミドから構成され、予測される機能遺伝子の分布はそれぞれ異なっている。中核的な細胞プロセスに関連する遺伝子は主に染色体に位置している一方、クロミドには特定の代謝遺伝子カテゴリー、特に補助活性（AA）ファミリーの糖質活性酵素が豊富に含まれている。比較ゲノム解析により、Novosphingobium属の種間でクロミドのシンテニーや運動性関連遺伝子クラスターの構成に顕著な変異があることが明らかになった。クロミド関連ParBホモログの系統解析により、さらに多様な系統関係が明らかとなり、本属におけるクロミド関連分配タンパク質の不均一性が浮き彫りとなった。16S rRNA遺伝子に基づく解析およびフィロゲノミック解析の双方により、株N-GS6-1TがNovosphingobium属の新種として認識された。考察以上の知見を総合すると、染色体とクロミドの明確なゲノム特性が明らかになり、Novosphingobium属における多部構成ゲノムの構造的・進化的多様性に関する新たな知見が得られた。"
+  },
+  {
+    "id": "10.1186/s40168-026-02590-8",
+    "title": "Folate-associated gut microbial and metabolic alterations support antler bone growth",
+    "abstract": "Background\n                     Deer antlers are the fastest-growing mammalian bone tissue, thereby providing a unique model for exploring rapid bone growth. Antler growth requires a substantial nutrient and energy supply, which is closely associated with the gut microbiome; however, its role in antler growth remains unclear. In this study, we integrated 16S rRNA gene sequencing, metagenomics, serum metabolomics, and antler transcriptomics, dietary interventions, and in vitro assays to investigate the microbial and metabolic mechanisms underlying antler growth.\n                  \n                     Results\n                     The feces of sika deer (Cervus nippon) were dominated by Oscillospiraceae and Treponema, which were classified into high antler weight (HAW) and low antler weight (LAW) groups. The HAW group showed an enrichment of Fibrobacter and Ruminococcus, along with elevated fecal short-chain fatty acids. The HAW group exhibited enhanced cellulases, hemicellulases, and pectinases, and the pathways of carbohydrate metabolism and folate biosynthesis. Genome-scale metabolic models revealed the enhanced folate cycle in gut microbiome, and the enriched conjugated bile acids and bone-associated signatures in serum. Folate supplementation significantly increased antler weight and enhanced histological organization and cellular proliferation. The layer-specific transcriptome and cellular analyses of antlers revealed that folate supplementation increased mesenchymal progenitor populations in the mesenchymal layer, sustained active chondrogenesis in the cartilage layer, and osteoclast differentiation and angiogenesis in the ossification layer. Folate supplementation altered the gut microbiome toward enhanced one-carbon metabolism and bile acid deconjugation, and increased levels of 3β-Glycocholic acid and indoles in serum. 3β-Glycocholic acid enhanced the proliferation and chondrogenic differentiation of antler-derived mesenchymal cells and stimulated the proliferation of both antler-derived and human chondrocytes.\n                  \n                     Conclusions\n                     Our findings provide evidence for the gut microbiome–antler axis and highlight the potential roles of folate and bile acid metabolism in bone growth.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02590-8",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02590-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6041,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1186/s40168-026-02590-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c77ab4ef3cb73725dcbe3e22b53b929e95a7d3ee3d6688dbcf1a62b327d9a83f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fa28be01bcde58b35964e3c7d61d1b7bb097df998fceff45c110cd238502d889",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "葉酸に関連する腸内微生物および代謝の変化が鹿角の骨成長を支える",
+    "abstract_ja": "背景\n                     シカの角は哺乳類で最も成長速度の速い骨組織であり、したがって急速な骨成長を探索するためのユニークなモデルとなる。角の成長には相当な栄養素とエネルギーの供給が必要であり、これは腸内細菌叢と密接に関連しているが、角の成長におけるその役割は依然として不明である。本研究では、16S rRNA遺伝子シーケンシング、メタゲノミクス、血清メタボロミクス、角のトランスクリプトミクス、食事介入、およびin vitroアッセイを統合し、角の成長の根底にある微生物および代謝メカニズムを調査した。\n                  \n                     結果\n                     ニホンジカ（Cervus nippon）の糞便はOscillospiraceaeとTreponemaが優勢であり、これらは高角重量（HAW）群と低角重量（LAW）群に分類された。HAW群では、FibrobacterとRuminococcusの濃縮と、糞便中の短鎖脂肪酸の上昇が認められた。HAW群では、セルラーゼ、ヘミセルラーゼ、ペクチン分解酵素、および炭水化物代謝と葉酸生合成の経路が亢進していた。ゲノムスケールの代謝モデルにより、腸内細菌叢における葉酸サイクルの亢進と、血清中の抱合型胆汁酸および骨関連シグネチャーの濃縮が明らかになった。葉酸補給は角重量を有意に増加させ、組織学的構成と細胞増殖を亢進させた。角の層別トランスクリプトームおよび細胞解析により、葉酸補給が間葉層における間葉系前駆細胞集団を増加させ、軟骨層における活発な軟骨形成を維持し、骨化層における破骨細胞分化と血管新生を促進することが明らかになった。葉酸補給は、腸内細菌叢を一炭素代謝と胆汁酸脱抱合の亢進へと変化させ、血清中の3β-グリココール酸とインドールのレベルを上昇させた。3β-グリココール酸は、角由来間葉系細胞の増殖と軟骨分化を亢進させ、角由来およびヒト軟骨細胞の両方の増殖を刺激した。\n                  \n                     結論\n                     我々の知見は、腸内細菌叢－角軸の証拠を提供するとともに、骨成長における葉酸および胆汁酸代謝の潜在的な役割を浮き彫りにする。\n                     \nビデオ抄録"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78967-y",
+    "title": "Structure and function of cyanobacterial Omp85 reveal Toc159/Toc90 as a chloroplast protein import pore.",
+    "abstract": "Chloroplast protein-import channel Toc75 evolved from a cyanobacterial outer-membrane Omp85 protein, despite all known Omp85 proteins functioning in export. Chlamydomonas Toc75 assembles with Toc90M, the membrane-spanning domain of Toc90 (equivalent of higher-plant Toc159) into a binocular-shaped complex, but how this architecture arose and functions in import remain unknown. Here, cryo-electron microscopy and mutational analysis of a cyanobacterial Omp85 reveal a lidded 16-β-strand barrel and three POTRA-domains involved in assembling outer-membrane proteins. Structural comparisons show that the Toc75-Toc90M complex mirrors an Omp85-substrate assembly intermediate, and Toc90M can indeed serve as a bacterial Omp85 substrate. While canonical Omp85 systems release substrates after assembly, Toc75 evolved a basic patch in its barrel to anchor Toc90M as a stable lateral pore through which precursor proteins are imported. Our findings indicate that a bacterial export system was converted into a chloroplast import channel by locking a substrate in place to provide an import conduit. This requirement for a stable assembly also supports that additional parts of the ancestral complex, including Omp85 POTRA-domains and Tic236 orthologs, were recruited to facilitate chloroplast protein import.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78967-y",
+    "date": "2026-10-25",
+    "authors": "Wu YS, Chen YL, Chang YC, Chu CC, Chang CY, Awai K, Li HM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43073330",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13793286",
+    "pmid": "43073330",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "cyanobacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3034,
+    "collected_at": "2026-12-01T19:13:32.508035+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41467-026-78967-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb33725e25e079c8e5ac48be78f569c20ced81497448d991da8a7396d9461fa0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e03d7b904947293eb64dc1dcda923cb838ed28634d6c5255419fd22889474f2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:51:37.452312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シアノバクテリアOmp85の構造と機能から、Toc159/Toc90が葉緑体タンパク質輸送孔であることが明らかになった。",
+    "abstract_ja": "葉緑体タンパク質取り込みチャネルToc75は、既知のすべてのOmp85タンパク質が排出機能を担うにもかかわらず、シアノバクテリアの外膜Omp85タンパク質から進化した。クラミドモナスToc75は、Toc90の膜貫通ドメインであるToc90M（高等植物のToc159に相当）とともに双眼状の複合体を形成するが、この構造がどのように生じ、取り込みにおいてどのように機能するのかは不明である。本研究では、シアノバクテリアOmp85のクライオ電子顕微鏡観察および変異解析により、外膜タンパク質の組み立てに関与する蓋付きの16-β-ストランドバレルと3つのPOTRAドメインが明らかになった。構造比較により、Toc75-Toc90M複合体はOmp85-基質組み立て中間体を反映しており、Toc90Mが実際に細菌Omp85の基質として機能し得ることが示された。典型的なOmp85システムは組み立て後に基質を放出するが、Toc75はバレル内に基本パッチを進化させ、Toc90Mを安定した側方孔として固定することで、前駆体タンパク質がそこから取り込まれるようにした。我々の知見は、細菌の排出システムが、基質を固定して取り込み経路を提供することで、葉緑体取り込みチャネルへと転換されたことを示している。このような安定した組み立ての必要性は、Omp85 POTRAドメインやTic236オルソログを含む祖先複合体の追加部位が、葉緑体タンパク質の取り込みを促進するために動員されたことを裏付けている。"
   }
 ]
