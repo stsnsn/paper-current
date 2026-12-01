@@ -363731,5 +363731,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "臨床的に重要な肺炎桿菌の表面関連増殖状態におけるファージ有効性スクリーニングのための3段階in vitroアプローチ",
     "abstract_ja": "バクテリオファージは抗生物質の代替手段としてますます研究が進められているが、その選定は通常、増殖初期段階のプランクトン性細菌を用いたin vitroアッセイに依存しており、こうした条件は感染に関連する条件を反映していない可能性がある。臨床的に重要な感染症の多くは、マトリックスを産生する既知の表面関連細菌集団が関与しており、ファージの有効性は多様な増殖条件によって異なる場合がある。我々は、肺炎桿菌（Klebsiella pneumoniae）のプランクトン性およびバイオフィルム様増殖状態におけるバクテリオファージ活性を評価するため、簡便かつ堅牢な多段階in vitroパイプラインを開発した。81種類のファージを、プランクトン性細胞、初期の表面関連増殖状態、および事前インキュベーション済みのスライム産生コロニーに対して系統的に試験した。81種類すべてのファージがプランクトン性条件下で溶菌活性を示したが、3つの段階すべてにおいて活性を維持したのは81種類中35種類（43%）のみであった。したがって、この段階的なスクリーニングにより、後続の試験に先立って候補ファージの数が半数以上に減少した。プラスチック表面ベースのバイオフィルムアッセイによる追加評価では、効果にばらつきがあり限定的であり、我々の寒天ベースのパイプラインで定義されたファージ群間に明確な区別は認められなかった。これらの知見を総合すると、プランクトン性の初期増殖段階の細菌に基づくアッセイでは、表面関連増殖に関連するファージ活性の一部しか捕捉できないことが示され、初期段階のファージ特性解析にバイオフィルム様増殖状態を組み込むことが支持される。"
+  },
+  {
+    "id": "10.64898/2026.11.29.770030",
+    "title": "Post-fire soil viral communities follow trait-based recovery trajectories with consequences for nitrogen cycling",
+    "abstract": "Wildfire disrupts soil microbial ecosystems through rapid thermal mortality and altered biogeochemistry, yet how viral communities respond, recover, and impact other biota remains poorly understood. We burned chaparral soils in replicated pyrocosms at two fire intensities and tracked communities of DNA and RNA viruses alongside their prokaryotic and fungal hosts across 17 weeks of post-fire succession. DNA viromes were sampled at 0-5 and 5-10 cm, RNA viromes at the surface only. Richness of DNA viruses recovered within 5 weeks at low intensity and 7 weeks at high intensity, driven by pyrophilous phages associated with fire-tolerant hosts, while phages predicted to infect fire-sensitive guilds showed suppression that scaled with fire intensity. Losses in DNA viral richness were also buffered at 5-10 cm relative to the surface. Viruses predicted to infect nitrifier and denitrifier guilds followed contrasting successional trajectories. RNA viromes destabilized post-fire, reflecting fungal mortality and reduced mycoviral transmission, rather than direct sensitivity to fire. Post-fire viral fate is thus governed by host life-history and transmission biology, extending trait-based ecological frameworks into the viral domain with consequences for biogeochemical cycling.",
+    "journal": "",
+    "doi": "10.64898/2026.11.29.770030",
+    "date": "2026-12-01",
+    "authors": "Hillary, L. S., Zhilik, B. B., Czapla, K. M., Ordonez, M. E., Allison, S. D., Wilkins, M. J., Homyak, P. M., Glassman, S. I., Emerson, J. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770030v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbial",
+        "phage",
+        "phages",
+        "prokaryotic",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6045,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.29.770030"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cacc3f819ce0d6200a8f878b3c13636c95fef8c80f29986c170e1cedadb8774d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "151a207dd07f98a76467ca90307468bfbaa715d5a6fac0338f987be06fab5c32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "火災後の土壌ウイルス群集は形質に基づく回復軌跡を辿り、それが窒素循環に影響を及ぼす。",
+    "abstract_ja": "山火事は、急速な熱死滅と生物地球化学的変化を通じて土壌微生物生態系を攪乱するが、ウイルス群集がどのように応答・回復し、他の生物相に影響を及ぼすかについては、依然として十分に解明されていない。我々は、2段階の火災強度で再現されたパイロコムにおけるチャパラル土壌を焼却し、火災後の遷移過程17週間にわたり、DNAおよびRNAウイルス群集を、その原核生物および真菌宿主とともに追跡した。DNAウイルス叢は0～5 cmおよび5～10 cmの深度でサンプリングし、RNAウイルス叢は地表のみでサンプリングした。DNAウイルスの豊富さは、低強度では5週間、高強度では7週間以内に回復したが、これは火災耐性宿主に付随する好熱性ファージによるものであり、一方で火災感受性ギルドに感染すると予測されるファージは、火災強度に比例して抑制された。DNAウイルスの豊富さの減少についても、地表に比べて5～10 cmの深度では緩衝されていた。硝化ギルドおよび脱窒ギルドに感染すると予測されるウイルスは、対照的な遷移軌跡を辿った。RNAウイルス叢は、火災への直接的な感受性ではなく、真菌の死滅やマイコウイルス伝播の減少を反映して、火災後に不安定化した。したがって、火災後のウイルスの運命は宿主の生活史と伝播生物学によって支配されており、形質に基づく生態学的枠組みをウイルス領域へと拡張し、生物地球化学的循環に影響を及ぼす。"
+  },
+  {
+    "id": "10.64898/2026.11.30.768962",
+    "title": "Probing the RNA structural landscape of astrovirus VA1: the stem-loop II motif (s2m) is essential for the viral lifecycle",
+    "abstract": "Astroviruses are RNA viruses that cause gastroenteritis and meningoencephalitis in vertebrates. Viral RNA structures serve a multifaceted role in viral lifecycles but their function in astroviruses is understudied. We characterized the RNA structural landscape of Mamastrovirus virginiaense (astrovirus VA1/HMO-C, VA1) by genome-wide selective 2'-hydroxyl acylation analyzed by primer extension and mutational profiling (SHAPE-MaP). We identified 67 RNA structural motifs, including six that were conserved within the VA-clade of astroviruses, and two that were conserved across the family Astroviridae. The stem-loop II motif (s2m) had the highest conservation score, and we tested the effect of nucleotide deletions or substitutions on this RNA element. Infectious recombinant virus could not be recovered upon partial deletion of the s2m or substitutions of guanine-cytosine (G-C) base pairs predicted to perturb the secondary structure. Compensatory substitutions that restored the G-C base-pairs and the s2m structure, enabled recovery of infectious viruses, demonstrating the s2m to be essential for VA1. We also tested the function of the Mamastrovirus hominis (human astrovirus 1) s2m, and the s2m was important but not essential for the viral lifecycle. Our study adds to our understanding of RNA motifs in astroviruses and connects the importance of the s2m's structure to the viral lifecycle.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.768962",
+    "date": "2026-12-01",
+    "authors": "Owen, M. C., Huang, L.-C., Lulla, V., Joshi, A., Hahn, A., Wang, D., Boon, A. C., Janowski, A. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768962v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6046,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.30.768962"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7f35d6c5e974714883abde16a56ab86daa83362118402942c73c21b5ac8ef777",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efe06f75c983adacd576d1dfa37f713275fb2cb4f4c3a811b6de0ae1ce4f18f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アストロウイルスVA1のRNA構造ランドスケープの解明：ステムループIIモチーフ（s2m）はウイルスのライフサイクルに必須である",
+    "abstract_ja": "アストロウイルスは、脊椎動物に胃腸炎および髄膜脳炎を引き起こすRNAウイルスである。ウイルスRNA構造はウイルスのライフサイクルにおいて多面的な役割を担っているが、アストロウイルスにおけるその機能については十分に研究されていない。我々は、プライマー伸長および変異プロファイリング（SHAPE-MaP）法を用いたゲノムワイド選択的2'-ヒドロキシアシル化解析により、Mamastrovirus virginiaense（アストロウイルスVA1/HMO-C、VA1）のRNA構造ランドスケープを解析した。その結果、アストロウイルスのVAクレード内で保存されている6つのモチーフと、アストロウイルス科全体で保存されている2つのモチーフを含む、計67個のRNA構造モチーフを同定した。ステムループIIモチーフ（s2m）が最も高い保存スコアを示し、我々はこのRNAエレメントに対するヌクレオチドの欠失または置換の影響を検証した。s2mの部分的な欠失、あるいは二次構造を乱すと予測されるグアニン-シトシン（G-C）塩基対の置換を行っても、感染性組換えウイルスを回収することはできなかった。G-C塩基対およびs2m構造を復元する代償置換を行うことで感染性ウイルスの回収が可能となり、s2mがVA1にとって必須であることが示された。また、Mamastrovirus hominis（ヒトアストロウイルス1）のs2mの機能についても検証したところ、s2mはウイルスのライフサイクルにおいて重要ではあったが、必須ではなかった。本研究は、アストロウイルスにおけるRNAモチーフの理解を深めるとともに、s2m構造の重要性をウイルスのライフサイクルに結びつけるものである。"
+  },
+  {
+    "id": "10.64898/2026.11.30.768587",
+    "title": "Regional biogeography constrains habitat-associated bacterial communities across tropical coastal ecosystems",
+    "abstract": "Marine microbial communities are shaped by ecological processes operating across spatial scales, yet the relative influence of local habitat filtering and broader regional biogeographic processes remains poorly resolved. We tested whether bacterial community turnover was structured primarily by local habitat identity or broader regional biogeography by comparing communities across coral reef, mangrove, and seagrass habitats on the east and west coasts of Peninsular Malaysia using full-length 16S rRNA gene sequencing. Microbial alpha diversity was largely conserved across habitats and coastlines, whereas community composition varied significantly with both habitat and coast identity. Coast identity explained a significant proportion of community variation, while habitat-associated structure was also evident but was less consistently supported after accounting for site-level replication. Communities from different habitats on the same coast were more similar than communities from the same habitat on opposite coasts. This regional differentiation corresponded with broad environmental gradients between coastlines and increased with geographic separation. Ocean-connected distance explained microbial turnover more effectively than straight-line geographic distance, further highlighting the importance of marine connectivity in structuring coastal communities. Habitat-associated bacterial taxa nevertheless showed distinct patterns across coral, mangrove, and seagrass environments, indicating that habitat-associated taxonomic differences remained detectable within these broader regional patterns. Together, our findings reveal a hierarchical structure in tropical coastal microbiomes, in which habitat-associated differences are embedded within regional microbial assemblages associated with environmental gradients, geographic separation, and marine connectivity.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.768587",
+    "date": "2026-12-01",
+    "authors": "Backman, T., Seah, Y. G., Lee, J. N., Zahn, G., Wainwright, B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768587v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6047,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.30.768587"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a4e981fc1cdf6da83b765b25b5742820dfab7288d2f49752ecf8310013023d81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c753aa0ad7605e1545d67110fcf9f535f652ab4c06146101563fca60f409cddf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地域的な生物地理学が、熱帯沿岸生態系における生息地関連の細菌群集を制約する",
+    "abstract_ja": "海洋微生物群集は、空間スケールにわたって作用する生態学的プロセスによって形成されるが、局所的な生息地フィルタリングと、より広範な地域的な生物地理学的プロセスの相対的な影響については、依然として十分に解明されていない。本研究では、全長16S rRNA遺伝子シーケンシングを用いて、マレー半島東岸および西岸のサンゴ礁、マングローブ、および海草生息地における群集を比較し、細菌群集のターンオーバーが主に局所的な生息地の特性によって構造化されているのか、あるいはより広範な地域的生物地理学によって構造化されているのかを検証した。微生物のアルファ多様性は生息地や海岸線間で概ね保存されていた一方、群集組成は生息地と海岸線の両方の特性によって有意に異なっていた。海岸線の特性は群集変動の相当な割合を説明し、生息地関連の構造も認められたが、サイトレベルの再現性を考慮した後では、その支持は一貫していなかった。同一海岸内の異なる生息地の群集は、反対側の海岸にある同一生息地の群集よりも類似していた。この地域的な分化は、海岸線間の広範な環境勾配に対応しており、地理的な隔たりが増すにつれて顕著になった。海洋接続距離は、直線的な地理的距離よりも効果的に微生物ターンオーバーを説明し、沿岸群集の構造化における海洋接続性の重要性をさらに浮き彫りにした。それにもかかわらず、生息地関連の細菌分類群は、サンゴ、マングローブ、および海草環境においてそれぞれ異なるパターンを示し、生息地関連の分類学的差異が、これらのより広範な地域的パターンの中でも検出可能であることが示された。以上の知見を総合すると、熱帯沿岸マイクロバイオームには階層構造が存在し、そこでは生息地関連の差異が、環境勾配、地理的隔たり、および海洋接続性に関連する地域的な微生物アセンブラージュの中に組み込まれていることが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.11.30.770306",
+    "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
+    "abstract": "Cell state transitions underlie fundamental biological processes like cellular differentiation, development, and disease, yet inferring their direction and associated regulatory programs from single-cell snapshots remains a major challenge. Most trajectory inference methods require prior biological knowledge to orient inferred trajectories. Splicing-based RNA velocity provides directional information but depends on reliable quantification of spliced and unspliced transcripts and assumptions about RNA kinetics. Integrating chromatin accessibility with gene expression provides complementary regulatory information, but connecting directed trajectories with continuously varying gene regulatory networks (GRNs) remains challenging, especially when modalities are measured in different cells. Here, we present COMET, a framework that integrates unpaired single-cell RNA sequencing (scRNA-seq) and single-cell ATAC sequencing (scATAC-seq) data to infer directed cell-state transitions and cell-specific GRNs. COMET orients trajectories using graph-based estimates of cell-state progression, with an origin selected based on chromatin-accessibility patterns. Where these estimates provide weak directional information, accessibility-expression residuals provide an additional local directional signal motivated by chromatin priming. In parallel, COMET learns motif-constrained, sparse cell-specific GRNs through a masked gene expression reconstruction objective, allowing inferred regulatory programs to vary continuously across cells and resolving the regulators associated with distinct cellular fates. These inferred GRNs also provide a regulatory-informed tilt to the trajectory, refining the direction of cell-state progression. Across diverse biological processes, COMET recovers biologically meaningful trajectories while characterizing regulatory programs associated with various cellular fates, providing an interpretable framework for connecting chromatin dynamics, gene regulation, and cell-state transitions from unpaired data.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.770306",
+    "date": "2026-12-01",
+    "authors": "Chatterjee, S., Canter, E., Shi, L., Zhang, M., Zweig, A., Myers, J. D., Dumitrascu, B., Azizi, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770306v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6048,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.30.770306"
+    ],
+    "translation": {
+      "title": {
+        "hash": "832a51e81cfe1e03194e508b3395d64141de1ea4551f50ced93b0a4a562a8c5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2d978b9c1c78c9e1a60bee92fe940c6a10f11461c988ae25c4a17b0c8353b4ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:14:54.736381+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "COMET: 非対称シングルセルマルチオミクスからの細胞状態遷移と遺伝子制御ネットワークの推論",
+    "abstract_ja": "細胞状態の遷移は、細胞分化、発生、疾患といった基礎的な生物学的プロセスの基盤となっているが、単一細胞のスナップショットからその方向や関連する調節プログラムを推論することは、依然として大きな課題である。ほとんどの軌跡推論手法は、推論された軌跡の方向を定めるために事前の生物学的知識を必要とする。スプライシングに基づくRNA速度法は方向性の情報を提供するが、スプライシング済みおよび未スプライシングの転写産物の信頼性の高い定量化と、RNAキネティクスに関する仮定に依存している。クロマチンアクセシビリティと遺伝子発現を統合することで相補的な調節情報が得られるが、指向性軌跡と連続的に変化する遺伝子調節ネットワーク（GRN）とを結びつけることは、特にモダリティが異なる細胞で測定される場合に依然として困難である。本研究では、ペアなしの単一細胞RNAシーケンシング（scRNA-seq）データと単一細胞ATACシーケンシング（scATAC-seq）データを統合し、指向性の細胞状態遷移および細胞特異的なGRNを推論するフレームワークであるCOMETを提案する。COMETは、クロマチンアクセシビリティパターンに基づいて選択された起点を用い、グラフベースの細胞状態進行推定によって軌跡の方向を定める。これらの推定値から得られる方向性情報が不十分な場合には、アクセシビリティ・発現残差が、クロマチンプライミングに起因する追加的な局所的な方向性シグナルを提供する。並行して、COMETはマスク付き遺伝子発現再構成目的関数を通じて、モチーフ制約付きのスパースな細胞特異的GRNを学習する。これにより、推論された調節プログラムが細胞間で連続的に変化することが可能となり、異なる細胞運命に関連する調節因子が特定される。これらの推論されたGRNは、調節情報に基づいた軌跡への傾きを提供し、細胞状態進行の方向を精緻化する。多様な生物学的プロセスにおいて、COMETは生物学的に意味のある軌跡を復元するとともに、様々な細胞運命に関連する調節プログラムを特性化し、ペアなしデータからクロマチンダイナミクス、遺伝子調節、および細胞状態遷移を結びつける解釈可能なフレームワークを提供する。"
   }
 ]
