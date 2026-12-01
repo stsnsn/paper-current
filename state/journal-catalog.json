@@ -138,6 +138,13 @@
     ]
   },
   {
+    "name": "Acta haematologica",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Acta neuropathologica communications",
     "scope": [
       "genomics",
@@ -1073,6 +1080,13 @@
   },
   {
     "name": "Biomedical physics & engineering express",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biomedical reports",
     "scope": [
       "genomics",
       "microbiology"
@@ -3250,6 +3264,7 @@
   {
     "name": "FEMS Microbiology Reviews",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -3461,6 +3476,13 @@
     "name": "G3 (Bethesda, Md.)",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Gastroenterology research",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -6030,6 +6052,7 @@
   {
     "name": "Life (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -7943,6 +7966,13 @@
     ]
   },
   {
+    "name": "Polymers",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Poultry science",
     "scope": [
       "genomics",
@@ -8565,6 +8595,7 @@
   {
     "name": "Toxics",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
