@@ -357954,5 +357954,283 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Nocardia brasiliensisによるガス壊疽様所見を伴う壊死性軟部組織感染症：症例報告",
     "abstract_ja": "要旨ガス壊疽は、重篤な全身性毒性と重篤な臨床経過を伴う急性かつ進行性の軟部組織感染症である。Nocardia brasiliensis（N. brasiliensis）による症例は文献上ほとんど報告されていない。本稿では、2週間前から右下肢に潰瘍を呈し、その後急速に重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死へと進行した70歳男性患者について報告する。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisと確定診断された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発症し得ることを浮き彫りにしている。早期の病因確定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
+  },
+  {
+    "id": "10.1093/femsle/fnag142",
+    "title": "Bacterial Community Profiling of Hydrocarbon Polluted Soil with Subsequent Pyrene Degradation by Brevibacterium sediminis MK8",
+    "abstract": "AbstractSwift advancement in the petrochemical sector has escalated hydrocarbon pollution, leading to significant detriment to natural ecosystems. Pyrene (PYR), one of the priority organic pollutants due to petroleum oil spillage, is recalcitrant, necessitating sustainable solutions for remediation. Identification of the indigenous microbial population that resides in a contaminated environment is crucial for advancing sustainable bioremediation. The present study aims to understand the heterogeneity of native microbial populations present in the collected PYR-contaminated soil, where microbial community analyses revealed the dominance of Actinobacteria over other phyla. Culture-dependent enrichment and adaptive screening established a quantitative process framework for high-load (1000 mg.L−¹) contaminant (PYR) degradation by the indigenous isolate, Brevibacterium sediminis MK8, capable of 64 ± 3.0% PYR removal within 12 days. First-order kinetics with a rate constant of 0.080 ± 0.004 day−1, with the corresponding half-life being 8.5 ± 0.59 days was evaluated by HPLC analysis. Combined FTIR and GC–MS data further confirmed the degradation of PYR into the intermediate metabolites, viz., pyrene cis-4,5-dihydrodiol, diisobutyl phthalate, 4-hydroxybutanoic acid, butanedioic acid, propanedioic acid, and acetoacetic acid, possibly through a catechol-independent pathway. These findings are expected to provide novel evidence of the PYR-degrading potential of B. sediminis MK8, highlighting its applicability in the environmental aspects, that could open new avenues in designing sustainable, microbe-driven remediation strategies for polycyclic aromatic hydrocarbon-contaminated environments.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag142",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag142/9137009?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5972,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/femsle/fnag142"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd9f9d1aa8fb511e9598ab3bcae532b2c92eb3718fffb88e6c5125ad68819581",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "51b0e688cc55ad0554eed944e4fe96266e3a784bb3cef0637bef75a2e4bf32a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭化水素汚染土壌の細菌群集プロファイリングとBrevibacterium sediminis MK8によるピレン分解",
+    "abstract_ja": "要旨 石油化学分野における急速な進展は炭化水素汚染を増大させ、自然生態系に重大な悪影響を及ぼしている。石油流出による優先的な有機汚染物質の一つであるピレン（PYR）は難分解性であり、持続可能な浄化策が求められている。汚染環境に生息する在来微生物群集の同定は、持続可能なバイオレメディエーションを推進する上で極めて重要である。本研究は、採取したPYR汚染土壌に存在する在来微生物群集の不均一性を明らかにすることを目的としており、微生物群集解析の結果、他の門よりも放線菌（Actinobacteria）が優占していることが示された。培養依存的な濃縮および適応スクリーニングにより、在来分離株であるBrevibacterium sediminis MK8による高負荷（1000 mg.L⁻¹）汚染物質（PYR）の分解に関する定量的プロセスフレームワークを確立した。本菌株は12日以内に64 ± 3.0%のPYR除去能を有していた。HPLC分析により、速度定数0.080 ± 0.004 day⁻¹、対応する半減期8.5 ± 0.59日という一次速度論的特性が評価された。FTIRおよびGC–MSデータの統合により、PYRが中間代謝物（すなわち、ピレンcis-4,5-ジヒドロジオール、フタル酸ジイソブチル、4-ヒドロキシブタン酸、ブタン二酸、プロパン二酸、およびアセト酢酸）へと分解されることがさらに確認され、これはおそらくカテコール非依存的な経路によるものと考えられる。これらの知見は、B. sediminis MK8のPYR分解能に関する新たな証拠を提供するものであり、環境面における適用可能性を浮き彫りにすることで、多環芳香族炭化水素汚染環境に対する持続可能な微生物駆動型浄化戦略の設計に新たな道を切り拓く可能性がある。"
+  },
+  {
+    "id": "10.1093/femsre/fuag064",
+    "title": "Swimming the river of latent viral infections: interplay between stochastic, elastic and plastic responses",
+    "abstract": "AbstractBiology evolves under the fundamental tension between stability and change. Heraclitus’ aphorism captures this dialectic: “one cannot step into the same river twice”, because both the swimmer and the river change. I propose here a framework integrating stochastic inputs, elastic buffering and plastic transitions to understand the probabilistic navigation of phenotypic space. This framework is motivated by novel knowledge gained using single-cell and omic approaches. Critically, this framework generates testable hypotheses and quantifiable variables, such as elastic modulus or yield-stress. I apply it here to chronic and latent viral infections, because the emergence of the virocell, with novel genotype and phenotypic space, is the ultimate example of plastic transition. Infections are history: the diversity of natural histories of viral infections is analogous to ontogenic development. I propose that the novel physiology of the virocell is best understood as a pathostasis, analogous to Cannon’s homeostasis, and that the novel phenotypic trajectories available to the infected organism are best understood as a pathorhesis, analogous to Waddington’s homeorhesis. The stochastic-elastic-plastic framework provides a common language to understand biological resilience, applicable across scales, from molecules to holobionts. Future developments must integrate time-structured, single-cell data, and novel evolutionary theory, engaging with philosophy of science.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag064",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag064/9137620?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5973,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/femsre/fuag064"
+    ],
+    "translation": {
+      "title": {
+        "hash": "754168aaa1afe60c915db07f3917e55730ea952afa0eb0c0c5aa4ec54183064d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7daee37a812152e0f5bf587e01deb6744304180bc97439bc852047be580bd9d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "潜在ウイルス感染の河川を泳ぐ：確率的、弾性的、および可塑的応答の相互作用",
+    "abstract_ja": "要旨生物学は、安定性と変化という根本的な緊張関係の下で進化する。ヘラクレイトスの格言はこの弁証法を捉えている。「同じ川に二度足を踏み入れることはできない」。なぜなら、泳ぐ者と川の双方が変化するからである。本稿では、表現型空間における確率的な航行を理解するため、確率的入力、弾性緩衝、および可塑的遷移を統合した枠組みを提案する。この枠組みは、単一細胞およびオミクス手法を用いて得られた新たな知見に基づいている。極めて重要な点として、本枠組みは、弾性係数や降伏応力といった、検証可能な仮説と定量化可能な変数を導き出す。本稿では、新たな遺伝子型と表現型空間を持つビロセルの出現が可塑的遷移の究極の例であるため、これを慢性的かつ潜在性のウイルス感染症に適用する。感染は過去の事象である。ウイルス感染の自然史の多様性は、個体発生に類似している。我々は、ビロセルの新たな生理学は、キャノンの恒常性に類似した病理恒常性として理解するのが最適であり、感染生物が利用可能な新たな表現型軌跡は、ワディントンの恒常性に類似した病理恒常性として理解するのが最適であると提案する。確率的・弾性・可塑的枠組みは、分子からホロビオンに至るまで、あらゆるスケールに適用可能な、生物学的レジリエンスを理解するための共通言語を提供する。今後の展開では、時間構造化された単一細胞データと新たな進化理論を統合し、科学哲学とも向き合う必要がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1998547",
+    "title": "Beyond receptor usage in enteroviral cardiotropism: organoid and single-cell insights into myocarditis and inflammatory cardiomyopathy",
+    "abstract": "Enteroviruses, particularly group B coxsackieviruses, remain important causes of viral myocarditis and inflammatory cardiomyopathy, but their cardiac tropism is still often reduced to receptor usage. This entry-centered view is necessary but incomplete: receptor expression alone does not establish productive infection, persistent viral activity, myocardial injury, or disease progression. In this Review, we bring together virological, human cardiac model, and single-cell and spatial evidence to examine enteroviral cardiotropism as a post-entry, tissue-context-dependent process. We focus on how viral replication, the antiviral state of cardiomyocytes, and immune–stromal interactions influence the transition from acute infection to myocardial dysfunction and remodeling. We also discuss how stem-cell-derived cardiac systems, cardiac organoids, and spatially resolved omics can help distinguish direct viral injury from bystander and immune-mediated effects. Overall, this Review aims to place receptor-dependent entry within the broader pathobiology of enteroviral cardiac infection, myocardial injury, and inflammatory remodeling.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998547",
+    "date": "2026-11-30",
+    "authors": "Qiuli Ming",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1998547",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5975,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998547"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f6cefcde37eadefca9932b0131fdd5400848499dc5c8131f7f2bed038e2004dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4a1ad6fddc13f89830d83041fe0f5a8f6177e39f9fc883c643e9183803a4f370",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エンテロウイルス性心筋指向性における受容体利用を超えて：心筋炎および炎症性心筋症に関するオルガノイドおよび単一細胞レベルの知見",
+    "abstract_ja": "エンテロウイルス、特にB群コクサッキーウイルスは、依然としてウイルス性心筋炎および炎症性心筋症の重要な原因であるが、その心筋指向性は依然として受容体の利用に起因するとされることが多い。このような侵入中心の見解は必要ではあるものの、不完全である。受容体の発現だけでは、病原性感染、持続的なウイルス活性、心筋損傷、あるいは疾患の進行は成立しない。本総説では、ウイルス学的知見、ヒト心臓モデル、および単一細胞・空間解析によるエビデンスを統合し、エンテロウイルスの心筋指向性を、侵入後の組織コンテキスト依存的なプロセスとして検討する。我々は、ウイルスの複製、心筋細胞の抗ウイルス状態、および免疫・間質相互作用が、急性感染から心筋機能障害およびリモデリングへの移行にどのように影響するかに焦点を当てる。また、幹細胞由来の心臓システム、心臓オルガノイド、および空間分解能オミックス解析が、直接的なウイルス損傷と、バイスタンダー効果および免疫介在性効果を区別する上でどのように役立つかについても論じる。総じて、本総説は、受容体依存的な侵入を、エンテロウイルスによる心臓感染、心筋損傷、および炎症性リモデリングというより広範な病態生物学の中に位置づけることを目的とする。"
+  },
+  {
+    "id": "10.1186/s13059-026-04366-7",
+    "title": "RegChat: inferring cell–cell communication using intercellular and intracellular signaling-informed graph attention network",
+    "abstract": "Single-cell and spatial multi-omics enable the delineation of intercellular and intracellular signaling in cell–cell communication (CCC). However, Many CCC methods infer interactions primarily from ligand–receptor expression, while integrating context-specific intracellular regulation remains challenging. Here, we introduce RegChat, a method that integrates transcriptomic and epigenomic data to infer spatially resolved CCC at single-cell resolution. Using a signaling-informed neural network with graph contrastive learning and bidirectional attention, RegChat accurately models multilayer signaling. Applied to diverse single-cell and spatial multi-omics datasets, RegChat outperforms existing methods resolves communication-associated cellular states in the brain and disease-associated niches in psoriatic skin and breast cancer.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04366-7",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04366-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "epigenomic",
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5983,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1186/s13059-026-04366-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e7f7e1ea4fe648f2e6affe54cd587faeab74e99eb39cacc1633544bef860411a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "040e2345c70c3f57c7f936df14af526a951eed616f712cb0c36405e3dec05306",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:34:13.029213+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RegChat: 細胞間および細胞内シグナル伝達を考慮したグラフアテンションネットワークを用いた細胞間通信の推論",
+    "abstract_ja": "単一細胞および空間マルチオミクスにより、細胞間コミュニケーション（CCC）における細胞間および細胞内シグナル伝達の解明が可能となる。しかし、多くのCCC手法は主にリガンド－受容体発現から相互作用を推定しており、コンテキスト特異的な細胞内調節を統合することは依然として困難な課題である。本研究では、トランスクリプトームおよびエピゲノムデータを統合し、単一細胞解像度で空間的に分解されたCCCを推定する手法「RegChat」を提案する。グラフ対照学習と双方向アテンションを備えたシグナル伝達情報に基づくニューラルネットワークを用いることで、RegChatは多層的なシグナル伝達を正確にモデル化する。多様な単一細胞および空間マルチオミクスデータセットに適用した結果、RegChatは既存手法を凌駕し、脳内におけるコミュニケーション関連の細胞状態や、乾癬性皮膚および乳がんにおける疾患関連のニッチを解明した。"
   }
 ]
