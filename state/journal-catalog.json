@@ -387,7 +387,10 @@
   },
   {
     "name": "Analytica chimica acta",
-    "scope": []
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
   },
   {
     "name": "Analytical and bioanalytical chemistry",
@@ -444,6 +447,13 @@
   },
   {
     "name": "Angiogenesis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Animal : an international journal of animal bioscience",
     "scope": [
       "genomics",
       "microbiology"
@@ -1480,6 +1490,13 @@
     ]
   },
   {
+    "name": "Bulletin of the World Health Organization",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Burns : journal of the International Society for Burn Injuries",
     "scope": [
       "genomics",
@@ -1608,6 +1625,13 @@
   },
   {
     "name": "Cancer treatment and research communications",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Carbohydrate polymers",
     "scope": [
       "genomics",
       "microbiology"
@@ -1797,6 +1821,13 @@
   },
   {
     "name": "Cell systems",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Cellular and molecular bioengineering",
     "scope": [
       "genomics",
       "microbiology"
@@ -2136,6 +2167,7 @@
   {
     "name": "Colloids and surfaces. B, Biointerfaces",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -2818,6 +2850,13 @@
   },
   {
     "name": "Enfermedades infecciosas y microbiologia clinica (English ed.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Engineering in life sciences",
     "scope": [
       "genomics",
       "microbiology"
@@ -5763,6 +5802,13 @@
     ]
   },
   {
+    "name": "Journal of structural biology: X",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of surgical oncology",
     "scope": [
       "genomics",
@@ -7626,6 +7672,7 @@
     "name": "Pharmaceutics",
     "scope": [
       "ecology",
+      "genomics",
       "microbiology"
     ]
   },
@@ -7718,6 +7765,13 @@
   },
   {
     "name": "Physiological reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Physiology and molecular biology of plants : an international journal of functional plant biology",
     "scope": [
       "genomics",
       "microbiology"
@@ -7968,6 +8022,7 @@
   {
     "name": "Polymers",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8768,6 +8823,13 @@
   },
   {
     "name": "Tropical medicine and health",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Tropical medicine and infectious disease",
     "scope": [
       "genomics",
       "microbiology"
