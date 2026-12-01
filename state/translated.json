@@ -359388,5 +359388,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "LfrA排出ポンプは、Mycobacterium abscessusにおける第四級アンモニウム化合物への耐性を媒介する。",
     "abstract_ja": "非結核性抗酸菌（NTM）感染症は近年、健康上の懸念が高まっており、Mycobacterium abscessusはNTM肺疾患の原因菌として2番目に頻度が高い。M. abscessusは多くの消毒剤や現在使用されている抗マイコバクテリウム薬に対して高い固有耐性を有しており、これが医療現場における有病率の上昇に寄与している。第四級アンモニウム化合物（QACs）は、医療および産業現場で広く使用されている消毒剤である。これらの化合物に対する獲得耐性が複数の病原性細菌種で報告されており、QAC耐性機構を解明する必要性が示されている。本研究では、トランスポゾンライブラリを用いてQAC耐性を持つMycobacterium smegmatis変異体を単離し、TetR様転写抑制因子であるLfrRをコードする遺伝子MSMEG_6223におけるトランスポゾン挿入部位を同定した。この遺伝子は、M. smegmatisにおいてフルオロキノロン系薬剤やカチオン性色素への耐性を付与する多剤排出ポンプであるLfrAをコードするMSMEG_6225の直上流に位置していた。我々は、遺伝子操作または誘導剤としてのエチジウムブロマイドの添加によるlfrAの転写活性化が、M. smegmatisにおけるQAC耐性を亢進させることを示した。さらに、2つの観察結果から、M. abscessus MAB_2958がM. smegmatis lfrAの機能的オルソログであることが示された。第一に、M. smegmatisにおけるM. abscessus lfrAの過剰発現により、QAC耐性が亢進した。第二に、CRISPRiを用いてM. abscessus lfrAの発現を阻害すると、M. abscessusのQAC感受性が増大した。以上の結果を総合すると、本研究はLfrA介在性排出が2つの抗酸菌種間で保存されたQAC耐性機構であることを明らかにし、現行の消毒剤戦略における脆弱性と、M. abscessusに対する感染制御を改善するための潜在的な標的を提示した。"
+  },
+  {
+    "id": "10.64898/2026.11.26.769085",
+    "title": "CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization",
+    "abstract": "Whole-genome sequencing of bacterial isolates enables high-resolution strain genotyping for epidemiological surveillance and outbreak investigations. To convert sequences into comparable genotypes, multilocus sequence typing (MLST) and its more discriminatory extension, known as core genome MLST (cgMLST), record allele identifiers found in genomes at predefined sets of loci, known as schemes. Reference nomenclature platforms provide definitions of alleles and their unique combinations, known as sequence types. These public nomenclatures can be used locally for confidential genotyping. However, standalone cgMLST genotyping tools face challenges such as scalability and the need for a standardized definition of new alleles. Here, we introduce CoreProfiler, a tool for (cg)MLST-based typing of large batches of bacterial genomes using an efficient two-step BLAST approach. Alleles already present in the reference nomenclature are reported with their official identifiers, whereas novel alleles are defined using a hashing approach, ensuring comparability with future reference alleles. CoreProfiler proved to be fast and accurate in both our benchmark and an independent one. CoreProfiler is available as a standalone command-line tool as well as a Galaxy tool and workflow, and is integrated into the ABRomics platform (https://www.abromics.fr) dedicated to research and surveillance on antimicrobial resistance. By combining fast, accurate, and confidential local genotyping with comparability to reference nomenclatures, CoreProfiler offers a flexible solution for standardized yet decentralized genomic surveillance.\n\nImpact statementCoreProfiler addresses a critical bottleneck in genomic epidemiology by enabling fast and accurate local bacterial genotyping, compatible with central nomenclature databases. By implementing an accurate BLAST-based approach for large-scale allele calling, CoreProfiler allows users to process genome assemblies of clinical isolates locally, bypassing the data confidentiality issues associated with submission to central platforms. It also bridges the gap between local genotyping and global references by combining official nomenclature identifiers for known alleles with MD5 hash values for novel ones. This balance ensures that independent public health microbiology actors can investigate outbreaks and compare genotypes among themselves. Integrated into major workflow platforms, CoreProfiler delivers a scalable solution for synchronized global pathogen surveillance.\n\nData SummaryCoreProfiler is implemented in Python ([≥] 3.11) and released under the GPL-3 license. Its source code, documentation, and installation instructions are available at https://gitlab.com/ifb-elixirfr/abromics/coreprofiler. It is also accessible as a Galaxy tool at https://usegalaxy.fr/?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/coreprofiler_allele_calling/coreprofiler_allele_calling and as a Galaxy workflow at https://iwc.galaxyproject.org/workflow/cgmlst-bacterial-genome-main.",
+    "journal": "",
+    "doi": "10.64898/2026.11.26.769085",
+    "date": "2026-11-30",
+    "authors": "de Thoisy, A., Lao, J., Siguret, C., Lefeuvre, H., Batut, B., Palma, F., Glaser, P., Medigue, C., Mareuil, F., Criscuolo, A., Brisse, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769085v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "genome",
+        "microbiology",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5991,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.26.769085"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4b5c2d54383fcbb9d2c4c5893f2482921b23e11a52e49042c99bc759ea8f0b02",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a47dd095af15055ff1b87a93ef29fe10cc41ade6c139aed37841c750056c1b9d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CoreProfiler: 局所アレルコールとリファレンス命名法の同期を組み合わせたコアゲノム多遺伝子座シーケンスタイピング",
+    "abstract_ja": "細菌分離株の全ゲノムシーケンシングにより、疫学サーベイランスやアウトブレイク調査のための高解像度な菌株ジェノタイピングが可能となる。配列を比較可能なジェノタイプに変換するため、マルチローカスシーケンスタイピング（MLST）およびそのより識別能の高い拡張版であるコアゲノムMLST（cgMLST）では、スキームと呼ばれるあらかじめ定義された遺伝子座セットにおいてゲノム中に存在するアレル識別子を記録する。参照命名法プラットフォームでは、アレルおよびその固有の組み合わせであるシーケンスタイプの定義が提供されている。これらの公開命名法は、機密性の高いジェノタイピングのためにローカルで利用することができる。しかし、スタンドアロンのcgMLSTジェノタイピングツールには、スケーラビリティや新規アレルの標準化された定義の必要性といった課題がある。本研究では、効率的な2ステップBLASTアプローチを用いて、大量の細菌ゲノムの（cg）MLSTベースのタイピングを行うツールであるCoreProfilerを提案する。参照命名法に既に存在するアレルは公式の識別子とともに報告され、新規アレルはハッシング手法を用いて定義されるため、将来の参照アレルとの比較可能性が確保される。CoreProfilerは、我々のベンチマークおよび独立したベンチマークの両方において、高速かつ高精度であることが実証された。CoreProfilerは、スタンドアロンのコマンドラインツールとして、またGalaxyツールおよびワークフローとして利用可能であり、薬剤耐性の研究およびサーベイランスに特化したABRomicsプラットフォーム（https://www.abromics.fr）に統合されている。高速、高精度、かつ機密性の高いローカルジェノタイピングと、参照命名法との比較可能性を組み合わせることで、CoreProfilerは、標準化されつつも分散型のゲノムサーベイランスのための柔軟なソリューションを提供する。\n\nインパクトステートメントCoreProfilerは、中央命名法データベースと互換性のある、高速かつ高精度なローカル細菌ジェノタイピングを可能にすることで、ゲノム疫学における重大なボトルネックを解消する。大規模なアレルコールに高精度なBLASTベースのアプローチを実装することで、CoreProfilerはユーザーが臨床分離株のゲノムアセンブリをローカルで処理することを可能にし、中央プラットフォームへの提出に伴うデータの機密性の問題を回避する。また、既知のアレルには公式の命名法識別子を、新規アレルにはMD5ハッシュ値を組み合わせることで、ローカルジェノタイピングとグローバルリファレンスの間のギャップを埋める。このバランスにより、独立した公衆衛生微生物学の実務者がアウトブレイクを調査し、相互にジェノタイプを比較することが可能となる。主要なワークフロープラットフォームに統合されたCoreProfilerは、同期化されたグローバルな病原体サーベイランスのためのスケーラブルなソリューションを提供する。\n\nデータ概要CoreProfilerはPython ([≥] 3.11) で実装されており、GPL-3ライセンスの下で公開されている。ソースコード、ドキュメント、およびインストール手順は https://gitlab.com/ifb-elixirfr/abromics/coreprofiler で入手可能である。また、Galaxyツールとして https://usegalaxy.fr/?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/coreprofiler_allele_calling/coreprofiler_allele_calling で、Galaxyワークフローとして https://iwc.galaxyproject.org/workflow/cgmlst-bacterial-genome-main でアクセス可能である。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769704",
+    "title": "Linking cryoEM imaging to cellular identity by laser microdissection",
+    "abstract": "Cryo-electron tomography (cryoET) is a powerful imaging method for studying model organisms from all domains of life. However, the overwhelming majority of archaeal and bacterial species cannot be cultivated or can only be enriched in mixed populations. Applying cryoET to environmental or complex samples presents a challenge regarding the identification of the imaged cells. Here we present an experimental approach to correlate cryo-electron microscopy (cryoEM) imaging with genomic identification of cells. We combine cryoEM imaging with laser microdissection and capture for subsequent analysis. Single or multiple cells are dissected directly from the EM grid and subjected to DNA amplification via PCR or whole genome amplification. Sequencing of the amplified DNA enables confident species identification. Moreover, it is possible to assemble genomes from the amplified DNA, delivering valuable insight beyond identification. We further explored the effect of electron beam-induced damage on the workflow and found that the approach is compatible with the acquisition of 2D-projection images. Finally, we were able to identify Asgard archaea from an enrichment culture. Our strategy gives access to the identity and genomes of microbes from complex or environmental samples and allows the correlation with high-resolution imaging of similar morphotypes. The developed methods will be beneficial for studies of environmental and clinical samples, and they may also be adapted for the single-cell investigation of model organisms.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769704",
+    "date": "2026-11-30",
+    "authors": "Petrosian, N., Rodriguez-Cruz, U. E., Ericson, C., Greb, C., Souza, V., Pilhofer, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769704v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5992,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769704"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6850b4446c6161e56a1dfe2e896399ab9c40143549d7d8619b6de3b03f9bfc66",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02744609762b2a9206e28548272a214e8bb317bf3844d658b026d8ba7736cf90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "レーザーマイクロダイセクションによるクライオ電子顕微鏡イメージングと細胞アイデンティティの紐付け",
+    "abstract_ja": "クライオ電子トモグラフィー（cryoET）は、あらゆる生命領域のモデル生物を研究するための強力なイメージング手法である。しかし、古細菌および細菌種の圧倒的多数は、培養できないか、あるいは混合集団においてのみ濃縮可能である。環境試料や複雑な試料にcryoETを適用する場合、撮像された細胞の同定が課題となる。本報では、クライオ電子顕微鏡（cryoEM）イメージングと細胞のゲノム同定を相関させる実験的アプローチを提案する。我々は、cryoEMイメージングをレーザーマイクロダイセクションおよびキャプチャと組み合わせ、その後の解析に用いる。単一または複数の細胞をEMグリッドから直接切り出し、PCRまたは全ゲノム増幅によりDNAを増幅させる。増幅されたDNAのシーケンシングにより、確実な種同定が可能となる。さらに、増幅されたDNAからゲノムをアセンブルすることができ、同定にとどまらない貴重な知見が得られる。我々はさらに、電子線誘発損傷がワークフローに及ぼす影響を検討し、この手法が2D投影画像の取得と互換性があることを見出した。最後に、濃縮培養物からアスガルド古細菌を同定することができた。我々の戦略により、複雑な試料や環境試料由来の微生物の同定およびゲノムへのアクセスが可能となり、類似した形態型の高解像度イメージングとの相関付けも実現できる。開発した手法は、環境試料や臨床試料の研究に有用であり、モデル生物の単一細胞研究にも応用可能である。"
+  },
+  {
+    "id": "10.64898/2026.11.24.768921",
+    "title": "When the pathogen becomes the prey: transcriptomic responses of Botrytis cinerea to the oomycete mycoparasite Pythium periplocum",
+    "abstract": "Botrytis cinerea is a plant necrotrophic fungal pathogen with a broad host range that causes significant yield losses worldwide. In addition to the harmful effects of fungicides on the environment and human health, B. cinerea also develops resistance mechanisms towards them. The use of antagonistic micro-organisms, such as the mycoparasite Pythium periplocum, represents important alternative approaches that require further investigation to improve their efficiency. While B. cinerea infection mechanisms on plants have been thoroughly characterized, the mechanisms involved when interacting with other microorganisms especially biocontrol agents have been overlooked and must be addressed to improve plant protection strategies. In this context, the molecular components underlying the responses of B. cinerea facing the oomycete mycoparasite Pythium periplocum, have been characterized in vitro using an RNA-seq approach. In response to mycoparasitism, B. cinerea exhibited extensive gene expression changes. Using a biologically oriented gene mining approach, we depicted a detailed map of the processes involved in B. cinerea defence strategy to mycoparasitism covering sensing, signal transduction, gene regulation, detoxification and secreted defence compounds. Subsequent identification of genes within the Pathogen-Host Interactions database allowed us to provide a list of candidates for further validation studies. Taken together, our results shed light on a poorly understood part of Botrytis cinerea biology and represent a valuable resource to understand its responses in adverse environments.",
+    "journal": "",
+    "doi": "10.64898/2026.11.24.768921",
+    "date": "2026-11-30",
+    "authors": "Rocher, F., Ramirez, N., Vetukuri, R. R., Grenville-Briggs, L. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768921v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "micro-organisms",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5993,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.24.768921"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f5a9d9a98ea8142b0630ec25be54cbaf64c6dcfbb01d0084e869324c6c1885a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0554435598c5ed3dbe71f3c598aa0dc82425275f952c33ab962e8e12df971875",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病原体が餌となるとき：卵菌類の菌寄生体 Pythium periplocum に対する Botrytis cinerea のトランスクリプトーム応答",
+    "abstract_ja": "Botrytis cinereaは、広範な宿主種を有し、世界的に著しい収量損失をもたらす植物腐生性真菌病原体である。殺菌剤が環境やヒトの健康に及ぼす有害な影響に加え、B. cinereaはそれらに対する耐性機構も獲得する。菌寄生体であるPythium periplocumなどの拮抗微生物の利用は重要な代替的アプローチであるが、その有効性を向上させるためにはさらなる検討が必要である。植物におけるB. cinereaの感染機構は十分に解明されているが、他の微生物、特に生物的防除剤との相互作用における機構は見落とされており、植物保護戦略を改善するために対処する必要がある。こうした背景から、卵菌類の菌寄生体であるPythium periplocumに対するB. cinereaの応答の基盤となる分子構成要素を、RNA-seq法を用いてin vitroで解析した。菌寄生に応答して、B. cinereaは広範な遺伝子発現変化を示した。生物学的アプローチに基づく遺伝子マイニング手法を用い、感知、シグナル伝達、遺伝子調節、解毒、および分泌型防御化合物を網羅する、菌寄生に対するB. cinereaの防御戦略に関わるプロセスの詳細なマップを構築した。その後、Pathogen-Host Interactionsデータベース内で遺伝子を同定したことで、さらなる検証研究に向けた候補遺伝子リストを提示することができた。以上の結果を総合すると、本研究はBotrytis cinereaの生物学において十分に解明されていない側面を明らかにするものであり、不利な環境下におけるその応答を理解するための貴重なリソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.11.30.770121",
+    "title": "Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains",
+    "abstract": "The adaptive immune receptor repertoire (AIRR) is encoded by T cell receptor (TCR) and B cell receptor (BCR) genes that recognize antigens through the process of V(D)J recombination and comprise the foundation of adaptive immunity. Reliable sequencing and annotation of the germline alleles of these genes are fundamental for any immunological research. Nevertheless, AIRR loci pose problems due to their highly repetitive and polymorphic nature, which makes them uncharacterizable via standard short-read sequencing. Thanks to the emergence of long-read genome assemblies, however, discovery of new alleles can be considered a reality. In the current research, we used the gAIRR suite for genome analysis of adaptive immune receptors in the mouse (Mus musculus), comparing TR and IG alleles diversity across inbred strains and identifying novel alleles. We integrated 17 reference genomes from the Mouse Genomes Project, 8 founder strains of the Collaborative Cross, 9 commonly used inbred strains used in publications, and 1 Japanese fancy mouse (JF1/MsJ), comprising 19 strains in total, together with 3 reference assembly versions of C57BL/6J (GRCm38.p6, GRCm39, and T2T-mhaESC). The datasets used in our work were obtained mainly from two international databases: mouse genome assemblies from NCBI as the material, and mouse adaptive immune receptor alleles from IMGT as the reference. We annotated the TR and IG loci of each strain using the gAIRR-annotate (mouse) program, assigned names to new alleles using IgLabel, and created a reference database with core sequences and +50 bp and -50 bp flank (with recombination signal sequences, RSS). At the gene level, we compared the annotations of the TR locus between RefSeq (NCBI), GENCODE VM38(=UCSC mm39), and IMGT, and found that the RefSeq and GENCODE have the same gene numbers (V 178, D 4, J 80). With IMGT as the reference to conduct the analyses at the allele level, we found a lot of novel alleles among 19 Mus different strains: in the 18 Mus musculus strains, TR loci gained 538 alleles beyond the 540 in IMGT (an increment of 99.63%), while IG loci gained 2,037 alleles beyond the 1,256 in IMGT (an increment of 162.18%). In the 1 Mus spretus strain, SPRET/EiJ, it was evaluated separately: because the IMGT mouse alleles are derived from Mus musculus, this distinct species inevitably carries more allelic differences than any Mus musculus strain, and it contributed a further 165 TR and 194 IG alleles found in no other strain. Besides, novel alleles were found in the L-PART1 and C-REGION regions. Moreover, more novel alleles are found in the wild-derived strains (CAST/EiJ, WSB/EiJ, PWK/PhJ, and JF1/MsJ, and above all the Mus spretus strain SPRET/EiJ) than in the classical inbred strains. In addition, we designed targeted probes for the V, D/J, L-PART, and C/UTR regions, which will be cross-checked against gAIRR-call results and validated by wet-lab experiments. The developed library and reference database of mouse immune receptor alleles allow creating a detailed map of the mouse genetic immune receptor diversity of novel alleles that can help choose strains and design experiments. In the future, such a map of germline immune receptor genes (gAIRR) is intended to be combined with HLA genotypes and data on expressed immune receptor repertoire (exprAIRR) to create a new framework allowing the analysis of the links between genotype and the immune system functioning and decoding different immune receptor associated phenotypes including autoimmune diseases, susceptibility to infections, adverse drug reactions, transplantation, vaccination and prognosis and treatment of cancer.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.770121",
+    "date": "2026-11-30",
+    "authors": "Chen, A. P.-H., Chen, P.-L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770121v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5994,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.30.770121"
+    ],
+    "translation": {
+      "title": {
+        "hash": "86206b09450aedd54ba8362de39a3d26403fbb03d5948274fc5364b39fbb6390",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7e188f17adf7b6692ea2cf6274e145288eb6022fb1264d12948e70f895827527",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:49:31.498923+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "適応免疫受容体レパトアをコードするマウス生殖細胞系列遺伝子（gAIRR）の拡充 参考：19系統の近交系における新規V(D)J、リーダー、および定常領域アレル",
+    "abstract_ja": "適応免疫受容体レパトア（AIRR）は、V(D)J組換え過程を通じて抗原を認識するT細胞受容体（TCR）およびB細胞受容体（BCR）遺伝子によってコードされており、適応免疫の基盤を構成している。これらの遺伝子の生殖細胞系列アレルの信頼性の高いシーケンシングとアノテーションは、あらゆる免疫学的研究において不可欠である。しかしながら、AIRR遺伝子座はその高度に反復的かつ多型的な性質により課題を抱えており、標準的なショートリードシーケンシングでは特性解析を行うことが困難である。とはいえ、ロングリードゲノムアセンブリの登場により、新規アレルの発見は現実的なものとなりつつある。本研究では、マウス（Mus musculus）の適応免疫受容体のゲノム解析にgAIRRスイートを用い、近交系系統間でのTRおよびIGアレルの多様性を比較し、新規アレルを同定した。具体的には、Mouse Genomes Projectの17のリファレンスゲノム、Collaborative Crossの8つのファウンダー系統、論文で一般的に用いられている9つの近交系系統、および1つの日本ファンシーマウス（JF1/MsJ）の計19系統を統合し、C57BL/6Jの3つのリファレンスアセンブリバージョン（GRCm38.p6、GRCm39、およびT2T-mhaESC）を加えた。本研究で使用したデータセットは、主に2つの国際データベースから取得した。具体的には、資料としてNCBIのマウスゲノムアセンブリを、リファレンスとしてIMGTのマウス適応免疫受容体アレルを用いた。各系統のTRおよびIG遺伝子座をgAIRR-annotate (mouse) プログラムを用いてアノテーションし、IgLabelを用いて新規アレルに名称を付与するとともに、コア配列および+50 bpおよび-50 bpのフランク（組換えシグナル配列、RSSを含む）からなるリファレンスデータベースを作成した。遺伝子レベルでは、TR遺伝子座のアノテーションをRefSeq (NCBI)、GENCODE VM38 (=UCSC mm39)、およびIMGTの間で比較し、RefSeqとGENCODEの遺伝子数が同一であること（V 178, D 4, J 80）を確認した。アレルレベルでの解析にIMGTをリファレンスとして用いたところ、19の異なるMus系統間で多くの新規アレルが見出された。18のMus musculus系統において、TR遺伝子座はIMGTの540個に対し538個のアレルが増加し（99.63%の増加）、一方でIG遺伝子座はIMGTの1,256個に対し2,037個のアレルが増加した（162.18%の増加）。1つのMus spretus系統であるSPRET/EiJでは個別に評価を行った。IMGTのマウスアレルはMus musculusに由来するため、この別種は必然的にどのMus musculus系統よりも多くのアレル差を有しており、他のどの系統にも見られないTR 165個およびIG 194個のアレルが寄与していた。さらに、L-PART1およびC-REGION領域においても新規アレルが見出された。また、古典的な近交系系統よりも、野生由来系統（CAST/EiJ、WSB/EiJ、PWK/PhJ、および特にMus spretus系統のSPRET/EiJ）においてより多くの新規アレルが見出された。加えて、V、D/J、L-PART、およびC/UTR領域に対する標的プローブを設計し、これらをgAIRR-callの結果と照合し、ウェットラボ実験によって検証する予定である。開発したマウス免疫受容体アレルのライブラリおよびリファレンスデータベースにより、新規アレルのマウス遺伝的免疫受容体多様性の詳細なマップを作成することが可能となり、系統の選択や実験設計に役立てることができる。将来的には、このような生殖細胞系列免疫受容体遺伝子（gAIRR）のマップをHLA遺伝子型および発現免疫受容体レパトア（exprAIRR）のデータと組み合わせることで、遺伝子型と免疫系機能の関連性を解析し、自己免疫疾患、感染症への感受性、薬物有害反応、移植、ワクチン接種、ならびにがんの予後および治療を含む、異なる免疫受容体関連表現型を解読することを可能にする新たなフレームワークを構築することを目指している。"
   }
 ]
