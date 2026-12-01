@@ -361233,5 +361233,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "「微生物の均質化の再考：優位性の変化、希少分類群の検出可能性、および縦断的設計の必要性」への返信",
     "abstract_ja": "「微生物の均質化の再考：優位性の変化、希少分類群の検出可能性、および縦断的設計の必要性」への返信"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag867",
+    "title": "Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI",
+    "abstract": "AbstractMotivationGene-enhancer interactions are central to transcriptional regulation. Recent advances in spatial multi-modal datasets, which simultaneously profile gene expression and chromatin accessibility, offer new opportunities to infer regulatory interactions with spatial resolution. In parallel, latent time modeling has highlighted the importance of dynamic regulatory changes along cellular trajectories. However, existing approaches often overlook spatial location and latent progression, limiting their ability to capture context-dependent regulatory variation.ResultsWe introduce SAVI, a graph-guided fused lasso framework that integrates spatial context with latent cellular state to infer gene-enhancer interactions from spatial multi-modal data. Through simulations and applications to several mouse brain and human hippocampus datasets, SAVI consistently outperforms existing methods, delivering more accurate and robust identification while uncovering context-specific gene-enhancer activity within individual cell types. Large-scale application of SAVI to developing mouse brain further delineated distinct classes of regulatory interactions, capturing spatial-, latent-, and jointly context-specific variation within transcriptionally defined populationsAvailabilityhttps://github.com/Shuyang12138/SAVI.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag867",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag867/9137553?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6006,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag867"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a6a9e57544dc31318aa8f383843cbf527c0fd2819159ce97cb90f2bc88674e99",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "492b3738bafd80e913dfb996e8676b54df8289360a84427d9c6f352db77e5d20",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SAVIを用いた空間マルチモーダルデータからの空間的に変動する遺伝子エンハンサー相互作用の学習",
+    "abstract_ja": "要旨動機遺伝子エンハンサー相互作用は、転写調節の中核をなす。遺伝子発現とクロマチンアクセシビリティを同時にプロファイリングする空間マルチモーダルデータセットの近年の進展により、空間分解能をもって調節相互作用を推論する新たな機会がもたらされている。並行して、潜在時間モデリングは、細胞軌跡に沿った動的な調節変化の重要性を浮き彫りにしてきた。しかし、既存の手法では空間的位置や潜在的な進行が見落とされがちであり、文脈依存的な調節変動を捉える能力が制限されている。結果我々は、空間的文脈と潜在的な細胞状態を統合し、空間マルチモーダルデータから遺伝子エンハンサー相互作用を推論するグラフ誘導型融合ラッソフレームワーク「SAVI」を提案する。シミュレーションおよび複数のマウス脳およびヒト海馬データセットへの適用を通じて、SAVIは既存手法を一貫して上回り、より正確で頑健な同定を実現するとともに、個々の細胞種における文脈特異的な遺伝子エンハンサー活性を明らかにした。発達段階のマウス脳へのSAVIの大規模適用により、転写的に定義された集団内における空間的、潜在的、および複合的な文脈特異的変動を捉え、異なるクラスの調節相互作用をさらに明確に区分した。入手可能性https://github.com/Shuyang12138/SAVI.補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1917230",
+    "title": "Microbial metabolite–adaptive immunity crosstalk in colorectal cancer: mechanisms and therapeutic perspectives",
+    "abstract": "Colorectal cancer (CRC) remains one of the leading causes of cancer-related morbidity and mortality worldwide, and its initiation, progression, and therapeutic responsiveness are profoundly influenced by the tumor immune microenvironment. Emerging evidence indicates that gut microbiota-derived metabolites are not only essential components of host metabolism but also critical mediators linking the microbiota to the immune system. Major microbial metabolites, including short-chain fatty acids, bile acids, tryptophan-derived metabolites, polyamines, purine metabolites, and organic acids, regulate the differentiation, activation, metabolic reprogramming, and functional maintenance of adaptive immune cells, such as CD8+ T cells, regulatory T cells (Tregs), T helper (Th) cells, and memory T cells, thereby shaping the immune landscape of CRC. Conversely, adaptive immune responses can influence microbial ecology and metabolite production through the regulation of mucosal barrier integrity and immune homeostasis, forming a dynamic and reciprocal metabolite–immune network. Accumulating evidence suggests that this microbial metabolite–adaptive immunity axis undergoes continuous remodeling throughout CRC initiation, progression, metastasis, and immunotherapy resistance, and is closely associated with immune surveillance failure, immune escape, and tumor adaptation. With the rapid development of cancer immunotherapy, therapeutic strategies targeting this axis have attracted increasing attention, including fecal microbiota transplantation, probiotics and prebiotics, metabolic pathway-targeted interventions, and combination approaches with immune checkpoint inhibitors and adoptive cell therapies. In this review, we systematically summarize the mechanisms underlying the crosstalk between microbial metabolites and adaptive immunity in CRC, discuss their dynamic roles during disease evolution and therapeutic responses, and highlight emerging therapeutic opportunities targeting this axis. A deeper understanding of these interactions may provide new mechanistic insights and translational avenues for precision immunotherapy in CRC.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1917230",
+    "date": "2026-12-01",
+    "authors": "Xingqi Guo",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1917230",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6025,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1917230"
+    ],
+    "translation": {
+      "title": {
+        "hash": "727aaf84fb0ff62a6fe34a977675711dcf3dcd67bbb838830bb6b4d56ca2938b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "01370936771d6dbe9167639546fefb051ffc7cbea10c5ab59b9ea7fb3052c963",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大腸癌における微生物代謝物－獲得免疫のクロストーク：機序と治療的展望",
+    "abstract_ja": "大腸癌（CRC）は、依然として世界的に癌関連の罹患および死亡の主要な原因の一つであり、その発症、進行、および治療反応性は、腫瘍免疫微小環境によって大きく左右される。新たなエビデンスにより、腸内細菌叢由来の代謝物は、宿主代謝の必須構成要素であるだけでなく、細菌叢と免疫系を結びつける重要な媒介因子であることが示されている。短鎖脂肪酸、胆汁酸、トリプトファン由来代謝物、ポリアミン、プリン代謝物、有機酸などの主要な微生物代謝物は、CD8+ T細胞、制御性T細胞（Tregs）、Tヘルパー（Th）細胞、メモリーT細胞などの獲得免疫細胞の分化、活性化、代謝リプログラミング、および機能維持を調節し、それによってCRCの免疫ランドスケープを形成する。逆に、獲得免疫応答は、粘膜バリアの完全性と免疫恒常性の調節を通じて微生物生態および代謝物産生に影響を及ぼし、動的かつ相互的な代謝物－免疫ネットワークを形成する。蓄積されつつあるエビデンスは、この微生物代謝物－獲得免疫軸が、CRCの発症、進行、転移、および免疫療法抵抗性の全過程において継続的にリモデリングされ、免疫監視の破綻、免疫逃避、および腫瘍適応と密接に関連していることを示唆している。がん免疫療法の急速な発展に伴い、この軸を標的とした治療戦略がますます注目を集めており、これには糞便微生物叢移植、プロバイオティクスおよびプレバイオティクス、代謝経路標的介入、ならびに免疫チェックポイント阻害剤や養子細胞療法との併用アプローチが含まれる。本総説では、CRCにおける微生物代謝物と獲得免疫のクロストークの根底にあるメカニズムを体系的にまとめ、疾患の進展および治療応答におけるそれらの動的な役割について論じ、この軸を標的とした新たな治療機会を明らかにする。これらの相互作用をより深く理解することは、CRCにおける精密免疫療法のための新たな機序的知見およびトランスレーショナルな道筋を提供する可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "clinical trial, phase iii",
+      "research-article",
+      "randomized controlled trial",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78782-5",
+    "title": "Longitudinal ctDNA profiling reveals genomic risk and molecular response to bireociclib in advanced breast cancer.",
+    "abstract": "Bireociclib plus fulvestrant improves outcomes in hormone receptor-positive, HER2-negative advanced breast cancer, but molecular determinants of benefit and resistance remain unclear. Here we report an exploratory longitudinal circulating tumor DNA (ctDNA) analysis of the randomized phase Ⅲ BRIGHT-2 trial (ClinicalTrials.gov, NCT05077449) in female patients, profiling 596 plasma samples collected at baseline, on treatment, and at end of treatment with a 1,021-gene panel. Detectable baseline ctDNA and higher molecular tumor burden are associated with shorter progression-free survival in both arms, consistent with greater disease burden and intrinsic risk. MYC, PI3K-AKT and gBRCA/HRR alterations define adverse genomic risk, whereas PIK3CA-ESR1 status shows an exploratory treatment-informative signal. Landmark analyses link on-treatment ctDNA clearance or molecular tumor burden reduction with favorable subsequent outcomes. End-of-treatment profiling identifies candidate resistance-associated alterations after bireociclib, including FGFR1, MDM2, and MYC amplifications and MAPK pathway activation. Longitudinal ctDNA profiling may refine risk stratification, response monitoring, and resistance tracking during CDK4/6 inhibitor-based therapy.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78782-5",
+    "date": "2026-10-21",
+    "authors": "Wang Y, Xu H, Zhou Y, Cui L, Sa Q, Cheng H, Gao R, Zhang Q, Li H, Tong Z, Ouyang Q, Tan X, Bai J, Wang L, Duan X, Yang F, Wang J, Xu B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43052301",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13782546",
+    "pmid": "43052301",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3183,
+    "collected_at": "2026-12-01T19:13:32.508035+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41467-026-78782-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4da21d5f52b4d5b4f5013afcbed309b3378d66b3fed3e7aefd9266b2d44191ad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2a78aa05afb0c5db4acc4618ebd687f0373c2ba884325d0862df6a48ca242a4d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "縦断的ctDNAプロファイリングにより、進行乳がんにおけるビレオシクリブのゲノムリスクおよび分子応答が明らかとなった。",
+    "abstract_ja": "ビレオシクリブとフルベストラントの併用療法は、ホルモン受容体陽性・HER2陰性の進行乳がんにおいて転帰を改善するが、有益性と耐性の分子決定因子は依然として不明である。本報では、女性患者を対象としたランダム化第Ⅲ相BRIGHT-2試験（ClinicalTrials.gov, NCT05077449）における探索的な縦断的循環腫瘍DNA（ctDNA）解析について報告する。ベースライン時、治療中、および治療終了時に採取した596検体の血漿サンプルを、1,021遺伝子パネルを用いてプロファイリングした。ベースライン時の検出可能なctDNAおよびより高い分子腫瘍負荷は、両群において無増悪生存期間の短縮と関連しており、これはより大きな疾患負荷および内在性リスクと一致している。MYC、PI3K-AKT、およびgBRCA/HRRの変異は有害なゲノムリスクを規定し、一方でPIK3CA-ESR1のステータスは探索的な治療情報シグナルを示す。ランドマーク解析により、治療中のctDNA消失または分子腫瘍負荷の減少が、その後の良好な転帰と関連していることが示された。治療終了時のプロファイリングにより、ビレオシクリブ投与後の耐性関連候補変異として、FGFR1、MDM2、およびMYCの増幅、ならびにMAPK経路の活性化が同定された。縦断的なctDNAプロファイリングは、CDK4/6阻害薬ベースの治療におけるリスク層別化、奏効モニタリング、および耐性追跡を精緻化する可能性がある。"
+  },
+  {
+    "id": "10.1038/s41579-026-01401-z",
+    "title": "Rethinking microbial homogenization: dominance shifts, rare taxon detectability and the need for longitudinal designs",
+    "abstract": "Rethinking microbial homogenization: dominance shifts, rare taxon detectability and the need for longitudinal designs",
+    "journal": "Nature Reviews Microbiology",
+    "doi": "10.1038/s41579-026-01401-z",
+    "date": "2026-12-01",
+    "authors": "Francisco Dini-Andreote",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41579-026-01401-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nrmicro.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6056,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.nature.com/nrmicro.rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41579-026-01401-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b263ea5587e65892976d5e1694f3127dee602489ec8396685eeb8b4383cd3525",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b263ea5587e65892976d5e1694f3127dee602489ec8396685eeb8b4383cd3525",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:55:59.624065+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物ホモジナイゼーションの再考：優占性のシフト、希少分類群の検出可能性、および縦断的設計の必要性",
+    "abstract_ja": "微生物ホモジナイゼーションの再考：優占性のシフト、希少分類群の検出可能性、および縦断的設計の必要性"
   }
 ]
