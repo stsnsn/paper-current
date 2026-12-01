@@ -362339,5 +362339,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "MEGARes 4.0およびAMR++ 4.0：メタゲノムデータのハイスループット解析における包括的なレジストーム特性解析のための、拡張された柔軟なリソース",
     "abstract_ja": "要旨 MEGAResおよびAMR++は、メタゲノム配列データにおける薬剤耐性遺伝子のハイスループット特性解析のための統合リソースを提供する。本稿では、データベースの内容とキュレーションを拡充し、レジストーム解析における柔軟性と透明性を高めたMEGARes 4.0およびAMR++ 4.0を紹介する。ハイスループットなメタゲノム分類向けに特別に設計されたMEGARes 4.0は、1,609の遺伝子群、275の機序、および62の耐性クラスからなる非巡回階層オントロジー内に整理された11,506件の薬剤耐性遺伝子アクセッション（MEGARes 3.0から32%増加）を収録している。データベースの更新内容には、半自動の配列検索およびアノテーション、明示的な配列クラスター識別子、データベース間アクセッションマッピング、および耐性付与変異の確認を要する耐性決定因子のアノテーション拡充が含まれる。AMR++ 4.0では、シングルエンドおよびマージ済みペアエンドリードのワークフロー、リードレベルの重複除去、フラグメントレベルの計数、ユーザー設定可能な遺伝子およびクエリカバレッジフィルタリング、ならびにフィルタリング閾値が個々のデータセットに及ぼす影響を評価するためのツールが追加された。新たな単一塩基変異モジュールは、薬剤耐性遺伝子内の塩基変異を同定することで、レジストームの特性解析を遺伝子量の枠を超えて拡張する。これらの更新を総合することで、より包括的で透明性の高いデータベースリソースが提供されるとともに、解析上の選択をシーケンシング設計、データセットの特性、および研究目的により適合させることが可能となる。MEGARes 4.0およびAMR++ 4.0は、https://MEGlab.org で公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag900",
+    "title": "PyTube: Python-Based Tube Tracing of 3D Neuronal Morphology",
+    "abstract": "AbstractSummaryReconstruction of neuronal morphology from three-dimensional (3D) microscopy images is essential for quantitative neuroanatomical analysis. Tube fitting is a useful strategy to model neuron reconstruction, however existing implementations such as NeuTube can be difficult to deploy in various applications. Here, we present PyTube, an open-source Python-based tube-fitting software package for automated reconstruction of neuronal morphology from 3D fluorescence microscopy volumes. PyTube provides a modular framework spanning image preprocessing, seed initialization, iterative tracing, graph-based chain connection, and morphology postprocessing, with performance-critical components implemented in Cython. In addition to single-volume execution, the package supports batch tracing, intermediate diagnostic outputs, and SWC export for downstream analysis. Evaluation on 1,512 AIBS/SEU-ALLEN mouse-brain image volumes and 163-image Gold166 benchmark showed that PyTube and NeuTube achieved comparable aggregate reconstruction accuracy and topology-aware DIADEM scores against manual reconstructions on both datasets. Median runtime was 18.5% lower for PyTube on AIBS/SEU-ALLEN and 16.9% lower on Gold166. PyTube also supports scripted and batch-oriented execution.AvailabilityPyTube is implemented in Python and Cython and released under the BSD 3-Clause License. Source code, documentation, and installation instructions are available at the project GitHub repository: https://github.com/YunZhixi98/PyTube. This study utilized the release version 0.1.0 with the commit hash 32d1c7bf67bf50a42171c4829a2332dabb6e072a. The exact AIBS/SEU-ALLEN image blocks, corresponding manual reconstructions, and benchmark scripts used in this study are archived at Zenodo (10.5281/zenodo.22664836). The underlying fMOST imaging data and single-neuron reconstructions reported by Peng et al. (2021) are also publicly available through the Brain Image Library. The Gold166 benchmark dataset used for the independent evaluation is publicly available through Zenodo (DOI: 10.5281/zenodo.168168). For the comparative results generated with neuTube, we used the NeuTube plugin distributed with the Vaa3D tools repository at commit 475e4ca92d4e51de10f1c05d80cef6615432c087, available at https://github.com/Vaa3D/vaa3d_tools/tree/475e4ca92d4e51de10f1c05d80cef6615432c087/released_plugins/v3d_plugins/bigneuron_ting_neutube. The corresponding plugin documentation provides the NeuTube source archive at https://www.dropbox.com/s/g2alfleyp6d9dfc/NeuTu.zip.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag900",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag900/9136722?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6010,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag900"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d1e686102516a8df95565780025cb090a024bbf1b63ab7abe995f22983485cf7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "11c0436296e4ed8ce0aca5ad0ff3a780a9e432a7248a1bbe6df52534f1ea322a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PyTube: Pythonを用いた3次元神経細胞形態のチューブトレーシング",
+    "abstract_ja": "要旨：三次元（3D）顕微鏡画像からの神経細胞形態の再構成は、定量的な神経解剖学的解析において不可欠である。チューブフィッティングは神経細胞再構成をモデル化するための有用な手法であるが、NeuTubeなどの既存の実装は、さまざまなアプリケーションへの導入が困難な場合がある。本研究では、3D蛍光顕微鏡ボリュームからの神経細胞形態の自動再構成を実現する、オープンソースのPythonベースのチューブフィッティングソフトウェアパッケージ「PyTube」を提案する。PyTubeは、画像前処理、シード初期化、反復トレーシング、グラフベースのチェーン接続、および形態後処理にわたるモジュール式フレームワークを提供しており、性能上重要なコンポーネントはCythonで実装されている。単一ボリュームの実行に加え、本パッケージはバッチトレーシング、中間診断出力、および後続解析のためのSWCエクスポートをサポートしている。1,512個のAIBS/SEU-ALLENマウス脳画像ボリュームおよび163枚の画像からなるGold166ベンチマークを用いた評価の結果、PyTubeとNeuTubeは、両データセットにおいて手動再構成と同等の総合的な再構成精度およびトポロジーを考慮したDIADEMスコアを達成した。実行時間の中央値は、AIBS/SEU-ALLENで18.5%、Gold166で16.9%低かった。また、PyTubeはスクリプトによる実行およびバッチ指向の実行もサポートしている。利用可能性：PyTubeはPythonおよびCythonで実装されており、BSD 3-Clause Licenseの下で公開されている。ソースコード、ドキュメント、およびインストール手順は、プロジェクトのGitHubリポジトリ（https://github.com/YunZhixi98/PyTube）で入手可能である。本研究では、コミットハッシュ 32d1c7bf67bf50a42171c4829a2332dabb6e072a のリリースバージョン0.1.0を使用した。本研究で使用した正確なAIBS/SEU-ALLEN画像ブロック、対応する手動再構成、およびベンチマークスクリプトは、Zenodo（10.5281/zenodo.22664836）にアーカイブされている。Pengら（2021）が報告した基礎となるfMOSTイメージングデータおよび単一ニューロン再構成も、Brain Image Libraryを通じて公開されている。独立した評価に使用したGold166ベンチマークデータセットは、Zenodo（DOI: 10.5281/zenodo.168168）を通じて公開されている。NeuTubeで生成した比較結果については、Vaa3D toolsリポジトリのコミット 475e4ca92d4e51de10f1c05d80cef6615432c087 で配布されているNeuTubeプラグイン（https://github.com/Vaa3D/vaa3d_tools/tree/475e4ca92d4e51de10f1c05d80cef6615432c087/released_plugins/v3d_plugins/bigneuron_ting_neutube）を使用した。対応するプラグインドキュメントでは、NeuTubeのソースアーカイブを https://www.dropbox.com/s/g2alfleyp6d9dfc/NeuTu.zip で提供している。補足情報：補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2037106",
+    "title": "CRISPR-Cas tools for microbial surveillance in plant-based food systems: connecting rapid detection with upstream crop protection",
+    "abstract": "Microbial contamination, spoilage, and plant disease affect different stages of plant-based food systems and require interventions at distinct timescales. CRISPR-Cas technologies provide programmable tools for rapid microbial detection and for investigating crop traits relevant to upstream protection, food quality, and ingredient composition. This narrative review examines these complementary applications through their biological targets, validation requirements, and translational boundaries. We first assess Cas effectors, isothermal amplification, and portable readouts for food-safety monitoring, emphasizing matrix effects, sample preparation, and the distinction between microbial identity, viability, virulence-gene carriage, and toxin exposure. Examples from leafy vegetables illustrate why analytical sensitivity and reaction time cannot be generalized across plant-derived matrices. We then evaluate genome-editing modalities and delivery strategies as an upstream resource for testing established plant–pathogen relationships and improving plant-derived food traits. A human-supervised surveillance-to-intervention framework separates immediate food-batch confirmation and process control from longer-term crop protection. Fermented plant foods further illustrate the need to connect microbial measurements with flavor formation, biogenic amines, and desired technological functions rather than treating all detected microorganisms as hazards. Finally, we discuss computational interpretation, molecular characterization, scalability, and product-specific regulation. The review identifies how CRISPR modules may support microbial monitoring and upstream prevention while distinguishing demonstrated applications from a proposed diagnostic-to-breeding integration; neither crop resistance nor a negative molecular test alone establishes the safety of a finished food.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2037106",
+    "date": "2026-12-01",
+    "authors": "Bai-Xiong Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2037106",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6031,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2037106"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8bad7dfb7ede1d6bb7856576524fecbc9f78ffeb43f9d31f9ee4f699b676d092",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3458defea6f99853d7d397f4d3d44127a85a5331c497038051c1db43b961f480",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物性食品システムにおける微生物サーベイランスのためのCRISPR-Casツール：迅速検出と上流の作物保護の連携",
+    "abstract_ja": "微生物汚染、腐敗、および植物病害は、植物性食品システムのさまざまな段階に影響を及ぼし、それぞれ異なる時間軸での介入を必要とする。CRISPR-Cas技術は、迅速な微生物検出や、上流工程の保護、食品品質、および原材料組成に関連する作物形質の調査のためのプログラム可能なツールを提供する。本ナラティブレビューでは、これらの相補的な応用について、生物学的標的、検証要件、およびトランスレーショナルな境界の観点から検討する。まず、食品安全モニタリングのためのCasエフェクター、等温増幅、およびポータブルリードアウトを評価し、マトリックス効果、試料調製、ならびに微生物の同定、生存能、病原性遺伝子の保有、および毒素曝露の区別に重点を置く。葉菜類の例を用いて、分析感度と反応時間を植物由来のマトリックス間で一般化できない理由を説明する。次に、確立された植物－病原体間の関係の検証および植物由来食品の形質改善のための上流リソースとして、ゲノム編集手法とデリバリー戦略を評価する。ヒトによる監督下のサーベイランスから介入に至るフレームワークは、即時の食品ロット確認および工程管理を、より長期的な作物保護から分離するものである。発酵植物性食品は、検出されたすべての微生物を有害物質として扱うのではなく、微生物測定を風味形成、生体アミン、および望ましい技術的機能と結びつける必要性をさらに示す。最後に、計算論的解釈、分子特性解析、スケーラビリティ、および製品固有の規制について論じる。本レビューでは、CRISPRモジュールが微生物モニタリングと上流工程の予防をどのように支援し得るかを特定するとともに、実証済みの応用例と、提案されている診断から育種への統合とを区別する。作物抵抗性や分子検査の陰性結果のみでは、完成した食品の安全性を立証することはできない。"
+  },
+  {
+    "id": "10.1093/nar/gkag1293",
+    "title": "Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2, 6-diaminopurine biosynthesis pathway",
+    "abstract": "AbstractAdvances in next-generation sequencing and bioinformatics have expanded the potential of metagenomic studies, particularly for unculturable organisms such as phages with heavily modified genomes. In the evolutionary arms race between phages and their hosts, some phages develop a strategy to fully modify their DNAs to evade host-encoded antiphage defenses. Here, we developed a restriction-enzyme based method to selectively enrich all phages containing 2, 6-diaminopurine (dZ) directly from metagenomic DNA extracted from environmental samples. Applying our previously established metagenomic genome-phenome association pipeline, we identified 116 protein domains significantly associated with our enzymatic selection. The top candidate domains fully recapitulated the phage-encoded dZ biosynthetic pathway. Additionally, we identified and validated two novel DNA polymerases with enhanced dZ incorporation activity through preference for dZTP over dATP. These polymerases also show preferred activity on dZ- over dA-containing templates. Nucleoside 2-deoxyribosyltransferase domain was also found to be associated with the dZ biosynthetic pathway and purified enzymes exhibit substrate specificity favoring formation of dZ nucleoside and nucleotide phosphates. Collectively, these findings refine current models of the dZ biosynthesis pathway, potentially reveal previously unrecognized enzymatic components, and expand the understanding of phage biology with implications for synthetic biology and DNA engineering.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1293",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1293/9154530?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "metagenom",
+        "metagenomes",
+        "metagenomic",
+        "method",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6049,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/nar/gkag1293"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cd7da552bbd37d5e2514bb2d48bb1a4add64ad02d9d624ee167dec8fb8c468f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3610e93118d54567453979dc35d45797b6acda1dbe057fdde548557edf714afa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "水圏環境由来ファージメタゲノムのアソシエーション研究により、2, 6-ジアミノプリン生合成経路における既知および潜在的な新規鍵因子が同定された",
+    "abstract_ja": "要旨次世代シーケンシングおよびバイオインフォマティクスの進展により、メタゲノム研究の可能性が拡大しており、特にゲノムが高度に改変されたファージなどの培養不能生物においてその傾向が顕著である。ファージとその宿主との間で繰り広げられる進化の軍拡競争において、一部のファージは、宿主がコードする抗ファージ防御機構を回避するため、自らのDNAを完全に改変する戦略を発達させている。本研究では、環境試料から抽出したメタゲノムDNAから、2,6-ジアミノプリン（dZ）を含むすべてのファージを選択的に濃縮する制限酵素ベースの手法を開発した。以前に確立したメタゲノムゲノム-フェノーム関連解析パイプラインを適用した結果、酵素選択と有意に関連する116個のタンパク質ドメインを同定した。上位の候補ドメインは、ファージがコードするdZ生合成経路を完全に再現していた。さらに、dATPよりもdZTPを優先することでdZ取り込み活性を高めた2種類の新規DNAポリメラーゼを同定し、検証した。これらのポリメラーゼもまた、dA-含有テンプレートよりもdZ含有テンプレートに対して優先的な活性を示す。ヌクレオシド2-デオキシリボシルトランスフェラーゼドメインもdZ生合成経路に関連していることが判明し、精製酵素はdZヌクレオシドおよびヌクレオチドリン酸の形成を優先する基質特異性を示した。総じて、これらの知見はdZ生合成経路の現行モデルを精緻化し、これまで認識されていなかった酵素成分を明らかにする可能性があり、合成生物学やDNA工学への示唆を伴うファージ生物学の理解を拡大するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag887",
+    "title": "PaRNAssus: simple and efficient descriptors for the representation and search of variable tertiary structural motifs in RNA graphs",
+    "abstract": "AbstractMotivationIn RNA tertiary structures, non canonical interactions form dense and recurrent interaction networks called structural motifs, which highly contribute to the tridimensional shape of the molecules. Being able to detect these motifs in RNAs represented as graphs constitutes a step towards tertiary structure prediction. This is a difficult problem due to the high variability of structural motifs in a family.ResultsThis paper presents a simple way for formally describing variable structural motifs without any geometrical or sequence information, and for detecting them in RNA graphs. The experimental results on several motif families show that our approach performs very well, demonstrating that motif families can be described with a high degree of accuracy by very simple descriptors that require minimal information. Furthermore, applying this method to a large dataset of RNA structures has led to the identification of several hundreds of potential new occurrences.Availability and ImplementationThe method and algorithms are implemented in PaRNAssus (https://parnassus.lisn.upsaclay.fr/), an user friendly web server and a freely downloadable Python resource which allow to search for user defined variable motifs in RNA graphs. Scripts and experimental data are available at https://gitlab.lisn.upsaclay.fr/cdeamor/parnassus and on Zenodo (DOI https://doi.org/10.5281/zenodo.23887123).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag887",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag887/9136720?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6011,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag887"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea2dafbdc2995524af48b930e14d2f719c91e3da9fd1547b2efd9cc64b8cc03a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a498dfb4e82da66592fdec8bbc50b830542e9eaa1be213c7d5ee6ccce68dc961",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:03:51.405938+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PaRNAssus: RNAグラフにおける可変三次構造モチーフの表現と検索のための簡便かつ効率的な記述子",
+    "abstract_ja": "要旨動機RNAの三次構造において、非正準的な相互作用は「構造モチーフ」と呼ばれる高密度かつ反復的な相互作用ネットワークを形成し、分子の三次元形状に大きく寄与している。グラフとして表現されたRNAにおいてこれらのモチーフを検出できることは、三次構造予測に向けた一歩となる。これは、ファミリー内での構造モチーフの変動性が非常に高いため、困難な課題である。結果本論文では、幾何学的情報や配列情報を一切用いることなく、可変的な構造モチーフを形式的に記述し、RNAグラフ内でそれらを検出するための簡便な手法を提案する。複数のモチーフファミリーを用いた実験結果から、本手法が非常に良好に機能することが示され、最小限の情報で済む極めて単純な記述子によって、モチーフファミリーを高い精度で記述できることが実証された。さらに、この手法を大規模なRNA構造データセットに適用した結果、数百件に及ぶ潜在的な新規出現箇所を同定することができた。利用可能性と実装本手法およびアルゴリズムは、ユーザーフレンドリーなウェブサーバーであり、無料でダウンロード可能なPythonリソースであるParnassus (https://parnassus.lisn.upsaclay.fr/) に実装されており、これによりRNAグラフ内でユーザー定義の可変モチーフを検索することが可能である。スクリプトおよび実験データは、https://gitlab.lisn.upsaclay.fr/cdeamor/parnassus および Zenodo (DOI https://doi.org/10.5281/zenodo.23887123) で公開されている。補足情報補足データは Bioinformatics online で入手可能である。"
   }
 ]
