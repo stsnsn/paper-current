@@ -362069,5 +362069,275 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "OpenProt 3.0: 非正準ORF探索のための包括的なマルチオミクスリソース",
     "abstract_ja": "概要OpenProt (https://www.openprot.org/) は、複数の生物種におけるカノニカルおよび非カノニカルなオープンリーディングフレームの保存性、発現、および機能アノテーションを包括的に提供するプロテオゲノミックリソースである。今回のアップデートでは、最先端の手法へのアップグレードを図りつつ、発現エビデンスの深度と信頼性の向上に重点を置いた。質量分析パイプラインには、グループベースの捕捉型FDRキャリブレーションが導入され、固有のペプチドのみから非カノニカルタンパク質を確実に検出するためのペプチド割り当てルールが維持されている。また、新たな詳細な質量オフセットパイプラインが実装され、カノニカルおよび非カノニカルタンパク質における翻訳後修飾の堅牢なアノテーションが可能となった。さらに、RiboCryptベースの翻訳プロファイルを、実験的および予測的な翻訳効率、ならびに当該分野の最新の進展に沿ったスコアリング手法と統合した。更新されたOpenProtウェブサイトでは、ユーザーがデータの詳細かつインタラクティブな可視化を利用できる。ORFレベルの保存性と制約を測定するために最近公開されたツールペアであるORBLと組み合わせることで、OpenProt 3.0は非カノニカルORFの発現、およびその結果として得られる非カノニカルタンパク質のエビデンスを蓄積する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag896",
+    "title": "MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology",
+    "abstract": "AbstractSummaryMIMOSA is a genomic surveillance application that integrates allele-based genomic clustering with geospatial visualisation and configurable alerting to support the identification and investigation of transmission clusters in clinical microbiology.Availability and implementationMIMOSA is implemented as a Docker-containerised application (Node.js backend, Next.js frontend, MongoDB database). Source code, documentation and example data are available at https://github.com/genomic-medicine-sweden/MIMOSA and archived on Zenodo (https://doi.org/10.5281/zenodo.18770176), under the GPL-3.0 licence.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag896",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag896/9137550?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6009,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag896"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70ccd3921dda226c2aebf23f2959d0578d828f92359e79289b8ab87da5857256",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "84d8f5adfb02af432ec2b23dee1e3bc8c2b76f04cde02feb3207c84ce209346d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MIMOSA：臨床微生物学におけるゲノムサーベイランスおよびアウトブレイク検出のためのプラットフォーム",
+    "abstract_ja": "概要MIMOSAは、アレルベースのゲノムクラスタリングを地理空間可視化および設定可能なアラート機能と統合し、臨床微生物学における伝播クラスターの特定と調査を支援するゲノムサーベイランスアプリケーションである。利用可能性と実装MIMOSAは、Dockerコンテナ化されたアプリケーション（Node.jsバックエンド、Next.jsフロントエンド、MongoDBデータベース）として実装されている。ソースコード、ドキュメント、およびサンプルデータは https://github.com/genomic-medicine-sweden/MIMOSA で公開されており、GPL-3.0ライセンスに基づきZenodo（https://doi.org/10.5281/zenodo.18770176）にアーカイブされている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1771017",
+    "title": "Development of gut microbiota signature for colorectal cancer status of patients",
+    "abstract": "Colorectal cancer (CRC) is a leading cause of cancer-related mortality globally and a major public health concern in Vietnam. This study aimed to identify gut microbiota biomarkers and clinical factors related to CRC using classification approaches. The analyses incorporated several classification procedures such as Linear Discriminant Analysis, Diagonal Linear Discriminant Analysis, Partial Least Squares Discriminant Analysis, Random Forest, Support Vector Machines, Extreme Gradient Boosting, Kernel Nearest-Neighbor Algorithm, Bayesian generalized linear models, Least Absolute Shrinkage and Selection Operator, and the ensemble Super Learner method. The performance of all classification models was evaluated through Monte Carlo cross validation (MCCV) procedure, using accuracy criteria such as misclassification error (MCE), sensitivity, and specificity. For the analysis using microbiota data alone, a small subset of genera were selected by the Super Learner method. Specifically, Fusobacterium, Pseudomonas, and Sutterella, showed the highest prediction accuracy. Among all classification models with a fixed list of top three genera, the Super Learner procedure performed has the lowest MCE (0.2710, SD = 0.0697), the highest sensitivity (0.7158, 0.0765), and specificity (0.7530, 0.0809). When clinical variables were included, the analysis using a fixed top three promising features, Fusobacterium, Pseudomonas, and blood pressure, identified by the Super Learner method was conducted. Among all classifiers, the RF model achieved the highest overall accuracy, with the lowest MCE (0.2734, 0.0384), highest sensitivity (0.7544, 0.0557), and highest specificity (0.6991, 0.0785). These findings highlight three genera (Fusobacterium, Pseudomonas, and Sutterella) and one clinical variable (blood pressure) as potential biomarkers for CRC. This aligns with previous research linking gut microbiota composition and blood pressure to the development and progression of CRC. In particular, Fusobacterium has been repeatedly proposed as a biomarker for CRC, while Sutterella and Pseudomonas have also been reported to be associated with the disease.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1771017",
+    "date": "2026-12-01",
+    "authors": "Ziv Shkedy",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1771017",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6028,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1771017"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9bcfa3ed223b353163dfc2d2d9ef7d5b0b951ef411f7ceb2abc92067481def39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "100daf1da336e544faa4b3de6f94f558face34ceca67c5ea3c6cf12a47922c16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "患者の大腸癌状態を示す腸内細菌叢シグネチャーの開発",
+    "abstract_ja": "大腸癌（CRC）は、世界的に癌関連死亡の主要な原因であり、ベトナムにおいても重大な公衆衛生上の懸念事項となっている。本研究では、分類手法を用いて、CRCに関連する腸内細菌叢バイオマーカーおよび臨床因子を同定することを目的とした。解析には、線形判別分析、対角線形判別分析、部分最小二乗判別分析、ランダムフォレスト、サポートベクターマシン、エクストリーム勾配ブースティング、カーネル最近傍アルゴリズム、ベイズ一般化線形モデル、最小絶対縮小選択演算子、およびアンサンブルSuper Learner法といった複数の分類手法を組み込んだ。すべての分類モデルの性能は、モンテカルロ交差検証（MCCV）法を用いて評価し、誤分類誤差（MCE）、感度、および特異度などの精度基準を用いた。腸内細菌叢データのみを用いた解析では、Super Learner法により少数の属のサブセットを選択した。具体的には、Fusobacterium、Pseudomonas、およびSutterellaが最も高い予測精度を示した。上位3属の固定リストを用いたすべての分類モデルの中で、Super Learner法による解析は、最小のMCE（0.2710, SD = 0.0697）、最高の感度（0.7158, 0.0765）、および最高の特異度（0.7530, 0.0809）を示した。臨床変数を含めた解析では、Super Learner法によって同定された上位3つの有望な特徴量（Fusobacterium、Pseudomonas、および血圧）を用いて解析を行った。すべての分類器の中で、RFモデルが最高の総合精度を達成し、最小のMCE（0.2734, 0.0384）、最高の感度（0.7544, 0.0557）、および最高の特異度（0.6991, 0.0785）を示した。これらの知見は、3つの属（Fusobacterium、Pseudomonas、およびSutterella）と1つの臨床変数（血圧）を、CRCの潜在的なバイオマーカーとして提示するものである。これは、腸内細菌叢の組成および血圧をCRCの発症および進行に関連付けた先行研究と一致する。特に、FusobacteriumはCRCのバイオマーカーとして繰り返し提案されており、SutterellaおよびPseudomonasも同疾患との関連が報告されている。"
+  },
+  {
+    "id": "10.1038/s41522-026-01195-1",
+    "title": "Integrated plant metabolic and microbiome signatures distinguish phytoprotection mechanisms underpinning single- vs dual-pathosystem soil suppressiveness",
+    "abstract": "Integrated plant metabolic and microbiome signatures distinguish phytoprotection mechanisms underpinning single- vs dual-pathosystem soil suppressiveness",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01195-1",
+    "date": "2026-11-30",
+    "authors": "Yvan Moënne-Loccoz",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01195-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6054,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41522-026-01195-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "556f7d87ede260583b0d14d5270a783427d022935a3768e379eec104852924f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "556f7d87ede260583b0d14d5270a783427d022935a3768e379eec104852924f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物代謝およびマイクロバイオームの統合的シグネチャーにより、単一パスウェイ系と二重パスウェイ系における土壌抑制能を支える植物保護機構が区別される。",
+    "abstract_ja": "植物の代謝およびマイクロバイオームの統合的シグネチャーは、単一パスウェイ系と二重パスウェイ系における土壌抑制能を支える植物保護機構を識別する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1262",
+    "title": "MEGARes 4.0 and AMR++ 4.0: expanded, flexible resources for comprehensive resistome characterization in high-throughput analysis of metagenomic data",
+    "abstract": "AbstractMEGARes and AMR++ provide integrated resources for high-throughput characterization of antimicrobial resistance genes in metagenomic sequence data. Here, we present MEGARes 4.0 and AMR++ 4.0, which expand database content and curation while providing greater flexibility and transparency in resistome analysis. MEGARes 4.0, specifically designed for use in high-throughput metagenomic classification, contains 11,506 antimicrobial resistance gene accessions (a 32% increase from MEGARes 3.0) organized within an acyclic hierarchical ontology comprising 1,609 gene groups, 275 mechanisms, and 62 resistance classes. Database updates include semi-automated sequence retrieval and annotation, explicit sequence-cluster identifiers, cross-database accession mapping, and expanded annotation of resistance determinants requiring confirmation of resistance-conferring variants. AMR++ 4.0 adds workflows for single-end and merged paired-end reads, read-level deduplication, fragment-level counting, user-configurable gene and query coverage filtering, and tools for evaluating the effects of filtering thresholds on individual datasets. A new single-nucleotide variant module extends resistome characterization beyond gene abundance by identifying nucleotide variation within antimicrobial resistance genes. Together, these updates provide more comprehensive and transparent database resources while allowing analytical choices to be better matched to sequencing design, dataset characteristics, and research objectives. MEGARes 4.0 and AMR++ 4.0 are publicly available at https://MEGlab.org.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1262",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1262/9154512?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6001,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/nar/gkag1262"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1d846b042e94af5b653354f0c47b37501aca374e703642fdbacdb47ddc742711",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "535c13ea35d2130002affd3e4eb3fe475a1386a91c80b0944aab18d4a6f9c9b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:01:56.830927+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MEGARes 4.0およびAMR++ 4.0：メタゲノムデータのハイスループット解析における包括的なレジストーム特性解析のための、拡張された柔軟なリソース",
+    "abstract_ja": "要旨 MEGAResおよびAMR++は、メタゲノム配列データにおける薬剤耐性遺伝子のハイスループット特性解析のための統合リソースを提供する。本稿では、データベースの内容とキュレーションを拡充し、レジストーム解析における柔軟性と透明性を高めたMEGARes 4.0およびAMR++ 4.0を紹介する。ハイスループットなメタゲノム分類向けに特別に設計されたMEGARes 4.0は、1,609の遺伝子群、275の機序、および62の耐性クラスからなる非巡回階層オントロジー内に整理された11,506件の薬剤耐性遺伝子アクセッション（MEGARes 3.0から32%増加）を収録している。データベースの更新内容には、半自動の配列検索およびアノテーション、明示的な配列クラスター識別子、データベース間アクセッションマッピング、および耐性付与変異の確認を要する耐性決定因子のアノテーション拡充が含まれる。AMR++ 4.0では、シングルエンドおよびマージ済みペアエンドリードのワークフロー、リードレベルの重複除去、フラグメントレベルの計数、ユーザー設定可能な遺伝子およびクエリカバレッジフィルタリング、ならびにフィルタリング閾値が個々のデータセットに及ぼす影響を評価するためのツールが追加された。新たな単一塩基変異モジュールは、薬剤耐性遺伝子内の塩基変異を同定することで、レジストームの特性解析を遺伝子量の枠を超えて拡張する。これらの更新を総合することで、より包括的で透明性の高いデータベースリソースが提供されるとともに、解析上の選択をシーケンシング設計、データセットの特性、および研究目的により適合させることが可能となる。MEGARes 4.0およびAMR++ 4.0は、https://MEGlab.org で公開されている。"
   }
 ]
