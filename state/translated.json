@@ -358232,5 +358232,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "RegChat: 細胞間および細胞内シグナル伝達を考慮したグラフアテンションネットワークを用いた細胞間通信の推論",
     "abstract_ja": "単一細胞および空間マルチオミクスにより、細胞間コミュニケーション（CCC）における細胞間および細胞内シグナル伝達の解明が可能となる。しかし、多くのCCC手法は主にリガンド－受容体発現から相互作用を推定しており、コンテキスト特異的な細胞内調節を統合することは依然として困難な課題である。本研究では、トランスクリプトームおよびエピゲノムデータを統合し、単一細胞解像度で空間的に分解されたCCCを推定する手法「RegChat」を提案する。グラフ対照学習と双方向アテンションを備えたシグナル伝達情報に基づくニューラルネットワークを用いることで、RegChatは多層的なシグナル伝達を正確にモデル化する。多様な単一細胞および空間マルチオミクスデータセットに適用した結果、RegChatは既存手法を凌駕し、脳内におけるコミュニケーション関連の細胞状態や、乾癬性皮膚および乳がんにおける疾患関連のニッチを解明した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029987",
+    "title": "From Helicobacter pylori centrism to multi-kingdom microbiome ecology: an integrative perspective on bacteria, fungi, and viruses in gastric cancer prognosis",
+    "abstract": "Gastric cancer (GC) prognosis remains inadequately stratified by conventional TNM staging, highlighting an urgent need for novel biomarkers that capture the disease’s biological heterogeneity. The microbiota, a multi-kingdom ecosystem spanning bacteria, fungi, and viruses across the oral-gastric-intestinal axis, has emerged as a critical determinant of tumor progression and patient outcomes. This review provides a comprehensive synthesis of the current evidence on how microbial communities influence GC prognosis, moving beyond the traditional Helicobacter pylori-centric framework to advocate for a holistic, ecological perspective. Specific bacterial taxa (such as Streptococcus anginosus and Fusobacterium nucleatum) are associated with GC progression, and some of these taxa have been shown in survival analyses to correlate with post-diagnostic endpoints (overall survival, recurrence); their oncogenic signaling pathways provide mechanistic explanations for the prognostic associations, but mechanistic evidence per se does not constitute prognostic biomarker evidence. Within the mycobiome, the association between Candida DNA and shortened survival has preliminary prognostic evidence (pending prospective validation); within the virome, Epstein–Barr virus constitutes an independent molecular subtype, and its prognostic significance and predictive value for treatment response require separate evaluation. Critically, cross-kingdom interactions, in which fungi provide biofilm scaffolds for pathogenic bacteria, bacteriophages mediate horizontal virulence gene transfer, and viruses remodel the immune microenvironment, may hypothetically constitute a synergistic network with greater prognostic power than any single kingdom alone, although this remains to be empirically validated. Although preliminary translational applications in non-invasive biomarker development and microbiota-targeted interventions appear promising, the field faces substantial challenges, including low-biomass contamination, methodological constraints for fungal and viral analysis, and a paucity of causal evidence. A paradigm shift toward multi-omics integration, dynamic longitudinal sampling, and rigorous causal validation is advocated; only through such validation could the microbiota potentially be positioned as an actionable axis for improving GC prognostication and therapy.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029987",
+    "date": "2026-11-30",
+    "authors": "Huaiwu Jiang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029987",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5976,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029987"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac8644c07a54c9756d4d7785522af71744e0c235edb62df61639e61ae988e8fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "21722f8fba82c367125c0cf33b8a4ee8e99f5f384b7e88785ac08345acceb369",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘリコバクター・ピロリ中心主義から多界細菌叢生態学へ：胃癌予後における細菌・真菌・ウイルスの統合的視点",
+    "abstract_ja": "胃癌（GC）の予後は、従来のTNM病期分類では十分に層別化されておらず、疾患の生物学的不均一性を捉える新規バイオマーカーの必要性が急務となっている。口腔・胃・腸管軸にわたる細菌、真菌、ウイルスからなる多界共生生態系である微生物叢は、腫瘍の進行および患者転帰の重要な決定因子として浮上している。本総説では、微生物群集がGCの予後にどのように影響するかに関する現在のエビデンスを包括的に統合し、従来のヘリコバクター・ピロリ中心の枠組みを超えて、ホリスティックかつ生態学的な視点を提唱する。特定の細菌分類群（Streptococcus anginosusやFusobacterium nucleatumなど）はGCの進行に関連しており、これらの分類群の一部は生存解析において診断後のエンドポイント（全生存期間、再発）と相関することが示されている。これらの発がん性シグナル伝達経路は予後関連の機序的な説明となるが、機序的なエビデンスそれ自体は予後バイオマーカーとしてのエビデンスを構成するものではない。マイコバイオームにおいては、カンジダDNAと生存期間の短縮との関連について予備的な予後エビデンスが得られており（前向き検証待ち）、バイロームにおいては、エプスタイン・バーウイルスが独立した分子サブタイプを構成しており、その予後的意義および治療反応性に対する予測価値については別途評価が必要である。極めて重要な点として、真菌が病原細菌にバイオフィルムの足場を提供し、バクテリオファージが水平伝播による病原性遺伝子の伝達を媒介し、ウイルスが免疫微小環境をリモデリングするという界を越えた相互作用は、仮説上、単一の界単独よりも高い予後能を持つ相乗的なネットワークを構成し得るが、これはまだ実証的に検証されていない。非侵襲的なバイオマーカー開発や微生物叢を標的とした介入における予備的なトランスレーショナル応用は有望視されるものの、本分野は、低バイオマス汚染、真菌およびウイルス解析における方法論的制約、ならびに因果関係のエビデンスの不足といった重大な課題に直面している。マルチオミクス統合、動的な縦断的サンプリング、および厳格な因果検証へのパラダイムシフトが提唱される。このような検証を通じて初めて、微生物叢はGCの予後判定および治療を改善するための実用的な軸として位置づけられる可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78530-9",
+    "title": "One Health genomic surveillance identifies potential genetic links of antimicrobial-resistant foodborne pathogens across sectors.",
+    "abstract": "Foodborne pathogens and antimicrobial resistance are major global health concerns. The integration and analysis of genomic surveillance data across human, animal, and environmental sectors remain a critical challenge in the study of foodborne bacteria. Here we investigate potential cross-sector genetic links between antimicrobial-resistant isolates from food (mainly chicken meat), animals (mainly cecal and rectal samples), and humans (clinical cases) by comparing whole-genome sequences of non-typhoidal Salmonella (n = 1,613), Campylobacter (n = 682), and Enterococcus (n = 72) collected from these sectors across Japan. For Salmonella, we identify closely related human- and food-derived S. Blockley isolates carrying blaCTX-M-15, with pairwise SNP distances of 6-10 SNPs, as well as S. Agona isolates carrying fosA7.2, with pairwise SNP distances of 13-15 SNPs, suggesting that resistant Salmonella strains are shared between human and food sectors. For Campylobacter, we identified closely related human- and food-derived ST-22 isolates carrying a tetracycline resistance gene and a fluoroquinolone resistance-conferring gyrA mutation, with a pairwise SNP distance of 4 SNPs. These findings highlight potential genetic links of antimicrobial-resistant foodborne bacteria between food and humans.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78530-9",
+    "date": "2026-10-30",
+    "authors": "Kitamura N, Shinomiya H, Kawanishi M, Konishi N, Ohya K, Tomita H, Asano Y, Kimura C, Sekiguchi H, Ozawa M, Ishihara K, Kurushima J, Tanimoto K, Nomura T, Hashimoto Y, Foodborne AMR Research Group of Public Health Institutes, Asai T, Watanabe H, Sugawara Y, Yahara K, Sugai M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43108074",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43108074",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2800,
+    "collected_at": "2026-12-01T01:59:10.762500+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41467-026-78530-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f3c45331409e1693a96522ce6efbb8fdc4afa79c2c64b31e2c3eeb72ba49fbc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2d683d322f73e7f20e6be7c3ad33167e334467a9f69296acb3757bc229b310f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ワンヘルス・ゲノムサーベイランスにより、分野横断的に薬剤耐性食品由来病原体の潜在的な遺伝的関連性が特定された。",
+    "abstract_ja": "食中毒菌と薬剤耐性は、世界的な保健上の重大な懸念事項である。ヒト、動物、および環境の各セクターにわたるゲノムサーベイランスデータの統合と解析は、食中毒菌の研究において依然として極めて重要な課題である。本研究では、日本全国の各セクターから収集した非チフス性サルモネラ属菌（n = 1,613）、カンピロバクター属菌（n = 682）、およびエンテロコッカス属菌（n = 72）の全ゲノム配列を比較することにより、食品（主に鶏肉）、動物（主に盲腸および直腸検体）、およびヒト（臨床症例）由来の薬剤耐性分離株間におけるセクター横断的な遺伝的関連性の可能性を調査した。サルモネラ属菌については、blaCTX-M-15を保有し、ペアワイズSNP距離が6～10 SNPであるヒトおよび食品由来の近縁なS. Blockley分離株と、fosA7.2を保有し、ペアワイズSNP距離が13～15 SNPであるS. Agona分離株を同定し、耐性サルモネラ株がヒトおよび食品セクター間で共有されていることが示唆された。カンピロバクター属菌については、テトラサイクリン耐性遺伝子およびフルオロキノロン耐性を付与するgyrA変異を保有し、ペアワイズSNP距離が4 SNPであるヒトおよび食品由来の近縁なST-22分離株を同定した。これらの知見は、食中毒菌の薬剤耐性における食品とヒトとの間の潜在的な遺伝的関連性を浮き彫りにするものである。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004128",
+    "title": "Divergence of Toxoplasma nuclear pore complex components reveals lineage specificity of mRNA export machinery",
+    "abstract": "by Pravin S. Dewangan, Shannon R. Dohr, Jackson T. Trotter, Bailey Nichols, Michael L. Reese\nBackground A hallmark of the eukaryotic cell is the regulated transport between the nucleus and cytoplasm, which is mediated by a multi-subunit protein assembly called the nuclear pore complex (NPC). While its overall architecture has been preserved across eukaryotes, the NPC structure varies in different organisms, which appears to have tuned its function. Outside of a handful of model systems, the NPC has not been comprehensively studied. This is particularly true of species that are not closely related to well-studied models, such as apicomplexan parasites. Indeed, the evolutionary divergence of Apicomplexa has complicated facile prediction of NPC proteins in these organisms. Because of this, the NPC components remain largely unidentified, and therefore NPC cellular function in Apicomplexa is poorly understood. Principal findings Here we identified, experimentally validated, and functionally characterized protein components of the NPC in the apicomplexan parasite Toxoplasma gondii. By combining proximity biotinylation with careful bioinformatic analysis, we identified 16 previously uncharacterized proteins that localize to the Toxoplasma NPC. We demonstrated that 8 of these proteins are essential to parasite replication. Importantly, we defined components of the mRNA export machinery, as well as Nups required for the stability and/or assembly of specific NPC subcomplexes. Consistent with the evolutionary distance between Toxoplasma and well-studied models, the majority of our newly validated NPC components show no clear homology to NPC proteins in yeast, animals, or plants. Moreover, we demonstrated that the Toxoplasma mRNA export machinery has a distinct composition from other well-established systems. Intriguingly, Sus1, a well-defined protein of the TREX-2 and SAGA complexes, is missing from the Toxoplasma genome. In contrast, others, such as Centrin-3, have been conserved in Toxoplasma, but are not required for mRNA export in the parasite. Conclusions Our work highlights the distinct composition of multiple subcomplexes of the Toxoplasma NPC and paves the way for future studies to provide high-resolution structural information on the parasite’s unusual NPC architecture.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004128",
+    "date": "2026-11-30",
+    "authors": "Michael L. Reese",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004128",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5981,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1371/journal.pbio.3004128"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a30d5c3465dd17dacc4ed411f4c7cefb5ab30a6a441d7b26f38346eb63d6b244",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "454b291dc73c600a2bde1d39627295fbba7226e0b701f2aea35566512ddd2238",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トキソプラズマ核膜孔複合体構成因子の分岐が示すmRNA排出機構の系統特異性",
+    "abstract_ja": "Pravin S. Dewangan, Shannon R. Dohr, Jackson T. Trotter, Bailey Nichols, Michael L. Reese 著\n背景 真核細胞の顕著な特徴は、核と細胞質間の調節された輸送であり、これは核膜孔複合体（NPC）と呼ばれる多サブユニットタンパク質集合体によって媒介されている。その全体的な構造は真核生物間で保存されているが、NPCの構造は生物種によって異なり、それが機能の調節に寄与していると考えられる。ごく少数のモデル系を除き、NPCは包括的に研究されてこなかった。これは特に、アピコンプレックス門の寄生虫のように、十分に研究されたモデル系と近縁ではない種において顕著である。実際、アピコンプレックス門の進化的分岐により、これらの生物におけるNPCタンパク質の単純な予測は困難となっている。このため、NPC構成因子の大部分は未同定のままであり、したがってアピコンプレックス門におけるNPCの細胞機能は十分に解明されていない。主な知見 本研究では、アピコンプレックス門の寄生虫であるトキソプラズマ・ゴンディイ（Toxoplasma gondii）において、NPCのタンパク質構成因子を同定し、実験的に検証し、機能的特性を明らかにした。近接ビオチン化と精緻なバイオインフォマティクス解析を組み合わせることで、トキソプラズマNPCに局在する、これまで特性解析されていなかった16種類のタンパク質を同定した。これらのタンパク質のうち8種類が、寄生虫の複製に必須であることを実証した。重要な点として、mRNA輸出機構の構成因子、および特定のNPCサブ複合体の安定性および／または構築に必要なNupを定義した。トキソプラズマと十分に研究されたモデル系との進化的距離と一致して、新たに検証したNPC構成因子の大部分は、酵母、動物、または植物のNPCタンパク質と明確な相同性を示さなかった。さらに、トキソプラズマのmRNA輸出機構は、他の確立された系とは異なる組成を持つことを実証した。興味深いことに、TREX-2およびSAGA複合体の明確に定義されたタンパク質であるSus1が、トキソプラズマのゲノムに存在しない。対照的に、Centrin-3などの他のタンパク質はトキソプラズマにおいて保存されているが、寄生虫のmRNA輸出には必須ではない。結論 本研究は、トキソプラズマNPCの複数のサブ複合体の独特な組成を浮き彫りにし、寄生虫の特異なNPC構造に関する高分解能な構造情報を提供するための今後の研究への道を開くものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988121",
+    "title": "The role of gut microbiota and the gut-brain axis in thalassemia: from iron overload to cognitive decline",
+    "abstract": "Patients with thalassemia, especially those who receive long-term transfusions, accumulate iron over time through repeated transfusions and ineffective erythropoiesis, and this iron accumulation may impair cognitive function. There are two main pathways through which iron overload may affect cognitive function. The direct pathway involves blood–brain barrier disruption, brain iron deposition, ferroptosis, abnormal protein aggregation, FGF21 signal interference, and so on. The indirect pathway begins in the gut: iron overload perturbs the microbiota, increases pathogens, reduces beneficial short-chain fatty acid (SCFA)-producing bacteria, and subsequently affects the central nervous system possibly through the gut-brain axis, a sequence that remains putative in humans. Current clinical and animal studies provide initial support for the association between iron overload, dysbiosis, and cognitive decline. In animal models, iron chelation reduces iron burden and may protect brain function, but may also alter the microbiota; human longitudinal data are lacking. Probiotics, prebiotics, and fecal microbiota transplantation are candidate strategies but have not been tested in thalassemia. Transitioning from association to causation requires long-term follow-up and translational trials.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988121",
+    "date": "2026-11-30",
+    "authors": "Sheng He",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988121",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5977,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988121"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cd5809717bb6e7bdbcec5f718de7d25e2f4ca7cab59c9834deee93a05528e58b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef14689aded5ba4b9e9b7964747f7dfb6f5d17079f7d3619f65104480d494ab5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:36:41.849477+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "サラセミアにおける腸内細菌叢と腸脳相関の役割：鉄過剰症から認知機能低下まで",
+    "abstract_ja": "サラセミア患者、特に長期輸血を受けている患者では、反復的な輸血と実効性のない赤血球造血により経時的に鉄が蓄積し、この鉄蓄積が認知機能を損なう可能性がある。鉄過剰が認知機能に影響を及ぼす経路には、主に2つの経路がある。直接的な経路には、血液脳関門の破綻、脳内への鉄沈着、フェロトーシス、異常なタンパク質凝集、FGF21シグナルの干渉などが関与する。間接的な経路は腸管から始まり、鉄過剰が微生物叢を乱し、病原体を増加させ、有益な短鎖脂肪酸（SCFA）産生菌を減少させ、その後、おそらく腸脳軸を介して中枢神経系に影響を及ぼすという一連の過程を辿るが、この機序はヒトにおいては依然として仮説段階にある。現在の臨床および動物研究は、鉄過剰、ディスバイオーシス、および認知機能低下の関連性を裏付ける初期的な根拠を提供している。動物モデルでは、鉄キレート化により鉄負荷が軽減され、脳機能が保護される可能性があるが、微生物叢を変化させる可能性もある。ヒトにおける縦断的データは不足している。プロバイオティクス、プレバイオティクス、および糞便微生物叢移植が候補戦略として挙げられるが、サラセミアにおける検証は行われていない。関連性から因果関係へと移行するには、長期的な追跡調査とトランスレーショナル試験が必要である。"
   }
 ]
