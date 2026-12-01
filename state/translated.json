@@ -317645,22 +317645,27 @@
         "source": "Europe PMC journals 2",
         "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "candidate"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
       "journal article"
     ],
     "id": "10.1093/bioinformatics/btag775",
-    "title": "MSCquartets 3.3: Fast Inference of Species Networks and Trees of Blobs under the Multispecies Coalescent.",
+    "title": "MSCquartets 3.3: fast inference of species networks and trees of blobs under the multispecies coalescent",
     "abstract": "The R package MSCquartets offers a suite of methods for testing and inferring species relationships from gene trees under coalescent models. MSCquartets 3.3 significantly extends the functionality of version 1.0 by implementing the TINNiK and ECToBlob algorithms for inference of the tree of blobs under the network multispecies coalescent model (NMSC). Additionally, it implements the NANUQ+ algorithm, a fast method for inference of level-1 networks. Computational speed of all functionalities is greatly improved through use of C ++ routines, and a Shiny App is introduced for easier exploration of basic analyses. Availability and implementation: MSCquartets 3.3 is available on the Comprehensive R Archive Network, at https://CRAN.R-project.org/package=MSCquartets. The MSCquartets 3.3 Shiny App is available at https://mscquartets.shinyapps.io/MSCq-app/.",
     "journal": "Bioinformatics",
     "doi": "10.1093/bioinformatics/btag775",
-    "date": "2026-10-20",
+    "date": "2026-12-01",
     "authors": "Rhodes JA, Allman ES, Ané C, Baños H, Mitchell JD, Wicke K.",
     "tags": [
       "微生物学"
     ],
-    "source_url": "https://europepmc.org/article/MED/42902789",
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag775/8956101?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "",
@@ -317685,29 +317690,30 @@
     "collected_at": "2026-11-22T06:45:33.032218+00:00",
     "collected_date": "2026-11-22",
     "sources": [
-      "Europe PMC journals 2"
+      "Europe PMC journals 2",
+      "https://academic.oup.com/rss/site_5139/3001.xml"
     ],
     "first_seen": "2026-11-22",
     "related_dois": [
       "10.1093/bioinformatics/btag775"
     ],
     "translation": {
-      "title": {
-        "hash": "578267b7b1aa802400913db9ec12428f14ac236db63cf0bd096c4143bf2dc60c",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-22T07:23:48.712549+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "f47bfb1f94929972a1a223728d013887b799cd9b66489b75423660c15030ccd5",
         "model": "plamo-3-translate-2b",
         "date": "2026-11-22T07:23:48.712549+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "f0e464e8f97a2bba2d6a37cc6c8654da38fab6b996e12efe642c8f7d5a831f6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:45:12.614845+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "RパッケージMSCquartetsは、共進化モデルに基づく系統樹から種間関係を検定・推定するための一連の手法を提供する。MSCquartets 3.3は、ネットワーク多種共進化モデル（NMSC）におけるブロブ系統樹の推定用にTINNiKおよびECToBlobアルゴリズムを実装することで、バージョン1.0の機能を大幅に拡張している。さらに、レベル1ネットワークの推定を高速に行う手法であるNANUQ+アルゴリズムを実装している。C++ルーチンの採用によりすべての機能の計算速度が大幅に向上しており、基本的な解析をより容易に探索するためのShiny Appも導入されている。提供状況および実装：MSCquartets 3.3は、Comprehensive R Archive Network（https://CRAN.R-project.org/package=MSCquartets）で利用可能である。MSCquartets 3.3のShiny Appは、https://mscquartets.shinyapps.io/MSCq-app/ で利用可能である。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "MSCquartets 3.3: 多種融合モデルにおける種ネットワークおよびブロブの木の高速推論",
-    "abstract_ja": "RパッケージMSCquartetsは、共進化モデルに基づく系統樹から種間関係を検定・推定するための一連の手法を提供する。MSCquartets 3.3は、ネットワーク多種共進化モデル（NMSC）におけるブロブ系統樹の推定用にTINNiKおよびECToBlobアルゴリズムを実装することで、バージョン1.0の機能を大幅に拡張している。さらに、レベル1ネットワークの推定を高速に行う手法であるNANUQ+アルゴリズムを実装している。C++ルーチンの採用によりすべての機能の計算速度が大幅に向上しており、基本的な解析をより容易に探索するためのShiny Appも導入されている。提供状況および実装：MSCquartets 3.3は、Comprehensive R Archive Network（https://CRAN.R-project.org/package=MSCquartets）で利用可能である。MSCquartets 3.3のShiny Appは、https://mscquartets.shinyapps.io/MSCq-app/ で利用可能である。"
+    "title_ja": "MSCquartets 3.3: 多系統融合モデル下における種ネットワークおよびブロブ系統樹の高速推論"
   },
   {
     "discovery": [
@@ -357888,15 +357894,15 @@
   {
     "id": "10.1093/femsle/fnag111",
     "title": "Necrotizing soft tissue infection with gas gangrene-like features caused by Nocardia brasiliensis: a case report",
-    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis (N. brasiliensis) are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for two weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
+    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for 2 weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
     "journal": "FEMS Microbiology Letters",
     "doi": "10.1093/femsle/fnag111",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "authors": "",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag111/9137621?rss=1",
+    "source_url": "https://academic.oup.com/femsle/article/doi/10.1093/femsle/fnag111/9137621?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -357925,12 +357931,18 @@
         "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5385/3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 5971,
     "collected_at": "2026-12-01T02:09:35.480476+00:00",
     "collected_date": "2026-12-01",
     "sources": [
+      "https://academic.oup.com/rss/site_5385/3246.xml",
       "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
     ],
     "first_seen": "2026-12-01",
@@ -357945,15 +357957,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "91ab5d469e241c1eda89d6c2719bfd29f120a56cb2265d7af83c4bf9d2f97da1",
+        "hash": "8001811795c9a3c6581898d0480c3ad9c490809bc9ea5fa9211c47aaca595099",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-01T02:31:20.019418+00:00",
+        "date": "2026-12-01T19:45:12.614845+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Nocardia brasiliensisによるガス壊疽様所見を伴う壊死性軟部組織感染症：症例報告",
-    "abstract_ja": "要旨ガス壊疽は、重篤な全身性毒性と重篤な臨床経過を伴う急性かつ進行性の軟部組織感染症である。Nocardia brasiliensis（N. brasiliensis）による症例は文献上ほとんど報告されていない。本稿では、2週間前から右下肢に潰瘍を呈し、その後急速に重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死へと進行した70歳男性患者について報告する。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisと確定診断された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発症し得ることを浮き彫りにしている。早期の病因確定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "要旨 ガス壊疽は、重篤な全身性毒性と極めて重篤な臨床経過を伴う、急性かつ進行性の軟部組織感染症である。Nocardia brasiliensisによる症例が文献で報告されることは稀である。本症例では、2週間前から右下肢に潰瘍を呈した70歳男性患者について報告する。この病態は急速に進行し、重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死に至った。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisであることが確認された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発現し得ることを浮き彫りにしている。早期の病因特定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
   },
   {
     "id": "10.1093/femsle/fnag142",
@@ -359896,5 +359908,148 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "小麦真菌病原菌Zymoseptoria triticiの広範なグラフベースのパンゲノム",
     "abstract_ja": "微生物病原体における迅速な適応は、ゲノムの大部分に存在・不在変異が見られる広範なパンゲノムによって推進されることが多い。しかし、この遺伝的多様性を完全に捉えることは、新興病原体の形質研究における主要なボトルネックとなっている。本研究では、小麦の主要な真菌病原体であるZymoseptoria triticiのグラフベースのパンゲノムを提示する。我々は、世界的にサンプリングされた27株の分離株の染色体レベルアセンブリを用いてパンゲノムを構築し、その結果、現在の参照ゲノムのほぼ6倍に相当する237 Mbの配列空間を得た。特筆すべきことに、グラフの約60%が固有の転移因子挿入で構成されており、ゲノム進化におけるそれらの中心的な役割が浮き彫りとなった。さらに、このグラフベースのフレームワークにより、殺菌剤耐性や宿主感染を含む主要な生活史形質のゲノムワイド関連解析が可能であることを実証する。本研究は、極めて多様性の高い真菌病原体の初のグラフベースのパンゲノムを提示するものであり、適応の遺伝的基盤を解明するための強力なリソースとなる。"
+  },
+  {
+    "id": "10.1186/s42523-026-00654-6",
+    "title": "Temporal association between prebiotic-enriched milk replacer, gut microbiota trajectories and social network structure in maternally deprived lambs",
+    "abstract": "Background\n                     In mammals such as sheep with elaborate sociality and attachment bonds, early social adversity induced by maternal deprivation is known to affect the establishment of early gut microbiota and the trajectory of neurodevelopmental programs. Reshaping the gut microbiota assembly through prebiotic supplementation of milk replacer presents a potential window of opportunity to guide its maturation in situations where separation from the mother at birth and artificial rearing of lambs are unavoidable under farm conditions. However, the effects of prebiotic supplementation on the social behavioural development of maternally deprived lambs have not yet been investigated.\n                  \n                     Results\n                     During the first three weeks of life, when maternally deprived lambs were fed exclusively the milk replacer, lactulose supplementation was associated with a bloom in the prevalence of Bifidobacteriaceae, a decrease in α-diversity, and an alteration in β-diversity of the faecal microbiota. Over time, as lactulose intake declined, coinciding with the introduction of solid food and its subsequent discontinuation after weaning, the microbiota displayed successive temporal faecal bacterial signatures before and after weaning, differing from those observed in non-lactulose-supplemented lambs. These signatures closely matched the evolution of social behavioural traits: lambs receiving lactulose showed a more structured spontaneous social network and increased affiliative interactions, phenotypes that persisted beyond the period of supplementation.\n                  \n                     Conclusions\n                     This longitudinal study of maternally deprived lambs provides evidence that prebiotic supplementation during artificial suckling is associated with shifts in the gut microbiota and with concurrent changes in social-behavioural phenotype that persist beyond the supplementation period.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00654-6",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00654-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6043,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1186/s42523-026-00654-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70311eb1fcd29c0b3b20e0efdb9770c84d71c10816dd4ce9e4bc93f348f5ed2b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:45:12.614845+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bff1ee90dd49afb5b86965febcfc85162cacc8e00c96504f367dedaea2874248",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:45:12.614845+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "母体欠乏状態の仔羊におけるプレバイオティクス強化代用乳、腸内細菌叢の推移、および社会ネットワーク構造の時間的関連性",
+    "abstract_ja": "背景\n                     高度な社会性と愛着絆を有するヒツジなどの哺乳類において、母動物の欠如によって誘発される早期の社会的逆境は、初期の腸内微生物叢の形成および神経発達プログラムの軌跡に影響を及ぼすことが知られている。代用乳へのプレバイオティクス補給によって腸内微生物叢の構成を再構築することは、農場環境において出生時の母動物からの分離や仔羊の人工飼育が避けられない状況下で、その成熟を誘導するための潜在的な機会となり得る。しかしながら、母動物を欠いた仔羊の社会的行動発達に対するプレバイオティクス補給の影響については、まだ調査されていない。\n                  \n                     結果\n                     生後最初の3週間、母動物を欠いた仔羊に代用乳のみを給餌したところ、ラクツロースの補給は、糞便微生物叢におけるビフィドバクテリウム科の割合の増加、α多様性の低下、およびβ多様性の変化と関連していた。時間の経過とともにラクツロースの摂取量が減少し、固形飼料の導入および離乳後のその中止と時期が重なるにつれ、微生物叢は離乳前後で連続的な経時的糞便細菌シグネチャーを示し、これはラクツロースを補給しなかった仔羊で観察されたものとは異なっていた。これらのシグネチャーは社会的行動特性の進化と密接に一致しており、ラクツロースを与えられた仔羊は、より構造化された自発的な社会ネットワークと増加した親和的相互作用を示し、これらの表現型は補給期間を超えて持続した。\n                  \n                     結論\n                     母動物を欠いた仔羊を対象とした本縦断的研究は、人工哺乳中のプレバイオティクス補給が、腸内微生物叢の変化、および補給期間を超えて持続する社会的行動表現型の同時的な変化に関連していることを示す証拠を提供するものである。"
+  },
+  {
+    "id": "10.1186/s40793-026-00994-5",
+    "title": "The environment selects: disentangling spatial and environmental effects on soil prokaryotes in grasslands",
+    "abstract": "Background\n                Soil prokaryotes are vital to terrestrial ecosystems, yet the relative roles of dispersal limitation, environmental selection, and biotic interactions in their assembly are difficult to disentangle, as spatial and environmental influences can leave overlapping signatures in community composition. To investigate these influences in temperate grasslands, we collected 54 individual soil samples from two German regions differing in soil and landscape context using a nested design. We analyzed how four factors (geographic distance, soil properties, plant community composition, and vegetation characteristics) structure these communities in situ through variation partitioning, and alongside quantified the extent to which spatial variation in these factors contributes to microbial DDRs by combining generalized linear modelling (GLM) with a commonality analysis. Finally, we used spatial range analysis to shed further light on potential microbial dispersal patterns.\n              \n                Result\n                Variation partitioning explained 42% of total prokaryotic β-diversity, with plant community composition and soil physicochemical properties accounting for approximately 36% and 30% of the variation, respectively. However, the unique contribution of geographic location accounted for only approximately 2% of total β-diversity. We also observed a clear distance-decay relationship (DDR) based on pairwise comparisons among individual soil samples, with community similarity declining by ~ 5% with each doubling of geographic distance. A commonality analysis confirmed that spatial variation in these four factors collectively explained 57.7% of the prokaryotic DDR. Soil physicochemical heterogeneity and geographic distance were the strongest contributors, accounting for 52.1% and 38.7% of the summed decomposed contributions, respectively. Low community similarity among nearby samples coincided with strong differences in soil properties, suggesting fine-scale abiotic filtering. Spatial range analysis showed a strong positive relationship between ASV abundance and range size and a generally broad distribution of dominant ASVs consistent with abundance-occupancy relationships. However, we also found that low-abundance ASVs (below 0.1% mean relative abundance) included both locally restricted and broadly distributed taxa.\n              \n                Conclusion\n                While plant community composition had the strongest effect on microbial communities in situ, spatial differences in soil physicochemical parameters contributed most strongly to microbial DDRs. This study demonstrates how biotic and abiotic factors distinctly structure soil prokaryotic communities across scales​ and reveals a subset of broadly distributed, low-abundance microbial taxa, providing a more nuanced perspective on the factors responsible for soil microbial community assembly across space.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00994-5",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00994-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6042,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1186/s40793-026-00994-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "22580634ca7a6fe934d76890005e8b90c133ab559bbde645499705f4fa143532",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:45:12.614845+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d5fd8f61d9427ed5e6a2e74ce7ac8b2dd2724efc90821602d99b9bbb5cd037b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:45:12.614845+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境が選択する：草原の土壌原核生物に対する空間的・環境的影響の解明",
+    "abstract_ja": "背景\n                土壌原核生物は陸上生態系において不可欠な存在であるが、空間的・環境的な影響が群集組成に重複したシグネチャーを残す可能性があるため、その形成における分散制限、環境選択、および生物間相互作用の相対的な役割を切り分けることは困難である。温帯草原におけるこれらの影響を調査するため、我々は入れ子設計を用いて、土壌および景観環境が異なるドイツの2地域から54個の土壌試料を採取した。4つの要因（地理的距離、土壌特性、植物群集組成、および植生特性）が、変異分画を通じてin situでこれらの群集をどのように構造化しているかを分析するとともに、一般化線形モデリング（GLM）と共通性解析を組み合わせることで、これらの要因の空間的変動が微生物DDRにどの程度寄与しているかを定量化した。最後に、空間分布解析を用いて、潜在的な微生物分散パターンをさらに解明した。\n              \n                結果\n                変異分画は原核生物の総β多様性の42%を説明し、植物群集組成と土壌物理化学的特性がそれぞれ変動の約36%と30%を占めた。しかし、地理的位置による固有の寄与は、総β多様性の約2%にとどまった。また、個々の土壌試料間のペアワイズ比較に基づき、明確な距離減衰関係（DDR）が観察され、地理的距離が2倍になるごとに群集の類似性は約5%低下した。共通性解析により、これら4つの要因の空間的変動が合わせて原核生物DDRの57.7%を説明していることが確認された。土壌物理化学的不均一性と地理的距離が最も強い寄与因子であり、分解された寄与の合計においてそれぞれ52.1%と38.7%を占めた。近接する試料間の群集類似性の低さは、土壌特性の顕著な差異と一致しており、微細スケールの非生物的フィルタリングが示唆された。空間分布解析では、ASVの存在量と分布域の大きさとの間に強い正の関係が認められ、優占ASVの分布は概ね広く、存在量-占有関係と一致していた。しかし、存在量の少ないASV（平均相対存在量0.1%未満）には、局所的に限定された分類群と広く分布する分類群の両方が含まれていることも判明した。\n              \n                結論\n                in situにおける微生物群集には植物群集組成が最も強い影響を及ぼした一方で、土壌物理化学的パラメータの空間的差異が微生物DDRに最も強く寄与していた。本研究は、生物的および非生物的要因がスケールを超えて土壌原核生物群集をいかに明確に構造化しているかを示し、広く分布する低存在量の微生物分類群のサブセットを明らかにすることで、空間的な土壌微生物群集形成を担う要因について、より精緻な視点を提供するものである。"
   }
 ]
