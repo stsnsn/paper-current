@@ -362891,5 +362891,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "MetaCube: 生物学的メタデータ空間におけるスパース性、不均衡、および構成の概観から詳細にわたる探究",
     "abstract_ja": "要旨：シーケンシングデータリポジトリは通常、メタデータによってフィルタリング可能であるが、メタデータ値のあらゆる組み合わせの集合であるメタデータ空間自体の構造が公開されることは稀である。このため、生物種、アッセイ、組織、あるいはその他のカテゴリ変数のどの組み合わせが表現され、どの組み合わせが十分に裏付けられておらず、あるいは欠落しているかを評価することが困難となっている。本稿では、3ウェイメタデータビューを概観から詳細まで探索するためのブラウザベースの可視化ツール「MetaCube」を提案する。MetaCubeは、アクティブなメタデータ投影を3D占有グリッドとして表示し、塗りつぶされたセルが観測された組み合わせを表し、色によって強度が符号化される。セルを選択すると、詳細を確認するための組成ツリーマップまたはズームされた内部キューブが開く。表示される構造を要約するため、アクティブビューの占有率を定義し、占有されたセル内において、寄与するソースの実効数とその最大シェアを報告することで、単一のソースによって裏付けられている十分に占有されたセルと、真に分散して支持されているセルを区別する。本手法を、軸の自動割り当てを施したCZ CELLxGENE Censusメタデータの事前集計スナップショットを用いて実証し、補足資料にツール比較を掲載している。利用可能性と実装：MetaCubeはReact（react-three-fiber/Three.jsおよびD3を使用）で実装されており、ユーザー提供のCSVデータとYAML設定を、サーバーサイドコンポーネントを必要としない自己完結型のHTML可視化に変換するPythonおよびRパッケージ（metacube）として配布されている。ライブデモは https://chair-for-clinical-bioinformatics.github.io/metacube/playground/ で利用可能であり、補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag899",
+    "title": "INTEGRATE-VHF: a virus-host gene fusion detection tool",
+    "abstract": "AbstractMotivationViruses are a significant cause of cancers and other diseases. Especially in the case of cancer, viruses are known to integrate into the host’s genome, leading to genomic instability and producing evidence in the form of chimeric virus-host transcripts.ResultsINTEGRATE-VHF is a tool designed to detect virus-host transcripts using RNA-sequencing data. INTEGRATE-VHF detects and reports virus-host integration breakpoints at a single nucleotide resolution, enabling detection of virus-host transcripts involving canonical exon boundaries.AvailabilityINTEGRATE-VHF is implemented in C ++. The tool and its associated documentation are available on GitHub at https://github.com/ZhangLabRadOnc/INTEGRATE-VHFSupplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag899",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag899/9136717?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "tool",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6014,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag899"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1cceec2736fd45bf54aedd06fa06fb7a88210fae82d1917a04387e9c8b9d932",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "536fafc71745f730d444100ab9674650562c6ad2a0c56cbf642104fc45eff381",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "INTEGRATE-VHF: ウイルス・宿主遺伝子融合検出ツール",
+    "abstract_ja": "概要動機ウイルスはがんやその他の疾患の主要な原因である。特にがんの場合、ウイルスが宿主のゲノムに組み込まれ、ゲノム不安定性を引き起こし、キメラウイルス・宿主転写産物という形で証拠を残すことが知られている。結果INTEGRATE-VHFは、RNAシーケンシングデータを用いてウイルス・宿主転写産物を検出するために設計されたツールである。INTEGRATE-VHFは、単一塩基分解能でウイルス・宿主組み込みのブレイクポイントを検出・報告し、正準なエクソン境界を含むウイルス・宿主転写産物の検出を可能にする。利用可能性INTEGRATE-VHFはC ++で実装されている。本ツールおよび関連ドキュメントは、GitHub（https://github.com/ZhangLabRadOnc/INTEGRATE-VHF）で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1913435",
+    "title": "Ecological reorganization of the gut microbiota in cerebral infarction: a cardiometabolic comorbidity-stratified exploration",
+    "abstract": "IntroductionCerebral infarction (CIS) is increasingly recognized as a systemic disease state involving vascular, metabolic, inflammatory, and gut microbial interactions, yet whether stroke-associated gut microbiome alterations reflect simple dysbiosis or structured ecological reorganization remains insufficiently understood.MethodsThis cross-sectional study included 46 healthy controls and 38 patients with acute cerebral infarction, among whom cases with complete comorbidity annotation were further stratified according to hypertension and diabetes status. We integrated 16S rRNA gene sequencing with clinical phenotyping to evaluate microbial diversity, taxonomic remodeling, host–microbiome correlations, predicted functional potential, co-occurrence network structure, dysbiosis index, and exploratory classification performance.ResultsAlpha diversity was broadly preserved, whereas beta diversity differed significantly between cerebral infarction patients and controls, indicating community-level reconfiguration rather than global microbial depletion. Taxonomic analyses consistently identified CIS-associated enrichment of Bacteroides, Alistipes, and Parabacteroides across LEfSe and ALDEx2, alongside lower relative abundances of several SCFA-associated genera. Ecological analyses further revealed a higher dysbiosis index in cerebral infarction, alongside exploratory differences in microbial co-occurrence patterns. Exploratory functional prediction indicated nominal shifts in metabolic potential, although these findings did not remain significant after FDR correction. Across the full analytic cohort, Kurthia emerged as a low-abundance candidate correlate of lipid-glucose disturbance rather than a confirmed disease-specific biomarker. Under repeated nested cross-validation, the combined clinical–microbiome model achieved a mean AUC of 0.906, compared with 0.864 for the clinical-only model, suggesting potential complementary discriminatory value of microbial features.DiscussionIndependent external validation remains necessary. Overall, cerebral infarction was associated with structured ecological reorganization of the gut microbiota, with exploratory variation across cardiometabolic comorbidity strata, supporting a microbiota-gut-brain axis framework for future validation and mechanistic studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1913435",
+    "date": "2026-12-01",
+    "authors": "Zhenxia Gao",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1913435",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6033,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1913435"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d77d3dd83224c765a3b82d4b51fe910dee2e4c01099947c00f0a5136e58da227",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "892006728e172af8e70f903c7bf8006b4d3a9ad94d9f3016cfafafb0fdd97804",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "脳梗塞における腸内細菌叢の生態学的再編成：心代謝併存症層別探索",
+    "abstract_ja": "はじめに 脳梗塞（CIS）は、血管、代謝、炎症、および腸内微生物の相互作用が関与する全身性疾患状態として認識されつつあるが、脳卒中に伴う腸内マイクロバイオームの変化が、単なるディスバイオーシスを反映しているのか、あるいは構造的な生態学的再編成によるものであるかについては、依然として十分に解明されていない。方法 本横断的研究では、健常対照群46例と急性脳梗塞患者38例を対象とし、そのうち完全な併存疾患アノテーションが得られた症例を、高血圧および糖尿病の状態に応じてさらに層別化した。16S rRNA遺伝子シーケンシングと臨床フェノタイピングを統合し、微生物多様性、分類学的リモデリング、宿主－マイクロバイオーム相関、予測される機能的ポテンシャル、共起ネットワーク構造、ディスバイオーシス指数、および探索的分類性能を評価した。結果 アルファ多様性は概ね維持されていた一方、ベータ多様性は脳梗塞患者と対照群の間で有意に異なっており、全体的な微生物の枯渇ではなく、コミュニティレベルの再構成が示唆された。分類学的解析では、LEfSeおよびALDEx2の双方において、CISに関連するBacteroides、Alistipes、およびParabacteroidesの濃縮が一貫して認められ、同時にいくつかのSCFA関連属の相対存在量が低下していた。生態学的解析では、脳梗塞においてより高いディスバイオーシス指数が認められ、微生物の共起パターンに探索的な差異が認められた。探索的な機能的予測では、代謝ポテンシャルに名目上のシフトが認められたが、これらの所見はFDR補正後も有意ではなかった。全解析コホートにおいて、Kurthiaは確定的な疾患特異的バイオマーカーではなく、脂質・グルコース異常の低存在量の候補相関因子として浮上した。反復的な入れ子型交差検証において、臨床－マイクロバイオーム統合モデルは平均AUC 0.906を達成したのに対し、臨床モデル単独では0.864であり、微生物学的特徴が補完的な識別価値を持つ可能性が示唆された。考察 独立した外部検証が引き続き必要である。総じて、脳梗塞は腸内微生物叢の構造的な生態学的再編成に関連しており、心代謝併存疾患の層別化によって探索的な変動が認められた。この結果は、今後の検証および機序研究に向けた「微生物叢－腸－脳軸」フレームワークを支持するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1315",
+    "title": "DNA conformational landscapes encode oxidative mutability through modulation of OGG1 repair",
+    "abstract": "AbstractMutations arising from oxidative DNA damage are unevenly distributed across the genome, forming recurrent hotspots at selected sequences not explained by damage exposure alone. The base excision repair enzyme OGG1 removes oxidatively damaged guanine lesions, yet the structural basis of this sequence-dependent variation in repair efficiency remains unclear. Here, we combined molecular dynamics simulations with machine learning to identify features that contribute to distinguishing repair-prone and repair-resistant DNA sequences. Using statistical tools to select hotspots and matched controls, we performed extensive simulations of OGG1–DNA complexes to capture sequence-dependent variation in the enzyme-bound state. Multi-scale descriptors of DNA shape, backbone dynamics, protein flexibility, and intermolecular interactions were used to train machine learning models. DNA-derived features consistently outperformed protein- and interaction-based descriptors, achieving near-perfect classification performance (ROC–AUC = 0.99). Further analysis identified DNA backbone torsion as the primary driver of statistical difference. Sequence enrichment analyses further revealed distinct lesion-flanking nucleotide architectures associated with hotspot sequences, indicating that local nucleotide composition biases repair-relevant torsional states. These sequence-encoded conformational changes propagated into the DNA–protein interface, redistributing the OGG1 catalytic ensemble away from conformations associated with efficient repair. Overall, our findings demonstrate that DNA conformational landscapes, encoded by local sequence context, may modulate OGG1 repair efficiency and thereby shape oxidative mutability.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1315",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1315/9154525?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6051,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/nar/gkag1315"
+    ],
+    "translation": {
+      "title": {
+        "hash": "292f98bf6acff39f983faf93fa669bb50dd959fbefea782106a5e964d70073c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "17237a79301bfd95bd6459d715450b04d0f2be5c1858cfaf53686f5cb53e17e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA立体構造ランドスケープは、OGG1修復の調節を介して酸化的変異能をコードする。",
+    "abstract_ja": "要旨酸化的DNA損傷に起因する変異はゲノム全体に不均一に分布しており、損傷への曝露だけでは説明できない、特定の配列における反復的なホットスポットを形成している。塩基除去修復酵素OGG1は酸化的に損傷したグアニン病変を除去するが、この配列依存的な修復効率の変動の構造的基盤は依然として不明である。本研究では、分子動力学シミュレーションと機械学習を組み合わせることで、修復感受性DNA配列と修復耐性DNA配列を識別するのに寄与する特徴を同定した。統計的手法を用いてホットスポットと対応する対照配列を選択し、酵素結合状態における配列依存的な変動を捉えるため、OGG1–DNA複合体の広範なシミュレーションを行った。DNA形状、主鎖ダイナミクス、タンパク質の柔軟性、および分子間相互作用のマルチスケール記述子を用いて機械学習モデルを訓練した。DNA由来の特徴量は、タンパク質および相互作用に基づく記述子を一貫して上回り、ほぼ完璧な分類性能（ROC–AUC = 0.99）を達成した。さらなる解析により、統計的差異の主因としてDNA主鎖のねじれが特定された。配列濃縮解析により、ホットスポット配列に関連する特有の病変周辺ヌクレオチド構造がさらに明らかになり、局所的なヌクレオチド組成が修復に関連するねじれ状態に偏りを与えることが示された。これらの配列符号化されたコンフォメーション変化はDNA–タンパク質界面へと伝播し、OGG1の触媒アンサンブルを効率的な修復に関連するコンフォメーションから再分配させた。総じて、本研究の知見は、局所的な配列コンテキストによって符号化されたDNAコンフォメーションランドスケープがOGG1の修復効率を調節し、それによって酸化的変異性を形作る可能性があることを示している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag874",
+    "title": "PhyMapNet: A Phylogeny-Guided Bayesian Framework for Reliable Microbiome Network Inference",
+    "abstract": "AbstractMotivationUnderstanding microbial interactions is essential for characterizing microbiome structure and function, motivating the use of network-based inference approaches. However, microbiome data are compositional, sparse, and high-dimensional, making network inference challenging. In addition, inferred microbiome networks can vary across methods, and the absence of gold-standard interaction networks limits direct evaluation.ResultsWe introduce PhyMapNet, a phylogeny-informed Bayesian Gaussian graphical model framework that incorporates evolutionary relationships into precision matrix estimation through kernel-informed shrinkage prior distributions. By deriving closed-form maximum a posteriori (MAP) updates, PhyMapNet evaluates hyperparameter ensembles and constructs consensus microbiome networks that summarize edge reliability across thousands of configurations. We evaluated PhyMapNet across the Smoking, Caffeine, and Human Microbiome Project (HMP) stool datasets. Compared with established non-phylogenetic methods, PhyMapNet showed higher structural reproducibility on the Smoking and Caffeine datasets, whereas on the HMP stool dataset some comparators performed similarly or better. In the HMP stool dataset, PhyMapNet inferred a consensus network and identified influential taxa, including Bacteroides and Parabacteroides.Availability and implementationThe PhyMapNet R package (version 0.1.3) is available from CRAN (https://CRAN.R-project.org/package=phymapnet) and GitHub (https://github.com/rosaaghdam/PhyMapNet), with an archived citable version on Zenodo (https://doi.org/10.5281/zenodo.20806547).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag874",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag874/9136716?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "inference",
+        "microbial",
+        "microbiome",
+        "phylogeny"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6015,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag874"
+    ],
+    "translation": {
+      "title": {
+        "hash": "094ab3369ee51ec1c076c1d7cfa0a376f7b2442a47609627ba2d835ed1e16017",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2f546f0d2fbe389a4e4aa0250c0fe53a772547d39e846676d39926998b3c64c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:08:15.432026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PhyMapNet: 信頼性の高いマイクロバイオームネットワーク推論のための系統樹誘導型ベイズフレームワーク",
+    "abstract_ja": "要旨動機微生物間の相互作用を理解することは、マイクロバイオームの構造と機能を特性評価する上で不可欠であり、ネットワークベースの推論手法の活用を後押しするものである。しかし、マイクロバイオームデータは組成的で疎であり、かつ高次元であるため、ネットワーク推論は困難である。さらに、推論されたマイクロバイオームネットワークは手法によって異なる場合があり、ゴールドスタンダードとなる相互作用ネットワークが存在しないため、直接的な評価が制限されている。結果我々は、カーネル情報に基づく縮小事前分布を通じて進化的関係を精密行列推定に組み込んだ、系統情報に基づくベイズガウスグラフィカルモデルフレームワークであるPhyMapNetを提案する。閉形式の最大事後確率（MAP）更新式を導出することで、PhyMapNetはハイパーパラメータアンサンブルを評価し、数千の構成にわたるエッジの信頼性を要約するコンセンサスマイクロバイオームネットワークを構築する。我々は、Smoking、Caffeine、およびHuman Microbiome Project (HMP) の便検体データセットを用いてPhyMapNetを評価した。確立された非系統学的手法と比較して、PhyMapNetはSmokingおよびCaffeineデータセットにおいてより高い構造的再現性を示した一方、HMP便検体データセットでは一部の比較手法が同等またはそれ以上の性能を示した。HMP便検体データセットにおいて、PhyMapNetはコンセンサスネットワークを推論し、BacteroidesやParabacteroidesを含む影響力のある分類群を同定した。利用可能性と実装PhyMapNet Rパッケージ（バージョン0.1.3）は、CRAN (https://CRAN.R-project.org/package=phymapnet) およびGitHub (https://github.com/rosaaghdam/PhyMapNet) から入手可能であり、Zenodo (https://doi.org/10.5281/zenodo.20806547) に引用可能なアーカイブ版が公開されている。"
   }
 ]
