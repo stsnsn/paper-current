@@ -359115,5 +359115,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "全プロテオームカバレッジ重み付け相同性ネットワークにより、追跡可能なウイルス系統の割り当てと新規分類群候補の発見が可能となる。",
     "abstract_ja": "メタゲノムシーケンシングにより、既存の参照分類体系の網羅範囲を超えるウイルスゲノムが引き続き明らかになりつつあるが、ほとんどの分類ツールは、ゲノムが生物学的に意味のある新規分類群であるかどうかではなく、単に「どのような外観であるか」を報告するにとどまっている。ウイルスゲノムのモザイク状の性質は、局所的なタンパク質共有がゲノム全体の関連性を反映しているとは限らないことも意味している。本稿では、クエリゲノムの予測タンパク質すべてにわたるタンパク質相同性アライメントを、クエリタンパク質の総長で正規化した全プロテオームカバレッジ（WPC）指標へと集約するフレームワーク「ACVirus」を提案する。これにより、参照配列との一致がないコーディング領域もゲノム全体の関連性に寄与するようになる。WPCは、分類群固有の信頼度閾値の設定、既知系統への割り当て、および3つのソース（テストデータベース、データベース間、テスト-テスト）からなる重み付き相同性ネットワークの構築に用いられる。その後、2段階のライデンクラスタリング、最近共通祖先アンカリング、および多次元新規性スコアリングにより、既知系統内のサブ構造と新規候補グループを区別する。ACVirusは、ICTV VMR-MSL39の分類結果をほぼ再現し（ファミリー/サブファミリー/属レベルでF1 = 0.999、属レベルで0.976）、クロスバージョン評価（F1 = 0.979）およびシミュレーションによるゲノム分岐条件下においても性能を維持した。また、306件の参照分類群ホールドアウトテストにおいて、属およびファミリーレベルで親系統のアンカーを最も一貫して復元し、一方でホールドアウトされた分類群の大部分を新規候補としてフラグ付けした。5つの水圏ウイルスームにおいて、ACVirusは、クラスター濃縮ORF、系統解析、およびゲノム構造比較に裏付けられた、より詳細な系統割り当てと新規候補クラスターを提示した。IMG/VR v4に適用したところ、92.5%の分類カバレッジを達成し、属レベルのアノテーションカバレッジを13倍に向上させた。ACVirusは、ウイルス分類を「ゲノムがどのような外観であるか」から「それが何であるか」という検証可能な評価へと移行させるための、スケーラブルで追跡可能なフレームワークを提供する。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769767",
+    "title": "Carbon catabolite repression renders Staphylococcus aureus dependent on high-affinity proline transport for intracellular growth in macrophages",
+    "abstract": "Staphylococcus aureus is a major global pathogen that causes a wide range of infections, owing in part to its ability to evade host immunity. Macrophages are key immune cells that clear bacteria through phagocytosis and phagolysosome formation. S. aureus, however, resists phagolysosomal killing and proliferates intracellularly. Replication in this niche requires that S. aureus acquire nutrients, including amino acids such as proline, from the macrophage. Here, we show that S. aureus lacking both primary proline transporters, PutP and ProT ({Delta}2), grows poorly in murine and primary human macrophages. Exogenously provided proline rescued the growth of the {Delta}2 strain in vitro and within macrophages, demonstrating that this growth defect is proline dependent. Defective growth of the {Delta}2 strain was also rescued by inactivation of ccpA ({Delta}3), suggesting that the phagosome contains sufficient glycolytic flux to repress proline biosynthesis in S. aureus. To verify that de-repression of proline biosynthesis rescued growth of the {Delta}2 strain within macrophages, the proC gene was inactivated, giving rise to a strain called {Delta}4. Relative to the {Delta}3 mutant, this mutant grew poorly in murine and human macrophages, establishing that proline synthesis underlies the improved intracellular growth of the {Delta}3 strain and that S. aureus experiences carbon catabolite repression (CCR) within macrophages. To test this directly, we fused the CcpA-regulated promoter of rocD to GFP, creating a CcpA-responsive reporter plasmid. In macrophages, GFP expression was repressed in wild-type S. aureus but not in a ccpA mutant, confirming that the S. aureus-containing phagosome contains sufficient glycolytic flux to impose CcpA-dependent transcriptional repression on the bacteria. Taken together, these data reveal that S. aureus requires high-affinity proline transport to grow within macrophages and that the nutrient requirements of S. aureus are shaped by glycolytic substrates available in this niche.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769767",
+    "date": "2026-11-30",
+    "authors": "Ghai, S., Flannagan, R. S., Heinrichs, D. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769767v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5987,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769767"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e08075a81d88345195af8bd3748194cdca65ea1b70710379599f8b626d0d180",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "16e29d2a0331565c7f9eaab9cc734904b9212a4d5f46241750d2f915a9745287",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭素カタボライトの抑制により、黄色ブドウ球菌はマクロファージ内での細胞内増殖を高親和性プロリン輸送に依存することになる。",
+    "abstract_ja": "黄色ブドウ球菌は、宿主免疫を回避する能力などを背景に、広範な感染症を引き起こす世界的な主要病原体である。マクロファージは、貪食作用とファゴリソソーム形成を通じて細菌を除去する重要な免疫細胞である。しかし、S. aureusはファゴリソソームによる殺菌に抵抗し、細胞内で増殖する。このニッチにおける複製には、S. aureusがマクロファージからプロリンなどのアミノ酸を含む栄養素を獲得することが必要である。本研究では、一次プロリン輸送体であるPutPおよびProT（{Delta}2）の両方を欠損したS. aureusが、マウスおよびヒト初代マクロファージにおいて増殖不良を示すことを明らかにした。外因的にプロリンを供給したところ、in vitroおよびマクロファージ内で{Delta}2株の増殖が回復し、この増殖不全がプロリン依存的であることが示された。また、{Delta}2株の増殖不全はccpA（{Delta}3）の不活化によっても回復したことから、ファゴソームにはS. aureusのプロリン生合成を抑制するのに十分な解糖系フラックスが存在することが示唆された。プロリン生合成の脱抑制がマクロファージ内での{Delta}2株の増殖を回復させることを検証するため、proC遺伝子を不活化し、{Delta}4と呼ばれる株を作製した。{Delta}3変異株と比較して、この変異株はマウスおよびヒトマクロファージにおいて増殖不良を示し、{Delta}3株の細胞内増殖改善の基盤がプロリン合成にあること、およびS. aureusがマクロファージ内で炭素カタボライト抑制（CCR）を受けることが立証された。これを直接的に検証するため、rocDのCcpA調節プロモーターをGFPに融合させ、CcpA応答性レポータープラスミドを作製した。マクロファージにおいて、GFP発現は野生型S. aureusでは抑制されたが、ccpA変異株では抑制されず、S. aureus含有ファゴソームが細菌に対してCcpA依存的な転写抑制を課すのに十分な解糖系フラックスを有していることが確認された。以上のデータを総合すると、S. aureusがマクロファージ内で増殖するには高親和性プロリン輸送が必要であり、S. aureusの栄養要求性はこのニッチで利用可能な解糖系基質によって規定されていることが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.11.28.769776",
+    "title": "Adenosine Agonist BAY 60-6583 Restricts HIV-1 Reverse Transcription in Human Macrophages via p21- and PP2A-B55alpha-Mediated SAMHD1 Dephosphorylation",
+    "abstract": "BAY 60-6583, a selective A2B adenosine receptor (A2B AR) agonist, exhibits anti-inflammatory properties, but its role in macrophage-intrinsic antiviral immunity remains unclear. Here, we investigated its anti-HIV-1 activity and underlying mechanisms in human monocyte-derived macrophages (MDMs). BAY 60-6583 dose-dependently inhibited infection by VSV-G-pseudotyped HIV-1 and CCR5-tropic HIV-1 AD8, achieving approximately 90% inhibition at 10 uM. A2B AR antagonism reversed this effect, supporting receptor-dependent antiviral activity. BAY 60-6583 did not considerably affect CD4/CCR5 expression, viral binding, or fusion, but markedly reduced late reverse transcription products without directly inhibiting HIV-1 reverse transcriptase. Mechanistically, BAY 60-6583 rapidly activated cAMP/PKA signaling and promoted early accumulation of phosphorylated p21, followed by sustained SAMHD1 dephosphorylation. siRNA-mediated p21 depletion attenuated SAMHD1 dephosphorylation and partially restored HIV-1 infection in MDMs. Notably, p21 knockout completely abolished BAY 60-6583-mediated HIV-1 inhibition in THP-1-derived macrophages, establishing a critical role for p21. Furthermore, pharmacological inhibition of PP2A activity or siRNA-mediated depletion of PP2A-B55alpha attenuated SAMHD1 dephosphorylation and partially restored viral infection. Together, these findings identify BAY 60-6583 as a novel inhibitor of HIV-1 reverse transcription and implicate an A2B AR-cAMP/PKA signaling pathway involving p21 and PP2A-B55alpha in regulating SAMHD1 phosphorylation. This study highlights pharmacological activation of macrophage-intrinsic antiviral restriction as a potential host-directed strategy against HIV-1.",
+    "journal": "",
+    "doi": "10.64898/2026.11.28.769776",
+    "date": "2026-11-30",
+    "authors": "wiscovitch-russo, R., Bruchey, W., Chen, Q., Metz, J., Hao, M., Dotrang, T., Rupert, A., Laverdure, S., Chang, W., Imamichi, T., Sui, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769776v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5988,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.28.769776"
+    ],
+    "translation": {
+      "title": {
+        "hash": "47207b66ceee0eda44c89566af48d61948eb5fd1469f58174967ed9634be07f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "deb2f5df7e89190c5920c6e475b97dc06d5349759d88c74fb2890f93fa8432bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アデノシン作動薬BAY 60-6583は、p21およびPP2A-B55αを介したSAMHD1脱リン酸化によりヒトマクロファージにおけるHIV-1逆転写を抑制する。",
+    "abstract_ja": "選択的A2Bアデノシン受容体（A2B AR）作動薬であるBAY 60-6583は、抗炎症作用を示すが、マクロファージ固有の抗ウイルス免疫における役割は依然として不明である。本研究では、ヒト単球由来マクロファージ（MDM）における抗HIV-1活性とその基礎的機序について検討した。BAY 60-6583は、VSV-G擬似型HIV-1およびCCR5トロピックHIV-1 AD8による感染を用量依存的に抑制し、10 μMで約90%の抑制を達成した。A2B AR拮抗作用はこの効果を逆転させ、受容体依存的な抗ウイルス活性を裏付けた。BAY 60-6583は、CD4/CCR5発現、ウイルス結合、または融合に顕著な影響を及ぼさなかったが、HIV-1逆転写酵素を直接阻害することなく、後期逆転写産物を著しく減少させた。機序的には、BAY 60-6583はcAMP/PKAシグナル伝達を迅速に活性化し、リン酸化p21の早期蓄積を促進し、続いてSAMHD1の持続的な脱リン酸化を誘導した。siRNAによるp21枯渇はSAMHD1脱リン酸化を減弱させ、MDMにおけるHIV-1感染を部分的に回復させた。特筆すべきことに、p21ノックアウトはTHP-1由来マクロファージにおけるBAY 60-6583介在性のHIV-1抑制を完全に消失させ、p21の重要な役割を明らかにした。さらに、PP2A活性の薬理学的阻害またはsiRNAによるPP2A-B55alphaの枯渇は、SAMHD1脱リン酸化を減弱させ、ウイルス感染を部分的に回復させた。これらの知見を総合すると、BAY 60-6583はHIV-1逆転写の新規阻害剤として同定され、p21およびPP2A-B55alphaが関与するA2B AR-cAMP/PKAシグナル伝達経路がSAMHD1リン酸化の調節に関与していることが示唆される。本研究は、マクロファージ固有の抗ウイルス制限の薬理学的活性化が、HIV-1に対する潜在的な宿主指向性戦略となり得ることを強調するものである。"
+  },
+  {
+    "id": "10.64898/2026.11.29.768976",
+    "title": "Characterization of Halotolerant Yeasts as Platforms for Sustainable, High-salinity Industrial Fermentation",
+    "abstract": "Biomanufacturing plays a vital role in chemical production. Using seawater and other high-salinity waste streams for microbial fermentation increases the economic viability and environmental sustainability of these processes. Conventional yeasts, such as Saccharomyces cerevisiae used in biofuel production, are not suitable for high-salinity environments. Therefore, developing novel salt-tolerant (halotolerant) yeasts for industrial applications offers great opportunities. In this work, we characterize over 80 halotolerant yeast strains for utilization of sugars derived from corn and next-generation lignocellulosic/algal biomass. Based on growth performance in different carbon sources and increasing salt concentrations, a narrow selection of yeasts were further characterized for their ability to grow and produce ethanol at high-salinities. This led to the identification of strains with growth rates and ethanol yields comparable to S. cerevisiae in freshwater glucose media. We found these yeasts to be more salt-tolerant than the well-characterized halotolerant yeast Debaryomyces hansenii NRRL Y-7426. Additionally, we provide evidence supporting assimilation of fucose, fucoidan, and alginate by multiple different species, all of which are unreported in literature. Thus, this work establishes the potential of uncharacterized halotolerant yeasts for development into industrial hosts for sustainable, high-salinity fermentation.",
+    "journal": "",
+    "doi": "10.64898/2026.11.29.768976",
+    "date": "2026-11-30",
+    "authors": "Resheidat, M., Garcia Echauri, S., Oh, J.-w., Avalos, J. L.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.768976v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5989,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.29.768976"
+    ],
+    "translation": {
+      "title": {
+        "hash": "17f3f8d901355a84ad02b34d7a89ce9dc7a3d3999175848880d3eedc205225bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d084f4db1a5bb7335a62bddea41612918cb97171b5a5240ecadfcc989568d6ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "持続可能な高塩濃度工業発酵の基盤となる耐塩性酵母の特性解析",
+    "abstract_ja": "バイオ製造は、化学品生産において極めて重要な役割を担っている。海水やその他の高塩濃度廃液を微生物発酵に利用することで、これらのプロセスの経済性および環境持続可能性が向上する。バイオ燃料生産に用いられるSaccharomyces cerevisiaeなどの従来型酵母は、高塩濃度環境には適していない。したがって、工業用途に向けた新規の耐塩性（ハロトレラント）酵母の開発は、大きな可能性を秘めている。本研究では、トウモロコシ由来の糖および次世代リグノセルロース／藻類バイオマスの利用に向けて、80株以上のハロトレラント酵母株の特性評価を行った。異なる炭素源および塩濃度上昇条件下における増殖性能に基づき、高塩濃度条件下で増殖しエタノールを生産できる能力を有する酵母を少数選定し、さらに特性評価を行った。その結果、淡水グルコース培地においてS. cerevisiaeと同等の増殖速度およびエタノール収量を示す株を同定した。これらの酵母は、十分に特性評価されているハロトレラント酵母Debaryomyces hansenii NRRL Y-7426よりも耐塩性が高いことが明らかとなった。さらに、文献では報告例のない複数の異なる種によるフコース、フコイダン、およびアルギン酸の同化を裏付ける証拠を提示した。以上のことから、本研究は、未特性評価のハロトレラント酵母が、持続可能な高塩濃度発酵のための工業的宿主として開発される可能性を示すものである。"
+  },
+  {
+    "id": "10.64898/2026.11.29.770022",
+    "title": "The LfrA efflux pump mediates tolerance to quaternary ammonium compounds in Mycobacterium abscessus",
+    "abstract": "Nontuberculous mycobacterial (NTM) infections have become an increasing health concern in recent years, with Mycobacterium abscessus being the second most frequent causative agent of NTM pulmonary disease. M. abscessus has high intrinsic resistance to many disinfectants and currently used antimycobacterial drugs, contributing to its rising prevalence in healthcare settings. Quaternary ammonium compounds (QACs) are widely used disinfectants in healthcare and industrial settings. Acquired tolerance to these compounds has been reported in several pathogenic bacterial species, indicating a need to understand QAC tolerance mechanisms. Here, we isolated QAC-tolerant Mycobacterium smegmatis mutants using a transposon library and identified transposon insertions in MSMEG_6223, the gene encoding LfrR, a TetR-like transcriptional repressor. This gene was located immediately upstream of MSMEG_6225, which encodes LfrA, a multidrug efflux pump that confers tolerance to fluoroquinolones and cationic dyes in M. smegmatis. We showed that the transcriptional activation of lfrA through genetic manipulation or addition of ethidium bromide as an inducer increased tolerance to QACs in M. smegmatis. Furthermore, two observations indicate that M. abscessus MAB_2958 is the functional ortholog of M. smegmatis lfrA. First, overexpression of M. abscessus lfrA in M. smegmatis increased tolerance to QACs. Second, disruption of M. abscessus lfrA expression using CRISPRi increased the susceptibility of M. abscessus to QACs. Taken together, our study identified LfrA-mediated efflux as a conserved mechanism of QAC tolerance across two mycobacterial species, revealing a vulnerability in current disinfectant strategies and a potential target for improving infection control against M. abscessus.",
+    "journal": "",
+    "doi": "10.64898/2026.11.29.770022",
+    "date": "2026-11-30",
+    "authors": "Ablett, A. A., Bosworth, P. H., Ishikawa, R., Sparks, I. L., Inoue, N., Morita, Y. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770022v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5990,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.29.770022"
+    ],
+    "translation": {
+      "title": {
+        "hash": "950ba3e8513401e43f9cb05440df7042d692b640045467fdbabc8474d47be483",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94bcde9602b4044202ebd60fe8f20dede4b338adbff65111401e8dc02689a414",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:46:13.840867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LfrA排出ポンプは、Mycobacterium abscessusにおける第四級アンモニウム化合物への耐性を媒介する。",
+    "abstract_ja": "非結核性抗酸菌（NTM）感染症は近年、健康上の懸念が高まっており、Mycobacterium abscessusはNTM肺疾患の原因菌として2番目に頻度が高い。M. abscessusは多くの消毒剤や現在使用されている抗マイコバクテリウム薬に対して高い固有耐性を有しており、これが医療現場における有病率の上昇に寄与している。第四級アンモニウム化合物（QACs）は、医療および産業現場で広く使用されている消毒剤である。これらの化合物に対する獲得耐性が複数の病原性細菌種で報告されており、QAC耐性機構を解明する必要性が示されている。本研究では、トランスポゾンライブラリを用いてQAC耐性を持つMycobacterium smegmatis変異体を単離し、TetR様転写抑制因子であるLfrRをコードする遺伝子MSMEG_6223におけるトランスポゾン挿入部位を同定した。この遺伝子は、M. smegmatisにおいてフルオロキノロン系薬剤やカチオン性色素への耐性を付与する多剤排出ポンプであるLfrAをコードするMSMEG_6225の直上流に位置していた。我々は、遺伝子操作または誘導剤としてのエチジウムブロマイドの添加によるlfrAの転写活性化が、M. smegmatisにおけるQAC耐性を亢進させることを示した。さらに、2つの観察結果から、M. abscessus MAB_2958がM. smegmatis lfrAの機能的オルソログであることが示された。第一に、M. smegmatisにおけるM. abscessus lfrAの過剰発現により、QAC耐性が亢進した。第二に、CRISPRiを用いてM. abscessus lfrAの発現を阻害すると、M. abscessusのQAC感受性が増大した。以上の結果を総合すると、本研究はLfrA介在性排出が2つの抗酸菌種間で保存されたQAC耐性機構であることを明らかにし、現行の消毒剤戦略における脆弱性と、M. abscessusに対する感染制御を改善するための潜在的な標的を提示した。"
   }
 ]
