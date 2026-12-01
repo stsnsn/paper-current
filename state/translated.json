@@ -358810,5 +358810,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物群集の形成と喘息：現在のエビデンスと介入への示唆",
     "abstract_ja": "腸管および気道の細菌叢は、喘息の発症や疾患制御に関連しているが、細菌量の差異からは、これらの菌叢がどのように形成されるのか、あるいはどのように改変されるべきのかを説明できない。微生物叢のアセンブリとは、ある生息環境においてどの生物が到達し、定着し、相互作用するかを決定づけるプロセスを指す。本ナラティブレビューでは、これらのプロセスについて解説し、特に細菌研究に焦点を当てて喘息との関連性を検討する。出生コホート研究は、早期の気道定着および乳児期の腸管発達が、その後の喘鳴や喘息に関連していることを示している。確立された喘息に関する研究では、気道細菌叢が炎症特性、治療反応、およびコントロール喪失に関連していることが示されている。実験では、到達順序、栄養供給状況、および細菌間の相互作用が菌叢の定着を変化させ得ることが示されており、また、特定の微生物への曝露や代謝物がマウスのアレルギー性気道炎症を修飾することが明らかになっている。しかし、特定のアセンブリプロセスがヒトの喘息を引き起こすという直接的な証拠は依然として限られている。臨床的知見も一貫しておらず、一部の菌株特異的なプロバイオティクス試験では有益性が報告されている一方で、予防試験や小規模な食物繊維試験では一貫した有効性が確立されていない。細菌の定着も多様性の変化も、臨床的な有益性やその機序を実証するものではない。したがって、本レビュー全体を通じて、ヒト喘息、出生コホート、アレルギー性気道モデル、および非喘息の生態学に関するエビデンスを区別して扱う。アセンブリ原理の実用的価値は、介入の選択、解剖学的部位、タイミング、および測定方法の指針となる点にある。これらを臨床的に活用するには、特定の生態学的変化が喘息の有意な改善をもたらすことを示す試験が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1966445",
+    "title": "Strain-associated variation in extracellular chemical profiles of fruit-derived <i>Lactiplantibacillus plantarum</i> under standardized cultivation.",
+    "abstract": "IntroductionLactiplantibacillus plantarum exhibits substantial strain-level metabolic diversity, yet comparative information on extracellular chemical profiles among fruit-derived strains remains limited.MethodsThis study characterized and compared cell-free supernatants from five native fruit-derived L. plantarum strains cultivated under standardized conditions, using three independent biological cultures per strain. Untargeted LC-MS/MS profiling using RP-HSS T3 chromatography in positive- and negative-ion electrospray modes and HILIC-BEH Amide chromatography in negative-ion mode yielded 8,692 analytical detections, of which 6,769 had associated MS/MS information. Following annotation-confidence filtering, quality-control assessment, and consolidation across analytical configurations, 999 higher-confidence metabolite annotations (Levels 1a and 1b) were retained for comparative analysis.ResultsMultivariate analyses revealed strain-associated differences in extracellular chemical profiles, with the extent of separation varying among strains. Welch's one-way ANOVA followed by Benjamini-Hochberg correction identified 438 of the 999 higher-confidence annotations as significantly different among strains (FDR t-tests with FDR correction and |log2FC| ≥ 1 revealed strongly comparison-dependent differentiation; among comparisons centered on G1, 4, 39, 62, and 18 FDR-supported annotations were identified for G1 vs. G2, G1 vs. G3, G1 vs. G4, and G1 vs. G5, respectively. Comparison with an incubated uninoculated MRS control showed that part of the extracellular chemical background was also detectable in the cultivation medium; consequently, compounds detected in the cell-free supernatants were not attributed exclusively to bacterial biosynthesis.ConclusionThese findings demonstrate substantial strain-associated variation in the extracellular chemical profiles of fruit-derived L. plantarum under standardized cultivation conditions and show that extracellular differentiation involves comparison-specific combinations of metabolite annotations rather than a uniform discriminatory signature. The higher-confidence candidates identified provide a basis for subsequent targeted quantitative and functional investigation of strain-associated extracellular phenotypes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1966445",
+    "date": "2026-10-30",
+    "authors": "Tenea GN, Cifuentes V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032225",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13760199",
+    "pmid": "43032225",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2804,
+    "collected_at": "2026-12-01T01:59:10.762500+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1966445"
+    ],
+    "translation": {
+      "title": {
+        "hash": "df0a142598476a7841b30959474a6e417358b9616b12277f077576f153e4045c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4ff2721f3c22dec52f95a3e3707295e6e58fce2804a8c3f784d28c227ad3de7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "標準化培養下における果実由来<i>Lactiplantibacillus plantarum</i>の細胞外化学プロファイルの菌株関連変異",
+    "abstract_ja": "はじめにLactiplantibacillus plantarumは菌株レベルで相当な代謝多様性を示すが、果実由来菌株間における細胞外化学プロファイルに関する比較情報は依然として限られている。方法本研究では、標準化された条件下で培養した5株の在来果実由来L. plantarum株から、1株あたり3つの独立した生物学的培養物を用いて、無細胞上清の特性評価および比較を行った。正イオンおよび負イオンエレクトロスプレーモードのRP-HSS T3クロマトグラフィー、および負イオンモードのHILIC-BEHアミドクロマトグラフィーを用いた非標的型LC-MS/MSプロファイリングにより、8,692件の分析検出が得られ、そのうち6,769件にMS/MS情報が付随していた。アノテーションの信頼度フィルタリング、品質管理評価、および分析構成間の統合を経て、比較解析のために999件の高信頼度代謝物アノテーション（レベル1aおよび1b）が保持された。結果多変数解析により、細胞外化学プロファイルに菌株関連の差異が認められ、その分離の程度は菌株間で異なっていた。ウェルチの一元配置分散分析（one-way ANOVA）に続きベンジャミニ・ホッホバーグ補正を行った結果、999件の高信頼度アノテーションのうち438件が菌株間で有意に異なることが判明した（FDR補正および|log2FC| ≥ 1を用いたFDR t検定により、比較依存的な明確な分化が認められた。G1を中心とした比較では、G1対G2、G1対G3、G1対G4、およびG1対G5において、それぞれ4、39、62、および18件のFDR支持アノテーションが同定された。インキュベートした無接種MRS対照株との比較により、細胞外化学的背景の一部が培養液中でも検出可能であることが示された。したがって、無細胞上清で検出された化合物は、細菌の生合成のみに起因するものではなかった。結論これらの知見は、標準化された培養条件下における果実由来L. plantarumの細胞外化学プロファイルに相当な菌株関連の変動が存在することを実証し、細胞外の分化には、均一な識別シグネチャーではなく、比較固有の代謝物アノテーションの組み合わせが関与していることを示している。同定された高信頼度候補は、菌株関連の細胞外表現型に関する後続の標的を絞った定量的および機能的研究の基礎となるものである。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769455",
+    "title": "Glomerales updated: fewer families, more genera, and two new glomerocarpic species from Mexico, Sclerocystis tamaulipensis and Complexispora ferrerae.",
+    "abstract": "Glomerocarps, truffle-like fruiting bodies, are among the most conspicuous structures formed by arbuscular mycorrhizal fungi (AMF), yet they occur in fewer than 10% of described species. Here we describe two new glomerocarpic taxa from northern and southeastern Mexico, Complexispora ferrerae and Sclerocystis tamaulipensis, using detailed morphology, SSU-ITS-LSU rDNA (45S) and 45S+RPB1 phylogenies. Sclerocystis tamaulipensis is exceptional among AMF in combining two levels of spore organization: compact, radially organized sporocarps enclosed within larger glomerocarps and surrounded by long, paraphysis-like hyphae that confer a macroscopically spongy texture. Phylogenetic analyses, including 45S sequences with extended SSU regions, show that S. sinuosa forms a distinct clade from S. coremioides, the type species of Sclerocystis, and S. tamaulipensis, prompting the recognition of the new genus, Malacocystis, to which S. sinuosa is assigned. Additionally, Silvaspora multisubtendens is transferred to the new genus Tedersoonia, corresponding to the previously identified environmental lineage Glomeraceae_gen25. Finally, our analyses failed to support Sclerocystaceae and Rhizoglomeraceae as separate families; instead, they form a single, highly supported clade with no resolved internal sister relationships among the genera. We therefore emend Sclerocystaceae to encompass Sclerocystis, Rhizoglomus, Durabilispora, Malacocystis, Parvocarpum, Silvaspora, and Tedersoonia, adopting a precautionary approach to avoid fragmentation into mostly monogeneric families. Keywords: Sclerocystis, Complexispora, new species, glomerocarpic species, new genera, Tedersoonia, Malacocystis, Sclerocystaceae.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769455",
+    "date": "2026-11-30",
+    "authors": "Polo-Marcial, M. H., Szczecinska, S., Watson-Guido, W., Isaac de la Fuente, J., Trejo-Aguilar, D., Sanchez-Flores, M., Garcia-Jimenez, J., Fatmawati, D., Casieri, L., Magurno, F.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769455v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5984,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769455"
+    ],
+    "translation": {
+      "title": {
+        "hash": "406073c8f6b779f2e6511d4bd37e35e93cdb52b2b2524a790de18da1c7415cfc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02c44828889cdc581cc3d5c1a9f33036abf3530434ea4981c742052c38798168",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グロメラ目の更新：科数の減少、属数の増加、およびメキシコ産のグロメラ科の2新種、Sclerocystis tamaulipensis と Complexispora ferrerae。",
+    "abstract_ja": "トリュフ様子実体であるグロメロカルプスは、アーバスキュラー菌根菌（AMF）によって形成される構造の中で最も顕著なものの一つであるが、記載種の10%未満にしか見られない。本報では、詳細な形態学的解析、SSU-ITS-LSU rDNA (45S) および 45S+RPB1 系統解析を用いて、メキシコ北部および南東部産の2つの新たなグロメロカルプス分類群、Complexispora ferrerae および Sclerocystis tamaulipensis について記載する。Sclerocystis tamaulipensis は、2段階の胞子組織化を併せ持つ点でAMFの中でも例外的である。すなわち、コンパクトな放射状組織の胞子嚢がより大きなグロメロカルプスに包まれ、その周囲を長い側糸様の菌糸が囲むことで、肉眼的に海綿状の質感を呈している。拡張SSU領域を含む45S配列を用いた系統解析の結果、S. sinuosa は、Sclerocystis のタイプ種である S. coremioides および S. tamaulipensis とは異なる独立したクレードを形成することが示され、これを受けて S. sinuosa を属する新属 Malacocystis が認められた。さらに、Silvaspora multisubtendens は、以前に同定された環境系統 Glomeraceae_gen25 に対応する新属 Tedersoonia に移された。最後に、我々の解析では、Sclerocystaceae および Rhizoglomeraceae を独立した科として支持することはできず、代わりに、属間の内部姉妹関係が解明されていない、支持度の高い単一のクレードを形成することが示された。したがって、主に単属科への断片化を避けるための予防的措置として、Sclerocystaceae を Sclerocystis、Rhizoglomus、Durabilispora、Malacocystis、Parvocarpum、Silvaspora、および Tedersoonia を包含するように修正する。キーワード：Sclerocystis, Complexispora, 新種, グロメロカルプス種, 新属, Tedersoonia, Malacocystis, Sclerocystaceae."
+  },
+  {
+    "id": "10.64898/2026.11.29.770089",
+    "title": "Beyond DNA damage response - ChiZ regulates cell division and polar elongation across different environmental conditions in Mycobacterium smegmatis.",
+    "abstract": "Mycobacteria possess a complex and multilayered cell envelope that is important for cellular integrity and stress survival. Mycobacteria must regulate this cell envelope to survive different stresses encountered during infection and antibiotic exposure. Certain stresses, such as DNA damage and carbon limitation, cause changes in the balance of cell elongation to division. However, the genetic regulatory pathways driving these regulatory events in mycobacteria are poorly understood. Here, using Mycobacterium smegmatis, we characterize ChiZ, a LysM domain containing protein homologous to the Bacillus subtilis DNA-damage induced cell division inhibitor YneA. We show that ChiZ is a condition-dependent regulator of both cell division and elongation. During DNA damage, ChiZ is a division inhibitor, but it serves as a division activator during log phase growth. Through comparative Tn-seq screening of wild-type and {Delta}chiZ strains, we show that ChiZ is important for adapting to metabolic stress, independent of the DNA damage response. During carbon limitation, ChiZ inhibits cell elongation and promotes tolerance to meropenem. Overall, our results suggest that ChiZ acts as a condition-dependent regulator of both cell division and elongation in response to different stress.",
+    "journal": "",
+    "doi": "10.64898/2026.11.29.770089",
+    "date": "2026-11-30",
+    "authors": "Nepal, A., Egbinola, F., Untalan, G., Chavez, M., Abdo, G. G., Patel, D., Boutte, C. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770089v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5985,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.29.770089"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1c21c4e4996ca0af7c32f235fa9cf25b630d7fec63f1fb9100a498cb0b5a8c36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd6f8a7c723af7277327fa2404100deaeecf6e09808a949da767a0103068fd95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA損傷応答を超えて ― ChiZはMycobacterium smegmatisにおいて、異なる環境条件下で細胞分裂と極性伸長を制御する。",
+    "abstract_ja": "マイコバクテリアは、細胞の完全性とストレス生存に重要な、複雑で多層的な細胞包膜を有している。マイコバクテリアは、感染や抗生物質曝露時に遭遇するさまざまなストレスを生き抜くために、この細胞包膜を調節しなければならない。DNA損傷や炭素制限などの特定のストレスは、細胞伸長と分裂のバランスに変化をもたらす。しかし、マイコバクテリアにおいてこれらの調節事象を駆動する遺伝的調節経路については、十分に解明されていない。本研究では、Mycobacterium smegmatisを用いて、Bacillus subtilisのDNA損傷誘導性細胞分裂阻害因子YneAに相同なタンパク質を含むLysMドメインであるChiZの特性を明らかにした。我々は、ChiZが細胞分裂と伸長の両方の条件依存的調節因子であることを示す。DNA損傷時にはChiZは分裂阻害因子として機能するが、対数増殖期の成長時には分裂活性化因子として機能する。野生型および{Delta}chiZ株の比較Tn-seqスクリーニングを通じて、ChiZがDNA損傷応答とは独立して、代謝ストレスへの適応に重要であることを示す。炭素制限時には、ChiZは細胞伸長を阻害し、メロペネムに対する耐性を促進する。総じて、我々の結果は、ChiZが異なるストレスに応じて細胞分裂と伸長の両方の条件依存的調節因子として機能することを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.11.28.769837",
+    "title": "Whole-proteome coverage-weighted homology networks enable traceable viral lineage assignment and candidate novel taxa discovery",
+    "abstract": "Metagenomic sequencing continues to reveal viral genomes beyond the coverage of existing reference taxonomies, yet most classification tools report what a genome resembles rather than whether it represents a biologically meaningful novel taxon. The mosaic nature of viral genomes also means that local protein sharing may not reflect genome-wide relatedness. We present ACVirus, a framework that aggregates protein-homology alignments across all predicted proteins of a query genome into a whole-proteome coverage (WPC) metric, normalized by total query protein length so that coding regions without reference matches contribute to genome-wide relatedness. WPC is used for taxon-specific confidence thresholds, known-lineage assignment, and construction of a three-source (Test-Database, Database-Database, and Test-Test) weighted homology network. Two-stage Leiden clustering, lowest common ancestor anchoring, and multidimensional novelty scoring then distinguish substructure within known lineages from candidate novel groups. ACVirus nearly reproduced ICTV VMR-MSL39 classifications (F1 = 0.999 for family/subfamily/genus and 0.976 at genus level), retained performance in cross-version evaluation (F1 = 0.979) and under simulated genome divergence, and in 306 reference-taxon holdout tests recovered parental anchors most consistently at genus and family levels while flagging most held-out taxa as candidate novel. In five aquatic viromes, ACVirus provided deeper lineage assignments and candidate novel clusters supported by cluster-enriched ORFs, phylogenetic analyses, and genome-architecture comparisons. Applied to IMG/VR v4, it achieved 92.5% classification coverage and increased genus-level annotation coverage 13-fold. ACVirus provides a scalable, traceable framework for moving viral classification from \"what a genome resembles\" toward testable assessment of \"what it is.\"",
+    "journal": "",
+    "doi": "10.64898/2026.11.28.769837",
+    "date": "2026-11-30",
+    "authors": "Xia, H., Yuan, W., Li, Y., Chen, S., Zhuang, Y., Su, Q., Dong, X., Jiang, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769837v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "framework",
+        "genome",
+        "metagenom",
+        "metagenomic",
+        "protein",
+        "proteome",
+        "viral",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5986,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.28.769837"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f3bdf84b551f5a97a30c7dedad21d4279a6a240561aec8219d3241001f9c01b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "79e8e8076e8543a75dae78577229698410db4ef59f457bd39b0f3f3cbe2e075a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:42:57.206074+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "全プロテオームカバレッジ重み付け相同性ネットワークにより、追跡可能なウイルス系統の割り当てと新規分類群候補の発見が可能となる。",
+    "abstract_ja": "メタゲノムシーケンシングにより、既存の参照分類体系の網羅範囲を超えるウイルスゲノムが引き続き明らかになりつつあるが、ほとんどの分類ツールは、ゲノムが生物学的に意味のある新規分類群であるかどうかではなく、単に「どのような外観であるか」を報告するにとどまっている。ウイルスゲノムのモザイク状の性質は、局所的なタンパク質共有がゲノム全体の関連性を反映しているとは限らないことも意味している。本稿では、クエリゲノムの予測タンパク質すべてにわたるタンパク質相同性アライメントを、クエリタンパク質の総長で正規化した全プロテオームカバレッジ（WPC）指標へと集約するフレームワーク「ACVirus」を提案する。これにより、参照配列との一致がないコーディング領域もゲノム全体の関連性に寄与するようになる。WPCは、分類群固有の信頼度閾値の設定、既知系統への割り当て、および3つのソース（テストデータベース、データベース間、テスト-テスト）からなる重み付き相同性ネットワークの構築に用いられる。その後、2段階のライデンクラスタリング、最近共通祖先アンカリング、および多次元新規性スコアリングにより、既知系統内のサブ構造と新規候補グループを区別する。ACVirusは、ICTV VMR-MSL39の分類結果をほぼ再現し（ファミリー/サブファミリー/属レベルでF1 = 0.999、属レベルで0.976）、クロスバージョン評価（F1 = 0.979）およびシミュレーションによるゲノム分岐条件下においても性能を維持した。また、306件の参照分類群ホールドアウトテストにおいて、属およびファミリーレベルで親系統のアンカーを最も一貫して復元し、一方でホールドアウトされた分類群の大部分を新規候補としてフラグ付けした。5つの水圏ウイルスームにおいて、ACVirusは、クラスター濃縮ORF、系統解析、およびゲノム構造比較に裏付けられた、より詳細な系統割り当てと新規候補クラスターを提示した。IMG/VR v4に適用したところ、92.5%の分類カバレッジを達成し、属レベルのアノテーションカバレッジを13倍に向上させた。ACVirusは、ウイルス分類を「ゲノムがどのような外観であるか」から「それが何であるか」という検証可能な評価へと移行させるための、スケーラブルで追跡可能なフレームワークを提供する。"
   }
 ]
