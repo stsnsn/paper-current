@@ -361512,5 +361512,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物ホモジナイゼーションの再考：優占性のシフト、希少分類群の検出可能性、および縦断的設計の必要性",
     "abstract_ja": "微生物ホモジナイゼーションの再考：優占性のシフト、希少分類群の検出可能性、および縦断的設計の必要性"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag895",
+    "title": "Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery",
+    "abstract": "AbstractMotivationStructure-based 3D molecular generation aims to design ligand molecules that bind to specified protein pockets while retaining chemically plausible structures. Flow-matching models provide an efficient continuous-time framework for this task, but existing methods remain limited by unstable intermediate trajectories, weak use of chemical semantic priors, and insufficient local protein–ligand interaction guidance.ResultsWe propose VeCoS, a velocity-contrast and chemical-semantics guided framework for protein-specific 3D molecular generation. VeCoS combines contrastive dynamics regularization, SMILES-supervised semantic conditioning, and interaction-aware cross-attention. On CrossDocked2020, VeCoS improves Vina Score, Vina Min, and Vina Dock relative to representative autoregressive, diffusion-based, and flow-based baselines, while maintaining competitive QED and SA distributions. Protein-level and ablation analyses show that the three modules contribute complementary effects on trajectory stability, chemical quality, and pocket-local spatial allocation.Availability and ImplementationSource code and processed data are available at https://github.com/RanSuLab/VeCos.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag895",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag895/9137552?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6007,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag895"
+    ],
+    "translation": {
+      "title": {
+        "hash": "71b5e020b90aa33be4b7eb486d1cc2de04fc60aa3dff5ac2b836fedeb02244d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8a0e2f5ae46f37ad408f9afd28f113606c1640407fffe6c711eaa76bb26676ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造ベースAI創薬に向けたコントラストダイナミクス誘導型3次元分子生成",
+    "abstract_ja": "要旨構造ベースの3D分子生成は、化学的に妥当な構造を維持しつつ、指定されたタンパク質ポケットに結合するリガンド分子を設計することを目的としている。フローマッチングモデルはこのタスクに対して効率的な連続時間フレームワークを提供するが、既存の手法は、不安定な中間軌跡、化学的セマンティック事前知識の活用不足、および不十分な局所的なタンパク質–リガンド相互作用ガイダンスといった制約を抱えている。結果我々は、タンパク質特異的な3D分子生成のための、速度コントラストおよび化学的セマンティクス誘導型フレームワークであるVeCoSを提案する。VeCoSは、コントラスト動的正則化、SMILES教師ありセマンティック条件付け、および相互作用を考慮したクロスアテンションを組み合わせている。CrossDocked2020において、VeCoSは、代表的な自己回帰型、拡散ベース、およびフローベースのベースラインと比較して、Vina Score、Vina Min、およびVina Dockを改善しつつ、競争力のあるQEDおよびSA分布を維持している。タンパク質レベルおよびアブレーション解析により、これら3つのモジュールが軌跡の安定性、化学的品質、およびポケット局所的な空間配分に対して相補的な効果をもたらすことが示された。利用可能性と実装ソースコードおよび処理済みデータは https://github.com/RanSuLab/VeCos で公開されている。補足情報補足データは Bioinformatics online で公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1963197",
+    "title": "Global meta-analysis of hydrocarbon reservoir microbiomes reveals a distinct New Zealand reservoir community",
+    "abstract": "Hydrocarbon reservoir environments host a diverse population of microorganisms that can interact with, and modify, their environment by altering the pH or souring stored gases. New Zealand (NZ) has an abundance of oil and gas reservoirs, yet the microbial communities of these systems have yet to be described. Using culture-independent techniques, the microbial composition of seven NZ oil and gas reservoirs from the Taranaki region was determined and compared to the composition of 73 samples from 17 global hydrocarbon reservoirs. This research showed that the microbial community compositions of NZ oil and NZ gas reservoirs differ significantly and are distinct from microbial communities across global hydrocarbon reservoirs; these differences are primarily driven by elevated abundances of Thermoanaerobacter and Caminicella taxa. To determine whether these microbial communities are influenced by reservoir production management effects such as reservoir flooding with seawater or lake water, these global hydrocarbon samples were compared against water samples from oceans, lakes, seas, and geothermal areas. Beta diversity community assessment of hydrocarbon reservoirs indicated that these communities more closely reflected geothermal microbial communities than other water-associated microbial communities, suggesting that reservoir management effects may not be the primary driver of community composition. In the context of NZ hydrocarbon microbial communities, the Taranaki region hosts Taranaki Maunga (mountain), a dormant volcano with evidence of subsurface geothermal activity that may influence the microbial community composition.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1963197",
+    "date": "2026-12-01",
+    "authors": "Carlo R. Carere",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1963197",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "lake",
+          "ocean",
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6026,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1963197"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4418fc0a09d68ca978e32861909e511304351ab2e29252890037404ebaf4563d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3f7f6e54ba6c3f6cc11119361717601edf4eae277f82afe4ff1f86f360cff2bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭化水素貯留層マイクロバイオームの全球メタ解析により、ニュージーランドの貯留層に特有のコミュニティが存在することが明らかになった。",
+    "abstract_ja": "炭化水素貯留層環境には、pHの変化や貯留ガスの酸性化を通じて環境と相互作用し、それを改変し得る多様な微生物群が生息している。ニュージーランド（NZ）には石油・ガス貯留層が豊富に存在するが、これらの系における微生物群集はまだ解明されていない。培養非依存的な手法を用いて、タラナキ地域のNZ石油・ガス貯留層7か所の微生物組成を決定し、世界17か所の炭化水素貯留層から採取した73検体の組成と比較した。本研究により、NZの石油およびガス貯留層の微生物群集組成は、世界の炭化水素貯留層の微生物群集と有意に異なり、かつ明確に区別されることが示された。これらの差異は、主にThermoanaerobacter属およびCaminicella属の菌株の存在量が高いことに起因している。これらの微生物群集が、海水や湖水による貯留層の湛水といった貯留層の生産管理の影響を受けているかどうかを判断するため、これらの世界的な炭化水素試料を、海洋、湖沼、海、および地熱地帯の水試料と比較した。炭化水素貯留層のベータ多様性群集評価の結果、これらの群集は他の水関連微生物群集よりも地熱微生物群集をより密接に反映していることが示され、貯留層管理の影響が群集組成の主因ではない可能性が示唆された。NZの炭化水素微生物群集という文脈において、タラナキ地域には休火山であるタラナキ・マウンガ（山）が存在し、地下の地熱活動の痕跡が認められ、これが微生物群集組成に影響を及ぼしている可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78692-6",
+    "title": "Structural basis of TACO1 function in mitochondrial translation elongation.",
+    "abstract": "Protein synthesis depends on specialized regulatory factors to overcome difficult-to-translate sequences during elongation that cause ribosomal stalling. In human mitochondria, this function is carried out by TACO1 (Translation activator of COX1). Here, we report the cryo-electron microscopy structure of human TACO1 bound to the mitoribosome, revealing its mechanistic role as a dedicated elongation regulator. Unlike the prokaryotic elongation factor EF-P and the eukaryotic eIF5A, which bind the ribosomal E site and stabilize P-site tRNA to facilitate peptide bond formation, TACO1 adopts a distinct strategy. It binds near the A site, closely interacting with the Sarcin Ricin loop and the L7/L12 stalk, similar to general translation elongation factors, such as EF-Tumt and mtEF-G1mt, and contacts the A-site tRNA. Using AlphaFold analysis and molecular dynamics simulations, we further show how a series of conformational changes allow its N-terminal domain to reorient and transiently engage with the A-site tRNA via a conserved and functionally critical basic amino acid patch. The bacterial homolog of TACO1, namely YebC2, shares the structural features required for its function. Overall, we present an evolutionarily conserved mechanism employed by TACO1 to enhance mitochondrial translation efficiency.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78692-6",
+    "date": "2026-10-21",
+    "authors": "Singh V, Gallenstein R, Wanes G, Shiriaev DI, Shcherbinina E, Gopalakrishna S, Amahong K, Mohanty U, Sarshad AA, Whitford PC, Khawaja A, Rorbach J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43052283",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13782522",
+    "pmid": "43052283",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3184,
+    "collected_at": "2026-12-01T19:13:32.508035+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41467-026-78692-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7bb472fe986e70b010e9f28021840c7d7095839fb6c22a74bda16e527d3871d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4947fa97f5656b611d9ef3ffcd482b5965579519fb3c5b2fec3a7b105d00b8e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ミトコンドリア翻訳伸長におけるTACO1機能の構造的基盤",
+    "abstract_ja": "タンパク質合成は、伸長中にリボソームの停滞を引き起こす翻訳困難な配列を克服するための特殊な調節因子に依存している。ヒトミトコンドリアでは、この機能はTACO1（Translation activator of COX1）によって担われている。本稿では、ミトリボソームに結合したヒトTACO1のクライオ電子顕微鏡構造を報告し、専用の伸長調節因子としての機構的役割を明らかにする。リボソームのE部位に結合してP部位tRNAを安定化させ、ペプチド結合形成を促進する原核生物の伸長因子EF-Pや真核生物のeIF5Aとは異なり、TACO1は異なる戦略をとる。TACO1は、EF-TumtやmtEF-G1mtなどの一般的な翻訳伸長因子と同様に、A部位の近傍に結合してSarcin RicinループやL7/L12ストークと密接に相互作用し、A部位tRNAに接触する。AlphaFold解析と分子動力学シミュレーションを用いて、一連のコンフォメーション変化により、そのN末端ドメインが再配向し、保存された機能的に重要な塩基性アミノ酸パッチを介してA部位tRNAと一過性に結合する様子をさらに示す。TACO1の細菌ホモログであるYebC2は、その機能に必要な構造的特徴を共有している。総じて、ミトコンドリアの翻訳効率を高めるためにTACO1が用いる、進化的に保存された機構を提示する。"
+  },
+  {
+    "id": "10.1038/s41522-026-01194-2",
+    "title": "Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial",
+    "abstract": "Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01194-2",
+    "date": "2026-12-01",
+    "authors": "E. Tako",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01194-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6052,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41522-026-01194-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c4fc6663b3284f87ca7e4ef9dea46fa592e15e120d3b0a51896753fbdc1242a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c4fc6663b3284f87ca7e4ef9dea46fa592e15e120d3b0a51896753fbdc1242a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:57:52.113328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グアテマラ農村部における亜鉛バイオフォーティファイドトウモロコシ介入に対する腸内細菌叢および機能的バイオマーカーの反応：ランダム化パイロット試験",
+    "abstract_ja": "グアテマラ農村部における亜鉛バイオフォーティファイドトウモロコシ介入に対する腸内細菌叢および機能的バイオマーカーの反応：ランダム化パイロット試験"
   }
 ]
