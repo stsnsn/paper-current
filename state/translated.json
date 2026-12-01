@@ -360344,5 +360344,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "高精度な階層的rRNAオペロンプロファイリングは、ナノポアシーケンシングを用いてゲノムバリアントレベルの分類体系と微小多様性を解明する。",
     "abstract_ja": "要旨リボソームRNA（rRNA）オペロンは、原核生物群集プロファイリングにおける普遍的なマーカーであるが、単一かつ均一な分類学的マーカーとして扱われており、それが回収される多様性にバイアスをもたらしている。47,998件の完全な原核生物ゲノムを解析した結果、rRNAオペロンはむしろ、進化的および生態学的に異なる意味を持つ2つの分離可能なシグナルを保持していることを実証した。連結された16Sおよび23S rRNA遺伝子（16S23S）は全ゲノム間の関連性を追跡し、ゲノムバリアントレベルで最強の識別能を示す一方、内部転写スペーサー（ITS）の分岐はゲノム関連性から切り離されており、転移RNA遺伝子の出現によって構造化されている。したがって、ITSは普遍的な分類学的マーカーではなく、種内およびゲノム内マイクロダイバーシティの二次的マーカーである。複雑な群集からこれら両方のシグナルを回収するため、我々はUltraRes-rrnを開発した。これは、超長鎖DNAの回収と一意分子識別子（UMI）に基づくコンセンサスシーケンシングを順次行うことで、平均精度99.98%を超えるフルレングスの16S–ITS–23Sオペロン配列を回収するワークフローである。フルスケールの部分脱窒–アナモックス反応器に適用したところ、16S23Sは炭素駆動型の群集ターンオーバーを解明し、一方でITSは炭素充足条件下でより高い種内多様性を明らかにした。これは近縁なエコタイプの共存と整合している。階層的マーカーとして扱われ、UltraRes-rrnワークフローによって高精度で回収されたrRNAオペロンは、費用対効果の高いゲノムバリアントレベルのプロファイリングを可能にし、ITSの変異を多様性を過大評価させる要因から、解釈可能な生態学的シグナルへと転換する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag894",
+    "title": "Reframing Batch Effect Correction as a Continuous Transformation Learning Problem",
+    "abstract": "AbstractMotivationBatch effects remain a major challenge in high-throughput biological data analysis, often introducing non-biological variation that confounds downstream inference. Existing correction methods frequently operate in a shared latent space, limiting interpretability and the ability to reconstruct corrected data in the original representation. This motivates methods that can correct complex, non-linear batch effects without leaving the original data representation.ResultsWe propose a framework that leverages latent representations together with advanced generative modeling to address these challenges. By integrating structured preprocessing with flow-matching generative models, our approach effectively captures complex batch-specific transformations while maintaining compatibility with the original feature space. Across multiple datasets, this framework demonstrates superior performance compared to existing batch effect correction methods, providing a principled and interpretable solution for high-dimensional biological data.Availability and ImplementationThe implementation of our methods, including all code, datasets, experimental workflows, and supplementary material, is available in Python and has been made publicly accessible on GitHub: https://github.com/shaham-lab/flow-matching-for-batch-effect-removalSupplementary Materialhttps://github.com/shaham-lab/flow-matching-for-batch-effect-removal/blob/main/supplementary_material/appendix.pdf",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag894",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag894/9138188?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6003,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag894"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c2d86ab49e219c8ed08005c8682caac1580d2a4cf6c3f11c6547f9157ca3d5dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c8409aeb4aca547f66c21ec7bb0800e2a290fb4cba23911092fc49fa9b497ae0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バッチ効果補正の連続的変換学習問題への再定式化",
+    "abstract_ja": "要旨バッチ効果は、ハイスループットな生物学的データ解析における主要な課題であり続けており、しばしば非生物学的な変動を導入することで、後続の推論を混乱させる。既存の補正手法は多くの場合、共有された潜在空間で動作するため、解釈可能性や、元の表現における補正済みデータの再構成能力が制限されている。こうした背景から、元のデータ表現を損なうことなく、複雑で非線形なバッチ効果を補正できる手法が求められている。結果これらの課題に対処するため、潜在表現と高度な生成モデリングを組み合わせたフレームワークを提案する。構造化前処理とフローマッチング生成モデルを統合することで、本手法は元の特徴空間との互換性を維持しつつ、バッチ固有の複雑な変換を効果的に捉える。複数のデータセットにおいて、本フレームワークは既存のバッチ効果補正手法と比較して優れた性能を示し、高次元の生物学的データに対する原理的かつ解釈可能な解決策を提供する。利用可能性と実装すべてのコード、データセット、実験ワークフロー、および補足資料を含む本手法の実装は、Python形式で提供されており、GitHubにて公開されている：https://github.com/shaham-lab/flow-matching-for-batch-effect-removal補足資料https://github.com/shaham-lab/flow-matching-for-batch-effect-removal/blob/main/supplementary_material/appendix.pdf"
+  },
+  {
+    "id": "10.3389/fmars.2026.1821229",
+    "title": "As large as microscopic life: a synthesis of body mass estimates and allometric scaling for the aquatic microworld",
+    "abstract": "Body size is a fundamental trait governing biological processes across aquatic ecosystems, yet accurate body mass estimation for microscopic organisms remains obscure and error-prone — a critical gap given that microbes collectively dominate global energy flow and are increasingly central to cross-study meta-analyses. Here we advance the field through three linked contributions: (i) a curated, cross-realm (marine and freshwater) database of over 250 empirically grounded individual body mass estimates spanning the full size spectrum from viruses to micro-metazoans; (ii) an interactive web application (Shiny app) providing a reusable, assumption-transparent microbial body mass estimator; and (iii) a meta-analysis re-examining metabolic rate and abundance scaling across prokaryotes, unicellular eukaryotes, and micro-metazoans — groups hypothesised to follow distinct metabolic laws. Unlike direct weighing applicable to macroscopic organisms, microbial mass is often inferred from biovolume, corrected through geometric shape approximations and conversion equations. Inappropriate shape selection alone can introduce a ×1.5 error, and incorrect volume-to-mass conversions can propagate discrepancies of three or more orders of magnitude. In this synthesis, we provide step-by-step guidance for biovolume-to-carbon-mass conversion, drawing on over 60 published conversion equations, to make these workflows transparent, reproducible and testable via the Shiny app. Our meta-analysis supports that unicellular eukaryotes show a steeper mass–abundance allometric scaling relationship than metazoans, consistent with their steeper metabolic scaling under the energetic equivalence rule — a distinction that matters when integrating microbial data into broader frameworks. Together, these resources directly support global carbon flux modelling and ecological meta-analyses where hidden errors in microbial body mass propagate into large-scale conclusions.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.1821229",
+    "date": "2026-12-01",
+    "authors": "Daniel M. Perkins",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1821229",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial",
+        "prokaryote",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "freshwater",
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6040,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmars.2026.1821229"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f17d6dbe882e9954d75b25e213090bbe0768f8230b5251031a6adfaa8f1edc39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1555b2b40a77ce5527acd0a3a3bc4875346e6aeca99c074560de68f3bf7895f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微小生物ほどの大きさ：水圏微小世界における体質量推定とアロメトリックスケーリングの統合的解析",
+    "abstract_ja": "体サイズは水圏生態系全体の生物学的プロセスを支配する根本的な特性であるが、微生物の正確な体重推定は依然として不透明で誤差が生じやすい。微生物は総じて地球規模のエネルギーフローを支配しており、研究横断的なメタ解析においてますます中心的な役割を担っていることから、これは重大な空白である。本研究では、以下の3つの関連した貢献を通じてこの分野を前進させる。(i) ウイルスから微小後生動物に至る全サイズ範囲を網羅し、実証的に根拠付けられた250件以上の個別体重推定値を収録した、領域横断的（海洋および淡水）なキュレート済みデータベース。(ii) 再利用可能な、仮定条件が透明な微生物体重推定器を提供するインタラクティブなウェブアプリケーション（Shiny app）。(iii) プロカリオート、単細胞真核生物、および微小後生動物――それぞれ異なる代謝法則に従うと仮説立てられている群――における代謝率と存在量のスケーリングを再検討したメタ解析。肉眼的生物に適用可能な直接的な計量とは異なり、微生物の質量はしばしば生物体積から推定され、幾何学的形状の近似や換算式によって補正される。不適切な形状の選択だけで×1.5の誤差が生じることがあり、体積から質量への換算を誤ると、3桁以上の乖離が伝播し得る。本総合研究では、60件以上の既報の換算式に基づき、生物体積から炭素質量への換算に関するステップバイステップのガイダンスを提供し、Shiny appを通じてこれらのワークフローを透明かつ再現可能で、検証可能なものにする。我々のメタ解析は、単細胞真核生物が後生動物よりも急峻な質量－存在量アロメトリック・スケーリング関係を示すことを支持しており、これはエネルギー等価則の下での代謝スケーリングがより急峻であることと整合している。この相違は、微生物データをより広範な枠組みに統合する際に重要となる。これらのリソースを併せて活用することで、微生物体重の隠れた誤差が大規模な結論に波及する、地球規模の炭素フラックスモデリングや生態学的メタ解析を直接的に支援することが可能となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1967208",
+    "title": "Gut microbiota and metabolomic profiles associated with growth differences in medium- and slow-growing yellow-feathered broilers",
+    "abstract": "IntroductionThis study aimed to investigate the metabolic pathways and microbial factors potentially associated with growth differences between medium-growing and slow-growing yellow-feathered broilers.MethodsCecal metagenomic data, duodenal 16S rRNA sequencing data, and multi-tissue metabolomic data were integrated to characterize differences in microbial composition, metabolic profiles, and functional pathways between the two chicken groups. Furthermore, a core differential bacterial species was isolated, identified, and characterized in vitro.ResultsAfter 115 days of rearing, the two chicken groups exhibited distinct growth-related phenotypic characteristics, including differences in body weight, carcass traits, and breast muscle percentage. Metabolomic analysis revealed significant differences in metabolic profiles, with differential metabolites primarily enriched in glycerophospholipid metabolism, primary bile acid biosynthesis, and purine metabolism. Notably, intestinal glycerophospholipid content was significantly higher in medium-growing broilers and positively correlated with glycocholic acid. Microbiome analysis showed no significant difference in alpha diversity between the two groups, whereas beta diversity was significantly separated. The intestinal microbiota of medium-growing broilers was significantly enriched in genera including Eubacterium, Akkermansia, Dysosmobacter, Anaerobutyricum. Functional annotation further revealed enrichment of pathways such as glycerophospholipid metabolism and primary bile acid biosynthesis. At the species level, Ligilactobacillus aviarius was identified as a candidate differential species associated with the medium-growing phenotype. In vitro characterization further indicated that Ligilactobacillus aviarius possessed metabolic potential related to bile acid transformation under culture conditions.DiscussionThis study identified microbial and metabolic signatures associated with different growth phenotypes in yellow-feathered broilers. Ligilactobacillus aviarius was identified as a candidate functional microorganism enriched in medium-growing broilers and exhibited metabolic potential related to bile acid transformation under in vitro conditions. These findings provide a basis for further functional validation of Ligilactobacillus aviarius as a potential probiotic candidate in poultry production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1967208",
+    "date": "2026-12-01",
+    "authors": "Xiurong Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1967208",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "microorganism"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6021,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1967208"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a3ae2f399f572002c12c80a2f28d48677bbd56481ac1b5770379f419f12dffa0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c0d1b3ba12546f69c2509ae7d37837b34993ed6e140b721e60ab6222da3b971",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中成長および緩成長のキイロハネ肉用鶏における成長差に関連する腸内細菌叢およびメタボロームプロファイル",
+    "abstract_ja": "はじめに本研究は、中成長型と緩成長型のキイロハネブロイラ間における成長差に関連し得る代謝経路および微生物因子を調査することを目的とした。方法盲腸メタゲノムデータ、十二指腸16S rRNAシーケンシングデータ、および多組織メタボロームデータを統合し、2つの鶏群間における微生物組成、代謝プロファイル、および機能経路の相違を明らかにした。さらに、コアとなる差異細菌種を単離・同定し、in vitroで特性解析を行った。結果115日間の飼育後、2つの鶏群間では、体重、枝肉形質、および胸筋率の相違を含む、成長に関連する明確な表現型特性が認められた。メタボローム解析により、代謝プロファイルに有意な差が認められ、差異代謝物は主にグリセロリン脂質代謝、一次胆汁酸生合成、およびプリン代謝に富んでいた。特に、腸管のグリセロリン脂質含有量は中成長型ブロイラで有意に高く、グリココール酸と正の相関を示した。マイクロバイオーム解析では、2群間でα多様性に有意な差は認められなかった一方、β多様性は有意に分離していた。中成長型ブロイラの腸管微生物叢では、Eubacterium、Akkermansia、Dysosmobacter、Anaerobutyricumなどの属が有意に豊富であった。機能アノテーションにより、グリセロリン脂質代謝や一次胆汁酸生合成などの経路の濃縮がさらに明らかになった。種レベルでは、Ligilactobacillus aviariusが中成長型表現型に関連する候補の差異種として同定された。in vitroでの特性解析により、Ligilactobacillus aviariusが培養条件下で胆汁酸変換に関連する代謝能を有することがさらに示された。考察本研究により、キイロハネブロイラの異なる成長表現型に関連する微生物および代謝シグネチャーが同定された。Ligilactobacillus aviariusは、中成長型ブロイラで豊富に存在する候補の機能性微生物として同定され、in vitro条件下で胆汁酸変換に関連する代謝能を示した。これらの知見は、家禽生産における潜在的なプロバイオティクス候補としてのLigilactobacillus aviariusのさらなる機能検証の基礎となるものである。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag351",
+    "title": "A Cross-Trophic Amoebozoan Predator, Mayorella, Consumes Trophozoites and Cysts of Naegleria and Acanthamoeba",
+    "abstract": "AbstractProtistan predators are key regulators of microbial food webs, yet most are considered to occupy relatively narrow trophic niches. Here, we demonstrate that Mayorella spp. (Amoebozoa), isolated from marine and freshwater environments, exhibit exceptional trophic breadth spanning multiple trophic levels. Live-cell imaging revealed predation on bacteria, algae, dinoflagellates, diatoms, heterotrophic flagellates, ciliates, and multicellular prey including rotifers. Large or filamentous prey were engulfed whole or mechanically fragmented during ingestion. Notably, Mayorella consumed both trophozoites and cysts of free-living amoebae (Naegleria and Acanthamoeba), with clear digestion of cyst contents. Dense cultures showed aggregation around large prey and facultative cannibalism. Ingestion of microplastic-like particles occurred without evidence of digestion. Predator cell size and population density increased markedly in cultures containing free-living amoebae or mixed eukaryotic prey compared with bacteria-dominated cultures, consistent with substantial growth and size plasticity associated with prey composition. These findings establish Mayorella as a broad-spectrum, cross-trophic predator capable of exploiting prey across diverse trophic and taxonomic groups and identify a previously unrecognized predator–prey interaction involving both active and resistant cyst stages of free-living amoebae.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag351",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag351/9163683?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatoms",
+        "bacteria",
+        "diatom",
+        "dinoflagellate",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5999,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/ismeco/ycag351"
+    ],
+    "translation": {
+      "title": {
+        "hash": "272c21a384e3129f9e21a3875842e8d61084173c114a6672cbc241160e8e8f8e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "083847d3f95c9251665edd213dd3a6b5cdab7c9de56e73d33d9e74dadd671a9d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:49:30.133682+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "横栄養性アメーバ類捕食者MayorellaがNaegleriaおよびAcanthamoebaのトロフォゾイトとシストを摂食する",
+    "abstract_ja": "要旨プロティスタ動物の捕食者は微生物食物網の重要な調節因子であるが、その多くは比較的狭い栄養ニッチを占めると考えられている。本研究では、海洋および淡水環境から単離されたMayorella属（アメーボゾア）が、複数の栄養段階にわたる極めて広範な栄養幅を示すことを明らかにする。生細胞イメージングにより、細菌、藻類、渦鞭毛藻、珪藻、従属栄養性鞭毛虫、繊毛虫、および輪形動物を含む多細胞性餌生物の捕食が確認された。大型または糸状の餌生物は、摂取時に丸ごと、あるいは機械的に断片化した状態で取り込まれた。特筆すべきは、Mayorellaが自由生活性アメーバ（NaegleriaおよびAcanthamoeba）の栄養体とシストの両方を摂食し、シスト内容物を明確に消化していたことである。高密度培養では、大型餌生物の周囲に凝集が見られ、条件的共食いも認められた。マイクロプラスチック様粒子の摂取は、消化の証拠を伴わずに起こった。自由生活性アメーバまたは混合真核生物餌生物を含む培養では、細菌主体の培養と比較して、捕食細胞のサイズと個体群密度が著しく増加しており、これは餌生物の組成に伴う顕著な成長およびサイズ可塑性と一致している。これらの知見は、Mayorellaが多様な栄養段階および分類群にわたる餌生物を利用できる広範な栄養横断型捕食者であることを立証するとともに、自由生活性アメーバの能動的および耐性シスト段階の両方が関与する、これまで認識されていなかった捕食者－餌生物間の相互作用を明らかにするものである。"
   }
 ]
