@@ -359680,5 +359680,221 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "適応免疫受容体レパトアをコードするマウス生殖細胞系列遺伝子（gAIRR）の拡充 参考：19系統の近交系における新規V(D)J、リーダー、および定常領域アレル",
     "abstract_ja": "適応免疫受容体レパトア（AIRR）は、V(D)J組換え過程を通じて抗原を認識するT細胞受容体（TCR）およびB細胞受容体（BCR）遺伝子によってコードされており、適応免疫の基盤を構成している。これらの遺伝子の生殖細胞系列アレルの信頼性の高いシーケンシングとアノテーションは、あらゆる免疫学的研究において不可欠である。しかしながら、AIRR遺伝子座はその高度に反復的かつ多型的な性質により課題を抱えており、標準的なショートリードシーケンシングでは特性解析を行うことが困難である。とはいえ、ロングリードゲノムアセンブリの登場により、新規アレルの発見は現実的なものとなりつつある。本研究では、マウス（Mus musculus）の適応免疫受容体のゲノム解析にgAIRRスイートを用い、近交系系統間でのTRおよびIGアレルの多様性を比較し、新規アレルを同定した。具体的には、Mouse Genomes Projectの17のリファレンスゲノム、Collaborative Crossの8つのファウンダー系統、論文で一般的に用いられている9つの近交系系統、および1つの日本ファンシーマウス（JF1/MsJ）の計19系統を統合し、C57BL/6Jの3つのリファレンスアセンブリバージョン（GRCm38.p6、GRCm39、およびT2T-mhaESC）を加えた。本研究で使用したデータセットは、主に2つの国際データベースから取得した。具体的には、資料としてNCBIのマウスゲノムアセンブリを、リファレンスとしてIMGTのマウス適応免疫受容体アレルを用いた。各系統のTRおよびIG遺伝子座をgAIRR-annotate (mouse) プログラムを用いてアノテーションし、IgLabelを用いて新規アレルに名称を付与するとともに、コア配列および+50 bpおよび-50 bpのフランク（組換えシグナル配列、RSSを含む）からなるリファレンスデータベースを作成した。遺伝子レベルでは、TR遺伝子座のアノテーションをRefSeq (NCBI)、GENCODE VM38 (=UCSC mm39)、およびIMGTの間で比較し、RefSeqとGENCODEの遺伝子数が同一であること（V 178, D 4, J 80）を確認した。アレルレベルでの解析にIMGTをリファレンスとして用いたところ、19の異なるMus系統間で多くの新規アレルが見出された。18のMus musculus系統において、TR遺伝子座はIMGTの540個に対し538個のアレルが増加し（99.63%の増加）、一方でIG遺伝子座はIMGTの1,256個に対し2,037個のアレルが増加した（162.18%の増加）。1つのMus spretus系統であるSPRET/EiJでは個別に評価を行った。IMGTのマウスアレルはMus musculusに由来するため、この別種は必然的にどのMus musculus系統よりも多くのアレル差を有しており、他のどの系統にも見られないTR 165個およびIG 194個のアレルが寄与していた。さらに、L-PART1およびC-REGION領域においても新規アレルが見出された。また、古典的な近交系系統よりも、野生由来系統（CAST/EiJ、WSB/EiJ、PWK/PhJ、および特にMus spretus系統のSPRET/EiJ）においてより多くの新規アレルが見出された。加えて、V、D/J、L-PART、およびC/UTR領域に対する標的プローブを設計し、これらをgAIRR-callの結果と照合し、ウェットラボ実験によって検証する予定である。開発したマウス免疫受容体アレルのライブラリおよびリファレンスデータベースにより、新規アレルのマウス遺伝的免疫受容体多様性の詳細なマップを作成することが可能となり、系統の選択や実験設計に役立てることができる。将来的には、このような生殖細胞系列免疫受容体遺伝子（gAIRR）のマップをHLA遺伝子型および発現免疫受容体レパトア（exprAIRR）のデータと組み合わせることで、遺伝子型と免疫系機能の関連性を解析し、自己免疫疾患、感染症への感受性、薬物有害反応、移植、ワクチン接種、ならびにがんの予後および治療を含む、異なる免疫受容体関連表現型を解読することを可能にする新たなフレームワークを構築することを目指している。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769742",
+    "title": "AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States",
+    "abstract": "Spatial transcriptomics enables the characterization of cellular organization and gene expression within intact tissues, but comparing spatial patterns across disease states remains challenging when tissue morphology and cellular composition change. In particular, changes in the spatial distribution of gene expression may reflect either the redistribution of cell populations or alterations in gene localization within those populations. Here, we introduce AnatoCoRe, a geometry-aware, alignment-free framework for disentangling these complementary aspects of tissue remodeling. Using tissue-intrinsic coordinates, we develop a layer-aware distributional similarity measure to identify anatomically corresponding cell populations without requiring cell-to-cell matching or conserved transcriptional profiles. In a mouse colitis MERFISH atlas, AnatoCoRe recovered previously reported relationships between fibroblast populations in healthy and inflamed tissues among the top three candidates in 91% of comparisons, compared with 52--72% for four existing spatial integration methods. Application to an independent skin-inflammation atlas further demonstrated its ability to characterize anatomical correspondence during inflammatory remodeling. At the gene level, we develop two complementary statistics that quantify directional displacement and changes in the spatial dispersion of gene expression relative to the host cell population, together with a meta-analytic framework for cross-condition inference. Simulations demonstrated approximately nominal Type I error for both statistics, while targeted benchmarks showed their ability to prioritize directional displacement and dispersion changes in the presence of competing spatial signals. Comparisons with existing spatial-expression methods further demonstrated that AnatoCoRe captures biologically relevant patterns of gene repositioning that are less readily identified by conventional approaches. In the colitis atlas, we identified 126 significant changes in directional displacement and 31 in relative dispersion among 892 gene--population correspondence--layer comparisons, revealing spatial reorganization of signaling and matrix-remodeling genes within fibroblast populations. Our framework provides complementary measures of cellular and molecular spatial reorganization across remodeled tissues without requiring cross-section alignment.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769742",
+    "date": "2026-11-30",
+    "authors": "Han, S., Ma, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769742v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5995,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769742"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ef5f818f90097dff6641960479a8b11b63a3f31e8aa966e40f29008dd9d25a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "147f8141102321b38d11b9e39d492647911029ca4ecb5d752469e7804f2274f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AnatoCoRe: 組織状態を横断した細胞集団対応付けおよび遺伝子再配置のための幾何学的認識フレームワーク",
+    "abstract_ja": "空間トランスクリプトミクスは、無傷の組織内における細胞組織化および遺伝子発現の特性解析を可能にするが、組織形態や細胞組成が変化する疾患状態において、空間パターンを比較することは依然として困難な課題である。特に、遺伝子発現の空間分布の変化は、細胞集団の再分布、あるいはそれら集団内における遺伝子局在の変化のいずれかを反映している可能性がある。本研究では、組織リモデリングのこれら相補的な側面を解き明かすための、幾何学的特性を考慮したアライメント不要のフレームワークであるAnatoCoReを提案する。組織固有の座標を用いて、細胞間マッチングや保存された転写プロファイルを必要とせずに、解剖学的に対応する細胞集団を特定するためのレイヤー認識型分布類似度指標を開発した。マウス大腸炎MERFISHアトラスにおいて、AnatoCoReは、健常組織と炎症組織における線維芽細胞集団間の既報の関係を、比較の91%で上位3つの候補として再現した。これに対し、既存の4つの空間統合手法では52～72%であった。独立した皮膚炎症アトラスへの適用により、炎症性リモデリングにおける解剖学的対応関係を特性解析する能力がさらに実証された。遺伝子レベルでは、宿主細胞集団に対する遺伝子発現の方向的変位および空間分散の変化を定量化する2つの相補的な統計量と、クロスコンディション推論のためのメタ解析フレームワークを開発した。シミュレーションの結果、両統計量において概ね名目上の第一種過誤が認められた一方、標的ベンチマークでは、競合する空間シグナルが存在する状況下においても、方向的変位と分散変化を優先して検出できる能力が示された。既存の空間発現解析手法との比較により、AnatoCoReが、従来の手法では容易に特定できない生物学的に意義のある遺伝子再配置パターンを捉えていることがさらに実証された。大腸炎アトラスでは、892件の遺伝子－集団対応関係－レイヤー比較において、方向的変位に126件、相対分散に31件の有意な変化を同定し、線維芽細胞集団内におけるシグナル伝達遺伝子およびマトリックスリモデリング遺伝子の空間的再編成を明らかにした。本フレームワークは、断面アライメントを必要とせずに、リモデリングされた組織全体における細胞および分子の空間的再編成の相補的な指標を提供する。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769772",
+    "title": "Negative control genes calibrate differential expression of microglia in Alzheimer's disease",
+    "abstract": "Microglia are central to the genetics of Alzheimer's disease (AD), yet the differentially expressed genes (DEGs) reported by single-nucleus RNA sequencing studies rarely recur across cohorts. Across eight studies of the human prefrontal cortex, over 4,600 genes were nominated as AD microglial DEGs, but only 34% appeared in two or more studies. While these studies used varying analytical pipelines, we show that even applying a single unified workflow across four AD datasets results in inflated false discoveries when case-control statuses are randomly permuted. To overcome this dataset-to-dataset variability, we developed a two-part framework that first identifies disease-invariant negative control genes and then uses them as an internal baseline to calibrate differential expression. Using equivalence testing (two one-sided tests, TOST) across multiple datasets, we nominated 275 human microglia negative control (HuMiNC) genes whose expression remains statistically unchanged between AD and control donors. These HuMiNC genes are robustly expressed across microglial states, remain stable with age, and govern core cellular processes rather than AD-associated immune pathways. Next, our calibration method, CaDENCe (calibrated differential expression with negative controls), removes unwanted donor-level variation captured by the HuMiNC genes and requires candidate DEGs to exceed the baseline variation observed among these controls. When case-control statuses were permuted, CaDENCe eliminated false-discovery inflation, reporting at most one DEG in over 90% of permutations. On the observed data, CaDENCe identified 6 to 49 DEGs per datasets, including 18 genes replicated in the same direction across at least two datasets -- most notably PTPRG, which was upregulated in all four. Furthermore, in seven independent validation datasets, DEGs identified by CaDENCe replicated in the same direction more than three times as often as those from standard pseudobulk analysis alone (34% vs. 10%). Ultimately, cell-type- and disease-specific negative controls provide a universal reference standard that harmonizes differential expression across heterogeneous human cohorts.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769772",
+    "date": "2026-11-30",
+    "authors": "Li, R., Prater, K. E., Lin, K. Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769772v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5996,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769772"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc812443b2c93f78e6f74e873a71267e35a23847d77279e9e7b86424c6b2ba9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd6b8f6beb3629bfc7ee87c1ef63a2b019ef138c3ff009c93f4b1778f8126ae4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "負の制御遺伝子がアルツハイマー病におけるミクログリアの発現変動を調節する",
+    "abstract_ja": "ミクログリアはアルツハイマー病（AD）の遺伝学において中心的な役割を担っているが、シングルセルRNAシーケンシング研究で報告された発現変動遺伝子（DEGs）がコホート間で重複することは稀である。ヒト前頭前皮質を対象とした8つの研究において、4,600以上の遺伝子がADミクログリアDEGsとして候補に挙げられたが、2つ以上の研究で認められたのはわずか34%であった。これらの研究では解析パイプラインが異なっていたが、4つのADデータセットにわたって単一の統一的なワークフローを適用した場合でも、ケースコントロールのステータスをランダムに置換すると、偽発見が増大することが示された。このデータセット間のばらつきを克服するため、我々はまず疾患不変のネガティブコントロール遺伝子を同定し、それらを内部ベースラインとして用いて発現変動を較正する2部構成のフレームワークを開発した。複数のデータセットにわたる等価性検定（2つの片側検定、TOST）を用いて、ADドナーとコントロールドナーの間で発現が統計的に変化しない275個のヒトミクログリアネガティブコントロール（HuMiNC）遺伝子を候補として選定した。これらのHuMiNC遺伝子は、ミクログリアの状態に関わらず安定して発現し、加齢に伴っても安定しており、AD関連の免疫経路ではなく中核的な細胞プロセスを制御している。次に、我々の較正手法であるCaDENCe（calibrated differential expression with negative controls）は、HuMiNC遺伝子によって捕捉される不要なドナーレベルの変動を除去し、候補DEGsがこれらのコントロール間で観察されるベースライン変動を上回ることを要求する。ケースコントロールのステータスを置換した場合、CaDENCeは偽発見の増大を排除し、90%以上の置換において最大1つのDEGを報告した。観測データにおいて、CaDENCeはデータセットあたり6〜49個のDEGを同定し、そのうち18個の遺伝子は少なくとも2つのデータセットで同一方向に再現された――特に顕著なのは、4つのデータセットすべてで発現が上昇していたPTPRGであった。さらに、7つの独立した検証データセットにおいて、CaDENCeによって同定されたDEGは、標準的な擬似バルク解析のみによるDEGよりも3倍以上の頻度で同一方向に再現された（34%対10%）。最終的に、細胞種および疾患特異的なネガティブコントロールは、異質なヒトコホート間で発現変動を調和させる普遍的な参照標準を提供する。"
+  },
+  {
+    "id": "10.64898/2026.11.27.769675",
+    "title": "An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici",
+    "abstract": "Rapid adaptation in microbial pathogens is often driven by expansive pangenomes, where large portions of the genome exhibit presence-absence variation. However, fully capturing this genetic diversity remains a major bottleneck in studying emerging pathogen traits. Here, we present a graph-based pangenome for Zymoseptoria tritici, a major fungal pathogen of wheat. We constructed the pangenome using chromosome-level assemblies of 27 globally sampled isolates, resulting in a sequence space of 237 Mb, nearly six times larger than the current reference genome. Remarkably, approximately 60% of the graph consists of unique transposable element insertions, underscoring their central role in genome evolution. We further demonstrate that this graph-based framework enables genome-wide association studies of key life-history traits, including fungicide resistance and host infection. This work introduces the first graph-based pangenome of a highly diverse fungal pathogen, providing a powerful resource for uncovering the genetic basis of adaptation.",
+    "journal": "",
+    "doi": "10.64898/2026.11.27.769675",
+    "date": "2026-11-30",
+    "authors": "Badet, T., Gning, O., Croll, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769675v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5997,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.64898/2026.11.27.769675"
+    ],
+    "translation": {
+      "title": {
+        "hash": "19321b68dccea5eae9d66628c1e9fa67fa782f347b09941e0dad3042bcd5b378",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd2173a266194797b6522e5ee33af52fdd2a64581fd7871fd5a0f7f816cd06eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:53:38.861337+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小麦真菌病原菌Zymoseptoria triticiの広範なグラフベースのパンゲノム",
+    "abstract_ja": "微生物病原体における迅速な適応は、ゲノムの大部分に存在・不在変異が見られる広範なパンゲノムによって推進されることが多い。しかし、この遺伝的多様性を完全に捉えることは、新興病原体の形質研究における主要なボトルネックとなっている。本研究では、小麦の主要な真菌病原体であるZymoseptoria triticiのグラフベースのパンゲノムを提示する。我々は、世界的にサンプリングされた27株の分離株の染色体レベルアセンブリを用いてパンゲノムを構築し、その結果、現在の参照ゲノムのほぼ6倍に相当する237 Mbの配列空間を得た。特筆すべきことに、グラフの約60%が固有の転移因子挿入で構成されており、ゲノム進化におけるそれらの中心的な役割が浮き彫りとなった。さらに、このグラフベースのフレームワークにより、殺菌剤耐性や宿主感染を含む主要な生活史形質のゲノムワイド関連解析が可能であることを実証する。本研究は、極めて多様性の高い真菌病原体の初のグラフベースのパンゲノムを提示するものであり、適応の遺伝的基盤を解明するための強力なリソースとなる。"
   }
 ]
