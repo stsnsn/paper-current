@@ -357657,5 +357657,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "BSL-2ラボにおける転写能を有するウイルス様粒子（tc-VLPs）を用いたクリミア・コンゴ出血熱（CCHF）のマイクロ中和アッセイ",
     "abstract_ja": "クリミア・コンゴ出血熱（CCHF）ウイルス感染は、ヒトにおいて重篤かつ致死的な疾患を引き起こす可能性がある。現在、特異的な対策法は確立されておらず、本ウイルスは高度封じ込め施設であるバイオセーフティレベル4（BSL-4）の研究室で取り扱う必要がある。このため、研究や一部の診断アッセイは世界のごく少数の研究室に限定されている。\n\n我々は、CCHFV用の転写能を有するウイルス様粒子系（tc-VLPs）を活用し、BSL-2条件下で使用可能なマイクロ中和アッセイの開発および最適化を行った。tc-VLPsはウイルスの構造タンパク質を発現するが、ウイルスゲノムを欠いている。そのため、単独で新たな粒子を産生することができず、BSL-2条件下で安全に使用できる。さらに、tc-VLPsはCCHFVプロモーター駆動型ナノルシフェラーゼレポーター遺伝子を発現しているため、ルシフェラーゼアッセイによってその活性を検出することが可能である。\n\n本稿では、96ウェルプレート形式でCCHF tc-VLPマイクロ中和アッセイを実施するための3日間の手順について述べる。本アッセイは、血清および精製モノクローナル抗体ライブラリ中の中和抗体を検出し、中和力価（NT50）を測定することができる。安全なBSL-2アッセイと簡便な発光検出を組み合わせたこの手法により、より多くの研究室で検体中の中和抗体の有無を評価できるようになる可能性がある。\n\nキーワード：クリミア・コンゴ出血熱ウイルス、CCHFV、ウイルス様粒子、VLP、トランスフェクション、中和、BSL-2"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag661",
+    "title": "GRaSP: multi-relation gene regulatory network inference from single-cell multi-omics without experimental edge supervision.",
+    "abstract": "Reconstructing gene regulatory networks from single-cell expression and chromatin accessibility requires linking transcription factors (TFs), regulatory elements (REs), and target genes (TGs) despite sparse experimental evidence. We introduce GRaSP, a framework that infers TF-RE, RE-TG, and TF-TG associations without experimentally validated regulatory-edge supervision. Motif-supported TF-RE pairs and RE-TG pairs within 1 Mb of a transcription start site define the sparse candidate space in which GRaSP estimates context-dependent association strength. Two predictive branches learn complementary expression mappings through shared chromatin representations, and a relation-specific decoder combines rank-normalized attributions and latent interactions. Evaluation spans paired PBMC, K562, and A549 measurements and independently sampled BMMC modalities connected by shared cell-type labels. GRaSP achieves mean relation-level AUROCs of 0.792 in K562 and 0.756 in A549 and wins 162 of 213 prespecified dataset-relation-TF tasks against the original prespecified comparators. Distance-stratified evaluation supports RE-TG ranking beyond genomic proximity: in the 500-1000 kb K562 bin, the full-universe AUPR Ratio is 3.21 for GRaSP, 1.51 for controlled SMOGT, and 0.82 for inverse distance. Additional comparisons with scTFBridge retain higher GRaSP population-level AUROC. Self-input masking, fixed-checkpoint fusion, and sample-size-matched temporal controls characterize the contributions and limits of the predictive design. GRaSP provides a framework for prioritizing multi-layer regulatory hypotheses when context-matched experimental regulatory graphs are limited.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag661",
+    "date": "2026-11-01",
+    "authors": "Xu Z, Lu Y, Feng S, Wang L, Liu Q, Wang L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111272",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43111272",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2770,
+    "collected_at": "2026-12-01T01:59:10.762500+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bib/bbag661"
+    ],
+    "translation": {
+      "title": {
+        "hash": "659e69f95c39ceffdd49e3dbfb50fc9ec0663c7f29a9703cc240635034a46122",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "deb9eb98c179b39d742b9bdb5ff9fbd0119b16cad582208a72ec0febe6970ee1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GRaSP: 実験的エッジスーパービジョンを必要としない、シングルセルマルチオミクスからのマルチリレーション遺伝子調節ネットワーク推論。",
+    "abstract_ja": "単一細胞発現およびクロマチンアクセシビリティから遺伝子調節ネットワークを再構成するには、実験的根拠が乏しいにもかかわらず、転写因子（TF）、調節エレメント（RE）、および標的遺伝子（TG）を紐付ける必要がある。本稿では、実験的に検証された調節エッジの教師信号なしに、TF-RE、RE-TG、およびTF-TGの関連性を推論するフレームワークGRaSPを提案する。転写開始部位から1 Mb以内のモチーフ支持型TF-REペアおよびRE-TGペアが疎な候補空間を定義し、GRaSPはこの空間内で文脈依存的な関連性強度を推定する。2つの予測ブランチが共有クロマチン表現を通じて相補的な発現マッピングを学習し、関係特化型デコーダがランク正規化された寄与度と潜在的な相互作用を統合する。評価には、ペアとなったPBMC、K562、およびA549の測定値と、共通の細胞型ラベルで接続された独立にサンプリングされたBMMCモダリティを用いた。GRaSPは、K562で0.792、A549で0.756の平均関係レベルAUROCを達成し、あらかじめ指定された213件のデータセット・関係・TFタスクのうち、元の指定比較タスクに対して162件で勝利した。距離層別評価により、ゲノム上の近接性を超えたRE-TGランキングが可能となる。500-1000 kbのK562ビンにおいて、全ユニバースAUPR比は、GRaSPで3.21、制御済みSMOGTで1.51、逆距離で0.82であった。scTFBridgeとの追加比較においても、GRaSPはより高い集団レベルのAUROCを維持した。自己入力マスキング、固定チェックポイント融合、およびサンプルサイズを一致させた時間的制御により、予測設計の寄与と限界が明らかとなった。GRaSPは、文脈一致した実験的調節グラフが限られている状況において、多層的な調節仮説の優先順位付けを行うためのフレームワークを提供する。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag060",
+    "title": "Detection and DNA-level validation of distant-gene fusion transcripts in clinical Mycobacterium tuberculosis, including IS6110 terminal-repeat chimaeras",
+    "abstract": "AbstractBackgroundThe Mycobacterium tuberculosis (Mtb) genome is considered stable, yet carries transposases, repeats, integrases, and prophage remnants that can drive intragenomic recombination and generate fusion transcripts. We sought distant-gene fusion transcripts in clinical Mtb RNA-seq.MethodologyThree approaches (split-read alignment, repurposed STAR chimaera, de novo assembly) were benchmarked on simulated reads; top-performing intersections were applied to real datasets. DNA-level validation used PacBio RS reads of the same strains and 149 de novo long-read genome assemblies from an independent cohort.ResultsIntersecting split-read and STAR chimaera calls achieved F1 > 0.9. Sequence characteristics, clustering, and gene burden of operonic and long-distance fusions were consistent between datasets. Fusions were lineage-specific and implicated transposases and accessory genes (Rv1199c, Rv2512c, Rv3115, Rv0395, Rv2808, Rv3327) in recombination, and genes involved in MoCo, vesicle transport, and lipid turnover. PacBio reads recovered 88.5 ± 6.5% of fusions as DNA-level rearrangements across both datasets. Independent-cohort assemblies corroborated these events, extending Rv1765c fusion partners from one to 19 across two-thirds of isolates; most junctions were DNA-level rearrangements, a minority retaining a translatable ORF. The recurring Rv1765c fragment proved identical to the IS6110 terminal inverted repeat, and 49 of 96 WGS-derived junctions were transcribed in the RNA-seq cohort.ConclusionsThese fusions likely reflect transposase-mediated recombination across multiple transposase-derived elements and accessory genes, potentially causing gene co-regulation, disruption, or fusion-protein formation. The Mtb genome, especially in clinical isolates, may be more prone to rearrangement-mediated genomic instability than generally assumed.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag060",
+    "date": "2026-11-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag060/9137010?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5974,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/femsmc/xtag060"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2844b608aaa135400cc6fd2758cc0f1a3948bf3ea99c005a75cf03ed1a213c54",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac23099fa69ac7b3dd170cb61c74fed44f80cb88a1b59605b839faad35b8be5d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床結核菌における遠位遺伝子融合転写産物の検出とDNAレベルでの検証（IS6110末端反復キメラを含む）",
+    "abstract_ja": "要旨背景結核菌（Mtb）のゲノムは安定していると考えられているが、ゲノム内組換えを促進し、融合転写産物を生成し得るトランスポザーゼ、リピート、インテグラーゼ、およびプロファージ残基を有している。本研究では、臨床Mtb RNA-seqにおける遠隔遺伝子融合転写産物を探索した。手法3つのアプローチ（スプリットリードアライメント、転用STARキメラ、de novoアセンブリ）をシミュレーションリードを用いてベンチマークし、最も性能の高い共通領域を実際のデータセットに適用した。DNAレベルの検証には、同一株のPacBio RSリードと、独立したコホート由来の149件のde novoロングリードゲノムアセンブリを用いた。結果スプリットリードとSTARキメラのコールを交差解析したところ、F1 > 0.9が得られた。オペロンおよび長距離融合の配列特性、クラスタリング、および遺伝子負荷は、データセット間で一貫していた。融合は系統特異的であり、組換えにトランスポザーゼおよび補助遺伝子（Rv1199c, Rv2512c, Rv3115, Rv0395, Rv2808, Rv3327）、およびMoCo、小胞輸送、脂質代謝に関与する遺伝子が関与していた。PacBioリードでは、両データセットにおいて融合の88.5 ± 6.5%がDNAレベルの再編成として検出された。独立したコホートのアセンブリはこれらの事象を裏付け、分離株の3分の2においてRv1765cの融合パートナーが1つから19個に増加していた。接合部の大部分はDNAレベルの再編成であり、少数は翻訳可能なORFを保持していた。繰り返し出現するRv1765c断片はIS6110末端逆反復配列と同一であることが証明され、WGS由来の接合部96件のうち49件がRNA-seqコホートにおいて転写されていた。結論これらの融合は、複数のトランスポザーゼ由来エレメントおよび補助遺伝子にわたるトランスポザーゼ介在性の組換えを反映している可能性が高く、遺伝子の共調節、破壊、あるいは融合タンパク質の形成を引き起こす可能性がある。Mtbゲノム、特に臨床分離株においては、一般に想定されているよりも再編成介在性のゲノム不安定性が生じやすい可能性がある。"
+  },
+  {
+    "id": "10.1093/femsec/fiag132",
+    "title": "Environmental matrix type modulates abiotic and biotic associations of multi-domain diversity in Qinghai-Tibet Plateau aquatic ecosystems",
+    "abstract": "AbstractAquatic ecosystems on the Qinghai–Tibet Plateau are undergoing profound climate-driven transformations, in which microbial communities act as both modulators and biological sentinels. However, how environmental change shapes microbial communities across different physical matrices (i.e., the water column versus sediment) remains poorly understood, hampering accurate interpretation of their bioindicator potential in these vulnerable ecosystems. Here, we compared planktonic and benthic microbial communities, including bacteria, fungi, and protists, across 11 lakes and 7 rivers on the QTP. The environmental matrix (water vs. sediment) explained more variation in community composition than ecosystem type for most domains and distance metrics. This matrix dependence also affected microbial ecological interactions, with sediments showing larger, more highly clustered networks than water. Moreover, normalized stochasticity ratios (NST) indicated predominantly stochastic bacterial assembly in water (NST = 71.0%) and predominantly deterministic assembly in sediment (NST = 19.3%). Nevertheless, water-column communities showed more pervasive associations between community dissimilarity and environmental variables than sediment communities. These observations challenge the common premise that stochasticity necessarily weakens environmental associations, highlighting the importance of considering the environmental matrix when interpreting microbial community assembly and environmental associations in QTP aquatic ecosystems.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag132",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag132/9137627?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungi",
+        "microbial",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "lake",
+          "plankton",
+          "river"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5970,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/femsec/fiag132"
+    ],
+    "translation": {
+      "title": {
+        "hash": "57c5f600ea4d4c1211541cd85d2ed65a59ad2f69ae91c4be9d8f485678a3a8a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9368a20b3a0b867a592e5335f5e18e9fa2b8e0ac6a1d1808a6da7ebec24b3681",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境マトリックスのタイプが、青海・チベット高原の水圏生態系における多領域多様性の非生物的・生物的共生関係を調節する",
+    "abstract_ja": "要旨：青海・チベット高原の水圏生態系は、気候要因による劇的な変容を遂げており、その中で微生物群集は調節因子と生物学的センチネルの双方として機能している。しかし、異なる物理マトリックス（すなわち、水柱対堆積物）において環境変化が微生物群集をどのように形作るかについては十分に解明されておらず、こうした脆弱な生態系におけるバイオインジケーターとしての潜在能力を正確に解釈する上での妨げとなっている。本研究では、青海・チベット高原（QTP）の11の湖沼と7本の河川を対象に、細菌、真菌、原生生物を含むプランクトン性および底生性微生物群集を比較した。ほとんどのドメインおよび距離指標において、環境マトリックス（水対堆積物）は、生態系タイプよりも群集組成の変動をより大きく説明した。このマトリックス依存性は微生物の生態学的相互作用にも影響を及ぼし、堆積物では水よりも大規模で高度にクラスター化したネットワークが認められた。さらに、正規化確率性比（NST）は、水域では主に確率的な細菌アセンブリ（NST = 71.0%）が、堆積物では主に決定論的なアセンブリ（NST = 19.3%）が観察されたことを示した。それにもかかわらず、水柱群集は、堆積物群集よりも、群集の非類似性と環境変数との間により広範な関連性を示した。これらの観察結果は、確率性が必然的に環境関連性を弱めるという一般的な前提に疑問を投げかけるものであり、QTPの水圏生態系における微生物群集のアセンブリと環境関連性を解釈する際に、環境マトリックスを考慮することの重要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/femsle/fnag111",
+    "title": "Necrotizing soft tissue infection with gas gangrene-like features caused by Nocardia brasiliensis: a case report",
+    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis (N. brasiliensis) are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for two weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag111",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag111/9137621?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5971,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/femsle/fnag111"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1461fd0ba188f25ecf26e95bfab3953a34c440d4d1f088787893bbd063c8228c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91ab5d469e241c1eda89d6c2719bfd29f120a56cb2265d7af83c4bf9d2f97da1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:31:20.019418+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Nocardia brasiliensisによるガス壊疽様所見を伴う壊死性軟部組織感染症：症例報告",
+    "abstract_ja": "要旨ガス壊疽は、重篤な全身性毒性と重篤な臨床経過を伴う急性かつ進行性の軟部組織感染症である。Nocardia brasiliensis（N. brasiliensis）による症例は文献上ほとんど報告されていない。本稿では、2週間前から右下肢に潰瘍を呈し、その後急速に重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死へと進行した70歳男性患者について報告する。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisと確定診断された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発症し得ることを浮き彫りにしている。早期の病因確定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
   }
 ]
