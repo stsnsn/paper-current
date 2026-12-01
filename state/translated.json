@@ -363183,5 +363183,269 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "PhyMapNet: 信頼性の高いマイクロバイオームネットワーク推論のための系統樹誘導型ベイズフレームワーク",
     "abstract_ja": "要旨動機微生物間の相互作用を理解することは、マイクロバイオームの構造と機能を特性評価する上で不可欠であり、ネットワークベースの推論手法の活用を後押しするものである。しかし、マイクロバイオームデータは組成的で疎であり、かつ高次元であるため、ネットワーク推論は困難である。さらに、推論されたマイクロバイオームネットワークは手法によって異なる場合があり、ゴールドスタンダードとなる相互作用ネットワークが存在しないため、直接的な評価が制限されている。結果我々は、カーネル情報に基づく縮小事前分布を通じて進化的関係を精密行列推定に組み込んだ、系統情報に基づくベイズガウスグラフィカルモデルフレームワークであるPhyMapNetを提案する。閉形式の最大事後確率（MAP）更新式を導出することで、PhyMapNetはハイパーパラメータアンサンブルを評価し、数千の構成にわたるエッジの信頼性を要約するコンセンサスマイクロバイオームネットワークを構築する。我々は、Smoking、Caffeine、およびHuman Microbiome Project (HMP) の便検体データセットを用いてPhyMapNetを評価した。確立された非系統学的手法と比較して、PhyMapNetはSmokingおよびCaffeineデータセットにおいてより高い構造的再現性を示した一方、HMP便検体データセットでは一部の比較手法が同等またはそれ以上の性能を示した。HMP便検体データセットにおいて、PhyMapNetはコンセンサスネットワークを推論し、BacteroidesやParabacteroidesを含む影響力のある分類群を同定した。利用可能性と実装PhyMapNet Rパッケージ（バージョン0.1.3）は、CRAN (https://CRAN.R-project.org/package=phymapnet) およびGitHub (https://github.com/rosaaghdam/PhyMapNet) から入手可能であり、Zenodo (https://doi.org/10.5281/zenodo.20806547) に引用可能なアーカイブ版が公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag891",
+    "title": "nf-hlamajority: an automated Nextflow pipeline for consensus HLA genotyping in neoantigen prediction workflows",
+    "abstract": "AbstractMotivationNeoantigen prediction pipelines use bulk DNA and RNA sequencing data to identify protein-altering variants, translate them in silico into peptides, and predict peptide immunogenicity. Human Leukocyte Antigen (HLA) genotyping is a critical step for neoantigen prediction. Claeys et al. found that when used on whole-exome sequencing (WES) data, a majority voting approach improved HLA typing accuracy over individual tools. Currently, no end-to-end pipeline exists for this approach, limiting the use of consensus HLA genotyping in neoantigen prediction workflows.ResultsWe developed nf-hlamajority, a Nextflow pipeline that performs HLA Class I genotyping on DNA sequencing data using Optitype, Polysolver, HLA*LA, and Kourami. For each HLA gene, the pipeline assigns the HLA genotype called by the majority of tools. Using PCR-derived genotypes as a gold standard, we benchmarked nf-hlamajority using WES and whole-genome sequencing (WGS) data from the 1000 Genomes Project, and NCI-60 cell line WES data. On the 1000 Genomes WES data, nf-hlamajority achieved an accuracy of 98.9%, 99.0% and 99.1% on the HLA-A, B and C genes, respectively, consistent with prior reports demonstrating the benefit of the majority-voting approach. Benchmarking on WGS data showed comparable performance to the best-performing individual tool. To make this method available as part of an existing neoantigen prediction pipeline, we integrated nf-hlamajority with Landscape of Effective Neoantigens Software (LENS).Availability and implementationnf-hlamajority is published under an open source MIT license and is available at https://github.com/kevinpryan/nf-hlamajority (https://doi.org/10.5281/zenodo.19925526). Code to generate figures is available at https://github.com/kevinpryan/hlamajority-appnote/releases/tag/v1.3.0.Supplementary materialSupplementary material is available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag891",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag891/9136715?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6016,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag891"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a330a1d20e3492bd8fa2ca86fb3c056af8ef7600df2ac6f5a0e616e6138eb833",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "95c420c45b20a1b28f4fc06540e360bef3d3a8ea9bb4f3efd6ce5560904e44d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "nf-hlamajority: ネオアンチゲン予測ワークフローにおけるコンセンサスHLAジェノタイピングのための自動Nextflowパイプライン",
+    "abstract_ja": "要旨動機ネオアンチゲン予測パイプラインは、バルクDNAおよびRNAシーケンシングデータを用いてタンパク質改変バリアントを同定し、それらをin silicoでペプチドへと翻訳し、ペプチドの免疫原性を予測する。ヒト白血球抗原（HLA）ジェノタイピングは、ネオアンチゲン予測における極めて重要なステップである。Claeysらは、全エクソームシーケンシング（WES）データに適用した場合、多数決方式が個々のツールよりもHLAタイピングの精度を向上させることを見出した。現在、この手法に関するエンドツーエンドのパイプラインは存在せず、ネオアンチゲン予測ワークフローにおけるコンセンサスHLAジェノタイピングの利用が制限されている。結果我々は、Optitype、Polysolver、HLA*LA、およびKouramiを用いてDNAシーケンシングデータからHLAクラスIジェノタイピングを行うNextflowパイプライン「nf-hlamajority」を開発した。各HLA遺伝子について、本パイプラインは多数のツールによって判定されたHLAジェノタイプを割り当てる。PCR由来のジェノタイプをゴールドスタンダードとして、1000 Genomes ProjectおよびNCI-60細胞株のWESデータ、ならびにWESデータを用いてnf-hlamajorityのベンチマーク評価を行った。1000 GenomesのWESデータにおいて、nf-hlamajorityはHLA-A、B、C遺伝子でそれぞれ98.9%、99.0%、99.1%の精度を達成し、これは多数決方式の有用性を示した先行報告と一致していた。WGSデータでのベンチマーク評価では、最高性能を示した個々のツールと同等の性能が示された。本手法を既存のネオアンチゲン予測パイプラインの一部として利用可能にするため、nf-hlamajorityをLandscape of Effective Neoantigens Software（LENS）に統合した。利用可能性と実装nf-hlamajorityはオープンソースのMITライセンスの下で公開されており、https://github.com/kevinpryan/nf-hlamajority (https://doi.org/10.5281/zenodo.19925526) で入手可能である。図を生成するためのコードは https://github.com/kevinpryan/hlamajority-appnote/releases/tag/v1.3.0 で提供されている。補足資料補足資料はBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1991883",
+    "title": "Excreta microbiota as an age-associated proxy for gut microbial communities in broiler chickens",
+    "abstract": "The gastrointestinal microbiota of broiler chickens is spatially heterogeneous and changes with host development. However, differences between caecal mucosa-associated and luminal communities, and the extent to which excreta reflect internal gut communities at different ages, remain poorly understood. Full-length 16S rRNA gene amplicon sequencing was used to characterise jejunal mucosa, ileal mucosa, caecal mucosa, caecal content, and excreta communities in commercial off-sex male Ross 308 broilers fed a common wheat-based diet, sampled at 28 and 42 days of age. Microbial alpha diversity varied among gut sites at both ages. The caecum harboured the highest observed ASV richness and Shannon diversity, whereas the jejunal and ileal mucosa were dominated by fewer taxa. Excreta diversity approached caecal levels only at day 42. Gut site was the primary determinant of community structure, explaining more variation than age (PERMANOVA R2 = 0.399 vs. 0.045; p < 0.001 for both gut site and age). The relationship between excreta and intestinal microbial communities changed with host age. At day 28, excreta communities were more similar to jejunal mucosal communities, with estimated source contribution of approximately 50% of the excreta microbial composition. At day 42, excreta communities more closely resembled caecal communities, with caecal mucosa and caecal content accounting for approximately 76.31% and 78.18% of the excreta microbial composition, respectively, in cage-matched analyses. A sensitivity analysis restricted to same-bird matched samples showed a similar pattern at day 42. These findings indicate that excreta may provide an age-associated, non-invasive indicator of intestinal microbial community composition, with their representativeness depending on the developmental stage and gut compartment of interest. The broiler developmental stage should be built into the design of non-invasive monitoring programmes and microbiome-based nutritional interventions in commercial broiler production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1991883",
+    "date": "2026-12-01",
+    "authors": "Sonia Y. Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1991883",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6035,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1991883"
+    ],
+    "translation": {
+      "title": {
+        "hash": "23fbc8947ba330a754c2dc2c2d34c0d2607f9b97cdd3be0e2684a3373407b779",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "83b209f52eb66da095b36c46fb05f59c617bd4f9754aa460314556d541f893f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブロイラー鶏における腸内微生物群集の加齢関連指標としての排泄物微生物叢",
+    "abstract_ja": "ブロイラー鶏の消化管微生物叢は空間的に不均一であり、宿主の発育に伴って変化する。しかし、盲腸粘膜関連群と管腔群の相違や、異なる齢において排泄物が腸内群集をどの程度反映しているかについては、依然として十分に解明されていない。一般的な小麦ベースの飼料を給餌した商業用無性雄Ross 308ブロイラーを用い、28日齢および42日齢で採取した、空腸粘膜、回腸粘膜、盲腸粘膜、盲腸内容物、および排泄物群集の特性解析に、全長16S rRNA遺伝子アンプリコンシーケンシングを用いた。微生物のα多様性は、両齢において腸管部位間で異なっていた。盲腸では観察されたASV豊富度とシャノン多様性が最大であった一方、空腸および回腸粘膜では分類群の数が少なかった。排泄物の多様性が盲腸レベルに近づいたのは42日齢になってからであった。腸管部位が群集構造の主要な決定要因であり、齢よりも大きな変動を説明した（PERMANOVA R2 = 0.399 vs. 0.045；腸管部位および齢の双方で p < 0.001）。排泄物と腸内微生物群集の関係は、宿主の齢とともに変化した。28日齢では、排泄物群集は空腸粘膜群集により類似しており、排泄物微生物組成の約50%が空腸由来と推定された。42日齢では、排泄物群集は盲腸群集により類似しており、ケージマッチング解析において、盲腸粘膜と盲腸内容物がそれぞれ排泄物微生物組成の約76.31%および78.18%を占めていた。同一個体のマッチングサンプルに限定した感度解析でも、42日齢において同様のパターンが認められた。これらの知見は、排泄物が齢に関連した非侵襲的な腸内微生物群集組成の指標となり得ること、またその代表性は発育段階や対象とする腸管区画に依存することを示している。商業的なブロイラー生産における非侵襲的モニタリングプログラムおよびマイクロバイオームに基づく栄養介入の設計には、ブロイラーの発育段階を組み込むべきである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag893",
+    "title": "Unleashing Pathology Foundation Models via Hierarchical Graph Reasoning for Nuclei Analysis",
+    "abstract": "AbstractMotivationNuclei detection and classification (NDC) is an important task in computational pathology, providing cellular-level information for quantitative tissue analysis. However, accurate NDC remains challenging because nuclei often appear densely clustered, partially overlapping, and morphologically heterogeneous. Recent methods have explored pathology foundation models (FMs) for this task, but joint optimization of localization and classification may introduce conflicting objectives, as coordinate regression emphasizes fine-grained spatial responses whereas FMs are primarily optimized for semantic representation. Decoupled frameworks alleviate this issue by separating detection from FM-based classification, but their localization modules are commonly based on convolutional heads, which may have limited ability to explicitly model spatial relationships among adjacent nuclei in crowded regions.ResultsWe propose Hierarchical Graph-Enhanced Nuclei Detection and Classification (HGNDC), a decoupled framework that combines a lightweight graph-enhanced detector with coordinate-guided classification using a frozen pathology FM. The detection module formulates the dense feature grid as a local spatial graph and performs hierarchical graph reasoning at two neighborhood scales. A fine-grained local graph models relative feature differences among neighboring locations, while a wider context graph incorporates broader structural information. The resulting coordinates are then used to query instance-level features from the frozen FM for nuclei classification, avoiding direct multi-task optimization of the FM. On three public histopathology benchmarks, HGNDC achieved average F1-scores of 72.30%, 70.18%, and 76.65% on BRCAM2C, OCELOT, and PUMA, respectively. Compared with our reproduced DeNuC baseline, HGNDC improved the average F1-score by 0.19, 0.21, and 0.31 percentage points on the three datasets, respectively, while using the same number of trainable detector parameters. These results suggest that hierarchical graph reasoning can improve localization quality in the decoupled NDC setting and provide modest but consistent gains in downstream classification performance.Availability and ImplementationThe source code and implementation details will be made available at: https://github.com/zhangxu90s/HGNDC.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag893",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag893/9136714?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6017,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag893"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c75262706874c9d5e74f8ab4bbd51c826410424946f45bb7731c17624fa72a4a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9843233fd19ef249c886c9c72e98ce85b919e4582e7efe11cecdf8e21b2d0479",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "核解析に向けた階層的グラフ推論による病理基盤モデルの解放",
+    "abstract_ja": "概要動機核検出および分類（NDC）は計算病理学における重要なタスクであり、定量的な組織解析のための細胞レベルの情報を提供する。しかし、核はしばしば密集してクラスターを形成し、部分的に重なり合い、かつ形態的に不均一であるため、正確なNDCの実現は依然として困難な課題である。近年の手法ではこのタスクに病理基盤モデル（FM）の活用が検討されているが、局在化と分類の同時最適化は、目的が相反する可能性を孕んでいる。座標回帰が微細な空間応答を重視するのに対し、FMは主に意味的表現向けに最適化されているためである。デカップリング型フレームワークは、検出をFMベースの分類から分離することでこの問題を緩和するが、その局在化モジュールは一般に畳み込みヘッドに基づいており、密集領域における隣接核間の空間的関係を明示的にモデル化する能力が限られている可能性がある。結果我々は、軽量なグラフ強化型検出器と、凍結された病理FMを用いた座標誘導型分類を組み合わせたデカップリング型フレームワーク、Hierarchical Graph-Enhanced Nuclei Detection and Classification (HGNDC) を提案する。検出モジュールは、高密度な特徴グリッドを局所的な空間グラフとして定式化し、2つの近傍スケールで階層的なグラフ推論を行う。微細な局所グラフは隣接領域間の相対的な特徴差をモデル化し、より広範なコンテキストグラフはより広範な構造情報を組み込む。得られた座標を用いて、凍結されたFMからインスタンスレベルの特徴量をクエリすることで核の分類を行い、FMの直接的なマルチタスク最適化を回避する。3つの公開組織病理学ベンチマークにおいて、HGNDCはBRCAM2C、OCELOT、PUMAでそれぞれ平均F1スコア72.30%、70.18%、76.65%を達成した。再現したベースラインであるDeNuCと比較して、HGNDCは訓練可能な検出器パラメータ数を同一に保ちつつ、3つのデータセットにおいて平均F1スコアをそれぞれ0.19、0.21、0.31パーセントポイント向上させた。これらの結果は、階層的なグラフ推論がデカップリング型NDC設定において局在化の品質を向上させ、ダウンストリームの分類性能にわずかではあるが一貫した改善をもたらし得ることを示唆している。利用可能性と実装ソースコードおよび実装の詳細は、以下で公開する：https://github.com/zhangxu90s/HGNDC。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2016935",
+    "title": "Engineering probiotics for inflammatory bowel disease: design principles and translational challenges",
+    "abstract": "Inflammatory bowel disease (IBD) remains difficult to control. Current therapies do not provide durable disease control for all patients, and some are associated with systemic adverse effects. Synthetic biology offers a route to convert probiotics into programmable living therapeutics that sense local disease signals and release therapeutic molecules in situ. Yet translating these systems into reliable clinical interventions remains a major challenge. Drawing on recent literature, this Review examines how chassis, sensing, and effector modules are integrated, and argues that in vivo performance depends largely on how well these modules function in concert. Advances in CRISPR-based editing and cell-surface engineering are expanding the genetic tractability of chassis strains and enabling new strategies for host interaction and safety assessment, with Escherichia coli Nissle 1917 (EcN) among the most extensively characterized. Studies have explored circuits that sense inflammatory cues and strategies for tuning promoter strength, activation thresholds, and feedback. These approaches may help tailor therapeutic output, although their performance depends on the specific construct and context. Individual effector modules targeting mucosal barrier repair, immune responses, oxidative stress, or the gut microbiota have been investigated, primarily in preclinical studies. Integrating multiple outputs into a single strain remains an emerging research direction. However, sustained in vivo efficacy remains limited by genetic instability, metabolic burden, variable intestinal environments, and uncertain gut persistence. This Review identifies the predictable, contained, and durable operation of engineered strains in patients as a central unmet need. By establishing a design-to-translation framework, we provide a basis for comparing engineered strains and prioritizing dynamic circuits, multi-strain consortia, and artificial intelligence-assisted design.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2016935",
+    "date": "2026-12-01",
+    "authors": "Xin Shou",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2016935",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6036,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2016935"
+    ],
+    "translation": {
+      "title": {
+        "hash": "59aa9757d47831837fd7768f3f614ce1e8c829fe5072b309ad3a32a73575d705",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94f56586d2358ba9bf03c43e925254d10d67591b8059c7de48b5e3dfac56f21c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T20:10:23.902349+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炎症性腸疾患に対するプロバイオティクスの工学的設計：設計原則とトランスレーショナルな課題",
+    "abstract_ja": "炎症性腸疾患（IBD）の制御は依然として困難である。現行の治療法では、すべての患者において持続的な疾患制御が得られるわけではなく、中には全身性の副作用を伴うものもある。合成生物学は、プロバイオティクスを、局所の疾患シグナルを感知し、その場で治療分子を放出するプログラム可能な生体治療薬へと変換する道筋を提示している。しかし、これらのシステムを信頼性の高い臨床介入へと実用化することは、依然として大きな課題である。本総説では、最新の文献に基づき、シャーシ、センシング、およびエフェクターモジュールがどのように統合されているかを検討し、in vivoでの性能は、これらのモジュールがどの程度協調して機能するかに大きく依存すると論じる。CRISPRベースの編集技術や細胞表面工学の進展により、シャーシ株の遺伝的追跡可能性が拡大し、宿主との相互作用や安全性評価のための新たな戦略が可能となっており、中でもEscherichia coli Nissle 1917 (EcN) は最も広範に特性解析されている。炎症シグナルを感知する回路や、プロモーター強度、活性化閾値、およびフィードバックを調整する戦略に関する研究が行われてきた。これらのアプローチは治療出力の最適化に寄与する可能性があるが、その性能は具体的な構築物やコンテキストに依存する。粘膜バリア修復、免疫応答、酸化ストレス、あるいは腸内細菌叢を標的とした個々のエフェクターモジュールが、主に前臨床研究において調査されてきた。複数の出力を単一の株に統合することは、依然として新たな研究方向である。しかし、持続的なin vivo有効性は、遺伝的不安定性、代謝負荷、変動する腸管環境、および不確実な腸管持続性によって制限されている。本総説では、患者におけるエンジニアリング株の予測可能で制御された持続的な作用を、中心的なアンメットニーズとして特定する。design-to-translationフレームワークを確立することで、エンジニアリング株の比較、および動的回路、マルチストレイン・コンソーシアム、ならびに人工知能支援設計の優先順位付けのための基盤を提供する。"
   }
 ]
