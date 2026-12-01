@@ -358529,5 +358529,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "サラセミアにおける腸内細菌叢と腸脳相関の役割：鉄過剰症から認知機能低下まで",
     "abstract_ja": "サラセミア患者、特に長期輸血を受けている患者では、反復的な輸血と実効性のない赤血球造血により経時的に鉄が蓄積し、この鉄蓄積が認知機能を損なう可能性がある。鉄過剰が認知機能に影響を及ぼす経路には、主に2つの経路がある。直接的な経路には、血液脳関門の破綻、脳内への鉄沈着、フェロトーシス、異常なタンパク質凝集、FGF21シグナルの干渉などが関与する。間接的な経路は腸管から始まり、鉄過剰が微生物叢を乱し、病原体を増加させ、有益な短鎖脂肪酸（SCFA）産生菌を減少させ、その後、おそらく腸脳軸を介して中枢神経系に影響を及ぼすという一連の過程を辿るが、この機序はヒトにおいては依然として仮説段階にある。現在の臨床および動物研究は、鉄過剰、ディスバイオーシス、および認知機能低下の関連性を裏付ける初期的な根拠を提供している。動物モデルでは、鉄キレート化により鉄負荷が軽減され、脳機能が保護される可能性があるが、微生物叢を変化させる可能性もある。ヒトにおける縦断的データは不足している。プロバイオティクス、プレバイオティクス、および糞便微生物叢移植が候補戦略として挙げられるが、サラセミアにおける検証は行われていない。関連性から因果関係へと移行するには、長期的な追跡調査とトランスレーショナル試験が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1968920",
+    "title": "Pre-emptive microbial protection in tea towards building resilience for sustainable pest and disease management",
+    "abstract": "Tea (Camellia sinensis L.) is a highly valued agricultural commodity for its environmental, economic and social significance as well as its health benefits. However, sustainable production is increasingly challenged by diverse fungal pathogens, insect pests, climate-induced stresses, and restrictions on pesticide residues in commercial tea products. Conventional pesticides rapidly suppress pests and diseases; however, repeated applications can disrupt beneficial microbial communities, promote resistance development, and compromise environmental sustainability. Microbial biopesticides provide an alternative strategy by exploiting beneficial microorganisms capable of suppressing pathogens and pests through antagonism, competition, parasitism, antimicrobial metabolites, and enhancing plant immunity responses. Typically, microbial biopesticides are used reactively once pests or pathogens are detected. In contrast, pre-emptive microbial protection involves establishing beneficial microorganisms before pathogen or pest pressure occurs, thereby creating a biologically prepared plant–microbe system with enhanced resilience. This review discusses the principles and applications of pre-emptive microbial pesticide strategies in tea, focusing on beneficial bacteria, fungi, entomopathogenic and endophytic microorganisms. Particular emphasis is given to induced systemic resistance, endophytic colonization and microbiome manipulation. Future opportunities in pre-emptive use of microbes involving microbial consortia, microbial engineering and precision application strategies are discussed.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1968920",
+    "date": "2026-11-30",
+    "authors": "Dissanayake Mudiyanselage Lakshika Dissanayake",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1968920",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungal",
+        "fungi",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5978,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1968920"
+    ],
+    "translation": {
+      "title": {
+        "hash": "40822e5fb2b00928293338add6c4f2c4894cb4a93fa558ba63853f9cd32e5f9c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "70aa9679f0108163d9b142ff49fa3b3741f22b1466eef82cf5f23c0fa8c57896",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "持続可能な病害虫管理のレジリエンス構築に向けた、茶における先制的な微生物保護",
+    "abstract_ja": "茶（Camellia sinensis L.）は、環境的、経済的、社会的な重要性に加え、健康上の利点を有することから、極めて価値の高い農産物である。しかし、持続可能な生産は、多様な真菌性病原体、害虫、気候に起因するストレス、および市販の茶製品における農薬残留規制により、ますます困難な状況に直面している。従来の農薬は病害虫を迅速に抑制するが、反復的な散布は有益な微生物群集を乱し、耐性の獲得を促進し、環境の持続可能性を損なう可能性がある。微生物生物農薬は、拮抗、競争、寄生、抗菌代謝物、および植物の免疫応答の増強を通じて病原体や害虫を抑制できる有益な微生物を活用することで、代替的な戦略を提供する。通常、微生物生物農薬は、病害虫が検出された後に事後的に適用される。対照的に、先制的な微生物保護とは、病原体や害虫の圧力が生じる前に有益な微生物を定着させ、それによって回復力を高めた生物学的に準備された植物－微生物系を構築することである。本総説では、茶における先制的な微生物農薬戦略の原理と応用について、有益な細菌、真菌、昆虫病原性および内生微生物に焦点を当てて論じる。特に、誘導性全身性抵抗性、内生定着、およびマイクロバイオーム操作に重点を置く。また、微生物コンソーシアム、微生物工学、および精密施用戦略を伴う微生物の先制的利用における今後の展望について論じる。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3003721",
+    "title": "Interhost gut microbiome connectivity drives mass host colonization and buffers against antibiotic-induced collapse",
+    "abstract": "by Maria S. Bañuelos, Bryan K. Lynn, Mirjam Zünd, Rose Faucher, Calvin Trinh, Michael J. Parsons, Maria Rebolleda-Gómez, Travis J. Wiles\n\nMicrobial dispersal continually shapes gut microbiomes, seeding communities during assembly and replenishing them after perturbation. However, the ecological consequences of dispersal depend on its strength: low dispersal introduces stochasticity and drives divergence, whereas high dispersal increases mixing and promotes convergence. Although this pattern manifests across host–microbe systems, the mechanism by which dispersal alters colonization dynamics to generate such contrasting outcomes remains unclear. Identifying factors that toggle these dualistic effects is essential for predicting and controlling gut microbiome assembly and stability. We addressed this problem in gnotobiotic larval zebrafish, which is a tractable vertebrate model that enables experimental control and quantification of gut bacterial dispersal. To dissect the roles of dispersal, we defined the relationship between inoculation dose and colonization frequency for a model Vibrio cholerae isolate under different dispersal regimes. Strikingly, a dose yielding only 50% colonization in isolated hosts—the CD50—produced nearly universal colonization during co‑housing, despite starting with identical host and bacterial densities. Measurements of intestinal growth, carrying capacity, shedding, and environmental persistence were used to construct a quantitative colonization–dispersal model that explained the basis for this shift in colonization outcomes. At the CD50, colonization is inherently probabilistic, but once the first hosts become colonized, they reseed the environment and amplify secondary exposures, creating a feedback loop that rapidly transforms individual‑level stochasticity into widespread colonization. We further show that this feedback operates in complex microbiomes, where larger host groups—with more opportunities for recolonization—buffer communities against antibiotic‑induced collapse. Together, our findings demonstrate that dispersal regimes are not fixed but dynamically shift as hosts become increasingly connected. By revealing how dispersal and interhost transmission drive mass colonization and stabilize gut communities, our work identifies microbiome connectivity as a central mechanism governing gut microbial assembly and resilience.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3003721",
+    "date": "2026-11-30",
+    "authors": "Travis J. Wiles",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003721",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 5982,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1371/journal.pbio.3003721"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0d9b76cb7779c6112209b1f1b6afad40898adb15f14caaab55a69b5efec6755c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "51fcec90c6c245a0c4a8251128b21f96ea680a33d54398094f1d770c1b4b1c72",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主間の腸内微生物叢の連関性は、宿主への大規模な定着を促進し、抗生物質誘発性の崩壊に対する緩衝作用を果たす。",
+    "abstract_ja": "Maria S. Bañuelos, Bryan K. Lynn, Mirjam Zünd, Rose Faucher, Calvin Trinh, Michael J. Parsons, Maria Rebolleda-Gómez, Travis J. Wiles 著\n\n微生物の分散は、腸内マイクロバイオームを絶えず形成しており、集合時にコミュニティに種をまき、撹乱後にはそれらを補充する。しかし、分散がもたらす生態学的帰結はその強度に依存する。低分散は確率性をもたらし分岐を促進する一方、高分散は混合を増大させ収束を促進する。このパターンは宿主－微生物系全般に見られるが、分散がいかにして定着動態を変化させ、このような対照的な結果を生じさせるのかというメカニズムは依然として不明である。これらの二律背反的な効果を切り替える要因を特定することは、腸内マイクロバイオームの集合と安定性を予測・制御する上で不可欠である。我々は、腸内細菌の分散の実験的制御と定量化を可能にする扱いやすい脊椎動物モデルであるグノトバイオティックなゼブラフィッシュ幼魚を用いて、この課題に取り組んだ。分散の役割を解析するため、異なる分散レジーム下におけるモデルVibrio cholerae分離株について、接種量と定着頻度の関係を定義した。驚くべきことに、単離宿主において定着率50%（CD50）となる用量は、同一の宿主密度および細菌密度から開始したにもかかわらず、共飼育下でほぼ普遍的な定着をもたらした。腸管増殖、運搬能、脱落、および環境持続性の測定値を用いて、定着結果のこのシフトの根拠を説明する定量的な定着－分散モデルを構築した。CD50においては、定着は本質的に確率的であるが、最初の宿主が一度定着すると、それらが環境に種をまき、二次的な曝露を増幅させることで、個体レベルの確率性を広範な定着へと急速に変換させるフィードバックループが形成される。さらに、このフィードバックは複雑なマイクロバイオームにおいて機能し、再定着の機会が多い大規模な宿主群が、抗生物質誘発性の崩壊からコミュニティを緩衝することを示す。以上の知見を総合すると、分散レジームは固定されたものではなく、宿主間の接続性が高まるにつれて動的にシフトすることが明らかとなった。分散と宿主間伝播がいかにして大規模な定着を駆動し、腸内コミュニティを安定化させるかを明らかにすることで、本研究はマイクロバイオームの連結性を、腸内微生物の集合とレジリエンスを支配する中心的なメカニズムとして特定した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034851",
+    "title": "Potential links between diet-associated gut microbiota and perivascular adipose tissue in atherosclerosis: microbial signals, adipose tissue remodeling, and vascular effects",
+    "abstract": "Atherosclerosis (AS) is a chronic vascular disease characterized primarily by dysregulated lipid metabolism, chronic inflammation, and vascular wall remodeling. In recent years, attention has focused on the role of the gut microbiota and the gut-derived signals it generates in regulating host metabolism and immune and inflammatory status. By altering gut microbiota composition, metabolic function, and intestinal barrier status, diet can affect the production and circulatory transport of microbial metabolites and inflammatory signals, which can act on distant tissues. Perivascular adipose tissue (PVAT) is a perivascular tissue with metabolic and immunoregulatory functions, and changes in its function are closely associated with local vascular homeostasis and AS progression. This narrative review examines recent research on diet-associated changes in the gut microbiota, gut-derived signals, and functional remodeling of PVAT in the development and progression of AS, focusing on their potential relationships and associated mechanisms. Diets high in fat or sugar or low in dietary fiber can alter gut microbial composition and intestinal barrier function, thereby affecting the production and circulating levels of gut-derived signals such as lipopolysaccharide (LPS), short-chain fatty acids (SCFAs), trimethylamine N-oxide (TMAO), bile acids, and tryptophan metabolites. These signals are associated with PVAT inflammation, oxidative stress, immune status, and metabolic function. Interventions targeting the gut microbiota can affect PVAT immune status and oxidative stress, and exogenous butyrate supplementation can alter the lipid composition of thoracic aortic PVAT. PVAT dysfunction is also associated with vascular pathological changes such as endothelial dysfunction, vascular smooth muscle cell (VSMC) phenotypic switching, macrophage lipid handling, and extracellular matrix remodeling, and may contribute to AS progression. Overall, the potential links between diet-associated changes in the gut microbiota, the gut-derived signals they generate, and functional remodeling of PVAT warrant attention. Direct evidence that gut-derived signals regulate PVAT and contribute to AS progression remains limited, and the relevant cellular and molecular mechanisms and their clinical significance in human AS require further investigation. Single-cell omics, spatial omics, metabolic tracing, and tissue-specific interventions will provide new evidence for investigating this potential regulatory relationship in greater depth.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034851",
+    "date": "2026-11-30",
+    "authors": "Xiaofang Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034851",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5979,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034851"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5368f2bf335a2b622b3babf07eaec40334211b65243556d6fff2247519078c72",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c00b3d19e4c4c5748d71308f26e0d3dc3cbe0b920c978b648ad03c67da1ed01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "動脈硬化における食事関連腸内細菌叢と血管周囲脂肪組織の潜在的な関連性：微生物シグナル、脂肪組織リモデリング、および血管への影響",
+    "abstract_ja": "動脈硬化（AS）は、主に脂質代謝の調節不全、慢性炎症、および血管壁のリモデリングを特徴とする慢性血管疾患である。近年、宿主の代謝や免疫・炎症状態の調節における腸内細菌叢の役割と、それが産生する腸由来シグナルに注目が集まっている。食事は、腸内細菌叢の組成、代謝機能、および腸管バリア状態を変化させることで、微生物代謝物や炎症性シグナルの産生および循環輸送に影響を及ぼし、それらが遠隔組織に作用し得る。血管周囲脂肪組織（PVAT）は、代謝および免疫調節機能を有する血管周囲組織であり、その機能の変化は局所の血管恒常性およびASの進行と密接に関連している。本ナラティブレビューでは、ASの発症および進行における腸内細菌叢の食事関連変化、腸由来シグナル、およびPVATの機能的リモデリングに関する最新の研究を検討し、それらの潜在的な関連性と関連機序に焦点を当てる。脂肪や糖分の多い食事、あるいは食物繊維の少ない食事は、腸内微生物の組成や腸管バリア機能を変化させ、それによってリポ多糖（LPS）、短鎖脂肪酸（SCFAs）、トリメチルアミンN-オキシド（TMAO）、胆汁酸、およびトリプトファン代謝物などの腸由来シグナルの産生および循環レベルに影響を及ぼす可能性がある。これらのシグナルは、PVATの炎症、酸化ストレス、免疫状態、および代謝機能に関連している。腸内細菌叢を標的とした介入は、PVATの免疫状態や酸化ストレスに影響を及ぼし得るほか、外因性酪酸補充は胸部大動脈PVATの脂質組成を変化させ得る。PVATの機能不全は、内皮機能障害、血管平滑筋細胞（VSMC）の表現型スイッチング、マクロファージの脂質処理、および細胞外マトリックスのリモデリングなどの血管病理学的変化とも関連しており、ASの進行に寄与する可能性がある。総じて、腸内細菌叢の食事関連変化、それらが産生する腸由来シグナル、およびPVATの機能的リモデリングの間の潜在的な関連性は、注目に値する。腸由来シグナルがPVATを調節し、ASの進行に寄与するという直接的な証拠は依然として限られており、関連する細胞・分子メカニズムおよびヒトASにおける臨床的意義については、さらなる調査が必要である。シングルセルオミクス、空間オミクス、代謝トレーシング、および組織特異的介入は、この潜在的な調節関係をより深く調査するための新たな証拠となるだろう。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995879",
+    "title": "Microbial community assembly and asthma: current evidence and implications for intervention",
+    "abstract": "Bacterial communities in the gut and airways are associated with asthma development and disease control, but differences in bacterial abundance do not explain how these communities form or how they should be modified. Microbial community assembly describes the processes that determine which organisms arrive, persist, and interact in a habitat. This narrative review explains these processes and examines their relevance to asthma, with a focus on bacterial studies. Birth cohorts link early airway colonization and infant gut development to later wheeze or asthma. Studies of established asthma associate airway bacterial communities with inflammatory features, treatment response, and loss of control. Experiments show that arrival order, nutrient availability, and bacterial interactions can alter community establishment, while selected microbial exposures and metabolites modify allergic airway inflammation in mice. However, direct evidence that a particular assembly process causes human asthma remains limited. Clinical findings are also mixed: some strain-specific probiotic trials report benefit, whereas prevention trials and small dietary-fiber trials have not established consistent efficacy. Neither bacterial engraftment nor a change in diversity demonstrates clinical benefit or its mechanism. We therefore distinguish evidence from human asthma, birth cohorts, allergic airway models, and non-asthma ecology throughout the review. The practical value of assembly principles is to guide the choice of intervention, anatomical site, timing, and measurements. Their clinical use requires trials showing that a specified ecological change produces a meaningful improvement in asthma.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995879",
+    "date": "2026-11-30",
+    "authors": "Tongsheng Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995879",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 5980,
+    "collected_at": "2026-12-01T02:09:35.480476+00:00",
+    "collected_date": "2026-12-01",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995879"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0fc47060007954f1dd077c928d6981e8e037c192b50d1c6dabc47b3c0248688e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e543fc331744fcf13f558299b0ad2f1497e8ab61d149021db341c77b98211de0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T02:39:45.539982+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物群集の形成と喘息：現在のエビデンスと介入への示唆",
+    "abstract_ja": "腸管および気道の細菌叢は、喘息の発症や疾患制御に関連しているが、細菌量の差異からは、これらの菌叢がどのように形成されるのか、あるいはどのように改変されるべきのかを説明できない。微生物叢のアセンブリとは、ある生息環境においてどの生物が到達し、定着し、相互作用するかを決定づけるプロセスを指す。本ナラティブレビューでは、これらのプロセスについて解説し、特に細菌研究に焦点を当てて喘息との関連性を検討する。出生コホート研究は、早期の気道定着および乳児期の腸管発達が、その後の喘鳴や喘息に関連していることを示している。確立された喘息に関する研究では、気道細菌叢が炎症特性、治療反応、およびコントロール喪失に関連していることが示されている。実験では、到達順序、栄養供給状況、および細菌間の相互作用が菌叢の定着を変化させ得ることが示されており、また、特定の微生物への曝露や代謝物がマウスのアレルギー性気道炎症を修飾することが明らかになっている。しかし、特定のアセンブリプロセスがヒトの喘息を引き起こすという直接的な証拠は依然として限られている。臨床的知見も一貫しておらず、一部の菌株特異的なプロバイオティクス試験では有益性が報告されている一方で、予防試験や小規模な食物繊維試験では一貫した有効性が確立されていない。細菌の定着も多様性の変化も、臨床的な有益性やその機序を実証するものではない。したがって、本レビュー全体を通じて、ヒト喘息、出生コホート、アレルギー性気道モデル、および非喘息の生態学に関するエビデンスを区別して扱う。アセンブリ原理の実用的価値は、介入の選択、解剖学的部位、タイミング、および測定方法の指針となる点にある。これらを臨床的に活用するには、特定の生態学的変化が喘息の有意な改善をもたらすことを示す試験が必要である。"
   }
 ]
