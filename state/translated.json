@@ -361794,5 +361794,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "グアテマラ農村部における亜鉛バイオフォーティファイドトウモロコシ介入に対する腸内細菌叢および機能的バイオマーカーの反応：ランダム化パイロット試験",
     "abstract_ja": "グアテマラ農村部における亜鉛バイオフォーティファイドトウモロコシ介入に対する腸内細菌叢および機能的バイオマーカーの反応：ランダム化パイロット試験"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag886",
+    "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions",
+    "abstract": "AbstractMotivationHighly repetitive genomic regions are a primary source of ambiguity in long-read data. This ambiguity not only frustrates accurate read-to-reference mapping—where multi-mapping reads compromise variant detection and repeat profiling—but also generates false-positive overlaps in read-to-read comparisons, which entangle assembly graphs and degrade contiguity. Existing filtering strategies attempt to mitigate these issues by removing ambiguous alignments to improve mapping performance. However, even in read-to-reference scenarios, they suffer from a trade-off between recall and computational efficiency. Furthermore, they typically do not support read-to-read overlap verification, leaving assembly-side false overlaps largely unaddressed.ResultsWe propose OvFilter, a unique k-mer-guided verification method featuring shared unique k-mer chaining and a repeat penalty score (RPS) assessment. On simulated centromeric data (human Chr1 and Chr8), OvFilter consistently outperformed RAfilter in read-to-reference mode across both HiFi and ONT datasets. It achieved higher F1 scores (HiFi: 0.9798 vs. 0.8887 on Chr1, 0.9902 vs. 0.9157 on Chr8; ONT: 0.7709 vs. 0.2880 on Chr1, 0.7281 vs. 0.3221 on Chr8) while reducing execution time from 27.6–51.5 s to 7.7–10.0 s. Extending our strategy to read-to-read mode, we applied OvFilter to real PacBio HiFi centromeric datasets (CHM13 Chr1, Chr8, Chr21, and ChrX), where it effectively reduced erroneous graph connections and complex branches, improving downstream assembly contiguity metrics.Availability and implementationThe source code, documentation, and evaluation scripts of OvFilter are freely available at https://github.com/CaptainLuvy/OvFilter.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag886",
+    "date": "2026-11-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag886/9137551?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6008,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/bioinformatics/btag886"
+    ],
+    "translation": {
+      "title": {
+        "hash": "848c689680e1dc1176f9ddabb9a474ac8b786c0f4cf31f47dab94528e947efe4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "69cb869863d5ca79283173959ee11effdad8b6cd4a786d12f8a3f3d3629ab8fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "OvFilter: 反復ゲノム領域におけるロングリードアセンブリ向けの独自のk-merガイド付きオーバーラップ検証",
+    "abstract_ja": "要旨動機高度に反復的なゲノム領域は、ロングリードデータにおける主要な曖昧性の要因となる。この曖昧性は、マルチマッピングリードがバリアント検出やリピートプロファイリングを損なう正確なリード・トゥ・リファレンスマッピングを妨げるだけでなく、リード間比較において偽陽性のオーバーラップを生じさせ、アセンブリグラフを複雑化させ、コンティニュイティを低下させる。既存のフィルタリング手法は、曖昧なアライメントを除去することでマッピング性能を向上させ、これらの問題の軽減を試みている。しかし、リード・トゥ・リファレンスのシナリオにおいても、再現率と計算効率のトレードオフという課題を抱えている。さらに、通常はリード間のオーバーラップ検証をサポートしておらず、アセンブリ側の偽オーバーラップが大部分未対処のままとなっている。結果我々は、共有ユニークk-merチェイニングとリピートペナルティスコア（RPS）評価を特徴とする、独自のk-merガイド型検証手法であるOvFilterを提案する。シミュレーションによるセントロメアデータ（ヒトChr1およびChr8）において、OvFilterはHiFiおよびONTの両データセットのリード・トゥ・リファレンスモードで、一貫してRAfilterを上回る性能を示した。より高いF1スコア（HiFi：Chr1で0.9798対0.8887、Chr8で0.9902対0.9157；ONT：Chr1で0.7709対0.2880、Chr8で0.7281対0.3221）を達成しつつ、実行時間を27.6–51.5 sから7.7–10.0 sへと短縮した。本戦略をリード・トゥ・リードモードに拡張し、実際のPacBio HiFiセントロメアデータセット（CHM13 Chr1、Chr8、Chr21、およびChrX）にOvFilterを適用したところ、誤ったグラフ接続や複雑な分岐を効果的に減少させ、ダウンストリームのアセンブリコンティニュイティ指標を改善した。利用可能性と実装OvFilterのソースコード、ドキュメント、および評価スクリプトは、https://github.com/CaptainLuvy/OvFilter で無料で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1976136",
+    "title": "Genomic and phenotypic characterization of a purposively selected panel of non-O157 Shiga toxin-producing Escherichia coli from Xinjiang, China: polyclonal structure, virulence, and transferable resistance",
+    "abstract": "BackgroundShiga toxin-producing Escherichia coli (STEC) is a zoonotic pathogen of major concern in veterinary public health and food safety, with ruminants serving as the primary asymptomatic reservoirs. However, comprehensive genomic and phenotypic data on non-O157 STEC from ruminant sources in Xinjiang, China, remain limited. Non-O157 STEC serogroups are increasingly recognized as a leading cause of foodborne illness; however, they are often underdetected due to their phenotypic similarity to commensal Escherichia coli on conventional screening media.MethodsA purposively selected panel of 28 non-O157 STEC isolates collected in Xinjiang between 2016 and 2024 was characterized by antimicrobial susceptibility testing, biofilm assays, conjugation experiments, and whole-genome sequencing. The panel comprised 20 cattle isolates (10 from calf diarrheal and 10 from rectal swabs), one sheep and two camel rectal swab isolates, three human diarrheal isolates, one beef isolate, and one cattle-associated milking-machine swab isolate. Isolates were selected to represent diverse genetic lineages and phenotypic traits, not to estimate population-level frequencies.ResultsMultiple sequence types, serotypes, and Clermont phylogroups were represented, with B1 predominating. VFDB-based screening detected stx1-related genes in 26/28 isolates (93%) and stx2-related genes in 10/28 (36%). Sequence-based subtyping resolved stx1a in 22/28 (79%), stx1c in 3/28 (11%), stx2a in 8/28 (29%), and stx2c in 2/28 (7%). Eight isolates carried both stx1a and stx2a. Virulence-associated genes, acquired antimicrobial resistance determinants, resistance phenotypes, and biofilm-forming capacity varied among isolates. Twenty-six of 28 isolates (93%) showed moderate or strong biofilm formation, potentially reflecting purposive selection. Representative donors yielded confirmed transconjugants under defined laboratory mating conditions, demonstrating the transferability of selected resistance determinants; however, the responsible genetic vehicles were not resolved.ConclusionThis exploratory study characterized genomic and phenotypic features within a purposively selected, cattle-dominated panel of 28 non-O157 STEC isolates from Xinjiang. Multiple molecular lineages and a range of virulence-associated, antimicrobial-resistance, biofilm-forming, and mobile genetic element (MGE)-associated features were observed, and laboratory mating assays demonstrated transferability of selected resistance determinants under defined conditions. These observations identify candidate features–including stx subtype, acquired antimicrobial resistance genes (ARGs), resistance phenotype, MGE-associated features, and laboratory-demonstrated transferability–for evaluation in future systematic surveillance rather than population-level estimates.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1976136",
+    "date": "2026-12-01",
+    "authors": "Panpan Tong",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1976136",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6027,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.3389/fmicb.2026.1976136"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e193bb4014b4925e401e61e4e13e07388f8a8d02221940218bbc0bfbc51385a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "616f34c6756f43851328ee4ae3ea15c2b69139f60b6ad2802c8ee478d3330058",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国新疆産の非O157型志賀毒素産生大腸菌の目的的選抜パネルのゲノムおよび表現型特性解析：多クローン構造、病原性、および転移性耐性",
+    "abstract_ja": "背景志賀毒素産生大腸菌（STEC）は、獣医学上の公衆衛生および食品安全において重大な懸念となる人獣共通感染症病原体であり、反芻動物が主要な無症状リザーバーとなっている。しかし、中国新疆の反芻動物由来の非O157 STECに関する包括的なゲノムおよび表現型データは依然として限られている。非O157 STEC血清群は、食中毒の主要な原因として認識されつつあるが、従来のスクリーニング培地における常在性大腸菌との表現型の類似性により、検出漏れが生じることが多い。方法2016年から2024年にかけて新疆で採取された、目的的に選定された28株の非O157 STEC分離株パネルについて、薬剤感受性試験、バイオフィルムアッセイ、接合実験、および全ゲノムシーケンシングにより特性解析を行った。本パネルは、牛由来分離株20株（子牛の下痢検体から10株、直腸スワブから10株）、羊由来およびラクダ由来の直腸スワブ分離株各1株、ヒト下痢検体由来分離株3株、牛肉由来分離株1株、および牛関連の搾乳機スワブ分離株1株で構成されていた。分離株は、集団レベルの頻度を推定するためではなく、多様な遺伝系統および表現型形質を代表するように選定された。結果複数の配列型、血清型、およびクレルモン系統群が認めらえ、B1が優位であった。VFDBに基づくスクリーニングでは、28株中26株（93%）でstx1関連遺伝子が、28株中10株（36%）でstx2関連遺伝子が検出された。配列に基づくサブタイピングにより、28株中22株（79%）でstx1aが、28株中3株（11%）でstx1cが、28株中8株（29%）でstx2aが、28株中2株（7%）でstx2cが同定された。8株はstx1aとstx2aの両方を保有していた。病原性関連遺伝子、獲得性薬剤耐性決定因子、耐性表現型、およびバイオフィルム形成能は分離株間で異なっていた。28株中26株（93%）で中等度または強いバイオフィルム形成が認められ、これは目的的選定を反映している可能性がある。代表的なドナーからは、規定の実験室交配条件下でトランスコンジュガントが確認され、選択された耐性決定因子の転移性が示されたが、責任遺伝子ベクターは同定されなかった。結論本探索的研究では、新疆産の牛主体の目的的選定による28株の非O157 STEC分離株パネルについて、ゲノムおよび表現型特性を解析した。複数の分子系統に加え、病原性関連、薬剤耐性、バイオフィルム形成、および可動性遺伝因子（MGE）関連の多様な特徴が観察され、実験室交配アッセイにより、規定条件下での選択された耐性決定因子の転移性が実証された。これらの観察結果は、stxサブタイプ、獲得性薬剤耐性遺伝子（ARG）、耐性表現型、MGE関連特徴、および実験室で実証された転移性を含む候補特性を、集団レベルの推定ではなく、今後の系統的なサーベイランスにおける評価対象として特定するものである。"
+  },
+  {
+    "id": "10.1038/s41522-026-01203-4",
+    "title": "Effects of maternal zinc supplementation on sow and piglet microbiome assembly, functional potential, and resistome",
+    "abstract": "Effects of maternal zinc supplementation on sow and piglet microbiome assembly, functional potential, and resistome",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01203-4",
+    "date": "2026-11-30",
+    "authors": "Lee Johnston",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01203-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6053,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1038/s41522-026-01203-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "319e934a050acec2bdfc555da25e61cb92122e4c7dba6b8c7ae58c0bdd4341c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "319e934a050acec2bdfc555da25e61cb92122e4c7dba6b8c7ae58c0bdd4341c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "母豚への亜鉛補給が母豚および子豚のマイクロバイオーム構成、機能的ポテンシャル、およびレジストームに及ぼす影響",
+    "abstract_ja": "母豚への亜鉛補給が母豚および子豚のマイクロバイオーム構成、機能的ポテンシャル、およびレジストームに及ぼす影響"
+  },
+  {
+    "id": "10.1093/nar/gkag1212",
+    "title": "OpenProt 3.0: a comprehensive multi-omics resource for non-canonical ORF discovery",
+    "abstract": "AbstractOpenProt (https://www.openprot.org/) is a proteogenomic resource that provides a comprehensive overview of the conservation, expression, and functional annotations of canonical and non-canonical open reading frames for multiple species. This update focuses on improving the depth and confidence in expression evidence, while upgrading to state-of-the-art methods. The mass spectrometry pipeline now includes a group-based entrapment-based FDR calibration while maintaining peptide assignation rules that ensure detection of non-canonical proteins solely from unique peptides. A new detailed mass offset pipeline was implemented, enabling robust annotation of post-translational modification on canonical and non-canonical proteins. Additionally, we integrate RiboCrypt-based translation profiles with experimental and predicted translation efficiencies as well as scoring methods aligned with the latest advancements in the field. The updated OpenProt website offers users an in-depth and interactive visualization of the data. Coupled with ORBL, a recently published pair of tools for measuring ORF-level conservation and constraint, OpenProt 3.0 cumulates evidence of non-canonical ORF expression, and their resulting non-canonical proteins.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1212",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1212/9154520?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "pipeline",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6000,
+    "collected_at": "2026-12-01T19:23:52.758873+00:00",
+    "collected_date": "2026-12-02",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-01",
+    "related_dois": [
+      "10.1093/nar/gkag1212"
+    ],
+    "translation": {
+      "title": {
+        "hash": "daf560108f8796e95872e4a2729bf7a75f3c3a756ba69b705efbd1bd6e190b7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3ff46dee43b9ec632de672de40ca79a1dfac533a09ed08648e4bd9d84f282fb0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-01T19:59:40.247389+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "OpenProt 3.0: 非正準ORF探索のための包括的なマルチオミクスリソース",
+    "abstract_ja": "概要OpenProt (https://www.openprot.org/) は、複数の生物種におけるカノニカルおよび非カノニカルなオープンリーディングフレームの保存性、発現、および機能アノテーションを包括的に提供するプロテオゲノミックリソースである。今回のアップデートでは、最先端の手法へのアップグレードを図りつつ、発現エビデンスの深度と信頼性の向上に重点を置いた。質量分析パイプラインには、グループベースの捕捉型FDRキャリブレーションが導入され、固有のペプチドのみから非カノニカルタンパク質を確実に検出するためのペプチド割り当てルールが維持されている。また、新たな詳細な質量オフセットパイプラインが実装され、カノニカルおよび非カノニカルタンパク質における翻訳後修飾の堅牢なアノテーションが可能となった。さらに、RiboCryptベースの翻訳プロファイルを、実験的および予測的な翻訳効率、ならびに当該分野の最新の進展に沿ったスコアリング手法と統合した。更新されたOpenProtウェブサイトでは、ユーザーがデータの詳細かつインタラクティブな可視化を利用できる。ORFレベルの保存性と制約を測定するために最近公開されたツールペアであるORBLと組み合わせることで、OpenProt 3.0は非カノニカルORFの発現、およびその結果として得られる非カノニカルタンパク質のエビデンスを蓄積する。"
   }
 ]
