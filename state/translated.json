@@ -365295,5 +365295,322 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Bacillus velezensisのペプチドグリカン由来ムロペプチドは、NOD2を介したIGF1シグナル伝達の誘導によりゼブラフィッシュの成長を促進する。",
     "abstract_ja": "背景\n                     代謝調節における腸内マイクロバイオームの役割は十分に確立されている。しかし、腸内細菌が宿主の増殖に及ぼす影響については、これまで十分に研究されてこなかった。バチルス属菌は、ヒトおよび動物の腸内細菌叢に一般的に見られる。\n                  \n                     結果\n                     本研究では、ゼブラフィッシュモデルを用いて、腸由来のBacillus velezensis T23株の増殖促進効果を検討した。B. velezensis T23はゼブラフィッシュの増殖を改善し、AKT/mTORシグナル伝達経路の活性化に伴い、肝臓および筋肉の両方でIGF1産生を促進した。gnotobioticゼブラフィッシュにおける単菌体アッセイにより、T23が直接的にIGF1産生を刺激することが明らかとなった。WT株とΔsfp変異株の比較解析により、B. velezensis T23の増殖促進効果はリポペプチドやポリケチドに依存しないことが示された。代わりに、単離した細胞壁ペプチドグリカン（PG）およびその断片であるムラミルジペプチド（MDP）が、IGF1シグナル伝達と増殖を刺激するのに十分であった。同様に、ペプチドグリカンリモデリングの主要なDL-エンドペプチダーゼをコードするcwlOをノックアウトすると、T23による増殖およびIGF1産生の促進が消失し、PG由来MDPの機能的意義が裏付けられた。さらに、古典的なMDP受容体であるNOD2を欠損したゼブラフィッシュでは、B. velezensis T23の増殖およびIGF1産生への効果が消失したことから、B. velezensis T23がムロペプチド-NOD2-IGF1シグナル伝達カスケードを介して増殖を促進することが示された。腸内トランスクリプトーム解析により、T23が腸管細胞の更新と分化を促進することが示され、全身的なIGF1産生を媒介する腸-肝臓軸の関与が示唆された。\n                  \n                     結論\n                     本研究の結果は、腸管バチルス属菌のペプチドグリカン由来ムロペプチドがNOD2-IGF1シグナル伝達を介して宿主の増殖を促進することを立証したものであり、腸内細菌が宿主の増殖に及ぼす影響およびBacillus属菌のプロバイオティクス機能の双方について、新たな機序的知見を提供するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag901",
+    "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning",
+    "abstract": "AbstractSummaryMetagenome-assembled genomes (MAGs) are central to exploring microbial communities. Yet, despite the relevance of protists and fungi to diverse ecosystems, eukaryotic MAG recovery lags behind that of prokaryotes. A major bottleneck is that most state-of-the-art binning pipelines exclusively rely on prokaryotic single-copy core gene reference databases and are optimized for smaller genomes. To address this gap, we present REMAG (Recovery of Eukaryotic MAGs), a tool designed to recover high-quality eukaryotic genomes suited for long-read metagenomic data. REMAG uses a fine-tuned HyenaDNA genomic foundation model to efficiently filter eukaryotic contigs. It then employs a dual-encoder Siamese network trained with the non-contrastive Barlow Twins loss to learn a shared embedding space by integrating contig composition and differential coverage. Finally, high-quality bins are extracted using greedy iterative Leiden clustering optimized with eukaryotic single-copy core gene constraints. In benchmarks based on simulated mixed prokaryotic/eukaryotic communities and real datasets of varying sizes and origin, we demonstrate REMAG’s ability to recover more near-complete eukaryotic genomes than state-of-the-art tools, which often produce highly fragmented eukaryotic bins. REMAG provides an automated eukaryotic binning method that scales effectively with the increasing size and sequencing depth of metagenomic datasets.Availability and ImplementationREMAG is open source and available at https://github.com/danielzmbp/remag under MIT license. An archived release (v0.6.2) is available at https://doi.org/10.5281/zenodo.23942988.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag901",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag901/9166882?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "genome",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "prokaryote",
+        "prokaryotic",
+        "protist",
+        "protists",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "binning",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6076,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag901"
+    ],
+    "translation": {
+      "title": {
+        "hash": "df52633b06686eb43fb3d7d0b8c30ff62fc7dfba69df03bf43ed92121e8e108e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ed1020071068e319757b46b3a35165104dc2759dd1b99420073e9998634c71e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "REMAG: 非対照型自己教師あり学習を用いたメタゲノムデータからの真核生物ゲノムの復元",
+    "abstract_ja": "要旨\nメタゲノムアセンブルゲノム（MAG）は、微生物群集の探索において中核的な役割を担っている。しかし、原生生物や真菌が多様な生態系において重要であるにもかかわらず、真核生物MAGの復元は原核生物に比べて遅れている。主要なボトルネックは、最先端のビニングパイプラインの多くが原核生物のシングルコピーコア遺伝子リファレンスデータベースのみに依存しており、より小規模なゲノムに最適化されている点にある。このギャップを埋めるため、我々はロングリードメタゲノムデータに適した高品質な真核生物ゲノムを復元するために設計されたツール、REMAG（Recovery of Eukaryotic MAGs）を提案する。REMAGは、ファインチューニングされたHyenaDNAゲノム基盤モデルを用いて、真核生物コンティグを効率的にフィルタリングする。次いで、非対照型Barlow Twins損失関数で学習させたデュアルエンコーダ・シアムネットワークを採用し、コンティグ組成と差分カバレッジを統合することで共通の埋め込み空間を学習する。最終的に、真核生物のシングルコピーコア遺伝子制約を用いて最適化された、貪欲反復型ライデンクラスタリングにより、高品質なビンを抽出する。模擬的な原核生物／真核生物混合群集、およびサイズや由来が異なる実データセットを用いたベンチマークにおいて、REMAGが、高度に断片化した真核生物ビンを生成しがちな最先端ツールよりも、より完全な真核生物ゲノムを復元できる能力を実証した。REMAGは、メタゲノムデータセットの規模拡大やシーケンシング深度の増加に応じて効果的にスケールする、自動化された真核生物ビニング手法を提供する。\n利用可能性と実装\nREMAGはオープンソースであり、MITライセンスの下で https://github.com/danielzmbp/remag にて公開されている。アーカイブ版（v0.6.2）は https://doi.org/10.5281/zenodo.23942988 で入手可能である。補足情報\n補足データはBioinformatics onlineにて入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1966588",
+    "title": "Faba bean preceding-crop rotation reshapes soil microbial communities and nutrient-cycling potential and promotes flue-cured tobacco growth",
+    "abstract": "IntroductionCrop rotation is an important agronomic practice for alleviating the constraints associated with continuous cropping and is of considerable value in tobacco production. However, the effects of different preceding crops on soil microbial communities and their functional potential in tobacco-growing soils remain to be fully elucidated.MethodsIn this study, three treatments were established: fallow (CK), garlic as the preceding crop (YCDS), and faba bean as the preceding crop (YCCD). Soil chemical properties were determined, and metagenomic sequencing was used to characterize soil microbial community composition and nutrient-cycling genes. Agronomic traits of flue-cured tobacco were also measured at different growth stages.ResultsCompared with the fallow control, the faba bean treatment significantly increased soil hydrolysable nitrogen by 34.88% (p < 0.05), as well as the bacterial Shannon index and the fungal Chao1 and Shannon indices. The relative abundances of taxa including Sphingomonas, Rhizophagus, and Penicillium increased significantly, whereas that of Fusarium decreased significantly. Functional gene analysis showed that the abundances of nitrogen-cycling genes (nifA, nirB, nirK, norB, and nrfH), phosphorus-cycling genes (phoD, ppa, ppx, and pqqB), and potassium-transport genes (kup, kdpB, kefB, and ktrB) were significantly higher under the faba bean treatment, suggesting greater genetic potential of the soil microbial community for the corresponding nutrient transformations. Regarding tobacco growth, the faba bean treatment generally showed better performance across growth stages. At maturity, plant height, leaf number, chlorophyll content, leaf length, and leaf width were 8.01%, 14.17%, 37.99%, 20.90%, and 17.62% higher, respectively, than those under CK. At harvest, soil hydrolysable nitrogen, available phosphorus, and available potassium under YCCD were 12.08%, 32.33%, and 7.81% higher, respectively, than under CK, and 10.34%, 31.86%, and 25.59% higher, respectively, than under YCDS. However, soil pH under YCCD decreased to 4.50, below the suitable range for flue-cured tobacco, indicating a potential risk of soil acidification alongside improvements in some soil nutrient properties and tobacco vegetative growth. In addition, metagenomic samples were collected only once, after harvest of the preceding crops and before tobacco transplanting, and differences in fertilizer inputs among preceding-crop treatments may have affected soil properties and microbial communities.ConclusionIn conclusion, the faba bean preceding-crop treatment was associated with changes in soil microbial communities, the genetic potential for nutrient cycling, and tobacco vegetative growth. Its long-term ecological effects and practical value, however, require further validation through studies with controlled fertilizer inputs, dynamic sampling at multiple growth stages, and assessments of cured-leaf yield and quality.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1966588",
+    "date": "2026-12-02",
+    "authors": "Peiwen Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1966588",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6082,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1966588"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2919845b25b47a634d15603cd0667eac8745d0c55f8be3482ac15ba0378f9a46",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd3783e8041547ac2bf769e9bc1e98ae4eef03ff806105d62ab485a80b64a587",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ソラマメの前作輪作は、土壌微生物群集と養分循環能を再編し、煙道栽培タバコの生育を促進する。",
+    "abstract_ja": "はじめに輪作は、連作に伴う制約を緩和するための重要な農学的慣行であり、タバコ生産においても極めて有用である。しかし、異なる前作が土壌微生物群集に及ぼす影響や、タバコ栽培土壌におけるそれらの機能的ポテンシャルについては、いまだ十分に解明されていない。方法本研究では、休耕（CK）、ニンニクを前作とした場合（YCDS）、およびソラマメを前作とした場合（YCCD）の3つの処理条件を設けた。土壌化学的特性を測定し、メタゲノムシーケンシングを用いて土壌微生物群集の組成および栄養循環遺伝子の特性解析を行った。また、煙道乾燥タバコの農学的形質を異なる生育段階で測定した。結果休耕対照区と比較して、ソラマメ処理区では、土壌の加水分解性窒素が34.88%有意に増加し（p < 0.05）、細菌のShannon指数ならびに真菌のChao1およびShannon指数も有意に上昇した。Sphingomonas、Rhizophagus、Penicilliumを含む分類群の相対存在量は有意に増加した一方、Fusariumの相対存在量は有意に減少した。機能遺伝子解析の結果、窒素循環遺伝子（nifA, nirB, nirK, norB, nrfH）、リン循環遺伝子（phoD, ppa, ppx, pqqB）、およびカリウム輸送遺伝子（kup, kdpB, kefB, ktrB）の存在量は、ソラマメ処理区において有意に高く、対応する栄養変換に対する土壌微生物群集の遺伝的ポテンシャルがより大きいことが示唆された。タバコの生育に関しては、ソラマメ処理区は全般的に各生育段階においてより良好な成績を示した。成熟期において、草丈、葉数、クロロフィル含有量、葉長、および葉幅は、CK処理区と比較してそれぞれ8.01%、14.17%、37.99%、20.90%、17.62%高かった。収穫時において、YCCD処理区の土壌加水分解性窒素、可給態リン、および可給態カリウムは、CK処理区と比較してそれぞれ12.08%、32.33%、7.81%高く、YCDS処理区と比較してそれぞれ10.34%、31.86%、25.59%高かった。しかし、YCCD処理区の土壌pHは4.50まで低下し、煙道乾燥タバコの適正範囲を下回ったことから、一部の土壌栄養特性やタバコの栄養成長の改善に伴い、土壌酸性化の潜在的なリスクがあることが示された。加えて、メタゲノムサンプルの採取は前作の収穫後、かつタバコの定植前という一度のみであったため、前作処理間の施肥量の差が土壌特性や微生物群集に影響を及ぼした可能性がある。結論結論として、ソラマメの前作処理は、土壌微生物群集、栄養循環の遺伝的ポテンシャル、およびタバコの栄養成長の変化に関連していた。しかし、その長期的な生態学的影響および実用的価値については、施肥量を制御した試験、複数の生育段階における動的サンプリング、ならびに乾燥葉の収量および品質の評価を通じて、さらなる検証が必要である。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag026",
+    "title": "Phycosphere-associated bacteria differentially impact accessibility of dust-bound iron to diatom Phaeodactylum tricornutum",
+    "abstract": "AbstractIn marine ecosystems, phytoplankton growth is frequently limited by iron, a micronutrient, due to its poor solubility from major sources such as atmospheric dust. Many phytoplankton cannot access dust-bound iron independently, and processes that solubilize this iron remain poorly understood. Here, we investigated whether bacterial partners can enhance phytoplankton growth under iron-limited conditions by facilitating utilization of dust-bound iron. Our study focused on Phaeodactylum tricornutum, a model diatom that is adapted to low iron growth conditions, grown in co-culture with bacteria isolated from its phycosphere. In iron-limited experiments using mineral dust as the sole iron source, the addition of Marinobacter significantly enhanced diatom growth compared to axenic controls, whereas Stappia significantly suppressed it. However, under iron-replete conditions, neither bacterium affected growth. These results indicated that under low-iron conditions, Marinobacter actively alleviated iron deficiency. Co-cultured bacterial cell abundances remained at least an order of magnitude lower than diatom cells. Marinobacter also enhanced algal growth within days of dust addition to established Fe-limited co-cultures, indicating its beneficial effect on P. tricornutum was not unique to a system in which the bacterium was newly introduced. Exometabolomic profiling comparing the axenic diatom and co-cultures revealed a suite of condensed aromatic organosulfur and peptide-like compounds associated with bacterial presence, as well as compounds that appeared to be unique to each co-culture, hinting at a molecular underpinning of each strain’s impact. Our findings demonstrate that low-abundance members of the phycosphere community can have a significant impact on host growth by modulating the accessibility of dust-bound Fe.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag026",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag026/9176322?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "diatom"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6066,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismehm/aazag026"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c60bd66ee44d65a12c7eba959aacc0a357918e7c88421d3086040cc6086a6c02",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e3ce3ad4cefd492ada7de209fce5eb1a4d1264841f932d0f0115208f78fae27d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "藻圏関連細菌が珪藻 Phaeodactylum tricornutum の塵結合鉄の利用能に及ぼす差異的な影響",
+    "abstract_ja": "要旨 海洋生態系において、植物プランクトンの増殖は、大気中の塵などの主要な供給源からの溶解度が低いため、微量栄養素である鉄によって制限されることが多い。多くの植物プランクトンは塵に結合した鉄を単独で利用できず、この鉄を可溶化するプロセスについては十分に解明されていない。本研究では、鉄制限条件下において、細菌パートナーが塵に結合した鉄の利用を促進することで植物プランクトンの増殖を高め得るかを検討した。本研究では、低鉄増殖条件に適応したモデル珪藻であるPhaeodactylum tricornutumを用い、その藻圏から単離した細菌との共培養を行った。鉱物塵を唯一の鉄源とした鉄制限実験において、Marinobacterの添加は無菌対照区と比較して珪藻の増殖を有意に促進した一方、Stappiaは有意に抑制した。しかし、鉄充足条件下では、いずれの細菌も増殖に影響を与えなかった。これらの結果は、低鉄条件下においてMarinobacterが鉄欠乏状態を積極的に緩和したことを示している。共培養された細菌細胞の存在量は、珪藻細胞よりも少なくとも1桁低いままであった。また、Marinobacterは確立されたFe制限共培養系に塵を添加してから数日以内に藻類の増殖を促進し、P. tricornutumに対する有益な効果が、当該細菌を新たに導入した系に特有のものではないことを示した。無菌珪藻と共培養系を比較したエクソメタボロームプロファイリングにより、細菌の存在に関連する一連の凝縮型芳香族有機硫黄化合物およびペプチド様化合物に加え、各共培養系に固有と思われる化合物が検出され、各菌株の影響を支える分子基盤の存在が示唆された。本研究の知見は、藻圏コミュニティの存在量の少ない構成員が、塵に結合したFeの利用可能性を調節することで、宿主の増殖に有意な影響を及ぼし得ることを示している。"
+  },
+  {
+    "id": "10.1186/s40168-026-02592-6",
+    "title": "Novel chemolithotrophic sulfate-reducing prokaryotes with great electron transfer potential dominate corroded steel surfaces in seawater",
+    "abstract": "Background\n                     Steels, industrialization products mainly composed of zero iron (Fe(0)), are commonly used in marine engineered infrastructures. Corrosion products continuously form and cover the surfaces of steels once corrosion happens, and are colonized by diverse microorganisms. However, large proportion of the unknown marine microbial species and their poorly understood metabolic potential within these heterogeneous corrosion crusts, especially sulfate-reducing prokaryotes (SRP) that contribute to corrosion, hinder accurate corrosion assessment and the development of effective mitigation strategies. Here, shotgun metagenomics and culture-dependent enumeration method coupled with mineralogical analyses were employed to elucidate the microbiology and minerology within the corrosion products formed in seawater over 4 years.\n                  \n                     Results\n                     Our results revealed that rust layers hosted phylogenetically diverse microorganisms with sulfur-, iron-, and hydrogen-metabolizing capabilities, predominantly from Gammaproteobacteria and Desulfobacteriota, with 59% of the rust species undetected in seawater. These rust-originated metagenome-assembled genomes exhibited unique metabolic traits, including self-sustaining CO2 and N2 fixation, as well as energy-efficient chemolithotrophic strategies fueled by H2 as an intermediate and Fe(0) as the terminal electron donor. Notably, 22 multiheme cytochromes (261 heme-binding motifs) are predicted in a novel putative SRP Desulfobulbia lineage (Desulfurivibrionaceae sp., uncultivated gen. nov.), indicating great potential of direct electron uptake from Fe(0) and Fe-minerals. Culture-dependent quantification further confirmed the dominance of lithotrophic SRPs utilizing Fe(0) as an energy source. In addition, microbial metabolisms displayed a genetic potential of depth-dependent stratification: sulfur and iron oxidation dominated the Fe–O-rich outer rust layer, while sulfate reduction prevailed in the Fe-S-rich inner layer.\n                  \n                     Conclusions\n                     Steel surfaces enrich novel bacterial species especially lithotrophic SRPs with great electron transfer potential. A depth-stratified biogeochemical cycle that is shaped by distinct mineralogical gradients, revealing microbial networks composed of depth-distributed microorganisms, exists in this engineered system. These findings advance our understanding of microbial adaptation in marine Fe(0)-Fe-mineral habitats and highlight the ecological significance of lithotrophic SRP in corrosion processes.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02592-6",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02592-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomics",
+        "microbial",
+        "microbiology",
+        "microorganism",
+        "microorganisms",
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "seawater"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6102,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1186/s40168-026-02592-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "296861dda7dfaeabf71ee0b66fee1014e10c842a258ba7ade7ada3a99283c97d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33a8b2910a8d478f1fcc10b548c5350aa6fdcdcd150b0f669ac56cdc3f99b330",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:01:24.468103+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "海水中の腐食鋼表面では、高い電子伝達能を有する新規の化学岩石栄養性硫酸還元原核生物が優占している。",
+    "abstract_ja": "背景\n                     鉄を含まない（Fe(0)）を主成分とする工業製品である鋼材は、海洋工学インフラにおいて広く利用されている。腐食が発生すると、鋼材の表面に腐食生成物が絶えず形成・被覆され、多様な微生物が定着する。しかし、こうした不均質な腐食皮膜内に存在する未知の海洋微生物種の大部分や、それらの代謝能に関する知見が不足していること、特に腐食に寄与する硫酸還元原核生物（SRP）の存在が、正確な腐食評価や効果的な軽減策の開発を妨げている。本研究では、ショットガンメタゲノミクスおよび培養依存的計数法を鉱物学的解析と組み合わせることで、4年間にわたり海水中で形成された腐食生成物内の微生物学および鉱物学を明らかにした。\n                  \n                     結果\n                     本研究の結果、錆層には硫黄、鉄、および水素の代謝能を持つ系統的に多様な微生物が存在しており、その大部分はガンマプロテオバクテリア門（Gammaproteobacteria）およびデスルフォバクテリア門（Desulfobacteriota）に属し、錆種の59%は海水中では検出されなかった。これらの錆由来のメタゲノムアセンブルゲノムは、自己維持的なCO2およびN2固定に加え、中間体としてH2を、終端電子供与体としてFe(0)を利用するエネルギー効率の高い化学栄養戦略など、独自の代謝特性を示した。特筆すべきは、新規の推定SRPであるDesulfobulbia系統（Desulfurivibrionaceae sp.、未培養の新属）において、22種類のマルチヘムシトクロム（261個のヘム結合モチーフ）が予測されたことであり、これはFe(0)およびFe鉱物からの直接的な電子取り込み能力が高いことを示唆している。培養依存的な定量解析により、Fe(0)をエネルギー源とする栄養要求性SRPの優位性がさらに確認された。加えて、微生物代謝には深度依存的な層状構造という遺伝的ポテンシャルが認められ、Fe–Oに富む外層の錆層では硫黄および鉄の酸化が支配的であった一方、Fe-Sに富む内層では硫酸還元が優勢であった。\n                  \n                     結論\n                     鋼材表面には、特に栄養要求性SRPなど、高い電子伝達能を持つ新規細菌種が豊富に存在している。この工学的システムには、明確な鉱物学的勾配によって形成された深度層状の生物地球化学的サイクルが存在し、深度分布する微生物からなる微生物ネットワークが明らかとなった。これらの知見は、海洋のFe(0)-Fe-鉱物生息域における微生物適応の理解を深めるとともに、腐食プロセスにおける栄養要求性SRPの生態学的意義を浮き彫りにするものである。\n                     \nビデオ要旨"
   }
 ]
