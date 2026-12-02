@@ -364729,5 +364729,274 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "共生細菌 Marinobacter salsuginis によるサンゴゾイクロレラ Symbiochlorum hainanensis の高温耐性の向上",
     "abstract_ja": "要旨 広く研究されてきたサンゴの褐虫藻類と比較して、サンゴの褐虫藻類、特に高温下における褐虫藻類と細菌の相互作用についてはほとんど解明されていない。S. hainanensis X1は、サンゴから単離された初の褐虫藻類であり、38°Cで生存可能である。これは、これまでに知られているサンゴ共生微細藻類における最高温度耐性である。Symbiochlorum hainanensis X1からMarinobacter salsuginis MAが単離され、そのゲノムにはインドール-3-酢酸、ビタミンB、スペルミジン、および抗酸化酵素の合成に関与する機能性遺伝子が含まれている。S. hainanensis X1とM. salsuginis MAを、対照として純粋培養したS. hainanensis X1と共に共培養する戦略を用いた結果、M. salsuginis MAがS. hainanensis X1の色素含有量を改善し、熱応答および抗酸化関連遺伝子の発現を亢進させ、抗酸化酵素の活性を高めることが分かり、その結果、38°CにおけるS. hainanensis X1の死亡率および活性酸素種（ROS）レベルを低下させた。特に、S. hainanensis X1の培地中にVB2およびSpdを添加し、M. salsuginis MAにおいてそれらの生合成遺伝子であるribEおよびspeEをノックアウトした結果、M. salsuginis MAが産生するリボフラビン（VB2）およびスペルミジン（Spd）が、38°CにおけるS. hainanensis X1の生存率と抗酸化能を高めることが証明された。本研究は、共生するMarinobacter salsuginis MA、特にM. salsuginis MAが産生するリボフラビン（VB2）およびスペルミジン（Spd）によって、サンゴの褐虫藻類S. hainanensis X1の高温耐性が向上することを示しており、褐虫藻類と細菌の相互作用という観点から、S. hainanensis X1の高温ストレスに対する応答機構の基盤を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag907",
+    "title": "TRACE: Topology-Aware Reconstruction through Hierarchical Composition and Expression-Scale Decoupling for Spatial Gene Expression Prediction",
+    "abstract": "AbstractMotivationSpatial transcriptomics characterises molecular heterogeneity in tissue but is costly and difficult to scale. Predicting expression from histology remains challenging because spatial context, gene organisation and expression magnitude require coordinated modelling.ResultsWe propose TRACE, a deterministic structured reconstruction framework combining topology-aware frequency-decoupled representations, hierarchical module-to-gene composition decoding and separate target-panel scale prediction to reconstruct count-scale expression. Across four public datasets, TRACE achieved the highest mean PCC50 and the lowest mean MSE and MAE on all four, and the highest mean PCC200 on three. PCC50 averages the 50 highest gene-wise Pearson correlations separately for each method, whereas PCC200 averages valid correlations within the 200-gene panel. Ablation studies support complementary component contributions. Marker-gene, tissue-compartment and tumour-boundary HER2/17q12 amplicon-associated expression analyses support recovery of biologically relevant spatial patterns. With precomputed histology features, TRACE requires one deterministic forward pass without test-time reference retrieval or iterative sampling.Availability and implementationSource code is available at https://github.com/ShineHealing/TRACE.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag907",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag907/9176295?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6074,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag907"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fb47312a1dc49206c9c7a41f8f351010812a66a9f61f831632e255347973ed0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "812f35ec9e2a1a919a75e33fed040bd19428408d205ef476c66672d3f81ea112",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TRACE: 空間的遺伝子発現予測のための階層的合成と表現スケールのデカップリングによるトポロジーを考慮した再構成",
+    "abstract_ja": "要旨動機空間トランスクリプトミクスは組織内の分子不均一性を特性評価するが、コストが高く、スケールアップが困難である。組織学的構造からの発現予測は、空間的コンテキスト、遺伝子構成、および発現量の協調的なモデリングを必要とするため、依然として困難な課題である。結果我々は、トポロジーを考慮した周波数デカップリング表現、階層的なモジュールから遺伝子への組成デコーディング、および個別のターゲットパネルスケール予測を組み合わせてカウントスケールの発現を再構成する、決定論的構造化再構成フレームワーク「TRACE」を提案する。4つの公開データセットにおいて、TRACEは4つすべてで最高の平均PCC50および最低の平均MSEとMAEを達成し、3つで最高の平均PCC200を達成した。PCC50は各手法について上位50個の遺伝子ごとのピアソン相関係数を平均したものであり、一方でPCC200は200遺伝子パネル内の有効な相関係数を平均したものである。アブレーションスタディにより、構成要素の相補的な寄与が裏付けられた。マーカー遺伝子、組織コンパートメント、および腫瘍境界におけるHER2/17q12アンプリコン関連の発現解析により、生物学的に意義のある空間パターンの復元が確認された。事前計算済みの組織学的特徴量を用いることで、TRACEはテスト時のリファレンス検索や反復サンプリングを必要とせず、単一の決定論的なフォワードパスで処理が可能である。利用可能性と実装ソースコードは https://github.com/ShineHealing/TRACE で公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70516",
+    "title": "Microbially Induced Carbonate Precipitation for Metal(Loid) Immobilization in Contaminated Soils: Microbial Pathways, Immobilization Mechanisms, Environmental Controls, and Mineral Stability",
+    "abstract": "The mechanism of microbial‐induced carbonate precipitation (MICP) in heavy metal immobilization, microbial metabolic pathways, and factors influencing precipitation efficiency and product stability are examined. Detailed descriptions include the urea hydrolysis process and microbial metabolic pathways, along with the effects of environmental factors and mineralization parameters on the MICP process. The study clearly delineates the mechanisms governing the immobilization of both anionic and cationic metal ions.\n\nABSTRACT\nMicrobially induced carbonate precipitation (MICP) is widely investigated for immobilizing metal(loid)s in contaminated soils, yet links among microbial pathways, process conditions, metal‐specific immobilization mechanisms, and mineral stability remain fragmented. This review compares six microbial carbonate‐generating pathways and identifies ureolysis as the most extensively studied and operationally tractable route because of its rapid alkalinity generation and controllable substrate supply. The effects of pH, temperature, calcium sources, soil properties, metal speciation, and toxicity on microbial activity, carbonate precipitation, crystal morphology, and mineral persistence are evaluated. Surface adsorption, separate‐phase precipitation, co‐precipitation, and lattice substitution are examined for divalent cations and redox‐sensitive or oxyanion‐forming metal(loid)s. The roles of urea transport, the core urease genes (ureA, ureB, and ureC), auxiliary metabolic networks, and extracellular polymeric substances (EPS) in regulating local geochemistry and mineral nucleation are also synthesized. Particular attention is given to distinguishing overall treatment performance from effects directly attributable to MICP. Finally, major constraints on field application, including ammonium accumulation, metal toxicity, incomplete mechanistic attribution, and uncertain long‐term stability, are discussed. This review integrates molecular functions, environmental controls, metal‐specific pathways, and mineral stability into a multiscale framework for evaluating MICP‐based remediation.\n\nThe mechanism of microbial-induced carbonate precipitation (MICP) in heavy metal immobilization, microbial metabolic pathways, and factors influencing precipitation efficiency and product stability are examined. Detailed descriptions include the urea hydrolysis process and microbial metabolic pathways, along with the effects of environmental factors and mineralization parameters on the MICP process. The study clearly delineates the mechanisms governing the immobilization of both anionic and cationic metal ions.\n\nABSTRACT\nMicrobially induced carbonate precipitation (MICP) is widely investigated for immobilizing metal(loid)s in contaminated soils, yet links among microbial pathways, process conditions, metal-specific immobilization mechanisms, and mineral stability remain fragmented. This review compares six microbial carbonate-generating pathways and identifies ureolysis as the most extensively studied and operationally tractable route because of its rapid alkalinity generation and controllable substrate supply. The effects of pH, temperature, calcium sources, soil properties, metal speciation, and toxicity on microbial activity, carbonate precipitation, crystal morphology, and mineral persistence are evaluated. Surface adsorption, separate-phase precipitation, co-precipitation, and lattice substitution are examined for divalent cations and redox-sensitive or oxyanion-forming metal(loid)s. The roles of urea transport, the core urease genes (ureA, ureB, and ureC), auxiliary metabolic networks, and extracellular polymeric substances (EPS) in regulating local geochemistry and mineral nucleation are also synthesized. Particular attention is given to distinguishing overall treatment performance from effects directly attributable to MICP. Finally, major constraints on field application, including ammonium accumulation, metal toxicity, incomplete mechanistic attribution, and uncertain long-term stability, are discussed. This review integrates molecular functions, environmental controls, metal-specific pathways, and mineral stability into a multiscale framework for evaluating MICP-based remediation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70516",
+    "date": "2026-12-01",
+    "authors": "Yichi Ma, \nJianli Jia, \nMingyu Cheng, \nBing Xiao, \nBen Zhang, \nWeiran Wang, \nYuanjia Li, \nYuxin Han, \nShuo Zhang, \nYujie Wu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70516?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6106,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1111/1462-2920.70516"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a281753c2440a69ad48fd7db9584ad4fc6b51052cf144bd49cab39acea64171",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2a1598b577e2344b17f71aafd53ee7788575e3c8318eb3c59ce203eef73930a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "汚染土壌における金属（類）固定化のための微生物誘導型炭酸塩沈殿：微生物経路、固定化機構、環境制御、および鉱物安定性",
+    "abstract_ja": "重金属固定化における微生物誘導性炭酸塩沈殿（MICP）の機構、微生物代謝経路、および沈殿効率と生成物安定性に影響を及ぼす要因について検討する。詳細な記述には、尿素加水分解プロセスと微生物代謝経路に加え、環境要因および鉱化パラメータがMICPプロセスに及ぼす影響が含まれる。本研究は、アニオン性およびカチオン性金属イオン双方の固定化を支配する機構を明確に解明する。\n\n要旨\n微生物誘導性炭酸塩沈殿（MICP）は、汚染土壌中の金属（類）の固定化において広く研究されているが、微生物経路、プロセス条件、金属特異的な固定化機構、および鉱物安定性の間の関連性は依然として断片的なままである。本総説では、6つの微生物による炭酸塩生成経路を比較し、迅速なアルカリ度生成と制御可能な基質供給が可能であることから、尿素加水分解が最も広範に研究され、運用上の管理が容易な経路であることを明らかにする。pH、温度、カルシウム源、土壌特性、金属の化学種、および毒性が、微生物活性、炭酸塩沈殿、結晶形態、および鉱物の残存性に及ぼす影響を評価する。二価陽イオンならびに酸化還元感受性またはオキシアニオン形成性金属（類）について、表面吸着、分離相沈殿、共沈殿、および格子置換を検討する。また、局所的な地球化学および鉱物核形成の調節における尿素輸送、コアウレアーゼ遺伝子（ureA、ureB、およびureC）、補助代謝ネットワーク、および細胞外高分子物質（EPS）の役割についてもまとめる。特に、全体的な処理性能とMICPに直接起因する効果とを区別することに重点を置く。最後に、アンモニウム蓄積、金属毒性、不完全な機構的帰属、および不確実な長期安定性を含む、現場適用における主要な制約について論じる。本総説は、分子機能、環境制御、金属特異的経路、および鉱物安定性を統合し、MICPに基づく浄化を評価するためのマルチスケールフレームワークを構築する。\n\n重金属固定化における微生物誘導性炭酸塩沈殿（MICP）の機構、微生物代謝経路、および沈殿効率と生成物安定性に影響を及ぼす要因について検討する。詳細な記述には、尿素加水分解プロセスと微生物代謝経路に加え、環境要因および鉱化パラメータがMICPプロセスに及ぼす影響が含まれる。本研究は、アニオン性およびカチオン性金属イオン双方の固定化を支配する機構を明確に解明する。\n\n要旨\n微生物誘導性炭酸塩沈殿（MICP）は、汚染土壌中の金属（類）の固定化において広く研究されているが、微生物経路、プロセス条件、金属特異的な固定化機構、および鉱物安定性の間の関連性は依然として断片的なままである。本総説では、6つの微生物による炭酸塩生成経路を比較し、迅速なアルカリ度生成と制御可能な基質供給が可能であることから、尿素加水分解が最も広範に研究され、運用上の管理が容易な経路であることを明らかにする。pH、温度、カルシウム源、土壌特性、金属の化学種、および毒性が、微生物活性、炭酸塩沈殿、結晶形態、および鉱物の残存性に及ぼす影響を評価する。二価陽イオンならびに酸化還元感受性またはオキシアニオン形成性金属（類）について、表面吸着、分離相沈殿、共沈殿、および格子置換を検討する。また、局所的な地球化学および鉱物核形成の調節における尿素輸送、コアウレアーゼ遺伝子（ureA、ureB、およびureC）、補助代謝ネットワーク、および細胞外高分子物質（EPS）の役割についてもまとめる。特に、全体的な処理性能とMICPに直接起因する効果とを区別することに重点を置く。最後に、アンモニウム蓄積、金属毒性、不完全な機構的帰属、および不確実な長期安定性を含む、現場適用における主要な制約について論じる。本総説は、分子機能、環境制御、金属特異的経路、および鉱物安定性を統合し、MICPに基づく浄化を評価するためのマルチスケールフレームワークを構築する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1998775",
+    "title": "Legacy biochar effects alter SOM molecular diversity, increase fungal necromass carbon, and have divergent impacts on SOC",
+    "abstract": "Biochar application is an efficient carbon sequestration strategy in agricultural production. However, the regulatory mechanisms governing microbial- and plant-derived carbon contributions to soil organic carbon (SOC) formation and stabilization following cessation of biochar application remain poorly understood. Here, we conducted an 8-year field experiment in northern China to examine the legacy effects of biochar application on SOC, plant-derived carbon, microbial necromass carbon, the activity of enzymes involved in nutrient cycling, soil organic matter (SOM) molecular diversity based on the targeted biomarker pool, and microbial communities. The treatments included: C0, 0 t ha−1 yr−1; C1, 4.5 t ha−1 yr−1; C2, 9 t ha−1 yr−1; and C3, 13.5 t ha−1 yr−1 (applications were made in each of the first 4 years and then no application was made in the further 4 years), and CS: single application of 13.5 t ha−1 in the first year only. After 8 years, compared to the control (C0), the increased SOC content (by 42%) was noted only in the high-rate biochar application treatment (C3), whereas SOC under the single-application regime (CS) was 18% lower. Specifically, total lignin phenol content did not differ significantly and microbial necromass carbon content increased by 19%−46% in the C1-C3 treatments compared to the control. In the CS treatment, lignin phenol content decreased by 49%, but fungal necromass carbon exhibited no significant change compared to the C0 treatment. Estimated fungal necromass carbon was 10–14 times that of bacterial necromass carbon. Biochar treatments reduced the β-N-acetyl-glucosaminidase activity, suggesting the legacy biochar effects on suppressing microbially mediated SOC mineralization. Fungal community structure aligned significantly with SOC fractions, unlike bacterial communities. Although biomarker-based SOM molecular diversity declined significantly only in C3 and CS, SOC increased in C3, suggesting that SOC accumulation in C3 was associated with a shift toward microbially derived, lower-diversity biomarker pools rather than with preservation of complex plant-derived inputs. These results demonstrated that the legacy effects of biochar application mainly increased the stability of fungal necromass carbon, but had variable (positive, neutral and even negative) influences on total SOC content, depending on the application amount and the time after the biochar application.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998775",
+    "date": "2026-12-02",
+    "authors": "Xiaoying Zhan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1998775",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6079,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998775"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e00a5d7675513cded0f88f6de501c5a7513ea1110787c00feb480b043e539de6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8d0b520f8dda7d7ab53a8bc34b4db92da74eaf66b1c83509d46032c39c68bbdf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "レガシーバイオ炭の効果は、SOMの分子多様性を変化させ、真菌壊死塊の炭素を増加させ、SOCに異なる影響を及ぼす。",
+    "abstract_ja": "バイオ炭の施用は、農業生産における効率的な炭素固定戦略である。しかし、バイオ炭施用の停止後における土壌有機炭素（SOC）の形成および安定化に対する微生物由来および植物由来炭素の寄与を規定する規制メカニズムについては、依然として十分に解明されていない。本研究では、中国北部において8年間の圃場試験を実施し、バイオ炭施用がSOC、植物由来炭素、微生物ネクロマス炭素、栄養循環に関与する酵素活性、標的バイオマーカープールに基づく土壌有機物（SOM）の分子多様性、および微生物群集に及ぼすレガシー効果を検討した。処理条件は、C0：0.0 t ha⁻¹ yr⁻¹、C1：4.5 t ha⁻¹ yr⁻¹、C2：9 t ha⁻¹ yr⁻¹、C3：13.5 t ha⁻¹ yr⁻¹（最初の4年間はそれぞれ施用を行い、その後の4年間は施用を行わなかった）、およびCS：初年度のみ13.5 t ha⁻¹を単回施用した。8年後、対照区（C0）と比較して、SOC含有量の増加（42%増）は高施用量バイオ炭施用処理（C3）においてのみ認められ、単回施用条件（CS）におけるSOCは18%低かった。具体的には、総リグニンフェノール含有量に有意な差は認められず、微生物ネクロマス炭素含有量は対照区と比較してC1～C3処理群で19%～46%増加した。CS処理群ではリグニンフェノール含有量が49%減少したが、真菌ネクロマス炭素についてはC0処理群と比較して有意な変化は見られなかった。推定真菌ネクロマス炭素量は、細菌ネクロマス炭素量の10～14倍であった。バイオ炭処理はβ-N-アセチルグルコサミニダーゼ活性を低下させ、微生物介在性のSOC無機化を抑制するバイオ炭のレガシー効果を示唆した。真菌群集構造は、細菌群集とは異なり、SOC分画と有意に一致していた。バイオマーカーに基づくSOM分子多様性はC3およびCSにおいてのみ有意に低下したが、C3ではSOCが増加しており、C3におけるSOC蓄積は、複雑な植物由来投入物の保持ではなく、微生物由来の低多様性バイオマーカープールへの移行に関連していたことが示唆された。これらの結果は、バイオ炭施用のレガシー効果が主に真菌ネクロマス炭素の安定性を高めた一方で、総SOC含有量に対しては、施用量やバイオ炭施用後の経過時間に応じて、変動的な（正、中立、さらには負の）影響を及ぼしたことを示した。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag350",
+    "title": "Soil microbial communities show no detectable sex-specific differentiation and promote seedling performance in a subtropical dioecious tree species",
+    "abstract": "AbstractThe Janzen-Connell (JC) hypothesis predicts that host-specific pathogens accumulate beneath adult trees and promote species coexistence. In dioecious species, female trees, being the sole seed producers, are expected to harbor more pathogens and inhibit seedling performance more than male trees, yet this remains largely untested. We characterized soil bacterial and fungal communities beneath ten female and ten male Diospyros morrisiana adult trees. We then conducted a shadehouse experiment manipulating seedling sex, soil source (female vs. male), sterilization (live vs. sterilized) and competition type (none, intrasexual, intersexual), tracking seedling survival and biomass. Soil microbial communities showed no detectable sex-based differentiation in diversity, composition, or the relative abundance of functional guilds. Neither the main effect of seedling sex nor the main effect of soil source was significant, indicating that the growth of female and male seedlings was comparable when averaged across both soil types. Notably, live soil significantly promoted both seedling survival and growth compared to sterilized soil, irrespective of competition scenarios. Our study found no evidence of intersexual JC effects. This absence likely reflects a low-seed year, during which low host availability disrupts pathogen life cycles, highlighting temporal escape as a potentially overlooked process modulating JC effects in masting dioecious species.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag350",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag350/9176331?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6064,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismeco/ycag350"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8a953596d456b8458e774965741034add68b371358936bb31e065970fa2df94b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d5a58964103068f131f7e5b33c6938399a6406abdee72a43745958654e4f842",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:52:32.126097+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "亜熱帯の雌雄異株の樹種において、土壌微生物群集に検出可能な性特異的な分化は認められず、実生の生育成績が向上する。",
+    "abstract_ja": "要旨Janzen-Connell (JC) 仮説は、宿主特異的な病原体が成木の下に蓄積し、種間共存を促進すると予測している。雌雄異株種において、唯一の種子生産者である雌木は、雄木よりも多くの病原体を保有し、実生の生育をより阻害すると予想されるが、この点については未だほとんど検証されていない。本研究では、Diospyros morrisianaの成木（雌10本、雄10本）の樹下における土壌細菌および真菌群集の特性評価を行った。次いで、実生の性、土壌源（雌対雄）、殺菌処理（生土壌対殺菌土壌）、および競争形態（競争なし、同性間、異性間）を操作したシェードハウス実験を実施し、実生の生存率とバイオマスを追跡した。土壌微生物群集においては、多様性、組成、または機能的ギルドの相対的存在量に、性に基づく検出可能な差異は認められなかった。実生の性による主効果および土壌源による主効果はいずれも有意ではなく、両土壌タイプで平均化すると、雌実生と雄実生の成長は同等であることが示された。特筆すべきは、競争シナリオに関わらず、生土壌が殺菌土壌と比較して実生の生存率と成長の両方を有意に促進したことである。本研究では、異性間におけるJC効果の証拠は見出されなかった。この欠如は、宿主の利用可能性が低く病原体のライフサイクルが乱される「低種子年」を反映している可能性が高く、結実期の雌雄異株種においてJC効果を調節する、見落とされがちなプロセスとして時間的逃避が示唆される。"
   }
 ]
