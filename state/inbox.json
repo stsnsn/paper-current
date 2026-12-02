@@ -45880,52 +45880,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77438-8",
-    "title": "K-MARVEL: K-Mer-based antimicrobial resistance virtual exploration lab.",
-    "abstract": "The rapid spread of antimicrobial resistance (AMR) necessitates new computational surveillance tools. Current methods for analysis of next-generation sequencing data have trade-offs: assembly-based approaches are computationally intensive, and direct long-read mapping is hampered by high error rates that obscure resistance-conferring mutations. Here, we present K-MARVEL, an open-source method that captures antimicrobial resistance genes (ARGs) and resistance-conferring mutations from both short- and long-read datasets. Operating in protein k-mer space, K-MARVEL tolerates nucleotide-level sequencing errors. We benchmarked K-MARVEL on 209 long-read and 205 short-read datasets across 22 bacterial species and achieved F1-scores of 0.976 (short-read) and 0.958 (long-read), outperforming assembly-based methods in speed and memory usage. K-MARVEL had higher F1-scores than seven widely used short-read-based ARG classifiers (0.979) and two widely used long-read-based classifiers (0.961) for homology-model-based ARGs. K-MARVEL can accurately identify both homologous ARGs and structural genes containing resistance-conferring mutations, including multiple variants, directly from raw sequencing data.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77438-8",
-    "date": "2026-09-03",
-    "authors": "Mahar NS, Branders S, Grabherr MG, Gupta I, Ahmad R.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42834095",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "gene",
-        "method"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assembly"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77438-8"
-    ],
-    "collection_order": 1016,
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
@@ -528990,6 +528944,1015 @@
     "first_seen": "2026-12-01",
     "related_dois": [
       "10.1111/1751-7915.70499"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.3892/etm.2026.13351",
+    "title": "Protective effects of standardized propolis extract (EEP BBbK100) against oxidative stress, inflammation and periodontal pathogens.",
+    "abstract": "Periodontitis is a chronic inflammatory disease driven by microbial dysbiosis, oxidative stress and host immune dysregulation, often leading to progressive periodontal tissue destruction. Propolis is a natural bee-derived resin with recognized antioxidant, anti-inflammatory and antimicrobial properties. However, the chemical variability of propolis across different geographical origins limits its reproducibility and clinical use. The present study investigated the effects of ethanol-extracted propolis (EEP) BBbK100, a standardized mixture of Brazilian green, Brazilian brown and Korean propolis adjusted to 1% total flavonoids. High-performance liquid chromatography (HPLC) analysis was performed to determine its chemical composition. The antioxidant and anti-inflammatory effects were evaluated in human periodontal ligament fibroblasts (HPLFs) exposed to oxidative stress [hydrogen peroxide (H2O2)] or inflammatory stimulation [lipopolysaccharide (LPS)]. Antibacterial activity was assessed against six key periodontal pathogens. Furthermore, the therapeutic efficacy of BBbK100 was tested in an LPS-induced periodontitis rat model by analyzing gingival gene expression, plasma antioxidant enzymes and pro-inflammatory cytokines. HPLC profiling revealed that BBbK100 contained bioactive flavonoids and phenolic compounds, including artepillin C, caffeic acid phenethyl ester and pinocembrin. In vitro, BBbK100 protected HPLFs against H2O2-induced cytotoxicity in a dose-dependent manner, restored antioxidant enzyme expression and attenuated LPS-induced IL-6 expression. BBbK100 also inhibited the planktonic growth of six periodontal pathogens. In vivo, oral administration of BBbK100 increased the gingival expression of antioxidant enzyme genes, reduced gingival IL-6 expression and partially restored plasma superoxide dismutase activity and IL-6 levels in periodontitis rats. The present findings suggest that BBbK100, a standardized ethanol extract of propolis, exerts antioxidant and anti-inflammatory effects in cellular and animal models of periodontitis and inhibits the planktonic growth of periodontal pathogens. By combining propolis from multiple origins with a defined total flavonoid content, BBbK100 may help reduce the compositional variability of raw propolis and represents a potential natural therapeutic candidate for the prevention and treatment of periodontitis.",
+    "journal": "Experimental and therapeutic medicine",
+    "doi": "10.3892/etm.2026.13351",
+    "date": "2026-11-04",
+    "authors": "Kim SK, Kim MK, Lee SW, Lee SH, Ban JY.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43115997",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43115997",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 3457,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3892/etm.2026.13351"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/vetsci13111192",
+    "title": "m6A Methylation and Transcriptomic Responses in the Bovine Mammary Gland Following Intramammary <i>Escherichia coli</i> Challenge.",
+    "abstract": "Escherichia coli is an important cause of bovine mastitis and induces inflammatory responses in the mammary gland. N6-methyladenosine (m6A) is an important post-transcriptional RNA modification involved in gene regulation, but its association with the bovine mammary response to E. coli remains unclear. In this study, a within-cow mammary-quarter design was used in four clinically healthy Holstein cows, with quarters assigned to saline control, 12 h E. coli exposure, and 24 h E. coli exposure groups. MeRIP-seq and RNA-seq were integrated to characterize m6A enrichment and gene expression, with cow identity accounted for in the differential analyses. Compared with the saline control, 2242 and 1848 differential m6A peaks were identified in the 12 h and 24 h exposure groups, respectively. RNA-seq identified 591 differentially expressed genes (DEGs) in the 12 h exposure group and 1287 DEGs in the 24 h exposure group. Integrated analysis identified 264 and 476 differentially m6A peak-gene associations in the 12 h and 24 h exposure groups, respectively. Functional enrichment analysis showed that differential m6A peak-gene associations were mainly involved in immune and inflammatory processes, including NF-κB, NOD-like receptor, IL-17, and TNF signaling pathways. The patterns of m6A enrichment and gene expression differed between the exposure groups, although these differences cannot be attributed to exposure duration alone because of the staggered inoculation design. These findings indicate that changes in m6A enrichment are associated with gene expression during the bovine mammary response to E. coli challenge and provide candidate genes for further investigation of m6A-related regulation in bovine mastitis.",
+    "journal": "Veterinary sciences",
+    "doi": "10.3390/vetsci13111192",
+    "date": "2026-11-04",
+    "authors": "Wang Y, Zhang H, Li M, Karrow NA, Mao Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43093978",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13808267",
+    "pmid": "43093978",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3458,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/vetsci13111192"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3390/life16111866",
+    "title": "Chronic Hepatitis B and Steatotic Liver Disease: From Bidirectional Interaction to Hepatocellular Carcinoma Risk.",
+    "abstract": "Chronic hepatitis B (CHB) and steatotic liver disease (SLD) are among the most prevalent chronic liver diseases worldwide and increasingly coexist, particularly in regions where hepatitis B virus (HBV) infection remains endemic. Reported prevalence of hepatic steatosis in CHB varies widely, reflecting the diagnostic modality and population studied rather than a single underlying figure. Across series using liver biopsy, ultrasound or controlled attenuation parameter (CAP), hepatic steatosis in CHB is associated more consistently with host metabolic and genetic factors than with markers of viral replication. Hepatic steatosis is repeatedly associated with lower serum HBV DNA, lower quantitative hepatitis B surface antigen (HBsAg), lower hepatitis B envelope antigen (HBeAg) positivity and a higher probability of HBsAg seroclearance. These virological associations do not consistently predict long-term liver outcomes, and hepatocellular carcinoma (HCC) risk persists after HBsAg seroclearance. Studies using hepatic steatosis as the exposure report inconsistent findings for HCC, with adjusted estimates ranging from inverse to strongly positive. Metabolic dysfunction shows a more consistent association with HCC, particularly diabetes, obesity and multiple concurrent cardiometabolic risk factors, and this association persists in virologically suppressed patients and after HBsAg seroclearance. Hepatic steatosis, metabolic dysfunction, steatohepatitis and fibrosis should therefore be assessed as distinct prognostic variables rather than as a single entity, with implications for HCC risk stratification and surveillance in CHB.",
+    "journal": "Life (Basel, Switzerland)",
+    "doi": "10.3390/life16111866",
+    "date": "2026-11-04",
+    "authors": "Sarbu GE, Nedelciuc O, Lungu A, Jucan AE, Atodiresei C, Mihai VC, Lungu II, Mihai IR, Dranga M, Ciortescu I, Hancianu M, Drug VL, Cijevschi Prelipcean C, Mihai C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43090687",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13804619",
+    "pmid": "43090687",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3459,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/life16111866"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/genes17111395",
+    "title": "Cross-Organ Transcriptomic Integration Reveals Cross-Disease Transcriptional Concordance and Shared Cell-State Patterns Between Metabolic Dysfunction-Associated Steatotic Liver Disease and Chronic Atrophic Gastritis.",
+    "abstract": "Background/objectivesIntegrating transcriptomic evidence across organs is limited by heterogeneity between cohorts, so reproducible cross-organ signals are usually reported as gene lists rather than as validated candidates. We therefore developed and applied a cross-organ integration framework in which discovery is separated from adjudication.MethodsEight public bulk transcriptomic cohorts (six hepatic, two gastric) were combined by robust rank aggregation, and the shared candidates were carried into a pre-specified robustness audit combining leave-one-dataset-out recalculation, effect-size meta-analysis, and cell-composition correction. The candidate set was not re-selected after discovery, and the retained candidates were tested in two independent, non-discovery external cohorts.ResultsApplied to metabolic dysfunction-associated steatotic liver disease and chronic atrophic gastritis, the framework returned four genes: CDHR2 and ANXA4 defined an epithelial pattern, IL32 an immune-associated pattern at the epithelial interface, and CADM2 a hepatic stellate-cell pattern; LGALS3 was retained separately as a composition-sensitive control. Every retained candidate kept its discovery-stage direction in both held-out cohorts. In the gastric replication cohort, where the test is run across ten pooled libraries, CDHR2 and CADM2 remained significant after Benjamini-Hochberg correction (both q = 0.020); for the other three candidates, the gastric contrast was directional only. In single-cell and single-nucleus data, the candidates resolved into three cell-state patterns that matched independent protein-level annotations, and exploratory Mendelian randomization returned no concordant, FDR-supported genetic evidence.ConclusionsThree of the five candidates (CDHR2, CADM2 and IL32) met all three prespecified criteria for the higher evidence tier and two (ANXA4 and LGALS3) the lower one. What the data establish is cross-disease transcriptional concordance along the gut-liver axis, interpreted through shared cell-state localization, rather than a shared etiology, a causal relationship, or a common biomarker. The audit framework is directly transferable to other cross-organ comparisons, and the five genes are reported as expression-supported candidates ready for experimental follow-up.",
+    "journal": "Genes",
+    "doi": "10.3390/genes17111395",
+    "date": "2026-11-04",
+    "authors": "Cai J, Sentalati B, Fan Z, Chen Y, Zeng B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43089391",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13802028",
+    "pmid": "43089391",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3460,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/genes17111395"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1021/acsomega.6c10596",
+    "title": "Heteroaryl-Substituted Secondary Amines as Multifunctional Antimicrobial, Antibiofilm, Acetylcholinesterase, and α‑Glucosidase Inhibitors.",
+    "abstract": "A series of heteroaryl-substituted secondary amine derivatives (6a-g and 7a-g) were synthesized by reduction of Schiff bases obtained in our previous study with sodium borohydride (NaBH4). The molecules were characterized by spectroscopic techniques including 1H NMR, 13C NMR, FTIR, and GC-MS. Following synthesis, all compounds underwent extensive biological investigation, including studies of their antimicrobial, antifungal, antibiofilm, acetylcholinesterase (AChE), and α-glucosidase inhibitory activities, as well as their effects on membrane integrity and molecular docking capabilities. Some molecules exhibited measurable antimicrobial activity against Escherichia coli, Staphylococcus aureus, and Candida tropicalis. Among the tested derivatives, compound 6a exhibited the lowest MIC90 values against E. coli (749.1 μg/mL) and C. tropicalis (840.2 μg/mL), whereas compound 7d showed the lowest MIC90 value against S. aureus (789.1 μg/mL). In antibiofilm tests, compound 7e maintained high inhibitory activity even at low concentrations, while compound 7b showed the highest single-point biofilm inhibition. Membrane integrity studies revealed significant DNA and protein leakage effects, particularly for compounds 7c and 7g. Reactive oxygen species (ROS) analysis revealed compound-dependent differences in oxidative stress generation, suggesting that ROS production may contribute to the observed antimicrobial effects. In enzyme inhibition studies, compounds 6d and 6f emerged as the strongest AChE inhibitors with IC50 values of 89.17 and 73.35 μM, respectively, while compound 7a showed the strongest α-glucosidase inhibitory activity (IC50 = 173.92 μM). Molecular docking studies provided plausible binding modes and predicted interactions of the selected active compounds within the investigated target proteins.",
+    "journal": "ACS omega",
+    "doi": "10.1021/acsomega.6c10596",
+    "date": "2026-11-04",
+    "authors": "Yilmaz O, Ozturk I, Bulut E, Kuce Cevik P, Necip A, Yildirim M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43066190",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43066190",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3461,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1021/acsomega.6c10596"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1177/00333549261496865",
+    "title": "Centers for Disease Control and Prevention Public Health Science Priorities for the 2026 Ebola Outbreak Caused by Bundibugyo Virus.",
+    "abstract": "The ongoing 2026 Ebola outbreak is growing faster than any previous outbreak of Ebola disease. The US Centers for Disease Control and Prevention (CDC) initiated an emergency response on May 17, 2026, to help respond to this outbreak in the Democratic Republic of the Congo. Incorporating CDC's principles for public health emergency response, a science agenda was developed during May through July to detail scientific priorities and key questions guiding agency response activities. The science agenda identifies 7 priority areas for CDC: epidemiology, surveillance, and modeling; laboratory diagnostics and genomics; risk communication and community engagement; prevention and mitigation strategies; medical countermeasures; transmission, natural history, and ecology; and situational awareness and preparedness. For each of these priority areas, the agenda provides brief contextual information and articulates scientific questions and considerations. This agenda is intended to shape expectations about where CDC scientific expertise and activities could make impactful public health contributions to the control of this outbreak. Science questions are prioritized for this initial stage of the outbreak and focus on evidence needed for guiding outbreak control activities. Future iterations could incorporate external partner feedback.",
+    "journal": "Public health reports (Washington, D.C. : 1974)",
+    "doi": "10.1177/00333549261496865",
+    "date": "2026-11-04",
+    "authors": "Meites E, Calanan RM, Moore JT, Choi MJ, Zomahoun DL, Pillai SK, CDC 2026 Ebola Response Science Leadership.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43055086",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43055086",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3462,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1177/00333549261496865"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "systematic review",
+      "systematic-review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1948431",
+    "title": "Microbiome science in fecal microbiota transplantation for inflammatory bowel disease: a WoSCC-centered, three-database bibliometric and knowledge-mapping analysis, 2000-2025.",
+    "abstract": "BackgroundFecal microbiota transplantation (FMT) is an ecosystem-level microbiome intervention for inflammatory bowel disease (IBD), but bibliometric findings depend on indexing systems.ObjectiveTo map the development and thematic evolution of FMT-IBD research from 2000 to 2025 and identify recurrent macro-level patterns across the Web of Science Core Collection (WoSCC), Scopus, and PubMed.MethodsAfter single-reviewer eligibility screening and within-database deduplication, 1,689 WoSCC, 2,697 Scopus, and 1,533 PubMed records were included. WoSCC served as the core analytical dataset, whereas Scopus and PubMed were parallel descriptive comparators; the datasets were not pooled or matched at record level. R/bibliometrix supported performance analysis, VOSviewer mapped database-specific term co-occurrence, and CiteSpace identified cited-reference and keyword bursts.ResultsMore than 94% of records in each database were indexed during 2015-2025. All three sources showed rapid growth, China and the United States as the leading corresponding-author countries, a multidisciplinary journal base, and recurring themes centered on FMT, IBD, ulcerative colitis, dysbiosis, and the gut microbiome. Detailed rankings remained source dependent. The cited knowledge base shifted from recurrent Clostridioides difficile infection efficacy and procedural standardization toward IBD trials, biosafety, formulations, strain engraftment, and microbiota-immune-metabolic mechanisms.ConclusionFMT-IBD research increasingly emphasizes strain-aware, function-oriented, and biosafety-conscious microbiome intervention. These patterns map the indexed literature and do not demonstrate that precision microbiome intervention has been achieved. Priorities include functional multi-omics, reproducible pipelines, biologically informed donor-recipient matching, and rigorous biosafety surveillance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1948431",
+    "date": "2026-11-04",
+    "authors": "Liu Z, Mo W, Liang J, Li L, Liu S, Xu H, Ruan H, Liang C, Qin J, Yao L, Tang S, Chen Z, Cai F, Zou J, Lin L, Li M, Zhang J, Peng P, Huang J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054065",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777990",
+    "pmid": "43054065",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3463,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1948431"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "multicenter study",
+      "journal article",
+      "observational study"
+    ],
+    "id": "10.1186/s13054-026-06445-4",
+    "title": "CT-based radiomics for interpretable outcome prediction after aneurysmal subarachnoid hemorrhage: a multicenter cohort study.",
+    "abstract": "BackgroundPrognostic assessment after aneurysmal subarachnoid hemorrhage (aSAH) mainly relies on clinical variables and computed tomography (CT) findings, but current models often lack biological interpretability. We developed and validated a clinical-radiomics prognostic model and subsequently performed exploratory cerebrospinal fluid (CSF) proteomic characterization of model-defined risk phenotypes.MethodsThis multicenter cohort from the PROSAH-MPC registry included 879 patients across four hospitals. Patients from the primary center were split into training (n = 637) and internal validation (n = 160) cohorts, while patients from three other centers formed an external validation cohort (n = 82). Admission CT hemorrhagic lesions were automatically segmented using the validated BrainHemoAI platform, and radiomic features were extracted with PyRadiomics. Clinical, radiomics, and combined clinical-radiomics XGBoost models were developed and interpreted using SHapley Additive exPlanations (SHAP). Risk scores from the clinical-radiomics model were applied to an independent prospective enrichment, gene setCSF​ proteomic cohort to define combined model-based high- and low-risk groups. Gene Ontology (GO)/ Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment, gene set enrichment analysis (GSEA), and protein-protein interaction (PPI) analyses were performed.ResultsThe combined model yielded AUCs of 0.892 and 0.820 in the internal test and external validation cohorts, respectively. Risk reclassification analyses suggested that radiomic features may provide complementary prognostic information. SHAP identified radiomic heterogeneity and key clinical variables as major predictors. Meanwhile, exploratory CSF proteomic analysis identified candidate differentially expressed proteins and associated pathway signals that differed between groups defined by high and low combined clinical-radiomics risk scores.ConclusionsThis clinical-radiomics prognostic model enables accurate outcome prediction and provides exploratory biological insight into unfavorable recovery after aSAH, supporting refined risk stratification and potential targeted therapeutic development.Trial registrationPROSAH-MPC. NCT05738083. Registered 16 November 2022 - Retrospectively registered, https://clinicaltrials.gov/study/NCT05738083 .",
+    "journal": "Critical care (London, England)",
+    "doi": "10.1186/s13054-026-06445-4",
+    "date": "2026-11-04",
+    "authors": "Wu Y, Hu P, Yan T, Xiao Y, Qiu Y, Sheng J, Long G, Wu M, Zhang Z, Cai J, Wang X, Zhu X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43053186",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780212",
+    "pmid": "43053186",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3464,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1186/s13054-026-06445-4"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/polym18212744",
+    "title": "Environmental Performance of a Waste-Derived Phenol-Formaldehyde/Glass-Fibre Composite: Leaching and Multispecies Evidence for Safe Circular Design.",
+    "abstract": "Industrial-residue valorisation through polymer-composite manufacturing can reduce reliance on virgin resources, yet the environmental safety of such materials is rarely evaluated beyond conventional physicochemical characterisation. This study provides a novel, integrated assessment of a waste-derived phenol-formaldehyde/glass-fibre composite by combining pH-dependent leaching analysis with a multispecies ecotoxicological test battery. The composite contained post-production glass fibres, paper flakes, and viscose fibres bound with phenol-formaldehyde resin. Under near-neutral extraction conditions, most analysed metals and metalloids showed limited release. In contrast, acidic conditions substantially increased the mobilisation of Ba, Cr, Zn, Cu, and Pb, while the phenol index increased approximately 28-fold, from 0.25 ± 0.06 to 6.9 ± 1.7 mg L-1. Biological responses differed markedly among taxa. Hordeum vulgare and Eisenia andrei showed limited short-term effects, whereas the marine diatom Skeletonema marinoi exhibited pronounced concentration- and time-related inhibition, with no cells detected after three days of exposure to the highest extract loading. The Aliivibrio fischeri assay also revealed concentration-dependent acute toxicity, with the strongest effects observed during the initial exposure period. The pronounced algal response could not be fully explained by the targeted chemical analyses, indicating a possible contribution of unidentified leachable constituents or mixture effects. The novelty of this study lies in demonstrating that technical functionality, waste diversion, and low concentrations of selected regulated contaminants do not alone ensure the environmental safety of waste-derived polymer composites. Integrating stress-condition leaching with sensitive biological endpoints offers a practical framework for safe-by-design formulation, application selection, and end-of-life management. Further studies should address material ageing, repeated leaching, particle release, and non-target identification of bioactive constituents.",
+    "journal": "Polymers",
+    "doi": "10.3390/polym18212744",
+    "date": "2026-11-04",
+    "authors": "Podolak A, Koc-Jurczyk J, Sylwestrzak Z, Jurczyk Ł, Prokop W.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43030031",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13765960",
+    "pmid": "43030031",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "diatom"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 3465,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/polym18212744"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/ijms27219881",
+    "title": "Distinct Transcriptional Responses to 17β-Estradiol in Human Meniscal Fibrochondrocytes from a Female and a Male Donor.",
+    "abstract": "Osteoarthritis (OA) affects women more often than men, and estrogen has been implicated in joint homeostasis, yet its effects on meniscal fibrochondrocytes (MFCs) remain poorly defined. We reanalyzed a public RNA sequencing dataset (Gene Expression Omnibus, GSE199087) of MFCs from two age-matched donors, one female and one male (both 47 years old). Cells from each donor were treated in triplicate with pulsed 17β-estradiol (E2, 240 µM for 1 h every 24 h over 72 h) or vehicle control. Differential expression was assessed with limma-voom, and pathways were identified with Gene Set Enrichment Analysis (GSEA), Enrichr, and iLINCS, retaining only Gene Ontology terms supported by all three. In the female donor's cells, E2 upregulated DNA replication and cell-cycle pathways and lowered MMP1, MMP2, IL12A, and MYD88. In the male donor's cells, E2 upregulated chromatin remodeling and developmental signaling pathways, with NOTCH1 among the leading-edge genes, and downregulated antigen presentation pathways and mitochondrial genes. At the gene level, some changes were shared by both donors, including lower TIMP1. Because each sex was represented by one donor, these differences cannot be attributed to sex with confidence. The findings are hypothesis-generating and identify candidate pathways for validation in larger, sex-balanced cohorts.",
+    "journal": "International journal of molecular sciences",
+    "doi": "10.3390/ijms27219881",
+    "date": "2026-11-04",
+    "authors": "Yu Y, Vergis J, Eby HM, Markho M, Kopacz J, Cartwright K, Hershey M, Liu J, McCullumsmith RE.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43028127",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13763670",
+    "pmid": "43028127",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3466,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/ijms27219881"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/biology15212003",
+    "title": "Discovery of Bioactive N-Substituted-3-methylbut-2-enamides: Synthesis, Crystal Structures, Antifungal Activity, Mechanism of Action, and Zebrafish Toxicity Evaluation.",
+    "abstract": "Plant pathogenic fungi pose a serious threat to agricultural and forestry production. Long- term reliance on chemical fungicides has led to rising pathogen resistance and ecological risks, making the discovery and development of novel, safe, and highly effective antifungal compounds of great practical significance. Three N-substituted-3-methylbut-2-enamide derivatives (compounds I-III) were synthesized and structurally characterized by single-crystal X-ray diffraction, infrared spectroscopy, and elemental analysis. The minimum inhibitory concentration (MIC) values of the three compounds were determined against six common plant pathogenic fungi, and the antifungal activity was found to be governed by the N-substituent structure. Compound III (3-methyl-N-(4-phenoxybenzyl) but-2-enamide) was the most active, with an MIC of 25-100 mg/mL, representing a 3-fold increase over the rigid fused-ring analogs I and II, which suggests that increased molecular flexibility favors antifungal activity. Preliminary mechanistic investigation of compound III revealed that it induces intracellular reactive oxygen species (ROS) accumulation, compensatory upregulation of reduced glutathione, and elevated malondialdehyde levels in fungi, thereby inhibiting fungal growth through oxidative stress-mediated damage. Zebrafish embryo toxicity assays showed that compound III exhibited concentration- and time-dependent developmental toxicity to zebrafish embryos. The median lethal concentration (LC50) was 1.032 mg/L under 72 hpf exposure conditions; sublethal exposure concentrations reduced embryo survival rate, caused developmental delay, and induced neurobehavioral abnormalities. This study revealed how structural features influence the antifungal activity of this class of enamide derivatives, preliminarily elucidated the oxidative stress-mediated antifungal effect, and completed the aquatic safety evaluation, providing an experimental basis for the further structural optimization of this lead scaffold.",
+    "journal": "Biology",
+    "doi": "10.3390/biology15212003",
+    "date": "2026-11-04",
+    "authors": "Zhang X, Han Z, Hu W, Li J, Yu J, Hu X, Liao X.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43027014",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13761460",
+    "pmid": "43027014",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 3469,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/biology15212003"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/biology15211994",
+    "title": "Integrated Analysis of the lncRNA-miRNA-mRNA ceRNA Network in the Spleen of <i>Acrossocheilus fasciatus</i> Infected with <i>Citrobacter freundii</i>.",
+    "abstract": "Acrossocheilus fasciatus is an economically important freshwater fish species in China, and infection with Citrobacter freundii poses a serious threat to the sustainable development of its aquaculture industry. In this study, histopathological examination, TUNEL staining, immune physiological assays, and whole-transcriptome sequencing were integrated to systematically characterize the expression profiles of lncRNAs, circRNAs, miRNAs, and mRNAs in the spleen of A. fasciatus following C. freundii infection. The results showed that infection caused marked tissue damage in the intestine, spleen, and kidney, significantly increased splenic cell apoptosis, and induced pronounced changes in immune physiological parameters. Whole-transcriptome analysis identified 88 differentially expressed lncRNAs, 193 differentially expressed circRNAs, 140 differentially expressed miRNAs, and 1935 differentially expressed mRNAs. KEGG enrichment analysis revealed that the differentially expressed mRNAs were mainly enriched in immune-related pathways, including neutrophil extracellular trap formation, complement and coagulation cascades, antigen processing and presentation, cytokine-cytokine receptor interaction, phagosome, chemokine signaling pathway, and IL-17 signaling pathway. Furthermore, a bioinformatically predicted lncRNA-miRNA-mRNA ceRNA network was constructed, comprising 10 mRNAs, 14 lncRNAs, and 22 miRNAs, which formed 44 putative regulatory interactions. In this network, miR-212-y may mediate the regulation of Il12rb2 and PIK3R1, whereas miR-8-y may be involved in the regulation of Ccr9 and PIK3R1. The qRT-PCR validation results were consistent with the RNA-seq expression trends. This study provides the first comprehensive characterization of non-coding RNA and mRNA expression profiles in the spleen of A. fasciatus after C. freundii infection and identifies potential ceRNA regulatory networks, providing a valuable reference for elucidating antibacterial immune mechanisms and screening candidate molecular markers for disease resistance research in A. fasciatus.",
+    "journal": "Biology",
+    "doi": "10.3390/biology15211994",
+    "date": "2026-11-04",
+    "authors": "Fang W, Huang R, Fang Q, Zheng R, Zheng S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43027005",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13762065",
+    "pmid": "43027005",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3470,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/biology15211994"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1021/jacsau.6c01405",
+    "title": "Co-engineering DNAzymes and Phagemid Systems for Efficient and Scalable Production of Functional Single-Stranded DNA Nanostructures.",
+    "abstract": "DNA nanostructures have been widely explored for diverse applications, yet their scalable and cost-efficient production remains a major limitation. Phagemid-based biosynthesis of single-stranded DNA (ssDNA) provides a promising approach, but its efficiency is constrained by limited deoxyribozyme (DNAzyme) performance and suboptimal system design. Here, we develop an optimized bioproduction platform for ssDNA nanostructures by simultaneously engineering DNAzymes and phagemid-based production systems. Sequence-guided DNAzyme design identifies determinants for catalytic efficiency and pH adaptability, enabling highly efficient and robust in cis cleavage. The optimized DNAzymes achieve 100% self-cleavage within 30 min and expand the operational pH range from a narrow window around 7.2 to 6.6-7.8, thus enabling more reliable production of target ssDNA for structural folding. By combining optimization of phagemid constructs and helper phage/plasmid combinations, the resulting platform supports the biotechnological production of different nanostructures, including square and aptamer-functionalized triangle assemblies. With the p3024 phagemid and VCSM13 helper phage, production of functionalized triangular ssDNA nanostructures was successfully scaled to a 5 L bioreactor, yielding 151.0 mg/L phagemid ssDNA. Doxorubicin-loaded, aptamer AS1411-functionalized triangular nanostructures (DOX@DN-AS1411) enabled targeted and rapid intracellular drug delivery in breast cancer cells. This work establishes a scalable platform to produce programmable DNA nanostructures, facilitating their translation toward biomedical and nanomanufacturing applications.",
+    "journal": "JACS Au",
+    "doi": "10.1021/jacsau.6c01405",
+    "date": "2026-11-03",
+    "authors": "Hu J, Ding W, Jiang N, Wang Y, Hou J, Gu H, Guo L, Wang L, Li J, Huang J, Qian J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43095507",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798340",
+    "pmid": "43095507",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3509,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1021/jacsau.6c01405"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3390/pathogens15111150",
+    "title": "Research Progress on Diagnostic Technologies for Major Swine Reproductive Viral Diseases.",
+    "abstract": "Viral diseases that cause swine reproductive disorders pose severe threats to the global pig industry and result in enormous economic losses worldwide. The high similarity of clinical symptoms, widespread co-infections, and continuous emergence of novel pathogens urgently require rapid and accurate diagnostic strategies to support efficient disease prevention and control. This narrative review summarizes and analyzes the latest advances in diagnostic technologies for major swine reproductive viral pathogens, including Porcine Reproductive and Respiratory Syndrome Virus (PRRSV), Classical Swine Fever Virus (CSFV), Porcine Circovirus (PCV), Pseudorabies Virus (PRV), and Porcine Parvovirus (PPV). We mainly focus on state-of-the-art diagnostic approaches centered on nucleic acid detection and serological identification. In terms of nucleic acid detection, this review elaborates on the technological evolution from conventional Polymerase Chain Reaction (PCR) to real-time quantitative PCR (qPCR) and digital PCR (dPCR), highlighting the critical value of multiplex PCR (mPCR) in differential diagnosis of swine viral diseases. Meanwhile, we summarize widely applicable isothermal amplification techniques, including Loop-Mediated Isothermal Amplification (LAMP) and Recombinase Polymerase Amplification (RPA)/Recombinase-Aided Amplification (RAA), which are highly suitable for point-of-care testing (POCT). Emerging CRISPR-Cas-based diagnostic systems for swine viral detection are also comprehensively discussed. Regarding serological detection, this article systematically reviews diverse Enzyme-Linked Immunosorbent Assay (ELISA) methods and their practical applications in serological antibody monitoring and the Differentiating Infected from Vaccinated Animals (DIVA) strategy. Furthermore, the potential application of Lateral Flow Immunoassay (LFIA) in rapid on-site screening is evaluated. This review aims to provide a comprehensive and up-to-date theoretical reference for the precise prevention and targeted control of swine reproductive viral diseases.",
+    "journal": "Pathogens (Basel, Switzerland)",
+    "doi": "10.3390/pathogens15111150",
+    "date": "2026-11-03",
+    "authors": "Hu Z, Wu X, Yu S, He H, Guan R, Yang C, Chen X, Huang Z, Yan G, Hao G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43093055",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13806572",
+    "pmid": "43093055",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3510,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/pathogens15111150"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/metabo16110849",
+    "title": "Terpene Profiling and Characterization of Terpene Synthases in the Aerial Parts of <i>Aucklandia costus</i>.",
+    "abstract": "Objective: The roots of Aucklandia costus are traditionally used as medicine and as the main source of A. costus essential oil, with versatile applications in a lot of fields, which has led to the overexploitation of this medicinal plant resource. To address this problem, this study phytochemically investigated the aerial biomass of A. costus, which remains underutilized after harvest, to evaluate its potential as a new source of medicinal components besides the roots. Furthermore, monoterpene synthases and sesquiterpene synthases of A. costus were studied, as its root essential oil is rich in mono- and sesquiterpenoids. Methods: Terpenoids were analyzed and characterized using HPLC, chromatographic separation, HR-MS, NMR, and ECD. The ROS-scavenging activity of the isolated compounds was measured with a DCFH-DA probe in HepG2 cells. Candidate terpene synthases were cloned from cDNA and investigated through phylogenetic analysis, qRT-PCR, and in vitro enzyme assays using geranyl diphosphate (GPP) and farnesyl diphosphate (FPP). Results: Costunolide and dehydrocostus lactone are two marker constituents of the A. costus root. Quantitative comparison of the content of these two compounds between the aerial biomass and roots of A. costus indicated that the contents of costunolide and dehydrocostus lactone in aerial parts are about 15% and 8% of those in the roots, respectively. Four previously undescribed guaianolides 1-4, which are structural analogues to dehydrocostus lactone, were isolated from the aerial biomass, with compound 1 showing a pronounced ROS-scavenging effect in HepG2 cells. Four terpene synthase genes, AcTPS1-AcTPS4, were obtained. Expression profiling indicated the aerial enrichment of all four genes. In vitro, AcTPS1-AcTPS3 accepted GPP and FPP to different extents and generated mono- and/or sesquiterpene products. AcTPS4 was identified as a GPP-specific multiproduct monoterpene synthase. AcTPS3 and AcTPS4 may be related to some reported monoterpenes from the essential oil of the root of A. costus.Conclusions: The aerial parts contain both a sesquiterpene-lactone chemical basis related to the traditionally used root and a diverse terpene-biosynthetic capacity may associated with A. costus essential oil.",
+    "journal": "Metabolites",
+    "doi": "10.3390/metabo16110849",
+    "date": "2026-11-03",
+    "authors": "Liu H, Xiao L, Zhang Y, Tang W, Li Y, Yang L, Fang X, Liu H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43090386",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805785",
+    "pmid": "43090386",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3511,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/metabo16110849"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/cimb48111157",
+    "title": "Mutant p53 Reprograms HER2-Positive Breast Cancer with Allele-Specific Effects.",
+    "abstract": "TP53 mutations frequently co-occur with HER2 amplification in breast cancer, yet how mutant p53 influences HER2-positive (HER2+) tumor biology remains incompletely understood, as does whether distinct hotspot mutations exert allele-specific effects. Here, we investigated the effects of p53R172H and p53R245W in genetically engineered HER2+ mammary tumor models. Tumor latency, incidence, growth, and histopathology were comparable between HER2-only tumors and those with mutant p53; unexpectedly, lung metastases occurred less frequently in tumors with mutant p53. HER2+ tumors with p53R172H exhibited greater Trp53 loss of heterozygosity than those with p53R245W. Transcriptomic analyses revealed mutant p53-associated activation of cell-cycle, DNA-replication and -repair, chromatin, RNA-processing, and immune pathways, whereas HER2-only tumors showed enrichment of metabolic and nuclear receptor programs. The two alleles shared proliferative programs but displayed distinct metabolic, stress-response, cell-communication, cytoskeletal, and microenvironmental signatures. Metastatic status revealed state-dependent reprogramming: non-metastatic HER2+ tumors with mutant p53 showed suppression of metastasis-associated pathways, whereas their metastatic counterparts activated these programs. Allele-specific differences were more pronounced in non-metastatic tumors. Whole-exome sequencing identified candidate alterations in tumor-suppressive and oncogenic regulators. Collectively, these findings demonstrate allele- and metastatic-state-dependent molecular reprogramming by p53R172H and p53R245W in HER2+ breast cancer, highlighting a complex relationship between mutant p53 and metastatic progression.",
+    "journal": "Current issues in molecular biology",
+    "doi": "10.3390/cimb48111157",
+    "date": "2026-11-03",
+    "authors": "Williams-Villalobo A, Godavarthi JD, Xiong S, El-Naggar AK, Liu B, Zhang Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43088458",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13802193",
+    "pmid": "43088458",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3512,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/cimb48111157"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/biomedicines14112528",
+    "title": "Expression of <i>SIRT1-7</i> mRNA and Its Association with Clinical Characteristics in Patients with Chronic Otitis Media.",
+    "abstract": "Background: Sirtuins are recognized as critical regulators of various physiological processes, including aging, metabolic homeostasis, oxidative stress, and inflammatory responses. This study aimed to investigate whether sirtuin expression is associated with the pathogenesis and clinical manifestations of chronic otitis media (COM). Methods: Middle ear inflammatory tissues were obtained from 27 patients who underwent COM surgery. The mRNA expression levels of SIRT1-7 were measured using quantitative real-time polymerase chain reaction (qRT-PCR). The expression patterns of SIRT1-7 were comparatively analyzed according to bacterial culture results, the presence of otorrhea, and the type of hearing loss (conductive or sensorineural). Results: The study included 10 males and 17 females, with a mean age of 60.52 ± 9.79 years. Otorrhea was present in 51.9% of patients, whereas the bacterial culture-positive rate was 29.6%. Conductive hearing loss was more prevalent than sensorineural hearing loss. SIRT1-7 mRNA expression was detected in all inflamed COM tissues. Among the seven members, SIRT3 exhibited the highest expression level, followed in descending order by SIRT6, SIRT4, SIRT7, SIRT1, SIRT5, and SIRT2. Notably, the expression levels of SIRT1-4 were significantly higher in the culture-negative group compared to the culture-positive group (p SIRT1-7 mRNA expression were observed according to the presence of otorrhea or the type of hearing loss (p > 0.05). Conclusion: All seven sirtuin members (SIRT1-7) were expressed in inflamed COM mucosa, suggesting that the sirtuin family may be transcriptionally active in the inflamed middle ear microenvironment. Specifically, SIRT1-4 mRNA expression differed significantly according to bacterial culture status, suggesting a potential association between SIRT1-4 mRNA expression and local inflammatory processes in COM.",
+    "journal": "Biomedicines",
+    "doi": "10.3390/biomedicines14112528",
+    "date": "2026-11-03",
+    "authors": "Doo JG, Kim HO, Choi M, Park M, Lee JM, Cha YJ, Kim JM, Kang IU, Kim SS, Park DC, Yeo SG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43087784",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13799368",
+    "pmid": "43087784",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3513,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3390/biomedicines14112528"
     ]
   }
 ]

@@ -59009,63 +59009,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77438-8",
-    "title": "K-MARVEL: K-Mer-based antimicrobial resistance virtual exploration lab.",
-    "abstract": "The rapid spread of antimicrobial resistance (AMR) necessitates new computational surveillance tools. Current methods for analysis of next-generation sequencing data have trade-offs: assembly-based approaches are computationally intensive, and direct long-read mapping is hampered by high error rates that obscure resistance-conferring mutations. Here, we present K-MARVEL, an open-source method that captures antimicrobial resistance genes (ARGs) and resistance-conferring mutations from both short- and long-read datasets. Operating in protein k-mer space, K-MARVEL tolerates nucleotide-level sequencing errors. We benchmarked K-MARVEL on 209 long-read and 205 short-read datasets across 22 bacterial species and achieved F1-scores of 0.976 (short-read) and 0.958 (long-read), outperforming assembly-based methods in speed and memory usage. K-MARVEL had higher F1-scores than seven widely used short-read-based ARG classifiers (0.979) and two widely used long-read-based classifiers (0.961) for homology-model-based ARGs. K-MARVEL can accurately identify both homologous ARGs and structural genes containing resistance-conferring mutations, including multiple variants, directly from raw sequencing data.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77438-8",
-    "date": "2026-09-03",
-    "authors": "Mahar NS, Branders S, Grabherr MG, Gupta I, Ahmad R.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42834095",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77438-8"
-    ],
-    "translation": {
-      "title": {
-        "hash": "72aba5f6ab60c3abc3929c6364adc1b79b7b619fb1783559ca122cec6730ffc0",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:18:47.586093+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "5eb02266985297c48d7f3f7716d4b3ca97537eaa82f97c13dea100fcbc596fae",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:18:47.586093+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "K-MARVEL：K-Merベースの薬剤耐性バーチャル探索ラボ。",
-    "abstract_ja": "薬剤耐性（AMR）の急速な拡大により、新たな計算サーベイランスツールが必要とされている。次世代シーケンシングデータの解析における現行の手法にはトレードオフが存在する。アセンブリベースの手法は計算負荷が高く、直接的なロングリードマッピングは、耐性を付与する変異を不明瞭にする高いエラー率によって妨げられている。本報では、ショートリードおよびロングリードの両データセットから薬剤耐性遺伝子（ARG）および耐性付与変異を捕捉するオープンソース手法K-MARVELを提案する。タンパク質k-mer空間で動作するK-MARVELは、ヌクレオチドレベルのシーケンシングエラーを許容する。22種の細菌にわたる209件のロングリードデータセットと205件のショートリードデータセットを用いてK-MARVELをベンチマーク評価した結果、F1スコアは0.976（ショートリード）および0.958（ロングリード）となり、速度とメモリ使用量においてアセンブリベースの手法を上回った。K-MARVELは、ホモロジーモデルに基づくARGについて、広く用いられている7つのショートリードベースのARG分類器（0.979）および2つのロングリードベースの分類器（0.961）よりも高いF1スコアを示した。K-MARVELは、生のシーケンシングデータから、相同なARGと、複数のバリアントを含む耐性付与変異を有する構造遺伝子の両方を高精度に同定できる。",
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
