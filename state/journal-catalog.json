@@ -2260,6 +2260,13 @@
     ]
   },
   {
+    "name": "Critical care (London, England)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Critical reviews in analytical chemistry",
     "scope": [
       "ecology",
@@ -3131,6 +3138,13 @@
     "name": "Experimental and molecular pathology",
     "scope": [
       "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Experimental and therapeutic medicine",
+    "scope": [
+      "ecology",
       "microbiology"
     ]
   },
@@ -4459,6 +4473,13 @@
   },
   {
     "name": "JAC-antimicrobial resistance",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "JACS Au",
     "scope": [
       "genomics",
       "microbiology"
@@ -8144,6 +8165,13 @@
   },
   {
     "name": "Public health genomics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Public health reports (Washington, D.C. : 1974)",
     "scope": [
       "genomics",
       "microbiology"
