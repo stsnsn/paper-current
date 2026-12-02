@@ -357837,15 +357837,15 @@
   {
     "id": "10.1093/femsle/fnag111",
     "title": "Necrotizing soft tissue infection with gas gangrene-like features caused by Nocardia brasiliensis: a case report",
-    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for 2 weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
+    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis (N. brasiliensis) are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for two weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
     "journal": "FEMS Microbiology Letters",
     "doi": "10.1093/femsle/fnag111",
-    "date": "2026-12-01",
+    "date": "2026-11-30",
     "authors": "",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/femsle/article/doi/10.1093/femsle/fnag111/9137621?rss=1",
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag111/9137621?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -357900,15 +357900,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "8001811795c9a3c6581898d0480c3ad9c490809bc9ea5fa9211c47aaca595099",
+        "hash": "91ab5d469e241c1eda89d6c2719bfd29f120a56cb2265d7af83c4bf9d2f97da1",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-01T19:45:12.614845+00:00",
+        "date": "2026-12-02T16:38:47.646671+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "title_ja": "Nocardia brasiliensisによるガス壊疽様所見を伴う壊死性軟部組織感染症：症例報告",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "abstract_ja": "要旨 ガス壊疽は、重篤な全身性毒性と極めて重篤な臨床経過を伴う、急性かつ進行性の軟部組織感染症である。Nocardia brasiliensisによる症例が文献で報告されることは稀である。本症例では、2週間前から右下肢に潰瘍を呈した70歳男性患者について報告する。この病態は急速に進行し、重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死に至った。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisであることが確認された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発現し得ることを浮き彫りにしている。早期の病因特定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
+    "abstract_ja": "要旨ガス壊疽は、重篤な全身性毒性と重篤な臨床経過を伴う急性かつ進行性の軟部組織感染症である。Nocardia brasiliensis（N. brasiliensis）による症例は文献上ほとんど報告されていない。本稿では、2週間前から右下肢に潰瘍を呈し、その後急速に重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死へと進行した70歳男性患者について報告する。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisと確定診断された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発症し得ることを浮き彫りにしている。早期の病因確定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
   },
   {
     "id": "10.1093/femsle/fnag142",
@@ -363967,5 +363967,225 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "COMET: 非対称シングルセルマルチオミクスからの細胞状態遷移と遺伝子制御ネットワークの推論",
     "abstract_ja": "細胞状態の遷移は、細胞分化、発生、疾患といった基礎的な生物学的プロセスの基盤となっているが、単一細胞のスナップショットからその方向や関連する調節プログラムを推論することは、依然として大きな課題である。ほとんどの軌跡推論手法は、推論された軌跡の方向を定めるために事前の生物学的知識を必要とする。スプライシングに基づくRNA速度法は方向性の情報を提供するが、スプライシング済みおよび未スプライシングの転写産物の信頼性の高い定量化と、RNAキネティクスに関する仮定に依存している。クロマチンアクセシビリティと遺伝子発現を統合することで相補的な調節情報が得られるが、指向性軌跡と連続的に変化する遺伝子調節ネットワーク（GRN）とを結びつけることは、特にモダリティが異なる細胞で測定される場合に依然として困難である。本研究では、ペアなしの単一細胞RNAシーケンシング（scRNA-seq）データと単一細胞ATACシーケンシング（scATAC-seq）データを統合し、指向性の細胞状態遷移および細胞特異的なGRNを推論するフレームワークであるCOMETを提案する。COMETは、クロマチンアクセシビリティパターンに基づいて選択された起点を用い、グラフベースの細胞状態進行推定によって軌跡の方向を定める。これらの推定値から得られる方向性情報が不十分な場合には、アクセシビリティ・発現残差が、クロマチンプライミングに起因する追加的な局所的な方向性シグナルを提供する。並行して、COMETはマスク付き遺伝子発現再構成目的関数を通じて、モチーフ制約付きのスパースな細胞特異的GRNを学習する。これにより、推論された調節プログラムが細胞間で連続的に変化することが可能となり、異なる細胞運命に関連する調節因子が特定される。これらの推論されたGRNは、調節情報に基づいた軌跡への傾きを提供し、細胞状態進行の方向を精緻化する。多様な生物学的プロセスにおいて、COMETは生物学的に意味のある軌跡を復元するとともに、様々な細胞運命に関連する調節プログラムを特性化し、ペアなしデータからクロマチンダイナミクス、遺伝子調節、および細胞状態遷移を結びつける解釈可能なフレームワークを提供する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag906",
+    "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatial transcriptomics (ST) technologies enable transcriptome-wide measurement of gene expression while preserving spatial context, yet existing computational methods for identifying spatial domains often rely on computationally expensive Bayesian inference or deep learning models with limited interpretability. There is a need for efficient and explainable approaches that accurately delineate spatial domains in complex biological tissues.ResultsWe present DOST, a distance-preserving optimization-based method for clustering ST spots into spatial domains, employing an explainable loss function that jointly models gene expression similarity and spatial organization. DOST achieves competitive or superior clustering accuracy compared with eight recent ST clustering methods (BASS, ADEPT, GraphST, stCluster, STAGATE, SpaGCN, BANKSY and DR.SC), while providing a practical runtime.Availability and implementationThe DOST R package and R scripts to replicate the computational experiments presented are available at https://github.com/misratasci/DOST and in the Zenodo archive at https://doi.org/10.5281/zenodo.23477260. Results of the experiments are deposited at https://doi.org/10.5281/zenodo.23486290.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag906",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag906/9176300?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6071,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag906"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e411a3f4b699ff702bb39b14efe9241bb8c6d7d0662abdc353e613df0b16297c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "459512f1e7d211a6bee3a9b15128c7893a8e96c8f42a56fe37f31f36ce295279",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DOST: 空間トランスクリプトミクスのための距離保存型最適化",
+    "abstract_ja": "要旨動機空間トランスクリプトミクス（ST）技術は、空間的コンテキストを保持しつつトランスクリプトーム全域の遺伝子発現測定を可能にするが、空間ドメインを同定するための既存の計算手法は、計算コストの高いベイズ推論や、解釈可能性が限定的な深層学習モデルに依存することが多い。複雑な生体組織において空間ドメインを正確に画定する、効率的かつ説明可能な手法が求められている。結果STスポットを空間ドメインにクラスタリングするための距離保存型最適化手法であるDOSTを提案する。本手法では、遺伝子発現の類似性と空間的組織化を共同でモデル化する説明可能な損失関数を採用している。DOSTは、最近の8つのSTクラスタリング手法（BASS, ADEPT, GraphST, stCluster, STAGATE, SpaGCN, BANKSY, DR.SC）と比較して同等または優れたクラスタリング精度を達成しつつ、実用的な実行時間を実現している。利用可能性および実装提示した計算実験を再現するためのDOST RパッケージおよびRスクリプトは、https://github.com/misratasci/DOST およびZenodoアーカイブ（https://doi.org/10.5281/zenodo.23477260）で入手可能である。実験結果は https://doi.org/10.5281/zenodo.23486290 に寄託されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70495",
+    "title": "Metagenomic Discovery of CRISPR‐Cas Systems and Novel Cas9 Variants in a Hypersaline Coastal Lagoon",
+    "abstract": "Using an integrated metagenomic framework, this work characterizes the diversity and temporal dynamics of CRISPR‐Cas systems in the Mar Menor coastal lagoon, revealing lagoon‐specific signatures and novel Cas9 protein lineages. Our findings highlight hypersaline environments as promising reservoirs of new biotechnological tools. Figure drafted with assistance from FigureLabs (https://www.figurelabs.ai/) and edited using Canva (https://www.canva.com/).\n\nABSTRACT\nNatural environments remain a reservoir of unexplored microbial diversity, particularly extreme or understudied ecosystems. The Mar Menor, Europe's largest hypersaline coastal lagoon, is a unique ecological niche where strong selective pressures may drive the evolution of novel CRISPR‐Cas architectures. To investigate this potential, we analysed 18 metagenomes collected over three years, generating more than 600,000 contigs larger than 2 kb. We identified 24 complete CRISPR‐Cas systems, including 58% Class 1 and 42% Class 2 systems. Subtype distributions differed between plankton size fractions (0.22–3 and 3–200 μm), reflecting seasonal microbial dynamics. Most systems could not be taxonomically classified, while the assigned systems were exclusively bacterial, despite the generally higher prevalence of CRISPR‐Cas systems in archaea. Phylogenetic analysis of 26 Cas9 proteins, combined with the identification of conserved motifs and associated tracrRNA, revealed three major CRISPR‐Cas9 variants encoded on unclassified contigs. These findings indicate previously undescribed evolutionary lineages, possibly influenced by the hypersaline conditions of the lagoon. Our work provides the first assessment of CRISPR‐Cas diversity in the Mar Menor and expands the catalogue of CRISPR systems. The discovery of putatively unique CRISPR‐Cas9 variants highlights hypersaline environments as promising reservoirs of novel tools for industrial and biotechnological applications.\n\nUsing an integrated metagenomic framework, this work characterizes the diversity and temporal dynamics of CRISPR-Cas systems in the Mar Menor coastal lagoon, revealing lagoon-specific signatures and novel Cas9 protein lineages. Our findings highlight hypersaline environments as promising reservoirs of new biotechnological tools. Figure drafted with assistance from FigureLabs (https://www.figurelabs.ai/) and edited using Canva (https://www.canva.com/).\n\nABSTRACT\nNatural environments remain a reservoir of unexplored microbial diversity, particularly extreme or understudied ecosystems. The Mar Menor, Europe's largest hypersaline coastal lagoon, is a unique ecological niche where strong selective pressures may drive the evolution of novel CRISPR-Cas architectures. To investigate this potential, we analysed 18 metagenomes collected over three years, generating more than 600,000 contigs larger than 2 kb. We identified 24 complete CRISPR-Cas systems, including 58% Class 1 and 42% Class 2 systems. Subtype distributions differed between plankton size fractions (0.22–3 and 3–200 μm), reflecting seasonal microbial dynamics. Most systems could not be taxonomically classified, while the assigned systems were exclusively bacterial, despite the generally higher prevalence of CRISPR-Cas systems in archaea. Phylogenetic analysis of 26 Cas9 proteins, combined with the identification of conserved motifs and associated tracrRNA, revealed three major CRISPR-Cas9 variants encoded on unclassified contigs. These findings indicate previously undescribed evolutionary lineages, possibly influenced by the hypersaline conditions of the lagoon. Our work provides the first assessment of CRISPR-Cas diversity in the Mar Menor and expands the catalogue of CRISPR systems. The discovery of putatively unique CRISPR-Cas9 variants highlights hypersaline environments as promising reservoirs of novel tools for industrial and biotechnological applications.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70495",
+    "date": "2026-12-02",
+    "authors": "Iván Toro‐Pineda, \nGuillermo Domínguez‐Huerta, \nAna M. Cabello, \nFelipe H. Coutinho, \nSilvia G. Acinas, \nJúlia Béjar, \nJesús M. Mercado, \nIsabel Ferrera",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70495?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6103,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1111/1462-2920.70495"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8d6ee7baa40facab8e8329a35e6268d89cd05598fbf0c55a729768404a6852f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f36b6766dcdef8f3ccaec8e3cf525198feadb44217dba9e54668e8fe93b6aa4c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高塩分沿岸ラグーンにおけるCRISPR-Casシステムおよび新規Cas9バリアントのメタゲノム学的発見",
+    "abstract_ja": "本研究では、統合的なメタゲノムフレームワークを用いて、マル・メノール沿岸ラグーンにおけるCRISPR-Casシステムの多様性と時間的動態を特性評価し、ラグーン固有のシグネチャーおよび新規Cas9タンパク質系統を明らかにした。本知見は、超塩水環境が新たなバイオテクノロジーツールの有望なリザーバーであることを強調するものである。図はFigureLabs (https://www.figurelabs.ai/) の支援を受けて作成し、Canva (https://www.canva.com/) を用いて編集した。\n\n要旨\n自然環境は、特に極限的な環境や研究が進んでいない生態系において、未探索の微生物多様性のリザーバーであり続けている。欧州最大の超塩水沿岸ラグーンであるマル・メノールは、強い選択圧が新規CRISPR-Casアーキテクチャの進化を駆動し得る、特異な生態的ニッチである。この可能性を検証するため、我々は3年間にわたって収集した18のメタゲノムを解析し、2 kbを超えるコンティグを60万件以上生成した。その結果、クラス1が58％、クラス2が42％を含む、24の完全なCRISPR-Casシステムを同定した。サブタイプの分布はプランクトンのサイズ分画（0.22–3および3–200 μm）によって異なり、季節的な微生物動態を反映していた。ほとんどのシステムは分類学的に分類できず、また、古細菌においてCRISPR-Casシステムの存在頻度が一般的に高いにもかかわらず、割り当てられたシステムは細菌のみに限定されていた。26種類のCas9タンパク質の系統解析と、保存モチーフおよび関連tracrRNAの同定を組み合わせた結果、未分類のコンティグにコードされた3つの主要なCRISPR-Cas9バリアントが明らかになった。これらの知見は、ラグーンの超塩水条件の影響を受けた可能性のある、これまで記載されていなかった進化系統を示唆している。本研究は、マル・メノールにおけるCRISPR-Cas多様性の初の評価を行い、CRISPRシステムのカタログを拡充するものである。推定されるユニークなCRISPR-Cas9バリアントの発見は、超塩水環境が産業およびバイオテクノロジー応用のための新規ツールの有望なリザーバーであることを浮き彫りにしている。\n\n統合的なメタゲノムフレームワークを用いて、本研究ではマル・メノール沿岸ラグーンにおけるCRISPR-Casシステムの多様性と時間的動態を特性評価し、ラグーン固有のシグネチャーおよび新規Cas9タンパク質系統を明らかにした。本知見は、超塩水環境が新たなバイオテクノロジーツールの有望なリザーバーであることを強調するものである。図はFigureLabs (https://www.figurelabs.ai/) の支援を受けて作成し、Canva (https://www.canva.com/) を用いて編集した。\n\n要旨\n自然環境は、特に極限的な環境や研究が進んでいない生態系において、未探索の微生物多様性のリザーバーであり続けている。欧州最大の超塩水沿岸ラグーンであるマル・メノールは、強い選択圧が新規CRISPR-Casアーキテクチャの進化を駆動し得る、特異な生態的ニッチである。この可能性を検証するため、我々は3年間にわたって収集した18のメタゲノムを解析し、2 kbを超えるコンティグを60万件以上生成した。その結果、クラス1が58％、クラス2が42％を含む、24の完全なCRISPR-Casシステムを同定した。サブタイプの分布はプランクトンのサイズ分画（0.22–3および3–200 μm）によって異なり、季節的な微生物動態を反映していた。ほとんどのシステムは分類学的に分類できず、また、古細菌においてCRISPR-Casシステムの存在頻度が一般的に高いにもかかわらず、割り当てられたシステムは細菌のみに限定されていた。26種類のCas9タンパク質の系統解析と、保存モチーフおよび関連tracrRNAの同定を組み合わせた結果、未分類のコンティグにコードされた3つの主要なCRISPR-Cas9バリアントが明らかになった。これらの知見は、ラグーンの超塩水条件の影響を受けた可能性のある、これまで記載されていなかった進化系統を示唆している。本研究は、マル・メノールにおけるCRISPR-Cas多様性の初の評価を行い、CRISPRシステムのカタログを拡充するものである。推定されるユニークなCRISPR-Cas9バリアントの発見は、超塩水環境が産業およびバイオテクノロジー応用のための新規ツールの有望なリザーバーであることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmars.2026.1975652",
+    "title": "Ammonium-nitrogen promotes the growth and can enhance the toxicity of US Atlantic Coast isolates of the obligate mixotroph Dinophysis acuminata",
+    "abstract": "Dinophysis is a harmful algal bloom-forming dinoflagellate that produces diarrhetic shellfish toxins (DSTs) that cause diarrhetic shellfish poisoning (DSP) in human consumers across the globe. Dinophysis is an obligate mixotroph that utilizes kleptoplasty and specifically preys on the ciliate Mesodinium rubrum, to obtain functional plastids. D. acuminata blooms in estuarine waters of NY, USA, have been linked to eutrophication, specifically anthropogenic nitrogen (N) loading. The relative importance of exogenous nutrients, compared with prey availability, for the growth of this harmful alga remains unclear. Here, we grew four strains of D. acuminata isolated from New York (NY), Massachusetts (MA), and Virginia (VA), USA, to understand the extent to which the growth rates and intracellular toxin quotas were dependent on densities of M. rubrum and concentrations of ammonium, both independently and in combination. The addition of either M. rubrum or ammonium significantly (p < 0.05) increased the growth of all strains of D. acuminata compared to unamended controls, with cell densities in ammonium-amended cultures reaching up to two- to four-fold those of unamended controls. The co-addition of M. rubrum and ammonium yielded significantly higher biomass than the individual treatments in all but one experiment (p < 0.05 for 7 of 8 experiments). In contrast to the strong and consistent growth response, the response of intracellular toxin quotas (okadaic acid, dinophysistoxin-1, and pectenotoxin-2) was weaker and strain specific: toxin quotas increased significantly in response to ammonium, but not the addition of M. rubrum, in the two NY strains of Dinophysis, with the clearest and most consistent response observed in strain DANY2. Collectively, these findings demonstrate that ammonium promoted the growth of all four strains of D. acuminata from the US Atlantic Coast and suggest that excessive loading of nitrogen and resultant elevated ammonium concentrations can promote the growth and, for some strains, the toxicity of harmful D. acuminata blooms in this region.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.1975652",
+    "date": "2026-12-02",
+    "authors": "Christopher J. Gobler",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1975652",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dinoflagellate"
+      ],
+      "context": {
+        "marine": [
+          "estuarine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6097,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmars.2026.1975652"
+    ],
+    "translation": {
+      "title": {
+        "hash": "71b5966dce821cd257813503eb323a6f376d9727f903c8b6e4dbc0e858947f08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "50cf4d9d1610951be3e2bc10255d22f1e0e29d4c24a0706e92fa59a27a174aed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:38:47.646671+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンモニウム窒素は、絶対混合栄養生物Dinophysis acuminataの米国大西洋岸分離株の増殖を促進し、その毒性を増強し得る。",
+    "abstract_ja": "ディノフィシス属は、有害藻類ブルームを形成する渦鞭毛藻であり、世界中の消費者に下痢性貝毒（DSP）を引き起こす下痢性貝毒（DSTs）を産生する。ディノフィシス属は完全混合栄養生物であり、盗色素体形成を利用し、特に繊毛虫のMesodinium rubrumを捕食することで機能的な色素体を獲得する。米国ニューヨーク州の河口域におけるD. acuminataのブルームは、富栄養化、具体的には人為的な窒素（N）負荷に関連している。この有害藻類の増殖において、餌生物の利用可能性と比較した外因性栄養素の相対的な重要性は依然として不明である。本研究では、米国のニューヨーク州（NY）、マサチューセッツ州（MA）、およびバージニア州（VA）から分離したD. acuminataの4株を培養し、増殖速度および細胞内毒素量が、M. rubrumの密度およびアンモニウム濃度に、それぞれ単独で、また組み合わせてどの程度依存しているかを明らかにした。M. rubrumまたはアンモニウムの添加は、未添加対照区と比較してすべてのD. acuminata株の増殖を有意に（p < 0.05）促進し、アンモニウム添加培養液における細胞密度は、未添加対照区の最大2〜4倍に達した。M. rubrumとアンモニウムの併用添加は、1つの実験を除き、すべての実験において個別処理よりも有意に高いバイオマスをもたらした（8実験中7実験でp < 0.05）。強力かつ一貫した増殖反応とは対照的に、細胞内毒素量（オカダ酸、ディノフィシストキシン-1、およびペクテノトキシン-2）の反応はより弱く、株特異的であった。ニューヨーク州の2株のディノフィシス属では、アンモニウムの添加に反応して毒素量が有意に増加したが、M. rubrumの添加では増加せず、最も明確かつ一貫した反応はDANY2株で観察された。総じて、これらの知見は、アンモニウムが米国大西洋沿岸のD. acuminata 4株すべての増殖を促進したことを示しており、窒素の過剰な負荷とそれに伴うアンモニウム濃度の上昇が、同地域における有害なD. acuminataブルームの増殖、および一部の株においては毒性を促進し得ることを示唆している。"
   }
 ]
