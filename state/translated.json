@@ -366156,5 +366156,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "腸内マイクロバイオーム動態と宿主の健康における未解明の駆動因子としての微生物性壊死塊",
     "abstract_ja": "ディスバイオーシス微生物叢ホスト-微生物相互作用ネクロマスネクロシグナル伝達ネクロトロフィネクロビランスアプロトロフィ"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1974733",
+    "title": "When a gift brings the unexpected: successful detection of SEI toxin from a homemade stracchino cheese in Italy",
+    "abstract": "Staphylococcus aureus can produce a wide variety of staphylococcal enterotoxins (SEs) and exotoxins, which can lead to staphylococcal food poisoning (SFP), inflammation and sepsis. To date, at least 33 SE genes, located on mobile elements or gene clusters, have been well described. Five of them, SE A to E (the so called “classical” SEs), possess demonstrated emetic activity, while a variety of newly described SEs, including the enterotoxin gene cluster (egc) encoded toxins SEG, SEI, SEM, SEN, and SEO, can elicit an emetic response in monkeys or shrews. Several recent studies have demonstrated an increasing association between SFP outbreaks and non-classical SEs, based on the identification of egc genes through whole genome sequencing (WGS), although the corresponding toxins were not detected in food sources. In this study, we report a familial SFP outbreak linked to homemade stracchino cheese, in which seg and sei genes have been detected, and the SEI toxin was successfully identified. This investigation provides evidence supporting the involvement of non-classical staphylococcal enterotoxins in a food poisoning outbreak associated with homemade stracchino cheese. Although a definitive causal relationship between SEI exposure and symptom onset cannot be established from a single outbreak investigation, the convergence of epidemiological observations, high coagulase-positive staphylococci counts, the identification of an intact egc enterotoxin gene cluster, and the direct detection of SEI in the implicated food strongly supports the biological plausibility of its involvement. These findings further illustrate the value of whole-genome sequencing for the identification of potential toxigenic determinants that would remain undetected by conventional investigations focused exclusively on classical enterotoxins. More broadly, this study highlights a potential gap in current food safety monitoring and emphasizes the need for validated analytical methods targeting non-classical staphylococcal enterotoxins to improve the investigation, characterization, and risk assessment of staphylococcal food poisoning outbreaks.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974733",
+    "date": "2026-12-02",
+    "authors": "Guido Finazzi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974733",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6085,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974733"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ab79d330d89e47211dffbb575ac9104f17877a1fa998973235080a14ecde203",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0559d5d4494a600384443ad31352040b277ed4b2fd585d9563f9dd433140e418",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "贈り物が予期せぬものをもたらしたとき：イタリアの自家製ストラッキーノ・チーズからSEI毒素の検出に成功",
+    "abstract_ja": "黄色ブドウ球菌は、多種多様なブドウ球菌性腸管毒素（SE）および外毒素を産生し、これらがブドウ球菌性食中毒（SFP）、炎症、および敗血症を引き起こす可能性がある。これまでに、可動性エレメントまたは遺伝子クラスターに位置する少なくとも33種類のSE遺伝子が詳細に報告されている。そのうち、SE AからE（いわゆる「古典的」SE）の5種類は催吐活性が確認されており、一方で、腸管毒素遺伝子クラスター（egc）によってコードされる毒素SEG、SEI、SEM、SEN、およびSEOを含む、新たに報告された多様なSEは、サルやトガリネズミにおいて催吐反応を誘発し得る。近年の複数の研究では、全ゲノムシーケンシング（WGS）によるegc遺伝子の同定に基づき、SFPのアウトブレイクと非古典的SEとの関連性が高まっていることが示されているが、対応する毒素は食品源からは検出されていない。本研究では、自家製ストラッキーノ・チーズに関連した家族性SFPアウトブレイクについて報告する。この事例ではsegおよびsei遺伝子が検出され、SEI毒素の同定に成功した。本調査は、自家製ストラッキーノ・チーズに関連する食中毒アウトブレイクにおいて、非古典的ブドウ球菌性腸管毒素が関与していることを支持する根拠を提供する。単一のアウトブレイク調査からSEIへの曝露と症状発現との決定的な因果関係を確立することはできないが、疫学的観察結果の一致、高いコアグラーゼ陽性ブドウ球菌数、完全なegc腸管毒素遺伝子クラスターの同定、および関与した食品におけるSEIの直接検出は、それらの生物学的関与の妥当性を強く支持するものである。これらの知見は、古典的腸管毒素のみに焦点を当てた従来の調査では検出されない潜在的な毒素原性決定因子を同定する上で、全ゲノムシーケンシングが有用であることをさらに示すものである。より広範には、本研究は現在の食品安全モニタリングにおける潜在的なギャップを浮き彫りにし、ブドウ球菌性食中毒アウトブレイクの調査、特性評価、およびリスク評価を改善するために、非古典的ブドウ球菌性腸管毒素を標的とした検証済みの分析手法が必要であることを強調している。"
+  },
+  {
+    "id": "10.1093/nargab/lqag147",
+    "title": "Detecting and typing Chlamydia trachomatis strains in metagenomes using the MetaChlam pipeline",
+    "abstract": "AbstractChlamydia trachomatis (Ct) is a predominant cause of sexually transmitted infections and ocular trachoma globally. Ct “strains” (major lineages within the species) exhibit different tissue tropisms and are associated with different disease outcomes. Metagenome samples from typical sites where Ct infects (e.g. endocervix, conjunctiva, rectum) rarely contain enough reads for traditional genotyping methods such as Multi-Locus Sequence Typing or ompA genotyping. To overcome these limitations, we implemented an ensemble tool called MetaChlam, an automated Nextflow pipeline that integrates LINtax, StrainScan, StrainGE, and Sourmash with custom reference databases for strain identification directly from shotgun metagenomic data. Using 109 publicly available Ct genomes, we established an average nucleotide identity threshold of 99.75% to distinguish Ct strains. Using simulated metagenomic reads, we found that MetaChlam accurately identifies both single- and mixed-strain infections, with reliable strain classification, with as few as 250 Ct reads. Finally, we showed that MetaChlam had higher specificity for true Ct detection in NCBI SRA metagenomic datasets than the PebbleScout web service. Unexpectedly, we also identified Ct sequence contamination in several datasets from environments where the organism is unlikely to occur. MetaChlam provides a robust framework for Ct detection and strain typing in metagenomic datasets and is available at https://github.com/parul-sharma/MetaChlam.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag147",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag147/9175525?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "metagenom",
+        "metagenome",
+        "metagenomes",
+        "metagenomic",
+        "pipeline",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6070,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/nargab/lqag147"
+    ],
+    "translation": {
+      "title": {
+        "hash": "73d8c68b701e8d9c486278720d0d73112dae66495f23ec23dde9eb0e718379e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0089f68e8778095f65d7078c1105fa95b5d6d144419e86462acd63fcf46bf64",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MetaChlamパイプラインを用いたメタゲノムにおけるChlamydia trachomatis株の検出およびタイピング",
+    "abstract_ja": "要旨Chlamydia trachomatis (Ct) は、世界的に性感染症および眼トラコーマの主要な原因となっている。Ctの「株」（種内の主要な系統）は、それぞれ異なる組織指向性を示し、異なる疾患転帰に関連している。Ctが感染する典型的な部位（例：子宮頸部、結膜、直腸）から得られたメタゲノムサンプルにおいて、マルチローカス配列タイピングやompAジェノタイピングといった従来のジェノタイピング手法に十分なリードが得られることは稀である。これらの限界を克服するため、我々はMetaChlamと呼ばれるアンサンブルツールを実装した。これはLINtax、StrainScan、StrainGE、およびSourmashをカスタムリファレンスデータベースと統合し、ショットガンメタゲノムデータから直接株を同定する自動Nextflowパイプラインである。公開されている109件のCtゲノムを用いて、Ct株を判別するための平均塩基同一性閾値を99.75%に設定した。シミュレーションによるメタゲノムリードを用いた結果、MetaChlamはわずか250リードのCtリードから、信頼性の高い株分類により、単一株および混合株の両方の感染を正確に同定できることが判明した。最後に、NCBI SRAメタゲノムデータセットにおける真のCt検出において、MetaChlamがPebbleScoutウェブサービスよりも高い特異性を有することを示した。予想外なことに、本菌が出現する可能性が低い環境由来の複数のデータセットにおいても、Ct配列のコンタミネーションが検出された。MetaChlamは、メタゲノムデータセットにおけるCt検出および株タイピングのための堅牢なフレームワークを提供し、https://github.com/parul-sharma/MetaChlam で利用可能である。"
+  },
+  {
+    "id": "10.1038/s41586-026-11370-1",
+    "title": "A general framework for modelling realistic protein evolution in time",
+    "abstract": "PEINT (protein evolution in time)—a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves—represents a powerful new tool for advancing both phylogenetic inference and protein engineering.",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11370-1",
+    "date": "2026-12-02",
+    "authors": "Yun S. Song",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41586-026-11370-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference",
+        "phylogenetic",
+        "protein",
+        "sequence",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6100,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1038/s41586-026-11370-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1f1ba8533ca82eacc99ff66155db2f828b30c6db14ac25bbe7002b000ece3295",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "355af4f7c13446b74b1a5baa5e73582967509a0791295d81fa940dd287f89059",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "現実的なタンパク質の時間発展をモデル化するための汎用的な枠組み",
+    "abstract_ja": "PEINT（protein evolution in time）――タンパク質配列全体の進化をモデル化するための、柔軟かつ汎用的な深層学習フレームワーク――は、系統推定とタンパク質工学の双方を進展させる強力な新たなツールとなる。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag299",
+    "title": "Phenotypic differentiation during biofilm dispersal enables long-term surface persistence",
+    "abstract": "ABSTRACTBiofilms are the most ancient multicellular communities on Earth, representing a primitive developmental system that protects microbes from threats. Although specialization is well documented during biofilm growth, the role of phenotypic diversity in the dispersal stage, when cells abandon the matrix to explore new colonization sites, has not been examined. Here, using single-cell imaging, genetics, and transcriptomic profiling in the global pathogen Vibrio cholerae, we demonstrate that biofilm dispersal yields two physiologically distinct cell populations with divergent ecological roles: whereas ~90% of cells exit the biofilm, a viable subpopulation of cells remains stably surface associated. This post-dispersal biofilm community (PDBC) is defined by retention of biofilm matrix components and requires the matrix protein RbmA for its establishment. Cells in post-dispersal biofilms exhibit a distinct physiological program relative to dispersed cells, display enhanced tolerance to environmental stresses, exclude competitors, and rapidly regenerate mature biofilm communities upon nutrient replenishment by exploiting the existing extracellular matrix. Together, our findings reveal that PDBCs act as a resilient \"seed-bank\" capable of rapidly re-populating the niche without requiring significant de novo matrix biosynthesis; reframing biofilm dispersal from a uniform end point to a branching point of cellular differentiation that enables survival in fluctuating environments.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag299",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag299/9176330?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6061,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismejo/wrag299"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a9fe285b10aa165b9b106c31dd1b482783538519e4615cef52fe9ae408fd3503",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4d82221c917cc54f621af9900f451f56c9be79858a6c4226c355e71830ce57ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:12:20.111504+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バイオフィルム分散時の表現型分化が長期的な表面持続を可能にする",
+    "abstract_ja": "要旨バイオフィルムは地球上で最も古くから存在する多細胞群集であり、微生物を脅威から保護する原始的な発生システムである。バイオフィルムの増殖過程における分化については十分に立証されているが、細胞がマトリックスを離れて新たな定着部位を探索する分散段階における表現型の多様性の役割については、これまで検討されてこなかった。本研究では、世界的な病原体であるコレラ菌（Vibrio cholerae）を用い、単一細胞イメージング、遺伝学的解析、およびトランスクリプトームプロファイリングにより、バイオフィルムの分散によって、生態学的役割が異なる2つの生理学的に独立した細胞集団が形成されることを実証した。すなわち、約90%の細胞がバイオフィルムから離脱する一方で、生存可能な細胞サブ集団が安定して表面に留まる。この分散後バイオフィルム群集（PDBC）は、バイオフィルムマトリックス成分の保持によって定義され、その形成にはマトリックスタンパク質RbmAが必要である。分散後バイオフィルムの細胞は、分散した細胞と比較して特有の生理学的プログラムを示し、環境ストレスに対する耐性が向上し、競合種を排除し、既存の細胞外マトリックスを利用して栄養補給が行われると成熟したバイオフィルム群集を迅速に再生する。以上の知見を総合すると、PDBCは大幅なde novoマトリックス生合成を必要とせず、ニッチを迅速に再占有できる強靭な「シードバンク」として機能することが明らかとなった。これは、バイオフィルムの分散を、一様な終着点から、変動する環境下での生存を可能にする細胞分化の分岐点へと再定義するものである。"
   }
 ]
