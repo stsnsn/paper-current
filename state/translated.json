@@ -364998,5 +364998,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "亜熱帯の雌雄異株の樹種において、土壌微生物群集に検出可能な性特異的な分化は認められず、実生の生育成績が向上する。",
     "abstract_ja": "要旨Janzen-Connell (JC) 仮説は、宿主特異的な病原体が成木の下に蓄積し、種間共存を促進すると予測している。雌雄異株種において、唯一の種子生産者である雌木は、雄木よりも多くの病原体を保有し、実生の生育をより阻害すると予想されるが、この点については未だほとんど検証されていない。本研究では、Diospyros morrisianaの成木（雌10本、雄10本）の樹下における土壌細菌および真菌群集の特性評価を行った。次いで、実生の性、土壌源（雌対雄）、殺菌処理（生土壌対殺菌土壌）、および競争形態（競争なし、同性間、異性間）を操作したシェードハウス実験を実施し、実生の生存率とバイオマスを追跡した。土壌微生物群集においては、多様性、組成、または機能的ギルドの相対的存在量に、性に基づく検出可能な差異は認められなかった。実生の性による主効果および土壌源による主効果はいずれも有意ではなく、両土壌タイプで平均化すると、雌実生と雄実生の成長は同等であることが示された。特筆すべきは、競争シナリオに関わらず、生土壌が殺菌土壌と比較して実生の生存率と成長の両方を有意に促進したことである。本研究では、異性間におけるJC効果の証拠は見出されなかった。この欠如は、宿主の利用可能性が低く病原体のライフサイクルが乱される「低種子年」を反映している可能性が高く、結実期の雌雄異株種においてJC効果を調節する、見落とされがちなプロセスとして時間的逃避が示唆される。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag903",
+    "title": "SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatially resolved transcriptomics preserves tissue architecture while enabling the investigation of spatial gene expression patterns. However, linking functional gene programmes to tissue anatomy and identifying regions where these programmes exhibit coordinated activity remain challenging. Existing methods primarily focus on spatial domain segmentation or cell composition inference, with limited capabilities for localizing gene co-expression modules, detecting spatial hotspots of coordinated module gene activity, quantifying spatial activity gradients, and resolving spatial patterns in geometrically distorted tissues.ResultsWe present SpatioLinear (SpLin), an R framework for function-oriented spatial transcriptomic analysis. SpLin identifies gene co-expression modules, maps regions of elevated module activity, detects hotspots of coordinated module gene activity, quantifies core-to-periphery activity gradients, and linearizes curled tissues while preserving their spatial geometry. We evaluated SpLin across 10x Visium and Stereo-seq datasets encompassing nine mouse and human tissues. SpLin links functional gene modules to tissue architecture and identifies candidate conserved, ageing-associated, microbiota-associated, and disease-specific spatial programmes. Notably, SpLin identifies candidate ageing-associated hotspots in the hippocampal neurogenic niche and splenic white pulp, two potentially distinct invasive-front niches in hepatocellular carcinoma, and intestinal zonation patterns with an exploratory candidate inflammatory bowel disease-associated hotspot. These results demonstrate the utility of SpLin for characterizing spatially organized functional programmes and identifying biologically relevant tissue regions.Availability and implementationSpLin is implemented in R and is freely available at https://github.com/scholarLW/SpLin with DOI: 10.5281/zenodo.22851646.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag903",
+    "date": "2026-12-01",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag903/9166883?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "microbiota",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6075,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag903"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2141dc75f0da5a0a69a0d9e8d56e2f607a4e5041f03d8eddd97c6856afc9e40f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c4e0dff782843937aa41ed1023da85f0081f4ef0523eaf9b3c84b9ba30d5c656",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SpLin: 空間トランスクリプトミクスにおけるモジュール共局在化およびホットスポット追跡のための関数指向フレームワーク",
+    "abstract_ja": "要旨動機空間分解トランスクリプトミクスは、組織構造を保持しつつ、空間的な遺伝子発現パターンの解析を可能にする。しかし、機能的な遺伝子プログラムを組織解剖学的構造に関連付けることや、これらのプログラムが協調的な活性を示す領域を同定することは、依然として困難な課題である。既存の手法は主に空間領域のセグメンテーションや細胞組成の推論に焦点を当てており、遺伝子共発現モジュールの局在化、協調的なモジュール遺伝子活性の空間的ホットスポットの検出、空間的活性勾配の定量化、および幾何学的に歪んだ組織における空間パターンの解析能力は限定的である。結果我々は、機能指向型の空間トランスクリプトミクス解析のためのRフレームワークであるSpatioLinear (SpLin) を提案する。SpLinは、遺伝子共発現モジュールの同定、モジュール活性が亢進した領域のマッピング、協調的なモジュール遺伝子活性のホットスポットの検出、コアから周辺部への活性勾配の定量化、および空間幾何学を保持したままのカール組織の線形化を行う。我々は、マウスおよびヒトの9種類の組織を含む10x VisiumおよびStereo-seqデータセットを用いてSpLinを評価した。SpLinは、機能的な遺伝子モジュールを組織構造に関連付け、保存的、加齢関連、微生物叢関連、および疾患特異的な空間プログラムの候補を同定する。特筆すべき点として、SpLinは、海馬の神経原性ニッチおよび脾臓白髄（肝細胞癌において潜在的に異なる2つの浸潤前ニッチ）における加齢関連ホットスポットの候補、ならびに探索的な炎症性腸疾患関連ホットスポットの候補を伴う腸管ゾーニングパターンを同定した。これらの結果は、空間的に組織化された機能的プログラムの特性解析および生物学的に意義のある組織領域の同定におけるSpLinの有用性を示すものである。利用可能性と実装SpLinはRで実装されており、https://github.com/scholarLW/SpLin（DOI: 10.5281/zenodo.22851646）にて無料で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1992120",
+    "title": "Development of a DNA aptamer showing preliminary strain-associated recognition of Beauveria brongniartii Bipesco2 in agricultural environments",
+    "abstract": "IntroductionBeauveria brongniartii Bipesco2 is an entomopathogenic fungus used for the biological control of European cockchafer larvae. However, its monitoring in soil still relies on time-consuming culture-based methods and molecular approaches such as PCR, which cannot distinguish viable from non-viable propagules and are poorly suited for rapid field assessment. This study aimed to develop a DNA aptamer providing preliminary evidence of strain-associated recognition of B. brongniartii Bipesco2 for potential application in environmental monitoring.MethodsA DNA aptamer was developed using whole-cell systematic evolution of ligands by exponential enrichment (SELEX). Comparative genomic analyses were used to inform the design of the initial ssDNA library without implying direct targeting of intracellular genomic elements. Eight rounds of whole-cell SELEX were performed, followed by fluorescence-based binding assays and specificity screening against 26 fungal strains. The selected aptamer was further evaluated in sterile soil microcosms inoculated with Bipesco2 and in agricultural soils previously treated with Bipesco2 formulations.ResultsApta-BBO-1 (96 nucleotides) exhibited selective binding to Bipesco2, with a mean apparent dissociation constant (Kd) of 54.4 ± 13.8 nM across three independent biological replicates. No concentration-dependent binding was observed for the tested non-target fungi. Within-species discrimination was evaluated against a single alternative B. brongniartii isolate, indicating the need for validation with a broader panel of genetically diverse isolates. In sterile soil microcosms, fluorescence signals increased over time following Bipesco2 inoculation. In agricultural soils previously treated with Bipesco2 formulations, Apta-BBO-1 supported selective recognition in complex environmental matrices. In contrast, species-level qPCR yielded late Ct values in all soil groups, including untreated controls, and did not discriminate treated from untreated soils.DiscussionThese findings provide proof-of-concept evidence that whole-cell-selected DNA aptamers may serve as complementary tools for monitoring entomopathogenic fungi in soil. Although Apta-BBO-1 demonstrated preliminary strain-associated recognition of B. brongniartii Bipesco2, further validation is required to establish broader strain specificity, analytical performance, and applicability across diverse environmental conditions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1992120",
+    "date": "2026-12-02",
+    "authors": "Loredana Canfora",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1992120",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6081,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1992120"
+    ],
+    "translation": {
+      "title": {
+        "hash": "131a603c3acb2b095ba10db9f5e3c6f42b84387da595ad289bcf4d3448b899ad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "85bea16beda32f1aa9df3e05cf23215f208951b1d2ecdae6c6bcb18479ddda47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "農業環境におけるBeauveria brongniartii Bipesco2の予備的な菌株関連認識を示すDNAアプタマーの開発",
+    "abstract_ja": "はじめにBeauveria brongniartii Bipesco2は、ヨーロッパコガネムシ幼虫の生物学的防除に用いられる昆虫病原性真菌である。しかし、土壌中における本菌のモニタリングは、依然として時間を要する培養ベースの手法やPCRなどの分子生物学的アプローチに依存しており、これらは生存可能な繁殖体と非生存可能な繁殖体を区別できず、迅速な現場評価には適していない。本研究では、環境モニタリングへの応用の可能性を見据え、B. brongniartii Bipesco2の菌株関連認識の予備的証拠を提供するDNAアプタマーの開発を目的とした。方法リガンドの指数的濃縮による全細胞系統進化法（SELEX）を用いてDNAアプタマーを開発した。細胞内ゲノムエレメントを直接標的とすることなく、比較ゲノム解析を用いて初期ssDNAライブラリの設計を行った。全細胞SELEXを8ラウンド実施し、続いて蛍光ベースの結合アッセイおよび26株の真菌株に対する特異性スクリーニングを行った。選定したアプタマーについて、Bipesco2を接種した無菌土壌マイクロコスム、およびBipesco2製剤で処理済みの農業土壌においてさらに評価した。結果Apta-BBO-1（96ヌクレオチド）はBipesco2に対して選択的な結合を示し、3つの独立した生物学的反復試験において、平均見かけ解離定数（Kd）は54.4 ± 13.8 nMであった。試験した非標的真菌において、濃度依存的な結合は認められなかった。単一の代替B. brongniartii分離株に対する種内識別評価を行った結果、遺伝的に多様なより広範な分離株パネルによる検証が必要であることが示された。無菌土壌マイクロコスムでは、Bipesco2接種後に蛍光シグナルが経時的に増加した。Bipesco2製剤で処理済みの農業土壌において、Apta-BBO-1は複雑な環境マトリックス中で選択的な認識を示した。対照的に、種レベルのqPCRでは、未処理対照を含むすべての土壌群においてCt値が遅く、処理済み土壌と未処理土壌を識別できなかった。考察これらの知見は、全細胞選択型DNAアプタマーが土壌中の昆虫病原性真菌のモニタリングにおける補完的なツールとなり得ることを示す概念実証的な証拠を提供するものである。Apta-BBO-1はB. brongniartii Bipesco2の予備的な菌株関連認識を示したが、より広範な菌株特異性、分析性能、および多様な環境条件下での適用性を確立するためには、さらなる検証が必要である。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag028",
+    "title": "Phage-host genetic interaction signatures in ruminant-associated Bifidobacterium pseudolongum",
+    "abstract": "AbstractBacteriophages are key modulators of bacterial environments through lytic and lysogenic interaction with their bacterial hosts. In this dynamic arms race, bacterial hosts can employ a plethora of defense systems that span diverse molecular modalities and reflect the ecological and genetic influence of phages. Here, we explore the phage-host interplay in Bifidobacterium pseudolongum by analyzing 569 genomes to investigate the influence of phage-host interactions on genome content. Our analysis revealed the broad occurrence of diverse defense systems in this species and the relationship between CRISPR-Cas systems and phage content, with an emphasis on the phylogenetic clade predominantly associated with ruminants. To complement this comparative genomic analysis in this ruminant context, we mined a metagenomic dataset from ten dairy cow fecal samples. Results indicated shared sequence signatures between diverse (bifido) phage and their host through their defense systems, particularly within the larger than average CRISPR arrays. To validate metagenomic insights, Bifidobacterium pseudolongum strains were microbiologically isolated from these samples, defense islands identified, and a prophage was induced. These findings illustrate the dynamic molecular interplay between hosts and phages in general and ruminant-associated bifidobacteria in particular, and showcase how comparative genomic, metagenomic and strain-resolved functional genomics enable the study of CRISPR-Cas immunity and other defense systems.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag028",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag028/9176342?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbiological",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6065,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismehm/aazag028"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a64b8a471d282e524b0166dbc7902c2f13f18275401957084f9f0931647a57a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d81e9d12bacac35ed9d4953c30ebdc6daa1385b3780a0eb344475afb520cf2d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "反芻動物関連Bifidobacterium pseudolongumにおけるファージ-宿主間の遺伝的相互作用シグネチャー",
+    "abstract_ja": "要旨バクテリオファージは、宿主細菌との溶菌性および溶原性相互作用を通じて、細菌環境の重要な調節因子として機能する。この動的な軍拡競争において、宿主細菌は、多様な分子様式にわたる多種多様な防御システムを駆使することができ、これらはファージの生態学的・遺伝的影響を反映している。本研究では、Bifidobacterium pseudolongumにおけるファージと宿主の相互作用を、569個のゲノム解析を通じて検討し、ファージと宿主の相互作用がゲノム内容に及ぼす影響を調査した。解析の結果、本種において多様な防御システムが広く存在すること、およびCRISPR-Casシステムとファージ含有量との間に相関があることが明らかとなり、特に反芻動物に主に関連付けられる系統群に重点が置かれた。この反芻動物における比較ゲノム解析を補完するため、10例の乳牛糞便サンプルからメタゲノムデータセットを抽出した。その結果、多様な（ビフィド）ファージとその宿主との間で、防御システム、特に平均より大規模なCRISPRアレイを通じて共通の配列シグネチャーが存在することが示された。メタゲノム解析による知見を検証するため、これらのサンプルからBifidobacterium pseudolongum株を微生物学的に単離し、防御アイランドを同定し、プロファージを誘導した。これらの知見は、宿主とファージ全般、とりわけ反芻動物に関連するビフィドバクテリア間の動的な分子相互作用を例証するものであり、比較ゲノム解析、メタゲノム解析、および菌株レベルの機能ゲノミクスが、CRISPR-Cas免疫やその他の防御システムの研究をいかに可能にするかを示すものである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02588-2",
+    "title": "Bacillus velezensis peptidoglycan-derived muropeptide promotes growth of zebrafish via NOD2-mediated induction of IGF1 signaling",
+    "abstract": "Background\n                     The role of gut microbiome in regulating metabolism is well-established. However, the effects of gut bacteria on host growth have been less studied. Bacillus species are commonly found in the gut microbiota of human and animals.\n                  \n                     Results\n                     Here, we investigated the growth-promoting effect of the gut-derived Bacillus velezensis strain T23 in zebrafish model. B. velezensis T23 improved the growth of zebrafish and promoted IGF1 production in both liver and muscle, accompanied by activation of the AKT/mTOR signaling pathway. Mono-association in gnotobiotic zebrafish revealed that T23 directly stimulated IGF1 production. Comparative analysis of WT and a Δsfp mutant indicated that the growth-promoting effect of B. velezensis T23 was independent of lipopeptides and polyketides. Instead, isolated cell wall peptidoglycan (PG) and its fragment, muramyl dipeptide (MDP), were sufficient to stimulate IGF1 signaling and growth. Consistently, knockout of cwlO, which encodes the key DL-endopeptidase for peptidoglycan remodeling, abrogated T23’s promotion of growth and IGF1 production, corroborating the functional relevance of PG-derived MDP. Moreover, the effect of B. velezensis T23 on growth and IGF1 production was abrogated in zebrafish deficient in NOD2, a canonical MDP receptor, indicating that B. velezensis T23 promoted growth via the muropeptide-NOD2-IGF1 signaling cascade. Gut transcriptomic analysis indicated that T23 promoted renewal and differentiation of intestinal cells, suggesting an involvement of gut-liver axis in mediating systemic IGF1 production.\n                  \n                     Conclusions\n                     Our results establish that gut Bacillus peptidoglycan-derived muropeptide promotes host growth via NOD2-IGF1 signaling, providing novel mechanistic insights into both the effect of gut bacteria on host growth and the probiotic function of Bacillus spp.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02588-2",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02588-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6101,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1186/s40168-026-02588-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7307e3855a0d1a49a4a48a046f958357aed34d4a1e83ae873914209d0fa0625e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cc3cd3ac8f970fb9c2ee0edfb270e5bf98591c563f6c2436ef47bbf36a37e4a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:57:16.360896+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Bacillus velezensisのペプチドグリカン由来ムロペプチドは、NOD2を介したIGF1シグナル伝達の誘導によりゼブラフィッシュの成長を促進する。",
+    "abstract_ja": "背景\n                     代謝調節における腸内マイクロバイオームの役割は十分に確立されている。しかし、腸内細菌が宿主の増殖に及ぼす影響については、これまで十分に研究されてこなかった。バチルス属菌は、ヒトおよび動物の腸内細菌叢に一般的に見られる。\n                  \n                     結果\n                     本研究では、ゼブラフィッシュモデルを用いて、腸由来のBacillus velezensis T23株の増殖促進効果を検討した。B. velezensis T23はゼブラフィッシュの増殖を改善し、AKT/mTORシグナル伝達経路の活性化に伴い、肝臓および筋肉の両方でIGF1産生を促進した。gnotobioticゼブラフィッシュにおける単菌体アッセイにより、T23が直接的にIGF1産生を刺激することが明らかとなった。WT株とΔsfp変異株の比較解析により、B. velezensis T23の増殖促進効果はリポペプチドやポリケチドに依存しないことが示された。代わりに、単離した細胞壁ペプチドグリカン（PG）およびその断片であるムラミルジペプチド（MDP）が、IGF1シグナル伝達と増殖を刺激するのに十分であった。同様に、ペプチドグリカンリモデリングの主要なDL-エンドペプチダーゼをコードするcwlOをノックアウトすると、T23による増殖およびIGF1産生の促進が消失し、PG由来MDPの機能的意義が裏付けられた。さらに、古典的なMDP受容体であるNOD2を欠損したゼブラフィッシュでは、B. velezensis T23の増殖およびIGF1産生への効果が消失したことから、B. velezensis T23がムロペプチド-NOD2-IGF1シグナル伝達カスケードを介して増殖を促進することが示された。腸内トランスクリプトーム解析により、T23が腸管細胞の更新と分化を促進することが示され、全身的なIGF1産生を媒介する腸-肝臓軸の関与が示唆された。\n                  \n                     結論\n                     本研究の結果は、腸管バチルス属菌のペプチドグリカン由来ムロペプチドがNOD2-IGF1シグナル伝達を介して宿主の増殖を促進することを立証したものであり、腸内細菌が宿主の増殖に及ぼす影響およびBacillus属菌のプロバイオティクス機能の双方について、新たな機序的知見を提供するものである。\n                     \nビデオ抄録"
   }
 ]
