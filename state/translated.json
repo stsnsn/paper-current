@@ -364187,5 +364187,273 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アンモニウム窒素は、絶対混合栄養生物Dinophysis acuminataの米国大西洋岸分離株の増殖を促進し、その毒性を増強し得る。",
     "abstract_ja": "ディノフィシス属は、有害藻類ブルームを形成する渦鞭毛藻であり、世界中の消費者に下痢性貝毒（DSP）を引き起こす下痢性貝毒（DSTs）を産生する。ディノフィシス属は完全混合栄養生物であり、盗色素体形成を利用し、特に繊毛虫のMesodinium rubrumを捕食することで機能的な色素体を獲得する。米国ニューヨーク州の河口域におけるD. acuminataのブルームは、富栄養化、具体的には人為的な窒素（N）負荷に関連している。この有害藻類の増殖において、餌生物の利用可能性と比較した外因性栄養素の相対的な重要性は依然として不明である。本研究では、米国のニューヨーク州（NY）、マサチューセッツ州（MA）、およびバージニア州（VA）から分離したD. acuminataの4株を培養し、増殖速度および細胞内毒素量が、M. rubrumの密度およびアンモニウム濃度に、それぞれ単独で、また組み合わせてどの程度依存しているかを明らかにした。M. rubrumまたはアンモニウムの添加は、未添加対照区と比較してすべてのD. acuminata株の増殖を有意に（p < 0.05）促進し、アンモニウム添加培養液における細胞密度は、未添加対照区の最大2〜4倍に達した。M. rubrumとアンモニウムの併用添加は、1つの実験を除き、すべての実験において個別処理よりも有意に高いバイオマスをもたらした（8実験中7実験でp < 0.05）。強力かつ一貫した増殖反応とは対照的に、細胞内毒素量（オカダ酸、ディノフィシストキシン-1、およびペクテノトキシン-2）の反応はより弱く、株特異的であった。ニューヨーク州の2株のディノフィシス属では、アンモニウムの添加に反応して毒素量が有意に増加したが、M. rubrumの添加では増加せず、最も明確かつ一貫した反応はDANY2株で観察された。総じて、これらの知見は、アンモニウムが米国大西洋沿岸のD. acuminata 4株すべての増殖を促進したことを示しており、窒素の過剰な負荷とそれに伴うアンモニウム濃度の上昇が、同地域における有害なD. acuminataブルームの増殖、および一部の株においては毒性を促進し得ることを示唆している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag904",
+    "title": "imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis",
+    "abstract": "AbstractSummaryGenomic imprinting is a parent-of-origin epigenetic regulatory mechanism that is frequently disrupted in developmental disorders and cancer. Although sequencing-based approaches can provide high-resolution and, in some cases, allele-aware methylation information, Illumina 450K, EPICv1 and EPICv2 methylation arrays remain widely available across large public and clinical cohorts. imprintomeR provides an R/Bioconductor-style workflow for quality-controlled, quantitative and reproducible analysis of imprinting disturbance from methylation-array beta values. The package combines platform-aware methylation QC, curated GRCh37/hg19 and GRCh38/hg38 imprinting probesets, coordinate-based deviation metrics, multi-scale visualization, and export utilities in formal S4 containers.Availability and implementationimprintomeR, its command-line scripts and example data are freely available at https://github.com/hongjianjin/imprintomeR, documented at https://hongjianjin.github.io/imprintomeR/ and archived at https://doi.org/10.5281/zenodo.23741652.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag904",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag904/9176297?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6072,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag904"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea4a1124dfeb3cacf13122813a73f0d7232f34c7a82e6ff7847010b2b57a0e01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b7408d8184575af53ceeeda7417130547e7d967df979b8c169c15f24654be01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "imprintomeR: メチル化アレイに基づくインプリンティング摂動解析用Rパッケージ",
+    "abstract_ja": "要旨要約ゲノムインプリンティングは、発達障害やがんにおいて頻繁に破綻する親由来のエピジェネティック調節機構である。シーケンシングに基づく手法では、高解像度かつ場合によってはアレルを考慮したメチル化情報を得ることが可能であるが、大規模な公開コホートおよび臨床コホートにおいては、依然としてIllumina 450K、EPICv1およびEPICv2メチル化アレイが広く利用可能である。imprintomeRは、メチル化アレイのβ値からインプリンティング異常を、品質管理された定量的かつ再現性のある解析で評価するためのR/Bioconductorスタイルのワークフローを提供する。本パッケージは、プラットフォーム対応のメチル化QC、キュレート済みのGRCh37/hg19およびGRCh38/hg38インプリンティングプローブセット、座標ベースの偏差指標、マルチスケール可視化、およびエクスポートユーティリティを、正式なS4コンテナ形式で統合している。利用可能性と実装imprintomeR、そのコマンドラインスクリプト、およびサンプルデータは、https://github.com/hongjianjin/imprintomeR で無料で利用可能であり、ドキュメントは https://hongjianjin.github.io/imprintomeR/ に掲載され、https://doi.org/10.5281/zenodo.23741652 にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70514",
+    "title": "Impact of Bark Beetle Infestation and Water Stress of Norway Spruce on the Incidence of Wood‐Inhabiting Fungi",
+    "abstract": "Low‐water‐status Norway spruce trees tended to exhibit greater European spruce bark beetle activity, larger stem anomalies and reduced hydraulic conductance. Fungal diversity and composition varied with tree condition and year; dead trees had the lowest alpha diversity, while moderately hydrated trees supported greater diversity and richer co‐occurrence networks. Heterobasidion spp. and ophiostomatoid fungi occurred across tree‐condition classes, highlighting the complexity of spruce decline, although the observational design limits causal inference.\n\nABSTRACT\nForest trees provide critical ecological and economic services increasingly threatened by interacting biotic and abiotic stressors. We investigated associations among European spruce bark beetle (Ips typographus) activity, tree water status, internal stem condition, hydraulic conductance and stem‐associated fungal communities in mature Norway spruce in southern Finland. Beetle activity and branchlet water status were monitored, stem condition assessed by sonic tomography, and fungal communities profiled from wood cores collected in 2022–2023. Trees with low water status tended to show greater beetle activity and larger stem anomalies than moderate‐water‐status trees, although anomaly differences were nonsignificant. Fitted soil‐to‐canopy hydraulic conductance declined with increasing anomalous stem area. Fungal diversity and composition varied with tree condition and year; in 2023, dead trees had the lowest alpha diversity indices. Heterobasidion spp. and ophiostomatoid fungi occurred across condition classes, including visually asymptomatic trees. Trees with moderate water status supported higher fungal alpha diversity and richer ASV co‐occurrence networks than low‐water‐status trees. These findings reveal linked physiological, structural, entomological and fungal patterns during spruce decline and demonstrate the value of integrating physiological measurements, sonic tomography and mycobiome profiling. However, the small observational sample limits causal inference and precludes robust conclusions about temporal causality or fungal transmission pathways.\n\nLow-water-status Norway spruce trees tended to exhibit greater European spruce bark beetle activity, larger stem anomalies and reduced hydraulic conductance. Fungal diversity and composition varied with tree condition and year; dead trees had the lowest alpha diversity, while moderately hydrated trees supported greater diversity and richer co-occurrence networks. Heterobasidion spp. and ophiostomatoid fungi occurred across tree-condition classes, highlighting the complexity of spruce decline, although the observational design limits causal inference.\n\nABSTRACT\nForest trees provide critical ecological and economic services increasingly threatened by interacting biotic and abiotic stressors. We investigated associations among European spruce bark beetle (Ips typographus) activity, tree water status, internal stem condition, hydraulic conductance and stem-associated fungal communities in mature Norway spruce in southern Finland. Beetle activity and branchlet water status were monitored, stem condition assessed by sonic tomography, and fungal communities profiled from wood cores collected in 2022–2023. Trees with low water status tended to show greater beetle activity and larger stem anomalies than moderate-water-status trees, although anomaly differences were nonsignificant. Fitted soil-to-canopy hydraulic conductance declined with increasing anomalous stem area. Fungal diversity and composition varied with tree condition and year; in 2023, dead trees had the lowest alpha diversity indices. Heterobasidion spp. and ophiostomatoid fungi occurred across condition classes, including visually asymptomatic trees. Trees with moderate water status supported higher fungal alpha diversity and richer ASV co-occurrence networks than low-water-status trees. These findings reveal linked physiological, structural, entomological and fungal patterns during spruce decline and demonstrate the value of integrating physiological measurements, sonic tomography and mycobiome profiling. However, the small observational sample limits causal inference and precludes robust conclusions about temporal causality or fungal transmission pathways.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70514",
+    "date": "2026-12-01",
+    "authors": "Wenzi Ren, \nTeemu Paljakka, \nMikko Pelto‐Arvo, \nAdebola Azeez Lateef, \nZilan Wen, \nMatti Rutanen, \nRisto Kasanen, \nPäivi Lyytikäinen‐Saarenmaa, \nYann Salmon, \nTeemu Hölttä, \nOtto Miettinen, \nSamuli Junttila, \nFred O. Asiegbu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70514?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6104,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1111/1462-2920.70514"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ef77ba6c6149afb3f8bbf2ce46867f00354e319af6c1e59d58321894f4910e58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7bb1aa175174f8dc40d724e39574cfefa20caf550a5baccfd01d88e3ec32b91e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キクイムシの大発生と欧州トウヒの水ストレスが木材内寄生菌の発生率に及ぼす影響",
+    "abstract_ja": "水分状態が低い欧州トウヒは、欧州トウヒ樹皮甲虫の活動がより活発で、茎の異常が大きく、水理伝導度が低い傾向にあった。菌類の多様性と組成は樹況や年によって異なり、枯死木ではアルファ多様性が最も低かった一方、適度に水分を保持した樹木ではより高い多様性とより豊かな共起ネットワークが認められた。ヘテロバシディオン属菌およびオフィオストマトイド菌は樹況クラスを問わず出現しており、トウヒ衰退の複雑性が浮き彫りとなったが、観察設計上の制約から因果推論には限界がある。\n\n要旨\n森林樹木は、相互に作用する生物的・非生物的ストレス要因によってますます脅かされている、極めて重要な生態学的・経済的サービスを提供している。本研究では、フィンランド南部の成熟した欧州トウヒを対象に、欧州トウヒ樹皮甲虫（Ips typographus）の活動、樹木の水分状態、茎の内部状態、水理伝導度、および茎に関連する菌類群集の関連性を調査した。甲虫の活動と小枝の水分状態をモニタリングし、茎の状態をソニック・トモグラフィーで評価し、2022–2023年に採取した木材コアから菌類群集のプロファイルを作成した。水分状態が低い樹木は、適度な水分状態の樹木よりも甲虫の活動が活発で、茎の異常が大きい傾向にあったが、異常の差に有意性は認められなかった。土壌－樹冠間の水理伝導度は、茎の異常面積の増加に伴い低下した。菌類の多様性と組成は樹況や年によって異なり、2023年には枯死木でアルファ多様性指数が最も低かった。ヘテロバシディオン属菌およびオフィオストマトイド菌は、視覚的に無症状の樹木を含む樹況クラスを問わず出現した。適度な水分状態の樹木は、水分状態が低い樹木よりも高い菌類アルファ多様性とより豊かなASV共起ネットワークを示した。これらの知見は、トウヒ衰退における生理学的、構造的、昆虫学的、および菌類的なパターンの関連性を明らかにするものであり、生理学的測定、ソニック・トモグラフィー、およびマイコバイオーム・プロファイリングを統合することの有用性を実証している。しかし、観察サンプル数が少ないため因果推論には限界があり、時間的因果関係や菌類の伝播経路に関する確固たる結論を導き出すことはできない。\n\n水分状態が低い欧州トウヒは、欧州トウヒ樹皮甲虫の活動がより活発で、茎の異常が大きく、水理伝導度が低い傾向にあった。菌類の多様性と組成は樹況や年によって異なり、枯死木ではアルファ多様性が最も低かった一方、適度に水分を保持した樹木ではより高い多様性とより豊かな共起ネットワークが認められた。ヘテロバシディオン属菌およびオフィオストマトイド菌は樹況クラスを問わず出現しており、トウヒ衰退の複雑性が浮き彫りとなったが、観察設計上の制約から因果推論には限界がある。\n\n要旨\n森林樹木は、相互に作用する生物的・非生物的ストレス要因によってますます脅かされている、極めて重要な生態学的・経済的サービスを提供している。本研究では、フィンランド南部の成熟した欧州トウヒを対象に、欧州トウヒ樹皮甲虫（Ips typographus）の活動、樹木の水分状態、茎の内部状態、水理伝導度、および茎に関連する菌類群集の関連性を調査した。甲虫の活動と小枝の水分状態をモニタリングし、茎の状態をソニック・トモグラフィーで評価し、2022–2023年に採取した木材コアから菌類群集のプロファイルを作成した。水分状態が低い樹木は、適度な水分状態の樹木よりも甲虫の活動が活発で、茎の異常が大きい傾向にあったが、異常の差に有意性は認められなかった。土壌－樹冠間の水理伝導度は、茎の異常面積の増加に伴い低下した。菌類の多様性と組成は樹況や年によって異なり、2023年には枯死木でアルファ多様性指数が最も低かった。ヘテロバシディオン属菌およびオフィオストマトイド菌は、視覚的に無症状の樹木を含む樹況クラスを問わず出現した。適度な水分状態の樹木は、水分状態が低い樹木よりも高い菌類アルファ多様性とより豊かなASV共起ネットワークを示した。これらの知見は、トウヒ衰退における生理学的、構造的、昆虫学的、および菌類的なパターンの関連性を明らかにするものであり、生理学的測定、ソニック・トモグラフィー、およびマイコバイオーム・プロファイリングを統合することの有用性を実証している。しかし、観察サンプル数が少ないため因果推論には限界があり、時間的因果関係や菌類の伝播経路に関する確固たる結論を導き出すことはできない。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980558",
+    "title": "Antifungal activity of leaf essential oil and its endophytic fungi of Camphora bodinieri with citral chemotype against Colletotrichum fructicola",
+    "abstract": "Camellia oleifera anthracnose poses a serious threat to the C. oleifera industry, necessitating green and efficient control measures. This study aimed to investigate the antifungal activity and mechanism of action of Camphora bodinieri with citral chemotype (CBCC) essential oil and its endophytic fungi against Colletotrichum fructicola, the causal agent of the disease. The chemical composition of the essential oil was analyzed by GC-MS. The pathogen was treated at 0.0625, 0.125, 0.25, 0.5, and 1.0 μL/mL to determine the inhibition rate, with three replicates per treatment and a control. SEM and TEM were used to observe ultrastructural changes. In addition, spore germination inhibition assays and confrontation assays with endophytic fungi were performed. The antifungal rate exhibited a significant concentration-dependent manner, increasing from 36.86% to 89.41% in the range of 0.0625–1.0 μL/mL (mean ± SD, n = 3; F = 49.503, p < 0.001). SEM revealed severe swelling, distortion, surface collapse, and fragmentation of hyphae. TEM further demonstrated near-complete disintegration of the cell wall and cell membrane, accompanied by cytoplasmic coagulation, complete degradation of organelles, and nuclear fragmentation, resulting in thorough structural disruption. Compared to treatment with endophytic fungi, CBCC essential oil showed superior inhibition of spore germination (germination rate reduced to 15.33%) and caused more severe cellular damage. Essential oil and endophytic fungi of CBCC can break down the cell structures of pathogens, showing strong antifungal activity. They are a promising candidate for the biological control of anthracnose in C. oleifera, and this study provides theoretical support for expanding the use of citral in agriculture and medicine. This study was mainly based on in vitro experiments, and further validation through in vivo or field trials is still required.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980558",
+    "date": "2026-12-02",
+    "authors": "Beihong Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980558",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6077,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980558"
+    ],
+    "translation": {
+      "title": {
+        "hash": "432d11c9b41d4ac8af85b1256a91fa7764e0797fc350d0cccd69741cda89f1c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "55758b5ad69498ef82b74a847222dcac653c04d0c7502fefdf12bdb06cafc4d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シトラール化学型を有する葉精油およびCamphora bodinieriの内生菌のColletotrichum fructicolaに対する抗真菌活性",
+    "abstract_ja": "Camellia oleiferaの炭疽病はC. oleifera産業にとって深刻な脅威となっており、環境に優しく効率的な防除策が求められている。本研究では、シトラール化学型（CBCC）精油およびその内生菌の抗真菌活性と作用機序を、本病の原因菌であるColletotrichum fructicolaに対して検討することを目的とした。精油の化学組成はGC-MSにより分析した。病原菌を0.0625、0.125、0.25、0.5、および1.0 μL/mLで処理して阻害率を測定し、各処理につき3反復および対照区を設けた。超微構造の変化の観察にはSEMおよびTEMを用いた。さらに、胞子発芽阻害試験および内生菌との対峙試験を実施した。抗真菌率は濃度依存的に有意な挙動を示し、0.0625～1.0 μL/mLの範囲で36.86%から89.41%へと上昇した（平均±標準偏差、n = 3; F = 49.503, p < 0.001）。SEMでは、菌糸の著しい腫脹、変形、表面の崩壊、および断片化が認められた。TEMでは、細胞壁および細胞膜のほぼ完全な崩壊に加え、細胞質の凝固、細胞小器官の完全な分解、および核の断片化が認められ、構造的な破壊が徹底していた。内生菌による処理と比較して、CBCC精油はより優れた胞子発芽阻害効果（発芽率15.33%まで低下）を示し、より深刻な細胞損傷を引き起こした。CBCCの精油および内生菌は病原菌の細胞構造を分解することができ、強い抗真菌活性を示す。これらはC. oleiferaの炭疽病の生物学的防除における有望な候補であり、本研究は農業および医学におけるシトラールの利用拡大を理論的に裏付けるものである。本研究は主にin vitro実験に基づいており、in vivoまたは圃場試験によるさらなる検証が依然として必要である。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag349",
+    "title": "Population dynamics of Arctic phytoplankton and mycoplankton provide strong evidence for chytrid-mediated diatom bloom termination",
+    "abstract": "AbstractChytrids are zoosporic, predominantly unicellular fungi that infect and degrade phytoplankton as parasites or saprotrophs. They impact not only food availability and quality in surface waters but also carbon cycling and sequestration. So far, their ecological significance has mostly been investigated for freshwater environments, whereas observations for marine environments are scarce — even though chytrids can be highly abundant there, too (as shown for the Arctic Ocean). To test the chytrids’ potential to control phytoplankton dynamics in the Arctic Ocean, we analysed metabarcoding and photosynthetic pigment data from two expeditions, Tara Polar Circle and MOSAiC; the latter providing a dense sampling transect across one year from the under-ice water column and sea ice samples. The phytoplankton communities of both environments were dominated by diatoms, with strong seasonal effects indicating blooms in the water column. Chytrids dominated fungal communities in both environments and revealed a strong cryo–pelagic coupling. They were especially abundant during the sea ice melt in water samples and in ice-associated (sympagic) samples, where they represented >2% and up to 61%, respectively, of all combined reads assigned to chytrids or phytoplankton. Co-occurrences of the two most abundant chytrid taxa with some of the most abundant diatom taxa and niche differentiation from other potential diatom parasites are consistent with the chytrids’ critical role in controlling diatom blooms, especially in sympagic habitats.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag349",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag349/9176355?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "Diatoms",
+        "diatom",
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "marine",
+          "ocean",
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6062,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismeco/ycag349"
+    ],
+    "translation": {
+      "title": {
+        "hash": "523651801b85a5721dde2d685ceb4fd94c7582dfdeaba6c759a6eeae45444462",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9dfb4736d10e1e16ba111835a9bf017d71c1a3e7a13c009fdb37b65cf7dbb05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:43:13.912934+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "北極域の植物プランクトンおよび菌類プランクトンの個体群動態は、ツボカビ類を介した珪藻ブルームの終息を示す有力な証拠となる。",
+    "abstract_ja": "要旨　キトリッド類は遊走子を形成する主に単細胞性の真菌であり、寄生生物または腐生生物として植物プランクトンに感染し、それを分解する。これらは表層水における食物の可用性と質のみならず、炭素循環や炭素固定にも影響を及ぼす。これまで、その生態学的意義は主に淡水環境において研究されてきたが、海洋環境における観察例は乏しい――もっとも、北極海のように海洋環境においてもキトリッド類が非常に豊富に存在する場合があるにもかかわらずである。北極海における植物プランクトンの動態を制御するキトリッド類の潜在能力を検証するため、我々は2つの遠征（Tara Polar CircleおよびMOSAiC）によるメタバーコーディングデータと光合成色素データを解析した。後者の遠征では、氷下水柱および海氷試料から、1年間にわたる高密度なサンプリング・トランセクトが得られた。両環境の植物プランクトン群集は珪藻が優占しており、水柱内でのブルームを示す強い季節的影響が認められた。キトリッド類は両環境の真菌群集において優占しており、強い凍結・浮遊結合（cryo–pelagic coupling）を示した。特に、水試料における海氷融解期および氷関連（共生）試料において豊富に存在し、キトリッド類または植物プランクトンに割り当てられた全リード数のそれぞれ2%超から最大61%を占めていた。最も豊富に存在する2つのキトリッド分類群と、最も豊富に存在する一部の珪藻分類群との共出現、および他の潜在的な珪藻寄生生物とのニッチ分化は、特に共生生息地において、珪藻ブルームの制御におけるキトリッド類の重要な役割と整合している。"
   }
 ]
