@@ -366448,5 +366448,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "バイオフィルム分散時の表現型分化が長期的な表面持続を可能にする",
     "abstract_ja": "要旨バイオフィルムは地球上で最も古くから存在する多細胞群集であり、微生物を脅威から保護する原始的な発生システムである。バイオフィルムの増殖過程における分化については十分に立証されているが、細胞がマトリックスを離れて新たな定着部位を探索する分散段階における表現型の多様性の役割については、これまで検討されてこなかった。本研究では、世界的な病原体であるコレラ菌（Vibrio cholerae）を用い、単一細胞イメージング、遺伝学的解析、およびトランスクリプトームプロファイリングにより、バイオフィルムの分散によって、生態学的役割が異なる2つの生理学的に独立した細胞集団が形成されることを実証した。すなわち、約90%の細胞がバイオフィルムから離脱する一方で、生存可能な細胞サブ集団が安定して表面に留まる。この分散後バイオフィルム群集（PDBC）は、バイオフィルムマトリックス成分の保持によって定義され、その形成にはマトリックスタンパク質RbmAが必要である。分散後バイオフィルムの細胞は、分散した細胞と比較して特有の生理学的プログラムを示し、環境ストレスに対する耐性が向上し、競合種を排除し、既存の細胞外マトリックスを利用して栄養補給が行われると成熟したバイオフィルム群集を迅速に再生する。以上の知見を総合すると、PDBCは大幅なde novoマトリックス生合成を必要とせず、ニッチを迅速に再占有できる強靭な「シードバンク」として機能することが明らかとなった。これは、バイオフィルムの分散を、一様な終着点から、変動する環境下での生存を可能にする細胞分化の分岐点へと再定義するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980643",
+    "title": "Marine biomineralization as an innovative bioinspired strategy for surface protection",
+    "abstract": "Research on Microbiologically Influenced Corrosion (MIC) has been a challenge over the past decades, centered on developing more effective mitigation strategies. In this multidisciplinary research process and with the advancement of microbiological and material characterization techniques, the perception that microorganisms have the ability not only to accelerate but also to inhibit corrosion (referred to as microbiologically influenced corrosion inhibition, MICI), has enabled the introduction of a bioinspired concept for the development of environmentally friendly corrosion protection solutions. Given the potential of marine biodiversity as a source of green chemistry, this mini-review explores marine MICI strategies, with a particular focus on biomineralization processes, through which marine microorganisms induce the formation of protective biomineral layers on metal surfaces capable of limiting corrosion. Recent field, semi-field and laboratory evidence obtained on the AA5083 aluminium-magnesium alloy has shown that marine photosynthetic biofouling drives the in situ formation of a hydrated layered double hydroxide (LDH) that inhibits chloride-driven corrosion. Building on this evidence, the mini-review discusses the prospects and challenges of translating marine biomineralization into sustainable, bioinspired anticorrosion coatings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980643",
+    "date": "2026-12-02",
+    "authors": "R. Basséguy",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980643",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiological",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6086,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980643"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4d9099935ec406f2b255885d5a1be09076bb746d6cc8a1e3a6c28b9babbe8958",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "35e73cf5d73354777338357736daf7106553e83ff3999dc690b57f04843e1c93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "表面保護のための革新的なバイオインスパイアード戦略としての海洋生物鉱物化",
+    "abstract_ja": "微生物影響腐食（MIC）に関する研究は、より効果的な軽減策の開発を中心に、過去数十年にわたり課題となってきた。こうした学際的な研究プロセスと、微生物学的および材料特性評価技術の進展により、微生物が腐食を促進させるだけでなく抑制する能力も有する（微生物影響腐食抑制、MICIと呼ばれる）という認識が得られたことで、環境に配慮した防食ソリューションの開発に向けたバイオインスパイアード概念の導入が可能となった。海洋生物多様性がグリーンケミストリーの源泉となり得る可能性を踏まえ、本ミニレビューでは、海洋MICI戦略、特に海洋微生物が金属表面に腐食を抑制し得る保護性バイオミネラル層の形成を誘導するバイオミネラリゼーションプロセスに焦点を当てて考察する。AA5083アルミニウム・マグネシウム合金に関して得られた最近の野外、半野外、および室内試験の知見により、海洋の光合成によるバイオファウリングが、塩化物腐食を抑制する水和層状二重水酸化物（LDH）のin situ形成を促進することが示されている。これらの知見に基づき、本ミニレビューでは、海洋バイオミネラリゼーションを持続可能なバイオインスパイアード防食コーティングへと実用化する際の展望と課題について論じる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2007920",
+    "title": "Microbiome-metabolome integrative analysis reveals temperature-driven mechanisms of chemical transformation and flavor formation in cigar tobacco leaves",
+    "abstract": "Cigar tobacco fermentation is the core process determining its sensory profile and industrial quality, with temperature being the critical parameter dictating fermentation performance. However, there are few reports on how different temperatures direct the transformation of chemical components and the formation of flavor compounds in cigar tobacco. Traditional fermentation relies heavily on stacking fermentation, where temperature control and pile turning depend entirely on empirical experience, easily leading to quality fluctuations between batches. This study aims to elucidate the effects of different fermentation temperatures (28°C, 33°C, 37°C, and 45°C) on the degradation of macromolecules, the targeted formation of characteristic aromas, and microbial community succession in cigar tobacco leaves, ultimately to establish a precise and controllable targeted fermentation process. The results showed that fermentation temperature exerted a significant differential regulatory effect on the transformation of major chemical components: lower temperature of 28°C significantly reduced the cellulose (P < 0.05), whereas a higher temperature of 45°C markedly promoted pectin degradation (P < 0.05). Analysis of volatile flavor compounds revealed that fermentation at 37°C significantly enriched terpenes, esters, and ketones associated with floral, fruity, and herbal notes. Conversely, 45°C stimulated the accumulation of certain heterocyclic and ether compounds with roasted attributes. Furthermore, Spearman correlation analysis indicated that the fungal community, centered on Aspergillus, was significantly and positively correlated with multiple volatile flavor compounds, while various bacterial and fungal taxa showed significant negative correlations with nitrogenous compounds and macromolecules. These findings demonstrate that low temperatures facilitate cellulose reduction, whereas medium-to-high temperatures favor targeted aroma enhancement, providing theoretical support for customized flavor profiling and process standardization in modern cigar fermentation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2007920",
+    "date": "2026-12-02",
+    "authors": "Shuaijun Deng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007920",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6087,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2007920"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e395602a200bc46e5c39520a552e302bb30d39ad6ce0a67b3d35102bc4c5f65",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b837539888055b9f3350c773b23e9bc51c5eafa59db7c737357bea3b250f23f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロバイオーム・メタボローム統合解析により明らかになった葉巻用タバコ葉における温度駆動型の化学変換・風味形成機構",
+    "abstract_ja": "シガータバコの発酵は、その官能特性と工業的品質を決定づける中核的なプロセスであり、温度は発酵性能を左右する極めて重要なパラメータである。しかし、異なる温度がシガータバコにおける化学成分の変換や風味化合物の生成にどのような影響を及ぼすかについての報告は少ない。従来の発酵は積層発酵に大きく依存しており、温度管理や積層の反転が完全に経験的な知見に委ねられているため、ロット間で品質の変動が生じやすい。本研究は、異なる発酵温度（28°C、33°C、37°C、45°C）がシガータバコ葉における高分子の分解、特徴的な芳香の標的形成、および微生物群集の遷移に及ぼす影響を解明し、最終的に精密かつ制御可能な標的発酵プロセスを確立することを目的とする。その結果から、発酵温度は主要な化学成分の変換に対して有意な差異的調節効果を及ぼすことが示された。すなわち、28°Cという低温ではセルロースが有意に減少した一方（P < 0.05）、45°Cという高温ではペクチンの分解が顕著に促進された（P < 0.05）。揮発性風味化合物の分析により、37°Cでの発酵では、フローラル、フルーティー、およびハーバルなノートに関連するテルペン、エステル、ケトンが有意に濃縮されたことが明らかになった。対照的に、45°Cではロースト特性を持つ特定の複素環化合物およびエーテル化合物の蓄積が促進された。さらに、スピアマン相関分析の結果、アスペルギルスを中心とする真菌群集が複数の揮発性風味化合物と有意に正の相関を示す一方、各種細菌および真菌分類群は窒素化合物や高分子と有意な負の相関を示した。これらの知見は、低温がセルロースの還元を促進するのに対し、中〜高温が標的とする芳香の増強に有利に働くことを示しており、現代のシガー発酵におけるカスタマイズされた風味プロファイリングおよびプロセス標準化の理論的根拠となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1959139",
+    "title": "Correlation analysis between endophytes and differential metabolites in various tissues of cultivated and wild Polygonatum kingianum",
+    "abstract": "IntroductionPolygonatum kingianum Coll. et Hemsl. is used as a traditional Chinese medicine and food. As wild resources become increasingly scarce, there is growing interest in artificially cultivated P. kingianum. Plant endophytic microbiomes are crucial for enhancing plant growth and metabolism. Different tissue sites of cultivated and wild P. kingianum contain abundant endophyte communities and metabolites. However, the relationships between endophytes and metabolites of P. kingianum under different growth patterns remain unclear.MethodsIn this study, the rhizomes, stems, and leaves of cultivated and wild P. kingianum were collected to investigate the composition and correlation of endophytes and metabolites using metagenomic and metabolomic approaches. Spearman correlation analyses, Mantel tests, and co-occurrence network construction were performed to explore the relationships between endophytes and differential metabolites.ResultsThe findings showed that the diversity and abundance of endophytic microbial community were higher in the leaves and stems, while were lower in the rhizomes of wild variety compared with the cultivated P. kingianum. Endophytic microbial abundance analysis revealed that the dominant phylum was Proteobacteria (68.56–97.27%) for both varieties, Ascomycota (74.40–90.91%) for rhizomes of two varieties and stems and leaves of wild variety, and Basidiomycota (58.33–61.14%) for stems and leaves of cultivated variety. Cultivation activities increased the network complexity of endophytic communities in the rhizomes, which was lower than that in the stem and leaf tissues. A total of 22, 27, and 31 unique differential metabolites (VIP > 1, p < 0.05) were identified in the rhizome, stem, and leaf comparisons between cultivated and wild P. kingianum, respectively, mainly flavonoids, alkaloids, carbohydrates, organic acids, and phenylpropanoids and polyketides; with jasmonic acid-isoleucine, cynaroside, and homoeriodictyol shared across all tissues. Most of the differential metabolites were enriched in metabolic pathways such as flavonoid biosynthesis, anthocyanin biosynthesis, histidine metabolism, tryptophan metabolism and nicotinate and nicotinamide metabolism. Correlation analysis showed that genera such as Methylobacterium, Sphingomonas, Bradyrhizobium, Trichomerium, and Plectosphaerella were significant positive or negative correlated with metabolites (flavonoids, alkaloids and carbohydrates) (p < 0.01 or 0.05) in P. kingianum.DiscussionThis research enriches the endophytic bacterial and fungal resources of P. kingianum, provides a analysis of the correlation between plants and microorganisms, and offers a scientific basis for the future exploration and application of endophytic resources to regulate the accumulation of secondary metabolites in P. kingianum.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1959139",
+    "date": "2026-12-02",
+    "authors": "Jinliang Shao",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1959139",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6088,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1959139"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a8265bb534c7f5972f7dae667a056a26e8454db47e10b74ad5ca4aa76c8230ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6a110d6b9ede78cae4795e4d51d6784faf577d47ddd6393828d74471ff003fbd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "栽培種および野生種Polygonatum kingianumの各種組織における内生菌と分画代謝物との相関解析",
+    "abstract_ja": "はじめにPolygonatum kingianum Coll. et Hemsl.は、中国の伝統薬および食品として利用されている。野生資源の希少性が高まるにつれ、人工栽培されたP. kingianumへの関心が高まっている。植物内生微生物叢は、植物の成長と代謝を促進する上で極めて重要である。栽培種および野生種のP. kingianumの異なる組織部位には、豊富な内生菌群集と代謝物が存在する。しかし、異なる生育パターンにおけるP. kingianumの内生菌と代謝物の間の関係性は依然として不明である。方法本研究では、栽培種および野生種のP. kingianumの根茎、茎、および葉を採取し、メタゲノムおよびメタボローム解析を用いて、内生菌と代謝物の組成および相関関係を調査した。スピアマン相関分析、マンテル検定、および共起ネットワーク構築を行い、内生菌と差異代謝物との間の関係性を探索した。結果内生微生物群集の多様性と存在量は、栽培種のP. kingianumと比較して、野生種の葉および茎で高く、根茎では低いことが示された。内生微生物の存在量解析の結果、優占門は、両品種ともにプロテオバクテリア門（68.56–97.27%）、2品種の根茎および野生種の茎・葉では子嚢菌門（74.40–90.91%）、栽培種の茎・葉では担子菌門（58.33–61.14%）であった。栽培により、根茎における内生菌群集のネットワーク複雑性が増大したが、これは茎および葉組織におけるそれよりも低かった。栽培種と野生種のP. kingianumの根茎、茎、および葉の比較において、それぞれ計22、27、および31種類の固有の差異代謝物（VIP > 1, p < 0.05）が同定され、その主成分はフラボノイド、アルカロイド、炭水化物、有機酸、フェニルプロパノイド、およびポリケチドであり、ジャスモン酸イソロイシン、シナノシド、およびホモエリオディクティオールはすべての組織で共有されていた。差異代謝物の大部分は、フラボノイド生合成、アントシアニン生合成、ヒスチジン代謝、トリプトファン代謝、およびニコチン酸・ニコチンアミド代謝などの代謝経路に濃縮されていた。相関分析の結果、Methylobacterium属、Sphingomonas属、Bradyrhizobium属、Trichomerium属、およびPlectosphaerella属などの属が、P. kingianumの代謝物（フラボノイド、アルカロイド、炭水化物）と有意な正または負の相関を示した（p < 0.01または0.05）。考察本研究は、P. kingianumの内生細菌および真菌資源を拡充し、植物と微生物の相関関係の解析を提供するとともに、P. kingianumにおける二次代謝物の蓄積を調節するための内生資源の今後の探索および応用に向けた科学的根拠を提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1778259",
+    "title": "Integrated analysis of the human urinary microbiome: persistent patterns across regions and drivers of variation",
+    "abstract": "IntroductionUnlike well-established fields such as gut microbiome research, where large-scale integrations have delineated core principles, the study of the human urinary microbiome remains limited by fragmented samples and geographical bias, preventing the systematic revelation of persistent patterns across regions and regional diversity across populations.MethodsTo address this gap, we conducted a systematic, integrated analysis of 10,495 urinary microbiome samples (7,474 from females and 3,021 from males) applying methodologies akin to those used in gut microbiome studies. Briefly, the dataset was characterized and PCA, subsampling analyses, analysis of variance, and other complementary approaches were applied to assess the relative contributions of different factors to microbiome variation.ResultsWe found that while the abundance of Bacillota was homogeneous across highly represented regions, the dominant genera differed significantly between sexes: Lactobacillus was predominant in females, whereas Streptococcus was dominant in males—a genus notably shared as a common dominant taxon in both the gut microbiome and the male urinary microbiome. Furthermore, random forest analysis, ANOVA, and community strength analysis indicated that unique microbial signatures can characterize geographical origins to a certain extent. We also identified correlations between microbiome variation and the evaluated factors; however, PERMANOVA revealed that these factors explained a greater proportion of variance in males (20.5%) compared to females (4.4%), leaving substantial variation unexplained. Finally, we constructed microbial association networks using FastSpar.DiscussionAlthough many bacterial taxa remain poorly understood, this study provides insights into persistent patterns in the human urinary microbiome and variation associated with sex, geographic region, and study design.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1778259",
+    "date": "2026-12-02",
+    "authors": "Fei Gao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1778259",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6089,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1778259"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94380e2731762bd0db929985f9e3b9ff344da4926f1ba71493f8c6ba62688cab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "71d5af184141df96abb54295faf87380dff3d89ca5776328d76b8fe54b172dc9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:15:44.752005+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト尿中マイクロバイオームの統合的解析：領域間における持続的なパターンと変動要因",
+    "abstract_ja": "はじめに腸内細菌叢研究のように、大規模な統合解析によって基本原理が解明されている確立された分野とは異なり、ヒト尿微生物叢の研究は、断片的なサンプルや地理的バイアスによる制約を受けており、地域間にわたる持続的なパターンや、集団間の地域的多様性を体系的に明らかにすることが困難であった。方法このギャップを埋めるため、腸内細菌叢研究で用いられている手法に類する手法を適用し、10,495件の尿微生物叢サンプル（女性7,474件、男性3,021件）を対象に、体系的かつ統合的な解析を行った。簡潔に述べると、データセットの特性評価を行い、PCA、サブサンプリング解析、分散分析、およびその他の補完的な手法を用いて、微生物叢の変動に対する各因子の相対的な寄与度を評価した。結果Bacillota属の存在量は代表性の高い地域間で均一であった一方、優占属は性別によって有意に異なっていた。すなわち、女性ではLactobacillus属が優占し、男性ではStreptococcus属が優占していた。この属は、腸内細菌叢と男性尿微生物叢の双方において、共通の優占分類群として顕著に認められた。さらに、ランダムフォレスト解析、分散分析（ANOVA）、およびコミュニティ強度解析により、固有の微生物シグネチャーが地理的起源をある程度特徴づけ得ることが示された。また、微生物叢の変動と評価した因子との間に相関関係が認められたが、PERMANOVA解析の結果、これらの因子が説明する分散の割合は、女性（4.4%）に比べて男性（20.5%）でより高く、相当量の変動が未説明のまま残った。最後に、FastSparを用いて微生物関連ネットワークを構築した。考察多くの細菌分類群が依然として十分に解明されていないものの、本研究はヒト尿微生物叢における持続的なパターンや、性別、地理的地域、および研究デザインに関連する変動に関する知見を提供するものである。"
   }
 ]
