@@ -365882,5 +365882,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Open Targets Platform：標的－疾患関連付けおよび治療仮説構築のための統合リソース",
     "abstract_ja": "概要Open Targets Platform (https://platform.opentargets.org) は、系統的な薬物標的の同定および優先順位付けを支援するため、遺伝学的、機能的、臨床的、および文献由来のエビデンスを統合した、オープンソースかつ無料で利用可能なリソースである。前回の報告以降、Open Targets Geneticsの統合を完了し、遺伝的バリアントおよび分子量的形質遺伝子座を、治療的コンテキストを付与する標的、薬物、および疾患アノテーションと同じナレッジベースに組み込んだ。この統合リソースでは、150,827件のGWAS研究と1,865,582件の分子QTL研究を解析しており、7,538,243件のバリアントについて、予測される影響、臨床アノテーション、および薬理遺伝学的関連性を記述している。標的・疾患エビデンスは2.4倍に増加して4,240万レコードに達し、データの日付は現在その97%をカバーしているため、初めて報告された関連性を系統的に同定することが可能となった。新たな臨床マイニングパイプラインでは、13の開発段階にわたる23の情報源から得られた289,955件の臨床報告を調和させ、大規模言語モデルを適用して調査中の適応症を復元し、薬物・適応症ペアを53,950組から86,468組へと拡大した。ベースライン発現は、131種類の組織および178種類の細胞種にわたって再構築された。また、オープンソースのModel Context Protocolサーバー、機械可読なデータセット記述、および主要クラウドプロバイダーのオープンデータプログラムを通じた配布により、本プラットフォームをAIエージェントがネイティブに利用できるようにした。すべてのプラットフォームデータは、引き続きCC0ライセンスの下で無料で利用可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1989312",
+    "title": "Microbial community analysis-based evaluation of the effects of different strains of Mycena osmundicola Lange and Armillaria mellea on Gastrodia elata Bl. f. glauca yield",
+    "abstract": "BackgroundGastrodia elata Blume (G. elata BI.) is a high-value orchidaceous medicinal plant that plays an important role in the prevention and treatment of brain diseases. Sexual reproduction of G. elata BI. cannot be completed without the participation of Mycena and Armillaria, and a stable symbiotic relationship is formed. However, the currently mainstream Mycena osmundicola Lange and Armillaria mellea show unsatisfactory performance. Although different strains of Mycena osmundicola Lange and Armillaria mellea and their combination patterns are key factors affecting yield, research in this area remains limited.MethodsEvaluation of germplasm diversity in market-dominant Mycena osmundicola Lange and Armillaria mellea via ITS sequencing and field planting under different strain combination modes (SC, YC, and SZ) with analysis of G. elata BI. f. glauca yield, soil physicochemical properties, and rhizosphere/endophytic microbial diversity.ResultsAmong the different combination patterns, SC achieved the highest yield of G. elata BI. f. glauca, while SZ had the lowest. In addition, the yield of G. elata BI. f. glauca showed a significant positive correlation with total-nitrogen (TN, correlation coefficient: 0.754) and soil organic carbon (SOC, correlation coefficient: 0.75), and a significant negative correlation with total-kalium (TK, correlation coefficient: −0.785). In the rhizosphere microbial community, the abundance of Flavobacterium, Chryseobacterium, Pseudomonas, Acinetobacter, Aeromonas, and Ilyonectria was higher in the SC group with the highest yield. However, the endophytic microbial community of G. elata BI. f. glauca showed relatively low responsiveness to the different combination patterns.ConclusionDifferent strains of Mycena osmundicola Lange and Armillaria mellea have a certain influence on the yield of G. elata BI. f. glauca. At the same time, they also affect the rhizosphere microbial community of G. elata BI. f. glauca and the physical and chemical properties of the soil.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1989312",
+    "date": "2026-12-02",
+    "authors": "Tao Wang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1989312",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6084,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1989312"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b75751f7261db62446fd8a3c4c89d25aee21173d18f374958667a646ad57cd01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6c9c6ea5ede7eb1a41891069be388e1dfc66c00dffb967ec5c830af7325d2c7d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Mycena osmundicola Lange および Armillaria mellea の異なる菌株が Gastrodia elata Bl. f. glauca の収量に及ぼす影響の微生物群集解析に基づく評価",
+    "abstract_ja": "背景Gastrodia elata Blume (G. elata BI.) は、脳疾患の予防および治療において重要な役割を果たす、価値の高いラン科薬用植物である。G. elata BI. の有性生殖は、Mycena および Armillaria の関与なしには成立せず、安定した共生関係が形成される。しかし、現在主流となっている Mycena osmundicola Lange および Armillaria mellea の性能は不十分である。Mycena osmundicola Lange と Armillaria mellea の異なる系統およびその組み合わせパターンは収量に影響を与える重要な要因であるが、この分野の研究は依然として限られている。方法市場を支配する Mycena osmundicola Lange および Armillaria mellea の遺伝資源多様性を、ITS シーケンシングおよび異なる系統組み合わせ様式（SC、YC、SZ）下での圃場植栽により評価し、G. elata BI. f. glauca の収量、土壌物理化学的特性、および根圏／内生微生物多様性を分析した。結果異なる組み合わせパターンの中で、SC が G. elata BI. f. glauca の最高収量を達成し、SZ が最低収量となった。さらに、G. elata BI. f. glauca の収量は、全窒素（TN、相関係数：0.754）および土壌有機炭素（SOC、相関係数：0.75）と有意な正の相関を示し、全カリウム（TK、相関係数：−0.785）とは有意な負の相関を示した。根圏微生物群集においては、収量が最も高い SC 群で Flavobacterium、Chryseobacterium、Pseudomonas、Acinetobacter、Aeromonas、および Ilyonectria の存在量が高かった。しかし、G. elata BI. f. glauca の内生微生物群集は、異なる組み合わせパターンに対する応答性が比較的低かった。結論Mycena osmundicola Lange および Armillaria mellea の異なる系統は、G. elata BI. f. glauca の収量に一定の影響を及ぼす。同時に、これらは G. elata BI. f. glauca の根圏微生物群集および土壌の物理化学的特性にも影響を与える。"
+  },
+  {
+    "id": "10.1093/nargab/lqag146",
+    "title": "An in silico method for RNA-targeted drug design against the hepatitis C virus",
+    "abstract": "AbstractViral hepatitis poses a significant threat to the world and particularly to Asian countries, which account for nearly half of the global hepatitis burden. The genomic diversity of HCV has historically impeded efforts to identify inhibitors against HCV proteins. Hence, there is a critical need for identification of regions with stable RNA targets conserved across HCV genotypes and inhibitors targeting those regions. To address this challenge, a reliable in silico method for RNA-targeted drug discovery is proposed in this study, by integrating data from both experimental and computational methods. Starting from a genomic sequence and a chemical probing dataset, the method performs target discovery, target validation, structure prediction, virtual screening, and prioritization of potential inhibitors. Through the application of the method, 25 stable HCV RNA regions were identified of which, 52% are novel and 64% are conserved in at least one HCV genotype. Twenty two highly druggable binding sites and 19 potential small molecular inhibitors were identified through extensive virtual screening and molecular dynamics simulations. Analysis of the 19 inhibitors indicated that they share multiple substructures with existing inhibitors possessing experimentally verified anti-viral activity against HCV and other viruses. With ability to generalize across genotypes and isolates, the method can be repurposed effectively across pathogens to accelerate disease prognosis.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag146",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag146/9175526?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6069,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/nargab/lqag146"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c6889e653fe852eb65bb8e33280398e2f1629c8053378239542893646e5a989b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02b3b3aa8c9b9697ef4f925bc25eee3e3b876818abcea3d4410b25c1a0148502",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "C型肝炎ウイルスに対するRNA標的型創薬のin silico手法",
+    "abstract_ja": "要旨 ウイルス性肝炎は世界、特に世界的な肝炎負荷のほぼ半分を占めるアジア諸国にとって重大な脅威となっている。HCVのゲノム多様性は、従来、HCVタンパク質に対する阻害剤の同定を困難にしてきた。したがって、HCVの遺伝子型間で保存された安定なRNA標的領域の同定と、それらの領域を標的とする阻害剤の同定が急務となっている。この課題に対処するため、本研究では、実験的手法と計算科学的手法の双方のデータを統合し、RNA標的型創薬のための信頼性の高いin silico手法を提案する。本手法は、ゲノム配列と化学プロービングデータセットを起点として、標的の同定、標的の検証、構造予測、バーチャルスクリーニング、および潜在的な阻害剤の優先順位付けを行う。本手法の適用により、25箇所の安定なHCV RNA領域が同定され、そのうち52%が新規であり、64%が少なくとも1つのHCV遺伝子型で保存されていた。広範なバーチャルスクリーニングと分子動力学シミュレーションを通じて、創薬可能性の高い22箇所の結合部位と19種類の潜在的な低分子阻害剤が同定された。これら19種類の阻害剤を解析した結果、HCVおよび他のウイルスに対して実験的に検証された抗ウイルス活性を有する既存の阻害剤と、複数のサブ構造を共有していることが示された。遺伝子型や分離株を横断して一般化できる能力を持つ本手法は、異なる病原体に対しても効果的に転用でき、疾患の予後診断を迅速化することが可能である。"
+  },
+  {
+    "id": "10.1038/s41586-026-11306-9",
+    "title": "Towards large-scale genome editing",
+    "abstract": "Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reconstruction without double-strand breaks, expanding mutation-agnostic therapies, structural gene restoration and virus-independent cell engineering.",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11306-9",
+    "date": "2026-12-02",
+    "authors": "Sangsu Bae",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41586-026-11306-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6099,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1038/s41586-026-11306-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a31d0688eba9110d149f43cb83a59373b493354f4663647dc0dcf9dbd0ba5611",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd215dad2b123fe4ed34b9657b7f13ef094a724c1bb8c052c9102bdbe3934b0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大規模なゲノム編集に向けて",
+    "abstract_ja": "ゲノム編集技術の進展により、二本鎖切断を伴わないキロベース規模のDNA挿入、欠失、置換、および再構築が可能となり、変異に依存しない治療法、構造的遺伝子修復、およびウイルス非依存的な細胞工学の領域が拡大している。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag297",
+    "title": "Microbial necromass as an underexplored driver of gut microbiome dynamics and host health",
+    "abstract": "dysbiosisgut microbiomehost-microbe interactionsnecromassnecrosignallingnecrotrophynecrovirulencesaprotrophy",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag297",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag297/9176354?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6060,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismejo/wrag297"
+    ],
+    "translation": {
+      "title": {
+        "hash": "15b510997d89dc042afe5e0db833d17404bd3c0b3d16e156ea1a46deecac1203",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d8f12f7d95bd0277fc02c5492a25e4d7199ef808a52a3d83781591eb21ce5541",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:09:16.874414+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内マイクロバイオーム動態と宿主の健康における未解明の駆動因子としての微生物性壊死塊",
+    "abstract_ja": "ディスバイオーシス微生物叢ホスト-微生物相互作用ネクロマスネクロシグナル伝達ネクロトロフィネクロビランスアプロトロフィ"
   }
 ]
