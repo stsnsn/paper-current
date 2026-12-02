@@ -364455,5 +364455,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "北極域の植物プランクトンおよび菌類プランクトンの個体群動態は、ツボカビ類を介した珪藻ブルームの終息を示す有力な証拠となる。",
     "abstract_ja": "要旨　キトリッド類は遊走子を形成する主に単細胞性の真菌であり、寄生生物または腐生生物として植物プランクトンに感染し、それを分解する。これらは表層水における食物の可用性と質のみならず、炭素循環や炭素固定にも影響を及ぼす。これまで、その生態学的意義は主に淡水環境において研究されてきたが、海洋環境における観察例は乏しい――もっとも、北極海のように海洋環境においてもキトリッド類が非常に豊富に存在する場合があるにもかかわらずである。北極海における植物プランクトンの動態を制御するキトリッド類の潜在能力を検証するため、我々は2つの遠征（Tara Polar CircleおよびMOSAiC）によるメタバーコーディングデータと光合成色素データを解析した。後者の遠征では、氷下水柱および海氷試料から、1年間にわたる高密度なサンプリング・トランセクトが得られた。両環境の植物プランクトン群集は珪藻が優占しており、水柱内でのブルームを示す強い季節的影響が認められた。キトリッド類は両環境の真菌群集において優占しており、強い凍結・浮遊結合（cryo–pelagic coupling）を示した。特に、水試料における海氷融解期および氷関連（共生）試料において豊富に存在し、キトリッド類または植物プランクトンに割り当てられた全リード数のそれぞれ2%超から最大61%を占めていた。最も豊富に存在する2つのキトリッド分類群と、最も豊富に存在する一部の珪藻分類群との共出現、および他の潜在的な珪藻寄生生物とのニッチ分化は、特に共生生息地において、珪藻ブルームの制御におけるキトリッド類の重要な役割と整合している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag897",
+    "title": "DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling",
+    "abstract": "AbstractMotivationUnderstanding the molecular effects of drugs on target cells is crucial for elucidating drug mechanisms and advancing pharmaceutical development. Drug-induced gene expression (DIGEX) profiles capture these molecular responses and serve as a valuable resource for uncovering mechanisms of action and identifying drug repurposing opportunities. However, experimentally measuring DIGEX across the vast landscape of drugs, cell lines, and concentrations is infeasible.ResultsIn this study, we propose DIGEX-Curve, a novel deep learning approach that predicts DIGEX profiles across arbitrary combinations of drugs, cell lines, and drug concentration. Our key innovation lies in predicting DIGEX for previously uncharacterized drug concentration within a Hill-slope equation framework, rather than treating it as a fixed input value like previous methods, enabling continuous interpolation of gene expression across dosages. In comprehensive evaluations using the LINCS L1000 dataset, the proposed model demonstrates superior performance compared to existing models, particularly in generalizing to unseen drugs and cell lines. The predicted DIGEX profiles capture drug-specific, cell-type-specific, and drug mechanism-related signals confirmed through network analysis and Gene Set Enrichment Analysis. Moreover, these profiles improve cancer drug response prediction for previously unseen drugs.AvailabilityAll datasets used in this work are publicly available: LINCS L1000 (https://clue.io/releases/data-dashboard), PRISM Drug Repurposing (https://depmap.org/repurposing/), and STRING (https://string-db.org/).The source code for reproducing the results presented in this work is available from the following GitHub repository. (https://github.com/GIST-CSBL/DIGEX-Curve)Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag897",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag897/9176296?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6073,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/bioinformatics/btag897"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae22bd865945371ba65902f460e34df4eb2a1f699ea568b01a56aa7239e7a3f6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d51b4b464d4368871cb292251221245068982e83dfdaddc5707c0c002a4666e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DIGEX-Curve: 連続用量反応曲線モデリングによる薬物誘導性遺伝子発現プロファイルの予測",
+    "abstract_ja": "要旨動機創薬メカニズムの解明および医薬品開発の推進において、標的細胞に対する薬物の分子レベルの影響を理解することは極めて重要である。薬物誘導性遺伝子発現（DIGEX）プロファイルは、こうした分子応答を捉え、作用機序の解明や薬物リパーパシングの機会を特定するための貴重なリソースとなる。しかし、膨大な種類の薬物、細胞株、および濃度にわたるDIGEXを実験的に測定することは現実的ではない。結果本研究では、薬物、細胞株、および薬物濃度の任意の組み合わせにわたるDIGEXプロファイルを予測する新たな深層学習手法「DIGEX-Curve」を提案する。本手法の主要な革新点は、従来の手法のようにDIGEXを固定の入力値として扱うのではなく、ヒル・スロープ方程式の枠組みの中で、これまで特性解析されていなかった薬物濃度に対するDIGEXを予測する点にあり、これにより用量にわたる遺伝子発現の連続的な補間が可能となる。LINCS L1000データセットを用いた包括的な評価において、提案モデルは既存モデルと比較して、特に未知の薬物や細胞株への汎化性能において優れた性能を示した。予測されたDIGEXプロファイルは、ネットワーク解析および遺伝子セットエンリッチメント解析によって確認された、薬物特異的、細胞種特異的、および薬物機序に関連するシグナルを捉えている。さらに、これらのプロファイルは、未知の薬物に対するがん薬物応答予測の精度を向上させる。利用可能性本研究で使用したすべてのデータセットは公開されている：LINCS L1000 (https://clue.io/releases/data-dashboard)、PRISM Drug Repurposing (https://depmap.org/repurposing/)、およびSTRING (https://string-db.org/)。本研究で提示した結果を再現するためのソースコードは、以下のGitHubリポジトリから入手可能である。(https://github.com/GIST-CSBL/DIGEX-Curve)補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70508",
+    "title": "Urban and Natural Forest Soils Determine Gut Microbiota Assembly and Host Immune Response in a Wild Rodent",
+    "abstract": "Soils from urban and natural forests differ in their bacterial and fungal communities and elicit distinct effects on gut microbiota assembly and host immune responses. In bank voles, gut bacteria showed relatively modest changes in response to soil exposure, whereas gut fungi differed markedly between soil types, reflecting environmental acquisition. Exposure to urban forest soils also triggered components of the innate immune response.\n\nABSTRACT\nExposure to environmental microorganisms through contact with soil affects mammalian immune function and gut bacteria, yet it is unknown whether these impacts are conditional on the origin of the soil or extend to the gut fungi. Using a wild‐derived rodent model Clethrionomys glareolus we quantified whether exposure to soils from urban forests or national parks elicited comparable responses in the host's gut microbiota and immune function. Weaned voles were assigned to sterile bedding (Control) or bedding supplemented with urban or park soil for 4–5 weeks. Gut bacterial and fungal communities were profiled via 16S rRNA and ITS2 amplicon sequencing, and colonic transcriptomes were analysed using RNA‐seq. Overall, soil exposure altered gut microbiota composition and co‐occurrence networks, but gut fungi responded more strongly than bacteria. Notably, exposure to urban forest soil stimulated innate immunity activation characterised by upregulation of IFN‐γ–inducible genes (Cxcl9, Duox2, Ubd) and epithelial defence pathways. Our results demonstrate that the outcomes of biodiversity intervention extend beyond gut bacteria to gut fungi and are conditional on the origin of the soil. These findings indicate how anthropogenic impacts on soil, such as those impacting microbial biodiversity in urban areas, can affect key components of health in wildlife.\n\nSoils from urban and natural forests differ in their bacterial and fungal communities and elicit distinct effects on gut microbiota assembly and host immune responses. In bank voles, gut bacteria showed relatively modest changes in response to soil exposure, whereas gut fungi differed markedly between soil types, reflecting environmental acquisition. Exposure to urban forest soils also triggered components of the innate immune response.\n\nABSTRACT\nExposure to environmental microorganisms through contact with soil affects mammalian immune function and gut bacteria, yet it is unknown whether these impacts are conditional on the origin of the soil or extend to the gut fungi. Using a wild-derived rodent model Clethrionomys glareolus we quantified whether exposure to soils from urban forests or national parks elicited comparable responses in the host's gut microbiota and immune function. Weaned voles were assigned to sterile bedding (Control) or bedding supplemented with urban or park soil for 4–5 weeks. Gut bacterial and fungal communities were profiled via 16S rRNA and ITS2 amplicon sequencing, and colonic transcriptomes were analysed using RNA-seq. Overall, soil exposure altered gut microbiota composition and co-occurrence networks, but gut fungi responded more strongly than bacteria. Notably, exposure to urban forest soil stimulated innate immunity activation characterised by upregulation of IFN-γ–inducible genes (Cxcl9, Duox2, Ubd) and epithelial defence pathways. Our results demonstrate that the outcomes of biodiversity intervention extend beyond gut bacteria to gut fungi and are conditional on the origin of the soil. These findings indicate how anthropogenic impacts on soil, such as those impacting microbial biodiversity in urban areas, can affect key components of health in wildlife.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70508",
+    "date": "2026-12-01",
+    "authors": "Toni M. Jernfors, \nEsa Koskela, \nGiulio Galla, \nMatthias Scholz, \nTapio Mappes, \nEva R. Kallio, \nHeidi C. Hauffe, \nPhillip C. Watts",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70508?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6105,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1111/1462-2920.70508"
+    ],
+    "translation": {
+      "title": {
+        "hash": "86ff71031cc44984a81ac0df7817cd2f7a7360423194c333f7800296298dd332",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bfbfaa6e77c087697091c9e079632fa61d6eee1a0aef4a1a6a61c7430ff10113",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "都市および天然林の土壌が、野生齧歯類における腸内細菌叢の構成と宿主免疫応答を決定づける",
+    "abstract_ja": "都市林と天然林の土壌は、細菌および真菌群集において異なり、腸内細菌叢の構成や宿主の免疫応答にそれぞれ異なる影響を及ぼす。バンクボレスにおいて、腸内細菌は土壌曝露に対して比較的緩やかな変化を示したが、腸内真菌は環境獲得を反映して土壌タイプ間で顕著な差が認められた。また、都市林土壌への曝露は、自然免疫応答の構成要素を誘発した。\n\n要旨\n土壌との接触を通じた環境微生物への曝露は、哺乳類の免疫機能および腸内細菌に影響を及ぼすが、これらの影響が土壌の起源に依存するのか、あるいは腸内真菌にまで及ぶのかは不明である。野生由来の齧歯類モデルであるClethrionomys glareolusを用い、都市林または国立公園の土壌への曝露が、宿主の腸内細菌叢および免疫機能において同等の応答を誘発するかどうかを定量的に評価した。離乳後のボレスを、無菌敷料（対照群）または都市もしくは公園の土壌を添加した敷料に4～5週間割り当てた。腸内細菌および真菌群集を16S rRNAおよびITS2アンプリコンシーケンシングによりプロファイリングし、結腸トランスクリプトームをRNA-seqを用いて解析した。全体として、土壌曝露は腸内細菌叢の組成および共起ネットワークを変化させたが、腸内真菌は細菌よりも強く反応した。特筆すべきは、都市林土壌への曝露が、IFN-γ誘導性遺伝子（Cxcl9, Duox2, Ubd）および上皮防御経路の発現亢進を特徴とする自然免疫の活性化を刺激したことである。本研究の結果は、生物多様性介入の成果が腸内細菌に留まらず腸内真菌にまで及び、かつ土壌の起源に依存することを示している。これらの知見は、都市部における微生物生物多様性に影響を与えるような土壌への人為的影響が、野生生物の健康の主要構成要素にどのように影響を及ぼし得るかを示している。\n\n都市林と天然林の土壌は、細菌および真菌群集において異なり、腸内細菌叢の構成や宿主の免疫応答にそれぞれ異なる影響を及ぼす。バンクボレスにおいて、腸内細菌は土壌曝露に対して比較的緩やかな変化を示したが、腸内真菌は環境獲得を反映して土壌タイプ間で顕著な差が認められた。また、都市林土壌への曝露は、自然免疫応答の構成要素を誘発した。\n\n要旨\n土壌との接触を通じた環境微生物への曝露は、哺乳類の免疫機能および腸内細菌に影響を及ぼすが、これらの影響が土壌の起源に依存するのか、あるいは腸内真菌にまで及ぶのかは不明である。野生由来の齧歯類モデルであるClethrionomys glareolusを用い、都市林または国立公園の土壌への曝露が、宿主の腸内細菌叢および免疫機能において同等の応答を誘発するかどうかを定量的に評価した。離乳後のボレスを、無菌敷料（対照群）または都市もしくは公園の土壌を添加した敷料に4～5週間割り当てた。腸内細菌および真菌群集を16S rRNAおよびITS2アンプリコンシーケンシングによりプロファイリングし、結腸トランスクリプトームをRNA-seqを用いて解析した。全体として、土壌曝露は腸内細菌叢の組成および共起ネットワークを変化させたが、腸内真菌は細菌よりも強く反応した。特筆すべきは、都市林土壌への曝露が、IFN-γ誘導性遺伝子（Cxcl9, Duox2, Ubd）および上皮防御経路の発現亢進を特徴とする自然免疫の活性化を刺激したことである。本研究の結果は、生物多様性介入の成果が腸内細菌に留まらず腸内真菌にまで及び、かつ土壌の起源に依存することを示している。これらの知見は、都市部における微生物生物多様性に影響を与えるような土壌への人為的影響が、野生生物の健康の主要構成要素にどのように影響を及ぼし得るかを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006450",
+    "title": "Microbiota–host interactions along the gut–liver axis: a narrative review of context-dependent responses in liver disease",
+    "abstract": "The liver maintains systemic metabolic and immune homeostasis and is continuously exposed to gut-derived signals through the portal circulation. Through this connection, gut microbiota exert context-dependent effects on liver health and disease, shaped by tissue exposure, target cells and disease stage. This review integrates evidence on intestinal barriers, microbial products and metabolites, and hepatic responses, linking these mechanisms to potential therapeutic strategies. Disruption of the gut–liver axis is implicated in several liver diseases. In metabolic dysfunction-associated steatotic liver disease (MASLD), microbial signals interact with nutrient excess and lipotoxicity; in alcohol-associated liver disease (ALD), barrier disruption and impaired hepatic microbial clearance amplify ethanol-associated injury; and in hepatocellular carcinoma (HCC), these signals influence tumor promotion and antitumor immunity in the setting of underlying liver disease. These findings indicate that microbial abundance and metabolite concentrations require interpretation alongside tissue distribution and downstream host responses. By relating microbial functions to disease-specific host responses, this synthesis provides a basis for interpreting divergent findings and evaluating microbiota-directed and metabolite- or receptor-targeted interventions in defined disease settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006450",
+    "date": "2026-12-02",
+    "authors": "Jian Jiao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006450",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6078,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006450"
+    ],
+    "translation": {
+      "title": {
+        "hash": "18fce590dfd7259d031ae7118a1f8b3952f8f442e9de74dd28388dafad591fd7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "134e1510f71718e43271b1294edff73c5665314f80c6925aa9a04451304661b0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸－肝臓軸における微生物叢－宿主相互作用：肝疾患における文脈依存的応答に関するナラティブレビュー",
+    "abstract_ja": "肝臓は全身の代謝および免疫の恒常性を維持しており、門脈循環を通じて腸由来のシグナルに絶えず曝露されている。この連関を通じて、腸内細菌叢は、組織曝露、標的細胞、および疾患ステージによって規定される、肝健康および疾患に対する文脈依存的な影響を及ぼす。本総説では、腸管バリア、微生物産物および代謝物、ならびに肝応答に関するエビデンスを統合し、これらの機序を潜在的な治療戦略へと結びつける。腸肝軸の破綻は、複数の肝疾患に関与している。代謝機能障害に伴う脂肪性肝疾患（MASLD）では、微生物シグナルが栄養過剰および脂肪毒性と相互作用する。アルコール関連肝疾患（ALD）では、バリアの破綻と肝微生物クリアランスの障害がエタノール関連損傷を増幅させる。また、肝細胞癌（HCC）においては、基礎疾患である肝疾患が存在する状況下で、これらのシグナルが腫瘍の促進および抗腫瘍免疫に影響を及ぼす。これらの知見は、微生物の存在量および代謝物濃度を、組織分布および下流の宿主応答と併せて解釈する必要があることを示している。微生物の機能を疾患特異的な宿主応答に関連付けることで、本総説は、相反する知見を解釈し、特定の疾患状況において微生物叢を標的とした介入や、代謝物または受容体を標的とした介入を評価するための基礎を提供する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag348",
+    "title": "Enhanced high-temperature tolerance of coral zoochlorella Symbiochlorum hainanensis by its associated Marinobacter salsuginis",
+    "abstract": "AbstractCompared with extensively studied coral zooxanthellae, we rarely know coral zoochlorellae, particularly the interactions of zoochlorellae with bacteria under high temperature. S. hainanensis X1 is the first Zoochlorella isolated from corals and can survive at 38°C, which is the highest temperature tolerance known for coral symbiotic microalgae to date. Marinobacter salsuginis MA was isolated from Symbiochlorum hainanensis X1, its genome hosts functional genes involved in the synthesis of indole-3-acetic acid, vitamin B, spermidine and antioxidant enzymes. Using co-culture strategy of S. hainanensis X1 and M. salsuginis MA with pure-cultured S. hainanensis X1 as the control, it is found that M. salsuginis MA is able to improve the pigment content, enhance the expression of thermal response and anti-oxidization related genes, and increase the activities of antioxidant enzymes of S. hainanensis X1, consequently reduce the mortality rate and ROS level of S. hainanensis X1 at 38°C. In particular, riboflavin (VB2) and spermidine (Spd) produced by M. salsuginis MA is proved to increase the survival and antioxidative ability of S. hainanensis X1 at 38 °C, based on feeding VB2 and Spd in the medium of S. hainanensis X1 and the knockout of their biosynthesis genes ribE and speE in M. salsuginis MA. This study indicates the enhanced high-temperature tolerance of coral zoochlorella S. hainanensis X1 by its associated Marinobacter salsuginis MA, particularly by riboflavin (VB2) and spermidine (Spd) produced by M. salsuginis MA, underlying the response mechanisms of S. hainanensis X1 to high-temperature stress from the perspective of zoochlorellae-bacteria interactions.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag348",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag348/9176333?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microalgae"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6063,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/ismeco/ycag348"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7bed507b3f1dfff5c027ca94e8da650331011798e21cfc007c40b6a5a73ff281",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9cd6614ed213d2979312c836019b7b5262f73e3952271660cff9380d079b119",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T16:48:01.977350+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "共生細菌 Marinobacter salsuginis によるサンゴゾイクロレラ Symbiochlorum hainanensis の高温耐性の向上",
+    "abstract_ja": "要旨 広く研究されてきたサンゴの褐虫藻類と比較して、サンゴの褐虫藻類、特に高温下における褐虫藻類と細菌の相互作用についてはほとんど解明されていない。S. hainanensis X1は、サンゴから単離された初の褐虫藻類であり、38°Cで生存可能である。これは、これまでに知られているサンゴ共生微細藻類における最高温度耐性である。Symbiochlorum hainanensis X1からMarinobacter salsuginis MAが単離され、そのゲノムにはインドール-3-酢酸、ビタミンB、スペルミジン、および抗酸化酵素の合成に関与する機能性遺伝子が含まれている。S. hainanensis X1とM. salsuginis MAを、対照として純粋培養したS. hainanensis X1と共に共培養する戦略を用いた結果、M. salsuginis MAがS. hainanensis X1の色素含有量を改善し、熱応答および抗酸化関連遺伝子の発現を亢進させ、抗酸化酵素の活性を高めることが分かり、その結果、38°CにおけるS. hainanensis X1の死亡率および活性酸素種（ROS）レベルを低下させた。特に、S. hainanensis X1の培地中にVB2およびSpdを添加し、M. salsuginis MAにおいてそれらの生合成遺伝子であるribEおよびspeEをノックアウトした結果、M. salsuginis MAが産生するリボフラビン（VB2）およびスペルミジン（Spd）が、38°CにおけるS. hainanensis X1の生存率と抗酸化能を高めることが証明された。本研究は、共生するMarinobacter salsuginis MA、特にM. salsuginis MAが産生するリボフラビン（VB2）およびスペルミジン（Spd）によって、サンゴの褐虫藻類S. hainanensis X1の高温耐性が向上することを示しており、褐虫藻類と細菌の相互作用という観点から、S. hainanensis X1の高温ストレスに対する応答機構の基盤を明らかにするものである。"
   }
 ]
