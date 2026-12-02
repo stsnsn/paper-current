@@ -366732,5 +366732,321 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒト尿中マイクロバイオームの統合的解析：領域間における持続的なパターンと変動要因",
     "abstract_ja": "はじめに腸内細菌叢研究のように、大規模な統合解析によって基本原理が解明されている確立された分野とは異なり、ヒト尿微生物叢の研究は、断片的なサンプルや地理的バイアスによる制約を受けており、地域間にわたる持続的なパターンや、集団間の地域的多様性を体系的に明らかにすることが困難であった。方法このギャップを埋めるため、腸内細菌叢研究で用いられている手法に類する手法を適用し、10,495件の尿微生物叢サンプル（女性7,474件、男性3,021件）を対象に、体系的かつ統合的な解析を行った。簡潔に述べると、データセットの特性評価を行い、PCA、サブサンプリング解析、分散分析、およびその他の補完的な手法を用いて、微生物叢の変動に対する各因子の相対的な寄与度を評価した。結果Bacillota属の存在量は代表性の高い地域間で均一であった一方、優占属は性別によって有意に異なっていた。すなわち、女性ではLactobacillus属が優占し、男性ではStreptococcus属が優占していた。この属は、腸内細菌叢と男性尿微生物叢の双方において、共通の優占分類群として顕著に認められた。さらに、ランダムフォレスト解析、分散分析（ANOVA）、およびコミュニティ強度解析により、固有の微生物シグネチャーが地理的起源をある程度特徴づけ得ることが示された。また、微生物叢の変動と評価した因子との間に相関関係が認められたが、PERMANOVA解析の結果、これらの因子が説明する分散の割合は、女性（4.4%）に比べて男性（20.5%）でより高く、相当量の変動が未説明のまま残った。最後に、FastSparを用いて微生物関連ネットワークを構築した。考察多くの細菌分類群が依然として十分に解明されていないものの、本研究はヒト尿微生物叢における持続的なパターンや、性別、地理的地域、および研究デザインに関連する変動に関する知見を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1893400",
+    "title": "Comparative genomic analysis of Pasteurella isolates and characterisation of a putative novel Pasteurella species isolated from cat and dog secretions",
+    "abstract": "The respiratory tracts of cats and dogs harbour a complex bacterial community composed of both commensal and pathogenic bacteria. Among these, Pasteurella species are normal flora and are well known as opportunistic pathogens that can be zoonotic from companion animals. This study aims to investigate the bacterial profile of respiratory secretions from cats and dogs and to characterise Pasteurella isolates using phenotypic, molecular, and genomic analyses. Respiratory secretion samples were collected from cats and dogs presented as animal patients at the veterinary teaching hospital in Thailand, and the bacteria were isolated using a culture-based method. Bacterial identification was performed through 16S rRNA sequencing, and phylogenetic analysis, while biochemical tests, carbon source utilisation, and sodA phylogenetic analysis were conducted to refine the taxonomic classification of the Pasteurella isolates. A total of 28 bacterial genera and 59 species were identified, with Staphylococcus being the most prevalent genus in both cats and dogs, while Pasteurella species were also commonly detected. Five Pasteurella isolates were analysed using whole-genome sequencing to evaluate comparative and phylogenomic analyses across species and strains. Comparative genomic analyses revealed genomic diversity among Pasteurella isolates, including the presence of various virulence- and resistance-associated genes and mobile genetic elements. Genomic variation within and between Pasteurella species was observed in core- and pan-genome analyses. Moreover, phenotypic, molecular, and genomic comparisons supported the hypothesis that isolate V133 represents a distinct lineage, suggesting it may be a putative novel Pasteurella species. Thus, this study provides an overview of the cultivable bacterial community in dog and cat secretions. It also provides genomic insight into Pasteurella isolates and highlights their diversity, potential pathogenicity, and evolutionary dynamics, which is important for surveillance of zoonotic pathogens in companion animals.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1893400",
+    "date": "2026-12-02",
+    "authors": "Teerasak E-kobon",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1893400",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6090,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1893400"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2573e79af9ba48773d510f0b6b3196ddc710d30784ec5ebf97e23c695d2e8d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "525307845e2c14d93b57f39607dffe9ea044c2d1e8b964d5a4fdfb2d1d340b31",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パスツレラ分離株の比較ゲノム解析およびネコ・イヌの分泌物から分離された推定新種パスツレラの特性解析",
+    "abstract_ja": "ネコおよびイヌの呼吸器系には、常在菌と病原菌の双方からなる複雑な細菌叢が存在する。このうち、パスツレラ属菌は常在菌であり、伴侶動物から人獣共通感染し得る日和見病原体としてよく知られている。本研究は、ネコおよびイヌの呼吸器分泌物の細菌プロファイルを調査し、表現型解析、分子解析、およびゲノム解析を用いてパスツレラ分離株の特性を明らかにすることを目的とする。タイの獣医学教育病院に患者として来院したネコおよびイヌから呼吸器分泌物サンプルを採取し、培養法を用いて細菌を分離した。細菌の同定は16S rRNAシーケンシングおよび系統解析により行い、パスツレラ分離株の分類学的分類を精緻化するため、生化学的試験、炭素源利用能、およびsodA系統解析を実施した。計28属59種の細菌が同定され、ネコおよびイヌの双方においてブドウ球菌属が最も頻度の高い属であり、パスツレラ属菌も一般的に検出された。5株のパスツレラ分離株を全ゲノムシーケンシングにより解析し、種間および菌株間の比較・系統ゲノム解析を行った。比較ゲノム解析により、パスツレラ分離株間のゲノム多様性が明らかになり、各種の病原性および耐性関連遺伝子や可動性遺伝要素の存在が認められた。コアゲノム解析およびパンゲノム解析において、パスツレラ属菌内および属間のゲノム変異が観察された。さらに、表現型、分子、およびゲノムの比較により、分離株V133が独立した系統であるという仮説が支持され、これが推定される新規パスツレラ属菌である可能性が示唆された。したがって、本研究はイヌおよびネコの分泌物における培養可能な細菌叢の概観を提供するものである。また、パスツレラ分離株に関するゲノム上の知見を提供し、その多様性、潜在的な病原性、および進化動態を明らかにしており、これは伴侶動物における人獣共通病原体のサーベイランスにおいて重要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2005339",
+    "title": "Deciphering DNA viral communities in marmot gut: antimicrobial potential, metabolic contributions, and candidate antibiotic resistance-associated genes",
+    "abstract": "The gut virome of wild animals represents a largely unexplored reservoir of genetic diversity and plays a critical role in shaping host micro-ecological structure and environmental adaptation. However, the DNA viral communities in marmots, key ecological sentinels and potential disease reservoirs, remain largely uncharacterized. Using four marmot species distributed in China as a model, we systematically characterized the gut DNA virome through metagenomic sequencing. In total, we identified 45,814 viral sequences and constructed 5,783 viral operational taxonomic units (vOTUs), of which more than 94% represent previously unreported viruses, revealing extraordinary novelty and diversity. In parallel, we identified diverse putative lytic bacteriophages that target clinically important pathogens, including ESKAPE bacteria, highlighting their potential value for combating antimicrobial-resistant infections. Notably, this study identified a variety of auxiliary metabolic genes (AMGs) potentially involved in the regulation of host metabolism. Among them, structural prediction of the GH5 glycoside hydrolase revealed that it possesses typical cellulose degradation-related domains, suggesting that phages may enhance the cellulose degradation potential of their bacterial hosts by carrying such genes. Collectively, this study provides a systematic view of the multifaceted roles of the marmot gut virome in modulating pathogenic bacteria, mediating the dissemination of antibiotic resistance genes (ARGs), and regulating host energy metabolism. These findings offer novel virological insights into the adaptive mechanisms of wildlife and provide potential bio-resources for antimicrobial interventions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2005339",
+    "date": "2026-12-02",
+    "authors": "Jianguo Xu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2005339",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "metagenom",
+        "metagenomic",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6091,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2005339"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0864518743aa868d3a94433d27d9aca6e0ebcc5a041dc9832d1ce410c85095de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "db0fb50c621d23dd3ffbf79e95ef00a539ea784d9d3d21b8ee9cbf45d4981b9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マーモットの腸管におけるDNAウイルス群集の解明：抗菌能、代謝への寄与、および抗生物質耐性関連候補遺伝子",
+    "abstract_ja": "野生動物の腸内ウイルス叢は、遺伝的多様性の大部分が未解明なリザーバーであり、宿主の微小生態学的構造や環境適応の形成において極めて重要な役割を果たしている。しかし、重要な生態学的センチネルであり、潜在的な疾患リザーバーでもあるマーモットにおけるDNAウイルス群集は、依然として大部分が未解明のままである。中国に分布する4種のマーモットをモデルとして、メタゲノムシーケンシングを用いて腸内DNAウイルス叢を系統的に解析した。合計で45,814個のウイルス配列を同定し、5,783個のウイルス運用分類単位（vOTU）を構築した。このうち94%以上がこれまで報告されていなかったウイルスであり、並外れた新規性と多様性が明らかになった。並行して、ESKAPE細菌を含む、臨床的に重要な病原体を標的とする多様な推定溶菌性バクテリオファージを同定し、薬剤耐性感染症への対策における潜在的な有用性を強調した。特筆すべきは、本研究において宿主代謝の調節に関与している可能性のある多様な補助代謝遺伝子（AMGs）を同定したことである。その中でも、GH5グリコシド加水分解酵素の構造予測により、典型的なセルロース分解関連ドメインを有することが判明し、ファージがこうした遺伝子を保持することで、細菌宿主のセルロース分解能を高めている可能性が示唆された。総じて、本研究は、病原性細菌の調節、薬剤耐性遺伝子（ARGs）の伝播の媒介、および宿主のエネルギー代謝の調節におけるマーモット腸内ウイルス叢の多面的な役割について、系統的な知見を提供するものである。これらの知見は、野生動物の適応機構に関する新たなウイルス学的知見をもたらすとともに、抗菌薬介入のための潜在的なバイオリソースを提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1976524",
+    "title": "Polyphasic characterization of a novel marine Amaricoccus strain DSL-40T reveals metabolic versatility and predicted cellulose-like glycan biosynthetic potential",
+    "abstract": "IntroductionMarine members of the genus Amaricoccus remain poorly characterized in terms of their ecological distribution, metabolic potential, and extracellular polymeric substances. This study investigated the taxonomic status, metabolic characteristics, and cellulose-like glycan biosynthetic potential of strain DSL-40T, isolated from a plastic-associated biofilm in the intertidal zone of the East China Sea.MethodsStrain DSL-40T was characterized using phylogenetic, genomic, phenotypic, and chemotaxonomic analyses. Comparative genomics, metabolic reconstruction, and substrate utilization assays were conducted to investigate its metabolic capabilities. Public metagenomic datasets were analyzed to assess the distribution of Amaricoccus and seasonal variation in DSL-40T-related populations. Putative extracellular polymeric substances recovered from cultures were examined using morphological observation, Congo red staining, Fourier-transform infrared spectroscopy, and scanning electron microscopy.ResultsThe combined evidence supported the proposal of Amaricoccus flocculans sp. nov., with DSL-40T (= KCTC 62645T = MCCC 1K03533T) as the type strain. Its 4.35 Mb genome comprised one chromosome and four plasmids, with a G+C content of 66.5%. Substrate assays supported the utilization of selected carbohydrates, organic acids, aromatic compounds, nucleic acids, and C1 compounds. Amaricoccus lineages occurred in diverse environments, including eutrophic habitats. DSL-40T-related populations exhibited higher abundance during cooler months in a saline wastewater treatment system. The recovered extracellular material exhibited an interconnected network structure and polysaccharide-associated features. Two plasmid-associated loci related to cellulose biosynthesis were identified.DiscussionThese findings expand the taxonomic and ecological understanding of Amaricoccus and support the metabolic versatility and predicted cellulose-like glycan biosynthetic potential of strain DSL-40T. Further chemical characterization and functional validation are required to establish the identity of the extracellular material and the roles of the associated biosynthetic loci.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1976524",
+    "date": "2026-12-02",
+    "authors": "Yuli Wei",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1976524",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6092,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1976524"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd193f80580b5f30c5bc1b49a4559e01e5326f7755fb9c31e85743f178e7d919",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5281bd688b7161713125d7504ce020eb8a6a403e42c7e0a4949019d7914a1dbb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新規海洋性Amarycoccus株DSL-40Tの多形性特性解析により、代謝の汎用性とセルロース様糖鎖生合成能の予測が明らかになった。",
+    "abstract_ja": "はじめにAmaricoccus属の海洋生物は、生態学的分布、代謝能、および細胞外高分子物質の観点から、依然として十分に解明されていない。本研究では、東シナ海の潮間帯にあるプラスチック関連バイオフィルムから単離した株DSL-40Tの分類学的地位、代謝特性、およびセルロース様糖鎖生合成能について検討した。方法株DSL-40Tについて、系統学的、ゲノム学的、表現型的、および化学分類学的解析を用いて特性評価を行った。その代謝能を調べるため、比較ゲノミクス、代謝再構築、および基質利用アッセイを実施した。公開されているメタゲノムデータセットを解析し、Amaricoccus属の分布およびDSL-40T関連集団の季節変動を評価した。培養物から回収した推定細胞外高分子物質について、形態学的観察、コンゴレッド染色、フーリエ変換赤外分光法、および走査型電子顕微鏡を用いて検討した。結果得られた統合的な証拠は、DSL-40T（= KCTC 62645T = MCCC 1K03533T）をタイプ株とするAmaricoccus flocculans sp. nov.の提唱を支持するものであった。その4.35 Mbのゲノムは1本の染色体と4本のプラスミドから構成され、G+C含量は66.5%であった。基質アッセイにより、選択された糖類、有機酸、芳香族化合物、核酸、およびC1化合物の利用が確認された。Amaricoccus属の系統は、富栄養環境を含む多様な環境に存在していた。DSL-40T関連集団は、塩水廃水処理システムにおいて、低温期に高い存在量を示した。回収された細胞外物質は、相互に連結したネットワーク構造と多糖類関連の特徴を示した。セルロース生合成に関連する2つのプラスミド関連遺伝子座が同定された。考察これらの知見は、Amaricoccus属の分類学的および生態学的理解を広げるとともに、株DSL-40Tの代謝的汎用性および予測されるセルロース様糖鎖生合成能を支持するものである。細胞外物質の同定および関連する生合成遺伝子座の役割を明らかにするためには、さらなる化学的特性評価と機能的検証が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2017208",
+    "title": "Constructing a synthetic functional consortium for carbon utilization and quality maintenance of medicinal fungus Poria cocos (Schw.) Wolf",
+    "abstract": "Soil microorganisms play a crucial role in nutrient cycling. Poria cocos (Schw.) Wolf (P. cocos), a traditional Chinese medicine fungus, Fuling, specifically parasitizes on pine roots, causing an extreme resource conflict between P. cocos and pine. However, the influence of soil functional microbes on nutrient acquisition from pine by P. cocos remains to be fully explored. This study aims to construct the optimal soil-derived synthetic functional consortium (SFC) for the cultivation of P. cocos, using soil functional microorganisms. Here, we detected the components of pine before and after P. cocos parasitism, which suggested that the cellulose was the main carbon source provided by pine to P. cocos. The mycosphere soil microbial communities during P. cocos development indicated the recruitment of cellulose-degrading microorganisms. Based on this, we screened and identified five functional microbes, namely Arthrobacter sp. (C3), Stenotrophomonas_maltophilia (C19), Klebsiella_aerogenes (Y), Trichoderma sp. (HC-6), and Aspergillus sp. (C6) for constructing a soil-derived synthetic functional consortium. The co-culture experiment coupled with multi-omics analysis demonstrated that the optimal PB5 consortium (C3 + C19 + Y + HC-6 + C6) was more conducive to the development of P. cocos by up-regulating the expression of genes encoding the enzymes related to polysaccharides and pachymic acid. Comparative transcriptome analysis confirmed eumelanin as the main melanin of P. cocos, and PB5 induced higher expression of tyrosinase (TYR) to stimulate eumelanin biosynthesis. Collectively, the constructed SFC of PB5 provided an important microbial resource for P. cocos alternative cultivation and could mitigate the conflict between P. cocos and pine wood resources.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2017208",
+    "date": "2026-12-02",
+    "authors": "Yanluo Xie",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2017208",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6093,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2017208"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e40fbd6195627335b57049fdb72271f162e9034dc1dde2aaff31a349e3330108",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3789e707c428b9e89cad710753a72db2186663c5d2282d7ef60f1ef4b21deb8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:19:52.569689+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬用菌 Poria cocos (Schw.) Wolf の炭素利用および品質維持のための合成機能コンソーシアムの構築",
+    "abstract_ja": "土壌微生物は栄養循環において極めて重要な役割を担っている。中医学の薬用菌であるPoria cocos (Schw.) Wolf (P. cocos)（富陵菌）は、特にマツの根に寄生し、P. cocosとマツとの間に深刻な資源競合を引き起こす。しかし、P. cocosによるマツからの栄養獲得に対する土壌機能性微生物の影響については、未だ十分に解明されていない。本研究では、土壌機能性微生物を用いて、P. cocosの栽培に最適な土壌由来合成機能性コンソーシアム（SFC）を構築することを目的とする。本研究において、P. cocosの寄生前後のマツの成分を検出した結果、セルロースがマツからP. cocosに供給される主要な炭素源であることが示唆された。P. cocosの生育過程における菌圏土壌微生物群集からは、セルロース分解微生物の動員が認められた。これに基づき、土壌由来合成機能性コンソーシアムの構築に向けて、Arthrobacter sp. (C3)、Stenotrophomonas_maltophilia (C19)、Klebsiella_aerogenes (Y)、Trichoderma sp. (HC-6)、およびAspergillus sp. (C6) の5種の機能性微生物をスクリーニングし、同定した。マルチオミクス解析を併用した共培養実験により、最適なPB5コンソーシアム（C3 + C19 + Y + HC-6 + C6）が、多糖類およびパキム酸関連酵素をコードする遺伝子の発現を亢進させることで、P. cocosの生育をより促進することが示された。比較トランスクリプトーム解析により、P. cocosの主要なメラニンとしてユーメラニンが確認され、PB5はチロシナーゼ（TYR）の発現を誘導してユーメラニンの生合成を促進した。総じて、構築したPB5のSFCは、P. cocosの代替栽培のための重要な微生物資源となり、P. cocosとマツの木材資源との間の競合を緩和し得るものである。"
   }
 ]
