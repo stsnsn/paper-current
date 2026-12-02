@@ -365612,5 +365612,275 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "海水中の腐食鋼表面では、高い電子伝達能を有する新規の化学岩石栄養性硫酸還元原核生物が優占している。",
     "abstract_ja": "背景\n                     鉄を含まない（Fe(0)）を主成分とする工業製品である鋼材は、海洋工学インフラにおいて広く利用されている。腐食が発生すると、鋼材の表面に腐食生成物が絶えず形成・被覆され、多様な微生物が定着する。しかし、こうした不均質な腐食皮膜内に存在する未知の海洋微生物種の大部分や、それらの代謝能に関する知見が不足していること、特に腐食に寄与する硫酸還元原核生物（SRP）の存在が、正確な腐食評価や効果的な軽減策の開発を妨げている。本研究では、ショットガンメタゲノミクスおよび培養依存的計数法を鉱物学的解析と組み合わせることで、4年間にわたり海水中で形成された腐食生成物内の微生物学および鉱物学を明らかにした。\n                  \n                     結果\n                     本研究の結果、錆層には硫黄、鉄、および水素の代謝能を持つ系統的に多様な微生物が存在しており、その大部分はガンマプロテオバクテリア門（Gammaproteobacteria）およびデスルフォバクテリア門（Desulfobacteriota）に属し、錆種の59%は海水中では検出されなかった。これらの錆由来のメタゲノムアセンブルゲノムは、自己維持的なCO2およびN2固定に加え、中間体としてH2を、終端電子供与体としてFe(0)を利用するエネルギー効率の高い化学栄養戦略など、独自の代謝特性を示した。特筆すべきは、新規の推定SRPであるDesulfobulbia系統（Desulfurivibrionaceae sp.、未培養の新属）において、22種類のマルチヘムシトクロム（261個のヘム結合モチーフ）が予測されたことであり、これはFe(0)およびFe鉱物からの直接的な電子取り込み能力が高いことを示唆している。培養依存的な定量解析により、Fe(0)をエネルギー源とする栄養要求性SRPの優位性がさらに確認された。加えて、微生物代謝には深度依存的な層状構造という遺伝的ポテンシャルが認められ、Fe–Oに富む外層の錆層では硫黄および鉄の酸化が支配的であった一方、Fe-Sに富む内層では硫酸還元が優勢であった。\n                  \n                     結論\n                     鋼材表面には、特に栄養要求性SRPなど、高い電子伝達能を持つ新規細菌種が豊富に存在している。この工学的システムには、明確な鉱物学的勾配によって形成された深度層状の生物地球化学的サイクルが存在し、深度分布する微生物からなる微生物ネットワークが明らかとなった。これらの知見は、海洋のFe(0)-Fe-鉱物生息域における微生物適応の理解を深めるとともに、腐食プロセスにおける栄養要求性SRPの生態学的意義を浮き彫りにするものである。\n                     \nビデオ要旨"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1952459",
+    "title": "Maternal immune activation is associated with offspring gut microbiota–SCFA axis alterations and Limosilactobacillus reuteri enrichment in a rat model",
+    "abstract": "BackgroundMaternal immune activation (MIA) is a major risk factor for neurodevelopmental disorders (NDDs), and the gut–brain axis mediated by short-chain fatty acids (SCFAs) is proposed as a potential link. However, how MIA is associated with changes in the offspring gut microbiota–SCFA metabolic axis remains unclear. To address this, we used a Poly I:C-induced MIA rat model to profile the offspring gut SCFA spectrum and microbial community, and to explore microbial species and genes associated with SCFA metabolism.MethodsMetagenomic sequencing and gas chromatography–mass spectrometry metabolomics were integrated to profile the fecal microbial community, SCFA concentrations, and genes associated with SCFA metabolism in offspring from an MIA rat model.ResultsMIA was associated with largely convergent fecal SCFA alterations in both sexes: butyrate, isobutyrate, and isovalerate increased markedly, isohexanoate decreased, and acetate trended upward in both sexes, significantly only in females. Consistently, MIA selectively enriched lactobacilli dominated by Limosilactobacillus reuteri (L. reuteri), and this enrichment correlated positively with butyrate and branched-chain SCFAs and negatively with isohexanoate. L. reuteri was the major single-species contributor to ldh and puuE, with increased abundances of genes involved in acetate/lactate metabolism (ldh, ackA, acyP), GABA metabolism (puuE), and butyrate precursor metabolism (atoB).ConclusionIn summary, this study associates MIA with alterations in the offspring gut microbiota–SCFA axis, including changes in fecal SCFA profiles, enrichment of lactobacilli dominated by L. reuteri, and altered abundance of SCFA-related pathway genes. L. reuteri may act as a precursor-providing hub for butyrate production, a hypothesis requiring functional validation. These findings provide a testable framework for understanding how MIA-related SCFA metabolism may relate to gut–brain communication in NDDs, a link that remains to be tested.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1952459",
+    "date": "2026-12-02",
+    "authors": "Ruhai Yi",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1952459",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6083,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1952459"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2a2b574bff7d8d97ae5d5af6ced48044b1f1a13980ac556f9f7db743f49ef94b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7708577d17223b87bd23fc5760d14160e6902569e56981e31505bd4d5abaffcf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "母性免疫活性化は、ラットモデルにおいて仔の腸内細菌叢－SCFA軸の変化およびLimosilactobacillus reuteriの濃縮と関連している。",
+    "abstract_ja": "背景母体免疫活性化（MIA）は神経発達障害（NDDs）の主要なリスク因子であり、短鎖脂肪酸（SCFAs）が介在する腸脳軸がその潜在的な関連因子として提唱されている。しかし、MIAが仔の腸内微生物叢－SCFA代謝軸の変化とどのように関連しているかは依然として不明である。この課題に取り組むため、我々はPoly I:C誘導性MIAラットモデルを用いて、仔の腸内SCFAスペクトラムおよび微生物群集をプロファイリングし、SCFA代謝に関連する微生物種および遺伝子を探索した。方法メタゲノムシーケンシングとガスクロマトグラフィー－質量分析メタボロミクスを統合し、MIAラットモデルの仔における糞便微生物群集、SCFA濃度、およびSCFA代謝に関連する遺伝子をプロファイリングした。結果MIAは、雌雄ともに概ね収束的な糞便SCFAの変化と関連していた。すなわち、酪酸、イソ酪酸、およびイソ吉草酸が著しく増加し、イソヘキサン酸が減少し、酢酸は雌においてのみ有意に増加傾向を示した。一貫して、MIAはLimosilactobacillus reuteri（L. reuteri）が優占する乳酸菌を選択的に濃縮し、この濃縮は酪酸および分岐鎖SCFAと正の相関を、イソヘキサン酸と負の相関を示した。L. reuteriはldhおよびpuuEの主要な単一種寄与因子であり、酢酸／乳酸代謝（ldh, ackA, acyP）、GABA代謝（puuE）、および酪酸前駆体代謝（atoB）に関与する遺伝子の存在量が増加していた。結論要約すると、本研究はMIAを、糞便SCFAプロファイルの変化、L. reuteriが優占する乳酸菌の濃縮、およびSCFA関連経路遺伝子の存在量変化を含む、仔の腸内微生物叢－SCFA軸の変化と関連付けている。L. reuteriは酪酸産生のための前駆体供給ハブとして機能している可能性があり、この仮説には機能的な検証が必要である。これらの知見は、MIA関連のSCFA代謝がNDDsにおける腸脳コミュニケーションにどのように関連し得るかを理解するための検証可能な枠組みを提供するものであり、この関連性についてはさらなる検証が必要である。"
+  },
+  {
+    "id": "10.1093/nargab/lqag149",
+    "title": "Pan-cancer benchmarking reveals complementary copy number signatures with distinct multi-omic predictability",
+    "abstract": "AbstractCopy number signatures provide compact representations of the processes that shape cancer genomes, but signatures derived with different feature encodings are often interpreted as if they were interchangeable. We established a matched-sample pan-cancer benchmark of three major copy number signature compendia, comparing their activity structure, cross-framework concordance, patient stratification, outcome associations, and predictability from matched molecular data. All patient-level analyses used The Cancer Genome Atlas. Signature-level concordance was sparse and concentrated in a limited set of biologically related patterns. Clustering of high-activity signatures produced distinct patient partitions with limited overlap between compendia, although one cluster in each framework showed a directionally favorable outcome association after accounting for cancer-type-specific baseline hazards. Prediction of framework-specific clusters from gene expression, DNA methylation, somatic mutations, age, and tumor purity was framework dependent: F1 scores on an internal held-out test set were 0.93 for Drews and 0.64 for Steele and Tao, and similar across 20 repeated splits. Expression-only models retained this performance for Drews and Steele but not for Tao. These results show that compendium choice is an analytical decision rather than an interchangeable preprocessing step. The benchmark provides a reproducible framework for selecting and interpreting copy number signature representations in pan-cancer studies.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag149",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag149/9175528?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6068,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/nargab/lqag149"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2d429d5fccb09213660be480c75a66ca4ee774ec30d8352804ff9799bc3b382",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6f50847ba8bc9576792f52899d0d637862a4bb62f6b3a2f5886df3a0ae1f1f1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "汎がんベンチマーク解析により、異なるマルチオミクス予測可能性を有する相補的なコピー数シグネチャーが明らかになった。",
+    "abstract_ja": "要旨：コピー数シグネチャーは、がんゲノムを形作るプロセスのコンパクトな表現を提供するが、異なる特徴量エンコーディングを用いて導出されたシグネチャーは、しばしば相互に置き換え可能であるかのように解釈される。本研究では、3つの主要なコピー数シグネチャー・コンペンディウムを用いたマッチドサンプル・パンがんベンチマークを構築し、マッチド分子データに基づき、それらの活性構造、フレームワーク間の一致性、患者層別化、アウトカムとの関連、および予測可能性を比較した。すべての患者レベルの解析にはThe Cancer Genome Atlasを用いた。シグネチャーレベルの一致性は乏しく、生物学的に関連のある限定的なパターンに集中していた。高活性シグネチャーのクラスタリングにより、コンペンディウム間の重複が少ない明確な患者分割が得られたが、各フレームワークの1つのクラスターでは、がん種特異的なベースラインハザードを考慮した後、方向性的に有利なアウトカムとの関連が認められた。遺伝子発現、DNAメチル化、体細胞変異、年齢、および腫瘍純度からのフレームワーク固有のクラスター予測はフレームワークに依存しており、内部ホールドアウトテストセットにおけるF1スコアは、Drewsで0.93、SteeleおよびTaoで0.64であり、20回の反復分割においても同様の結果となった。発現のみのモデルは、DrewsおよびSteeleではこの性能を維持したが、Taoでは維持できなかった。これらの結果は、コンペンディウムの選択が相互に置き換え可能な前処理ステップではなく、解析上の意思決定であることを示している。本ベンチマークは、パンがん研究においてコピー数シグネチャー表現を選択・解釈するための、再現性のあるフレームワークを提供するものである。"
+  },
+  {
+    "id": "10.1038/s41586-026-11291-z",
+    "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+    "abstract": "A new autonomous method combining closed-loop acquisition with liquid-cell transmission electron microscopy is described for generating 4D datasets of nanoparticle transformations at subnanometre voxel resolution, allowing tracking of their shape evolution and transformation.",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11291-z",
+    "date": "2026-12-02",
+    "authors": "Qian Chen",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41586-026-11291-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6098,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1038/s41586-026-11291-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "234c48d356a47e75be0f2301c8b89868ee63879bd54a85883468e82102c748b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8cd13eacbbd02887ff67f1bf82abfd923dde98a8f404d039b4570daca7d57416",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "4次元ナノ粒子反応のための自律型液体セル電子トモグラフィー",
+    "abstract_ja": "閉ループ取得と液中セル透過型電子顕微鏡法を組み合わせた新たな自律的手法について述べる。本手法は、サブナノメートルのボクセル分解能でナノ粒子の変形に関する4次元データセットを生成し、その形状の変遷および変形の追跡を可能にする。"
+  },
+  {
+    "id": "10.1093/nar/gkag1232",
+    "title": "Open Targets Platform: a unified resource for target-disease associations and therapeutic hypothesis building",
+    "abstract": "AbstractThe Open Targets Platform (https://platform.opentargets.org) is an open-source, freely available resource that integrates genetic, functional, clinical, and literature-derived evidence to support systematic drug target identification and prioritization. Since our last report we have completed the integration of Open Targets Genetics, bringing genetic variants and molecular quantitative trait loci into the same knowledgebase as the target, drug, and disease annotations that give them therapeutic context. The unified resource analyses 150 827 GWAS studies and 1 865 582 molecular QTL studies, and describes 7 538 243 variants alongside their predicted consequences, clinical annotations, and pharmacogenetic associations. Target-disease evidence has grown 2.4-fold to 42.4 million records, and dates now cover 97% of it, so associations reported for the first time can be identified systematically. A new clinical mining pipeline harmonizes 289 955 clinical reports from 23 sources across 13 development stages, applying large language models to recover the indication under investigation and expanding drug-indication pairs from 53 950 to 86 468. Baseline expression has been rebuilt across 131 tissues and 178 cell types. We have made the Platform natively accessible to AI agents through an open-source Model Context Protocol server, machine-readable dataset descriptions and distribution through the open-data programmes of the major cloud providers. All Platform data remain freely available under a CC0 licence.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1232",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1232/9175524?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6067,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.1093/nar/gkag1232"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ee622dcd0b20ef2de9ed627724b79aadfc7386752b19757c228ea4af22445aa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d2d7027de1fec07e9b476c7c6b4827cdd742532c8bc59802248937d8890feada",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:05:53.665178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Open Targets Platform：標的－疾患関連付けおよび治療仮説構築のための統合リソース",
+    "abstract_ja": "概要Open Targets Platform (https://platform.opentargets.org) は、系統的な薬物標的の同定および優先順位付けを支援するため、遺伝学的、機能的、臨床的、および文献由来のエビデンスを統合した、オープンソースかつ無料で利用可能なリソースである。前回の報告以降、Open Targets Geneticsの統合を完了し、遺伝的バリアントおよび分子量的形質遺伝子座を、治療的コンテキストを付与する標的、薬物、および疾患アノテーションと同じナレッジベースに組み込んだ。この統合リソースでは、150,827件のGWAS研究と1,865,582件の分子QTL研究を解析しており、7,538,243件のバリアントについて、予測される影響、臨床アノテーション、および薬理遺伝学的関連性を記述している。標的・疾患エビデンスは2.4倍に増加して4,240万レコードに達し、データの日付は現在その97%をカバーしているため、初めて報告された関連性を系統的に同定することが可能となった。新たな臨床マイニングパイプラインでは、13の開発段階にわたる23の情報源から得られた289,955件の臨床報告を調和させ、大規模言語モデルを適用して調査中の適応症を復元し、薬物・適応症ペアを53,950組から86,468組へと拡大した。ベースライン発現は、131種類の組織および178種類の細胞種にわたって再構築された。また、オープンソースのModel Context Protocolサーバー、機械可読なデータセット記述、および主要クラウドプロバイダーのオープンデータプログラムを通じた配布により、本プラットフォームをAIエージェントがネイティブに利用できるようにした。すべてのプラットフォームデータは、引き続きCC0ライセンスの下で無料で利用可能である。"
   }
 ]
