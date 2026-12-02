@@ -367048,5 +367048,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬用菌 Poria cocos (Schw.) Wolf の炭素利用および品質維持のための合成機能コンソーシアムの構築",
     "abstract_ja": "土壌微生物は栄養循環において極めて重要な役割を担っている。中医学の薬用菌であるPoria cocos (Schw.) Wolf (P. cocos)（富陵菌）は、特にマツの根に寄生し、P. cocosとマツとの間に深刻な資源競合を引き起こす。しかし、P. cocosによるマツからの栄養獲得に対する土壌機能性微生物の影響については、未だ十分に解明されていない。本研究では、土壌機能性微生物を用いて、P. cocosの栽培に最適な土壌由来合成機能性コンソーシアム（SFC）を構築することを目的とする。本研究において、P. cocosの寄生前後のマツの成分を検出した結果、セルロースがマツからP. cocosに供給される主要な炭素源であることが示唆された。P. cocosの生育過程における菌圏土壌微生物群集からは、セルロース分解微生物の動員が認められた。これに基づき、土壌由来合成機能性コンソーシアムの構築に向けて、Arthrobacter sp. (C3)、Stenotrophomonas_maltophilia (C19)、Klebsiella_aerogenes (Y)、Trichoderma sp. (HC-6)、およびAspergillus sp. (C6) の5種の機能性微生物をスクリーニングし、同定した。マルチオミクス解析を併用した共培養実験により、最適なPB5コンソーシアム（C3 + C19 + Y + HC-6 + C6）が、多糖類およびパキム酸関連酵素をコードする遺伝子の発現を亢進させることで、P. cocosの生育をより促進することが示された。比較トランスクリプトーム解析により、P. cocosの主要なメラニンとしてユーメラニンが確認され、PB5はチロシナーゼ（TYR）の発現を誘導してユーメラニンの生合成を促進した。総じて、構築したPB5のSFCは、P. cocosの代替栽培のための重要な微生物資源となり、P. cocosとマツの木材資源との間の競合を緩和し得るものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2015521",
+    "title": "Integrated culture-independent and culturomics-based metagenomic characterization of the airborne bacterial microbiome in the emergency department",
+    "abstract": "IntroductionHealthcare-associated airborne bacteria may represent a potential environmental threat in emergency departments, where high patient turnover and intensive clinical activity may facilitate the accumulation and dissemination of microorganisms. However, the community composition, culturability, and genomic potential of airborne bacteria in EDs remain insufficiently characterized.MethodsHere, we characterized the airborne bacterial microbiome using an integrated framework combining full-length 16S rRNA gene sequencing, multi-condition culture enrichment, shotgun metagenomics, and genome-resolved analysis.ResultsA recurrently detected core bacterial community was identified, together with a broader peripheral reservoir and multiple potential pathogen-associated taxa. Culturomics-based metagenomics revealed substantial variation in the taxa detected across culture conditions. This approach further expanded the detectable bacterial diversity and enabled genome-resolved characterization of antimicrobial resistance, virulence, and mobile-element-associated genomic potential, including poorly resolved taxa.DiscussionTogether, these findings indicate that emergency department airborne bacterial communities comprise both recurrent and potentially clinically relevant components, highlighting the complementary value of culture-independent community profiling, and multi-condition culture-enriched metagenomics for environmental bacterial surveillance in healthcare settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2015521",
+    "date": "2026-12-02",
+    "authors": "Yisong Li",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2015521",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6094,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2015521"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4bf17d7936c7979df5d83520cebf9e5a976ffd44ad41f8ea88e21ded690f45d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b9b0735d1b0cd96baf4783d8b3d7d76f2abe418fd797e5e84e3635fdf5cb156",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "救急外来における空気感染性細菌マイクロバイオームの、培養非依存的かつカルチュロミクスに基づく統合的メタゲノム特性解析",
+    "abstract_ja": "はじめに 医療関連の空気中細菌は、患者の入れ替わりが激しく臨床活動が活発な救急外来において、微生物の蓄積と拡散を促進し得る潜在的な環境脅威となる可能性がある。しかし、救急外来における空気中細菌のコミュニティ構成、培養適性、およびゲノムポテンシャルについては、いまだ十分に解明されていない。方法 本研究では、全長16S rRNA遺伝子シーケンシング、多条件培養濃縮、ショットガンメタゲノミクス、およびゲノム解像度解析を組み合わせた統合的フレームワークを用いて、空気中細菌マイクロバイオームの特性解析を行った。結果 繰り返し検出されるコア細菌コミュニティが同定されたほか、より広範な周辺リザーバーおよび複数の潜在的な病原体関連分類群が認められた。カルチュロミクスに基づくメタゲノミクスにより、培養条件間で検出される分類群に著しい多様性があることが明らかになった。このアプローチにより、検出可能な細菌多様性がさらに拡大し、解像度の低い分類群を含む、薬剤耐性、病原性、および可動性因子関連のゲノムポテンシャルのゲノム解像度による特性解析が可能となった。考察 これらの知見を総合すると、救急外来の空気中細菌コミュニティは、繰り返し検出される構成要素と臨床的に関連し得る構成要素の両方から成り、医療現場における環境細菌サーベイランスにおいて、培養非依存的なコミュニティプロファイリングと多条件培養濃縮メタゲノミクスの相補的な価値が浮き彫りとなった。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1898693",
+    "title": "Piperine inhibits Toxoplasma gondii type I and II strain growth and disrupts parasite mitochondrial membrane potential",
+    "abstract": "Toxoplasmosis is a neglected parasitic disease caused by the zoonotic parasite Toxoplasma gondii. Currently, there are few chemotherapeutic options to treat T. gondii infections. However, these treatments face significant challenges, including limited availability, high cost, toxicity, and ineffectiveness against the cyst/bradyzoite form of the parasite. To address these issues, there is a need to develop new inhibitors that are effective against the chronic and acute forms of T. gondii and safe for host cells. In traditional African medicine, black pepper is used to treat several diseases, particularly the common cold and constipation. The active ingredient responsible for the ethnomedicinal benefit is piperine (PP). We hypothesized that piperine could inhibit the growth of both type II and type I T. gondii, induce high mitochondrial superoxide production, and disrupt mitochondrial membrane potential. The 50% inhibition concentration (IC50) values for PP against type II and type I T. gondii tachyzoite growth were 2.86 ± 0.26 μM and 1.09 ± 0.14 μM, respectively, after 72 h of interaction. Pyrimethamine (PY) was used as a standard control, showing concentrations of 0.96 ± 0.34 μM and 8.05 ± 0.72 μM for type II and type I T. gondii tachyzoites, respectively, after 72 h of interaction. The selectivity indices for PP were 17-fold and 46-fold for Vero, hTERT, and HFF cells, indicating minimal toxicity to host cells. Mechanistic studies showed that PP induced high mitochondrial superoxide (MitoSOX) production, disrupting mitochondrial membrane potential and changing lipid formation in parasites. In summary, these findings indicate that PP is a promising compound for medicinal chemistry modification and further in vitro and in vivo testing.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1898693",
+    "date": "2026-12-02",
+    "authors": "Daniel A. Abugri",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1898693",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6095,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1898693"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1cca80d86ebd77acc9c7531bbe64fa3e49afbc8979fd66e36622699774af2928",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1709c1784a2d3bae7b0c12ec360a7e34a4313a13914d42f59ec5da2fbb30abb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ピペリンはトキソプラズマ原虫I型およびII型株の増殖を抑制し、寄生虫のミトコンドリア膜電位を乱す。",
+    "abstract_ja": "トキソプラズマ症は、人獣共通寄生虫であるトキソプラズマ（Toxoplasma gondii）によって引き起こされる、顧みられない寄生虫疾患である。現在、T. gondii感染症を治療するための化学療法の選択肢はほとんどない。しかし、これらの治療法には、入手性の制限、高コスト、毒性、および寄生虫のシスト／ブラディゾイト形態に対する無効性といった重大な課題がある。これらの課題に対処するため、T. gondiiの慢性型および急性型の双方に有効で、かつ宿主細胞に対して安全な新規阻害剤の開発が求められている。アフリカの伝統医学では、黒コショウがいくつかの疾患、特に風邪や便秘の治療に用いられている。民族薬学的な効能をもたらす有効成分はピペリン（PP）である。我々は、ピペリンがII型およびI型T. gondiiの双方の増殖を抑制し、ミトコンドリアにおけるスーパーオキシドの高産生を誘導し、ミトコンドリア膜電位を乱すという仮説を立てた。II型およびI型T. gondiiタキゾイトの増殖に対するPPの50%阻害濃度（IC50）は、相互作用72時間後において、それぞれ2.86 ± 0.26 μMおよび1.09 ± 0.14 μMであった。ピリメタミン（PY）を標準対照として用いたところ、相互作用72時間後の濃度は、II型およびI型T. gondiiタキゾイトに対してそれぞれ0.96 ± 0.34 μMおよび8.05 ± 0.72 μMであった。PPの選択性指数は、Vero、hTERT、およびHFF細胞においてそれぞれ17倍および46倍であり、宿主細胞に対する毒性が極めて低いことが示された。機序研究により、PPがミトコンドリアにおけるスーパーオキシド（MitoSOX）の高産生を誘導し、ミトコンドリア膜電位を乱し、寄生虫における脂質形成を変化させることが示された。要約すると、これらの知見は、PPが医薬化学的修飾およびさらなるin vitroおよびin vivo試験において有望な化合物であることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2013619",
+    "title": "Identification of gut microbiota-associated molecular signatures in sepsis-associated acute respiratory distress syndrome through integrative transcriptomics and machine learning",
+    "abstract": "Sepsis-associated Acute Respiratory Distress Syndrome (ARDS) is characterized by profound immune and metabolic disturbances, yet the molecular connections between microbial metabolites and host responses remain poorly defined. This study sought to identify microbiota-associated host signatures associated with sepsis-associated ARDS and to examine their reproducibility across independent datasets and through RT-qPCR verification. Day-0 whole-blood expression profiles from GSE32707 were analyzed as the discovery dataset, whereas GSE66890 served as an external validation cohort. Differential expression analysis was integrated with predicted human targets of gut microbiota-related metabolites, followed by functional enrichment, protein-protein interaction analysis, and complementary feature selection using LASSO, Boruta, and SVM-RFE. Candidate microbiota-metabolite-target relationships were subsequently reconstructed, and the L-leucine-SLC7A5 interaction was evaluated by molecular docking, alongside in silico pharmacological profiling of selected metabolites. The expression patterns of the prioritized genes were further verified by RT-qPCR in an independent cohort comprising 15 patients with sepsis-associated ARDS and 15 patients with sepsis without ARDS. The integrative analysis identified 102 exploratory differentially expressed genes, of which 11 overlapped with predicted metabolite-associated host targets. PABPC1, PRF1, and SLC7A5 were consistently retained by all three feature-selection methods and showed concordant expression patterns in the independent transcriptomic cohort. RT-qPCR verification confirmed consistent expression trends, with lower PABPC1 and PRF1 expression and higher SLC7A5 expression in sepsis-associated ARDS. Network reconstruction connected the three genes with 12 microbial taxa and 11 metabolites, particularly short-chain fatty acids, tryptophan-related compounds, and amino acid-associated metabolites. Molecular docking supported a structurally plausible interaction between L-leucine and SLC7A5, whereas the remaining predicted metabolite–target associations were not considered evidence of direct molecular binding. These findings identify PABPC1, PRF1, and SLC7A5 as reproducible microbiota-associated host molecular signatures in sepsis-associated ARDS, supported by independent transcriptomic analysis and RT-qPCR verification, and highlight their potential involvement in immunometabolic dysregulation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2013619",
+    "date": "2026-12-02",
+    "authors": "Fang Lai",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2013619",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6096,
+    "collected_at": "2026-12-02T16:16:50.472974+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.2013619"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09fdd620889cfca581562ad4bfa4dca5c1d38b88cb2a560d724baa93e162605f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1c72665e2188d874ff3dfe196da3cd64681ba36d0f6e7f0eabfb778bc36486a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合トランスクリプトミクスと機械学習による敗血症関連急性呼吸窮迫症候群における腸内細菌叢関連分子シグネチャーの同定",
+    "abstract_ja": "敗血症関連急性呼吸窮迫症候群（ARDS）は、重篤な免疫および代謝異常を特徴とするが、微生物代謝物と宿主応答との間の分子的な関連性は依然として十分に解明されていない。本研究では、敗血症関連ARDSに関連する微生物叢関連の宿主シグネチャーを同定し、独立したデータセット間およびRT-qPCRによる検証を通じて、その再現性を検討することを目的とした。探索用データセットとしてGSE32707のDay-0全血発現プロファイルを解析し、外部検証コホートとしてGSE66890を用いた。発現変動解析を、腸内微生物叢関連代謝物の予測ヒト標的と統合し、続いて機能的エンリッチメント、タンパク質間相互作用解析、およびLASSO、Boruta、SVM-RFEを用いた相補的特徴量選択を行った。その後、微生物叢-代謝物-標的間の候補関係を再構成し、L-ロイシン-SLC7A5相互作用を分子ドッキングにより評価するとともに、選定した代謝物のin silico薬理学的プロファイリングを実施した。優先的に選定した遺伝子の発現パターンを、敗血症関連ARDS患者15例およびARDSを伴わない敗血症患者15例からなる独立したコホートにおいてRT-qPCRによりさらに検証した。統合解析により102個の探索的発現変動遺伝子が同定され、そのうち11個が予測された代謝物関連宿主標的と重複していた。PABPC1、PRF1、およびSLC7A5は3つの特徴量選択手法すべてで一貫して保持され、独立したトランスクリプトームコホートにおいても一致した発現パターンを示した。RT-qPCRによる検証では、敗血症関連ARDSにおいてPABPC1およびPRF1の発現が低下し、SLC7A5の発現が上昇するという一貫した発現傾向が確認された。ネットワーク再構成により、これら3つの遺伝子が12の微生物分類群および11の代謝物（特に短鎖脂肪酸、トリプトファン関連化合物、およびアミノ酸関連代謝物）と関連していることが示された。分子ドッキングにより、L-ロイシンとSLC7A5との間に構造的に妥当な相互作用があることが支持されたが、その他の予測された代謝物-標的間の関連性は、直接的な分子結合の証拠とはみなされなかった。これらの知見は、独立したトランスクリプトーム解析およびRT-qPCRによる検証に裏付けられた、敗血症関連ARDSにおける再現性のある微生物叢関連宿主分子シグネチャーとしてPABPC1、PRF1、およびSLC7A5を同定するものであり、免疫代謝調節不全への関与の可能性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "systematic review",
+      "systematic-review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1948431",
+    "title": "Microbiome science in fecal microbiota transplantation for inflammatory bowel disease: a WoSCC-centered, three-database bibliometric and knowledge-mapping analysis, 2000-2025.",
+    "abstract": "BackgroundFecal microbiota transplantation (FMT) is an ecosystem-level microbiome intervention for inflammatory bowel disease (IBD), but bibliometric findings depend on indexing systems.ObjectiveTo map the development and thematic evolution of FMT-IBD research from 2000 to 2025 and identify recurrent macro-level patterns across the Web of Science Core Collection (WoSCC), Scopus, and PubMed.MethodsAfter single-reviewer eligibility screening and within-database deduplication, 1,689 WoSCC, 2,697 Scopus, and 1,533 PubMed records were included. WoSCC served as the core analytical dataset, whereas Scopus and PubMed were parallel descriptive comparators; the datasets were not pooled or matched at record level. R/bibliometrix supported performance analysis, VOSviewer mapped database-specific term co-occurrence, and CiteSpace identified cited-reference and keyword bursts.ResultsMore than 94% of records in each database were indexed during 2015-2025. All three sources showed rapid growth, China and the United States as the leading corresponding-author countries, a multidisciplinary journal base, and recurring themes centered on FMT, IBD, ulcerative colitis, dysbiosis, and the gut microbiome. Detailed rankings remained source dependent. The cited knowledge base shifted from recurrent Clostridioides difficile infection efficacy and procedural standardization toward IBD trials, biosafety, formulations, strain engraftment, and microbiota-immune-metabolic mechanisms.ConclusionFMT-IBD research increasingly emphasizes strain-aware, function-oriented, and biosafety-conscious microbiome intervention. These patterns map the indexed literature and do not demonstrate that precision microbiome intervention has been achieved. Priorities include functional multi-omics, reproducible pipelines, biologically informed donor-recipient matching, and rigorous biosafety surveillance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1948431",
+    "date": "2026-11-04",
+    "authors": "Liu Z, Mo W, Liang J, Li L, Liu S, Xu H, Ruan H, Liang C, Qin J, Yao L, Tang S, Chen Z, Cai F, Zou J, Lin L, Li M, Zhang J, Peng P, Huang J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054065",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777990",
+    "pmid": "43054065",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3463,
+    "collected_at": "2026-12-02T16:06:15.642564+00:00",
+    "collected_date": "2026-12-03",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-02",
+    "related_dois": [
+      "10.3389/fmicb.2026.1948431"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d255e7ed5e350e836799dde6988e6cf6b58f91da11d47dc87c326e1f40a81a16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef742503fdea444653928879c95792d07f5ab90c8d60564e6879a88e476b01cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-02T17:23:50.145853+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炎症性腸疾患に対する糞便微生物移植におけるマイクロバイオーム科学：WoSCCを中心とした3つのデータベースを用いたビブリオメトリクスおよびナレッジマッピング解析、2000-2025年。",
+    "abstract_ja": "背景 糞便微生物移植（FMT）は、炎症性腸疾患（IBD）に対するエコシステムレベルのマイクロバイオーム介入であるが、ビブリオメトリクスによる知見は索引システムに依存する。目的 2000年から2025年にかけてのFMT-IBD研究の発展とテーマの変遷をマッピングし、Web of Science Core Collection (WoSCC)、Scopus、およびPubMedにおける反復的なマクロレベルのパターンを特定すること。方法 単一のレビュー担当者による適格性スクリーニングおよびデータベース内での重複排除を経て、WoSCCから1,689件、Scopusから2,697件、PubMedから1,533件のレコードが組み入れられた。WoSCCを中核的な分析データセットとし、ScopusとPubMedを並行する記述的比較対象とした。データセットの統合やレコードレベルでのマッチングは行わなかった。R/bibliometrixを用いて性能分析を行い、VOSviewerでデータベース固有の用語の共起をマッピングし、CiteSpaceで引用参照およびキーワードバーストを特定した。結果 2015年から2025年の間に、各データベースのレコードの94%以上が索引登録された。3つのソースすべてで急速な成長が見られ、中国と米国が責任著者の主要な国となり、学際的なジャーナル基盤が形成され、FMT、IBD、潰瘍性大腸炎、ディスバイオーシス、および腸内マイクロバイオームを中心とした反復的なテーマが認められた。詳細なランキングはソースに依存していた。引用ナレッジベースは、反復的なClostridioides difficile感染症の有効性や手技の標準化から、IBD試験、バイオセーフティ、製剤、菌株の生着、および微生物叢-免疫-代謝メカニズムへと移行した。結論 FMT-IBD研究では、菌株を考慮した機能指向型かつバイオセーフティに配慮したマイクロバイオーム介入がますます重視されている。これらのパターンは索引登録された文献をマッピングしたものであり、精密なマイクロバイオーム介入が達成されたことを示すものではない。優先事項には、機能的マルチオミクス、再現性のあるパイプライン、生物学的知見に基づくドナー・レシピエントマッチング、および厳格なバイオセーフティ監視が含まれる。"
   }
 ]
