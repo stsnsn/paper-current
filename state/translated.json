@@ -357837,15 +357837,15 @@
   {
     "id": "10.1093/femsle/fnag111",
     "title": "Necrotizing soft tissue infection with gas gangrene-like features caused by Nocardia brasiliensis: a case report",
-    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis (N. brasiliensis) are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for two weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
+    "abstract": "AbstractGas gangrene is an acute, progressive soft tissue infection associated with severe systemic toxicity and a critical clinical course. Cases caused by Nocardia brasiliensis are rarely reported in the literature. Here, we describe a 70-year-old male patient who presented with an ulcer on his right lower extremity for 2 weeks, the condition rapidly progressed to severe distending pain, soft tissue emphysema, and dark red muscular necrosis. The infection was confirmed as N. brasiliensis by metagenomic next-generation sequencing (mNGS) and microbial culture. The antibiotic regimen was subsequently adjusted based on antimicrobial susceptibility testing, and combined with repeated surgical debridement and subsequent skin grafting, the patient achieved significant clinical improvement and was discharged in stable condition. This case highlights that N. brasiliensis can manifest as a fulminant necrotizing soft tissue infection in immunocompromised hosts. Early etiological confirmation, timely surgical debridement, and individualized antimicrobial therapy are pivotal to successful management.",
     "journal": "FEMS Microbiology Letters",
     "doi": "10.1093/femsle/fnag111",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "authors": "",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag111/9137621?rss=1",
+    "source_url": "https://academic.oup.com/femsle/article/doi/10.1093/femsle/fnag111/9137621?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -357900,15 +357900,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "91ab5d469e241c1eda89d6c2719bfd29f120a56cb2265d7af83c4bf9d2f97da1",
+        "hash": "8001811795c9a3c6581898d0480c3ad9c490809bc9ea5fa9211c47aaca595099",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-02T16:38:47.646671+00:00",
+        "date": "2026-12-03T18:48:46.558296+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "title_ja": "Nocardia brasiliensisによるガス壊疽様所見を伴う壊死性軟部組織感染症：症例報告",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "abstract_ja": "要旨ガス壊疽は、重篤な全身性毒性と重篤な臨床経過を伴う急性かつ進行性の軟部組織感染症である。Nocardia brasiliensis（N. brasiliensis）による症例は文献上ほとんど報告されていない。本稿では、2週間前から右下肢に潰瘍を呈し、その後急速に重度の拡張痛、軟部組織気腫、および暗赤色の筋壊死へと進行した70歳男性患者について報告する。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisと確定診断された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発症し得ることを浮き彫りにしている。早期の病因確定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
+    "abstract_ja": "要旨 ガス壊疽は、重篤な全身性毒性と極めて重篤な臨床経過を伴う、急性かつ進行性の軟部組織感染症である。Nocardia brasiliensisによる症例が文献で報告されることは稀である。本症例では、2週間前から右下肢に潰瘍を呈した70歳男性患者について報告する。この病態は急速に進行し、重度の拡張痛、軟部組織の気腫、および暗赤色の筋壊死に至った。感染はメタゲノム次世代シーケンシング（mNGS）および微生物培養によりN. brasiliensisであることが確認された。その後、薬剤感受性試験に基づいて抗菌薬レジメンを調整し、反復的な外科的デブリドマンおよびその後の皮膚移植を併用した結果、患者は著しい臨床的改善を示し、安定した状態で退院した。本症例は、免疫不全状態の宿主において、N. brasiliensisが劇症型壊死性軟部組織感染症として発現し得ることを浮き彫りにしている。早期の病因特定、適時の外科的デブリドマン、および個別化された抗菌薬療法が、治療成功の鍵となる。"
   },
   {
     "id": "10.1093/femsle/fnag142",
@@ -367940,5 +367940,227 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "パタゴニア南部の氷河における氷上・氷下・氷前生息域の微生物および窒素固定生物の多様性",
     "abstract_ja": "要旨 氷河および氷床は活発な生物地球化学的システムであり、相互に連なる氷河景観において栄養塩循環を駆動する多様な微生物群集を宿している。局所的および地球規模で重要であるにもかかわらず、パタゴニアの氷河は氷圏において最も特性解析が進んでいない地域の一つである。本研究では、南パタゴニア氷原のグレイ氷河という氷河連続体において、超氷河、亜氷河、および前氷河生息地にわたる18S rRNA、16S rRNA、およびnifH遺伝子アンプリコンシーケンシングを統合し、微生物群集組成と窒素固定能に関する初の統合的評価を提示する。群集組成はサンプリング勾配に沿って著しく変化し、真核光栄養生物とシアノバクテリア系ジアゾ栄養生物が優占する低多様性の超氷河群集から、従属栄養原生生物、真菌、および細菌・古細菌の混合系統が富集した、より不均質な亜氷河および前氷河群集へと移行した。地表を優占する系統には、アンキロネマ属のジグネマト藻類が含まれており、そのASV数はグリーンランド、スヴァールバル諸島、欧州アルプス、および南極のシグニー島のものと一致した。勾配全体を通じて、原核生物群集はシュードモナス属とポラロモナス属が優占し、ジアゾ栄養生物群集はノストカレス属のシアノバクテリアとシュードモナドタ属で構成されていたが、相当数のASVが未同定のままであり、未解明の多様性が広範に存在することが示された。これらの知見は、南パタゴニア氷原が概ね地球規模の寒冷微生物叢パターンに従いつつ、地域的に異なり分類学的に新規な群集を宿していることを示しており、地球規模の氷圏において研究が進んでいないこの構成要素のサンプリングを拡大することが急務であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/femsyr/foag067",
+    "title": "Right place at the right time: at the historical crossroads of yeast research",
+    "abstract": "AbstractI reflect on the personal experiences, mentors, chance encounters, and scientific opportunities that shaped my career in genetics and yeast biology. Growing up in rural upstate New York, I developed an early fascination with science, mathematics, nature, and exploration, influenced by my family, teachers, and a lifelong love of science fiction. My academic journey took me from studies in biology and mathematics at Clarkson University to doctoral research in population genetics at the University of California, Berkeley, where exposure to quantitative genetics, evolutionary thinking, and an exceptional scientific community laid the foundation for my future career. I transitioned into yeast research during my postdoctoral years with Jim Haber, where I became involved in studies of recombination, chromosome structure, and telomere biology at a time of rapid technological change in molecular genetics. These experiences led to long-term research programs on subtelomeres, genome organization, genetic variation, and the mechanisms governing chromosome evolution. A major focus of my career was participation in the yeast genome project and the comparative and population genomics efforts that followed. I pursued studies of chromosome ends, genome structure, species evolution, and quantitative trait variation, I contributed to a broader understanding of yeast biology while helping to establish resources and approaches that became foundational to modern genomics. These efforts connected me with colleagues across Europe, North America, and beyond, illustrating the value of international cooperation in large scientific endeavours. Alongside the path of science were my family and institutional experiences, and the role of serendipity in career development. Many of the most important opportunities in my career emerged unexpectedly through conversations, conferences, and collaborations, reinforcing my belief that scientific progress depends as much on people and relationships as on ideas and technology. Looking back, I am most grateful for the colleagues, students, collaborators, and friends who accompanied me on this.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag067",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag067/9185735?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6114,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/femsyr/foag067"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c532b5769e2a0c21b54a68d40f4b307c1da7f14af2d9d4704049feac8e3ac5eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "27fce107f213ef33d850b1fd0940fcbd50284e134687a9b04401048de4e73ec9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "絶好のタイミング、絶好の場所：酵母研究の歴史的転換点にて",
+    "abstract_ja": "要旨 私は、遺伝学および酵母生物学における自身のキャリアを形作った個人的な経験、メンター、偶然の出会い、そして科学的な機会について振り返る。ニューヨーク州北部の農村地帯で育った私は、家族や教師、そして生涯にわたるSFへの愛好に影響を受け、幼い頃から科学、数学、自然、そして探究に強い関心を抱くようになった。学術的な歩みは、クラークソン大学での生物学と数学の研究から、カリフォルニア大学バークレー校での集団遺伝学の博士研究へと続き、そこでの量的遺伝学、進化論的思考、そして卓越した科学コミュニティとの出会いが、後のキャリアの礎となった。博士研究員時代にジム・ハーバーのもとで酵母研究へと転向し、分子遺伝学の技術革新が急速に進んでいた時期に、組換え、染色体構造、およびテロメア生物学の研究に携わることとなった。これらの経験は、サブテロメア、ゲノム構成、遺伝的変異、および染色体進化を支配するメカニズムに関する長期的な研究プログラムへとつながった。私のキャリアにおける主要な焦点は、酵母ゲノムプロジェクトおよびその後の比較ゲノミクスおよび集団ゲノミクスの取り組みへの参加であった。染色体末端、ゲノム構造、種の進化、および量的形質変異の研究に取り組み、酵母生物学へのより広範な理解に寄与するとともに、現代ゲノミクスの基盤となるリソースや手法の確立に貢献した。これらの取り組みを通じて、ヨーロッパ、北米、そしてそれ以外の地域の同僚たちとつながり、大規模な科学的取り組みにおける国際協力の価値が示された。科学の道と並行して、家族や組織での経験、そしてキャリア形成におけるセレンディピティの役割もあった。私のキャリアにおける最も重要な機会の多くは、会話や学会、共同研究を通じて予期せずもたらされたものであり、科学的進歩はアイデアや技術と同様に、人々や人間関係に依存しているという私の信念を裏付けるものである。振り返ってみれば、この道のりを共に歩んできた同僚、学生、共同研究者、そして友人たちに最大限の感謝の意を表したい。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2031669",
+    "title": "Patent disclosure and the traceability of marine genetic resources from ABNJ: interface design between the WIPO GRATK treaty and the BBNJ agreement",
+    "abstract": "The Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement) establishes an initial framework for tracing marine genetic resources from areas beyond national jurisdiction (ABNJ-MGRs), spanning pre-collection notification through utilization and centered on the standardized batch identifier (SBI). An important gap nevertheless remains where this framework meets the patent system. The WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (GRATK Treaty) requires patent applicants to disclose the origin or source of genetic resources but does not, by itself, ensure that those resources can be traced. This article examines why the GRATK Treaty is insufficient to achieve traceability and how the BBNJ Agreement could interface with patent-disclosure systems within its existing mandate. It finds that the GRATK Treaty provides a legal basis for covering ABNJ-MGRs but does not establish traceability. The indeterminate meaning of “source,” declarations of lack of knowledge, the absence of mandatory authenticity checks, limits on sanctions, and uncertainty about entry into force collectively undermine the traceability of disclosed information. The comparison of the European Union, China, and India further demonstrates that stronger disclosure obligations do not necessarily generate greater traceability. Territorial bias is more apparent in implementation than in the wording of the relevant laws, and domestic implementation alone cannot establish reliable mechanisms for disclosing ABNJ-MGR origin or source information and linking it across systems. The analysis therefore proposes a three-tier approach that embeds information linkages within existing obligations rather than creating new ones: standardizing utilization-notification formats and strengthening information linkage in the short term; developing nonbinding model guidance on ABNJ source disclosure within the WIPO framework in the medium term; and promoting interoperability between the open-access platform of the Clearing-House Mechanism and the Patent Cooperation Treaty system in the long term to enable searches in both directions between patent information and MGR records. This interface design tests whether global ocean governance can progress from creating rules to connecting mechanisms, with implications for the equitable, transparent, and sustainable use of the marine commons.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2031669",
+    "date": "2026-12-03",
+    "authors": "Yi Chen",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2031669",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "resource"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "gene",
+          "genetic",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6130,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmars.2026.2031669"
+    ],
+    "translation": {
+      "title": {
+        "hash": "77a5281f3699d699b29396c2c4c0370be51eb17f326533c0852b5fcc61eabebc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "14d7b7acb7cb04f0af337c9e97613c4abdfe3b42be8ac6549ef8098e210a6040",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ABNJからの海洋遺伝資源の特許開示とトレーサビリティ：WIPO GRATK条約とBBNJ協定のインターフェース設計",
+    "abstract_ja": "国連海洋法条約の国家管轄権外海域における海洋生物多様性の保全及び持続可能な利用に関する条約に基づく協定（BBNJ協定）は、標準バッチ識別子（SBI）を中心に、採取前通知から利用に至るまで、国家管轄権外海域（ABNJ-MGRs）の海洋遺伝資源を追跡するための初期的な枠組みを構築している。しかしながら、この枠組みが特許制度と接する点において、依然として重要な課題が残っている。WIPOの知的財産、遺伝資源及び関連伝統的知識に関する条約（GRATK条約）は、特許出願人に遺伝資源の起源または出所の開示を義務付けているが、それ自体では当該資源の追跡可能性を保証するものではない。本稿では、なぜGRATK条約が追跡可能性を実現するには不十分であるのか、また、BBNJ協定がその既存の権限の範囲内でどのように特許開示制度と連携し得るかを検討する。その結果、GRATK条約はABNJ-MGRsを対象とする法的根拠は提供しているものの、追跡可能性を確立してはいないことが明らかになった。「出所」の定義の不確定性、知見がないことの申告、義務的な真正性確認の欠如、制裁の制限、および発効に関する不確実性が相まって、開示情報の追跡可能性を損なっている。欧州連合、中国、インドの比較からは、開示義務を強化することが必ずしも追跡可能性の向上につながるわけではないことがさらに示されている。領土的な偏りは、関連法の文言よりもむしろ実施においてより顕著に現れており、国内的な実施だけでは、ABNJ-MGRsの起源または出所情報を開示し、それらをシステム間で紐付けるための信頼性の高いメカニズムを確立することはできない。したがって、本分析では、新たな義務を創設するのではなく、既存の義務の中に情報連携を組み込むという3段階のアプローチを提案する。すなわち、短期的には利用通知形式の標準化と情報連携の強化を行い、中期的にはWIPOの枠組み内でABNJの出所開示に関する非拘束的なモデルガイダンスを策定し、長期的にはクリアリングハウス・メカニズムのオープンアクセス・プラットフォームと特許協力条約制度との相互運用性を促進することで、特許情報とMGR記録の双方向検索を可能にする。このインターフェース設計は、グローバルな海洋ガバナンスがルールの策定からメカニズムの連携へと進展できるかを検証するものであり、海洋コモンズの公平かつ透明で持続可能な利用に影響を及ぼすものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1999225",
+    "title": "An exploratory pilot study of baseline gut microbiome profiles and treatment outcome in patients with locally advanced rectal cancer",
+    "abstract": "IntroductionTotal neoadjuvant therapy (TNT) is standard for locally advanced rectal cancer, yet treatment response is biologically heterogeneous, underscoring the need for predictive biomarkers. This exploratory pilot study aimed to describe baseline and longitudinal gut microbiome profiles during chemoradiotherapy and examine their associations with subsequent tumour regression and nodal staging outcomes.MethodsShotgun metagenomic profiling of the stool microbiome was performed in a real-world cohort of 13 patients with locally advanced rectal cancer undergoing the chemoradiotherapy component of TNT, together with 18 non-RC controls. Twelve patients subsequently underwent total mesorectal excision and were eligible for pathology-based response assessment. In one patient, newly detected liver metastases during preoperative restaging precluded surgery. Pathological response analyses were therefore restricted to the 12 surgically treated patients and integrated Modified Ryan tumour regression grade (TRG1–2 as favourable) and two-category nodal downstaging.ResultsDescriptive analyses identified variation in microbial composition and resistance- and virulence-associated sequence profiles across timepoints and clinical subgroups. High-abundance taxa accounted for most of the summed relative abundance, whereas most detected species belonged to the low-abundance fraction. Overall, Shannon diversity changes within the response groups were not statistically significant, and low-abundance-fraction Shannon diversity decreased in both groups. Within-cohort screening identified Phocaeicola coprophilus as a baseline candidate associated with the study-specific response classifications.DiscussionThese observations require confirmation using predefined detection criteria and independent data. The small cohort, multiple exploratory comparisons, and potential confounding preclude conclusions about independent predictive validity or clinical utility.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1999225",
+    "date": "2026-12-03",
+    "authors": "Melinda Paholcsek",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1999225",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6117,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1999225"
+    ],
+    "translation": {
+      "title": {
+        "hash": "28cf2ffab376fde785aa13daa4a028b7a0228101cdbee9c6d1a0634ec127b988",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "642a30a71b8dfe0758b371df59a2c2cb798f012382469b63f5e924c5487d17bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:48:46.558296+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "局所進行直腸癌患者におけるベースラインの腸内細菌叢プロファイルと治療成績に関する探索的パイロット研究",
+    "abstract_ja": "はじめに局所進行直腸癌において全術前補助療法（TNT）は標準治療であるが、治療反応性は生物学的に不均一であり、予測バイオマーカーの必要性が浮き彫りとなっている。本探索的パイロット研究は、化学放射線療法中のベースラインおよび経時的な腸内細菌叢プロファイルを記述し、それらとその後の腫瘍退縮およびリンパ節ステージングの転帰との関連を検討することを目的とした。方法TNTの化学放射線療法成分を受ける局所進行直腸癌患者13例および非RC対照群18例からなる実臨床コホートを対象に、便微生物叢のショットガンメタゲノムプロファイリングを実施した。その後、12例が全中直腸切除術を受け、病理学的反応評価の対象となった。1例では、術前ステージング時に新たに検出された肝転移により手術が不可能となった。したがって、病理学的反応解析は外科的治療を受けた12例に限定し、修正Ryan腫瘍退縮グレード（TRG1–2を良好とする）および2段階のリンパ節ダウンステージングを組み込んだ。結果記述的解析により、時点間および臨床サブグループ間で微生物組成ならびに耐性・病原性関連配列プロファイルにばらつきがあることが認められた。合計相対存在量の大部分を高存在量の分類群が占めた一方、検出された種の大部分は低存在量分画に属していた。全体として、反応群間におけるシャノン多様性の変化は統計的に有意ではなく、低存在量分画のシャノン多様性は両群で低下していた。コホート内スクリーニングにより、Phocaeicola coprophilusが本研究固有の反応分類に関連するベースライン候補として同定された。考察これらの観察結果は、あらかじめ定義された検出基準および独立したデータを用いた検証が必要である。コホート規模が小さく、複数の探索的比較が行われており、さらに交絡因子の可能性があるため、独立した予測妥当性や臨床的有用性に関する結論を導き出すことはできない。"
   }
 ]
