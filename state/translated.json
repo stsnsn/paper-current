@@ -368162,5 +368162,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "局所進行直腸癌患者におけるベースラインの腸内細菌叢プロファイルと治療成績に関する探索的パイロット研究",
     "abstract_ja": "はじめに局所進行直腸癌において全術前補助療法（TNT）は標準治療であるが、治療反応性は生物学的に不均一であり、予測バイオマーカーの必要性が浮き彫りとなっている。本探索的パイロット研究は、化学放射線療法中のベースラインおよび経時的な腸内細菌叢プロファイルを記述し、それらとその後の腫瘍退縮およびリンパ節ステージングの転帰との関連を検討することを目的とした。方法TNTの化学放射線療法成分を受ける局所進行直腸癌患者13例および非RC対照群18例からなる実臨床コホートを対象に、便微生物叢のショットガンメタゲノムプロファイリングを実施した。その後、12例が全中直腸切除術を受け、病理学的反応評価の対象となった。1例では、術前ステージング時に新たに検出された肝転移により手術が不可能となった。したがって、病理学的反応解析は外科的治療を受けた12例に限定し、修正Ryan腫瘍退縮グレード（TRG1–2を良好とする）および2段階のリンパ節ダウンステージングを組み込んだ。結果記述的解析により、時点間および臨床サブグループ間で微生物組成ならびに耐性・病原性関連配列プロファイルにばらつきがあることが認められた。合計相対存在量の大部分を高存在量の分類群が占めた一方、検出された種の大部分は低存在量分画に属していた。全体として、反応群間におけるシャノン多様性の変化は統計的に有意ではなく、低存在量分画のシャノン多様性は両群で低下していた。コホート内スクリーニングにより、Phocaeicola coprophilusが本研究固有の反応分類に関連するベースライン候補として同定された。考察これらの観察結果は、あらかじめ定義された検出基準および独立したデータを用いた検証が必要である。コホート規模が小さく、複数の探索的比較が行われており、さらに交絡因子の可能性があるため、独立した予測妥当性や臨床的有用性に関する結論を導き出すことはできない。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1969143",
+    "title": "Outbreak of Serratia marcescens linked to a neonatal intensive care unit at a Mexico city hospital",
+    "abstract": "BackgroundSerratia marcescens is a notable opportunistic pathogen frequently associated with severe nosocomial outbreaks, particularly in immunocompromised neonatal populations.ObjectiveThe aim was to characterize the genomic architecture, resistome, and virulome of S. marcescens strains linked to a fatal neonatal intensive care unit (NICU) outbreak and to elucidate the molecular mechanisms underlying pathogenicity, cellular adherence, and persistence in hospital water reservoirs.MethodsSix S. marcescens strains isolated from five patients were analyzed, alongside microbiological surveillance of hospital water fixtures. Clonal relatedness was assessed using pulsed-field gel electrophoresis (PFGE) and whole-genome sequencing (WGS) on an Illumina NextSeq500 platform. Genomic resolution and species were evaluated via single-nucleotide variant (SNV) analysis and FastANI, respectively. Mobile genetic element-associated features were characterized using mobileOG-db and bioinformatic tools. Phenotypic adherence was quantified across four human cell lines, and biofilm formation on abiotic polystyrene substrates was evaluated using spectrophotometric crystal violet microtiter assays at OD620 nm.ResultsA fulminant waterborne outbreak occurred in a Neonatal Intensive Care Unit (NICU) in Mexico City, affecting five critically ill patients dependent on invasive devices. The outbreak resulted in a 100% crude mortality rate because of the refractory septic shock and multi-organ failure, as assessed by the Score for Neonatal Acute Physiology with Perinatal Extension (SNAPPE) and SNAPPE II scales, which serve as critical predictors of illness severity and neonatal mortality risk. SARS-CoV-2 coinfection cases exhibited a strong observational association, characterized by clinical overlap between viral pneumonia and bacterial tissue damage. The genomes (5.25–5.43 Mbp, ~59.4% GC) exhibited a highly conserved chromosomal structure, with identity confirmed by FastANI (>95.8% compared to S. marcescens type strain ATCC 13880). SNV analysis provided high epidemiological resolution by identifying a strict clonal cluster (ST2, Pulsotypes I and II) among five outbreak strains differing by only 0–1 SNVs after recombination filtering. In contrast, an independent strain (ST437, Pulsotype III) demonstrated divergence of 5878–5879 SNVs. All strains shared an identical core resistome comprising 16 determinants, including (fosA8, blaSRT-2, tet (41), aac(6')-Ic, arnT, and qacG) and multidrug efflux systems (rsmA, acrB, adeF, kpnF, and kpnH), as well as conserved virulome (T6SS, rpoS, rcsB, and flagellar motility genes). The genomes contained 265–325 MGE-associated functional annotations per genome. Cell adherence varied among strains, peaking in strain 5464 on HuTu80 cells (20.5 × 105 CFU/mL). Phenotypic characterization showed that all six S. marcescens strains consistently formed moderate biofilms, as indicated by OD620 biomass values ranging from 0.13 to 0.18 on abiotic surfaces. Rotational antimicrobial therapies were unsuccessful in vivo despite widespread in vitro susceptibility.ConclusionsTransmission was eradicated following the implementation of strict infection control measures, including unit restructuring, automated sink installations, and cistern hyperchlorination at 2 ppm. Inanimate water fixtures represent critical reservoirs for hypervirulent clones capable of adherence and biofilm-mediated tolerance and therapeutic evasion, underscoring the urgent need for rigorous microbiological water surveillance in critical care environments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1969143",
+    "date": "2026-12-03",
+    "authors": "Juan Xicohtencatl-Cortes",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1969143",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiological",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6118,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1969143"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5fd590b9675f169a58f954bb0188ed21598554df78c47022acbe5dea5832ceda",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "986845ef93657c9e50e895975518f4b63814eb68a6b7382cbb045712f2b2c52d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メキシコの都市にある病院の新生児集中治療室に関連したSerratia marcescensの集団発生",
+    "abstract_ja": "背景Serratia marcescensは、特に免疫不全状態にある新生児集団において、重篤な院内アウトブレイクに頻繁に関与する著名な日和見病原体である。目的致死的な新生児集中治療室（NICU）アウトブレイクに関連したS. marcescens株のゲノム構造、レジストーム、およびビロームを特性評価し、院内の水リザーバーにおける病原性、細胞接着、および持続性の根底にある分子メカニズムを解明することであった。方法5名の患者から分離された6株のS. marcescens株を解析するとともに、院内の水設備の微生物学的サーベイランスを実施した。クローン関連性は、パルスフィールドゲル電気泳動（PFGE）およびIllumina NextSeq500プラットフォームを用いた全ゲノムシーケンシング（WGS）により評価した。ゲノム解像度および菌種は、それぞれ一塩基変異（SNV）解析およびFastANIにより評価した。可動性遺伝要素関連形質は、mobileOG-dbおよびバイオインフォマティクスツールを用いて特性評価した。表現型接着性は4種類のヒト細胞株にわたって定量し、非生物性ポリスチレン基材上のバイオフィルム形成は、OD620 nmにおける分光光度法結晶紫マイクロタイターアッセイを用いて評価した。結果メキシコシティの新生児集中治療室（NICU）において、侵襲的デバイスに依存する重症患者5名を対象とした劇症型の水系アウトブレイクが発生した。このアウトブレイクでは、疾患の重症度および新生児死亡リスクの重要な予測因子である新生児急性生理学スコア（SNAPPE）およびSNAPPE IIスケールで評価した、難治性の敗血症性ショックおよび多臓器不全により、粗死亡率100%となった。SARS-CoV-2共感染例では、ウイルス性肺炎と細菌性組織損傷の臨床的重複を特徴とする強い観察的関連性が認められた。ゲノム（5.25–5.43 Mbp, ~59.4% GC）は極めて保存された染色体構造を示し、FastANIにより同一性が確認された（S. marcescens型株ATCC 13880と比較して95.8%超）。SNV解析では、組換えフィルタリング後にわずか0–1 SNVの差しかない5つのアウトブレイク株間に厳格なクローンクラスター（ST2, Pulsotypes IおよびII）を同定し、高い疫学的解像度を得た。対照的に、独立した株（ST437, Pulsotype III）では5878–5879 SNVの分岐が認められた。すべての株は、(fosA8, blaSRT-2, tet (41), aac(6')-Ic, arnT, および qacG)を含む16種類の決定因子および多剤排出システム（rsmA, acrB, adeF, kpnF, および kpnH）からなる同一のコアレジストームと、保存されたビローム（T6SS, rpoS, rcsB, および鞭毛運動遺伝子）を共有していた。ゲノムあたり265–325個のMGE関連機能アノテーションが含まれていた。細胞接着性は株によって異なり、HuTu80細胞において株5464で最大値（20.5 × 10⁵ CFU/mL）を示した。表現型特性評価では、非生物性表面におけるOD620バイオマス値が0.13から0.18の範囲であったことから、6株すべてのS. marcescens株が一貫して中程度のバイオフィルムを形成することが示された。in vitroでは広範な感受性が認められたにもかかわらず、in vivoでの回転型抗菌薬療法は奏効しなかった。結論ユニットの再編、自動シンクの設置、および2 ppmでの貯水槽の過塩素処理を含む厳格な感染管理策の実施により、伝播は根絶された。非生物性の水設備は、接着性、バイオフィルム介在性の耐性、および治療回避能を持つ超強毒クローンにとって極めて重要なリザーバーであり、集中治療環境における厳格な微生物学的水サーベイランスの緊急性が強調された。"
+  },
+  {
+    "id": "10.1186/s13059-026-04346-x",
+    "title": "Benchmarking niche identification via domain segmentation for spatial transcriptomics data",
+    "abstract": "Background\n                     Tissue niches are spatially organized microenvironments in which coordinated multicellular interactions shape cellular states and biological functions. Currently, niche identification is routinely performed using domain segmentation frameworks. While interrelated, spatial domains and niches are not fundamentally equivalent. The former emphasizes intra-domain compositional consistency and transcriptomic homogeneity, whereas the latter is defined by biological properties such as localized signaling gradients and functional reciprocity between cell lineages.\n                  \n                     Results\n                     Here, we present a high-resolution reference by thoroughly annotating single-cell resolution CosMx ST data of a human follicular lymphoid hyperplasia lymph node, a dynamic tissue containing several critical immune niches defined by specific lineage architectures. We benchmark 16 contemporary domain segmentation algorithms, demonstrating that most methods in their default configurations fail to recapitulate biologically defined niche boundaries. Our analysis reveals that the definitive, disjoint spatial distributions of key functional lineages are frequently obscured by the stochastic infiltration of peripheral cell types. Such reduction in the spatial signal-to-noise ratio represents a primary bottleneck for existing algorithms, which prioritize local transcriptomic variance over global architectural logic. Following this observation, we demonstrate that strategic weighting of core functional lineages can restore the resolution of spatial niches in select domain segmentation frameworks. Cross-comparison against compartmentalized tissues further underscores the unique challenges of niche identification in non-mechanically separated environments and clarifies the divergence between structural domain segmentation and functional niche discovery.\n                  \n                     Conclusions\n                     Our work delineates the limitations of current paradigms and advocates for the development of specialized computational approaches tailored specifically to the complexity of functional microenvironments.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04346-x",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04346-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6177,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1186/s13059-026-04346-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8c604ccc479ea8d0344eb4c16079b58d48f488d34550813115182aa3c18a05ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39ac0df8575de51dc51bae54ab9e8b44d870deb60899fd197c282f489dbd4ccf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "空間トランスクリプトミクスデータのドメインセグメンテーションによるベンチマーク用ニッチ同定",
+    "abstract_ja": "背景\n                     組織ニッチとは、協調的な多細胞間相互作用によって細胞状態や生物学的機能が形成される、空間的に組織化された微小環境である。現在、ニッチの同定はドメインセグメンテーションフレームワークを用いて日常的に行われている。相互に関連してはいるものの、空間的ドメインとニッチは根本的に同等ではない。前者はドメイン内の組成的一貫性とトランスクリプトームの均質性を重視するのに対し、後者は局所的なシグナル伝達勾配や細胞系譜間の機能的相互性といった生物学的特性によって定義される。\n                  \n                     結果\n                     本研究では、特定の系譜構造によって定義される複数の重要な免疫ニッチを含む動的組織である、ヒト濾胞性リンパ増殖症リンパ節の単一細胞解像度CosMx STデータを徹底的にアノテーションし、高解像度リファレンスを提示する。16種類の最新のドメインセグメンテーションアルゴリズムをベンチマーク評価した結果、デフォルト設定のほとんどの手法が、生物学的に定義されたニッチ境界を再現できないことが示された。解析の結果、主要な機能的系譜の明確かつ独立した空間分布が、末梢細胞種の確率的な浸潤によってしばしば遮蔽されていることが明らかになった。このような空間信号対雑音比の低下は、大域的な構造論理よりも局所的なトランスクリプトームの変動を優先する既存のアルゴリズムにとって、主要なボトルネックとなっている。この観察に基づき、中核となる機能的系譜に戦略的な重み付けを行うことで、特定のドメインセグメンテーションフレームワークにおいて空間的ニッチの解像度を回復できることを示す。コンパートメント化された組織との相互比較により、機械的に分離されていない環境におけるニッチ同定の特有の課題がさらに浮き彫りとなり、構造的ドメインセグメンテーションと機能的ニッチ発見の乖離が明確になった。\n                  \n                     結論\n                     本研究は、現行のパラダイムの限界を明らかにするとともに、機能的微小環境の複雑性に特化した専用の計算手法の開発を提唱するものである。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag352",
+    "title": "Linking Microcystis Genomic Variation to Cyanotoxin Concentrations Through Genome-Resolved Metagenomics",
+    "abstract": "AbstractGlobal climate change and nutrient pollution from agricultural systems increase cyanobacterial bloom and toxin release events, and will pose a significant concern for public health and safety over the coming decades. Many in situ studies have focused on environmental, chemical, and microbial community changes and their impact on cyanobacterial bloom frequency and toxicity. However, fine-scale genetic differences in the genomes of bloom-forming cyanobacteria may also impact the quantity and types of toxins produced. Metagenomic approaches allow resolution of strain- and nucleotide-level changes within microbial communities and can improve our understanding of the factors that affect cyanobacterial bloom dynamics and toxicity. Here, we conduct a metagenomic analysis of the bloom-forming cyanobacterial genus Microcystis across a 10-month lake time series from the Valle de Bravo Reservoir, to assess how within-genus genotype-level changes are linked to intracellular toxin production and extracellular toxin release, as well as how single nucleotide variation (SNV) may affect the types of microcystin toxins produced. Our results demonstrate that the abundances of both toxigenic and non-toxigenic Microcystis metagenome-assembled genomes (MAGs) are significantly related to microcystin toxin concentrations. In addition to these genome-wide (”strain”-level) associations, specific single nucleotide variants show strong associations with chemical variants of microcystin in the environment. Our work highlights the importance of fine-scale analysis of microbial community composition for understanding cyanobacterial bloom dynamics and toxin production.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag352",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag352/9185862?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "metagenomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6111,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/ismeco/ycag352"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e772ac8ee2648b82dc16f02fe938f2337c5af41b94e737fd9a90747e32d01dbc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f006c2ba170254955290697619a4bb54ccc81c2b9b4c0e475607307f5053c779",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム分解能メタゲノミクスによるミクロシスチス属のゲノム変異とシアノトキシン濃度の関連解析",
+    "abstract_ja": "要旨 地球規模の気候変動および農業システム由来の栄養塩汚染は、シアノバクテリアのブルーム発生と毒素放出事象を増加させ、今後数十年にわたり公衆衛生と安全にとって重大な懸念事項となるだろう。多くのin situ研究は、環境的、化学的、および微生物群集の変化と、それらがシアノバクテリアのブルーム頻度および毒性に及ぼす影響に焦点を当ててきた。しかし、ブルームを形成するシアノバクテリアのゲノムにおける微細な遺伝的差異も、産生される毒素の量や種類に影響を及ぼす可能性がある。メタゲノム解析手法を用いれば、微生物群集内における株レベルおよびヌクレオチドレベルの変化を解析することが可能となり、シアノバクテリアのブルーム動態と毒性に影響を与える要因への理解を深めることができる。本研究では、バジェ・デ・ブラボ貯水池の10か月間にわたる湖沼時系列データを用いて、ブルーム形成性シアノバクテリア属であるMicrocystisのメタゲノム解析を行い、属内の遺伝子型レベルの変化が細胞内毒素産生および細胞外毒素放出とどのように関連しているか、また、一塩基変異（SNV）が産生されるミクロシスチン毒素の種類にどのような影響を及ぼし得るかを評価する。その結果から、毒素産生能を有するMicrocystisおよび非産生能を有するMicrocystisのメタゲノムアセンブルゲノム（MAG）の両方の存在量が、ミクロシスチン毒素濃度と有意に関連していることが示された。これらのゲノムワイド（「株」レベル）な関連性に加え、特定の一塩基変異は、環境中のミクロシスチンの化学的変異と強い関連性を示す。本研究は、シアノバクテリアのブルーム動態と毒素産生を理解する上で、微生物群集組成の微細な解析が重要であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag029",
+    "title": "Genetic mechanism underlying mucus adaptation deficiency in environmental Clostridium perfringens",
+    "abstract": "AbstractClostridium perfringens is a zoonotic anaerobic pathogen that moves between animal intestines and the environment. Mucin degradation and adhesion are essential for gut colonization, but the genetic mechanisms behind reduced mucus adaptability remain unclear. We isolated 35 strains from animal feces, intestinal contents, and environmental samples. Phenotypic assays (phospholipase C activity, hemolysis, biofilm formation, and mucus adhesion) showed that environmental isolate A15 had severe mucus-colonization defects, yet retained normal hemolytic and toxin secretion. Whole-genome sequencing revealed a streamlined genome in A15, which formed a distinct long-branch clade in the core-genome phylogeny and carried massive deletions of carbohydrate-active enzyme (CAZyme) genes, especially secreted glycoside hydrolases required for mucin breakdown. Carbon-source growth tests confirmed that A15 grew normally on glucose but was severely restricted when mucin was the sole carbon source. Transcriptomics showed that free N-acetylneuraminic acid from mucin specifically induced high expression of the secreted sialidase gene nanI. The natural absence of nanI in A15 blocked the rate-limiting desialylation step and abolished bacterial sensing of mucin-derived signals, ultimately impairing mucus adaptation. Collectively, our multi-omics study demonstrates that long-term environmental niche pressure drove adaptive genomic reduction, causing the loss of the critical nanI gene. This is the key genetic basis for defective mucus colonization in environmental C. perfringens. These findings extend the theory of niche-driven reductive evolution in gut anaerobes and offer molecular targets for preventing C. perfringens-associated enteric diseases.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag029",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag029/9185841?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogeny",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6112,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/ismehm/aazag029"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8b9ad400fe36871ae93ff9636df910c2ff4bad1c98c8aae0af6f886c6e93ec42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c33dd0968c831e118e846ecf62312dd029d4987cfd901d8609f925ca0ea809ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:51:44.054854+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境中のClostridium perfringensにおける粘液適応能欠損の遺伝的メカニズム",
+    "abstract_ja": "要旨Clostridium perfringensは、動物の腸管と環境間を移動する人獣共通の嫌気性病原体である。ムチンの分解と接着は腸管定着に不可欠であるが、ムチン適応能低下の背後にある遺伝的メカニズムは依然として不明である。我々は、動物の糞便、腸内容物、および環境試料から35株を分離した。表現型解析（ホスホリパーゼC活性、溶血、バイオフィルム形成、およびムチン接着）の結果、環境分離株A15は重度のムチン定着能異常を示していたが、溶血および毒素分泌は正常であった。全ゲノムシーケンシングにより、A15のゲノムが効率化されており、コアゲノム系統樹において明確なロングブランチクレードを形成していること、また、糖質活性酵素（CAZyme）遺伝子、特にムチン分解に必要な分泌型グリコシド加水分解酵素の大規模な欠失を有することが明らかになった。炭素源増殖試験により、A15はグルコース上で正常に増殖するが、ムチンを唯一の炭素源とした場合には増殖が著しく制限されることが確認された。トランスクリプトミクスにより、ムチン由来の遊離N-アセチルニューラミン酸が、分泌型シアリダーゼ遺伝子nanIの高発現を特異的に誘導することが示された。A15においてnanIが本来欠如しているため、律速段階である脱シアル化が阻害され、細菌によるムチン由来シグナルの感知が消失し、最終的にムチン適応能が損なわれた。総じて、我々のマルチオミクス研究は、長期的な環境ニッチ圧が適応的なゲノム縮小を駆動し、重要なnanI遺伝子の喪失を引き起こしたことを実証している。これが、環境中のC. perfringensにおけるムチン定着能異常の主要な遺伝的基盤である。これらの知見は、腸内嫌気性菌におけるニッチ駆動型還元進化説を拡張するものであり、C. perfringens関連腸疾患を予防するための分子標的を提示するものである。"
   }
 ]
