@@ -369050,5 +369050,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "N遺伝子リコーディングによる低細胞毒性組換え狂犬病ウイルス神経トレーサーの構築",
     "abstract_ja": "ウイルスベクターベースのトレーサーは、神経回路のマッピングにおいて極めて有用であることが実証されている。狂犬病ウイルス（RV）ベースの逆行性トランスモノシナプストレーサーは、標的となる神経細胞集団の入力神経回路を描出するために広く用いられてきた。しかし、RVトレーサーの細胞毒性がその応用を制限している。本研究では、合成弱毒化ウイルス工学技術を用い、コドンペアの脱最適化によってRV SAD-B19株のN遺伝子をリコードし、弱毒化RVトレーサーを作製した。リコードされたRVトレーサーの特性を、in vitroおよびin vivoの両方で検証した。全長のリコードN遺伝子はウイルスレスキューを消失させたが、部分リコードN遺伝子はウイルスの回復を可能にした。親株と比較して、リコードされたRVトランスモノシナプストレーサーは細胞毒性が低く、より多くの入力ニューロンを標識した。また、タンパク質を堅牢に発現させることで、神経細胞形態の可視化や神経回路活動の操作が可能である。総じて、本研究は既存の神経回路トレーサーを補完する新たな逆行性トランスモノシナプスツールを創出した。重要性：ウイルスベクターは、生物医学の多岐にわたる分野で重要な役割を果たしている。神経科学分野では、狂犬病ウイルス（RV）ベースの逆行性トランスモノシナプストレーサーが、標的となる神経細胞集団の入力神経回路のマッピングに広く用いられてきた。しかし、RVベースのトレーサーに固有の細胞毒性が、その広範な応用を制限している。本研究では、合成弱毒化ウイルス工学技術を用いてRV N遺伝子をリコードし、今後の神経科学研究に大きく寄与する弱毒化ニューロトレーサーを作製した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1916844",
+    "title": "Development of an EV71 virus mRNA-LNP nasal mucosal vaccine",
+    "abstract": "BackgroundEnterovirus 71 (EV71) is one of the major causative agents of hand, foot, and mouth disease. EV71 infection can cause severe neurological complications and even death in children, hence posing a persistent threat to global public health. Although the existing inactivated vaccines can partially alleviate the disease burden, they generally elicit limited mucosal immune responses at the primary sites of viral entry, highlighting the need for alternative vaccination strategies. Messenger RNA (mRNA) vaccines have emerged as promising candidates for the prevention of EV71 infection, owing to their advantages of rapid development, adaptability to viral mutations, and efficient induction of both humoral and cellular immune responses. Furthermore, lipid nanoparticle (LNP) delivery systems are known to enhance mRNA stability and facilitate targeted antigen presentation, thereby further improving immunogenicity.ObjectiveWe aimed to codon-optimize the EV71 VP1 antigen gene using the Liner platform (Baidu) and Wemol’s AlphaRNA tool, and to construct two mRNA-LNP vaccine candidates. The mucosal, humoral, and cellular immune responses induced by these vaccines following intranasal/pulmonary (IN/P) and intraperitoneal immunization were then systematically evaluated. Furthermore, antigen-specific sIgA in neonatal gastric milk spots and protection against viral challenge in offspring were evaluated.MethodsThe EV71 VP1 antigen gene was codon-optimized using the Liner platform and Wemol’s AlphaRNA tool, and the recombinant plasmids pVAX1-EV71VP1-his-Liner and pVAX1-EV71VP1-his-Wemol were constructed. mRNA was synthesized via in vitro transcription followed by capping. The in vitro expression was verified in transfected 293 T cells, and the vaccine protein expression was confirmed by Western blotting. EV71-Liner-LNP and EV71-Wemol-LNP mucosal vaccines were subsequently formulated by using an LNP delivery system. Two immunization strategies were employed to evaluate the vaccine efficacy: (1) Intranasal/pulmonary (IN/P) immunization group: BALB/c mice were immunized via the IN/P route on Days 0, 15, and 28. The mice were mated to produce offspring, and a maternal–offspring challenge model was established to assess the protective efficacy of neonatal mice following viral challenge. (2) Intraperitoneal–intranasal/pulmonary (IP–IN/P) combined immunization group: The mice received intraperitoneal priming immunizations on Days 0 and 15, followed by an IN/P booster immunization on Day 28. In both groups, serum neutralizing antibody titers were determined using neutralization assays. Humoral immune responses (serum immunoglobulin G [IgG]) and mucosal immune responses (secretory immunoglobulin A [sIgA] in nasal washes and gastric contents of neonatal mice, and fecal IgG) were quantified by enzyme-linked immunosorbent assay. Cellular immune responses were assessed by flow cytometric analysis of splenic T-cell subsets (CD4+/CD8+) and cytokine production (interferon-gamma and interleukin-4). Histopathological examination of tissues and organs collected from challenged neonatal mice was performed using hematoxylin and eosin staining.ResultsTwo EV71 VP1 antigen-based mucosal vaccines, EV71-Liner-LNP and EV71-Wemol-LNP, were successfully constructed using the LNP delivery system. Following IN/P、IP–IN/P immunization, both vaccines significantly stimulated humoral immune responses in mice, eliciting specific neutralizing antibodies, serum IgG, and mucosal sIgA. Concurrently, they elicited cellular immune responses characterized by increased proportions of CD8 + and CD4 + T cells and cytokine production in CD4 + and CD8 + T-cell subsets. Antigen-specific sIgA was detected in neonatal gastric milk spots following maternal immunization with either vaccine. Furthermore, neonatal mice challenged with the virus showed reduced histopathological damage in the tissues.ConclusionThe two mucosal vaccines constructed in this study effectively induced both mucosal and systemic VP1-reactive immune responses, while maternal immunization was associated with reduced viral replication and histopathological changes in challenged offspring. The findings indicate that the mucosal immunization regimen of LNP-delivered mRNA vaccines is highly feasible and immunogenic. Moreover, under the conditions of this study, the IN/P and IP–IN/P regimens elicited distinct immune response profiles, with IN/P immunization inducing higher serum neutralizing antibody titers and distinct VP1 peptide pool–responsive cellular immune profiles, whereas IP–IN/P immunization induced higher nasal sIgA and IgG responses.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1916844",
+    "date": "2026-12-03",
+    "authors": "Rui Li",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1916844",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6121,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1916844"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b95f6a2d1dcfda119db7b41f6f351500b685e6ad2f2ed1bc9b70954891201c3b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6fcccad63b69603b7d40d0c2067e1534f5027e4375496bb26a7b3bae6b6d9bb7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EV71ウイルスmRNA-LNP鼻粘膜ワクチンの開発",
+    "abstract_ja": "背景エンテロウイルス71（EV71）は、手足口病の主要な原因ウイルスの一つである。EV71感染は、小児において重篤な神経学的合併症を引き起こし、死に至ることもあるため、世界的な公衆衛生上の持続的な脅威となっている。既存の不活化ワクチンは疾患負荷を部分的に軽減できるものの、一般的にウイルス侵入の主要部位における粘膜免疫応答を限定的にしか誘導できず、代替的なワクチン接種戦略の必要性が浮き彫りとなっている。メッセンジャーRNA（mRNA）ワクチンは、迅速な開発、ウイルス変異への適応性、および液性免疫と細胞性免疫応答の双方を効率的に誘導できるという利点から、EV71感染予防の有望な候補として注目されている。さらに、脂質ナノ粒子（LNP）デリバリーシステムは、mRNAの安定性を高め、標的抗原提示を促進することで、免疫原性をさらに向上させることが知られている。目的Linerプラットフォーム（Baidu）およびWemol社のAlphaRNAツールを用いてEV71 VP1抗原遺伝子をコドン最適化し、2種類のmRNA-LNPワクチン候補を構築することを目的とした。次いで、経鼻・経肺（IN/P）および腹腔内免疫投与後に、これらのワクチンによって誘導された粘膜、液性、および細胞性免疫応答を系統的に評価した。さらに、新生仔胃乳斑における抗原特異的sIgA、および仔におけるウイルスチャレンジに対する防御能を評価した。方法EV71 VP1抗原遺伝子をLinerプラットフォームおよびWemol社のAlphaRNAツールを用いてコドン最適化し、組換えプラスミドpVAX1-EV71VP1-his-LinerおよびpVAX1-EV71VP1-his-Wemolを構築した。mRNAは、in vitro転写およびキャップ付加を経て合成した。in vitro発現をトランスフェクションした293 T細胞で検証し、ワクチンタンパク質の発現をウェスタンブロッティングにより確認した。その後、LNPデリバリーシステムを用いてEV71-Liner-LNPおよびEV71-Wemol-LNP粘膜ワクチンを製剤化した。ワクチンの有効性を評価するため、以下の2つの免疫戦略を採用した：(1) 経鼻・経肺（IN/P）免疫群：BALB/cマウスに対し、0、15、および28日目にIN/P経路で免疫を投与した。マウスを交配させて仔を作製し、母仔チャレンジモデルを確立して、ウイルスチャレンジ後の新生仔マウスの防御能を評価した。(2) 腹腔内・経鼻・経肺（IP–IN/P）併用免疫群：マウスに0日目および15日目に腹腔内プライミング免疫を投与し、続いて28日目にIN/Pブースター免疫を投与した。両群において、中和アッセイを用いて血清中和抗体価を測定した。液性免疫応答（血清免疫グロブリンG [IgG]）および粘膜免疫応答（新生仔マウスの鼻腔洗浄液および胃内容物中の分泌型免疫グロブリンA [sIgA]、ならびに糞便IgG）を酵素結合免疫吸着法により定量した。細胞性免疫応答は、脾臓T細胞サブセット（CD4+/CD8+）およびサイトカイン産生（インターフェロンγおよびインターロイキン-4）のフローサイトメトリー解析により評価した。チャレンジした新生仔マウスから採取した組織および臓器の組織病理学的検討は、ヘマトキシリン・エオジン染色を用いて行った。結果LNPデリバリーシステムを用いて、EV71 VP1抗原に基づく2種類の粘膜ワクチン、EV71-Liner-LNPおよびEV71-Wemol-LNPの構築に成功した。IN/PおよびIP–IN/P免疫投与後、両ワクチンはマウスにおいて液性免疫応答を有意に刺激し、特異的中和抗体、血清IgG、および粘膜sIgAを誘導した。同時に、CD8+およびCD4+ T細胞の割合の増加、ならびにCD4+およびCD8+ T細胞サブセットにおけるサイトカイン産生を特徴とする細胞性免疫応答を誘導した。いずれかのワクチンによる母仔免疫後、新生仔胃乳斑において抗原特異的sIgAが検出された。さらに、ウイルスチャレンジを受けた新生仔マウスでは、組織の組織病理学的損傷が軽減されていた。結論本研究で構築した2種類の粘膜ワクチンは、粘膜および全身性のVP1反応性免疫応答を効果的に誘導し、一方で母仔免疫は、チャレンジした仔におけるウイルス複製の減少および組織病理学的変化に関連していた。これらの知見は、LNPデリバリーmRNAワクチンによる粘膜免疫レジメンが非常に実現可能であり、免疫原性が高いことを示している。さらに、本研究の条件下では、IN/PおよびIP–IN/Pレジメンはそれぞれ異なる免疫応答プロファイルを誘導し、IN/P免疫はより高い血清中和抗体価および異なるVP1ペプチドプール応答性細胞性免疫プロファイルを誘導したのに対し、IP–IN/P免疫はより高い鼻腔sIgAおよびIgG応答を誘導した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00404-26",
+    "title": "Antagonism of PRDX1 and Japanese encephalitis virus via the autophagy pathway.",
+    "abstract": "Japanese encephalitis virus (JEV) is a mosquito-borne zoonotic infectious agent and causes animal and human illness of the central nervous system. Japanese encephalitis virus inflicts severe harm, yet even with an approved vaccine, prevention and control remain daunting, and the molecular mechanism underlying the virus-host interplay remains incompletely understood. In this study, we found that the host peroxiredoxin 1 (PRDX1) protein inhibits JEV replication. PRDX1 targets nonstructural protein 1 (NS1) of JEV and mediates its degradation via the proteasome and autophagy pathways, thus inhibiting viral replication. By targeting TRAF6, an E3 ligase, the PRDX1 protein catalyzes the ubiquitination of NS1, leading to its recognition by NDP52, a cargo receptor, along with lysosomal degradation. We also found that the JEV NS3 protein can target and degrade PRDX1 to decrease the antiviral function of PRDX1, which is a tactic by which viruses confront the host. In conclusion, these findings showed that selective autophagy has dual functions in the host and JEV: it can degrade viral proteins to inhibit viral replication and host antiviral proteins to promote viral replication.IMPORTANCEJapanese encephalitis virus (JEV) is a flavivirus capable of inducing human encephalitis and dysgenesis in gestating sows. It has an extraordinary ability to hijack cellular systems and evade defenses, establishing infection and spreading it throughout the body to cause disease. During viral infection, the host initiates several antiviral responses and activates various host-restricted factors to resist viral invasion. In this study, we identified PRDX1 as a novel host restrictor that inhibits viral multiplication by binding to TRAF6 (an E3 ubiquitin ligase) and NDP52 (a cargo receptor) to degrade nonstructural protein 1 (NS1) of JEV. We also found that JEV infection can downregulate intracellular PRDX1 expression via nonstructural protein 3 (NS3), thus promoting viral replication. These results revealed that the virus-host interaction is a complex and dynamic process in which viruses restrict and compete with each other.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00404-26",
+    "date": "2026-10-22",
+    "authors": "Wang C, Qin W, Wang X, Yang X, Tong W, Yu H, Tong G, Shan T, Wang C, Kong N, Zheng H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910925",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776724",
+    "pmid": "42910925",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3582,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00404-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "adf35c2393d89c8f3ab0ffba92a447104931a90b1d0de93ffa2f4779f40ff835",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "692655981b682152826a7ae46f7c2e577ce3f9098f5374b23c42a4bc12cee13b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オートファジー経路を介したPRDX1と日本脳炎ウイルスの拮抗作用。",
+    "abstract_ja": "日本脳炎ウイルス（JEV）は蚊媒介性の人獣共通感染症原虫であり、動物およびヒトの中枢神経系に疾患を引き起こす。日本脳炎ウイルスは重篤な被害をもたらすが、承認済みのワクチンがあるにもかかわらず、その予防と制御は依然として困難であり、ウイルスと宿主の相互作用の根底にある分子メカニズムは十分に解明されていない。本研究において、我々は宿主のペルオキシレドキシン1（PRDX1）タンパク質がJEVの複製を抑制することを見出した。PRDX1はJEVの非構造タンパク質1（NS1）を標的とし、プロテアソームおよびオートファジー経路を介してその分解を媒介することで、ウイルスの複製を抑制する。PRDX1タンパク質は、E3リガーゼであるTRAF6を標的としてNS1のユビキチン化を触媒し、これによりNS1がカーゴ受容体であるNDP52によって認識され、リソソームで分解される。また、JEVのNS3タンパク質がPRDX1を標的として分解し、PRDX1の抗ウイルス機能を低下させ得ることも見出した。これはウイルスが宿主に対抗するための戦術である。結論として、これらの知見は、選択的オートファジーが宿主とJEVの双方において二重の機能を持つこと、すなわち、ウイルスタンパク質を分解してウイルスの複製を抑制すると同時に、宿主の抗ウイルスタンパク質を促進してウイルスの複製を促進することを示した。重要性日本脳炎ウイルス（JEV）は、ヒト脳炎および妊娠母豚における発育不全を誘発し得るフラビウイルスである。本ウイルスは、細胞システムを乗っ取り防御機構を回避する卓越した能力を持ち、感染を確立して全身に拡散させることで疾患を引き起こす。ウイルス感染時、宿主は複数の抗ウイルス応答を開始し、ウイルスの侵入に抵抗するために様々な宿主制限因子を活性化する。本研究において、我々はPRDX1を、TRAF6（E3ユビキチンリガーゼ）およびNDP52（カーゴ受容体）に結合してJEVの非構造タンパク質1（NS1）を分解し、ウイルスの増殖を抑制する新規の宿主制限因子として同定した。また、JEV感染が非構造タンパク質3（NS3）を介して細胞内PRDX1の発現を低下させ、それによってウイルスの複製を促進することを見出した。これらの結果は、ウイルスと宿主の相互作用が、ウイルス同士が互いを制限し競合し合う、複雑かつ動的なプロセスであることを明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1128/spectrum.02419-26",
+    "title": "Glyoxalase III HchA confers protection against electrophiles and oxidative stress and contributes to the virulence in <i>Staphylococcus aureus</i>.",
+    "abstract": "Staphylococcus aureus is a major human pathogen, which has to cope with reactive electrophilic species (RES), such as the toxic α,β-dicarbonyl compound methylglyoxal during macrophage infection. The DJ-1/ThiJ/PfpI enzyme HchA has been previously structurally and functionally characterized as glyoxalase III and chaperone in vitro. In this work, we have used transcriptional studies, phenotype analyses and biochemical assays to study the expression, redox regulation, and function of HchA under various redox stress conditions and macrophage infection in S. aureus. Transcription of hchA was strongly upregulated by diamide, formaldehyde (FA), methylglyoxal (MG), and allicin stress, and less strongly by hypochlorous acid (HOCl) and H2O2 in S. aureus. Phenotype analyses revealed an increased sensitivity of the ΔhchA mutant towards MG, FA, methylhydroquinone (MHQ), and HOCl stress, indicating that HchA is involved in the defense against electrophiles and oxidants, depending on the active site Cys190 in vivo. Moreover, the ΔhchA mutant was impaired in survival during infection of murine J774A.1 macrophages. Activity assays showed that HchA converts MG directly to lactate, confirming its function as glyoxalase III with similar kinetic parameters as HchA from Escherichia coli. Using mass spectrometry and PEG-maleimide alkylation assays, we further showed that Cys190 is highly sensitive to H2O2-induced overoxidation in vivo and in vitro. However, citrate synthase aggregation assays did not show any specific chaperone activity of reduced or oxidized HchA protein. Altogether, our data revealed that HchA functions as redox-sensitive glyoxalase III and provides resistance towards electrophiles, as well as during macrophage infections in S. aureus.IMPORTANCES. aureus is a major human pathogen, which can cause life-threatening infections, such as septic shock, osteomyelitis, or pneumonia, especially in the hospital. During infections, S. aureus is exposed to an antimicrobial cocktail of redox-active compounds, generated by activated macrophages and neutrophils, with the aim to kill invading pathogens. Methylglyoxal was recently shown to accumulate as an antimicrobial factor during aerobic glycolysis in activated macrophages. Thus, we aimed to understand the defense mechanisms of S. aureus against methylglyoxal by investigating the function of the conserved glyoxalase III HchA. Our results revealed that HchA functions as redox-sensitive glyoxalase III, which protects against electrophiles and oxidants and contributes to the virulence of S. aureus. Moreover, the active site Cys190 of HchA was found to be sensitive to H2O2-induced overoxidation, leading to inactivation of its glyoxalase function. Thus, the discovery of drugs inhibiting HchA activity could be promising strategies to combat S. aureus infections.",
+    "journal": "Microbiology Spectrum",
+    "doi": "10.1128/spectrum.02419-26",
+    "date": "2026-11-05",
+    "authors": "Nguyen TT-P, Loi VV, Fritsch VN, Kuropka B, Knaup LK, Henklein P, Nürnberg DJ, Redler RL, Busche T, Hartl J, Ulrich K, Antelmann H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077699",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43077699",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3570,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/spectrum.02419-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be858c37b57db7039ccce14dbe1737b5ff2cb234064b34a2e37dbd119e6d67cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fbdff6b690633bf8acada7041cdbc988e4751e366af57925cc21f9f0c89f17a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グリオキサラーゼIII HchAは、求電子剤や酸化ストレスに対する防御能を付与し、<i>Staphylococcus aureus</i>の病原性に寄与する。",
+    "abstract_ja": "黄色ブドウ球菌（Staphylococcus aureus）は主要なヒト病原体であり、マクロファージ感染時に毒性のあるα,β-ジカルボニル化合物であるメチルグリオキサールなどの反応性求電子種（RES）に対処しなければならない。DJ-1/ThiJ/PfpI酵素であるHchAは、これまでin vitroにおいてグリオキサラーゼIIIおよびシャペロンとして構造的・機能的に特性解析されてきた。本研究では、転写解析、表現型解析、および生化学的アッセイを用いて、S. aureusにおける様々な酸化還元ストレス条件およびマクロファージ感染下でのHchAの発現、酸化還元調節、および機能を検討した。S. aureusにおいて、hchAの転写はジアミド、ホルムアルデヒド（FA）、メチルグリオキサール（MG）、およびアリシンストレスによって強く亢進し、次亜塩素酸（HOCl）およびH2O2による亢進はそれよりも弱かった。表現型解析の結果、ΔhchA変異体はMG、FA、メチルヒドロキノン（MHQ）、およびHOClストレスに対する感受性が亢進しており、これはin vivoにおいて活性部位Cys190に応じて、HchAが求電子剤および酸化剤に対する防御に関与していることを示している。さらに、ΔhchA変異体はマウスJ774A.1マクロファージ感染時の生存能が低下していた。活性アッセイにより、HchAがMGを直接乳酸に変換することが示され、大腸菌（Escherichia coli）由来のHchAと同様の速度論的パラメータを持つグリオキサラーゼIIIとしての機能が確認された。質量分析およびPEG-マレイミドアルキル化アッセイを用いて、Cys190がin vivoおよびin vitroにおいてH2O2誘導性の過剰酸化に対して極めて敏感であることをさらに示した。しかし、クエン酸シンターゼ凝集アッセイでは、還元型または酸化型HchAタンパク質の特異的なシャペロン活性は認められなかった。以上の結果から、我々のデータは、HchAが酸化還元感受性型グリオキサラーゼIIIとして機能し、求電子剤に対する耐性を付与するとともに、S. aureusのマクロファージ感染時にも寄与することを明らかにした。意義。黄色ブドウ球菌は主要なヒト病原体であり、特に院内において、敗血症性ショック、骨髄炎、あるいは肺炎などの生命を脅かす感染症を引き起こす可能性がある。感染時、S. aureusは、侵入した病原体を死滅させる目的で、活性化したマクロファージおよび好中球によって生成される酸化還元活性化合物の抗菌カクテルにさらされる。最近、活性化したマクロファージにおける好気的解糖系において、メチルグリオキサールが抗菌因子として蓄積することが示された。そこで我々は、保存されたグリオキサラーゼIIIであるHchAの機能を調べることで、メチルグリオキサールに対するS. aureusの防御機構を解明することを目的とした。その結果、HchAが酸化還元感受性型グリオキサラーゼIIIとして機能し、求電子剤および酸化剤から保護し、S. aureusの病原性に寄与していることが明らかになった。さらに、HchAの活性部位Cys190はH2O2誘導性の過剰酸化に感受性があり、それがグリオキラーゼ機能の不活性化につながることが判明した。したがって、HchA活性を阻害する薬剤の発見は、S. aureus感染症に対抗するための有望な戦略となり得る。"
+  },
+  {
+    "id": "10.1038/s41467-026-80161-z",
+    "title": "Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs",
+    "abstract": "The usefulness of phage therapy can be limited by the rapid evolution of bacterial resistance to phage infection. Here, Shen & Gitai establish a framework for rationally designing phage–antibiotic cotreatments that suppress resistance by leveraging receptor-associated evolutionary tradeoffs.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80161-z",
+    "date": "2026-12-03",
+    "authors": "Zemer Gitai",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80161-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6131,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1038/s41467-026-80161-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bf05b11fc47e0f9fc41a6990a879379af8fdaa1368f19e59f93923949f1f6e43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7a5b275cb3416cd0d8134a4561cab40736c5075ccdecf4f3ef105059d520463c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:02:41.521954+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "受容体トレードオフによる耐性抑制ファージ-抗生物質カクテルの合理的設計",
+    "abstract_ja": "ファージ療法の有用性は、ファージ感染に対する細菌の耐性の急速な進化によって制限される可能性がある。本研究において、Shen & Gitaiは、受容体関連の進化的トレードオフを活用して耐性を抑制するファージ－抗生物質併用療法を合理的に設計するための枠組みを確立する。"
   }
 ]
