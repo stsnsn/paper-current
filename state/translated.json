@@ -371316,5 +371316,324 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "パテス細菌の分子解析により、エピバイオティックな生活環を支える前例のない転写調節因子が明らかになった。",
     "abstract_ja": "非モデル生物の研究は、新たな分子機構の発見につながる可能性を秘めている。微生物のダークマターの中で広く見られるのがPatescibacteriaであり、培養例の少ない本属の種は、放線菌の表面にエピビオントとして生息し、宿主探索型と宿主摂食型の形態を交互に繰り返すようである。本研究では、システム的、遺伝学的、および生化学的アプローチを組み合わせて、この特異なライフサイクルを解析した。分離した探索型および摂食型集団のプロテオーム解析により、機能的な特化が明らかになり、転写および翻訳的に静止状態にある探索型が、宿主への接近時に摂食型へと迅速に移行するために必要な機構を保持するという、代謝保存戦略が示唆された。同期させた細胞の時間分解トランスクリプトミクス解析により、この移行が機能的に連鎖した遺伝子の離散的な波として展開することが示された。摂食型誘導遺伝子の中には、前例のない必須の門特異的転写調節因子をコードするslpAが含まれる。既報のリプレッサーとは異なり、SlpAは-10および-35プロモーターエレメントに結合することでハウスキーピング因子であるシグマ因子と直接競合し、初期摂食型遺伝子に富む大規模なレギュロンを制御する。我々は、SlpAの標的の一つに、宿主界面に局在して許容的な宿主に結合するアデシンが存在することを示し、これが生産的な感染に必要なシナプスの形成に寄与している可能性が高いことを明らかにした。本研究の知見は、Patescibacteriaにおける分化を駆動する調節プログラムを明らかにするとともに、細菌におけるこれまで記述されていなかった遺伝子調節機構への依存性を示しており、分岐した非モデル生物の解析の有用性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770418",
+    "title": "Warming and melt-driven freshening reorganize DNA and RNA viromes in Antarctic sea ice",
+    "abstract": "Antarctic sea ice is a climate-sensitive microbial habitat in which viruses may regulate host mortality, microbial succession, and carbon cycling. However, how sea-ice viral communities respond to warming and melt-associated freshening remains poorly understood, particularly across both DNA and RNA viruses. Here, we used metagenomic and metatranscriptomic sequencing to examine viral community responses in Antarctic bottom sea ice exposed to control, moderate warming (+1.5 degrees Celsius), and stronger warming (+4 degrees Celsius) treatments. The DNA and RNA viromes exhibited distinct, treatment dependent responses. Under +1.5 degrees Celsius treatment, DNA viral richness increased relative to the control, largely due to a greater recovery of nucleocytoviricota viruses, whereas DNA viral alpha diversity declined as a few abundant vOTUs, including a dominant Caudoviricetes phage, reduced community evenness. RNA viruses showed their strongest response under +1.5 degrees Celsius, with the highest vOTU richness, diversity, and predicted virus-host associations, suggesting enhanced activity or detectability of eukaryotic viral interactions, including putative algal-virus associations. In contrast, the +4 degrees Celsius treatment caused pronounced restructuring of the DNA virome, with reduced vOTU richness, lower diversity, and dominance of Gammaproteobacteria-associated phages. This shift was accompanied by increased expression of lysis-related viral genes, evidence consistent with temperate-phage activation, altered bacterial defense profiles, and elevated host oxidative stress responses. RNA viral richness and diversity also declined from their +1.5 degrees Celsius maximum under +4 degrees Celsius, suggesting that extensive melt and habitat disruption may constrain parts of the active eukaryotic viral network. Together, these results reveal a nonlinear viral response to warming and freshening in Antarctic sea ice, in which moderate warming may transiently enhance eukaryotic and putative algal-virus interactions, whereas stronger warming and freshening shifts the system toward Gammaproteobacteria-phage dominance and increased lytic activity. Our findings suggest that viruses may play an active role in restructuring sea-ice microbial communities under climate-driven environmental change.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770418",
+    "date": "2026-12-02",
+    "authors": "Zhai, C., Kennedy, F., Yu, H., Liang, Y., Lucieer, V., Wang, M., McMinn, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770418v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6193,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770418"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7bed25ec7dbbe636fc5cb655b0be1b93d532a054b1de36d3389c74fc4d5f384c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dcb8a5791617a681053d4f90848aba753ba637d53a8dc7fd6ab74e96c23638d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "温暖化と融解に伴う淡水化が、南極海氷中のDNAおよびRNAウイルス叢を再編成する",
+    "abstract_ja": "南極海氷は気候感受性の高い微生物生息地であり、そこではウイルスが宿主の死亡率、微生物の遷移、および炭素循環を調節している可能性がある。しかし、海氷上のウイルス群集が温暖化や融解に伴う淡水化にどのように応答するかについては、特にDNAおよびRNAウイルスの双方において十分に解明されていない。本研究では、メタゲノムおよびメタトランスクリプトームシーケンシングを用いて、対照、中程度の温暖化（+1.5℃）、およびより強い温暖化（+4℃）処理にさらされた南極底海氷におけるウイルス群集の応答を検討した。DNAおよびRNAウイルス叢は、処理条件に依存した明確な応答を示した。+1.5℃処理下では、主にヌクレオサイトウイルス門（nucleocytoviricota）ウイルスの回復が進んだことにより、対照群と比較してDNAウイルスの豊富さが増加した一方、優占的なカウドウイルス門（Caudoviricetes）ファージを含む少数の豊富なvOTUが群集の均一性を低下させたため、DNAウイルスのα多様性は減少した。RNAウイルスは+1.5℃条件下で最も強い応答を示し、vOTUの豊富さ、多様性、および予測されるウイルス・宿主間の関連性が最大となった。これは、推定される藻類-ウイルス間の関連性を含む、真核生物ウイルス間相互作用の活性または検出可能性が高まったことを示唆している。対照的に、+4℃処理ではDNAウイルス叢に顕著な再構成が生じ、vOTUの豊富さが減少し、多様性が低下し、ガンマプロテオバクテリア（Gammaproteobacteria）関連ファージが優位となった。この変化に伴い、溶菌関連ウイルス遺伝子の発現が増加し、これは温帯ファージの活性化、細菌防御プロファイルの変化、および宿主の酸化ストレス応答の亢進と一致する証拠となった。RNAウイルスの豊富さと多様性も、+4℃条件下では+1.5℃時の最大値から減少しており、広範な融解と生息地の攪乱が、活性な真核生物ウイルスネットワークの一部を制約している可能性が示唆される。以上の結果を総合すると、南極海氷における温暖化と淡水化に対する非線形なウイルス応答が明らかになり、中程度の温暖化では真核生物および推定される藻類-ウイルス間の相互作用が一時的に増強される可能性がある一方で、より強い温暖化と淡水化は系をガンマプロテオバクテリア-ファージ優位および溶菌活性の亢進へとシフトさせることが示された。本研究の知見は、気候主導の環境変化下において、ウイルスが海氷微生物群集の再構成に能動的な役割を果たしている可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.11.30.770197",
+    "title": "effectorVAR: a pipeline for tracking effector diversity and evolution across fungal genomes",
+    "abstract": "effectorVAR is a computational pipeline designed to investigate the diversity and evolution of effector genes typically found in genomes of fungal plant pathogens. The pipeline addresses a major opportunity presented by the broad availability of short-read genome sequencing data. The fully automated workflow covers data access, genome assembly, identification of protein isoforms and investigations of major sequence changes. Beyond producing draft genome assemblies, existing genome assemblies can be provided as mixed input. Assemblies are evaluated for contiguity and completeness. For each sequence query, the pipeline extracts and aligns hit sequences, optionally recovers coding sequences and assesses the intactness of discovered open reading frames. Additional analyses include the investigation of mapped read depth to affirm the presence or absence of effectors, BUSCO-based completeness analyses and transposable element annotation of regions neighboring effectors. To address concerns with potentially paralogous effector sequences, known paralogous sequences can be provided as control queries, and hits that match a paralog better than the effector are excluded from all downstream analyses. The pipeline provides a wide variety of output in different formats such as summary tables of effector isoforms, sequence alignments, phylogenetic trees, gene truncation analyses and sequence coverage data at the effector locus. To evaluate the performance of the pipeline, we analyzed short-read sequencing datasets available for major plant pathogens including Zymoseptoria tritici, Magnaporthe oryzae, and Puccinia graminis f. sp. tritici. The pipeline recovered the known effector diversity and provided genomic context to explain effector variation across strains. effectorVAR is freely available at https://github.com/crolllab/effectorVAR.",
+    "journal": "",
+    "doi": "10.64898/2026.11.30.770197",
+    "date": "2026-12-02",
+    "authors": "Sampaio, A. M., Adjei, B., Croll, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770197v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "genome",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6194,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.11.30.770197"
+    ],
+    "translation": {
+      "title": {
+        "hash": "62c3fa8e29b701021481b1e82300e471cad0eaf207346405810f7ef34c38fc48",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c988ba577e329f37b59bfabc0ae265f3ddde6d0c6a994979e7b4c25e6aa97d5c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "effectorVAR: 真菌ゲノムにおけるエフェクターの多様性と進化を追跡するためのパイプライン",
+    "abstract_ja": "effectorVARは、真菌性植物病原体のゲノムに典型的に見られるエフェクター遺伝子の多様性と進化を調査するために設計された計算パイプラインである。本パイプラインは、ショートリードゲノムシーケンシングデータが広く利用可能になったことで生じた大きな機会を活用するものである。完全に自動化されたワークフローは、データアクセス、ゲノムアセンブリ、タンパク質アイソフォームの同定、および主要な配列変化の調査を網羅している。ドラフトゲノムアセンブリの生成に加え、既存のゲノムアセンブリを混合入力として提供することも可能である。アセンブリは、連続性と完全性の観点から評価される。各配列クエリに対して、本パイプラインはヒット配列を抽出・アライメントし、必要に応じてコーディング配列を復元し、検出されたオープンリーディングフレームの完全性を評価する。追加解析には、エフェクターの有無を確認するためのマッピング済みリード深度の調査、BUSCOに基づく完全性解析、およびエフェクター近傍領域の転移因子アノテーションが含まれる。潜在的なパラログエフェクター配列に関する懸念に対処するため、既知のパラログ配列をコントロールクエリとして提供することができ、エフェクターよりもパラログに良く一致するヒット配列は、すべての後続解析から除外される。本パイプラインは、エフェクターアイソフォームの要約表、配列アライメント、系統樹、遺伝子切断解析、およびエフェクター遺伝子座における配列カバレッジデータなど、多様な形式の出力を提供する。本パイプラインの性能を評価するため、Zymoseptoria tritici、Magnaporthe oryzae、およびPuccinia graminis f. sp. triticiを含む主要な植物病原体で利用可能なショートリードシーケンシングデータセットを解析した。本パイプラインは既知のエフェクターの多様性を復元し、菌株間におけるエフェクターの変異を説明するためのゲノムコンテキストを提供した。effectorVARは、https://github.com/crolllab/effectorVAR で無料で利用可能である。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770533",
+    "title": "Homology to bacterial immunity enables systematic discovery of eukaryotic immune genes",
+    "abstract": "Bacterial genomics has revealed a vast diversity of antiphage systems, several of which were shown to be homologous to eukaryotic immune proteins. Here, we ask whether this evolutionary relationship between immune systems across domains of life extends beyond the currently known examples and can be used to systematically discover candidate immune genes in eukaryotes. We introduce the ancestral immune score to quantify the degree to which a eukaryotic protein is built from domain families specific to bacterial immunity. We show that high-scoring proteins are enriched for immune functions in both humans and plants, and are preferentially induced during viral stimulation of human immune cells. An experimental screen revealed that selected candidates modulate immune programs in human cells, including interferon activation and antiviral activity. We further characterize three ancestral immune domains: TPR-S, MIT-C, Patatin. Extending this approach across eukaryotes, we develop AncestralImmuneFinder, a software to systematically detect proteins carrying domains shared between bacterial and eukaryotic immunity, uncovering a widespread reservoir of candidate immune genes across eukaryotes. Together, these findings establish the evolutionary link to bacterial antiphage immunity as a systematic framework for discovering eukaryotic immune genes and suggest that conserved immune-associated protein domains have provided recurring building blocks for immunity across the tree of life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770533",
+    "date": "2026-12-02",
+    "authors": "Vaysset, H., Haudiquet, M., Lahaye, X., Kulsuptrakul, J., Herve, A., Tesson, F., Ecard, J., Pereira de Almeida, J. P., Borges Cardoso, V., Larrahondo-Rodriguez, E., Reynard, O., Aquino, Y., Quintana-Murci, L., Rousset, F., Etienne, L., Meignin, C., Imler, J.-L., Manel, N., Cury, J., Poirier, E., Bernheim, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770533v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "gene",
+        "protein",
+        "software",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6195,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770533"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e70f5648fd300b582eea8a81a6383d90ff02b2509d34f5a122c0e27a26d3be94",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "354d1ed313c08822fb6ba0b9cab066f6c2edb8e31cc9b1a6c07a7a724bf69bba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌免疫との相同性により、真核生物の免疫遺伝子の系統的な発見が可能となる",
+    "abstract_ja": "細菌ゲノミクスにより、極めて多様な抗ファージシステムが明らかになっており、そのいくつかは真核生物の免疫タンパク質と相同であることが示されている。本研究では、生命の諸領域にわたる免疫系の間のこのような進化的関係が、現在知られている例を超えて広がり、真核生物における免疫候補遺伝子を系統的に探索するために利用できるかを検討する。我々は、真核生物のタンパク質が細菌免疫に特有のドメインファミリーからどの程度構成されているかを定量化するため、「祖先免疫スコア（ancestral immune score）」を導入する。スコアの高いタンパク質は、ヒトと植物の両方において免疫機能に富んでおり、ヒト免疫細胞のウイルス刺激時に優先的に誘導されることを示す。実験的スクリーニングにより、選定された候補遺伝子が、インターフェロン活性化や抗ウイルス活性を含むヒト細胞の免疫プログラムを調節することが明らかになった。さらに、TPR-S、MIT-C、Patatinという3つの祖先免疫ドメインを特性評価する。このアプローチを真核生物全体に拡張し、細菌免疫と真核生物免疫の間で共有されるドメインを持つタンパク質を系統的に検出するソフトウェア「AncestralImmuneFinder」を開発し、真核生物全体にわたる広範な免疫候補遺伝子のリザーバーを明らかにする。これらの知見を総合すると、細菌の抗ファージ免疫との進化的関連性が、真核生物の免疫遺伝子を探索するための系統的な枠組みとして確立され、保存された免疫関連タンパク質ドメインが、生命の系統樹全体において免疫の反復的な構成要素となってきたことが示唆される。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770195",
+    "title": "Protist parasite infection alters phytoplankton-derived metabolites and restructures coastal bacterial communities",
+    "abstract": "Labile dissolved organic matter (DOM) released through phytoplankton mortality influences microbial production and biogeochemical cycling. Widespread protist parasites are likely to contribute to the turnover of this material through infection and lysis, yet their effects on DOM composition and subsequent microbial processing remain poorly understood. We applied a multi-omics approach to characterize host-parasite dynamics and exometabolites over a 4-d infection cycle in the parasite Amoebophrya sp. and the dinoflagellate host Scrippsiella acuminata. Field incubations then tested the impact of infection-derived filtrate on coastal bacterial communities using time-resolved DNA metabarcoding and RNA sequencing at the experimental endpoint (48 h). Infection significantly influenced exometabolite composition, which included 185 features enriched relative to host- and spore-only controls and was represented by compounds like benzoic acids, amino acids, and dicarboxylic acids. Exposure to host- and infection-derived filtrates increased heterotrophic bacterial abundance ~2.5-fold compared to the media control. Infection-derived filtrate led to greater restructuring of the bacterial community over time, marked by decreased diversity, a shift toward Rhodobacterales and Cytophagales, and a disproportionate contribution of Leptospirales to differential transcript abundance relative to their overall presence in the dataset (<1% of transcripts). Functional profiles were similar between host- and infection-derived DOM, although the latter elicited greater representation of differentially expressed genes associated with energy metabolism, signal transduction, cell wall/membrane biogenesis, lipid transport, and cell motility. These findings provide an experimental link between intracellular protist parasitism, labile DOM, and bacterial activity, supporting a pathway through which widespread protist parasites can influence carbon cycling within microbial food webs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770195",
+    "date": "2026-12-02",
+    "authors": "Anderson, S. R., Place, P. F., Cohen, N. R., Poulson-Ellestad, K. L., Harvey, E. L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770195v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "dinoflagellate",
+        "microbial",
+        "protist"
+      ],
+      "context": {
+        "marine": [
+          "phytoplankton"
+        ],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6196,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770195"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38f474ca2fbb961b7ee5ef26498f9589e53fd086179f8c909e68a1a2bbe5c902",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39cff1d0df848516a57d6d5d4492cdf1d93bbc1c7ee23566278b6f8f82529db3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:30:17.990761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "原生生物寄生虫感染は植物プランクトン由来の代謝物を変化させ、沿岸域の細菌群集を再編する。",
+    "abstract_ja": "植物プランクトンの死滅によって放出される不安定な有機溶存物（DOM）は、微生物による産生および生物地球化学的循環に影響を及ぼす。広範に分布する原生生物寄生体は、感染や溶解を通じてこの物質の代謝回転に寄与していると考えられるが、DOM組成およびその後の微生物による処理に及ぼす影響については十分に解明されていない。本研究では、寄生体Amoebophrya sp.と渦鞭毛藻宿主Scrippsiella acuminataにおける4日間の感染サイクルにわたり、宿主・寄生体間の動態およびエキソ代謝物を特性評価するため、マルチオミクス手法を適用した。続いて、時間分解DNAメタバーコーディングおよび実験終了時点（48時間）でのRNAシーケンシングを用いて、感染由来のフィルトレートが沿岸域の細菌群集に及ぼす影響を野外培養により検証した。感染はエキソ代謝物の組成に有意な影響を及ぼし、そこには宿主および胞子のみの対照群と比較して濃縮された185の特徴が含まれており、安息香酸類、アミノ酸類、ジカルボン酸類などの化合物によって代表されていた。宿主および感染由来のフィルトレートへの曝露により、培地対照と比較して従属栄養細菌の存在量は約2.5倍に増加した。感染由来のフィルトレートは、時間の経過とともに細菌群集のより大規模な再構成をもたらし、それは多様性の低下、Rhodobacterales属およびCytophagales属へのシフト、ならびにデータセット全体における存在量に比してLeptospirales属が不釣り合いに高い発現量を示したこと（転写産物の1%未満）によって特徴づけられた。機能プロファイルは宿主由来と感染由来のDOMで同様であったが、後者ではエネルギー代謝、シグナル伝達、細胞壁／膜生合成、脂質輸送、および細胞運動に関連する発現変動遺伝子の代表性がより高かった。これらの知見は、細胞内原生生物寄生、不安定なDOM、および細菌活性の間の実験的な関連性を示すものであり、広範に分布する原生生物寄生体が微生物食物網内の炭素循環に影響を及ぼし得る経路を支持するものである。"
   }
 ]
