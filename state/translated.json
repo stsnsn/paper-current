@@ -367633,5 +367633,312 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Oxytropis属の外来種と無毒な近縁種における土壌微生物群集の相違は、根の代謝物プロファイルの変動と関連している。",
     "abstract_ja": "毒性アルカロイドであるスワインソニンを含有し、家畜に有害なロコウィード類（Oxytropis属など）は、世界中の自然草原における経済発展および生態環境への脅威となっている。したがって、自然生態系への悪影響を予測し軽減する能力を向上させるため、ロコウィードの分布拡大が受容生物群集に及ぼす影響を調査することが急務である。しかし、系統的に近縁な有毒種と無毒種の調査が限られていることなどが一因となり、ロコウィードの分布拡大が土壌微生物群集に及ぼす影響は依然として不明瞭である。本研究では、青海・西蔵高原において、一般的なOxytropis属のロコウィード3種および無毒の近縁種2種の根系における細菌および真菌群集の特性を明らかにした。その結果、有毒なロコウィードは無毒な個体とは異なる土壌細菌・真菌群集を形成し得ること、また対となる土壌試料間における細菌・真菌群集の相違が、根の代謝産物の相違や土壌特性の差異と正の相関を示すことが明らかになった。さらに、有毒植物と無毒植物の根系ではPGPBおよび病原性真菌が濃縮されていたが、共生真菌や病原性真菌を含む他の機能分類群ではこのようなパターンは逆転していた。加えて、試験した植物種間におけるこれらの機能分類群の相対存在量の変動は、根由来の代謝産物（例：有機酸素化合物やフラボノイド）によって予測可能であった。総じて、これらの新たな知見は、根の代謝産物プロファイルの種間変動および各種微生物分類群との関連性が、野外条件下におけるOxytropis属のロコウィードと無毒近縁種との間の土壌微生物叢の分化の基盤となっている可能性を示唆している。"
+  },
+  {
+    "id": "10.3354/ame02030",
+    "title": "Carbonic anhydrase inhibition alters growth and competitive performance among estuarine diatom isolates",
+    "abstract": "Knotts ER, Pinckney JL - AME Vol 92, pages 1-18",
+    "journal": "Aquatic Microbial Ecology",
+    "doi": "10.3354/ame02030",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.int-res.com/abstracts/ame/v92/p1-18/",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "diatom"
+      ],
+      "context": {
+        "marine": [
+          "estuarine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.int-res.com/rss/ame_rss.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6175,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.int-res.com/rss/ame_rss.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3354/ame02030"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b9c48904f3a2fffef6d25d68c98dfa30b26e003614e5257948d33d9deeb96e13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13062dc9a7f0023a1d0ad4953c356fbc45e503627fcd6518dfcd65f1bacce2a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭酸脱水酵素阻害は、河口域の珪藻分離株間における生育および競争能を変化させる",
+    "abstract_ja": "Knotts ER, Pinckney JL - AME Vol 92, 1-18頁"
+  },
+  {
+    "id": "10.1111/1462-2920.70509",
+    "title": "The Apical–Basal Axis of Gracilaria chilensis Shapes Its Bacterial and Microbial Eukaryotic Communities",
+    "abstract": "Gracilaria chilensis hosts distinct bacterial and microeukaryotic communities, and bacterial functions, along its apical–basal axis. This fine‐scale organization reveals spatially structured host–microbiome interactions in red macroalgae, extending principles previously shown for brown algal holobionts.\n\nABSTRACT\nMacroalgal microbiomes play crucial roles in host health and function, yet their fine‐scale spatial structuring along algal thallus remains poorly understood. Here, we characterized the bacterial and microbial eukaryotic communities associated with the red macroalga Gracilaria chilensis along its basal‐apical axis, using 16S and 18S rRNA gene amplicon sequencing across three wild populations, and inferred the functional potential of bacterial communities. We detected significant taxonomic and functional differences among thallus sections. Apical and basal sections showed distinct compositional shifts across sites, with specific bacteria (Pseudahrensia, Granulosicoccus) and microbial eukaryotes (Tabularia, Thraustochytrium) showing section‐specific enrichment. The inferred potential functions from the apical sections were enriched in carbon, purine and amino acid metabolism, whereas those from the basal sections were enriched in quorum sensing and biofilm formation. Our results show that microbial communities exhibit spatial structuring, with no clear differences in diversity along the thallus axis, consistent with the tissue differentiation hypothesis. These findings extend the concept of tissue‐specific microbial differentiation, previously characterized in brown macroalgae, to red macroalgae despite their less complex morphology, highlighting conserved principles of macroalgal holobiont organization across lineages.\n\nGracilaria chilensis hosts distinct bacterial and microeukaryotic communities, and bacterial functions, along its apical–basal axis. This fine-scale organization reveals spatially structured host–microbiome interactions in red macroalgae, extending principles previously shown for brown algal holobionts.\n\nABSTRACT\nMacroalgal microbiomes play crucial roles in host health and function, yet their fine-scale spatial structuring along algal thallus remains poorly understood. Here, we characterized the bacterial and microbial eukaryotic communities associated with the red macroalga Gracilaria chilensis along its basal-apical axis, using 16S and 18S rRNA gene amplicon sequencing across three wild populations, and inferred the functional potential of bacterial communities. We detected significant taxonomic and functional differences among thallus sections. Apical and basal sections showed distinct compositional shifts across sites, with specific bacteria (Pseudahrensia, Granulosicoccus) and microbial eukaryotes (Tabularia, Thraustochytrium) showing section-specific enrichment. The inferred potential functions from the apical sections were enriched in carbon, purine and amino acid metabolism, whereas those from the basal sections were enriched in quorum sensing and biofilm formation. Our results show that microbial communities exhibit spatial structuring, with no clear differences in diversity along the thallus axis, consistent with the tissue differentiation hypothesis. These findings extend the concept of tissue-specific microbial differentiation, previously characterized in brown macroalgae, to red macroalgae despite their less complex morphology, highlighting conserved principles of macroalgal holobiont organization across lineages.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70509",
+    "date": "2026-12-02",
+    "authors": "Oscar R. Huanel, \nIgnacia Fuentes‐Valdivia, \nGénesis Parada‐Pozo, \nGustavo Rodríguez‐Valdecantos, \nMarie‐Laure Guillemin, \nCarolina Camus, \nSylvain Faugeron, \nNicole Trefault",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70509?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18S rRNA",
+        "18s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "18S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6173,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1111/1462-2920.70509"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b0aa73ec956dadaf3ea3be5a679e0836f919a368abf0bb2819332e36900e7604",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a528494bee0a21241b7f00005d0f9fd477718cf09d9d7de47296edce939c4bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Gracilaria chilensisの頂基軸が細菌および微生物真核生物群集を形成する",
+    "abstract_ja": "Gracilaria chilensisは、その頂端－基部軸に沿って、異なる細菌群集および微小真核生物群集、ならびに細菌機能を宿している。この微細スケールの組織化は、紅藻大型藻類における空間的に構造化された宿主－微生物叢相互作用を明らかにするものであり、褐色藻類のホロビオントについてこれまで示されてきた原理を拡張するものである。\n\n要旨\n大型藻類の微生物叢は、宿主の健康と機能において極めて重要な役割を果たすが、藻体に沿った微細スケールの空間的構造化については依然として十分に解明されていない。本研究では、3つの野生集団を対象に16Sおよび18S rRNA遺伝子アンプリコンシーケンシングを用い、紅藻大型藻類Gracilaria chilensisの基部－頂端軸に沿った細菌群集および微生物真核生物群集を特性評価し、細菌群集の機能的ポテンシャルを推定した。藻体の各部位間で、分類学的および機能的な有意な差異が認められた。頂端部位と基部部位では部位間で組成の明確な変化が見られ、特定の細菌（Pseudahrensia, Granulosicoccus）および微生物真核生物（Tabularia, Thraustochytrium）が部位特異的な濃縮を示した。頂端部位から推定された潜在的機能は、炭素、プリンおよびアミノ酸代謝に富んでいたのに対し、基部部位からはクオラムセンシングおよびバイオフィルム形成に富んでいた。我々の結果は、微生物群集が空間的構造化を示し、藻体軸に沿った多様性に明確な差異がないことを示しており、これは組織分化仮説と整合する。これらの知見は、褐色大型藻類でこれまで特性評価されてきた組織特異的な微生物分化の概念を、形態がより単純である紅藻大型藻類へと拡張するものであり、系統を超えて保存された大型藻類ホロビオント組織化の原理を浮き彫りにしている。\n\nGracilaria chilensisは、その頂端－基部軸に沿って、異なる細菌群集および微小真核生物群集、ならびに細菌機能を宿している。この微細スケールの組織化は、紅藻大型藻類における空間的に構造化された宿主－微生物叢相互作用を明らかにするものであり、褐色藻類のホロビオントについてこれまで示されてきた原理を拡張するものである。\n\n要旨\n大型藻類の微生物叢は、宿主の健康と機能において極めて重要な役割を果たすが、藻体に沿った微細スケールの空間的構造化については依然として十分に解明されていない。本研究では、3つの野生集団を対象に16Sおよび18S rRNA遺伝子アンプリコンシーケンシングを用い、紅藻大型藻類Gracilaria chilensisの基部－頂端軸に沿った細菌群集および微生物真核生物群集を特性評価し、細菌群集の機能的ポテンシャルを推定した。藻体の各部位間で、分類学的および機能的な有意な差異が認められた。頂端部位と基部部位では部位間で組成の明確な変化が見られ、特定の細菌（Pseudahrensia, Granulosicoccus）および微生物真核生物（Tabularia, Thraustochytrium）が部位特異的な濃縮を示した。頂端部位から推定された潜在的機能は、炭素、プリンおよびアミノ酸代謝に富んでいたのに対し、基部部位からはクオラムセンシングおよびバイオフィルム形成に富んでいた。我々の結果は、微生物群集が空間的構造化を示し、藻体軸に沿った多様性に明確な差異がないことを示しており、これは組織分化仮説と整合する。これらの知見は、褐色大型藻類でこれまで特性評価されてきた組織特異的な微生物分化の概念を、形態がより単純である紅藻大型藻類へと拡張するものであり、系統を超えて保存された大型藻類ホロビオント組織化の原理を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag061",
+    "title": "Lateral gene transfer shapes the distribution of nitrogen fixation within a cosmopolitan clade of marine Thalassolituus",
+    "abstract": "AbstractBiological nitrogen fixation converts dinitrogen gas into ammonia, supplying new bioavailable nitrogen to marine ecosystems, but the evolutionary processes shaping its distribution among heterotrophic bacteria remain unresolved. Thalassolituus, a genus within Oceanospirillaceae, is best known for hydrocarbon degradation. We analyzed 74 quality-filtered focal genomes within a dataset of 421 Oceanospirillaceae genomes to reconstruct the distribution and evolutionary history of the minimal nifHDKENB gene set. Twenty-five genomes encoded nif loci and occurred in four well-supported clades interspersed with genomes lacking the pathway. Statistical topology tests rejected the species-tree topology for concatenated NifHDK and NifHDKENB protein alignments, and twelve recombination events were supported by at least four detection methods. The core nifHDK gene order remained broadly conserved, but accessory neighborhoods differed among clades, and structural nifHDK genes showed stronger codon adaptation than biosynthesis nifENB genes. Clade 2 combined species-gene tree congruence, conserved gene neighborhoods, and comparatively high nifH codon adaptation, whereas Clades 1 and 4 showed greater phylogenetic discordance, more recombination, and weaker codon adaptation. Alkane degradation markers were widespread regardless of nif status, with aromatic degradation markers restricted to Clades 1 and 2 in putative diazotrophs. These results support a reticulate history in Thalassolituus, in which lateral acquisition introduced nitrogen fixation into distinct lineages, vertical inheritance preserved it within some clades, and homologous recombination reshaped nif loci. These processes help explain the uneven distribution of nitrogen fixation among related marine heterotrophic bacteria, and retaining nif genes may help some Thalassolituus lineages sustain growth on hydrocarbons under fixed-nitrogen limitation.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag061",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag061/9176373?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6115,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/femsmc/xtag061"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1114e9c5cde2e2b41c8769d2a97d13a9f17deb5744fdd0e2a5e6d9b71603f1a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1857548d79d900ecf90afba9895f93e9653f2f1aea4b1ef267b4308ed6b0109a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "側方遺伝子転移が、海洋性Thalassolituusの汎世界的な系統群における窒素固定の分布を規定している。",
+    "abstract_ja": "要旨 生物学的窒素固定は亜硝酸ガスをアンモニアに変換し、海洋生態系に新たな生物利用可能窒素を供給するが、その異栄養細菌間における分布を形作る進化過程は未解明のままである。Oceanospirillaceae科に属する属であるThalassolituusは、炭化水素分解で最もよく知られている。我々は、421個のOceanospirillaceaeゲノムのデータセットから品質フィルタリングを施した74個の焦点ゲノムを解析し、最小のnifHDKENB遺伝子セットの分布と進化史を再構築した。25個のゲノムがnif遺伝子座をコードしており、その4つの十分に支持されたクレードに分布し、その間に当該経路を欠くゲノムが点在していた。統計的トポロジー検定により、連結されたNifHDKおよびNifHDKENBタンパク質アライメントの種系統樹トポロジーは棄却され、12件の組換え事象が少なくとも4つの検出手法によって支持された。コアnifHDK遺伝子の順序は概ね保存されていたが、補助的な近傍領域はクレード間で異なり、構造的nifHDK遺伝子は生合成nifENB遺伝子よりも強いコドン適応を示していた。クレード2は、種-遺伝子系統樹の一致性、保存された遺伝子近傍領域、および比較的高いnifHコドン適応性を併せ持っていた一方、クレード1および4ではより大きな系統的不一致、より多くの組換え、およびより弱いコドン適応性が認められた。アルカン分解マーカーはnifの状態に関わらず広く分布していたが、芳香族分解マーカーは推定ジアゾトロフにおいてクレード1および2に限定されていた。これらの結果は、Thalassolituusにおける網状の進化史を支持するものであり、そこでは側方獲得によって異なる系統に窒素固定が導入され、垂直遺伝によって一部のクレード内でそれが維持され、相同組換えによってnif遺伝子座が再形成された。これらの過程は、近縁な海洋異栄養細菌間における窒素固定の不均一な分布を説明する一助となり、nif遺伝子を保持することが、窒素固定制限下で炭化水素による増殖を維持する一部のThalassolituus系統の助けとなる可能性がある。"
+  },
+  {
+    "id": "10.1093/femsec/fiag134",
+    "title": "Microbial and diazotrophic diversity across supra-, sub- and pro-glacial habitats of a southern Patagonian glacier",
+    "abstract": "AbstractGlaciers and ice sheets are active biogeochemical systems harbouring diverse microbial communities that drive nutrient cycling across connected glacial landscapes. Despite their local and global importance, Patagonian glaciers remain among the least characterised in the cryosphere. Here, we present the first integrated assessment of microbial community composition and nitrogen-fixation potential across the glacial continuum of Glacier Grey, in the Southern Patagonian Icefield, integrating 18S rRNA, 16S rRNA, and nifH gene amplicon sequencing across supra-, sub- and pro-glacial habitats. Community composition shifted markedly across our sampling gradient, from low-diversity supraglacial communities dominated by eukaryotic phototrophs and cyanobacterial diazotrophs to more heterogeneous subglacial and proglacial assemblages enriched in heterotrophic protists, fungi, and mixed bacterial and archaeal lineages. Surface-dominating lineages included Zygnematophycean algae of the genus Ancylonema, whose ASVs matched those from Greenland, Svalbard, the European Alps, and Signy Island, Antarctica. Across the gradient, prokaryotic communities were dominated by Pseudomonas and Polaromonas, while diazotrophic assemblages comprised Nostocales cyanobacteria and Pseudomonadota, with a substantial proportion of ASVs remaining unassigned, indicating extensive unresolved diversity. These findings demonstrate that the Southern Patagonian Icefield broadly follows global cold microbiome patterns while harbouring regionally distinct and taxonomically novel assemblages, highlighting the urgent need to expand sampling of this understudied component of the global cryosphere.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag134",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag134/9185737?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "18S rRNA",
+        "18s rrna",
+        "Pseudomonas",
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "cyanobacterial",
+        "fungi",
+        "microbial",
+        "microbiome",
+        "prokaryotic",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA",
+          "18S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6113,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/femsec/fiag134"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2c2c2e9f2d77bf190bc0373b1cef286bc408a79dde30f39dabb7f57a0c4df976",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47835dc66de54f055e89da985a2c47cf55676824d8916d5dfcfa44f8159a48be",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:45:06.254084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パタゴニア南部の氷河における氷上・氷下・氷前生息域の微生物および窒素固定生物の多様性",
+    "abstract_ja": "要旨 氷河および氷床は活発な生物地球化学的システムであり、相互に連なる氷河景観において栄養塩循環を駆動する多様な微生物群集を宿している。局所的および地球規模で重要であるにもかかわらず、パタゴニアの氷河は氷圏において最も特性解析が進んでいない地域の一つである。本研究では、南パタゴニア氷原のグレイ氷河という氷河連続体において、超氷河、亜氷河、および前氷河生息地にわたる18S rRNA、16S rRNA、およびnifH遺伝子アンプリコンシーケンシングを統合し、微生物群集組成と窒素固定能に関する初の統合的評価を提示する。群集組成はサンプリング勾配に沿って著しく変化し、真核光栄養生物とシアノバクテリア系ジアゾ栄養生物が優占する低多様性の超氷河群集から、従属栄養原生生物、真菌、および細菌・古細菌の混合系統が富集した、より不均質な亜氷河および前氷河群集へと移行した。地表を優占する系統には、アンキロネマ属のジグネマト藻類が含まれており、そのASV数はグリーンランド、スヴァールバル諸島、欧州アルプス、および南極のシグニー島のものと一致した。勾配全体を通じて、原核生物群集はシュードモナス属とポラロモナス属が優占し、ジアゾ栄養生物群集はノストカレス属のシアノバクテリアとシュードモナドタ属で構成されていたが、相当数のASVが未同定のままであり、未解明の多様性が広範に存在することが示された。これらの知見は、南パタゴニア氷原が概ね地球規模の寒冷微生物叢パターンに従いつつ、地域的に異なり分類学的に新規な群集を宿していることを示しており、地球規模の氷圏において研究が進んでいないこの構成要素のサンプリングを拡大することが急務であることを浮き彫りにしている。"
   }
 ]
