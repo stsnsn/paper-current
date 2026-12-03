@@ -369341,5 +369341,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "受容体トレードオフによる耐性抑制ファージ-抗生物質カクテルの合理的設計",
     "abstract_ja": "ファージ療法の有用性は、ファージ感染に対する細菌の耐性の急速な進化によって制限される可能性がある。本研究において、Shen & Gitaiは、受容体関連の進化的トレードオフを活用して耐性を抑制するファージ－抗生物質併用療法を合理的に設計するための枠組みを確立する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1981344",
+    "title": "Molecular analysis of the virulence of the acne-associated Cutibacterium acnes strain using Caenorhabditis elegans",
+    "abstract": "Cutibacterium acnes is a commensal bacterium commonly found on human skin; however, many aspects of its biological effects on the host are unclear. Previous studies using Caenorhabditis elegans as an alternative model host revealed that strains prevalent on healthy skin (healthy skin-associated Cutibacterium acnes [HACA] strains) do not shorten the lifespan of nematodes, whereas strains with ribotypes preferentially detected in acne patients (acne-associated Cutibacterium acnes [AACA] strains) do. This study aimed to identify genetic markers whose expression is regulated by AACAs and to clarify the molecular basis of defense responses against AACAs. Transcriptome analysis identified col-80 and col-93 as negative genetic markers that were suppressed by AACA strains, and dpy-14 and dpy-17 as positive markers that were induced by AACAs. Analysis using worm mutants of the npr-8 gene, which encodes NPR-8, a GPCR that negatively regulates collagen (col) genes, revealed that the expression of col-80 and col-93 increased in npr-8 mutants. Moreover, the lifespan-shortening effect of the AACA strain HM-552 was not observed in the npr-8 mutant. Meanwhile, the induction of dpy-14 and dpy-17 gene expression has been reported to be regulated by BLMP-1. In blmp-1 mutant worms, both the HACA strain HM-555 and AACA strain HM-552 feeding groups showed significantly reduced lifespans compared to that of wild-type worms. Understanding the host defense responses regulated by AACAs would help highlight the differences between HACAs and AACAs.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981344",
+    "date": "2026-12-03",
+    "authors": "Eriko Kage-Nakadai",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1981344",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6122,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981344"
+    ],
+    "translation": {
+      "title": {
+        "hash": "14c83994e2f1db8dc530f4844decf1f89b146f42a082fe0b0d6670292046dab3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "df734088350e8ce689737202704f1f6983264381fb0b244082b14c755666b276",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "線虫C. elegansを用いた痤瘡関連アクネ菌株の病原性の分子解析",
+    "abstract_ja": "Cutibacterium acnesはヒトの皮膚に一般的に見られる常在菌であるが、宿主に対する生物学的影響については不明な点が多い。Caenorhabditis elegansを代替モデル宿主として用いた先行研究では、健常皮膚に優占する株（健常皮膚関連Cutibacterium acnes［HACA］株）は線虫の寿命を短縮させない一方、ニキビ患者で優先的に検出されるリボタイプを持つ株（ニキビ関連Cutibacterium acnes［AACA］株）は寿命を短縮させることが明らかとなった。本研究では、AACAによって発現が制御される遺伝子マーカーを同定し、AACAに対する防御応答の分子基盤を明らかにすることを目的とした。トランスクリプトーム解析により、AACA株によって抑制される陰性遺伝子マーカーとしてcol-80およびcol-93が、AACAによって誘導される陽性マーカーとしてdpy-14およびdpy-17が同定された。コラーゲン（col）遺伝子を負に制御するGPCRであるNPR-8をコードするnpr-8遺伝子の変異体を用いた解析では、npr-8変異体においてcol-80およびcol-93の発現が増加することが明らかになった。また、AACA株HM-552による寿命短縮効果はnpr-8変異体では認められなかった。一方、dpy-14およびdpy-17遺伝子の発現誘導はBLMP-1によって制御されることが報告されている。blmp-1変異体虫では、HACA株HM-555およびAACA株HM-552の両給餌群において、野生型虫と比較して有意に寿命が短縮した。AACAによって制御される宿主防御応答を理解することは、HACAとAACAの相違点を明らかにする一助となるだろう。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00886-26",
+    "title": "No-known-vector flaviviruses exhibit diverse replication and virulence phenotypes in mice.",
+    "abstract": "The Orthoflavivirus genus (flaviviruses) includes globally significant arboviruses, which cycle between arthropod vectors (mosquitoes and ticks) and vertebrate hosts. In contrast, no-known-vector flaviviruses (NKVFVs) have been isolated from rodents and bats, but not arthropods, so they are thought to spread by vector-independent routes. However, little is known about the host range and pathogenic mechanisms of these viruses. To evaluate NKVFV pathogenesis, we infected wild-type, Ifnar1-/-, and Ifnar1-/- Ifngr1-/- mice by footpad inoculation with 12 NKVFVs: Entebbe bat virus (ENTV), Sokuluk virus (SOKV), Yokose virus (YOKV), Modoc virus (MODV), Apoi virus (APOIV), Jutiapa virus (JUTV), Sal Vieja virus (SVV), Dakar bat virus (DBV), Rio Bravo virus (RBV), Montana myotis leukoencephalitis virus (MMLV), Phnom Penh bat virus (PPBV), and Tamana bat virus (TABV). We compared these NKVFVs to the mosquito-borne Zika virus and Kedougou virus and to the tick-borne Langat virus and Kadam virus. We monitored disease signs and measured viremia. Seven NKVFVs (ENTV, SOKV, YOKV, MODV, APOIV, DBV, RBV) were virulent in Ifnar1-/- mice, causing 100% lethality within 9 days post-infection, accompanied by viremia. All viruses tested were virulent in Ifnar1-/- Ifngr1-/- mice and produced greater viremia compared to Ifnar1-/- mice. No viremia or disease signs were detected in wild-type mice. We further evaluated RBV, MMLV, and PPBV replication in mouse primary fibroblasts and bone marrow-derived macrophages, as well as in cell lines from three bat species. Altogether, our results provide new information about the virulence and replication phenotypes of NKVFVs, supporting future studies investigating NKVFV-specific and pan-flavivirus pathogenic mechanisms.IMPORTANCEFlaviviruses that cause human disease are transmitted by mosquitoes and ticks (e.g., West Nile virus, yellow fever virus, tick-borne encephalitis virus). But there are related flaviviruses that are not known to infect arthropods, so are thought to spread by vector-independent routes (no-known-vector flaviviruses, NKVFVs). Not much is known about NKVFVs, but they provide an opportunity to understand flavivirus replication, tropism, and pathogenesis more broadly. We evaluated a panel of 12 NKVFVs for their ability to cause disease in mice with and without antiviral interferon responses as well as their replication in mouse cells. Our findings provide new information about these under-studied viruses and demonstrate which mouse models may be appropriate to use for further studies with NKVFVs.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00886-26",
+    "date": "2026-10-22",
+    "authors": "Dorminey ME, Nielsen JR, Sanders W, Moorman NJ, Lazear HM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910923",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776729",
+    "pmid": "42910923",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3583,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00886-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "00b932b8bc2293b998e28fff44661c9132564e123138d283f1217a5b9c415e93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38e62fe7b615c092ce8e4387ba913033b28450c762cb3f2ce51ff3a8c93af7a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "未知のベクターを持つフラビウイルスは、マウスにおいて多様な複製および病原性表現型を示す。",
+    "abstract_ja": "Orthoflavivirus属（フラビウイルス）は、節足動物媒介生物（蚊やマダニ）と脊椎動物宿主の間で循環する、世界的に重要なアルボウイルスを含む。対照的に、媒介生物不明フラビウイルス（NKVFVs）は齧歯類やコウモリから分離されているが、節足動物からは分離されておらず、そのため媒介生物に依存しない経路で伝播すると考えられている。しかし、これらのウイルスの宿主範囲や病原性機序についてはほとんど解明されていない。NKVFVの病原性を評価するため、野生型、Ifnar1-/-、およびIfnar1-/- Ifngr1-/-マウスに対し、12種類のNKVFV（エンテベコウモリウイルス（ENTV）、ソクルクウイルス（SOKV）、ヨコセウイルス（YOKV）、モドックウイルス（MODV）、アポイウイルス（APOIV）、ジュティアパウイルス（JUTV）、サル・ビエハウイルス（SVV）、ダカールコウモリウイルス（DBV）、リオ・ブラボウイルス（RBV）、モンタナオオコウモリ白質脳炎ウイルス（MMLV）、プノンペンコウモリウイルス（PPBV）、およびタマナコウモリウイルス（TABV））を足底接種により感染させた。これらのNKVFVを、蚊媒介性のジカウイルスおよびケドゥグーウイルス、ならびにマダニ媒介性のランガットウイルスおよびカダムウイルスと比較した。疾患徴候をモニタリングし、ウイルス血症を測定した。7種類のNKVFV（ENTV、SOKV、YOKV、MODV、APOIV、DBV、RBV）はIfnar1-/-マウスにおいて強毒であり、感染後9日以内にウイルス血症を伴い100%の致死率を示した。試験したすべてのウイルスはIfnar1-/- Ifngr1-/-マウスにおいて強毒であり、Ifnar1-/-マウスと比較してより高度なウイルス血症を引き起こした。野生型マウスではウイルス血症や疾患徴候は認められなかった。さらに、マウス初代線維芽細胞および骨髄由来マクロファージ、ならびに3種のコウモリ由来の細胞株におけるRBV、MMLV、およびPPBVの複製能を評価した。総じて、本研究の結果は、NKVFVの強毒性および複製表現型に関する新たな知見を提供するものであり、NKVFV特異的および汎フラビウイルスの病原性機序を調査する今後の研究を支持するものである。重要性ヒト疾患を引き起こすフラビウイルスは、蚊やマダニによって媒介される（例：ウエストナイルウイルス、黄熱ウイルス、ダニ媒介性脳炎ウイルス）。しかし、節足動物に感染することが知られていない関連フラビウイルスが存在し、これらは媒介生物に依存しない経路で伝播すると考えられている（媒介生物不明フラビウイルス、NKVFVs）。NKVFVについてはあまり知られていないが、これらはフラビウイルスの複製、指向性、および病原性をより広範に理解する機会となる。我々は、抗ウイルスインターフェロン応答の有無にかかわらずマウスに疾患を誘発する能力、およびマウス細胞における複製能について、12種類のNKVFVパネルを評価した。本研究の知見は、十分に研究されていないこれらのウイルスに関する新たな情報を提供するものであり、NKVFVを用いた今後の研究にどのマウスモデルが適切であるかを示すものである。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3003844",
+    "title": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
+    "abstract": "by Caroline Henrot, Laurent Debarbieux, Marie-Agnès Petit\n\nLysogens—bacteria harboring prophages—are prevalent in the human gut microbiota. Nevertheless, factors triggering induction or repression of prophages remain poorly characterized. Here, we studied the involvement of bacteriocins—antibacterials involved in bacteria–bacteria competition—in prophage induction. We screened a collection of 1,768 fecal Escherichia coli isolates for bacteriocin-producing strains and selected 30 to test their capacity to induce a λ-related coliphage. In these, we identified 74 bacteriocin genes and demonstrated that only those coding a DNA-damaging bacteriocin trigger prophage induction. From one strain co-producing an E-type endonuclease colicin and the Mcc1229 microcin, we demonstrate that these colicins induce a broad panel of temperate phage genera. Assessing bacterial competition by pairwise cocultures between an E-type endonuclease-producing strain and a λ-lysogen revealed enhanced prophage induction and increased emergence of new lysogens among the bacteriocin producers. Remarkably, while the λ-lysogen was outcompeted by the E-type endonuclease colicin producer within 6 hours in vitro, both populations were maintained at comparable levels over 10 days in dixenic mice. This work reveals a dual role for DNA-damaging bacteriocins that kill competitors by prophage induction and propagate lysogeny.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3003844",
+    "date": "2026-12-02",
+    "authors": "Marie-Agnès Petit",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "microbiota",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6176,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1371/journal.pbio.3003844"
+    ],
+    "translation": {
+      "title": {
+        "hash": "30a2c7e9e4525c18b5d9fc260c9f199b8d94bb250defe4a76df6d1d8ff34a1fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d89c376bc3c3b9182a2af9e3e486a9496aa93509da06e1e919300ec5d9a34b3f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト腸内大腸菌由来のDNA損傷性バクテリオシンはプロファージ誘導を惹起し、溶原性を促進する。",
+    "abstract_ja": "キャロライン・ヘンロット、ローラン・デバルビュー、マリー＝アニエス・プティ 著\n\nプロファージを保有する細菌であるリゾゲンは、ヒト腸内細菌叢に広く分布している。しかしながら、プロファージの誘導または抑制を惹起する因子については、依然として十分に解明されていない。本研究では、細菌間競争に関与する抗菌物質であるバクテリオシンのプロファージ誘導への関与について検討した。1,768株の糞便由来大腸菌分離株の中からバクテリオシン産生株をスクリーニングし、λ関連コリファージを誘導する能力を検証するため30株を選定した。これらの株の中から74個のバクテリオシン遺伝子を同定し、DNA損傷性バクテリオシンをコードする遺伝子のみがプロファージ誘導を惹起することを実証した。E型エンドヌクレアーゼ・コリシンとMcc1229マイクロシンを共産生する1株を用い、これらのコリシンが広範な温性ファージ属を誘導することを実証した。E型エンドヌクレアーゼ産生株とλ-リゾゲンのペア共培養により細菌間競争を評価したところ、バクテリオシン産生株においてプロファージ誘導の亢進と、新規リゾゲンの出現増加が認められた。特筆すべきことに、in vitroではλ-リゾゲンがE型エンドヌクレアーゼ・コリシン産生株に6時間以内に競争で敗れたのに対し、ディキセンマウスでは両集団が10日間にわたって同程度のレベルで維持された。本研究は、プロファージ誘導によって競合相手を死滅させ、同時にリゾゲン形成を増殖させるという、DNA損傷性バクテリオシンの二重の役割を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag284",
+    "title": "Malassezia polyketide synthase coordinates fungal surface structure, fatty acid metabolism, and host–microbe interactions",
+    "abstract": "AbstractSkin is a lipid-rich immune barrier in which bioactive lipids influence host–microbe interactions. Malassezia yeasts lack fatty acid synthase but encode a conserved polyketide synthase (PKS) whose function remains unclear. Combining comparative genomics, in vivo expression, targeted deletion of the PKS gene in M. furfur (pksΔ), lipidomics, keratinocyte co-culture, and joint PCA, we found that PKS loss alters fungal fatty-acid handling and surface integrity, and coincides with changes in keratinocyte cytokine output. PKS expression decreased on chemically induced AD-like murine skin but increased following clotrimazole exposure, with the greatest induction observed in the least susceptible strain. Under baseline condition, pksΔ mutants showed comparable growth to the WT. Under clotrimazole exposure, they reached lower maximal densities, despite unchanged minimum inhibitory concentrations (MIC). PKS deletion also reduced cell-surface hydrophobicity and adhesion and altered envelope ultrastructure. Lipid profiling revealed greater depletion of extracellular polyunsaturated fatty acids (PUFAs), smaller intracellular PUFA pools, and increased levels of arachidonate-pathway mediators, including anandamide (AEA), tetranor-12-HETE, and 11,12-DHET, in pksΔ mutants. In keratinocyte co-culture, pksΔ elicits higher IFN-inducible chemokines CXCL10/CXCL11, but lower Th2-associated (IL-4, CCL26) and innate proinflammatory (IL-1α/β, TNF-α, GM-CSF, IL-6) cytokines. Joint PCA of fungal lipids and host cytokines separates pksΔ from WT along a coordinated axis: pksΔ end is associated with higher arachidonate-pathway mediators and higher CXCL10/11, whereas WT end is associated with higher parent n-3/n-6 PUFA pools and higher IL-1/TNF and Th2/eosinophilic readouts. Together, these findings identify PKS as a context-responsive regulator associated with fungal fatty acid metabolism, cell-surface properties, and keratinocyte immune responses. They also highlight PKS-associated lipid mediators as candidates for further investigation in skin inflammation and antifungal responses.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag284",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag284/9185861?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbe",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6108,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/ismejo/wrag284"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0cd5a5bdcabc01feaa1a1c4078f7d0f360087df2e906ab71d995e0852c89995f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b08710d992cc45c8117a6c5eae3d6425b9844cbf913356f0711bda52775e73c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:07:19.186940+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マラセジア多環菌合成酵素は、真菌の表面構造、脂肪酸代謝、および宿主－微生物間相互作用を協調的に制御する。",
+    "abstract_ja": "要旨：皮膚は脂質に富む免疫バリアであり、そこでは生理活性脂質が宿主と微生物の相互作用に影響を及ぼす。マラセチア属酵母は脂肪酸合成酵素を欠くが、その機能が未解明である保存型ポリケチド合成酵素（PKS）をコードしている。比較ゲノミクス、in vivo発現、M. furfurにおけるPKS遺伝子の標的欠失（pksΔ）、リピドミクス、角化細胞共培養、および統合PCAを組み合わせることで、PKSの欠損が真菌の脂肪酸処理および表面の完全性を変化させ、角化細胞のサイトカイン産生の変化と一致することを見出した。化学的に誘導したAD様マウス皮膚においてPKSの発現は低下したが、クロトリマゾール曝露後には増加し、最も感受性の低い株で最大の誘導が認められた。ベースライン条件下では、pksΔ変異体はWTと同等の増殖を示した。クロトリマゾール曝露下では、最小発育阻止濃度（MIC）に変化はなかったものの、最大密度は低下した。PKSの欠失はまた、細胞表面の疎水性と接着性を低下させ、エンベロープの超微細構造を変化させた。脂質プロファイリングにより、pksΔ変異体では細胞外多価不飽和脂肪酸（PUFA）の枯渇が著しく、細胞内PUFAプールが縮小し、アナンダミド（AEA）、テトラノール-12-HETE、および11,12-DHETを含むアラキドン酸経路メディエーターのレベルが上昇していることが明らかになった。角化細胞共培養において、pksΔはより高いIFN誘導性ケモカインであるCXCL10/CXCL11を誘導するが、Th2関連（IL-4, CCL26）および自然炎症性（IL-1α/β, TNF-α, GM-CSF, IL-6）サイトカインの誘導は低下した。真菌脂質と宿主サイトカインの統合PCAにより、pksΔとWTは協調的な軸に沿って分離された。すなわち、pksΔ末端はより高いアラキドン酸経路メディエーターおよびより高いCXCL10/11と関連し、一方でWT末端はより高い親n-3/n-6 PUFAプール、およびより高いIL-1/TNFおよびTh2/好酸球性リードアウトと関連していた。これらの知見を総合すると、PKSは真菌の脂肪酸代謝、細胞表面特性、および角化細胞の免疫応答に関連するコンテキスト応答性調節因子として同定される。また、PKS関連脂質メディエーターが、皮膚炎症および抗真菌応答におけるさらなる研究の候補であることを浮き彫りにしている。"
   }
 ]
