@@ -368464,5 +368464,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "環境中のClostridium perfringensにおける粘液適応能欠損の遺伝的メカニズム",
     "abstract_ja": "要旨Clostridium perfringensは、動物の腸管と環境間を移動する人獣共通の嫌気性病原体である。ムチンの分解と接着は腸管定着に不可欠であるが、ムチン適応能低下の背後にある遺伝的メカニズムは依然として不明である。我々は、動物の糞便、腸内容物、および環境試料から35株を分離した。表現型解析（ホスホリパーゼC活性、溶血、バイオフィルム形成、およびムチン接着）の結果、環境分離株A15は重度のムチン定着能異常を示していたが、溶血および毒素分泌は正常であった。全ゲノムシーケンシングにより、A15のゲノムが効率化されており、コアゲノム系統樹において明確なロングブランチクレードを形成していること、また、糖質活性酵素（CAZyme）遺伝子、特にムチン分解に必要な分泌型グリコシド加水分解酵素の大規模な欠失を有することが明らかになった。炭素源増殖試験により、A15はグルコース上で正常に増殖するが、ムチンを唯一の炭素源とした場合には増殖が著しく制限されることが確認された。トランスクリプトミクスにより、ムチン由来の遊離N-アセチルニューラミン酸が、分泌型シアリダーゼ遺伝子nanIの高発現を特異的に誘導することが示された。A15においてnanIが本来欠如しているため、律速段階である脱シアル化が阻害され、細菌によるムチン由来シグナルの感知が消失し、最終的にムチン適応能が損なわれた。総じて、我々のマルチオミクス研究は、長期的な環境ニッチ圧が適応的なゲノム縮小を駆動し、重要なnanI遺伝子の喪失を引き起こしたことを実証している。これが、環境中のC. perfringensにおけるムチン定着能異常の主要な遺伝的基盤である。これらの知見は、腸内嫌気性菌におけるニッチ駆動型還元進化説を拡張するものであり、C. perfringens関連腸疾患を予防するための分子標的を提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1986188",
+    "title": "Phase-associated differences in gut microbiota after kidney transplantation: an integrated clinical-microbiome machine-learning study",
+    "abstract": "ObjectiveRenal-function status after kidney transplantation is influenced by immunosuppressive exposure, host factors, and the gut microbiome. We aimed to characterize phase-associated differences in gut microbiota between recipients sampled at 3–12 months and those sampled more than 12 months after transplantation, and to explore whether integrated clinical–microbiome machine-learning models could classify contemporaneous renal-function and diarrhea status.MethodsWe profiled gut microbiota diversity and composition by metagenomic sequencing in 22 kidney transplant recipients sampled at 3–12 months post-transplantation (Early group) and 25 recipients sampled more than 12 months post-transplantation (Late group). Clinical-only, microbiome-only, and integrated models were evaluated using repeated nested stratified three-fold cross-validation with 100 outer repetitions. For the renal-status tasks, sampling-associated serum creatinine, eGFR, and any variable directly or indirectly derived from the outcome definition were excluded from all predictor sets. For diarrhea classification, transplant phase was included as a prespecified covariate, with continuous time since transplantation used in sensitivity analysis. Repeated held-out probabilities were aggregated to one out-of-fold probability per patient; patient-level bootstrap confidence intervals and outer-repetition AUC distributions were reported.ResultsAmong 47 recipients, high tacrolimus concentration variability (Tac-CV; exploratory cutoff 18.23%) was associated with impaired early graft recovery (p = 0.014; OR = 16.25) and unfavorable late clinical status (p < 0.01; OR = 38.64). The Late group contained 1,013 group-specific microbial features, compared with 670 in the Early group. Pseudomonadota was approximately 30% in the Early group and 20% in the Late group, whereas Actinomycetota was 17.9% versus 25.1%, Bacteroidota 7.7% versus 15.2%, and Ascomycota not detected under the prespecified filtering criteria versus 4.7%, respectively. Diarrhea was characterized by community restructuring, depletion of Roseburia, Bifidobacterium, and Bacteroides, and enrichment of Escherichia and Streptococcus. The integrated models showed AUCs of 0.82 (95% CI, 0.66–0.93) for Early-group elevated renal status and 0.84 (0.69–0.94) for Late-group elevated renal status. The phase-adjusted diarrhea model yielded an AUC of 0.83 (0.70–0.92). Median AUCs across 100 outer repetitions were 0.81 (IQR, 0.77–0.85), 0.83 (0.79–0.86), and 0.82 (0.78–0.85), respectively. In the phase-comparison analysis, multivariate dispersion was not significantly different (PERMDISP F = 1.18, p = 0.284), and the phase term remained associated with Bray–Curtis structure after adjustment for prespecified available covariates (PERMANOVA R2 = 0.064, p = 0.004). Across Tac-CV sensitivity models, continuous coding yielded comparable integrated-model AUCs (0.83, 0.85, and 0.84 for the three tasks, respectively); cutoff-based associations became less precise at 25%.ConclusionGut microbiota profiles differ substantially across post-transplant phases and clinical states. Tacrolimus exposure variability and microbiome composition provide complementary exploratory information for identifying contemporaneous graft-related and gastrointestinal status. The integrated machine-learning framework warrants prospective validation in larger cohorts before clinical use.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1986188",
+    "date": "2026-12-03",
+    "authors": "Yunchao Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1986188",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6119,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1986188"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5a1dceeca74fa89147e30e04d65626f6facb06fb37bdbeb57fec2e0f8fabd22a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0c25391ff43f1aa902e22ffe1ebc7dfa721290ce285194337e93707538255b56",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腎移植後の腸内細菌叢の相関連差：臨床・微生物叢統合型機械学習研究",
+    "abstract_ja": "目的腎移植後の腎機能状態は、免疫抑制剤への曝露、宿主因子、および腸内細菌叢の影響を受ける。本研究では、移植後3～12か月時点で検体採取したレシピエントと、移植後12か月を超えて検体採取したレシピエントとの間で、腸内細菌叢のフェーズ関連の差異を明らかにするとともに、統合的な臨床・微生物叢機械学習モデルを用いて、同時的な腎機能状態および下痢状態を分類できるかを検討することを目的とした。方法移植後3～12か月時点で検体採取した腎移植レシピエント22例（早期群）と、移植後12か月を超えて検体採取したレシピエント25例（後期群）を対象に、メタゲノムシーケンシングにより腸内細菌叢の多様性と組成をプロファイリングした。臨床データのみ、微生物叢のみ、および統合モデルを、100回の外部反復を用いた反復入れ子型層化3分割交差検証により評価した。腎機能状態の解析においては、サンプリングに関連する血清クレアチニン、eGFR、およびアウトカム定義から直接的または間接的に導出されたあらゆる変数をすべての予測因子セットから除外した。下痢の分類では、移植フェーズを事前指定の共変量として含め、感度分析には移植後の連続時間を使用した。反復ホールドアウト確率を集約して患者あたり1つのアウトオブフォールド確率とし、患者レベルのブートストラップ信頼区間および外部反復のAUC分布を報告した。結果47例のレシピエントにおいて、タクロリムス濃度の変動性が高いこと（Tac-CV；探索的カットオフ値 18.23%）は、早期のグラフト回復不全（p = 0.014; OR = 16.25）および後期の不良な臨床状態（p < 0.01; OR = 38.64）と関連していた。後期群では1,013個の群特異的な微生物学的特徴が認められたのに対し、早期群では670個であった。Pseudomonadotaは早期群で約30%、後期群で20%であった一方、Actinomycetotaは17.9%対25.1%、Bacteroidotaは7.7%対15.2%、Ascomycotaは事前指定のフィルタリング基準で検出されなかったが4.7%であった。下痢は、コミュニティの再構成、Roseburia、Bifidobacterium、およびBacteroidesの減少、ならびにEscherichiaおよびStreptococcusの増加によって特徴づけられた。統合モデルのAUCは、早期群の腎機能状態上昇で0.82（95% CI, 0.66–0.93）、後期群の腎機能状態上昇で0.84（0.69–0.94）であった。フェーズ調整済み下痢モデルのAUCは0.83（0.70–0.92）であった。100回の外部反復における中央値AUCは、それぞれ0.81（IQR, 0.77–0.85）、0.83（0.79–0.86）、0.82（0.78–0.85）であった。フェーズ比較解析において、多変数散布図に有意差は認められず（PERMDISP F = 1.18, p = 0.284）、事前指定の利用可能な共変量で調整した後も、フェーズ項はBray–Curtis構造と関連していた（PERMANOVA R2 = 0.064, p = 0.004）。Tac-CV感度モデル間では、連続コーディングにより同等の統合モデルAUCが得られた（3つのタスクでそれぞれ0.83、0.85、0.84）。カットオフ値に基づく関連付けは、25%で精度が低下した。結論腸内細菌叢のプロファイルは、移植後のフェーズおよび臨床状態によって大きく異なる。タクロリムス曝露の変動性と微生物叢組成は、同時的なグラフト関連状態および消化管状態を特定するための補完的な探索的情報を提供する。統合的な機械学習フレームワークは、臨床応用に先立ち、より大規模なコホートでの前向き検証が必要である。"
+  },
+  {
+    "id": "10.1186/s13059-026-04370-x",
+    "title": "Spatiotemporal microbial assembly and microevolution during early-life dietary transition in the dairy calf gut microbiome",
+    "abstract": "Background\n                     Early-life gut microbiome development involves dynamic ecological and evolutionary processes, but the mechanisms underlying microbial assembly and diversification during this developmental period remain incompletely understood.\n                  \n                     Results\n                     Using dairy calves as an early-life ruminant system, we establish a genome-resolved catalog comprising 386 closed genomes and 2,147 species-level genome bins, substantially expanding available reference resources for the early-life bovine gut microbiome. Microbial communities exhibit temporally structured succession patterns, with deterministic ecological processes contributing more strongly in the stomach and hindgut, and stochastic processes contributing more to community variation in the small intestine. Genome-wide single-nucleotide variant analyses identify pN/pS patterns consistent with selection acting on carbohydrate-active functions. Functional validation shows that variants of Escherichia coli lacZ and Cryptobacteroides sp. 900316045 bglB-4 exhibit distinct enzymatic activities, providing representative examples of genotype-associated functional variation. Comparative genomics further reveals age-associated divergence among Prevotella populations through both species turnover and within-species genomic variation, with functional differences associated with changing nutritional environments during development.\n                  \n                     Conclusions\n                     Together, these findings provide a genome-resolved framework for understanding spatiotemporal microbial assembly and microevolution during early-life development of the dairy calf gut microbiome, and establish a reference resource for future studies of gut microbial assembly and within-species functional variation in early life.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04370-x",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04370-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6178,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1186/s13059-026-04370-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5d9f9d8d8c1fd0bc75692f2ea2b9763ac0ccec87dc780a41558afcdbc40e72f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5b2c8ce92cbf1e142a6aa778323f341c222822d91c2f0cb61cca9addb7aa1fbc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乳牛仔牛の腸内細菌叢における生後早期の食餌移行時の時空間的な微生物集合と微小進化",
+    "abstract_ja": "背景\n                     幼若期の腸内微生物叢の形成には動的な生態学的・進化的プロセスが関与しているが、この発達期における微生物の集合と多様化の基盤となるメカニズムは依然として十分に解明されていない。\n                  \n                     結果\n                     乳用子牛を幼若期反芻動物系として用い、386個の閉ゲノムと2,147個の種レベルゲノムビンからなるゲノム解像度のカタログを構築し、幼若期ウシ腸内微生物叢に関する利用可能なリファレンスリソースを大幅に拡充した。微生物群集は時間的に構造化された遷移パターンを示し、胃および後腸では決定論的な生態学的プロセスが、小腸では確率的なプロセスが群集の変動により強く寄与していた。ゲノムワイドな一塩基変異解析により、炭水化物活性機能に対する選択に整合するpN/pSパターンが同定された。機能検証の結果、Escherichia coli lacZおよびCryptobacteroides sp. 900316045 bglB-4の変異体が異なる酵素活性を示すことが明らかになり、遺伝子型に関連する機能変異の代表的な例となった。比較ゲノミクスにより、種の入れ替わりと種内ゲノム変異の両方を通じてPrevotella集団間に年齢関連の分岐が存在することがさらに明らかになり、機能的な差異は発達過程における栄養環境の変化に関連していた。\n                  \n                     結論\n                     これらの知見を総合すると、乳用子牛の腸内微生物叢の幼若期発達における時空間的な微生物集合と微小進化を理解するためのゲノム解像度の枠組みが提供され、幼若期における腸内微生物集合および種内機能変異に関する今後の研究のためのリファレンスリソースが確立された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1128/jb.00257-26",
+    "title": "Diversity of bacterial degradosomes and degradosome-like networks.",
+    "abstract": "Regulation of RNA pools in bacteria is a fundamentally important process to allow for survival and adaptation to changing environments. RNA degradation is an important piece of this regulation carried out, in part, by the core RNA degradosome, which is a multiprotein complex composed of ribonucleases (RNases), RNA helicases, and sometimes central carbon metabolic enzymes. In this review, we highlight the diversity in degradosome composition across all phyla of bacteria and the differences between stable degradosomes and the more recently recognized transient degradosome-like networks (DLNs). Additionally, we describe advancements in understanding the RNA targets and subcellular organization of degradosomes/DLNs. Importantly, we discuss the roles of RNA degradosomes/DLNs during physiologically relevant stress as well as virulence. Our review reveals the great diversity among degradosomes/DLNs and underscores the need to study a range of bacterial species in this field beyond traditional model systems.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00257-26",
+    "date": "2026-11-02",
+    "authors": "Rapiejko AR, Shell SS.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42969969",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13784195",
+    "pmid": "42969969",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3576,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jb.00257-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "26f7935c143871962b9c79d2b5b3b155e7b1a301ecb37fdd0fc7847925fbc2fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "df863f121ab5a1d1be9b0b77fe59db81eb1f5e8fd53bbe284b420017fc55afb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌性デグラドソームおよびデグラドソーム様ネットワークの多様性。",
+    "abstract_ja": "細菌におけるRNAプールの調節は、生存および変化する環境への適応を可能にする上で根本的に重要なプロセスである。RNA分解はこの調節における重要な構成要素であり、その一部は、リボヌクレアーゼ（RNase）、RNAヘリカーゼ、および場合によっては中心炭素代謝酵素からなる多タンパク質複合体であるコア分解ソームによって担われている。本総説では、細菌の全門にわたる分解ソーム組成の多様性と、安定な分解ソームと、より近年に認識された一過性の分解ソーム様ネットワーク（DLN）との相違点について強調する。さらに、分解ソーム／DLNのRNA標的および細胞内組織化に関する理解の進展について述べる。重要な点として、生理学的に意義のあるストレスおよび病原性におけるRNA分解ソーム／DLNの役割について論じる。本総説は、分解ソーム／DLN間の大きな多様性を明らかにするとともに、この分野において従来のモデル系を超えて幅広い細菌種を研究する必要性を強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.01128-26",
+    "title": "A seven-valent norovirus mRNA vaccine elicits robust humoral responses in preclinical models.",
+    "abstract": "Noroviruses are a leading cause of acute gastroenteritis and impose a substantial global disease burden, particularly in children younger than 5 years and in older adults. Although multiple vaccine candidates are in preclinical and clinical development, no targeted intervention has been approved. We previously reported that a pentavalent mRNA vaccine candidate encoding VP1 proteins from genotypes GI.1, GII.2, GII.3, GII.4, and GII.6 elicited robust humoral and cellular immune responses in mice and nonhuman primates. Because recent surveillance data indicate increasing prevalence of GI.3 and GII.17, we designed mRNAs targeting these genotypes and evaluated an expanded seven-valent formulation in preclinical studies. We first compared candidate GI.3 and GII.17 strains in mice and selected vaccine components based on immunogenicity and cross-reactivity. The resulting seven-valent mRNA vaccine elicited strong humoral responses in mice and African green monkeys, including serum IgG binding to norovirus virus-like particles (VLPs) and functional antibodies that blocked VLP binding to histo-blood group antigens (HBGAs). Importantly, incorporation of GI.3 and GII.17 broadened functional coverage, whereas multivalent formulation introduced only limited evidence of immune interference. These findings support the feasibility of surveillance-guided updating of multivalent norovirus mRNA vaccines and highlight the adaptability of the mRNA platform for addressing emerging variants.IMPORTANCENorovirus is a major cause of vomiting and diarrhea worldwide, but developing a broadly protective vaccine is difficult because many genetically distinct strains circulate, and their prevalence changes over time. This study demonstrates a flexible vaccine strategy in which mRNA components can be selected and added based on disease surveillance and experimental evidence. We expanded a five-component norovirus vaccine to include GI.3 and GII.17, two increasingly important genotypes. The resulting seven-component vaccine generated strong antibody responses in mice and African green monkeys and broadened the range of virus types targeted by functional antibodies. Although additional studies are needed to determine whether these responses protect humans, the findings show how the adaptability of mRNA technology could support periodic updates of multivalent norovirus vaccines as circulating strains change.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.01128-26",
+    "date": "2026-10-29",
+    "authors": "Bystol K, O'Donnell G, Hartwig S, David C, Galli J, Warren C, Go G, Obed B, Lago A, Citron M, Fulton CM, Phan T, Gaspar JM, Singh P, Fridman A, Shu Y, Wei J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954484",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776679",
+    "pmid": "42954484",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3558,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.01128-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a315bb2d5df55f95b9732e4cf7b5fefd8368955ed6a96af003be290fba8b3fd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c9a16fff6490c4cc2831204c410c2bb87503a10d22d8b95e738a69d4abeea37c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:55:27.232431+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "7価ノロウイルスmRNAワクチンは、前臨床モデルにおいて強固な液性応答を誘導する。",
+    "abstract_ja": "ノロウイルスは急性胃腸炎の主要な原因であり、特に5歳未満の小児や高齢者において、世界的に多大な疾病負荷をもたらしている。複数のワクチン候補が前臨床および臨床開発段階にあるが、標的を絞った介入策として承認されたものはない。我々は以前、ジェノタイプGI.1、GII.2、GII.3、GII.4、およびGII.6のVP1タンパク質をコードする5価mRNAワクチン候補が、マウスおよび非ヒト霊長類において強固な液性免疫および細胞性免疫応答を誘導したことを報告した。近年のサーベイランスデータによりGI.3およびGII.17の有病率の上昇が示されているため、我々はこれらのジェノタイプを標的とするmRNAを設計し、前臨床試験において拡張した7価製剤を評価した。まず、マウスを用いて候補となるGI.3株とGII.17株を比較し、免疫原性と交差反応性に基づいてワクチン成分を選定した。その結果得られた7価mRNAワクチンは、マウスおよびアフリカミドリザルにおいて、ノロウイルスウイルス様粒子（VLP）への血清IgG結合や、組織・血液型抗原（HBGA）へのVLP結合を阻害する機能的抗体を含む、強力な液性応答を誘導した。重要な点として、GI.3およびGII.17を組み込むことで機能的カバー範囲が拡大した一方、多価製剤では免疫干渉の証拠が限定的であった。これらの知見は、サーベイランスに基づいた多価ノロウイルスmRNAワクチンの更新の実現可能性を支持するものであり、新興変異株への対応におけるmRNAプラットフォームの適応性を浮き彫りにしている。重要性ノロウイルスは世界的に嘔吐や下痢の主要な原因であるが、遺伝的に異なる多くの株が循環しており、その有病率が経時的に変化するため、広範な防御能を持つワクチンの開発は困難である。本研究は、疾患サーベイランスおよび実験的根拠に基づいてmRNA成分を選定・追加できる柔軟なワクチン戦略を実証するものである。我々は、重要性を増している2つのジェノタイプであるGI.3およびGII.17を組み込むことで、5成分からなるノロウイルスワクチンを拡張した。その結果得られた7成分ワクチンは、マウスおよびアフリカミドリザルにおいて強力な抗体応答を誘導し、機能的抗体が標的とするウイルス型の範囲を拡大した。これらの応答がヒトを保護するかどうかを判断するにはさらなる研究が必要であるが、本知見は、循環株の変化に伴い、mRNA技術の適応性が多価ノロウイルスワクチンの定期的な更新をいかに支援し得るかを示している。"
   }
 ]
