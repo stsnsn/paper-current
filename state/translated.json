@@ -367340,5 +367340,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "炎症性腸疾患に対する糞便微生物移植におけるマイクロバイオーム科学：WoSCCを中心とした3つのデータベースを用いたビブリオメトリクスおよびナレッジマッピング解析、2000-2025年。",
     "abstract_ja": "背景 糞便微生物移植（FMT）は、炎症性腸疾患（IBD）に対するエコシステムレベルのマイクロバイオーム介入であるが、ビブリオメトリクスによる知見は索引システムに依存する。目的 2000年から2025年にかけてのFMT-IBD研究の発展とテーマの変遷をマッピングし、Web of Science Core Collection (WoSCC)、Scopus、およびPubMedにおける反復的なマクロレベルのパターンを特定すること。方法 単一のレビュー担当者による適格性スクリーニングおよびデータベース内での重複排除を経て、WoSCCから1,689件、Scopusから2,697件、PubMedから1,533件のレコードが組み入れられた。WoSCCを中核的な分析データセットとし、ScopusとPubMedを並行する記述的比較対象とした。データセットの統合やレコードレベルでのマッチングは行わなかった。R/bibliometrixを用いて性能分析を行い、VOSviewerでデータベース固有の用語の共起をマッピングし、CiteSpaceで引用参照およびキーワードバーストを特定した。結果 2015年から2025年の間に、各データベースのレコードの94%以上が索引登録された。3つのソースすべてで急速な成長が見られ、中国と米国が責任著者の主要な国となり、学際的なジャーナル基盤が形成され、FMT、IBD、潰瘍性大腸炎、ディスバイオーシス、および腸内マイクロバイオームを中心とした反復的なテーマが認められた。詳細なランキングはソースに依存していた。引用ナレッジベースは、反復的なClostridioides difficile感染症の有効性や手技の標準化から、IBD試験、バイオセーフティ、製剤、菌株の生着、および微生物叢-免疫-代謝メカニズムへと移行した。結論 FMT-IBD研究では、菌株を考慮した機能指向型かつバイオセーフティに配慮したマイクロバイオーム介入がますます重視されている。これらのパターンは索引登録された文献をマッピングしたものであり、精密なマイクロバイオーム介入が達成されたことを示すものではない。優先事項には、機能的マルチオミクス、再現性のあるパイプライン、生物学的知見に基づくドナー・レシピエントマッチング、および厳格なバイオセーフティ監視が含まれる。"
+  },
+  {
+    "id": "10.3354/ame02029",
+    "title": "Preference for cyanobacterial over heterotrophic bacterial prey in a mixotrophic and a heterotrophic chrysophyte flagellate",
+    "abstract": "Ivanković M, Bengtsson MM, Ptacnik R - AME Vol 92, pages 1-14",
+    "journal": "Aquatic Microbial Ecology",
+    "doi": "10.3354/ame02029",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.int-res.com/abstracts/ame/v92/p1-14/",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "cyanobacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.int-res.com/rss/ame_rss.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6174,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.int-res.com/rss/ame_rss.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3354/ame02029"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4176bdbd84209ba96e764dff1accb8154a32ecc241cbba60c2ed214b2d72b82e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6a32b3cc5344dc0c19d7b4fc9fb83de04791bb3bcbf6ebb226169d78764903ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "混合栄養性および従属栄養性クリソフィト鞭毛虫における、従属栄養性細菌餌生物に対するシアノバクテリアの選好性",
+    "abstract_ja": "Ivanković M, Bengtsson MM, Ptacnik R - AME Vol 92, pages 1-14"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag905",
+    "title": "HIVPep-Mamba: Computational Discovery of Anti-HIV Peptides through Peptide Generation and Bidirectional Mamba-Based Activity Classification",
+    "abstract": "AbstractMotivationNew anti-HIV agents are needed, yet the small number of experimentally validated anti-HIV peptides limits computational discovery, in which generation, activity prediction, and downstream prioritization are rarely combined.ResultsHIVPep-Mamba integrates two-stage transfer learning from broad-spectrum AVPs to anti-HIV peptides, Mamba-based activity prediction, and docking-guided prioritization. HIVPep-Classifier achieved an AUC of 0.9061 ± 0.0077 and MCC of 0.6458 ± 0.0174 under five-fold cross-validation with three seeds, outperforming five baseline models in AUC, MCC, ACC, F1, and sensitivity. Under a strict 50% sequence-identity-disjoint blind evaluation with homology-filtered AVP pretraining, it achieved an AUC of 0.8146 ± 0.0059. Multi-stage screening and ADCP docking prioritized 38 of 2000 generated peptides targeting HIV-1 gp41 NHR, all with more favourable predicted docking scores than C34. These results suggest that HIVPep-Mamba provides a computational framework for prioritizing anti-HIV peptide candidates under limited-data conditions.AvailabilitySource code and pre-trained models are freely available at GitHub: https://github.com/zzx-xju/HIVPep_Mamba. The exact version of the code used to generate the results reported in this manuscript has been archived on Zenodo and is available at DOI: 10.5281/zenodo.22124606.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag905",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag905/9183082?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6116,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/bioinformatics/btag905"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2b7356a272e2a0feb456226aeddc82cbb41bc798c9a07041428debd8816719a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "56720b47ee1612a3d07f823ec60d88b6d54c12c7cc242ef159b86a772d9e41e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HIVPep-Mamba: ペプチド生成とMambaベースの双方向活性分類による抗HIVペプチドの計算科学的探索",
+    "abstract_ja": "要旨動機新たな抗HIV剤が必要とされているが、実験的に検証された抗HIVペプチドの数が少ないため、計算科学的な探索が制限されており、その過程において生成、活性予測、および後続の優先順位付けが統合されることは稀である。結果HIVPep-Mambaは、広域スペクトルAVPから抗HIVペプチドへの2段階転移学習、Mambaに基づく活性予測、およびドッキング誘導型の優先順位付けを統合したものである。HIVPep-Classifierは、3つのシードを用いた5分割交差検証において、AUC 0.9061 ± 0.0077、MCC 0.6458 ± 0.0174を達成し、AUC、MCC、ACC、F1、および感度のすべてにおいて5つのベースラインモデルを上回った。相同性フィルタリングを施したAVP事前学習を用いた厳格な50%配列同一性非重複ブラインド評価では、AUC 0.8146 ± 0.0059を達成した。多段階スクリーニングとADCPドッキングにより、生成された2,000個のペプチドのうち38個がHIV-1 gp41 NHRを標的として優先順位付けされ、いずれもC34よりも良好な予測ドッキングスコアを示した。これらの結果は、HIVPep-Mambaがデータ制約条件下において抗HIVペプチド候補を優先順位付けするための計算科学的フレームワークを提供することを示唆している。利用可能性ソースコードおよび事前学習済みモデルは、GitHub（https://github.com/zzx-xju/HIVPep_Mamba）で無料で公開されている。本論文で報告された結果の生成に使用されたコードの正確なバージョンはZenodoにアーカイブされており、DOI: 10.5281/zenodo.22124606で入手可能である。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70507",
+    "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
+    "abstract": "Across sub‐Arctic thermokarst pond‐to‐lake continua, potential microbial connectivity reached up to 79% among neighbouring ponds but remained below 5.1% between ponds and lakes, showing that hydrological connectivity did not translate into microbial connectivity. Methanogens shifted from Methanobacterium in ponds to Methanoregula and Methanosaeta in lake sediments, while methanotrophs were structured by oxygen along the lake water column. CH4 emissions were highest in ponds of actively degrading zones and in the expanding lake.\n\nABSTRACT\nAccelerated permafrost thaw in the Arctic forms thermokarst waterbodies that act as methane (CH4) hotspots. Microbial connectivity between these aquatic ecosystems can shape community composition and influence regional CH4 emissions, yet remains understudied. This study investigated prokaryotic communities and CH4 dynamics across pond‐to‐lake continua in an ice‐rich region of southwestern Yukon (Canada), comprising one mature and one recently formed thaw lake, combining 16S rRNA sequencing, functional‐gene qPCR (mcrA, pmoA), CH4 concentrations, emissions and stable isotopes (δ13CCH4 and δDCH4). Despite hydrological connectivity, prokaryotic communities remained distinct: potential microbial connectivity reached up to 79% among adjacent ponds but fell below 5.1% between ponds and lakes, where dispersal limitation dominated assembly, marked by a shift in methanogen dominance. CH4 dynamics contrasted between waterbodies. Ponds in actively degrading zones were the strongest emitters (up to 4 × 10−3 mg m−2 s−1), and the recently formed lake emitted about four times more than the mature lake (1.2 × 10−3 vs. 3.1 ± 1.2 × 10−4 mg m−2 s−1), consistent with organic carbon inputs from thermokarst erosion and surface hypoxia limiting oxidation. Our results highlight that although adjacent ponds act as methane hotspots, their associated prokaryotes do not substantially impact lake communities despite potential hydrological connectivity.\n\nAcross sub-Arctic thermokarst pond-to-lake continua, potential microbial connectivity reached up to 79% among neighbouring ponds but remained below 5.1% between ponds and lakes, showing that hydrological connectivity did not translate into microbial connectivity. Methanogens shifted from Methanobacterium in ponds to Methanoregula and Methanosaeta in lake sediments, while methanotrophs were structured by oxygen along the lake water column. CH4 emissions were highest in ponds of actively degrading zones and in the expanding lake.\n\nABSTRACT\nAccelerated permafrost thaw in the Arctic forms thermokarst waterbodies that act as methane (CH4) hotspots. Microbial connectivity between these aquatic ecosystems can shape community composition and influence regional CH4 emissions, yet remains understudied. This study investigated prokaryotic communities and CH4 dynamics across pond-to-lake continua in an ice-rich region of southwestern Yukon (Canada), comprising one mature and one recently formed thaw lake, combining 16S rRNA sequencing, functional-gene qPCR (mcrA, pmoA), CH4 concentrations, emissions and stable isotopes (δ\n13CCH4 and δDCH4). Despite hydrological connectivity, prokaryotic communities remained distinct: potential microbial connectivity reached up to 79% among adjacent ponds but fell below 5.1% between ponds and lakes, where dispersal limitation dominated assembly, marked by a shift in methanogen dominance. CH4 dynamics contrasted between waterbodies. Ponds in actively degrading zones were the strongest emitters (up to 4 × 10−3 mg m−2 s−1), and the recently formed lake emitted about four times more than the mature lake (1.2 × 10−3 vs. 3.1 ± 1.2 × 10−4 mg m−2 s−1), consistent with organic carbon inputs from thermokarst erosion and surface hypoxia limiting oxidation. Our results highlight that although adjacent ponds act as methane hotspots, their associated prokaryotes do not substantially impact lake communities despite potential hydrological connectivity.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70507",
+    "date": "2026-12-02",
+    "authors": "Arthur Szylit, \nLudwig Jardillier, \nMaialen Barret, \nLaure Gandois, \nLéa Cabrol, \nAntoine Séjourné, \nFrédéric Bouchard, \nSarah Ollivier, \nUrania Christaki",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70507?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "methanogen",
+        "methanogens",
+        "methanotroph",
+        "methanotrophs",
+        "microbial",
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "lake"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6172,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1111/1462-2920.70507"
+    ],
+    "translation": {
+      "title": {
+        "hash": "85778099cea73e887cb08f8c45f22b16c086b972435b0968e31e077f8c3139b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd73b5bc09f218fd26d3e37774f5093a4eda59139122e43150d708b51dde1fc0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "永久凍土の融解が及ぼす池－湖連続体における原核生物群集とメタン動態",
+    "abstract_ja": "亜北極圏のサーモカルスト池－湖連続体において、隣接する池間の潜在的な微生物連結性は最大79%に達したが、池と湖の間では5.1%未満にとどまり、水文的な連結性が微生物的な連結性に結びつかないことが示された。メタン生成菌は、池のMethanobacteriumから湖底堆積物のMethanoregulaおよびMethanosaetaへと移行し、一方でメタン酸化菌は湖水柱に沿って酸素によって構造化されていた。CH4排出量は、活発に分解が進んでいる区域の池および拡大中の湖において最も高かった。\n\n要旨\n北極圏における永久凍土の融解加速は、メタン（CH4）ホットスポットとして機能するサーモカルスト水域を形成する。これらの水生生態系間の微生物連結性は、群集組成を形成し、地域的なCH4排出量に影響を及ぼし得るが、依然として十分に研究されていない。本研究では、カナダ・ユーコン準州南西部の氷質豊かな地域（成熟した融解湖1つと最近形成された融解湖1つを含む）における池－湖連続体の原核生物群集とCH4動態を、16S rRNAシーケンシング、機能性遺伝子qPCR（mcrA, pmoA）、CH4濃度、排出量、および安定同位体（δ13CCH4およびδDCH4）を組み合わせて調査した。水文的な連結性にもかかわらず、原核生物群集は明確に区別されていた。隣接する池間の潜在的な微生物連結性は最大79%に達したが、池と湖の間では5.1%未満となり、そこでは分散限界が群集形成を支配しており、メタン生成菌の優占度の変化が認められた。CH4動態は水域間で対照的であった。活発に分解が進んでいる区域の池が最も強い排出源であり（最大4 × 10−3 mg m−2 s−1）、最近形成された湖は成熟した湖の約4倍の排出量を示した（1.2 × 10−3 vs. 3.1 ± 1.2 × 10−4 mg m−2 s−1）。これはサーモカルスト侵食による有機炭素の流入と、表層低酸素による酸化の制限と一致している。本研究の結果は、隣接する池がメタンホットスポットとして機能するものの、潜在的な水文的連結性があるにもかかわらず、それに付随する原核生物が湖の群集に実質的な影響を及ぼさないことを強調している。\n\n亜北極圏のサーモカルスト池－湖連続体において、隣接する池間の潜在的な微生物連結性は最大79%に達したが、池と湖の間では5.1%未満にとどまり、水文的な連結性が微生物的な連結性に結びつかないことが示された。メタン生成菌は、池のMethanobacteriumから湖底堆積物のMethanoregulaおよびMethanosaetaへと移行し、一方でメタン酸化菌は湖水柱に沿って酸素によって構造化されていた。CH4排出量は、活発に分解が進んでいる区域の池および拡大中の湖において最も高かった。\n\n要旨\n北極圏における永久凍土の融解加速は、メタン（CH4）ホットスポットとして機能するサーモカルスト水域を形成する。これらの水生生態系間の微生物連結性は、群集組成を形成し、地域的なCH4排出量に影響を及ぼし得るが、依然として十分に研究されていない。本研究では、カナダ・ユーコン準州南西部の氷質豊かな地域（成熟した融解湖1つと最近形成された融解湖1つを含む）における池－湖連続体の原核生物群集とCH4動態を、16S rRNAシーケンシング、機能性遺伝子qPCR（mcrA, pmoA）、CH4濃度、排出量、および安定同位体（δ\n13CCH4およびδDCH4）を組み合わせて調査した。水文的な連結性にもかかわらず、原核生物群集は明確に区別されていた。隣接する池間の潜在的な微生物連結性は最大79%に達したが、池と湖の間では5.1%未満となり、そこでは分散限界が群集形成を支配しており、メタン生成菌の優占度の変化が認められた。CH4動態は水域間で対照的であった。活発に分解が進んでいる区域の池が最も強い排出源であり（最大4 × 10−3 mg m−2 s−1）、最近形成された湖は成熟した湖の約4倍の排出量を示した（1.2 × 10−3 vs. 3.1 ± 1.2 × 10−4 mg m−2 s−1）。これはサーモカルスト侵食による有機炭素の流入と、表層低酸素による酸化の制限と一致している。本研究の結果は、隣接する池がメタンホットスポットとして機能するものの、潜在的な水文的連結性があるにもかかわらず、それに付随する原核生物が湖の群集に実質的な影響を及ぼさないことを強調している。"
+  },
+  {
+    "id": "10.1186/s40793-026-00993-6",
+    "title": "Divergence in soil microbial assemblages between Oxytropis locoweeds and nontoxic congeners is associated with variation in root metabolite profiles",
+    "abstract": "Locoweed plants (such as Oxytropis spp.) that contain a toxic alkaloid swainsonine and are harmful to livestock animals pose a threat to economic development and ecological environment in natural grasslands worldwide. So, there is an urgent need to explore the effects of locoweed expansion on the recipient biotic communities to improve our ability to predict and mitigate their negative effects on natural ecosystems. However, the effects of locoweed expansion on soil microbial assemblages remain ambiguous, partially due to the limited exploration of phylogenetically related toxic versus nontoxic plant species. Here, we characterized bacterial and fungal communities in the root system of three common Oxytropis locoweeds and two nontoxic congeners in the Qinghai-Xizang Plateau. Our results found that toxic locoweeds could develop distinct soil bacterial and fungal assemblages from nontoxic ones, and bacterial and fungal community dissimilarity between paired soil samples was positively related with root metabolite dissimilarity or differences in soil properties. Moreover, PGPB and pathogenic fungi were enriched in the root system of toxic versus nontoxic plants, while such a pattern was opposite for other functional taxa, including the symbiotic and pathogenic fungi. Additionally, the variation in relative abundance of these functional taxa across tested plant species could be predicted by their root-derived metabolites (e.g. organooxygen compounds or flavonoids). Overall, these novel findings suggest that interspecific variation in root metabolite profiles, as well as their associations with various microbial taxa, may underlie soil microbiota divergence between Oxytropis locoweeds versus nontoxic congeners under field conditions.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00993-6",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00993-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6171,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1186/s40793-026-00993-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36dec69df7605d2334adfa3f00402580d7161941abd70814f271343e258a8b36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f6686de3bd342c922ff2c499919321833e36bb046ae681cc6f606f37146fd13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:41:02.973639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Oxytropis属の外来種と無毒な近縁種における土壌微生物群集の相違は、根の代謝物プロファイルの変動と関連している。",
+    "abstract_ja": "毒性アルカロイドであるスワインソニンを含有し、家畜に有害なロコウィード類（Oxytropis属など）は、世界中の自然草原における経済発展および生態環境への脅威となっている。したがって、自然生態系への悪影響を予測し軽減する能力を向上させるため、ロコウィードの分布拡大が受容生物群集に及ぼす影響を調査することが急務である。しかし、系統的に近縁な有毒種と無毒種の調査が限られていることなどが一因となり、ロコウィードの分布拡大が土壌微生物群集に及ぼす影響は依然として不明瞭である。本研究では、青海・西蔵高原において、一般的なOxytropis属のロコウィード3種および無毒の近縁種2種の根系における細菌および真菌群集の特性を明らかにした。その結果、有毒なロコウィードは無毒な個体とは異なる土壌細菌・真菌群集を形成し得ること、また対となる土壌試料間における細菌・真菌群集の相違が、根の代謝産物の相違や土壌特性の差異と正の相関を示すことが明らかになった。さらに、有毒植物と無毒植物の根系ではPGPBおよび病原性真菌が濃縮されていたが、共生真菌や病原性真菌を含む他の機能分類群ではこのようなパターンは逆転していた。加えて、試験した植物種間におけるこれらの機能分類群の相対存在量の変動は、根由来の代謝産物（例：有機酸素化合物やフラボノイド）によって予測可能であった。総じて、これらの新たな知見は、根の代謝産物プロファイルの種間変動および各種微生物分類群との関連性が、野外条件下におけるOxytropis属のロコウィードと無毒近縁種との間の土壌微生物叢の分化の基盤となっている可能性を示唆している。"
   }
 ]
