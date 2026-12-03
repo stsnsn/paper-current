@@ -371035,5 +371035,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マラリア原虫におけるリースケFe-Sタンパク質の成熟とミトコンドリア複合体IIIへの集合機構",
     "abstract_ja": "マラリア原虫は、ミトコンドリア電子伝達系（ETC）において特異な生化学的適応を進化させてきた。この系は、あらゆる生活史段階における原虫の生存に不可欠であり、したがって抗マラリア薬の重要な標的となる。リースケ鉄硫黄（Fe-S）タンパク質はETC複合体IIIの必須サブユニットであり、可溶性Fe-Sドメインを内膜の外表面に固定する膜貫通セグメントを有する。このタンパク質は細胞質で合成され、ミトコンドリアマトリックスへと取り込まれ、そこでFe-S補因子を受け取った後、フォールディングして内膜を介し複合体IIIへと挿入される。ヒトおよび酵母において、リースケ成熟の重要なステップは、LYRタンパク質シャペロンであるLYRM7/Mzm1による安定化である。LYRM7/Mzm1はミトコンドリアアシルキャリアタンパク質（mACP）とも結合し、複合体IIIへの移行に先立つリースケの凝集を防ぐ。プラスモジウム・リースケの安定性はmACPに依存しているが、配列検索ではLYRM7ホモログを検出できず、これら異なる真核生物におけるリースケ成熟に関する主要な機構的疑問が提起された。本研究では、リースケの安定化および複合体IIIへの挿入における主要なステップを解明した。原虫のリースケは、ミトコンドリアへの取り込み後に最小限のタンパク質分解処理を受ける、特異に伸長したN末端を有する。リースケは処理前にmACPと結合し、この相互作用には、構造ベースの類似性検索によって同定した異なるLYRM7ホモログが関与している。リースケの複合体IIIへの挿入には、処理されたリースケを移行させてETCの組み立てを行うAAA-ATPase BCS1が必要である。本研究は、プラスモジウムのミトコンドリアマトリックス内におけるリースケ成熟の主要な機構的特徴を明らかにし、抗マラリア薬の標的化における原虫特有の複数の脆弱性を浮き彫りにした。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770581",
+    "title": "Diverse pathoadaptive trajectories enable Pseudomonas aeruginosa to coexist with Staphylococcus aureus",
+    "abstract": "The genetic adaptation of Pseudomonas aeruginosa within the lungs of Cystic Fibrosis (CF) patients affects its interactions with co-infecting Staphylococcus aureus. Acute infection strains of P. aeruginosa typically outcompete S. aureus, whereas chronic infection strains often coexist with it. Whether this transition follows a conserved genetic pathway or arises from multiple evolutionary routes remains unclear. To address this question, we combined in vitro experimental evolution, Transposon-sequencing and comparative genomics of clinical isolates. In vitro evolution showed that P. aeruginosa spontaneously shifted to coexistence in 55% of independent lineages, primarily through convergent mutations in the quorum-sensing regulator lasR. This transition occurred at similar frequencies in monoculture and co-culture with S. aureus, suggesting that the initial loss of antagonism is an intrinsic consequence of pathoadaptive evolution. Comparative genomics of twelve competitive-coexistent clinical pairs revealed highly heterogeneous mutational profiles across patients, and genome-wide association analyses failed to identify a universal genetic signature discriminating the two phenotypes. Nevertheless, recurrent mutations in quorum sensing, alginate biosynthesis, efflux pumps, and transcriptional regulators pointed to functional convergence at the pathway level. In parallel, Tn-seq experiment identified metabolic constraints specific to the maintenance of coexistence: amino-acid biosynthesis and thiamine metabolism were required for P. aeruginosa fitness in co-culture, whereas glucose catabolism was deleterious. Crucially, these maintenance genes did not overlap with those driving the establishment of coexistence, demonstrating that the loss of virulence and subsequent ecological persistence are genetically distinct processes. Our results support a model in which coexistence arises from diverse genetic trajectories converging on attenuated virulence and metabolic rewiring.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770581",
+    "date": "2026-12-02",
+    "authors": "Camus, L., Bastien, S., Badiou, C., Vandenesch, F., Doleans-Jordheim, A., GUEGUEN, E., Moreau, K.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770581v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6189,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770581"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8b877c2ee919f431b356df03f1393644eb8e00921af159bd13c92209de443947",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4d5fa22b2bbd43221a32c57a9e4e25911549d84c26c0a029ee939ffd702972ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様な病態適応経路により、緑膿菌は黄色ブドウ球菌と共存できる",
+    "abstract_ja": "嚢胞性線維症（CF）患者の肺内におけるPseudomonas aeruginosaの遺伝的適応は、共感染するStaphylococcus aureusとの相互作用に影響を及ぼす。P. aeruginosaの急性感染株は通常S. aureusを競争的に駆逐するが、慢性感染株はしばしばS. aureusと共存する。この移行が保存された遺伝的経路に従うのか、あるいは複数の進化的経路から生じるのかは依然として不明である。この問いに取り組むため、我々はin vitroでの実験的進化、トランスポゾンシーケンシング、および臨床分離株の比較ゲノミクスを組み合わせた。in vitroでの進化により、P. aeruginosaは独立した系統の55%において自発的に共存へと移行したことが示された。これは主に、クオラムセンシング調節因子lasRにおける収斂変異によるものである。この移行は、単菌培養およびS. aureusとの共培養において同程度の頻度で起こり、初期の拮抗性の喪失が病態適応進化の本質的な帰結であることを示唆している。競争的共存を示す12組の臨床ペアの比較ゲノミクスにより、患者間で極めて不均一な変異プロファイルが明らかになり、ゲノムワイド関連解析では、これら2つの表現型を識別する普遍的な遺伝的シグネチャーを特定することはできなかった。それにもかかわらず、クオラムセンシング、アルギン酸生合成、排出ポンプ、および転写調節因子における反復的な変異は、経路レベルでの機能的収斂を示唆していた。並行して、Tn-seq実験により、共存の維持に特有の代謝制約が同定された。共培養におけるP. aeruginosaの適応度には、アミノ酸生合成とチアミン代謝が必要であった一方、グルコース異化は有害であった。極めて重要な点として、これらの維持遺伝子は共存の確立を駆動する遺伝子とは重複しておらず、病原性の喪失とそれに続く生態学的持続性は、遺伝的に異なるプロセスであることが示された。我々の結果は、共存が、減弱した病原性と代謝のリワイヤリングへと収束する多様な遺伝的軌跡から生じるというモデルを支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770622",
+    "title": "Development of Mycobacterium tuberculosis cryopreservation protocols for phage-based diagnostics",
+    "abstract": "Introduction Tuberculosis (TB), caused by Mycobacterium tuberculosis (Mtb), is a major infectious disease with significant diagnostic challenges. Phage-based assays such as Actiphage use D29 mycobacteriophage to infect viable mycobacteria, releasing DNA for polymerase-chain reaction (PCR)-based detection. Actiphage can detect viable mycobacteria in blood samples from TB patients. Gap statement Actiphage currently requires fresh samples, and a compatible cryopreservation method has been established. Aim To develop a cryopreservation method enabling Actiphage detection of Mtb in stored samples. Methodology Mycobacteria detection by colony-forming unit (CFU) counting and by Actiphage-PCR was compared before and after cryopreservation under different conditions. Mycobacterium bovis Bacille Calmette-Guerin (BCG), Mtb cultures, and Mtb-infected THP-1 cells as a model for TB patient peripheral blood mononuclear cells, were evaluated. Results A reliable BCG control was established to assess Actiphage performance and reproducibility. Cryopreservation protocols were developed for cultured Mtb and Mtb-infected THP-1 cells. Both 10% (v/v) glycerol or 10% (v/v) DMSO preserved Mtb at -80{degrees}C without requiring additional post-thaw resuscitation. The protocol was effective for Mtb but not BCG. Conclusion Mtb samples can be cryopreserved at -80{degrees}C with 10% (v/v) glycerol for subsequent detection by phage-based assays, enabling Actiphage testing of stored samples.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770622",
+    "date": "2026-12-02",
+    "authors": "Woodhouse, M. L., Haldar, P., Mukamolova, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770622v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6190,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770622"
+    ],
+    "translation": {
+      "title": {
+        "hash": "811b692b1ad0d1b8b2f00dfb6b4a53530a819eb689294c625d935faad8541435",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "54e44e86ddd371c8581d7ce290861ba695035116ddc5fd134dda0929acbf4721",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファージを用いた診断のための結核菌凍結保存プロトコルの開発",
+    "abstract_ja": "はじめに 結核菌（Mtb）によって引き起こされる結核（TB）は、診断上の課題が大きい主要な感染症である。Actiphageなどのファージベースのアッセイでは、D29マイコバクテリウムファージを用いて生存菌に感染させ、DNAを遊離させることで、ポリメラーゼ連鎖反応（PCR）に基づく検出を行う。Actiphageは、結核患者の血液検体中の生存菌を検出することができる。ギャップステートメント Actiphageは現在、新鮮な検体を必要としているが、適合する凍結保存法が確立されている。目的 保存検体におけるMtbのActiphage検出を可能にする凍結保存法を開発すること。方法 異なる条件下での凍結保存前後において、コロニー形成単位（CFU）計数法およびActiphage-PCR法によるマイコバクテリア検出を比較した。Mycobacterium bovis Bacille Calmette-Guerin（BCG）、Mtb培養物、および結核患者の末梢血単核球のモデルとして用いたMtb感染THP-1細胞を評価した。結果 Actiphageの性能と再現性を評価するため、信頼性の高いBCGコントロールを確立した。培養MtbおよびMtb感染THP-1細胞に対する凍結保存プロトコルを開発した。10%（v/v）グリセロールまたは10%（v/v）DMSOのいずれも、融解後の追加的な蘇生処理を必要とせず、-80{degrees}CでMtbを保存できた。このプロトコルはMtbには有効であったが、BCGには有効ではなかった。結論 Mtb検体は、10%（v/v）グリセロールを用いて-80{degrees}Cで凍結保存し、その後ファージベースのアッセイで検出することが可能であり、これにより保存検体のActiphage検査が可能となる。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770705",
+    "title": "A Lactobacillus crispatus-dominated microbiota protects vaginal epithelial cells from Candida albicans-induced damage in vitro",
+    "abstract": "The vaginal microbiota plays a central role in shaping susceptibility to vulvovaginal candidiasis, yet the functional contribution of distinct Lactobacillus-dominated Community State Types (CSTs) remains incompletely understood. Here, we developed artificial human vaginal microbiota (aHVMs) modeling major Lactobacillus-dominated CSTs to investigate their impact on Candida albicans pathogenicity and epithelial responses in vitro. Using a vaginal epithelial infection model, we found that protection against C. albicans-induced epithelial damage was not a general feature of Lactobacillus-dominated communities, but was most robustly and consistently associated with the Lactobacillus crispatus-dominated CST I. This protective effect extended across multiple clinical C. albicans isolates and was reproduced by L. crispatus alone, without direct inhibition of fungal growth or adhesion. CST-dependent differences were also observed in the modulation of epithelial immune responses, further highlighting the functional heterogeneity of Lactobacillus-dominated communities. Short-term exposure to L. crispatus inhibited fungal filamentation, whereas prolonged exposure to an L. crispatus-conditioned, host-free environment induced broad transcriptional remodeling involving cell-cycle and DNA-damage response pathways, sterol metabolism, and iron homeostasis. Finally, human-derived CST I samples largely recapitulated the epithelial protective phenotype observed with the artificial microbiota, despite inter-individual variability. Overall, our findings demonstrate that Lactobacillus-dominated vaginal communities are not functionally equivalent and identify L. crispatus-dominated microbiota as the most consistently protective configuration against C. albicans-induced epithelial damage, while supporting CST-based artificial microbiota as a valuable experimental model for dissecting vaginal host-microbiota-fungus interactions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770705",
+    "date": "2026-12-02",
+    "authors": "Spaggiari, L., Pedretti, N., Ardizzoni, A., Campisciano, G., Sossi, K., Zanotta, N., Dhillon, G., Graber, J., Nobrega, C., Fuqua, J. H., Messi, P., Sabia, C., Iseppi, R., De Seta, F., Monari, C., Comar, M., Wheeler, R. T., Pericolini, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770705v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6191,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770705"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70fa1d9ccbdd70af4b329ad7bb18c17aed78ae349187a9dffc31fa6b756ff384",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "07f43cfc9f5e8139950e446f9b99d5cb0ff73f2e5f4b9e950a65a6ce5f0c7694",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Lactobacillus crispatusが優占する微生物叢は、in vitroにおいてCandida albicans誘発性の損傷から腟上皮細胞を保護する。",
+    "abstract_ja": "腟内微生物叢は、外陰腟カンジダ症への感受性の形成において中心的な役割を担っているが、ラクトバチルス属が優占する異なるコミュニティ状態タイプ（CST）の機能的寄与については十分に解明されていない。本研究では、主要なラクトバチルス属優占CSTをモデル化した人工ヒト腟内微生物叢（aHVMs）を開発し、in vitroにおけるCandida albicansの病原性および上皮応答への影響を検討した。腟上皮感染モデルを用いた結果、C. albicans誘発性の上皮損傷に対する保護作用は、ラクトバチルス属優占コミュニティに共通する特徴ではなく、ラクトバチルス・クリスパトゥス（Lactobacillus crispatus）優占CST Iと最も強固かつ一貫して関連していることが明らかになった。この保護効果は複数の臨床用C. albicans分離株にわたって認められ、真菌の増殖や接着を直接的に抑制することなく、L. crispatus単独でも再現された。上皮免疫応答の調節においてもCST依存的な差異が認められ、ラクトバチルス属優占コミュニティの機能的不均一性がさらに浮き彫りとなった。L. crispatusへの短期間の曝露は真菌の菌糸形成を抑制したが、L. crispatusで条件付けられた宿主不在環境への長期曝露は、細胞周期およびDNA損傷応答経路、ステロール代謝、鉄恒常性に関わる広範な転写リモデリングを誘導した。最後に、ヒト由来のCST Iサンプルは、個体間変動はあるものの、人工微生物叢で観察された上皮保護表現型を概ね再現した。総じて、本研究の知見は、ラクトバチルス属優占の腟内コミュニティが機能的に同等ではないことを示し、L. crispatus優占微生物叢がC. albicans誘発性の上皮損傷に対して最も一貫して保護的な構成であることを特定するとともに、CSTベースの人工微生物叢が腟内宿主・微生物叢・真菌間の相互作用を解析するための有用な実験モデルであることを裏付けるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770337",
+    "title": "Molecular interrogation of Patescibacteria reveals an unprecedented transcriptional regulator that underpins the epibiotic life cycle",
+    "abstract": "The investigation of non-model organisms holds promise for discovering new molecular mechanisms. Prevalent among microbial dark matter are the Patescibacteria, whose few cultivated members live as epibionts on the surface of Actinobacteria and appear to alternate between host-seeking and host-feeding forms. Here we combine systems, genetic and biochemical approaches to dissect this peculiar life cycle. Proteomes of separated seeker and feeder populations reveal functional specialization and suggest a metabolic conservation strategy in which transcriptionally and translationally quiescent seekers retain the machinery needed to transition rapidly to feeders upon host engagement. Time-resolved transcriptomics of synchronized cells show that this transition unfolds in discrete waves of functionally linked genes. Among the feeder-induced genes is slpA, which encodes an unprecedented and essential, phylum-restricted transcription regulator. Unlike previously characterized repressors, SlpA directly competes with the housekeeping sigma factor by binding -10 and -35 promoter elements, controlling a large regulon enriched for early-feeder genes. We show that one SlpA target is an adhesin that localizes to the host interface and binds permissive hosts, likely helping to establish the synapse necessary for productive infection. Our findings reveal the regulatory program that drives differentiation in Patescibacteria and show its reliance on a previously undescribed mechanism of gene regulation in bacteria - highlighting the utility of interrogating divergent non-model organisms.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770337",
+    "date": "2026-12-02",
+    "authors": "Ngo, B. M., Chipashvili, O., Srinivas, P., Basu, P., Kumari, P., Chang, C., Gallagher, L. A., Heydari, S., Malick, I., Liu, J., Ton-That, H., Dove, S. L., Peterson, S. B., Mougous, J. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770337v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6192,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770337"
+    ],
+    "translation": {
+      "title": {
+        "hash": "54e6609c3534b631c85d245269f0aa3776f1e11c13a8be79479a506d2ad69fbd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ffad84b8331e05b179b1c32ae2db4e7a5e6047c8b739258d1ce26ea37e858faa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:27:16.928513+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パテス細菌の分子解析により、エピバイオティックな生活環を支える前例のない転写調節因子が明らかになった。",
+    "abstract_ja": "非モデル生物の研究は、新たな分子機構の発見につながる可能性を秘めている。微生物のダークマターの中で広く見られるのがPatescibacteriaであり、培養例の少ない本属の種は、放線菌の表面にエピビオントとして生息し、宿主探索型と宿主摂食型の形態を交互に繰り返すようである。本研究では、システム的、遺伝学的、および生化学的アプローチを組み合わせて、この特異なライフサイクルを解析した。分離した探索型および摂食型集団のプロテオーム解析により、機能的な特化が明らかになり、転写および翻訳的に静止状態にある探索型が、宿主への接近時に摂食型へと迅速に移行するために必要な機構を保持するという、代謝保存戦略が示唆された。同期させた細胞の時間分解トランスクリプトミクス解析により、この移行が機能的に連鎖した遺伝子の離散的な波として展開することが示された。摂食型誘導遺伝子の中には、前例のない必須の門特異的転写調節因子をコードするslpAが含まれる。既報のリプレッサーとは異なり、SlpAは-10および-35プロモーターエレメントに結合することでハウスキーピング因子であるシグマ因子と直接競合し、初期摂食型遺伝子に富む大規模なレギュロンを制御する。我々は、SlpAの標的の一つに、宿主界面に局在して許容的な宿主に結合するアデシンが存在することを示し、これが生産的な感染に必要なシナプスの形成に寄与している可能性が高いことを明らかにした。本研究の知見は、Patescibacteriaにおける分化を駆動する調節プログラムを明らかにするとともに、細菌におけるこれまで記述されていなかった遺伝子調節機構への依存性を示しており、分岐した非モデル生物の解析の有用性を浮き彫りにしている。"
   }
 ]
