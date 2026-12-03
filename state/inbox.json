@@ -532559,5 +532559,467 @@
     "related_dois": [
       "10.1073/iti4826123"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.01128-26",
+    "title": "A seven-valent norovirus mRNA vaccine elicits robust humoral responses in preclinical models.",
+    "abstract": "Noroviruses are a leading cause of acute gastroenteritis and impose a substantial global disease burden, particularly in children younger than 5 years and in older adults. Although multiple vaccine candidates are in preclinical and clinical development, no targeted intervention has been approved. We previously reported that a pentavalent mRNA vaccine candidate encoding VP1 proteins from genotypes GI.1, GII.2, GII.3, GII.4, and GII.6 elicited robust humoral and cellular immune responses in mice and nonhuman primates. Because recent surveillance data indicate increasing prevalence of GI.3 and GII.17, we designed mRNAs targeting these genotypes and evaluated an expanded seven-valent formulation in preclinical studies. We first compared candidate GI.3 and GII.17 strains in mice and selected vaccine components based on immunogenicity and cross-reactivity. The resulting seven-valent mRNA vaccine elicited strong humoral responses in mice and African green monkeys, including serum IgG binding to norovirus virus-like particles (VLPs) and functional antibodies that blocked VLP binding to histo-blood group antigens (HBGAs). Importantly, incorporation of GI.3 and GII.17 broadened functional coverage, whereas multivalent formulation introduced only limited evidence of immune interference. These findings support the feasibility of surveillance-guided updating of multivalent norovirus mRNA vaccines and highlight the adaptability of the mRNA platform for addressing emerging variants.IMPORTANCENorovirus is a major cause of vomiting and diarrhea worldwide, but developing a broadly protective vaccine is difficult because many genetically distinct strains circulate, and their prevalence changes over time. This study demonstrates a flexible vaccine strategy in which mRNA components can be selected and added based on disease surveillance and experimental evidence. We expanded a five-component norovirus vaccine to include GI.3 and GII.17, two increasingly important genotypes. The resulting seven-component vaccine generated strong antibody responses in mice and African green monkeys and broadened the range of virus types targeted by functional antibodies. Although additional studies are needed to determine whether these responses protect humans, the findings show how the adaptability of mRNA technology could support periodic updates of multivalent norovirus vaccines as circulating strains change.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.01128-26",
+    "date": "2026-10-29",
+    "authors": "Bystol K, O'Donnell G, Hartwig S, David C, Galli J, Warren C, Go G, Obed B, Lago A, Citron M, Fulton CM, Phan T, Gaspar JM, Singh P, Fridman A, Shu Y, Wei J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954484",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776679",
+    "pmid": "42954484",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3558,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.01128-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1128/spectrum.02419-26",
+    "title": "Glyoxalase III HchA confers protection against electrophiles and oxidative stress and contributes to the virulence in <i>Staphylococcus aureus</i>.",
+    "abstract": "Staphylococcus aureus is a major human pathogen, which has to cope with reactive electrophilic species (RES), such as the toxic α,β-dicarbonyl compound methylglyoxal during macrophage infection. The DJ-1/ThiJ/PfpI enzyme HchA has been previously structurally and functionally characterized as glyoxalase III and chaperone in vitro. In this work, we have used transcriptional studies, phenotype analyses and biochemical assays to study the expression, redox regulation, and function of HchA under various redox stress conditions and macrophage infection in S. aureus. Transcription of hchA was strongly upregulated by diamide, formaldehyde (FA), methylglyoxal (MG), and allicin stress, and less strongly by hypochlorous acid (HOCl) and H2O2 in S. aureus. Phenotype analyses revealed an increased sensitivity of the ΔhchA mutant towards MG, FA, methylhydroquinone (MHQ), and HOCl stress, indicating that HchA is involved in the defense against electrophiles and oxidants, depending on the active site Cys190 in vivo. Moreover, the ΔhchA mutant was impaired in survival during infection of murine J774A.1 macrophages. Activity assays showed that HchA converts MG directly to lactate, confirming its function as glyoxalase III with similar kinetic parameters as HchA from Escherichia coli. Using mass spectrometry and PEG-maleimide alkylation assays, we further showed that Cys190 is highly sensitive to H2O2-induced overoxidation in vivo and in vitro. However, citrate synthase aggregation assays did not show any specific chaperone activity of reduced or oxidized HchA protein. Altogether, our data revealed that HchA functions as redox-sensitive glyoxalase III and provides resistance towards electrophiles, as well as during macrophage infections in S. aureus.IMPORTANCES. aureus is a major human pathogen, which can cause life-threatening infections, such as septic shock, osteomyelitis, or pneumonia, especially in the hospital. During infections, S. aureus is exposed to an antimicrobial cocktail of redox-active compounds, generated by activated macrophages and neutrophils, with the aim to kill invading pathogens. Methylglyoxal was recently shown to accumulate as an antimicrobial factor during aerobic glycolysis in activated macrophages. Thus, we aimed to understand the defense mechanisms of S. aureus against methylglyoxal by investigating the function of the conserved glyoxalase III HchA. Our results revealed that HchA functions as redox-sensitive glyoxalase III, which protects against electrophiles and oxidants and contributes to the virulence of S. aureus. Moreover, the active site Cys190 of HchA was found to be sensitive to H2O2-induced overoxidation, leading to inactivation of its glyoxalase function. Thus, the discovery of drugs inhibiting HchA activity could be promising strategies to combat S. aureus infections.",
+    "journal": "Microbiology Spectrum",
+    "doi": "10.1128/spectrum.02419-26",
+    "date": "2026-11-05",
+    "authors": "Nguyen TT-P, Loi VV, Fritsch VN, Kuropka B, Knaup LK, Henklein P, Nürnberg DJ, Redler RL, Busche T, Hartl J, Ulrich K, Antelmann H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077699",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43077699",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3570,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/spectrum.02419-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1128/jb.00257-26",
+    "title": "Diversity of bacterial degradosomes and degradosome-like networks.",
+    "abstract": "Regulation of RNA pools in bacteria is a fundamentally important process to allow for survival and adaptation to changing environments. RNA degradation is an important piece of this regulation carried out, in part, by the core RNA degradosome, which is a multiprotein complex composed of ribonucleases (RNases), RNA helicases, and sometimes central carbon metabolic enzymes. In this review, we highlight the diversity in degradosome composition across all phyla of bacteria and the differences between stable degradosomes and the more recently recognized transient degradosome-like networks (DLNs). Additionally, we describe advancements in understanding the RNA targets and subcellular organization of degradosomes/DLNs. Importantly, we discuss the roles of RNA degradosomes/DLNs during physiologically relevant stress as well as virulence. Our review reveals the great diversity among degradosomes/DLNs and underscores the need to study a range of bacterial species in this field beyond traditional model systems.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00257-26",
+    "date": "2026-11-02",
+    "authors": "Rapiejko AR, Shell SS.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42969969",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13784195",
+    "pmid": "42969969",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3576,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jb.00257-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00783-26",
+    "title": "Engineering a low cytotoxicity recombinant rabies virus neurotracer via N-gene recoding.",
+    "abstract": "Viral-vector-based tracers have proven invaluable for mapping neural circuits. Rabies virus (RV)-based retrograde trans-monosynaptic tracers have been widely used for depicting the input neural circuit of targeted neuronal populations. However, the cytotoxicity of the RV tracer limits its application. Here, we employed the synthetic attenuated virus engineering technology to recode the N gene of the RV SAD-B19 strain by codon pair deoptimization to generate attenuated RV tracers. The characteristics of the recoded RV tracers were tested both in vitro and in vivo. The full-length recoded N gene abolished viral rescue, whereas the partial recoded N gene supported successful viral recovery. Compared to its parent, the recoded RV trans-monosynaptic tracer exhibited lower cytotoxicity and labeled more input neurons. It can also robustly express proteins to visualize the neuronal morphology and manipulate the neural circuit activity. Collectively, our work generated a new retrograde trans-monosynaptic tool, which complements existing neural circuit tracers.ImportanceViral vectors play an important role across multiple fields in biomedicine. In the neuroscience community, rabies virus (RV)-based retrograde trans-monosynaptic tracers have been widely used to map the input neural circuits of targeted neuronal populations. However, the inherent cytotoxicity of RV-based tracers limits their broader application. In this study, we utilized synthetic attenuated virus engineering technology to recode the RV N gene, generating an attenuated neurotracer that will significantly benefit future neuroscience research.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00783-26",
+    "date": "2026-10-23",
+    "authors": "Hu Y, Wang Q, Sun K, Li L, Yin Z, Liu Q, Xiao K, Xiao X, Liu H, Wang D, Li A, Li H, Xu F, Jia F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42925086",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776666",
+    "pmid": "42925086",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3580,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00783-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00404-26",
+    "title": "Antagonism of PRDX1 and Japanese encephalitis virus via the autophagy pathway.",
+    "abstract": "Japanese encephalitis virus (JEV) is a mosquito-borne zoonotic infectious agent and causes animal and human illness of the central nervous system. Japanese encephalitis virus inflicts severe harm, yet even with an approved vaccine, prevention and control remain daunting, and the molecular mechanism underlying the virus-host interplay remains incompletely understood. In this study, we found that the host peroxiredoxin 1 (PRDX1) protein inhibits JEV replication. PRDX1 targets nonstructural protein 1 (NS1) of JEV and mediates its degradation via the proteasome and autophagy pathways, thus inhibiting viral replication. By targeting TRAF6, an E3 ligase, the PRDX1 protein catalyzes the ubiquitination of NS1, leading to its recognition by NDP52, a cargo receptor, along with lysosomal degradation. We also found that the JEV NS3 protein can target and degrade PRDX1 to decrease the antiviral function of PRDX1, which is a tactic by which viruses confront the host. In conclusion, these findings showed that selective autophagy has dual functions in the host and JEV: it can degrade viral proteins to inhibit viral replication and host antiviral proteins to promote viral replication.IMPORTANCEJapanese encephalitis virus (JEV) is a flavivirus capable of inducing human encephalitis and dysgenesis in gestating sows. It has an extraordinary ability to hijack cellular systems and evade defenses, establishing infection and spreading it throughout the body to cause disease. During viral infection, the host initiates several antiviral responses and activates various host-restricted factors to resist viral invasion. In this study, we identified PRDX1 as a novel host restrictor that inhibits viral multiplication by binding to TRAF6 (an E3 ubiquitin ligase) and NDP52 (a cargo receptor) to degrade nonstructural protein 1 (NS1) of JEV. We also found that JEV infection can downregulate intracellular PRDX1 expression via nonstructural protein 3 (NS3), thus promoting viral replication. These results revealed that the virus-host interaction is a complex and dynamic process in which viruses restrict and compete with each other.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00404-26",
+    "date": "2026-10-22",
+    "authors": "Wang C, Qin W, Wang X, Yang X, Tong W, Yu H, Tong G, Shan T, Wang C, Kong N, Zheng H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910925",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776724",
+    "pmid": "42910925",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3582,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00404-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00886-26",
+    "title": "No-known-vector flaviviruses exhibit diverse replication and virulence phenotypes in mice.",
+    "abstract": "The Orthoflavivirus genus (flaviviruses) includes globally significant arboviruses, which cycle between arthropod vectors (mosquitoes and ticks) and vertebrate hosts. In contrast, no-known-vector flaviviruses (NKVFVs) have been isolated from rodents and bats, but not arthropods, so they are thought to spread by vector-independent routes. However, little is known about the host range and pathogenic mechanisms of these viruses. To evaluate NKVFV pathogenesis, we infected wild-type, Ifnar1-/-, and Ifnar1-/- Ifngr1-/- mice by footpad inoculation with 12 NKVFVs: Entebbe bat virus (ENTV), Sokuluk virus (SOKV), Yokose virus (YOKV), Modoc virus (MODV), Apoi virus (APOIV), Jutiapa virus (JUTV), Sal Vieja virus (SVV), Dakar bat virus (DBV), Rio Bravo virus (RBV), Montana myotis leukoencephalitis virus (MMLV), Phnom Penh bat virus (PPBV), and Tamana bat virus (TABV). We compared these NKVFVs to the mosquito-borne Zika virus and Kedougou virus and to the tick-borne Langat virus and Kadam virus. We monitored disease signs and measured viremia. Seven NKVFVs (ENTV, SOKV, YOKV, MODV, APOIV, DBV, RBV) were virulent in Ifnar1-/- mice, causing 100% lethality within 9 days post-infection, accompanied by viremia. All viruses tested were virulent in Ifnar1-/- Ifngr1-/- mice and produced greater viremia compared to Ifnar1-/- mice. No viremia or disease signs were detected in wild-type mice. We further evaluated RBV, MMLV, and PPBV replication in mouse primary fibroblasts and bone marrow-derived macrophages, as well as in cell lines from three bat species. Altogether, our results provide new information about the virulence and replication phenotypes of NKVFVs, supporting future studies investigating NKVFV-specific and pan-flavivirus pathogenic mechanisms.IMPORTANCEFlaviviruses that cause human disease are transmitted by mosquitoes and ticks (e.g., West Nile virus, yellow fever virus, tick-borne encephalitis virus). But there are related flaviviruses that are not known to infect arthropods, so are thought to spread by vector-independent routes (no-known-vector flaviviruses, NKVFVs). Not much is known about NKVFVs, but they provide an opportunity to understand flavivirus replication, tropism, and pathogenesis more broadly. We evaluated a panel of 12 NKVFVs for their ability to cause disease in mice with and without antiviral interferon responses as well as their replication in mouse cells. Our findings provide new information about these under-studied viruses and demonstrate which mouse models may be appropriate to use for further studies with NKVFVs.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00886-26",
+    "date": "2026-10-22",
+    "authors": "Dorminey ME, Nielsen JR, Sanders W, Moorman NJ, Lazear HM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910923",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776729",
+    "pmid": "42910923",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3583,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00886-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "clinical trial, phase ii",
+      "research support, non-u.s. gov't",
+      "research-article",
+      "randomized controlled trial",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.01471-26",
+    "title": "Pooled intravenous immunoglobulins exhibit broad binding and Fc-mediated activity against diverse SARS-CoV-2 variants.",
+    "abstract": "During the coronavirus disease 2019 (COVID-19) pandemic, caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), antibody-based therapies such as COVID-19 convalescent plasma (CCP) and monoclonal antibodies (mAbs) emerged rapidly. However, many CCP clinical trials failed to show consistent benefits, and mAbs lost effectiveness as new SARS-CoV-2 variants emerged. These studies consistently indicated that antibody therapies are effective when given very early in disease and in patients with delayed or suppressed immune responses. Intravenous immunoglobulin (IVIG), which is pooled IgGs from thousands of donors, has been explored as an additional source of anti-SARS-CoV-2 antibodies to treat acutely ill patients because IVIG was shown to prevent disease and death in animal models against variants even without neutralizing activity. As antibodies can also protect via Fc-mediated activation of innate immune effector functions, in this study, we compared the qualitative and quantitative properties of CCP and IVIG to determine if IVIG might serve as a clinical therapeutic alternative to CCP. We measured SARS-CoV-2 spike (S)- and nucleocapsid (N)- specific antibody-binding titers across variants and evaluated their ability to induce antibody-dependent effector functions. We found that IVIG and CCP had comparable binding and Fc-effector activity against ancestral SARS-CoV-2. Remarkably, IVIG manufactured before the emergence of XBB.1.5, JN.1, KP.2, XEC, and XFG demonstrated strong binding and Fc-effector activity against these newer variants.IMPORTANCEDespite the availabilities of vaccines for SARS-CoV-2 for most individuals, there remain vulnerable populations for which vaccination is ineffective. As the emergence of SARS-CoV-2 variants has rendered many monoclonal antibody therapies ineffective, there remains a need to understand the role of polyclonal antibody therapies for SARS-CoV-2, such as COVID-19 convalescent plasma (CCP) and intravenous immunoglobulin (IVIG). While CCP is variable and donor-dependent, IVIG is pooled from thousands of donors with a range of vaccine- and natural infection-derived antibody responses and may represent a consistent source of polyclonal antibodies. We compared high neutralizing antibody titer CCP, previously shown to be associated with reduced time to hospital discharge, with IVIG produced post-2021. We find that IVIG offers expanded antibody binding to SARS-CoV-2 variants, including those that emerged after the IVIG was collected, and enhanced induction of Fc-mediated innate immune effector functions, highlighting the potential utility of IVIG as an adjunct treatment of SARS-CoV-2.CLINICAL TRIALSThis study is registered with ClinicalTrials.gov as NCT04524507.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.01471-26",
+    "date": "2026-10-22",
+    "authors": "Ulusan S, Markmann AJ, Vanna UP, Castillo I, Cuadra E, Mattocks M, Ekanem JA, Tart W, Mock JR, Baric RS, Premkumar L, Bartelt LA, Gunn BM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910924",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776702",
+    "pmid": "42910924",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3584,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.01471-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jb.00297-26",
+    "title": "Lipopolysaccharide precursor mutants disrupt unipolar polysaccharide adhesin synthesis and cell surface functions in <i>Agrobacterium tumefaciens</i>.",
+    "abstract": "Agrobacterium tumefaciens is a facultative phytopathogen and causative agent of crown gall disease, capable of attaching to surfaces via a polarly localized unipolar polysaccharide (UPP) adhesin. The UPP is composed of two distinct forms, one characterized by N-acetylglucosamine residues (UPPGlcN) and the other by N-acetylgalactosamine residues (UPPGalN). Two genes with presumptive roles in dTDP-l-rhamnose biosynthesis, rfbA and rfbD, were identified in a transposon screen to be involved specifically in UPPGalN biosynthesis. Examination of independent rfbA and rfbD mutations validates the transposon mutant phenotypes, with UPPGalN specific defects observed as well as general attachment defects and UPP-mediated cellular aggregation across all rfb mutants. Additionally, despite retaining flagella, mutations in the rfb genes impart flagellar motility defects. Suppressor mutations that rescue the non-motile ΔrfbD phenotype disrupt the remaining rfb genes (rfbA, rfbB, and rfbC), the phosphoglucomutase exoC, and a putative glycosyl transferase ATU-RS21610. Single-deletion mutants in the dTDP-l-rhamnose pathway also have hallmarks of compromised outer membrane integrity, such as increased sensitivity to high-molecular-weight antibiotics and increased expression of target genes for the widely conserved ChvG-ChvI two-component system outer membrane stress response. Thus, defects in the dTDP-l-rhamnose pathway cause multiple cell surface deficiencies, resulting in outer membrane stress, impaired flagellar motility, defective UPP production, and irregular adhesion.IMPORTANCEBiofilms are clinically and industrially relevant in many different contexts, with substantial health impacts and monetary costs. Surface attachment and motility are essential components necessary for bacterial biofilm formation. Many microbes utilize specific surface appendages or structures to facilitate attachment and motility. This study probes the process of surface attachment and subsequent biofilm formation in Agrobacterium tumefaciens and has revealed connections between the creation of polysaccharide precursors required for biofilm formation and outer membrane functions such as motility and membrane integrity. These findings broaden our understanding of the complex interactions between outer membrane surface functions and how disruption of relevant precursor pools can have multifaceted impacts that may represent useful targets for new antimicrobial approaches.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00297-26",
+    "date": "2026-10-29",
+    "authors": "Reynolds IP, Westin IM, Wood CJ, Fuqua C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954793",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13784194",
+    "pmid": "42954793",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3590,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jb.00297-26"
+    ]
   }
 ]
