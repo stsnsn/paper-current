@@ -370463,5 +370463,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "核様体関連ParC勾配は、膜誘導性走化性アレイの極特異的な集合を制御する。",
     "abstract_ja": "ParAファミリーATPaseは、細菌の核様体を利用して、細胞の増殖と生存に不可欠な多種多様な細胞質カーゴを配置する。本研究では、ParA様ATPaseであるParCが、核様体を利用して膜関連複合体である走化性アレイの構築を誘導する機構を明らかにする。Halothiobacillus neapolitanusにおいて、遺伝性の走化性アレイを欠く娘細胞は、代わりに核様体関連のParC勾配を継承し、これにより細胞分裂後のde novoアレイ構築が新たな極へと偏向する。ParCとDNAの結合を阻害すると、アレイ構築の局在は乱れるが、アレイ形成自体は維持される。アダプターであるParPは、ParCを形成中のアレイに連結し、DNA存在下でParCのATP加水分解を最も強く促進するとともに、ParCとDNAの結合を減少させる。これらの知見は、膜化学受容体が新生アレイを捕捉・固定する前に、ParC勾配が細胞質走化性タンパク質の局所的な構築を誘導するというモデルを支持するものである。したがって、細菌の核様体は、細胞質前駆体を空間的に組織化することで、膜関連複合体の構築部位を規定することができる。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770786",
+    "title": "First evidence of Rickettsia aeschlimannii in exotic Hyalomma rufipes ticks in Denmark",
+    "abstract": "Hyalomma ticks, naturally distributed in parts of Asia, Africa, and southern Europe, have been detected in Northern Europe for decades as immature stages on migratory birds. Recently, however, adults have occasionally been reported in Northern countries, raising concerns about local moulting due to warming climatic conditions. This may result in the emergence of pathogens, including zoonotic Rickettsia bacteria. In this study, we identified and molecularly typed four Hyalomma rufipes nymphs on migratory birds (Phoenicurus phoenicurus) on Christianso island (spring 2022), one adult Hyalomma marginatum on one horse from Zealand (2023), and one adult Hyalomma rufipes on a horse on Funen (2026), Denmark. These were molecularly screened for Rickettsia spp., and two Hyalomma rufipes ticks, one nymph and one adult, tested positive for Rickettsia aeschlimannii, as confirmed by phylogenetic analysis. This is the first report of this zoonotic pathogen in exotic, and likely bird-imported, Hyalomma ticks in Denmark, including an adult tick that may have moulted to adult locally. This highlights how climate-change-associated milder temperatures might favor the establishment of previously absent vectors and diseases after bird-mediated introductions. Additional tick and arbopathogen surveillance are thus recommended to investigate whether Hyalomma tick-introduced diseases can infect endemic invertebrate host species and spread through local vectors (e.g., Ixodes ticks).",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770786",
+    "date": "2026-12-03",
+    "authors": "Canuti, M., Kjaer, L. J., Verhoeven, J. T. P., Sengupta, M. E., Thorup, K., Stensgaard, A.-S., Bodker, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770786v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6183,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770786"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c3396e01516b6236552e82deb124bbf7d673db755bda86ce48a8dce16462496e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7265fddb7f4678ac04823122c8479d5fd586f95cf95bc48094bbc1563c6c3c94",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "デンマークの外来種 Hyalomma rufipes マダニにおける Rickettsia aeschlimannii の初の検出例",
+    "abstract_ja": "アジア、アフリカ、および南欧の一部に自然分布するHyalomma属のマダニは、数十年にわたり北欧において渡り鳥の未成熟期として検出されてきた。しかし近年、北欧諸国で成虫が時折報告されており、気候条件の温暖化に伴う局所的な脱皮への懸念が高まっている。これにより、人獣共通感染症のリケッチア菌を含む病原体が出現する可能性がある。本研究では、クリスチャンソ島の渡り鳥（Phoenicurus phoenicurus）から4匹のHyalomma rufipes若虫を（2022年春）、シェラン島の馬1頭から成虫1匹を（2023年）、およびデンマークのフュン島の馬から成虫1匹を（2026年）同定し、分子型解析を行った。これらについてリケッチア属（Rickettsia spp.）の分子スクリーニングを実施した結果、Hyalomma rufipesマダニ2匹（若虫1匹と成虫1匹）がRickettsia aeschlimannii陽性であり、系統解析によってもこれが確認された。これは、デンマークの外来種であり、おそらく鳥類によって移入されたHyalomma属マダニにおいて、この人獣共通感染症病原体が報告された初めての事例であり、現地でも成虫へと脱皮した可能性のある成虫も含まれていた。このことは、気候変動に伴う気温の低下が、鳥類を媒介とした導入後に、これまで存在しなかった媒介生物や疾患の定着を促進する可能性があることを浮き彫りにしている。したがって、Hyalomma属マダニによって導入された疾患が、地域固有の無脊椎動物宿主種に感染し、現地の媒介生物（例：Ixodes属マダニ）を介して拡散し得るかどうかを調査するため、さらなるマダニおよびアルボパストゲンのサーベイランスが推奨される。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770897",
+    "title": "A chemical transcriptomic atlas reveals microbiome-derived small molecules as modulators of host stress responses",
+    "abstract": "Small molecules derived from gut bacteria collectively mediate many effects of the microbiome on human health, but the specific biological roles of most such molecules remain unknown. Here, we develop a high-throughput chemical transcriptomics pipeline and record transcriptional responses to a curated library of ~380 microbiome-derived small molecules in human liver, colon, and immune cells. These responses reveal numerous bioactivities, including modulation of stress responses in host cells by a structurally diverse set of small molecules acting through distinct mechanisms. Among these molecules, we pinpoint catechol, a microbial metabolite of dietary phytochemicals that is present at micromolar concentrations in humans, as a potent inducer of the unfolded protein response (UPR). By identifying a substrate that gut microbes convert to catechol and manipulating catechol production in mice, we demonstrate that elevated production is sufficient to induce the UPR. Finally, we identify a gut bacterial enzyme that produces catechol and link abundance of this enzyme to inflammation in Crohn's disease. Together, our findings define modulation of stress responses as a major route by which microbiome-derived small molecules influence host biology and establish enabling resources for mechanistic interrogation of host-microbiome interactions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770897",
+    "date": "2026-12-03",
+    "authors": "Maier, N. K., Lee, H., Mooney, S. E., Ding, Y., Dang, N. H., Wang, X., Chen, J. M., Russell, B. J., Rajniak, J., James, M. J., Thompson, K. N., Huttenhower, C., Norman, T. M., Fischbach, M. A., Jost, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770897v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "pipeline",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6184,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770897"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c50b377fd5d05ae685e6ec4eb8da0fd3a893f4bf91b171cda40471a84458f68",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b3e04bbd0b89189ca7193f959e702a750a3abd34085f2f7dc1d5536d13fd452",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "化学トランスクリプトームアトラスが明かす、宿主ストレス応答の調節因子としてのマイクロバイオーム由来低分子化合物",
+    "abstract_ja": "腸内細菌由来の低分子化合物は、マイクロバイオームがヒトの健康に及ぼす多くの作用を共同して媒介しているが、こうした分子の大部分が持つ具体的な生物学的役割は依然として不明である。本研究では、ハイスループットな化学トランスクリプトミクスパイプラインを開発し、ヒトの肝臓、結腸、および免疫細胞において、厳選された約380種類のマイクロバイオーム由来低分子化合物ライブラリに対する転写応答を記録した。これらの応答からは、構造的に多様な低分子化合物群がそれぞれ異なる機序を介して宿主細胞のストレス応答を調節することなど、数多くの生物活性が明らかになった。これらの分子の中でも、ヒトにおいてマイクロモル濃度で存在する食事性フィトケミカルの微生物代謝物であるカテコールを、未フォールディングタンパク質応答（UPR）の強力な誘導因子として同定した。腸内微生物がカテコールに変換する基質を特定し、マウスにおけるカテコール産生を操作することで、産生量の増加がUPRを誘導するのに十分であることを実証した。最後に、カテコールを産生する腸内細菌酵素を同定し、この酵素の存在量をクローン病における炎症と関連付けた。以上の知見を総合すると、ストレス応答の調節は、マイクロバイオーム由来の低分子化合物が宿主の生物学的機能に影響を与える主要な経路であると定義され、宿主とマイクロバイオームの相互作用を機序的に解析するための基盤となるリソースが確立された。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770798",
+    "title": "Forward genetic analysis of anti-trypanosomal nitroaromatic drugs reveals novel genes and pathways of survival",
+    "abstract": "Infections with trypanosome parasites are commonly treated with nitroaromatic drugs. Nifurtimox and benznidazole are the primary therapeutics against American trypanosome infections (Chagas disease). Recently fexinidazole was approved as the first oral monotherapy against Human African Trypanosomiasis (HAT, sleeping sickness). Anti-trypanosomatid Nitrodrugs (benznidazole, nifurtimox, and fexinidazole) are activated by the parasites bacteria-like nitroreductase (NTR) into bioreactive forms that can increase reactive oxygen species (ROS) and damage biomolecules including DNA, proteins, and lipids. Despite similarities in their chemistry and anticipated trypanocidal consequences, the primary target of each drug is unknown. While NTR mutations are associated with resistance, additional sources of nitroaromatic drug resistance have been indicated but not identified. It is not known how each drug ultimately results in parasite killing. This study employed novel forward genetic approach to identify genes whose expression can promote trypanosome survival during benznidazole, nifurtimox, and fexinidazole treatment in vitro. The Trypanosoma brucei Inducible Expression Library (TbIEL) is an ORFeome-base forward genetic screening tool that permits the isolation and identification of parasites harboring ORFs whose expression promotes survival. Here we applied the TbIEL to nitroaromatic drug genetic screening and identified ORFs that promote benznidazole (123), nifurtimox (154), and fexinidazole (42) survival. Collectively, this resulted in a combined set of 187 nitrodrug survival promoting genes, with each drug having both unique and shared genes. Among them we identified a shared set of 28 statistically significantly overrepresented ORFs whose expression resulted in survival in all three nitroaromatic drugs. Analysis of the GO Functions and subcellular localizations of the resulting proteins identified putative resistance pathways including: mitochondrial redox, management of damaged proteins, and signaling cascades. Including the identification of a previously predicted biochemical pathway anticipated to manage glyoxal stress, a known aspect of benznidazole cytotoxicity. The findings here are consistent with previous trypanocidal predictions while adding significantly greater granularity to our understanding of the how nitroaromatic drugs impact cells. Further, the genes and pathways identified here, many for the first time, represent a powerful new tool toward deeper understanding of trypanosome functional biology and future drug design.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770798",
+    "date": "2026-12-03",
+    "authors": "Faussete, K., Lee, P., Berg, K., Berry, P., Durante, I., Gershman, L., Ramirez, H., Shome, A., Dumetz, F., Hovel-Miner, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770798v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "gene",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6185,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770798"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eca6fa51eb32165421632113caad5dd0a22c25229d97d5225118ddb35812a905",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "21f3c06be186bad73b5c66a92e2574d34dfbbbd2ec60cc22a412b14d6781d35c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗トリパノソーマ亜硝基芳香族薬のフォワードジェネティック解析により明らかになった新規遺伝子と生存経路",
+    "abstract_ja": "トリパノソーマ寄生虫感染症は、一般にニトロ芳香族系薬剤で治療される。ニフルチモックスおよびベンズニダゾールは、アメリカトリパノソーマ感染症（シャーガス病）に対する主要な治療薬である。近年、フェキシニダゾールがヒトアフリカトリパノソーマ症（HAT、睡眠病）に対する初の経口単剤療法として承認された。抗トリパノソーマ・ニトロ系薬剤（ベンズニダゾール、ニフルチモックス、およびフェキシニダゾール）は、寄生虫の細菌様ニトロ還元酵素（NTR）によって生物反応性形態へと活性化され、活性酸素種（ROS）を増加させ、DNA、タンパク質、脂質を含む生体分子に損傷を与える。化学的構造の類似性や予想されるトリパノソーマ殺滅効果にもかかわらず、各薬剤の主要な標的は不明である。NTRの変異は耐性と関連しているが、ニトロ芳香族系薬剤耐性の追加的な要因も示唆されているものの、特定には至っていない。各薬剤が最終的にどのように寄生虫の殺滅をもたらすのかは分かっていない。本研究では、in vitroにおいてベンズニダゾール、ニフルチモックス、およびフェキシニダゾール投与中のトリパノソーマの生存を促進し得る遺伝子を同定するため、新規のフォワードジェネティクス手法を採用した。Trypanosoma brucei Inducible Expression Library（TbIEL）は、生存を促進するORFを保有する寄生虫の単離および同定を可能にするORFeomeベースのフォワードジェネティクススクリーニングツールである。本研究では、TbIELをニトロ芳香族系薬剤の遺伝子スクリーニングに適用し、ベンズニダゾール（123）、ニフルチモックス（154）、およびフェキシニダゾール（42）の生存を促進するORFを同定した。その結果、合計187個のニトロ系薬剤生存促進遺伝子が得られ、各薬剤において固有の遺伝子と共通の遺伝子の両方が認められた。その中で、3種類すべてのニトロ芳香族系薬剤において発現が生存をもたらす、統計的に有意に過剰発現している28個の共通ORFセットを同定した。得られたタンパク質のGO機能および細胞内局在を解析した結果、ミトコンドリア酸化還元、損傷タンパク質の管理、およびシグナル伝達カスケードを含む推定耐性経路が同定された。これには、ベンズニダゾールの細胞毒性の既知の側面であるグリオキサールストレスを管理すると予想されていた、以前に予測されていた生化学的経路の同定も含まれている。本研究の知見は、従来のトリパノソーマ殺滅予測と一致するとともに、ニトロ芳香族系薬剤が細胞にどのような影響を与えるかという理解に大幅な精緻化をもたらすものである。さらに、ここで同定された遺伝子および経路（その多くは初の同定である）は、トリパノソーマの機能生物学のより深い理解と将来の薬剤設計に向けた強力な新たなツールとなる。"
+  },
+  {
+    "id": "10.64898/2026.11.25.769257",
+    "title": "Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models",
+    "abstract": "Background & Aims: Hepatitis B virus (HBV) DNA integration into the host genome contributes to viral persistence and hepatocellular carcinoma. We sought to determine the timing, extent, and genomic context of HBV integrations across four experimental models, including mouse-passaged primary human hepatocytes (mpPHHs). Methods: HepG2-NTCP cells and de novo infected mpPHHs were used to assess early integration dynamics, while pre-infected mpPHHs were used to characterize later-stage patterns. HepDE19 cells were used to evaluate how viral load influences integration burden in the Tet-off system. Target enrichment and Nanopore long-read sequencing were performed across 57 samples (triplicates per condition). Integration dynamics were analyzed over time, under Myrcludex B treatment, and across different viral loads. Comprehensive genomic annotation and statistical analyses assessed the recurrence of integrations across time points, chromosomal distribution, and enrichment within functional genomic elements. Results: Most integrations were detected within 72 hours, with early events still detected at later time points. mpPHHs exhibited the highest integration burden and the highest recurrence across time points, approaching levels reported in patient liver biopsies. Under the conditions tested, integration frequency was not associated with viral load and was not significantly affected by post-entry inhibition with Myrcludex B. Integrations were enriched in CpG islands, regulatory elements, and transcriptionally active loci, including genes involved in nucleotide metabolism. Conclusions: In the models examined, HBV integrations were established early and were still detected at later time points, whereas integration frequency was not explained by viral load under the conditions tested. mpPHHs offer a primary human hepatocyte model that provides insight into how early integration may relate to long-term persistence and disease progression.",
+    "journal": "",
+    "doi": "10.64898/2026.11.25.769257",
+    "date": "2026-12-03",
+    "authors": "Bousali, M., Dangas, G., Papadopoulou, G., Pogka, V., Athanasiadis, A., Moschogianni, E., Shue, T. M., Levenson, K. C., Zhou, Y., Zou, C., Paraskevis, D., Papatheodoridis, G., Georgopoulou, U., de Jong, Y. P., Michailidis, E., Karamitros, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769257v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6197,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.11.25.769257"
+    ],
+    "translation": {
+      "title": {
+        "hash": "73b9714a41580c882d3a9d880bbdd4974371791ba61a06a7cffd82142fb6c7c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "03ef685959d154893653e908e32858c5bb3ed54438c75a06d6ff2f247205d95f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:21:02.281946+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肝細胞モデルにおけるHBV DNA組み込みの決定要因と動態",
+    "abstract_ja": "背景および目的：B型肝炎ウイルス（HBV）DNAの宿主ゲノムへの組み込みは、ウイルスの持続性と肝細胞癌の発症に寄与する。本研究では、マウス継代初代ヒト肝細胞（mpPHHs）を含む4種類の実験モデルを用いて、HBV組み込みの時期、程度、およびゲノム的背景を明らかにすることを目的とした。方法：初期の組み込み動態の評価にはHepG2-NTCP細胞およびde novo感染mpPHHsを用い、後期段階のパターンの特性評価には事前感染mpPHHsを用いた。Tet-off系において、ウイルス量が組み込み負荷にどのように影響するかを評価するため、HepDE19細胞を用いた。57検体（各条件につき3連）を対象に、標的濃縮およびNanoporeロングリードシーケンシングを実施した。組み込み動態を、経時的変化、Myrcludex B処理下、および異なるウイルス量において解析した。包括的なゲノムアノテーションおよび統計解析により、経時的な組み込みの再発、染色体分布、および機能的ゲノムエレメント内での濃縮状況を評価した。結果：ほとんどの組み込みは72時間以内に検出され、初期の事象はその後の時点においても検出された。mpPHHsは最も高い組み込み負荷を示し、経時的な再発率も最も高く、患者の肝生検で報告されているレベルに近かった。試験条件下において、組み込み頻度はウイルス量と関連せず、Myrcludex Bによる侵入後阻害による有意な影響も認められなかった。組み込みは、CpGアイランド、調節エレメント、およびヌクレオチド代謝に関与する遺伝子を含む転写活性の高い遺伝子座に濃縮されていた。結論：検討したモデルにおいて、HBVの組み込みは早期に成立し、その後の時点においても検出されたが、試験条件下では組み込み頻度はウイルス量では説明できなかった。mpPHHsは、初期の組み込みが長期的な持続性や疾患の進行にどのように関連し得るかについての知見を提供する、初代ヒト肝細胞モデルである。"
   }
 ]
