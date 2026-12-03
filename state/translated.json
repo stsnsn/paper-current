@@ -370179,5 +370179,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KL3 Acinetobacter baumanniiに対するファージIME512およびDp67の治療的可能性",
     "abstract_ja": "はじめにカルバペネム耐性アシネトバクター・バウマニ（CRAB）は、主にバイオフィルム形成能および莢膜多糖類（CPS）を介した免疫逃避能により、根強い臨床的課題となっている。方法KL3型A. baumannii特異的なBurnvirusファージであるvB_AbaM_IME512を単離し、そのテイルスパイク脱重合酵素Dp67について、構造モデリング、生化学的アッセイ、in vitroバイオフィルムおよびタイムキル実験、ex vivo血清およびマクロファージ貪食アッセイ、ならびにマウス菌血症モデルを用いて機能的特性解析を行った。結果構造解析および生化学的解析により、Dp67は三量体の平行β-ヘリックス構造を持つグリコシド加水分解酵素であり、CPSを短鎖オリゴ糖へと分解することが明らかになった。in vitroにおいて、Dp67は直接的な致死性を示すことなく、バイオフィルムの細胞外高分子物質（EPS）を効率的に分解した。しかし、Dp67をIME512ファージと併用投与すると、殺菌活性が相乗的に増強され、ファージ耐性変異株の出現が抑制された。ex vivo実験では、Dp67による莢膜剥離が細菌を補体依存的な血清クリアランスに感作させ、マクロファージ貪食を促進することがさらに示された。マウス菌血症モデルにおいて、いずれの単剤療法も全生存率を達成し、臓器内の細菌負荷を消失させた。興味深いことに、Dp67の投与は、ファージ単独投与と比較して、IL-6介在性の全身性炎症の軽減をもたらした。考察総じて、ファージvB_AbaM_IME512とその脱重合酵素との相乗効果は、バイオフィルムを効果的に破壊し、CPS介在性の免疫シールドを逆転させるものであり、治療困難なCRAB感染症に対する標的治療戦略を浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2004856",
+    "title": "Intratumoral microbiome in bladder urothelial carcinoma: current evidence and clinical prospects",
+    "abstract": "Bladder urothelial carcinoma (BUC) is one of the most common malignancies of the genitourinary system. The tumor microenvironment (TME) is a complex ecosystem, and accumulating evidence indicates that the intratumoral microbiota, as an indispensable component of the TME, plays a critical role in BUC tumorigenesis and progression, TME remodeling, and therapeutic responses. This review systematically summarizes recent advances in intratumoral microbiome (ITM) research of BUC. In terms of microbial composition, specific taxa across multiple phyla–including Proteobacteria, Firmicutes, Actinobacteria, Bacteroidetes, and Fusobacteria–exhibit significantly differential abundances in BUC tissues and have been associated–through correlative evidence derived from tissue, urinary, and fecal samples–with tumor proliferation, invasion, immune evasion, and patient prognosis. From a clinical perspective, both intratumoral and urinary microbiota have shown potential as biomarkers for BUC diagnosis, prognosis, and prediction of treatment response. Meanwhile, narrow-spectrum antibacterial strategies targeting pathogenic bacteria, engineered bacteria-mediated drug delivery, and microbiome modulation are emerging as potential therapeutic directions that require further validation. Although this field remains in its early stages, deeper integration of multi-omics data, standardized cohort validation, and mechanistic studies of causal relationships are expected to yield new breakthroughs for precision diagnosis and therapy in BUC.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2004856",
+    "date": "2026-12-02",
+    "authors": "Xinning Wang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2004856",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6129,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.2004856"
+    ],
+    "translation": {
+      "title": {
+        "hash": "25eaa150e43257dbb57abd2af16f6eba0533daab444b20169b62b331c8ee1230",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3e86f5603a6d522a9933dbbe624e4567c2a5007410472e1cb1c0a1d26103923d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "膀胱尿路上皮癌における膀胱内マイクロバイオーム：現在のエビデンスと臨床的展望",
+    "abstract_ja": "膀胱尿路上皮癌（BUC）は、泌尿生殖器系において最も頻度の高い悪性腫瘍の一つである。腫瘍微小環境（TME）は複雑な生態系であり、TMEの不可欠な構成要素である腫瘍内微生物叢が、BUCの腫瘍形成と進展、TMEのリモデリング、および治療反応において極めて重要な役割を果たすことが、蓄積されつつあるエビデンスにより示されている。本総説では、BUCの腫瘍内マイクロバイオーム（ITM）研究における最近の進展を体系的に概説する。微生物組成の観点からは、プロテオバクテリア綱、フィルミクテス門、アクチノバクテリア門、バクテロイデス門、およびフソバクテリア門を含む複数の門にわたる特定の分類群が、BUC組織において有意に異なる存在量を示しており、組織、尿、および便検体から得られた相関的エビデンスを通じて、腫瘍の増殖、浸潤、免疫逃避、および患者の予後との関連が認められている。臨床的観点からは、腫瘍内および尿内微生物叢の双方が、BUCの診断、予後、および治療反応予測のためのバイオマーカーとしての可能性を示している。一方で、病原菌を標的とした狭域抗菌薬戦略、遺伝子組換え細菌による薬物送達、およびマイクロバイオーム調節が、さらなる検証を要する潜在的な治療方向性として台頭しつつある。本分野はまだ初期段階にあるが、マルチオミクスデータのより深い統合、標準化されたコホート検証、および因果関係の機序的研究により、BUCにおける精密診断と治療の新たなブレークスルーが期待される。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770818",
+    "title": "Genomic and Proteomic Landscape of dksA Mutants Reveals a Vital Link Between Trans-Translation and Transcription Processivity",
+    "abstract": "The fitness of an organism depends on the coordinated activities of transcription, replication, and translation. The transcription factor DksA regulates gene expression during starvation; however, its role during growth under nutrient-rich conditions remains poorly understood. We performed a Tn-seq screen in Escherichia coli to identify genetic interactions with dksA and found connections to genes involved in genome maintenance, transcription elongation, protein quality control, and envelope integrity, consistent with previous findings that DksA prevents replication-transcription conflicts and promotes gene expression fidelity. Strikingly, we observed synthetic sickness between dksA and trans-translation ribosome rescue genes, accompanied by a marked increase in polypeptides carrying the SsrA degradation tag in the dksA mutant. Proteomic analyses identified 176 distinct SsrA-tagged substrates, with tagging occurring at both stop and nonstop codons. In the dksA mutant, a recurrent GCUGGC mRNA motif was significantly enriched upstream of SsrA-tagging sites. Potassium permanganate probing revealed enhanced RNA polymerase pausing at this motif. Together, these findings support a model in which loss of DksA promotes the formation of paused or backtracked transcription elongation complexes at GCUGGC motifs. Premature dissociation of these complexes generates truncated transcripts that stall ribosomes, requiring trans-translation to rescue the stalled ribosomes and tag incomplete polypeptides for degradation. Our results identify DksA as a key factor coordinating transcription elongation with translational quality control during bacterial growth.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770818",
+    "date": "2026-12-03",
+    "authors": "Onder, L. M., Kalita, A., Wang, B., Schroeder, J. W., Fung, D. K., Du, S., Li, L., Zhang, Y., Wang, J. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770818v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6180,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770818"
+    ],
+    "translation": {
+      "title": {
+        "hash": "728a67dbdab694d8c259429269fd38df413486908c027060d4a5b94f2570c8fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33b943ed75a79f0dae5996814b2d0c417ae0115af6cf4fad741f4ab677f42b35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "dksA変異体のゲノム・プロテオームランドスケープが示す、トランス翻訳と転写プロセス性の重要な関連性",
+    "abstract_ja": "生物体の適応度は、転写、複製、および翻訳の協調的な活動に依存する。転写因子DksAは飢餓時に遺伝子発現を調節するが、栄養豊富な条件下での増殖時におけるその役割については十分に解明されていない。我々は、Escherichia coliを用いてTn-seqスクリーニングを行い、dksAとの遺伝的相互作用を同定したところ、ゲノム維持、転写伸長、タンパク質品質管理、および外膜の完全性に関与する遺伝子との関連が見出された。これは、DksAが複製と転写の競合を防ぎ、遺伝子発現の忠実度を促進するという先行研究の知見と一致している。特筆すべきことに、我々はdksAとトランストランスレーションリボソームレスキュー遺伝子との間に合成病変を観察し、併せてdksA変異体においてSsrA分解タグを持つポリペプチドの顕著な増加を認めた。プロテオーム解析により、176種類の異なるSsrAタグ付き基質が同定され、タグ付けは終止コドンと非終止コドンの両方で起こっていた。dksA変異体では、反復的なGCUGGC mRNAモチーフがSsrAタグ付け部位の上流で有意に濃縮されていた。過マンガン酸カリウムプロービングにより、このモチーフにおいてRNAポリメラーゼの一時停止が亢進していることが明らかになった。これらの知見を総合すると、DksAの喪失がGCUGGCモチーフにおける一時停止またはバックトラックした転写伸長複合体の形成を促進するというモデルが支持される。これらの複合体の早期解離は、リボソームを停滞させる切断型転写産物を生成し、停滞したリボソームをレスキューして不完全なポリペプチドに分解タグを付けるためにトランストランスレーションを必要とする。我々の結果は、細菌の増殖過程において、DksAが転写伸長と翻訳品質管理を協調させる鍵となる因子であることを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770517",
+    "title": "Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.",
+    "abstract": "Background: Antimicrobial-resistant Neisseria gonorrhoeae is a major public health concern, requiring alternative therapies. Although prophage-associated sequences occur in gonococcal genomes, no naturally occurring bacteriophage capable of productive lytic infection has been conclusively characterized. We investigated wastewater-derived bacteriophages active against Neisseria species. Methods: Seventy-nine wastewater samples from 23 Belgian sites collected over five sampling rounds were screened using bacterial enrichment, spot assays and double-layer agar assays. Host range was assessed against 219 Neisseria isolates, including 68 N. gonorrhoeae, 29 N. meningitidis and 122 commensal isolates. Phage preparations were examined by transmission electron microscopy (TEM). Oxford Nanopore reads were assembled using Plaque2Seq. Polished contigs were assessed using CheckV, classified using geNomad and annotated using Pharokka. taxMyPhage evaluated genus- and species-level assignments and sequence similarity. Results: One wastewater sample (1/79; 1.3%) yielded plaques against Neisseria subflava. Spot assays showed clearing in 47/219 isolates (21%) across six species: N. subflava, N. oralis, N. meningitidis, N. mucosa, N. cinerea, and N. elongata. No clearing was observed in N. gonorrhoeae. Four N. meningitidis isolates showed weak clearing but did not form plaques. Viral contigs were assigned to Caudoviricetes and Inoviridae. TEM revealed capsid-like particles without definitive virion morphology. Conclusions: Wastewater-derived bacteriophage preparations showed clearing activity against several commensal Neisseria species and N. meningitidis, but not N. gonorrhoeae. Genomic analyses revealed phage diversity, although TEM could not establish definitive virion morphology. These findings warrant further investigation of commensal Neisseria-associated phages and their host-range potential",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770517",
+    "date": "2026-12-03",
+    "authors": "Abdellati, S., Bari, A. K., miri, N. E., De Baetselier, I., Vanbaelen, T., Verhaegen, B., Van Hoorde, K., Brassinne, F., Pirnay, J. P., Rossen, J., Mast, J., Xavier, B. B., Merabishvili, M., Kenyon, C., Manoharan-Basil, S. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6181,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770517"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2cb7adf1452dc1829f7e0a91c19be38a1f5bc8074c169b799ecb5a6facdbe669",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dbdbaee13a4ab7779d1ac4d9d55efbd53716219ea43dd2a3385868a471948321",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "下水由来バクテリオファージのNeisseria属に対する分離および特性解析",
+    "abstract_ja": "背景：薬剤耐性淋菌（Neisseria gonorrhoeae）は重大な公衆衛生上の懸念事項であり、代替治療法が求められている。淋菌ゲノムにはプロファージ関連配列が存在するが、能動的な溶菌感染能を有する天然由来のバクテリオファージについては、未だ確定的な特性解析が行われていない。本研究では、Neisseria属菌に対して活性を示す下水由来バクテリオファージについて検討した。方法：ベルギー国内23地点から5回のサンプリングで収集した79検体の下水サンプルを、細菌濃縮法、スポットアッセイ、および二層寒天法を用いてスクリーニングした。宿主範囲を、N. gonorrhoeae 68株、N. meningitidis 29株、および常在菌分離株122株を含む計219株のNeisseria分離株を用いて評価した。ファージ調製物は透過型電子顕微鏡（TEM）で観察した。Oxford NanoporeリードはPlaque2Seqを用いてアセンブルした。精製コンティグはCheckVで評価し、geNomadで分類、Pharokkaでアノテーションを行った。taxMyPhageを用いて属および種レベルの割り当てと配列類似性を評価した。結果：下水サンプル1検体（1/79; 1.3%）から、Neisseria subflavaに対するプラークが得られた。スポットアッセイでは、N. subflava、N. oralis、N. meningitidis、N. mucosa、N. cinerea、およびN. elongataの6種において、219株中47株（21%）でクリアリングが認められた。N. gonorrhoeaeではクリアリングは認められなかった。N. meningitidisの4株では弱いクリアリングが認められたが、プラークは形成されなかった。ウイルスコンティグはCaudoviricetes属およびInoviridae科に割り当てられた。TEMでは、確定的なビリオン形態は認められないものの、カプシド様粒子が認められた。結論：下水由来のバクテリオファージ調製物は、複数の常在性Neisseria属菌およびN. meningitidisに対してクリアリング活性を示したが、N. gonorrhoeaeに対しては活性を示さなかった。ゲノム解析によりファージの多様性が明らかになったが、TEMでは確定的なビリオン形態を特定することはできなかった。これらの知見は、常在性Neisseria属菌に関連するファージおよびその宿主範囲の可能性について、さらなる調査が必要であることを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770788",
+    "title": "Nucleoid-associated ParC gradients direct pole-specific assembly of a membrane-destined chemotaxis array",
+    "abstract": "ParA-family ATPases use the bacterial nucleoid to position a diverse array of cytoplasmic cargos essential for cell growth and survival. Here, we show how a ParA-like ATPase, ParC, uses the nucleoid to direct assembly of a membrane-associated complex: the chemotaxis array. In Halothiobacillus neapolitanus, the daughter cell that lacks an inherited chemotaxis array instead inherits a nucleoid-associated ParC gradient that biases de novo array assembly toward its new pole after cell division. Disrupting ParC-DNA binding mislocalizes array assembly but preserves array formation. The adaptor ParP links ParC to the developing array, stimulates ParC ATP hydrolysis most strongly in the presence of DNA, and reduces ParC association with DNA. These findings support a model in which the ParC gradient directs local assembly of the cytoplasmic chemotaxis proteins before membrane chemoreceptors capture and anchor the nascent array. Thus, the bacterial nucleoid can specify where membrane-associated complexes assemble by spatially organizing their cytoplasmic precursors.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770788",
+    "date": "2026-12-03",
+    "authors": "Panchaud, J. K., Swasthi, H. M., Wang, L. A., Springstead, G. M., Pulianmackal, L. T., Biteen, J. S., Vecchiarelli, A. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770788v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6182,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770788"
+    ],
+    "translation": {
+      "title": {
+        "hash": "af030693e60fe3f88c75194870131d3b8fcd6f11a95494bf2efa00b14242c65c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e3d3c5a45c24c85a58ec956871c74673e525aecbfaef302ec4c9d2ce35186971",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:18:04.626334+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "核様体関連ParC勾配は、膜誘導性走化性アレイの極特異的な集合を制御する。",
+    "abstract_ja": "ParAファミリーATPaseは、細菌の核様体を利用して、細胞の増殖と生存に不可欠な多種多様な細胞質カーゴを配置する。本研究では、ParA様ATPaseであるParCが、核様体を利用して膜関連複合体である走化性アレイの構築を誘導する機構を明らかにする。Halothiobacillus neapolitanusにおいて、遺伝性の走化性アレイを欠く娘細胞は、代わりに核様体関連のParC勾配を継承し、これにより細胞分裂後のde novoアレイ構築が新たな極へと偏向する。ParCとDNAの結合を阻害すると、アレイ構築の局在は乱れるが、アレイ形成自体は維持される。アダプターであるParPは、ParCを形成中のアレイに連結し、DNA存在下でParCのATP加水分解を最も強く促進するとともに、ParCとDNAの結合を減少させる。これらの知見は、膜化学受容体が新生アレイを捕捉・固定する前に、ParC勾配が細胞質走化性タンパク質の局所的な構築を誘導するというモデルを支持するものである。したがって、細菌の核様体は、細胞質前駆体を空間的に組織化することで、膜関連複合体の構築部位を規定することができる。"
   }
 ]
