@@ -371635,5 +371635,77 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "原生生物寄生虫感染は植物プランクトン由来の代謝物を変化させ、沿岸域の細菌群集を再編する。",
     "abstract_ja": "植物プランクトンの死滅によって放出される不安定な有機溶存物（DOM）は、微生物による産生および生物地球化学的循環に影響を及ぼす。広範に分布する原生生物寄生体は、感染や溶解を通じてこの物質の代謝回転に寄与していると考えられるが、DOM組成およびその後の微生物による処理に及ぼす影響については十分に解明されていない。本研究では、寄生体Amoebophrya sp.と渦鞭毛藻宿主Scrippsiella acuminataにおける4日間の感染サイクルにわたり、宿主・寄生体間の動態およびエキソ代謝物を特性評価するため、マルチオミクス手法を適用した。続いて、時間分解DNAメタバーコーディングおよび実験終了時点（48時間）でのRNAシーケンシングを用いて、感染由来のフィルトレートが沿岸域の細菌群集に及ぼす影響を野外培養により検証した。感染はエキソ代謝物の組成に有意な影響を及ぼし、そこには宿主および胞子のみの対照群と比較して濃縮された185の特徴が含まれており、安息香酸類、アミノ酸類、ジカルボン酸類などの化合物によって代表されていた。宿主および感染由来のフィルトレートへの曝露により、培地対照と比較して従属栄養細菌の存在量は約2.5倍に増加した。感染由来のフィルトレートは、時間の経過とともに細菌群集のより大規模な再構成をもたらし、それは多様性の低下、Rhodobacterales属およびCytophagales属へのシフト、ならびにデータセット全体における存在量に比してLeptospirales属が不釣り合いに高い発現量を示したこと（転写産物の1%未満）によって特徴づけられた。機能プロファイルは宿主由来と感染由来のDOMで同様であったが、後者ではエネルギー代謝、シグナル伝達、細胞壁／膜生合成、脂質輸送、および細胞運動に関連する発現変動遺伝子の代表性がより高かった。これらの知見は、細胞内原生生物寄生、不安定なDOM、および細菌活性の間の実験的な関連性を示すものであり、広範に分布する原生生物寄生体が微生物食物網内の炭素循環に影響を及ぼし得る経路を支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770423",
+    "title": "CNATrace uncovers hidden karyotypic confounders in cell lines",
+    "abstract": "Copy-number alterations (CNAs) in cell lines are a well-known but systematically overlooked source of confounding variation. DNA-based sequencing assays that broadly sample the genome, such as ChIP-seq, ATAC-seq, and Hi-C, generate reads in proportion to the number of DNA copies present, encoding a copy number (CN) profile as a by-product. Here we present CNATrace, a unified tool that extracts this signal from existing DNA sequencing data, enabling cost-free routine CNA quality control. We applied CNATrace to the mouse oligodendrocyte precursor cell (OPC) line, Oli-neu, established over 30 years ago and used in more than 76 publications, none of which includes karyotype data for this cell line. We discovered that two independently maintained Oli-neu stocks carry different karyotypes, with only one harboring high-CN amplifications across the first 40 Mb of chromosome 5, reaching eight or more copies as confirmed by DNA Fluorescence In Situ Hybridization (FISH). Interestingly, the chr5 amplification drifts bidirectionally with passage: it can expand or be lost depending on culture conditions, meaning that the same cell line can carry different CN states depending on its source and passage history. We demonstrated that these amplifications confound downstream analysis from five assay types, Hi-C, ATAC-seq, ChIP-seq, RADICL-seq, and GPSeq, in a dose-dependent manner, with higher CN producing stronger distortion. When we extended our analysis to over 6,000 public human samples from nearly 4,000 independent submitters, we found that this is a broader problem: 8 out of 35 well-sampled cell lines carried multiple CN profiles across laboratories and 7 lines carried recurrent high-CN amplifications that varied between samples. These CNAs represent critical hidden confounders in any downstream analysis performed on the affected lines. To make our findings actionable, we provide a public searchable database (https://cnatrace.ebdsweden.com) where researchers can inspect CN profiles across cell lines, submissions, and laboratories before downstream analysis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770423",
+    "date": "2026-12-02",
+    "authors": "Huang, H., Yip, W. H., Stumberger, G., Li, S., Gradin, K., Bouwman, B. A. M., Agirre, E., Carlstrom, K., Aw, J. T. M., Ang, J. Y. J., Diekmann, C., Bartosovic, M., Leung, D., Castelo-Branco, G., Carninci, P., Crosetto, N., Bienko, M., Kang, W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770423v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "quality control",
+        "sequencing",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6199,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770423"
+    ],
+    "translation": {
+      "title": {
+        "hash": "855c1b0f09f41b736b4967096eb73aa4fe0d9e35a88152643ecd0e53c6fb2761",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:33:31.744381+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3ebf172a3faf75ef55c49df9cf096f2916b99c5b1aa7aec0893692db98246056",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:33:31.744381+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CNATrace、細胞株における隠れた核型特異的交絡因子を解明",
+    "abstract_ja": "細胞株におけるコピー数変異（CNA）は、交絡要因となる変動の既知の要因でありながら、系統的に見落とされがちなものである。ChIP-seq、ATAC-seq、Hi-Cなど、ゲノムを幅広くサンプリングするDNAベースのシーケンシングアッセイでは、存在するDNAコピー数に比例してリードが生成されるため、副産物としてコピー数（CN）プロファイルが記録される。本研究では、既存のDNAシーケンシングデータからこのシグナルを抽出し、コストをかけずにルーチン的なCNA品質管理を可能にする統合ツール「CNATrace」を提案する。我々は、30年以上前に樹立され、76以上の論文で使用されてきたマウスオリゴデンドロサイト前駆細胞（OPC）株「Oli-neu」にCNATraceを適用したが、これらの論文のいずれにおいても、この細胞株の核型データは含まれていなかった。その結果、独立して維持されている2つのOli-neuストックが異なる核型を有しており、そのうちの一方のみが、第5染色体の最初の40 Mbにわたって高CN増幅を有し、DNA蛍光in situハイブリダイゼーション（FISH）によって確認された通り8コピー以上に達していることを見出した。興味深いことに、この第5染色体の増幅は継代に伴い双方向にドリフトする。すなわち、培養条件に応じて拡大または消失するため、同一の細胞株であっても、その由来や継代履歴によって異なるCN状態を保持し得る。我々は、これらの増幅が、Hi-C、ATAC-seq、ChIP-seq、RADICL-seq、GPSeqという5種類のアッセイによるダウンストリーム解析において、用量依存的に交絡を引き起こし、CNが高いほど強い歪みが生じることを実証した。さらに、約4,000人の独立した提出者による6,000件以上の公開ヒトサンプルに解析範囲を拡大したところ、これがより広範な問題であることが判明した。十分にサンプリングされた35の細胞株のうち8株が、研究室間で複数のCNプロファイルを有しており、7つの細胞株では、サンプル間で変動する高CN増幅が繰り返し認められた。これらのCNAは、影響を受けた細胞株に対して行われるあらゆるダウンストリーム解析において、極めて重要な隠れた交絡要因となる。本知見を実用化するため、我々は公開検索可能なデータベース（https://cnatrace.ebdsweden.com）を提供し、研究者がダウンストリーム解析に先立って、細胞株、提出物、および研究室を横断してCNプロファイルを確認できる環境を整えた。"
   }
 ]
