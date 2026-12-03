@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T17:29:22.537174+00:00",
-  "count": 5160,
+  "generated_at": "2026-12-03T19:36:22.698267+00:00",
+  "count": 5220,
   "years": [
     {
       "year": "2026",
-      "count": 5160,
-      "path": "data/explorer/2026-3bd42433c16e.json",
-      "bytes": 26167464
+      "count": 5220,
+      "path": "data/explorer/2026-8e54b9a38ecf.json",
+      "bytes": 26500843
     }
   ],
   "journals": [
@@ -81,6 +81,7 @@
     "Applied biochemistry and biotechnology",
     "Applied microbiology and biotechnology",
     "Aquaculture nutrition",
+    "Aquatic Microbial Ecology",
     "Aquatic toxicology (Amsterdam, Netherlands)",
     "Archiv der Pharmazie",
     "Archives animal breeding",
