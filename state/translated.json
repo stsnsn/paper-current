@@ -370751,5 +370751,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "肝細胞モデルにおけるHBV DNA組み込みの決定要因と動態",
     "abstract_ja": "背景および目的：B型肝炎ウイルス（HBV）DNAの宿主ゲノムへの組み込みは、ウイルスの持続性と肝細胞癌の発症に寄与する。本研究では、マウス継代初代ヒト肝細胞（mpPHHs）を含む4種類の実験モデルを用いて、HBV組み込みの時期、程度、およびゲノム的背景を明らかにすることを目的とした。方法：初期の組み込み動態の評価にはHepG2-NTCP細胞およびde novo感染mpPHHsを用い、後期段階のパターンの特性評価には事前感染mpPHHsを用いた。Tet-off系において、ウイルス量が組み込み負荷にどのように影響するかを評価するため、HepDE19細胞を用いた。57検体（各条件につき3連）を対象に、標的濃縮およびNanoporeロングリードシーケンシングを実施した。組み込み動態を、経時的変化、Myrcludex B処理下、および異なるウイルス量において解析した。包括的なゲノムアノテーションおよび統計解析により、経時的な組み込みの再発、染色体分布、および機能的ゲノムエレメント内での濃縮状況を評価した。結果：ほとんどの組み込みは72時間以内に検出され、初期の事象はその後の時点においても検出された。mpPHHsは最も高い組み込み負荷を示し、経時的な再発率も最も高く、患者の肝生検で報告されているレベルに近かった。試験条件下において、組み込み頻度はウイルス量と関連せず、Myrcludex Bによる侵入後阻害による有意な影響も認められなかった。組み込みは、CpGアイランド、調節エレメント、およびヌクレオチド代謝に関与する遺伝子を含む転写活性の高い遺伝子座に濃縮されていた。結論：検討したモデルにおいて、HBVの組み込みは早期に成立し、その後の時点においても検出されたが、試験条件下では組み込み頻度はウイルス量では説明できなかった。mpPHHsは、初期の組み込みが長期的な持続性や疾患の進行にどのように関連し得るかについての知見を提供する、初代ヒト肝細胞モデルである。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770752",
+    "title": "A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage",
+    "abstract": "Vibrio cholerae was responsible for 1.9 million cholera cases and >17,300 deaths in 2023-2025. Genomic surveillance has revealed that major outbreaks since 1961 are linked to a V. cholerae lineage called 7th Pandemic El Tor (7PET), highlighted as high-risk by the WHO Global Task Force on Cholera Control. Tracking this epidemic lineage using high resolution genome data has provided insights on spatiotemporal spread and antimicrobial resistance (AMR), crucial for ending the current cholera pandemic. We present a comprehensive set of analytics and typing methods with delivery through the Pathogenwatch platform (https://pathogen.watch/), built on a curated collection of 6014 V. cholerae genomes with rich metadata, spanning 7PET and the species. We include tools for predicting virulence and AMR, and species-wide lineage and 7PET sublineage assignment, mapped to nomenclature used in public health (a PopPUNK database and the Geno7PET tool). These outputs can be used to create genetic report cards for highlighting risks to policymakers. Analysis of the dataset revealed increasing AMR to WHO-recommended antimicrobials, differing between sublineages and geographies. By accurately identifying 7PET, its sublineages, AMR and virulence determinants, we deliver a resource to empower public health experts to integrate genomics into cholera surveillance and control.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770752",
+    "date": "2026-12-03",
+    "authors": "Coghlan, A., Yeats, C. A., Dorman, M. J., Barton, A., Beale, M. A., Shalaby, S., Bishop, A. L., Bote, L., Cazares, A., Dougan, S., Lassalle, F., Lo, S. W., Maes, M., McGimpsey, S., Mokaya, J., Naughton, E. P., Shetty, V., Singh, N., Taylor-Brown, A., Aanensen, D. M., Thomson, N. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6198,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.02.770752"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a1fa4dea33ca150efcdcdffd2b97bc5719d810ad220dc014855cd47d5587c521",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "754a523dc79c81b29af9e12b9998535869196ad6c686db423fe2e4a5cae10aaf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コレラ菌およびそのパンデミック系統のゲノムサーベイランスプラットフォームと高精度型別スキーム",
+    "abstract_ja": "コレラ菌（Vibrio cholerae）は、2023年から2025年にかけて190万件のコレラ症例と17,300人以上の死亡を引き起こした。ゲノムサーベイランスにより、1961年以降の大規模なアウトブレイクが、WHOコレラ対策グローバルタスクフォースによって高リスクとして特定されている「第7次パンデミック・エル・トル（7PET）」と呼ばれるV. cholerae系統に関連していることが明らかとなった。高解像度ゲノムデータを用いてこの流行系統を追跡することで、時空間的な拡散および薬剤耐性（AMR）に関する知見が得られており、これらは現在のコレラパンデミックを終結させる上で極めて重要である。本稿では、7PETおよび各種を網羅し、豊富なメタデータを備えた厳選された6,014件のV. choleraeゲノムコレクションに基づき構築されたPathogenwatchプラットフォーム（https://pathogen.watch/）を通じて提供される、包括的な解析および型別判定手法を提示する。また、病原性およびAMRの予測、ならびに種全体の系統および7PETサブ系統の割り当てを行うツールを、公衆衛生分野で用いられる命名法（PopPUNKデータベースおよびGeno7PETツール）に対応させて提供する。これらの成果物は、政策立案者にリスクを提示するための遺伝学的レポートカードの作成に活用できる。データセットの解析により、WHO推奨の抗菌薬に対するAMRが増加しており、その傾向はサブ系統や地域によって異なることが明らかになった。7PET、そのサブ系統、AMRおよび病原性決定因子を正確に特定することで、公衆衛生の専門家がコレラのサーベイランスおよび制御にゲノミクスを統合できるよう支援するリソースを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770582",
+    "title": "Virus DHIV-1 and Haloferax provirus Halfvol2 are re-lated and define a (pro)virus group with at least 26 members",
+    "abstract": "Halfvol2 was described as novel provirus of Haloferax volcanii in 2021, at which time only four related proviruses were detected. We aimed to recover more examples of this group, improve their annotation, and gain insights into their diversity, host species, protein functions, and relationships to other viruses. Proviruses were identified and compared using BLAST and MAFFT. Domains were identified with Inter-ProScan and TMHMM. Structure predictions used AlphaFold 3. More than twenty additional proviruses were recovered from the sequence databases, with Halfvol2 belonging to a set of 14 close relatives found in hosts of the genus Haloferax, and an additional 12, more distantly related proviruses hosted in three haloarchaeal genera. Comparative analysis identified previ-ously unannotated genes, improving the annotation of Halfvol2 to 34 genes, one being monocistronic, the others organized into four operons. Provirus capsid proteins and packaging ATPases are encoded in all close and distant proviruses. The phage attachment site (attP) of all proviruses was found to be em-bedded in a protein-coding gene that is split upon integration into the host chromosome. Surprisingly, the icosahedral virus DHIV-1 (identified in Ethiopia) encodes thirteen proteins (out of 29) that are similar in sequence and predicted structure to those of the proviruses, including the major capsid protein and packaging ATPase. The Halfvol2-related group of proviruses has been expanded to at least 26 members, with an average length of 11.9 kb. They originate from species of three haloarchaeal genera (Haloferax, Halogeometricum, Salinigranum). A strong relationship with icosahedral virus DHIV-1 was detected.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770582",
+    "date": "2026-12-02",
+    "authors": "Pfeiffer, F., Dyall-Smith, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770582v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6186,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770582"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d548fcf58a4fd3f8f61b6b5cc0b4fdc32be32e23df0c9e305bc0298fbca06131",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e6b3f0dd6e74e2bf9cd05d8c1fbe66515f66e9c8d9943812a2a4fa454303102f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルスDHIV-1とHaloferaxプロウイルスHalfvol2は互いに関連しており、少なくとも26種のメンバーからなる（プロ）ウイルス群を構成している。",
+    "abstract_ja": "Halfvol2は2021年にHaloferax volcaniiの新規プロウイルスとして報告されたが、当時は関連するプロウイルスが4種類しか検出されていなかった。本研究では、このグループのサンプルをさらに回収し、アノテーションを改善することで、その多様性、宿主種、タンパク質機能、および他のウイルスとの関係に関する知見を得ることを目的とした。プロウイルスの同定および比較には、BLASTおよびMAFFTを用いた。ドメインの同定にはInter-ProScanおよびTMHMMを用いた。構造予測にはAlphaFold 3を使用した。配列データベースからさらに20種類以上のプロウイルスが回収され、Halfvol2はHaloferax属の宿主に見られる14種類の近縁群に属し、さらに3つのハロアーキア属に宿主を持つ12種類のより遠縁なプロウイルスが同定された。比較解析によりこれまでアノテーションされていなかった遺伝子が同定され、Halfvol2のアノテーションは34遺伝子に改善された。そのうち1つはモノシストロン性であり、他は4つのオペロンに構成されていた。プロウイルスのカプシドタンパク質およびパッケージングATPaseは、すべての近縁および遠縁のプロウイルスでコードされている。すべてのプロウイルスのファージ付着部位（attP）は、宿主染色体への組み込み時に分裂するタンパク質コード遺伝子に埋め込まれていることが判明した。驚くべきことに、正二十面体ウイルスDHIV-1（エチオピアで同定）は、主要なカプシドタンパク質やパッケージングATPaseを含む、プロウイルスのものと配列および予測構造が類似した13種類のタンパク質（全29種類中）をコードしている。Halfvol2関連のプロウイルス群は少なくとも26メンバーまで拡大し、平均長は11.9 kbとなった。これらは3つのハロアーキア属（Haloferax、Halogeometricum、Salinigranum）の種に由来する。正二十面体ウイルスDHIV-1との強い関連性が認められた。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770601",
+    "title": "Dehydroepiandrosterone, one of the most abundant steroids in the human body, is metabolized by the gut bacterial enzyme AsiR",
+    "abstract": "Steroid hormones such as dehydroepiandrosterone (DHEA) exist at the interface of host and microbial metabolism, yet the mechanisms by which gut microbes transform DHEA remain poorly understood. In this study, we identify AsiR, a previously uncharacterized steroid {Delta}5-4 isomerase/3-keto reductase, as the enzyme catalyzing DHEA to androstenedione conversion. Using LCMS and a stepwise enzymatic reconstruction, we define the microbial pathway in which AsiR catalysis is followed by 5{beta}/-reductase conversion of androstenedione to androstanedione and 3{beta}-hydroxysteroid dehydrogenase conversion of androstanedione to (3{beta},5 ; 3{beta},5{beta})-3-hydroxyandrostan-17-one. We uncover a cross-species system of DHEA metabolism between Bacteroides thetaiotaomicron and Paludibacteraceae bacterium. We pinpoint key catalytic residues of AsiR and other pathway-relevant enzymes and confirm their substrate specificity, with AsiR showing the highest affinity for DHEA. Metagenomic analysis reveals that asiR is widespread in human gut microbiomes and significantly enriched in women with polyendocrine metabolic ovarian syndrome (PMOS). Together, these findings establish a previously unrecognized microbial pathway for DHEA metabolism and implicate AsiR as a key link between gut microbial activity and host steroid homeostasis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770601",
+    "date": "2026-12-02",
+    "authors": "Arp, G., Jiang, A. K., Gittis, A., Grant, M. R., Bloor, D., Garboczi, D. N., Dufault-Thompson, K., Li, Y., Hall, B., Jiang, X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770601v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6187,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770601"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b1c7ced2db4345fafdfad3ba00a69da7da4d21016b8237c961d25de6c793ed80",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7806de06953574fda1ec197279c753dfab4640473adae86066624d958be4675a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "人体で最も豊富に存在するステロイドの一つであるデヒドロエピアンドロステロンは、腸内細菌酵素AsiRによって代謝される。",
+    "abstract_ja": "デヒドロエピアンドロステロン（DHEA）などのステロイドホルモンは、宿主と微生物の代謝界面に存在するが、腸内微生物がDHEAを変換するメカニズムについては十分に解明されていない。本研究では、これまで特性解析されていなかったステロイド{Δ}5-4イソメラーゼ/3-ケト還元酵素であるAsiRを、DHEAからアンドロステンジオンへの変換を触媒する酵素として同定した。LC-MSおよび段階的な酵素再構成法を用いて、AsiRによる触媒作用に続き、アンドロステンジオンからアンドロスタンジオンへの5{β}-還元酵素変換、およびアンドロスタンジオンから(3{β},5; 3{β},5{β})-3-ヒドロキシアンドロスタン-17-オンへの3{β}-ヒドロキシステロイド脱水素酵素変換が起こる微生物経路を定義した。我々は、Bacteroides thetaiotaomicronとPaludibacteraceae属細菌間における種を越えたDHEA代謝系を明らかにした。AsiRおよび他の経路関連酵素の主要な触媒残基を特定し、その基質特異性を確認した結果、AsiRがDHEAに対して最も高い親和性を示すことが明らかとなった。メタゲノム解析により、asiRがヒト腸内微生物叢に広く分布し、多内分泌代謝性卵巣症候群（PMOS）の女性において有意に濃縮されていることが示された。これらの知見を総合すると、これまで認識されていなかったDHEA代謝の微生物経路が確立され、AsiRが腸内微生物活性と宿主のステロイド恒常性を結ぶ重要な接点であることが示唆される。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770640",
+    "title": "Mechanisms of Rieske Fe-S Protein Maturation and Assembly into Mitochondrial Complex III in Malaria Parasites",
+    "abstract": "Malaria parasites have evolved unusual biochemical adaptations within the mitochondrial electron transport chain (ETC), which is required for parasite viability across all life stages and thus a critical antimalarial drug target. The Rieske iron-sulfur (Fe-S) protein is an essential subunit of ETC Complex III and has a transmembrane segment that tethers its soluble Fe-S domain to the outer face of the inner membrane. This protein is synthesized in the cytoplasm and imported into the mitochondrial matrix, where it receives its Fe-S cofactor before folding and insertion into Complex III across the inner membrane. In humans and yeast, a critical step in Rieske maturation is its stabilization by the LYR protein chaperone, LYRM7/Mzm1, which also binds the mitochondrial acyl carrier protein (mACP) and prevents Rieske aggregation prior to translocation into Complex III. Plasmodium Rieske stability depends on mACP, but sequence searches failed to detect an LYRM7 homolog and raised major mechanistic questions about Rieske maturation in these divergent eukaryotes. In this study, we elucidated the key steps in Rieske stabilization and insertion into Complex III. Parasite Rieske contains an unusually extended N-terminus that undergoes minimal proteolytic processing after mitochondrial import. Rieske binds mACP prior to processing, and this interaction involves a divergent LYRM7 homolog that we identified by structure-based similarity searches. Rieske insertion into Complex III requires the AAA-ATPase BCS1, which translocates processed Rieske for ETC assembly. Our study reveals major mechanistic features of Rieske maturation within the Plasmodium mitochondrial matrix and highlights multiple parasite-specific vulnerabilities for antimalarial targeting.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770640",
+    "date": "2026-12-02",
+    "authors": "Pita-Aquino, J. N., Garcia-Guerrero, A. E., Falekun, S., Chavez-Miranda, M., Matias-Padilla, N. M., Omelianczyk, R. I., Mayank, A. K., Jami-Alahmadi, Y., Wohlschlegel, J. A., Sigala, P. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770640v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "protein",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6188,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.64898/2026.12.01.770640"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9e37b2423a3c6c73b40e684547110438cb57392bfbe2d77a9c290b0d8b91e082",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e5d970f5e6ea852c1c2187993d2399a44c9d62cdb382ad8c41d1f904e3c34983",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:24:19.334347+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マラリア原虫におけるリースケFe-Sタンパク質の成熟とミトコンドリア複合体IIIへの集合機構",
+    "abstract_ja": "マラリア原虫は、ミトコンドリア電子伝達系（ETC）において特異な生化学的適応を進化させてきた。この系は、あらゆる生活史段階における原虫の生存に不可欠であり、したがって抗マラリア薬の重要な標的となる。リースケ鉄硫黄（Fe-S）タンパク質はETC複合体IIIの必須サブユニットであり、可溶性Fe-Sドメインを内膜の外表面に固定する膜貫通セグメントを有する。このタンパク質は細胞質で合成され、ミトコンドリアマトリックスへと取り込まれ、そこでFe-S補因子を受け取った後、フォールディングして内膜を介し複合体IIIへと挿入される。ヒトおよび酵母において、リースケ成熟の重要なステップは、LYRタンパク質シャペロンであるLYRM7/Mzm1による安定化である。LYRM7/Mzm1はミトコンドリアアシルキャリアタンパク質（mACP）とも結合し、複合体IIIへの移行に先立つリースケの凝集を防ぐ。プラスモジウム・リースケの安定性はmACPに依存しているが、配列検索ではLYRM7ホモログを検出できず、これら異なる真核生物におけるリースケ成熟に関する主要な機構的疑問が提起された。本研究では、リースケの安定化および複合体IIIへの挿入における主要なステップを解明した。原虫のリースケは、ミトコンドリアへの取り込み後に最小限のタンパク質分解処理を受ける、特異に伸長したN末端を有する。リースケは処理前にmACPと結合し、この相互作用には、構造ベースの類似性検索によって同定した異なるLYRM7ホモログが関与している。リースケの複合体IIIへの挿入には、処理されたリースケを移行させてETCの組み立てを行うAAA-ATPase BCS1が必要である。本研究は、プラスモジウムのミトコンドリアマトリックス内におけるリースケ成熟の主要な機構的特徴を明らかにし、抗マラリア薬の標的化における原虫特有の複数の脆弱性を浮き彫りにした。"
   }
 ]
