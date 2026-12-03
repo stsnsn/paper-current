@@ -369899,5 +369899,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "バーティシリウム萎凋病の重症度と綿花の生理的応答、土壌の物理化学的特性、および根圏微生物群集構造との関連",
     "abstract_ja": "はじめにバーティシリウム萎凋病は、連作圃場における綿花生産を制限する要因となる。方法本自然病害圃場調査では、景華面116および新農4において、病徴の重症度と収量、根の生理機能、根圏土壌特性、および根圏菌群集との関連性を検討した。各栽培品種を1つずつ作付けした2つの独立した圃場において、健全群、軽症群、および重症群をサンプリングした。結果健全群と比較して、重症群では単穂重量が31.82%～34.63%低く、収量が41.21%～43.88%低かった（p < 0.05）。根のマロンジアルデヒド含有量およびスーパーオキシドジスムターゼ活性は、それぞれ93.94%～162.17%および153.51%～229.41%高く、一方でペルオキシダーゼ活性は36.28%～39.61%低かった（すべてp < 0.05）。カタラーゼ活性は、景華面116で11.14%、新農4で40.78%低かった（p < 0.05）。根圏土壌pHは1.82%～3.10%高く、一方で電気伝導度および可給態リンはそれぞれ8.07%～10.36%および15.17%～17.68%低かった（p < 0.05）。アンプリコン配列変異に基づくBray–Curtis置換多変数分散分析により、細菌および真菌における圃場×重症度の交互作用が認められた（ともにp = 0.0001）。多変数分散の置換分析においても、6群間の差異が認められた（それぞれp = 0.0286およびp = 0.0002）。探索的冗長性分析では、真菌組成と対になる根圏土壌特性との間に関連が示唆され（p = 0.033）、細菌モデルではp = 0.130であった。病徴の重症度は、単穂重量および収量と負の相関を示した（ρ = -0.944）。考察全体として、病徴の重症度が高いほど根の酸化バランスの乱れと収量減少を伴い、土壌および微生物パターンは圃場間で異なっていた。本研究は、長期連作綿花圃場における綿花バーティシリウム萎凋病の重症度評価、耐病性品種の選抜、および根圏微生物生態の管理のための基礎となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2004024",
+    "title": "Effects of dietary crude fibre levels on growth performance, antioxidant status, and intestinal health in weaned pigs",
+    "abstract": "This study evaluated the effects of crude fibre (CF) levels on growth performance, diarrhoea incidence, antioxidant status, nutrient digestibility, and intestinal health indicators in nursery pigs. In total, 180 weaned piglets (28 days of age) were assigned to three dietary treatments containing low-fibre (LF, 2.10% CF), medium-fibre (MF, 3.30% CF), or high-fibre (HF, 4.20% CF) diets. Each treatment included 6 replicates with 10 pigs per replicate. From 28 to 44 days of age (16 days), pigs were fed the experimental diets, followed by a common basal diet from 44 to 70 days of age. The total experimental period was 42 days. Dietary CF levels did not affect growth performance (p > 0.05). Compared with LF, MF and HF reduced diarrhoea incidence and scores during the second week of the early nursery phase and the first week of the late nursery phase (p < 0.05). During the overall early nursery phase, diarrhoea incidence and scores tended to decrease (p = 0.099 and 0.088, respectively), while diarrhoea incidence tended to decrease during the overall late nursery phase (p = 0.068). The HF diet increased serum glutathione peroxidase activity, whereas the MF diet decreased catalase activity (p < 0.05). The HF group also had higher skin redness and hair smoothness scores at 70 days of age (p < 0.05). During the early nursery phase, MF and HF reduced the apparent digestibility of calcium, phosphorus, neutral detergent fibre, and acid detergent fibre, while ether extract digestibility was lower in HF than in LF and MF (p < 0.05). During the late nursery phase, ether extract digestibility was higher in HF than in MF (p < 0.05). Serum D-lactate concentrations were lower in MF and HF than in LF (p < 0.05). Gut microbiota analysis showed lower Chao1 and Shannon indices in HF than in LF, and LEfSe analysis identified enrichment of Megasphaera and Intestinimonas in HF. In conclusion, dietary CF supplementation reduced diarrhoea-related outcomes and serum D-lactate concentrations and altered gut microbial composition without affecting growth performance, although higher fibre levels may compromise nutrient digestibility during the early nursery phase.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2004024",
+    "date": "2026-12-03",
+    "authors": "Lili Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2004024",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6125,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.2004024"
+    ],
+    "translation": {
+      "title": {
+        "hash": "849a33ef7b1d2071cbac33363aaaf2782297644ff45849107da0864bcda3ca0a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c896f13ba23d6f6a2b994cb0dc7c9bd54e6cd46fe74044c876a48a87814cce23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "離乳豚における飼料粗繊維量が、発育成績、抗酸化状態および腸管健康に及ぼす影響",
+    "abstract_ja": "本研究では、育成豚における粗繊維（CF）含有量が、発育成績、下痢発生率、抗酸化状態、栄養素の消化率、および腸管健康指標に及ぼす影響を評価した。離乳後の子豚（28日齢）計180頭を、低繊維（LF, 2.10% CF）、中繊維（MF, 3.30% CF）、または高繊維（HF, 4.20% CF）飼料を含む3つの飼料試験群に割り付けた。各試験群は6反復で構成され、1反復あたり10頭を飼育した。28日から44日齢（16日齢）までは試験飼料を給与し、その後44日から70日齢までは共通の基礎飼料を給与した。総試験期間は42日間であった。飼料中のCF含有量は発育成績に影響を与えなかった（p > 0.05）。LFと比較して、MFおよびHFは、育成初期第2週および育成後期第1週における下痢発生率およびスコアを低下させた（p < 0.05）。育成初期全体を通じて、下痢発生率およびスコアは低下する傾向にあり（それぞれ p = 0.099 および 0.088）、育成後期全体では下痢発生率が低下する傾向にあった（p = 0.068）。HF飼料は血清グルタチオンペルオキシダーゼ活性を上昇させた一方、MF飼料はカタラーゼ活性を低下させた（p < 0.05）。また、HF群では70日齢における皮膚発赤度および被毛平滑度のスコアが高かった（p < 0.05）。育成初期において、MFおよびHFはカルシウム、リン、中性界面活性剤繊維、および酸性界面活性剤繊維の見かけ上の消化率を低下させ、エーテル抽出物の消化率はHFにおいてLFおよびMFよりも低かった（p < 0.05）。育成後期において、エーテル抽出物の消化率はMFよりもHFで高かった（p < 0.05）。血清D-乳酸濃度は、LFよりもMFおよびHFで低かった（p < 0.05）。腸内細菌叢解析では、HFにおいてLFよりもChao1指数およびShannon指数が低く、LEfSe解析ではHFにおいてMegasphaeraおよびIntestinimonasの濃縮が認められた。結論として、飼料によるCF補給は、発育成績に影響を与えることなく、下痢関連の転帰および血清D-乳酸濃度を減少させ、腸内細菌叢の組成を変化させたが、繊維含有量が高い場合は育成初期における栄養素の消化率を損なう可能性がある。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag301",
+    "title": "In high-latitude soda lakes, alkaliphilic cyanobacteria thrive during winter",
+    "abstract": "AbstractCyanobacteria are the main primary producers in Deer Lake, a high-lattitude, high elevation alkaline soda lake on the Cariboo Plateau in Canada. In winter, this lake experiences short days and is covered in snow and ice. Freezing concentrates the alkalinity in the remaining liquid, leading to extreme conditions for survival. Here we show that halo-alkaliphilic cyanobacteria not only survive, but even thrive during winter. First we show in the lab that Candidatus “Sodalinema alkaliphilum” prepares for winter using lower light intensity and shorter photoperiods as cues. Preparation included increased transcription of genes associated with glycogen synthesis, mechanosensitive channels, alanine racemase, and fatty acid desaturation, suggesting coordinated changes to energy storage, the cell wall, and the membrane. In Deer Lake, seasonal cyanobacterial relative transcriptional activity peaked in winter and both ice and brine were visibly green, despite reduced light availability and very high alkalinity. Transcriptional activity of the most abundant cyanobacterium, affiliated with the genus Nodosilinea, highlighted importance for survival of many of the same genes observed in lab experiments. Our study shows that different cyanobacterial taxa effectively cope with challenging winter bioenergetics using a shared response.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag301",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag301/9185843?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6110,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/ismejo/wrag301"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3eea796fe369b39fa59090d9e09afa748ab02fa8f4bfd169afaa83431e830057",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "537b66fb9c208466f8200dfebe9178702b9c58c35ad20cc347ef293a9f2c432c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高緯度のソーダ湖では、冬季に好アルカリ性シアノバクテリアが繁茂する。",
+    "abstract_ja": "要旨 シアノバクテリアは、カナダのカリブー高原に位置する高緯度・高地のアルカリ性ソーダ湖であるディアレイクにおける主要な一次生産者である。冬季、この湖では日が短くなり、雪と氷に覆われる。凍結によって残存液体中のアルカリ性が濃縮され、生存にとって極めて過酷な条件下となる。本研究では、ハロアルカリ好性シアノバクテリアが冬季に生存するだけでなく、むしろ旺盛に増殖することを示す。まず、実験室において、Candidatus “Sodalinema alkaliphilum”が、光強度の低下と光周期の短縮をシグナルとして冬季への準備を行うことを示す。この準備には、グリコーゲン合成、メカノセンシティブチャネル、アラニンラセマーゼ、および脂肪酸脱飽和に関連する遺伝子の転写亢進が含まれており、エネルギー貯蔵、細胞壁、および膜における協調的な変化が示唆される。ディアレイクでは、季節的なシアノバクテリア類縁種の転写活性が冬季にピークに達し、光量の減少と極めて高いアルカリ性にもかかわらず、氷と塩水の両方が目に見えて緑色を呈していた。Nodosilinea属に属する最も豊富に存在するシアノバクテリアの転写活性は、実験室での実験で観察された多くの同一遺伝子が生存に重要であることを浮き彫りにした。本研究は、異なるシアノバクテリア分類群が、共通の応答を用いることで、過酷な冬季の生物エネルギー動態に効果的に対処していることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2019180",
+    "title": "Contamination-aware aqueous humor metagenomics reveals virus-dominant and recurrent non-viral signals in herpesvirus-associated retinitis",
+    "abstract": "BackgroundMetagenomic next-generation sequencing (mNGS) of aqueous humor (AH) is increasingly utilized for ocular infection diagnosis, yet interpretation remains challenging due to low-biomass limitations and environmental contamination. This study aimed to characterize clinically relevant metagenomic patterns in herpesvirus-associated retinitis using contemporaneous negative controls.MethodsThis retrospective study included 46 AH specimens from 32 patients, all of which had undergone droplet digital polymerase chain reaction (ddPCR) testing for intraocular herpesviral DNA (13 cataract controls and 33 herpesvirus-positive [POS] specimens). Six negative-process controls informed staged curation of a 70-taxon panel. Cross-sectional analyses used the earliest specimen from each eye (38 eyes). We assessed community structure, differential abundance, covariate-adjusted associations, and within-eye changes in matched viral signals.ResultsPOS eyes showed lower Shannon and Simpson diversity and distinct community separation from controls. Differential analyses were dominated by cytomegalovirus (CMV), with additional varicella-zoster virus (VZV) and herpes simplex virus (HSV)-related signals. Several Staphylococcus, Cutibacterium, and Malassezia taxa showed POS-enriched signals, although adjusted non-viral associations depended on genome-length normalization. Longitudinal viral mNGS signals matched ddPCR load trends in 5 of 7 transitions. Negative controls also identified recurrent, control-dominant taxa requiring caution in clinical interpretation.ConclusionContamination-aware AH metagenomic profiling revealed a virus-dominant intraocular signal with heterogeneous non-viral changes in herpesvirus-associated retinitis. By distinguishing likely pathogen-associated and companion taxa from taxa with potential background-associated detections, this framework supports more informed interpretation of low-biomass ocular metagenomic testing.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2019180",
+    "date": "2026-12-03",
+    "authors": "Jie Yi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2019180",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6126,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.2019180"
+    ],
+    "translation": {
+      "title": {
+        "hash": "75b70c4b7a2ef3606fd88d79798239d8c125a572e8b625ddffe9d0bacab596eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c04e72c6d62a2e69019caf6eb0683f70df83a0b1d0255a2252e4273db1c832b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "汚染を考慮した房水メタゲノミクスにより、ヘルペスウイルス関連網膜炎におけるウイルス優位かつ反復性の非ウイルス性シグナルが明らかになった。",
+    "abstract_ja": "背景 房水（AH）のメタゲノム次世代シーケンシング（mNGS）は、眼感染症の診断にますます活用されているが、バイオーム量の少なさによる制限や環境汚染のため、その解釈は依然として困難である。本研究では、同時陰性対照を用いて、ヘルペスウイルス関連網膜炎における臨床的に意義のあるメタゲノムパターンを特性評価することを目的とした。方法 本後方視的研究では、32例の患者から得られた46検体のAHを対象とし、全検体に対して眼内ヘルペスウイルスDNAのドロップレットデジタルポリメラーゼ連鎖反応（ddPCR）検査を実施した（白内障対照13検体、ヘルペスウイルス陽性［POS］検体33検体）。6例の陰性プロセス対照を用いて、70分類群パネルの段階的キュレーションを行った。横断的解析には、各眼の最も初期の検体（38眼）を用いた。コミュニティ構造、差次的存在量、共変量調整後の関連性、およびマッチングされたウイルスシグナルの眼内変化を評価した。結果 POS眼では、対照群と比較してシャノン多様性およびシンプソン多様性が低く、コミュニティの分離が顕著であった。差次的解析ではサイトメガロウイルス（CMV）が支配的であり、さらに水痘・帯状疱疹ウイルス（VZV）および単純ヘルペスウイルス（HSV）関連のシグナルが認められた。複数のブドウ球菌、クチバクターリウム、およびマラセチア分類群においてPOS濃縮シグナルが認められたが、調整後の非ウイルス性関連性はゲノム長の正規化に依存していた。縦断的なウイルスmNGSシグナルは、7例の移行のうち5例においてddPCR負荷量の推移と一致した。また、陰性対照からは、臨床的解釈において注意が必要な、反復的かつ対照群優位の分類群が同定された。結論 汚染を考慮したAHメタゲノムプロファイリングにより、ヘルペスウイルス関連網膜炎において、ウイルス優位の眼内シグナルと、不均一な非ウイルス性変化が明らかになった。病原体関連およびコンパニオン分類群の可能性が高いものと、背景関連の検出の可能性がある分類群を区別することで、本フレームワークはバイオーム量の少ない眼のメタゲノム検査のより精緻な解釈を支援する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1908398",
+    "title": "Therapeutic potential of phage IME512 and Dp67 against KL3 Acinetobacter baumannii",
+    "abstract": "IntroductionCarbapenem-resistant Acinetobacter baumannii (CRAB) presents a persistent clinical challenge, largely due to its capacity for biofilm formation and capsular polysaccharide (CPS)-mediated immune evasion.MethodsWe isolated vB_AbaM_IME512, a Burnvirus phage specific to KL3-type A. baumannii, and functionally characterized its tail-spike depolymerase, Dp67, through structural modeling, biochemical assays, in vitro biofilm and time-kill experiments, ex vivo serum and macrophage phagocytosis assays, and murine bacteremia models.ResultsStructural and biochemical analyses revealed that Dp67 is a glycoside hydrolase with a trimeric parallel β-helix fold that degrades CPS into short oligosaccharides. In vitro, Dp67 efficiently dismantled the extracellular polymeric substance (EPS) of biofilms without exhibiting direct lethality. However, co-administering Dp67 with the IME512 phage synergistically enhanced bactericidal activity and suppressed the emergence of phage-resistant mutants. Ex vivo experiments further demonstrated that capsular stripping by Dp67 sensitized the bacteria to complement-dependent serum clearance and promoted macrophage phagocytosis. In murine bacteremia models, both monotherapies achieved total survival and cleared organ bacterial burdens. Interestingly, Dp67 administration resulted in lower IL-6-mediated systemic inflammation compared to phage treatment alone.DiscussionOverall, the synergy between phage vB_AbaM_IME512 and its depolymerase effectively disrupts biofilms and reverses CPS-mediated immune shielding, highlighting a targeted therapeutic strategy for difficult-to-treat CRAB infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1908398",
+    "date": "2026-12-03",
+    "authors": "Lei Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1908398",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6128,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1908398"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a6ffaaaa4d764ad823cafe334c1dc0d840117c9a507108710c2ad475f1069515",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c46af8777f040f2a178cd3adc287121d4b471c9d626a092c2066fd15a3ca9e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:14:46.815217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KL3 Acinetobacter baumanniiに対するファージIME512およびDp67の治療的可能性",
+    "abstract_ja": "はじめにカルバペネム耐性アシネトバクター・バウマニ（CRAB）は、主にバイオフィルム形成能および莢膜多糖類（CPS）を介した免疫逃避能により、根強い臨床的課題となっている。方法KL3型A. baumannii特異的なBurnvirusファージであるvB_AbaM_IME512を単離し、そのテイルスパイク脱重合酵素Dp67について、構造モデリング、生化学的アッセイ、in vitroバイオフィルムおよびタイムキル実験、ex vivo血清およびマクロファージ貪食アッセイ、ならびにマウス菌血症モデルを用いて機能的特性解析を行った。結果構造解析および生化学的解析により、Dp67は三量体の平行β-ヘリックス構造を持つグリコシド加水分解酵素であり、CPSを短鎖オリゴ糖へと分解することが明らかになった。in vitroにおいて、Dp67は直接的な致死性を示すことなく、バイオフィルムの細胞外高分子物質（EPS）を効率的に分解した。しかし、Dp67をIME512ファージと併用投与すると、殺菌活性が相乗的に増強され、ファージ耐性変異株の出現が抑制された。ex vivo実験では、Dp67による莢膜剥離が細菌を補体依存的な血清クリアランスに感作させ、マクロファージ貪食を促進することがさらに示された。マウス菌血症モデルにおいて、いずれの単剤療法も全生存率を達成し、臓器内の細菌負荷を消失させた。興味深いことに、Dp67の投与は、ファージ単独投与と比較して、IL-6介在性の全身性炎症の軽減をもたらした。考察総じて、ファージvB_AbaM_IME512とその脱重合酵素との相乗効果は、バイオフィルムを効果的に破壊し、CPS介在性の免疫シールドを逆転させるものであり、治療困難なCRAB感染症に対する標的治療戦略を浮き彫りにしている。"
   }
 ]
