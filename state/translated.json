@@ -368764,5 +368764,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "7価ノロウイルスmRNAワクチンは、前臨床モデルにおいて強固な液性応答を誘導する。",
     "abstract_ja": "ノロウイルスは急性胃腸炎の主要な原因であり、特に5歳未満の小児や高齢者において、世界的に多大な疾病負荷をもたらしている。複数のワクチン候補が前臨床および臨床開発段階にあるが、標的を絞った介入策として承認されたものはない。我々は以前、ジェノタイプGI.1、GII.2、GII.3、GII.4、およびGII.6のVP1タンパク質をコードする5価mRNAワクチン候補が、マウスおよび非ヒト霊長類において強固な液性免疫および細胞性免疫応答を誘導したことを報告した。近年のサーベイランスデータによりGI.3およびGII.17の有病率の上昇が示されているため、我々はこれらのジェノタイプを標的とするmRNAを設計し、前臨床試験において拡張した7価製剤を評価した。まず、マウスを用いて候補となるGI.3株とGII.17株を比較し、免疫原性と交差反応性に基づいてワクチン成分を選定した。その結果得られた7価mRNAワクチンは、マウスおよびアフリカミドリザルにおいて、ノロウイルスウイルス様粒子（VLP）への血清IgG結合や、組織・血液型抗原（HBGA）へのVLP結合を阻害する機能的抗体を含む、強力な液性応答を誘導した。重要な点として、GI.3およびGII.17を組み込むことで機能的カバー範囲が拡大した一方、多価製剤では免疫干渉の証拠が限定的であった。これらの知見は、サーベイランスに基づいた多価ノロウイルスmRNAワクチンの更新の実現可能性を支持するものであり、新興変異株への対応におけるmRNAプラットフォームの適応性を浮き彫りにしている。重要性ノロウイルスは世界的に嘔吐や下痢の主要な原因であるが、遺伝的に異なる多くの株が循環しており、その有病率が経時的に変化するため、広範な防御能を持つワクチンの開発は困難である。本研究は、疾患サーベイランスおよび実験的根拠に基づいてmRNA成分を選定・追加できる柔軟なワクチン戦略を実証するものである。我々は、重要性を増している2つのジェノタイプであるGI.3およびGII.17を組み込むことで、5成分からなるノロウイルスワクチンを拡張した。その結果得られた7成分ワクチンは、マウスおよびアフリカミドリザルにおいて強力な抗体応答を誘導し、機能的抗体が標的とするウイルス型の範囲を拡大した。これらの応答がヒトを保護するかどうかを判断するにはさらなる研究が必要であるが、本知見は、循環株の変化に伴い、mRNA技術の適応性が多価ノロウイルスワクチンの定期的な更新をいかに支援し得るかを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2013729",
+    "title": "Whole–transcriptome analysis of FAdV−4–infected LMH cells reveals metabolic reprogramming providing molecular clues for hydropericardium-hepatitis syndrome",
+    "abstract": "IntroductionFowl adenovirus serotype 4 (FAdV-4) causes hydropericardium-hepatitis syndrome (HHS), imposing severe economic losses on the global poultry industry; nevertheless, the metabolic reprogramming of infected hepatocytes remains poorly defined.MethodsHere, we performed whole-transcriptome sequencing of FAdV-4-infected leghorn male hepatocellular (LMH) cells at 24 and 48 hours post-infection (hpi) and integrated mRNAs, long non-coding RNAs (lncRNAs), circular RNAs (circRNAs), and microRNAs to dissect the temporal dynamics of host metabolic reprogramming. Combining Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment, gene set enrichment analysis (GSEA), protein-protein interaction (PPI) network construction, Molecular Complex Detection (MCODE) module mining and competing endogenous RNA (ceRNA) analysis.ResultsWe found that, alongside progressive apoptosis, FAdV-4 broadly suppressed genes governing glycolysis/gluconeogenesis, cholesterol biosynthesis, fatty acid β-oxidation, amino acid catabolism, peroxisome function and cytochrome P450-mediated detoxification, with suppression maximal at 48 hpi. Two transcriptionally antagonistic PPI modules emerged: an ALDH9A1 centered acetyl-CoA/one-carbon module that was widely repressed, and a CYTB centered mitochondrial oxidative-phosphorylation module whose respiratory chain subunits were compensatorily upregulated. Non-coding RNAs further shaped this reprogramming through circRNA-microRNA-mRNA axes.DiscussionThese changes defined a temporal transcriptional signature of perturbed glucose and lipid homeostasis and attenuated hepatic biosynthesis and detoxification, providing a candidate molecular framework that links hepatocyte intrinsic responses to the systemic biochemical phenotypes of HHS and offering a transcriptional level reference for the design of future nutritional intervention studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2013729",
+    "date": "2026-12-03",
+    "authors": "Jianling Song",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2013729",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6120,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.2013729"
+    ],
+    "translation": {
+      "title": {
+        "hash": "109ebd3189d06ad02807d3ce65eb4852411e35bdd0e9e0f8ac2313d5b1b801fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "51453e86bdf9fe85ccbd1633c6848032071da22cc578a11531f7d0028c62e4fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FAdV−4感染LMH細胞の全トランスクリプトーム解析により、水心嚢・肝炎症候群の分子的手がかりとなる代謝リプログラミングが明らかになった。",
+    "abstract_ja": "はじめに家禽アデノウイルス血清型4（FAdV-4）は心嚢水貯留・肝炎症候群（HHS）を引き起こし、世界の家禽産業に甚大な経済的損失をもたらしているが、感染した肝細胞の代謝リプログラミングの機序は依然として十分に解明されていない。方法本研究では、FAdV-4感染後の24時間および48時間（hpi）におけるレグホーン雄肝細胞（LMH）の全トランスクリプトームシーケンシングを行い、mRNA、長鎖非コードRNA（lncRNA）、環状RNA（circRNA）、およびマイクロRNAを統合することで、宿主の代謝リプログラミングの時間的動態を解析した。Gene Ontology（GO）およびKyoto Encyclopedia of Genes and Genomes（KEGG）のエンリッチメント、遺伝子セットエンリッチメント解析（GSEA）、タンパク質間相互作用（PPI）ネットワーク構築、Molecular Complex Detection（MCODE）モジュールマイニング、および競合内因性RNA（ceRNA）解析を組み合わせた。結果進行性のアポトーシスに伴い、FAdV-4は解糖系／糖新生、コレステロール生合成、脂肪酸β酸化、アミノ酸異化、ペルオキシソーム機能、およびシトクロムP450介在性解毒を制御する遺伝子を広範に抑制し、48 hpiで抑制が最大となることが判明した。転写的に拮抗する2つのPPIモジュールが出現した。一つはALDH9A1を中心とするアセチルCoA/一炭素モジュールであり、広範に抑制されていた。もう一つはCYTBを中心とするミトコンドリア酸化的リン酸化モジュールであり、その呼吸鎖サブユニットは代償的に亢進していた。非コードRNAは、circRNA-マイクロRNA-mRNA軸を通じて、このリプログラミングをさらに形作った。考察これらの変化は、グルコースおよび脂質恒常性の乱れ、ならびに肝生合成および解毒の減弱を示す時間的転写シグネチャーを定義するものであり、肝細胞固有の応答をHHSの全身的な生化学的表現型に結びつける候補分子フレームワークを提供するとともに、今後の栄養介入研究の設計に向けた転写レベルのリファレンスを提示するものである。"
+  },
+  {
+    "id": "10.1186/s13059-026-04362-x",
+    "title": "Benchmarking tissue- and cell type-of-origin deconvolution in cell-free transcriptomics",
+    "abstract": "Background\n                     Plasma cell-free RNA (cfRNA) reflects tissue- and cell-type-specific activity across pathological states and is a promising biomarker for organ injury and disease. Computational deconvolution methods are widely used to infer organ and cell-type contributions to cfRNA profiles. However, most were originally developed for single-tissue bulk transcriptomes and their performance in body-wide cfRNA settings, where any tissue or cell type can contribute, remains poorly characterised.\n                  \n                     Results\n                     We present a systematic benchmarking of tissue- and cell type-of-origin deconvolution for plasma cfRNA that considers both methodological and reference-related sources of variability under realistic cfRNA simulation settings. We evaluated eight deconvolution methods, across distinct algorithmic classes and multi-organ reference configurations derived from bulk and single-cell atlases. We assessed performance using simulation frameworks that model multi-organ mixtures, technical noise, transcript degradation, and reduced gene detectability. We further examined deconvolution methods across multiple previously published clinical cfRNA cohorts spanning diverse disease contexts. Across both tissue- and cell-type-level analyses, deconvolution performance was strongly influenced by both method choice and reference parameters. Tissue-of-origin inference was comparatively robust across simulated and clinical datasets, recovering disease-associated organ signals and concordance with biochemical markers. In contrast, cell type-of-origin inference showed greater variability and reduced consistency across analytical settings, leading to divergent interpretations across simulations and clinical cohorts.\n                  \n                     Conclusions\n                     Methodological and reference-related variability are major sources of uncertainty in cfRNA deconvolution, particularly for cell type-of-origin inference. Our benchmarking framework provides guidance for reference selection and comparative interpretation of tissue- and cell-type deconvolution results in plasma cfRNA studies.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04362-x",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04362-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6179,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1186/s13059-026-04362-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b02b4bde5307fdcdb51a448188659cf98c7e66a44d6cfac0a45e27a939442e64",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "92996456f0505181313a2e764778e4f2aafbe558777a00d0ba818c372736d19e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "セルフリートランスクリプトミクスにおける組織・細胞由来のデコンボリューションのベンチマーク解析",
+    "abstract_ja": "背景\n                     血漿細胞遊離RNA（cfRNA）は、病態に応じた組織および細胞種特異的な活性を反映しており、臓器障害や疾患の有望なバイオマーカーである。cfRNAプロファイルにおける臓器および細胞種の寄与を推定するために、計算論的デコンボリューション法が広く用いられている。しかし、その多くはもともと単一組織のバルクトランスクリプトーム向けに開発されたものであり、あらゆる組織や細胞種が寄与し得る全身的なcfRNA設定における性能については、十分に解明されていない。\n                  \n                     結果\n                     本研究では、現実的なcfRNAシミュレーション設定下において、方法論的およびリファレンス関連の変動要因の双方を考慮した、血漿cfRNAにおける組織および細胞種由来のデコンボリューションの系統的なベンチマーク評価を行う。バルクおよびシングルセルアトラスから導出された、異なるアルゴリズムクラスおよび多臓器リファレンス構成にわたる8種類のデコンボリューション法を評価した。性能評価には、多臓器混合物、テクニカルノイズ、転写産物の分解、および遺伝子検出能の低下をモデル化したシミュレーションフレームワークを用いた。さらに、多様な疾患背景にわたる、既報の複数の臨床cfRNAコホートを用いてデコンボリューション法を検証した。組織レベルおよび細胞種レベルの両方の解析において、デコンボリューションの性能は手法の選択とリファレンスパラメータの双方に強く影響された。組織由来の推定は、シミュレーションデータセットと臨床データセットの双方において比較的頑健であり、疾患関連の臓器シグナルを復元し、生化学的マーカーとの一致を示した。対照的に、細胞種由来の推定は、解析設定によって変動性が大きく一貫性に欠け、シミュレーションと臨床コホート間で解釈の相違が生じた。\n                  \n                     結論\n                     方法論的およびリファレンス関連の変動は、cfRNAデコンボリューション、特に細胞種由来の推定における主要な不確実性の要因である。本ベンチマークフレームワークは、血漿cfRNA研究におけるリファレンスの選定、および組織・細胞種デコンボリューション結果の比較解釈のための指針を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jb.00297-26",
+    "title": "Lipopolysaccharide precursor mutants disrupt unipolar polysaccharide adhesin synthesis and cell surface functions in <i>Agrobacterium tumefaciens</i>.",
+    "abstract": "Agrobacterium tumefaciens is a facultative phytopathogen and causative agent of crown gall disease, capable of attaching to surfaces via a polarly localized unipolar polysaccharide (UPP) adhesin. The UPP is composed of two distinct forms, one characterized by N-acetylglucosamine residues (UPPGlcN) and the other by N-acetylgalactosamine residues (UPPGalN). Two genes with presumptive roles in dTDP-l-rhamnose biosynthesis, rfbA and rfbD, were identified in a transposon screen to be involved specifically in UPPGalN biosynthesis. Examination of independent rfbA and rfbD mutations validates the transposon mutant phenotypes, with UPPGalN specific defects observed as well as general attachment defects and UPP-mediated cellular aggregation across all rfb mutants. Additionally, despite retaining flagella, mutations in the rfb genes impart flagellar motility defects. Suppressor mutations that rescue the non-motile ΔrfbD phenotype disrupt the remaining rfb genes (rfbA, rfbB, and rfbC), the phosphoglucomutase exoC, and a putative glycosyl transferase ATU-RS21610. Single-deletion mutants in the dTDP-l-rhamnose pathway also have hallmarks of compromised outer membrane integrity, such as increased sensitivity to high-molecular-weight antibiotics and increased expression of target genes for the widely conserved ChvG-ChvI two-component system outer membrane stress response. Thus, defects in the dTDP-l-rhamnose pathway cause multiple cell surface deficiencies, resulting in outer membrane stress, impaired flagellar motility, defective UPP production, and irregular adhesion.IMPORTANCEBiofilms are clinically and industrially relevant in many different contexts, with substantial health impacts and monetary costs. Surface attachment and motility are essential components necessary for bacterial biofilm formation. Many microbes utilize specific surface appendages or structures to facilitate attachment and motility. This study probes the process of surface attachment and subsequent biofilm formation in Agrobacterium tumefaciens and has revealed connections between the creation of polysaccharide precursors required for biofilm formation and outer membrane functions such as motility and membrane integrity. These findings broaden our understanding of the complex interactions between outer membrane surface functions and how disruption of relevant precursor pools can have multifaceted impacts that may represent useful targets for new antimicrobial approaches.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00297-26",
+    "date": "2026-10-29",
+    "authors": "Reynolds IP, Westin IM, Wood CJ, Fuqua C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954793",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13784194",
+    "pmid": "42954793",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3590,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jb.00297-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2957bf053aeb6528833346403f3147064767856c801a6ee056648e33246671a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7eb61837c246c7458025d53d103cbfa690d1ff026e10df88654d184f309a70f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "リポ多糖前駆体変異体は、<i>Agrobacterium tumefaciens</i>における単極性多糖アドヘシンの合成および細胞表面機能を阻害する。",
+    "abstract_ja": "Agrobacterium tumefaciensは、通性植物病原菌であり、根頭がんの原因菌である。本菌は、極性局在型単極性多糖類（UPP）接着物質を介して表面に付着することができる。UPPは2つの異なる形態から構成されており、一方はN-アセチルグルコサミン残基（UPPGlcN）を特徴とし、もう一方はN-アセチルガラクトサミン残基（UPPGalN）を特徴とする。dTDP-l-ラムノース生合成において役割を担うと考えられる2つの遺伝子、rfbAおよびrfbDが、トランスポゾンスクリーニングにより特にUPPGalNの生合成に関与していることが同定された。独立したrfbAおよびrfbD変異の解析により、トランスポゾン変異体の表現型が検証され、UPPGalN特異的な欠損に加え、すべてのrfb変異体において全般的な付着欠損およびUPP介在性の細胞凝集が観察された。さらに、鞭毛を保持しているにもかかわらず、rfb遺伝子の変異は鞭毛運動能の欠損をもたらす。非運動性のΔrfbD表現型をレスキューする抑制変異は、残存するrfb遺伝子（rfbA、rfbB、およびrfbC）、ホスホグルコムターゼexoC、および推定糖転移酵素ATU-RS21610を破壊する。dTDP-l-ラムノース経路の単一欠失変異体においても、高分子量抗生物質に対する感受性の亢進や、広く保存されたChvG-ChvI二成分系外膜ストレス応答の標的遺伝子の発現亢進など、外膜の完全性が損なわれている特徴が認められる。したがって、dTDP-l-ラムノース経路の欠損は複数の細胞表面機能不全を引き起こし、その結果、外膜ストレス、鞭毛運動能の低下、UPP産生の不全、および不規則な付着をもたらす。重要性バイオフィルムは、臨床的および産業的に多岐にわたる文脈で重要であり、健康への多大な影響と金銭的コストを伴う。表面付着と運動能は、細菌バイオフィルム形成に不可欠な構成要素である。多くの微生物は、付着と運動能を促進するために特定の表面付属構造や構造を利用している。本研究では、Agrobacterium tumefaciensにおける表面付着およびその後のバイオフィルム形成の過程を調査し、バイオフィルム形成に必要な多糖類前駆体の生成と、運動能や膜完全性といった外膜機能との関連性を明らかにした。これらの知見は、外膜表面機能間の複雑な相互作用に関する理解を深めるとともに、関連する前駆体プールの破綻が多面的な影響を及ぼし得ることを示しており、新たな抗菌アプローチの有用な標的となり得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.00783-26",
+    "title": "Engineering a low cytotoxicity recombinant rabies virus neurotracer via N-gene recoding.",
+    "abstract": "Viral-vector-based tracers have proven invaluable for mapping neural circuits. Rabies virus (RV)-based retrograde trans-monosynaptic tracers have been widely used for depicting the input neural circuit of targeted neuronal populations. However, the cytotoxicity of the RV tracer limits its application. Here, we employed the synthetic attenuated virus engineering technology to recode the N gene of the RV SAD-B19 strain by codon pair deoptimization to generate attenuated RV tracers. The characteristics of the recoded RV tracers were tested both in vitro and in vivo. The full-length recoded N gene abolished viral rescue, whereas the partial recoded N gene supported successful viral recovery. Compared to its parent, the recoded RV trans-monosynaptic tracer exhibited lower cytotoxicity and labeled more input neurons. It can also robustly express proteins to visualize the neuronal morphology and manipulate the neural circuit activity. Collectively, our work generated a new retrograde trans-monosynaptic tool, which complements existing neural circuit tracers.ImportanceViral vectors play an important role across multiple fields in biomedicine. In the neuroscience community, rabies virus (RV)-based retrograde trans-monosynaptic tracers have been widely used to map the input neural circuits of targeted neuronal populations. However, the inherent cytotoxicity of RV-based tracers limits their broader application. In this study, we utilized synthetic attenuated virus engineering technology to recode the RV N gene, generating an attenuated neurotracer that will significantly benefit future neuroscience research.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.00783-26",
+    "date": "2026-10-23",
+    "authors": "Hu Y, Wang Q, Sun K, Li L, Yin Z, Liu Q, Xiao K, Xiao X, Liu H, Wang D, Li A, Li H, Xu F, Jia F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42925086",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776666",
+    "pmid": "42925086",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3580,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.00783-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "02b2d69517941f02e2934207af48a9722cf39e5c9ed9740f9acaf79ff4856ef5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd06a350fc5ad9ad0ee190c9f2babc15ffe94df68b65dbe8a6dd8e16d36bd669",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T18:59:19.509205+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "N遺伝子リコーディングによる低細胞毒性組換え狂犬病ウイルス神経トレーサーの構築",
+    "abstract_ja": "ウイルスベクターベースのトレーサーは、神経回路のマッピングにおいて極めて有用であることが実証されている。狂犬病ウイルス（RV）ベースの逆行性トランスモノシナプストレーサーは、標的となる神経細胞集団の入力神経回路を描出するために広く用いられてきた。しかし、RVトレーサーの細胞毒性がその応用を制限している。本研究では、合成弱毒化ウイルス工学技術を用い、コドンペアの脱最適化によってRV SAD-B19株のN遺伝子をリコードし、弱毒化RVトレーサーを作製した。リコードされたRVトレーサーの特性を、in vitroおよびin vivoの両方で検証した。全長のリコードN遺伝子はウイルスレスキューを消失させたが、部分リコードN遺伝子はウイルスの回復を可能にした。親株と比較して、リコードされたRVトランスモノシナプストレーサーは細胞毒性が低く、より多くの入力ニューロンを標識した。また、タンパク質を堅牢に発現させることで、神経細胞形態の可視化や神経回路活動の操作が可能である。総じて、本研究は既存の神経回路トレーサーを補完する新たな逆行性トランスモノシナプスツールを創出した。重要性：ウイルスベクターは、生物医学の多岐にわたる分野で重要な役割を果たしている。神経科学分野では、狂犬病ウイルス（RV）ベースの逆行性トランスモノシナプストレーサーが、標的となる神経細胞集団の入力神経回路のマッピングに広く用いられてきた。しかし、RVベースのトレーサーに固有の細胞毒性が、その広範な応用を制限している。本研究では、合成弱毒化ウイルス工学技術を用いてRV N遺伝子をリコードし、今後の神経科学研究に大きく寄与する弱毒化ニューロトレーサーを作製した。"
   }
 ]
