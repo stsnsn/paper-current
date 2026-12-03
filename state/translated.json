@@ -369625,5 +369625,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マラセジア多環菌合成酵素は、真菌の表面構造、脂肪酸代謝、および宿主－微生物間相互作用を協調的に制御する。",
     "abstract_ja": "要旨：皮膚は脂質に富む免疫バリアであり、そこでは生理活性脂質が宿主と微生物の相互作用に影響を及ぼす。マラセチア属酵母は脂肪酸合成酵素を欠くが、その機能が未解明である保存型ポリケチド合成酵素（PKS）をコードしている。比較ゲノミクス、in vivo発現、M. furfurにおけるPKS遺伝子の標的欠失（pksΔ）、リピドミクス、角化細胞共培養、および統合PCAを組み合わせることで、PKSの欠損が真菌の脂肪酸処理および表面の完全性を変化させ、角化細胞のサイトカイン産生の変化と一致することを見出した。化学的に誘導したAD様マウス皮膚においてPKSの発現は低下したが、クロトリマゾール曝露後には増加し、最も感受性の低い株で最大の誘導が認められた。ベースライン条件下では、pksΔ変異体はWTと同等の増殖を示した。クロトリマゾール曝露下では、最小発育阻止濃度（MIC）に変化はなかったものの、最大密度は低下した。PKSの欠失はまた、細胞表面の疎水性と接着性を低下させ、エンベロープの超微細構造を変化させた。脂質プロファイリングにより、pksΔ変異体では細胞外多価不飽和脂肪酸（PUFA）の枯渇が著しく、細胞内PUFAプールが縮小し、アナンダミド（AEA）、テトラノール-12-HETE、および11,12-DHETを含むアラキドン酸経路メディエーターのレベルが上昇していることが明らかになった。角化細胞共培養において、pksΔはより高いIFN誘導性ケモカインであるCXCL10/CXCL11を誘導するが、Th2関連（IL-4, CCL26）および自然炎症性（IL-1α/β, TNF-α, GM-CSF, IL-6）サイトカインの誘導は低下した。真菌脂質と宿主サイトカインの統合PCAにより、pksΔとWTは協調的な軸に沿って分離された。すなわち、pksΔ末端はより高いアラキドン酸経路メディエーターおよびより高いCXCL10/11と関連し、一方でWT末端はより高い親n-3/n-6 PUFAプール、およびより高いIL-1/TNFおよびTh2/好酸球性リードアウトと関連していた。これらの知見を総合すると、PKSは真菌の脂肪酸代謝、細胞表面特性、および角化細胞の免疫応答に関連するコンテキスト応答性調節因子として同定される。また、PKS関連脂質メディエーターが、皮膚炎症および抗真菌応答におけるさらなる研究の候補であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973091",
+    "title": "Extended HPV genotyping in anogenital specimens from men who have sex with men using multiplex amplicon sequencing",
+    "abstract": "IntroductionHuman papillomavirus (HPV) infection is one of the most common sexually transmitted infections worldwide and is associated with diverse HPV-related lesions and cancers. HPV comprises a highly diverse group of viruses, but routine genotyping assays are primarily designed to detect clinically relevant genotypes and may not fully capture HPV genotype diversity.MethodsHere, we established an ATOPlex-based multiplex PCR amplicon sequencing workflow for extended HPV genotyping and evaluated its feasibility in anogenital swab specimens from men who have sex with men (MSM). Seventy-nine anogenital swab specimens from MSM with at least five HPV genotypes detected by routine YanengBIO testing were analyzed using a customized panel targeting 187 HPV genotypes outside routine assay coverage. Hybrid-capture sequencing results from nine specimens were used to guide threshold selection and define a conservative multi-metric calling rule.ResultsOverall, at least one panel-on genotype was detected in 57 of 79 specimens (72.2%). Integration of YanengBIO routine calls and panel-on calls yielded 84 HPV genotypes, including 35 YanengBIO-covered and 49 panel-on genotypes. Six panel-on genotypes were detected in at least 10% of specimens, including HPV91 (13.9%), HPV74 and HPV226 (11.4% each), and HPV87, HPV216, and HPV221 (10.1% each). The 49 panel-on genotypes comprised five Alpha, 11 Beta, and 33 Gamma types.DiscussionThese findings provide proof-of-concept support for multiplex amplicon sequencing to extend HPV genotype coverage and characterize broader HPV diversity.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973091",
+    "date": "2026-12-03",
+    "authors": "Lanlan Wei",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973091",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6123,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973091"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d7b1fcbd9c316643e61b6cecb6e10f9040d7467f39776fcf585feeab121121a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "936ea7ec8c539066beada6fedfbea1c10e40a7cf125e15764e2469d501c82710",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "男性間性交渉者の肛門生殖器検体におけるマルチプレックス・アンプリコンシーケンシングを用いたHPV遺伝子型の拡張解析",
+    "abstract_ja": "はじめにヒトパピローマウイルス（HPV）感染は、世界的に最も頻度の高い性感染症の一つであり、多様なHPV関連病変やがんと関連している。HPVは極めて多様なウイルス群で構成されているが、ルーチンのジェノタイピングアッセイは主に臨床的に意義のあるジェノタイプを検出するように設計されており、HPVのジェノタイプ多様性を十分に捉えきれない可能性がある。方法本研究では、HPVジェノタイピングの拡充を目的としたATOPlexベースのマルチプレックスPCRアンプリコンシーケンシングワークフローを確立し、男性と性交渉を持つ男性（MSM）の肛門生殖器スワブ検体を用いてその実現可能性を評価した。ルーチンのYanengBIO検査で少なくとも5つのHPVジェノタイプが検出されたMSMの肛門生殖器スワブ検体79検体を、ルーチンアッセイのカバー範囲外である187種類のHPVジェノタイプを標的としたカスタムパネルを用いて解析した。9検体のハイブリッドキャプチャシーケンシング結果を閾値選定の指針とし、保守的なマルチメトリック判定ルールを策定した。結果全体として、79検体のうち57検体（72.2%）で少なくとも1つのパネルオンジェノタイプが検出された。YanengBIOのルーチン判定とパネルオン判定を統合した結果、YanengBIOでカバーされる35種類とパネルオンジェノタイプ49種類の計84種類のHPVジェノタイプが得られた。少なくとも10%の検体で6種類のパネルオンジェノタイプが検出され、これにはHPV91（13.9%）、HPV74およびHPV226（各11.4%）、ならびにHPV87、HPV216、HPV221（各10.1%）が含まれていた。49種類のパネルオンジェノタイプは、アルファ型5種類、ベータ型11種類、ガンマ型33種類で構成されていた。考察これらの知見は、HPVジェノタイプのカバー範囲を拡充し、より広範なHPV多様性を特性評価するためのマルチプレックスアンプリコンシーケンシングの概念実証となるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "clinical trial, phase ii",
+      "research support, non-u.s. gov't",
+      "research-article",
+      "randomized controlled trial",
+      "journal article"
+    ],
+    "id": "10.1128/jvi.01471-26",
+    "title": "Pooled intravenous immunoglobulins exhibit broad binding and Fc-mediated activity against diverse SARS-CoV-2 variants.",
+    "abstract": "During the coronavirus disease 2019 (COVID-19) pandemic, caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), antibody-based therapies such as COVID-19 convalescent plasma (CCP) and monoclonal antibodies (mAbs) emerged rapidly. However, many CCP clinical trials failed to show consistent benefits, and mAbs lost effectiveness as new SARS-CoV-2 variants emerged. These studies consistently indicated that antibody therapies are effective when given very early in disease and in patients with delayed or suppressed immune responses. Intravenous immunoglobulin (IVIG), which is pooled IgGs from thousands of donors, has been explored as an additional source of anti-SARS-CoV-2 antibodies to treat acutely ill patients because IVIG was shown to prevent disease and death in animal models against variants even without neutralizing activity. As antibodies can also protect via Fc-mediated activation of innate immune effector functions, in this study, we compared the qualitative and quantitative properties of CCP and IVIG to determine if IVIG might serve as a clinical therapeutic alternative to CCP. We measured SARS-CoV-2 spike (S)- and nucleocapsid (N)- specific antibody-binding titers across variants and evaluated their ability to induce antibody-dependent effector functions. We found that IVIG and CCP had comparable binding and Fc-effector activity against ancestral SARS-CoV-2. Remarkably, IVIG manufactured before the emergence of XBB.1.5, JN.1, KP.2, XEC, and XFG demonstrated strong binding and Fc-effector activity against these newer variants.IMPORTANCEDespite the availabilities of vaccines for SARS-CoV-2 for most individuals, there remain vulnerable populations for which vaccination is ineffective. As the emergence of SARS-CoV-2 variants has rendered many monoclonal antibody therapies ineffective, there remains a need to understand the role of polyclonal antibody therapies for SARS-CoV-2, such as COVID-19 convalescent plasma (CCP) and intravenous immunoglobulin (IVIG). While CCP is variable and donor-dependent, IVIG is pooled from thousands of donors with a range of vaccine- and natural infection-derived antibody responses and may represent a consistent source of polyclonal antibodies. We compared high neutralizing antibody titer CCP, previously shown to be associated with reduced time to hospital discharge, with IVIG produced post-2021. We find that IVIG offers expanded antibody binding to SARS-CoV-2 variants, including those that emerged after the IVIG was collected, and enhanced induction of Fc-mediated innate immune effector functions, highlighting the potential utility of IVIG as an adjunct treatment of SARS-CoV-2.CLINICAL TRIALSThis study is registered with ClinicalTrials.gov as NCT04524507.",
+    "journal": "Journal of Virology",
+    "doi": "10.1128/jvi.01471-26",
+    "date": "2026-10-22",
+    "authors": "Ulusan S, Markmann AJ, Vanna UP, Castillo I, Cuadra E, Mattocks M, Ekanem JA, Tart W, Mock JR, Baric RS, Premkumar L, Bartelt LA, Gunn BM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42910924",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13776702",
+    "pmid": "42910924",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3584,
+    "collected_at": "2026-12-03T18:09:13.094341+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1128/jvi.01471-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ad6e3586ca7749922a937ca669e0653797f6fb96ac790d36bcd5e852eb9040d2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66807edfb472bc0758ee60b0c58dbe23d8ba24bbbebebf375cf1ff0b2560788e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プール型静脈内投与用免疫グロブリンは、多様なSARS-CoV-2変異株に対して広範な結合能およびFc介在性活性を示す。",
+    "abstract_ja": "重症急性呼吸器症候群コロナウイルス2（SARS-CoV-2）による新型コロナウイルス感染症（COVID-19）のパンデミックにおいて、COVID-19回復期血漿（CCP）やモノクローナル抗体（mAb）などの抗体ベースの治療法が急速に登場した。しかし、多くのCCP臨床試験では一貫した有益性が認められず、mAbは新たなSARS-CoV-2変異株の出現に伴い有効性を失った。これらの研究は一貫して、抗体療法が疾患の極めて早期段階において、また免疫応答が遅延または抑制されている患者において有効であることを示した。数千人のドナーから得られたプール型IgGである静脈内免疫グロブリン（IVIG）は、中和活性がなくても変異株に対する動物モデルで疾患および死亡を予防することが示されていたため、急性疾患患者を治療するための追加的な抗SARS-CoV-2抗体源として検討されてきた。抗体はFc介在性の自然免疫エフェクター機能の活性化によっても保護作用を発揮し得るため、本研究では、IVIGがCCPに代わる臨床的な治療選択肢となり得るかを判断するため、CCPとIVIGの定性的および定量的特性を比較した。我々は、変異株全般にわたってSARS-CoV-2のスパイク（S）特異的およびヌクレオカプシド（N）特異的抗体結合力価を測定し、抗体依存性エフェクター機能を誘導する能力を評価した。その結果、IVIGとCCPは、祖先型SARS-CoV-2に対して同等の結合能およびFcエフェクター活性を有することが判明した。特筆すべきことに、XBB.1.5、JN.1、KP.2、XEC、およびXFGの出現前に製造されたIVIGは、これらの新しい変異株に対して強い結合能およびFcエフェクター活性を示した。重要性SARS-CoV-2ワクチンはほとんどの人々にとって利用可能であるものの、ワクチン接種が無効な脆弱な集団が依然として存在する。SARS-CoV-2変異株の出現により多くのモノクローナル抗体療法が無効となったため、COVID-19回復期血漿（CCP）や静脈内免疫グロブリン（IVIG）など、SARS-CoV-2に対するポリクローナル抗体療法の役割を理解する必要性が依然としてある。CCPは変動性がありドナー依存的であるのに対し、IVIGは数千人のドナーからプールされており、ワクチン由来および自然感染由来の多様な抗体応答を有しているため、ポリクローナル抗体の安定した供給源となり得る。我々は、退院までの期間短縮との関連が以前に示されていた高中和抗体力価のCCPと、2021年以降に製造されたIVIGを比較した。その結果、IVIGは、IVIG採取後に出現した変異株を含むSARS-CoV-2変異株に対して拡張された抗体結合能を提供し、Fc介在性の自然免疫エフェクター機能の誘導を強化することが明らかとなり、SARS-CoV-2の補助療法としてのIVIGの潜在的な有用性が浮き彫りとなった。臨床試験本研究は、ClinicalTrials.govにNCT04524507として登録されている。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag300",
+    "title": "Fusarium verticillioides infection associated with an oviposition-attracting and feeding-repelling strategy in a four-species interaction system",
+    "abstract": "AbstractA tritrophic interaction system involving pathogens, plants, and phytophagous insects facilitates epidemic spread of pathogens, yet the active regulatory role of pathogens in this system has long been overlooked. Direct plant–pathogen and pathogen–insect interactions mediate pathogen dissemination, but the pathogen’s active control over plant-insect interactions in shaping tritrophic dynamics remains largely unexplored. Here, we constructed a four-species interaction system consisting of the fungal pathogen Fusarium verticillioides, maize (Zea mays L.), the moth Ostrinia furnacalis, and the parasitic natural enemy Trichogramma dendrolimi. Our results suggest that F. verticillioides is associated with changes in plant-insect interactions (pests and natural enemies) to facilitate its own transmission and contributes to its own transmission. F. verticillioides was observed to be associated with attraction of O. furnacalis adults for oviposition and repellence of its egg parasitoid T. dendrolimi, thus aiding in the hatching of larvae. Meanwhile, F. verticillioides induces high accumulation of fumonisin in infected maize, reducing stem nutrition, enhancing defense enzyme activities, and elevating secondary metabolites. These pathogen-mediated physiological changes deter larval feeding, forcing infected larvae to migrated to healthy plants, thereby enhancing disease spread. Our results demonstrate that F. verticillioides exhibits a pattern consistent with an \"oviposition-attracting and feeding-repelling\" strategy to achieve efficient self-transmission. This discovery provides a new insight for analyzing the transmission mechanism of phytopathogens, and advances research on fungal behavioral ecology and pathogen-mediated four-species interaction system coevolution, which lays a theoretical foundation for integrated ecological management of crop diseases and pests.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag300",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag300/9185844?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6109,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.1093/ismejo/wrag300"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1b787f615b39a99468408545b48a29eceb4a46f589a75bf93a20e56ee72fb64a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7ec1221ee41531cba98f62180d099c549cfceb9478248d3799e96e70fdb36cc7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "4種の相互作用系における産卵誘引・摂食忌避戦略に関連したFusarium verticillioidesの感染",
+    "abstract_ja": "要旨 病原体、植物、および植食性昆虫が関与する三栄養相互作用系は、病原体の流行的な拡散を促進するが、この系における病原体の能動的な調節的役割は長らく見過ごされてきた。植物－病原体間および病原体－昆虫間の直接的な相互作用が病原体の拡散を媒介するが、三栄養動態を形成する上での病原体による植物－昆虫相互作用への能動的な制御については、ほとんど解明されていない。本研究では、真菌性病原体Fusarium verticillioides、トウモロコシ（Zea mays L.）、ガのOstrinia furnacalis、および寄生性天敵Trichogramma dendrolimiからなる4種の相互作用系を構築した。その結果、F. verticillioidesは植物－昆虫相互作用（害虫および天敵）の変化に関与して自身の伝播を促進し、自らの伝播に寄与していることが示唆された。F. verticillioidesは、O. furnacalis成虫の産卵誘引および卵寄生蜂T. dendrolimiの忌避に関与し、それによって幼虫の孵化を助けていることが観察された。一方、F. verticillioidesは感染したトウモロコシにおいてフモニシンの高蓄積を誘導し、茎の栄養供給を減少させ、防御酵素活性を高め、二次代謝産物を増加させる。これらの病原体媒介性の生理学的変化は幼虫の摂食を抑制し、感染した幼虫を健全な植物へと移動させることで、病害の拡散を助長する。本研究の結果は、F. verticillioidesが効率的な自己伝播を実現するために、「産卵誘引および摂食忌避」戦略と整合するパターンを示すことを実証している。この発見は、植物病原体の伝播機構を解析するための新たな知見を提供するとともに、真菌の行動生態学および病原体媒介による4種相互作用系の共進化に関する研究を進展させ、作物の病害および害虫の統合的な生態学的管理のための理論的基盤を築くものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006965",
+    "title": "Associations of the severity of Verticillium wilt with cotton plant physiological responses, soil physicochemical properties, and rhizosphere microbial community structure",
+    "abstract": "IntroductionVerticillium wilt limits cotton production in continuously cropped fields.MethodsThis natural-disease field survey examined associations of symptom severity with yield, root physiology, root-zone soil properties, and rhizosphere communities in Jinghuamian 116 and Xinnong 4. Healthy, mildly diseased, and severely diseased groups were sampled in two separate fields, one planted with each cultivar.ResultsCompared with healthy groups, severely diseased groups had 31.82%–34.63% lower single-boll weight and 41.21%–43.88% lower yield (p < 0.05). Root malondialdehyde content and superoxide dismutase activity were 93.94%–162.17% and 153.51%–229.41% higher, respectively, whereas peroxidase activity was 36.28%–39.61% lower (all p < 0.05). Catalase activity was 11.14% lower in Jinghuamian 116 and 40.78% lower in Xinnong 4 (p < 0.05). Root-zone soil pH was 1.82%–3.10% higher, while electrical conductivity and available phosphorus were 8.07%–10.36% and 15.17%–17.68% lower, respectively (p < 0.05). Bray–Curtis permutational multivariate analysis of variance based on amplicon sequence variants identified field × severity interactions for bacteria and fungi (both p = 0.0001). Permutational analysis of multivariate dispersions also identified differences among the six groups (p = 0.0286 and p = 0.0002, respectively). Exploratory redundancy analysis suggested an association between fungal composition and paired root-zone soil properties (p = 0.033); the bacterial model gave p = 0.130. Disease severity was negatively correlated with single-boll weight and yield (ρ = −0.944).DiscussionOverall, greater disease severity was accompanied by root oxidative imbalance and yield loss, with soil and microbial patterns differing between fields. This study provides a basis for assessing cotton Verticillium wilt severity, selecting disease-resistant cultivars, and managing rhizosphere microecology in long-term continuous cotton fields.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006965",
+    "date": "2026-12-03",
+    "authors": "Sibo Ru",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006965",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6124,
+    "collected_at": "2026-12-03T18:19:36.421856+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-03",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006965"
+    ],
+    "translation": {
+      "title": {
+        "hash": "735c6ee1d32f6246428426d98f2f2a05f98fef70ae6aa27264058197f0a80f3d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6ee3f85f0c15779359d75dfd5c86b341566ad9af439e2be6b46456d4647e5b1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-03T19:10:59.856919+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バーティシリウム萎凋病の重症度と綿花の生理的応答、土壌の物理化学的特性、および根圏微生物群集構造との関連",
+    "abstract_ja": "はじめにバーティシリウム萎凋病は、連作圃場における綿花生産を制限する要因となる。方法本自然病害圃場調査では、景華面116および新農4において、病徴の重症度と収量、根の生理機能、根圏土壌特性、および根圏菌群集との関連性を検討した。各栽培品種を1つずつ作付けした2つの独立した圃場において、健全群、軽症群、および重症群をサンプリングした。結果健全群と比較して、重症群では単穂重量が31.82%～34.63%低く、収量が41.21%～43.88%低かった（p < 0.05）。根のマロンジアルデヒド含有量およびスーパーオキシドジスムターゼ活性は、それぞれ93.94%～162.17%および153.51%～229.41%高く、一方でペルオキシダーゼ活性は36.28%～39.61%低かった（すべてp < 0.05）。カタラーゼ活性は、景華面116で11.14%、新農4で40.78%低かった（p < 0.05）。根圏土壌pHは1.82%～3.10%高く、一方で電気伝導度および可給態リンはそれぞれ8.07%～10.36%および15.17%～17.68%低かった（p < 0.05）。アンプリコン配列変異に基づくBray–Curtis置換多変数分散分析により、細菌および真菌における圃場×重症度の交互作用が認められた（ともにp = 0.0001）。多変数分散の置換分析においても、6群間の差異が認められた（それぞれp = 0.0286およびp = 0.0002）。探索的冗長性分析では、真菌組成と対になる根圏土壌特性との間に関連が示唆され（p = 0.033）、細菌モデルではp = 0.130であった。病徴の重症度は、単穂重量および収量と負の相関を示した（ρ = -0.944）。考察全体として、病徴の重症度が高いほど根の酸化バランスの乱れと収量減少を伴い、土壌および微生物パターンは圃場間で異なっていた。本研究は、長期連作綿花圃場における綿花バーティシリウム萎凋病の重症度評価、耐病性品種の選抜、および根圏微生物生態の管理のための基礎となるものである。"
   }
 ]
