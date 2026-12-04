@@ -372546,5 +372546,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "イエルバ・マテ（Ilex paraguariensis）に関連する2種の新規マラフィウイルスと1種の分岐型ワイカウイルス",
     "abstract_ja": "イエルバ・マテ（Ilex paraguariensis St. Hil.）は、南米南部において経済的・文化的に重要な樹木作物であるが、そのウイルス叢は依然として十分に解明されていない。既知のウイルスはわずか4種類であり、正鎖RNAゲノムを持つものは存在しない。イエルバ・マテの根を対象としたメタゲノム調査により、I. paraguariensisを最も妥当な宿主とする3種類の新規正鎖RNAウイルスが同定された。そのうち2種類はMarafivirus属（Tymoviridae科）に属し、イエルバ・マテ関連Marafivirus 1（YmaMV-1; 6,695 nt）およびMarafivirus 2（YmaMV-2; 7,164 nt）である。これらはそれぞれ、典型的なティモウイルスドメイン、3'近位コートタンパク質シストロン、および保存されたMarafiboxを有する複製ポリタンパク質をコードしている。3種類目のイエルバ・マテ関連Waikavirus（YmaWV; 11,215 nt）は、Waikavirus属（Secoviridae科）の高度に分岐したメンバーであり、その3,516 aaのポリタンパク質からは、リーダーペプチド、3つのコートタンパク質、および複製モジュールが産生されると予測される。これら3種類はいずれも、所属科の種境界基準を満たさない。保全プロファイリングにより、3つのゲノムすべてにおいてRdRpが最も制約されたドメインであることが特定され、コートタンパク質は約32 nmのT=3および擬似T=3粒子と適合するジェリーロールフォールドを形成している。両Marafivirusは、CP1およびCP2に対応する長鎖および短鎖のカルボキシ共末端コートタンパク質を指定するフレーム内開始コドンをコードしている。YmaWVは、2つのアルゼンチン州で2年の間隔を置いて実施された2つの研究による8つのBioSamplesからなる10回の公開シーケンシングランにおいて、I. paraguariensisのみで検出された。一方のライブラリでは3種類すべてのウイルスによる混合感染が認められ、Marafivirusの野外分離株は純化選択下で宿主内集団として分立していた。これらの結果を総合すると、既知のI. paraguariensisウイルス叢が正鎖RNAウイルスを含むまで拡大し、後続の生物学的特性解析および植物検疫モニタリングのためのゲノムベースラインが確立された。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770637",
+    "title": "The Rift Valley Fever Virus Envelope Assembles as an Unambiguous Jigsaw Puzzle",
+    "abstract": "Rift Valley fever virus (RVFV) is a mosquito-borne zoonotic pathogen that causes severe disease in livestock and humans. The virions are decorated with envelope glycoprotein capsomers arranged in an icosahedral lattice. It has remained unclear how equidistant placement of the 12 pentamers is coordinated during virus assembly when all 110 interspersing hexamers have virtually the same sixfold symmetric shape. Here we show by electron cryo-tomography that intracellular RVFV assembly occurs with an immature envelope structure that is different from mature virions. In the immature state, the three positionally distinct classes of hexamers within the icosahedral lattice have only twofold or threefold symmetry, which renders their chemical environments unique, thus implying an unambiguous assembly mechanism. In addition to the immature capsomers on the convex budding virus particles, we also identify envelope precursors on the concave side of small Golgi-derived vesicles, indicating that capsomers alone do not induce convex envelope curvature. Our study explains compliance of a T = 12 icosahedral viral envelope with the Caspar/Klug model of structural quasi-equivalence. It also reveals convergent evolution with the assembly strategy of tailed bacteriophages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770637",
+    "date": "2026-12-03",
+    "authors": "Ott, F., Jönsson, M.-R., Mironova, Y., Feldmann, C. A., Franken, L. E., Rosch, R., Laugks, U., Eiden, M., Lamp, B., Weber, F., Prazak, V., Grünewald, K., Hellert, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770637v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "bacteriophages",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6250,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770637"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6dd0153a3af39764f488229a2f9dd8a8fe2c524e758e5a0c6554f30f396d942a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e32540bfe78fd69fb3f934e2d7481f3feb4fb2b6b542d103b0c535890566bd8e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "リフトバレー熱ウイルスのエンベロープは、明快なジグソーパズルのように組み上がる。",
+    "abstract_ja": "リフトバレー熱ウイルス（RVFV）は、家畜およびヒトに重篤な疾患を引き起こす蚊媒介性の人獣共通感染症病原体である。そのビリオンは、正二十面体格子状に配置されたエンベロープ糖タンパク質カプソマーで構成されている。110個の相互に配置されたヘキサマーが実質的に同一の六回対称構造を持つ中で、ウイルス集合時に12個の五量体がどのように等間隔に配置されるかは未解明のままであった。本研究では、電子クライオトモグラフィーにより、細胞内におけるRVFVの集合が、成熟ビリオンとは異なる未成熟なエンベロープ構造で進行することを示す。未成熟状態では、正二十面体格子内の位置的に異なる3種類のヘキサマーは二回対称または三回対称しか持たず、これにより化学的環境が固有のものとなり、一義的な集合機構が示唆される。凸状の出芽ウイルス粒子上の未成熟カプソマーに加え、ゴルジ体由来の小型小胞の凹側にもエンベロープ前駆体を同定し、カプソマー単独では凸状のエンベロープ曲率を誘導しないことを示した。本研究は、T = 12の正二十面体ウイルスエンベロープが構造的準等価性に関するCaspar/Klugモデルに適合することを説明する。また、尾部を持つバクテリオファージの集合戦略との収斂進化を明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770904",
+    "title": "Phylogenetically diverse fungi harbor plant- and algal-derived plastids",
+    "abstract": "Fungi perform integral roles in the structure and function of microbial communities, and form complex and close associations with plants and algae. Interactions specifically between fungi and plant and algal chloroplasts have also been observed, with functional consequences ranging from fungal modulation of photosynthesis to the stimulation of chloroplast-derived defenses against fungal pathogen invasion. However, many of the mechanisms underpinning these interactions and the extent to which they occur remain underexplored. Herein, we present the internalization and presence of plant- and algal-derived plastids within fungal cells. Plastid 16S rRNA gene sequences were identified in hundreds of diverse fungi when screening fungal culture collections for bacterial associates. Fluorescence in situ hybridization imaging was used to visualize plastids in Trichoderma sp. and Mortierella alpina isolates. Chloroplast sequence enrichment probes aided in the recovery of 36-95% of complete plastomes from Alternaria, Rhizopus, and Aspergillus sp. isolates. Bioinformatic screens of over 75,000 publicly available fungal DNA and RNA sequencing datasets revealed 972 sequence matches with [≥]2% plastome coverage to over 200 unique chloroplast references, supporting the notion that phylogenetically diverse fungi can harbor plastids derived from various plants and algae. Uptake experiments incubating a Rhizopus sp. isolate with extracted Musa sp. chloroplasts demonstrated internalization of these chloroplasts into fungal hyphae within a matter of hours. This discovery expands the concept of the endohyphal microbiome and raises a number of questions regarding how the presence of plastids in fungal cells may alter host functioning, particularly with respect to metabolism, energetics, and fitness.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770904",
+    "date": "2026-12-03",
+    "authors": "Kelliher, J. M., Robinson, A. J., Morales, D. P., Gallegos-Graves, L. V., Gans, J., Johnson, L. Y. D., Longley, R., Hanson, B., Rodrigues, D., Cailleau, G., Davenport, K. W., Bindschedler, S., Junier, P., Bonito, G., Chain, P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770904v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Aspergillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6251,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770904"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2579e04ff22e572ff307aae155b274533a35babd48497b41025261e1b05c5b2f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "171d062a546590eef47c12ff9c4d0e83a8115677457bde6a2fc74da7a14a77b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統的に多様な菌類は植物および藻類由来のプラスチドを保有する",
+    "abstract_ja": "真菌は微生物群集の構造と機能において不可欠な役割を担っており、植物や藻類と複雑かつ密接な共生関係を形成している。特に真菌と植物・藻類の葉緑体との相互作用も観察されており、その機能的影響は、真菌による光合成の調節から、真菌病原体の侵入に対する葉緑体由来の防御機構の活性化まで多岐にわたる。しかし、これらの相互作用を支えるメカニズムの多くや、それらがどの程度の頻度で生じるかについては、依然として十分に解明されていない。本報では、真菌細胞内における植物および藻類由来プラスチドの取り込みと存在について報告する。真菌培養コレクションから細菌共生体をスクリーニングした際、数百種の多様な真菌においてプラスチド16S rRNA遺伝子配列が同定された。蛍光in situハイブリダイゼーションイメージングを用いて、Trichoderma sp.およびMortierella alpina分離株におけるプラスチドを可視化した。葉緑体配列濃縮プローブにより、Alternaria、Rhizopus、およびAspergillus sp.分離株から36～95%の完全なプラストソームを回収することができた。公開されている75,000件以上の真菌DNAおよびRNAシーケンシングデータセットを用いたバイオインフォマティクススクリーニングにより、200種類以上の固有の葉緑体リファレンスに対して[≥]2%のプラストソームカバレッジを持つ972件の配列一致が認められた。この結果は、系統的に多様な真菌が、さまざまな植物や藻類由来のプラスチドを保持し得るという考えを支持するものである。Rhizopus sp.分離株を抽出したMusa sp.葉緑体とともにインキュベートした取り込み実験により、これらの葉緑体が数時間以内に真菌の菌糸へと取り込まれることが示された。この発見は、内菌糸マイクロバイオームの概念を拡張するものであり、真菌細胞におけるプラスチドの存在が、特に代謝、エネルギー代謝、および適応度の観点から、宿主の機能をどのように変化させ得るかについて、多くの疑問を投げかけるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.770995",
+    "title": "Orchestration of Fusarium boothii large flexivirus 1 and its defective RNA in the disruption of cellular membrane homeostasis and growth defects in Fusarium boothii",
+    "abstract": "Defective RNAs (D-RNAs) are subviral elements generated from RNA viruses, often through internal deletions. Previously, we identified a 2,408 nt D-RNA derived from Fusarium boothii large flexivirus 1 (FbLFV1; 12,579 nt) in a naturally infected Fusarium boothii strain Ep-BL13. The D-RNA-containing isolate exhibited severely restricted vegetative growth, abnormal conidial development, and reduced virulence on wheat spikelets compared with isolates lacking D-RNA. The hypovirulence was specifically attributed to the D-RNA and its coding ORF (D-ORF) protein, rather than to FbLFV1 alone, distinguishing it from most reported hypovirulences and D-RNAs. In this study, the mechanism underlying fungal growth defects mediated by FbLFV1 and its D-RNA was elucidated. Transcriptomic analysis revealed extensive alterations in membrane-associated processes, including lipid metabolism, vesicle-mediated transport, and transporter expression. Moreover, reduced membrane-associated sterol was observed, and this was supported by ergosterol quantification and RT-qPCR analysis of sterol biosynthesis genes under specific culture conditions. These findings suggest that impaired membrane homeostasis contributes to the growth-restriction phenotype associated with FbLFV1 and its D-RNA. Furthermore, the D-RNA-containing isolate exhibited distinct responses to environmental stresses and nutrient availability, with partial growth improvement under osmotic stress and minimal-medium conditions compared with nutrient-rich medium. These observations suggest that the infection-associated physiological alterations are strongly influenced by environmental conditions. Collectively, our findings provide insights into the relationship between virus-derived D-RNAs, fungal membrane homeostasis, and growth defects, highlighting their potential relevance to the development of mycovirus-based biological control strategies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.770995",
+    "date": "2026-12-03",
+    "authors": "Abbhi, V., Sato, Y., Camagna, M., Uesaka, K., Suzuki, T., Abraham, A., Suga, H., Suzuki, N., Chiba, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770995v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6252,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.03.770995"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0972867bf44da912d3f4ab75672abc0a3e66d512a385721156d5156de10748ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "660ef7bffeea1454491ed5493520e4ab29b4ddc1ec68754c37bf14a8b9e3e2f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Fusarium boothiiにおける細胞膜恒常性の破綻および生育障害に対するFusarium boothii大型フレキシウイルス1およびその欠損RNAの作用機序",
+    "abstract_ja": "欠損型RNA（D-RNA）は、多くの場合、内部欠失によってRNAウイルスから生成されるサブウイルス要素である。我々は以前、自然感染したFusarium boothii株Ep-BL13において、Fusarium boothii大型フレキシウイルス1（FbLFV1; 12,579 nt）由来の2,408 ntのD-RNAを同定した。D-RNA含有分離株は、D-RNAを欠く分離株と比較して、小麦の穂状花序において生育が著しく制限され、分生子の発達に異常が認められ、病原性が低下していた。この低病原性は、FbLFV1単独ではなく、D-RNAおよびそのコーディングORF（D-ORF）タンパク質に特異的に起因するものであり、これまで報告されているほとんどの低病原性やD-RNAとは区別される。本研究では、FbLFV1およびそのD-RNAによって媒介される真菌の生育障害のメカニズムを解明した。トランスクリプトーム解析により、脂質代謝、小胞介在性輸送、およびトランスポーター発現を含む膜関連プロセスに広範な変化が認められた。さらに、膜関連ステロールの減少が観察され、これはエルゴステロールの定量および特定の培養条件下でのステロール生合成遺伝子のRT-qPCR解析によって裏付けられた。これらの知見は、膜恒常性の障害が、FbLFV1およびそのD-RNAに関連する生育制限表現型に寄与していることを示唆している。さらに、D-RNA含有分離株は、環境ストレスや栄養供給に対して異なる応答を示し、栄養豊富な培地と比較して、浸透圧ストレスおよび最小培地条件下では生育が部分的に改善した。これらの観察結果は、感染に伴う生理学的変化が環境条件に強く影響されることを示唆している。総じて、我々の知見は、ウイルス由来D-RNA、真菌の膜恒常性、および生育障害の関係に関する洞察を与えるものであり、マイコウイルスに基づく生物学的防除戦略の開発における潜在的な関連性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.02.769169",
+    "title": "Repeated phage administration in a mouse model of pneumonia triggers antibody responses against both the phage and its host bacterium",
+    "abstract": "Phage therapy is increasingly used for personalized treatment of antibiotic-resistant infections, yet the immunological consequences of repeated phage administration remain poorly documented. Using a mouse model of pulmonary Pseudomonas aeruginosa infection, we show that intrapulmonary administration of a phage preparation induces dose-dependent neutralizing antibodies that cross-react with closely related but not with phylogenetically distant phages. Unexpectedly, phage immunization alone conferred complete protection against lethal pulmonary P. aeruginosa infection, in the absence of any prior bacterial exposure. This protection correlated with antibodies directed against P. aeruginosa outer membrane components, indicating that residual bacterial antigens in purified phage preparations can elicit a functional adaptive immune response against the pathogen. Our findings provide a mechanistic basis for the suggested immunomodulatory role of phages, propose an explanation for why anti-phage neutralizing antibodies do not systematically compromise therapeutic efficacy, and raise the provocative question of whether ever-purer phage preparations are truly desirable.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.769169",
+    "date": "2026-12-03",
+    "authors": "ECOMARD, S., BALACHEFF, Q., GASTINEAU, B., TERRACOL, L., MULET, C., SIVELLE, C., BOHORQUEZ GARZON, J., DEBARBIEUX, L., DUFOUR, N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.769169v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6253,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.769169"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e936a941540eddc406cab617e1a222b8c5614b159df099b09b219f86e595c53",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "226e27f44be5da9c1dedde0cab3f7b4b2da6af6376c51e43a8e3ccc689dc5c69",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:22:58.372767+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肺炎モデルマウスへのファージの反復投与は、ファージとその宿主細菌の両方に対する抗体応答を誘導する。",
+    "abstract_ja": "ファージ療法は、抗生物質耐性感染症の個別化治療にますます活用されているが、反復的なファージ投与による免疫学的影響については十分に報告されていない。肺Pseudomonas aeruginosa感染症のマウスモデルを用い、ファージ製剤の肺内投与が、近縁なファージとは交差反応を示すが、系統的に遠縁なファージとは反応しない用量依存性の中和抗体を誘導することを示した。予想外なことに、事前の細菌曝露がない状態で、ファージ免疫のみで致死的な肺P. aeruginosa感染症に対する完全な防御効果が認められた。この防御効果はP. aeruginosaの外膜成分に対する抗体と相関しており、精製ファージ製剤中の残存細菌抗原が、病原体に対して機能的な獲得免疫応答を惹起し得ることを示している。本知見は、ファージが果たすとされる免疫調節的役割の機序的根拠を提示するとともに、抗ファージ中和抗体が系統的に治療効果を損なわない理由を説明し、さらに、より精製度の高いファージ製剤が本当に望ましいのかという示唆に富む問いを提起するものである。"
   }
 ]
