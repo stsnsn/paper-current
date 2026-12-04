@@ -373427,5 +373427,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "All of Us参加者12,983名のロングリードシーケンシングから得られたDNAメチル化プロファイルの特性解析",
     "abstract_ja": "背景：ロングリード全ゲノムシーケンシング（lrWGS）により、メチル化アレイやショートリード重亜硫酸塩シーケンシングでは捕捉が困難な反復領域や構造的に複雑な領域を含む、約2,800万箇所のヒトCpG全域におけるDNAメチル化（DNAm）の直接測定が可能となった。大規模なバイオバンクにおいてジェノタイピングにlrWGSの利用が進む中、コホートレベルのDNAmデータにおける処理、品質管理、技術的・生物学的変動の特性評価、およびシーケンシングプラットフォーム間の一致度評価のための体系的な手法が求められている。結果：All of Us（AoU）におけるPacBio 11,789検体およびOxford Nanopore Technologies（ONT） 2,029検体のlrWGS BAMファイルからDNAmコールを抽出した。プラットフォーム固有の品質管理を経て、PacBio 2,280万箇所およびONT 2,340万箇所のCpGを保持し、メチル化およびカバレッジ行列を作成した。主成分分析の結果、メチル化コールモデルが変動の最大の要因であり、次いで血球組成および祖先系統であることが示された。両プラットフォームでシーケンシングされた835検体において、DNAm推定値はプラットフォーム間で高い相関を示した（中央値 r = 0.94）一方、各CpGを平均中心化した後に評価した個人固有の変動における一致度は、予想通り低かった（中央値 r = 0.11）。アレイで学習させたエピジェネティック・クロックは、PacBioよりもONTにおいて実年齢とより強く相関した。血液で学習させたクロックは、両プラットフォームにおいて汎組織クロックを上回る性能を示した。PacBioクロックの性能は、カバレッジの増加に伴い向上した。結論：本研究は、多様なAoUコホートにおけるPacBioおよびONTシーケンシング双方のDNAmプロファイルの大規模な特性評価を行った。本知見は、技術的・生物学的変動の要因、プラットフォーム間の差異、およびlrWGSベースのエピジェネティック・クロック性能の検証を浮き彫りにした。我々は、AoU向けの品質管理済みDNAm行列および処理パイプラインを提供し、今後の大規模なlrWGS DNAm研究のためのリソースを確立した。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag914",
+    "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data",
+    "abstract": "AbstractMotivationPredicting human phenotypes from shotgun metagenomic data is essential for translating microbiome research into clinical practice. Despite the development of numerous computational tools for this task, researchers often default to traditional machine learning methods such as Random Forest. This hesitancy to adopt newer methods stems from their complexity as well as the lack of standardized evaluations, as most tools are assessed on different datasets and compared against a limited set of methods.ResultsHere, we introduce CAMPP, a standardized benchmark for evaluating methods for predicting human phenotypes from gut metagenomic data. CAMPP features a diverse range of prediction tasks and enables consistent, comparative assessments across prediction tools. Our systematic evaluation of existing tools on taxonomic profiles and metabolic pathways shows that while TabPFN, a novel deep learning foundation model for tabular data, reaches top overall ROC AUC, methods applying classic machine learning (Random Forest, XGBoost, SIAMCAT) perform competitively while maintaining simplicity and ease of use. At the same time, it demonstrates that microbiome-based phenotype prediction remains a challenging problem. By providing a consistent platform for continuous evaluation and access to raw sequencing data, CAMPP motivates the development of novel prediction pipelines from raw sequencing data to phenotype prediction, including novel sample representation and data augmentation strategies.Availability and ImplementationCAMPP is publicly available for continuous benchmarking at https://campp.yassourlab.com/. The code used for training and inference with all baseline tools is available at https://github.com/yassourlab/CAMPP-benchmark and archived at https://doi.org/10.5281/zenodo.24504356.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag914",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag914/9190712?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "metagenom",
+        "metagenomic",
+        "method",
+        "microbiome",
+        "prediction",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6268,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag914"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e6bb0544c5d05cbbc65efa57aff8317fa4aa42a69c6a3fe3b2ecdf619578cc6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b5d9eee32b6ddb7c380865e665515c637ecb30647a228bf26a47cb29cc701bad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CAMPP: ショットガンメタゲノムデータからのヒト表現型予測の継続的評価のためのベンチマーク",
+    "abstract_ja": "要旨ショットガンメタゲノムデータからヒト表現型を予測することは、マイクロバイオーム研究を臨床現場に応用する上で不可欠である。このタスク向けに数多くの計算ツールが開発されてきたものの、研究者は依然としてランダムフォレストなどの従来の機械学習手法をデフォルトで採用することが多い。こうした新手法の導入に消極的な背景には、手法の複雑さに加え、標準化された評価手法の不足がある。というのも、ほとんどのツールが異なるデータセットで評価されており、限られた手法群と比較して評価されているためである。結果本研究では、腸内メタゲノムデータからヒト表現型を予測する手法を評価するための標準化されたベンチマークであるCAMPPを提案する。CAMPPは多岐にわたる予測タスクを備えており、予測ツール間で一貫した比較評価を可能にする。分類学的プロファイルおよび代謝経路を用いて既存ツールを体系的に評価した結果、表形式データ向けの新規深層学習基盤モデルであるTabPFNが総合的なROC AUCで最高水準に達する一方で、従来の機械学習（ランダムフォレスト、XGBoost、SIAMCAT）を適用した手法も、簡便さと使いやすさを維持しつつ遜色ない性能を示すことが明らかになった。同時に、マイクロバイオームに基づく表現型予測が依然として困難な課題であることも示された。継続的な評価と生シーケンシングデータへのアクセスのための一貫したプラットフォームを提供することで、CAMPPは、新規のサンプル表現法やデータ拡張戦略を含む、生シーケンシングデータから表現型予測に至る新たな予測パイプラインの開発を促進する。利用可能性と実装CAMPPは、継続的なベンチマーク評価のために https://campp.yassourlab.com/ で公開されている。すべてのベースラインツールを用いた学習および推論に使用したコードは、https://github.com/yassourlab/CAMPP-benchmark で公開されており、https://doi.org/10.5281/zenodo.24504356 にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1186/s12859-026-06709-4",
+    "title": "MoleMap: fast alignment-free molecule mapping for long-read and linked-read sequencing data.",
+    "abstract": "BackgroundWith sequencing costs continuing to decline, the computational expenses of read alignment in genome analysis are becoming an increasingly important consideration. When only portions of the genome are of interest - as in most clinical genome analyses - or base-pair precise alignment is not required, performing full read alignment on whole-genome sequencing (WGS) data imposes unnecessary computational costs. Alignment provides the base-by-base precision necessar​y to identify variants relative to a reference sequence. To improve efficiency, sequence reads can first be rapidly mapped to approximate chromosomal locations, allowing expensive alignment to be restricted to specified target regions subsequently. This mapping-first approach avoids performing base-pair precise alignment across the entire genome.ResultsWe introduce MoleMap, a \"molecule mapping\" method for long reads and linked-read molecules that pre-filters WGS data for downstream targeted analyses. MoleMap uses a minimized open-addressing k-mer index of the reference genome and a fast k-mer clustering procedure to assign reads or molecules to genomic regions. In our evaluation, MoleMap identifies the correct mapping location for a comparable number of reads as other mapping and standard alignment tools on simulated data and achieves high agreement with other tools on real data while running 3 - 8 × faster than other mappers and 10 - 60 × faster than full aligners on 32 threads. In addition, its low memory footprint allows whole-genome processing on a standard laptop computer. As proofs of concept, we use MoleMap to filter reads for local assembly of a known variant region that involves non-reference sequence and showcase its use in diagnosing a patient with a rare disease.ConclusionsMoleMap is a practical mapping tool for whole-genome data that accelerates targeted analyses by selecting reads from loci of interest before costly alignment. By identifying locus-specific reads, it decreases the volume of data passed to downstream processing steps. In a clinical sequencing setting, this can substantially reduce computational costs and diagnostic turnaround times.",
+    "journal": "BMC Bioinformatics",
+    "doi": "10.1186/s12859-026-06709-4",
+    "date": "2026-11-04",
+    "authors": "Lüpken R, Krannich T, Schuelke M, Kehr B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43086645",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798417",
+    "pmid": "43086645",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3692,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1186/s12859-026-06709-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc73caaeadaffe104d39fc702925b7981264ac1ac600cf7e82222f2f932fd8d5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99b498e4898414de8712516addce45fdc41956c0699e317b604f1fb72159623c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MoleMap: ロングリードおよびリンクドリードシーケンシングデータ向けの高速なアライメントフリー分子マッピング。",
+    "abstract_ja": "背景シーケンシングコストの低下が続く中、ゲノム解析におけるリードアライメントの計算コストはますます重要な検討事項となっている。ほとんどの臨床ゲノム解析のように、ゲノムの一部のみが対象である場合や、塩基対レベルの精密なアライメントが不要な場合、全ゲノムシーケンシング（WGS）データに対してフルリードアライメントを行うことは、不必要な計算コストを伴う。アライメントは、リファレンス配列に対する変異を同定するために不可欠な塩基単位の精度を提供する。効率を向上させるため、まずシーケンスリードをおおよその染色体上の位置に迅速にマッピングし、その後、コストのかかるアライメントを特定のターゲット領域に限定することができる。この「マッピング先行」アプローチにより、ゲノム全体にわたる塩基対レベルの精密なアライメントを回避できる。結果我々は、ダウンストリームの標的解析に向けてWGSデータを事前にフィルタリングする、ロングリードおよびリンクドリード分子向けの「分子マッピング」手法であるMoleMapを提案する。MoleMapは、リファレンスゲノムの最小化されたオープンアドレスングk-merインデックスと高速なk-merクラスタリング手順を用いて、リードまたは分子をゲノム領域に割り当てる。評価において、MoleMapはシミュレーションデータにおいて、他のマッピングおよび標準的なアライメントツールと同等の数のリードに対して正しいマッピング位置を特定し、実データにおいても他のツールと高い一致率を達成した。また、32スレッドにおいて、他のマッパーより3～8倍、フルアライナーより10～60倍高速に動作する。さらに、メモリ消費量が少ないため、標準的なノートパソコンで全ゲノム処理が可能である。概念実証として、MoleMapを用いて、非リファレンス配列を含む既知の変異領域の局所アセンブリのためにリードをフィルタリングし、希少疾患患者の診断における活用例を示す。結論MoleMapは、コストのかかるアライメントの前に対象遺伝子座からリードを選択することで標的解析を加速させる、全ゲノムデータ向けの実用的なマッピングツールである。遺伝子座特異的なリードを特定することで、ダウンストリーム処理ステップに投入されるデータ量を削減できる。臨床シーケンシングの現場において、これにより計算コストと診断のターンアラウンドタイムを大幅に短縮することが可能となる。"
+  },
+  {
+    "id": "10.1111/1758-2229.70476",
+    "title": "Cashew Powdery Mildew Symptoms Are Associated With Pathobiome Restructuring and Functional‐Potential Shifts in Coastal Kenya",
+    "abstract": "Cashew powdery mildew reshapes the cashew leaf microbiome by enriching fungal pathogens and depleting beneficial taxa, with infection‐driven keystone species altering network topology and function. These findings highlight specific microbiome shifts, rather than overall diversity loss, as central to disease dynamics in coastal Kenya.\n\nABSTRACT\nCashew powdery mildew disease (CPMD), associated with Erysiphe spp., severely constrains cashew production in coastal Kenya. Microbiome shifts during pathogen invasion may provide a promising basis for plant health biomonitoring. We used shotgun metagenomics to compare leaf‐associated microbial communities and functional potential between CPMD‐symptomatic and apparently healthy cashew leaves. Symptomatic leaves showed enrichment of Erysiphe and other putative opportunistic fungal taxa, including Podosphaera, Alternaria and Fusarium, whereas bacterial genera with potential beneficial roles, including Acinetobacter and Paenibacillus, were reduced. Functional profiles indicated greater representation of pathways related to transport, signal transduction, energy production and carbohydrate metabolism, while cell motility and selected core metabolic functions were lower in symptomatic microbiomes. CPMD symptoms were also associated with increased overall microbial richness, reduced fungal evenness and distinct taxonomic and functional community profiles. Exploratory co‐occurrence network analysis suggested that symptomatic microbiomes were more modular but less connected than controls. These findings provide an initial shotgun metagenomic baseline of the CPMD‐associated cashew leaf pathobiome and identify candidate microbial indicators for future validation. Because samples were pooled, the results should be interpreted as descriptive and hypothesis‐generating.\n\nCashew powdery mildew reshapes the cashew leaf microbiome by enriching fungal pathogens and depleting beneficial taxa, with infection-driven keystone species altering network topology and function. These findings highlight specific microbiome shifts, rather than overall diversity loss, as central to disease dynamics in coastal Kenya.\n\nABSTRACT\nCashew powdery mildew disease (CPMD), associated with Erysiphe spp., severely constrains cashew production in coastal Kenya. Microbiome shifts during pathogen invasion may provide a promising basis for plant health biomonitoring. We used shotgun metagenomics to compare leaf-associated microbial communities and functional potential between CPMD-symptomatic and apparently healthy cashew leaves. Symptomatic leaves showed enrichment of Erysiphe and other putative opportunistic fungal taxa, including Podosphaera, Alternaria and Fusarium, whereas bacterial genera with potential beneficial roles, including Acinetobacter and Paenibacillus, were reduced. Functional profiles indicated greater representation of pathways related to transport, signal transduction, energy production and carbohydrate metabolism, while cell motility and selected core metabolic functions were lower in symptomatic microbiomes. CPMD symptoms were also associated with increased overall microbial richness, reduced fungal evenness and distinct taxonomic and functional community profiles. Exploratory co-occurrence network analysis suggested that symptomatic microbiomes were more modular but less connected than controls. These findings provide an initial shotgun metagenomic baseline of the CPMD-associated cashew leaf pathobiome and identify candidate microbial indicators for future validation. Because samples were pooled, the results should be interpreted as descriptive and hypothesis-generating.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70476",
+    "date": "2026-12-03",
+    "authors": "Reginald Isaya Odongo, \nMilka Karegi Mputhia, \nPauline Wambui Gachanja, \nEugene Mwanza Muzami, \nDennis Wamalabe Mukhebi, \nEdith Mnyazi Muwawa, \nWilton Mwema Mbinda",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70476?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6297,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1111/1758-2229.70476"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aa943071de7c4fef7d1820bd76c1ebc018e338d5d49bd0b3562cb0c48a1c71b0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91dd5a3ee90b7f8ebd995dfc81b84ab87acea718279cbad6344785fb836fb8bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ケニア沿岸部におけるカシューナッツの粉状カビの症状は、病原菌叢の再構成および機能的潜在性の変化に関連している",
+    "abstract_ja": "カシューナッツ粉状うどんこ病は、真菌病原体を富化させ有益菌群を減少させることでカシューナッツ葉の微生物叢を再構築し、感染によって駆動されるキーストーン種がネットワークのトポロジーと機能を変化させる。これらの知見は、ケニア沿岸部における病害動態の中核として、全体的な多様性の喪失ではなく、特定の微生物叢のシフトが重要であることを浮き彫りにしている。\n\n要旨\nErysiphe属菌に関連するカシューナッツ粉状うどんこ病（CPMD）は、ケニア沿岸部におけるカシューナッツ生産を著しく制約している。病原体侵入時の微生物叢のシフトは、植物の健全性バイオモニタリングの有望な基盤となり得る。本研究では、ショットガンメタゲノミクスを用いて、CPMD症状のあるカシューナッツ葉と一見健全なカシューナッツ葉との間で、葉関連微生物群集および機能的ポテンシャルを比較した。症状のある葉では、Erysiphe属およびPodosphaera属、Alternaria属、Fusarium属を含む他の日和見真菌候補種の富化が認められた一方、Acinetobacter属やPaenibacillus属を含む有益的な役割を持つ可能性のある細菌属は減少していた。機能プロファイルでは、輸送、シグナル伝達、エネルギー産生、および炭水化物代謝に関連する経路の割合が高いことが示された一方、細胞運動性と特定の中核代謝機能は症状のある微生物叢において低かった。また、CPMDの症状は、全体的な微生物多様性の増加、真菌均等性の低下、および特徴的な分類学的・機能的群集プロファイルと関連していた。探索的な共起ネットワーク解析の結果、症状のある微生物叢は対照群よりもモジュール化されているが、接続性は低いことが示唆された。これらの知見は、CPMDに関連するカシューナッツ葉のパストバイオームに関する初期のショットガンメタゲノミクス・ベースラインを提供するとともに、今後の検証に向けた候補微生物指標を特定するものである。サンプルはプールされているため、結果は記述的かつ仮説生成的なものとして解釈されるべきである。\n\nカシューナッツ粉状うどんこ病は、真菌病原体を富化させ有益菌群を減少させることでカシューナッツ葉の微生物叢を再構築し、感染によって駆動されるキーストーン種がネットワークのトポロジーと機能を変化させる。これらの知見は、ケニア沿岸部における病害動態の中核として、全体的な多様性の喪失ではなく、特定の微生物叢のシフトが重要であることを浮き彫りにしている。\n\n要旨\nErysiphe属菌に関連するカシューナッツ粉状うどんこ病（CPMD）は、ケニア沿岸部におけるカシューナッツ生産を著しく制約している。病原体侵入時の微生物叢のシフトは、植物の健全性バイオモニタリングの有望な基盤となり得る。本研究では、ショットガンメタゲノミクスを用いて、CPMD症状のあるカシューナッツ葉と一見健全なカシューナッツ葉との間で、葉関連微生物群集および機能的ポテンシャルを比較した。症状のある葉では、Erysiphe属およびPodosphaera属、Alternaria属、Fusarium属を含む他の日和見真菌候補種の富化が認められた一方、Acinetobacter属やPaenibacillus属を含む有益的な役割を持つ可能性のある細菌属は減少していた。機能プロファイルでは、輸送、シグナル伝達、エネルギー産生、および炭水化物代謝に関連する経路の割合が高いことが示された一方、細胞運動性と特定の中核代謝機能は症状のある微生物叢において低かった。また、CPMDの症状は、全体的な微生物多様性の増加、真菌均等性の低下、および特徴的な分類学的・機能的群集プロファイルと関連していた。探索的な共起ネットワーク解析の結果、症状のある微生物叢は対照群よりもモジュール化されているが、接続性は低いことが示唆された。これらの知見は、CPMDに関連するカシューナッツ葉のパストバイオームに関する初期のショットガンメタゲノミクス・ベースラインを提供するとともに、今後の検証に向けた候補微生物指標を特定するものである。サンプルはプールされているため、結果は記述的かつ仮説生成的なものとして解釈されるべきである。"
+  },
+  {
+    "id": "10.1093/femsec/fiag133",
+    "title": "Global supraglacial microbiomes: a small, taxonomically restricted core community and contrasting biogeographic structuring for prokaryotes and eukaryotes",
+    "abstract": "AbstractMicrobial communities inhabiting supraglacial environments such as snow, bare ice, and cryoconite holes drive the biological darkening of glacier surfaces, reducing surface albedo and accelerating ice mass loss worldwide. Yet our understanding of what shapes their diversity and community structure across different habitats and geographic regions remains limited by uneven sampling and methodological inconsistency between studies. Here, we integrated 148 new amplicon sequencing samples from Greenland and Svalbard with publicly available raw sequence data to assemble a cross-comparable dataset of 845 prokaryotic and 242 eukaryotic amplicon libraries spanning snow, bare ice, and cryoconite holes from five continents across both hemispheres. Applying uniform quality-control and processing criteria, we identify a widely shared but taxonomically restricted supraglacial core microbiome, and show that, within this dataset, prokaryotic and eukaryotic communities differ in their biogeographic structuring: geographic location correlated strongest with prokaryotic composition, while habitat type explained a larger share of eukaryotic community variation. Our dataset further exposes critical gaps in coverage of low- and mid-latitude glaciers and of seasonal dynamics, underscoring the urgency of coordinated sampling efforts before these microbial communities are lost. The biogeographic patterns described here provide a framework for anticipating how accelerating glacier retreat will restructure supraglacial microbiomes and the downstream ecosystem services they support.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag133",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag133/9190629?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6264,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/femsec/fiag133"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c0aaade21afef99cac69d4b514fa7338de227c02e44a4989872d2ccb16394010",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b5ee2933f0be50c99e07e200b10a0bb1fb4495d0354190446f46c6ad2a96611",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:34:14.944163+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "全球的な氷上微生物叢：原核生物と真核生物における、分類学的に限定された小規模なコアコミュニティと対照的な生物地理学的構造",
+    "abstract_ja": "要旨 雪、裸氷、クリオコナイト孔などの氷上環境に生息する微生物群集は、氷河表面の生物学的暗化を促進し、表面アルベドを低下させ、世界的な氷質量の減少を加速させている。しかし、異なる生息地や地理的領域における群集の多様性と群集構造を規定する要因に関する理解は、サンプリングの不均一性や研究間の手法の不一致によって依然として限定的である。本研究では、グリーンランドおよびスヴァールバル諸島から得られた148件の新規アンプリコンシーケンシング試料を、公開されている生配列データと統合し、両半球の5大陸にわたる雪、裸氷、クリオコナイト孔を網羅する、原核生物845ライブラリおよび真核生物242ライブラリからなる相互比較可能なデータセットを構築した。統一的な品質管理および処理基準を適用することで、広く共有されつつも分類学的に限定的な氷上コア微生物叢を同定し、本データセット内において、原核生物群集と真核生物群集が生物地理学的な構造において異なることを示した。すなわち、地理的位置は原核生物の組成と最も強く相関していた一方、生息地タイプは真核生物群集の変異においてより大きな割合を説明していた。さらに、本データセットは、低・中緯度の氷河および季節動態の網羅性における重大な空白を浮き彫りにしており、これらの微生物群集が消失する前に、協調的なサンプリング活動を実施することの緊急性を強調している。ここで記述した生物地理学的パターンは、加速する氷河後退が氷上微生物叢およびそれが支える下流の生態系サービスをどのように再構成するかを予測するための枠組みを提供するものである。"
   }
 ]
