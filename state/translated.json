@@ -373139,5 +373139,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノム・表現型統合解析によるMethylobacterium symbioticum SB0023/3の機能的・代謝的ポテンシャルの解明",
     "abstract_ja": "植物成長促進細菌を農業慣行に組み込む取り組みがますます一般的になっている。葉面バイオスティミュラント「BlueN」として商用化されているMethylobacterium symbioticum SB0023/3は、作物の生産性を支える代替窒素源となり得る内生性の自由生活性窒素固定細菌として紹介されている。しかし、圃場条件下における農学的利点は依然としてばらつきがあり、乾物生産量や粒収量への効果は一貫していない。さらに、その生物学的窒素固定能については議論が続いており、窒素固定能力が実験的に実証されたことはなく、最近ではゲノム解析によって疑問が呈されている。全ゲノム再シーケンシングを用いて、SB0023/3の窒素固定に関する遺伝的ポテンシャルを再評価した。ゲノム解析の結果、機能的なニフェラーゼ複合体の生合成および構築に必要な必須遺伝子nifHDKENBの欠如が明らかになった。さらなる系統解析およびシンテニー解析により、先行研究の知見と一致して、2つの推定NifH様タンパク質が暗所作動性プロトクロロフィリド酸化還元酵素（DPOR）およびクロロフィリド還元酵素（COR）のサブユニットとして同定された。これに伴い、純粋培養およびイン plantaで実施したアセチレン還元アッセイでは、検出可能なニフェラーゼ活性は認められなかった。新たに再シーケンシングされたSB0023/3のゲノムについて、他の潜在的な生物肥料およびバイオスティミュラント特性に関連する遺伝子のスクリーニングを行ったところ、リンおよび硫黄の動員能に加え、ACC脱アミノ酵素活性および推定サイトカイニン生合成を介した植物ホルモンバランスの調節能が明らかになった。これらの知見により、M. symbioticum SB0023/3は非窒素固定株としての位置付けが覆され、農業上の応用において重要な意味を持つこととなった。むしろ、SB0023/3株は代替的な生物肥料およびバイオスティミュラントとしての潜在能力を示しており、植物の生育性能に対する実際の寄与度については今後の評価が必要である。本研究は、細菌接種剤の作用機序を理解することが、適切な農学的利用を導く上で重要であることを強調している。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770875",
+    "title": "Transcriptomic shifts in Photobacterium mandapamensis during symbiosis with a Siphamia host",
+    "abstract": "Facultative symbionts must possess the functional flexibility to persist in both host-associated and free-living environments. This bipartite lifestyle requires them to accommodate markedly different environmental conditions. Cardinalfish in the genus Siphamia house their symbiotic bioluminescent bacterium, Photobacterium mandapamensis, within a specialized light organ attached to its gut. As a facultative symbiont, P. mandapamensis can live both freely in the seawater and associated with its host, raising the important question of how it modifies its gene expression to tolerate the two environments starkly contrasting conditions. Though most vertebrate-microbe symbioses are too complex to identify the symbiont transcriptional modifications required to persist in its host, this unique, naturally binary vertebrate symbiosis allows us to investigate the pathways vital to the persistence of P. mandapamensis in the Siphamia light organ. In this study, we performed transcriptomic analyses of P. mandapamensis in three conditions: within the light organ, in seawater, and in LSW media. We identified 2,619 differentially expressed genes, with genes involved in bioluminescence, microaerobic respiration, protein synthesis, and oxidative stress mitigation upregulated in the hosts light organ, and genes related to motility, virulence, nutrient scavenging, biofilm formation and septal wall synthesis downregulated in symbiosis. The results of this study pinpoint the functional shifts that support P. mandapamensis in the microaerobic environment of the Siphamia light organ. Together these findings further our understanding of the functional flexibility required to persist in the bipartite lifestyle of a facultative marine bacteria and gain new insight into the host conditions within the Siphamia light organ.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770875",
+    "date": "2026-12-03",
+    "authors": "Warren, M. L., Gould, A. L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770875v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium",
+        "microbe"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "seawater"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6258,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770875"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c6f534e7a3817aec590bb427bcf7519d7f1f55bbb93be8b2eb4d2b632d2ce56",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae5e19160c42be111bf79cd99ac8a44b0d4248ac5e1d5ca92122a19113fe3198",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Siphamia宿主との共生におけるPhotobacterium mandapamensisのトランスクリプトーム変動",
+    "abstract_ja": "条件的共生生物は、宿主随伴環境と自由生活環境の双方で生存し続けられる機能的な柔軟性を備えていなければならない。この二部構成の生活様式により、両者は著しく異なる環境条件に適応することが求められる。シファミア属のカーディナルフィッシュは、共生する発光細菌であるPhotobacterium mandapamensisを、腸に付着した特殊な発光器官内に宿している。条件的共生生物であるP. mandapamensisは、海水中で自由に生存することも、宿主に随伴して生存することも可能であり、この著しく対照的な2つの環境条件に耐えるために、どのように遺伝子発現を調節しているのかという重要な問いが提起される。脊椎動物と微生物の共生関係の多くは、宿主内で生存するために必要な共生生物の転写調節を特定するには複雑すぎるが、この特異な天然の二部構成の脊椎動物共生関係により、シファミア発光器官におけるP. mandapamensisの生存に不可欠な経路を調査することが可能となった。本研究では、発光器官内、海水中、およびLSW培地という3つの条件下でP. mandapamensisのトランスクリプトーム解析を行った。その結果、2,619個の発現変動遺伝子を同定した。具体的には、生物発光、微好気呼吸、タンパク質合成、および酸化ストレス緩和に関与する遺伝子が宿主の発光器官で発現亢進しており、一方で運動性、病原性、栄養塩回収、バイオフィルム形成、および隔壁合成に関連する遺伝子が共生状態で発現低下していた。本研究の結果は、シファミア発光器官の微好気環境においてP. mandapamensisを支える機能的な転換を明らかにするものである。これらの知見を総合することで、条件的海洋細菌の二部構成の生活様式で生存するために必要な機能的柔軟性への理解が深まり、シファミア発光器官内の宿主条件に関する新たな知見が得られる。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770915",
+    "title": "Computational selection of a synthetic Cas9 landing pad enables targeted replacement of Saccharomyces cerevisiae CEN3",
+    "abstract": "CRISPR-Cas9 editing is constrained by the availability of suitable protospacer adjacent motifs (PAMs). We developed a computational method for selecting synthetic landing pads in Saccharomyces cerevisiae through large-scale screening for high predicted on-target activity and low off-target risk. Larger searches improved predicted guide properties with diminishing returns. The selected target in its installed sequence context had a predicted Doench score of 0.990 and maximum genome-wide cutting frequency determination (CFD) score of 0.157, combining properties not achieved together by the natural yeast targets examined. It alone met both selection thresholds in a comparison with 27 published landing-pad targets under a common predictive framework. We tested the method at the AT-rich CEN3 centromere, a demanding locus with limited PAM availability. Identical landing pads flanking CEN3 enabled construction of CEN3-cdeII and CEN3-cdeI,II using different repair templates. Diagnostic PCR yielded the expected product in all 20 colonies screened per allele. Sanger sequencing of 2 colonies per allele confirmed both deletions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770915",
+    "date": "2026-12-03",
+    "authors": "Bliss, L., Greig, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770915v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6259,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770915"
+    ],
+    "translation": {
+      "title": {
+        "hash": "133d268b7a9415348437e8ea80eb0f54e2d21be53b95966910e3b7e249c761cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "822a177b9e499502b1ce7bba54997ef4be8905291830a63f41c055ef4364fa4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "合成Cas9ランディングパッドの計算科学的選択により、Saccharomyces cerevisiae CEN3の標的置換が可能となる。",
+    "abstract_ja": "CRISPR-Cas9編集は、適切なプロトスペーサー隣接モチーフ（PAM）の利用可能性によって制約を受けている。我々は、予測されるオンターゲット活性が高く、オフターゲットリスクが低い合成ランディングパッドを、大規模なスクリーニングを通じてSaccharomyces cerevisiaeにおいて選択するための計算手法を開発した。検索規模を拡大しても、予測されるガイド特性の向上によるリターンは逓減した。選定された標的をそのインストールされた配列コンテキストにおいて解析したところ、予測Doenchスコアは0.990、ゲノムワイド切断頻度決定（CFD）スコアは最大0.157となり、検討した天然酵母標的では同時に達成されなかった特性を兼ね備えていた。共通の予測フレームワークの下で、既報の27種類のランディングパッド標的と比較した結果、この標的のみが両方の選択閾値を満たした。我々は、PAMの利用可能性が限られている要求性の高い遺伝子座であるATリッチなCEN3セントロメアにおいて、本手法を検証した。CEN3を挟む同一のランディングパッドを用いることで、異なる修復テンプレートを用いたCEN3-cdeIIおよびCEN3-cdeI,IIの構築が可能となった。診断PCRにより、各アレルにつきスクリーニングした全20コロニーすべてで期待通りの産物が得られた。各アレルにつき2コロニーのサンガーシーケンシングにより、両方の欠失が確認された。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770952",
+    "title": "Advancing gene regulatory network inference with a lightweight genomic foundation model",
+    "abstract": "Genomic foundation models offer a powerful approach for predicting regulatory function from DNA sequence, but their comparative performance and practical utility remain difficult to assess because existing evaluations lack standardized datasets, interfaces and protocols. Here we develop RegBench, a unified framework for benchmarking and deploying genomic foundation models across diverse regulatory genomics tasks. Using RegBench, we systematically compare sequence-to-function (S2F) models with DNA language models (DLMs) and find that S2F models generally achieve higher performance, with AlphaGenome performing best overall. We further develop AlphaGemini, a compact model distilled from AlphaGenome that retains ~92% of the its predictive performance while requiring 10 times less inference time and 6.6 times less memory. We then apply AlphaGemini to develop s2fgrn, a workflow for cell-type-resolved gene regulatory network inference from single-cell ATAC-seq or RNA-seq data. Applied to a human retinal single-cell atlas, s2fgrn reconstructs cell-type-specific regulatory networks, identifies distinct regulatory programs across retinal cell types and prioritizes candidate transcriptional regulators. Together, RegBench and AlphaGemini provide a unified and scalable framework for evaluating genomic foundation models and applying them to biological discovery.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770952",
+    "date": "2026-12-03",
+    "authors": "Li, B., Zhang, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770952v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "framework",
+        "gene",
+        "genomic",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6260,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770952"
+    ],
+    "translation": {
+      "title": {
+        "hash": "95e0144748496dab11a6f690fb36a0d5ff1632630fe449c44412139d4987072b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c19d446f61ec6f3069ec5b48ba468b4e0795ea387b04e22f3c845a1dcbf3f72b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "軽量なゲノム基盤モデルによる遺伝子制御ネットワーク推論の高度化",
+    "abstract_ja": "ゲノム基盤モデルは、DNA配列から調節機能を予測するための強力な手法を提供するが、既存の評価手法には標準化されたデータセット、インターフェース、およびプロトコルが欠如しているため、その比較性能や実用的な有用性を評価することは依然として困難である。本研究では、多様な調節ゲノミクスタスクにわたってゲノム基盤モデルをベンチマークおよび展開するための統一フレームワークであるRegBenchを開発した。RegBenchを用いて、配列から機能への変換（S2F）モデルとDNA言語モデル（DLM）を体系的に比較した結果、一般にS2Fモデルの方が高い性能を示し、全体としてAlphaGenomeが最高の性能を収めることが明らかとなった。さらに、AlphaGenomeから蒸留したコンパクトなモデルであるAlphaGeminiを開発した。AlphaGeminiは、予測性能の約92%を維持しつつ、推論時間を10分の1に、メモリ使用量を6.6分の1に削減している。続いて、AlphaGeminiを適用し、シングルセルATAC-seqまたはRNA-seqデータから細胞種分解能の遺伝子調節ネットワーク推論を行うワークフローであるs2fgrnを開発した。ヒト網膜シングルセルアトラスに適用したところ、s2fgrnは細胞種特異的な調節ネットワークを再構成し、網膜細胞種間で異なる調節プログラムを同定し、候補転写調節因子の優先順位付けを行った。RegBenchとAlphaGeminiを統合することで、ゲノム基盤モデルを評価し、生物学的発見に応用するための統一的かつスケーラブルなフレームワークが提供される。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770950",
+    "title": "Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants",
+    "abstract": "Background: Long-read whole genome sequencing (lrWGS) enables direct measurement of DNA methylation (DNAm) across all ~28 million human CpGs, including repetitive and structurally complex regions poorly captured by methylation arrays or short-read bisulfite sequencing. As large biobanks increasingly use lrWGS for genotyping, systematic approaches are needed to process, quality control, characterize technical and biological variation, and assess agreement between sequencing platforms in cohort-level DNAm data. Results: We extracted DNAm calls from lrWGS BAM files for 11,789 PacBio and 2,029 Oxford Nanopore Technologies (ONT) samples in All of Us (AoU). Following platform-specific quality control, we retained 22.8 million PacBio and 23.4 million ONT CpGs and generated methylation and coverage matrices. Principal component analysis identified methylation calling models as the largest source of variation, followed by blood cell composition and ancestry. Among 835 samples sequenced on both platforms, DNAm estimates were highly correlated between platforms (median r = 0.94), while agreement in person-specific variation, assessed after mean-centering each CpG, was low as expected (median r = 0.11). Array-trained epigenetic clocks correlated more strongly with chronological age on ONT than PacBio. Blood-trained clocks outperformed pan-tissue clocks on both platforms. PacBio clock performance improved with increasing coverage. Conclusions: This study provides large-scale characterization of DNAm profiles from both PacBio and ONT sequencing in a diverse AoU cohort. Our findings highlight sources of technical and biological variation, platform differences, and validation of lrWGS-based epigenetic clock performance. We provide quality-controlled DNAm matrices for AoU and processing pipelines, establishing a resource for future large-scale lrWGS DNAm studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770950",
+    "date": "2026-12-03",
+    "authors": "Thakur, S., Li, J. L., Chang, S., Jain, N., Chen, L. S., Pierce, B. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770950v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "pipeline",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6261,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770950"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1c4d5d2492045945c8b3a478ea2318399eed851833faaf2d613019a26b53b81e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bae20bd16852734b8960bb54ea09686795442f76f817fbd6d409533edec5eea9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:28:46.230255+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "All of Us参加者12,983名のロングリードシーケンシングから得られたDNAメチル化プロファイルの特性解析",
+    "abstract_ja": "背景：ロングリード全ゲノムシーケンシング（lrWGS）により、メチル化アレイやショートリード重亜硫酸塩シーケンシングでは捕捉が困難な反復領域や構造的に複雑な領域を含む、約2,800万箇所のヒトCpG全域におけるDNAメチル化（DNAm）の直接測定が可能となった。大規模なバイオバンクにおいてジェノタイピングにlrWGSの利用が進む中、コホートレベルのDNAmデータにおける処理、品質管理、技術的・生物学的変動の特性評価、およびシーケンシングプラットフォーム間の一致度評価のための体系的な手法が求められている。結果：All of Us（AoU）におけるPacBio 11,789検体およびOxford Nanopore Technologies（ONT） 2,029検体のlrWGS BAMファイルからDNAmコールを抽出した。プラットフォーム固有の品質管理を経て、PacBio 2,280万箇所およびONT 2,340万箇所のCpGを保持し、メチル化およびカバレッジ行列を作成した。主成分分析の結果、メチル化コールモデルが変動の最大の要因であり、次いで血球組成および祖先系統であることが示された。両プラットフォームでシーケンシングされた835検体において、DNAm推定値はプラットフォーム間で高い相関を示した（中央値 r = 0.94）一方、各CpGを平均中心化した後に評価した個人固有の変動における一致度は、予想通り低かった（中央値 r = 0.11）。アレイで学習させたエピジェネティック・クロックは、PacBioよりもONTにおいて実年齢とより強く相関した。血液で学習させたクロックは、両プラットフォームにおいて汎組織クロックを上回る性能を示した。PacBioクロックの性能は、カバレッジの増加に伴い向上した。結論：本研究は、多様なAoUコホートにおけるPacBioおよびONTシーケンシング双方のDNAmプロファイルの大規模な特性評価を行った。本知見は、技術的・生物学的変動の要因、プラットフォーム間の差異、およびlrWGSベースのエピジェネティック・クロック性能の検証を浮き彫りにした。我々は、AoU向けの品質管理済みDNAm行列および処理パイプラインを提供し、今後の大規模なlrWGS DNAm研究のためのリソースを確立した。"
   }
 ]
