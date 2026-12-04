@@ -376101,5 +376101,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "鎖間アシル基転移による5′ RNAアミノアシル化",
     "abstract_ja": "要旨 コードタンパク質合成の基盤となる反応は、アミノ酸が2′/3′-アミノアシルエステルとしてRNAに結合することに依存している。この生命の決定的な分子種は、複雑な触媒によって構築、制御、および利用されるが、その相対的な加水分解感受性の高さゆえに蓄積が制限され、単純なRNAベースの生物学における翻訳系の初期発達段階における挙動に影響を及ぼす。本報では、より安定したRNA-アミノ酸結合を確立する、RNA二本鎖固有の迅速な触媒転移反応について述べる。我々は、ドナーオリゴヌクレオチドの2′/3′-ヒドロキシ基から、隣接する鋳型結合型アクセプターオリゴヌクレオチドの5′-ヒドロキシ基への自発的なアミノアシル転移を観察した。塩基対形成が支配的なRNA系において、この転移は、生命誕生以前に想定され得るアミノアシル化試薬の存在下で、より安定した5′-アミノアシルRNAの選択的な蓄積を促進する。このような触媒的条件は、生命誕生以前のRNAにおけるアミノアシル化の分布を規定し、単純な形態のRNA誘導型ペプチド合成への道を切り拓くものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1325",
+    "title": "A cell surface aspartyl protease regulates DNA damage stress response via its protein phosphatase substrate",
+    "abstract": "AbstractRegulated interactions among DNA damage response (DDR) proteins are pivotal to DNA repair fidelity and genome stability. However, the DDR network in a prevalent bloodstream fungal pathogen Candida glabrata that elicits a non-canonical DDR remains elusive. Herein, through immunoprecipitation/mass spectrometry analysis, we identify CgYps7 (a cell surface aspartyl protease), CgGlc7 (a serine/threonine protein phosphatase), and CgLys21 [homocitrate synthase (HCS) enzyme of the lysine biosynthesis pathway] as three novel DDR regulators in C. glabrata. Mechanistically, we show that DNA damage elevates CgYps7 levels and CgYps7-mediated processing of CgGlc7 that stimulates CgGlc7 nuclear localization. CgGlc7 dephosphorylates CgLys21, which interacts with histone H4 and CgRvb1 and CgRvb2 (INO80/SWR1 chromatin remodelling complex subunits), possesses histone H4 acetyltransferase activity, and moonlights as a DDR regulator. Consistently, CgLYS21 overexpression rescues DNA damage stress susceptibility of Cgino80Δ, with CgYps7- and CgGlc7-interacting arginine-350 residue in CgLys21 being pivotal to this suppression. Further, CgYPS7 deletion is epistatic to HCS loss phenotype. Importantly, DNA damage stress elevates levels and modulates phosphorylation dynamics of HCS in three other prevalent Candida pathogens, highlighting a conserved cellular response. Altogether, our findings that link lysine metabolism with DNA repair have implications for fungal virulence, drug resistance acquisition, and metabolic network evolution during host–fungus interactions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1325",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1325/9175531?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6290,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1325"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5b58a17af8a6a48106feb813847089b8ab870ec2259eb11e6d57413178249d87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f73a7741f843eb11628edeffc4a946dcd8a6b22642e3ae73d34193b7c693bc49",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞表面のアスパルチルプロテアーゼは、タンパク質ホスファターゼ基質を介してDNA損傷ストレス応答を調節する。",
+    "abstract_ja": "要旨 DNA損傷応答（DDR）タンパク質間の調節的な相互作用は、DNA修復の忠実度およびゲノム安定性において極めて重要である。しかし、非正準的なDDRを誘導する主要な血流性真菌病原体Candida glabrataにおけるDDRネットワークは、依然として解明されていない。本研究では、免疫沈降／質量分析法により、CgYps7（細胞表面アスパラチルプロテアーゼ）、CgGlc7（セリン／スレオニンタンパク質ホスファターゼ）、およびCgLys21［リシン生合成経路のホモシトル酸合成酵素（HCS）］を、C. glabrataにおける3つの新規DDR調節因子として同定した。機構面では、DNA損傷がCgYps7レベルを上昇させ、CgYps7を介したCgGlc7のプロセシングがCgGlc7の核内局在を促進することを示した。CgGlc7はCgLys21を脱リン酸化し、CgLys21はヒストンH4およびCgRvb1、CgRvb2（INO80/SWR1クロマチンリモデリング複合体サブユニット）と相互作用し、ヒストンH4アセチルトランスフェラーゼ活性を有し、かつDDR調節因子としても機能する。一貫して、CgLys21の過剰発現はCgino80ΔのDNA損傷ストレス感受性を回復させ、CgLys21におけるCgYps7およびCgGlc7相互作用性のアルギニン-350残基がこの抑制に不可欠である。さらに、CgYps7の欠損はHCS喪失表現型に対してエピスタティックである。重要なことに、DNA損傷ストレスは他の3つの主要なCandida病原体においてもHCSのレベルを上昇させ、そのリン酸化動態を調節しており、保存された細胞応答が浮き彫りとなった。総じて、リシン代謝とDNA修復を結びつける我々の知見は、宿主－真菌相互作用における真菌の病原性、薬剤耐性の獲得、および代謝ネットワークの進化に重要な示唆を与えるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1320",
+    "title": "APE1 deficiency triggers nucleolar-specific KU-APE2-BRCA2/Rad51-mediated double-strand break repair to maintain cancer cell viability",
+    "abstract": "AbstractApurinic/apyrimidinic endonuclease 1 (APE1) plays essential roles in base excision repair and redox regulation of transcription. However, its exact contribution to genome integrity and cell viability remains incompletely understood due to the conflicting findings in APE1-knockout mice and mammalian cells. Here, we demonstrate that APE1 facilitates the recruitment of PARP1, KU70/KU80, and DNA-PKcs to chromatin-associated DNA double-strand breaks (DSBs), thereby promoting non-homologous end joining in cancer cells. In contrast, APE1 deficiency leads to the accumulation of excessive R-loops and DSBs especially within nucleoli, which are directly sensed by KU70/KU80. These nucleolar DSBs activate an ATM-p53-mediated signaling cascade and a distinct nucleolar DSB repair mechanism involving a KU70/KU80-APE2-BRCA2/Rad51-mediated 5′-single-stranded DNA (ssDNA) overhang axis in APE1-deficient cells. This pathway diverges from canonical homologous recombination, which typically proceeds via 3′-ssDNA overhang intermediates. Together, our findings uncover a previously unrecognized nucleolar DNA repair program and ATM-dependent signaling response that maintains genome integrity and cell viability in APE1-deficient cancer cells, exposing a novel therapeutic vulnerability.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1320",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1320/9175529?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6291,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1320"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2873b29031e8fb3012c8b326f2fb171790f4d9802407abc17f760c7cd5b6bde1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb61e028da7e7f58628ee1ffea973d27a8eaa56728fe4c1b31b39b074b7c828a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "APE1欠損は核小体特異的なKU-APE2-BRCA2/Rad51介在性二本鎖切断修復を誘発し、がん細胞の生存能を維持する。",
+    "abstract_ja": "要旨アプルニン/アピリミジンエンドヌクレアーゼ1（APE1）は、塩基除去修復および転写の酸化還元調節において不可欠な役割を果たしている。しかし、APE1ノックアウトマウスと哺乳類細胞における相反する知見により、ゲノムの完全性と細胞生存能に対する正確な寄与については依然として十分に解明されていない。本研究では、APE1がクロマチン関連DNA二本鎖切断（DSB）へのPARP1、KU70/KU80、およびDNA-PKcsの動員を促進し、それによってがん細胞における非相同末端結合を促進することを実証する。対照的に、APE1欠損は、特に核小体内で過剰なRループとDSBの蓄積を引き起こし、これらはKU70/KU80によって直接感知される。これらの核小体DSBは、ATM-p53介在性シグナル伝達カスケードと、APE1欠損細胞におけるKU70/KU80-APE2-BRCA2/Rad51介在性の5′-一本鎖DNA（ssDNA）オーバーハング軸を伴う特異的な核小体DSB修復機構を活性化する。この経路は、通常3′-ssDNAオーバーハング中間体を介して進行する正準相同組換えとは異なる。以上の知見を総合すると、APE1欠損がん細胞においてゲノムの完全性と細胞生存能を維持する、これまで認識されていなかった核小体DNA修復プログラムおよびATM依存性シグナル応答が明らかになり、新たな治療上の脆弱性が浮き彫りとなった。"
+  },
+  {
+    "id": "10.1093/nar/gkag1310",
+    "title": "BayesCNet: Bayesian inference for cell type–specific regulatory networks from single-cell multiome data",
+    "abstract": "AbstractUnderstanding gene regulatory networks (GRNs) is essential for deciphering biological processes and disease mechanisms. Single-cell multiome technologies enable joint profiling of chromatin accessibility and gene expression, providing a powerful framework for inferring cell type–specific GRNs. However, existing methods typically analyze cell types independently or rely on pseudo-bulk aggregation, limiting their ability to resolve rare populations and capture cellular heterogeneity. Here, we introduce BayesCNet, a Bayesian hierarchical model that jointly infers enhancer–gene (EG) linkages across all cell types by leveraging cell type relationships, either curated from biological knowledge or inferred from data-driven cell representation, to enable information sharing. On synthetic data, BayesCNet consistently outperforms state-of-the-art methods, with the largest gains in rare populations. Applied to peripheral blood mononuclear cell and hematopoietic single-cell datasets, BayesCNet yields EG linkages with higher concordance to cell type–specific promoter-capture Hi-C interactions. Stratified LD score regression further demonstrated that BayesCNet-identified enhancers exhibited stronger enrichment for trait heritability, while colocalization analyses showed that BayesCNet preferentially captures disease-associated genome-wide association study (Single Nucleotide Polymorphisms) SNPs within EG linkages at key immune and hematopoietic genes. Finally, BayesCNet reconstructs cell type–specific GRNs that reveal shared, cell type–specific, and cooperative regulators, recovering regulatory programs consistent with known biological functions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1310",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1310/9175527?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6292,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1310"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9b27c08b6f56781ab30173f67a1c987b00f6b941589ec61aac2b14f388cdef71",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9f38973e5bd7f796142f1843bc7e83f3be296c831bf0cefa4a5d5342720e8a16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BayesCNet: シングルセルマルチオームデータを用いた細胞種特異的調節ネットワークのベイズ推論",
+    "abstract_ja": "要旨 遺伝子調節ネットワーク（GRN）の理解は、生物学的プロセスや疾患メカニズムの解明に不可欠である。シングルセル・マルチオーム技術は、クロマチンアクセシビリティと遺伝子発現の同時プロファイリングを可能にし、細胞種特異的なGRNを推定するための強力なフレームワークを提供する。しかし、既存の手法は通常、細胞種を独立して解析するか、あるいは擬似バルク集約に依存しており、希少集団の解析や細胞の不均一性の捕捉における能力が制限されている。本研究では、ベイズCNetを提案する。これは、生物学的知見からキュレートされた、あるいはデータ駆動型の細胞表現から推定された細胞種間の関係性を活用し、すべての細胞種にわたってエンハンサー－遺伝子（EG）連関を共同で推定することで、情報共有を可能にするベイズ階層モデルである。合成データにおいて、BayesCNetは最先端の手法を一貫して上回り、特に希少集団において最大の性能向上を示した。末梢血単核球および造血系シングルセルデータセットに適用したところ、BayesCNetは、細胞種特異的なプロモーター捕捉Hi-C相互作用とより高い一致度を持つEG連関を導出した。層化LDスコア回帰分析により、BayesCNetによって同定されたエンハンサーは形質の遺伝率においてより強い濃縮を示すことがさらに実証され、共局在解析では、BayesCNetが主要な免疫および造血系遺伝子におけるEG連関内で、疾患関連のゲノムワイド関連解析（一塩基多型）SNPを優先的に捕捉することが示された。最後に、BayesCNetは、共有的、細胞種特異的、かつ協調的な調節因子を明らかにする細胞種特異的なGRNを再構築し、既知の生物学的機能と整合する調節プログラムを復元する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1343",
+    "title": "Expression of Concern ‘The nitrosated bile acid DNA lesion O6 -carboxymethylguanine is a substrate for the human DNA repair protein O6 -methylguanine-DNA methyltransferase’",
+    "abstract": "This is an Expression of Concern regarding: Pattama Senthong, Christopher L. Millington, Oliver J. Wilkinson, Andrew S. Marriott, Amanda J. Watson, Onrapak Reamtong, Claire E. Eyers, David M. Williams, Geoffrey P. Margison, Andrew C. Povey, The nitrosated bile acid DNA lesion O6-carboxymethylguanine is a substrate for the human DNA repair protein O6-methylguanine-DNA methyltransferase, Nucleic Acids Research, Volume 41, Issue 5, 1 March 2013, Pages 3047–3055, https://doi.org/10.1093/nar/gks1476",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1343",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1343/9175523?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6293,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1343"
+    ],
+    "translation": {
+      "title": {
+        "hash": "920781f81eff6bd8e55a8681b56a421a7cd323921cab0910d31d9d142b87cb26",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c625b46b901f7921a2305be4ecb11197b6ace26a7d4982fb64f95ed401c38b0d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:58:16.489990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "懸念表明「ニトロ化胆汁酸DNA病変O6-カルボキシメチルグアニンは、ヒトDNA修復タンパク質O6-メチルグアニン-DNAメチルトランスフェラーゼの基質である」",
+    "abstract_ja": "以下に関する懸念表明である：Pattama Senthong, Christopher L. Millington, Oliver J. Wilkinson, Andrew S. Marriott, Amanda J. Watson, Onrapak Reamtong, Claire E. Eyers, David M. Williams, Geoffrey P. Margison, Andrew C. Povey, ニトロソ化胆汁酸DNA病変O6-カルボキシメチルグアニンは、ヒトDNA修復タンパク質O6-メチルグアニン-DNAメチルトランスフェラーゼの基質である。Nucleic Acids Research, Volume 41, Issue 5, 1 March 2013, Pages 3047–3055, https://doi.org/10.1093/nar/gks1476"
   }
 ]
