@@ -371979,5 +371979,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "VMH 2.0：ヒトおよび微生物の代謝を、栄養、医薬品、疾患と結びつけるナレッジベース",
     "abstract_ja": "概要：Virtual Metabolic Human（VMH 2.0, https://vmh.life）は、ヒトおよび微生物の代謝、栄養、薬物、および疾患に関する相互接続されたナレッジベースとして再構築された。2019年のリリース以降、ヒトリソースは、単一の汎用的な再構築から、成人および乳児を対象とした性別別・臓器別全身モデルへと移行した。微生物リソースは300倍に増加して255,000件以上の再構築に及び、それぞれに予測される分泌および取り込みフラックスが付与されているほか、14,451件のサンプル固有のマイクロバイオーム・コミュニティモデルが補完されている。疾患リソースは50倍に拡大し、20,479件のヒト表現型オントロジー用語、バイオマーカー、2,457件の臨床症例報告、および44件の遺伝性代謝疾患マップに紐付けられた14,308件の疾患エンティティとなった。栄養リソースはほぼ倍増し、19,906品目の食品項目となった。新たな薬物レイヤーにより、3,575件の薬物、微生物による薬物代謝、および実験的な薬物・微生物増殖データが追加された。すべてのエントリは、VMH内部および外部データベースとの間で相互にリンクされている。検索はキーワードにとどまらず、分子構造、質量スペクトル、およびデータベースへのクエリを通じて質問に回答する対話型アシスタントまで拡張されている。メタボロミクスのアップロードやマイクロバイオーム機能のクエリを含む分析ワークフローがプラットフォーム内で実行される。登録ユーザーは、品質管理されたキュレーションエリアでVMHコンテンツを精緻化できる。再設計されたREST API、新しいSPARQLエンドポイント、および標準フォーマットでのダウンロードにより、FAIRプラクティスが強化されている。VMH 2.0は、システム生物学者、（微生物）生物学者、臨床医、およびバイオインフォマティシャンのいずれにとっても有用なものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1978150",
+    "title": "IL-15 and IL-21 as mRNA-encoded cytokine adjuvants enhance immunogenicity and efficacy of RSV mRNA vaccine in mice",
+    "abstract": "BackgroundThe mRNA vaccine platform represents an important advancement for limiting the progression of multiple infectious diseases. Although an mRNA-based respiratory syncytial virus (RSV) vaccine has been approved, the immunogenicity warrants further improvement. In this study, we investigated an adjuvant strategy using mRNA-encoded cytokines (IL-15 and IL-21) to improve the efficacy of an RSV mRNA vaccine.MethodsWe encapsulated IL-15, IL-21, or RSV prefusion-F protein (pre-F) mRNA into lipid nanoparticles (LNPs) for intramuscular prime-boost immunization in mice. We then evaluated the adjuvant effects of IL-15 and IL-21 on humoral and cellular immunity, as well as on viral load and lung pathology after challenge. We further analyzed immune cell differentiation and differentially expressed genes (DEGs) to explore the underlying mechanisms, and evaluated safety in parallel.ResultsCompared with the RSV vaccine group, lung viral load was reduced 24.5-fold with IL-15 and 7.8-fold with IL-21 following viral challenge. IL-15 enhanced cellular immunity, whereas IL-21 predominantly boosted humoral immune responses; both adjuvants showed no obvious safety concerns. This differential effect was associated with the distinct modulation of effector memory T (TEM) cells and germinal center (GC) B cells, as well as differential regulation of signaling pathways.ConclusionThis study shows that IL-15 and IL-21 can serve as potent adjuvants that substantially augment immune responses to an RSV mRNA vaccine. These findings identify IL-15 and IL-21 as promising cytokine adjuvants and support a novel strategy to boost the immune response elicited by RSV mRNA vaccines.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1978150",
+    "date": "2026-12-04",
+    "authors": "Chunlei Li",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1978150",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6202,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1978150"
+    ],
+    "translation": {
+      "title": {
+        "hash": "586cb6630541acf5d53a156369068fdc99904faa15fbc1ced4c167a111a48215",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "68adbf94a49945d35768e9b221d63e58d2d5d4d137c1982f4f744b1c275f56c8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNAコード型サイトカインアジュバントとしてのIL-15およびIL-21は、マウスにおけるRSV mRNAワクチンの免疫原性と有効性を向上させる。",
+    "abstract_ja": "背景mRNAワクチンプラットフォームは、複数の感染症の進行を抑制する上で重要な進展である。mRNAベースの呼吸器合胞体ウイルス（RSV）ワクチンが承認されているものの、その免疫原性にはさらなる改善の余地がある。本研究では、RSV mRNAワクチンの有効性を向上させるため、mRNAでコードされたサイトカイン（IL-15およびIL-21）を用いたアジュバント戦略を検討した。方法IL-15、IL-21、またはRSV prefusion-Fタンパク質（pre-F）mRNAを脂質ナノ粒子（LNP）に封入し、マウスへの筋肉内プライムブースト免疫に用いた。次いで、ウイルスチャレンジ後の液性免疫および細胞性免疫、ならびにウイルス量および肺病理に対するIL-15およびIL-21のアジュバント効果を評価した。さらに、免疫細胞の分化および発現変動遺伝子（DEGs）を解析して基礎となる機序を探索し、並行して安全性を評価した。結果RSVワクチン群と比較して、ウイルスチャレンジ後の肺ウイルス量はIL-15で24.5倍、IL-21で7.8倍減少した。IL-15は細胞性免疫を増強したのに対し、IL-21は主に液性免疫応答を増強した。両アジュバントともに明らかな安全性上の懸念は認められなかった。この差異的な効果は、エフェクターメモリーT（TEM）細胞および胚中心（GC）B細胞の特異的な調節、ならびにシグナル伝達経路の差異的な調節に関連していた。結論本研究は、IL-15およびIL-21がRSV mRNAワクチンに対する免疫応答を著しく増強する強力なアジュバントとなり得ることを示した。これらの知見は、IL-15およびIL-21を有望なサイトカインアジュバントとして特定するものであり、RSV mRNAワクチンによって誘導される免疫応答を増強するための新たな戦略を支持するものである。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012072",
+    "title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
+    "abstract": "by Chen Lin, Jiangnan Shen, Jiaxuan Sun, Yuhan Xie, Leqi Xu, Yingxin Lin, Jiaqi Hu, Hongyu Zhao\n\nGenetic regulation of immune cell composition plays a crucial role in the etiology of complex diseases, yet remains poorly understood. We propose a unified analytical framework that integrates genome-wide association studies (GWAS) of cell type proportions with cell-type-wide association studies (cWAS) to systematically characterize both the genetic regulation of immune cell composition and its downstream effects on disease risk. Using single-cell RNA sequencing data from the OneK1K cohort, we conducted a GWAS of immune cell-type proportions with a depth-weighted quasi-binomial model designed for bounded, overdispersed traits. We identified 47 genome-wide significant loci influencing eight fine-labeled immune cell subtypes. Leveraging these identified genetic effects, we further imputed genetically regulated proportions (GRPs) using polygenic risk score (PRS)-based imputation and assessed their associations with complex diseases through cWAS. We identified five significant cell type-disease associations, including two with type 1 diabetes, two with Crohn’s disease, and one with ulcerative colitis. Together, our results demonstrate that cell type proportions observed in scRNA-seq can reveal regulatory loci and offer insights into how genetic variations regulate immune cell type proportions to affect disease risk. Although we focused on immune single-cell data, our framework is applicable to other tissues or cellular compositions as scRNA-seq datasets expand.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012072",
+    "date": "2026-12-03",
+    "authors": "Hongyu Zhao",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6245,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1371/journal.pgen.1012072"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c0a8dbf88788c4d1da9f54bfda5a60bbbd773f67082f3ed4c665305cfd4908b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ecf13fe28537552773117a7348202f6b3879036b416b329532830304e33ae25d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "免疫細胞種比率の遺伝的制御と自己免疫疾患への影響の解明",
+    "abstract_ja": "Chen Lin, Jiangnan Shen, Jiaxuan Sun, Yuhan Xie, Leqi Xu, Yingxin Lin, Jiaqi Hu, Hongyu Zhao 著\n\n免疫細胞組成の遺伝的制御は、複雑な疾患の病因において極めて重要な役割を果たすが、その実態は依然として十分に解明されていない。本研究では、細胞型比率のゲノムワイド関連解析（GWAS）と細胞型ワイド関連解析（cWAS）を統合した統一的な解析フレームワークを提案し、免疫細胞組成の遺伝的制御と、その疾患リスクへの下流効果の双方を系統的に特性評価する。OneK1KコホートのシングルセルRNAシーケンシングデータを用い、有界かつ過剰分散特性向けに設計された深度重み付き準二項モデルによる免疫細胞型比率のGWASを実施した。その結果、8種類の精緻にラベル化された免疫細胞サブタイプに影響を与える47箇所のゲノムワイドな有意遺伝子座を同定した。これらの同定された遺伝的効果を活用し、多遺伝子リスクスコア（PRS）に基づくインピュテーションを用いて遺伝的に制御された比率（GRPs）をさらに推定し、cWASを通じて複雑な疾患との関連を評価した。その結果、1型糖尿病との関連2件、クローン病との関連2件、および潰瘍性大腸炎との関連1件を含む、5件の有意な細胞型－疾患関連を同定した。以上の結果は、scRNA-seqで観察される細胞型比率が制御遺伝子座を明らかにし、遺伝的変異がいかにして免疫細胞型比率を制御して疾患リスクに影響を与えるかについての知見を提供し得ることを示している。本研究では免疫系シングルセルデータに焦点を当てたが、scRNA-seqデータセットの拡充に伴い、本フレームワークは他の組織や細胞組成にも適用可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1918937",
+    "title": "Climate-driven shifts in the global distribution of Alternaria alternata: a MaxEnt modeling approach under RCP2.6 and RCP8.5 scenarios",
+    "abstract": "Climate change is progressively altering the geographic distribution of plant-pathogenic fungi, with consequences for global agriculture and public health. Alternaria alternata (Fr.) Keissl. (Pleosporaceae) is a cosmopolitan ascomycetous fungus capable of acting as a saprophyte, endophyte, and aggressive pathogen on over 100 plant species, and is simultaneously recognized as a leading fungal aeroallergen strongly associated with asthma severity. In this study, we integrated Maximum Entropy (MaxEnt) species distribution modeling with Geographic Information System (GIS) analysis to map current global habitat suitability and project future distributional shifts for A. alternata under two Representative Concentration Pathways (RCP2.6 and RCP8.5) for the years 2050 and 2070, using a single general circulation model (MPI-ESM-MR). Occurrence records (n = 900) were retrieved and cleaned from the Global Biodiversity Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson correlation screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly. The model achieved good discriminatory performance on withheld test records (mean AUC = 0.887; TSS = 0.74). Annual mean temperature (BIO1; 51.1% contribution) and annual precipitation (BIO12; 18.5%) were the dominant predictors of habitat suitability. Highly suitable habitat under current conditions is concentrated in temperate regions of North America, Europe, and Asia. Under this climate model, projections indicate northward expansion of climatically suitable habitat in all four scenarios, with the largest gains across boreal and sub-Arctic North America, northern and eastern Europe, and central Asia, and net gains ranging from +3.9% (RCP2.6–2050) to +6.3% (RCP8.5–2070) of global terrestrial area. Because the projections rest on one climate model and a static-niche framework, they are best read as scenario-conditional estimates of climatic suitability rather than forecasts of realized occurrence. These findings identify regions that may face increasing risk of A. alternata establishment and offer a basis for targeted surveillance, disease management, and public health preparedness planning.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1918937",
+    "date": "2026-12-04",
+    "authors": "Aya I. Tagyan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1918937",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6203,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1918937"
+    ],
+    "translation": {
+      "title": {
+        "hash": "35ceda27a0c76022371483956f09767257dc9b5eb2af383796bda6d81c5cdd41",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "641245a68e3d6c609cd3a4f1fdfd1b5d31d312aca27a8319b5712075aec09a6f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アルテルナリア・アルテルナタの世界的な分布における気候要因による変動：RCP2.6およびRCP8.5シナリオ下でのMaxEntモデリング手法",
+    "abstract_ja": "気候変動は植物病原性真菌の地理的分布を漸進的に変化させており、世界の農業および公衆衛生に影響を及ぼしている。Alternaria alternata (Fr.) Keissl. (Pleosporaceae) は世界的に分布する子嚢菌類であり、100種以上の植物において腐生菌、内生菌、および侵襲性病原体として作用し得るとともに、喘息の重症度と強く関連する主要な真菌性エアロアレルゲンとしても認識されている。本研究では、最大エントロピー（MaxEnt）種分布モデリングと地理情報システム（GIS）解析を統合し、単一の一般循環モデル（MPI-ESM-MR）を用いて、2つの代表的な集中経路（RCP2.6およびRCP8.5）における2050年および2070年のA. alternataの現在の全球的な生息適地性をマッピングし、将来的な分布シフトを予測した。全球生物多様性情報ファシリティ（GBIF）から出現記録（n = 900）を取得・クリーニングし、ピアソン相関スクリーニング（|r| > 0.8）に基づき、WorldClim v2.1データセットから5つの生物気候変数（BIO1, BIO4, BIO7, BIO12, BIO15）を選定した。BIO4とBIO7は強い相関を維持しており（r = 0.93）、これらを併せて解釈する。本モデルは、ホールドアウトテスト記録に対して良好な識別性能を示した（平均AUC = 0.887; TSS = 0.74）。年平均気温（BIO1; 寄与度51.1%）および年降水量（BIO12; 18.5%）が、生息適地性の主要な予測因子であった。現在の条件下で極めて適地性の高い生息地は、北米、欧州、およびアジアの温帯地域に集中している。本気候モデルに基づく予測では、4つのシナリオすべてにおいて気候的に適地性の高い生息地が北方向へ拡大することが示されており、特に北米の北方および亜北極地域、欧州の北部および東部、ならびに中央アジアで最大の拡大が見込まれ、全球の陸域面積の純増分は+3.9%（RCP2.6–2050）から+6.3%（RCP8.5–2070）に及ぶ。本予測は単一の気候モデルと静的ニッチフレームワークに基づいているため、実際の出現予測というよりは、シナリオ条件下での気候適地性の推定値として解釈するのが適切である。これらの知見は、A. alternataの定着リスクが高まる可能性のある地域を特定するものであり、標的を絞った監視、病害管理、および公衆衛生上の備え計画の根拠となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980717",
+    "title": "Naïve Bayes taxonomic classification cost in QIIME 2 is set by the invocation rather than by sequencing depth or community richness at single-sample scale: a measured resource protocol for 16S rRNA pipelines",
+    "abstract": "Marker-gene amplicon workflows run on shared computing infrastructure, where cores, memory and wall time must be requested before a job starts. Those requests are set by convention, and the convention assumes a pipeline scales with the size of its data. For one of the two dominant stages, it does not. We measured a QIIME 2 16S rRNA workflow across nine upper-respiratory samples from a pediatric otitis media cohort. Across a 27-fold range of sequencing depth, DADA2 denoising increased by 12.8-fold in wall time, while Naïve Bayes classification changed by one percent across samples with low to moderate richness, 5–70 ASVs each and 218 across the pooled cohort. Richness did not saturate, so the invariance is not saturation: classification is dominated by a fixed cost paid before any sequence is examined. Profiling that cost shows it is compute-bound rather than storage-bound, and nearly half of it is the framework importing plugins the job never calls: classifying in an environment holding only the plugins the step needs is 43.6% faster, uses 28% less memory, and returns a byte-identical result. Parallelism returns little for denoising and makes classification slower, though running samples concurrently raises throughput 21-fold against one job running alone. Sequences and taxonomy remain unchanged across thread counts, so the implied savings cost nothing scientifically. The magnitude of the fixed cost is a property of the installation and the reference artifact rather than a constant of the method, so the protocol, measurements and code are released for the constants to be remeasured where they are to be relied on.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980717",
+    "date": "2026-12-04",
+    "authors": "R. Subha",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980717",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "classification",
+        "pipeline",
+        "resource",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA",
+          "classification",
+          "pipeline",
+          "resource",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6204,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980717"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9e204ed83039e35ea0f7bd67e083f5d2c5faff2f0a4090811ce5b26254956eac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "244b125e16a803282c845ce44fb30e7dc7a26cc2281283fb5e9729248199988c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:16:17.914024+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "QIIME 2におけるナイーブ・ベイズ分類コストは、単一サンプルスケールでのシーケンシング深度やコミュニティリッチネスではなく、呼び出しによって決定される：16S rRNAパイプラインの実測リソースプロトコル",
+    "abstract_ja": "マーカー遺伝子アンプリコンワークフローは共有コンピューティングインフラ上で動作し、ジョブの開始前にコア数、メモリ、およびウォールタイムを申請する必要がある。これらの申請は慣例に基づいて設定されており、その慣例ではパイプラインがデータ量に応じてスケールすることが前提となっている。しかし、主要な2つのステージのうち一方においては、そうではない。我々は、小児中耳炎コホートの上部呼吸器検体9検体を用いて、QIIME 2の16S rRNAワークフローを測定した。シーケンシング深度を27倍の範囲で変化させたところ、DADA2によるデノイジングはウォールタイムが12.8倍に増加した一方、ナイーブベイズ分類は、リッチネスが低〜中程度（各5〜70 ASV）の検体、およびプールされたコホート全体の218検体において、1%の変化にとどまった。リッチネスは飽和しなかったため、この不変性は飽和によるものではない。すなわち、分類は、シーケンスが解析される前に支払われる固定コストによって支配されている。このコストをプロファイリングすると、ストレージではなく計算量に依存していることが分かり、そのほぼ半分は、ジョブが一度も呼び出さないプラグインをインポートするフレームワークによるものである。ステップに必要なプラグインのみを保持した環境で分類を行うと、速度は43.6%向上し、メモリ使用量は28%減少し、バイト単位で同一の結果が得られる。並列処理はデノイジングにほとんど寄与せず、分類を遅らせるが、検体を同時に実行すると、単一のジョブで実行する場合に比べてスループットが21倍に向上する。シーケンスと分類体系はスレッド数に関わらず不変であるため、暗黙的なコスト削減に科学的なコストはかからない。固定コストの大きさは、手法の定数ではなく、インストール環境とリファレンスアーティファクトの特性であるため、プロトコル、測定値、およびコードは、それらが依拠されるべき箇所で定数を再測定できるよう公開されている。"
   }
 ]
