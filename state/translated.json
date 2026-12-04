@@ -375295,5 +375295,273 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "tinyRNA-seq：小型RNAおよび原始的RNAゲノムのシーケンシングに向けた最適化アプローチ",
     "abstract_ja": "要旨極めて短いRNAは現代生物学において重要な役割を果たしており、生命の起源におけるゲノム複製に不可欠であったと考えられている。次世代シーケンシングは、小分子RNAプールの特性解析に不可欠なツールであるが、現在のライブラリ調製法にはサイズおよび配列のバイアスが強い。本報では、長さおよび配列に依存する捕捉バイアスを最小限に抑えるよう設計された最適化ライブラリ調製法であるtinyRNA-seqを提案し、最短2ヌクレオチドのRNA断片のシーケンシングを可能にする。我々は、ライゲーション配列のバイアスを低減し、固有の分子識別子の導入を容易にするため、縮重アダプター領域を用いる。2～12ヌクレオチドの数百種類の定義済みオリゴヌクレオチドからなるモデル原始RNAゲノムを用いて、tinyRNA-seqを市販キットとベンチマークした。tinyRNA-seqは、市販キットのようなサイズおよび配列のバイアスなく、入力RNAの分布を再現した。また、tinyRNA-seqは、生命の起源において重要なプロセスであるde novoオリゴヌクレオチド生成の検出を可能にする。miRNA、piRNA、cityRNAを含む生物学的に由来する小分子RNAに適用したところ、tinyRNA-seqは市販キットよりも捕捉バイアスが有意に低く、より広範な配列を回収した。したがって、tinyRNA-seqは、生物学的および化学的由来の両方の小分子RNAについて、より完全で定量的に正確な表現を提供し得る。"
+  },
+  {
+    "id": "10.1093/nar/gkag1334",
+    "title": "Lesions initiating spontaneous mitotic crossover are minimally subject to non-homologous end joining",
+    "abstract": "AbstractHomologous recombination (HR) between sister chromatids is a major outcome of replication-associated DNA repair, yet the lesions that initiate spontaneous mitotic crossovers remain poorly defined. Most studies of HR pathway choice uses enzymatically induced two-ended double-strand breaks (DSBs), where non-homologous end joining (NHEJ) is a major competing pathway. Whether NHEJ also competes for spontaneous, replication-associated lesions has not been directly tested. Here, we use sci-L3-Strand-seq, a single-cell template-strand sequencing method that to map sister chromatid exchange (SCE) in knockouts of NHEJ factors (LIG4, XRCC4) and the single-strand break (SSB) repair scaffold XRCC1 in HAP1 and BJ cells. NHEJ disruption produced only a modest (30%) increase in SCE, whereas XRCC1 loss caused a pronounced, five-fold elevation. The widespread SCE pattern in XRCC1-deficient cells is consistent with unrepaired SSBs being converted at replication forks into one-ended DSBs that cannot efficiently engage NHEJ. SCE frequency did not correlate with structural variation (SV) burden or clonal structure. Recovery of reciprocal daughter-cell pairs with matching SCE breakpoints confirmed their origin as inter-sister exchange. Together, these results show that spontaneous mitotic crossovers are driven by replication-born lesions largely incompatible with NHEJ and are mechanistically separable from mutational genome rearrangements.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1334",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1334/9189652?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6278,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1334"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2d4055602a9aa5f7d93ede1b187719e71d47ea1a7a3013717a7a9acc2f40fbec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ece06004a6eb97af46b2d06a3335d9dcd245a0a245b8a95fa64db61c7ce95adb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自発的な有糸分裂交叉を開始する病変は、非相同末端結合の影響を受けにくい。",
+    "abstract_ja": "要旨姉妹染色分体間の相同組換え（HR）は、複製関連DNA修復の主要な結果であるが、自発的な有糸分裂交叉を誘発する損傷については依然として十分に解明されていない。HR経路選択に関する研究の多くでは、酵素的に誘導された両端二本鎖切断（DSB）が用いられており、そこでは非相同末端結合（NHEJ）が主要な競合経路となっている。NHEJが自発的な複製関連損傷においても競合するかどうかは、直接的に検証されていない。本研究では、単一細胞テンプレート鎖シーケンシング法であるsci-L3-Strand-seqを用い、HAP1およびBJ細胞におけるNHEJ因子（LIG4、XRCC4）および一本鎖切断（SSB）修復足場であるXRCC1のノックアウト細胞において、姉妹染色分体交換（SCE）をマッピングした。NHEJの阻害によるSCEの増加はわずか（30%）であったのに対し、XRCC1の欠損では5倍という顕著な増加が認められた。XRCC1欠損細胞における広範なSCEパターンは、未修復のSSBが複製フォークにおいてNHEJが効率的に作用できない片端DSBへと変換されることと整合している。SCEの頻度は、構造変異（SV）負荷やクローン構造とは相関しなかった。一致するSCE切断点を持つ相互的な娘細胞ペアを回収した結果、それらが姉妹間交換に由来することが確認された。以上の結果を総合すると、自発的な有糸分裂交叉は、NHEJとはほぼ相容れない複製由来の損傷によって駆動されており、機構的に変異性ゲノム再編成から分離可能であることが示される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1328",
+    "title": "DHX30 is a replication stress-responsive R-loop helicase that safeguards genome stability",
+    "abstract": "AbstractR-loops are three-stranded nucleic acid structures formed primarily during transcription that can obstruct replication fork progression, leading to replication stress and genome instability. Although RNA helicases are increasingly implicated in R-loop metabolism, how individual helicases safeguard genome integrity remains incompletely understood. Here, we identify DHX30, a neurodevelopmental disorder-associated DExH-box RNA helicase, as a replication stress-responsive regulator of R-loops. We show that DHX30 localizes to the nucleus in addition to its known cytoplasmic and mitochondrial pools, and that its nuclear abundance increases following aphidicolin or camptothecin treatment. DHX30 deficiency results in RNA:DNA hybrid accumulation in human cells and zebrafish, R-loop-dependent DNA double-strand breaks, micronucleus formation, reduced DNA synthesis, and altered expression of immediate-early stress genes under basal conditions and following replication perturbation. Biochemically, DHX30 binds branched nucleic acid structures and directly unwinds R-loop substrates containing a 3′ single-stranded RNA overhang in an ATP- and polarity-dependent manner. Proteomic analyses place DHX30 within a nuclear network of RNA- and R-loop-associated factors. These findings establish DHX30 as a conserved R-loop-resolving helicase that protects from R-loop-induced replication perturbations, contributes to transcriptional homeostasis, and maintains genome stability, and identify impaired R-loop processing as a potential mechanism contributing to DHX30-associated neurodevelopmental disorders.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1328",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1328/9185582?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6279,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1328"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4eb11d6dd91047002fdb51cb8f6b2d75c5ebbe847dda65bd3da5b31674fdc92f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b4a82a78e4888ac9f9df183184d7e3a0c12b0164a5e2460b7ba308e6ebdd6f42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DHX30は、ゲノムの安定性を維持する複製ストレス応答性Rループヘリカーゼである。",
+    "abstract_ja": "要旨Rループは、主に転写過程で形成される3本鎖核酸構造であり、複製フォークの進行を妨げ、複製ストレスやゲノム不安定性を引き起こす可能性がある。RNAヘリカーゼがRループ代謝に関与する事例が増えているものの、個々のヘリカーゼがいかにしてゲノムの完全性を維持しているかについては、依然として十分に解明されていない。本研究では、神経発達障害に関連するDExH-box RNAヘリカーゼであるDHX30を、Rループの複製ストレス応答性調節因子として同定した。我々は、DHX30が既知の細胞質およびミトコンドリアプールに加えて核内にも局在すること、また、アピジコリンまたはカンプトテシン処理によって核内存在量が増加することを示した。DHX30欠損は、ヒト細胞およびゼブラフィッシュにおけるRNA:DNAハイブリッドの蓄積、Rループ依存的なDNA二本鎖切断、微小核形成、DNA合成の低下、ならびに基礎状態および複製摂動後の即時早期ストレス遺伝子の発現変化をもたらす。生化学的に、DHX30は分岐核酸構造に結合し、3′一本鎖RNAオーバーハングを含むRループ基質を、ATPおよび極性依存的に直接ほどく。プロテオーム解析により、DHX30はRNAおよびRループ関連因子の核内ネットワークに位置づけられた。これらの知見は、DHX30がRループ誘導性の複製摂動から保護し、転写恒常性に寄与し、ゲノム安定性を維持する保存されたRループ解消ヘリカーゼであることを立証するとともに、Rループプロセシングの障害がDHX30関連神経発達障害に寄与する潜在的な機序であることを明らかにした。"
+  },
+  {
+    "id": "10.1093/nar/gkag1282",
+    "title": "Structural and functional characterization of the monomeric Zn2Cys6 transcription factor GliZ from gliotoxin biosynthesis",
+    "abstract": "AbstractThe opportunistic, human pathogenic fungus Aspergillus fumigatus produces numerous virulence factors, including the epipolythiodioxopiperazine gliotoxin. The genes required for gliotoxin biosynthesis are encoded in the gli cluster, and their expression is controlled by nutrients and transcriptional regulators. One of these regulators is GliZ, a Zn2Cys6 factor that induces gli genes by recognizing CGG triplets in their promoters. We here validated putative GliZ binding sites in the gli cluster using biochemical and structural techniques. The results show that GliZ targets both DNA major and minor grooves, and acts as a monomer with high affinity, a feature that distinguishes it from many related transcription factors. Mutagenesis of CGG triplets in vitro and in vivo, along with analysis of transcript and gliotoxin levels in wild-type and mutant A. fumigatus strains, identified relevant binding motifs and an essential cysteine cluster in the trans-activation domain of GliZ that could serve a regulatory function by binding zinc and potentially dithiol-gliotoxin. Altogether, this work positions GliZ as a unique member of the large Zn2Cys6 transcription factor family.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1282",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1282/9185581?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6280,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1282"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f3251548737394fe069770f3787ac7cb8dfe9ba6242952fe2239d9517eae56e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8f543ec7dac3deb45e27b2e93bf7287a1f7409df5bc372c15e4e1155181cfba6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グリオトキシン生合成由来の単量体Zn2Cys6転写因子GliZの構造的・機能的特性解析",
+    "abstract_ja": "要旨 日和見性のヒト病原性真菌であるAspergillus fumigatusは、エピポリチオジオキソピペラジン・グリオトキシンを含む数多くの病原性因子を産生する。グリオトキシンの生合成に必要な遺伝子はgliクラスターにコードされており、その発現は栄養素および転写調節因子によって制御されている。これらの調節因子の一つがGliZであり、プロモーター内のCGGトリプレットを認識することでgli遺伝子を誘導するZn2Cys6因子である。本研究では、生化学的および構造解析手法を用いて、gliクラスターにおけるGliZの推定結合部位を検証した。その結果、GliZはDNAの主溝と副溝の両方を標的とし、高親和性の単量体として機能することが示された。この特性は、多くの関連転写因子とは異なる点である。in vitroおよびin vivoでのCGGトリプレットの変異導入、ならびに野生型および変異型A. fumigatus株における転写産物およびグリオトキシン濃度の解析により、関連する結合モチーフと、亜鉛および潜在的にジチオール-グリオトキシンと結合することで調節機能を果たし得るGliZのトランス活性化ドメイン内の必須システインクラスターが同定された。総じて、本研究はGliZを大規模なZn2Cys6転写因子ファミリーにおける特異なメンバーとして位置づけるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1336",
+    "title": "Box C/D snoRNPs load substrates in a site-specific manner",
+    "abstract": "AbstractBox C/D small nucleolar ribonucleoproteins catalyze site-specific RNA 2′-O-methylation by recognizing substrates through base pairing with guide RNAs. How substrates are productively loaded in vivo remains poorly understood. Here, we investigated how substrate–guide (SG) duplex length influences rRNA modification through systematic snoRNA mutagenesis in yeast. Our results support a two-step substrate-loading model in which substrates initially form full-length SG duplexes that subsequently undergo remodeling to permit accommodation within a size-limited substrate-binding channel for catalysis. Lengthening short SG duplexes reduced methylation at seven sites, suggesting that these artificial extensions cannot be efficiently resolved and thus impede substrate loading. Conversely, shortening long SG duplexes impaired methylation at four sites, suggesting that these natural extensions are functionally important but can be remodeled in vivo. Analysis of 19 ribosome biogenesis-associated RNA helicases show that Prp43 and Dbp3 are principle regulators of rRNA 2′-O-methylation and likely involved in remodeling extended SG duplexes at a subset of sites. We also show that snoRNA-guided methylation is completed in nucleolar pre-ribosomes and that the two guides of snR60 exhibit asymmetric functional dependence. Together, our findings provide in vivo support for the two-step substrate-loading model and reveal that SG duplex formation and remodeling are regulated in a site-specific manner.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1336",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1336/9185580?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6281,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1336"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e12bec79368d39b67c680fe4898ae7e391468f6a52547b3133ee7c3e142b6a75",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "96d0ee381cbc179093641991dc84a25c5fcf21e8cdc98f86070a5a02fc7a4ddc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:51:51.053063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ボックスC/D snoRNPsは、部位特異的に基質をロードする。",
+    "abstract_ja": "AbstractBox C/D小型核小体リボ核タンパク質は、ガイドRNAとの塩基対形成を通じて基質を認識し、部位特異的なRNA 2′-O-メチル化を触媒する。生体内で基質がどのように効率的にロードされるかについては、十分に解明されていない。本研究では、酵母における系統的なsnoRNA変異導入を用いて、基質-ガイド（SG）二本鎖長がrRNA修飾にどのように影響するかを検討した。その結果、基質がまず全長のSG二本鎖を形成し、その後、触媒作用のためのサイズ制限された基質結合チャネル内に収まるようリモデリングされるという、2段階の基質ロードモデルが支持された。短いSG二本鎖を伸長させると7部位でのメチル化が減少したことから、これらの人工的な伸長部分は効率的に解離できず、基質ロードを妨げることが示唆された。逆に、長いSG二本鎖を短縮させると4部位でのメチル化が阻害されたことから、これらの天然の伸長部分は機能的に重要であるものの、生体内でリモデリングされ得ることが示唆された。リボソーム生合成関連RNAヘリカーゼ19種の解析により、Prp43およびDbp3がrRNA 2′-O-メチル化の主要な調節因子であり、一部の部位において伸長したSG二本鎖のリモデリングに関与している可能性が高いことが示された。また、snoRNA誘導性メチル化が核小体プレリボソームにおいて完了すること、およびsnR60の2つのガイドが非対称な機能的依存性を示すことも明らかにした。以上の知見を総合すると、2段階の基質ロードモデルを生体内で支持する結果が得られ、SG二本鎖の形成とリモデリングが部位特異的に調節されていることが明らかになった。"
   }
 ]
