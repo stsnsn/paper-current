@@ -375563,5 +375563,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ボックスC/D snoRNPsは、部位特異的に基質をロードする。",
     "abstract_ja": "AbstractBox C/D小型核小体リボ核タンパク質は、ガイドRNAとの塩基対形成を通じて基質を認識し、部位特異的なRNA 2′-O-メチル化を触媒する。生体内で基質がどのように効率的にロードされるかについては、十分に解明されていない。本研究では、酵母における系統的なsnoRNA変異導入を用いて、基質-ガイド（SG）二本鎖長がrRNA修飾にどのように影響するかを検討した。その結果、基質がまず全長のSG二本鎖を形成し、その後、触媒作用のためのサイズ制限された基質結合チャネル内に収まるようリモデリングされるという、2段階の基質ロードモデルが支持された。短いSG二本鎖を伸長させると7部位でのメチル化が減少したことから、これらの人工的な伸長部分は効率的に解離できず、基質ロードを妨げることが示唆された。逆に、長いSG二本鎖を短縮させると4部位でのメチル化が阻害されたことから、これらの天然の伸長部分は機能的に重要であるものの、生体内でリモデリングされ得ることが示唆された。リボソーム生合成関連RNAヘリカーゼ19種の解析により、Prp43およびDbp3がrRNA 2′-O-メチル化の主要な調節因子であり、一部の部位において伸長したSG二本鎖のリモデリングに関与している可能性が高いことが示された。また、snoRNA誘導性メチル化が核小体プレリボソームにおいて完了すること、およびsnR60の2つのガイドが非対称な機能的依存性を示すことも明らかにした。以上の知見を総合すると、2段階の基質ロードモデルを生体内で支持する結果が得られ、SG二本鎖の形成とリモデリングが部位特異的に調節されていることが明らかになった。"
+  },
+  {
+    "id": "10.1093/nar/gkag1280",
+    "title": "High-resolution chemical shift imaging NMR to study the formation of DNA i-motif structures",
+    "abstract": "AbstractThe folding of biomolecules in response to the environmental conditions is the driving force behind a vast range of processes, from molecular recognition to gene regulation and molecular machines. Current methods to investigate folding behaviour are severely limited by the amount of dynamic structural information they can provide as only one set of conditions may be tested per experiment. Nucleic acid sequences with multiple poly-cytosine repeats are capable of folding into pH-dependent structures named i-motifs (iMs). Here, we present a chemical shift imaging NMR-based method that captures the entire folding behaviour of iMs across the full pH range within a single experiment. Our approach is capable of generating far more data in a single shot compared to current investigative tools with the added benefit of revealing intermediate folding events. Although the focus of this study is on iM-forming sequences, this method is directly applicable to other pH-sensitive nucleic acid structure such as triplexes and A-motifs.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1280",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1280/9185579?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6282,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1280"
+    ],
+    "translation": {
+      "title": {
+        "hash": "65737ffed2517686f1486373310a0f65cabb0da43b1c367e43ee2ad67a57fad7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7289f83823ab5e7b250f5cab98fd43644211349645ea00fc3aa3f80d4e14b06",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA i-motif構造の形成を調べる高分解能化学シフトイメージングNMR",
+    "abstract_ja": "要旨環境条件に応じた生体分子のフォールディングは、分子認識から遺伝子調節、分子マシンに至るまで、極めて広範なプロセスの原動力となっている。フォールディング挙動を調べる現行の手法は、1回の実験で検証できる条件が1セットのみであるため、得られる動的構造情報の量に著しく制限されている。複数のポリシトシン反復配列を持つ核酸配列は、i-モチーフ（iMs）と呼ばれるpH依存性構造へとフォールディングすることが可能である。本報では、単一の実験で全pH範囲にわたるiMsのフォールディング挙動全体を捉える、化学シフトイメージングNMRに基づく手法を提案する。本手法は、現行の解析ツールと比較して、一度にはるかに多くのデータを生成できるほか、中間的なフォールディング事象を明らかにできるという利点もある。本研究の焦点はiM形成配列にあるが、本手法はトリプレックスやA-モチーフなどの他のpH感受性核酸構造にも直接適用可能である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1309",
+    "title": "Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation",
+    "abstract": "AbstractSWI/SNF is a family of multisubunit chromatin remodelling complexes with diverse roles in cellular processes including transcription, replication, and repair. SWI/SNF complexes play an important role in maintaining genome stability, with over 20% of all cancers having deleterious mutations in a SWI/SNF subunit. We modelled SWI/SNF dysfunction in the widely used cell line, RPE1, both by engineering a panel of loss-of-function SWI/SNF subunit mutations, and by using small molecule treatment to acutely degrade or inhibit SWI/SNF. To analyse the functional consequences of this dysfunction, we performed transcriptomic analysis and compared this with whole cell and chromatin-bound proteomes. Strikingly, SWI/SNF-associated changes in the transcriptome correlated poorly with changes at the protein level. In addition, comparative analyses of protein dynamics revealed that both acute and chronic SWI/SNF loss led to decreased association of cohesin with chromatin. Furthermore, SWI/SNF loss resulted in cohesin mislocalization away from regulatory elements to novel distal regions in the genome. We find that the relationship between SWI/SNF and cohesin is functionally important, and cells lacking SWI/SNF show significant sensitivity to perturbation of cohesin. Our results provide an important resource mapping the consequences of acute and chronic SWI/SNF perturbation and uncover SWI/SNF as a critical regulator of cohesin dynamics.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1309",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1309/9183079?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6283,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1309"
+    ],
+    "translation": {
+      "title": {
+        "hash": "20f39101f23e370b930a0c91a283f12f87f1aadee33e77a03a77c1f7202fe681",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1a39119fc297a131eacdf78bc5dd6efc57b691b445331ba318ebd1dec758d35a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SWI/SNF喪失後のマルチオミクスプロファイリングにより、コヒーシン結合およびコヒーシン摂動に対する感受性の全般的な変化が明らかとなった。",
+    "abstract_ja": "要旨SWI/SNFは、転写、複製、修復を含む細胞プロセスにおいて多様な役割を担う多サブユニットクロマチンリモデリング複合体ファミリーである。SWI/SNF複合体はゲノム安定性の維持に重要な役割を果たしており、全がんの20%以上においてSWI/SNFサブユニットに有害な変異が認められる。我々は、広く用いられている細胞株RPE1において、機能喪失型SWI/SNFサブユニット変異パネルの作製、および低分子化合物によるSWI/SNFの急性分解または阻害という手法の両方を用いて、SWI/SNFの機能不全をモデル化した。本機能不全による機能的帰結を解析するため、トランスクリプトーム解析を行い、全細胞およびクロマチン結合型プロテオームと比較した。特筆すべきことに、SWI/SNFに関連するトランスクリプトームの変化は、タンパク質レベルの変化とはほとんど相関しなかった。さらに、タンパク質動態の比較解析により、急性および慢性の双方のSWI/SNF喪失が、コヒーシンのクロマチンへの結合低下を招くことが明らかになった。加えて、SWI/SNFの喪失により、コヒーシンが調節エレメントから離れたゲノム内の新たな遠位領域へと誤局在した。我々は、SWI/SNFとコヒーシンの関係が機能的に重要であり、SWI/SNFを欠く細胞はコヒーシンの摂動に対して顕著な感受性を示すことを見出した。本研究の結果は、急性および慢性のSWI/SNF摂動の帰結をマッピングする重要なリソースを提供するとともに、SWI/SNFがコヒーシン動態の重要な調節因子であることを明らかにするものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1288",
+    "title": "An archaeal RNA methyltransferase generates N2,7-dimethylguanosine at the conserved ribosomal A site",
+    "abstract": "AbstractN2,7-dimethylguanosine (m2,7G) and N2,2,7-trimethylguanosine (m2,2,7G) are post–transcriptional modifications of the RNA 5′ cap present in eukaryotes and some RNA viruses catalyzed by trimethylguanosine synthases (TGS). TGS typically requires m7G as a substrate for guanine-N2 mono- or dimethylation. These enzymes play critical roles in the transport and maturation of ribonucleoprotein complexes and are implicated in viral protein synthesis. In this study, we describe a guanine-N2,7 methyltransferase encoded by the TK0807 gene of Thermococcus kodakarensis that independently converts guanosine into m2,7G within the conserved helix 18 of the archaeal 16S ribosomal RNA. Biochemical characterization of recombinant TK0807 reveals this methyltransferase can sequentially produce m2,7G via an m7G intermediate, and that activity depends on a structurally defined substrate sustained through intramolecular base pairing. A 2.1 Å co-crystal structure of TK0807 bound to a synthetic oligonucleotide and S-adenosylhomocysteine shows the target guanosine adopting a syn conformation within the catalytic site, providing molecular insights into substrate recognition and catalysis. Finally, homologs capable of synthesizing m2,7G were also identified in Pyrococcus abyssi and Archaeoglobus veneficus, unveiling an evolutionarily common RNA dual methylation strategy in thermophilic archaea, which is mediated by a highly specific guanine-N2,7 methyltransferase and has not been described in any domain of life.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1288",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1288/9183078?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s ribosomal",
+        "archaea",
+        "archaeal",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6284,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1288"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9801b074af1fbcbcf5110d15eff8137a8a584d2bf202112ab55559b2eb6e9281",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea1ece1d170629de3f33bf079b8a6420db5a82ec1f70b531209150ebf2237ee5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "古細菌のRNAメチルトランスフェラーゼは、保存されたリボソームA部位でN2,7-ジメチルグアノシンを生成する。",
+    "abstract_ja": "要旨N2,7-ジメチルグアノシン（m2,7G）およびN2,2,7-トリメチルグアノシン（m2,2,7G）は、トリメチルグアノシン合成酵素（TGS）によって触媒される、真核生物および一部のRNAウイルスに存在するRNA 5′キャップの転写後修飾である。TGSは通常、グアニン-N2のモノまたはジメチル化の基質としてm7Gを必要とする。これらの酵素は、リボ核タンパク質複合体の輸送および成熟において重要な役割を果たしており、ウイルスタンパク質の合成にも関与している。本研究では、Thermococcus kodakarensisのTK0807遺伝子によってコードされるグアニン-N2,7メチルトランスフェラーゼについて述べる。この酵素は、古細菌の16SリボソームRNAの保存されたヘリックス18内において、グアノシンを独立してm2,7Gへと変換する。組換えTK0807の生化学的特性解析により、このメチルトランスフェラーゼがm7G中間体を介して逐次的にm2,7Gを産生できること、およびその活性が分子内塩基対形成によって維持される構造的に規定された基質に依存することが明らかになった。合成オリゴヌクレオチドおよびS-アデノシルホモシステインに結合したTK0807の2.1 Åの共結晶構造からは、標的となるグアノシンが触媒部位内でsyn配座をとっていることが示され、基質認識と触媒作用に関する分子レベルの知見が得られた。最後に、m2,7Gを合成可能なホモログがPyrococcus abyssiおよびArchaeoglobus veneficusにおいても同定され、好熱性古細菌における進化的に共通したRNA二重メチル化戦略が明らかになった。この戦略は、極めて特異的なグアニン-N2,7メチルトランスフェラーゼによって媒介されており、生命のいかなるドメインにおいても報告されたことのないものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1241",
+    "title": "ASO-based silencing of colibactin mRNAs mitigates genotoxic activity of Escherichia coli",
+    "abstract": "AbstractAntisense oligomers (ASOs) offer a sequence-selective strategy to reprogram bacterial gene expression. Currently, they have primarily been used as antimicrobials by targeting messenger RNAs (mRNAs) of essential genes. Their potential to selectively suppress harmful genes in microbiota members without eliminating these bacteria is underexplored. Here, we investigated the use of ASOs to repress the biosynthetic gene cluster (BGC) encoding the genotoxin colibactin (pks) in Escherichia coli. We show that peptide nucleic acid (PNA)-based ASOs against different pks island mRNAs (clbA, clbP, clbQ, and clbR) selectively block protein synthesis in vitro and in the colorectal cancer isolate E. coli CCR20 pks+ (CCR20+). Moreover, PNAs targeting clbR, the transcriptional activator of the pks island, reduced CCR20+ genotoxicity, as indicated by a reduced DNA damage response in HeLa cells. Global transcriptomic analysis of CCR20+ treated with a clbR-targeting PNA showed strong transcriptional silencing of the pks island. These data indicate that clbR is a particularly potent target to suppress the colibactin BGC. Clinically relevant phosphorodiamidate morpholino oligomer (PMO)-based clbR-targeting ASOs were equally effective as PNA-based ASOs. Our work provides an example of an ASO-mediated, nongenetic approach to study BGCs, which are common in nature and often found in genetically intractable microbes.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1241",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1241/9183077?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6285,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1241"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8a2d92923e3d0ba3df84c791e4bf4d036e298655de3d912129e32a22597878b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ebe15ac870137b3b68f8f9a0819c6ac93b28ffd009f895cb3872166fe955afc2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:54:03.275051+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ASOによるコリバクチンmRNAのサイレンシングは、大腸菌の遺伝毒性活性を軽減する。",
+    "abstract_ja": "要旨 アンチセンスオリゴマー（ASO）は、細菌の遺伝子発現をリプログラミングするための配列選択的な戦略となる。現在は主に、必須遺伝子のメッセンジャーRNA（mRNA）を標的とした抗菌薬として利用されている。これらの細菌を排除することなく、微生物叢の構成員における有害遺伝子を選択的に抑制できる可能性については、十分に検討されていない。本研究では、大腸菌（Escherichia coli）においてゲノトキシンであるコリバクチン（pks）をコードする生合成遺伝子クラスター（BGC）を抑制するためのASOの利用について検討した。我々は、異なるpksアイランドmRNA（clbA、clbP、clbQ、およびclbR）を標的としたペプチド核酸（PNA）ベースのASOが、in vitroおよび大腸がん分離株E. coli CCR20 pks+（CCR20+）において、タンパク質合成を選択的に阻害することを示した。さらに、pksアイランドの転写活性化因子であるclbRを標的としたPNAは、HeLa細胞におけるDNA損傷応答の減弱によって示されるように、CCR20+の遺伝毒性を低減させた。clbR標的PNAで処理したCCR20+の全ゲノムトランスクリプトーム解析により、pksアイランドの強力な転写サイレンシングが認められた。これらのデータは、clbRがコリバクチンBGCを抑制するための特に強力な標的であることを示している。臨床的に意義のあるホスホロジアミデート・モルフォリノオリゴマー（PMO）ベースのclbR標的ASOは、PNAベースのASOと同等の有効性を示した。本研究は、自然界に広く存在し、しばしば遺伝的に難治性の微生物に見られるBGCを研究するための、ASOを介した非遺伝学的アプローチの一例を提示するものである。"
   }
 ]
