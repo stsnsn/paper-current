@@ -8694,6 +8694,7 @@
     "name": "Toxins",
     "scope": [
       "ecology",
+      "genomics",
       "microbiology"
     ]
   },
