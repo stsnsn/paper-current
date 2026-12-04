@@ -374006,5 +374006,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチオミクス統合解析により、再発性アフタ性潰瘍における口腔微生物叢・代謝物・免疫の相互作用が明らかになった。",
     "abstract_ja": "再発性アフタ性潰瘍（RAU）は口腔粘膜の慢性炎症性疾患であるが、その根底にある機序は依然として不明である。本研究では、RAU患者16例および健常対照群16例を対象に、口腔マイクロバイオーム、血清メタボロミクス、および免疫解析を統合的に実施した。16S rRNAシーケンシングにより、RAU患者の口腔微生物叢において構成の変化が示唆され、Fusobacterium、Moraxella、およびGranulicatellaの濃縮と、TreponemaおよびLancefieldellaの減少という傾向が認められた。PICRUSt2解析では、アミノ酸代謝および炎症性シグナル伝達に関連する機能的変化が示された。非標的メタボロミクスでは、γ-グルタミルシステイン、エイコサペンタエン酸（EPA）、クロセチン、プリスタン酸、およびシステイニル含有ジペプチドの変動を含む広範な代謝リモデリングが同定され、酸化ストレス調節および炎症性脂質代謝の障害が示唆された。KEGG解析では、システインおよびメチオニン代謝、プリン代謝、タウリンおよびヒポタウリン代謝、ならびに一次胆汁酸生合成に関連するパスウェイの濃縮がさらに示された。免疫プロファイリングでは、CD4+ Tリンパ球サブセットに有意な変化が認められ、それに伴いIL-1、IL-6、およびTNF-αレベルの上昇が認められた。統合相関解析により、異なる微生物分類群、代謝物、および炎症性サイトカインの間に強い関連性が明らかになった。総じて、これらの知見は、口腔微生物叢、血清代謝物、および免疫応答の協調的な変化がRAUに関連していることを示唆しており、RAUの生物学的特徴および今後の研究に向けた潜在的な治療標的に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag908",
+    "title": "TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion",
+    "abstract": "AbstractMotivationBiomedical knowledge graphs (KGs) record relationships among entities such as drugs, diseases, genes or proteins and phenotypes as triples, and support tasks such as drug repositioning and drug–drug interaction prediction. Many potential links are still missing from existing biomedical KGs, which limits these applications. Knowledge graph completion (KGC) infers such links from known triples. In biomedicine, it faces three challenges: the candidate space is large, semantically close candidates are hard to separate by vector similarity alone, and the type of the target entity changes with the relation.ResultsWe propose TRKG, a two-stage KGC framework that uses large language models (LLMs) for both candidate retrieval and reranking. In Stage 1, an LLM encoder shared by queries and entities is trained by contrastive learning with hard negatives and retrieves candidates from the full entity set by inner-product search. In Stage 2, the top-ranked candidates are presented to an instruction-tuned LLM as a multiple-choice question, and the model is trained by reinforcement learning with TRKG-GRPO, a group-normalized policy-gradient objective with KL regularization. On two medical datasets, PrimeKG and TCMKG, and the general-domain benchmark WN18RR, TRKG achieves the best MRR, Hits@1 and Hits@3 among the evaluated methods. Stage 2 raises Hits@1 from 26.4% to 51.0% for drug–disease prediction on PrimeKG and from 45.4% to 58.9% on TCMKG.Availability and ImplementationTRKG is implemented in PyTorch. The source code, datasets and model checkpoints are available at https://github.com/2391134843/TRKG.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag908",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag908/9186186?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6270,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag908"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aada33dcd86b5ce8ffd9453f70d73349e69440b0a3b2cfdcb8ff6b9927e82071",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ce8f4f2b927ac2ef132d74d765100030a2f9391d0f76a004e996c5a8cd0f4af3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TRKG: 生物医学知識グラフ補完のための2段階LLM検索および強化型リランキング",
+    "abstract_ja": "概要動機生物医学ナレッジグラフ（KG）は、薬物、疾患、遺伝子やタンパク質、および表現型といったエンティティ間の関係をトリプルとして記録し、薬物リポジショニングや薬物間相互作用予測などのタスクを支援する。既存の生物医学KGには依然として多くの潜在的なリンクが欠落しており、それがこれらの応用の制約となっている。ナレッジグラフ補完（KGC）は、既知のトリプルからこうしたリンクを推論する。生物医学分野において、KGCは3つの課題に直面している。すなわち、候補空間が膨大であること、意味的に近接した候補をベクトル類似度のみで判別することが困難であること、そして対象エンティティのタイプが関係に応じて変化することである。結果我々は、候補の検索とリランキングの両方に大規模言語モデル（LLM）を用いる2段階のKGCフレームワークであるTRKGを提案する。ステージ1では、クエリとエンティティで共有されるLLMエンコーダをハードネガティブを用いた対照学習で訓練し、内積探索によって全エンティティ集合から候補を検索する。ステージ2では、上位にランク付けされた候補を多肢選択式問題としてインストラクションチューニング済みLLMに提示し、KL正則化を伴うグループ正規化ポリシー勾配目的関数であるTRKG-GRPOを用いて強化学習によりモデルを訓練する。2つの医療データセットであるPrimeKGおよびTCMKG、ならびに汎用ドメインベンチマークであるWN18RRにおいて、TRKGは評価対象手法の中で最高のMRR、Hits@1、およびHits@3を達成した。ステージ2により、PrimeKGにおける薬物－疾患予測のHits@1は26.4%から51.0%に、TCMKGでは45.4%から58.9%に向上した。利用可能性と実装TRKGはPyTorchで実装されている。ソースコード、データセット、およびモデルチェックポイントは https://github.com/2391134843/TRKG で公開されている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1111/1758-2229.70466",
+    "title": "Bacteria and Fungi Soil Microbial Community Diversity and Environmental Driving Factors in Alpine Farmlands",
+    "abstract": "Soil bacterial and fungal communities exhibit distinct responses to an altitudinal gradient (2400–3200 m) in alpine farmlands on the southern slopes of the Qilian Mountains. Dominant microbial phyla remain broadly consistent across elevations. Predicted bacterial functions emphasise carbohydrate, amino acid and energy metabolism, while fungal trophic modes primarily comprise saprotrophy, pathotrophy and mixed strategies. Soil pH is the principal correlate of bacterial diversity, whereas available phosphorus is closely associated with fungal community structure and predicted functions.\n\nABSTRACT\nUnderstanding soil microbial community responses to altitudinal gradients and their potential functions is crucial for understanding biogeochemical processes in the context of climate change. Accordingly, we investigated the dynamics of microbial diversity along an altitudinal gradient (2400–3200 m) in alpine farmlands on the southern slopes of the Qilian Mountains. Bacterial and fungal communities were analysed using 16S rRNA and internal transcribed spacer (ITS) gene sequencing and their functional groups were predicted using the Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2 and FUNGuild databases. The composition of bacterial and fungal phyla remained largely consistent across altitudes. Soil bacterial communities were dominated by metabolic functional groups and enriched in activities related to carbohydrate, amino acid and energy metabolism. The trophic modes of soil fungi were primarily saprotrophic, pathotrophic or combinations of these strategies. Soil pH was the primary factor affecting bacterial diversity. For fungal communities, soil‐available phosphorus was identified as a critical variable driving structural and functional changes. The structure and functional diversity of soil microbial communities exhibited considerable selectivity toward soil physicochemical properties and were jointly regulated by factors such as soil temperature, moisture conditions, physicochemical characteristics and nutrient availability.\n\nSoil bacterial and fungal communities exhibit distinct responses to an altitudinal gradient (2400–3200 m) in alpine farmlands on the southern slopes of the Qilian Mountains. Dominant microbial phyla remain broadly consistent across elevations. Predicted bacterial functions emphasise carbohydrate, amino acid and energy metabolism, while fungal trophic modes primarily comprise saprotrophy, pathotrophy and mixed strategies. Soil pH is the principal correlate of bacterial diversity, whereas available phosphorus is closely associated with fungal community structure and predicted functions.\n\nABSTRACT\nUnderstanding soil microbial community responses to altitudinal gradients and their potential functions is crucial for understanding biogeochemical processes in the context of climate change. Accordingly, we investigated the dynamics of microbial diversity along an altitudinal gradient (2400–3200 m) in alpine farmlands on the southern slopes of the Qilian Mountains. Bacterial and fungal communities were analysed using 16S rRNA and internal transcribed spacer (ITS) gene sequencing and their functional groups were predicted using the Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2 and FUNGuild databases. The composition of bacterial and fungal phyla remained largely consistent across altitudes. Soil bacterial communities were dominated by metabolic functional groups and enriched in activities related to carbohydrate, amino acid and energy metabolism. The trophic modes of soil fungi were primarily saprotrophic, pathotrophic or combinations of these strategies. Soil pH was the primary factor affecting bacterial diversity. For fungal communities, soil-available phosphorus was identified as a critical variable driving structural and functional changes. The structure and functional diversity of soil microbial communities exhibited considerable selectivity toward soil physicochemical properties and were jointly regulated by factors such as soil temperature, moisture conditions, physicochemical characteristics and nutrient availability.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70466",
+    "date": "2026-12-02",
+    "authors": "Xunxun Qiu, \nGuangchao Cao, \nQinglin Zhao, \nShengkui Cao, \nMeiliang Zhao, \nShuang Ji, \nRongqing Cao, \nErlong Diao",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70466?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6299,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1111/1758-2229.70466"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac17034653410f166591754c8c682d286c52a42977968a97f5f0c0073eb3071f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "117606a4eb9d89e3ab157fca8251e715990918a86d55c92ba4d3b6c97c18164b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高山農地における細菌・真菌の土壌微生物群集の多様性と環境駆動要因",
+    "abstract_ja": "祁連山脈南斜面の高山農地において、土壌細菌群集および真菌群集は標高勾配（2400–3200 m）に対して異なる応答を示す。優占的な微生物門は、標高に関わらず概ね一貫している。予測された細菌機能は炭水化物、アミノ酸およびエネルギー代謝を重視しており、一方で真菌の栄養様式は主に腐生、病原生および混合戦略で構成されている。土壌pHは細菌多様性の主要な相関因子である一方、可給態リンは真菌群集の構造および予測機能と密接に関連している。\n\n要旨\n標高勾配に対する土壌微生物群集の応答とその潜在的な機能を理解することは、気候変動の文脈における生物地球化学的プロセスを理解する上で極めて重要である。そこで我々は、祁連山脈南斜面の高山農地において、標高勾配（2400–3200 m）に沿った微生物多様性の動態を調査した。細菌群集および真菌群集を16S rRNAおよび内部転写スペーサー（ITS）遺伝子シーケンシングを用いて解析し、それらの機能群をPhylogenetic Investigation of Communities by Reconstruction of Unobserved States 2およびFUNGuildデータベースを用いて予測した。細菌門および真菌門の組成は、標高に関わらず概ね一貫していた。土壌細菌群集は代謝機能群によって支配されており、炭水化物、アミノ酸およびエネルギー代謝に関連する活性に富んでいた。土壌真菌の栄養様式は、主に腐生、病原生、またはこれらの戦略の組み合わせであった。土壌pHは細菌多様性に影響を与える主要な因子であった。真菌群集においては、土壌可給態リンが構造的・機能的変化を駆動する重要な変数として同定された。土壌微生物群集の構造的・機能的多様性は、土壌の物理化学的特性に対して顕著な選択性を示し、土壌温度、水分条件、物理化学的特性および養分利用可能性などの因子によって共同的に調節されていた。\n\n祁連山脈南斜面の高山農地において、土壌細菌群集および真菌群集は標高勾配（2400–3200 m）に対して異なる応答を示す。優占的な微生物門は、標高に関わらず概ね一貫している。予測された細菌機能は炭水化物、アミノ酸およびエネルギー代謝を重視しており、一方で真菌の栄養様式は主に腐生、病原生および混合戦略で構成されている。土壌pHは細菌多様性の主要な相関因子である一方、可給態リンは真菌群集の構造および予測機能と密接に関連している。\n\n要旨\n標高勾配に対する土壌微生物群集の応答とその潜在的な機能を理解することは、気候変動の文脈における生物地球化学的プロセスを理解する上で極めて重要である。そこで我々は、祁連山脈南斜面の高山農地において、標高勾配（2400–3200 m）に沿った微生物多様性の動態を調査した。細菌群集および真菌群集を16S rRNAおよび内部転写スペーサー（ITS）遺伝子シーケンシングを用いて解析し、それらの機能群をPhylogenetic Investigation of Communities by Reconstruction of Unobserved States 2およびFUNGuildデータベースを用いて予測した。細菌門および真菌門の組成は、標高に関わらず概ね一貫していた。土壌細菌群集は代謝機能群によって支配されており、炭水化物、アミノ酸およびエネルギー代謝に関連する活性に富んでいた。土壌真菌の栄養様式は、主に腐生、病原生、またはこれらの戦略の組み合わせであった。土壌pHは細菌多様性に影響を与える主要な因子であった。真菌群集においては、土壌可給態リンが構造的・機能的変化を駆動する重要な変数として同定された。土壌微生物群集の構造的・機能的多様性は、土壌の物理化学的特性に対して顕著な選択性を示し、土壌温度、水分条件、物理化学的特性および養分利用可能性などの因子によって共同的に調節されていた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.isci.2026.118068",
+    "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account.",
+    "abstract": "This study presents the viral communities in Bay of Bengal abyssal deep-sea sediment (3,747 m depth) characterized by employing metagenome based characterization. Illumina sequencing of virus-enriched sediment generated 39.4 million reads. A large proportion of these reads of ∼70% remained unclassified. The virome was dominated by dsDNA viruses, particularly Caudoviricetes, with Kyanoviridae as the most abundant family. As a result of assembly, 209 high-confidence viral contigs were recovered, and the gene-sharing network analysis revealed no clustering with known reference genomes, confirming predominantly uncharacterized viral lineages. Host predictions linked viruses to Pseudomonadota, Bacteroidota, and archaeal taxa including Nanoarchaeota. Functional annotation identified genes related to DNA replication and nucleotide metabolism, with limited auxiliary metabolic genes (AMGs) associated with carbohydrate and redox pathways. One complete circular ssDNA genome (Genomoviridae) was recovered. Overall, the Bay of Bengal deep-sea sediment harbors highly diverse, largely uncharacterized viral communities with potential roles in benthic biogeochemical cycling.",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.118068",
+    "date": "2026-11-04",
+    "authors": "Athira MT, Aneesa KA, Anup N, Singh NL, Kurian J, Chaithanya ER, Antony SP.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43116183",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818947",
+    "pmid": "43116183",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "metagenom",
+        "metagenome",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3691,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1016/j.isci.2026.118068"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e636d12769a87e22d7e12da53334e3925ed292ce5788897ef705192b704826bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "96fe816ca8c0137f42ff3ff49e3199e23654a3f7a6ab288829f66fd64388416f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ベンガル湾深海堆積物におけるウイルスの多様性と機能の解明：初のウイルスーム解析",
+    "abstract_ja": "本研究では、メタゲノムに基づく特性解析を用いて、ベンガル湾の深海底堆積物（水深3,747m）におけるウイルス群集を提示する。ウイルス濃縮堆積物のイルミナシーケンシングにより、3,940万リードが得られた。これらのリードの大部分（約70%）は未分類のままであった。バイロームはdsDNAウイルス、特にカウドウイルス綱が支配的であり、最も豊富に存在する科はキアノウイルス科であった。アセンブリの結果、209個の高信頼度ウイルスコンティグが回収され、遺伝子共有ネットワーク解析では既知の参照ゲノムとのクラスター形成は認められず、主に未特性解析のウイルス系統であることが確認された。宿主予測により、ウイルスはPseudomonadota、Bacteroidota、およびNanoarchaeotaを含む古細菌分類群に関連付けられた。機能アノテーションにより、DNA複製およびヌクレオチド代謝に関連する遺伝子が同定され、糖代謝および酸化還元経路に関連する補助代謝遺伝子（AMGs）は限定的であった。完全な環状ssDNAゲノム1つ（Genomoviridae）が回収された。総じて、ベンガル湾の深海底堆積物には、底生生物地球化学的循環において役割を果たす可能性のある、極めて多様で大部分が未特性解析のウイルス群集が存在する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag354",
+    "title": "Differential drought sensitivity of total and active wheat rhizosphere microbiome during rainfall reduction",
+    "abstract": "AbstractRoot-associated microorganisms play a pivotal role in helping plants adapt to drought stress. However, the underlying mechanisms of the rhizospheric microbiome under limiting soil moisture remain largely unresolved. Integrating total and active microbiome analyses enables better interpretation of microbial responses to climate change-associated water stress. We assessed the effect of reduced rainfall on two wheat genotypes, drought-tolerant (DT) and drought-sensitive (DS), using rainout shelters designed to allow 100%, 75%, 50%, and 25% of natural precipitation to reach the crop. At the peak of the growing season, rhizosphere samples were collected for metagenomic (MG) and metatranscriptomic (MT) sequencing. In parallel, rhizosphere volatile organic compounds (VOCs) were collected and analysed. Differential expression analysis of MT data using MG abundance as a cofactor was performed by comparing all treatments to the 100% precipitation control. Our results demonstrate that particularly oxidative stress-related transcripts intensify in DS as rainfall decreases. Transcriptomic shifts primarily involved upregulation of transcripts associated with antioxidant (catalase, superoxide dismutase), heat shock proteins (Hsp10, Hsp60, DnaK/DnaJ, GroEL, GroES), as well as microbial functions related to osmoregulation, proline and glycine betaine (PutA, PutP, OpuBB), and putative plant growth-promoting traits such as auxin production and phosphate solubilization. Moreover, VOCs emissions differed significantly between the control and treatments, with higher emissions, particularly acetates, in the DS genotype than in the DT genotype. Overall, pronounced shifts in active microbial functions and VOC emissions under reduced rainfall indicate high sensitivity and functional plasticity of the active microbiome, whereas the total microbiome remains robust under rainfall reduction.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag354",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag354/9190693?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6262,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/ismeco/ycag354"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1ee193baedb983138dd1bd20dcd447b0ac69531b1fbff65af7e1e04ccbfc816e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ed21431aebdbcb917610523a38c6a2ecfe4eaa4069adf4cc6ba441fee1f460cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:39:28.153799+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "降雨量減少時における小麦根圏マイクロバイオーム全体と活性型の干ばつ感受性の差異",
+    "abstract_ja": "要旨根圏関連微生物は、植物が乾燥ストレスに適応する上で極めて重要な役割を担っている。しかし、土壌水分制限下における根圏マイクロバイオームの根底にあるメカニズムは、依然として大部分が未解明のままである。全マイクロバイオーム解析と活性マイクロバイオーム解析を統合することで、気候変動に伴う水ストレスに対する微生物応答をより適切に解釈することが可能となる。本研究では、自然降水量の100%、75%、50%、および25%が作物に到達するように設計されたレインアウトシェルターを用い、2つの小麦遺伝子型（耐乾性（DT）および耐乾性感受性（DS））に対する降水量減少の影響を評価した。生育期の最盛期に、メタゲノム（MG）およびメタトランスクリプトーム（MT）シーケンシングのために根圏サンプルを採取した。並行して、根圏揮発性有機化合物（VOCs）を採取し分析した。MG存在量を共因子として用いたMTデータの発現変動解析を、すべての処理区を100%降水量対照区と比較することで実施した。その結果、降水量の減少に伴い、特に酸化ストレス関連の転写産物がDSにおいて増強することが示された。トランスクリプトームの変動には、主に抗酸化物質（カタラーゼ、スーパーオキシドジスムターゼ）、熱ショックタンパク質（Hsp10, Hsp60, DnaK/DnaJ, GroEL, GroES）、および浸透圧調節に関連する微生物機能、プロリンおよびグリシンベタイン（PutA, PutP, OpuBB）、ならびにオーキシン産生やリン酸可溶化といった植物成長促進特性と推定される因子の発現上昇が関与していた。さらに、VOCsの排出量は対照区と処理区の間で有意に異なり、DS遺伝子型ではDT遺伝子型よりも、特に酢酸塩の排出量が多かった。総じて、降水量減少下における活性微生物機能およびVOCs排出量の顕著な変動は、活性マイクロバイオームの高い感受性と機能的可塑性を示している一方で、全マイクロバイオームは降水量減少下においても頑健なままである。"
   }
 ]
