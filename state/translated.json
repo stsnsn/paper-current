@@ -355830,7 +355830,7 @@
   {
     "id": "10.1093/bioinformatics/btag819",
     "title": "siRBench: a reproducible benchmark and reference models for siRNA efficacy prediction",
-    "abstract": "AbstractMotivationDifferences in data processing, model selection and evaluation impede comparisons of siRNA efficacy predictors.ResultssiRBench harmonizes 4,098 public in-vitro efficacy records and compares six siRNA predictors, frozen and fine-tuned TabPFN-3.5, simple baselines and five Agentomics-derived reference models. Grouped folds separate related targets and similar guides. Grouped Pearson correlations were 0.630/0.631 for TabPFN versus 0.593 for feature-matched ridge. Paired intervals supported improvement over ridge but did not separate TabPFN from siRNADiscovery, and fine-tuning added no clear grouped benefit. Exploratory comparisons of seven feature groups suggested a modest grouped benefit from flanking sequence, with uncertain HeLa transfer, and no clear improvement from added AGO2 or local structural features. These findings support feature-matched baselines and evaluation across targets and experimental contexts when developing new predictors.Availability and implementationhttps://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.Supplementary informationSupplementary methods and results accompany this article.",
+    "abstract": "AbstractMotivationDifferences in data processing, model selection, and evaluation impede comparisons of small interfering RNA (siRNA) efficacy predictors.ResultssiRBench harmonizes 4098 public in vitro efficacy records into a unified benchmark and compares six siRNA predictors, frozen and fine-tuned TabPFN-3.5, simple baselines, and five Agentomics-derived reference models. Grouped folds separate related targets and similar guides. Fine-tuned TabPFN had the highest grouped R² point estimate (0.399), followed by frozen TabPFN (0.397) and Agentomicsridge (0.388). Grouped Pearson correlations were 0.630/0.631 for TabPFN versus 0.593 for feature-matched ridge. Paired intervals supported improvement over ridge but did not separate TabPFN from siRNADiscovery, and fine-tuning added no clear grouped benefit. Exploratory comparisons of seven feature groups suggested a modest grouped benefit from the flanking sequence, with uncertain HeLa transfer, and no clear improvement from added AGO2 or local structural features. These findings support feature-matched baselines and evaluation across targets and experimental contexts when developing new predictors.Availability and implementationhttps://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.",
     "journal": "Bioinformatics",
     "doi": "10.1093/bioinformatics/btag819",
     "date": "2026-11-30",
@@ -355838,7 +355838,7 @@
     "tags": [
       "微生物学"
     ],
-    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag819/9136458?rss=1",
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag819/9136458?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -355860,12 +355860,18 @@
         "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 5940,
     "collected_at": "2026-11-30T11:43:13.611843+00:00",
     "collected_date": "2026-11-30",
     "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml",
       "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
     ],
     "first_seen": "2026-11-30",
@@ -355880,15 +355886,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "0ae92423c744fc373cfb7b3a7e5c053db784528d66320344bdc21cb377d07070",
+        "hash": "295cd3c4eeb3665f1684923bf03f722ba6b5636e1aa5b5ece84769c2f4fe6492",
         "model": "plamo-3-translate-2b",
-        "date": "2026-11-30T12:15:04.913643+00:00",
+        "date": "2026-12-04T19:47:33.824247+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "siRBench: siRNA有効性予測のための再現可能なベンチマークおよびリファレンスモデル",
-    "abstract_ja": "要旨動機データ処理、モデル選択、および評価における相違が、siRNA有効性予測因子の比較を妨げている。結果siRBenchは、4,098件の公開in-vitro有効性記録を統合し、6種類のsiRNA予測因子（凍結およびファインチューニング済みのTabPFN-3.5、単純なベースライン、およびAgentomics由来の5つの参照モデル）を比較した。グループ化されたフォールドにより、関連する標的と類似したガイドが区別された。グループ化されたピアソン相関係数は、TabPFNが0.630/0.631であったのに対し、特徴量マッチング済みリッジは0.593であった。対応のある区間はリッジに対する改善を支持したが、TabPFNとsiRNADiscoveryを区別するものではなく、ファインチューニングによる明確なグループ化された利点は認められなかった。7つの特徴量グループを用いた探索的比較では、フランキング配列による緩やかなグループ化された利点が示唆されたが、HeLa転移については不確実であり、AGO2や局所構造特徴量の追加による明確な改善は認められなかった。これらの知見は、新規予測因子を開発する際、特徴量マッチング済みのベースラインを用い、標的や実験条件を横断して評価を行うことを支持するものである。利用可能性および実装https://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018.補足情報補足的な手法および結果が本論文に付随している。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "要旨動機データ処理、モデル選択、および評価における差異が、小干渉RNA（siRNA）有効性予測因子の比較を妨げている。結果siRBenchは、4,098件の公開in vitro有効性記録を統一的なベンチマークに統合し、凍結およびファインチューニング済みのTabPFN-3.5、単純なベースライン、およびAgentomics由来の5つの参照モデルという6つのsiRNA予測因子を比較した。グループ化されたフォールド値により、関連する標的と類似したガイドが区別された。ファインチューニング済みTabPFNが最も高いグループ化R²点推定値（0.399）を示し、次いで凍結TabPFN（0.397）、Agentomicsridge（0.388）となった。グループ化されたピアソン相関係数は、TabPFNが0.630/0.631であったのに対し、特徴量マッチング済みリッジは0.593であった。対応のある区間推定値はリッジに対する改善を支持したが、TabPFNをsiRNADiscoveryから区別するものではなく、ファインチューニングによる明確なグループ化上の利点は認められなかった。7つの特徴量グループを用いた探索的比較では、フランキング配列による緩やかなグループ化上の利点が示唆されたが、HeLa転移については不確実であり、AGO2や局所構造特徴量の追加による明確な改善は見られなかった。これらの知見は、新規予測因子を開発する際、特徴量マッチング済みのベースラインを採用し、標的や実験条件を横断して評価を行うことを支持するものである。利用可能性および実装https://github.com/dimostzim/siRBench; archive: https://doi.org/10.5281/zenodo.23457018."
   },
   {
     "id": "10.3389/fmicb.2026.1956221",
@@ -374880,5 +374886,204 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ディールリズムは、生命の宿主ドメイン全体における海洋ウイルス群集の構造と活性を規定する。",
     "abstract_ja": "本研究において、著者らは海湾で3日間にわたるメタオミクス研究を実施し、細菌や古細菌から原生生物に至る宿主ドメイン全体にわたるウイルス補助遺伝子の日周発現を含む、リズム性のウイルス活性を明らかにした。これは、ウイルスが環境シグナルと同期していることを示唆している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag386",
+    "title": "Correction to: Signing protein–protein interaction networks",
+    "abstract": "This is a correction to: Lorenzo Federico Signorini, Martin Kupiec, Roded Sharan, Signing protein–protein interaction networks, Bioinformatics, Volume 42, Issue 1, January 2026, btaf674, https://doi.org/10.1093/bioinformatics/btaf674",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag386",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag386/9169055?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6295,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag386"
+    ],
+    "translation": {
+      "title": {
+        "hash": "75228d1346c7b1b72d5e17dec93c86242580d6d17853f52a9005ff780a9f64e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7fd00af6b3a242d2a4fd0fa19f438d35fda269fd279cdaae5cceefa9efee558e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "訂正：タンパク質間相互作用ネットワークの標識",
+    "abstract_ja": "本稿は、Lorenzo Federico Signorini, Martin Kupiec, Roded Sharan, Signing protein–protein interaction networks, Bioinformatics, Volume 42, Issue 1, January 2026, btaf674, https://doi.org/10.1093/bioinformatics/btaf674 の訂正である。"
+  },
+  {
+    "id": "10.1093/femsml/uqag040",
+    "title": "The novel Candida albicans receptor CLEC12A decreases pro-inflammatory responses and abrogates DECTIN-1-mediated NF-κB activation",
+    "abstract": "AbstractCandida albicans poses a major threat to immunocompromised patients, and systemic infections result in mortality rates of up to 40% even under anti-fungal treatment. Cells of the innate immune system like monocytes and macrophages are the first line of defense during fungal infections, and they identify C. albicans by several pattern recognition receptors, including the ITAM-bearing C-type lectin receptor DECTIN-1. In the present study, we identified the ITIM-bearing C-type lectin receptor CLEC12A as a novel receptor for C. albicans and other fungi, including C. auris, C. glabrata, and Aspergillus fumigatus. Using Fc-fusion proteins, we found the murine Clec12a extracellular domain to recognize live and heat-killed yeast cells, hyphae and pseudohyphae, respectively, which represent the three major growth forms of this fungal pathogen found in the human host. C. albicans recognition by human monocytes induced a rapid reduction of CLEC12A protein levels and an intracellular recruitment of the SHP-1 phosphatase to CLEC12A. When CLEC12A epitopes were blocked on Candida cells, human monocytes produced increased amounts of TNF upon stimulation. A functional Clec12a–C. albicans interaction was also found in mouse bone marrow-derived macrophages, where Clec12a was recruited to contact areas with the pathogen. Furthermore, bone marrow-derived macrophages from Clec12a−/− mice displayed higher Tnf and Cxcl1/Kc secretion than wild type macrophages after stimulation with heat-killed C. albicans. Using an NF-ĸB reporter cell system, we demonstrated that CLEC12A co-expression reduced DECTIN-1-dependent NF-κB activation in response to C. albicans. In summary, our data indicate a functional negative modulation of the major fungal receptor DECTIN-1 by the novel C. albicans receptor CLEC12A.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag040",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag040/9190626?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Candida",
+        "fungal",
+        "fungi",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6267,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/femsml/uqag040"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a4dfffd031012e0d5867ea4026c1ae1e6c6f7a553f44d684ccba074eda7d141",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e9524308404e2d02f0f5bad4754bd5bb22dff93ef0a64efdca1895174388eeee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新規候補タンパク質CLEC12Aは炎症促進応答を減弱させ、DECTIN-1介在性NF-κB活性化を消失させる。",
+    "abstract_ja": "要旨Candida albicansは免疫不全患者にとって重大な脅威であり、全身性感染症は抗真菌治療下においても最大40%の死亡率をもたらす。単球やマクロファージなどの自然免疫系の細胞は、真菌感染症における第一防衛線であり、ITAM結合型C型レクチン受容体DECTIN-1を含む複数のパターン認識受容体によってC. albicansを識別する。本研究において、我々はITIM結合型C型レクチン受容体CLEC12Aを、C. albicansおよびC. auris、C. glabrata、Aspergillus fumigatusを含む他の真菌に対する新規受容体として同定した。Fc融合タンパク質を用いて、マウスClec12aの細胞外ドメインが、ヒト宿主に存在するこの真菌病原体の3つの主要な増殖形態である生菌および熱死酵母細胞、菌糸、ならびに偽菌糸をそれぞれ認識することを見出した。ヒト単球によるC. albicansの認識は、CLEC12Aタンパク質レベルの急速な低下と、SHP-1ホスファターゼのCLEC12Aへの細胞内動員を誘導した。Candida細胞においてCLEC12Aエピトープを遮断すると、ヒト単球は刺激時にTNFの産生量を増加させた。また、マウス骨髄由来マクロファージにおいても機能的なClec12a–C. albicans相互作用が認められ、Clec12aは病原体との接触部位に動員された。さらに、Clec12a−/−マウス由来の骨髄由来マクロファージは、熱死C. albicansによる刺激後、野生型マクロファージよりも高いTnfおよびCxcl1/Kc分泌を示した。NF-κBレポーター細胞系を用いて、CLEC12Aの共発現がC. albicansに対するDECTIN-1依存的なNF-κB活性化を減弱させることを実証した。要約すると、我々のデータは、新規C. albicans受容体CLEC12Aによる主要な真菌受容体DECTIN-1の機能的な負の調節を示している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1321",
+    "title": "Functional nexus of MTREC, inositol pyrophosphate dynamics, CPF, and the nuclear exosome promotes RNA 3′-processing/termination in fission yeast",
+    "abstract": "AbstractThe fission yeast phosphate acquisition regulon is repressed under phosphate-replete conditions by lncRNA-mediated transcriptional interference. Inositol pyrophosphatase mutations that increase inositol-1-pyrophosphates (IPPs) elicit precocious PHO lncRNA transcription termination, which causes toxicity via derepressed expression of glycerophosphocholine transporter Tgp1. IPP toxicosis is suppressed by loss-of-function mutations in subunits of the Cleavage and Polyadenylation Factor (CPF) complex. Here, we show that toxicity is suppressed by (i) missense mutations of the RNA helicase Mtl1 and the tandem zinc-finger protein Red5, both of which are essential constituents of the MTREC complex implicated in nuclear RNA surveillance, exosome recruitment, and transcription termination; (ii) deletion of MTREC subunit Red1; and (iii) missense mutation or deletion of Pab2, the nuclear poly(A) binding protein that interacts with MTREC and the nuclear exosome. IPP toxicosis is also suppressed by a nuclease-inactivating mutation of nuclear exosome subunit Rrp6. Epistasis analysis reveals a network of mutational synergies, within the MTREC•Pab2•Rrp6 axis and between Mtl1, Red1, Pab2, and components of CPF. Our findings offer new insights into the functional organization of MTREC and the nexus of MTREC, IPP dynamics, CPF, and RNA 3′-processing/termination.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1321",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1321/9189708?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6274,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1321"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0a0b0bf559fda172386479d00ca4c9b4a97d8327f15eb09660a5a60454c8f102",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a51cfaa7706bed79111474490112368fac7d690037435923856d60c7f59dd03b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:47:33.824247+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MTREC、イノシトールピロリン酸動態、CPF、および核エクソソームの機能的連関が、分裂酵母におけるRNA 3′末端処理・終結を促進する",
+    "abstract_ja": "要旨 分裂酵母のリン酸獲得調節機構は、リン酸充足条件下において、lncRNA介在性の転写干渉により抑制される。イノシトール-1-ピロリン酸（IPP）を増加させるイノシトールピロホスファターゼ変異は、PHO lncRNAの早期転写終結を誘発し、これがグリセロホスホコリン輸送体Tgp1の脱抑制発現を介して毒性を引き起こす。IPP毒性症は、切断・ポリアデニル化因子（CPF）複合体のサブユニットにおける機能喪失変異によって抑制される。本研究では、毒性が(i)核RNA監視、エクソソーム動員、および転写終結に関与するMTREC複合体の必須構成要素であるRNAヘリカーゼMtl1およびタンデム型ジンクフィンガータンパク質Red5のミスセンス変異、(ii)MTRECサブユニットRed1の欠失、および(iii)MTRECおよび核エクソソームと相互作用する核ポリ(A)結合タンパク質Pab2のミスセンス変異または欠失によって抑制されることを示す。また、核エクソソームサブユニットRrp6のヌクレアーゼ不活化変異によってもIPP毒性症は抑制される。エピスタシス解析により、MTREC•Pab2•Rrp6軸内、およびMtl1、Red1、Pab2とCPF構成要素との間で、変異相乗効果のネットワークが存在することが明らかになった。本知見は、MTRECの機能的構成、およびMTREC、IPP動態、CPF、ならびにRNA 3′-プロセシング/終結の連関に関する新たな知見を提供するものである。"
   }
 ]
