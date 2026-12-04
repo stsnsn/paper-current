@@ -374311,5 +374311,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "降雨量減少時における小麦根圏マイクロバイオーム全体と活性型の干ばつ感受性の差異",
     "abstract_ja": "要旨根圏関連微生物は、植物が乾燥ストレスに適応する上で極めて重要な役割を担っている。しかし、土壌水分制限下における根圏マイクロバイオームの根底にあるメカニズムは、依然として大部分が未解明のままである。全マイクロバイオーム解析と活性マイクロバイオーム解析を統合することで、気候変動に伴う水ストレスに対する微生物応答をより適切に解釈することが可能となる。本研究では、自然降水量の100%、75%、50%、および25%が作物に到達するように設計されたレインアウトシェルターを用い、2つの小麦遺伝子型（耐乾性（DT）および耐乾性感受性（DS））に対する降水量減少の影響を評価した。生育期の最盛期に、メタゲノム（MG）およびメタトランスクリプトーム（MT）シーケンシングのために根圏サンプルを採取した。並行して、根圏揮発性有機化合物（VOCs）を採取し分析した。MG存在量を共因子として用いたMTデータの発現変動解析を、すべての処理区を100%降水量対照区と比較することで実施した。その結果、降水量の減少に伴い、特に酸化ストレス関連の転写産物がDSにおいて増強することが示された。トランスクリプトームの変動には、主に抗酸化物質（カタラーゼ、スーパーオキシドジスムターゼ）、熱ショックタンパク質（Hsp10, Hsp60, DnaK/DnaJ, GroEL, GroES）、および浸透圧調節に関連する微生物機能、プロリンおよびグリシンベタイン（PutA, PutP, OpuBB）、ならびにオーキシン産生やリン酸可溶化といった植物成長促進特性と推定される因子の発現上昇が関与していた。さらに、VOCsの排出量は対照区と処理区の間で有意に異なり、DS遺伝子型ではDT遺伝子型よりも、特に酢酸塩の排出量が多かった。総じて、降水量減少下における活性微生物機能およびVOCs排出量の顕著な変動は、活性マイクロバイオームの高い感受性と機能的可塑性を示している一方で、全マイクロバイオームは降水量減少下においても頑健なままである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag909",
+    "title": "Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes",
+    "abstract": "AbstractMotivationLong-read sequencing has overcome many limitations of short-read technologies, yet long reads alone rarely produce chromosome-level genome assemblies. Scaffolding contigs into chromosome-scale structures requires long-range genomic information, such as optical maps, genetic maps, or Hi-C data. Although Hi-C-based scaffolding tools are widely used, their performance has not been comprehensively compared across different data types and assembly contexts.ResultsWe evaluated seven Hi-C-based scaffolding tools across 32 data combinations representing different species, sequencing technologies, ploidy levels, and Hi-C sequencing depths. We used complementary metrics, including BUSCO, QUAST, k-mer-based correctness and completeness metrics, consensus quality value (QV), LTR Assembly Index (LAI), CRAQ, and edison, alongside an analysis of scaffolding quality across complex genomic regions. Our findings indicate that next-generation scaffolding tools, particularly YaHS and HapHiC, offer superior robustness, remarkable stability, and higher overall assembly quality. This study provides valuable insights to help researchers select appropriate scaffolding tools based on their specific data characteristics and identifies potential directions for algorithmic improvements in genome scaffolding.Availabilityk-mer-based evaluation tool for Assembly software (KETA) can be downloaded from https://github.com/YanChunL/KETA and has been deposited on Zenodo under DOI https://doi.org/10.5281/zenodo.21960931.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag909",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag909/9185760?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6271,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag909"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d1827afa6e9e810a2e6cba18cde08740badba94ca62dc58e75cd905a6bd6ed25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "51ecbe70a27191ba9fe2a9bcd238e4c58f5f6d898715d2e597bc29f57d4c599a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複雑な真核生物ゲノムにおけるHi-Cベースの7つの足場構築ツールの包括的評価",
+    "abstract_ja": "要旨動機ロングリードシーケンシングは、ショートリード技術の多くの限界を克服したが、ロングリード単独で染色体レベルのゲノムアセンブリが得られることは稀である。コンティグを染色体スケールの構造へとスキャフォールディングするには、光学マップ、遺伝子マップ、あるいはHi-Cデータなどの長距離ゲノム情報が必要となる。Hi-Cベースのスキャフォールディングツールは広く利用されているが、その性能は異なるデータタイプやアセンブリコンテキスト間で包括的に比較されていない。結果異なる種、シーケンシング技術、倍数性レベル、およびHi-Cシーケンシング深度を代表する32通りのデータ組み合わせを用いて、7つのHi-Cベースのスキャフォールディングツールを評価した。BUSCO、QUAST、k-merベースの正確性および完全性指標、コンセンサス品質値（QV）、LTRアセンブリインデックス（LAI）、CRAQ、およびedisonを含む相補的な指標を用い、併せて複雑なゲノム領域におけるスキャフォールディング品質の解析を行った。その結果、次世代のスキャフォールディングツール、特にYaHSおよびHapHiCは、優れた頑健性と顕著な安定性、およびより高い全体的なアセンブリ品質を備えていることが示された。本研究は、研究者が特定のデータ特性に基づいて適切なスキャフォールディングツールを選択する際に役立つ貴重な知見を提供するとともに、ゲノムスキャフォールディングにおけるアルゴリズム改善の潜在的な方向性を提示するものである。利用可能性アセンブリソフトウェア用のk-merベース評価ツール（KETA）は https://github.com/YanChunL/KETA からダウンロード可能であり、ZenodoにDOI https://doi.org/10.5281/zenodo.21960931 で寄託されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70487",
+    "title": "Plant Microbiome Responses to Multi‐Driver Climate Stress: Mechanisms, Cross‐Kingdom Interactions, and Translational Priorities",
+    "abstract": "Climate change restructures plant microbiome assembly and function through four intersecting drivers: drought, heat, salinity, and elevated CO2, whose combined effects exceed single‐driver adaptive thresholds. Hence, cross‐kingdom bacteria‐AMF interactions across the rhizosphere and phyllosphere, evaluated through a hierarchy of interventions from single‐strain inoculants to community manipulation, provide the most tractable pathway to climate‐resilient crop production.\n\nABSTRACT\nClimate change intensifies drought, heat, soil salinization, and rising atmospheric CO2 concentrations in combinations that exceed the adaptive capacity of conventional crop improvement strategies. Plant microbiome constitutes a dynamic layer of plant resilience that responds in real time to these stressors. This review synthesizes mechanistic evidence for how these four climate drivers, including the underappreciated role of elevated CO2 (eCO2) in restructuring rhizosphere community composition, alter plant microbiome assembly and functional service delivery to host plants. Plant‐beneficial bacteria and arbuscular mycorrhizal fungi operate through complementary pathways that span ACC deaminase‐mediated ethylene regulation, hyphal water transport, glomalin‐mediated soil aggregate stabilization, and hyphosphere‐mediated phosphorus mineralization, collectively addressing the physiological consequences of multiple co‐occurring stresses. A hierarchy of microbiome‐based interventions from single‐strain inoculants through synthetic microbial communities to whole‐community transplantation is critically evaluated, identifying conditions under which each tier succeeds or fails. Furthermore, five specific research priorities are proposed, addressing eCO2 as an independent modifier of inoculant efficacy, cross‐kingdom bacteria‐AMF consortium design, seed microbiome engineering, Casparian strip biology, and eCO2‐inclusive multi‐stress validation frameworks. Despite these limitations, the plant microbiome offers a potentially durable and scalable lever for climate‐resilient crop production, contingent on resolving these constraints through the integrated research agenda set out here.\n\nClimate change restructures plant microbiome assembly and function through four intersecting drivers: drought, heat, salinity, and elevated CO2, whose combined effects exceed single-driver adaptive thresholds. Hence, cross-kingdom bacteria-AMF interactions across the rhizosphere and phyllosphere, evaluated through a hierarchy of interventions from single-strain inoculants to community manipulation, provide the most tractable pathway to climate-resilient crop production.\n\nABSTRACT\nClimate change intensifies drought, heat, soil salinization, and rising atmospheric CO2 concentrations in combinations that exceed the adaptive capacity of conventional crop improvement strategies. Plant microbiome constitutes a dynamic layer of plant resilience that responds in real time to these stressors. This review synthesizes mechanistic evidence for how these four climate drivers, including the underappreciated role of elevated CO2 (eCO2) in restructuring rhizosphere community composition, alter plant microbiome assembly and functional service delivery to host plants. Plant-beneficial bacteria and arbuscular mycorrhizal fungi operate through complementary pathways that span ACC deaminase-mediated ethylene regulation, hyphal water transport, glomalin-mediated soil aggregate stabilization, and hyphosphere-mediated phosphorus mineralization, collectively addressing the physiological consequences of multiple co-occurring stresses. A hierarchy of microbiome-based interventions from single-strain inoculants through synthetic microbial communities to whole-community transplantation is critically evaluated, identifying conditions under which each tier succeeds or fails. Furthermore, five specific research priorities are proposed, addressing eCO2 as an independent modifier of inoculant efficacy, cross-kingdom bacteria-AMF consortium design, seed microbiome engineering, Casparian strip biology, and eCO2-inclusive multi-stress validation frameworks. Despite these limitations, the plant microbiome offers a potentially durable and scalable lever for climate-resilient crop production, contingent on resolving these constraints through the integrated research agenda set out here.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70487",
+    "date": "2026-12-02",
+    "authors": "Oluwaseyi Samuel Olanrewaju, \nKazeem Adekunle Alayande, \nCornelius Carlos Bezuidenhout, \nEverlon Cid Rigobelo, \nGustavo Santoyo, \nOlubukola Oluranti Babalola, \nClarisse Brigido",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70487?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungi",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6300,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1111/1758-2229.70487"
+    ],
+    "translation": {
+      "title": {
+        "hash": "91dff9b31589d17d5dddc458aab384ebc653cfe4ffedac409c50c2fd53e7a907",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a070fa6eb3253e688484e26e512e033649d9f76b3ead14d65b4d3c19b5108e70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチドライバー気候ストレスに対する植物マイクロバイオームの応答：メカニズム、界横断的相互作用、およびトランスレーショナルな優先課題",
+    "abstract_ja": "気候変動は、干ばつ、高温、塩類化、およびCO2濃度上昇という4つの相互に作用する要因を通じて、植物マイクロバイオームの構成と機能を再構築しており、これらの複合的な影響は単一要因による適応閾値を超える。したがって、単一菌株の接種剤から群集操作に至る介入の階層構造を通じて評価される、根圏および葉圏にわたる界横断的な細菌-AMF相互作用は、気候レジリエンスを備えた作物生産への最も扱いやすい経路となる。\n\n要旨\n気候変動は、干ばつ、高温、土壌塩類化、および大気中CO2濃度の上昇を、従来の作物改良戦略の適応能力を超える組み合わせで激化させる。植物マイクロバイオームは、これらのストレス要因にリアルタイムで応答する植物レジリエンスの動的な層を構成する。本総説では、根圏群集組成の再構築におけるCO2濃度上昇（eCO2）の過小評価されてきた役割を含む、これら4つの気候要因が、植物マイクロバイオームの構成および宿主植物への機能的サービスの提供をどのように変化させるかについて、メカニズム的な根拠を統合的に提示する。植物に有益な細菌およびアーバスキュラー菌根菌は、ACC脱アミノ酵素を介したエチレン調節、菌糸による水輸送、グロマリンを介した土壌凝集体の安定化、および菌圏を介したリンの無機化にわたる相補的な経路を通じて機能し、複数の共起ストレスによる生理学的帰結に総合的に対処する。単一菌株の接種剤から合成微生物群集、さらには群集全体の移植に至る、マイクロバイオームに基づく介入の階層構造を批判的に評価し、各階層が成功または失敗する条件を特定する。さらに、接種剤の有効性の独立した修飾因子としてのeCO2、界横断的な細菌-AMFコンソーシアム設計、種子マイクロバイオーム工学、カスパリアンストリップ生物学、およびeCO2を包含するマルチストレス検証フレームワークという5つの具体的な研究優先事項を提案する。これらの限界はあるものの、植物マイクロバイオームは、ここで提示した統合的な研究アジェンダを通じてこれらの制約が解消されることを条件として、気候レジリエンスを備えた作物生産のための、潜在的に持続可能で拡張可能な手段となり得る。\n\n気候変動は、干ばつ、高温、塩類化、およびCO2濃度上昇という4つの相互に作用する要因を通じて、植物マイクロバイオームの構成と機能を再構築しており、これらの複合的な影響は単一要因による適応閾値を超える。したがって、単一菌株の接種剤から群集操作に至る介入の階層構造を通じて評価される、根圏および葉圏にわたる界横断的な細菌-AMF相互作用は、気候レジリエンスを備えた作物生産への最も扱いやすい経路となる。\n\n要旨\n気候変動は、干ばつ、高温、土壌塩類化、および大気中CO2濃度の上昇を、従来の作物改良戦略の適応能力を超える組み合わせで激化させる。植物マイクロバイオームは、これらのストレス要因にリアルタイムで応答する植物レジリエンスの動的な層を構成する。本総説では、根圏群集組成の再構築におけるCO2濃度上昇（eCO2）の過小評価されてきた役割を含む、これら4つの気候要因が、植物マイクロバイオームの構成および宿主植物への機能的サービスの提供をどのように変化させるかについて、メカニズム的な根拠を統合的に提示する。植物に有益な細菌およびアーバスキュラー菌根菌は、ACC脱アミノ酵素を介したエチレン調節、菌糸による水輸送、グロマリンを介した土壌凝集体の安定化、および菌圏を介したリンの無機化にわたる相補的な経路を通じて機能し、複数の共起ストレスによる生理学的帰結に総合的に対処する。単一菌株の接種剤から合成微生物群集、さらには群集全体の移植に至る、マイクロバイオームに基づく介入の階層構造を批判的に評価し、各階層が成功または失敗する条件を特定する。さらに、接種剤の有効性の独立した修飾因子としてのeCO2、界横断的な細菌-AMFコンソーシアム設計、種子マイクロバイオーム工学、カスパリアンストリップ生物学、およびeCO2を包含するマルチストレス検証フレームワークという5つの具体的な研究優先事項を提案する。これらの限界はあるものの、植物マイクロバイオームは、ここで提示した統合的な研究アジェンダを通じてこれらの制約が解消されることを条件として、気候レジリエンスを備えた作物生産のための、潜在的に持続可能で拡張可能な手段となり得る。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag027",
+    "title": "The discovery of an external bacterial niche reframes sequencing-based microbiomes in a freshwater sponge",
+    "abstract": "AbstractAnimals maintain beneficial associations with microbes while avoiding parasitism, often by physically segregating microbes from host tissues. However, sponges (Porifera) are frequently cited as an exception, with bacteria being shown to reside directly within the host mesohyl—an interior space composed of extracellular matrix and migratory cells. Yet this model rests largely on studies of field-collected specimens, where experimental control and spatial resolution are limited. Here, we exploit the experimental advantages of the freshwater sponge Ephydatia muelleri—culturable in the laboratory and highly amenable to confocal imaging—to directly address the spatial organization and transmission of host-associated bacteria. Contrary to expectations from studies of marine sponge systems, and to predictions from microbiome sequencing studies of freshwater sponges, we found limited evidence for an abundant symbiotic bacterial community within the mesohyl of E. muelleri. Instead, we identified a novel microbial niche that is external to the body—a host-secreted matrix found between the sponge and the substrate, and which coats spicules and envelops gemmules. In both laboratory cultures and field-collected specimens, matrix-associated microbes were abundant but separated from the sponge interior (mesohyl) by a continuous epithelial barrier. These external matrix-associated communities may contribute to the molecular signatures of stable freshwater sponge microbiomes, even if their functional roles remain unresolved. These findings reframe sequencing-based reports of freshwater sponge microbiomes with confocal imaging, and highlight that spatial context is essential for interpreting animal host-microbe associations.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag027",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag027/9190669?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6263,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/ismehm/aazag027"
+    ],
+    "translation": {
+      "title": {
+        "hash": "20e9203cfa3e0d4238065261bf8fdeccd8aa0f1d179a3c972a49e6f38ac22a2c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8084bb324232b79c3cbcfe471e69e283df216b76ba6e61369b918008189450ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "淡水海綿における外部細菌ニッチの発見は、シーケンシングに基づくマイクロバイオームの捉え方を刷新するものである。",
+    "abstract_ja": "要旨動物は、多くの場合、微生物を宿主組織から物理的に隔離することで、寄生を回避しつつ微生物との有益な共生関係を維持している。しかし、海綿動物（Porifera）は例外としてしばしば挙げられ、細菌が細胞外マトリックスと遊走細胞からなる内部空間である宿主メソヒルに直接生息していることが示されている。とはいえ、このモデルは主に野外採集標本の研究に基づいており、そこでは実験的な制御や空間分解能が限定的である。本研究では、研究室で培養可能であり、共焦点イメージングに極めて適した淡水海綿 Ephydatia muelleri の実験的利点を活用し、宿主関連細菌の空間的組織化と伝播について直接的に検討した。海洋海綿系の研究から予想された結果や、淡水海綿のマイクロバイオームシーケンシング研究による予測とは異なり、E. muelleri のメソヒル内に豊富な共生細菌群集が存在するという証拠は限定的であった。その代わりに、我々は体の外部に位置する新たな微生物ニッチを同定した。これは海綿と基質の間に存在し、骨針を被覆し芽球を包み込む、宿主分泌マトリックスである。研究室での培養および野外採集標本の両方において、マトリックス関連微生物は豊富に存在していたが、連続的な上皮バリアによって海綿内部（メソヒル）から隔てられていた。これらの外部マトリックス関連群集は、その機能的役割が未解明であるとしても、安定した淡水海綿マイクロバイオームの分子シグネチャーに寄与している可能性がある。これらの知見は、共焦点イメージングを用いた淡水海綿マイクロバイオームに関するシーケンシングベースの報告を再定義するものであり、動物の宿主-微生物共生関係を解釈する上で空間的コンテキストが不可欠であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1007/s00248-026-02924-x",
+    "title": "Na-phytate Decomposition by Aerobic Soil Microorganisms: Phosphate Release and Spectrometric Indexing of Phytase Efficiency",
+    "abstract": "Phytates constitute the dominant pool of organic phosphorus in soils, yet their limited hydrolysis constrains phosphorus availability to plants. Microbial phytate mineralization is therefore a key ecological process linking soil microbial activity to plant phosphorus acquisition and can be enhanced through biotechnological approaches such as microbial bioactivation of soil-bound phosphates. Here, we present an integrated framework to identify phytate-degrading bacteria and quantify their functional role in soil–plant systems. Bacillus megaterium IMV B-7287, B. megaterium DSM 32, and Kocuria rosea B-42 were assessed for their ability to metabolize sodium phytate as the sole carbon and phosphorus source under nutrient-limited conditions, indicating a competitive advantage in phosphorus-depleted environments. A combined approach using photocolorimetry, UV absorption, and fluorescence spectrometry resolved phytate transformation dynamics and enabled derivation of a fluorometric phytate decomposition ratio as an indicator of phytase-mediated phosphorus mobilization. Phytase activity of B. megaterium IMV B-7287 was demonstrated for the first time, with PO43- hydrolysis rates of 42–46 µM min-1 µg-1 between 12 and 21 °C. In addition, investigated interactions of Ca2+, Al3+, and Fe3+ with phytate-bound phosphate allowed prediction of transformation scenarios across soil types. Application in the maize rhizosphere showed that seed bacterization enhanced both the magnitude and spatial extent of phytate mineralization, whereas non-inoculated plants exhibited activity confined to the immediate root surface. These findings demonstrate that specific microbial taxa modulate the spatial organization and efficiency of organic phosphorus transformation, advancing the linkage between microbial traits and phosphorus cycling for improved soil nutrient management.",
+    "journal": "Microbial Ecology",
+    "doi": "10.1007/s00248-026-02924-x",
+    "date": "2026-12-02",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1007/s00248-026-02924-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=248",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6296,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=248"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1007/s00248-026-02924-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "edf5cf707bf1f7c4d6d6dd12d7c5933d9ccac2de989cd999da5833b5de316fa7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4df069127bad6ce6411d4b79575820654d80c782924df65c297b7c73d2f75a49",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:42:09.531237+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "好気性土壌微生物によるナフィテート分解：リン酸放出とフィターゼ効率の分光指標化",
+    "abstract_ja": "フィチン酸は土壌中の有機リンの主要なプールを構成しているが、その加水分解が限定的であるため、植物が利用可能なリン量も制限されている。したがって、微生物によるフィチン酸の無機化は、土壌微生物活性と植物のリン獲得を結びつける重要な生態学的プロセスであり、土壌結合型リン酸塩の微生物バイオ活性化といったバイオテクノロジー的手法によって促進することが可能である。本研究では、フィチン酸分解細菌を同定し、土壌－植物系におけるそれらの機能的役割を定量化するための統合的な枠組みを提示する。Bacillus megaterium IMV B-7287、B. megaterium DSM 32、およびKocuria rosea B-42について、栄養制限条件下でナトリウムフィチン酸を唯一の炭素源およびリン源として代謝する能力を評価した結果、リン欠乏環境において競争上の優位性を有することが示された。光比色法、紫外吸収法、および蛍光分光法を組み合わせた手法により、フィチン酸変換の動態を解明し、フィターゼ介在性のリン動員の指標となる蛍光比によるフィチン酸分解比を導出した。B. megaterium IMV B-7287のフィターゼ活性が初めて実証され、12～21 °Cの範囲においてPO43-加水分解速度は42～46 µM min-1 µg-1であった。さらに、Ca2+、Al3+、およびFe3+とフィチン酸結合型リン酸塩との相互作用を検討することで、土壌タイプに応じた変換シナリオの予測が可能となった。トウモロコシ根圏への適用では、種子の細菌接種によりフィチン酸無機化の規模と空間的広がりの双方が増大した一方、非接種植物では根の直表面に限定された活性が認められた。これらの知見は、特定の微生物分類群が有機リン変換の空間的組織化と効率性を調節していることを示しており、微生物の特性とリン循環の連携を深めることで、土壌養分管理の向上に寄与するものである。"
   }
 ]
