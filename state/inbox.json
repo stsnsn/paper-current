@@ -541026,5 +541026,316 @@
     "related_dois": [
       "10.64898/2026.12.02.770950"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/jpp/rgag141",
+    "title": "Therapeutic effects of WuTou Decoction on knee osteoarthritis in rats through gut microbiota and serum metabolic remodeling.",
+    "abstract": "BackgroundKnee osteoarthritis (KOA) is a prevalent degenerative joint disease characterized by cartilage degradation and synovial inflammation, and progressive joint dysfunction. WuTou Decoction (WTD) is a traditional formula for joint pain, but its mechanism remains unclear.MethodsComponents were identified using HPLC-QTOF-MS. Thirty six male Sprague-Dawley rats were assigned to sham, model, diclofenac sodium, or WTD (0.284, 0.567, 1.134 g/kg) groups. KOA was induced using the modified Hulth method and treated for four weeks. Micro-CT and HE staining evaluated efficacy; 16S rRNA sequencing and UPLC-QTOF-MS assessed gut microbiota and serum metabolites, respectively.ResultsFifty-six compounds, including alkaloids, phenols, flavonoids, and saponins, were identified. WTD dose-dependently improved bone density, cartilage damage, synovitis, bone structure, and osteoporosis, while delaying cartilage degeneration and bone loss. It remodeled gut microbiota, increasing Lactobacillales and decreasing Bacteroidota, thereby restoring intestinal balance. WTD normalized dimethyl phthalate, dl-phenylalanine, and glycocholic acid, mainly affecting tyrosine metabolism, primary bile acid biosynthesis, and arachidonic acid metabolism. Shared microbiota-predicted and metabolomic pathways included glycolysis-gluconeogenesis, pyrimidine metabolism, and the pentose phosphate pathway, suggesting microbiota involvement in systemic metabolic regulation.ConclusionsWTD alleviates KOA by correcting gut dysbiosis and modulating tyrosine, glycerophospholipid, sphingolipid, and arachidonic acid metabolism, as well as primary bile acid biosynthesis.",
+    "journal": "The Journal of pharmacy and pharmacology",
+    "doi": "10.1093/jpp/rgag141",
+    "date": "2026-11-01",
+    "authors": "Liu K, Li Y, Lv H, Liu Y, Hou D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43043865",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43043865",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3669,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/jpp/rgag141"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1889297",
+    "title": "Multi-omics integration reveals oral microbiota-metabolite-immune interactions in recurrent aphthous ulceration.",
+    "abstract": "Recurrent aphthous ulceration (RAU) is a chronic inflammatory disease of the oral mucosa, but its underlying mechanisms remain unclear. In this study, integrated oral microbiome, serum metabolomics, and immune analyses were performed in 16 RAU patients and 16 healthy controls. 16S rRNA sequencing revealed suggestive compositional shifts in the oral microbiota of RAU patients, with nominal trends toward enrichment of Fusobacterium, Moraxella, and Granulicatella and depletion of Treponema and Lancefieldella. PICRUSt2 analysis indicated functional shifts associated with amino acid metabolism and inflammatory signaling. Untargeted metabolomics identified extensive metabolic remodeling, including altered gamma-glutamylcysteine, eicosapentaenoic acid (EPA), crocetin, pristanic acid, and cysteinyl-containing dipeptides, suggesting disturbances in oxidative stress regulation and inflammatory lipid metabolism. KEGG analysis further demonstrated enrichment of pathways related to cysteine and methionine metabolism, purine metabolism, taurine and hypotaurine metabolism, and primary bile acid biosynthesis. Immune profiling showed significant alterations in CD4+ T lymphocyte subsets, accompanied by elevated IL-1, IL-6, and TNF-α levels. Integrated correlation analysis revealed strong associations among differential microbial taxa, metabolites, and inflammatory cytokines. Collectively, these findings suggest that coordinated alterations in the oral microbiota, serum metabolites, and immune responses are associated with RAU, providing new insights into the biological features of RAU and potential therapeutic targets for further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1889297",
+    "date": "2026-10-26",
+    "authors": "Shao C, Wang H, Li J, Guo H, Gong X, Liu R, He H, Shao M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032261",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13761361",
+    "pmid": "43032261",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3671,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1889297"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1021/acsomega.6c10380",
+    "title": "Solving the Computational Peptide Design Puzzle: Challenges and Opportunities.",
+    "abstract": "Peptides are increasingly recognized as promising therapeutics, antimicrobial agents, and supramolecular biomaterials due to the remarkable versatility encoded in their amino acid sequences. However, the rational design of peptides remains challenging because sequence-structure-function relationships are not yet fully understood. Experimental exploration of peptide chemical space is inherently limited by the vast number of possible sequences and the complexity of resolving peptide behavior at molecular resolution. Computational methods, particularly molecular dynamics simulations and, more recently, machine learning and deep learning, have emerged as promising strategies to address these limitations. Although computational objectives differ, ranging from binding poses and biological activity to self-assembly propensity and supramolecular morphologies, they share common challenges associated with methodological heterogeneity, incomplete experimental metadata, insufficient benchmarking, and the lack of standardized and interoperable data sets. Here, we present our perspective on the main challenges in the computational study and design of peptides and discuss how collective efforts toward standardized data generation and data-driven discovery frameworks may help advance the field.",
+    "journal": "ACS omega",
+    "doi": "10.1021/acsomega.6c10380",
+    "date": "2026-11-05",
+    "authors": "Kalafatovic D, Iscen A, Mabesoone MFJ, Ilie IM, Mauša G, Sasselli IR.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43065951",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13786841",
+    "pmid": "43065951",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3688,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1021/acsomega.6c10380"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.isci.2026.118068",
+    "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account.",
+    "abstract": "This study presents the viral communities in Bay of Bengal abyssal deep-sea sediment (3,747 m depth) characterized by employing metagenome based characterization. Illumina sequencing of virus-enriched sediment generated 39.4 million reads. A large proportion of these reads of ∼70% remained unclassified. The virome was dominated by dsDNA viruses, particularly Caudoviricetes, with Kyanoviridae as the most abundant family. As a result of assembly, 209 high-confidence viral contigs were recovered, and the gene-sharing network analysis revealed no clustering with known reference genomes, confirming predominantly uncharacterized viral lineages. Host predictions linked viruses to Pseudomonadota, Bacteroidota, and archaeal taxa including Nanoarchaeota. Functional annotation identified genes related to DNA replication and nucleotide metabolism, with limited auxiliary metabolic genes (AMGs) associated with carbohydrate and redox pathways. One complete circular ssDNA genome (Genomoviridae) was recovered. Overall, the Bay of Bengal deep-sea sediment harbors highly diverse, largely uncharacterized viral communities with potential roles in benthic biogeochemical cycling.",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.118068",
+    "date": "2026-11-04",
+    "authors": "Athira MT, Aneesa KA, Anup N, Singh NL, Kurian J, Chaithanya ER, Antony SP.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43116183",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818947",
+    "pmid": "43116183",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "metagenom",
+        "metagenome",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3691,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1016/j.isci.2026.118068"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1186/s12859-026-06709-4",
+    "title": "MoleMap: fast alignment-free molecule mapping for long-read and linked-read sequencing data.",
+    "abstract": "BackgroundWith sequencing costs continuing to decline, the computational expenses of read alignment in genome analysis are becoming an increasingly important consideration. When only portions of the genome are of interest - as in most clinical genome analyses - or base-pair precise alignment is not required, performing full read alignment on whole-genome sequencing (WGS) data imposes unnecessary computational costs. Alignment provides the base-by-base precision necessar​y to identify variants relative to a reference sequence. To improve efficiency, sequence reads can first be rapidly mapped to approximate chromosomal locations, allowing expensive alignment to be restricted to specified target regions subsequently. This mapping-first approach avoids performing base-pair precise alignment across the entire genome.ResultsWe introduce MoleMap, a \"molecule mapping\" method for long reads and linked-read molecules that pre-filters WGS data for downstream targeted analyses. MoleMap uses a minimized open-addressing k-mer index of the reference genome and a fast k-mer clustering procedure to assign reads or molecules to genomic regions. In our evaluation, MoleMap identifies the correct mapping location for a comparable number of reads as other mapping and standard alignment tools on simulated data and achieves high agreement with other tools on real data while running 3 - 8 × faster than other mappers and 10 - 60 × faster than full aligners on 32 threads. In addition, its low memory footprint allows whole-genome processing on a standard laptop computer. As proofs of concept, we use MoleMap to filter reads for local assembly of a known variant region that involves non-reference sequence and showcase its use in diagnosing a patient with a rare disease.ConclusionsMoleMap is a practical mapping tool for whole-genome data that accelerates targeted analyses by selecting reads from loci of interest before costly alignment. By identifying locus-specific reads, it decreases the volume of data passed to downstream processing steps. In a clinical sequencing setting, this can substantially reduce computational costs and diagnostic turnaround times.",
+    "journal": "BMC Bioinformatics",
+    "doi": "10.1186/s12859-026-06709-4",
+    "date": "2026-11-04",
+    "authors": "Lüpken R, Krannich T, Schuelke M, Kehr B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43086645",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798417",
+    "pmid": "43086645",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3692,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1186/s12859-026-06709-4"
+    ]
   }
 ]
