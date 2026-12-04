@@ -374596,5 +374596,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "好気性土壌微生物によるナフィテート分解：リン酸放出とフィターゼ効率の分光指標化",
     "abstract_ja": "フィチン酸は土壌中の有機リンの主要なプールを構成しているが、その加水分解が限定的であるため、植物が利用可能なリン量も制限されている。したがって、微生物によるフィチン酸の無機化は、土壌微生物活性と植物のリン獲得を結びつける重要な生態学的プロセスであり、土壌結合型リン酸塩の微生物バイオ活性化といったバイオテクノロジー的手法によって促進することが可能である。本研究では、フィチン酸分解細菌を同定し、土壌－植物系におけるそれらの機能的役割を定量化するための統合的な枠組みを提示する。Bacillus megaterium IMV B-7287、B. megaterium DSM 32、およびKocuria rosea B-42について、栄養制限条件下でナトリウムフィチン酸を唯一の炭素源およびリン源として代謝する能力を評価した結果、リン欠乏環境において競争上の優位性を有することが示された。光比色法、紫外吸収法、および蛍光分光法を組み合わせた手法により、フィチン酸変換の動態を解明し、フィターゼ介在性のリン動員の指標となる蛍光比によるフィチン酸分解比を導出した。B. megaterium IMV B-7287のフィターゼ活性が初めて実証され、12～21 °Cの範囲においてPO43-加水分解速度は42～46 µM min-1 µg-1であった。さらに、Ca2+、Al3+、およびFe3+とフィチン酸結合型リン酸塩との相互作用を検討することで、土壌タイプに応じた変換シナリオの予測が可能となった。トウモロコシ根圏への適用では、種子の細菌接種によりフィチン酸無機化の規模と空間的広がりの双方が増大した一方、非接種植物では根の直表面に限定された活性が認められた。これらの知見は、特定の微生物分類群が有機リン変換の空間的組織化と効率性を調節していることを示しており、微生物の特性とリン循環の連携を深めることで、土壌養分管理の向上に寄与するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag850",
+    "title": "Correction to: PreFold-dG: estimating binding affinity of protein–protein interaction from intermediate representations of protein folding model",
+    "abstract": "This is a correction to: Sungjoon Park, Soorin Yim, Dongyun Kim, Kiwoong Yoo, Doyeong Hwang, Kyungwook Lee, Jongseong Jang, Kiyoung Kim, PreFold-dG: estimating binding affinity of protein–protein interaction from intermediate representations of protein folding model, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag489, https://doi.org/10.1093/bioinformatics/btag489",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag850",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag850/9186016?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6294,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag850"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a16799f12f9e0a5e6825ebb6c651dbe25baea41d759b39a23455b6381d6b69b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "332728a0b6ddbab17b859da77991844ee74edc085a85da3e0273bd840d3cba1f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "訂正：PreFold-dG: タンパク質フォールディングモデルの中間表現からのタンパク質間相互作用の結合親和性の推定",
+    "abstract_ja": "本論文は、Sungjoon Park, Soorin Yim, Dongyun Kim, Kiwoong Yoo, Doyeong Hwang, Kyungwook Lee, Jongseong Jang, Kiyoung Kim, PreFold-dG: estimating binding affinity of protein–protein interaction from intermediate representations of protein folding model, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag489, https://doi.org/10.1093/bioinformatics/btag489 の訂正である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70472",
+    "title": "Cold and Lonely: Low Microbial Abundance and No Core Microbiota in Mosquito Populations Across Greenland",
+    "abstract": "Ochlerotatus mosquitoes in Greenland host an inconsistent and low‐abundance bacteria and fungi microbiota that is likely shaped by space and time. Their flexible associations suggest facultative rather than obligate interactions, and mosquitoes may act as incidental carriers of both vertebrate pathogens and fungal phytopathogens.\n\nABSTRACT\nMicrobial symbionts are key players in insect ecology and evolution, but microbiota vary widely across and within host species. The microbiota of insect clades such as high‐latitude mosquitoes remain understudied, despite their abundance and potential economic and medical relevance. Here, we resolve temporal and spatial variation in the abundance and diversity of bacteria and fungi associated with Ochlerotatus mosquitoes in Greenland. To this aim, we apply a comprehensive workflow combining the simultaneous characterisation of host, bacterial, and fungal marker regions, contamination filtering, as well as bacterial quantification and joint species distribution modelling. We find that 573 mosquitoes collected in five regions of Greenland between 2009 and 2024 represented two species (O. nigripes and O. impiger). Their microbial communities were low‐abundance, highly diverse, and dominated by environmentally versatile taxa, showing high individual‐to‐individual‐ rather than spatio‐temporal variation. DNA from local vertebrates and potential vertebrate pathogens (e.g., Bartonella) was detected, likely reflecting blood meals. These findings suggest that Greenland Ochlerotatus mosquitoes do not rely on core microbiota, but engage in flexible associations with diverse, low‐abundance microbial communities. They also point to mosquitoes as potential vectors of bacterial and fungal pathogens in the Arctic.\n\nOchlerotatus mosquitoes in Greenland host an inconsistent and low-abundance bacteria and fungi microbiota that is likely shaped by space and time. Their flexible associations suggest facultative rather than obligate interactions, and mosquitoes may act as incidental carriers of both vertebrate pathogens and fungal phytopathogens.\n\nABSTRACT\nMicrobial symbionts are key players in insect ecology and evolution, but microbiota vary widely across and within host species. The microbiota of insect clades such as high-latitude mosquitoes remain understudied, despite their abundance and potential economic and medical relevance. Here, we resolve temporal and spatial variation in the abundance and diversity of bacteria and fungi associated with Ochlerotatus mosquitoes in Greenland. To this aim, we apply a comprehensive workflow combining the simultaneous characterisation of host, bacterial, and fungal marker regions, contamination filtering, as well as bacterial quantification and joint species distribution modelling. We find that 573 mosquitoes collected in five regions of Greenland between 2009 and 2024 represented two species (O. nigripes and O. impiger). Their microbial communities were low-abundance, highly diverse, and dominated by environmentally versatile taxa, showing high individual-to-individual- rather than spatio-temporal variation. DNA from local vertebrates and potential vertebrate pathogens (e.g., Bartonella) was detected, likely reflecting blood meals. These findings suggest that Greenland Ochlerotatus mosquitoes do not rely on core microbiota, but engage in flexible associations with diverse, low-abundance microbial communities. They also point to mosquitoes as potential vectors of bacterial and fungal pathogens in the Arctic.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70472",
+    "date": "2026-12-01",
+    "authors": "Diana Rojas Guerrero, \nTomas Roslin, \nOtso T. Ovaskainen, \nMichał Kolasa, \nViktor Gårdman, \nKarol H. Nowak, \nMonika Prus‐Frankowska, \nMateusz Buczek, \nAnna Michalik, \nPiotr Łukasik",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70472?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6301,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1111/1758-2229.70472"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5575203648c8e5226895ea61b8220f1c6a757dd104e5acfa2992b10cffafc66f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "125b24954dff50f1de9633fafb308f549669ff6822838028a405e6a1e50155bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "寒さと孤独：グリーンランド全域の蚊の個体群における微生物量の少なさとコア微生物叢の不在",
+    "abstract_ja": "グリーンランドのOchlerotatus属蚊は、空間的・時間的要因によって形成されたと考えられる、不均一かつ低存在量の細菌および真菌微生物叢を宿している。これらの柔軟な共生関係は、必須的な相互作用ではなく条件的な相互作用であることを示唆しており、蚊は脊椎動物病原体と真菌性植物病原体の双方の偶発的な媒介者として機能している可能性がある。\n\n要旨\n微生物共生体は昆虫の生態と進化において重要な役割を果たすが、微生物叢は宿主種間および種内で大きく異なっている。高緯度地域の蚊などの昆虫系統群の微生物叢は、その豊富さと潜在的な経済的・医学的重要性にもかかわらず、十分に研究されていない。本研究では、グリーンランドのOchlerotatus属蚊に関連する細菌および真菌の存在量と多様性における時間的・空間的変動を明らかにする。この目的のため、宿主、細菌、および真菌のマーカー領域の同時特性解析、コンタミネーションフィルタリング、ならびに細菌定量および種分布の統合モデリングを組み合わせた包括的なワークフローを適用した。その結果、2009年から2024年にかけてグリーンランドの5地域で採集された573匹の蚊が、2種（O. nigripesおよびO. impiger）に属することが判明した。これらの微生物群集は低存在量で多様性が高く、環境適応性の高い分類群が優占しており、時空間的変動よりも個体間変動が大きいことが示された。現地の脊椎動物および潜在的な脊椎動物病原体（例：Bartonella）由来のDNAが検出され、これは吸血を反映している可能性が高い。これらの知見は、グリーンランドのOchlerotatus属蚊がコア微生物叢に依存せず、多様で低存在量の微生物群集と柔軟な共生関係を築いていることを示唆している。また、北極圏における細菌および真菌病原体の潜在的な媒介者として蚊が機能する可能性も示している。\n\nグリーンランドのOchlerotatus属蚊は、空間的・時間的要因によって形成されたと考えられる、不均一かつ低存在量の細菌および真菌微生物叢を宿している。これらの柔軟な共生関係は、必須的な相互作用ではなく条件的な相互作用であることを示唆しており、蚊は脊椎動物病原体と真菌性植物病原体の双方の偶発的な媒介者として機能している可能性がある。\n\n要旨\n微生物共生体は昆虫の生態と進化において重要な役割を果たすが、微生物叢は宿主種間および種内で大きく異なっている。高緯度地域の蚊などの昆虫系統群の微生物叢は、その豊富さと潜在的な経済的・医学的重要性にもかかわらず、十分に研究されていない。本研究では、グリーンランドのOchlerotatus属蚊に関連する細菌および真菌の存在量と多様性における時間的・空間的変動を明らかにする。この目的のため、宿主、細菌、および真菌のマーカー領域の同時特性解析、コンタミネーションフィルタリング、ならびに細菌定量および種分布の統合モデリングを組み合わせた包括的なワークフローを適用した。その結果、2009年から2024年にかけてグリーンランドの5地域で採集された573匹の蚊が、2種（O. nigripesおよびO. impiger）に属することが判明した。これらの微生物群集は低存在量で多様性が高く、環境適応性の高い分類群が優占しており、時空間的変動よりも個体間変動が大きいことが示された。現地の脊椎動物および潜在的な脊椎動物病原体（例：Bartonella）由来のDNAが検出され、これは吸血を反映している可能性が高い。これらの知見は、グリーンランドのOchlerotatus属蚊がコア微生物叢に依存せず、多様で低存在量の微生物群集と柔軟な共生関係を築いていることを示唆している。また、北極圏における細菌および真菌病原体の潜在的な媒介者として蚊が機能する可能性も示している。"
+  },
+  {
+    "id": "10.1093/femsml/uqag042",
+    "title": "Regulation of Sulfolobus acidocaldarius surface structures by the PP2A core interaction module",
+    "abstract": "AbstractProtein phosphorylation is a central regulatory mechanism that enables organisms to adapt to changing environmental conditions. The hyperthermophilic archaeon Sulfolobus acidocaldarius encodes only two phosphatases: the dual-specificity phosphatase PTP and the serine/threonine phosphatase PP2A. PP2A has previously been implicated in archaellum regulation, and its deletion results in a hypermotile phenotype. Under starvation conditions, PP2A associates with a stress regulatory module comprising the archaellum repressors ArnA and ArnB, the universal stress protein UspA, and a GPN-loop GTPase. Here, we investigated PP2A-associated proteins under normal growth conditions and following UV-induced DNA damage. Pulldown experiments using a genomically HA-tagged PP2A strain identified a PP2A-associated basal regulatory module consisting of ArnA, ArnB, ArnE, and PTP, distinct from the previously described starvation-associated network. In addition, several proteins involved in the biogenesis and regulation of type IV pili co-purified with PP2A. Functional analyses using thermomicroscopy and electron microscopy revealed that deletion of ∆pp2a, ∆arnA, or ∆arnB abolishes Aap-pilus formation and twitching motility, demonstrating that the PP2A regulatory network controls both swimming and surface-associated motility. In contrast, the same network exerted only a modulatory effect on UV-induced cell aggregation. Together, our findings establish PP2A as a central regulator coordinating multiple archaeal surface structures through phosphorylation-dependent signaling.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag042",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag042/9190630?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6266,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/femsml/uqag042"
+    ],
+    "translation": {
+      "title": {
+        "hash": "76372d6a579297bd463aff660ee7f282f60063bdd5ccb1e0b78829162e4db56d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "44cac9d4bd19f58c8a28025f267b1f05aa38c77a4ddd683c77e6fbb8f0e9aac8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PP2Aコア相互作用モジュールによるSulfolobus acidocaldariusの表面構造の制御",
+    "abstract_ja": "要旨タンパク質リン酸化は、生物が変化する環境条件に適応することを可能にする中心的な調節機構である。超好熱性古細菌Sulfolobus acidocaldariusは、二重特異性ホスファターゼPTPとセリン/スレオニンホスファターゼPP2Aという2種類のホスファターゼのみをコードしている。PP2Aはこれまでアーキレム調節に関与していることが示唆されており、その欠失は超運動性表現型をもたらす。飢餓条件下では、PP2Aは、アーキレム抑制因子ArnAおよびArnB、ユニバーサルストレスタンパク質UspA、ならびにGPNループ型GTPaseからなるストレス調節モジュールと会合する。本研究では、通常の増殖条件下およびUV誘導性DNA損傷後のPP2A関連タンパク質について検討した。ゲノム的にHAタグ標識したPP2A株を用いたプルダウン実験により、ArnA、ArnB、ArnE、およびPTPからなるPP2A関連の基本調節モジュールが同定され、これは既報の飢餓関連ネットワークとは異なるものであった。さらに、IV型線毛の生合成および調節に関与する複数のタンパク質がPP2Aと共精製された。サーモ顕微鏡法および電子顕微鏡法を用いた機能解析により、∆pp2a、∆arnA、または∆arnBの欠失がAap-pilus形成およびトゥイッチ運動性を消失させることが明らかとなり、PP2A調節ネットワークが遊泳と表面関連運動性の両方を制御していることが示された。対照的に、同ネットワークはUV誘導性の細胞凝集に対して調節作用のみを示した。以上の知見を総合すると、PP2Aはリン酸化依存性シグナル伝達を通じて複数の古細菌表面構造を調整する中心的な調節因子であることが明らかになった。"
+  },
+  {
+    "id": "10.1038/s41467-026-79724-x",
+    "title": "Diel rhythms shape marine viral community structure and activity across the host domains of life",
+    "abstract": "In this study, conducting a three-day meta-omics study in a marine bay, the authors reveal rhythmic viral activity including diel expression of viral auxiliary genes across host domains, from bacteria and archaea to protists, suggesting synchronization of viruses with environmental cues.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79724-x",
+    "date": "2026-12-04",
+    "authors": "Shengwei Hou",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-79724-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "protist",
+        "protists",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6272,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1038/s41467-026-79724-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "21e797c8e0ddffe1dfcd0ebab7fe14432566a5ab399691c235dd46ec084acf47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7f14112940de6a6e71bc8f6dfa3c8ac8c488c228402e4a774a1c914c648cc94b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:45:03.659857+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ディールリズムは、生命の宿主ドメイン全体における海洋ウイルス群集の構造と活性を規定する。",
+    "abstract_ja": "本研究において、著者らは海湾で3日間にわたるメタオミクス研究を実施し、細菌や古細菌から原生生物に至る宿主ドメイン全体にわたるウイルス補助遺伝子の日周発現を含む、リズム性のウイルス活性を明らかにした。これは、ウイルスが環境シグナルと同期していることを示唆している。"
   }
 ]
