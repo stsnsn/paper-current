@@ -376375,5 +376375,74 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "懸念表明「ニトロ化胆汁酸DNA病変O6-カルボキシメチルグアニンは、ヒトDNA修復タンパク質O6-メチルグアニン-DNAメチルトランスフェラーゼの基質である」",
     "abstract_ja": "以下に関する懸念表明である：Pattama Senthong, Christopher L. Millington, Oliver J. Wilkinson, Andrew S. Marriott, Amanda J. Watson, Onrapak Reamtong, Claire E. Eyers, David M. Williams, Geoffrey P. Margison, Andrew C. Povey, ニトロソ化胆汁酸DNA病変O6-カルボキシメチルグアニンは、ヒトDNA修復タンパク質O6-メチルグアニン-DNAメチルトランスフェラーゼの基質である。Nucleic Acids Research, Volume 41, Issue 5, 1 March 2013, Pages 3047–3055, https://doi.org/10.1093/nar/gks1476"
+  },
+  {
+    "id": "10.64898/2026.12.02.770947",
+    "title": "Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers",
+    "abstract": "Interaction networks have been proposed to explain why diverse gut communities resist infection, but the idea has rarely been tested against species richness, the simplest alternative. We asked whether features of an inferred species-association network predict infection beyond richness in 452 Gambian toddlers from the IHAT-GUT trial, using 16S rRNA gene profiles from days 1, 15 and 85 and dated infection records. We framed the question as four operational criteria of a distributed adaptive system (history-dependent state, state-dependent response, anticipatory buffering and self-repair) and examined those that three timepoints allow. In cross-validated models, network features did not improve infection prediction over richness (change in AUC -0.015 to +0.010). Edge density, mean degree and module evenness were strongly collinear with richness (R-squared 0.47-0.50 at day 85; richness variance inflation factor 12.5), but hub fraction and hub-removal robustness were nearly independent of it (R-squared of 0.04 or less) and were also uninformative, as were network features orthogonalized to richness. Networks did not differ between never-ill and ill children, composition showed no distinct states or hysteresis, and Prevotella stercorea was not a network hub. Most of the compositional difference between never-ill and ill children was attributable to richness. These exploratory, low-power results do not refute an interaction-topology account, but they show where it would have to outperform richness and define the longitudinal and perturbation data needed to test it.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770947",
+    "date": "2026-12-04",
+    "authors": "Ofordile, O. N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6273,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770947"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e1a63e00b3b0010eec51aaa541ee2ae657fce46de7a6ead943b8617da1793c7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T20:00:29.069973+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "015aed2edf3b60d71a05ad0c11d4c22b6a6080098872ff90d2674d806ba513cd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T20:00:29.069973+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ガンビアの幼児において、推定された腸内微生物ネットワークのトポロジーは、種豊富さを超えて感染予測の精度を向上させることはない。",
+    "abstract_ja": "多様な腸内細菌叢が感染に抵抗する理由を説明するために、相互作用ネットワークが提唱されてきたが、この考え方を最も単純な代替案である種豊富度に照らして検証した例はほとんどない。我々は、IHAT-GUT試験に参加したガンビアの幼児452名を対象に、1日目、15日目、85日目の16S rRNA遺伝子プロファイルと日付付きの感染記録を用い、推定された種関連ネットワークの特徴が種豊富度を超えて感染を予測できるかを検証した。この問いを、分散適応系の4つの操作的基準（履歴依存状態、状態依存応答、予期的緩衝、自己修復）として定式化し、3つの時点から得られる基準について検討した。交差検証済みのモデルにおいて、ネットワークの特徴は種豊富度よりも感染予測性能を向上させなかった（AUCの変化：-0.015～+0.010）。エッジ密度、平均次数、およびモジュール均等性は種豊富度と強い共線性を示したが（85日目のR二乗値 0.47～0.50、種豊富度の分散インフレーション係数 12.5）、ハブ分率およびハブ除去ロバスト性は種豊富度とほぼ独立しており（R二乗値 0.04以下）、種豊富度に直交させたネットワーク特徴量も同様に情報量がなかった。ネットワークは、非罹患児と罹患児の間で差が見られず、組成に明確な状態やヒステリシスは認められず、Prevotella stercoreaはネットワークハブではなかった。非罹患児と罹患児の間の組成上の差異の大部分は、種豊富度に起因していた。これらの探索的な低検出力の結果は、相互作用トポロジーによる説明を否定するものではないが、それが種豊富度を上回る必要がある点、および検証に必要な縦断的データと摂動データの定義を示すものである。"
   }
 ]
