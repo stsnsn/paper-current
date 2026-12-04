@@ -356665,8 +356665,8 @@
   },
   {
     "id": "10.1093/bioinformatics/btag852",
-    "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell–Cell Communication",
-    "abstract": "AbstractMotivationCell–cell communication (CCC) is commonly inferred from ligand–receptor co-expression, an associational paradigm that cannot distinguish causal signaling from shared regulation or unmeasured confounding, which can lead to many false discoveries.ResultsWe propose MR-CCC, a Bayesian Mendelian randomization (MR) framework that uses cis-eQTLs as instruments for ligand and receptor expression and models receptor-modulated ligand effects through an interaction term. A spike-and-slab prior yields posterior inclusion probabilities; an efficient Gibbs sampler provides scalable inference. Benchmarked against associational and standard MR approaches, MR-CCC is the only method that both removes confounding-driven false positives (at most 4% of correctly specified nulls rejected, versus 100% for naive regression) and jointly estimates ligand main and receptor-modulated interaction effects; it retains more power than standard MR methods under the weak instruments typical of single-cell eQTL data, with its error rates quantified by simulation and a Bayesian false discovery rate reported for every real-data discovery set. Applied to 20 ordered cell-type pairs of the OneK1K cohort (836 triplets, 46 discoveries), MR-CCC identifies candidate causal signals, including opposite-sign IL-18 receptor-chain interactions in NK cells → monocytes signaling.Availability and implementationR/Rcpp source code and reproducibility scripts are at https://github.com/bitansa/MR-CCC (MIT license), archived on Zenodo (https://doi.org/10.5281/zenodo.23167575); the MRCCC R package (https://github.com/bitansa/MRCCC) has been submitted to Bioconductor.Supplementary informationSupplementary materials are available online.",
+    "title": "MR-CCC: Bayesian Mendelian randomization for causal cell–cell communication",
+    "abstract": "AbstractMotivationCell–cell communication (CCC) is commonly inferred from ligand–receptor co-expression, an associational paradigm that cannot distinguish causal signaling from shared regulation or unmeasured confounding, which can lead to many false discoveries.ResultsWe propose MR-CCC, a Bayesian Mendelian randomization (MR) framework that uses cis-eQTLs as instruments for ligand and receptor expression and models receptor-modulated ligand effects through an interaction term. A spike-and-slab prior yields posterior inclusion probabilities; an efficient Gibbs sampler provides scalable inference. Benchmarked against associational and standard MR approaches, MR-CCC is the only method that both removes confounding-driven false positives (at most 4% of correctly specified nulls rejected, versus 100% for naive regression) and jointly estimates ligand main and receptor-modulated interaction effects; it retains more power than standard MR methods under the weak instruments typical of single-cell eQTL data, with its error rates quantified by simulation and a Bayesian false discovery rate reported for every real-data discovery set. Applied to 20 ordered cell-type pairs of the OneK1K cohort (836 triplets, 46 discoveries), MR-CCC identifies candidate causal signals, including opposite-sign IL-18 receptor-chain interactions in NK cells → monocytes signaling.Availability and implementationR/Rcpp source code and reproducibility scripts are at https://github.com/bitansa/MR-CCC (MIT license), archived on Zenodo (https://doi.org/10.5281/zenodo.23167575); the MRCCC R package is available from Bioconductor (https://bioconductor.org/packages/MRCCC).",
     "journal": "Bioinformatics",
     "doi": "10.1093/bioinformatics/btag852",
     "date": "2026-11-30",
@@ -356674,7 +356674,7 @@
     "tags": [
       "微生物学"
     ],
-    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag852/9136454?rss=1",
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag852/9136454?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -356696,12 +356696,18 @@
         "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 5944,
     "collected_at": "2026-11-30T11:43:13.611843+00:00",
     "collected_date": "2026-11-30",
     "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml",
       "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
     ],
     "first_seen": "2026-11-30",
@@ -356710,21 +356716,21 @@
     ],
     "translation": {
       "title": {
-        "hash": "5153bba32d923ee1f3938b51103f8d20581d24d9e092c6ba72aedb021d800f67",
+        "hash": "08123ecdeb94c26c3a9db5d9fd646a325264fd0ec43a2fdce23aa32824cd5c75",
         "model": "plamo-3-translate-2b",
-        "date": "2026-11-30T12:23:38.997818+00:00",
+        "date": "2026-12-04T19:49:41.563170+00:00",
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "eafe855e56541e72accdb82c88ac6db7bc73f5368c15ae489aa8cdab497cab5c",
+        "hash": "302c27d9a454b0db533a52a19a8aea3c59670b0bf654b3813b50901697bdfe34",
         "model": "plamo-3-translate-2b",
-        "date": "2026-11-30T12:23:38.997818+00:00",
+        "date": "2026-12-04T19:49:41.563170+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "MR-CCC: 因果的細胞間コミュニケーションのためのベイズ的メンデルランダム化",
-    "abstract_ja": "要旨細胞間コミュニケーション（CCC）は、一般にリガンド・受容体共発現から推定される。このアソシエーション・パラダイムでは、因果的なシグナル伝達と、共通の調節あるいは未測定の交絡を区別できず、多くの偽発見を招く可能性がある。結果我々は、シス-eQTLをリガンドおよび受容体発現のインストルメントとして用い、相互作用項を通じて受容体調節によるリガンド効果をモデル化するベイズ型メンデルランダム化（MR）フレームワーク「MR-CCC」を提案する。スパイク・アンド・スラブ事前分布により事後包含確率が得られ、効率的なギブスサンプラーによりスケーラブルな推論が可能となる。アソシエーション手法および標準的なMR手法と比較した結果、MR-CCCは、交絡に起因する偽陽性を排除し（正しく特定されたヌル仮説の最大4%が棄却されたのに対し、ナイーブ回帰では100%）、かつリガンド主効果と受容体調節による相互作用効果を同時に推定できる唯一の手法である。また、シングルセルeQTLデータに典型的な弱いインストルメント条件下においても、標準的なMR手法よりも検出力を維持しており、誤差率はシミュレーションによって定量化され、実データの各発見セットについてベイズ偽発見率が報告されている。OneK1Kコホートの20組の順序付き細胞型ペア（トリプレット836組、発見数46件）に適用したところ、MR-CCCは、NK細胞 → 単球シグナル伝達における符号が逆のIL-18受容体鎖相互作用を含む、因果的シグナル候補を同定した。利用可能性および実装R/Rcppソースコードおよび再現性スクリプトは https://github.com/bitansa/MR-CCC (MITライセンス) で提供されており、Zenodo (https://doi.org/10.5281/zenodo.23167575) にアーカイブされている。MRCCC Rパッケージ (https://github.com/bitansa/MRCCC) はBioconductorに提出済みである。補足情報補足資料はオンラインで入手可能である。"
+    "title_ja": "MR-CCC: 因果的な細胞間コミュニケーションのためのベイズ的メンデルランダム化",
+    "abstract_ja": "要旨細胞間コミュニケーション（CCC）は、一般にリガンド・受容体共発現から推定される。このアソシエーション・パラダイムでは、因果的なシグナル伝達と、共通の調節あるいは未測定の交絡を区別できず、多くの偽発見を招く可能性がある。結果我々は、シス-eQTLをリガンドおよび受容体発現のインストルメントとして用い、相互作用項を通じて受容体調節によるリガンド効果をモデル化するベイズ型メンデルランダム化（MR）フレームワーク「MR-CCC」を提案する。スパイク・アンド・スラブ事前分布により事後包含確率が得られ、効率的なギブスサンプラーによりスケーラブルな推論が可能となる。アソシエーション・アプローチおよび標準的なMR手法と比較した結果、MR-CCCは、交絡に起因する偽陽性を排除し（正しく特定されたヌル仮説の最大4%が棄却されるのに対し、ナイーブ回帰では100%）、かつリガンド主作用と受容体調節による相互作用効果を同時に推定できる唯一の手法である。また、シングルセルeQTLデータに典型的な弱いインストルメント条件下においても、標準的なMR手法よりも検出力を維持しており、誤差率はシミュレーションによって定量化され、実データの各発見セットについてベイズ偽発見率が報告されている。OneK1Kコホートの順序付き細胞型ペア20組（トリプレット836組、発見数46件）に適用したところ、MR-CCCは、NK細胞 → 単球シグナル伝達における符号が逆のIL-18受容体鎖相互作用を含む、因果的シグナル候補を同定した。利用可能性と実装R/Rcppソースコードおよび再現性スクリプトは https://github.com/bitansa/MR-CCC (MITライセンス) で提供されており、Zenodo (https://doi.org/10.5281/zenodo.23167575) にアーカイブされている。MRCCC RパッケージはBioconductor (https://bioconductor.org/packages/MRCCC) から入手可能である。"
   },
   {
     "id": "10.3389/fmicb.2026.2006313",
@@ -375085,5 +375091,209 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "MTREC、イノシトールピロリン酸動態、CPF、および核エクソソームの機能的連関が、分裂酵母におけるRNA 3′末端処理・終結を促進する",
     "abstract_ja": "要旨 分裂酵母のリン酸獲得調節機構は、リン酸充足条件下において、lncRNA介在性の転写干渉により抑制される。イノシトール-1-ピロリン酸（IPP）を増加させるイノシトールピロホスファターゼ変異は、PHO lncRNAの早期転写終結を誘発し、これがグリセロホスホコリン輸送体Tgp1の脱抑制発現を介して毒性を引き起こす。IPP毒性症は、切断・ポリアデニル化因子（CPF）複合体のサブユニットにおける機能喪失変異によって抑制される。本研究では、毒性が(i)核RNA監視、エクソソーム動員、および転写終結に関与するMTREC複合体の必須構成要素であるRNAヘリカーゼMtl1およびタンデム型ジンクフィンガータンパク質Red5のミスセンス変異、(ii)MTRECサブユニットRed1の欠失、および(iii)MTRECおよび核エクソソームと相互作用する核ポリ(A)結合タンパク質Pab2のミスセンス変異または欠失によって抑制されることを示す。また、核エクソソームサブユニットRrp6のヌクレアーゼ不活化変異によってもIPP毒性症は抑制される。エピスタシス解析により、MTREC•Pab2•Rrp6軸内、およびMtl1、Red1、Pab2とCPF構成要素との間で、変異相乗効果のネットワークが存在することが明らかになった。本知見は、MTRECの機能的構成、およびMTREC、IPP動態、CPF、ならびにRNA 3′-プロセシング/終結の連関に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1240",
+    "title": "HP1 dimerization drives the condensation and segregation of H3K9me-marked chromatin",
+    "abstract": "AbstractHeterochromatin protein 1 (HP1) is a conserved chromatin-associated factor implicated in the establishment and maintenance of H3K9me-marked heterochromatin, potentially through phase separation-mediated condensation. Whether HP1 promotes heterochromatin condensation primarily through its dimerization or liquid–liquid phase separation (LLPS) remains unresolved. Using the Caenorhabditis elegans HP1 orthologue HPL-2 and a combined in vitro–in vivo approach, we systematically dissected the molecular determinants of HPL-2 function in heterochromatin condensation. Through specific mutants, we demonstrate that HPL-2 dimerization is essential for condensing H3K9me chromatin arrays in vitro and for maintaining HPL-2 and H3K9me heterochromatin foci in C. elegans embryos, while LLPS enhances or stabilizes these foci. We further show that HPL-2 dimerization is sufficient to mediate segregation of H3K9me from unmodified chromatin arrays in vitro, forming spatially distinct H3K9me-enriched condensates. Surprisingly, HPL-2 mutants defective in heterochromatin foci formation cause only minor transcriptional changes among genes associated with H3K9me-marked heterochromatin, implying that HP1-dependent heterochromatin foci and gene silencing are not tightly coupled in vivo. Nonetheless, these mutant C. elegans exhibit profound physiological and developmental defects. Our findings establish dimerization as the principal molecular mechanism of HP1-driven H3K9me-chromatin condensation, elucidate an auxiliary role of LLPS, and reveal the uncoupling between HP1-dependent heterochromatin and transcriptional regulation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1240",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1240/9189683?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6275,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1240"
+    ],
+    "translation": {
+      "title": {
+        "hash": "00029a0f03988fe36ef14164ddfaaf4f0cb62dd019cc61b4c471863a60cc15f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "414d3eb63ca42844f6962bac6bb96938bbbfc2cd379af12be4e9f55d276927db",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HP1の二量体化は、H3K9me標識クロマチンの凝縮と偏析を促進する。",
+    "abstract_ja": "要旨ヘテロクロマチンタンパク質1（HP1）は、相分離を介した凝縮を通じて、H3K9me標識ヘテロクロマチンの形成および維持に関与する保存されたクロマチン関連因子である。HP1が主に二量体化、あるいは液-液相分離（LLPS）を介してヘテロクロマチンの凝縮を促進するかどうかは、依然として未解明である。我々は、Caenorhabditis elegansのHP1オルソログであるHPL-2を用い、in vitroおよびin vivoを組み合わせたアプローチにより、ヘテロクロマチン凝縮におけるHPL-2機能の分子決定因子を系統的に解析した。特定の変異体を用いることで、in vitroにおけるH3K9meクロマチンアレイの凝縮、およびC. elegans胚におけるHPL-2およびH3K9meヘテロクロマチンフォーカスの維持にはHPL-2の二量体化が不可欠である一方、LLPSはこれらのフォーカスを増強または安定化させることを実証した。さらに、in vitroにおいて、HPL-2の二量体化は未修飾クロマチンアレイからのH3K9meの分離を媒介するのに十分であり、空間的に独立したH3K9me濃縮凝縮体を形成することを示した。驚くべきことに、ヘテロクロマチンフォーカス形成に欠損を持つHPL-2変異体は、H3K9me標識ヘテロクロマチンに関連する遺伝子間でわずかな転写変化しか引き起こさず、これはin vivoにおいてHP1依存的なヘテロクロマチンフォーカスと遺伝子サイレンシングが密接に共役していないことを示唆している。それにもかかわらず、これらの変異型C. elegansは顕著な生理学的および発生上の欠陥を示す。本研究の知見は、二量体化をHP1駆動型H3K9me-クロマチン凝縮の主要な分子機構として確立し、LLPSの補助的な役割を解明するとともに、HP1依存的なヘテロクロマチンと転写調節との間の脱共役を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1326",
+    "title": "SUMOylation of SLBP promotes histone mRNA degradation to maintain genomic stability",
+    "abstract": "AbstractHistone messenger RNA (mRNA) metabolism must be precisely coordinated with DNA replication to maintain genomic stability. The stem-loop binding protein (SLBP) is essential for the processing, translation, and degradation of replication-dependent histone mRNAs, but how its activity is regulated by post-translational modifications remains unclear. Here, we report that SLBP is SUMOylated at a conserved lysine residue (K241 in human, K246 in mouse) in response to replication stress. This modification is catalyzed by the CDK1-phosphorylated UBC9 enzyme. Functionally, SUMOylation does not alter SLBP’s subcellular localization but instead inhibits its binding to histone mRNA, promoting UPF1-mediated mRNA decay and preventing aberrant histone accumulation. Mice bearing a non-SUMOylatable SLBP (K246R) mutation exhibit increased genomic instability, cell cycle defects, and, crucially, are highly susceptible to urethane-induced lung tumorigenesis. Furthermore, this mutation confers resistance to anticancer agents like hydroxyurea and doxorubicin. Conversely, histone deacetylase (HDAC) inhibitors synergize with these drugs to reduce histone levels and suppress tumor growth. Our results unveil SLBP SUMOylation as a critical regulatory mechanism that coordinates histone mRNA degradation with replication stress to maintain genomic integrity and suppress lung cancer, offering mechanistic insights into potential vulnerabilities in malignancies with excess histone.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1326",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1326/9189672?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6276,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1326"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6e189b4b867943c9f88984df911970dc6e4c80414f98436d3f1c541e52c1afeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d94bbcd9a2530bcb596c68eacbfd093606736926f8034bbb06943daf34c072b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SLBPのSUMO化はヒストンmRNAの分解を促進し、ゲノム安定性を維持する。",
+    "abstract_ja": "要旨 ヒストンメッセンジャーRNA（mRNA）代謝は、ゲノム安定性を維持するためにDNA複製と精密に協調する必要がある。ステムループ結合タンパク質（SLBP）は、複製依存的なヒストンmRNAのプロセシング、翻訳、および分解に不可欠であるが、その活性が翻訳後修飾によってどのように調節されているかは依然として不明である。本研究では、SLBPが複製ストレスに応答して、保存されたリシン残基（ヒトではK241、マウスではK246）でSUMO化されることを報告する。この修飾は、CDK1リン酸化UBC9酵素によって触媒される。機能的には、SUMO化はSLBPの細胞内局在を変化させず、むしろヒストンmRNAへの結合を阻害することで、UPF1介在性のmRNA分解を促進し、異常なヒストン蓄積を防ぐ。非SUMO化可能なSLBP（K246R）変異を有するマウスでは、ゲノム不安定性の増大、細胞周期異常が認められ、さらに極めて重要なことに、ウレタン誘発性肺腫瘍形成に対して非常に感受性が高い。さらに、この変異はヒドロキシ尿素やドキソルビシンなどの抗がん剤に対する耐性を付与する。対照的に、ヒストン脱アセチル化酵素（HDAC）阻害剤はこれらの薬剤と相乗的に作用してヒストンレベルを低下させ、腫瘍増殖を抑制する。我々の結果は、SLBPのSUMO化が、ヒストンmRNAの分解を複製ストレスと協調させてゲノム完全性を維持し、肺がんを抑制する重要な調節機構であることを明らかにするものであり、ヒストン過剰を伴う悪性腫瘍における潜在的な脆弱性に関する機序的な知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1337",
+    "title": "tinyRNA-seq: an optimized approach to sequencing tiny RNAs and primitive RNA genomes",
+    "abstract": "AbstractVery short RNAs play critical roles in modern biology and are thought to have been crucial for genome replication during the origin of life. Next-generation sequencing is an essential tool for characterizing pools of small RNAs, but current library preparation methods suffer from strong size and sequence biases. Here, we present tinyRNA-seq, an optimized library preparation method designed to minimize length- and sequence-dependent capture bias, enabling the sequencing of RNA fragments as short as 2 nucleotides. We use degenerate adaptor regions to reduce ligation sequence bias and facilitate unique molecular identifier installation. We benchmarked tinyRNA-seq against commercial kits using a model primordial RNA genome consisting of hundreds of defined oligonucleotides ranging from 2 to 12 nucleotides. tinyRNA-seq reproduced the input RNA distribution without the size and sequence bias of the commercial kits. tinyRNA-seq also enables the detection of de novo oligonucleotide generation, an important process for the origins of life. Applied to biologically derived small RNAs, including miRNAs, piRNAs, and cityRNAs, tinyRNA-seq showed significantly lower capture bias and recovered a wider range of sequences than commercial kits. tinyRNA-seq may thus provide a more complete and quantitatively accurate representation of small RNAs from both biological and chemical sources.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1337",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1337/9189653?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method",
+        "nucleotide",
+        "sequence",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6277,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1337"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09f0d0cb3513653abfb973047050223790f08bd52c3210023122abf7f10ce969",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "97b636d040ff4a1cf960b1238d2f831df2787c9e8f0336058c25e717277139ed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:49:41.563170+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "tinyRNA-seq：小型RNAおよび原始的RNAゲノムのシーケンシングに向けた最適化アプローチ",
+    "abstract_ja": "要旨極めて短いRNAは現代生物学において重要な役割を果たしており、生命の起源におけるゲノム複製に不可欠であったと考えられている。次世代シーケンシングは、小分子RNAプールの特性解析に不可欠なツールであるが、現在のライブラリ調製法にはサイズおよび配列のバイアスが強い。本報では、長さおよび配列に依存する捕捉バイアスを最小限に抑えるよう設計された最適化ライブラリ調製法であるtinyRNA-seqを提案し、最短2ヌクレオチドのRNA断片のシーケンシングを可能にする。我々は、ライゲーション配列のバイアスを低減し、固有の分子識別子の導入を容易にするため、縮重アダプター領域を用いる。2～12ヌクレオチドの数百種類の定義済みオリゴヌクレオチドからなるモデル原始RNAゲノムを用いて、tinyRNA-seqを市販キットとベンチマークした。tinyRNA-seqは、市販キットのようなサイズおよび配列のバイアスなく、入力RNAの分布を再現した。また、tinyRNA-seqは、生命の起源において重要なプロセスであるde novoオリゴヌクレオチド生成の検出を可能にする。miRNA、piRNA、cityRNAを含む生物学的に由来する小分子RNAに適用したところ、tinyRNA-seqは市販キットよりも捕捉バイアスが有意に低く、より広範な配列を回収した。したがって、tinyRNA-seqは、生物学的および化学的由来の両方の小分子RNAについて、より完全で定量的に正確な表現を提供し得る。"
   }
 ]
