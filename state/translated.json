@@ -372258,5 +372258,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "QIIME 2におけるナイーブ・ベイズ分類コストは、単一サンプルスケールでのシーケンシング深度やコミュニティリッチネスではなく、呼び出しによって決定される：16S rRNAパイプラインの実測リソースプロトコル",
     "abstract_ja": "マーカー遺伝子アンプリコンワークフローは共有コンピューティングインフラ上で動作し、ジョブの開始前にコア数、メモリ、およびウォールタイムを申請する必要がある。これらの申請は慣例に基づいて設定されており、その慣例ではパイプラインがデータ量に応じてスケールすることが前提となっている。しかし、主要な2つのステージのうち一方においては、そうではない。我々は、小児中耳炎コホートの上部呼吸器検体9検体を用いて、QIIME 2の16S rRNAワークフローを測定した。シーケンシング深度を27倍の範囲で変化させたところ、DADA2によるデノイジングはウォールタイムが12.8倍に増加した一方、ナイーブベイズ分類は、リッチネスが低〜中程度（各5〜70 ASV）の検体、およびプールされたコホート全体の218検体において、1%の変化にとどまった。リッチネスは飽和しなかったため、この不変性は飽和によるものではない。すなわち、分類は、シーケンスが解析される前に支払われる固定コストによって支配されている。このコストをプロファイリングすると、ストレージではなく計算量に依存していることが分かり、そのほぼ半分は、ジョブが一度も呼び出さないプラグインをインポートするフレームワークによるものである。ステップに必要なプラグインのみを保持した環境で分類を行うと、速度は43.6%向上し、メモリ使用量は28%減少し、バイト単位で同一の結果が得られる。並列処理はデノイジングにほとんど寄与せず、分類を遅らせるが、検体を同時に実行すると、単一のジョブで実行する場合に比べてスループットが21倍に向上する。シーケンスと分類体系はスレッド数に関わらず不変であるため、暗黙的なコスト削減に科学的なコストはかからない。固定コストの大きさは、手法の定数ではなく、インストール環境とリファレンスアーティファクトの特性であるため、プロトコル、測定値、およびコードは、それらが依拠されるべき箇所で定数を再測定できるよう公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1954057",
+    "title": "Proof-of-concept evaluation of a one-pot CRISPR gel assay for detection of Mycobacterium tuberculosis in sputum specimens from Kenya",
+    "abstract": "BackgroundClustered regularly interspaced short palindromic repeats (CRISPR)-based assays have emerged as promising tools for Mycobacterium tuberculosis (MTB) detection, but most rely on two-step workflows increasing operational complexity. The one-pot CRISPR gel assay integrates recombinase polymerase amplification (RPA) and CRISPR-Cas12a detection within a single tube by spatially separating two reactions. Here, we evaluated its analytical and preliminary clinical performance.MethodsWe evaluated singleplex assays targeting IS6110 or IS1081 and a multiplex assay targeting both sequences. Analytical performance was assessed using MTB genomic DNA, non-tuberculosis mycobacteria (NTM), human DNA, and IS6110-negative MTB DNA template, followed by a preliminary clinical evaluation using DNA extracted from 53 processed sputum pellets collected in Kenya. Assay performance was compared with culture and Xpert MTB/RIF Ultra.ResultsThe lowest DNA concentration detected under the tested conditions was 1 × 10−2 ng/μL, corresponding to approximately 2.1 × 103 genome copies/μL, for both singleplex assays and the multiplex assay. No cross-reactivity was observed with DNA from the five NTM species tested or with human DNA. The multiplex assay successfully detected the IS6110-negative MTB DNA. Diagnostic sensitivity was 72.7% (95% confidence interval [CI], 55.8–84.9; 24/33) for the IS6110 singleplex assay, 57.6% (95% CI, 40.8–72.8; 19/33) for the IS1081 singleplex assay, and 48.5% (95% CI, 32.5–64.8; 16/33) for the multiplex assay. Corresponding specificities were 100% (95% CI, 83.9–100.0; 20/20), 95.0% (95% CI, 76.4–99.1; 19/20), and 100% (95% CI, 83.9–100.0; 20/20), respectively.ConclusionsThis proof-of-concept study supports the technical feasibility of closed-tube, agarose-based integration of RPA and CRISPR-Cas12a for MTB detection, with preliminary clinical evaluation using extracted sputum DNA.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1954057",
+    "date": "2026-12-04",
+    "authors": "Nobuo Saito",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1954057",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6205,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1954057"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5dfa7452af33af821785e5458ae47bc713eafcd35e8f88a3fa0668addac59fa0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e306d47c9bc028950219946b4cf76754184efb0951794a513a1833ac002bda56",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ケニアの喀痰検体における結核菌検出のためのワンポットCRISPRゲルアッセイの概念実証評価",
+    "abstract_ja": "背景 規則的に間隔を置いて配置された短回文反復配列（CRISPR）に基づくクラスター化アッセイは、結核菌（MTB）検出のための有望なツールとして登場したが、その多くは2段階のワークフローに依存しており、操作の複雑さを増大させている。ワンポットCRISPRゲルアッセイは、2つの反応を空間的に分離することで、組換え酵素ポリメラーゼ増幅（RPA）とCRISPR-Cas12a検出を単一チューブ内に統合したものである。本研究では、その分析性能および予備的な臨床性能を評価した。方法 IS6110またはIS1081を標的としたシングルプレックスアッセイと、両配列を標的としたマルチプレックスアッセイを評価した。分析性能は、MTBゲノムDNA、非結核性抗酸菌（NTM）、ヒトDNA、およびIS6110陰性MTB DNAテンプレートを用いて評価し、続いてケニアで採取された処理済み喀痰ペレット53検体から抽出したDNAを用いて予備的な臨床評価を行った。アッセイ性能を、培養法およびXpert MTB/RIF Ultraと比較した。結果 試験条件下で検出された最低DNA濃度は、シングルプレックスアッセイおよびマルチプレックスアッセイのいずれにおいても1 × 10−2 ng/μLであり、これは約2.1 × 103ゲノムコピー/μLに相当した。試験した5種のNTM由来DNAおよびヒトDNAとの交差反応は認められなかった。マルチプレックスアッセイは、IS6110陰性MTB DNAの検出に成功した。診断感度は、IS6110シングルプレックスアッセイで72.7%（95%信頼区間 [CI], 55.8–84.9; 24/33）、IS1081シングルプレックスアッセイで57.6%（95% CI, 40.8–72.8; 19/33）、マルチプレックスアッセイで48.5%（95% CI, 32.5–64.8; 16/33）であった。対応する特異性は、それぞれ100%（95% CI, 83.9–100.0; 20/20）、95.0%（95% CI, 76.4–99.1; 19/20）、および100%（95% CI, 83.9–100.0; 20/20）であった。結論 本概念実証研究は、抽出した喀痰DNAを用いた予備的な臨床評価により、MTB検出のための閉鎖チューブ内アガロースベースのRPAおよびCRISPR-Cas12aの統合の技術的実現可能性を支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771070",
+    "title": "Superworm gut-mouthpart microbiomes and community differentiation in polyethylene enrichments",
+    "abstract": "Plastic-feeding insect larvae harbor microbial communities across distinct anatomical sites, while cultures derived from these insects provide an additional setting for examining bacterial communities associated with plastic surfaces and the surrounding medium. However, the extent and nature of compositional differences across these environments remain incompletely characterized. We profiled matched gut and mouthpart microbiomes of superworm (Zophobas atratus) larvae maintained under three feeding conditions and, independently, planktonic and linear low-density polyethylene (LLDPE)-associated communities from ex vivo enrichment cultures. The larval experiment yielded 36 microbiome profiles from 18 matched pools. Mouthpart communities exhibited higher effective Shannon diversity than paired gut communities in nearly all matched larval pools. Three genera, Lactococcus, Enterococcus, and Pediococcus, accounted for 62.9-88.6% of the shared gut-mouthpart relative-abundance mass across feeding conditions. In a separate experiment, six 37-day enrichment cultures derived from three matched larval source pools yielded 12 planktonic and LLDPE-associated endpoint profiles. All six cultures showed planktonic-LLDPE compositional differences (Bray-Curtis, 0.290-0.482), with greater directional agreement among gut-origin cultures, although generality remains uncertain with three source pools. Together, these findings show that a few dominant bacterial genera can account for much of the apparent similarity between gut and mouthpart microbiomes, while bacterial communities recovered from polyethylene surfaces can differ from those in the surrounding culture medium. These observations highlight the importance of sampling location and experimental context when studying insect-associated microbiomes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771070",
+    "date": "2026-12-03",
+    "authors": "Zaman, I., Anisuzzaman, M., Naser, I. B., Hossain, M. M., Moosa, M. M.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771070v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6247,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.03.771070"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d30332cdf5f1c268286c721d9a7880b7a0a601688dcf8ec5da46cf0fb2d69c45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dbd18699d75aad447f294bb496948939bbbdf54a2894c2a29bed8907495d8cf8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポリエチレン濃縮液におけるスーパーワームの腸管・口腔部位マイクロバイオームと群集分化",
+    "abstract_ja": "プラスチックを摂食する昆虫の幼虫は、解剖学的に異なる部位に微生物群集を宿しており、これらの昆虫から得られた培養物は、プラスチック表面および周囲の培地に関連する細菌群集を調べるための追加的な場となる。しかし、これらの環境間における組成差の程度や性質については、いまだ十分に解明されていない。本研究では、3つの摂食条件下で維持したスーパーワーム（Zophobas atratus）幼虫の対応付けられた腸管および口器のマイクロバイオーム、ならびにこれとは別に、ex vivo濃縮培養物由来のプランクトン性および線状低密度ポリエチレン（LLDPE）関連群集のプロファイルを解析した。幼虫を用いた実験では、18組の対応付けられたプールから36のマイクロバイオームプロファイルが得られた。ほぼすべての対応付けられた幼虫プールにおいて、口器群集は対となる腸管群集よりも高い実効シャノン多様性を示した。Lactococcus属、Enterococcus属、およびPediococcus属の3属が、摂食条件を横断して腸管と口器の共通相対存在量質量の62.9～88.6%を占めていた。別の実験では、3組の対応付けられた幼虫ソースプールから得られた6つの37日間濃縮培養物により、12のプランクトン性およびLLDPE関連エンドポイントプロファイルが得られた。6つの培養物すべてにおいてプランクトン性とLLDPEの組成差が認められ（Bray-Curtis, 0.290-0.482）、腸管由来の培養物間でより強い方向性の一致が見られたが、3つのソースプールを用いた場合の一般性については依然として不確実である。以上の知見を総合すると、少数の優占細菌属が腸管と口器のマイクロバイオーム間に見られる見かけ上の類似性の大部分を説明できる一方で、ポリエチレン表面から回収された細菌群集は、周囲の培養培地中のものとは異なり得ることが示された。これらの観察結果は、昆虫関連マイクロバイオームを研究する際に、サンプリング部位と実験条件の重要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770965",
+    "title": "Quantifying replication dynamics and physiological changes in bacteria with ectopic origins",
+    "abstract": "In the wild, bacteria replicate their chromosomes starting from a single origin. Nevertheless, viable bacterial strains with additional ectopic origins of replication have been successfully engineered. Characterizing the genome replication program of these strains, and its consequence for cell physiology, is a crucial step to understand why multiple origins are not adopted by wild type bacteria. We introduce VeloGP, a broadly applicable algorithm for inferring detailed spatiotemporal genome replication programs from Marker Frequency Analysis data. VeloGP infers temporal velocity variations without prior assumptions about their shape, and separates them from location-dependent variations due to stalls at specific genomic sequences. We apply VeloGP to the study of {em Escherichia coli} strains with ectopic origins of replication. This reveals a complex and repeatable temporal pattern of variations in fork velocity, which is associated with the number of active forks during the replication program. A theoretical model of dNTP supply and demand is in agreement with the observed pattern, supporting the idea that the variable demand of dNTPs from active forks is a leading cause of velocity variations. We further use VeloGP to quantify replisome stall durations and probabilities at highly transcribed genes and at the Tustextit{-Ter} replication fork trap. Finally, we use transcriptomics to measure the effect of gene dosage on expression. This procedure reveals broad classes of genes that respond to changes in dosage in qualitatively different ways. Our study quantitatively characterizes the physiology of E. coli strains with ectopic origins.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770965",
+    "date": "2026-12-03",
+    "authors": "Pflug, F. G., Hauf, S., Moreno, O., Yokobayashi, Y., Pigolotti, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770965v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "algorithm",
+        "bacteria",
+        "bacterial",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6248,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770965"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0c86d45028936fa4ae9fcb2be163238f45b4e04eb7c8934902fe1b6b005202a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "887e8453e2aea2e781b6ffe4931628c862a508deb5dae4986e21df04178c428d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異所起源細菌における複製動態と生理学的変化の定量化",
+    "abstract_ja": "野生状態では、細菌は単一の起点から染色体を複製する。それにもかかわらず、追加の異所性複製起点を持つ生存可能な細菌株の作製に成功している。これらの株のゲノム複製プログラムとその細胞生理学的影響を特性評価することは、野生型細菌が複数の起点を採用しない理由を理解する上で極めて重要なステップである。本稿では、マーカー頻度解析データから詳細な時空間的ゲノム複製プログラムを推定するための、汎用的なアルゴリズムであるVeloGPを提案する。VeloGPは、形状に関する事前の仮定なしに時間的な速度変動を推定し、特定のゲノム配列におけるストールに起因する位置依存的な変動からそれらを分離する。我々は、異所性複製起点を持つ{em Escherichia coli}株の研究にVeloGPを適用した。これにより、フォーク速度の変動における複雑かつ再現性のある時間的パターンが明らかになり、これは複製プログラム中の活性フォーク数に関連していることが示された。dNTPの供給と需要に関する理論モデルは観測されたパターンと一致しており、活性フォークからのdNTP需要の変動が速度変動の主因であるという考えを支持している。さらにVeloGPを用いて、転写量の多い遺伝子およびTustextit{-Ter}複製フォークトラップにおけるレプリソームストールの持続時間と確率を定量化した。最後に、トランスクリプトミクスを用いて遺伝子量の発現への影響を測定した。この手法により、遺伝子量の変化に対して質的に異なる反応を示す広範な遺伝子クラスが明らかになった。本研究は、異所性起点を持つE. coli株の生理学的特性を定量的に明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771072",
+    "title": "Two novel marafiviruses and a divergent waikavirus associated with yerba mate (Ilex paraguariensis)",
+    "abstract": "Yerba mate (Ilex paraguariensis St. Hil.) is an economically and culturally important tree crop of southern South America whose virome is still poorly understood: only four viruses are known, and none has a positive-sense RNA genome. A metagenomic survey of yerba mate roots, yielded three novel positive-sense RNA viruses whose host is most parsimoniously I. paraguariensis. Two belong to the genus Marafivirus (family Tymoviridae): yerba mate-associated marafivirus 1 (YmaMV-1; 6,695 nt) and marafivirus 2 (YmaMV-2; 7,164 nt), each encoding a replication polyprotein with the canonical tymovirid domains, a 3'-proximal coat-protein cistron and a conserved marafibox. The third, yerba mate-associated waikavirus (YmaWV; 11,215 nt), is a highly divergent member of the genus Waikavirus (family Secoviridae) whose 3,516-aa polyprotein is predicted to yield a leader peptide, three coat proteins and the replication module. All three fall below the species demarcation criteria of their families. Conservation profiling identifies the RdRp as the most constrained domain in all three genomes, and the coat proteins adopt jelly-roll folds compatible with T=3 and pseudo-T=3 particles of approximately 32 nm. Both marafiviruses encode in-frame start codons specifying long and short carboxy-co-terminal coat proteins corresponding to CP1 and CP2. YmaWV was detected in ten public sequencing runs representing eight BioSamples, from two studies in two Argentine provinces two years apart, exclusively in I. paraguariensis; one library carried a mixed infection by all three viruses, with marafivirus field isolates segregating as intra-host populations under purifying selection. Together, these results expand the known I. paraguariensis virome to include positive-sense RNA viruses and establish a genomic baseline for downstream biological characterization and phytosanitary monitoring.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771072",
+    "date": "2026-12-03",
+    "authors": "Jacquat, A. G., Simioni, C., Aguilera, P. M., Bejerman, N., Grabiele, M., Debat, H. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771072v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6249,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.03.771072"
+    ],
+    "translation": {
+      "title": {
+        "hash": "85162acd0a090ab8efd46e1022a587715ff2b6b0b7d11a04d193b3156c1dc1ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3f4150c4e2e4be997ad84d3fd7a685c509be2b7625fe1bb25321c97ea2c373ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:19:39.396045+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "イエルバ・マテ（Ilex paraguariensis）に関連する2種の新規マラフィウイルスと1種の分岐型ワイカウイルス",
+    "abstract_ja": "イエルバ・マテ（Ilex paraguariensis St. Hil.）は、南米南部において経済的・文化的に重要な樹木作物であるが、そのウイルス叢は依然として十分に解明されていない。既知のウイルスはわずか4種類であり、正鎖RNAゲノムを持つものは存在しない。イエルバ・マテの根を対象としたメタゲノム調査により、I. paraguariensisを最も妥当な宿主とする3種類の新規正鎖RNAウイルスが同定された。そのうち2種類はMarafivirus属（Tymoviridae科）に属し、イエルバ・マテ関連Marafivirus 1（YmaMV-1; 6,695 nt）およびMarafivirus 2（YmaMV-2; 7,164 nt）である。これらはそれぞれ、典型的なティモウイルスドメイン、3'近位コートタンパク質シストロン、および保存されたMarafiboxを有する複製ポリタンパク質をコードしている。3種類目のイエルバ・マテ関連Waikavirus（YmaWV; 11,215 nt）は、Waikavirus属（Secoviridae科）の高度に分岐したメンバーであり、その3,516 aaのポリタンパク質からは、リーダーペプチド、3つのコートタンパク質、および複製モジュールが産生されると予測される。これら3種類はいずれも、所属科の種境界基準を満たさない。保全プロファイリングにより、3つのゲノムすべてにおいてRdRpが最も制約されたドメインであることが特定され、コートタンパク質は約32 nmのT=3および擬似T=3粒子と適合するジェリーロールフォールドを形成している。両Marafivirusは、CP1およびCP2に対応する長鎖および短鎖のカルボキシ共末端コートタンパク質を指定するフレーム内開始コドンをコードしている。YmaWVは、2つのアルゼンチン州で2年の間隔を置いて実施された2つの研究による8つのBioSamplesからなる10回の公開シーケンシングランにおいて、I. paraguariensisのみで検出された。一方のライブラリでは3種類すべてのウイルスによる混合感染が認められ、Marafivirusの野外分離株は純化選択下で宿主内集団として分立していた。これらの結果を総合すると、既知のI. paraguariensisウイルス叢が正鎖RNAウイルスを含むまで拡大し、後続の生物学的特性解析および植物検疫モニタリングのためのゲノムベースラインが確立された。"
   }
 ]
