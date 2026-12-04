@@ -373725,5 +373725,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "全球的な氷上微生物叢：原核生物と真核生物における、分類学的に限定された小規模なコアコミュニティと対照的な生物地理学的構造",
     "abstract_ja": "要旨 雪、裸氷、クリオコナイト孔などの氷上環境に生息する微生物群集は、氷河表面の生物学的暗化を促進し、表面アルベドを低下させ、世界的な氷質量の減少を加速させている。しかし、異なる生息地や地理的領域における群集の多様性と群集構造を規定する要因に関する理解は、サンプリングの不均一性や研究間の手法の不一致によって依然として限定的である。本研究では、グリーンランドおよびスヴァールバル諸島から得られた148件の新規アンプリコンシーケンシング試料を、公開されている生配列データと統合し、両半球の5大陸にわたる雪、裸氷、クリオコナイト孔を網羅する、原核生物845ライブラリおよび真核生物242ライブラリからなる相互比較可能なデータセットを構築した。統一的な品質管理および処理基準を適用することで、広く共有されつつも分類学的に限定的な氷上コア微生物叢を同定し、本データセット内において、原核生物群集と真核生物群集が生物地理学的な構造において異なることを示した。すなわち、地理的位置は原核生物の組成と最も強く相関していた一方、生息地タイプは真核生物群集の変異においてより大きな割合を説明していた。さらに、本データセットは、低・中緯度の氷河および季節動態の網羅性における重大な空白を浮き彫りにしており、これらの微生物群集が消失する前に、協調的なサンプリング活動を実施することの緊急性を強調している。ここで記述した生物地理学的パターンは、加速する氷河後退が氷上微生物叢およびそれが支える下流の生態系サービスをどのように再構成するかを予測するための枠組みを提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag833",
+    "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing",
+    "abstract": "AbstractMotivationRNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability.ResultsWe present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff.AvailabilityThe complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag833",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag833/9186187?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6269,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/bioinformatics/btag833"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1939805c9a981c417f0d1cca408a25eb4eb18fe8816e079de66e8a3957c7a4c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9a9f8a99c31499a44f6410c5fcb2cfaeaf09d264b9bcbf6795917c83feeca687",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "速度論的モデル比較により、輸出後処理と整合するRNA軌跡が同定された",
+    "abstract_ja": "要旨動機RNAプロセシングは一般に核外輸送前に起こるものとしてモデル化されているが、コンパートメント分解トランスクリプトーム測定では、核内プロセシングだけでは十分に説明できない時間的パターンが現れることがある。時間分解RNAシーケンシングと細胞内分画を組み合わせることで、こうしたパターンを検証する機会が得られるが、速度論的パラメータが制約されており、測定にノイズが伴い、さらに疎なタイムコースでは実用的な識別不能性が生じ得るため、統計的推論は困難である。結果我々は、核内プロセシング、核外輸送、輸送後変換、およびRNA分解を統合的にモデル化するコンパートメント分解速度論的フレームワークを提案する。パラメータσcは、細胞質の未処理RNAから処理済みRNAへの現象論的な変換を表しており、σc > 0という証拠は、特定の分子メカニズムではなく、追加の輸送後成分と整合する速度論的パターンであることを示す。推論には、非負最小二乗法と、測定不確かさおよび境界制約σc ≥ 0を考慮したレプリカレベルの生成的ブートストラップ法を組み合わせて用いる。広範なシミュレーションにより、キャリブレーション、検出力、実用的な識別可能性、および実験的な誤指定に対する頑健性を特性評価した。公開されている4つのコンパートメント分解RNA-seqタイムコースにおいて、16件の保持イントロンイベントが名目上のq < 0.05に達し、薬理学的転写シャットオフ下における追加の輸送後変換成分の優先候補として報告された。利用可能性結果を再現するために使用した完全な解析コードおよびワークフローは、Zenodoの https://doi.org/10.5281/zenodo.22944109 に恒久的にアーカイブされており、R実装は https://github.com/bioinformatics-sannio/postexportKinetics で入手可能である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70485",
+    "title": "Environmental Determinants in the Wet–Dry Tropics Drive Microbiome Dynamics and Seasonal Prevalence of Potential Vibrio Pathogens in Oysters",
+    "abstract": "Conditions in the wet–dry tropics shape complex, species‐specific Vibrio dynamics in tropical oysters and, together with oyster condition, help define harvest windows.\n\nABSTRACT\nTropical oysters grow in warm environments that favour Vibrio, yet most shellfish safety frameworks are based on temperate systems. An Indigenous‐led tropical oyster industry based on Blacklip Rock Oysters (Saccostrea spathulata) is developing in northern Australia, and we combined environmental monitoring, amplicon sequencing and targeted qPCR across a wet–dry seasonal cycle to examine how environmental variability shapes oyster and seawater microbiomes, Vibrio ecology and oyster condition. Oyster and seawater communities were distinct from each other and responded differently to environmental drivers. Oyster microbiomes were influenced by rainfall, salinity, pH and temperature transitions, whereas seawater communities were more diverse and strongly linked to cumulative rainfall, chlorophyll a and pH. The oyster vibriome was persistently dominated by the potential animal pathogens V. harveyi and V. alginolyticus, with episodic dominance of other Harveyi‐clade species. The potential human‐pathogens V. parahaemolyticus and V. vulnificus were more prevalent in oysters during the wet season, but V. parahaemolyticus‐positive samples lacked key virulence genes (tdh, trh). Oyster condition tracked chlorophyll a closely and declined with cumulative rainfall and salinity reduction. Integrating microbiological, environmental and condition metrics identified the late dry and early wet season as preferred harvest windows and supports development of tailored, Indigenous‐led risk management frameworks.\n\nConditions in the wet–dry tropics shape complex, species-specific Vibrio dynamics in tropical oysters and, together with oyster condition, help define harvest windows.\n\nABSTRACT\nTropical oysters grow in warm environments that favour Vibrio, yet most shellfish safety frameworks are based on temperate systems. An Indigenous-led tropical oyster industry based on Blacklip Rock Oysters (Saccostrea spathulata) is developing in northern Australia, and we combined environmental monitoring, amplicon sequencing and targeted qPCR across a wet–dry seasonal cycle to examine how environmental variability shapes oyster and seawater microbiomes, Vibrio ecology and oyster condition. Oyster and seawater communities were distinct from each other and responded differently to environmental drivers. Oyster microbiomes were influenced by rainfall, salinity, pH and temperature transitions, whereas seawater communities were more diverse and strongly linked to cumulative rainfall, chlorophyll a and pH. The oyster vibriome was persistently dominated by the potential animal pathogens V. harveyi and V. alginolyticus, with episodic dominance of other Harveyi-clade species. The potential human-pathogens V. parahaemolyticus and V. vulnificus were more prevalent in oysters during the wet season, but V. parahaemolyticus-positive samples lacked key virulence genes (tdh, trh). Oyster condition tracked chlorophyll a closely and declined with cumulative rainfall and salinity reduction. Integrating microbiological, environmental and condition metrics identified the late dry and early wet season as preferred harvest windows and supports development of tailored, Indigenous-led risk management frameworks.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70485",
+    "date": "2026-12-03",
+    "authors": "Anna Padovan, \nMirjam Kaestli, \nZarah Tinning, \nSteve Westley, \nJustin Seymour, \nKaren Gibb",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70485?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "microbiological",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6298,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1111/1758-2229.70485"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1fdd7edc49ac98ffa23395e0e9d6ae712432158c3e8be4a8779ea2911446217c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22c710e300cfa6a136366008f3be5362e434155d596881f36a96879cc9da7d4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "湿潤・乾燥熱帯における環境要因がカキの微生物叢動態および潜在的ビブリオ病原体の季節的出現率を駆動する",
+    "abstract_ja": "湿潤・乾燥熱帯地域の環境条件は、熱帯産カキにおける種特異的な複雑なビブリオ動態を形成し、カキの状態とともに収穫適期の決定に寄与している。\n\n要旨\n熱帯産カキはビブリオに好適な温暖な環境で生育するが、貝類の安全性に関する枠組みの多くは温帯地域のシステムに基づいている。オーストラリア北部では、ブラックリップロックカキ（Saccostrea spathulata）を基盤とした先住民主導の熱帯産カキ産業が発展しており、我々は環境モニタリング、アンプリコンシーケンシング、および標的qPCRを湿潤・乾燥の季節サイクルにわたって組み合わせ、環境変動がカキおよび海水の微生物叢、ビブリオの生態、およびカキの状態をどのように形成するかを検討した。カキと海水の群集は互いに異なっており、環境要因に対する応答も異なっていた。カキの微生物叢は降水量、塩分濃度、pH、および温度変化の影響を受けた一方、海水の群集はより多様であり、累積降水量、クロロフィルa、およびpHと強く関連していた。カキのビブリオームは、潜在的な動物病原体であるV. harveyiおよびV. alginolyticusが一貫して優位であり、他のHarveyiクレード種が断続的に優位となった。潜在的なヒト病原体であるV. parahaemolyticusおよびV. vulnificusは湿潤期のカキでより多く認められたが、V. parahaemolyticus陽性サンプルでは主要な病原性遺伝子（tdh, trh）が欠損していた。カキの状態はクロロフィルaを密接に追跡し、累積降水量および塩分濃度の低下に伴い低下した。微生物学的、環境的、および状態指標を統合した結果、乾季後半から湿潤期初期が好適な収穫適期であることが特定され、個別のニーズに合わせた先住民主導のリスク管理枠組みの開発が後押しされる。\n\n湿潤・乾燥熱帯地域の環境条件は、熱帯産カキにおける種特異的な複雑なビブリオ動態を形成し、カキの状態とともに収穫適期の決定に寄与している。\n\n要旨\n熱帯産カキはビブリオに好適な温暖な環境で生育するが、貝類の安全性に関する枠組みの多くは温帯地域のシステムに基づいている。オーストラリア北部では、ブラックリップロックカキ（Saccostrea spathulata）を基盤とした先住民主導の熱帯産カキ産業が発展しており、我々は環境モニタリング、アンプリコンシーケンシング、および標的qPCRを湿潤・乾燥の季節サイクルにわたって組み合わせ、環境変動がカキおよび海水の微生物叢、ビブリオの生態、およびカキの状態をどのように形成するかを検討した。カキと海水の群集は互いに異なっており、環境要因に対する応答も異なっていた。カキの微生物叢は降水量、塩分濃度、pH、および温度変化の影響を受けた一方、海水の群集はより多様であり、累積降水量、クロロフィルa、およびpHと強く関連していた。カキのビブリオームは、潜在的な動物病原体であるV. harveyiおよびV. alginolyticusが一貫して優位であり、他のHarveyiクレード種が断続的に優位となった。潜在的なヒト病原体であるV. parahaemolyticusおよびV. vulnificusは湿潤期のカキでより多く認められたが、V. parahaemolyticus陽性サンプルでは主要な病原性遺伝子（tdh, trh）が欠損していた。カキの状態はクロロフィルaを密接に追跡し、累積降水量および塩分濃度の低下に伴い低下した。微生物学的、環境的、および状態指標を統合した結果、乾季後半から湿潤期初期が好適な収穫適期であることが特定され、個別のニーズに合わせた先住民主導のリスク管理枠組みの開発が後押しされる。"
+  },
+  {
+    "id": "10.1093/femsle/fnag098",
+    "title": "Soil Microbial Community Assembly in Nvshan Volcanic Ecosystems: Insights from Vegetation-Driven Differences in Taxonomic Composition and Co-occurrence Networks",
+    "abstract": "AbstractVolcanic ecosystems are model systems for microbial assembly, given their distinct environmental filters and simplified ecology. This study systematically compared microbial diversity, co-occurrence network architecture, and ecosystem multifunctionality between vegetated and non-vegetated zones within a volcanic landscape. Soils in vegetated areas showed significantly elevated levels of soil organic carbon and alkaline available phosphorus, along with increased fungal richness. In contrast, bacterial α-diversity remained statistically similar across the vegetated and non-vegetated zones. The absolute abundance of the cbbL gene differed substantially between locations (P < 0.0001), while the phoD gene abundance varied to a lesser extent (0.01 < P < 0.05). Core microbial assemblages were dominated by fungal phyla such as Ascomycota and Basidiomycota, and bacterial phyla including Actinomycetota and Pseudomonadota, with key genera comprising Neocosmospora, Corticiales_gen._incertae_sedis, norank_o_Gaiellales, and norank_o_Vicinamibacterales. Differential abundance analysis identified a greater number of microbial biomarkers in vegetated areas. Co-occurrence network analysis revealed higher topological complexity in fungal networks from vegetated areas, whereas bacterial networks in non-vegetated areas exhibited higher node and edge connectivity. Soil organic carbon was established as the dominant environmental driver of microbial community composition. These findings highlight the importance of vegetation in mediating microbial community assembly through nutrient dynamics in volcanic environments.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag098",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag098/9190621?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6265,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/femsle/fnag098"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3bc38c5ca817ea7d873f39eacc0ac2f02dca842f9047eec9f3eb0ee21fe247ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99088bb555a5df9455350640266e9c2fba3f8dd8d3b560147141bc133bf10f35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ンヴシャン火山生態系における土壌微生物群集の形成：植生に起因する分類学的組成および共起ネットワークの差異から得られる知見",
+    "abstract_ja": "要旨火山生態系は、その特有の環境フィルターと簡略化された生態特性から、微生物群集形成のモデル系となる。本研究では、火山景観内の植生区域と非植生区域において、微生物多様性、共起ネットワーク構造、および生態系の多機能性を系統的に比較した。植生区域の土壌では、土壌有機炭素およびアルカリ性可給態リンのレベルが有意に高く、菌類の豊富さも増加していた。対照的に、細菌のα多様性は、植生区域と非植生区域の間で統計的に同程度であった。cbbL遺伝子の絶対存在量は地点間で顕著な差が認められた一方（P < 0.0001）、phoD遺伝子の存在量の差はより小さかった（0.01 < P < 0.05）。主要な微生物群集は、子嚢菌門や担子菌門などの菌類門、および放線菌門やシュードモナス門を含む細菌門が支配的であり、主要な属としてNeocosmospora、Corticiales_gen._incertae_sedis、norank_o_Gaiellales、およびnorank_o_Vicinamibacteralesが挙げられた。存在量差解析により、植生区域においてより多くの微生物バイオマーカーが同定された。共起ネットワーク解析の結果、植生区域の菌類ネットワークでは位相的複雑性が高い一方、非植生区域の細菌ネットワークではノードおよびエッジの連結性が高いことが明らかになった。土壌有機炭素が、微生物群集組成の支配的な環境要因であることが示された。これらの知見は、火山環境における栄養動態を介して微生物群集形成を媒介する植生の重要性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1889297",
+    "title": "Multi-omics integration reveals oral microbiota-metabolite-immune interactions in recurrent aphthous ulceration.",
+    "abstract": "Recurrent aphthous ulceration (RAU) is a chronic inflammatory disease of the oral mucosa, but its underlying mechanisms remain unclear. In this study, integrated oral microbiome, serum metabolomics, and immune analyses were performed in 16 RAU patients and 16 healthy controls. 16S rRNA sequencing revealed suggestive compositional shifts in the oral microbiota of RAU patients, with nominal trends toward enrichment of Fusobacterium, Moraxella, and Granulicatella and depletion of Treponema and Lancefieldella. PICRUSt2 analysis indicated functional shifts associated with amino acid metabolism and inflammatory signaling. Untargeted metabolomics identified extensive metabolic remodeling, including altered gamma-glutamylcysteine, eicosapentaenoic acid (EPA), crocetin, pristanic acid, and cysteinyl-containing dipeptides, suggesting disturbances in oxidative stress regulation and inflammatory lipid metabolism. KEGG analysis further demonstrated enrichment of pathways related to cysteine and methionine metabolism, purine metabolism, taurine and hypotaurine metabolism, and primary bile acid biosynthesis. Immune profiling showed significant alterations in CD4+ T lymphocyte subsets, accompanied by elevated IL-1, IL-6, and TNF-α levels. Integrated correlation analysis revealed strong associations among differential microbial taxa, metabolites, and inflammatory cytokines. Collectively, these findings suggest that coordinated alterations in the oral microbiota, serum metabolites, and immune responses are associated with RAU, providing new insights into the biological features of RAU and potential therapeutic targets for further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1889297",
+    "date": "2026-10-26",
+    "authors": "Shao C, Wang H, Li J, Guo H, Gong X, Liu R, He H, Shao M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032261",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13761361",
+    "pmid": "43032261",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 3671,
+    "collected_at": "2026-12-04T19:02:29.774859+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1889297"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2f4fd8b83c7b8b382f80257b7683da9fc7fd15de4432aece8de69b01cdc2427c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "889cc808045642fce70c319f823dcfe4f828e19e1ce658149a7473c851c28be3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:36:54.490058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクス統合解析により、再発性アフタ性潰瘍における口腔微生物叢・代謝物・免疫の相互作用が明らかになった。",
+    "abstract_ja": "再発性アフタ性潰瘍（RAU）は口腔粘膜の慢性炎症性疾患であるが、その根底にある機序は依然として不明である。本研究では、RAU患者16例および健常対照群16例を対象に、口腔マイクロバイオーム、血清メタボロミクス、および免疫解析を統合的に実施した。16S rRNAシーケンシングにより、RAU患者の口腔微生物叢において構成の変化が示唆され、Fusobacterium、Moraxella、およびGranulicatellaの濃縮と、TreponemaおよびLancefieldellaの減少という傾向が認められた。PICRUSt2解析では、アミノ酸代謝および炎症性シグナル伝達に関連する機能的変化が示された。非標的メタボロミクスでは、γ-グルタミルシステイン、エイコサペンタエン酸（EPA）、クロセチン、プリスタン酸、およびシステイニル含有ジペプチドの変動を含む広範な代謝リモデリングが同定され、酸化ストレス調節および炎症性脂質代謝の障害が示唆された。KEGG解析では、システインおよびメチオニン代謝、プリン代謝、タウリンおよびヒポタウリン代謝、ならびに一次胆汁酸生合成に関連するパスウェイの濃縮がさらに示された。免疫プロファイリングでは、CD4+ Tリンパ球サブセットに有意な変化が認められ、それに伴いIL-1、IL-6、およびTNF-αレベルの上昇が認められた。統合相関解析により、異なる微生物分類群、代謝物、および炎症性サイトカインの間に強い関連性が明らかになった。総じて、これらの知見は、口腔微生物叢、血清代謝物、および免疫応答の協調的な変化がRAUに関連していることを示唆しており、RAUの生物学的特徴および今後の研究に向けた潜在的な治療標的に関する新たな知見を提供するものである。"
   }
 ]
