@@ -375845,5 +375845,261 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ASOによるコリバクチンmRNAのサイレンシングは、大腸菌の遺伝毒性活性を軽減する。",
     "abstract_ja": "要旨 アンチセンスオリゴマー（ASO）は、細菌の遺伝子発現をリプログラミングするための配列選択的な戦略となる。現在は主に、必須遺伝子のメッセンジャーRNA（mRNA）を標的とした抗菌薬として利用されている。これらの細菌を排除することなく、微生物叢の構成員における有害遺伝子を選択的に抑制できる可能性については、十分に検討されていない。本研究では、大腸菌（Escherichia coli）においてゲノトキシンであるコリバクチン（pks）をコードする生合成遺伝子クラスター（BGC）を抑制するためのASOの利用について検討した。我々は、異なるpksアイランドmRNA（clbA、clbP、clbQ、およびclbR）を標的としたペプチド核酸（PNA）ベースのASOが、in vitroおよび大腸がん分離株E. coli CCR20 pks+（CCR20+）において、タンパク質合成を選択的に阻害することを示した。さらに、pksアイランドの転写活性化因子であるclbRを標的としたPNAは、HeLa細胞におけるDNA損傷応答の減弱によって示されるように、CCR20+の遺伝毒性を低減させた。clbR標的PNAで処理したCCR20+の全ゲノムトランスクリプトーム解析により、pksアイランドの強力な転写サイレンシングが認められた。これらのデータは、clbRがコリバクチンBGCを抑制するための特に強力な標的であることを示している。臨床的に意義のあるホスホロジアミデート・モルフォリノオリゴマー（PMO）ベースのclbR標的ASOは、PNAベースのASOと同等の有効性を示した。本研究は、自然界に広く存在し、しばしば遺伝的に難治性の微生物に見られるBGCを研究するための、ASOを介した非遺伝学的アプローチの一例を提示するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1297",
+    "title": "Targeted proteomics of DNA damage sites reveals context-dependent and novel DNA damage factors",
+    "abstract": "AbstractThe DNA damage response (DDR) relies on the coordinated recruitment of proteins to sites of DNA lesions to preserve genome integrity. However, systematic mapping of damage-associated proteomes has been limited by the lack of neutral probes. Here, we overcome this limitation by exploiting an engineered reader of γH2AX, MCPH1-BRCT, to direct TurboID-mediated proximity labelling to damaged chromatin. This strategy enables unbiased and spatially- resolved capture of proteins at DNA damage sites in living cells. By profiling proteins captured across six distinct genotoxic conditions and in different stages of the cell cycle, we uncover lesion-specific protein landscapes and identify a broad repertoire of previously unrecognized DDR-associated candidate factors, including UBE3A, L3MBTL3, and U2SURP. Collectively, our work provides a versatile resource of proteins associated with damaged chromatin and establishes a framework for uncovering novel pathways that regulate genome stability.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1297",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1297/9183075?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6286,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1297"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c3ad0992ff5ff30bf8b01291d4bf567662d8c447a1c4d6e6c21b9110c2b6ef4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8ed84c97d93d80c4295be1f8f84c960b14a90cfde11f2c4328c8a627a96abe45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA損傷部位の標的プロテオミクス解析により明らかになった、コンテキスト依存的かつ新規のDNA損傷因子",
+    "abstract_ja": "要旨DNA損傷応答（DDR）は、ゲノムの完全性を維持するために、DNA損傷部位へのタンパク質の協調的な動員に依存している。しかし、損傷関連プロテオームの系統的なマッピングは、中性プローブの不足により制限されてきた。本研究では、γH2AXの改変リーダーであるMCPH1-BRCTを活用することで、TurboID介在性の近接標識を損傷クロマチンへと誘導し、この制限を克服した。この戦略により、生細胞内のDNA損傷部位におけるタンパク質の、偏りのない空間分解能での捕捉が可能となった。6つの異なる遺伝毒性条件下および細胞周期の異なる段階において捕捉されたタンパク質をプロファイリングすることで、損傷部位特異的なタンパク質ランドスケープを明らかにするとともに、UBE3A、L3MBTL3、U2SURPを含む、これまで認識されていなかった広範なDDR関連候補因子を同定した。総じて、本研究は損傷クロマチンに関連するタンパク質の汎用性の高いリソースを提供し、ゲノム安定性を制御する新規経路を解明するための枠組みを確立するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1299",
+    "title": "Spatial-neighbour encoding enables fast RNA 3D structure search",
+    "abstract": "AbstractExperimental and predicted RNA three-dimensional structures are expanding rapidly, but RNA structure search still lacks a compact residue-level representation that supports database-scale comparison. Using family-held-out ablations across experimental RNA structures in the PDB, we found that spatial-neighbour features are markedly more informative for family-level discrimination than conventional backbone and base descriptors. Building on this result, we developed RiboSeek, a search framework based on a 20-letter geometric alphabet (RS-20) and an 80-letter structure-and-base composite alphabet (RS-80). On an 11 170-pair length-matched hard-negative Rfam benchmark, RS-80 achieved the highest AUC (0.934), outperforming sequence and structural-alphabet baselines. RS-20 most closely tracked US-align TM-score, indicating better preservation of geometric similarity. RiboSeek searches the full experimental RNA structure database in 102 ms (median) per query and can be applied to predicted RNA structure libraries to prioritize candidate structural relationships for downstream analysis.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1299",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1299/9183074?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6287,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1299"
+    ],
+    "translation": {
+      "title": {
+        "hash": "04ba9729ec2a99c73b255be4a2b46469f3dc99c857e91bf770274485accc50d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5ab5546af527efde8b2aa50a05bac8c0b3391726f3a0a08b20638cc42e3714b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "空間近傍符号化により高速なRNA立体構造探索が可能となる",
+    "abstract_ja": "要旨 実験的および予測的なRNA三次元構造は急速に拡大しているが、RNA構造検索においては、データベース規模の比較を可能にするコンパクトな残基レベルの表現法が依然として不足している。PDBの実験的RNA構造を対象としたファミリーホールドアウト・アブレーションを用いた解析により、空間的近傍特徴量が、従来のバックボーンおよび塩基記述子よりもファミリーレベルの識別において著しく情報量が高いことが明らかになった。この結果に基づき、20文字の幾何学的アルファベット（RS-20）と80文字の構造・塩基複合アルファベット（RS-80）に基づく検索フレームワーク「RiboSeek」を開発した。11 170ペアの長一致ハードネガティブRfamベンチマークにおいて、RS-80は最高のAUC（0.934）を記録し、配列および構造アルファベットのベースラインを上回った。RS-20はUS-align TM-scoreに最も密接に追従し、幾何学的類似性がより良好に保持されていることが示された。RiboSeekは、1クエリあたり102 ms（中央値）で実験的RNA構造データベース全体を検索でき、予測RNA構造ライブラリに適用することで、ダウンストリーム解析に向けた構造的関係性の候補を優先的に選定することが可能である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1291",
+    "title": "Systematic benchmarking reveals a coverage-fidelity frontier for translon detection from ribosome profiling",
+    "abstract": "AbstractRibosome profiling has revealed pervasive translated regions (translons) beyond annotated coding sequences, yet the reliability and limitations of computational translon detection remain poorly understood. Here, we present translonBM, a benchmarking framework that integrates a RiboSim simulation engine, a standardized analysis workflow, and a multi-layer evaluation system. Benchmarking 11 widely used translon detection methods across synthetic and experimental datasets revealed extensive disagreement, particularly for non-canonical translons. Despite substantial methodological differences, all detection methods occupied a coverage-fidelity frontier, whereby broader recovery of translons was consistently associated with reduced validation support, whereas higher validation support was achieved at the expense of reduced recovery. Triplet periodicity emerged as the dominant determinant of translon detection sensitivity, suggesting that the translational information encoded in ribosome profiling data shapes an empirical performance trade-off under current benchmarking conditions, whereas methodological differences primarily determine the operating point achieved within that trade-off. Together, these findings establish a standardized framework for translon benchmarking and characterize an empirical coverage-fidelity trade-off in translon detection from ribosome profiling data under current benchmarking conditions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1291",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1291/9183073?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6288,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1291"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70188637ecbe1088014109209404135047ba1583486643f68090f8c24326033a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b8bcb8aa529a0996c9b3778d12ead1e8c12575752d51eb2cff986ab51950fd7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統的なベンチマーク解析により、リボソームプロファイリングによるトランスロン検出におけるカバレッジと忠実度のフロンティアが明らかになった。",
+    "abstract_ja": "要旨リボソームプロファイリングにより、アノテーション済みのコーディング配列を超えて広範な翻訳領域（トランスロン）が明らかとなっているが、計算機によるトランスロン検出の信頼性と限界については依然として十分に解明されていない。本研究では、RiboSimシミュレーションエンジン、標準化された解析ワークフロー、および多層評価システムを統合したベンチマークフレームワークであるtranslonBMを提案する。合成データセットおよび実験データセットを用いて、広く用いられている11種類のトランスロン検出手法をベンチマークした結果、特に非正準トランスロンにおいて広範な不一致が認められた。手法上の大きな違いがあるにもかかわらず、すべての検出手法はカバレッジ・フィデリティのフロンティア上に位置しており、トランスロンの回収範囲が広いほど一貫して検証サポートが低下し、逆に検証サポートが高くなると回収範囲が低下した。トリプレット周期性がトランスロン検出感度の支配的な決定要因として浮かび上がり、これはリボソームプロファイリングデータにエンコードされた翻訳情報が、現在のベンチマーク条件下で経験的な性能トレードオフを形成する一方で、手法上の相違は主にそのトレードオフ内で達成される動作点を決定することを示唆している。以上の知見を総合すると、本研究はトランスロンベンチマークのための標準化されたフレームワークを確立し、現在のベンチマーク条件下におけるリボソームプロファイリングデータからのトランスロン検出における経験的なカバレッジ・フィデリティのトレードオフを明らかにするものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1256",
+    "title": "5′ RNA aminoacylation via interstrand acyl-transfer",
+    "abstract": "AbstractThe reactions underlying coded protein synthesis hinge on the linkage of amino acids to RNA as 2′/3′-aminoacyl esters. This defining molecular species of life is installed, supervised, and utilized by complex catalysts, but its relative hydrolytic lability limits its accumulation and impacts its behaviour during the early development of the translation system in a simpler RNA-based biology. Herein, we describe a rapid catalytic transfer reaction inherent to RNA duplexes that establishes a more stable RNA–amino acid linkage. We observe spontaneous aminoacyl transfer from the 2′/3′-hydroxyl of a donor oligonucleotide to the 5′-hydroxyl of an adjacent template-bound acceptor oligonucleotide. In RNA systems dominated by base pairing, this transfer drives selective accumulation of the more stable 5′-aminoacyl RNA in the presence of a prebiotically plausible aminoacylation reagent. This catalytic context would shape the distribution of aminoacylation amongst prebiotic RNAs and open opportunities for simple forms of RNA-directed peptide synthesis.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1256",
+    "date": "2026-12-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1256/9183071?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6289,
+    "collected_at": "2026-12-04T19:12:52.464796+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1256"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3852897c25ba830e0b042630ab0f9a604c3563a0d57769a017f00155becb7c8d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "999bb41848b290c6e99ed599cf8ecafe15797526ffaf79407e69fa7aaee663e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T19:56:21.375903+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "鎖間アシル基転移による5′ RNAアミノアシル化",
+    "abstract_ja": "要旨 コードタンパク質合成の基盤となる反応は、アミノ酸が2′/3′-アミノアシルエステルとしてRNAに結合することに依存している。この生命の決定的な分子種は、複雑な触媒によって構築、制御、および利用されるが、その相対的な加水分解感受性の高さゆえに蓄積が制限され、単純なRNAベースの生物学における翻訳系の初期発達段階における挙動に影響を及ぼす。本報では、より安定したRNA-アミノ酸結合を確立する、RNA二本鎖固有の迅速な触媒転移反応について述べる。我々は、ドナーオリゴヌクレオチドの2′/3′-ヒドロキシ基から、隣接する鋳型結合型アクセプターオリゴヌクレオチドの5′-ヒドロキシ基への自発的なアミノアシル転移を観察した。塩基対形成が支配的なRNA系において、この転移は、生命誕生以前に想定され得るアミノアシル化試薬の存在下で、より安定した5′-アミノアシルRNAの選択的な蓄積を促進する。このような触媒的条件は、生命誕生以前のRNAにおけるアミノアシル化の分布を規定し、単純な形態のRNA誘導型ペプチド合成への道を切り拓くものである。"
   }
 ]
