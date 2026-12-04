@@ -371707,5 +371707,277 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CNATrace、細胞株における隠れた核型特異的交絡因子を解明",
     "abstract_ja": "細胞株におけるコピー数変異（CNA）は、交絡要因となる変動の既知の要因でありながら、系統的に見落とされがちなものである。ChIP-seq、ATAC-seq、Hi-Cなど、ゲノムを幅広くサンプリングするDNAベースのシーケンシングアッセイでは、存在するDNAコピー数に比例してリードが生成されるため、副産物としてコピー数（CN）プロファイルが記録される。本研究では、既存のDNAシーケンシングデータからこのシグナルを抽出し、コストをかけずにルーチン的なCNA品質管理を可能にする統合ツール「CNATrace」を提案する。我々は、30年以上前に樹立され、76以上の論文で使用されてきたマウスオリゴデンドロサイト前駆細胞（OPC）株「Oli-neu」にCNATraceを適用したが、これらの論文のいずれにおいても、この細胞株の核型データは含まれていなかった。その結果、独立して維持されている2つのOli-neuストックが異なる核型を有しており、そのうちの一方のみが、第5染色体の最初の40 Mbにわたって高CN増幅を有し、DNA蛍光in situハイブリダイゼーション（FISH）によって確認された通り8コピー以上に達していることを見出した。興味深いことに、この第5染色体の増幅は継代に伴い双方向にドリフトする。すなわち、培養条件に応じて拡大または消失するため、同一の細胞株であっても、その由来や継代履歴によって異なるCN状態を保持し得る。我々は、これらの増幅が、Hi-C、ATAC-seq、ChIP-seq、RADICL-seq、GPSeqという5種類のアッセイによるダウンストリーム解析において、用量依存的に交絡を引き起こし、CNが高いほど強い歪みが生じることを実証した。さらに、約4,000人の独立した提出者による6,000件以上の公開ヒトサンプルに解析範囲を拡大したところ、これがより広範な問題であることが判明した。十分にサンプリングされた35の細胞株のうち8株が、研究室間で複数のCNプロファイルを有しており、7つの細胞株では、サンプル間で変動する高CN増幅が繰り返し認められた。これらのCNAは、影響を受けた細胞株に対して行われるあらゆるダウンストリーム解析において、極めて重要な隠れた交絡要因となる。本知見を実用化するため、我々は公開検索可能なデータベース（https://cnatrace.ebdsweden.com）を提供し、研究者がダウンストリーム解析に先立って、細胞株、提出物、および研究室を横断してCNプロファイルを確認できる環境を整えた。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1939901",
+    "title": "Comparative mutational analyses reveal a marked mismatch between highly mutated SARS-CoV-2 variants and chronic human infections",
+    "abstract": "ObjectivesThe emergence of highly mutated SARS-CoV-2 variants (HMVs) has been widely attributed to prolonged infection in immunocompromised hosts or adaptation in non-human species. We aimed to systematically evaluate whether the mutational spectra and spike substitution patterns of HMVs are compatible with those observed during chronic SARS-CoV-2 infections, including those in immunocompromised patients.MethodsWe analyzed lineage-defining substitutions from major SARS-CoV-2 variants and constructed 12-category mutation spectra. These were compared with spectra derived from chronic-infection datasets and experimental animal systems using pairwise similarity analyses and a principal component analysis. We also quantified the fraction of substitutions occurring in spike and examined whether spike substitutions disproportionately introduced basic amino-acid residues.ResultsMutation spectra of HMVs differed significantly from those observed in chronically infected patients, being inconsistent with prolonged human infection as a sole explanation. Spike substitutions accounted for 32/51 (62.7%) substitutions in BA.1 and 31/49 (63.3%) in BA.2.86.1, substantially exceeding the corresponding fractions in chronic-infection datasets (Fisher’s exact test, p < 10–5). In BA.1 spike, 9 of 11 non-G→U transversions introduced basic residues.ConclusionOur findings show that the mutational characteristics of BA.1 and BA.2.86.1 are not readily reproduced by the published chronic-infection datasets analyzed here. These results caution against over-interpreting highly divergent genomes as evidence of prolonged infection in immunocompromised patients and support non-stigmatizing, patient-centered infection-control practices, in which isolation and de-isolation decisions are guided by individualized assessments of infectiousness rather than assumptions about variant origins.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1939901",
+    "date": "2026-12-04",
+    "authors": "Takeshi Nitta",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1939901",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6201,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.3389/fmicb.2026.1939901"
+    ],
+    "translation": {
+      "title": {
+        "hash": "392a1f83caf3f64f546cb2094818e69d6714eedc68530d2b796f82b56567219b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b1ed61e7065b7f82f4c0d059ff01de4e9cbb9769b7ebaf589ce50a810717cda3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "比較変異解析により、高度に変異したSARS-CoV-2変異株とヒトの慢性感染との間に顕著なミスマッチが明らかとなった。",
+    "abstract_ja": "目的高度変異型SARS-CoV-2変異株（HMV）の出現は、免疫不全宿主における感染の長期化、あるいは非ヒト種における適応に広く起因するとされてきた。本研究では、HMVの変異スペクトルおよびスパイク置換パターンが、免疫不全患者を含む慢性SARS-CoV-2感染時に観察されるものと整合するかどうかを系統的に評価することを目的とした。方法主要なSARS-CoV-2変異株由来の系統定義置換を解析し、12カテゴリーの変異スペクトルを構築した。これらを、ペアワイズ類似度解析および主成分分析を用いて、慢性感染データセットおよび実験動物系から得られたスペクトルと比較した。また、スパイクに生じた置換の割合を定量化し、スパイク置換によって塩基性アミノ酸残基が不釣り合いに導入されたかどうかを検討した。結果HMVの変異スペクトルは、慢性感染患者で観察されるものと有意に異なっており、ヒトにおける感染の長期化のみを説明要因とするには不十分であった。スパイク置換は、BA.1では51例中32例（62.7%）、BA.2では49例中31例（63.3%）を占めていた。86.1は、慢性感染データセットにおける対応する割合を大幅に上回っていた（フィッシャーの正確確率検定、p < 10–5）。BA.1スパイクでは、11例の非G→U転置換のうち9例で塩基性残基が導入されていた。結論本研究の知見は、BA.1およびBA.2.86.1の変異特性が、今回解析した既報の慢性感染データセットでは容易に再現されないことを示している。これらの結果は、高度に分岐したゲノムを免疫不全患者における感染の長期化の証拠として過剰に解釈することに警鐘を鳴らすとともに、変異株の起源に関する想定ではなく、感染性の個別評価に基づいて隔離および解除の決定を行う、スティグマを伴わない患者中心の感染管理手法を支持するものである。"
+  },
+  {
+    "id": "10.1186/s13059-026-04377-4",
+    "title": "Benchmarking a novel scalable Nanopore Amplicon Genotyping workflow against Sanger sequencing for accurate variant detection",
+    "abstract": "Identifying single nucleotide variants is essential in biomedical research. Sanger sequencing is widely used for targeted genotyping and variant confirmation, but can be challenging in GC-rich and homopolymeric regions and requires manual review of ambiguous or low-frequency variants. To address these limitations, we develop Nanopore Amplicon Genotyping, a low-cost, rapid, automated amplicon-based workflow using a compact benchtop sequencer. We benchmarked it against Sanger sequencing using three amplicons from 47 heterogeneous tumor samples and detected all Sanger-identified SNVs plus additional low-frequency variant candidates, without manual curation. Nanopore Amplicon Genotyping provides a flexible, scalable approach to affordable, local, targeted genotyping.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04377-4",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04377-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "sequence",
+        "sequencing",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "sequence",
+          "sequencing",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6246,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1186/s13059-026-04377-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "81bf1d69497551c9120c4233653f78c2887a5802451908f53832be298f86d33b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "00e9e8102004736bb47544b051b3106b29c0420eaa767aaf8c7c5810b7240a6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "正確なバリアント検出に向けた、新規スケーラブルなナノポアアンプリコンジェノタイピングワークフローとサンガーシーケンシングのベンチマーク評価",
+    "abstract_ja": "単一塩基変異の同定は、生物医学研究において不可欠である。サンガーシーケンシングは、標的型ジェノタイピングや変異の確認に広く用いられているが、GCリッチな領域やホモポリマー領域では困難を伴う場合があり、また曖昧な変異や低頻度変異の手動レビューが必要となる。これらの限界を克服するため、我々はコンパクトなベンチトップシーケンサーを用いた、低コストかつ迅速で自動化されたアンプリコンベースのワークフロー「Nanopore Amplicon Genotyping」を開発した。47例の不均一な腫瘍検体から得られた3種類のアンプリコンを用いてサンガーシーケンシングとのベンチマークを行った結果、手動によるキュレーションを行うことなく、サンガー法で同定されたすべてのSNVに加え、さらなる低頻度変異候補を検出した。Nanopore Amplicon Genotypingは、低コストで局所的な標的型ジェノタイピングを実現する、柔軟で拡張性の高いアプローチを提供する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02594-4",
+    "title": "Lactobacillus intestinalis-derived phenyllactic acid ameliorates atherosclerosis and is associated with MAPK-related inflammatory signaling",
+    "abstract": "Background\n                     Atherosclerosis (AS), a chronic inflammatory disease, is heavily influenced by the gut microbiome and its metabolites, though specific protective pathways remain largely unexplored.\n                  \n                     Results\n                     Using a prospective clinical multi-omics study, we identified significant disturbances in serum phenylalanine (PHE) metabolism and reduced Lactobacillus intestinalis (L. intestinalis) abundance in patients with AS versus healthy controls. The PHE metabolite phenyllactic acid (PLA) was positively correlated with L. intestinalis levels. To clarify the causal link and mechanism among PHE metabolism, L. intestinalis, and AS, we performed sequential functional validation. Dietary PHE supplementation attenuated plaque progression in ApoE⁻/⁻ mice, accompanied by increased intestinal L. intestinalis and elevated plasma PLA. In vitro assays confirmed that L. intestinalis directly converts PHE into PLA. Further, L. intestinalis intervention reduced atherosclerotic lesions by increasing PLA production. Importantly, PLA administration diminished aortic plaque area, necrotic core size, and systemic inflammation in vivo. Mechanistically, PLA inhibited LPS-induced pro-inflammatory cytokine expression (IL-1β, IL-6, TNF-α) in RAW264.7 macrophages, accompanied by suppressed ERK1/2 phosphorylation. These findings define a novel protective gut-vascular axis in which L. intestinalis-derived PLA ameliorates AS associated with MAPK-related inflammatory signaling.\n                  \n                     Conclusion\n                     Our findings demonstrate that L. intestinalis-derived PLA attenuates atherosclerotic lesions and inflammatory responses. The accompanying reduction in ERK1/2 phosphorylation implicates MAPK signaling as a potential contributor to PLA’s anti-inflammatory effects. This work deepens the understanding of the gut-vascular axis in AS and provides a rationale for future clinical strategies aimed at reducing the burden of atherosclerotic cardiovascular disease.\n                     \nVideo Abstract\n                  \n                     Graphical Abstract\n                     TOC: This study suggests that phenylalanine may alleviate atherosclerosis via enrichment of the gut bacterium Lactobacillus intestinalis, which generates phenyllactic acid (PLA). PLA may contribute to the attenuation of arterial plaques and systemic inflammation, potentially through modulation of the MAPK signaling pathway in macrophages. These findings indicate a protective gut-vascular axis, providing new insights for future cardiovascular disease therapies.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02594-4",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02594-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6244,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1186/s40168-026-02594-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "adb386b754583d9e53e3dfd16354cf02c0d2dbdf8d5d432e093cd95870575c5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "81db040625de74337e78259b03c6b8995df79873af8261e584c17e0fd1af8fe1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ラクトバチルス・インテスティナリス由来フェニル乳酸は動脈硬化を改善し、MAPK関連炎症シグナル伝達に関与する",
+    "abstract_ja": "背景\n                     慢性炎症性疾患である動脈硬化（AS）は、腸内細菌叢とその代謝産物の影響を強く受けるが、具体的な保護経路についてはほとんど解明されていない。\n                  \n                     結果\n                     前向き臨床マルチオミクス研究を用いて、AS患者と健常対照群において、血清フェニルアラニン（PHE）代謝の有意な障害およびLactobacillus intestinalis（L. intestinalis）量の減少を同定した。PHE代謝産物であるフェニル乳酸（PLA）は、L. intestinalisレベルと正の相関を示した。PHE代謝、L. intestinalis、およびASの間の因果関係と機序を明らかにするため、逐次的な機能検証を行った。食事によるPHE補充は、ApoE⁻/⁻マウスにおいてプラークの進行を抑制し、それに伴い腸管内のL. intestinalisの増加と血漿中PLAの上昇が認められた。in vitroアッセイにより、L. intestinalisがPHEを直接PLAに変換することが確認された。さらに、L. intestinalisによる介入は、PLA産生を増加させることで動脈硬化性病変を減少させた。重要な点として、PLA投与はin vivoにおいて大動脈プラーク面積、壊死コアサイズ、および全身性炎症を減少させた。機序的には、PLAはRAW264.7マクロファージにおけるLPS誘導性の炎症性サイトカイン（IL-1β、IL-6、TNF-α）の発現を抑制し、それに伴いERK1/2のリン酸化が抑制された。これらの知見は、L. intestinalis由来のPLAがMAPK関連炎症シグナル伝達に伴うASを改善するという、新たな保護的な腸管-血管軸を定義するものである。\n                  \n                     結論\n                     本研究の結果は、L. intestinalis由来のPLAが動脈硬化性病変および炎症反応を軽減することを示している。それに伴うERK1/2リン酸化の減少は、PLAの抗炎症効果に寄与する潜在的な因子としてMAPKシグナル伝達が関与していることを示唆している。本研究は、ASにおける腸管-血管軸の理解を深めるとともに、動脈硬化性心血管疾患の負担を軽減することを目的とした今後の臨床戦略の根拠を提供するものである。\n                     \nビデオ抄録\n                  \n                     グラフィカル抄録\n                     目次：本研究は、フェニルアラニンが、フェニル乳酸（PLA）を産生する腸内細菌Lactobacillus intestinalisを増殖させることで、動脈硬化を緩和させる可能性を示唆している。PLAは、マクロファージにおけるMAPKシグナル伝達経路の調節を介して、動脈プラークおよび全身性炎症の軽減に寄与する可能性がある。これらの知見は保護的な腸管-血管軸を示しており、今後の心血管疾患治療に新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1243",
+    "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease",
+    "abstract": "AbstractThe Virtual Metabolic Human (VMH 2.0, https://vmh.life) has been rebuilt as an interconnected knowledge base of human and microbial metabolism, nutrition, drugs, and disease. Since the 2019 release, the human resource has moved from a single generic reconstruction to sex-specific, organ-resolved whole-body models of adults and infants. The microbial resource has grown 300-fold to over 255 000 reconstructions, each with predicted secretion and uptake fluxes, complemented by 14 451 sample-specific microbiome community models. The disease resource expanded 50-fold to 14 308 disease entities linked to 20 479 Human Phenotype Ontology terms, biomarkers, 2457 clinical case reports, and 44 inherited-metabolic-disease maps. The nutrition resource nearly doubled to 19 906 food items. A new drug layer adds 3575 drugs, microbial drug metabolism, and experimental drug–microbe growth data. Every entry is cross-linked within the VMH and to external databases. Search extends beyond keywords to molecular structure, mass spectra, and a conversational assistant that answers questions by querying the database. Analysis workflows run within the platform, including metabolomics upload and microbiome capability queries. Registered users can refine VMH content in a quality-controlled curation area. A redesigned REST API, a new SPARQL endpoint, and downloads in standard formats strengthen FAIR practice. VMH 2.0 serves systems biologists, (micro-)biologists, clinicians, and bioinformaticians alike.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1243",
+    "date": "2026-12-04",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1243/9189642?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6200,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.1093/nar/gkag1243"
+    ],
+    "translation": {
+      "title": {
+        "hash": "543f7b4a72a71afb5c64ffd30d201e77856558e7628e5c7d9c1c682e6caa83cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "04f503ff28a9d955632dedf1eb3ff8a934137a47134d0da6a3bdb2caea32a6f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:13:06.781819+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "VMH 2.0：ヒトおよび微生物の代謝を、栄養、医薬品、疾患と結びつけるナレッジベース",
+    "abstract_ja": "概要：Virtual Metabolic Human（VMH 2.0, https://vmh.life）は、ヒトおよび微生物の代謝、栄養、薬物、および疾患に関する相互接続されたナレッジベースとして再構築された。2019年のリリース以降、ヒトリソースは、単一の汎用的な再構築から、成人および乳児を対象とした性別別・臓器別全身モデルへと移行した。微生物リソースは300倍に増加して255,000件以上の再構築に及び、それぞれに予測される分泌および取り込みフラックスが付与されているほか、14,451件のサンプル固有のマイクロバイオーム・コミュニティモデルが補完されている。疾患リソースは50倍に拡大し、20,479件のヒト表現型オントロジー用語、バイオマーカー、2,457件の臨床症例報告、および44件の遺伝性代謝疾患マップに紐付けられた14,308件の疾患エンティティとなった。栄養リソースはほぼ倍増し、19,906品目の食品項目となった。新たな薬物レイヤーにより、3,575件の薬物、微生物による薬物代謝、および実験的な薬物・微生物増殖データが追加された。すべてのエントリは、VMH内部および外部データベースとの間で相互にリンクされている。検索はキーワードにとどまらず、分子構造、質量スペクトル、およびデータベースへのクエリを通じて質問に回答する対話型アシスタントまで拡張されている。メタボロミクスのアップロードやマイクロバイオーム機能のクエリを含む分析ワークフローがプラットフォーム内で実行される。登録ユーザーは、品質管理されたキュレーションエリアでVMHコンテンツを精緻化できる。再設計されたREST API、新しいSPARQLエンドポイント、および標準フォーマットでのダウンロードにより、FAIRプラクティスが強化されている。VMH 2.0は、システム生物学者、（微生物）生物学者、臨床医、およびバイオインフォマティシャンのいずれにとっても有用なものである。"
   }
 ]
