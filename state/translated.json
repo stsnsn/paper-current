@@ -372847,5 +372847,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "肺炎モデルマウスへのファージの反復投与は、ファージとその宿主細菌の両方に対する抗体応答を誘導する。",
     "abstract_ja": "ファージ療法は、抗生物質耐性感染症の個別化治療にますます活用されているが、反復的なファージ投与による免疫学的影響については十分に報告されていない。肺Pseudomonas aeruginosa感染症のマウスモデルを用い、ファージ製剤の肺内投与が、近縁なファージとは交差反応を示すが、系統的に遠縁なファージとは反応しない用量依存性の中和抗体を誘導することを示した。予想外なことに、事前の細菌曝露がない状態で、ファージ免疫のみで致死的な肺P. aeruginosa感染症に対する完全な防御効果が認められた。この防御効果はP. aeruginosaの外膜成分に対する抗体と相関しており、精製ファージ製剤中の残存細菌抗原が、病原体に対して機能的な獲得免疫応答を惹起し得ることを示している。本知見は、ファージが果たすとされる免疫調節的役割の機序的根拠を提示するとともに、抗ファージ中和抗体が系統的に治療効果を損なわない理由を説明し、さらに、より精製度の高いファージ製剤が本当に望ましいのかという示唆に富む問いを提起するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770847",
+    "title": "An Ouroboros network: a Black Queen mechanism facilitating the paradox of the plankton",
+    "abstract": "Prochlorococcus and Parasynechococcus thrive and coexist in oligotrophic oceans. In co-cultures with the helper bacterium Alteromonas macleodii under different pCO2, these organisms showed negative frequency-dependent interactions, enabling coexistence on a single limiting nutrient. This stability persisted across gradients of temperature, light, and nutrient ratio, and in strains evolved separately for 500 generations, with temperature exerting the strongest effect on relative fitness. By integrating culture experiments, transcriptomics, and mathematical modelling, we showed coexistence was ultimately dependent on the Black Queen helper effect wherein A. macleodii protects Prochlorococcus from oxidative stress, but also involved phosphorus competition and differential carbon exudation by the two cyanobacteria. Modelling revealed a feasible coexistence space when Prochlorococcus' carbon exudation cannot sustain a sufficiently large A. macleodii population for protection against hydrogen peroxide and depends on carbon supplementation from Parasynechococcus to maximize its growth rate. As a superior phosphorus competitor, Prochlorococcus must keep carbon exudation low to preserve this dependence, since matching Parasynechococcus would exclude it through phosphorus competition, collapsing A. macleodii and raising Prochlorococcus' mortality. These interactions formed a self-regulating \"Ouroboros network\" of feedbacks, where each species' metabolic success indirectly limits its own fitness, offering an alternative mechanistic resolution to the paradox of the plankton.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770847",
+    "date": "2026-12-03",
+    "authors": "Barreto Filho, M., Barley, A. C., Jimenez, G., Morris, J. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770847v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Prochlorococcus",
+        "bacterium",
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [
+          "ocean",
+          "plankton"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6254,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770847"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4cd42c2f101831054b5e243f69a5fb4c1c28fc72b5f75a01d667debd0a95ab8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b813dd0b48929e56d817a44dc5302b00c10071b2448fa22e214803a5d6573995",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウロボロス・ネットワーク：プランクトンのパラドックスを促進するブラッククイーン機構",
+    "abstract_ja": "プロクロロコッカス属およびパラシネコッカス属は、貧栄養海洋において繁栄し、共存している。異なるpCO2条件下でヘルパー細菌であるアルテロモナス・マクレオディイと共培養したところ、これらの生物は負の頻度依存的相互作用を示し、単一の制限栄養素の下での共存が可能となった。この安定性は、温度、光、および栄養比の勾配にわたって維持され、500世代にわたって個別に進化させた株においても認められ、温度が相対的適応度に最も強い影響を及ぼした。培養実験、トランスクリプトミクス、および数理モデリングを統合することで、共存が最終的に、A. macleodiiがプロクロロコッカス属を酸化ストレスから保護するというブラッククイーン・ヘルパー効果に依存している一方で、リンの競合および2種のシアノバクテリアによる炭素排出の差異も関与していることを示した。モデリングにより、プロクロロコッカス属の炭素排出では、過酸化水素に対する保護に十分な規模のA. macleodii個体群を維持できず、その増殖速度を最大化するにはパラシネコッカス属からの炭素補給に依存するという、実現可能な共存空間が明らかになった。より優れたリン競合種であるプロクロロコッカス属は、この依存関係を維持するために炭素排出を低く抑えなければならない。なぜなら、パラシネコッカス属と同等のレベルに達すると、リンの競合によって排除され、A. macleodiiが崩壊してプロクロロコッカス属の死亡率が上昇するためである。これらの相互作用は、フィードバックによる自己調節的な「ウロボロス・ネットワーク」を形成しており、そこでは各種の代謝的成功が間接的に自らの適応度を制限しており、プランクトンのパラドックスに対する代替的な機構的解決策を提示している。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770829",
+    "title": "A bacterial membrane-remodeling protein drives ferrosome organelle biogenesis",
+    "abstract": "Ferrosomes are 25-45 nm membrane-bound organelles that biomineralize and store redox-active ferrous iron phosphate in diverse bacteria. How bacteria build nanoscale organelles without canonical membrane-remodeling machinery remains poorly understood. Here, we identify FezA as a modular membrane-organizing protein driving ferrosome biogenesis in Clostridioides difficile. FezA forms higher-order assemblies, maintains FezB abundance, and promotes vesicle formation independently of FezB, separating compartment formation from iron loading. Structure-function analyses uncover distinct contributions of the FezA TM, tandem GxxxG motifs, Glu/Ala-rich region, and IDR to membrane organization and ferrosome architecture. Topology analysis establishes FezAB orientation in cytoplasmic and ferrosome membranes. Cryo-ET reveals aberrant membrane structures in selected mutants, while domain-swap experiments identify the FezA TM as a determinant of functional compatibility with the ferrosome system. Furthermore, ferrosomes function as an intracellular iron reserve supporting growth under iron limitation. Together, these findings reveal how modular membrane organization drives nanoscale organelle assembly and coordinates it with biomineralization.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770829",
+    "date": "2026-12-03",
+    "authors": "Ferrara, K. M., Liu, Y., Wu, D., Ji, Y., Guo, W., Botting, J. M., Liu, J., Pi, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770829v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6255,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770829"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb812a649da743e694d606abc44f700ca4efc2796528aa6f10668deb3feaa001",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1f70ce77c9518d4ea5047f5b7ab6588402406940961b5bc4f956baf6a5b4bb0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌の膜リモデリングタンパク質がフェロソームオルガネラの生合成を駆動する",
+    "abstract_ja": "フェロソームは、多様な細菌において酸化還元活性を有するリン酸第一鉄を生体鉱物化・貯蔵する、25～45 nmの膜結合型オルガネラである。細菌が典型的な膜リモデリング機構を用いずにナノスケールのオルガネラを構築する仕組みについては、依然として十分に解明されていない。本研究では、Clostridioides difficileにおけるフェロソーム生合成を駆動するモジュール型膜構成タンパク質としてFezAを同定した。FezAは高次アセンブリを形成し、FezBの存在量を維持し、FezBとは独立して小胞形成を促進することで、コンパートメント形成と鉄の取り込みを分離している。構造機能解析により、FezA TM、タンデムGxxxGモチーフ、Glu/Alaリッチ領域、およびIDRが、膜組織化とフェロソーム構造にそれぞれ異なる寄与をしていることが明らかになった。トポロジー解析により、細胞質膜およびフェロソーム膜におけるFezABの配向が確立された。クライオETにより、特定の変異体において異常な膜構造が明らかになり、ドメイン交換実験により、FezA TMがフェロソーム系との機能的適合性の決定因子であることが同定された。さらに、フェロソームは鉄制限下での増殖を支える細胞内鉄貯蔵庫として機能する。以上の知見を総合すると、モジュール型膜組織化がいかにしてナノスケールのオルガネラアセンブリを駆動し、それを生体鉱物化と協調させるかが明らかになる。"
+  },
+  {
+    "id": "10.64898/2026.12.02.770770",
+    "title": "Complementary Phages with Overlapping Host Ranges but Distinct Resistance Phenotypes Suppress Resistance Emergence in Vibrio parahaemolyticus",
+    "abstract": "Excessive use of antibiotics in aquaculture and animal food production has increased concerns over antibiotic resistance. This highlights the potential of bacteriophages as promising antimicrobial alternatives. However, narrow host range and phage resistance remain important limitations. Here, we characterized two lytic phages, PK_4 and PK_10, active against clinically relevant ST3 O3:K6 Vibrio parahaemolyticus isolates. Both phages effectively lysed all 18 ST3 O3:K6 V. parahaemolyticus isolates included in the analysis. Notably, despite overlapping host ranges, PK_4 and PK_10 showed no cross-resistance; resistant variants to PK_4 remained susceptible to PK_10 and vice versa, suggesting distinct routes to resistance. The phage cocktail performed significantly better in controlling phage resistance than individual treatments, thereby substantially increasing the depth of phage activity. Resistance-associated mutations against both phages repeatedly implicated genes within the same approximately 28.6-kb KL6-associated surface-polysaccharide region, suggesting the potential involvement of this genetic locus in resistance emergence to PK_4 and PK_10. Comparative genomic analysis of clinical isolates revealed lineage-associated variation within this region between susceptible and resistant isolates. Comparative genomics and taxonomic analyses revealed a close relationship of PK_4 to a previously discovered phage lineage reported in 2014, whereas PK_10 was genomically distinct, fulfilling the criteria for a novel genus. The presence of a putative depolymerase suggested polysaccharide-degrading activity for PK_10. Together, these findings support this complementary phage combination as a promising strategy for the biocontrol of ST3 O3:K6 V. parahaemolyticus while limiting resistance emergence.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.770770",
+    "date": "2026-12-03",
+    "authors": "Imdad, M. J., Khalid, H., Li, H., Zhu, L., Zhao, Y., Zhang, Z., Malakar, P. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770770v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6256,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.02.770770"
+    ],
+    "translation": {
+      "title": {
+        "hash": "26103e877a1bfb1281700a25cee13dd4228a6a9c702d6ee194a46b4c47ca0064",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "40de6be3bae7afc6c2c162e6c29c3f2cfda014c6aaf0db2716a00c35208bc51d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主範囲が重複するが抵抗性表現型が異なる相補的ファージは、腸炎ビブリオにおける抵抗性の出現を抑制する。",
+    "abstract_ja": "水産養殖および動物飼料生産における抗生物質の過剰使用により、抗生物質耐性への懸念が高まっている。このことは、有望な抗菌薬代替手段としてバクテリオファージが持つ可能性を浮き彫りにしている。しかし、宿主範囲の狭さとファージ耐性が依然として重要な制約となっている。本研究では、臨床的に意義のあるST3 O3:K6腸炎ビブリオ分離株に対して活性を示す2種類の溶菌性ファージ、PK_4およびPK_10の特性解析を行った。両ファージは、解析対象としたすべてのST3 O3:K6腸炎ビブリオ分離株18株を効果的に溶菌した。特筆すべきは、宿主範囲が重複しているにもかかわらず、PK_4とPK_10の間に交差耐性は認められなかった点である。PK_4に対する耐性変異株はPK_10に対しても感受性を維持し、その逆も同様であったことから、耐性獲得の経路が異なることが示唆された。ファージカクテルは、個々の処理よりもファージ耐性の制御において有意に優れた効果を発揮し、これによりファージ活性の深度が大幅に向上した。両ファージに対する耐性関連変異からは、同一の約28.6 kbのKL6関連表面多糖類領域内の遺伝子が繰り返し同定され、この遺伝子座がPK_4およびPK_10に対する耐性獲得に関与している可能性が示唆された。臨床分離株の比較ゲノム解析により、感受性株と耐性株の間で、この領域内に系統関連の変異が存在することが明らかになった。比較ゲノミクスおよび分類学的解析の結果、PK_4は2014年に報告された既知のファージ系統と密接な関係にある一方、PK_10はゲノム的に異なっており、新規属の基準を満たしていることが示された。推定される脱重合酵素の存在は、PK_10が多糖類分解活性を有することを示唆している。以上の知見を総合すると、この相補的なファージ組み合わせは、耐性獲得を抑制しつつ、ST3 O3:K6腸炎ビブリオを生物学的に制御するための有望な戦略として支持される。"
+  },
+  {
+    "id": "10.64898/2026.12.01.770245",
+    "title": "Insights into the functional and metabolic potential of Methylobacterium symbioticum SB0023/3 through integrated genomic and phenotypic analyses",
+    "abstract": "Incorporation of plant growth-promoting bacteria into agricultural practices is becoming increasingly common. Methylobacterium symbioticum SB0023/3, commercialized as the foliar biostimulant BlueN, is presented as an endophytic, free-living diazotroph that may provide an alternative nitrogen source to support crop productivity. Yet, its agronomic benefits under field conditions remain variable, with inconsistent effects on dry matter production and grain yield. Moreover, its capacity for biological nitrogen fixation remains controversial, as its N2-fixing ability was never experimentally demonstrated, and was recently challenged by genomic analyses. Whole-genome resequencing was used to reassess the genetic potential of SB0023/3 for nitrogen fixation. Genomic analyses revealed the absence of the essential nifHDKENB genes required for the biosynthesis and assembly of a functional nitrogenase complex. Further phylogenetic and synteny analyses supported the identification of two putative NifH-like proteins as subunits of dark-operative protochlorophyllide oxidoreductase (DPOR) and chlorophyllide a reductase (COR), consistent with previous findings. Accordingly, acetylene reduction assays performed in pure culture and in planta revealed no detectable nitrogenase activity. The newly resequenced genome of SB0023/3 was also screened for genes associated with other potential biofertilizing and biostimulants traits, revealing potential for phosphorus and sulfur mobilization, as well as for modulating plant hormonal balance through ACC deaminase activity and putative cytokinin biosynthesis. These findings replacaced M. symbioticum SB0023/3 as a non-diazotrophic strain, with important implications for its agronomic applications. Instead, SB0023/3 strain exhibited alternative biofertilizing and biostimulant potential, whose actual contribution to plant performance remains to be assessed. This study highlights the importance of understanding the mechanisms of actions of bacterial inoculant to guide their appropriate agronomic use.",
+    "journal": "",
+    "doi": "10.64898/2026.12.01.770245",
+    "date": "2026-12-03",
+    "authors": "Villard, E., Piutti, S., Fauvet, A., Henault, C., Richard, R., Lerendu, V., Slezack, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770245v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6257,
+    "collected_at": "2026-12-04T09:51:41.580063+00:00",
+    "collected_date": "2026-12-04",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-04",
+    "related_dois": [
+      "10.64898/2026.12.01.770245"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dff3ed75adc4ca18218863e3ebf22816d157cafa47eba91ff1aa295c149c5339",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ecc5677b78f04f4485a0f88f51a538ee258df6de17dc6bdb39d3cc73edcc9655",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-04T10:25:46.008989+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム・表現型統合解析によるMethylobacterium symbioticum SB0023/3の機能的・代謝的ポテンシャルの解明",
+    "abstract_ja": "植物成長促進細菌を農業慣行に組み込む取り組みがますます一般的になっている。葉面バイオスティミュラント「BlueN」として商用化されているMethylobacterium symbioticum SB0023/3は、作物の生産性を支える代替窒素源となり得る内生性の自由生活性窒素固定細菌として紹介されている。しかし、圃場条件下における農学的利点は依然としてばらつきがあり、乾物生産量や粒収量への効果は一貫していない。さらに、その生物学的窒素固定能については議論が続いており、窒素固定能力が実験的に実証されたことはなく、最近ではゲノム解析によって疑問が呈されている。全ゲノム再シーケンシングを用いて、SB0023/3の窒素固定に関する遺伝的ポテンシャルを再評価した。ゲノム解析の結果、機能的なニフェラーゼ複合体の生合成および構築に必要な必須遺伝子nifHDKENBの欠如が明らかになった。さらなる系統解析およびシンテニー解析により、先行研究の知見と一致して、2つの推定NifH様タンパク質が暗所作動性プロトクロロフィリド酸化還元酵素（DPOR）およびクロロフィリド還元酵素（COR）のサブユニットとして同定された。これに伴い、純粋培養およびイン plantaで実施したアセチレン還元アッセイでは、検出可能なニフェラーゼ活性は認められなかった。新たに再シーケンシングされたSB0023/3のゲノムについて、他の潜在的な生物肥料およびバイオスティミュラント特性に関連する遺伝子のスクリーニングを行ったところ、リンおよび硫黄の動員能に加え、ACC脱アミノ酵素活性および推定サイトカイニン生合成を介した植物ホルモンバランスの調節能が明らかになった。これらの知見により、M. symbioticum SB0023/3は非窒素固定株としての位置付けが覆され、農業上の応用において重要な意味を持つこととなった。むしろ、SB0023/3株は代替的な生物肥料およびバイオスティミュラントとしての潜在能力を示しており、植物の生育性能に対する実際の寄与度については今後の評価が必要である。本研究は、細菌接種剤の作用機序を理解することが、適切な農学的利用を導く上で重要であることを強調している。"
   }
 ]
