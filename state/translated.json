@@ -376756,5 +376756,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "モデル菌類における機能的暗黒遺伝子と胞子形成のトランスクリプトームランドスケープ",
     "abstract_ja": "胞子は真菌の主要な生殖手段であり、遺伝的多様性、定着、および適応に寄与している。胞子形成は真菌のライフサイクルにおいて極めて重要な役割を果たすが、その遺伝的基盤については依然として十分に解明されていない。本研究では、キノコ形成菌であるCoprinopsis cinereaにおいて、減数分裂後期から担子胞子形成初期にかけてのトランスクリプトーム変化を解析し、複数の細胞プロセスを解読するとともに、このプロセスに関与する新規遺伝子を同定した。我々は、それぞれ異なる機能的シグナルを示す個別の遺伝子発現軌跡を同定し、それらが減数分裂および形態形成プロセス、ならびにそれら間の移行に対応していることを明らかにした。解析の結果、出芽酵母およびC. cinereaの双方において、真菌の細胞壁修飾を担う多様な糖活性酵素群、フェリチン、推定されるカテコールメラニン合成経路、および有糸分裂・減数分裂装置の構成要素が同定された。さらに、出芽酵母とC. cinereaの双方において、有性胞子形成に特異的な役割を持つ、高度に保存された12個の遺伝子を提示し、有性胞子形成を駆動する遺伝子ネットワークが深く保存されていることを示した。リバースジェネティクスにより、胞子形成不全および胞子少性の表現型をもたらす、保存されてはいるが機能的に十分に解明されていない3つの遺伝子が同定された。これらは、胞子の膨張および核移行の問題に起因する減数分裂後の発生停止によって生じるものである。総じて、本研究は担子菌類の胞子形成に関する新たな知見を提供するとともに、機能的に未解明な遺伝子によってコードされる多種多様な新規機能を浮き彫りにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001799",
+    "title": "Tracking the intracellular localization of pINV, the <i>Shigella</i> virulence plasmid.",
+    "abstract": "Bacterial plasmids play critical roles in horizontal gene transfer, antibiotic resistance and virulence. In Shigella, the large virulence plasmid pINV encodes a type III secretion system that enables epithelial invasion, immune evasion and intracellular survival. Despite its central role in Shigella pathogenicity, the mechanisms governing pINV maintenance and segregation during the bacterial cell cycle remain poorly understood. Here, we evaluated three fluorescence-based systems to visualize pINV in Shigella sonnei: a shorter half-life mYPet-ssrA expression reporter, a tetO-TetR-YPet DNA-binding system and a parS-ParB-sfYFP tagging approach. Tag sequences were inserted downstream of the vapBC toxin-antitoxin locus, and live-cell imaging was conducted using fluorescence microscopy coupled with quantitative analysis. The mYPet-ssrA reporter confirmed plasmid presence but showed slow, heterogeneous decay of signal. The tetO-TetR-YPet system revealed one to three pINV foci per cell, consistent with the low plasmid copy number, but was hampered by low fluorescence intensity and rapid photobleaching. In contrast, the parS-ParB-sfYFP system produced bright, stable foci in over 90% of cells and enabled determining the location of the plasmid in the cells. Live imaging showed that pINV localizes adjacent to the cell centre, migrates to midcell, replicates, then segregates evenly into daughter cells, mirroring Type I ParABS-like plasmid partitioning systems. Neither parS insertion nor ParB-sfYFP expression affected bacterial growth or plasmid stability. This study establishes the parS-ParB-sfYFP system as a robust method which could permit the tracking of pINV dynamics in live Shigella and provides a framework for tracking other large virulence and antimicrobial resistance plasmids in pathogenic bacteria.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001799",
+    "date": "2026-11-01",
+    "authors": "Sen T, Lagage V, Uphoff S, Tang C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111844",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819387",
+    "pmid": "43111844",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3761,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1099/mic.0.001799"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a0855a45db58103e4247532dfd32b1ec585c063b71062fb897db9bc9578f2f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1be24558bea7a92d83c3e4149fa217829d51c63ae5793c11dbe72b17bba318b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Shigella</i>の病原性プラスミドpINVの細胞内局在の追跡",
+    "abstract_ja": "細菌プラスミドは、水平遺伝子伝達、抗生物質耐性、および病原性において極めて重要な役割を果たしている。Shigellaにおいて、大型の病原性プラスミドpINVは、上皮侵入、免疫回避、および細胞内生存を可能にするIII型分泌系をコードしている。Shigellaの病原性において中心的な役割を担っているにもかかわらず、細菌細胞周期におけるpINVの維持および分離を制御するメカニズムについては、依然として十分に解明されていない。本研究では、Shigella sonneiにおけるpINVを可視化するため、3つの蛍光ベースのシステム、すなわち半減期の短いmYPet-ssrAレポーター、tetO-TetR-YPet DNA結合系、およびparS-ParB-sfYFPタグ付け法を評価した。タグ配列をvapBC毒素-抗毒素遺伝子座の下流に挿入し、蛍光顕微鏡観察と定量解析を組み合わせて生細胞イメージングを行った。mYPet-ssrAレポーターはプラスミドの存在を確認したが、シグナルの減衰は緩徐かつ不均一であった。tetO-TetR-YPet系では、細胞あたり1〜3個のpINVフォーカスが認められ、これはプラスミドコピー数の少なさと一致していたが、蛍光強度の低さと急速な光退色が妨げとなった。対照的に、parS-ParB-sfYFP系は90%以上の細胞で明瞭かつ安定したフォーカスを形成し、細胞内におけるプラスミドの位置を特定することを可能にした。ライブイメージングにより、pINVは細胞中心付近に局在し、細胞中心部へ移動して複製した後、娘細胞へと均一に分離することが示され、これはType I ParABS様プラスミド分配系を反映していた。parSの挿入およびParB-sfYFPの発現のいずれも、細菌の増殖やプラスミドの安定性に影響を与えなかった。本研究は、parS-ParB-sfYFP系を、生菌のShigellaにおけるpINV動態の追跡を可能にする堅牢な手法として確立するとともに、病原性細菌における他の大型病原性および抗微生物薬耐性プラスミドを追跡するための枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1111/mec.70681",
+    "title": "Molecular Signature of a Marine Heatwave in the Hypothalamus of a Wild Fish Species.",
+    "abstract": "Marine heatwaves (MHWs) are increasing in frequency, intensity, and duration, yet their physiological impacts on wild mobile ectotherms remain poorly understood compared with laboratory-based studies. Here, we investigated hypothalamic transcriptomic responses to MHW exposure in the Salema porgy Sarpa salpa, a key herbivorous Mediterranean fish species inhabiting one of the fastest-warming marine regions. Using a 2-year field sampling design, we compared a heatwave year, 2023, with a relatively temperate year, 2024, at the same seasonal period (spring, summer, and autumn) and at the exact same coastal location in France. This design allowed us to disentangle seasonal transcriptional variation from MHW-specific molecular responses. We first identified a strong and consistent seasonal signal in hypothalamic gene expression, largely driven by temperature and photoperiod. Seasonally regulated genes were primarily involved in metabolism, mRNA regulation, neuronal activity, and calcium signalling, suggesting seasonal adjustments in hypothalamic neuronal function and cellular metabolism in response to changing environmental conditions. After accounting for interannual variation and confounding factors, we identified 12 candidate MHW-responsive genes. Among these, nine genes were consistently upregulated during the heatwave, including several heat shock protein genes: hspa1l, hsp47, hspa8, and hsp90aa1. These results reveal a pronounced hypothalamic cellular heat-stress signature associated with MHW exposure, with limited transcriptional changes in genes involved in the hypothalamic-pituitary-interrenal stress axis. Our findings highlight the potential of hypothalamic gene expression to reveal molecular responses to extreme warming in natural populations and identify candidate molecular indicators for monitoring the biological impacts of increasingly frequent MHWs.",
+    "journal": "Molecular Ecology",
+    "doi": "10.1111/mec.70681",
+    "date": "2026-11-01",
+    "authors": "Geffroy B, Delannoy V, Reisser C, Vilcot M, Ferraton F, Blanc MO, Goto M, Tovar-Bohórquez O, Villéger S, Loiseau N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43081900",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43081900",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3778,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1111/mec.70681"
+    ],
+    "translation": {
+      "title": {
+        "hash": "23bc80f186ff44f68d723cbe20fc922b63b710f47c4e37a5ec8822e32e396dcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "007210164d4d09594a94639259eb184929276e4e68bf042943f4006e1b22261e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "野生魚種の視床下部における海洋熱波の分子シグネチャー",
+    "abstract_ja": "海洋熱波（MHW）は発生頻度、強度、および持続期間が増大しているが、野生の移動性外温動物に対する生理学的影響については、実験室ベースの研究に比べて依然として十分に解明されていない。本研究では、最も急速に温暖化している海域の一つに生息する主要な地中海性草食魚種であるSalema porgy Sarpa salpaを対象に、MHW曝露に対する視床下部のトランスクリプトーム応答を調査した。2年間のフィールドサンプリング設計を用い、熱波が発生した2023年と、比較的穏やかな2024年を、同一の季節時期（春、夏、秋）かつフランスの全く同じ沿岸地点において比較した。この設計により、季節的な転写変動とMHW特異的な分子応答を分離して解析することが可能となった。まず、視床下部の遺伝子発現において、主に温度と日長によって駆動される、強力かつ一貫した季節性シグナルを同定した。季節的に調節される遺伝子は主に代謝、mRNA調節、神経活動、およびカルシウムシグナル伝達に関与しており、環境条件の変化に応じた視床下部の神経機能および細胞代謝における季節的な調整が示唆された。年変動および交絡因子を考慮した結果、MHW応答性候補遺伝子を12個同定した。このうち9つの遺伝子は、hspa1l、hsp47、hspa8、hsp90aa1を含む複数の熱ショックタンパク質遺伝子とともに、熱波期間中に一貫して発現上昇していた。これらの結果は、MHW曝露に関連した顕著な視床下部細胞性熱ストレスシグネチャーを明らかにするとともに、視床下部-下垂体-副腎ストレス軸に関与する遺伝子の転写変化が限定的であることを示している。本研究の知見は、自然個体群における極端な温暖化に対する分子応答を明らかにする視床下部遺伝子発現の可能性を強調するものであり、頻発するMHWの生物学的影響をモニタリングするための候補分子指標を特定するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79052-0",
+    "title": "Shared genetic architecture across fibrotic diseases.",
+    "abstract": "Fibrosis contributes to clinically distinct diseases across anatomical sites, but their convergence on shared molecular pathways remains unclear. We include genome-wide meta-analyses across five cohorts (Copenhagen Hospital Biobank, Danish Blood Donor Study, UK Biobank, FinnGen, and Million Veteran Program) across 18 selected fibrosis-relevant traits: nine prototypical fibrotic diseases, five organ-diseases with partial fibrotic components, and four imaging-derived fibrotic phenotypes. We assess genetic overlaps using genetic correlations, while locus-wide overlaps are investigated using colocalization and clustering. Case sample sizes range from 4,559-126,358 individuals. We identify 654 genome-wide significant associations, of which 139 represent previously unreported associations for their respective traits. Clustering broadly distinguishes organ diseases with partial fibrotic components, prototypical fibrotic diseases, and imaging-derived fibrotic phenotypes. The strongest correlation is between carpal tunnel syndrome and trigger finger (rg = 0.60, P = 1.25×10-63). We identify 38 colocalizing loci, of which 11 overlap with three or more diseases. Candidate genes implicate gene families with established roles in fibrosis, including Wnt signaling (WNT7B, TCF7L2, and WNT2), extracellular matrix (COL11A1, MMP14 and P4HA2), fibroblast growth factors (FGFR2 and FGF21), and inflammation (IRF5, STAT3, and TNFAIP3). These findings identify novel genetic associations and support a shared genetic predisposition for fibrosis, converging on extracellular matrix remodeling, immune regulation, and developmental signaling.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79052-0",
+    "date": "2026-10-31",
+    "authors": "Bundgaard JS, Rand SA, Bentsen M, Pedersen OBV, Sørensen E, Erikstrup C, Bruun MT, Aagaard B, Larsen OH, Dyrskjøt L, Jacobsen S, Hager H, Stender S, Vejlstrup N, Small AM, Bundgaard H, DBDS Genomic Consortium, Ostrowski SR, Ghouse J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43119989",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13823765",
+    "pmid": "43119989",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3913,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-79052-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0a43b968900d68c1faafa5da2ba58ea7fc2a47bd9ca752f9e5cd7b6c5cd42b95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1f9f3f01e76cb139cf834146f36986314e8f1c23656fd8a9fba381fd74a61afc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "線維化疾患における共通の遺伝的構造。",
+    "abstract_ja": "線維化は解剖学的部位ごとに臨床的に異なる疾患を引き起こすが、それらが共通の分子経路に収束しているか否かは依然として不明である。本研究では、5つのコホート（コペンハーゲン病院バイオバンク、デンマーク献血者研究、UKバイオバンク、FinnGen、およびMillion Veteran Program）を対象に、線維化に関連する18の選定形質（9つの典型的な線維化疾患、部分的な線維化成分を伴う5つの臓器疾患、および4つの画像診断由来線維化表現型）にわたるゲノムワイドメタ解析を実施した。遺伝的重複については遺伝的相関を用いて評価し、遺伝子座レベルの重複については共局在解析およびクラスタリングを用いて検討した。症例サンプルサイズは4,559～126,358例の範囲であった。654件のゲノムワイドな有意な関連を同定し、そのうち139件はそれぞれの形質においてこれまで報告されていなかった関連であった。クラスタリングにより、部分的な線維化成分を伴う臓器疾患、典型的な線維化疾患、および画像診断由来の線維化表現型が大まかに区別された。最も強い相関が認められたのは、手根管症候群とばね指の間であった（rg = 0.60, P = 1.25×10-63）。38個の共局在遺伝子座を同定し、そのうち11個は3つ以上の疾患と重複していた。候補遺伝子には、Wntシグナル伝達（WNT7B, TCF7L2, およびWNT2）、細胞外マトリックス（COL11A1, MMP14, およびP4HA2）、線維芽細胞増殖因子（FGFR2およびFGF21）、および炎症（IRF5, STAT3, およびTNFAIP3）など、線維化において確立された役割を持つ遺伝子ファミリーが含まれていた。これらの知見は、新たな遺伝的関連を同定するとともに、細胞外マトリックスのリモデリング、免疫調節、および発生シグナル伝達に収束する、線維化に対する共通の遺伝的素因を支持するものである。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004137",
+    "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti",
+    "abstract": "by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia\n\nMosquitoes are the most important disease vectors, yet single-cell RNA sequencing (scRNA-seq) studies on mosquitoes remain limited. Here, we present single-cell atlases for the midgut across four important species: Aedes aegypti, Ae. albopictus, Culex pipiens pallens, and Cx. tritaeniorhynchus, profiled using microwell-based scRNA-seq. Eight distinct cell types were identified, revealing conservation of transcriptomic signatures at both inter-generic and inter-specific levels, yet marked divergence in cell-type proportions. Using the Ae. aegypti–DENV-2 infection model, a previously uncharacterized infection-associated cluster (SV2/UNC-93) and pro-viral host factors were discovered. Additionally, near-complete viral genomes were recovered from the scRNA-seq data. Together, this study provides a valuable single-cell resource for the mosquito midgut, serving as a reference atlas for mosquito midgut and virus–mosquito interaction studies.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004137",
+    "date": "2026-12-04",
+    "authors": "Han Xia",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6343,
+    "collected_at": "2026-12-05T01:57:28.935133+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1371/journal.pbio.3004137"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aeeb6bd4b3e93df8a8d47f2a1aa5429aa90e0425cabc051c883a1e69e35ac025",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b7aa24c51b0b6537a9b096b1b9b589b51c26ade2be8aad8e4c6882600034590",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:21:54.883509+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "4種の蚊の中腸単細胞アトラスにより、ネッタイシマカにおける新規のデングウイルスプロウイルス宿主因子が明らかになった。",
+    "abstract_ja": "by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia\n\n蚊は最も重要な疾患媒介生物であるが、蚊を対象としたシングルセルRNAシーケンシング（scRNA-seq）研究は依然として限られている。本研究では、マイクロウェルベースのscRNA-seqを用いてプロファイリングした、ネッタイシマカ、ヒトスジシマカ、アカイエカ、およびコガタアカイエカの4種の重要種における中腸のシングルセルアトラスを提示する。8種類の異なる細胞型が同定され、属間および種間の両レベルでトランスクリプトームシグネチャーの保存性が認められた一方で、細胞型の割合には顕著な分岐が見られた。Ae. aegypti–DENV-2感染モデルを用いて、これまで特性解析されていなかった感染関連クラスター（SV2/UNC-93）およびプロウイルス宿主因子が発見された。さらに、scRNA-seqデータからほぼ完全なウイルスゲノムが回収された。総じて、本研究は蚊の中腸に関する貴重なシングルセルリソースを提供するものであり、蚊の中腸およびウイルス－蚊相互作用研究のリファレンスアトラスとして有用である。"
   }
 ]
