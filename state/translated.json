@@ -378775,5 +378775,157 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ポリジェニック予測を用いた匿名化ゲノムの再識別の評価とデータプライバシーへの影響",
     "abstract_ja": "表現型予測による再識別は、個体の既知の形質とゲノムから予測される形質を比較することで、ゲノムが特定の個体に属するか否かを判定することを目的とする。このトレーシング攻撃はゲノムプライバシーに関する文献で広く議論されているが、その実用的なリスクは依然として不確実である。ゲノムワイド関連解析（GWAS）によって表現型予測の精度が向上し続けるにつれ、この攻撃の潜在的な可能性に対する懸念が高まっている。本研究では、その実世界における脅威を定量化するため、予測精度ならびに形質間の遺伝的・環境的相関を考慮しつつ、個体の観測形質とゲノムから導出されたポリジェニックスコア（PGS）との一致確率を推定する確率的フレームワークを開発する。我々はこの再識別手法をベンチマークし、ランダムなゲノムと形質セットが同一人物に対応する事前確率が、性能にどのような影響を及ぼすかを検証する。最後に、APOE-ε4ステータス（アルツハイマー病との関連）のような機微な遺伝情報が、この攻撃を通じて推論可能であるかを評価する。本手法は最先端のツールを上回り、事前確率50%とした場合、再現率40%に対して適合率99%超を達成した。しかし、実世界の設定においては、現実的な事前確率は4 × 10⁻⁴%を超えないと推定され、その結果、同一の再現率における適合率は0.13%を下回る。また、機微な遺伝的バリアントの推論も有効ではないことが判明した。APOE-ε4キャリアの特定における適合率50%超は、再現率が20%を下回る場合にのみ達成された。したがって、表現型予測による再識別は技術的に実現可能であるものの、実世界の条件下における有効性は依然として限定的である。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771415",
+    "title": "Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities",
+    "abstract": "New broad-spectrum antivirals with novel actions are needed to combat viral threats. We explore such new actions through different nano-sized metallo-supramolecular complexes designed to bind structural motifs that are found in the RNA regulatory regions of viruses and retained even as the viral sequence mutates. Three different metallo-supramolecular designs are studied: triple-stranded metallo-cylinders ([M2L3]4+; M= Ni, Ru); an organometallic pillarplex ([Au8L2]4+); and a quadruple-stranded helicate ([Pt2L4]4+) drawn from a class of agents variously described as cages or lanterns. All bind to RNA 3-way and 4-way junctions and nucleic acid bulges. Despite their different chemical structures, all three classes dramatically reduce infection by the SARS-CoV-2 virus in Vero cells at 24h, validating our approach of supramolecular design to recognise such RNA motifs. The ruthenium cylinder and gold pillarplex are the most active at 48h, while the nickel cylinder and platinum helicate lose activity at this timepoint highlighting the role of metallo-supramolecular stability. The ruthenium cylinder and gold pillarplex do not affect host cell proliferation, and both retain activity against multiple variants of viral evolution (Ancestral, Alpha, Delta, Omicron BA.1, Omicron BA.2) providing empirical evidence that targeting viral RNA structure can overcome the challenges posed by viral mutation. The gold pillarplex's reduced efficacy against syncytium-forming variants suggests cell-cell fusion may partially circumvent its antiviral effects. This study highlights viral RNA architecture as an underexploited therapeutic vulnerability and expands the metallo-supramolecular toolbox that can be used for antiviral RNA-structure recognition to organometallic species and new supramolecular shapes and designs, opening up new opportunities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771415",
+    "date": "2026-12-05",
+    "authors": "Tuekprakhon, A., Williams, H. D., Dettmer, S. J., Craig, J. S., Garai, A., Egan, R. T., Heidecker, A. A., Pothig, A., Stamataki, Z., Hannon, M. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6357,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.04.771415"
+    ],
+    "translation": {
+      "title": {
+        "hash": "73f51325843b7fb8d4380ed49c6c7c22ac744d8b5cd221919281e294c0d30a01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:52:52.737401+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c2decf53a6a9ffe66d17a92bffb600cefda329d6368f538214e752086d88df8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:52:52.737401+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "広域抗ウイルス活性を有する核酸バインダーとしての金属超分子ヘリケートおよびピラープレックス",
+    "abstract_ja": "ウイルスの脅威に対抗するためには、新規作用機序を有する新たな広域抗ウイルス薬が必要である。本研究では、ウイルスのRNA調節領域に存在し、ウイルス配列が変異しても保持される構造モチーフに結合するように設計された、さまざまなナノサイズの金属超分子複合体を通じて、こうした新規作用機序を検討する。具体的には、三本鎖金属シリンダー（[M2L3]4+; M= Ni, Ru）、有機金属ピラープレックス（[Au8L2]4+）、およびケージまたはランタンと様々に記述される薬剤群に由来する四本鎖ヘリケート（[Pt2L4]4+）という3種類の金属超分子設計について検討した。これらはいずれも、RNAの3分岐および4分岐接合部、ならびに核酸バルジに結合する。化学構造は異なるものの、これら3つのクラスはいずれもVero細胞において24時間後にSARS-CoV-2ウイルスによる感染を劇的に減少させ、このようなRNAモチーフを認識するための超分子設計という我々のアプローチの妥当性を裏付けた。ルテニウムシリンダーと金ピラープレックスは48時間後に最も活性が高かった一方、ニッケルシリンダーと白金ヘリケートはこの時点で活性が低下しており、金属超分子の安定性の役割が浮き彫りとなった。ルテニウムシリンダーと金ピラープレックスは宿主細胞の増殖に影響を与えず、またいずれもウイルス進化の複数の変異株（Ancestral, Alpha, Delta, Omicron BA.1, Omicron BA.2）に対して活性を維持しており、ウイルスRNA構造を標的とすることでウイルス変異による課題を克服できるという実証的な証拠を示した。金ピラープレックスの合胞体形成変異株に対する有効性の低下は、細胞間融合がその抗ウイルス効果を部分的に回避し得ることを示唆している。本研究は、ウイルスRNA構造が十分に活用されていない治療上の脆弱性であることを浮き彫りにし、抗ウイルスRNA構造認識に利用可能な金属超分子ツールボックスを、有機金属種や新たな超分子形状・設計へと拡張し、新たな可能性を切り拓くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.18.759956",
+    "title": "G-ALN: a GPU-accelerated BWA-aln algorithm for palaeogenomics",
+    "abstract": "Summary:  The most widely used approach for mapping short and damaged ancient DNA (aDNA) reads is BWA-aln with seeding disabled. However, this CPU-based search is computationally demanding because the aligner must allow mismatches and gaps along the entire read. Here we present G-ALN, a GPU implementation of the BWA-aln and BWA indexing algorithms. G-ALN first searches all reads on the GPU, then shares the reads that need a long search between the GPU and any spare CPU cores. Every read is searched with the same algorithm as BWA, so the output files are byte-identical, which we confirmed with mammoth and neanderthal datasets. On a GPU node, G-ALN indexed a mammalian genome ~200 times faster, and aligned reads ~6 times faster, than BWA run on a modern CPU node. Indexing and mapping 50 million reads took three to five minutes instead of about an hour (15-20 times faster), with a three to four fold reduction in energy consumption. In addition, G-ALN can report multiple alignments per read, thereby allowing for its implementation in metagenomics pipelines that typically use Bowtie2. Using a database of 99 mammal, bird, and fish genomes (195.6 Gbp), G-ALN built the index 97 times faster than Bowtie2. With default settings, G-ALN mapped the reads 1.3 times faster than Bowtie2, and indexing and mapping together were 68 times faster and used 13 times less energy. Although, with the addition of aDNA settings in G-ALN, the mapping took 16.8 times longer than with default settings (or 12.5 times longer than Bowtie2). However, indexing and mapping together were still 11.7 times faster than Bowtie2 and used 1.6 times less energy. G-ALN thus makes GPU resources usable in established aDNA workflows without changing their results. Availability and Implementation: G-ALN is implemented in C and CUDA and is freely available under the GPLv3 license at https://github.com/bilalbioinfo/galn and from Bioconda. It runs on x86-64 and ARM64 (aarch64) Linux systems with an NVIDIA GPU of compute capability 7.0 or higher.",
+    "journal": "",
+    "doi": "10.64898/2026.10.18.759956",
+    "date": "2026-10-21",
+    "authors": "Sharif B, Hedfors K, Valk Tvd, Heintzman PD, Dalen L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1347262",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4304,
+    "collected_at": "2026-12-05T19:15:05.603615+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.10.18.759956"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b96951d66585181476a2de2dd7cadf069c861cd2e019dfabaa803f453609d940",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:52:52.737401+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3db363ba6aa1aa918cc5c4f9e5f5a9b508e7c6b5156857de1671e87b4b72b90b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:52:52.737401+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "G-ALN: 古ゲノミクス向けGPU加速型BWA-ALNアルゴリズム",
+    "abstract_ja": "概要：短鎖および損傷した古代DNA（aDNA）リードのマッピングにおいて最も広く用いられている手法は、シーディングを無効にしたBWA-alnである。しかし、このCPUベースの探索手法は、アライサーがリード全体にわたってミスマッチやギャップを許容しなければならないため、計算負荷が高い。本稿では、BWA-alnおよびBWAインデックス作成アルゴリズムのGPU実装であるG-ALNを提案する。G-ALNはまずGPU上ですべてのリードを探索し、その後、長時間の探索が必要なリードをGPUと余剰CPUコア間で共有する。すべてのリードはBWAと同じアルゴリズムで探索されるため、出力ファイルはバイト単位で同一となり、このことはマンモスおよびネアンデルタールのデータセットを用いて確認された。GPUノードにおいて、G-ALNは最新のCPUノードで実行したBWAと比較して、哺乳類ゲノムのインデックス作成を約200倍、リードのアライメントを約6倍高速に完了した。5,000万リードのインデックス作成およびマッピングには、約1時間かかっていたところを3〜5分で完了し（15〜20倍高速）、エネルギー消費量は3〜4分の1に削減された。さらに、G-ALNはリードごとに複数のアライメントを報告できるため、通常Bowtie2が用いられるメタゲノミクスパイプラインへの実装が可能である。哺乳類、鳥類、魚類のゲノム99件（195.6 Gbp）のデータベースを用いたところ、G-ALNはBowtie2よりも97倍速くインデックスを構築した。デフォルト設定では、G-ALNはBowtie2よりも1.3倍速くリードをマッピングし、インデックス作成とマッピングを合わせた処理は68倍高速で、エネルギー消費量は13分の1であった。ただし、G-ALNにaDNA設定を追加した場合、マッピングにはデフォルト設定の16.8倍（またはBowtie2の12.5倍）の時間を要した。それでも、インデックス作成とマッピングを合わせた処理は依然としてBowtie2より11.7倍高速であり、エネルギー消費量は1.6分の1であった。したがって、G-ALNは結果を変更することなく、確立されたaDNAワークフローにおいてGPUリソースを利用可能にする。利用可能性と実装：G-ALNはC言語とCUDAで実装されており、GPLv3ライセンスの下で https://github.com/bilalbioinfo/galn およびBiocondaから無料で提供されている。本ソフトウェアは、コンピュート能力7.0以上のNVIDIA GPUを搭載したx86-64およびARM64 (aarch64) Linuxシステムで動作する。"
   }
 ]
