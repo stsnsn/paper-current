@@ -552844,5 +552844,296 @@
     "related_dois": [
       "10.1109/jbhi.2026.3679001"
     ]
+  },
+  {
+    "id": "10.1186/s40168-026-02595-3",
+    "title": "Century-scale redox change reorganizes genome-resolved microbial functional networks in anoxic lake sediments",
+    "abstract": "Over the past century, environmental changes have altered redox conditions in high-altitude lake sediments, yet how these long-term changes reshape genome-resolved microbial functional organization remains poorly understood. Here, we analyzed 198 metagenome-assembled genomes recovered from century-scale sediment records of high-altitude lakes with contrasting trophic states and reconstructed temporal MAG-KEGG Orthology (MAG-KO) bipartite networks linking microbial genomes to carbon, nitrogen, and sulfur (C-N-S) cycling functions. We show that long-term changes in sediment redox conditions reshaped microbial phylogenetic composition, taxonomic diversity and functional gene allocation, driving a coordinated reorganization of C-N-S cycling potential. Using cross-fitted causal machine-learning and piecewise linear regression, we further identify redox conditions as a key mediator through which climate variability and nutrient loading reorganize microbial functional networks. In the oligotrophic lake, redox dynamics were jointly regulated by climate variability and nutrient loadings, whereas in the eutrophic lake, nutrient enrichment primarily amplified redox variability. These contrasting redox trajectories highlight a redox-mediated mechanism by which climate variability and nutrient loading differentially shape microbial functional organization in anoxic lakes.\nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02595-3",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02595-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6348,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1186/s40168-026-02595-3"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70512",
+    "title": "Deciphering Diversity, Auxiliary Functions and Health Implications of RNA Virome in Human Wastewater Treatment Plants",
+    "abstract": "WWTPs represent important settings for investigating novel RNA phage diversity, auxiliary metabolic functions, and RNA viral monitoring for public health surveillance.\n\nABSTRACT\nRNA viruses play a critical role in human diseases and ecosystem dynamics. Wastewater treatment plants (WWTPs) serve as essential engineered ecosystems where RNA viruses can impact both microbial community structure and public health outcomes. This study contributes a 40% expansion to the diversity of RNA viruses within the WWTP ecosystem, highlighting the discovery of a putative novel bacteriophage clade (basal‐to‐Howeltoviricetes), including a viral member probably linked to the globally emerging human pathogen Aliarcobacter cryaerophilus. Through quantitative metatranscriptomic analysis, we found that Norovirus, Mamastrovirus, and Rotavirus are the most prevalent human RNA viruses in global wastewater. Notably, Rotavirus showed limited absolute abundance decreasing during typical WWTP processes, raising concerns about viral persistence post treatment. Additionally, we identified a high‐confidence but limited set of auxiliary viral genes encoded by RNA viruses, suggesting their potential involvement in ATP‐dependent cellular processes and nucleotide metabolism. These findings highlight WWTPs as important settings for novel RNA phage diversity, auxiliary functions, and RNA viral monitoring for public health surveillance.\n\nWWTPs represent important settings for investigating novel RNA phage diversity, auxiliary metabolic functions, and RNA viral monitoring for public health surveillance.\n\nABSTRACT\nRNA viruses play a critical role in human diseases and ecosystem dynamics. Wastewater treatment plants (WWTPs) serve as essential engineered ecosystems where RNA viruses can impact both microbial community structure and public health outcomes. This study contributes a 40% expansion to the diversity of RNA viruses within the WWTP ecosystem, highlighting the discovery of a putative novel bacteriophage clade (basal-to-Howeltoviricetes), including a viral member probably linked to the globally emerging human pathogen Aliarcobacter cryaerophilus. Through quantitative metatranscriptomic analysis, we found that Norovirus, Mamastrovirus, and Rotavirus are the most prevalent human RNA viruses in global wastewater. Notably, Rotavirus showed limited absolute abundance decreasing during typical WWTP processes, raising concerns about viral persistence post treatment. Additionally, we identified a high-confidence but limited set of auxiliary viral genes encoded by RNA viruses, suggesting their potential involvement in ATP-dependent cellular processes and nucleotide metabolism. These findings highlight WWTPs as important settings for novel RNA phage diversity, auxiliary functions, and RNA viral monitoring for public health surveillance.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70512",
+    "date": "2026-12-04",
+    "authors": "Ling Yuan, \nLin‐Xing Chen, \nHan‐Qing Yu, \nBing Li, \nJizhong Zhou, \nRen Sun, \nFeng Ju",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70512?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial",
+        "phage",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6349,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1111/1462-2920.70512"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.770804",
+    "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
+    "abstract": "Defence systems in bacteria are both diverse and sparsely distributed. The pan-immunity model proposes this distribution derives from costs associated with defence system carriage, combined with transient benefits and horizontal transmission. However, uncertainty both about the molecular basis for carriage costs and the context in which such costs are relevant, limits robust eco-evolutionary predictions of pan-immunity. Here we show that defending against conjugative plasmids can be lethal. In Escherichia coli, carriage of restriction-modification systems prevented plasmids from establishing entry exclusion, leaving cells exposed to lethal zygosis - death caused by unregulated conjugative mating. Lethal zygosis occurred across plasmid families and all major restriction-modification types, promoted by both efficient plasmid transfer and efficient restriction. Further, competitive dynamics in freely encountered coexistent natural isolates was mediated by a native defence system causing lethal zygosis. Costs varied drastically between plasmid-defence combinations, and were comparable in magnitude to the opportunity cost of blocking beneficial plasmids. A model incorporating these high, environment-dependent costs reproduced the rarity and coexistence patterns of defence systems observed in genomic data. Defence against plasmids thus emerges as a major, overlooked force shaping the distribution of bacterial immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.770804",
+    "date": "2026-12-04",
+    "authors": "Nenninger, A., Kikodze, E., Johnston, P. R., Matthews, A. C., Pulavan, N., Lehtinen, S., Dimitriu, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6350,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.770804"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771085",
+    "title": "Age and sex shape the cellular and molecular architecture of human antiviral immunity",
+    "abstract": "Age and sex shape immune response variation, yet their interplay with pathogen exposure, sex-chromosome biology, and genetics remains unclear. We profiled blood cells from 384 age- and sex-stratified individuals by single-cell transcriptomics with and without viral stimulation. Over half of age-associated effects emerge only upon viral challenge, whereas sexual dimorphism is largely pre-established at baseline. Age and sex exert predominantly additive and directionally concordant effects, with virus-induced genes more highly expressed in younger individuals and females. While X-chromosome inactivation escape remains largely stable across age and cellular states, Y-chromosome loss remodels antiviral programs in innate cells. Importantly, Y-chromosome loss in regulatory T cells can arise after T-cell receptor rearrangement, identifying another route to mosaicism beyond age-associated hematopoietic progenitor inheritance. Furthermore, we show that genotype-by-age and genotype-by-sex interactions frequently involve stimulation-responsive genetic effects. These findings reveal how age and sex shape the context-dependent cellular and molecular architecture of human antiviral immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771085",
+    "date": "2026-12-04",
+    "authors": "Sharawy, M., Bisiaux, A., Madacki, J., Li, Z., Castelo-Martinez, L., Aquino, Y., Parasayan, O., Khaled, M., Reid, C., Bigot, T., Bondet, V., Dubois, F., Rahal, F., Dott, T., Culina, S., Jagla, B., Hasan, M., Duffy, D., Patin, E., Rotival, M., Quintana-Murci, L., the Milieu Interieur Consortium",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771085v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6351,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.04.771085"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771104",
+    "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+    "abstract": "Archived formalin-fixed, paraffin-embedded (FFPE) tissues provide an important resource for studying host-microbiome relationships, but recovering spatially resolved microbial transcripts from fixed specimens remains challenging. Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host and microbial RNAs within the same FFPE section. In colon tissue from gnotobiotic mice carrying a defined 22-species community, the method recovered host and bacterial transcripts at 50-{micro}m spatial resolution, showed concordant profiles across replicate sections, and yielded species-level RNA profiles broadly concordant with bulk metagenomic measurements. Gene-level maps revealed spatial heterogeneity in bacterial RNA signals and their correlations with host transcripts. Application to a dextran sulfate sodium colitis model captured differences in microbial RNA distributions and host transcriptional programs between control and treated sections. We also profiled host and microbial RNAs in two archived human colon specimens. The microDBiT-FFPE workflow extends joint host-microbiome transcript analysis to preserved tissues and provides a framework for investigating microbial transcriptional patterns in their anatomical context.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771104",
+    "date": "2026-12-04",
+    "authors": "Liu, Y., He, S., Li, G., Gao, F., Song, D., Wang, D., Di, X., Lin, L., Xu, J., Maqsood, M., Mirza, H., Palm, N. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771104v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6352,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.771104"
+    ]
   }
 ]

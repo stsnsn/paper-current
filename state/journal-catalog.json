@@ -825,6 +825,13 @@
     ]
   },
   {
+    "name": "Asian Pacific journal of cancer prevention : APJCP",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Astrobiology",
     "scope": [
       "ecology",
@@ -1373,6 +1380,13 @@
     "name": "BMC microbiology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "BMC pediatrics",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -3919,6 +3933,13 @@
     ]
   },
   {
+    "name": "IEEE journal of biomedical and health informatics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "IEEE transactions on bio-medical engineering",
     "scope": [
       "genomics",
@@ -5050,6 +5071,13 @@
   },
   {
     "name": "Journal of controlled release : official journal of the Controlled Release Society",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of cosmetic dermatology",
     "scope": [
       "genomics",
       "microbiology"
