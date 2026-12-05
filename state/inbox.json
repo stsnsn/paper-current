@@ -551584,5 +551584,1265 @@
     "related_dois": [
       "10.64898/2026.12.03.768039"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/jambio/lxag258",
+    "title": "Metataxonomic profiling of Amazonian Coffea canephora hybrids: linking microbiota and chemistry to sensory quality.",
+    "abstract": "AimsThis study aimed to determine the composition and abundance of natural microbial communities of different robusta hybrid fruits from the Amazon region, predict their metabolic pathways from 16S rRNA gene sequencing data, evaluate the physicochemical characteristics of the hybrids in green beans, and assess beverage quality through sensory analysis of the roasted beans.Methods and resultsRobusta fruits from five Amazonian Brazilian hybrids (BAG29, BAG30, BRS3220, AS1, and BAG27) were used to determine the microbial community abundances through Illumina sequencing. The sensory analysis was performed on ground roasted beans and evaluated by Q-graders through the cupping test. The genus Bacillus dominated the coffee fruits due to its high relative abundance across all hybrids. Fungal dominance varied across hybrids, involving Mucor, Hanseniaspora, Papiliotrema, and Chaetothyriaceae gen. incertae sedis. 16S community-predicted pathways were biased toward biosynthesis, mainly amino acid, nucleoside, nucleotide, cofactor, carrier, and vitamin biosynthesis. BAG29 presented the highest sensory score (81), classifying it as a fine Robusta, followed by BRS3220, BAG27, BAG30, and AS1.ConclusionsDifferences in the predominant microbial communities among Amazonian robusta hybrids were related to variation in physicochemical characteristics and sensory attributes. The distinct sensory profiles observed among the hybrids may be associated with differences in microbial community composition, including the high abundance of yeasts in most hybrids. BAG29 was the hybrid classified as fine Robusta coffee. These results provide new insights into the microbial diversity associated with Amazonian robusta hybrids and provide a basis for future studies investigating the role of microbial communities and coffee quality.",
+    "journal": "Journal of applied microbiology",
+    "doi": "10.1093/jambio/lxag258",
+    "date": "2026-11-01",
+    "authors": "Martinez SJ, Batista NN, Rocha RB, Dias DR, Alves EA, Schwan RF.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43062458",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43062458",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Bacillus",
+        "fungal",
+        "microbial",
+        "microbiota",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4049,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/jambio/lxag258"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "journal article"
+    ],
+    "id": "10.1093/jme/tjag188",
+    "title": "Comparative analysis of tick microbiomes in remnant and reconstructed prairie ecosystems of Central Missouri.",
+    "abstract": "The ecological processes that shape tick-associated microbial communities are not fully understood. Ticks harbor diverse microbial communities that include both symbiotic and pathogenic bacteria, and these microbes can influence tick physiology, vector competence, and pathogen transmission. We evaluated bacterial microbiome diversity and composition in 2 medically important tick species, Amblyomma americanum and Dermacentor variabilis, collected from a remnant and reconstructed tallgrass prairie in central Missouri between 2020 and 2023. Using 16S rRNA gene amplicon sequencing, we characterized microbial communities from 200 pooled tick samples and assessed patterns in alpha diversity, beta diversity, and differential abundance across tick species and prairie types. Microbiome diversity and composition differed strongly between tick species, with D. variabilis exhibiting higher alpha diversity than A. americanum and clear species-specific clustering in beta-diversity analyses. In contrast, differences between the 2-sampled prairies were modest. Differential abundance testing revealed that Rickettsia was enriched in A. americanum and Francisella in D. variabilis, consistent across prairie types. Species-level screening further showed that A. americanum primarily harbored Rickettsia strains with uncertain pathogenicity, whereas D. variabilis more frequently carried disease-associated Rickettsia species. Although the proportions of disease-associated Rickettsia lineages differed between the 2 study sites, this difference was not statistically significant. These findings indicate that tick species identity is the primary determinant of microbiome structure in prairie ecosystems, with habitat context exerting secondary influences. Our results underscore the importance of incorporating microbiome ecology into medical entomology and suggest that land management practices may subtly shape vector-microbe interactions relevant to disease risk.",
+    "journal": "Journal of medical entomology",
+    "doi": "10.1093/jme/tjag188",
+    "date": "2026-11-01",
+    "authors": "York M, Vaughn J, Anderson DM, Coghill LM, Halsey SJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43097720",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43097720",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4050,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/jme/tjag188"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1021/acs.analchem.6c02813",
+    "title": "Metabolomic and Microbial Profiling of Rat Internal Organs for Postmortem Interval Estimation: A Multi-Omics Analysis.",
+    "abstract": "Accurate postmortem interval (PMI) estimation remains a major challenge in forensic medicine. Here, we tested whether full-length 16S rRNA gene profiles of internal organs add predictive information to untargeted LC-MS/MS metabolomics for PMI estimation in rats. Metabolomics-only, microbiome-only, early-fusion, and stacking models were compared under leakage-controlled leave-one-animal-out (LOAO) validation, with parsimonious fixed-K models selecting the top 10 metabolites and top 5 microbial features within each training partition. 16S amplification failed in all 30 day-0 and 25 of 30 day-1 internal-organ samples, in both the full-length assay and an independent V3-V4 assay, indicating that the microbial signal of internal organs is effectively undetectable in the first 0-24 h; modelling therefore covered a 2-7 day window. Metabolomic profiles tracked PMI closely (LOAO RMSE 0.467-0.677 days across tissues), whereas microbiome-only models yielded substantially higher RMSEs than the metabolomics models, although their point estimates remained below the intercept-only baseline (RMSE approximately 2.0 days). The added value of multi-omics integration was limited and tissue dependent: stacking yielded a significantly lower RMSE than metabolomics alone only in the spleen after within-tissue correction, and this difference did not remain significant after correction across the full set of comparisons. All performance estimates are internal, derived from a single cohort without independent validation, and no forensic applicability is claimed; confirmation in independent animal cohorts, broader environmental conditions, and ultimately human forensic samples is required.",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.6c02813",
+    "date": "2026-11-01",
+    "authors": "Huang X, Chen J, Yan H, Feng Z, Zhang X, Wang X, Li C, Zhang S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43074633",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43074633",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4053,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1021/acs.analchem.6c02813"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1111/jocd.71238",
+    "title": "Microbiome-Based Assessment of Topical Scalp Product-Associated Microbiome Modulation.",
+    "abstract": "BackgroundThe scalp microbiome plays a crucial role in maintaining scalp health, yet few studies have examined how topical scalp cosmeceuticals affect bacterial and fungal communities. In this study we aim to investigate the impact of a scalp serum on the scalp microbiome and physiology.MethodsIn this 12-week IRB-approved study, changes in the scalp microbiome before, during, and after the use of a scalp serum were measured in 56 participants. The bacterial and fungal microbiomes were assessed using 16S rRNA and ITS2 amplicon sequencing and analyzed key scalp parameters such as scalp thickness, intensity, moisture and pH.ResultsWe identified a significant increase in the bacteria-to-fungi load ratio after 4 and 12 weeks of product use relative to baseline, driven primarily by increased bacterial load. Fungal Shannon diversity also increased after 4 and 12 weeks of product use relative to baseline, while beta-diversity analysis showed a significant shift in bacterial composition. Pairwise comparisons of the dominant taxa identified significant increases in Cutibacterium namnetense and Cladosporium sp. abundances, along with a significant increases in other low-abundance species after 12 weeks of product use. Spearman's correlation testing identified a significant negative correlation between Malassezia sympodialis and scalp thickness, with additional nonsignificant trends linking microbial composition to hydration and pH.ConclusionIn conclusion, this study suggests that topical treatments may support scalp health by respecting the balance of the scalp microbiome.",
+    "journal": "Journal of cosmetic dermatology",
+    "doi": "10.1111/jocd.71238",
+    "date": "2026-10-28",
+    "authors": "Nguyen UT, Skarlupka J, Iglesia S, Kononov T, Zahr A, Jungman E, Park HG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047317",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13716926",
+    "pmid": "43047317",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4059,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1111/jocd.71238"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3390/jcm15228775",
+    "title": "Interference of Type 2 Diabetes Mellitus in the Early Diagnosis of Sepsis: Clinical Challenges and Biomarkers.",
+    "abstract": "Background/Objectives: Type 2 diabetes mellitus (T2DM) increases the risk of infection and sepsis while modifying host immune responses, clinical presentation, and biomarker performance. This review summarizes the mechanisms through which T2DM interferes with early sepsis recognition and evaluates conventional and emerging biomarkers in this population. Methods: A narrative literature review was conducted using PubMed/MEDLINE, Scopus, and Web of Science, complemented by Google Scholar. Original studies, systematic reviews, meta-analyses, and international guidelines addressing T2DM, sepsis, immune dysfunction, and sepsis biomarkers were critically analyzed. Results: Chronic hyperglycemia induces immune dysregulation, endothelial dysfunction, and low-grade inflammation, resulting in atypical infection presentations. However, evidence that T2DM reduces the diagnostic performance of clinical screening tools remains limited. Baseline elevations and altered kinetics of C-reactive protein, procalcitonin, interleukin-6, and other inflammatory biomarkers may reduce diagnostic specificity, although diabetes-specific accuracy data are scarce. Lactate retains prognostic value but requires cautious interpretation in diabetic ketoacidosis and metabolic disturbances, which may increase levels independently of sepsis. Emerging biomarkers, including presepsin, pro-adrenomedullin, soluble urokinase plasminogen activator receptor, cell-free DNA, and 16S rRNA, show potential, although evidence in diabetic populations remains limited. Conclusions: T2DM represents a context in sepsis that requires biomarker interpretation. Biomarkers should be interpreted alongside clinical and metabolic findings and according to their intended purpose, distinguishing infection assessment from organ dysfunction and prognostic evaluation. Multimarker strategies integrating clinical, metabolic, and laboratory data may improve early sepsis recognition; however, validation studies involving patients with T2DM are needed.",
+    "journal": "Journal of clinical medicine",
+    "doi": "10.3390/jcm15228775",
+    "date": "2026-11-10",
+    "authors": "Contreras-Virues MR, Vera-Jimenez JC, Brea-Salvago JF, Moreno-Corbacho I, Garcia-Ortiz JC, Diaz-Gomez AL, Ribelles-Garcia A, Perez-Arana GM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43090808",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13803892",
+    "pmid": "43090808",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4066,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/jcm15228775"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/ijms272210078",
+    "title": "Endophytic Microbial Community of Wheat (<i>Triticum aestivum</i> L.) Seeds: Association Between Grain Quality Parameters and Functional Potential.",
+    "abstract": "Endophytic microbial communities of wheat seeds are a potential source of microorganisms that stimulate plant growth and participate in biocontrol, and they are also a potential indicator of the phytosanitary condition of grain. Using amplicon sequencing of 16S rRNA genes and the ITS region, we characterized the endophytic community of 11 wheat seed samples, which were divided, based on agronomic and phytopathological assessment, into a reduced-quality group (n = 4) and a comparison group (n = 7). The functional potential of the bacterial component was predicted using Tax4Fun2. PERMANOVA revealed a statistically significant but moderate difference in bacterial composition between groups (R2 = 0.186-0.197; p = 0.014-0.046), whereas a difference in fungal community composition was not supported. At the same time, the Mantel test showed a significant correlation between fungal community composition and the grain quality gradient (r = 0.665; p_adj = 0.004), which persisted after exclusion of the dominant genus Blumeria, the causal agent of cereal powdery mildew. Differential analysis with ANCOM-BC2 revealed a significant decrease in the representation of 58 predicted bacterial KEGG orthologs (KOs) (of 5248 tested) in reduced-quality grain, including bacterial genes for exopolysaccharide biosynthesis and secretion systems, whereas the assessment based on the PGP/biocontrol gene set revealed no such depletion. The preliminary results suggest that the fungal component of the seed endophytic community is more closely associated with grain quality than the bacterial component. Given the small sample size, these results are exploratory; the predicted functional differences and the potential use of seed endophytes for plant growth promotion and biocontrol are hypotheses that require experimental validation.",
+    "journal": "International journal of molecular sciences",
+    "doi": "10.3390/ijms272210078",
+    "date": "2026-11-10",
+    "authors": "Solovyova K, Tarasova D, Pronovich N, Kuryntseva P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43091708",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13802261",
+    "pmid": "43091708",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4069,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/ijms272210078"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.psj.2026.108108",
+    "title": "Effects of adding fermented red wolfberry on production performance, egg quality and fecal microorganisms of laying hens.",
+    "abstract": "This study investigated the effects of dietary fermented wolfberry residue (FR) on production performance and egg quality in laying hens, with a focus on elucidating the underlying microecological mechanisms through analysis of fecal microbiota composition and functional changes.A total of 600 healthy 20-week-old Hy-Line Brown laying hens were randomly assigned to three groups: basal diet (CK), basal diet supplemented with 5% raw wolfberry residue (R), or 5% fermented wolfberry residue (FR), over a 60-day trial. Production performance, egg quality, and nutrient composition were assessed, and fecal microbiota diversity and structure were analyzed via 16S rRNA high-throughput sequencing. Compared with the CK group, the FR group showed significantly increased average daily gain, feed intake, and yolk color (P < 0.01), along with decreased total cholesterol and increased total amino acid and selenium contents in eggs (P < 0.01). On day 60, methyl oleate and DHA levels were significantly elevated (P < 0.01), while saturated fatty acids (palmitic and stearic acids) were reduced (P < 0.05). Microbiota analysis revealed that FR significantly increased the relative abundance of Firmicutes and decreased Fusobacteria by 86.50%, accompanied by elevated Chao1 and Shannon indices, indicating improved diversity. LEfSe analysis identified enrichment of beneficial genera such as Lactobacillus and Limosilactobacillus in the FR group. PICRUSt2 functional prediction further indicated downregulation of pro-inflammatory arachidonic acid metabolism pathways. Fermented wolfberry residue enhances production performance and egg quality in laying hens by increasing gut microbial diversity, promoting beneficial Lactobacillus species, suppressing potential pathogens (e.g., Fusobacterium), and potentially downregulating pro-inflammatory metabolic pathways, thereby optimizing intestinal microecological balance.",
+    "journal": "Poultry science",
+    "doi": "10.1016/j.psj.2026.108108",
+    "date": "2026-11-07",
+    "authors": "Yao Y, Wu G, Luo X, Tong H, Ye P, Li R, Shi Y, Wang L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43098103",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43098103",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4070,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1016/j.psj.2026.108108"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/plants15213468",
+    "title": "Effects of Irrigation Regime and Seasonal Dynamics on the Rhizosphere Microbiome on Calcaric Cambisols in Western Iberian Vineyards: An Observational Study Across Seasons.",
+    "abstract": "Understanding how management and seasonality are associated with the soil microbiome is relevant for the sustainability of Mediterranean viticulture. This observational study compared the rhizosphere microbiome of rainfed and irrigated 'Pardina' vineyards on Calcaric Cambisols (Tierra de Barros, Extremadura, Spain) in five sampling campaigns (spring 2024-spring 2026) using 16S rRNA gene and ITS1 amplicon metabarcoding. The 30 soil samples were aggregated into ten community profiles per marker (five campaigns × two management), so inference is exploratory and limited by the absence of plot-level replication. Fungal communities in irrigated vineyards showed lower observed genus richness (median 180 vs. 297), Shannon diversity (3.05 vs. 3.84) and evenness than rainfed ones, with the same direction in all five campaigns, and a tendency toward higher dominance of a few genera (Berger-Parker 19.3% vs. 11.9%; not significant after correction), whereas prokaryotic richness and Shannon diversity did not differ consistently. Bray-Curtis PERMANOVA indicated a modest association between management and prokaryotic composition (R2 = 0.237, p = 0.048), which was not robust to permutations restricted within campaigns, and no detectable association for fungi (R2 = 0.151, p = 0.269); both results were sensitive to the inclusion of the spring 2026 campaign. The season and its interaction with management were not significant. Soil pH, available phosphorus and organic carbon differed between managements and planting density differed by design, so the patterns cannot be attributed to irrigation itself. The bacteria-to-fungi ratio, a sequencing-derived index, is reported descriptively only. These results identify candidate taxa and hypotheses to be tested in replicated experiments that include soil moisture and functional measurements.",
+    "journal": "Plants (Basel, Switzerland)",
+    "doi": "10.3390/plants15213468",
+    "date": "2026-11-06",
+    "authors": "Fernández-Pozo LF, Rodríguez-González MA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43029077",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13765682",
+    "pmid": "43029077",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "fungal",
+        "fungi",
+        "microbiome",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4071,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/plants15213468"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1186/s12887-026-07922-z",
+    "title": "Distinct upper and lower airway microbiota profiles in pediatric Mycoplasma pneumoniae-associated lobar pneumonia.",
+    "abstract": "BackgroundLobar pneumonia remains a major public health concern in the pediatric population. This study aimed to elucidate the distinct microbial profiles of the upper and lower respiratory tracts in children with Mycoplasma pneumoniae (MP)-associated lobar pneumonia.MethodsWe performed 16S rRNA gene sequencing on paired nasopharyngeal swab (NPS) and bronchoalveolar lavage fluid (BALF) samples. Based on MP infection status, the cohort was stratified into Group A (MP-positive, n = 28) and Group B (MP-negative, n = 12). A total of 40 children were enrolled, of whom 38 paired samples were ultimately included in the sequencing analysis.ResultsDistinct microbiota profiles at the phylum and genus levels characterized children with MP-associated lobar pneumonia. Alpha diversity analysis revealed reduced lower airway diversity in MP-positive compared to MP-negative children. Principal coordinate analysis (PCoA) demonstrated distinct separation of bacterial communities between the upper and lower airways in MP-positive patients (q ConclusionsOur findings reveal distinct, site-specific microbial signatures in pediatric MP-associated lobar pneumonia and MP infection primarily reshapes the lower airway microbial composition rather than globally reducing diversity. Consequently, BALF remains crucial for characterizing this site-specific pathology.",
+    "journal": "BMC pediatrics",
+    "doi": "10.1186/s12887-026-07922-z",
+    "date": "2026-10-27",
+    "authors": "Lv F, Xu M, Yang L, Zheng Y, Wen S, Yu G, Zhang H, Zhang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43127462",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825493",
+    "pmid": "43127462",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4080,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1186/s12887-026-07922-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/nu18213667",
+    "title": "Dietary Capsaicin Protects Against Obesity via a Microbiome-Dependent Mechanism Independent of Host TRPV1 Signalling.",
+    "abstract": "Background/Objectives: Dietary compounds simultaneously act on host tissue and gut microbiota, complicating efforts to distinguish direct host-receptor mechanisms from microbiome-mediated effects. Using a common food ingredient as proof-of-principle, this study aims to disentangle capsaicin host receptor signalling from capsaicin-microbiome interactions to determine the role of the gut microbiome in capsaicin-mediated metabolic protection. Methods: We employed a high-fat diet (HFD)-induced obesity model with or without capsaicin supplementation in TRPV1 knockout mice to determine the role of the host receptor. We also depleted the gut microbiota with antibiotics to determine the role of the microbiome. Host metabolic phenotypes were monitored, and microbiome 16S rRNA sequencing and metabolomics were analysed and extended with functional prediction and machine learning algorithms, followed by functional validation in vivo. Results: Capsaicin supplementation significantly protected against HFD-induced obesity, even capsaicin receptor knockout hosts. Crucially, depletion of the microbiota abolished this metabolic protection, demonstrating the microbiome's obligatory role. While capsaicin supplementation did not alter hosts' cumulative food intake, dietary preferences, or energy expenditure, it induced significant shifts in gut microbial diversity and function and triggered extensive faecal metabolomic remodelling which indicate altered nutrient processing including dampened lipid absorption. Consistent with this finding, in vivo functional validation also reveals attenuated circulating lipid response following oral fat administration, and this effect of capsaicin is abrogated without the microbiome. Conclusions: Although capsaicin is well-recognised as a modulator of host appetite and metabolism via canonical host receptor signalling, our strategic use of a host knockout has enabled us to unmask a nuanced microbiome-modulatory role of this chilli pepper ingredient: capsaicin tweaks the microbiome to potentially dial down host fat absorption and protect against high-fat diet-induced obesity. We also highlight a generalisable host knockout experimental framework for distinguishing microbiome-mediated pathways versus direct host receptor mechanisms.",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu18213667",
+    "date": "2026-11-04",
+    "authors": "Sundoro UA, Wang J, Luo J, Ng A, Zhou W, Tan HE.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43030294",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13765459",
+    "pmid": "43030294",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4099,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/nu18213667"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/medicina62112092",
+    "title": "Differences in Adenoid Microbiome in Children with Otitis Media with Effusion and Children with Healthy Ears.",
+    "abstract": "Background: Chronic adenoidal disease and otitis media with effusion are prevalent pediatric conditions frequently associated with localized microbial dysbiosis. This study aimed to characterize the adenoid surface microbiome in children with isolated adenoid hypertrophy (AH) and AH with concurrent middle ear effusion, comparing them against a healthy pediatric nasopharyngeal baseline to elucidate the specific ecological shifts driving these interrelated pathologies. Methods: High-throughput 16S rRNA gene sequencing was performed on clinical samples from three distinct pediatric cohorts: isolated AH, AH with OME, and healthy controls. Microbial community architecture was evaluated using comprehensive alpha- and beta-diversity metrics. Taxonomic shifts and biomarker discovery were determined utilizing robust ANCOM-BC2, DESeq2, and LEfSe methodologies. Results: Alpha-diversity analyses revealed a profound, statistically significant reduction in microbial richness and community evenness across both disease cohorts compared to healthy controls (Observed ASVs p p p Streptococcus, Veillonella, Corynebacterium, and Rothia) and a uniform overgrowth of opportunistic pathogens, most notably Haemophilus, Moraxella, and Fusobacterium. Crucially, stringent ANCOM-BC2 comparative modeling between the isolated AH and AH with OME cohorts revealed highly homologous microbial architectures with no significant differential taxa. Conclusions: Pediatric adenoid hypertrophy is characterized by a profound collapse of the nasopharyngeal microbiome, marked by the depletion of commensals and an overgrowth of opportunistic pathogens such as Haemophilus, Moraxella, and Fusobacterium. Notably, the microbial architectures of isolated adenoid hypertrophy and adenoid hypertrophy with concurrent otitis media with effusion are highly homologous, lacking robust compositional differences.",
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "doi": "10.3390/medicina62112092",
+    "date": "2026-10-28",
+    "authors": "Sokolovs-Karijs O, Brīvība M, Guevarra RB, Rozenberga M, Zodāne AA, Osīte J, Reinis A, Segliņa G, Krūmiņa A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43091488",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805899",
+    "pmid": "43091488",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4103,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/medicina62112092"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "randomized controlled trial",
+      "journal article"
+    ],
+    "id": "10.3390/nu18213538",
+    "title": "Examining the Gastrointestinal Effects of Solnul<sup>®</sup>, a Prebiotic Resistant Potato Starch: A Replication Randomized, Double-Blind, Placebo-Controlled Clinical Trial in Healthy Adults.",
+    "abstract": "BackgroundA prebiotic is a substrate that is selectively utilized by host microbiota to confer a health benefit. Consumption of 3.5 g of Solnul® resistant potato starch (RPS) was previously shown to selectively increase Bifidobacterium and Akkermansia, as well as improve stool form relative to a placebo. The objective of this study was to reproduce these effects in an independent cohort.MethodsA 4-week, randomized, double-blind, placebo-controlled, parallel group trial evaluated the effects of 3.5 g RPS versus a placebo on changes in Bifidobacterium, Akkermansia, stool form, and bowel movement (BM) frequency using 16s rRNA sequencing, the Bristol Stool Form Scale, and personal diaries in healthy adults aged 18-69 years in Guelph, ON.ResultsCompared to the placebo (n = 35), the relative abundance of Bifidobacterium increased (p = 0.049, Brunner-Munzel), and the number of normal stools (Type 3 or 4) was higher in the RPS group (n = 35; p = 0.0077, Chi-Square; key secondary endpoints). While differences were not observed for Akkermansia relative to the placebo (p = 0.49; primary endpoint), End-of-Study Akkermansia levels were higher than Run-In levels for RPS (p = 0.046, Wilcoxon signed-rank) but not the placebo (p = 0.14). Participants consuming RPS had higher BM frequency at the End-of-Study compared to the Run-In period, but the effect was not different from the placebo. Comparing End-of-Study and Run-In periods, the RPS group experienced fewer days without a BM relative to the placebo. No changes in the GSRS or serious adverse events were reported in the RPS group.ConclusionsThis clinical trial confirmed that 3.5 g of RPS induces a bifidogenic effect and normalized stool form, consistent with the previous study. NCT06949631.",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu18213538",
+    "date": "2026-10-27",
+    "authors": "Bush JR, Iwuamadi I, Deehan EC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43030167",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13765139",
+    "pmid": "43030167",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4110,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/nu18213538"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/nu18223728",
+    "title": "<i>Cannabis sativa</i> Extract Modulates Gut Microbial Metabolism in Autism Spectrum Disorder and Neurotypical Microbiota: An Exploratory In Vitro Study.",
+    "abstract": "Background: Gut microbiota alterations have been implicated in Autism Spectrum Disorder (ASD), but the effects of cannabinoid-based interventions on microbial metabolism remain unclear. This study evaluated the effects of a standardized Cannabis sativa extract on microbial composition and metabolism, epithelial barrier integrity, and inflammatory responses using an in vitro colonic fermentation model. Methods: Fecal samples from 10 children with ASD and 10 neurotypical controls were pooled within groups to generate one ASD-derived (ASD group) and one neurotypical inoculum (NT-group). Each inoculum underwent 48 h anaerobic fermentation in three independent vessels per condition with 0.02, 0.10, or 0.50 mg/mL extract. Cytotoxicity was assessed in Caco-2 cells, microbial composition by 16S rRNA gene sequencing, and ammonia and short-chain fatty acids in both groups. Barrier integrity and inflammatory responses were evaluated only with ASD-derived fermentation supernatants in a Caco-2/THP-1 co-culture model. Results: The extract showed low cytotoxicity in Caco-2 cells across the concentrations evaluated. In the ASD group, treatment was associated with lower ammonia and acetate and higher butyrate concentrations, while propionate remained unchanged. Alpha and beta diversity were largely preserved, and epithelial barrier integrity was not significantly altered. Supernatants from the 0.50 mg/mL condition were associated with lower TNF-α concentrations, whereas IL-6, IL-8, and IL-10 did not differ among conditions. Conclusions: The standardized Cannabis sativa extract modulated microbial metabolism, reducing ammonia production and, in ASD microbiota, increasing butyrate while decreasing acetate, without major changes in microbial diversity. The highest concentration also reduced TNF-α production in the Caco-2/THP-1 model, with no significant effects on barrier integrity or other cytokines. These exploratory findings suggest a potential effect of the extract on microbial metabolic and inflammatory responses and should be considered hypothesis-generating.",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu18223728",
+    "date": "2026-11-10",
+    "authors": "Oliveira MT, Salgaço MK, Mesa V, Resende FA, Gonçalves MA, Fischer MACM, Marques MLS, Sartoratto A, Nascimento VH, Raimundo BVB, Sivieri K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43092845",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13806934",
+    "pmid": "43092845",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4115,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/nu18223728"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/cimb48111121",
+    "title": "Effects of Repeated Intranasal Instillation of Defined Air-Derived Bacterial Consortia on Pulmonary Microbiota and Metabolic Profiles in Mice.",
+    "abstract": "Background: The effects of variation in airborne bacterial community composition on the respiratory microbiota and host metabolism remain poorly understood. Method: Five artificial bacterial communities were constructed using the same 16 airborne bacterial strains at different relative abundances. Male BALB/c mice were randomly assigned to six groups (n = 6) and intranasally instilled with saline or the corresponding artificial bacterial community (Abc-C1-Abc-C5) five times per week for four weeks. Enzyme-linked immunosorbent assay (ELISA), 16S rRNA gene sequencing, and untargeted metabolomics were used to assess inflammatory mediator levels, bacterial community composition, and local and systemic metabolic profiles, respectively. Results: Compared with the saline control group, plasma IL-6 levels were significantly decreased in the Abc-C3 and Abc-C5 groups. In BALF, IL-1β levels did not differ significantly between any exposure group and the saline group; however, they were higher in the Abc-C3 and Abc-C5 groups than in the Abc-C1 group. Microbial α-diversity did not differ significantly among groups, whereas overall community composition differed significantly (p = 0.001). Seven differentially abundant genera were identified: Acinetobacter, Acidiphilium, Bacillus, Rhodopseudomonas, Bradyrhizobium, Burkholderia-Caballeronia-Paraburkholderia, and Ralstonia. Metabolomic analysis revealed alterations in amino acid-related metabolites in BALF, whereas amino acid derivatives and acylcarnitines in plasma exhibited distinct patterns of change. Eight enriched KEGG pathways overlapped between BALF and plasma. Spearman correlation analysis was used to construct a correlation network linking pulmonary bacterial genera, BALF metabolites, and plasma metabolites (|r| > 0.4 and q Conclusions: This study demonstrates that, even when bacterial species and total exposure concentration were held constant, exposure to airborne bacterial communities with different relative compositions was associated with differences in the pulmonary microbiota, local and systemic metabolism, and certain inflammatory responses in mice. These findings suggest that the relative composition of bacterial communities may be an important determinant of host responses to microbial exposure and provide a basis for further investigation into the potential links between the respiratory microbiota and systemic metabolism.",
+    "journal": "Current issues in molecular biology",
+    "doi": "10.3390/cimb48111121",
+    "date": "2026-10-27",
+    "authors": "Song C, Yang H, Zhou L, Zhao L, Guo Z, Zhang L, Lei Y, Han Y, Xu Y, Xiang Z, Guo J, Qin C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43088423",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13801514",
+    "pmid": "43088423",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4121,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/cimb48111121"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1915847",
+    "title": "Sex-specific alterations in gut microbiome composition in patients with Alzheimer's disease.",
+    "abstract": "BackgroundThe microbiota-gut-brain axis plays a significant role in the pathology of Alzheimer's disease (AD). However, alterations in the gut microbiome structure of AD patients and the sex-specific differences in signature microbial taxa remain inadequately characterized.MethodsA total of 100 participants were enrolled, including 60 in the AD case group. Gut microbiota was analyzed by 16S ribosomal RNA (16S rRNA) sequencing. Models incorporating disease group, sex, and a disease-sex interaction term were constructed to test whether sex modifies the effect of AD on gut microbiota α diversity. Stratified analyses were performed to compare α and β diversity between the AD and healthy control (HC) groups in male and female populations, respectively. Differential signature taxa between the two groups were explored using linear discriminant analysis effect size (LEfSe) and random forest analysis.ResultsA total of 36,168 amplicon sequence variants (ASVs) were obtained, with 1,917 ASVs shared between the AD and HC groups. No interaction effect between AD and sex on gut microbiota diversity was observed (interaction p-FDR > 0.05). In the sex-stratified analysis, gut microbiota evenness indices (Simpson, Shannon, and Pielou's indices) were lower in AD patients than in controls among both male and female populations (p-FDR p-FDR R = 0.365, p = 0.001; females: R = 0.133, p = 0.001). In the male population, 11 signature taxa, including Bacilli, Lactobacillales, and Macellibacteroides, were significantly enriched in the AD group; in the female population, 12 signature taxa, including [Ruminococcus], Alistipes, and Rikenellaceae, were significantly enriched in the AD group. In the overall prediction of the random forest model distinguishing the AD group from the control group, the accuracy was 85.71% and 90.77% in the male and female populations, respectively, and the taxa contributing most to group classification were Pseudoramibacter_Eubacterium and Lachnospira, respectively (Gini importance = 0.059 for both).ConclusionThe gut microbiota of AD patients exhibits distinct, sex-specific signature taxa.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1915847",
+    "date": "2026-11-02",
+    "authors": "Lin XQ, Hua HH, Zhang XY, Lv DP, Cheng ZS, Qi HY, Xu LL.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041466",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771124",
+    "pmid": "43041466",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s ribosomal",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 4125,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3389/fmicb.2026.1915847"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/vetsci13111164",
+    "title": "Gut Microbiome Reconfiguration in Diseased Atlantic Salmon (<i>Salmo salar</i>): A Cross-Sectional Biomarker and Microbial Source Tracking Study.",
+    "abstract": "Atlantic salmon (Salmo salar) aquaculture suffers substantial losses due to infectious and non-infectious diseases. However, the ecological basis of gut microbiome dysbiosis remains poorly understood across geographically distinct production systems. A key unresolved question is whether dysbiosis results from the restructuring of resident microbial communities or from the introduction or acquisition of exogenous microorganisms. To address this, a multi-country pooled cross-study reanalysis of publicly available 16S rRNA gut microbiome datasets from Ireland (V1V2, n = 234), Norway (V1V3, n = 4), Chile (V4, n = 70), and China (V4, n = 12) was conducted, comprising 320 samples after quality check and taxonomic filtering. An integrative analytical framework was applied, combining compositional microbiome analysis, microbial source tracking, and machine learning approaches to identify generalized disease-associated dysbiosis signatures in a pooled dataset comprising geographically distinct salmon populations. The analysis found strong between-cohort structure in microbiome composition, whereas disease status produced smaller but significant compositional differences without clear visual separation. Alpha diversity was not significantly linked to disease condition, although ANCOM-BC2 analysis identified 48 genera with significantly altered abundances between healthy and diseased fish. In the pooled dataset, healthy fish showed higher abundance of genera such as Mycoplasma, Oleispira, Aliivibrio, Psychrobium, and Cobetia. In contrast, diseased individuals were enriched in Pseudomonas, Prevotella, Massilia, Chryseobacterium, and multiple genera affiliated with Flavobacteriaceae. Using Random Forest classification, an AUC-ROC of 0.819 was achieved, with Oleispira the strongest health-associated genus in both the Shapley Additive Explanations (SHAP) ranking and the ANCOM-BC2 analysis; this association derives from the Irish cohort, whereas Mycoplasma, Pseudomonas and Aliivibrio retained direction and significance when the Irish cohort was excluded. Under leave-one-study-out validation, accuracy was 66.2% for Ireland, 58.3% for China, 50.0% for Norway and 35.7% for Chile. Classifier performance, therefore, showed limited cross-cohort transferability, and the pooled estimate should not be interpreted as a diagnostic accuracy estimate. Microbial source tracking indicated substantial compositional overlap between diseased fish microbiomes and the selected healthy reference pool, with a mean healthy source attribution of 93.5%; this does not exclude acquisition of organisms from external sources. Overall, these findings suggest that gut dysbiosis in Atlantic salmon is consistent with compositional reconfiguration of a shared genus pool, although this pattern does not establish microbial provenance.",
+    "journal": "Veterinary sciences",
+    "doi": "10.3390/vetsci13111164",
+    "date": "2026-10-29",
+    "authors": "Islam SI, Chakma A, Shahed K, Ahmed E, Mohammed HH.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43093951",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13808223",
+    "pmid": "43093951",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Pseudomonas",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4131,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3390/vetsci13111164"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag673",
+    "title": "Inferring large networks with matrix factorization to capture nonlinear dependencies among genes using sparse single-cell profiles.",
+    "abstract": "Inferring nonlinear dependencies among a large number of features from their quantitative scores is an unresolved challenge. This is particularly exacerbated for single-cell transcriptomics (scRNA-seq) datasets, characterized by large, sparse, and noisy feature-score matrices. Here, we present 'Network Inference in Reduced Dimensions' (NIRD), an unsupervised framework that handles sparsity and computational complexity to reconstruct gene regulatory networks. NIRD combines matrix factorization with tree-ensemble-based nonlinear regression, leveraging latent space projection to achieve inherent data imputation before edge inference. Benchmarking across different scRNA-seq datasets, NIRD outperformed other methods in terms of identifying known dependencies among genes and providing consistency even across batch effects for inferring gene regulatory networks. Such consistency and robustness ensure identification of high-confidence, true-positive driver genes that govern regulatory rewiring during disease progression and cellular stress. To infer nonlinear causality, we adapt NIRD to utilize RNA velocity to improve regulatory inference. We validated NIRD results using publicly available chromatin immunoprecipitation-seq and gene-knockout datasets, as well as integrated these with RNA velocity to improve transcription factor target prediction.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag673",
+    "date": "2026-11-01",
+    "authors": "Jha IP, Meshran AG, Pramanik D, Kumar V, Natarajan KN, Kumar V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43133803",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43133803",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4134,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/bib/bbag673"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.31557/apjcp.2026.27.11.3927",
+    "title": "Integrative Multi-Database Network Genomics Reveals High-Confidence Diagnostic Biomarkers and Actionable Oncogenic Axes in Cervical Cancer for Equitable Global Health Screening.",
+    "abstract": "BackgroundCervical cancer remains a major public health challenge, especially in low-resource regions where screening coverage, HPV vaccination uptake, and access to early diagnostic services remain limited. Conventional cytology- and HPV-based screening methods, although effective in high-income settings, show variable performance and limited scalability in underserved populations. This underscores the need for reliable, biology-driven diagnostic biomarkers that can support early detection, risk stratification, and equitable cancer control. Recent advances in computational biology have enabled the large-scale integration of multi-database genomic information to uncover robust molecular signatures relevant to cervical carcinogenesis.MethodsA comprehensive in silico pipeline was implemented to identify potential diagnostic biomarkers for cervical cancer. Cervical cancer-associated genes were retrieved from the CTD (35,742 genes) and GeneCards (10,635 genes), yielding 9,978 overlapping high-confidence genes. Protein-protein interaction networks were constructed using STRING (confidence score ≥ 0.900) and analyzed in Cytoscape. Hub genes and functional modules were identified through topological metrics and MCODE clustering. Functional enrichment was performed using Gene Ontology and KEGG pathway analyses. Differential expression and prognostic significance of hub genes were validated using GEPIA2 with the TCGA-CESC and GTEx datasets. miRNA-mRNA and transcription factor regulatory networks were reconstructed using miRNet, TargetScan, miRTarBase, and NetworkAnalyst. Drug-gene interactions were explored using DGIdb.ResultsThe high-confidence PPI network consisted of 7,214 interacting genes with over 112,000 edges, demonstrating a scale-free architecture dominated by cell cycle regulators and DNA repair proteins. MCODE identified densely connected modules enriched for mitotic checkpoint regulation, replication licensing, chromosome segregation, and immunomodulatory processes. GO and KEGG analyses revealed key dysregulated pathways, including the cell cycle, p53 signaling, PI3K-Akt signaling, homologous recombination, mismatch repair, and HPV infection pathways. Hub genes particularly TP53, EGFR, AKT1, KRAS, and CTNNB1 showed significant overexpression and stage-wise escalation in cervical cancer tissues compared with normal controls. Kaplan-Meier analysis demonstrated that high expression of several hub genes was associated with reduced overall and disease-free survival. Regulatory network analysis identified key microRNAs (miRNAs), including miR-21, miR-34a, and miR-218, as well as transcription factors such as E2F1, NF-κB1, STAT3, and MYC. Drug-gene mapping suggested multiple actionable or repurposable therapeutic candidates targeting these pathways.ConclusionThis multi-database integrative analysis identifies a set of diagnostically and prognostically relevant genes, pathways, and regulatory interactions central to cervical carcinogenesis. These findings highlight molecular candidates with the potential to be translated into affordable, non-invasive diagnostic assays suitable for wider population coverage, particularly in resource-limited settings. The integration of biomarker-driven strategies into screening frameworks may support earlier diagnosis, improved patient stratification, and more equitable cervical cancer control.",
+    "journal": "Asian Pacific journal of cancer prevention : APJCP",
+    "doi": "10.31557/apjcp.2026.27.11.3927",
+    "date": "2026-11-01",
+    "authors": "Shirude A, Krishnasamy N, Panneer Selvam S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43112005",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43112005",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4135,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.31557/apjcp.2026.27.11.3927"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1002/jev2.70417",
+    "title": "EV Barcode: A Machine Learning Driven Web Resource for Predicting the Cellular Origin of Extracellular Vesicles From Protein and mRNA Cargo.",
+    "abstract": "Extracellular vesicles (EVs) are membranous particles secreted by most cell types into the extracellular space, carrying proteins, RNAs, metabolites, and lipids that reflect the physiological state of their cell of origin. Hence, EVs are considered as powerful resource of non-invasive biomarkers for disease diagnosis and prognosis. However, identifying the cellular source of EVs in complex biological samples including blood, urine and milk remains a major challenge, limiting clinical and biological insights. To address this, we developed EV Barcode (https://evbarcode.org/), an open-source web resource, leveraging machine learning framework specifically optimised to predict EV cell-of-origin from transcriptomic and proteomic cargo. EV Barcode accounts for the sparse, selectively enriched, and non‑canonical nature of EV cargo. The method leverages cell reference atlas comprising over 5 million cells to construct cell-type barcodes based on gene specificity and ubiquity. Supporting multi‑omics input, EV Barcode integrates complementary inference strategies to deliver robust, confidence‑scored predictions of cellular origin of EVs. Together, EV Barcode provides a scalable and biologically informed solution for predicting EV cell source, enabling deeper interpretation of EV signatures and advancing their utility as a reservoir of diagnostic and prognostic biomarkers. EV Barcode is intended as a research-use resource for interpreting EV molecular signatures and generating testable hypotheses concerning their cellular origins.",
+    "journal": "Journal of extracellular vesicles",
+    "doi": "10.1002/jev2.70417",
+    "date": "2026-11-01",
+    "authors": "Gummadi S, Chitti SV, Kang T, Petrovska M, Mathivanan S, Fonseka P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43070360",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13791382",
+    "pmid": "43070360",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein",
+        "proteomic",
+        "resource",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4137,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1002/jev2.70417"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1109/jbhi.2026.3679001",
+    "title": "Semantic Fusion of Dual Perspectives on Genomic Sequences and Quorum Sensing for Bacteriophage Lifestyle Prediction.",
+    "abstract": "As the most ubiquitous and abundant viral community, bacteriophages (phages for short) play a vital role in regulating the ecological balance by infecting bacteria and archaea. Phages can be classified into two types based on their lifestyles: virulent phages and temperate phages, which are closely related to their functional characteristics and influence their interaction patterns with hosts. Therefore, identifying phage lifestyle is critical for understanding the mechanisms by which phages infect bacteria and represents a key step in mastering their functions and potential applications. In this paper, we propose a novel method for phage lifestyle identification by considering two perspectives. One perspective is based on the genomic sequences of phages, in which both local and global semantic features are integrated. The other perspective focuses on the host quorum sensing phenomena that influence phage lysogen-lysis decisions. Specifically, we first capture local sequence variation patterns by extracting the relative positional information of nucleotide fragments at different intervals, which enables robust representation of local genomic semantics. Secondly, the pretrained nucleotide language model DNABERT is applied to capture the semantics of genome sequences by considering the global contextual information. Finally, combined with quorum sensing signals from the bacterial host, a final fusion representation is obtained, which is fed into a predictive model to identify the phage's lifestyle. Experimental results show that our method has excellent and stable performance in both phage complete genome and short contigs from metagenomic data. We also investigate early-life viral colonization in the human gut metagenome, further validating the model's generalizability and real-world applicability.",
+    "journal": "IEEE journal of biomedical and health informatics",
+    "doi": "10.1109/jbhi.2026.3679001",
+    "date": "2026-11-01",
+    "authors": "Xiao Z, Wei A, Jia Y, Zhao W, Jiang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/41915526",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "41915526",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "genomic",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "phage",
+        "phages",
+        "prediction",
+        "sequence",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4144,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1109/jbhi.2026.3679001"
+    ]
   }
 ]
