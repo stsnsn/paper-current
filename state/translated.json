@@ -378471,5 +378471,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "基質毒性は、空間的に拡大する微生物群集における恩恵者の持続性を制約する",
     "abstract_ja": "要旨微生物は有機化合物を分解し、それによって炭素の生物地球化学的循環を駆動する。この過程において、分解者は有益生物の増殖を支える代謝産物を放出することがある。しかし、こうした基質の多くは本来的に毒性を有しており、特に解毒能を持たない有益生物にとってその傾向が顕著である。さらに、微生物群集は通常、空間的に構造化された環境に生息しており、そこでは限定的な拡散が毒性基質の拡散と有益産物の蓄積の双方に影響を及ぼし得る。これらの連関した影響が、分解者と有益生物間の相互作用をどのように形作るのかについては、依然として十分に解明されていない。本研究では、個体ベースのモデリングと合成微生物コンソーシアムを用いた実験を組み合わせ、毒性基質が群集構造をどのように調節するかを調査した。分解者と有益生物からなる2成分系において、基質濃度の上昇は産物の利用可能性を高める一方で毒性も増強し、有益生物を不釣り合いに強く阻害した。さらに、逐次分解と2つの分解者間のクロスフィーディングを伴う3成分系へと解析を拡張した。分解経路が複数の集団に分かれているにもかかわらず、基質濃度の上昇は同様に有益生物の存在量を減少させた。以上の結果を総合すると、毒性基質の分解過程において微生物群集の組成を規定する重要な制約として、基質毒性が特定される。より広範には、本知見は、微生物間の相互作用が代謝的相補性だけでなく、栄養利用可能性と毒性ストレスの連関した影響、および空間的組織化によっても支配されていることを示している。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag357",
+    "title": "Contrasting Assembly Processes of Abundant and Rare Bacteria Jointly Drive Community Destabilization in Nascent Proglacial Lakes",
+    "abstract": "AbstractGlobal warming is accelerating glacier retreat and proglacial lake expansion on the Qinghai-Tibet Plateau (QTP). However, how abundant and rare bacterial taxa differ in community assembly and stability-related patterns along early proglacial lake development remains unclear. We investigated 15 proglacial lakes (5427–5607 m a.s.l.) in the Kuoqionggangri Glacier area, using distance from the glacier front (DGF) as a spatial chronosequence proxy. Integrating 16S rRNA gene sequencing with community assembly, source-tracking, and association-network analyses, we found that alpha diversity declined and species turnover increased along the DGF gradient. Abundant taxa (4.10% of ZOTUs) were primarily associated with dispersal limitation, whereas rare taxa (95.90% of ZOTUs) showed a stronger signature of deterministic environmental filtering associated with water temperature, turbidity, and ammonium nitrogen. Source tracking indicated decreasing glacier- and meltwater-source contributions and an increasing relative runoff contribution with DGF, consistent with weakening glacier-associated connectivity. Abundant taxa exhibited lower spatial compositional variability, whereas rare taxa showed a steeper decline in association-network robustness. PLS-SEM further linked higher DGF to lower values of the modeled community-stability construct through distinct pathways involving dispersal limitation and alpha diversity for abundant taxa and environmental filtering and species replacement/loss for rare taxa. Together, these findings indicate that abundant and rare bacterial taxa respond asymmetrically to changing hydrological connectivity and habitat conditions, representing complementary dimensions of microbial community reorganization during proglacial lake development.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag357",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag357/9191222?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6355,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag357"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b458b9028c1bc199031a88021dfe407225c81c3b866ffdb1cb4b468c7bea971c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7f88dd0e78702f87039d9a0a3636d6166a8d79400cdffea3427352a8737569e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新生氷河湖における豊富に存在する細菌と希少な細菌の対照的な集合プロセスが共同して群集の不安定化を駆動する",
+    "abstract_ja": "要旨 地球温暖化により、青海・チベット高原（QTP）では氷河の後退と氷河湖の拡大が加速している。しかし、初期の氷河湖形成過程において、豊富に存在する細菌分類群と希少分類群が、群集組成および安定性関連のパターンにおいてどのように異なるかは依然として不明である。本研究では、氷河前線からの距離（DGF）を空間的年代系列のプロキシとして用い、果瓊崗里氷河地域の15箇所の氷河湖（海抜5,427～5,607m）を調査した。16S rRNA遺伝子シーケンシングを、群集組成、ソーストラッキング、およびアソシエーションネットワーク解析と統合した結果、DGF勾配に沿ってアルファ多様性が低下し、種のターンオーバーが増加することが判明した。豊富に存在する分類群（ZOTUの4.10%）は主に分散制限に関連していた一方、希少分類群（ZOTUの95.90%）は、水温、濁度、およびアンモニウム窒素に関連する決定論的な環境フィルタリングのより強い特徴を示した。ソーストラッキングの結果、DGFに伴い氷河および融解水源の寄与が減少し、相対的な流出寄与が増加することが示され、これは氷河関連の連結性の弱化と一致していた。豊富に存在する分類群は空間組成の変動性がより低かったのに対し、希少分類群ではアソシエーションネットワークの頑健性がより急激に低下した。PLS-SEMにより、DGFの上昇が、豊富に存在する分類群では分散制限とアルファ多様性、希少分類群では環境フィルタリングと種の置換・喪失という異なる経路を通じて、モデル化された群集安定性構成要素の値の低下に関連していることがさらに明らかになった。これらの知見を総合すると、豊富に存在する細菌分類群と希少分類群は、水文的な連結性と生息環境条件の変化に対して非対称に反応しており、氷河湖形成過程における微生物群集再編の相補的な側面を表していることが示唆される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78999-4",
+    "title": "A tri-modular feline infectious peritonitis virus nanoparticle vaccine confers complete protection in female cats without detectable antibody-dependent enhancement.",
+    "abstract": "Antibody-dependent enhancement (ADE) complicates coronavirus vaccine development. Feline infectious peritonitis virus (FIPV) is a classic model of coronavirus vaccine-mediated ADE. Here, we develop ferritin-based FIPV nanoparticle vaccines displaying nucleocapsid (N) antigen, antigen-presenting cell (APC)-targeting ligands, and immunostimulatory factors, and evaluate their protective efficacy, serum-mediated ADE risk, and associated immune features. Compared with soluble N protein, the single-module FIPV N nanoparticle vaccine (sfNnps) enhances FIPV N-specific T-cell responses yet confers only 25.0% (2/8) protection. Dual-module vaccines incorporating either the APC-targeting ligand HCV E2 (dfN/Hnps) or the immunostimulatory factor IFNγ (dfN/Inps) further boost N-specific T-cell responses and confer 50.0% (4/8) and 62.5% (5/8) protection, respectively. The tri-modular vaccine co-displaying N, HCV E2, and IFNγ (tfN/HInps) elicits the most robust N-specific T-cell responses and affords 100% (8/8) protection in female cats, while showing no detectable serum-mediated ADE under the tested conditions and reducing peripheral-blood viral RNA levels by 73.0%. Immune profiling associates tfN/HInps with increased cDC1 representation and antigen-presentation gene expression, as well as a shift toward CD8⁺ effector-memory T cells and a FOXO1-centered program linked to transcriptional features of increased proliferation, memory formation, and cytotoxicity. Overall, this engineered FIPV nano‑display vaccine could provide a framework for cellular‑immunity‑oriented vaccine development against ADE‑prone coronaviruses.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78999-4",
+    "date": "2026-10-26",
+    "authors": "Zhao F, Yang D, Liu H, Zhu Q, Shen F, Cheng J, Wang X, Zhou W, Jiang W, Yu X, Liu T, Li Z, Xu W, Bi L, Qi S, Shi D, Zhang J, Feng L, Chang YF, Su M, Sun D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43078815",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13796934",
+    "pmid": "43078815",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4260,
+    "collected_at": "2026-12-05T19:15:05.603615+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-78999-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8d23ac8891151de0489feb2ea524427a58adbdbda7a3cb60046b41586236b723",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "58f99178c7c5fae084b2a8c875664d27a348f4bfbde36a298dd4b5244f51df09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "3つのモジュールからなるネコ伝染性腹膜炎ウイルスナノ粒子ワクチンは、抗体依存性増強を認めることなく、雌ネコに完全な防御能を付与する。",
+    "abstract_ja": "抗体依存性増強（ADE）は、コロナウイルスワクチンの開発を困難にする。ネコ伝染性腹膜炎ウイルス（FIPV）は、コロナウイルスワクチンによるADEの典型的なモデルである。本研究では、ヌクレオカプシド（N）抗原、抗原提示細胞（APC）標的リガンド、および免疫刺激因子を提示するフェリチンベースのFIPVナノ粒子ワクチンを開発し、その保護効果、血清介在性ADEリスク、および関連する免疫学的特性を評価した。可溶性Nタンパク質と比較して、シングルモジュール型FIPV Nナノ粒子ワクチン（sfNnps）は、FIPV N特異的T細胞応答を増強するが、保護効果は25.0%（2/8）にとどまる。APC標的リガンドHCV E2（dfN/Hnps）または免疫刺激因子IFNγ（dfN/Inps）のいずれかを組み込んだデュアルモジュール型ワクチンは、N特異的T細胞応答をさらに増強し、それぞれ50.0%（4/8）および62.5%（5/8）の保護効果を示した。N、HCV E2、およびIFNγを共提示するトリモジュール型ワクチン（tfN/HInps）は、最も強固なN特異的T細胞応答を誘導し、雌ネコにおいて100%（8/8）の保護効果を示した。また、試験条件下で検出可能な血清介在性ADEは認められず、末梢血中のウイルスRNAレベルを73.0%減少させた。免疫プロファイリングにより、tfN/HInpsはcDC1の発現増加および抗原提示遺伝子の発現増加と関連しているほか、CD8⁺エフェクターメモリーT細胞への移行、および増殖、記憶形成、細胞傷害性の亢進という転写特性に関連するFOXO1中心のプログラムとの関連が認められた。総じて、この設計によるFIPVナノディスプレイワクチンは、ADE感受性の高いコロナウイルスに対する細胞性免疫指向型ワクチン開発の枠組みを提供し得る。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag356",
+    "title": "Elevated Atmospheric Carbon Dioxide Accelerates Acid Mine Drainage Through Ecological Filtering and Microbial Oxidative Specialization",
+    "abstract": "ABSTRACTMicrobially mediated iron (Fe) and sulfur (S) oxidation drives sulfide mineral dissolution and acid generation during acid mine drainage (AMD) formation. However, whether rising atmospheric carbon dioxide (CO2) reshapes these microbial oxidative processes and thereby alters AMD development remains poorly understood. Here, we used simulated AMD formation systems to test how CO2 enrichment modifies microbial succession, functional organization, and geochemical feedbacks. Elevated CO2 was associated with accelerated AMD development, with stronger acidification, greater Fe3+ and SO42- accumulation, and 25–119% higher final dissolved concentrations of heavy metals under 1000 ppm CO2 than under 400 ppm CO2, while Mn showed little change. Bacterial richness showed a declining trend with elevated CO2 at the high-acidification stage, and Acidithiobacillus became increasingly dominant at the extreme-acidification stage. Metagenomic profiles showed that elevated CO2 enriched genes involved in Calvin-Benson-Bassham (CBB) cycle, Fe oxidation and S oxidation, while reductive and TCA-associated metabolic genes decreased. These functions became increasingly concentrated in dominant acidophilic oxidizers, as Acidithiobacillus accounted for most CBB, Fe oxidation and S oxidation contributions under 1000 ppm CO2 at the extreme acidification stage. Peak-to-trough ratio analyses further indicated higher replication signals in core acidophilic oxidizers. In addition, elevated CO2 coincided with stronger coupling between autotrophs (Acidithiobacillus) and heterotrophs (Acidiphilium), suggesting potential metabolic associations. These findings identify CO2 enrichment as an ecological filter that reorganizes acidophilic community succession and concentrates oxidative functional potential, revealing a microbial pathway by which atmospheric change can intensify sulfide mineral weathering and metal mobilization in mining-impacted ecosystems.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag356",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag356/9191221?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6356,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag356"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3dd32e729c92bda4884489045e1312b078a4692474295cddf337a724a0e8e9b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "565ae4a939daf92f5d703419220cb4a3b295f35f5d472078c77e445697c9497a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大気中二酸化炭素濃度の上昇は、生態学的濾過と微生物の酸化特化を通じて酸性鉱山排水の流出を加速させる",
+    "abstract_ja": "要旨 微生物を介した鉄（Fe）および硫黄（S）の酸化は、酸性鉱山排水（AMD）の形成過程において硫化物鉱物の溶解と酸の生成を促進する。しかし、大気中の二酸化炭素（CO2）濃度の上昇がこれらの微生物酸化プロセスを再編し、それによってAMDの発達を変化させるか否かについては、依然として十分に解明されていない。本研究では、模擬AMD形成系を用いて、CO2濃縮が微生物の遷移、機能的組織化、および地球化学的フィードバックをどのように変化させるかを検証した。CO2濃度の上昇はAMD発達の加速と関連しており、酸性化の強まり、Fe3+およびSO42-の蓄積量の増加、ならびにCO2濃度1000 ppm未満における重金属の最終溶存濃度が400 ppm未満の場合よりも25～119%高くなる一方で、Mnにはほとんど変化が見られなかった。細菌の富栄養化度は、高酸性化段階においてCO2濃度の上昇に伴い低下する傾向を示し、極限酸性化段階ではAcidithiobacillusが次第に優勢となった。メタゲノムプロファイルの解析により、CO2濃度の上昇はカルビン・ベンソン・バッシャム（CBB）サイクル、Fe酸化、およびS酸化に関与する遺伝子を濃縮させる一方で、還元的代謝およびTCA関連代謝遺伝子を減少させることが示された。これらの機能は優勢な好酸性酸化菌においてより高度に濃縮されるようになり、極限酸性化段階のCO2濃度1000 ppm未満において、AcidithiobacillusがCBB、Fe酸化、およびS酸化への寄与の大部分を占めていた。ピーク・トゥ・トラフ比の解析により、主要な好酸性酸化菌において複製シグナルが高いことがさらに示された。加えて、CO2濃度の上昇は独立栄養菌（Acidithiobacillus）と従属栄養菌（Acidiphilium）の間の結合の強まりと一致しており、潜在的な代謝的関連性が示唆された。これらの知見は、CO2濃縮が好酸性群集の遷移を再編成し、酸化的機能ポテンシャルを濃縮させる生態学的フィルターであることを特定するものであり、大気変動が鉱山の影響を受けた生態系において硫化物鉱物の風化と金属動員を増強させ得る微生物経路を明らかにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78494-w",
+    "title": "Evaluating anonymized genome re-identification using polygenic predictions and its implications for data privacy.",
+    "abstract": "Re-identification by phenotypic prediction aims to determine whether a genome belongs to a specific individual by comparing the individual's known traits with those predicted from the genome. Although this tracing attack is widely discussed in the genomic privacy literature, its practical risk remains uncertain. As genome-wide association studies (GWAS) continue to improve phenotypic prediction, concerns about the potential for this attack increase.Here, to quantify its real-world threat, we develop a probabilistic framework that estimates the likelihood of a match between an individual's observed traits and polygenic scores (PGS) derived from a genome, while accounting for prediction accuracy and genetic and environmental correlations between traits. We benchmark this re-identification method and examine how the prior probability that a random genome and set of traits correspond to the same person affects performance. Finally, we assess whether sensitive genetic information, such as APOE-ε4 status (linked with Alzheimer's disease) can be inferred through this attack. Our method outperforms a state-of-the-art tool, reaching a precision above 99% for a recall of 40% when considering a prior of 50%. However, in real-world settings, we estimate that realistic priors do not exceed 4 × 10-4%, resulting in a precision lower than 0.13% at the same recall. Inference of sensitive genetic variants also proves ineffective: precision above 50% for identifying APOE-ε4 carriers is achieved only at a recall below 20%. Thus, although re-identification by phenotypic prediction is technically feasible, its effectiveness in real-world conditions remains limited.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78494-w",
+    "date": "2026-10-25",
+    "authors": "Cavinato T, Hofmeister RJ, Kutalik Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43073306",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13793195",
+    "pmid": "43073306",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "genome",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4299,
+    "collected_at": "2026-12-05T19:15:05.603615+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-78494-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a8cb554a601eeeb9c480a0c85b7815722d530ec48f655b58165612287e85fdc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "133292e4d11d14c4f0890e63eeb3d9e6b60413b1519d6865b456cdb5d9fd6f7e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:49:48.042056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポリジェニック予測を用いた匿名化ゲノムの再識別の評価とデータプライバシーへの影響",
+    "abstract_ja": "表現型予測による再識別は、個体の既知の形質とゲノムから予測される形質を比較することで、ゲノムが特定の個体に属するか否かを判定することを目的とする。このトレーシング攻撃はゲノムプライバシーに関する文献で広く議論されているが、その実用的なリスクは依然として不確実である。ゲノムワイド関連解析（GWAS）によって表現型予測の精度が向上し続けるにつれ、この攻撃の潜在的な可能性に対する懸念が高まっている。本研究では、その実世界における脅威を定量化するため、予測精度ならびに形質間の遺伝的・環境的相関を考慮しつつ、個体の観測形質とゲノムから導出されたポリジェニックスコア（PGS）との一致確率を推定する確率的フレームワークを開発する。我々はこの再識別手法をベンチマークし、ランダムなゲノムと形質セットが同一人物に対応する事前確率が、性能にどのような影響を及ぼすかを検証する。最後に、APOE-ε4ステータス（アルツハイマー病との関連）のような機微な遺伝情報が、この攻撃を通じて推論可能であるかを評価する。本手法は最先端のツールを上回り、事前確率50%とした場合、再現率40%に対して適合率99%超を達成した。しかし、実世界の設定においては、現実的な事前確率は4 × 10⁻⁴%を超えないと推定され、その結果、同一の再現率における適合率は0.13%を下回る。また、機微な遺伝的バリアントの推論も有効ではないことが判明した。APOE-ε4キャリアの特定における適合率50%超は、再現率が20%を下回る場合にのみ達成された。したがって、表現型予測による再識別は技術的に実現可能であるものの、実世界の条件下における有効性は依然として限定的である。"
   }
 ]
