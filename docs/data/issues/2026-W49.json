@@ -6,251 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-04T04:35:23.804961+09:00",
-        "papers": [
-          {
-            "id": "10.3354/ame02030",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770517",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismejo/wrag301",
-            "preprint": false
-          },
-          {
-            "id": "10.1128/jb.00257-26",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770195",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.01.770601",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1462-2920.70507",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsec/fiag134",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsmc/xtag061",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1981344",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag352",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2004856",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmars.2026.2031669",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismehm/aazag029",
-            "preprint": false
-          },
-          {
-            "id": "10.1128/spectrum.02419-26",
-            "preprint": false
-          },
-          {
-            "id": "10.1128/jvi.01128-26",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsyr/foag067",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.11.25.769257",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s13059-026-04346-x",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770897",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.01.770581",
-            "preprint": true
-          },
-          {
-            "id": "10.1128/jvi.00783-26",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770705",
-            "preprint": true
-          },
-          {
-            "id": "10.1128/jb.00297-26",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2004024",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770622",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s13059-026-04362-x",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag284",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag905",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1969143",
-            "preprint": false
-          },
-          {
-            "id": "10.1128/jvi.01471-26",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770423",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770786",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.11.30.770197",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1986188",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770818",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.01.770337",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.01.770582",
-            "preprint": true
-          },
-          {
-            "id": "10.1371/journal.pbio.3003844",
-            "preprint": false
-          },
-          {
-            "id": "10.1128/jvi.00886-26",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770788",
-            "preprint": true
-          },
-          {
-            "id": "10.1128/jvi.00404-26",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s13059-026-04370-x",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1999225",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s40793-026-00993-6",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1973091",
-            "preprint": false
-          },
-          {
-            "id": "10.1111/1462-2920.70509",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770418",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2019180",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-80161-z",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag300",
-            "preprint": false
-          },
-          {
-            "id": "10.3354/ame02029",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770640",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1908398",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770798",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770752",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.01.770533",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1916844",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2013729",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2006965",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-04T19:31:47.595986+09:00",
         "papers": [
           {
@@ -629,23 +384,71 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-06T04:55:18.762051+09:00",
+        "papers": [
+          {
+            "id": "10.1038/s41467-026-79011-9",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-78494-w",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag357",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag327",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag356",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.10.18.759956",
+            "preprint": true
+          },
+          {
+            "id": "10.1016/j.isci.2026.117967",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.04.771415",
+            "preprint": true
+          },
+          {
+            "id": "10.1038/s41467-026-78999-4",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag346",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-11-30",
     "publication_mode": "daily",
-    "updated_at": "2026-12-05T20:18:09.827595+09:00",
-    "daily_updated_at": "2026-12-05T20:18:09.827595+09:00",
+    "updated_at": "2026-12-06T04:55:18.762051+09:00",
+    "daily_updated_at": "2026-12-06T04:55:18.762051+09:00",
     "week_ends_at": "2026-12-07T00:00:00+09:00",
     "added_ids": [
-      "10.1186/s40168-026-02595-3",
-      "10.64898/2026.12.04.771085",
-      "10.3389/fmicb.2026.1915847",
-      "10.1093/bib/bbag673",
-      "10.64898/2026.12.03.770804",
-      "10.64898/2026.12.03.771104",
-      "10.1111/1462-2920.70512"
+      "10.1038/s41467-026-79011-9",
+      "10.1038/s41467-026-78494-w",
+      "10.1093/ismeco/ycag357",
+      "10.1093/ismeco/ycag327",
+      "10.1093/ismeco/ycag356",
+      "10.64898/2026.10.18.759956",
+      "10.1016/j.isci.2026.117967",
+      "10.64898/2026.12.04.771415",
+      "10.1038/s41467-026-78999-4",
+      "10.1093/ismeco/ycag346"
     ],
-    "added_date": "2026-12-05"
+    "added_date": "2026-12-06"
   },
   "papers": [
     {
@@ -29998,6 +29801,836 @@
         "Current opinion in virology",
         "Molecular microbiology"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "research support, u.s. gov't, non-p.h.s.",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79011-9",
+      "title": "Lipid stoichiometry and biomarkers reflect microbial acclimation and nutrient stress across the Atlantic Ocean.",
+      "abstract": "The stoichiometry of particulate organic matter (POM) in the ocean influences global elemental cycles, but elemental distributions within macromolecule classes that comprise POM (e.g. lipids) are poorly constrained. Using publicly available datasets of lipids, nutrients, and POM stoichiometry, we conduct a basin-scale survey of lipid stoichiometry spanning the western Atlantic Ocean from ~40°S to ~55°N, and demonstrate that surface ocean lipid stoichiometry variability is primarily linked to phosphate availability and is strongly correlated with POM stoichiometry. We evaluate lipid biomarkers of nutrient scarcity, finding they are not uniformly in agreement. We then describe a lipid class, diacylglycerylcarboxyhydroxysulfocholine, only known in the coccolithophore genus Gephyrocapsa, potentially indicative of nitrogen and phosphorus stress. We advance three biomarkers of nutrient scarcity, specific to oligotrophic heterotrophic bacteria and to the coccolithophore, G. (ex Emiliania) huxleyi, and elucidate a transition from nitrogen to phosphorus stress in the Atlantic Ocean.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79011-9",
+      "date": "2026-10-28",
+      "authors": "Lowenstein DP, Holm HC, Fredricks HF, Van Mooy BAS.",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43086235",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13809061",
+      "pmid": "43086235",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "ocean"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "collection_order": 4158,
+      "collected_at": "2026-12-05T19:15:05.603615+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1038/s41467-026-79011-9"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f0fba20588f2bf584587a0af65fe03a9f8d954a27a14b2df6bc7108793d3d626",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "af50f23ef765d1f8fddfac23bb245f00cbc1ff76c7984a4a8c3437fbc4529040",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "脂質化学量論およびバイオマーカーは、大西洋全域における微生物の順化と栄養ストレスを反映している。",
+      "abstract_ja": "海洋における粒子状有機物（POM）の化学量論は地球規模の元素循環に影響を及ぼすが、POMを構成する高分子クラス（例：脂質）内の元素分布については十分に制約されていない。我々は、公開されている脂質、栄養塩、およびPOM化学量論のデータセットを用い、南緯約40°から北緯約55°にわたる大西洋西部を対象とした海盆規模の脂質化学量論調査を実施し、表層海洋における脂質化学量論の変動が主にリン酸塩の利用可能性に関連しており、POM化学量論と強い相関があることを示した。さらに、栄養塩欠乏の脂質バイオマーカーを評価したところ、それらが一様に一致しているわけではないことが判明した。次に、コッコリス藻類の属であるGephyrocapsa属にのみ知られる脂質クラス、ジアシルグリセリルカルボキシヒドロキシスルホコリンについて記述し、これが窒素およびリンストレスの指標となる可能性を示した。我々は、貧栄養性従属栄養細菌およびコッコリス藻類G. (ex Emiliania) huxleyiに特異的な3種類の栄養塩欠乏バイオマーカーを提示し、大西洋における窒素ストレスからリンストレスへの移行を解明した。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "GigaByte (Hong Kong, China)",
+        "Nature Communications",
+        "Virchows Archiv : an international journal of pathology",
+        "International journal of radiation biology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-78494-w",
+      "title": "Evaluating anonymized genome re-identification using polygenic predictions and its implications for data privacy.",
+      "abstract": "Re-identification by phenotypic prediction aims to determine whether a genome belongs to a specific individual by comparing the individual's known traits with those predicted from the genome. Although this tracing attack is widely discussed in the genomic privacy literature, its practical risk remains uncertain. As genome-wide association studies (GWAS) continue to improve phenotypic prediction, concerns about the potential for this attack increase.Here, to quantify its real-world threat, we develop a probabilistic framework that estimates the likelihood of a match between an individual's observed traits and polygenic scores (PGS) derived from a genome, while accounting for prediction accuracy and genetic and environmental correlations between traits. We benchmark this re-identification method and examine how the prior probability that a random genome and set of traits correspond to the same person affects performance. Finally, we assess whether sensitive genetic information, such as APOE-ε4 status (linked with Alzheimer's disease) can be inferred through this attack. Our method outperforms a state-of-the-art tool, reaching a precision above 99% for a recall of 40% when considering a prior of 50%. However, in real-world settings, we estimate that realistic priors do not exceed 4 × 10-4%, resulting in a precision lower than 0.13% at the same recall. Inference of sensitive genetic variants also proves ineffective: precision above 50% for identifying APOE-ε4 carriers is achieved only at a recall below 20%. Thus, although re-identification by phenotypic prediction is technically feasible, its effectiveness in real-world conditions remains limited.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78494-w",
+      "date": "2026-10-25",
+      "authors": "Cavinato T, Hofmeister RJ, Kutalik Z.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43073306",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13793195",
+      "pmid": "43073306",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene",
+          "genetic",
+          "genome",
+          "prediction"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4299,
+      "collected_at": "2026-12-05T19:15:05.603615+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1038/s41467-026-78494-w"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a8cb554a601eeeb9c480a0c85b7815722d530ec48f655b58165612287e85fdc4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "133292e4d11d14c4f0890e63eeb3d9e6b60413b1519d6865b456cdb5d9fd6f7e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ポリジェニック予測を用いた匿名化ゲノムの再識別の評価とデータプライバシーへの影響",
+      "abstract_ja": "表現型予測による再識別は、個体の既知の形質とゲノムから予測される形質を比較することで、ゲノムが特定の個体に属するか否かを判定することを目的とする。このトレーシング攻撃はゲノムプライバシーに関する文献で広く議論されているが、その実用的なリスクは依然として不確実である。ゲノムワイド関連解析（GWAS）によって表現型予測の精度が向上し続けるにつれ、この攻撃の潜在的な可能性に対する懸念が高まっている。本研究では、その実世界における脅威を定量化するため、予測精度ならびに形質間の遺伝的・環境的相関を考慮しつつ、個体の観測形質とゲノムから導出されたポリジェニックスコア（PGS）との一致確率を推定する確率的フレームワークを開発する。我々はこの再識別手法をベンチマークし、ランダムなゲノムと形質セットが同一人物に対応する事前確率が、性能にどのような影響を及ぼすかを検証する。最後に、APOE-ε4ステータス（アルツハイマー病との関連）のような機微な遺伝情報が、この攻撃を通じて推論可能であるかを評価する。本手法は最先端のツールを上回り、事前確率50%とした場合、再現率40%に対して適合率99%超を達成した。しかし、実世界の設定においては、現実的な事前確率は4 × 10⁻⁴%を超えないと推定され、その結果、同一の再現率における適合率は0.13%を下回る。また、機微な遺伝的バリアントの推論も有効ではないことが判明した。APOE-ε4キャリアの特定における適合率50%超は、再現率が20%を下回る場合にのみ達成された。したがって、表現型予測による再識別は技術的に実現可能であるものの、実世界の条件下における有効性は依然として限定的である。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Cellular immunology",
+        "Nature Communications",
+        "Accident; analysis and prevention",
+        "Nature cell biology"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag357",
+      "title": "Contrasting Assembly Processes of Abundant and Rare Bacteria Jointly Drive Community Destabilization in Nascent Proglacial Lakes",
+      "abstract": "AbstractGlobal warming is accelerating glacier retreat and proglacial lake expansion on the Qinghai-Tibet Plateau (QTP). However, how abundant and rare bacterial taxa differ in community assembly and stability-related patterns along early proglacial lake development remains unclear. We investigated 15 proglacial lakes (5427–5607 m a.s.l.) in the Kuoqionggangri Glacier area, using distance from the glacier front (DGF) as a spatial chronosequence proxy. Integrating 16S rRNA gene sequencing with community assembly, source-tracking, and association-network analyses, we found that alpha diversity declined and species turnover increased along the DGF gradient. Abundant taxa (4.10% of ZOTUs) were primarily associated with dispersal limitation, whereas rare taxa (95.90% of ZOTUs) showed a stronger signature of deterministic environmental filtering associated with water temperature, turbidity, and ammonium nitrogen. Source tracking indicated decreasing glacier- and meltwater-source contributions and an increasing relative runoff contribution with DGF, consistent with weakening glacier-associated connectivity. Abundant taxa exhibited lower spatial compositional variability, whereas rare taxa showed a steeper decline in association-network robustness. PLS-SEM further linked higher DGF to lower values of the modeled community-stability construct through distinct pathways involving dispersal limitation and alpha diversity for abundant taxa and environmental filtering and species replacement/loss for rare taxa. Together, these findings indicate that abundant and rare bacterial taxa respond asymmetrically to changing hydrological connectivity and habitat conditions, representing complementary dimensions of microbial community reorganization during proglacial lake development.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag357",
+      "date": "2026-12-05",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag357/9191222?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16s rrna",
+          "bacteria",
+          "bacterial",
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "lake"
+          ],
+          "genomics": [
+            "assembly"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6355,
+      "collected_at": "2026-12-05T19:25:31.896500+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1093/ismeco/ycag357"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b458b9028c1bc199031a88021dfe407225c81c3b866ffdb1cb4b468c7bea971c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7f88dd0e78702f87039d9a0a3636d6166a8d79400cdffea3427352a8737569e0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "新生氷河湖における豊富に存在する細菌と希少な細菌の対照的な集合プロセスが共同して群集の不安定化を駆動する",
+      "abstract_ja": "要旨 地球温暖化により、青海・チベット高原（QTP）では氷河の後退と氷河湖の拡大が加速している。しかし、初期の氷河湖形成過程において、豊富に存在する細菌分類群と希少分類群が、群集組成および安定性関連のパターンにおいてどのように異なるかは依然として不明である。本研究では、氷河前線からの距離（DGF）を空間的年代系列のプロキシとして用い、果瓊崗里氷河地域の15箇所の氷河湖（海抜5,427～5,607m）を調査した。16S rRNA遺伝子シーケンシングを、群集組成、ソーストラッキング、およびアソシエーションネットワーク解析と統合した結果、DGF勾配に沿ってアルファ多様性が低下し、種のターンオーバーが増加することが判明した。豊富に存在する分類群（ZOTUの4.10%）は主に分散制限に関連していた一方、希少分類群（ZOTUの95.90%）は、水温、濁度、およびアンモニウム窒素に関連する決定論的な環境フィルタリングのより強い特徴を示した。ソーストラッキングの結果、DGFに伴い氷河および融解水源の寄与が減少し、相対的な流出寄与が増加することが示され、これは氷河関連の連結性の弱化と一致していた。豊富に存在する分類群は空間組成の変動性がより低かったのに対し、希少分類群ではアソシエーションネットワークの頑健性がより急激に低下した。PLS-SEMにより、DGFの上昇が、豊富に存在する分類群では分散制限とアルファ多様性、希少分類群では環境フィルタリングと種の置換・喪失という異なる経路を通じて、モデル化された群集安定性構成要素の値の低下に関連していることがさらに明らかになった。これらの知見を総合すると、豊富に存在する細菌分類群と希少分類群は、水文的な連結性と生息環境条件の変化に対して非対称に反応しており、氷河湖形成過程における微生物群集再編の相補的な側面を表していることが示唆される。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "Journal of hazardous materials",
+        "ISME Communications",
+        "Advanced materials (Deerfield Beach, Fla.)",
+        "Experimental neurology"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag327",
+      "title": "From SCUBA to spectra: Broadly applicable methods for coral metabolomics research",
+      "abstract": "AbstractCorals represent a complex assemblage consisting of a host cnidarian, symbiotic dinoflagellate microalgae, and associated microbiomes and viromes, collectively called the coral holobiont. Corals are foundational to tropical reefs, yet their global decline due to climate change and other stressors creates an uncertain future for this valuable ecosystem. Metabolomics is a powerful means to unravel biochemical interactions within the holobiont that underpin coral resilience and adaptation. However, the remote nature of reefs and the analytical demands of this technique often limit its application. Untargeted metabolomics presents analytical challenges that are amplified in complex samples like corals, such as identifying the biological source of metabolites. Here, we evaluate how different sample fixation methods and time delays before storage—unavoidable in field contexts—affect coral metabolome profiles. We further present a framework for mapping metabolites in holobiont samples to their coral host and algal symbiont origins and introduce a spectral library to improve and automate annotation of coral lipids. Additionally, we demonstrate how single samples can be used concurrently for metabolomics, DNA amplification, and proteomics. Together, our study provides a streamlined, field-adaptable workflow for coral metabolomics that enables larger-scale studies and broader adoption of metabolomics in coral reef research and conservation.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag327",
+      "date": "2026-12-05",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag327/9191249?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "dinoflagellate",
+          "metabolomic",
+          "method",
+          "microalgae",
+          "microbiome",
+          "microbiomes",
+          "virome",
+          "viromes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "annotation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6353,
+      "collected_at": "2026-12-05T19:25:31.896500+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1093/ismeco/ycag327"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8e80830b31b04ae81b9a9606d8fa51bd5b07cb5bb5c750f9e603359bbf02e071",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "08ddd672297284909fe32ddd25cf8ccd1f079933f62c15875f38d3e27c478c35",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "SCUBAからスペクトルへ：サンゴメタボロミクス研究における汎用的な手法",
+      "abstract_ja": "要旨 サンゴは、宿主となる刺胞動物、共生する渦鞭毛藻類、および関連する微生物叢とウイルス叢からなる複雑な集合体であり、総称してサンゴホロビオントと呼ばれる。サンゴは熱帯サンゴ礁の基盤となる存在であるが、気候変動やその他のストレス要因による世界的な減少が、この貴重な生態系の先行きを不透明にしている。メタボロミクスは、サンゴの回復力と適応を支えるホロビオント内の生化学的相互作用を解明するための強力な手段である。しかし、サンゴ礁の遠隔地という特性や本手法の解析上の要求事項により、その適用が制限されることが多い。非標的型メタボロミクスは、代謝物の生物学的由来の特定など、サンゴのような複雑な試料において増幅される解析上の課題を伴う。本研究では、野外環境で不可避となる異なる試料固定法や保存前の時間遅延が、サンゴのメタボロームプロファイルにどのような影響を及ぼすかを評価する。さらに、ホロビオント試料中の代謝物を、宿主であるサンゴおよび共生藻類の由来へとマッピングするためのフレームワークを提示するとともに、サンゴ脂質のアノテーションを改善・自動化するためのスペクトルライブラリを導入する。加えて、単一の試料をメタボロミクス、DNA増幅、およびプロテオミクスに同時に利用する方法を実証する。以上の研究を総合すると、本研究はサンゴメタボロミクスのための効率的で野外適応型のワークフローを提供し、より大規模な研究や、サンゴ礁の研究および保全におけるメタボロミクスのより広範な導入を可能にする。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "Lab on a chip",
+        "Journal of clinical periodontology",
+        "Carbohydrate research",
+        "ISME Communications"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag356",
+      "title": "Elevated Atmospheric Carbon Dioxide Accelerates Acid Mine Drainage Through Ecological Filtering and Microbial Oxidative Specialization",
+      "abstract": "ABSTRACTMicrobially mediated iron (Fe) and sulfur (S) oxidation drives sulfide mineral dissolution and acid generation during acid mine drainage (AMD) formation. However, whether rising atmospheric carbon dioxide (CO2) reshapes these microbial oxidative processes and thereby alters AMD development remains poorly understood. Here, we used simulated AMD formation systems to test how CO2 enrichment modifies microbial succession, functional organization, and geochemical feedbacks. Elevated CO2 was associated with accelerated AMD development, with stronger acidification, greater Fe3+ and SO42- accumulation, and 25–119% higher final dissolved concentrations of heavy metals under 1000 ppm CO2 than under 400 ppm CO2, while Mn showed little change. Bacterial richness showed a declining trend with elevated CO2 at the high-acidification stage, and Acidithiobacillus became increasingly dominant at the extreme-acidification stage. Metagenomic profiles showed that elevated CO2 enriched genes involved in Calvin-Benson-Bassham (CBB) cycle, Fe oxidation and S oxidation, while reductive and TCA-associated metabolic genes decreased. These functions became increasingly concentrated in dominant acidophilic oxidizers, as Acidithiobacillus accounted for most CBB, Fe oxidation and S oxidation contributions under 1000 ppm CO2 at the extreme acidification stage. Peak-to-trough ratio analyses further indicated higher replication signals in core acidophilic oxidizers. In addition, elevated CO2 coincided with stronger coupling between autotrophs (Acidithiobacillus) and heterotrophs (Acidiphilium), suggesting potential metabolic associations. These findings identify CO2 enrichment as an ecological filter that reorganizes acidophilic community succession and concentrates oxidative functional potential, revealing a microbial pathway by which atmospheric change can intensify sulfide mineral weathering and metal mobilization in mining-impacted ecosystems.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag356",
+      "date": "2026-12-05",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag356/9191221?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "metagenom",
+          "metagenomic",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6356,
+      "collected_at": "2026-12-05T19:25:31.896500+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1093/ismeco/ycag356"
+      ],
+      "translation": {
+        "title": {
+          "hash": "3dd32e729c92bda4884489045e1312b078a4692474295cddf337a724a0e8e9b9",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "565ae4a939daf92f5d703419220cb4a3b295f35f5d472078c77e445697c9497a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大気中二酸化炭素濃度の上昇は、生態学的濾過と微生物の酸化特化を通じて酸性鉱山排水の流出を加速させる",
+      "abstract_ja": "要旨 微生物を介した鉄（Fe）および硫黄（S）の酸化は、酸性鉱山排水（AMD）の形成過程において硫化物鉱物の溶解と酸の生成を促進する。しかし、大気中の二酸化炭素（CO2）濃度の上昇がこれらの微生物酸化プロセスを再編し、それによってAMDの発達を変化させるか否かについては、依然として十分に解明されていない。本研究では、模擬AMD形成系を用いて、CO2濃縮が微生物の遷移、機能的組織化、および地球化学的フィードバックをどのように変化させるかを検証した。CO2濃度の上昇はAMD発達の加速と関連しており、酸性化の強まり、Fe3+およびSO42-の蓄積量の増加、ならびにCO2濃度1000 ppm未満における重金属の最終溶存濃度が400 ppm未満の場合よりも25～119%高くなる一方で、Mnにはほとんど変化が見られなかった。細菌の富栄養化度は、高酸性化段階においてCO2濃度の上昇に伴い低下する傾向を示し、極限酸性化段階ではAcidithiobacillusが次第に優勢となった。メタゲノムプロファイルの解析により、CO2濃度の上昇はカルビン・ベンソン・バッシャム（CBB）サイクル、Fe酸化、およびS酸化に関与する遺伝子を濃縮させる一方で、還元的代謝およびTCA関連代謝遺伝子を減少させることが示された。これらの機能は優勢な好酸性酸化菌においてより高度に濃縮されるようになり、極限酸性化段階のCO2濃度1000 ppm未満において、AcidithiobacillusがCBB、Fe酸化、およびS酸化への寄与の大部分を占めていた。ピーク・トゥ・トラフ比の解析により、主要な好酸性酸化菌において複製シグナルが高いことがさらに示された。加えて、CO2濃度の上昇は独立栄養菌（Acidithiobacillus）と従属栄養菌（Acidiphilium）の間の結合の強まりと一致しており、潜在的な代謝的関連性が示唆された。これらの知見は、CO2濃縮が好酸性群集の遷移を再編成し、酸化的機能ポテンシャルを濃縮させる生態学的フィルターであることを特定するものであり、大気変動が鉱山の影響を受けた生態系において硫化物鉱物の風化と金属動員を増強させ得る微生物経路を明らかにしている。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "ISME Communications",
+        "Cardiology in review",
+        "Journal of the colleges of medicine of South Africa",
+        "Archives of microbiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.64898/2026.10.18.759956",
+      "title": "G-ALN: a GPU-accelerated BWA-aln algorithm for palaeogenomics",
+      "abstract": "Summary:  The most widely used approach for mapping short and damaged ancient DNA (aDNA) reads is BWA-aln with seeding disabled. However, this CPU-based search is computationally demanding because the aligner must allow mismatches and gaps along the entire read. Here we present G-ALN, a GPU implementation of the BWA-aln and BWA indexing algorithms. G-ALN first searches all reads on the GPU, then shares the reads that need a long search between the GPU and any spare CPU cores. Every read is searched with the same algorithm as BWA, so the output files are byte-identical, which we confirmed with mammoth and neanderthal datasets. On a GPU node, G-ALN indexed a mammalian genome ~200 times faster, and aligned reads ~6 times faster, than BWA run on a modern CPU node. Indexing and mapping 50 million reads took three to five minutes instead of about an hour (15-20 times faster), with a three to four fold reduction in energy consumption. In addition, G-ALN can report multiple alignments per read, thereby allowing for its implementation in metagenomics pipelines that typically use Bowtie2. Using a database of 99 mammal, bird, and fish genomes (195.6 Gbp), G-ALN built the index 97 times faster than Bowtie2. With default settings, G-ALN mapped the reads 1.3 times faster than Bowtie2, and indexing and mapping together were 68 times faster and used 13 times less energy. Although, with the addition of aDNA settings in G-ALN, the mapping took 16.8 times longer than with default settings (or 12.5 times longer than Bowtie2). However, indexing and mapping together were still 11.7 times faster than Bowtie2 and used 1.6 times less energy. G-ALN thus makes GPU resources usable in established aDNA workflows without changing their results. Availability and Implementation: G-ALN is implemented in C and CUDA and is freely available under the GPLv3 license at https://github.com/bilalbioinfo/galn and from Bioconda. It runs on x86-64 and ARM64 (aarch64) Linux systems with an NVIDIA GPU of compute capability 7.0 or higher.",
+      "journal": "",
+      "doi": "10.64898/2026.10.18.759956",
+      "date": "2026-10-21",
+      "authors": "Sharif B, Hedfors K, Valk Tvd, Heintzman PD, Dalen L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1347262",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomics"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4304,
+      "collected_at": "2026-12-05T19:15:05.603615+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.64898/2026.10.18.759956"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b96951d66585181476a2de2dd7cadf069c861cd2e019dfabaa803f453609d940",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:52:52.737401+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "3db363ba6aa1aa918cc5c4f9e5f5a9b508e7c6b5156857de1671e87b4b72b90b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:52:52.737401+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "G-ALN: 古ゲノミクス向けGPU加速型BWA-ALNアルゴリズム",
+      "abstract_ja": "概要：短鎖および損傷した古代DNA（aDNA）リードのマッピングにおいて最も広く用いられている手法は、シーディングを無効にしたBWA-alnである。しかし、このCPUベースの探索手法は、アライサーがリード全体にわたってミスマッチやギャップを許容しなければならないため、計算負荷が高い。本稿では、BWA-alnおよびBWAインデックス作成アルゴリズムのGPU実装であるG-ALNを提案する。G-ALNはまずGPU上ですべてのリードを探索し、その後、長時間の探索が必要なリードをGPUと余剰CPUコア間で共有する。すべてのリードはBWAと同じアルゴリズムで探索されるため、出力ファイルはバイト単位で同一となり、このことはマンモスおよびネアンデルタールのデータセットを用いて確認された。GPUノードにおいて、G-ALNは最新のCPUノードで実行したBWAと比較して、哺乳類ゲノムのインデックス作成を約200倍、リードのアライメントを約6倍高速に完了した。5,000万リードのインデックス作成およびマッピングには、約1時間かかっていたところを3〜5分で完了し（15〜20倍高速）、エネルギー消費量は3〜4分の1に削減された。さらに、G-ALNはリードごとに複数のアライメントを報告できるため、通常Bowtie2が用いられるメタゲノミクスパイプラインへの実装が可能である。哺乳類、鳥類、魚類のゲノム99件（195.6 Gbp）のデータベースを用いたところ、G-ALNはBowtie2よりも97倍速くインデックスを構築した。デフォルト設定では、G-ALNはBowtie2よりも1.3倍速くリードをマッピングし、インデックス作成とマッピングを合わせた処理は68倍高速で、エネルギー消費量は13分の1であった。ただし、G-ALNにaDNA設定を追加した場合、マッピングにはデフォルト設定の16.8倍（またはBowtie2の12.5倍）の時間を要した。それでも、インデックス作成とマッピングを合わせた処理は依然としてBowtie2より11.7倍高速であり、エネルギー消費量は1.6分の1であった。したがって、G-ALNは結果を変更することなく、確立されたaDNAワークフローにおいてGPUリソースを利用可能にする。利用可能性と実装：G-ALNはC言語とCUDAで実装されており、GPLv3ライセンスの下で https://github.com/bilalbioinfo/galn およびBiocondaから無料で提供されている。本ソフトウェアは、コンピュート能力7.0以上のNVIDIA GPUを搭載したx86-64およびARM64 (aarch64) Linuxシステムで動作する。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Analytical chemistry",
+        "Functional plant biology : FPB",
+        "Autoimmunity reviews",
+        "eNeuro"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1016/j.isci.2026.117967",
+      "title": "An orthogonal Cro/O<sub>R</sub>3 system reveals an influence of astrocytes on motor neuron positioning.",
+      "abstract": "Multiplex and orthogonal control of gene expression is increasingly required to experimentally dissect how multicellular biological systems are organized and function. Here, we introduce a phage-derived Cro/OR3 binary system for transcriptional activation that functions robustly in zebrafish and human cells. A Cro repressor fused to the VP16 activation domain efficiently drives expression of OR3 operator-linked genes, and its activity can be targeted to specific cell populations using enhancer/promoter-controlled zebrafish lines. As a proof of concept, we perturb glutamate transporter Glast/slc1a3b-expressing cells by Cro/OR3-mediated expression of a human ataxia-associated, uptake-deficient Glast/slc1a3b variant, resulting in impaired astrocyte development and central canal malformation, accompanied by uncoordinated locomotion. Concurrent Gal4/UAS-mediated visualization reveals markedly disrupted positioning of motor neurons, suggesting that astrocyte-mediated glutamate homeostasis contributes to their proper positioning during spinal circuit assembly. Together, these results establish the Cro/OR3 system as an orthogonal platform for targeted gene expression, enabling mechanistic dissection of multicellular systems.",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.117967",
+      "date": "2026-10-27",
+      "authors": "Nakajo H, Saka K, Yoshida Y, Yamaura S, Mouri N, Kawamoto S, Asakawa K.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43116155",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13818956",
+      "pmid": "43116155",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "phage"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4206,
+      "collected_at": "2026-12-05T19:15:05.603615+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1016/j.isci.2026.117967"
+      ],
+      "translation": {
+        "title": {
+          "hash": "15d02596bad9c8b4e964d394bd799850c1e81ef4729d245ace11d24c704ab266",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b13bf8b4b5bb599747c2ca617bb9a23a5aadf19f64e8f1e59aa87207ae6168e2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "直交するCro/O<sub>R</sub>3系は、運動ニューロンの局在に対するアストロサイトの影響を明らかにする。",
+      "abstract_ja": "多細胞生物系がどのように構成され、機能しているかを実験的に解析するためには、遺伝子発現の多重かつ直交的な制御がますます求められている。本研究では、ゼブラフィッシュおよびヒト細胞において頑健に機能する、ファージ由来の転写活性化用Cro/OR3バイナリーシステムを紹介する。VP16活性化ドメインに融合したCroリプレッサーは、OR3オペレーター連結遺伝子の発現を効率的に誘導し、その活性はエンハンサー／プロモーター制御ゼブラフィッシュ系統を用いて特定の細胞集団を標的とすることができる。概念実証として、Cro/OR3を介したヒト運動失調症関連・取り込み欠損型Glast/slc1a3b変異体の発現により、グルタミン酸トランスポーターGlast/slc1a3b発現細胞に摂動を与えたところ、アストロサイトの発達不全と中心管の形成異常が生じ、協調を欠いた運動が認められた。同時にGal4/UASを介した可視化を行ったところ、運動ニューロンの配置が著しく乱れていることが明らかになり、アストロサイトを介したグルタミン酸恒常性が、脊髄回路構築時の適切な配置に寄与していることが示唆された。以上の結果を総合すると、Cro/OR3システムは標的遺伝子発現のための直交的なプラットフォームとして確立され、多細胞系のメカニズム解析を可能にする。",
+      "answer_journal": "iScience",
+      "question_type": "published",
+      "options": [
+        "Nature Biotechnology",
+        "Huan jing ke xue= Huanjing kexue",
+        "Diabetes research and clinical practice",
+        "iScience"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.04.771415",
+      "title": "Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities",
+      "abstract": "New broad-spectrum antivirals with novel actions are needed to combat viral threats. We explore such new actions through different nano-sized metallo-supramolecular complexes designed to bind structural motifs that are found in the RNA regulatory regions of viruses and retained even as the viral sequence mutates. Three different metallo-supramolecular designs are studied: triple-stranded metallo-cylinders ([M2L3]4+; M= Ni, Ru); an organometallic pillarplex ([Au8L2]4+); and a quadruple-stranded helicate ([Pt2L4]4+) drawn from a class of agents variously described as cages or lanterns. All bind to RNA 3-way and 4-way junctions and nucleic acid bulges. Despite their different chemical structures, all three classes dramatically reduce infection by the SARS-CoV-2 virus in Vero cells at 24h, validating our approach of supramolecular design to recognise such RNA motifs. The ruthenium cylinder and gold pillarplex are the most active at 48h, while the nickel cylinder and platinum helicate lose activity at this timepoint highlighting the role of metallo-supramolecular stability. The ruthenium cylinder and gold pillarplex do not affect host cell proliferation, and both retain activity against multiple variants of viral evolution (Ancestral, Alpha, Delta, Omicron BA.1, Omicron BA.2) providing empirical evidence that targeting viral RNA structure can overcome the challenges posed by viral mutation. The gold pillarplex's reduced efficacy against syncytium-forming variants suggests cell-cell fusion may partially circumvent its antiviral effects. This study highlights viral RNA architecture as an underexploited therapeutic vulnerability and expands the metallo-supramolecular toolbox that can be used for antiviral RNA-structure recognition to organometallic species and new supramolecular shapes and designs, opening up new opportunities.",
+      "journal": "",
+      "doi": "10.64898/2026.12.04.771415",
+      "date": "2026-12-05",
+      "authors": "Tuekprakhon, A., Williams, H. D., Dettmer, S. J., Craig, J. S., Garai, A., Egan, R. T., Heidecker, A. A., Pothig, A., Stamataki, Z., Hannon, M. J.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "viral",
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution"
+          ],
+          "evolution": [
+            "evolution"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 6357,
+      "collected_at": "2026-12-05T19:25:31.896500+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.64898/2026.12.04.771415"
+      ],
+      "translation": {
+        "title": {
+          "hash": "73f51325843b7fb8d4380ed49c6c7c22ac744d8b5cd221919281e294c0d30a01",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:52:52.737401+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2c2decf53a6a9ffe66d17a92bffb600cefda329d6368f538214e752086d88df8",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:52:52.737401+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "広域抗ウイルス活性を有する核酸バインダーとしての金属超分子ヘリケートおよびピラープレックス",
+      "abstract_ja": "ウイルスの脅威に対抗するためには、新規作用機序を有する新たな広域抗ウイルス薬が必要である。本研究では、ウイルスのRNA調節領域に存在し、ウイルス配列が変異しても保持される構造モチーフに結合するように設計された、さまざまなナノサイズの金属超分子複合体を通じて、こうした新規作用機序を検討する。具体的には、三本鎖金属シリンダー（[M2L3]4+; M= Ni, Ru）、有機金属ピラープレックス（[Au8L2]4+）、およびケージまたはランタンと様々に記述される薬剤群に由来する四本鎖ヘリケート（[Pt2L4]4+）という3種類の金属超分子設計について検討した。これらはいずれも、RNAの3分岐および4分岐接合部、ならびに核酸バルジに結合する。化学構造は異なるものの、これら3つのクラスはいずれもVero細胞において24時間後にSARS-CoV-2ウイルスによる感染を劇的に減少させ、このようなRNAモチーフを認識するための超分子設計という我々のアプローチの妥当性を裏付けた。ルテニウムシリンダーと金ピラープレックスは48時間後に最も活性が高かった一方、ニッケルシリンダーと白金ヘリケートはこの時点で活性が低下しており、金属超分子の安定性の役割が浮き彫りとなった。ルテニウムシリンダーと金ピラープレックスは宿主細胞の増殖に影響を与えず、またいずれもウイルス進化の複数の変異株（Ancestral, Alpha, Delta, Omicron BA.1, Omicron BA.2）に対して活性を維持しており、ウイルスRNA構造を標的とすることでウイルス変異による課題を克服できるという実証的な証拠を示した。金ピラープレックスの合胞体形成変異株に対する有効性の低下は、細胞間融合がその抗ウイルス効果を部分的に回避し得ることを示唆している。本研究は、ウイルスRNA構造が十分に活用されていない治療上の脆弱性であることを浮き彫りにし、抗ウイルスRNA構造認識に利用可能な金属超分子ツールボックスを、有機金属種や新たな超分子形状・設計へと拡張し、新たな可能性を切り拓くものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of mass spectrometry : JMS",
+        "Cell biology international",
+        "Emerging infectious diseases",
+        "Critical reviews in biotechnology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-78999-4",
+      "title": "A tri-modular feline infectious peritonitis virus nanoparticle vaccine confers complete protection in female cats without detectable antibody-dependent enhancement.",
+      "abstract": "Antibody-dependent enhancement (ADE) complicates coronavirus vaccine development. Feline infectious peritonitis virus (FIPV) is a classic model of coronavirus vaccine-mediated ADE. Here, we develop ferritin-based FIPV nanoparticle vaccines displaying nucleocapsid (N) antigen, antigen-presenting cell (APC)-targeting ligands, and immunostimulatory factors, and evaluate their protective efficacy, serum-mediated ADE risk, and associated immune features. Compared with soluble N protein, the single-module FIPV N nanoparticle vaccine (sfNnps) enhances FIPV N-specific T-cell responses yet confers only 25.0% (2/8) protection. Dual-module vaccines incorporating either the APC-targeting ligand HCV E2 (dfN/Hnps) or the immunostimulatory factor IFNγ (dfN/Inps) further boost N-specific T-cell responses and confer 50.0% (4/8) and 62.5% (5/8) protection, respectively. The tri-modular vaccine co-displaying N, HCV E2, and IFNγ (tfN/HInps) elicits the most robust N-specific T-cell responses and affords 100% (8/8) protection in female cats, while showing no detectable serum-mediated ADE under the tested conditions and reducing peripheral-blood viral RNA levels by 73.0%. Immune profiling associates tfN/HInps with increased cDC1 representation and antigen-presentation gene expression, as well as a shift toward CD8⁺ effector-memory T cells and a FOXO1-centered program linked to transcriptional features of increased proliferation, memory formation, and cytotoxicity. Overall, this engineered FIPV nano‑display vaccine could provide a framework for cellular‑immunity‑oriented vaccine development against ADE‑prone coronaviruses.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78999-4",
+      "date": "2026-10-26",
+      "authors": "Zhao F, Yang D, Liu H, Zhu Q, Shen F, Cheng J, Wang X, Zhou W, Jiang W, Yu X, Liu T, Li Z, Xu W, Bi L, Qi S, Shi D, Zhang J, Feng L, Chang YF, Su M, Sun D.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43078815",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13796934",
+      "pmid": "43078815",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "viral",
+          "virus"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4260,
+      "collected_at": "2026-12-05T19:15:05.603615+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1038/s41467-026-78999-4"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8d23ac8891151de0489feb2ea524427a58adbdbda7a3cb60046b41586236b723",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "58f99178c7c5fae084b2a8c875664d27a348f4bfbde36a298dd4b5244f51df09",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:49:48.042056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "3つのモジュールからなるネコ伝染性腹膜炎ウイルスナノ粒子ワクチンは、抗体依存性増強を認めることなく、雌ネコに完全な防御能を付与する。",
+      "abstract_ja": "抗体依存性増強（ADE）は、コロナウイルスワクチンの開発を困難にする。ネコ伝染性腹膜炎ウイルス（FIPV）は、コロナウイルスワクチンによるADEの典型的なモデルである。本研究では、ヌクレオカプシド（N）抗原、抗原提示細胞（APC）標的リガンド、および免疫刺激因子を提示するフェリチンベースのFIPVナノ粒子ワクチンを開発し、その保護効果、血清介在性ADEリスク、および関連する免疫学的特性を評価した。可溶性Nタンパク質と比較して、シングルモジュール型FIPV Nナノ粒子ワクチン（sfNnps）は、FIPV N特異的T細胞応答を増強するが、保護効果は25.0%（2/8）にとどまる。APC標的リガンドHCV E2（dfN/Hnps）または免疫刺激因子IFNγ（dfN/Inps）のいずれかを組み込んだデュアルモジュール型ワクチンは、N特異的T細胞応答をさらに増強し、それぞれ50.0%（4/8）および62.5%（5/8）の保護効果を示した。N、HCV E2、およびIFNγを共提示するトリモジュール型ワクチン（tfN/HInps）は、最も強固なN特異的T細胞応答を誘導し、雌ネコにおいて100%（8/8）の保護効果を示した。また、試験条件下で検出可能な血清介在性ADEは認められず、末梢血中のウイルスRNAレベルを73.0%減少させた。免疫プロファイリングにより、tfN/HInpsはcDC1の発現増加および抗原提示遺伝子の発現増加と関連しているほか、CD8⁺エフェクターメモリーT細胞への移行、および増殖、記憶形成、細胞傷害性の亢進という転写特性に関連するFOXO1中心のプログラムとの関連が認められた。総じて、この設計によるFIPVナノディスプレイワクチンは、ADE感受性の高いコロナウイルスに対する細胞性免疫指向型ワクチン開発の枠組みを提供し得る。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Nature Communications",
+        "Briefings in Functional Genomics",
+        "Reports on progress in physics. Physical Society (Great Britain)",
+        "Npj structural biology"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag346",
+      "title": "Substrate toxicity constrains beneficiary persistence in spatially expanding microbial communities",
+      "abstract": "AbstractMicroorganisms degrade organic compounds and thereby drive carbon biogeochemical cycling. During this process, degraders can release metabolic products that support the growth of beneficiaries. However, many such substrates are intrinsically toxic, especially to beneficiaries that lack detoxification capacity. In addition, microbial communities usually reside in spatially structured environments where limited diffusion can influence both the spread of toxic substrates and the accumulation of beneficial products. How these coupled effects shape interactions between degraders and beneficiaries remains poorly understood. Here, we combined individual-based modeling with experiments using synthetic microbial consortia to investigate how toxic substrate regulates community structure. In a two-member system consisting of a degrader and a beneficiary, increasing substrate concentration enhanced product availability but also intensified toxicity, disproportionately inhibiting the beneficiary. We further extended our analysis to a three-member system involving sequential degradation and cross-feeding between two degraders. Despite the partitioning of the degradation pathway across multiple populations, increasing substrate concentration similarly reduced beneficiary abundance. Together, our results identify substrate toxicity as a key constraint shaping microbial community composition during toxic substrate degradation. More broadly, our findings demonstrate that microbial interactions are governed not only by metabolic complementarity, but also by the coupled effects of nutrient availability and toxic stress, and spatial organization.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag346",
+      "date": "2026-12-05",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag346/9191223?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6354,
+      "collected_at": "2026-12-05T19:25:31.896500+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-05",
+      "related_dois": [
+        "10.1093/ismeco/ycag346"
+      ],
+      "translation": {
+        "title": {
+          "hash": "410add81e2b68c7abf958e2fda5a2c361c9c34f47e7307e7401b1e6390ca2c32",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "9a02f5f99dd96c497ae611ce02095098fbf034c8f4f41795b763e43dab1be711",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-05T19:47:15.591049+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "基質毒性は、空間的に拡大する微生物群集における恩恵者の持続性を制約する",
+      "abstract_ja": "要旨微生物は有機化合物を分解し、それによって炭素の生物地球化学的循環を駆動する。この過程において、分解者は有益生物の増殖を支える代謝産物を放出することがある。しかし、こうした基質の多くは本来的に毒性を有しており、特に解毒能を持たない有益生物にとってその傾向が顕著である。さらに、微生物群集は通常、空間的に構造化された環境に生息しており、そこでは限定的な拡散が毒性基質の拡散と有益産物の蓄積の双方に影響を及ぼし得る。これらの連関した影響が、分解者と有益生物間の相互作用をどのように形作るのかについては、依然として十分に解明されていない。本研究では、個体ベースのモデリングと合成微生物コンソーシアムを用いた実験を組み合わせ、毒性基質が群集構造をどのように調節するかを調査した。分解者と有益生物からなる2成分系において、基質濃度の上昇は産物の利用可能性を高める一方で毒性も増強し、有益生物を不釣り合いに強く阻害した。さらに、逐次分解と2つの分解者間のクロスフィーディングを伴う3成分系へと解析を拡張した。分解経路が複数の集団に分かれているにもかかわらず、基質濃度の上昇は同様に有益生物の存在量を減少させた。以上の結果を総合すると、毒性基質の分解過程において微生物群集の組成を規定する重要な制約として、基質毒性が特定される。より広範には、本知見は、微生物間の相互作用が代謝的相補性だけでなく、栄養利用可能性と毒性ストレスの連関した影響、および空間的組織化によっても支配されていることを示している。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "Journal of hepatocellular carcinoma",
+        "ISME Communications",
+        "Materials today. Bio",
+        "Epidemiology and infection"
+      ]
     }
   ],
   "journal_catalog": [
@@ -31030,6 +31663,13 @@
       "name": "Bioinformatics Advances",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Bioinformatics and biology insights",
+      "scope": [
         "genomics",
         "microbiology"
       ]
@@ -32113,6 +32753,13 @@
     },
     {
       "name": "Clinical laboratory",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Clinical lymphoma, myeloma & leukemia",
       "scope": [
         "genomics",
         "microbiology"
@@ -33488,6 +34135,13 @@
     },
     {
       "name": "Forensic science international. Genetics",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Forestry research",
       "scope": [
         "genomics",
         "microbiology"
@@ -35165,6 +35819,14 @@
       ]
     },
     {
+      "name": "Journal of environmental sciences (China)",
+      "scope": [
+        "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of ethnopharmacology",
       "scope": [
         "genomics",
@@ -35249,6 +35911,13 @@
       "name": "Journal of food science",
       "scope": [
         "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of functional biomaterials",
+      "scope": [
+        "ecology",
         "microbiology"
       ]
     },
@@ -36308,6 +36977,7 @@
     {
       "name": "Materials (Basel, Switzerland)",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -39153,6 +39823,13 @@
     },
     {
       "name": "Virus research",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Voprosy pitaniia",
       "scope": [
         "genomics",
         "microbiology"
