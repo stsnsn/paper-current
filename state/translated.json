@@ -376444,5 +376444,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ガンビアの幼児において、推定された腸内微生物ネットワークのトポロジーは、種豊富さを超えて感染予測の精度を向上させることはない。",
     "abstract_ja": "多様な腸内細菌叢が感染に抵抗する理由を説明するために、相互作用ネットワークが提唱されてきたが、この考え方を最も単純な代替案である種豊富度に照らして検証した例はほとんどない。我々は、IHAT-GUT試験に参加したガンビアの幼児452名を対象に、1日目、15日目、85日目の16S rRNA遺伝子プロファイルと日付付きの感染記録を用い、推定された種関連ネットワークの特徴が種豊富度を超えて感染を予測できるかを検証した。この問いを、分散適応系の4つの操作的基準（履歴依存状態、状態依存応答、予期的緩衝、自己修復）として定式化し、3つの時点から得られる基準について検討した。交差検証済みのモデルにおいて、ネットワークの特徴は種豊富度よりも感染予測性能を向上させなかった（AUCの変化：-0.015～+0.010）。エッジ密度、平均次数、およびモジュール均等性は種豊富度と強い共線性を示したが（85日目のR二乗値 0.47～0.50、種豊富度の分散インフレーション係数 12.5）、ハブ分率およびハブ除去ロバスト性は種豊富度とほぼ独立しており（R二乗値 0.04以下）、種豊富度に直交させたネットワーク特徴量も同様に情報量がなかった。ネットワークは、非罹患児と罹患児の間で差が見られず、組成に明確な状態やヒステリシスは認められず、Prevotella stercoreaはネットワークハブではなかった。非罹患児と罹患児の間の組成上の差異の大部分は、種豊富度に起因していた。これらの探索的な低検出力の結果は、相互作用トポロジーによる説明を否定するものではないが、それが種豊富度を上回る必要がある点、および検証に必要な縦断的データと摂動データの定義を示すものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag644",
+    "title": "CN-RNN: a deep learning framework for copy number variants detection with exome sequencing data.",
+    "abstract": "Copy number variations (CNVs) are major structural genomic variants that contribute to a wide range of human diseases. Accurate CNV detection from whole-exome sequencing (WES) data remains challenging because existing callers often exhibit high false-positive rates and limited sensitivity for short CNVs. Moreover, current deep learning approaches do not fully integrate the complementary information provided by local read-depth patterns and region-level genomic features. Here we present CN-RNN, a two-stage framework that combines high-sensitivity candidate generation with deep learning-based candidate classification. The framework integrates a bidirectional long short-term memory (BiLSTM) branch, which captures local depth changes and contextual dependencies across neighboring exons, with a parallel multi-layer perceptron (MLP) branch that incorporates region-level features including GC content, mappability, and exon length. The model was trained using parent-offspring trios from the Autism Sequencing Consortium (ASC), with training labels constructed through Mendelian inheritance filtering. In internal validation and evaluation with two independent external datasets constructed using distinct reference sets, CN-RNN consistently outperformed existing WES-based CNV callers and deep learning methods. These results demonstrate that integrating sequential read-depth patterns with region-level genomic features improves the accuracy and generalizability of CNV detection from WES data. CN-RNN provides a scalable tool for CNV profiling in population and clinical sequencing studies and is available at https://github.com/FeifeiXiao-lab/CN-RNN.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag644",
+    "date": "2026-11-01",
+    "authors": "Wang D, Qin F, Bao W, Bacher R, Chung D, Lu Q, Efron PA, Cai G, Xiao F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43038109",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13772922",
+    "pmid": "43038109",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "framework",
+        "gene",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3810,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/bib/bbag644"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5de64414cf4b8e56140f2fcb744f32dad468c98675f28d7a954b8e3c2c3b8901",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dc7ebde78a518876781124974a1d33bad8c26b9450edabac5b081c9d808848bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CN-RNN: エクソームシーケンシングデータを用いたコピー数変異検出のための深層学習フレームワーク。",
+    "abstract_ja": "コピー数変異（CNV）は、広範なヒト疾患の原因となる主要な構造的ゲノム変異である。全エクソーム解析（WES）データからの正確なCNV検出は、既存のコールツールがしばしば高い偽陽性率を示し、短鎖CNVに対する感度が限られているため、依然として困難な課題となっている。さらに、現在の深層学習手法では、局所的なリード深度パターンや領域レベルのゲノム特徴量が提供する相補的な情報が十分に統合されていない。本研究では、高感度な候補生成と深層学習に基づく候補分類を組み合わせた2段階フレームワーク「CN-RNN」を提案する。本フレームワークは、隣接するエクソン間の局所的な深度変化や文脈的依存性を捉える双方向長短期記憶（BiLSTM）ブランチと、GC含有量、マッピング可能性、エクソン長などの領域レベルの特徴量を組み込む並列多層パーセプトロン（MLP）ブランチを統合している。本モデルは、Autism Sequencing Consortium（ASC）の親・子トリオを用いて学習され、学習ラベルはメンデル遺伝フィルタリングによって構築された。異なるリファレンスセットを用いて構築された2つの独立した外部データセットによる内部検証および評価において、CN-RNNは既存のWESベースのCNVコールツールや深層学習手法を一貫して上回る性能を示した。これらの結果は、逐次的なリード深度パターンと領域レベルのゲノム特徴量を統合することで、WESデータからのCNV検出の精度と汎化性能が向上することを示している。CN-RNNは、集団および臨床シーケンシング研究におけるCNVプロファイリングのためのスケーラブルなツールであり、https://github.com/FeifeiXiao-lab/CN-RNN で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.cub.2026.10.005",
+    "title": "Evolution: A mobile microbial toolkit for arthropod nutrition.",
+    "abstract": "Arthropods often overcome nutritional constraints by relying on microorganisms to provide essential metabolic functions. A recent study reveals that a mobile biotin synthesis operon provides Wolbachia symbionts with a key function that may facilitate the nutrition of solitary bees.",
+    "journal": "Current Biology",
+    "doi": "10.1016/j.cub.2026.10.005",
+    "date": "2026-11-01",
+    "authors": "Duron O.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43038972",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43038972",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 3807,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1016/j.cub.2026.10.005"
+    ],
+    "translation": {
+      "title": {
+        "hash": "08ff7c9647de9c7cd64fb1a1fb0102387a250ec297ad6360bcaf2eadac67fd08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38a7c561f685dce68ca20ed78175d84eec298cbbf9ca76fac7a62420a804b4a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "進化：節足動物の栄養に関するモバイル微生物ツールキット",
+    "abstract_ja": "節足動物は、必須の代謝機能を微生物に依存することで、栄養上の制約を克服することが多い。最近の研究により、可動性のビオチン合成オペロンが、単独性ハチの栄養供給を促進する可能性のある重要な機能をボルバキア共生菌に提供していることが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1980949",
+    "title": "Transcriptional control of higher alcohol formation in <i>Saccharomyces cerevisiae</i>: a systems framework linking nutrient sensing, precursor allocation, Ehrlich output, and stress adaptation.",
+    "abstract": "Higher alcohols are major volatile metabolites produced by Saccharomyces cerevisiae. They are traditionally regarded as end products of the Ehrlich pathway. Growing evidence indicates that higher alcohol formation represents a systemic phenotype shaped collectively by nutrient sensing, amino acid uptake, precursor partitioning, carbon source reprogramming, respiratory metabolism, redox homeostasis, and end-product stress. Therefore, higher alcohols serve not only as key aroma compounds, but also as a model system to investigate how yeast integrates environmental cues, metabolism and cellular homeostasis. This review dissects the transcriptional networks regulating higher alcohol biosynthesis. It summarizes nitrogen catabolite repressors Gln3p/Gat1p and Dal80p/Gzf3p; amino acid sensor proteins Stp1p/Stp2p; aromatic branch activator Aro80p; and regulatory proteins involved in precursor supply and metabolic reprogramming, including Leu3p, Gcn4p, Cat8p, Adr1p, Rds2p, Ert1p and the Hap complex. It further discusses the indirect effects of Pdr1p/Pdr3p, Msn2p/Msn4p, Yap1p, Haa1p and War1p via modulation of membrane integrity, redox balance and stress tolerance. Four functional modules are proposed here: substrate input, precursor supply, Ehrlich pathway output, and tolerance maintenance. Three distinct action modes are distinguished: direct pathway activation, precursor remodeling, and high-yield state preservation. This framework explains the condition-dependence and strain specificity of higher alcohol phenotypes. It provides theoretical guidance for subsequent time-resolved omics, chromatin and metabolic flux analyses.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980949",
+    "date": "2026-11-02",
+    "authors": "Chen L, Song Y, Liu Y, Qin Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042180",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13772178",
+    "pmid": "43042180",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3725,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980949"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5961ede157330acda451df989426e8468abdedee6560b7725ca25ced57eeb323",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "23ac1837257a0c59a4971ee6be998d94cca9e256374b959cfb53d57ba7c4da8e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Saccharomyces cerevisiae</i>における高級アルコール生成の転写制御：栄養感知、前駆体配分、エーリッヒ出力、およびストレス適応を結びつけるシステム的枠組み",
+    "abstract_ja": "高級アルコールは、Saccharomyces cerevisiaeによって産生される主要な揮発性代謝物である。これらは従来、エーリッヒ経路の最終産物とみなされてきた。近年の知見により、高級アルコールの生成は、栄養感知、アミノ酸取り込み、前駆体分配、炭素源リプログラミング、呼吸代謝、酸化還元恒常性、および最終産物ストレスによって総合的に形成される全身的な表現型であることが示されつつある。したがって、高級アルコールは主要な芳香族化合物として機能するだけでなく、酵母が環境シグナル、代謝、および細胞恒常性をどのように統合しているかを研究するためのモデル系としても有用である。本総説では、高級アルコール生合成を制御する転写ネットワークについて解析する。窒素カタボライト抑制因子であるGln3p/Gat1pおよびDal80p/Gzf3p、アミノ酸センサータンパク質であるStp1p/Stp2p、芳香族枝活性化因子Aro80p、ならびに前駆体供給および代謝リプログラミングに関与する調節タンパク質（Leu3p、Gcn4p、Cat8p、Adr1p、Rds2p、Ert1p、およびHap複合体を含む）について概説する。さらに、膜完全性、酸化還元バランス、およびストレス耐性の調節を介したPdr1p/Pdr3p、Msn2p/Msn4p、Yap1p、Haa1p、およびWar1pの間接的な影響について論じる。ここでは、基質取り込み、前駆体供給、エーリッヒ経路出力、および耐性維持という4つの機能モジュールを提案する。また、直接的な経路活性化、前駆体リモデリング、および高収量状態の維持という3つの異なる作用様式を区別する。この枠組みは、高級アルコール表現型の条件依存性と株特異性を説明するものである。また、後続の時間分解オミクス、クロマチン解析、および代謝フラックス解析に向けた理論的指針を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1111/1751-7915.70493",
+    "title": "Functionally Dark Genes and the Transcriptomic Landscape of Sporulation in a Model Mushroom-Forming Fungus.",
+    "abstract": "Spores are the primary means of fungal reproduction, contributing to genetic diversity, colonization, and adaptation. Although spore formation is a pivotal part of the fungal life cycle, its genetic underpinnings remain poorly known. In this study, we characterize transcriptomic changes from late meiosis to early basidiospore formation in the mushroom-forming fungus Coprinopsis cinerea, decipher several cellular processes, and identify novel genes involved in this process. We identify distinct trajectories of gene expression, each of which displays different functional signals, corresponding to meiotic and morphogenetic processes and transitions between these. Our analyses identify diverse arrays of fungal cell wall modifying carbohydrate-active enzymes, ferritins, a putative catechol-melanin synthesis pathway, as well as components of the mitotic/meiotic apparatus. We present 12 highly conserved genes with roles specific to sexual sporulation in both budding yeast and C. cinerea, indicating deep conservation of the gene networks driving sexual spore formation. Reverse genetics identified three conserved but functionally poorly characterized genes conferring sporeless and spore-poor phenotypes that result from postmeiotic developmental arrests stemming from spore inflation and nuclear migration problems. Overall, this study provides novel insight into basidiomycete spore formation and highlights the cornucopia of novel functions encoded by functionally dark genes.",
+    "journal": "Microbial Biotechnology",
+    "doi": "10.1111/1751-7915.70493",
+    "date": "2026-11-01",
+    "authors": "Földi C, Merényi Z, Csernetics Á, Hegedüs B, Ábrahám E, Hou Z, Liu XB, Balázs B, Szafián DA, Lipinszki Z, Galgóczy L, Nagy LG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43081658",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13798144",
+    "pmid": "43081658",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3779,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1111/1751-7915.70493"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4011a525c29124dd042d95f411a5d60f37be3ae7e34563a583ad2cd7d1c6d950",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "40ffe11947f67dcf0c790750c1a2dc244740e4308f52e153f868bc0740e53aed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:19:04.946050+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "モデル菌類における機能的暗黒遺伝子と胞子形成のトランスクリプトームランドスケープ",
+    "abstract_ja": "胞子は真菌の主要な生殖手段であり、遺伝的多様性、定着、および適応に寄与している。胞子形成は真菌のライフサイクルにおいて極めて重要な役割を果たすが、その遺伝的基盤については依然として十分に解明されていない。本研究では、キノコ形成菌であるCoprinopsis cinereaにおいて、減数分裂後期から担子胞子形成初期にかけてのトランスクリプトーム変化を解析し、複数の細胞プロセスを解読するとともに、このプロセスに関与する新規遺伝子を同定した。我々は、それぞれ異なる機能的シグナルを示す個別の遺伝子発現軌跡を同定し、それらが減数分裂および形態形成プロセス、ならびにそれら間の移行に対応していることを明らかにした。解析の結果、出芽酵母およびC. cinereaの双方において、真菌の細胞壁修飾を担う多様な糖活性酵素群、フェリチン、推定されるカテコールメラニン合成経路、および有糸分裂・減数分裂装置の構成要素が同定された。さらに、出芽酵母とC. cinereaの双方において、有性胞子形成に特異的な役割を持つ、高度に保存された12個の遺伝子を提示し、有性胞子形成を駆動する遺伝子ネットワークが深く保存されていることを示した。リバースジェネティクスにより、胞子形成不全および胞子少性の表現型をもたらす、保存されてはいるが機能的に十分に解明されていない3つの遺伝子が同定された。これらは、胞子の膨張および核移行の問題に起因する減数分裂後の発生停止によって生じるものである。総じて、本研究は担子菌類の胞子形成に関する新たな知見を提供するとともに、機能的に未解明な遺伝子によってコードされる多種多様な新規機能を浮き彫りにした。"
   }
 ]
