@@ -377052,5 +377052,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "4種の蚊の中腸単細胞アトラスにより、ネッタイシマカにおける新規のデングウイルスプロウイルス宿主因子が明らかになった。",
     "abstract_ja": "by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia\n\n蚊は最も重要な疾患媒介生物であるが、蚊を対象としたシングルセルRNAシーケンシング（scRNA-seq）研究は依然として限られている。本研究では、マイクロウェルベースのscRNA-seqを用いてプロファイリングした、ネッタイシマカ、ヒトスジシマカ、アカイエカ、およびコガタアカイエカの4種の重要種における中腸のシングルセルアトラスを提示する。8種類の異なる細胞型が同定され、属間および種間の両レベルでトランスクリプトームシグネチャーの保存性が認められた一方で、細胞型の割合には顕著な分岐が見られた。Ae. aegypti–DENV-2感染モデルを用いて、これまで特性解析されていなかった感染関連クラスター（SV2/UNC-93）およびプロウイルス宿主因子が発見された。さらに、scRNA-seqデータからほぼ完全なウイルスゲノムが回収された。総じて、本研究は蚊の中腸に関する貴重なシングルセルリソースを提供するものであり、蚊の中腸およびウイルス－蚊相互作用研究のリファレンスアトラスとして有用である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001793",
+    "title": "Pleiotropic phenotypic and proteomic effects associated with disruption of the <i>draG-allP-rbkS</i> locus in <i>Serratia</i> sp. ATCC 39006.",
+    "abstract": "Secondary metabolism and gas vesicle biogenesis are coordinated with environmental and metabolic signals in bacteria, but the mechanisms connecting cellular metabolism with these complex behaviours remain incompletely understood. Here, we characterized a Serratia sp. ATCC 39006 mutant carrying a Tn5 insertion in draG, which encodes a predicted ADP-ribosylglycohydrolase and is located upstream of the putative metabolic genes allP and rbkS. The mutant exhibited pleiotropic changes, including reduced gas vesicle (GV) formation, antibiotic production, exoenzyme activity and virulence, together with increased motility. Transcriptional analyses showed reduced expression of the gas vesicle operons under both aerobic and microaerophilic conditions. Expression of draG in trans complemented some phenotypes, although restoration was partial and condition-dependent. A candidate promoter region within the draG-allP overlapping region displayed activity in a heterologous reporter system, suggesting potential transcriptional complexity within the locus. A second-site transposon insertion in allP suppressed selected phenotypes of the draG insertion mutant, indicating a genetic interaction within the draG-allP-rbkS locus. However, a contribution from altered rbkS expression cannot be excluded. Quantitative proteomics revealed extensive changes in protein abundance, including reduced abundance of the pleiotropic regulators RpoS and Rap. Together, these findings associate disruption of the draG-allP-rbkS locus with broad phenotypic and proteomic remodelling in Serratia ATCC 39006. Further studies using genetically resolved mutants and direct analysis of ADP-ribosylation will be required to distinguish the contributions of the individual genes and determine the underlying molecular mechanism.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001793",
+    "date": "2026-11-01",
+    "authors": "Sandoval CMC, Salmond GPC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077239",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43077239",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3782,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1099/mic.0.001793"
+    ],
+    "translation": {
+      "title": {
+        "hash": "544365d9ca0661a89c083b10b649885835b70a1296cf4a3d9a92b942a3a81d58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6df9fe25a062bcfc3653809c24ae228d0ebfb3b385fc25c7c1a6fe6124fcd833",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Serratia</i> sp. ATCC 39006における<i>draG-allP-rbkS</i>遺伝子座の破壊に伴う多面的な表現型およびプロテオームへの影響。",
+    "abstract_ja": "細菌において、二次代謝とガス胞の形成は環境および代謝シグナルと協調して行われるが、細胞代謝とこれらの複雑な挙動を結びつけるメカニズムは依然として十分に解明されていない。本研究では、予測されるADP-リボシルグリコヒドロラーゼをコードし、推定代謝遺伝子allPおよびrbkSの上流に位置するdraGにTn5挿入を有するSerratia sp. ATCC 39006変異株の特性解析を行った。この変異株では、ガス胞（GV）形成、抗生物質産生、エキソ酵素活性、および病原性の低下に加え、運動性の亢進を含む多面的形質の変化が認められた。転写解析の結果、好気的条件および微好気的条件の双方において、ガス胞オペロンの発現低下が認められた。trans-complementによるdraGの発現は一部の表現型を補完したが、その回復は部分的かつ条件依存的であった。draG-allP重複領域内の候補プロモーター領域は、異種レポーター系において活性を示し、当該遺伝子座内に潜在的な転写上の複雑性が存在することが示唆された。allPにおける第2部位のトランスポゾン挿入は、draG挿入変異株の特定の表現型を抑制し、draG-allP-rbkS遺伝子座内での遺伝的相互作用が示された。ただし、rbkSの発現変化による寄与も否定できない。定量プロテオミクス解析により、多面的形質調節因子であるRpoSおよびRapの発現低下を含む、タンパク質量の広範な変化が明らかになった。以上の知見を総合すると、draG-allP-rbkS遺伝子座の機能不全が、Serratia ATCC 39006における広範な表現型およびプロテオームのリモデリングに関連していることが示唆される。個々の遺伝子の寄与を区別し、その根底にある分子メカニズムを解明するためには、遺伝的に解析された変異株を用いたさらなる研究およびADP-リボシル化の直接解析が必要となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79039-x",
+    "title": "AI-driven discovery and engineering of human-derived protein scaffolds for mRNA delivery.",
+    "abstract": "Safe and effective gene delivery remains a central challenge for therapeutic applications. While non-viral and viral vectors have enabled substantial progress, their reliance on non-human components often triggers immune responses, limiting their use in chronic treatments. Here, we develop DeepDelivery, an artificial intelligence-driven platform to identify human proteins with scaffold potential for mRNA delivery. Proteome-scale screening nominated 512 candidates, and experimental validation show that 12 of 15 selected human proteins functioned as scaffold components that facilitated particle formation and mRNA delivery within a modular engineering framework. Notably, several tripartite motif (TRIM) family proteins, typically linked to antiviral responses, exhibit strong assembly and delivery activity. Model interpretability and perturbation analyses identify TRIM domain features that influenced prediction scores and guide TRIM25-specific domain engineering to improve delivery. Together, these results establish a framework for mining the human proteome for scaffold components of programmable mRNA delivery systems and for further exploring the design space of human-derived delivery architectures.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79039-x",
+    "date": "2026-10-31",
+    "authors": "Xun D, Li L, Zou J, Liu Y, Yang Z, Liang Q, Li K, Zhu Z, Zhang J, Lang L, Liu K, Wang X, Tian M, Chen G, Yang J, An B, Heng PA, Zhong C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43119983",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13823786",
+    "pmid": "43119983",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3914,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-79039-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6614fd84a5e555f742dbf856b6d4e269d419f03ea55b50e5f32170bdaf07e751",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38ebb98a83a79c3fb9cb2ebb5c3b82f92c5044132845ee0e522970137839b071",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNAデリバリー用ヒト由来タンパク質スキャフォールドのAI駆動型探索および設計",
+    "abstract_ja": "安全かつ効果的な遺伝子送達は、治療応用における中心的な課題であり続けている。非ウイルス性およびウイルス性ベクターによって大きな進展がもたらされたものの、非ヒト成分への依存がしばしば免疫応答を誘発するため、慢性疾患の治療への適用が制限されている。本研究では、mRNA送達の足場となる可能性を有するヒトタンパク質を同定するための、人工知能駆動型プラットフォーム「DeepDelivery」を開発した。プロテオームスケールのスクリーニングにより512個の候補が選定され、実験的検証の結果、選定された15個のヒトタンパク質のうち12個が、モジュール式エンジニアリングフレームワーク内で粒子形成とmRNA送達を促進する足場成分として機能することが示された。特筆すべきは、通常抗ウイルス応答に関連するいくつかのトリパーティットモチーフ（TRIM）ファミリータンパク質が、強力なアセンブリおよび送達活性を示す点である。モデルの解釈可能性および摂動解析により、予測スコアに影響を与えたTRIMドメインの特徴が特定され、送達を改善するためのTRIM25特異的ドメインエンジニアリングの指針となった。以上の結果を総合すると、プログラム可能なmRNA送達システムの足場成分をヒトプロテオームから探索し、ヒト由来送達アーキテクチャの設計空間をさらに探究するためのフレームワークが確立された。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012396",
+    "title": "Distinct regulatory pathways and activation kinetics define the temporal window of natural transformation in Staphylococcus aureus",
+    "abstract": "by Pierre Poirette, Shi Yuan Feng, Yolande Hauck, Yannis Arab, Sophie Quevillon-Cheruel, Stéphanie Marsin, Marine Rigot, Macha Dussouchaud, Roza Mohammedi, Thomas Hainaut, Paul Budisavljevic, Vincent Pennaneach, Nicolas Mirouze\n\nNatural transformation (NT), a major mechanism of horizontal gene transfer, promotes bacterial genome plasticity and contributes to the dissemination of antibiotic resistance. NT requires the development of competence, a transient and tightly regulated physiological state that is induced by environmental cues. Although competence has recently been demonstrated in the human pathogen Staphylococcus aureus, the regulatory architecture and temporal coordination governing its development remain poorly understood. Using a highly sensitive luciferase-based transcriptional reporter, we demonstrate that NT gene expression in S. aureus is transient, thereby defining a temporal window during which DNA uptake and recombination can occur. We further identify two classes of NT genes with distinct regulatory requirements and activation kinetics: Class I genes require both SigH and ComK1 and are activated approximately 2.5 hours later than Class II genes, which are regulated exclusively by ComK1. Mechanistically, we demonstrate that ComK1 activates sigH transcription, establishing a hierarchical regulatory cascade that explains its essential role in Class I gene expression. Finally, time-resolved transcriptomic analyses identify the global regulator CodY as an early regulator of competence differentially modulating comK1 and sigH transcription, thereby linking metabolic adaptation to competence development. Together, our findings define the regulatory architecture that governs competence development in S. aureus and reveal how a hierarchical cascade integrates environmental and metabolic cues to restrict horizontal gene transfer to a precise developmental window. This work provides a mechanistic framework for understanding how bacteria coordinate physiological adaptation with genome diversification through NT.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012396",
+    "date": "2026-12-04",
+    "authors": "Nicolas Mirouze",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012396",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6344,
+    "collected_at": "2026-12-05T01:57:28.935133+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1371/journal.pgen.1012396"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09c61e5be97ac420fcf757154e9e38e74d668746a476a9d31c5b986e13ae6996",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5a9efff10a2dcae6597e559365cb0e227dc3b33fd500ed492a374fc19bf13f30",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異なる調節経路と活性化速度論が、黄色ブドウ球菌における自然形質転換の時間的窓を規定している。",
+    "abstract_ja": "Pierre Poirette, Shi Yuan Feng, Yolande Hauck, Yannis Arab, Sophie Quevillon-Cheruel, Stéphanie Marsin, Marine Rigot, Macha Dussouchaud, Roza Mohammedi, Thomas Hainaut, Paul Budisavljevic, Vincent Pennaneach, Nicolas Mirouze 著\n\n水平遺伝子伝達の主要な機構である自然形質転換（NT）は、細菌のゲノム可塑性を促進し、抗生物質耐性の拡散に寄与する。NTには、環境シグナルによって誘導される一過性かつ厳密に制御された生理的状態であるコンピテンスの獲得が必要である。近年、ヒト病原体である黄色ブドウ球菌（Staphylococcus aureus）においてもコンピテンスが実証されたが、その獲得を司る調節機構および時間的協調については依然として十分に解明されていない。我々は、高感度なルシフェラーゼベースの転写レポーターを用いて、S. aureusにおけるNT遺伝子発現が一過性であることを実証し、これによりDNA取り込みと組換えが起こり得る時間的ウィンドウを定義した。さらに、異なる調節要件と活性化動態を持つ2種類のNT遺伝子を同定した。クラスI遺伝子はSigHとComK1の両方を必要とし、ComK1のみによって調節されるクラスII遺伝子よりも約2.5時間遅れて活性化される。機構的には、ComK1がsigHの転写を活性化し、クラスI遺伝子発現におけるその不可欠な役割を説明する階層的な調節カスケードを形成することを実証した。最後に、時間分解トランスクリプトーム解析により、グローバル調節因子CodYが、comK1およびsigHの転写を差異的に調節するコンピテンスの初期調節因子であることを同定し、代謝適応とコンピテンス獲得との関連性を明らかにした。以上の知見を総合すると、S. aureusにおけるコンピテンス獲得を司る調節機構が定義され、階層的なカスケードが環境および代謝シグナルを統合することで、水平遺伝子伝達を特定の発生ウィンドウに限定する仕組みが明らかになった。本研究は、細菌がNTを通じて生理的適応とゲノム多様化をいかに協調させているかを理解するための機構的枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79079-3",
+    "title": "The mcr-1-bearing IncI2 plasmid promotes persistence of MDR IncFII plasmids through PcnR-mediated cross-plasmid copy-number regulation.",
+    "abstract": "Plasmid coexistence is widespread in multidrug-resistant Escherichia coli, yet the mechanisms maintaining co-resident resistance plasmids remain unclear. Here, we show that an mcr-1-bearing IncI2 plasmid promotes persistence of a co-resident MDR IncFII plasmid by coordinating plasmid replication and physiology. Genomic analysis revealed recurrent co-detection of IncI2 and IncFII plasmids, whereas conjugation assays showed that this pattern was not explained by enhanced basal transfer. Instead, IncI2 plasmid increased IncFII stability under antibiotic-free conditions and was associated with elevated intracellular ATP levels, long-term competitive advantage, and reduced IncFII copy number. Mechanistically, we identified a conserved antisense RNA-like element, repA tap, and demonstrated that the IncI2-encoded ProQ/FinO protein PcnR binds repA tap, promotes its interaction with repA_IncFII mRNA, and represses RepA synthesis, thereby reducing IncFII copy number. Furthermore, mcr-1 was associated with increased pcnR expression. Together, these findings identify a previously unrecognized cross-plasmid regulatory mechanism that promotes persistence of high-risk resistance plasmid combinations.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79079-3",
+    "date": "2026-10-31",
+    "authors": "He K, Bai Y, Cui J, Dong Y, Xing S, Wei Z, Hao Z, Yang S, Geng R, Pan Y, He D, Ma X, Yuan L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43113687",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13820723",
+    "pmid": "43113687",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3915,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-79079-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a367ddc5e4599bc6486f61bf6c7c543abfb5db3b1af85c1ddd111c1201a5f044",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1df814d7adc47fdc8b089ab5a55635e8f3d19f345fd0e6a3cdb30e6ce129e4a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:24:56.897063+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MCR-1搭載IncI2プラスミドは、PcnRを介したプラスミド間コピー数調節により、MDR IncFIIプラスミドの持続性を促進する。",
+    "abstract_ja": "多剤耐性大腸菌ではプラスミドの共存が広く見られるが、共存耐性プラスミドを維持する機構は依然として不明である。本研究では、mcr-1を有するIncI2プラスミドが、プラスミドの複製と生理機能を協調させることで、共存するMDR IncFIIプラスミドの持続性を促進することを示す。ゲノム解析により、IncI2およびIncFIIプラスミドの反復的な共検出が認められた一方、接合アッセイでは、このパターンが基礎転移の亢進では説明されないことが示された。むしろ、IncI2プラスミドは抗生物質非存在条件下でIncFIIの安定性を高め、細胞内ATPレベルの上昇、長期的な競争優位性、およびIncFIIコピー数の減少と関連していた。機構的には、保存されたアンチセンスRNA様エレメントであるrepA tapを同定し、IncI2がコードするProQ/FinOタンパク質PcnRがrepA tapに結合してrepA_IncFII mRNAとの相互作用を促進し、RepA合成を抑制することでIncFIIコピー数を減少させることを実証した。さらに、mcr-1はpcnR発現の増加と関連していた。以上の知見を総合すると、高リスク耐性プラスミド組み合わせの持続性を促進する、これまで認識されていなかったクロスプラスミド調節機構が特定された。"
   }
 ]
