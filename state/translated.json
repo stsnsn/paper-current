@@ -377353,5 +377353,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "MCR-1搭載IncI2プラスミドは、PcnRを介したプラスミド間コピー数調節により、MDR IncFIIプラスミドの持続性を促進する。",
     "abstract_ja": "多剤耐性大腸菌ではプラスミドの共存が広く見られるが、共存耐性プラスミドを維持する機構は依然として不明である。本研究では、mcr-1を有するIncI2プラスミドが、プラスミドの複製と生理機能を協調させることで、共存するMDR IncFIIプラスミドの持続性を促進することを示す。ゲノム解析により、IncI2およびIncFIIプラスミドの反復的な共検出が認められた一方、接合アッセイでは、このパターンが基礎転移の亢進では説明されないことが示された。むしろ、IncI2プラスミドは抗生物質非存在条件下でIncFIIの安定性を高め、細胞内ATPレベルの上昇、長期的な競争優位性、およびIncFIIコピー数の減少と関連していた。機構的には、保存されたアンチセンスRNA様エレメントであるrepA tapを同定し、IncI2がコードするProQ/FinOタンパク質PcnRがrepA tapに結合してrepA_IncFII mRNAとの相互作用を促進し、RepA合成を抑制することでIncFIIコピー数を減少させることを実証した。さらに、mcr-1はpcnR発現の増加と関連していた。以上の知見を総合すると、高リスク耐性プラスミド組み合わせの持続性を促進する、これまで認識されていなかったクロスプラスミド調節機構が特定された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "meta-analysis",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78592-9",
+    "title": "Ancestry-specific and multi-ancestry genome-wide association studies of restless legs syndrome.",
+    "abstract": "Restless legs syndrome is a neurological disorder that disrupts sleep and quality of life, but its genetics have mostly been studied in individuals of European ancestry. Here, we perform GWAS of restless legs syndrome using data from individuals of African, Latin American, and European ancestry, followed by a multi-ancestry meta-analysis. We leverage biobank-based cohorts that established RLS diagnosis using validated clinical criteria, allowing for precise phenotypic characterization. We perform ancestry-specific association studies and post-GWAS analyses to prioritize candidate genes. Our analyses reveal ancestry differences in the genetics of restless legs syndrome. At the MEIS1 and BTBD9 loci, lead variants showed lower allele frequencies and did not reach genome-wide significance in African ancestry. We identify ancestry-specific and shared risk loci, including novel associations near GYPC/TEX51 and PRIMA1 in African ancestry and ISX in Latin American ancestry. The European meta-analysis identifies 11 additional loci and replicates 50 previously reported associations. The combined multi-ancestry analysis finds ten new loci. This multi-ancestry study broadens the genetic understanding of restless legs syndrome, and the absence or reduced frequency of key European restless legs syndrome alleles in individuals of African ancestry provides insights into known epidemiological differences.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78592-9",
+    "date": "2026-10-30",
+    "authors": "Akçimen F, Medeiros M, Cederberg KLJ, Khani M, Roth AB, Nalls MA, Bandres-Ciga S, Dion PA, Rouleau G, Mignot E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43108143",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13816961",
+    "pmid": "43108143",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3944,
+    "collected_at": "2026-12-05T01:47:00.944559+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-78592-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "056f819e264456308182a60332a16215f7c3659907d158e9d63d88359312232f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8efdd77510d09c2ed6866438c9703bde663b7e58134de7cf27baed2e2247052d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "むずむず脚症候群に関する祖先特異的および多祖先的なゲノムワイド関連解析。",
+    "abstract_ja": "むずむず脚症候群は、睡眠や生活の質を損なう神経疾患であるが、その遺伝学は主に欧州系祖先の個人を対象に研究されてきた。本研究では、アフリカ系、ラテンアメリカ系、および欧州系祖先の個人のデータを用いてむずむず脚症候群のGWASを実施し、続いて多祖先メタ解析を行った。検証済みの臨床基準を用いてRLSの診断を確立したバイオバンクベースのコホートを活用し、精密な表現型特性解析を可能にした。祖先特異的な関連解析およびGWAS後の解析を実施し、候補遺伝子の優先順位付けを行った。解析の結果、むずむず脚症候群の遺伝学における祖先間の差異が明らかになった。MEIS1およびBTBD9遺伝子座において、リードバリアントはアレル頻度が低く、アフリカ系祖先ではゲノムワイドな有意性に達しなかった。我々は、アフリカ系祖先におけるGYPC/TEX51およびPRIMA1近傍の新規関連や、ラテンアメリカ系祖先におけるISXを含む、祖先特異的および共通のリスク遺伝子座を同定した。欧州系メタ解析では、さらに11個の遺伝子座が同定され、既報の50件の関連が再現された。統合的な多祖先解析により、10個の新規遺伝子座が発見された。この多祖先研究は、むずむず脚症候群の遺伝学的理解を広げるものであり、アフリカ系祖先の個人において主要な欧州系むずむず脚症候群アレルが欠如しているか、あるいは頻度が低いことは、既知の疫学的差異に関する知見を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771095",
+    "title": "A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research",
+    "abstract": "The rapid introduction of chemicals into the environment has exceeded the proposed planetary boundary for novel entities, meaning that pollution is occurring at a rate beyond our capacity to monitor and manage. Bacteria in aquatic environments encounter a plethora of chemicals, yet experimental data on their biological effects, including their potential to select for antimicrobial resistance (AMR), are limited. This prevents their comprehensive environmental risk assessment. We propose that insights from antibiotic physicochemical properties and Gram-negative bacterial membrane permeability can be used to identify and prioritise pollutants for future study. We used physicochemical properties associated with Gram-negative bacteria uptake and intracellular accumulation to evaluate a diverse set of 100 pollutants. Our goal was not to ascribe co-selective activity, but to identify pollutants with the potential for uptake and accumulation, and hence potential antimicrobial activity, to be prioritised for further study. We grouped pollutants into three prioritisation categories: 1) favourable for both porin-mediated uptake and intracellular accumulation, 2) favourable for porin-mediated uptake, and 3) accumulation potential. This framework highlighted 18 compounds, notably non-antibiotic drugs and metabolites, including: metformin, guanylurea, sitagliptin, amphetamine, gabapentin, ketamine, and sertraline, for further investigation for antimicrobial activity and potential AMR selection at environmentally relevant concentrations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771095",
+    "date": "2026-12-04",
+    "authors": "Rossiter, E. L., Hayes, A., Recker, M., Schmidt, W., Buckling, A. J., Gaze, W. H., Kasprzyk-Hordern, B., Murray, A. K.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771095v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6345,
+    "collected_at": "2026-12-05T01:57:28.935133+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.771095"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a84eb78d4b80eb73d804acffeb70f000a42c54f5b32f8bd7fd70d524fba9a48",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9455c1138c17b71f9ff9a6cdef59b1b6de57e2593572c16234b9677a78971fc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬剤耐性を選抜し得る水生汚染物質を同定するための新規アプローチ：環境リスク評価研究における化合物の優先順位付け",
+    "abstract_ja": "環境中への化学物質の急速な流入により、新規物質の提案された地球境界を超えており、汚染が我々の監視・管理能力を上回る速度で進行している。水圏環境の細菌は多種多様な化学物質に曝露されているが、薬剤耐性（AMR）の選択圧となる可能性を含む、それらの生物学的影響に関する実験データは限られている。このため、包括的な環境リスク評価を行うことが困難となっている。我々は、抗生物質の物理化学的特性およびグラム陰性菌の細胞膜透過性から得られる知見を、今後の研究に向けた汚染物質の同定および優先順位付けに活用できることを提案する。我々は、グラム陰性菌の取り込みおよび細胞内蓄積に関連する物理化学的特性を用いて、100種類の多様な汚染物質を評価した。我々の目的は、共選択活性を帰属させることではなく、取り込みおよび蓄積の可能性、ひいては潜在的な抗菌活性を有し、さらなる研究の優先対象とすべき汚染物質を同定することであった。汚染物質を、1) ポリン介在性の取り込みと細胞内蓄積の両方に好適、2) ポリン介在性の取り込みに好適、3) 蓄積能、という3つの優先順位付けカテゴリーに分類した。この枠組みにより、特に非抗生物質薬およびその代謝物を含む18種類の化合物（メトホルミン、グアニル尿素、シタグリプチン、アンフェタミン、ガバペンチン、ケタミン、セルトラリンなど）が抽出され、環境的に意味のある濃度における抗菌活性および潜在的なAMR選択圧についてさらなる調査を行うこととなった。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771094",
+    "title": "A global infant gut metagenomic resource identifies factors shaping the early-life microbiota",
+    "abstract": "The gut microbiota is a key driver of development during early life, but the rules shaping microbial colonization and succession during this critical window are not well established. To address this knowledge gap, we created a database of healthy human infant gut metagenomic data from 12 countries, termed metaGLOBES, with metadata on age, diet, and host environment. Using metaGLOBES, we identified healthcare access and quality, a proxy variable for the host environment, as the best predictor of community structure and function. metaGLOBES determined that pathogen colonization is common in infants; however, bacterial pathogen prevalence differed across populations. Computational modeling revealed distinct predicted gut metabolic environments across populations, but in silico invasion assays suggested uniform susceptibility to pathogen colonization, implying that differential pathogen prevalence could be explained by exposure. This work provides a vital resource for infant microbiota research and demonstrates the host environment shapes the early life gut microbiome.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771094",
+    "date": "2026-12-04",
+    "authors": "Tiffany, C., Carr, A. V., Tanes, C. E., Gibbons, S. M., Zackular, J. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771094v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "database",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6346,
+    "collected_at": "2026-12-05T01:57:28.935133+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.771094"
+    ],
+    "translation": {
+      "title": {
+        "hash": "76af9855688ef3bca6de4e56f4f7a20235c3c2798fd338ee1326ffd6708223ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "25e7feefd39109f5f6726bda1c5ffc7607688f36d1cc05c848a3af4c6cec33b0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "世界的な乳児腸内メタゲノムリソースにより、生後早期の微生物叢を形成する因子が同定された",
+    "abstract_ja": "腸内細菌叢は生後早期の発達における重要な駆動因子であるが、この臨界期における微生物の定着と遷移を規定する規則は十分に解明されていない。この知見の空白を埋めるため、我々は12カ国の健康なヒト乳児の腸内メタゲノムデータからなるデータベース「metaGLOBES」を構築し、年齢、食事、および宿主環境に関するメタデータを付与した。metaGLOBESを用いて、宿主環境の代理変数である医療アクセスと医療の質が、微生物群集の構造と機能の最良の予測因子であることを明らかにした。metaGLOBESの解析により、乳児において病原体の定着が一般的であることが判明したが、細菌性病原体の保有率は集団間で異なっていた。計算モデリングにより、集団間で異なる腸内代謝環境が予測されたが、in silico侵入アッセイでは病原体定着に対する感受性が均一であることが示唆され、病原体保有率の差は曝露によって説明できる可能性が示された。本研究は、乳児の微生物叢研究にとって不可欠なリソースを提供するとともに、宿主環境が生後早期の腸内マイクロバイオームを形成することを実証するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.768039",
+    "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
+    "abstract": "Ancient DNA research has substantially advanced our understanding of the second plague pandemic. Yet, significant geographic gaps in the archaeogenetic record limit the reconstruction of the pandemic's spatiotemporal dynamics, such as the geographic reach of individual outbreaks and the routes through which the disease spread. Here, we present nine Yersinia pestis genome-wide datasets from medieval and early modern Bruges, providing the first high-coverage data from Belgium. Metagenomic screening of individuals from two parish cemeteries revealed the presence of multiple pathogens in this medieval metropole, including Treponema pallidum, Escherichia coli, human parvovirus B19 and hepatitis B virus. Notably, we detect a high frequency of Y. pestis infection, reaching 25% in one cemetery, despite sampling being restricted to attritional burial contexts. The recovered genomes comprised four distinct strains, enabling their association with multiple outbreaks in Bruges spanning approximately two centuries. In addition, the analysis of previously unrecognized archival sources provides the first quantitative data on medieval plague mortality in the city. These records reveal multiple mortality peaks during the 14th and 15th centuries but provide no evidence for sex selectivity or a consistent overrepresentation of younger individuals, the latter contrasting with what has previously been observed for some European epidemic cemeteries associated with the second plague pandemic. Together, this study integrates genomic, archival, and archaeological evidence to reveal the temporal, spatial, and social dimensions of plague recurrence in a major medieval commercial center.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.768039",
+    "date": "2026-12-04",
+    "authors": "Poulain, M., Gaul, E., Speecke, M., Dolman, N., Wittebroodt, J., Mitchell, C. A., Tondini, T., Chimenes, A., Utge, J., Bon, C., De Mulder, J., Posth, C., Spyrou, M. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768039v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "metagenom",
+        "metagenomic",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6347,
+    "collected_at": "2026-12-05T01:57:28.935133+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.768039"
+    ],
+    "translation": {
+      "title": {
+        "hash": "237b21a7ea4917369faccb94edbd1efb70cf6d54d9c867d54e5a28d4a26ed2d2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f8fb84d09194e070139eeec0f8fa6330cd24ba096b2da33c1e2f489e3fd4f265",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T02:27:52.037059+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブルージュ＝ラ・モルト：中世の大都市における第二次ペスト流行",
+    "abstract_ja": "古代DNA研究により、第二次ペスト・パンデミックに関する理解は大幅に進展した。しかし、考古遺伝学的記録における顕著な地理的空白が、個々のアウトブレイクの地理的範囲や疾患の伝播経路といった、パンデミックの時空間的動態の再構築を制限している。本研究では、中世および近世のブルージュにおけるYersinia pestisのゲノムワイドデータセット9件を提示し、ベルギー初の高カバレッジデータを提供する。2つの教区墓地の個体を対象としたメタゲノムスクリーニングにより、この中世の大都市において、Treponema pallidum、Escherichia coli、ヒトパルボウイルスB19、およびB型肝炎ウイルスを含む複数の病原体の存在が明らかになった。特筆すべきは、サンプリングが摩耗埋葬の状況に限定されていたにもかかわらず、ある墓地では25%に達するというY. pestis感染の高い頻度が検出されたことである。回収されたゲノムは4つの異なる株で構成されており、これによりブルージュにおける約2世紀にわたる複数のアウトブレイクとの関連付けが可能となった。さらに、これまで認識されていなかったアーカイブ資料の分析により、同市における中世ペストの死亡率に関する初の定量的データが得られた。これらの記録は、14世紀から15世紀にかけて複数の死亡ピークがあったことを明らかにしているが、性選択性や、若年個体の一貫した過剰代表を示す証拠は認められなかった。後者は、第二次ペスト・パンデミックに関連する一部の欧州の疫病墓地でこれまで観察されてきた傾向とは対照的である。総じて、本研究はゲノム、アーカイブ、および考古学的証拠を統合し、中世の主要な商業中心地におけるペスト再発の時間的、空間的、および社会的側面を明らかにするものである。"
   }
 ]
