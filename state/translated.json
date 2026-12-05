@@ -377957,5 +377957,225 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "世紀規模の酸化還元変化が無酸素湖底堆積物におけるゲノム解像度の微生物機能ネットワークを再編する",
     "abstract_ja": "過去1世紀にわたり、環境変化によって高地湖の堆積物における酸化還元状態が変化してきたが、こうした長期的な変化がゲノムレベルで解析可能な微生物の機能構成をどのように再形成するのかについては、依然として十分に解明されていない。本研究では、対照的な栄養状態を持つ高地湖の100年規模の堆積物記録から回収した198個のメタゲノムアセンブルゲノムを解析し、微生物ゲノムを炭素・窒素・硫黄（C-N-S）循環機能に結びつける時間的MAG-KEGGオーソロジー（MAG-KO）二部構成ネットワークを再構成した。我々は、堆積物の酸化還元状態の長期的変化が微生物の系統組成、分類学的多様性、および機能的遺伝子配分を再形成し、C-N-S循環能の協調的な再編成を促したことを示す。交差適合因果機械学習および区分線形回帰を用いることで、気候変動と栄養塩負荷が微生物機能ネットワークを再編成する重要な媒介因子として、酸化還元状態をさらに特定した。貧栄養湖では、酸化還元動態が気候変動と栄養塩負荷によって共同で調節されていたのに対し、富栄養湖では、栄養塩の濃縮が主に酸化還元変動を増幅させていた。これらの対照的な酸化還元軌跡は、無酸素湖において気候変動と栄養塩負荷が微生物の機能構成を異なる形で形作るという、酸化還元媒介メカニズムを浮き彫りにしている。\nビデオ抄録"
+  },
+  {
+    "id": "10.64898/2026.12.03.770804",
+    "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
+    "abstract": "Defence systems in bacteria are both diverse and sparsely distributed. The pan-immunity model proposes this distribution derives from costs associated with defence system carriage, combined with transient benefits and horizontal transmission. However, uncertainty both about the molecular basis for carriage costs and the context in which such costs are relevant, limits robust eco-evolutionary predictions of pan-immunity. Here we show that defending against conjugative plasmids can be lethal. In Escherichia coli, carriage of restriction-modification systems prevented plasmids from establishing entry exclusion, leaving cells exposed to lethal zygosis - death caused by unregulated conjugative mating. Lethal zygosis occurred across plasmid families and all major restriction-modification types, promoted by both efficient plasmid transfer and efficient restriction. Further, competitive dynamics in freely encountered coexistent natural isolates was mediated by a native defence system causing lethal zygosis. Costs varied drastically between plasmid-defence combinations, and were comparable in magnitude to the opportunity cost of blocking beneficial plasmids. A model incorporating these high, environment-dependent costs reproduced the rarity and coexistence patterns of defence systems observed in genomic data. Defence against plasmids thus emerges as a major, overlooked force shaping the distribution of bacterial immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.770804",
+    "date": "2026-12-04",
+    "authors": "Nenninger, A., Kikodze, E., Johnston, P. R., Matthews, A. C., Pulavan, N., Lehtinen, S., Dimitriu, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6350,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.770804"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f83520d6c9b48b8a4435585eebf0d7695b9fea1b3863c3b2bf22dc9af28ff5ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4df0d9e359a587219510fb968e93484530395dcb15224ec635ef54b8b5ba7fa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミドに対する免疫コストが高く変動しやすいため、細菌における防御系の分布はまばらとなっている。",
+    "abstract_ja": "細菌における防御システムは、多様であると同時に分布がまばらである。汎免疫モデルでは、この分布が、防御システムの保有に伴うコストに、一過性の利益および水平伝播が組み合わさることで生じると提唱されている。しかし、保有コストの分子基盤およびそのようなコストが関連する文脈の双方における不確実性が、汎免疫に関する頑健な生態進化的予測を制限している。本研究では、接合性プラスミドに対する防御が致死的となり得ることを示す。大腸菌（Escherichia coli）において、制限修飾システムの保有はプラスミドによる侵入排除の確立を妨げ、細胞を致死的接合（制御不能な接合交配による死）にさらした。致死的接合は、プラスミドファミリーおよびすべての主要な制限修飾型にわたって発生し、効率的なプラスミド転移と効率的な制限の双方によって促進された。さらに、自由に遭遇する共存天然分離株間の競争動態は、致死的接合を引き起こす天然の防御システムによって媒介されていた。コストはプラスミド防御の組み合わせによって劇的に異なり、有益なプラスミドを遮断することの機会費用と同程度の大きさであった。これらの環境依存的な高コストを組み込んだモデルは、ゲノムデータで観察された防御システムの希少性と共存パターンを再現した。したがって、プラスミドに対する防御は、細菌の免疫分布を形作る主要でありながら見落とされてきた要因として浮かび上がる。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771085",
+    "title": "Age and sex shape the cellular and molecular architecture of human antiviral immunity",
+    "abstract": "Age and sex shape immune response variation, yet their interplay with pathogen exposure, sex-chromosome biology, and genetics remains unclear. We profiled blood cells from 384 age- and sex-stratified individuals by single-cell transcriptomics with and without viral stimulation. Over half of age-associated effects emerge only upon viral challenge, whereas sexual dimorphism is largely pre-established at baseline. Age and sex exert predominantly additive and directionally concordant effects, with virus-induced genes more highly expressed in younger individuals and females. While X-chromosome inactivation escape remains largely stable across age and cellular states, Y-chromosome loss remodels antiviral programs in innate cells. Importantly, Y-chromosome loss in regulatory T cells can arise after T-cell receptor rearrangement, identifying another route to mosaicism beyond age-associated hematopoietic progenitor inheritance. Furthermore, we show that genotype-by-age and genotype-by-sex interactions frequently involve stimulation-responsive genetic effects. These findings reveal how age and sex shape the context-dependent cellular and molecular architecture of human antiviral immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771085",
+    "date": "2026-12-04",
+    "authors": "Sharawy, M., Bisiaux, A., Madacki, J., Li, Z., Castelo-Martinez, L., Aquino, Y., Parasayan, O., Khaled, M., Reid, C., Bigot, T., Bondet, V., Dubois, F., Rahal, F., Dott, T., Culina, S., Jagla, B., Hasan, M., Duffy, D., Patin, E., Rotival, M., Quintana-Murci, L., the Milieu Interieur Consortium",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771085v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6351,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.04.771085"
+    ],
+    "translation": {
+      "title": {
+        "hash": "55357cef5dfd10d95bf4ecb384b1aa87b92f7a9f3d1c5047c9ae1c2286ad397e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "017b391ea1a3e58a6479be34e2a70eddf5d5a495a5cba84aa64852bc5be08dac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "年齢と性別がヒトの抗ウイルス免疫の細胞・分子構造を規定する",
+    "abstract_ja": "年齢と性は免疫応答の変動を規定するが、病原体曝露、性染色体生物学、および遺伝学との相互作用については依然として不明である。我々は、ウイルス刺激の有無によるシングルセルトランスクリプトミクスを用いて、年齢および性で層別化した384名の血液細胞のプロファイル解析を行った。年齢に関連する影響の半数以上はウイルス負荷によって初めて現れる一方、性的二型はベースライン時点で概ね確立されている。年齢と性は主に相加的かつ方向性が一致する影響を及ぼし、ウイルス誘導遺伝子は若年者および女性においてより高く発現していた。X染色体不活性化の逃避は年齢や細胞状態を問わず概ね安定している一方、Y染色体の喪失は自然細胞における抗ウイルスプログラムを再構築する。重要な点として、制御性T細胞におけるY染色体の喪失はT細胞受容体の再構成後に生じ得ることから、年齢に関連する造血前駆細胞の継承以外のモザイク化への別の経路が特定された。さらに、遺伝子型×年齢および遺伝子型×性の相互作用には、刺激応答性の遺伝的影響が頻繁に関与していることを示す。これらの知見は、年齢と性がヒトの抗ウイルス免疫の文脈依存的な細胞・分子構造をどのように規定しているかを明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771104",
+    "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+    "abstract": "Archived formalin-fixed, paraffin-embedded (FFPE) tissues provide an important resource for studying host-microbiome relationships, but recovering spatially resolved microbial transcripts from fixed specimens remains challenging. Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host and microbial RNAs within the same FFPE section. In colon tissue from gnotobiotic mice carrying a defined 22-species community, the method recovered host and bacterial transcripts at 50-{micro}m spatial resolution, showed concordant profiles across replicate sections, and yielded species-level RNA profiles broadly concordant with bulk metagenomic measurements. Gene-level maps revealed spatial heterogeneity in bacterial RNA signals and their correlations with host transcripts. Application to a dextran sulfate sodium colitis model captured differences in microbial RNA distributions and host transcriptional programs between control and treated sections. We also profiled host and microbial RNAs in two archived human colon specimens. The microDBiT-FFPE workflow extends joint host-microbiome transcript analysis to preserved tissues and provides a framework for investigating microbial transcriptional patterns in their anatomical context.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771104",
+    "date": "2026-12-04",
+    "authors": "Liu, Y., He, S., Li, G., Gao, F., Song, D., Wang, D., Di, X., Lin, L., Xu, J., Maqsood, M., Mirza, H., Palm, N. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771104v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6352,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.771104"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc04b0510aad772f42fc4ad21e8ddf1bd87a609eb5807cdb5df279edfe8d1206",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b8bdc03d79fc90c4c17a581603977e136536a893445a2a759ae09e7aa4e8568",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FFPE組織における宿主および微生物RNAの空間分解能プロファイリング",
+    "abstract_ja": "アーカイブされたホルマリン固定・パラフィン包埋（FFPE）組織は、宿主とマイクロバイオームの関係を研究するための重要なリソースとなるが、固定標本から空間分解能を有する微生物転写産物を回収することは依然として困難である。本研究では、細菌細胞壁の透過化、in situ RNAポリアデニル化、オリゴ(dT)およびランダムプライミングによる捕捉、ならびにrRNA枯渇を組み合わせた決定論的なマイクロ流体バーコーディングワークフロー「microDBiT-FFPE」を開発し、同一のFFPE切片内における宿主および微生物RNAのプロファイリングを行った。定義された22種のコミュニティを保持するgnotobioticマウスの結腸組織において、本手法は50-{micro}mの空間分解能で宿主および細菌の転写産物を回収し、反復切片間で一致したプロファイルを示し、バルクメタゲノム測定値と概ね一致する種レベルのRNAプロファイルを得た。遺伝子レベルのマップにより、細菌RNAシグナルの空間的不均一性と、宿主転写産物との相関が明らかになった。デキストラン硫酸ナトリウム大腸炎モデルへの適用では、対照切片と処理切片の間で、微生物RNA分布および宿主転写プログラムの相違が認められた。また、アーカイブされた2つのヒト結腸標本においても宿主および微生物RNAのプロファイリングを行った。microDBiT-FFPEワークフローは、宿主とマイクロバイオームの統合的な転写解析を保存組織へと拡張し、解剖学的文脈における微生物転写パターンを調査するための枠組みを提供するものである。"
   }
 ]
