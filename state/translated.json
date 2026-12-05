@@ -378177,5 +378177,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "FFPE組織における宿主および微生物RNAの空間分解能プロファイリング",
     "abstract_ja": "アーカイブされたホルマリン固定・パラフィン包埋（FFPE）組織は、宿主とマイクロバイオームの関係を研究するための重要なリソースとなるが、固定標本から空間分解能を有する微生物転写産物を回収することは依然として困難である。本研究では、細菌細胞壁の透過化、in situ RNAポリアデニル化、オリゴ(dT)およびランダムプライミングによる捕捉、ならびにrRNA枯渇を組み合わせた決定論的なマイクロ流体バーコーディングワークフロー「microDBiT-FFPE」を開発し、同一のFFPE切片内における宿主および微生物RNAのプロファイリングを行った。定義された22種のコミュニティを保持するgnotobioticマウスの結腸組織において、本手法は50-{micro}mの空間分解能で宿主および細菌の転写産物を回収し、反復切片間で一致したプロファイルを示し、バルクメタゲノム測定値と概ね一致する種レベルのRNAプロファイルを得た。遺伝子レベルのマップにより、細菌RNAシグナルの空間的不均一性と、宿主転写産物との相関が明らかになった。デキストラン硫酸ナトリウム大腸炎モデルへの適用では、対照切片と処理切片の間で、微生物RNA分布および宿主転写プログラムの相違が認められた。また、アーカイブされた2つのヒト結腸標本においても宿主および微生物RNAのプロファイリングを行った。microDBiT-FFPEワークフローは、宿主とマイクロバイオームの統合的な転写解析を保存組織へと拡張し、解剖学的文脈における微生物転写パターンを調査するための枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.isci.2026.117967",
+    "title": "An orthogonal Cro/O<sub>R</sub>3 system reveals an influence of astrocytes on motor neuron positioning.",
+    "abstract": "Multiplex and orthogonal control of gene expression is increasingly required to experimentally dissect how multicellular biological systems are organized and function. Here, we introduce a phage-derived Cro/OR3 binary system for transcriptional activation that functions robustly in zebrafish and human cells. A Cro repressor fused to the VP16 activation domain efficiently drives expression of OR3 operator-linked genes, and its activity can be targeted to specific cell populations using enhancer/promoter-controlled zebrafish lines. As a proof of concept, we perturb glutamate transporter Glast/slc1a3b-expressing cells by Cro/OR3-mediated expression of a human ataxia-associated, uptake-deficient Glast/slc1a3b variant, resulting in impaired astrocyte development and central canal malformation, accompanied by uncoordinated locomotion. Concurrent Gal4/UAS-mediated visualization reveals markedly disrupted positioning of motor neurons, suggesting that astrocyte-mediated glutamate homeostasis contributes to their proper positioning during spinal circuit assembly. Together, these results establish the Cro/OR3 system as an orthogonal platform for targeted gene expression, enabling mechanistic dissection of multicellular systems.",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.117967",
+    "date": "2026-10-27",
+    "authors": "Nakajo H, Saka K, Yoshida Y, Yamaura S, Mouri N, Kawamoto S, Asakawa K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43116155",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818956",
+    "pmid": "43116155",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4206,
+    "collected_at": "2026-12-05T19:15:05.603615+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1016/j.isci.2026.117967"
+    ],
+    "translation": {
+      "title": {
+        "hash": "15d02596bad9c8b4e964d394bd799850c1e81ef4729d245ace11d24c704ab266",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b13bf8b4b5bb599747c2ca617bb9a23a5aadf19f64e8f1e59aa87207ae6168e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "直交するCro/O<sub>R</sub>3系は、運動ニューロンの局在に対するアストロサイトの影響を明らかにする。",
+    "abstract_ja": "多細胞生物系がどのように構成され、機能しているかを実験的に解析するためには、遺伝子発現の多重かつ直交的な制御がますます求められている。本研究では、ゼブラフィッシュおよびヒト細胞において頑健に機能する、ファージ由来の転写活性化用Cro/OR3バイナリーシステムを紹介する。VP16活性化ドメインに融合したCroリプレッサーは、OR3オペレーター連結遺伝子の発現を効率的に誘導し、その活性はエンハンサー／プロモーター制御ゼブラフィッシュ系統を用いて特定の細胞集団を標的とすることができる。概念実証として、Cro/OR3を介したヒト運動失調症関連・取り込み欠損型Glast/slc1a3b変異体の発現により、グルタミン酸トランスポーターGlast/slc1a3b発現細胞に摂動を与えたところ、アストロサイトの発達不全と中心管の形成異常が生じ、協調を欠いた運動が認められた。同時にGal4/UASを介した可視化を行ったところ、運動ニューロンの配置が著しく乱れていることが明らかになり、アストロサイトを介したグルタミン酸恒常性が、脊髄回路構築時の適切な配置に寄与していることが示唆された。以上の結果を総合すると、Cro/OR3システムは標的遺伝子発現のための直交的なプラットフォームとして確立され、多細胞系のメカニズム解析を可能にする。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag327",
+    "title": "From SCUBA to spectra: Broadly applicable methods for coral metabolomics research",
+    "abstract": "AbstractCorals represent a complex assemblage consisting of a host cnidarian, symbiotic dinoflagellate microalgae, and associated microbiomes and viromes, collectively called the coral holobiont. Corals are foundational to tropical reefs, yet their global decline due to climate change and other stressors creates an uncertain future for this valuable ecosystem. Metabolomics is a powerful means to unravel biochemical interactions within the holobiont that underpin coral resilience and adaptation. However, the remote nature of reefs and the analytical demands of this technique often limit its application. Untargeted metabolomics presents analytical challenges that are amplified in complex samples like corals, such as identifying the biological source of metabolites. Here, we evaluate how different sample fixation methods and time delays before storage—unavoidable in field contexts—affect coral metabolome profiles. We further present a framework for mapping metabolites in holobiont samples to their coral host and algal symbiont origins and introduce a spectral library to improve and automate annotation of coral lipids. Additionally, we demonstrate how single samples can be used concurrently for metabolomics, DNA amplification, and proteomics. Together, our study provides a streamlined, field-adaptable workflow for coral metabolomics that enables larger-scale studies and broader adoption of metabolomics in coral reef research and conservation.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag327",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag327/9191249?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dinoflagellate",
+        "metabolomic",
+        "method",
+        "microalgae",
+        "microbiome",
+        "microbiomes",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6353,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag327"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8e80830b31b04ae81b9a9606d8fa51bd5b07cb5bb5c750f9e603359bbf02e071",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08ddd672297284909fe32ddd25cf8ccd1f079933f62c15875f38d3e27c478c35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SCUBAからスペクトルへ：サンゴメタボロミクス研究における汎用的な手法",
+    "abstract_ja": "要旨 サンゴは、宿主となる刺胞動物、共生する渦鞭毛藻類、および関連する微生物叢とウイルス叢からなる複雑な集合体であり、総称してサンゴホロビオントと呼ばれる。サンゴは熱帯サンゴ礁の基盤となる存在であるが、気候変動やその他のストレス要因による世界的な減少が、この貴重な生態系の先行きを不透明にしている。メタボロミクスは、サンゴの回復力と適応を支えるホロビオント内の生化学的相互作用を解明するための強力な手段である。しかし、サンゴ礁の遠隔地という特性や本手法の解析上の要求事項により、その適用が制限されることが多い。非標的型メタボロミクスは、代謝物の生物学的由来の特定など、サンゴのような複雑な試料において増幅される解析上の課題を伴う。本研究では、野外環境で不可避となる異なる試料固定法や保存前の時間遅延が、サンゴのメタボロームプロファイルにどのような影響を及ぼすかを評価する。さらに、ホロビオント試料中の代謝物を、宿主であるサンゴおよび共生藻類の由来へとマッピングするためのフレームワークを提示するとともに、サンゴ脂質のアノテーションを改善・自動化するためのスペクトルライブラリを導入する。加えて、単一の試料をメタボロミクス、DNA増幅、およびプロテオミクスに同時に利用する方法を実証する。以上の研究を総合すると、本研究はサンゴメタボロミクスのための効率的で野外適応型のワークフローを提供し、より大規模な研究や、サンゴ礁の研究および保全におけるメタボロミクスのより広範な導入を可能にする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "research support, u.s. gov't, non-p.h.s.",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79011-9",
+    "title": "Lipid stoichiometry and biomarkers reflect microbial acclimation and nutrient stress across the Atlantic Ocean.",
+    "abstract": "The stoichiometry of particulate organic matter (POM) in the ocean influences global elemental cycles, but elemental distributions within macromolecule classes that comprise POM (e.g. lipids) are poorly constrained. Using publicly available datasets of lipids, nutrients, and POM stoichiometry, we conduct a basin-scale survey of lipid stoichiometry spanning the western Atlantic Ocean from ~40°S to ~55°N, and demonstrate that surface ocean lipid stoichiometry variability is primarily linked to phosphate availability and is strongly correlated with POM stoichiometry. We evaluate lipid biomarkers of nutrient scarcity, finding they are not uniformly in agreement. We then describe a lipid class, diacylglycerylcarboxyhydroxysulfocholine, only known in the coccolithophore genus Gephyrocapsa, potentially indicative of nitrogen and phosphorus stress. We advance three biomarkers of nutrient scarcity, specific to oligotrophic heterotrophic bacteria and to the coccolithophore, G. (ex Emiliania) huxleyi, and elucidate a transition from nitrogen to phosphorus stress in the Atlantic Ocean.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79011-9",
+    "date": "2026-10-28",
+    "authors": "Lowenstein DP, Holm HC, Fredricks HF, Van Mooy BAS.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43086235",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13809061",
+    "pmid": "43086235",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 4158,
+    "collected_at": "2026-12-05T19:15:05.603615+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1038/s41467-026-79011-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f0fba20588f2bf584587a0af65fe03a9f8d954a27a14b2df6bc7108793d3d626",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "af50f23ef765d1f8fddfac23bb245f00cbc1ff76c7984a4a8c3437fbc4529040",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "脂質化学量論およびバイオマーカーは、大西洋全域における微生物の順化と栄養ストレスを反映している。",
+    "abstract_ja": "海洋における粒子状有機物（POM）の化学量論は地球規模の元素循環に影響を及ぼすが、POMを構成する高分子クラス（例：脂質）内の元素分布については十分に制約されていない。我々は、公開されている脂質、栄養塩、およびPOM化学量論のデータセットを用い、南緯約40°から北緯約55°にわたる大西洋西部を対象とした海盆規模の脂質化学量論調査を実施し、表層海洋における脂質化学量論の変動が主にリン酸塩の利用可能性に関連しており、POM化学量論と強い相関があることを示した。さらに、栄養塩欠乏の脂質バイオマーカーを評価したところ、それらが一様に一致しているわけではないことが判明した。次に、コッコリス藻類の属であるGephyrocapsa属にのみ知られる脂質クラス、ジアシルグリセリルカルボキシヒドロキシスルホコリンについて記述し、これが窒素およびリンストレスの指標となる可能性を示した。我々は、貧栄養性従属栄養細菌およびコッコリス藻類G. (ex Emiliania) huxleyiに特異的な3種類の栄養塩欠乏バイオマーカーを提示し、大西洋における窒素ストレスからリンストレスへの移行を解明した。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag346",
+    "title": "Substrate toxicity constrains beneficiary persistence in spatially expanding microbial communities",
+    "abstract": "AbstractMicroorganisms degrade organic compounds and thereby drive carbon biogeochemical cycling. During this process, degraders can release metabolic products that support the growth of beneficiaries. However, many such substrates are intrinsically toxic, especially to beneficiaries that lack detoxification capacity. In addition, microbial communities usually reside in spatially structured environments where limited diffusion can influence both the spread of toxic substrates and the accumulation of beneficial products. How these coupled effects shape interactions between degraders and beneficiaries remains poorly understood. Here, we combined individual-based modeling with experiments using synthetic microbial consortia to investigate how toxic substrate regulates community structure. In a two-member system consisting of a degrader and a beneficiary, increasing substrate concentration enhanced product availability but also intensified toxicity, disproportionately inhibiting the beneficiary. We further extended our analysis to a three-member system involving sequential degradation and cross-feeding between two degraders. Despite the partitioning of the degradation pathway across multiple populations, increasing substrate concentration similarly reduced beneficiary abundance. Together, our results identify substrate toxicity as a key constraint shaping microbial community composition during toxic substrate degradation. More broadly, our findings demonstrate that microbial interactions are governed not only by metabolic complementarity, but also by the coupled effects of nutrient availability and toxic stress, and spatial organization.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag346",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag346/9191223?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6354,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag346"
+    ],
+    "translation": {
+      "title": {
+        "hash": "410add81e2b68c7abf958e2fda5a2c361c9c34f47e7307e7401b1e6390ca2c32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9a02f5f99dd96c497ae611ce02095098fbf034c8f4f41795b763e43dab1be711",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T19:47:15.591049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "基質毒性は、空間的に拡大する微生物群集における恩恵者の持続性を制約する",
+    "abstract_ja": "要旨微生物は有機化合物を分解し、それによって炭素の生物地球化学的循環を駆動する。この過程において、分解者は有益生物の増殖を支える代謝産物を放出することがある。しかし、こうした基質の多くは本来的に毒性を有しており、特に解毒能を持たない有益生物にとってその傾向が顕著である。さらに、微生物群集は通常、空間的に構造化された環境に生息しており、そこでは限定的な拡散が毒性基質の拡散と有益産物の蓄積の双方に影響を及ぼし得る。これらの連関した影響が、分解者と有益生物間の相互作用をどのように形作るのかについては、依然として十分に解明されていない。本研究では、個体ベースのモデリングと合成微生物コンソーシアムを用いた実験を組み合わせ、毒性基質が群集構造をどのように調節するかを調査した。分解者と有益生物からなる2成分系において、基質濃度の上昇は産物の利用可能性を高める一方で毒性も増強し、有益生物を不釣り合いに強く阻害した。さらに、逐次分解と2つの分解者間のクロスフィーディングを伴う3成分系へと解析を拡張した。分解経路が複数の集団に分かれているにもかかわらず、基質濃度の上昇は同様に有益生物の存在量を減少させた。以上の結果を総合すると、毒性基質の分解過程において微生物群集の組成を規定する重要な制約として、基質毒性が特定される。より広範には、本知見は、微生物間の相互作用が代謝的相補性だけでなく、栄養利用可能性と毒性ストレスの連関した影響、および空間的組織化によっても支配されていることを示している。"
   }
 ]
