@@ -1033,6 +1033,13 @@
     ]
   },
   {
+    "name": "Bioinformatics and biology insights",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Biologia futura",
     "scope": [
       "genomics",
@@ -2111,6 +2118,13 @@
   },
   {
     "name": "Clinical laboratory",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Clinical lymphoma, myeloma & leukemia",
     "scope": [
       "genomics",
       "microbiology"
@@ -3486,6 +3500,13 @@
   },
   {
     "name": "Forensic science international. Genetics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Forestry research",
     "scope": [
       "genomics",
       "microbiology"
@@ -5163,6 +5184,14 @@
     ]
   },
   {
+    "name": "Journal of environmental sciences (China)",
+    "scope": [
+      "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of ethnopharmacology",
     "scope": [
       "genomics",
@@ -5247,6 +5276,13 @@
     "name": "Journal of food science",
     "scope": [
       "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of functional biomaterials",
+    "scope": [
+      "ecology",
       "microbiology"
     ]
   },
@@ -6306,6 +6342,7 @@
   {
     "name": "Materials (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -9151,6 +9188,13 @@
   },
   {
     "name": "Virus research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Voprosy pitaniia",
     "scope": [
       "genomics",
       "microbiology"

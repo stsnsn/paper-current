@@ -555815,5 +555815,279 @@
     "related_dois": [
       "10.3390/microorganisms14112596"
     ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag327",
+    "title": "From SCUBA to spectra: Broadly applicable methods for coral metabolomics research",
+    "abstract": "AbstractCorals represent a complex assemblage consisting of a host cnidarian, symbiotic dinoflagellate microalgae, and associated microbiomes and viromes, collectively called the coral holobiont. Corals are foundational to tropical reefs, yet their global decline due to climate change and other stressors creates an uncertain future for this valuable ecosystem. Metabolomics is a powerful means to unravel biochemical interactions within the holobiont that underpin coral resilience and adaptation. However, the remote nature of reefs and the analytical demands of this technique often limit its application. Untargeted metabolomics presents analytical challenges that are amplified in complex samples like corals, such as identifying the biological source of metabolites. Here, we evaluate how different sample fixation methods and time delays before storage—unavoidable in field contexts—affect coral metabolome profiles. We further present a framework for mapping metabolites in holobiont samples to their coral host and algal symbiont origins and introduce a spectral library to improve and automate annotation of coral lipids. Additionally, we demonstrate how single samples can be used concurrently for metabolomics, DNA amplification, and proteomics. Together, our study provides a streamlined, field-adaptable workflow for coral metabolomics that enables larger-scale studies and broader adoption of metabolomics in coral reef research and conservation.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag327",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag327/9191249?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dinoflagellate",
+        "metabolomic",
+        "method",
+        "microalgae",
+        "microbiome",
+        "microbiomes",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6353,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag327"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag346",
+    "title": "Substrate toxicity constrains beneficiary persistence in spatially expanding microbial communities",
+    "abstract": "AbstractMicroorganisms degrade organic compounds and thereby drive carbon biogeochemical cycling. During this process, degraders can release metabolic products that support the growth of beneficiaries. However, many such substrates are intrinsically toxic, especially to beneficiaries that lack detoxification capacity. In addition, microbial communities usually reside in spatially structured environments where limited diffusion can influence both the spread of toxic substrates and the accumulation of beneficial products. How these coupled effects shape interactions between degraders and beneficiaries remains poorly understood. Here, we combined individual-based modeling with experiments using synthetic microbial consortia to investigate how toxic substrate regulates community structure. In a two-member system consisting of a degrader and a beneficiary, increasing substrate concentration enhanced product availability but also intensified toxicity, disproportionately inhibiting the beneficiary. We further extended our analysis to a three-member system involving sequential degradation and cross-feeding between two degraders. Despite the partitioning of the degradation pathway across multiple populations, increasing substrate concentration similarly reduced beneficiary abundance. Together, our results identify substrate toxicity as a key constraint shaping microbial community composition during toxic substrate degradation. More broadly, our findings demonstrate that microbial interactions are governed not only by metabolic complementarity, but also by the coupled effects of nutrient availability and toxic stress, and spatial organization.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag346",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag346/9191223?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6354,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag346"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag357",
+    "title": "Contrasting Assembly Processes of Abundant and Rare Bacteria Jointly Drive Community Destabilization in Nascent Proglacial Lakes",
+    "abstract": "AbstractGlobal warming is accelerating glacier retreat and proglacial lake expansion on the Qinghai-Tibet Plateau (QTP). However, how abundant and rare bacterial taxa differ in community assembly and stability-related patterns along early proglacial lake development remains unclear. We investigated 15 proglacial lakes (5427–5607 m a.s.l.) in the Kuoqionggangri Glacier area, using distance from the glacier front (DGF) as a spatial chronosequence proxy. Integrating 16S rRNA gene sequencing with community assembly, source-tracking, and association-network analyses, we found that alpha diversity declined and species turnover increased along the DGF gradient. Abundant taxa (4.10% of ZOTUs) were primarily associated with dispersal limitation, whereas rare taxa (95.90% of ZOTUs) showed a stronger signature of deterministic environmental filtering associated with water temperature, turbidity, and ammonium nitrogen. Source tracking indicated decreasing glacier- and meltwater-source contributions and an increasing relative runoff contribution with DGF, consistent with weakening glacier-associated connectivity. Abundant taxa exhibited lower spatial compositional variability, whereas rare taxa showed a steeper decline in association-network robustness. PLS-SEM further linked higher DGF to lower values of the modeled community-stability construct through distinct pathways involving dispersal limitation and alpha diversity for abundant taxa and environmental filtering and species replacement/loss for rare taxa. Together, these findings indicate that abundant and rare bacterial taxa respond asymmetrically to changing hydrological connectivity and habitat conditions, representing complementary dimensions of microbial community reorganization during proglacial lake development.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag357",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag357/9191222?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6355,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag357"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag356",
+    "title": "Elevated Atmospheric Carbon Dioxide Accelerates Acid Mine Drainage Through Ecological Filtering and Microbial Oxidative Specialization",
+    "abstract": "ABSTRACTMicrobially mediated iron (Fe) and sulfur (S) oxidation drives sulfide mineral dissolution and acid generation during acid mine drainage (AMD) formation. However, whether rising atmospheric carbon dioxide (CO2) reshapes these microbial oxidative processes and thereby alters AMD development remains poorly understood. Here, we used simulated AMD formation systems to test how CO2 enrichment modifies microbial succession, functional organization, and geochemical feedbacks. Elevated CO2 was associated with accelerated AMD development, with stronger acidification, greater Fe3+ and SO42- accumulation, and 25–119% higher final dissolved concentrations of heavy metals under 1000 ppm CO2 than under 400 ppm CO2, while Mn showed little change. Bacterial richness showed a declining trend with elevated CO2 at the high-acidification stage, and Acidithiobacillus became increasingly dominant at the extreme-acidification stage. Metagenomic profiles showed that elevated CO2 enriched genes involved in Calvin-Benson-Bassham (CBB) cycle, Fe oxidation and S oxidation, while reductive and TCA-associated metabolic genes decreased. These functions became increasingly concentrated in dominant acidophilic oxidizers, as Acidithiobacillus accounted for most CBB, Fe oxidation and S oxidation contributions under 1000 ppm CO2 at the extreme acidification stage. Peak-to-trough ratio analyses further indicated higher replication signals in core acidophilic oxidizers. In addition, elevated CO2 coincided with stronger coupling between autotrophs (Acidithiobacillus) and heterotrophs (Acidiphilium), suggesting potential metabolic associations. These findings identify CO2 enrichment as an ecological filter that reorganizes acidophilic community succession and concentrates oxidative functional potential, revealing a microbial pathway by which atmospheric change can intensify sulfide mineral weathering and metal mobilization in mining-impacted ecosystems.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag356",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag356/9191221?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6356,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/ismeco/ycag356"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771415",
+    "title": "Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities",
+    "abstract": "New broad-spectrum antivirals with novel actions are needed to combat viral threats. We explore such new actions through different nano-sized metallo-supramolecular complexes designed to bind structural motifs that are found in the RNA regulatory regions of viruses and retained even as the viral sequence mutates. Three different metallo-supramolecular designs are studied: triple-stranded metallo-cylinders ([M2L3]4+; M= Ni, Ru); an organometallic pillarplex ([Au8L2]4+); and a quadruple-stranded helicate ([Pt2L4]4+) drawn from a class of agents variously described as cages or lanterns. All bind to RNA 3-way and 4-way junctions and nucleic acid bulges. Despite their different chemical structures, all three classes dramatically reduce infection by the SARS-CoV-2 virus in Vero cells at 24h, validating our approach of supramolecular design to recognise such RNA motifs. The ruthenium cylinder and gold pillarplex are the most active at 48h, while the nickel cylinder and platinum helicate lose activity at this timepoint highlighting the role of metallo-supramolecular stability. The ruthenium cylinder and gold pillarplex do not affect host cell proliferation, and both retain activity against multiple variants of viral evolution (Ancestral, Alpha, Delta, Omicron BA.1, Omicron BA.2) providing empirical evidence that targeting viral RNA structure can overcome the challenges posed by viral mutation. The gold pillarplex's reduced efficacy against syncytium-forming variants suggests cell-cell fusion may partially circumvent its antiviral effects. This study highlights viral RNA architecture as an underexploited therapeutic vulnerability and expands the metallo-supramolecular toolbox that can be used for antiviral RNA-structure recognition to organometallic species and new supramolecular shapes and designs, opening up new opportunities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771415",
+    "date": "2026-12-05",
+    "authors": "Tuekprakhon, A., Williams, H. D., Dettmer, S. J., Craig, J. S., Garai, A., Egan, R. T., Heidecker, A. A., Pothig, A., Stamataki, Z., Hannon, M. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6357,
+    "collected_at": "2026-12-05T19:25:31.896500+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.04.771415"
+    ]
   }
 ]
