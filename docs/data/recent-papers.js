@@ -29759,5 +29759,534 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬剤耐性を選抜し得る水生汚染物質を同定するための新規アプローチ：環境リスク評価研究における化合物の優先順位付け",
     "abstract_ja": "環境中への化学物質の急速な流入により、新規物質の提案された地球境界を超えており、汚染が我々の監視・管理能力を上回る速度で進行している。水圏環境の細菌は多種多様な化学物質に曝露されているが、薬剤耐性（AMR）の選択圧となる可能性を含む、それらの生物学的影響に関する実験データは限られている。このため、包括的な環境リスク評価を行うことが困難となっている。我々は、抗生物質の物理化学的特性およびグラム陰性菌の細胞膜透過性から得られる知見を、今後の研究に向けた汚染物質の同定および優先順位付けに活用できることを提案する。我々は、グラム陰性菌の取り込みおよび細胞内蓄積に関連する物理化学的特性を用いて、100種類の多様な汚染物質を評価した。我々の目的は、共選択活性を帰属させることではなく、取り込みおよび蓄積の可能性、ひいては潜在的な抗菌活性を有し、さらなる研究の優先対象とすべき汚染物質を同定することであった。汚染物質を、1) ポリン介在性の取り込みと細胞内蓄積の両方に好適、2) ポリン介在性の取り込みに好適、3) 蓄積能、という3つの優先順位付けカテゴリーに分類した。この枠組みにより、特に非抗生物質薬およびその代謝物を含む18種類の化合物（メトホルミン、グアニル尿素、シタグリプチン、アンフェタミン、ガバペンチン、ケタミン、セルトラリンなど）が抽出され、環境的に意味のある濃度における抗菌活性および潜在的なAMR選択圧についてさらなる調査を行うこととなった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag673",
+    "title": "Inferring large networks with matrix factorization to capture nonlinear dependencies among genes using sparse single-cell profiles.",
+    "abstract": "Inferring nonlinear dependencies among a large number of features from their quantitative scores is an unresolved challenge. This is particularly exacerbated for single-cell transcriptomics (scRNA-seq) datasets, characterized by large, sparse, and noisy feature-score matrices. Here, we present 'Network Inference in Reduced Dimensions' (NIRD), an unsupervised framework that handles sparsity and computational complexity to reconstruct gene regulatory networks. NIRD combines matrix factorization with tree-ensemble-based nonlinear regression, leveraging latent space projection to achieve inherent data imputation before edge inference. Benchmarking across different scRNA-seq datasets, NIRD outperformed other methods in terms of identifying known dependencies among genes and providing consistency even across batch effects for inferring gene regulatory networks. Such consistency and robustness ensure identification of high-confidence, true-positive driver genes that govern regulatory rewiring during disease progression and cellular stress. To infer nonlinear causality, we adapt NIRD to utilize RNA velocity to improve regulatory inference. We validated NIRD results using publicly available chromatin immunoprecipitation-seq and gene-knockout datasets, as well as integrated these with RNA velocity to improve transcription factor target prediction.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag673",
+    "date": "2026-11-01",
+    "authors": "Jha IP, Meshran AG, Pramanik D, Kumar V, Natarajan KN, Kumar V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43133803",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43133803",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4134,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1093/bib/bbag673"
+    ],
+    "translation": {
+      "title": {
+        "hash": "15bd7484728975947c39a9b1f2374ccf6170df204b85a5e3d3df8880b98da934",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "78f8ce2b71aa2262d71307a573dde2378e8ee3c13993d5dc90fe96a0d8d4b656",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スパースなシングルセルプロファイルを用いて、遺伝子間の非線形依存性を捉えるための行列因子分解による大規模ネットワークの推論。",
+    "abstract_ja": "多数の特徴量の定量スコアから非線形依存関係を推論することは、未解決の課題である。これは、大規模で疎かつノイズの多い特徴量スコア行列を特徴とするシングルセルトランスクリプトミクス（scRNA-seq）データセットにおいて特に顕著である。本研究では、疎性と計算量に対処して遺伝子調節ネットワークを再構成する教師なしフレームワーク「Network Inference in Reduced Dimensions」（NIRD）を提案する。NIRDは、行列因子分解とツリーアンサンブルに基づく非線形回帰を組み合わせ、潜在空間投影を活用することで、エッジ推論に先立つ本質的なデータ補完を実現する。異なるscRNA-seqデータセットを用いたベンチマークにおいて、NIRDは、遺伝子間の既知の依存関係の特定、および遺伝子調節ネットワークの推論におけるバッチ効果を横断した一貫性の確保という点で、他の手法を上回る性能を示した。このような一貫性と頑健性により、疾患の進行や細胞ストレス時の調節リワイヤリングを制御する、高信頼度の真陽性ドライバー遺伝子の同定が可能となる。非線形因果関係を推論するため、NIRDを適応させてRNA速度を利用し、調節推論を改善する。我々は、公開されているクロマチン免疫沈降-seqおよび遺伝子ノックアウトデータセットを用いてNIRDの結果を検証し、さらにこれらをRNA速度と統合することで、転写因子の標的予測を改善した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1915847",
+    "title": "Sex-specific alterations in gut microbiome composition in patients with Alzheimer's disease.",
+    "abstract": "BackgroundThe microbiota-gut-brain axis plays a significant role in the pathology of Alzheimer's disease (AD). However, alterations in the gut microbiome structure of AD patients and the sex-specific differences in signature microbial taxa remain inadequately characterized.MethodsA total of 100 participants were enrolled, including 60 in the AD case group. Gut microbiota was analyzed by 16S ribosomal RNA (16S rRNA) sequencing. Models incorporating disease group, sex, and a disease-sex interaction term were constructed to test whether sex modifies the effect of AD on gut microbiota α diversity. Stratified analyses were performed to compare α and β diversity between the AD and healthy control (HC) groups in male and female populations, respectively. Differential signature taxa between the two groups were explored using linear discriminant analysis effect size (LEfSe) and random forest analysis.ResultsA total of 36,168 amplicon sequence variants (ASVs) were obtained, with 1,917 ASVs shared between the AD and HC groups. No interaction effect between AD and sex on gut microbiota diversity was observed (interaction p-FDR > 0.05). In the sex-stratified analysis, gut microbiota evenness indices (Simpson, Shannon, and Pielou's indices) were lower in AD patients than in controls among both male and female populations (p-FDR p-FDR R = 0.365, p = 0.001; females: R = 0.133, p = 0.001). In the male population, 11 signature taxa, including Bacilli, Lactobacillales, and Macellibacteroides, were significantly enriched in the AD group; in the female population, 12 signature taxa, including [Ruminococcus], Alistipes, and Rikenellaceae, were significantly enriched in the AD group. In the overall prediction of the random forest model distinguishing the AD group from the control group, the accuracy was 85.71% and 90.77% in the male and female populations, respectively, and the taxa contributing most to group classification were Pseudoramibacter_Eubacterium and Lachnospira, respectively (Gini importance = 0.059 for both).ConclusionThe gut microbiota of AD patients exhibits distinct, sex-specific signature taxa.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1915847",
+    "date": "2026-11-02",
+    "authors": "Lin XQ, Hua HH, Zhang XY, Lv DP, Cheng ZS, Qi HY, Xu LL.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041466",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771124",
+    "pmid": "43041466",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s ribosomal",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 4125,
+    "collected_at": "2026-12-05T10:40:29.831121+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.3389/fmicb.2026.1915847"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f99158790fc3f4ed4e6d6335a0becae9a42bf46ac540453e9c0b0661f665804a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7508bbf55765c18b2d10e81468ca798f27336d141004514c0a1a0c6c0ccd0996",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アルツハイマー病患者における腸内細菌叢組成の性差",
+    "abstract_ja": "背景微生物叢-腸脳軸は、アルツハイマー病（AD）の病態において重要な役割を果たす。しかし、AD患者における腸内細菌叢構造の変化や、シグネチャー微生物分類群の性差については、いまだ十分に解明されていない。方法AD症例群60例を含む計100例の参加者を登録した。腸内細菌叢は16SリボソームRNA（16S rRNA）シーケンシングにより解析した。疾患群、性別、および疾患-性別相互作用項を組み込んだモデルを構築し、性別が腸内細菌叢のα多様性に対するADの影響を修飾するかどうかを検証した。層別解析を行い、男性集団および女性集団のそれぞれにおいて、AD群と健常対照（HC）群のα多様性およびβ多様性を比較した。両群間のシグネチャー分類群の差異を、線形判別分析効果量（LEfSe）およびランダムフォレスト解析を用いて検討した。結果計36,168個のアンプリコン配列変異（ASV）が取得され、そのうち1,917個のASVがAD群とHC群で共通していた。腸内細菌叢の多様性に対するADと性別の相互作用効果は認められなかった（相互作用 p-FDR > 0.05）。性別層別解析では、男性集団および女性集団の双方において、腸内細菌叢の均等性指標（Simpson、Shannon、およびPielouの指標）が対照群よりもAD患者で低値を示した（p-FDR p-FDR R = 0.365, p = 0.001；女性：R = 0.133, p = 0.001）。男性集団では、Bacilli、Lactobacillales、およびMacellibacteroidesを含む11個のシグネチャー分類群がAD群で有意に濃縮されており、女性集団では、[Ruminococcus]、Alistipes、およびRikenellaceaeを含む12個のシグネチャー分類群がAD群で有意に濃縮されていた。AD群と対照群を判別するランダムフォレストモデルの全体的な予測において、正解率は男性集団で85.71%、女性集団で90.77%であり、群分類に最も寄与した分類群はそれぞれPseudoramibacter_EubacteriumおよびLachnospiraであった（Gini重要度 = 両群ともに0.059）。結論AD患者の腸内細菌叢は、性特異的な明確なシグネチャー分類群を示す。"
+  },
+  {
+    "id": "10.1111/1462-2920.70512",
+    "title": "Deciphering Diversity, Auxiliary Functions and Health Implications of RNA Virome in Human Wastewater Treatment Plants",
+    "abstract": "WWTPs represent important settings for investigating novel RNA phage diversity, auxiliary metabolic functions, and RNA viral monitoring for public health surveillance.\n\nABSTRACT\nRNA viruses play a critical role in human diseases and ecosystem dynamics. Wastewater treatment plants (WWTPs) serve as essential engineered ecosystems where RNA viruses can impact both microbial community structure and public health outcomes. This study contributes a 40% expansion to the diversity of RNA viruses within the WWTP ecosystem, highlighting the discovery of a putative novel bacteriophage clade (basal‐to‐Howeltoviricetes), including a viral member probably linked to the globally emerging human pathogen Aliarcobacter cryaerophilus. Through quantitative metatranscriptomic analysis, we found that Norovirus, Mamastrovirus, and Rotavirus are the most prevalent human RNA viruses in global wastewater. Notably, Rotavirus showed limited absolute abundance decreasing during typical WWTP processes, raising concerns about viral persistence post treatment. Additionally, we identified a high‐confidence but limited set of auxiliary viral genes encoded by RNA viruses, suggesting their potential involvement in ATP‐dependent cellular processes and nucleotide metabolism. These findings highlight WWTPs as important settings for novel RNA phage diversity, auxiliary functions, and RNA viral monitoring for public health surveillance.\n\nWWTPs represent important settings for investigating novel RNA phage diversity, auxiliary metabolic functions, and RNA viral monitoring for public health surveillance.\n\nABSTRACT\nRNA viruses play a critical role in human diseases and ecosystem dynamics. Wastewater treatment plants (WWTPs) serve as essential engineered ecosystems where RNA viruses can impact both microbial community structure and public health outcomes. This study contributes a 40% expansion to the diversity of RNA viruses within the WWTP ecosystem, highlighting the discovery of a putative novel bacteriophage clade (basal-to-Howeltoviricetes), including a viral member probably linked to the globally emerging human pathogen Aliarcobacter cryaerophilus. Through quantitative metatranscriptomic analysis, we found that Norovirus, Mamastrovirus, and Rotavirus are the most prevalent human RNA viruses in global wastewater. Notably, Rotavirus showed limited absolute abundance decreasing during typical WWTP processes, raising concerns about viral persistence post treatment. Additionally, we identified a high-confidence but limited set of auxiliary viral genes encoded by RNA viruses, suggesting their potential involvement in ATP-dependent cellular processes and nucleotide metabolism. These findings highlight WWTPs as important settings for novel RNA phage diversity, auxiliary functions, and RNA viral monitoring for public health surveillance.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70512",
+    "date": "2026-12-04",
+    "authors": "Ling Yuan, \nLin‐Xing Chen, \nHan‐Qing Yu, \nBing Li, \nJizhong Zhou, \nRen Sun, \nFeng Ju",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70512?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial",
+        "phage",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6349,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1111/1462-2920.70512"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d6413bcbcafa4d5f00b7fe375018e29f2b918330ae442bb82df3fe103ece4bfd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "edbf7f0d4e5a558cf74958bbb631724cc875b8ec52edc851e1000d01c7f90507",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト下水処理場におけるRNAウイルス叢の多様性、補助機能および健康への影響の解明",
+    "abstract_ja": "WWTPは、新規RNAファージの多様性、補助代謝機能、および公衆衛生サーベイランスのためのRNAウイルスモニタリングを調査する上で重要な環境である。\n\n要旨\nRNAウイルスは、ヒト疾患および生態系動態において極めて重要な役割を果たしている。下水処理場（WWTP）は不可欠な工学的生態系として機能しており、そこではRNAウイルスが微生物群集構造と公衆衛生上のアウトカムの双方に影響を及ぼし得る。本研究は、WWTP生態系内におけるRNAウイルスの多様性を40%拡大させ、推定される新規バクテリオファージ系統群（basal-to-Howeltoviricetes）の発見を明らかにした。これには、世界的に出現しつつあるヒト病原体Aliarcobacter cryaerophilusに関連している可能性が高いウイルスメンバーが含まれる。定量メタトランスクリプトーム解析により、世界的な下水においてNorovirus、Mamastrovirus、およびRotavirusが最も普遍的に存在するヒトRNAウイルスであることが明らかになった。特筆すべきは、Rotavirusの絶対存在量が限定的であり、典型的なWWTP処理過程で減少したことから、処理後のウイルスの持続性に懸念が生じる点である。さらに、RNAウイルスによってコードされる、高信頼度ながらも限定的な補助ウイルス遺伝子群を同定し、これらがATP依存的な細胞プロセスおよびヌクレオチド代謝に関与している可能性を示唆した。これらの知見は、WWTPが新規RNAファージの多様性、補助機能、および公衆衛生サーベイランスのためのRNAウイルスモニタリングにおいて重要な環境であることを浮き彫りにしている。\n\nWWTPは、新規RNAファージの多様性、補助代謝機能、および公衆衛生サーベイランスのためのRNAウイルスモニタリングを調査する上で重要な環境である。\n\n要旨\nRNAウイルスは、ヒト疾患および生態系動態において極めて重要な役割を果たしている。下水処理場（WWTP）は不可欠な工学的生態系として機能しており、そこではRNAウイルスが微生物群集構造と公衆衛生上のアウトカムの双方に影響を及ぼし得る。本研究は、WWTP生態系内におけるRNAウイルスの多様性を40%拡大させ、推定される新規バクテリオファージ系統群（basal-to-Howeltoviricetes）の発見を明らかにした。これには、世界的に出現しつつあるヒト病原体Aliarcobacter cryaerophilusに関連している可能性が高いウイルスメンバーが含まれる。定量メタトランスクリプトーム解析により、世界的な下水においてNorovirus、Mamastrovirus、およびRotavirusが最も普遍的に存在するヒトRNAウイルスであることが明らかになった。特筆すべきは、Rotavirusの絶対存在量が限定的であり、典型的なWWTP処理過程で減少したことから、処理後のウイルスの持続性に懸念が生じる点である。さらに、RNAウイルスによってコードされる、高信頼度ながらも限定的な補助ウイルス遺伝子群を同定し、これらがATP依存的な細胞プロセスおよびヌクレオチド代謝に関与している可能性を示唆した。これらの知見は、WWTPが新規RNAファージの多様性、補助機能、および公衆衛生サーベイランスのためのRNAウイルスモニタリングにおいて重要な環境であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1186/s40168-026-02595-3",
+    "title": "Century-scale redox change reorganizes genome-resolved microbial functional networks in anoxic lake sediments",
+    "abstract": "Over the past century, environmental changes have altered redox conditions in high-altitude lake sediments, yet how these long-term changes reshape genome-resolved microbial functional organization remains poorly understood. Here, we analyzed 198 metagenome-assembled genomes recovered from century-scale sediment records of high-altitude lakes with contrasting trophic states and reconstructed temporal MAG-KEGG Orthology (MAG-KO) bipartite networks linking microbial genomes to carbon, nitrogen, and sulfur (C-N-S) cycling functions. We show that long-term changes in sediment redox conditions reshaped microbial phylogenetic composition, taxonomic diversity and functional gene allocation, driving a coordinated reorganization of C-N-S cycling potential. Using cross-fitted causal machine-learning and piecewise linear regression, we further identify redox conditions as a key mediator through which climate variability and nutrient loading reorganize microbial functional networks. In the oligotrophic lake, redox dynamics were jointly regulated by climate variability and nutrient loadings, whereas in the eutrophic lake, nutrient enrichment primarily amplified redox variability. These contrasting redox trajectories highlight a redox-mediated mechanism by which climate variability and nutrient loading differentially shape microbial functional organization in anoxic lakes.\nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02595-3",
+    "date": "2026-12-05",
+    "authors": "",
+    "tags": [
+      "海洋微生物",
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02595-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6348,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.1186/s40168-026-02595-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b2621ae1632d01fe6ee157cbdbc4bbad14dc44a535d4e3b85e2b6094a12df06a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "435b314cabe0852c09d052a05ad8893f0ad1527cac9847c37ef97d6893d2d99c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:12:35.052876+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "世紀規模の酸化還元変化が無酸素湖底堆積物におけるゲノム解像度の微生物機能ネットワークを再編する",
+    "abstract_ja": "過去1世紀にわたり、環境変化によって高地湖の堆積物における酸化還元状態が変化してきたが、こうした長期的な変化がゲノムレベルで解析可能な微生物の機能構成をどのように再形成するのかについては、依然として十分に解明されていない。本研究では、対照的な栄養状態を持つ高地湖の100年規模の堆積物記録から回収した198個のメタゲノムアセンブルゲノムを解析し、微生物ゲノムを炭素・窒素・硫黄（C-N-S）循環機能に結びつける時間的MAG-KEGGオーソロジー（MAG-KO）二部構成ネットワークを再構成した。我々は、堆積物の酸化還元状態の長期的変化が微生物の系統組成、分類学的多様性、および機能的遺伝子配分を再形成し、C-N-S循環能の協調的な再編成を促したことを示す。交差適合因果機械学習および区分線形回帰を用いることで、気候変動と栄養塩負荷が微生物機能ネットワークを再編成する重要な媒介因子として、酸化還元状態をさらに特定した。貧栄養湖では、酸化還元動態が気候変動と栄養塩負荷によって共同で調節されていたのに対し、富栄養湖では、栄養塩の濃縮が主に酸化還元変動を増幅させていた。これらの対照的な酸化還元軌跡は、無酸素湖において気候変動と栄養塩負荷が微生物の機能構成を異なる形で形作るという、酸化還元媒介メカニズムを浮き彫りにしている。\nビデオ抄録"
+  },
+  {
+    "id": "10.64898/2026.12.03.770804",
+    "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
+    "abstract": "Defence systems in bacteria are both diverse and sparsely distributed. The pan-immunity model proposes this distribution derives from costs associated with defence system carriage, combined with transient benefits and horizontal transmission. However, uncertainty both about the molecular basis for carriage costs and the context in which such costs are relevant, limits robust eco-evolutionary predictions of pan-immunity. Here we show that defending against conjugative plasmids can be lethal. In Escherichia coli, carriage of restriction-modification systems prevented plasmids from establishing entry exclusion, leaving cells exposed to lethal zygosis - death caused by unregulated conjugative mating. Lethal zygosis occurred across plasmid families and all major restriction-modification types, promoted by both efficient plasmid transfer and efficient restriction. Further, competitive dynamics in freely encountered coexistent natural isolates was mediated by a native defence system causing lethal zygosis. Costs varied drastically between plasmid-defence combinations, and were comparable in magnitude to the opportunity cost of blocking beneficial plasmids. A model incorporating these high, environment-dependent costs reproduced the rarity and coexistence patterns of defence systems observed in genomic data. Defence against plasmids thus emerges as a major, overlooked force shaping the distribution of bacterial immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.770804",
+    "date": "2026-12-04",
+    "authors": "Nenninger, A., Kikodze, E., Johnston, P. R., Matthews, A. C., Pulavan, N., Lehtinen, S., Dimitriu, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6350,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.770804"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f83520d6c9b48b8a4435585eebf0d7695b9fea1b3863c3b2bf22dc9af28ff5ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4df0d9e359a587219510fb968e93484530395dcb15224ec635ef54b8b5ba7fa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミドに対する免疫コストが高く変動しやすいため、細菌における防御系の分布はまばらとなっている。",
+    "abstract_ja": "細菌における防御システムは、多様であると同時に分布がまばらである。汎免疫モデルでは、この分布が、防御システムの保有に伴うコストに、一過性の利益および水平伝播が組み合わさることで生じると提唱されている。しかし、保有コストの分子基盤およびそのようなコストが関連する文脈の双方における不確実性が、汎免疫に関する頑健な生態進化的予測を制限している。本研究では、接合性プラスミドに対する防御が致死的となり得ることを示す。大腸菌（Escherichia coli）において、制限修飾システムの保有はプラスミドによる侵入排除の確立を妨げ、細胞を致死的接合（制御不能な接合交配による死）にさらした。致死的接合は、プラスミドファミリーおよびすべての主要な制限修飾型にわたって発生し、効率的なプラスミド転移と効率的な制限の双方によって促進された。さらに、自由に遭遇する共存天然分離株間の競争動態は、致死的接合を引き起こす天然の防御システムによって媒介されていた。コストはプラスミド防御の組み合わせによって劇的に異なり、有益なプラスミドを遮断することの機会費用と同程度の大きさであった。これらの環境依存的な高コストを組み込んだモデルは、ゲノムデータで観察された防御システムの希少性と共存パターンを再現した。したがって、プラスミドに対する防御は、細菌の免疫分布を形作る主要でありながら見落とされてきた要因として浮かび上がる。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771104",
+    "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+    "abstract": "Archived formalin-fixed, paraffin-embedded (FFPE) tissues provide an important resource for studying host-microbiome relationships, but recovering spatially resolved microbial transcripts from fixed specimens remains challenging. Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host and microbial RNAs within the same FFPE section. In colon tissue from gnotobiotic mice carrying a defined 22-species community, the method recovered host and bacterial transcripts at 50-{micro}m spatial resolution, showed concordant profiles across replicate sections, and yielded species-level RNA profiles broadly concordant with bulk metagenomic measurements. Gene-level maps revealed spatial heterogeneity in bacterial RNA signals and their correlations with host transcripts. Application to a dextran sulfate sodium colitis model captured differences in microbial RNA distributions and host transcriptional programs between control and treated sections. We also profiled host and microbial RNAs in two archived human colon specimens. The microDBiT-FFPE workflow extends joint host-microbiome transcript analysis to preserved tissues and provides a framework for investigating microbial transcriptional patterns in their anatomical context.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771104",
+    "date": "2026-12-04",
+    "authors": "Liu, Y., He, S., Li, G., Gao, F., Song, D., Wang, D., Di, X., Lin, L., Xu, J., Maqsood, M., Mirza, H., Palm, N. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771104v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6352,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.03.771104"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc04b0510aad772f42fc4ad21e8ddf1bd87a609eb5807cdb5df279edfe8d1206",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b8bdc03d79fc90c4c17a581603977e136536a893445a2a759ae09e7aa4e8568",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FFPE組織における宿主および微生物RNAの空間分解能プロファイリング",
+    "abstract_ja": "アーカイブされたホルマリン固定・パラフィン包埋（FFPE）組織は、宿主とマイクロバイオームの関係を研究するための重要なリソースとなるが、固定標本から空間分解能を有する微生物転写産物を回収することは依然として困難である。本研究では、細菌細胞壁の透過化、in situ RNAポリアデニル化、オリゴ(dT)およびランダムプライミングによる捕捉、ならびにrRNA枯渇を組み合わせた決定論的なマイクロ流体バーコーディングワークフロー「microDBiT-FFPE」を開発し、同一のFFPE切片内における宿主および微生物RNAのプロファイリングを行った。定義された22種のコミュニティを保持するgnotobioticマウスの結腸組織において、本手法は50-{micro}mの空間分解能で宿主および細菌の転写産物を回収し、反復切片間で一致したプロファイルを示し、バルクメタゲノム測定値と概ね一致する種レベルのRNAプロファイルを得た。遺伝子レベルのマップにより、細菌RNAシグナルの空間的不均一性と、宿主転写産物との相関が明らかになった。デキストラン硫酸ナトリウム大腸炎モデルへの適用では、対照切片と処理切片の間で、微生物RNA分布および宿主転写プログラムの相違が認められた。また、アーカイブされた2つのヒト結腸標本においても宿主および微生物RNAのプロファイリングを行った。microDBiT-FFPEワークフローは、宿主とマイクロバイオームの統合的な転写解析を保存組織へと拡張し、解剖学的文脈における微生物転写パターンを調査するための枠組みを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771085",
+    "title": "Age and sex shape the cellular and molecular architecture of human antiviral immunity",
+    "abstract": "Age and sex shape immune response variation, yet their interplay with pathogen exposure, sex-chromosome biology, and genetics remains unclear. We profiled blood cells from 384 age- and sex-stratified individuals by single-cell transcriptomics with and without viral stimulation. Over half of age-associated effects emerge only upon viral challenge, whereas sexual dimorphism is largely pre-established at baseline. Age and sex exert predominantly additive and directionally concordant effects, with virus-induced genes more highly expressed in younger individuals and females. While X-chromosome inactivation escape remains largely stable across age and cellular states, Y-chromosome loss remodels antiviral programs in innate cells. Importantly, Y-chromosome loss in regulatory T cells can arise after T-cell receptor rearrangement, identifying another route to mosaicism beyond age-associated hematopoietic progenitor inheritance. Furthermore, we show that genotype-by-age and genotype-by-sex interactions frequently involve stimulation-responsive genetic effects. These findings reveal how age and sex shape the context-dependent cellular and molecular architecture of human antiviral immunity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771085",
+    "date": "2026-12-04",
+    "authors": "Sharawy, M., Bisiaux, A., Madacki, J., Li, Z., Castelo-Martinez, L., Aquino, Y., Parasayan, O., Khaled, M., Reid, C., Bigot, T., Bondet, V., Dubois, F., Rahal, F., Dott, T., Culina, S., Jagla, B., Hasan, M., Duffy, D., Patin, E., Rotival, M., Quintana-Murci, L., the Milieu Interieur Consortium",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771085v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6351,
+    "collected_at": "2026-12-05T10:50:55.565105+00:00",
+    "collected_date": "2026-12-05",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-05",
+    "related_dois": [
+      "10.64898/2026.12.04.771085"
+    ],
+    "translation": {
+      "title": {
+        "hash": "55357cef5dfd10d95bf4ecb384b1aa87b92f7a9f3d1c5047c9ae1c2286ad397e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "017b391ea1a3e58a6479be34e2a70eddf5d5a495a5cba84aa64852bc5be08dac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-05T11:15:54.735910+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "年齢と性別がヒトの抗ウイルス免疫の細胞・分子構造を規定する",
+    "abstract_ja": "年齢と性は免疫応答の変動を規定するが、病原体曝露、性染色体生物学、および遺伝学との相互作用については依然として不明である。我々は、ウイルス刺激の有無によるシングルセルトランスクリプトミクスを用いて、年齢および性で層別化した384名の血液細胞のプロファイル解析を行った。年齢に関連する影響の半数以上はウイルス負荷によって初めて現れる一方、性的二型はベースライン時点で概ね確立されている。年齢と性は主に相加的かつ方向性が一致する影響を及ぼし、ウイルス誘導遺伝子は若年者および女性においてより高く発現していた。X染色体不活性化の逃避は年齢や細胞状態を問わず概ね安定している一方、Y染色体の喪失は自然細胞における抗ウイルスプログラムを再構築する。重要な点として、制御性T細胞におけるY染色体の喪失はT細胞受容体の再構成後に生じ得ることから、年齢に関連する造血前駆細胞の継承以外のモザイク化への別の経路が特定された。さらに、遺伝子型×年齢および遺伝子型×性の相互作用には、刺激応答性の遺伝的影響が頻繁に関与していることを示す。これらの知見は、年齢と性がヒトの抗ウイルス免疫の文脈依存的な細胞・分子構造をどのように規定しているかを明らかにするものである。"
   }
 ];
