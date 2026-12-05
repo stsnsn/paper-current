@@ -52,6 +52,13 @@
     ]
   },
   {
+    "name": "ACS central science",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "ACS chemical biology",
     "scope": [
       "genomics",
@@ -98,6 +105,7 @@
   {
     "name": "ACS sensors",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -1050,6 +1058,13 @@
     "name": "Biology direct",
     "scope": [
       "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biology letters",
+    "scope": [
+      "ecology",
       "microbiology"
     ]
   },
@@ -2565,6 +2580,13 @@
     ]
   },
   {
+    "name": "Cytogenetic and genome research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Cytokine & growth factor reviews",
     "scope": [
       "genomics",
@@ -3121,6 +3143,13 @@
   },
   {
     "name": "European journal of radiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
     "scope": [
       "genomics",
       "microbiology"
@@ -4934,6 +4963,13 @@
     ]
   },
   {
+    "name": "The Journal of clinical endocrinology and metabolism",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "The Journal of clinical investigation",
     "scope": [
       "genomics",
@@ -5260,6 +5296,13 @@
   },
   {
     "name": "Journal of helminthology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of hematology",
     "scope": [
       "genomics",
       "microbiology"
@@ -6320,6 +6363,13 @@
   },
   {
     "name": "Medical science monitor : international medical journal of experimental and clinical research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Medical sciences (Basel, Switzerland)",
     "scope": [
       "genomics",
       "microbiology"
@@ -7594,6 +7644,13 @@
     ]
   },
   {
+    "name": "Pathophysiology : the official journal of the International Society for Pathophysiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Pediatric blood & cancer",
     "scope": [
       "genomics",
@@ -7999,6 +8056,7 @@
   {
     "name": "PLOS Genetics",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -9122,6 +9180,13 @@
     ]
   },
   {
+    "name": "Wiley interdisciplinary reviews. RNA",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "WIREs mechanisms of disease",
     "scope": [
       "genomics",
@@ -9173,6 +9238,13 @@
     ]
   },
   {
+    "name": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
     "scope": [
       "genomics",
@@ -9202,6 +9274,13 @@
   },
   {
     "name": "Zhonghua yi xue za zhi",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
     "scope": [
       "genomics",
       "microbiology"
