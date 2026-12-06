@@ -380269,5 +380269,226 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "タンパク質言語駆動型手法を用いた変異誘発性タンパク質間相互作用の変異傾向の評価",
     "abstract_ja": "タンパク質間相互作用の変化は、生物学的プロセスに関する知見をもたらし得る。本稿で著者らは、タンパク質間相互作用の変化の機能的評価を可能にする深層学習フレームワークTAPPIを提案する。"
+  },
+  {
+    "id": "10.1186/s40793-026-00992-7",
+    "title": "Seasonal signatures in Asparagopsis taxiformis (Rhodophyta) holobiont: linking epiphytic microbial communities, metabolite profiles, and bioactivity",
+    "abstract": "The epiphytic microbiome of seaweed plays a crucial role in host physiology, defense, and adaptation. This relationship, referred to as the holobiont, is shaped by environmental factors such as temperature and seasonality, both known to also influence bioactive compound production in marine and terrestrial organisms. Asparagopsis taxiformis is a red marine macroalga with a cosmopolitan distribution, high invasive potential, and growing biotechnological interest. To investigate how seasonal variation, with seawater temperature serving as its primary continuous environmental proxy, influences its holobiont, we conducted a two-year bi-monthly sampling campaign at two coastal sites along the Israeli Mediterranean. Our aim was to explore the temporal relationship between its epiphytic microbiome and metabolome. We found that seawater temperature was the strongest associated factor in both microbial composition and metabolite profiles, while host lineage and site had secondary effects. Warmer periods were associated with increased bacterial diversity, elevated levels of brominated metabolites, and stronger antibacterial activity in algal extracts. These patterns indicate that seasonal shifts in the A. taxiformis microbiome and metabolome are likely tightly coupled. Overall, our findings highlight the dynamic nature of the A. taxiformis holobiont and underscore the importance of integrating microbiome and metabolome perspectives to understand its ecological function. This knowledge can also inform strategies to enhance bioactive compound production under controlled cultivation conditions for applied uses.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00992-7",
+    "date": "2026-12-06",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00992-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6365,
+    "collected_at": "2026-12-06T19:27:17.598089+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1186/s40793-026-00992-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "159ab9e4a55e2af0a52151de754d247fb087d312d82ad09252e8adf85e93c54f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e10c71ca6694ec51d38f03051e9750009e25666cba61e6a2d2b88d39ad8f5086",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Asparagopsis taxiformis（紅藻門）ホロビオントにおける季節的シグネチャー：着生微生物群集、代謝物プロファイル、および生物活性の連関",
+    "abstract_ja": "海藻の着生微生物叢は、宿主の生理機能、防御、および適応において極めて重要な役割を果たしている。ホロビオントと呼ばれるこの関係は、温度や季節性といった環境要因によって形成されており、これらはいずれも海洋および陸上生物における生物活性化合物の産生に影響を与えることが知られている。Asparagopsis taxiformisは、世界的に分布し、高い侵入能を持ち、バイオテクノロジー上の関心が高まっている紅藻性海洋大型藻類である。海水温度を主要な連続的環境指標として、季節変動がホロビオントにどのような影響を及ぼすかを調査するため、我々はイスラエルの地中海沿岸にある2か所の地点において、2年間にわたる隔月サンプリングを実施した。本研究の目的は、本種の着生微生物叢とメタボロームの時間的関係を明らかにすることであった。その結果、微生物組成と代謝物プロファイルの双方において、海水温度が最も強い関連因子である一方、宿主の系統や地点は二次的な影響を及ぼすことが判明した。温暖な時期には、細菌多様性の増加、臭素化代謝物のレベル上昇、および藻類抽出物における抗菌活性の強化が認められた。これらのパターンは、A. taxiformisの微生物叢とメタボロームにおける季節的な変動が、密接に連動している可能性が高いことを示している。総じて、本研究の知見はA. taxiformisのホロビオントの動的な性質を浮き彫りにし、その生態学的機能を理解する上で微生物叢とメタボロームの視点を統合することの重要性を強調するものである。この知見は、応用用途に向けた制御培養条件下での生物活性化合物の産生を向上させる戦略にも活用できる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001806",
+    "title": "The hook protein FlgE of bacterial flagella binds to intestinal crypts.",
+    "abstract": "Bacterial flagella are primarily recognized for their role in motility, whereas their adhesive properties have remained relatively unexplored, and especially the molecular mechanisms of flagella interactions with the host require further insights. Here, we dissected adhesive characteristics of bacterial flagella on intestinal cryosections and identified the adhesive flagella component as well as potential receptor molecules involved. We used intestinal cryosections and indirect immunofluorescence staining to assess potential binding properties of purified flagella and crude flagella extracts from various bacterial species. We revealed that both sample types bound to crypts of Lieberkühn in chicken ileum, but surprisingly, not to corresponding intestinal villi, and we found the phenomenon to be consistent in various species of Enterobacterales. By applying purified recombinant flagellum proteins, we were able to identify the flagella hook protein FlgE as the mediator of the binding to intestinal crypts. We observed this interaction in various mammalian species, including humans, and in various crypt-containing parts of the intestine. The binding of FlgE to intestinal crypts was unaffected by treatments targeting surface glycolipids and glycoproteins of the host cell membrane, whereas we found by enzyme-linked immunosorbent assay that FlgE interacts with porcine intestinal mucin. Based on the results, we propose that the FlgE target in the intestinal crypts is a non-glycan moiety of the mucin or an unknown crypt-enriched component associated with the mucus layer. This study identifies the flagella hook protein FlgE as a critical component in flagella-mediated adhesion to intestinal crypts, revealing a novel function of the flagellum hook beyond facilitating motility. These findings suggest a potential role for FlgE-mediated flagella adhesion in bacterial colonization in the gastrointestinal tract. Further investigations are required to elucidate the molecular nature of the FlgE receptor in intestinal crypts and its implications in microbial-host interactions.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001806",
+    "date": "2026-11-01",
+    "authors": "Haiko J, Ilmavirta M, Anton L, Wahid S, Helenius S, Rahman S, Wikström J, Kaukinen K, Westerlund-Wikström B.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111848",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819381",
+    "pmid": "43111848",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5277,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/mic.0.001806"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be58eb5bb728cdeafc6def684e175ab451e2a5208ec970f9b6844d1150ed700f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f8cd29530a7951c86382fa5da45686ed1a23a608ab980cf8d1f8c6141a701012",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌の鞭毛の鉤タンパク質FlgEは、腸管陰窩に結合する。",
+    "abstract_ja": "細菌の鞭毛は主に運動性における役割で知られているが、接着特性については比較的未解明であり、特に宿主との鞭毛相互作用の分子機構についてはさらなる知見が必要である。本研究では、腸管凍結切片における細菌鞭毛の接着特性を解析し、接着性鞭毛成分および関与する可能性のある受容体分子を同定した。腸管凍結切片と間接免疫蛍光染色を用いて、各種細菌種由来の精製鞭毛および粗製鞭毛抽出物の潜在的な結合特性を評価した。その結果、両試料タイプとも鶏回腸のリーバーキューン陰窩に結合するが、驚くべきことに対応する腸絨毛には結合しないことを明らかにし、この現象が腸内細菌目の様々な種において一貫していることを見出した。精製組換え鞭毛タンパク質を用いることで、腸管陰窩への結合の媒介因子として鞭毛フックタンパク質FlgEを同定することができた。この相互作用は、ヒトを含む様々な哺乳類種、および腸管の様々な陰窩含有部位で観察された。FlgEの腸管陰窩への結合は、宿主細胞膜の表面糖脂質および糖タンパク質を標的とした処理の影響を受けなかったが、酵素結合免疫吸着法により、FlgEがブタ腸管ムチンと相互作用することが判明した。以上の結果に基づき、腸管陰窩におけるFlgEの標的は、ムチンの非糖鎖部分、あるいは粘液層に関連する未知の陰窩濃縮成分であると提唱する。本研究は、鞭毛フックタンパク質FlgEを腸管陰窩への鞭毛介在性接着の重要成分として同定し、運動性の促進を超えた鞭毛フックの新たな機能を明らかにした。これらの知見は、消化管における細菌定着において、FlgEを介した鞭毛接着が潜在的な役割を果たす可能性を示唆している。腸管陰窩におけるFlgE受容体の分子実体と、微生物－宿主相互作用におけるその意義を解明するためには、さらなる調査が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001797",
+    "title": "Context-dependent interpretation of <i>Bacillus subtilis</i> TapA reporter signals in the <i>Caenorhabditis elegans</i> intestine.",
+    "abstract": "The transparent body of Caenorhabditis elegans enables in vivo visualization of bacteria-derived signals in the digestive tract, but interpretation of such signals can be influenced by both bacterial and host factors. Here, using the NCIB3610-derived PtapA-mKate2 reporter strain YCN095, we examined experimental contexts relevant to interpretingBacillus subtilis-derived signals in the C. elegans intestine. Under in vitro biofilm-forming conditions, YCN095 formed wrinkled colonies and pellicles with strong PtapA-mKate2 fluorescence. On nematode growth medium agar, however, YCN095 formed a heterogeneous population composed of PtapA-mKate2-positive and -negative cells, sporulating cells and free spores, and its composition changed over time. In worms raised on YCN095 mixed-cell lawns, intestinal signals were diffuse and punctate and could change within 60 min after food switching. C.f.u. analysis detected both heat-resistant, spore-associated components and heat-sensitive components in the intestine and intestinal bacterial load increased from adult day 2 to adult day 7. These results provide a practical framework for interpreting B. subtilis-derived intestinal signals in relation to the cellular composition of the food source, feeding conditions and host age.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001797",
+    "date": "2026-11-01",
+    "authors": "Saitoh Y, Qiu TA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077240",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795740",
+    "pmid": "43077240",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5278,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/mic.0.001797"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9691cadd8028d13570445fad8803b32c826b69c6c099e74cfc0fcfa82e4a016b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ba014812749c51e8cce15b01cf633c70b2f3a225c362eb8e50dea6ece544c4e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T19:49:23.176164+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Caenorhabditis elegans</i>腸管における<i>Bacillus subtilis</i> TapAレポーターシグナルの文脈依存的解釈",
+    "abstract_ja": "Caenorhabditis elegansの透明な体は、消化管内における細菌由来シグナルの生体内可視化を可能にするが、こうしたシグナルの解釈は細菌および宿主双方の要因に影響され得る。本研究では、NCIB3610由来のPtapA-mKate2レポーター株YCN095を用い、C. elegansの腸管におけるBacillus subtilis由来シグナルの解釈に関連する実験条件を検討した。in vitroのバイオフィルム形成条件下において、YCN095は強いPtapA-mKate2蛍光を示すしわ状のコロニーおよびペリクルを形成した。一方、線虫増殖培地寒天培地上では、YCN095はPtapA-mKate2陽性細胞と陰性細胞、胞子形成細胞、および遊離胞子からなる不均一な集団を形成し、その組成は経時的に変化した。YCN095の混合細胞コロニーで飼育した線虫では、腸管シグナルは拡散性かつ点状であり、餌の切り替え後60分以内に変化し得た。C.f.u.解析により、腸管内で耐熱性の胞子関連成分と熱感受性成分の両方が検出され、腸管細菌量は成虫2日目から7日目にかけて増加した。これらの結果は、餌源の細胞組成、給餌条件、および宿主の年齢に関連して、B. subtilis由来の腸管シグナルを解釈するための実用的な枠組みを提供するものである。"
   }
 ]
