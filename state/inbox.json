@@ -572399,5 +572399,345 @@
     "related_dois": [
       "10.1038/s41467-026-80260-x"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "epmc:MED:42839610",
+    "title": "Tumor-derived DLK1 restrains tumor progression through remodeling of the tumor immune microenvironment.",
+    "abstract": "The tumor immune microenvironment (TIME) plays a pivotal role in tumor progression and therapeutic responsiveness, yet the tumor-derived factors governing immune remodeling remain incompletely understood. Here, we identified delta-like homolog 1 (DLK1), a noncanonical Notch ligand, as a candidate regulator of the TIME through comparative transcriptomic analyses of murine tumors. DLK1 expression progressively declined during tumor progression and was inversely associated with tumor hypoxia. The hypoxia-responsive microRNA miR-338- 5p contributed, at least in part, to the downregulation of DLK1 expression. Ectopic expression of DLK1 significantly suppressed the growth of B16 melanoma and LLC1 lung carcinoma tumors in syngeneic mice without substantially affecting tumor cell proliferation, apoptosis, or stem-like properties in vitro, consistent with a predominantly tumor cell-extrinsic mechanism. DLK1 expression was associated with immunostimulatory remodeling of the TIME, characterized by increased T cell infiltration and activation, reduced accumulation of myeloidderived suppressor cells, and activation of tumor-associated macrophages toward an immunostimulatory phenotype. Consistently, recombinant DLK1-Fc directly enhanced macrophage activation and pro-inflammatory cytokine production in a contact-dependent manner. Collectively, our findings identify DLK1 as a previously unrecognized tumor-derived regulator of the TIME and suggest that hypoxia-driven loss of DLK1 may contribute to the establishment of an immunosuppressive microenvironment during tumor progression. [BMB Reports 2026; 59(11): 522-531].",
+    "journal": "BMB reports",
+    "doi": "",
+    "date": "2026-11-01",
+    "authors": "Lee Y, Park H, Min H, Kim M, Pak S, Park SY, Jeong DH, Jeoung D, Lee K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42839610",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817477",
+    "pmid": "42839610",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5267,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": []
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1093/cvr/cvag225",
+    "title": "Growth hormone and ageing cardiomyocytes.",
+    "abstract": "The age-related decline in growth hormone (GH) secretion, termed the somatopause, parallels the structural and functional deterioration of the ageing heart. How this endocrine withdrawal translates into myocardial failure at the molecular level remains incompletely mapped. GH/insulin-like growth factor 1 (IGF-1) signalling acts via phosphoinositide 3-kinase/Akt/mechanistic target of rapamycin and Ras/mitogen-activated protein kinase/c-Myc cascades on four processes central to cardiac ageing: Akt-dependent nuclear retention of telomerase reverse transcriptase (TERT), established primarily in non-cardiomyocyte models; peroxisome proliferator-activated receptor-γ coactivator 1α (PGC-1α)-driven mitochondrial biogenesis; suppression of the p53/p16INK4a senescence programme; and metabolic-epigenetic regulation of cell-cycle competence via α-ketoglutarate/lysine demethylase 5 and Jumonji domain-containing protein 3 chromatin gating. In mouse cardiomyocytes, positive transcription elongation factor b is rate limiting for Myc-driven proliferation, plausibly explaining why adult cardiomyocytes retain latent cell-cycle machinery yet rarely divide. A candidate GH-releasing hormone receptor-hypoxia-inducible factor 1α axis, supported by a single recent experimental study, is examined as an emerging hypothesis for cell-type-selective cardioprotection independent of systemic GH. We integrate these strands along a single tractable axis: IGF-1/Akt/TERT/p53/PGC-1α with metabolic-epigenetic modulation. The 2025 Marra trial (NCT03775993; 64 randomized, 45 completers; surrogate and functional endpoints not powered for clinical events) reports that physiological GH restoration improves peak VO2 (+3.1 vs. -1.8 mL/kg/min, P < 0.01), New York Heart Association class, and quality of life in heart failure (HF) with confirmed GH deficiency. A meta-analysis of 25 studies quantifies the U-shaped IGF-1-HF relationship, with the HF vs. control IGF-1 difference derived from six of those studies. Plasma proteomic organ-ageing signatures show accelerated cardiac ageing is associated with 2.5-fold heart-failure risk. We present a hypothesis-generating framework identifying GH/IGF-1 axis restoration as a candidate determinant of heart-failure progression, warranting event-driven confirmation.",
+    "journal": "Cardiovascular research",
+    "doi": "10.1093/cvr/cvag225",
+    "date": "2026-11-01",
+    "authors": "Alt EU, Izadpanah R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42839539",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13811563",
+    "pmid": "42839539",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5268,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1093/cvr/cvag225"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/reprod/xaag119",
+    "title": "The maternal blood transcriptome reflects bovine fetal traits and can be harnessed to predict fetal sex during the first trimester.",
+    "abstract": "In brief: Previous work has provided evidence that the maternal blood molecular profile can serve as a sensor of fetal development; however, whether it also reflects other fetal characteristics remains unclear. This study demonstrates that both fetal sex and breed affect the maternal blood transcriptome and identifies biomarkers predictive of fetal sex. Abstract: Despite cattle having superficial placentation, the maternal blood transcriptome may reflect fetal characteristics. The aims were to investigate the effects of fetal breed and sex on the maternal blood transcriptome at day 63 of gestation and to identify maternal blood biomarkers predictive of fetal sex across gestation. Blood samples from 20 recipients carrying beef or dairy breed fetuses derived from in vitro-produced embryos were subjected to RNA sequencing. Differential expression analysis revealed 1,095 and 741 differentially expressed genes (DEG; false-discovery rate <0.1) associated with fetal breed and sex, respectively. Additionally, maternal blood datasets comprising beef fetuses from gestational days 55 and 105 were integrated to investigate temporal changes in maternal blood gene expression across gestation in response to fetal sex. Coexpression analysis of genes associated with fetal sex identified three temporal expression clusters enriched for metabolic pathways and platelet activation. Candidate biomarkers (n = 43) were identified from the overlap between day 63 sex-associated DEG and two of the three temporal expression clusters. Predictive models were trained on biomarker expression data from the day 63 beef dataset and tested for fetal sex prediction using datasets from different gestational ages. The resulting models achieved accuracies of 0.91, 0.80, and 0.91 in the day-55, day-63 dairy, and day-105 datasets, respectively, and an accuracy of 1.00 in an additional dataset comprising beef fetuses at gestational day 42. In conclusion, both fetal sex and breed influence the recipient blood transcriptome, and the identified biomarkers can predict fetal sex during the first trimester. A maternal blood-based tool for early assessment of fetal characteristics could enhance reproductive management.",
+    "journal": "Reproduction (Cambridge, England)",
+    "doi": "10.1093/reprod/xaag119",
+    "date": "2026-11-01",
+    "authors": "Thompson L, Murphy EM, McDonald M, Crowe AD, Butler ST, Lonergan P, Rabaglino MB.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42809240",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42809240",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5270,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1093/reprod/xaag119"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bbb/zbag139",
+    "title": "Heating duration alters the low-molecular-weight compound profile of fish muscle, with pyruvic acid as a potential marker of thermal history.",
+    "abstract": "This study used gas chromatography-mass spectrometry (GC-MS)-based metabolic profiling to assess the effects of heating duration on low-molecular-weight compound profiles in fish muscle from yellowtail, chum salmon, Alaska pollock, and Pacific herring and to identify species-independent heating history markers. Heated samples were analyzed by GC-MS, followed by compound annotation and semiquantification. Orthogonal partial least squares regression analysis indicated that heating and extended heating altered the low-molecular-weight compound profiles of fish muscle. Pyruvic acid and glycolic acid, which showed high variable importance in prediction scores, were identified as candidate heating history markers. Quantitative analysis showed that both compounds increased with heating duration. Notably, pyruvic acid showed coefficients of determination to be ≥0.8 for all four fish species, supporting its potential as an effective species-independent marker of fish muscle heating history.",
+    "journal": "Bioscience, biotechnology, and biochemistry",
+    "doi": "10.1093/bbb/zbag139",
+    "date": "2026-11-01",
+    "authors": "Furuta A, Sugimasa R, Saba M, Tanimoto S, Mabuchi R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42731129",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42731129",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5274,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1093/bbb/zbag139"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001806",
+    "title": "The hook protein FlgE of bacterial flagella binds to intestinal crypts.",
+    "abstract": "Bacterial flagella are primarily recognized for their role in motility, whereas their adhesive properties have remained relatively unexplored, and especially the molecular mechanisms of flagella interactions with the host require further insights. Here, we dissected adhesive characteristics of bacterial flagella on intestinal cryosections and identified the adhesive flagella component as well as potential receptor molecules involved. We used intestinal cryosections and indirect immunofluorescence staining to assess potential binding properties of purified flagella and crude flagella extracts from various bacterial species. We revealed that both sample types bound to crypts of Lieberkühn in chicken ileum, but surprisingly, not to corresponding intestinal villi, and we found the phenomenon to be consistent in various species of Enterobacterales. By applying purified recombinant flagellum proteins, we were able to identify the flagella hook protein FlgE as the mediator of the binding to intestinal crypts. We observed this interaction in various mammalian species, including humans, and in various crypt-containing parts of the intestine. The binding of FlgE to intestinal crypts was unaffected by treatments targeting surface glycolipids and glycoproteins of the host cell membrane, whereas we found by enzyme-linked immunosorbent assay that FlgE interacts with porcine intestinal mucin. Based on the results, we propose that the FlgE target in the intestinal crypts is a non-glycan moiety of the mucin or an unknown crypt-enriched component associated with the mucus layer. This study identifies the flagella hook protein FlgE as a critical component in flagella-mediated adhesion to intestinal crypts, revealing a novel function of the flagellum hook beyond facilitating motility. These findings suggest a potential role for FlgE-mediated flagella adhesion in bacterial colonization in the gastrointestinal tract. Further investigations are required to elucidate the molecular nature of the FlgE receptor in intestinal crypts and its implications in microbial-host interactions.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001806",
+    "date": "2026-11-01",
+    "authors": "Haiko J, Ilmavirta M, Anton L, Wahid S, Helenius S, Rahman S, Wikström J, Kaukinen K, Westerlund-Wikström B.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111848",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819381",
+    "pmid": "43111848",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5277,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/mic.0.001806"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001797",
+    "title": "Context-dependent interpretation of <i>Bacillus subtilis</i> TapA reporter signals in the <i>Caenorhabditis elegans</i> intestine.",
+    "abstract": "The transparent body of Caenorhabditis elegans enables in vivo visualization of bacteria-derived signals in the digestive tract, but interpretation of such signals can be influenced by both bacterial and host factors. Here, using the NCIB3610-derived PtapA-mKate2 reporter strain YCN095, we examined experimental contexts relevant to interpretingBacillus subtilis-derived signals in the C. elegans intestine. Under in vitro biofilm-forming conditions, YCN095 formed wrinkled colonies and pellicles with strong PtapA-mKate2 fluorescence. On nematode growth medium agar, however, YCN095 formed a heterogeneous population composed of PtapA-mKate2-positive and -negative cells, sporulating cells and free spores, and its composition changed over time. In worms raised on YCN095 mixed-cell lawns, intestinal signals were diffuse and punctate and could change within 60 min after food switching. C.f.u. analysis detected both heat-resistant, spore-associated components and heat-sensitive components in the intestine and intestinal bacterial load increased from adult day 2 to adult day 7. These results provide a practical framework for interpreting B. subtilis-derived intestinal signals in relation to the cellular composition of the food source, feeding conditions and host age.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001797",
+    "date": "2026-11-01",
+    "authors": "Saitoh Y, Qiu TA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077240",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795740",
+    "pmid": "43077240",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5278,
+    "collected_at": "2026-12-06T19:16:36.325933+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/mic.0.001797"
+    ]
   }
 ]
