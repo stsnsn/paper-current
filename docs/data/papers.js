@@ -6,107 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-04T19:31:47.595986+09:00",
-        "papers": [
-          {
-            "id": "10.64898/2026.12.02.770875",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1939901",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770847",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s40168-026-02594-4",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.03.771070",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.03.771072",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.03.770995",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770829",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1954057",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770915",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/nar/gkag1243",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s13059-026-04377-4",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.01.770245",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1918937",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770637",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770965",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770904",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770952",
-            "preprint": true
-          },
-          {
-            "id": "10.1371/journal.pgen.1012072",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.02.770950",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.769169",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.02.770770",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1978150",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1980717",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-05T05:01:53.484519+09:00",
         "papers": [
           {
@@ -470,23 +369,64 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-06T19:59:38.909491+09:00",
+        "papers": [
+          {
+            "id": "10.1016/j.isci.2026.118160",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1998627",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1961596",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79924-5",
+            "preprint": false
+          },
+          {
+            "id": "10.1099/mic.0.001800",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1862451",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-80260-x",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bib/bbag651",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bib/bbag670",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-11-30",
     "publication_mode": "daily",
-    "updated_at": "2026-12-06T11:20:18.672280+09:00",
-    "daily_updated_at": "2026-12-06T11:20:18.672280+09:00",
+    "updated_at": "2026-12-06T19:59:38.909491+09:00",
+    "daily_updated_at": "2026-12-06T19:59:38.909491+09:00",
     "week_ends_at": "2026-12-07T00:00:00+09:00",
     "added_ids": [
-      "10.7717/peerj.21855",
-      "10.1038/s41467-026-78935-6",
-      "10.1099/acmi.0.001344.v1",
-      "10.64898/2026.12.04.771335",
-      "10.64898/2026.12.04.770833",
-      "10.3389/fmicb.2026.1967912",
-      "10.64898/2026.12.04.771374",
-      "10.64898/2026.12.05.771249",
-      "10.64898/2026.12.03.770509"
+      "10.1016/j.isci.2026.118160",
+      "10.3389/fmicb.2026.1998627",
+      "10.3389/fmicb.2026.1961596",
+      "10.1038/s41467-026-79924-5",
+      "10.1099/mic.0.001800",
+      "10.3389/fmicb.2026.1862451",
+      "10.1038/s41467-026-80260-x",
+      "10.1093/bib/bbag651",
+      "10.1093/bib/bbag670"
     ],
     "added_date": "2026-12-06"
   },
@@ -31417,6 +31357,746 @@ window.PAPER_DATA = {
         "Cancer discovery",
         "Cancer metastasis reviews"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1016/j.isci.2026.118160",
+      "title": "CXCL12-CXCR4 signaling characterizes a targetable fibroblast-lymphocyte niche in pulmonary fibrosis.",
+      "abstract": "Pulmonary fibrosis arises from diverse injuries but converges on progressive scarring without curative therapy. We integrated bulk and single-cell transcriptomic datasets from human idiopathic pulmonary fibrosis (IPF), silicosis, and non-IPF interstitial lung disease (ILD) and validated candidate pathways in human tissues and a silica-induced mouse model. CXCL12 and CXCR4 were recurrently upregulated in fibrotic lungs. CXCL12 localized mainly to fibroblast-lineage niches, while CXCR4-positive lymphocytes were consistently increased in fibrotic lungs. Cell-cell communication analysis and transwell assays supported a CXCR4-dependent lymphocyte migration toward conditioned medium from silica-stimulated fibroblasts. In human lung tissues, CXCR4-positive lymphocytes were associated with TGF-β-rich fibrotic regions. Therapeutic administration of Plerixafor after the establishment of fibrosis reduced lymphocyte accumulation, inflammatory cytokines, TGF-β-associated signaling, and extracellular matrix deposition in silica-exposed mice. These findings identify CXCL12-CXCR4 signaling as a targetable fibroblast-lymphocyte program in fibrotic lung disease.",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118160",
+      "date": "2026-11-04",
+      "authors": "Pang J, Huang J, Huang X, Zhang J, Han Z, Wang Y, Hou L, Lei W, Bai L, Xing Y, Zhao H, Brownfield DG, Zhang T, Qi X, Wang J.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43116201",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13818944",
+      "pmid": "43116201",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "scoped_query",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4852,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1016/j.isci.2026.118160"
+      ],
+      "translation": {
+        "title": {
+          "hash": "bb879475805e3efe4049d7eeba3855cc0cfae5ef64943591c125a8ce481fb805",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "6baf32a4628c2ad3757f9dce8b07c59d108d6f4295d8fa27ec8e6c07d2b79aa3",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "CXCL12-CXCR4シグナル伝達は、肺線維症における標的可能な線維芽細胞・リンパ球ニッチを特徴づける。",
+      "abstract_ja": "肺線維症は多様な損傷に起因するが、根治的治療がないまま進行性の瘢痕化へと収束する。我々は、ヒト特発性肺線維症（IPF）、珪肺症、および非IPF間質性肺疾患（ILD）のバルクおよびシングルセルトランスクリプトームデータセットを統合し、ヒト組織および珪酸誘導マウスモデルにおいて候補パスウェイを検証した。線維化肺では、CXCL12およびCXCR4が反復的に発現亢進していた。CXCL12は主に線維芽細胞系ニッチに局在していた一方、CXCR4陽性リンパ球は線維化肺において一貫して増加していた。細胞間コミュニケーション解析およびトランスウェルアッセイにより、珪酸刺激を受けた線維芽細胞から条件培地方向へのCXCR4依存的なリンパ球遊走が裏付けられた。ヒト肺組織において、CXCR4陽性リンパ球はTGF-βに富む線維化領域に関連していた。線維化の成立後にプレリクサフォーを投与したところ、珪酸曝露マウスにおいてリンパ球の蓄積、炎症性サイトカイン、TGF-β関連シグナル伝達、および細胞外マトリックス沈着が減少した。これらの知見は、線維化肺疾患における標的可能な線維芽細胞-リンパ球プログラムとして、CXCL12-CXCR4シグナル伝達を同定するものである。",
+      "answer_journal": "iScience",
+      "question_type": "published",
+      "options": [
+        "iScience",
+        "Viruses",
+        "Biochemical pharmacology",
+        "International journal of cancer"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "review-article",
+        "review",
+        "journal article"
+      ],
+      "id": "10.3389/fmicb.2026.1998627",
+      "title": "Beyond abundance: an evidence-aware framework for environmental conditioning, surveillance and infection potential in <i>Vibrio vulnificus</i>.",
+      "abstract": "Increasing coastal-water temperatures, hydrological disturbance and expanding opportunities for human exposure have renewed concern about Vibrio vulnificus. Yet environmental suitability, the presence of species-specific DNA, culturability, cell viability and the ability to initiate infection are different biological propositions. Previous work has already established links among temperature, iron regulation, persistence and host-associated traits; consequently, the novelty of a state-centered perspective cannot rest on these links alone. This critical narrative review evaluates the strength and limitations of evidence across the environmental-to-host continuum and proposes an evidence-aware interpretation framework rather than an unvalidated pathogenicity score. We distinguish ecological compartments from physiological states, examine experimentally supported conditioning of motility, nutrient acquisition and stress responses, and identify the limited evidence that such conditioning persists after host entry or predicts human disease. We further contrast culture, DNA-based detection, membrane-integrity assays, activity-based approaches, phenotyping and sequencing according to the specific inference each can support. A staged surveillance workflow is illustrated with a hypothetical Baltic coastal scenario and explicitly incorporates exposure pathways and host susceptibility. Three testable priorities follow: demonstrating persistent effects of previous environmental exposure under controlled host-like conditions, quantifying phenotype differences independently of strain background and abundance, and testing whether physiological measurements improve prediction beyond conventional environmental and molecular indicators. The immediate contribution is therefore a transparent structure for interpreting discordant observations and designing validation studies, not proof that environmentally primed populations are more infectious.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1998627",
+      "date": "2026-11-02",
+      "authors": "Lewandowski F, Sathsarani N, Khan FA, Niedźwiedzka-Rystwej P.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43041702",
+      "preprint": false,
+      "review": true,
+      "pmcid": "PMC13771636",
+      "pmid": "43041702",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Vibrio"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 5006,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.3389/fmicb.2026.1998627"
+      ],
+      "translation": {
+        "title": {
+          "hash": "e33e7726d98c0e1044f73a3b13fef79db521ba5e81cdc6a1bbc3aa27e182e04c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d850e40e4a4a06e78a1069fffbadc5308cb31e79bf8929040b323fd5f504a86a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "豊穣を超えて：<i>Vibrio vulnificus</i>の環境条件付け、監視および感染能に関するエビデンスに基づくフレームワーク",
+      "abstract_ja": "沿岸海域の水温上昇、水文擾乱、およびヒトへの曝露機会の拡大により、Vibrio vulnificusに対する懸念が再燃している。しかし、環境適性、種特異的DNAの存在、培養可能性、細胞生存能、および感染惹起能は、それぞれ異なる生物学的特性である。先行研究により、水温、鉄調節、持続性、および宿主関連形質の間の関連性はすでに確立されており、したがって、状態中心の視点という新規性は、これらの関連性のみに基づくことはできない。本批判的ナラティブレビューでは、環境から宿主に至る連続体におけるエビデンスの強度と限界を評価し、検証されていない病原性スコアではなく、エビデンスを考慮した解釈フレームワークを提案する。我々は、生態学的コンパートメントと生理学的状態を区別し、実験的に裏付けられた運動能、栄養獲得、およびストレス応答の条件付けを検討し、こうした条件付けが宿主侵入後も持続するか、あるいはヒトの疾患を予測するという限定的なエビデンスを特定する。さらに、培養、DNAベースの検出、膜完全性アッセイ、活性ベースのアプローチ、フェノタイピング、およびシーケンシングを、それぞれが支持し得る具体的な推論に基づいて対比させる。段階的なサーベイランスワークフローを、想定上のバルト海沿岸シナリオを用いて例示し、曝露経路と宿主の感受性を明示的に組み込んでいる。以下に、検証可能な3つの優先事項を挙げる。すなわち、制御された宿主様条件下で過去の環境曝露による持続的な効果を実証すること、菌株の背景や存在量に依存せずに表現型の差異を定量化すること、および生理学的測定が従来の環境的・分子的指標を超えて予測精度を向上させるかを検証することである。したがって、本研究の直接的な貢献は、矛盾する観察結果を解釈し検証研究を設計するための透明性の高い枠組みを提供することであり、環境的にプライミングされた集団がより感染力が強いことを証明することではない。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Annales de chirurgie plastique et esthetique",
+        "MethodsX",
+        "Journal of the Formosan Medical Association = Taiwan yi zhi",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.3389/fmicb.2026.1961596",
+      "title": "Detection and identification of <i>Neisseria subflava</i> in saliva stains using recombinant polymerase amplification combined with lateral flow dipstick.",
+      "abstract": "In forensic practice, the unequivocal identification of questioned biological stains is indispensable for evidence triage, investigative guidance, and the attribution of criminal responsibility. Among these traces, saliva is one of the most prevalent yet challenging biological matrices to detect. Classical analytical strategies-chemical colorimetry, enzymatic assays, immunochromatography, vibrational spectroscopy, and microscopical techniques-frequently suffer from elevated false-positive and false-negative rates, insufficient analytical sensitivity, and stringent demands regarding sample integrity and environmental background. These limitations are further exacerbated by the intrinsic scarcity and unpredictable degradation of forensic specimens, which often preclude acquisition of material in requisite quantity and quality. To overcome these constraints, we have developed an integrated assay that couples recombinase polymerase amplification with lateral-flow dipstick technology, selectively targeting Neisseria subflava-a microorganism highly enriched in human saliva-for definitive identification of saliva stains. The optimised system exhibits exceptional analytical parameters: 100% specificity, an overall accuracy of 87.1%, and a limit of detection at 0.625 copies/μL, while retaining functionality on samples aged under ambient conditions for extended periods. Importantly, the isothermal reaction proceeds efficiently at human body temperature, enabling on-scene deployment. This capability allows immediate probative determination at the crime scene and provides critical guidance for subsequent targeted DNA extraction and individual identification workflows.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1961596",
+      "date": "2026-11-03",
+      "authors": "Li X, Wang C, Liu S, Wang X, Chen S, Wen D, Zha L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43047772",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13774342",
+      "pmid": "43047772",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microorganism"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4932,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.3389/fmicb.2026.1961596"
+      ],
+      "translation": {
+        "title": {
+          "hash": "c359ccb2f7c627f19cfa81105bc7d53789281fba7bbcf898ab94fa20a81f8445",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "36fa74a46d231377c3f19ab5ccc5f82f3669e50d7fba62c03e1805b5a349c496",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "組換えポリメラーゼ増幅法とラテラルフローディップスティックを組み合わせた唾液塗抹標本における<i>Neisseria subflava</i>の検出および同定",
+      "abstract_ja": "法科学の実務において、疑わしい生体染色の明確な同定は、証拠のトリアージ、捜査上の指針策定、および刑事責任の帰属判定に不可欠である。こうした痕跡の中でも、唾液は最も一般的でありながら検出が困難な生体マトリックスの一つである。従来の分析手法――化学的比色法、酵素アッセイ、免疫クロマトグラフィー、振動分光法、および顕微鏡観察技術――は、偽陽性率や偽陰性率の高さ、分析感度の不足、ならびに試料の完全性や環境背景に対する厳格な要求といった課題をしばしば抱えている。これらの限界は、法科学検体の本質的な希少性と予測不能な分解によってさらに深刻化しており、必要な量と品質の試料を確保することが困難な場合が多い。こうした制約を克服するため、我々は組換え酵素ポリメラーゼ増幅法とラテラルフロー・ディップスティック技術を組み合わせた統合アッセイを開発した。本手法は、ヒト唾液に高度に濃縮されている微生物であるNeisseria subflavaを特異的に標的とし、唾液染色の確定同定を可能にする。最適化された本システムは、特異性100%、総合精度87.1%、検出限界0.625 copies/μLという卓越した分析パラメータを示し、かつ常温で長期間保存された試料に対しても機能を維持する。重要な点として、等温反応がヒトの体温で効率的に進行するため、現場での展開が可能である。この能力により、犯罪現場での即時的な証拠判定が可能となり、その後の標的型DNA抽出および個人同定ワークフローにおいて極めて重要な指針を提供する。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Cell genomics",
+        "Frontiers in Microbiology",
+        "IEEE transactions on image processing : a publication of the IEEE Signal Processing Society",
+        "Genetics in medicine : official journal of the American College of Medical Genetics"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-79924-5",
+      "title": "Statistical significance of protein structure alignments",
+      "abstract": "DALI, TM-align and Foldseek severely overestimate protein structure alignment significance, solved in Reseek via empirically fitted p-values.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79924-5",
+      "date": "2026-12-06",
+      "authors": "Harutyun Sahakyan",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.nature.com/articles/s41467-026-79924-5",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "alignment",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "alignment",
+            "protein"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/ncomms.rss",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 6363,
+      "collected_at": "2026-12-06T10:31:24.799174+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://www.nature.com/ncomms.rss"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1038/s41467-026-79924-5"
+      ],
+      "translation": {
+        "title": {
+          "hash": "3fa36211150378d4fcf02a7d47ccc0708f3ca15f9fbf88e9f68b97f6efe08134",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7aaa08a72bbeb2c39646d40a751a1be98f8042e42ee75ef451d0d1f347934c5a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "タンパク質構造アライメントの統計的有意性",
+      "abstract_ja": "DALI、TM-align、およびFoldseekはタンパク質構造アライメントの有意性を著しく過大評価している。この点は、Reseekにおいて経験的にフィッティングしたp値によって解消された。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Diabetes research and clinical practice",
+        "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+        "Clinical and translational science",
+        "Nature Communications"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1099/mic.0.001800",
+      "title": "Nitrogen limitation reduces evolutionary rescue under ampicillin treatment.",
+      "abstract": "Environmental characteristics, such as nutrient limitation, can have important effects on the rate and outcome of adaptation to antibiotic treatment. We conducted an evolution experiment with Escherichia coli in the presence or absence of ampicillin under carbon-limited or nitrogen-limited growth conditions. To test for evolutionary rescue, ampicillin concentrations were either kept constant at a low concentration or were doubled every 27 generations. Carbon-limited populations were significantly more likely than nitrogen-limited populations to survive increasing levels of antibiotics, indicating that nutrient limitation can affect the likelihood of evolutionary rescue. Although all populations persisted in the constant ampicillin environment, the nitrogen-limited populations exhibited 100-fold decreases in population size before recovering. Despite these differences in population dynamics, both antibiotic resistance levels and the underlying mutations were similar between the two environments. However, ampicillin resistance mutations were more costly under nitrogen limitation than under carbon limitation, slowing adaptation.",
+      "journal": "Microbiology",
+      "doi": "10.1099/mic.0.001800",
+      "date": "2026-11-01",
+      "authors": "Turner CB, Blasius HL, Schnell AL, Sharma N, Yon ENG, Nguyen CC, Wegman GE, Hofmeier AE.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43111857",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13819228",
+      "pmid": "43111857",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 5060,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1099/mic.0.001800"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1b248806b67b34c30c9a8a257be06c38a2729cb7fe4990c9a791558312e97f6b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0687d07f1ce7162c490955e4ccdf6e7a1bd5e2b38889cc6aa81b745562da6e90",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "窒素制限は、アンピシリン投与下における進化的救済を減弱させる。",
+      "abstract_ja": "栄養制限などの環境特性は、抗生物質処理への適応速度や結果に重要な影響を及ぼし得る。我々は、炭素制限または窒素制限の増殖条件下で、アンピシリン存在下または非存在下における大腸菌を用いた進化実験を行った。進化的救済を検証するため、アンピシリン濃度を低濃度で一定に保つか、あるいは27世代ごとに2倍にした。炭素制限集団は窒素制限集団よりも抗生物質濃度の上昇下で生存する確率が有意に高く、栄養制限が進化的救済の可能性に影響を及ぼし得ることが示された。すべての集団が一定のアンピシリン環境下で存続したが、窒素制限集団は回復する前に集団サイズが100分の1に減少した。こうした集団動態の相違にもかかわらず、抗生物質耐性レベルおよび根底にある変異は、両環境間で同様であった。しかし、アンピシリン耐性変異は、炭素制限下よりも窒素制限下でコストが高く、適応を遅らせた。",
+      "answer_journal": "Microbiology",
+      "question_type": "published",
+      "options": [
+        "Microbial cell factories",
+        "Materials (Basel, Switzerland)",
+        "Journal of virological methods",
+        "Microbiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.3389/fmicb.2026.1862451",
+      "title": "Gut dysbiosis-derived reduction in predicted short-chain fatty acid-producing capacity is associated with oxalate-induced renal oxidative stress involving the Sp3/<i>SOD2</i> regulatory axis.",
+      "abstract": "The gut microbiota and its metabolites, particularly short-chain fatty acids (SCFAs), have been linked to kidney stones, but the specific molecular mechanisms by which they regulate kidney injury remain unclear. This study aimed to investigate these underlying molecular mechanisms. We analyzed gut microbiota diversity in a population, examined the expression of target genes and constructed dynamic expression profiles using a publicly available single-cell RNA sequencing (scRNA-seq) dataset, and investigated the interrelationships among the transcription factors Sp1, Sp3, and SOD2. Proximal tubular (PT) epithelial cells were treated with a combination of oxalate and SCFAs to assess the effects on cell viability and SOD2 expression. In the stone formers (SF) group, gut microbiota diversity and predicted SCFA-producing capacity were reduced, while predicted oxidative stress responses were enhanced. scRNA-seq revealed that during the transition of PT cells from a healthy to a stone-damaged state, SOD2, Sp1, Sp3, and SLC16A3 exhibited similar change trajectories. Sp3 expression was significantly positively correlated with SOD2, and in silico knockdown prediction indicated that Sp3 depletion may induce a significant downregulation of SOD2 expression. Preliminary cell experiments demonstrated that SCFAs may inhibit oxalate-induced damage to renal tubular epithelial cells by regulating SOD2 protein expression. This study suggests that in SF patients, the reduction in predicted SCFA-producing capacity caused by gut dysbiosis is associated with upregulation of SOD2 expression through Sp3-mediated transcriptional activation, a compensatory antioxidant response to oxalate-induced oxidative stress in PT cells. We therefore propose the following working hypothesis: the SCFA-Sp3-SOD2 axis may be involved in the \"gut-kidney axis\" mechanism underlying kidney stone formation; however, this requires direct measurement of SCFAs, verification of Sp3 binding to the SOD2 promoter, and confirmation in in vivo experiments.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1862451",
+      "date": "2026-11-04",
+      "authors": "Liu J, He C, Ran J, Zheng B, Lu J, Zhuang X, Zeng C.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43054478",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13778168",
+      "pmid": "43054478",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 4859,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.3389/fmicb.2026.1862451"
+      ],
+      "translation": {
+        "title": {
+          "hash": "bec4b65ab3d5cb45fe1461a513a044fd942f4c0580cffe31f80ad2e6699e41a0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f853e379c4669df62c46bd8aa62a6623e48977bdc2dd6e8e51ce7cb7cebd887c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "腸内細菌叢の乱れに起因する予測短鎖脂肪酸産生能の低下は、Sp3/<i>SOD2</i>調節軸が関与するシュウ酸誘発性腎酸化ストレスと関連している。",
+      "abstract_ja": "腸内細菌叢とその代謝産物、特に短鎖脂肪酸（SCFA）は、腎結石との関連が指摘されているが、それらが腎障害を調節する具体的な分子メカニズムは不明である。本研究では、これらの根底にある分子メカニズムを解明することを目的とした。集団における腸内細菌叢の多様性を解析し、公開されているシングルセルRNAシーケンシング（scRNA-seq）データセットを用いて標的遺伝子の発現を調べ、動的発現プロファイルを構築するとともに、転写因子Sp1、Sp3、SOD2の相互関係を調査した。近位尿細管（PT）上皮細胞をシュウ酸とSCFAの併用処理し、細胞生存率およびSOD2発現への影響を評価した。結石形成者（SF）群では、腸内細菌叢の多様性と予測SCFA産生能が低下し、予測酸化ストレス応答が亢進していた。scRNA-seqにより、PT細胞が健常状態から結石損傷状態へと移行する過程で、SOD2、Sp1、Sp3、SLC16A3が同様の変化軌跡を示すことが明らかになった。Sp3の発現はSOD2と有意に正の相関を示し、in silicoノックダウン予測では、Sp3の枯渇がSOD2発現の有意な低下を誘導する可能性が示された。予備的な細胞実験により、SCFAがSOD2タンパク質の発現を調節することで、シュウ酸誘発性の腎尿細管上皮細胞損傷を抑制する可能性が示された。本研究は、SF患者において、腸内細菌叢の乱れによる予測SCFA産生能の低下が、PT細胞におけるシュウ酸誘発性酸化ストレスに対する代償的な抗酸化応答であるSp3介在性転写活性化によるSOD2発現の亢進と関連していることを示唆している。したがって、我々は次のような作業仮説を提案する。すなわち、SCFA-Sp3-SOD2軸が腎結石形成の根底にある「腸-腎軸」メカニズムに関与している可能性があるが、これにはSCFAの直接測定、SOD2プロモーターへのSp3結合の検証、およびin vivo実験での確認が必要である。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Microbiology",
+        "Journal of medical entomology",
+        "Parkinsonism & related disorders",
+        "Biochimica et biophysica acta. Molecular basis of disease"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-80260-x",
+      "title": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method",
+      "abstract": "Changes in protein-protein interactions can provide insights into biological processes. Here, the authors present TAPPI, a deep learning framework that enables functional assessments of changes in protein–protein interactions.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-80260-x",
+      "date": "2026-12-06",
+      "authors": "Han Wang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.nature.com/articles/s41467-026-80260-x",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "method",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "method",
+            "protein"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/ncomms.rss",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 6364,
+      "collected_at": "2026-12-06T10:31:24.799174+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "https://www.nature.com/ncomms.rss"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1038/s41467-026-80260-x"
+      ],
+      "translation": {
+        "title": {
+          "hash": "481cfaf208e24e82e86e48998c25ac125c7c912bb5a36e71eedaf69110f26d47",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:58:22.603373+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "4faa3d1b4c2613fa67b392600ff82629cc114c441fe936f83628ec325d967c24",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:58:22.603373+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "タンパク質言語駆動型手法を用いた変異誘発性タンパク質間相互作用の変異傾向の評価",
+      "abstract_ja": "タンパク質間相互作用の変化は、生物学的プロセスに関する知見をもたらし得る。本稿で著者らは、タンパク質間相互作用の変化の機能的評価を可能にする深層学習フレームワークTAPPIを提案する。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Nature Communications",
+        "Scientific Data",
+        "Zoological research",
+        "Physiological reports"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "journal article",
+        "case-report"
+      ],
+      "id": "10.1093/bib/bbag651",
+      "title": "Codonseek: reinforcement learning-based codon optimization guided by an omics-trained reward model.",
+      "abstract": "Codon optimization is widely used to enhance recombinant protein expression without altering protein sequences, but existing approaches often rely on heuristic metrics and overlook complex interactions among codon-related factors. Here, we developed Codonseek, a reinforcement learning-based codon optimization framework integrating a translation efficiency network (TEN)-derived reward function with AlphaZero-inspired Monte Carlo tree search. Trained on paired transcriptomic and proteomic data, TEN predicts sequence-associated translational potential as optimization rewards. In the non-conventional yeast Kluyveromyces marxianus, Codonseek generated synonymous sequences with higher predicted rewards than wild-type (WT), commercially optimized sequences, and sequences generated by two deep-learning baselines, without simply maximizing conventional codon usage metrics. For experimental validation, Codonseek-optimized sequences with higher predicted rewards than the commercial designs were selected. Among these, 66.7% improved expression relative to WT, with increases of up to 87.1%, while outperforming the commercial designs by up to 46.1% and two deep-learning baselines by up to 716.3%. These results support the potential of omics-guided reinforcement learning for codon optimization.",
+      "journal": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag651",
+      "date": "2026-11-01",
+      "authors": "Zeng J, Jiang H, Guo G, Wang J, Qian X, Zhang E, Wen C, Zhou J, Lu H, Huang Q, Yu Y.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43084579",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13801338",
+      "pmid": "43084579",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "yeast"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 5084,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1093/bib/bbag651"
+      ],
+      "translation": {
+        "title": {
+          "hash": "02df15dc023ea1189de597604fc5a0ab1fb1bc7aa3d8215007772d82cdf8493e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "78687122cc72d6df74c661be96f4a8f7e28de4a8cc3b783839274b19898cfe1b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:55:44.216216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Codonseek: オミクスで学習した報酬モデルに基づく強化学習型コドン最適化。",
+      "abstract_ja": "コドン最適化は、タンパク質配列を変更せずに組換えタンパク質の発現を向上させるために広く用いられているが、既存の手法はヒューリスティックな指標に依存することが多く、コドン関連因子間の複雑な相互作用を見落としがちである。本研究では、翻訳効率ネットワーク（TEN）由来の報酬関数とAlphaZeroに着想を得たモンテカルロ木探索を統合した、強化学習ベースのコドン最適化フレームワークであるCodonseekを開発した。対になったトランスクリプトームおよびプロテオームデータを用いて学習させたTENは、配列に関連する翻訳ポテンシャルを最適化報酬として予測する。非従来型酵母Kluyveromyces marxianusにおいて、Codonseekは、従来のコドン利用指標を単純に最大化することなく、野生型（WT）、商用最適化配列、および2つの深層学習ベースラインによって生成された配列よりも、予測報酬の高い同義配列を生成した。実験的検証では、商用設計よりも予測報酬の高いCodonseek最適化配列を選択した。このうち66.7%がWTと比較して発現を改善し、最大87.1%の向上を示したほか、商用設計を最大46.1%、2つの深層学習ベースラインを最大716.3%上回った。これらの結果は、コドン最適化におけるオミクス誘導型強化学習の可能性を裏付けるものである。",
+      "answer_journal": "Briefings in Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Circulation",
+        "IMA fungus",
+        "Briefings in Bioinformatics",
+        "General and comparative endocrinology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/bib/bbag670",
+      "title": "Onto-LncFun: ontology-consistent lncRNA function prediction over the gene ontology hierarchy.",
+      "abstract": "Long noncoding RNAs (lncRNAs) play important regulatory roles in biological processes and diseases, but most lncRNAs still lack experimentally validated functional annotations. Although computational methods have been developed to infer lncRNA functions, many of them rely on isolated biological evidence or network propagation and treat gene ontology (GO) terms as independent labels. This ignores the directed acyclic graph (DAG) structure of GO and may produce function predictions that are accurate at the label level but semantically fragmented or inconsistent within the ontology hierarchy. In this study, we propose Onto-LncFun, an ontology-consistent model for lncRNA function prediction over the GO hierarchy. It first captures complementary lncRNA evidence by integrating sequence, co-expression, lncRNA-protein interaction, and lncRNA-miRNA interaction information. GO textual descriptions are encoded with BioBERT, and cross-attention further adapts their semantic representations to each target lncRNA. The final prediction step operates on the GO DAG, using DAG-based long short-term memory (DAG-LSTM) and causal self-attention to model parent-child dependencies among GO terms and enhance ontology-consistent functional annotations . Experiments on the independent lncRNA2GO-55 and lncRNA2GO-68 datasets show that Onto-LncFun achieves leading performance across multiple prediction metrics, with correct-child ancestor consistency exceeding 0.95 on both datasets. The H19 case study shows that Onto-LncFun recovers known annotations and prioritizes candidate GO terms, with protein and disease associations providing indirect biological support. These findings demonstrate Onto-LncFun is a biologically informed framework for coherent lncRNA functional annotation and functional interpretation.",
+      "journal": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag670",
+      "date": "2026-11-01",
+      "authors": "Liu D, Li Q, Tian Z, Wang C, Wang G, Teng Z.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43111274",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13817908",
+      "pmid": "43111274",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "gene",
+          "prediction"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 5061,
+      "collected_at": "2026-12-06T10:20:53.758885+00:00",
+      "collected_date": "2026-12-06",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-06",
+      "related_dois": [
+        "10.1093/bib/bbag670"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a321ef916b3fb9a999de55e210a0d5cc8ca030f8f00cc17638597624f67cdbc4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ac67b794599540d4b28400610c36265889273dd82bd7a1aec1a0d57191a3d69d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-06T10:52:55.872826+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Onto-LncFun: 遺伝子オントロジー階層におけるオントロジー整合的なlncRNA機能予測。",
+      "abstract_ja": "長鎖非コードRNA（lncRNA）は、生物学的プロセスや疾患において重要な調節的役割を担っているが、ほとんどのlncRNAには依然として実験的に検証された機能アノテーションが存在しない。lncRNAの機能を推定するための計算手法は開発されてきたが、その多くは独立した生物学的根拠やネットワーク伝播に依存しており、遺伝子オントロジー（GO）用語を独立したラベルとして扱っている。これはGOの有向非巡回グラフ（DAG）構造を無視しており、ラベルレベルでは正確であっても、オントロジー階層内では意味的に断片化されていたり不整合であったりする機能予測をもたらす可能性がある。本研究では、GO階層にわたるlncRNA機能予測のためのオントロジー整合型モデルであるOnto-LncFunを提案する。本モデルはまず、配列、共発現、lncRNA-タンパク質相互作用、およびlncRNA-miRNA相互作用の情報を統合することで、相補的なlncRNA根拠を捉える。GOのテキスト記述はBioBERTでエンコードされ、さらにクロスアテンションによってその意味表現を各対象lncRNAに適応させる。最終的な予測ステップではGO DAGを対象とし、DAGベースの長短期記憶（DAG-LSTM）と因果的セルフアテンションを用いて、GO用語間の親子関係をモデル化し、オントロジー整合的な機能アノテーションを強化する。独立したlncRNA2GO-55およびlncRNA2GO-68データセットを用いた実験により、Onto-LncFunが複数の予測指標において優れた性能を達成し、両データセットにおいてcorrect-child祖先一貫性が0.95を超えることが示された。H19のケーススタディでは、Onto-LncFunが既知のアノテーションを復元し、候補となるGO用語を優先的に選択し、タンパク質および疾患との関連性が間接的な生物学的根拠を提供することが示された。これらの知見は、Onto-LncFunが一貫したlncRNA機能アノテーションおよび機能解釈のための、生物学的知見に基づいたフレームワークであることを示している。",
+      "answer_journal": "Briefings in Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Biology direct",
+        "Memorias do Instituto Oswaldo Cruz",
+        "Briefings in Bioinformatics",
+        "The Laryngoscope"
+      ]
     }
   ],
   "journal_catalog": [
@@ -31489,6 +32169,7 @@ window.PAPER_DATA = {
     {
       "name": "ACS chemical neuroscience",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -31511,6 +32192,7 @@ window.PAPER_DATA = {
     {
       "name": "ACS nano",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -31660,6 +32342,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "African journal of reproductive health",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Ageing research reviews",
       "scope": [
         "genomics",
@@ -31675,6 +32364,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "AJNR. American journal of neuroradiology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Alcohol, clinical & experimental research",
       "scope": [
         "genomics",
         "microbiology"
@@ -32092,6 +32788,7 @@ window.PAPER_DATA = {
     {
       "name": "Antioxidants (Basel, Switzerland)",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -32306,6 +33003,13 @@ window.PAPER_DATA = {
       "name": "Basic & clinical pharmacology & toxicology",
       "scope": [
         "ecology",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Behavioral sciences (Basel, Switzerland)",
+      "scope": [
+        "genomics",
         "microbiology"
       ]
     },
@@ -32707,6 +33411,7 @@ window.PAPER_DATA = {
       "name": "Biosensors",
       "scope": [
         "ecology",
+        "genomics",
         "microbiology"
       ]
     },
@@ -32749,6 +33454,7 @@ window.PAPER_DATA = {
     {
       "name": "Biotechnology journal",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -33392,6 +34098,7 @@ window.PAPER_DATA = {
     {
       "name": "Chemistry & biodiversity",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -33510,6 +34217,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Clinical and translational medicine",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Clinical and translational science",
       "scope": [
         "genomics",
         "microbiology"
@@ -34698,6 +35412,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Experimental cell research",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Experimental dermatology",
       "scope": [
         "genomics",
         "microbiology"
@@ -36907,6 +37628,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Journal of imaging",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of imaging informatics in medicine",
       "scope": [
         "ecology",
@@ -37267,6 +37995,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Journal of oral pathology & medicine : official publication of the International Association of Oral Pathologists and the American Academy of Oral Pathology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
       "scope": [
         "genomics",
         "microbiology"
@@ -39049,6 +39784,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "The oncologist",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Oncology reports",
       "scope": [
         "genomics",
@@ -40283,6 +41025,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Stem cells translational medicine",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Structure (London, England : 1993)",
       "scope": [
         "genomics",
@@ -40881,6 +41630,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi",
       "scope": [
         "genomics",
         "microbiology"
