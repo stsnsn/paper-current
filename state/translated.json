@@ -379601,5 +379601,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "血漿微生物cell-free DNAシーケンシングにより診断された慢性肉芽腫症におけるGranulibacter bethesdensisの致死的感染",
     "abstract_ja": "Granulibacter bethesdensisは、主に慢性肉芽腫症（CGD）患者において報告される稀な病原体である。本稿では、発熱、悪心、および腹痛を呈して受診したCGD罹患の20代後半男性における、G. bethesdensis感染による致死例を報告する。全身性のリンパ節腫大が認められたが、広範な従来型の感染症精査では病因を特定できなかった。広域抗菌薬療法にもかかわらず、病態は重度の敗血症へと進行し、最終的に死亡に至った。その後、血液検体のcell-free DNA（cfDNA）検査により、死後にG. bethesdensisが同定された。本症例は、この稀な病原体に伴う診断上の課題と、CGDおよび原因不明の重症感染症患者における早期cfDNA検査の潜在的な役割を浮き彫りにしている。臨床医は、敗血症および進行性のリンパ節腫大を呈するCGD患者において、より早期の診断と標的抗菌薬療法を可能にするため、G. bethesdensisを考慮すべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag670",
+    "title": "Onto-LncFun: ontology-consistent lncRNA function prediction over the gene ontology hierarchy.",
+    "abstract": "Long noncoding RNAs (lncRNAs) play important regulatory roles in biological processes and diseases, but most lncRNAs still lack experimentally validated functional annotations. Although computational methods have been developed to infer lncRNA functions, many of them rely on isolated biological evidence or network propagation and treat gene ontology (GO) terms as independent labels. This ignores the directed acyclic graph (DAG) structure of GO and may produce function predictions that are accurate at the label level but semantically fragmented or inconsistent within the ontology hierarchy. In this study, we propose Onto-LncFun, an ontology-consistent model for lncRNA function prediction over the GO hierarchy. It first captures complementary lncRNA evidence by integrating sequence, co-expression, lncRNA-protein interaction, and lncRNA-miRNA interaction information. GO textual descriptions are encoded with BioBERT, and cross-attention further adapts their semantic representations to each target lncRNA. The final prediction step operates on the GO DAG, using DAG-based long short-term memory (DAG-LSTM) and causal self-attention to model parent-child dependencies among GO terms and enhance ontology-consistent functional annotations . Experiments on the independent lncRNA2GO-55 and lncRNA2GO-68 datasets show that Onto-LncFun achieves leading performance across multiple prediction metrics, with correct-child ancestor consistency exceeding 0.95 on both datasets. The H19 case study shows that Onto-LncFun recovers known annotations and prioritizes candidate GO terms, with protein and disease associations providing indirect biological support. These findings demonstrate Onto-LncFun is a biologically informed framework for coherent lncRNA functional annotation and functional interpretation.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag670",
+    "date": "2026-11-01",
+    "authors": "Liu D, Li Q, Tian Z, Wang C, Wang G, Teng Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111274",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817908",
+    "pmid": "43111274",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5061,
+    "collected_at": "2026-12-06T10:20:53.758885+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1093/bib/bbag670"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a321ef916b3fb9a999de55e210a0d5cc8ca030f8f00cc17638597624f67cdbc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac67b794599540d4b28400610c36265889273dd82bd7a1aec1a0d57191a3d69d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Onto-LncFun: 遺伝子オントロジー階層におけるオントロジー整合的なlncRNA機能予測。",
+    "abstract_ja": "長鎖非コードRNA（lncRNA）は、生物学的プロセスや疾患において重要な調節的役割を担っているが、ほとんどのlncRNAには依然として実験的に検証された機能アノテーションが存在しない。lncRNAの機能を推定するための計算手法は開発されてきたが、その多くは独立した生物学的根拠やネットワーク伝播に依存しており、遺伝子オントロジー（GO）用語を独立したラベルとして扱っている。これはGOの有向非巡回グラフ（DAG）構造を無視しており、ラベルレベルでは正確であっても、オントロジー階層内では意味的に断片化されていたり不整合であったりする機能予測をもたらす可能性がある。本研究では、GO階層にわたるlncRNA機能予測のためのオントロジー整合型モデルであるOnto-LncFunを提案する。本モデルはまず、配列、共発現、lncRNA-タンパク質相互作用、およびlncRNA-miRNA相互作用の情報を統合することで、相補的なlncRNA根拠を捉える。GOのテキスト記述はBioBERTでエンコードされ、さらにクロスアテンションによってその意味表現を各対象lncRNAに適応させる。最終的な予測ステップではGO DAGを対象とし、DAGベースの長短期記憶（DAG-LSTM）と因果的セルフアテンションを用いて、GO用語間の親子関係をモデル化し、オントロジー整合的な機能アノテーションを強化する。独立したlncRNA2GO-55およびlncRNA2GO-68データセットを用いた実験により、Onto-LncFunが複数の予測指標において優れた性能を達成し、両データセットにおいてcorrect-child祖先一貫性が0.95を超えることが示された。H19のケーススタディでは、Onto-LncFunが既知のアノテーションを復元し、候補となるGO用語を優先的に選択し、タンパク質および疾患との関連性が間接的な生物学的根拠を提供することが示された。これらの知見は、Onto-LncFunが一貫したlncRNA機能アノテーションおよび機能解釈のための、生物学的知見に基づいたフレームワークであることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1862451",
+    "title": "Gut dysbiosis-derived reduction in predicted short-chain fatty acid-producing capacity is associated with oxalate-induced renal oxidative stress involving the Sp3/<i>SOD2</i> regulatory axis.",
+    "abstract": "The gut microbiota and its metabolites, particularly short-chain fatty acids (SCFAs), have been linked to kidney stones, but the specific molecular mechanisms by which they regulate kidney injury remain unclear. This study aimed to investigate these underlying molecular mechanisms. We analyzed gut microbiota diversity in a population, examined the expression of target genes and constructed dynamic expression profiles using a publicly available single-cell RNA sequencing (scRNA-seq) dataset, and investigated the interrelationships among the transcription factors Sp1, Sp3, and SOD2. Proximal tubular (PT) epithelial cells were treated with a combination of oxalate and SCFAs to assess the effects on cell viability and SOD2 expression. In the stone formers (SF) group, gut microbiota diversity and predicted SCFA-producing capacity were reduced, while predicted oxidative stress responses were enhanced. scRNA-seq revealed that during the transition of PT cells from a healthy to a stone-damaged state, SOD2, Sp1, Sp3, and SLC16A3 exhibited similar change trajectories. Sp3 expression was significantly positively correlated with SOD2, and in silico knockdown prediction indicated that Sp3 depletion may induce a significant downregulation of SOD2 expression. Preliminary cell experiments demonstrated that SCFAs may inhibit oxalate-induced damage to renal tubular epithelial cells by regulating SOD2 protein expression. This study suggests that in SF patients, the reduction in predicted SCFA-producing capacity caused by gut dysbiosis is associated with upregulation of SOD2 expression through Sp3-mediated transcriptional activation, a compensatory antioxidant response to oxalate-induced oxidative stress in PT cells. We therefore propose the following working hypothesis: the SCFA-Sp3-SOD2 axis may be involved in the \"gut-kidney axis\" mechanism underlying kidney stone formation; however, this requires direct measurement of SCFAs, verification of Sp3 binding to the SOD2 promoter, and confirmation in in vivo experiments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1862451",
+    "date": "2026-11-04",
+    "authors": "Liu J, He C, Ran J, Zheng B, Lu J, Zhuang X, Zeng C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054478",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778168",
+    "pmid": "43054478",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4859,
+    "collected_at": "2026-12-06T10:20:53.758885+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.3389/fmicb.2026.1862451"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bec4b65ab3d5cb45fe1461a513a044fd942f4c0580cffe31f80ad2e6699e41a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f853e379c4669df62c46bd8aa62a6623e48977bdc2dd6e8e51ce7cb7cebd887c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌叢の乱れに起因する予測短鎖脂肪酸産生能の低下は、Sp3/<i>SOD2</i>調節軸が関与するシュウ酸誘発性腎酸化ストレスと関連している。",
+    "abstract_ja": "腸内細菌叢とその代謝産物、特に短鎖脂肪酸（SCFA）は、腎結石との関連が指摘されているが、それらが腎障害を調節する具体的な分子メカニズムは不明である。本研究では、これらの根底にある分子メカニズムを解明することを目的とした。集団における腸内細菌叢の多様性を解析し、公開されているシングルセルRNAシーケンシング（scRNA-seq）データセットを用いて標的遺伝子の発現を調べ、動的発現プロファイルを構築するとともに、転写因子Sp1、Sp3、SOD2の相互関係を調査した。近位尿細管（PT）上皮細胞をシュウ酸とSCFAの併用処理し、細胞生存率およびSOD2発現への影響を評価した。結石形成者（SF）群では、腸内細菌叢の多様性と予測SCFA産生能が低下し、予測酸化ストレス応答が亢進していた。scRNA-seqにより、PT細胞が健常状態から結石損傷状態へと移行する過程で、SOD2、Sp1、Sp3、SLC16A3が同様の変化軌跡を示すことが明らかになった。Sp3の発現はSOD2と有意に正の相関を示し、in silicoノックダウン予測では、Sp3の枯渇がSOD2発現の有意な低下を誘導する可能性が示された。予備的な細胞実験により、SCFAがSOD2タンパク質の発現を調節することで、シュウ酸誘発性の腎尿細管上皮細胞損傷を抑制する可能性が示された。本研究は、SF患者において、腸内細菌叢の乱れによる予測SCFA産生能の低下が、PT細胞におけるシュウ酸誘発性酸化ストレスに対する代償的な抗酸化応答であるSp3介在性転写活性化によるSOD2発現の亢進と関連していることを示唆している。したがって、我々は次のような作業仮説を提案する。すなわち、SCFA-Sp3-SOD2軸が腎結石形成の根底にある「腸-腎軸」メカニズムに関与している可能性があるが、これにはSCFAの直接測定、SOD2プロモーターへのSp3結合の検証、およびin vivo実験での確認が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.isci.2026.118160",
+    "title": "CXCL12-CXCR4 signaling characterizes a targetable fibroblast-lymphocyte niche in pulmonary fibrosis.",
+    "abstract": "Pulmonary fibrosis arises from diverse injuries but converges on progressive scarring without curative therapy. We integrated bulk and single-cell transcriptomic datasets from human idiopathic pulmonary fibrosis (IPF), silicosis, and non-IPF interstitial lung disease (ILD) and validated candidate pathways in human tissues and a silica-induced mouse model. CXCL12 and CXCR4 were recurrently upregulated in fibrotic lungs. CXCL12 localized mainly to fibroblast-lineage niches, while CXCR4-positive lymphocytes were consistently increased in fibrotic lungs. Cell-cell communication analysis and transwell assays supported a CXCR4-dependent lymphocyte migration toward conditioned medium from silica-stimulated fibroblasts. In human lung tissues, CXCR4-positive lymphocytes were associated with TGF-β-rich fibrotic regions. Therapeutic administration of Plerixafor after the establishment of fibrosis reduced lymphocyte accumulation, inflammatory cytokines, TGF-β-associated signaling, and extracellular matrix deposition in silica-exposed mice. These findings identify CXCL12-CXCR4 signaling as a targetable fibroblast-lymphocyte program in fibrotic lung disease.",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.118160",
+    "date": "2026-11-04",
+    "authors": "Pang J, Huang J, Huang X, Zhang J, Han Z, Wang Y, Hou L, Lei W, Bai L, Xing Y, Zhao H, Brownfield DG, Zhang T, Qi X, Wang J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43116201",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818944",
+    "pmid": "43116201",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4852,
+    "collected_at": "2026-12-06T10:20:53.758885+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1016/j.isci.2026.118160"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bb879475805e3efe4049d7eeba3855cc0cfae5ef64943591c125a8ce481fb805",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6baf32a4628c2ad3757f9dce8b07c59d108d6f4295d8fa27ec8e6c07d2b79aa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CXCL12-CXCR4シグナル伝達は、肺線維症における標的可能な線維芽細胞・リンパ球ニッチを特徴づける。",
+    "abstract_ja": "肺線維症は多様な損傷に起因するが、根治的治療がないまま進行性の瘢痕化へと収束する。我々は、ヒト特発性肺線維症（IPF）、珪肺症、および非IPF間質性肺疾患（ILD）のバルクおよびシングルセルトランスクリプトームデータセットを統合し、ヒト組織および珪酸誘導マウスモデルにおいて候補パスウェイを検証した。線維化肺では、CXCL12およびCXCR4が反復的に発現亢進していた。CXCL12は主に線維芽細胞系ニッチに局在していた一方、CXCR4陽性リンパ球は線維化肺において一貫して増加していた。細胞間コミュニケーション解析およびトランスウェルアッセイにより、珪酸刺激を受けた線維芽細胞から条件培地方向へのCXCR4依存的なリンパ球遊走が裏付けられた。ヒト肺組織において、CXCR4陽性リンパ球はTGF-βに富む線維化領域に関連していた。線維化の成立後にプレリクサフォーを投与したところ、珪酸曝露マウスにおいてリンパ球の蓄積、炎症性サイトカイン、TGF-β関連シグナル伝達、および細胞外マトリックス沈着が減少した。これらの知見は、線維化肺疾患における標的可能な線維芽細胞-リンパ球プログラムとして、CXCL12-CXCR4シグナル伝達を同定するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001800",
+    "title": "Nitrogen limitation reduces evolutionary rescue under ampicillin treatment.",
+    "abstract": "Environmental characteristics, such as nutrient limitation, can have important effects on the rate and outcome of adaptation to antibiotic treatment. We conducted an evolution experiment with Escherichia coli in the presence or absence of ampicillin under carbon-limited or nitrogen-limited growth conditions. To test for evolutionary rescue, ampicillin concentrations were either kept constant at a low concentration or were doubled every 27 generations. Carbon-limited populations were significantly more likely than nitrogen-limited populations to survive increasing levels of antibiotics, indicating that nutrient limitation can affect the likelihood of evolutionary rescue. Although all populations persisted in the constant ampicillin environment, the nitrogen-limited populations exhibited 100-fold decreases in population size before recovering. Despite these differences in population dynamics, both antibiotic resistance levels and the underlying mutations were similar between the two environments. However, ampicillin resistance mutations were more costly under nitrogen limitation than under carbon limitation, slowing adaptation.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001800",
+    "date": "2026-11-01",
+    "authors": "Turner CB, Blasius HL, Schnell AL, Sharma N, Yon ENG, Nguyen CC, Wegman GE, Hofmeier AE.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111857",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819228",
+    "pmid": "43111857",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5060,
+    "collected_at": "2026-12-06T10:20:53.758885+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/mic.0.001800"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1b248806b67b34c30c9a8a257be06c38a2729cb7fe4990c9a791558312e97f6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0687d07f1ce7162c490955e4ccdf6e7a1bd5e2b38889cc6aa81b745562da6e90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:52:55.872826+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "窒素制限は、アンピシリン投与下における進化的救済を減弱させる。",
+    "abstract_ja": "栄養制限などの環境特性は、抗生物質処理への適応速度や結果に重要な影響を及ぼし得る。我々は、炭素制限または窒素制限の増殖条件下で、アンピシリン存在下または非存在下における大腸菌を用いた進化実験を行った。進化的救済を検証するため、アンピシリン濃度を低濃度で一定に保つか、あるいは27世代ごとに2倍にした。炭素制限集団は窒素制限集団よりも抗生物質濃度の上昇下で生存する確率が有意に高く、栄養制限が進化的救済の可能性に影響を及ぼし得ることが示された。すべての集団が一定のアンピシリン環境下で存続したが、窒素制限集団は回復する前に集団サイズが100分の1に減少した。こうした集団動態の相違にもかかわらず、抗生物質耐性レベルおよび根底にある変異は、両環境間で同様であった。しかし、アンピシリン耐性変異は、炭素制限下よりも窒素制限下でコストが高く、適応を遅らせた。"
   }
 ]
