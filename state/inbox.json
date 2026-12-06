@@ -572295,5 +572295,109 @@
     "related_dois": [
       "10.1093/oncolo/oyag441"
     ]
+  },
+  {
+    "id": "10.1038/s41467-026-79924-5",
+    "title": "Statistical significance of protein structure alignments",
+    "abstract": "DALI, TM-align and Foldseek severely overestimate protein structure alignment significance, solved in Reseek via empirically fitted p-values.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79924-5",
+    "date": "2026-12-06",
+    "authors": "Harutyun Sahakyan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-79924-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6363,
+    "collected_at": "2026-12-06T10:31:24.799174+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1038/s41467-026-79924-5"
+    ]
+  },
+  {
+    "id": "10.1038/s41467-026-80260-x",
+    "title": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method",
+    "abstract": "Changes in protein-protein interactions can provide insights into biological processes. Here, the authors present TAPPI, a deep learning framework that enables functional assessments of changes in protein–protein interactions.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80260-x",
+    "date": "2026-12-06",
+    "authors": "Han Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80260-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6364,
+    "collected_at": "2026-12-06T10:31:24.799174+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1038/s41467-026-80260-x"
+    ]
   }
 ]

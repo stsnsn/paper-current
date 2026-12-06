@@ -68,6 +68,7 @@
   {
     "name": "ACS chemical neuroscience",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -90,6 +91,7 @@
   {
     "name": "ACS nano",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -239,6 +241,13 @@
     ]
   },
   {
+    "name": "African journal of reproductive health",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Ageing research reviews",
     "scope": [
       "genomics",
@@ -254,6 +263,13 @@
   },
   {
     "name": "AJNR. American journal of neuroradiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Alcohol, clinical & experimental research",
     "scope": [
       "genomics",
       "microbiology"
@@ -671,6 +687,7 @@
   {
     "name": "Antioxidants (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -885,6 +902,13 @@
     "name": "Basic & clinical pharmacology & toxicology",
     "scope": [
       "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Behavioral sciences (Basel, Switzerland)",
+    "scope": [
+      "genomics",
       "microbiology"
     ]
   },
@@ -1286,6 +1310,7 @@
     "name": "Biosensors",
     "scope": [
       "ecology",
+      "genomics",
       "microbiology"
     ]
   },
@@ -1328,6 +1353,7 @@
   {
     "name": "Biotechnology journal",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -1971,6 +1997,7 @@
   {
     "name": "Chemistry & biodiversity",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -2089,6 +2116,13 @@
   },
   {
     "name": "Clinical and translational medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Clinical and translational science",
     "scope": [
       "genomics",
       "microbiology"
@@ -3277,6 +3311,13 @@
   },
   {
     "name": "Experimental cell research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Experimental dermatology",
     "scope": [
       "genomics",
       "microbiology"
@@ -5486,6 +5527,13 @@
     ]
   },
   {
+    "name": "Journal of imaging",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of imaging informatics in medicine",
     "scope": [
       "ecology",
@@ -5846,6 +5894,13 @@
   },
   {
     "name": "Journal of oral pathology & medicine : official publication of the International Association of Oral Pathologists and the American Academy of Oral Pathology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
     "scope": [
       "genomics",
       "microbiology"
@@ -7628,6 +7683,13 @@
     ]
   },
   {
+    "name": "The oncologist",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Oncology reports",
     "scope": [
       "genomics",
@@ -8862,6 +8924,13 @@
     ]
   },
   {
+    "name": "Stem cells translational medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Structure (London, England : 1993)",
     "scope": [
       "genomics",
@@ -9460,6 +9529,13 @@
   },
   {
     "name": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi",
     "scope": [
       "genomics",
       "microbiology"
