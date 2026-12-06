@@ -380200,5 +380200,74 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "豊穣を超えて：<i>Vibrio vulnificus</i>の環境条件付け、監視および感染能に関するエビデンスに基づくフレームワーク",
     "abstract_ja": "沿岸海域の水温上昇、水文擾乱、およびヒトへの曝露機会の拡大により、Vibrio vulnificusに対する懸念が再燃している。しかし、環境適性、種特異的DNAの存在、培養可能性、細胞生存能、および感染惹起能は、それぞれ異なる生物学的特性である。先行研究により、水温、鉄調節、持続性、および宿主関連形質の間の関連性はすでに確立されており、したがって、状態中心の視点という新規性は、これらの関連性のみに基づくことはできない。本批判的ナラティブレビューでは、環境から宿主に至る連続体におけるエビデンスの強度と限界を評価し、検証されていない病原性スコアではなく、エビデンスを考慮した解釈フレームワークを提案する。我々は、生態学的コンパートメントと生理学的状態を区別し、実験的に裏付けられた運動能、栄養獲得、およびストレス応答の条件付けを検討し、こうした条件付けが宿主侵入後も持続するか、あるいはヒトの疾患を予測するという限定的なエビデンスを特定する。さらに、培養、DNAベースの検出、膜完全性アッセイ、活性ベースのアプローチ、フェノタイピング、およびシーケンシングを、それぞれが支持し得る具体的な推論に基づいて対比させる。段階的なサーベイランスワークフローを、想定上のバルト海沿岸シナリオを用いて例示し、曝露経路と宿主の感受性を明示的に組み込んでいる。以下に、検証可能な3つの優先事項を挙げる。すなわち、制御された宿主様条件下で過去の環境曝露による持続的な効果を実証すること、菌株の背景や存在量に依存せずに表現型の差異を定量化すること、および生理学的測定が従来の環境的・分子的指標を超えて予測精度を向上させるかを検証することである。したがって、本研究の直接的な貢献は、矛盾する観察結果を解釈し検証研究を設計するための透明性の高い枠組みを提供することであり、環境的にプライミングされた集団がより感染力が強いことを証明することではない。"
+  },
+  {
+    "id": "10.1038/s41467-026-80260-x",
+    "title": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method",
+    "abstract": "Changes in protein-protein interactions can provide insights into biological processes. Here, the authors present TAPPI, a deep learning framework that enables functional assessments of changes in protein–protein interactions.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80260-x",
+    "date": "2026-12-06",
+    "authors": "Han Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80260-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6364,
+    "collected_at": "2026-12-06T10:31:24.799174+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1038/s41467-026-80260-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "481cfaf208e24e82e86e48998c25ac125c7c912bb5a36e71eedaf69110f26d47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:58:22.603373+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4faa3d1b4c2613fa67b392600ff82629cc114c441fe936f83628ec325d967c24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T10:58:22.603373+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タンパク質言語駆動型手法を用いた変異誘発性タンパク質間相互作用の変異傾向の評価",
+    "abstract_ja": "タンパク質間相互作用の変化は、生物学的プロセスに関する知見をもたらし得る。本稿で著者らは、タンパク質間相互作用の変化の機能的評価を可能にする深層学習フレームワークTAPPIを提案する。"
   }
 ]
