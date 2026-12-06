@@ -572739,5 +572739,59 @@
     "related_dois": [
       "10.1099/mic.0.001797"
     ]
+  },
+  {
+    "id": "10.1186/s40793-026-00992-7",
+    "title": "Seasonal signatures in Asparagopsis taxiformis (Rhodophyta) holobiont: linking epiphytic microbial communities, metabolite profiles, and bioactivity",
+    "abstract": "The epiphytic microbiome of seaweed plays a crucial role in host physiology, defense, and adaptation. This relationship, referred to as the holobiont, is shaped by environmental factors such as temperature and seasonality, both known to also influence bioactive compound production in marine and terrestrial organisms. Asparagopsis taxiformis is a red marine macroalga with a cosmopolitan distribution, high invasive potential, and growing biotechnological interest. To investigate how seasonal variation, with seawater temperature serving as its primary continuous environmental proxy, influences its holobiont, we conducted a two-year bi-monthly sampling campaign at two coastal sites along the Israeli Mediterranean. Our aim was to explore the temporal relationship between its epiphytic microbiome and metabolome. We found that seawater temperature was the strongest associated factor in both microbial composition and metabolite profiles, while host lineage and site had secondary effects. Warmer periods were associated with increased bacterial diversity, elevated levels of brominated metabolites, and stronger antibacterial activity in algal extracts. These patterns indicate that seasonal shifts in the A. taxiformis microbiome and metabolome are likely tightly coupled. Overall, our findings highlight the dynamic nature of the A. taxiformis holobiont and underscore the importance of integrating microbiome and metabolome perspectives to understand its ecological function. This knowledge can also inform strategies to enhance bioactive compound production under controlled cultivation conditions for applied uses.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00992-7",
+    "date": "2026-12-06",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00992-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6365,
+    "collected_at": "2026-12-06T19:27:17.598089+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1186/s40793-026-00992-7"
+    ]
   }
 ]

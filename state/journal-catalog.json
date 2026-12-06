@@ -1387,6 +1387,13 @@
     ]
   },
   {
+    "name": "BMB reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "BMC Bioinformatics",
     "scope": [
       "genomics",
