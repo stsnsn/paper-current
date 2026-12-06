@@ -379527,5 +379527,79 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ReVSeq Visuals: ゲノムサーベイランスのための迅速かつ拡張可能なウイルス配列可視化",
     "abstract_ja": "概要：ReVSeq Visualsは、共流行ウイルスを対象に、リードレベルのシーケンシング品質、系統学的コンテキスト、および時空間メタデータを組み合わせたインタラクティブなダッシュボードを構築するためのモジュール式フレームワークである。最小限の設定のみで利用可能であり、NextcladeやNextstrainといった既存ツールを拡張することで、公衆衛生の専門家や多施設共同研究の共同研究者に、ゲノムサーベイランスデータの最新のビューを提供する。具体例として、2023年から2025年にかけてスイスで採取された呼吸器系ウイルスが挙げられる。利用可能性と実装：ReVSeq Visualsは、MITライセンスに基づき https://github.com/charlynebuerki/ReVSeq-dashboard (DOI https://doi.org/10.5281/zenodo.23779064) で無料で提供されており、スイスのダッシュボードは https://revseq.charlynebuerki.com/ で利用可能である。本ツールは主にPythonのDjangoフレームワークで実装されている。連絡先および補足情報：Charlyne Burki (charlyne.buerki@bsse.ethz.ch)。ダッシュボード構築チュートリアルは https://charlynebuerki.github.io/ReVSeq-dashboard/README.html で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.1099/acmi.0.001344.v1",
+    "title": "Fatal Granulibacter bethesdensis Infection in Chronic Granulomatous Disease Diagnosed by Plasma Microbial Cell-Free DNA Sequencing",
+    "abstract": "Granulibacter bethesdensis is a rare pathogen primarily reported in patients with chronic granulomatous disease (CGD). We present a fatal case of G. bethesdensis infection in a man in his late 20s with CGD who presented with fever, nausea, and abdominal pain. He was found to have generalized lymphadenopathy, but an extensive conventional infectious workup failed to identify an etiology. Despite broad-spectrum antimicrobial therapy, his condition progressed to profound sepsis, and he ultimately died. Cell-free DNA (cfDNA) testing of a blood specimen subsequently identified G. bethesdensis after his death. This case highlights the diagnostic challenges associated with this uncommon pathogen and the potential role of early cfDNA testing in patients with CGD and unexplained severe infection. Clinicians should consider G. bethesdensis in patients with CGD presenting with sepsis and progressive lymphadenopathy to facilitate earlier diagnosis and targeted antimicrobial therapy.",
+    "journal": "",
+    "doi": "10.1099/acmi.0.001344.v1",
+    "date": "2026-11-10",
+    "authors": "Sabunwala S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1364722",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4589,
+    "collected_at": "2026-12-06T01:41:01.604666+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.1099/acmi.0.001344.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "515258fb485b02696b8bb328c9b1c47861ca2d84f020334d27cee3fbac4ef2f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T02:18:46.880401+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "21f576f88696fc20786b69f14fc751a40e126b43d408297cabb5e91e57a4aca8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-06T02:18:46.880401+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "血漿微生物cell-free DNAシーケンシングにより診断された慢性肉芽腫症におけるGranulibacter bethesdensisの致死的感染",
+    "abstract_ja": "Granulibacter bethesdensisは、主に慢性肉芽腫症（CGD）患者において報告される稀な病原体である。本稿では、発熱、悪心、および腹痛を呈して受診したCGD罹患の20代後半男性における、G. bethesdensis感染による致死例を報告する。全身性のリンパ節腫大が認められたが、広範な従来型の感染症精査では病因を特定できなかった。広域抗菌薬療法にもかかわらず、病態は重度の敗血症へと進行し、最終的に死亡に至った。その後、血液検体のcell-free DNA（cfDNA）検査により、死後にG. bethesdensisが同定された。本症例は、この稀な病原体に伴う診断上の課題と、CGDおよび原因不明の重症感染症患者における早期cfDNA検査の潜在的な役割を浮き彫りにしている。臨床医は、敗血症および進行性のリンパ節腫大を呈するCGD患者において、より早期の診断と標的抗菌薬療法を可能にするため、G. bethesdensisを考慮すべきである。"
   }
 ]
