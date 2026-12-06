@@ -563575,5 +563575,288 @@
     "related_dois": [
       "10.3390/diagnostics16213657"
     ]
+  },
+  {
+    "id": "10.64898/2026.12.04.770833",
+    "title": "A horizontally acquired D-lactate dehydrogenase influences metabolism and host-associated phenotypes in Cryptococcus neoformans",
+    "abstract": "Horizontal gene transfer (HGT) can expand fungal metabolic capabilities, yet the physiological consequences of acquired genes often remain unclear. Comparative genomics previously identified a horizontally acquired gene (DLD1, CNAG_00832) restricted to the pathogenic Cryptococcus clade and predicted to encode a D-lactate dehydrogenase. Here, we define the structure and biochemical function of Dld1 and investigate its contribution to Cryptococcus neoformans physiology and pathogenesis. Expanded genome sampling confirmed syntenic DLD1 conservation in all pathogenic species examined and its absence from nonpathogenic relatives. Crystal structures of Dld1 bound to NADH, alone or with oxamate, revealed a conserved catalytic architecture and a previously uncharacterized loop required for activity. Purified Dld1 catalyzed NAD(H)-dependent interconversion of pyruvate and D-lactate in vitro, favoring pyruvate reduction over D-lactate oxidation by nearly two orders of magnitude in catalytic efficiency. Deletion of DLD1 in C. neoformans caused no broad defects in stress tolerance, melanization, or mating and no detectable competitive disadvantage, but delayed growth on D-lactate and reduced final yield on pyruvate. On glucose, mutants produced smaller capsules, contained more chitosan, and showed modestly reduced biofilm formation. After pre-growth on glucose, D-lactate, or pyruvate, mutants showed higher mean engulfment by macrophages yet survived macrophage challenge less well only after pre-growth on D-lactate or pyruvate. In Galleria mellonella, mutants were attenuated under all pre-growth conditions, whereas no virulence defect was detected in a murine inhalation model. Thus, this pathogen-restricted, horizontally acquired enzyme contributes to carbon source-dependent physiology, cell surface properties, and host interactions without being universally required for virulence.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.770833",
+    "date": "2026-12-05",
+    "authors": "David-Palma, M., Patino-Medina, J. A., Yang, T.-H., Wang, P.-H., Yurkov, A. M., Coelho, M. A., Chang, C.-W. M., Casadevall, A., Heitman, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770833v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6358,
+    "collected_at": "2026-12-06T01:51:30.086143+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.64898/2026.12.04.770833"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.770509",
+    "title": "Platform-agnostic comprehensive cancer genome analysis with integrated open-source tools using oncoanalyser",
+    "abstract": "Whole-genome and transcriptome sequencing increasingly drive cancer research and diagnostics, yet somatic analysis relies on fragmented single-purpose tools or closed solutions tuned to one sequencing chemistry. Here we describe a suite of open-source interoperating tools, wrapped in the nf-core oncoanalyser pipeline, for comprehensive analysis of tumour DNA and RNA. The tools call all somatic and germline variant classes; resolve purity, ploidy, complex rearrangements and biallelic drivers; and characterize mutational signatures, MSI, TMB, HRD, HLA type and loss, neoepitopes, immune repertoires, telomere length, viral integration and tissue of origin. Sample-specific error models allow identical callers and settings for Illumina, Ultima Genomics and Roche sequencing data, where 93% of SNVs were shared across platforms, with small-variant F1 scores of 0.84-0.97 on the HG008 truth set. Tumour-only, FFPE, panel and ctDNA modes broaden its use. The pipeline is suited to legacy cohort standardization at scale and routine interpretation of cancer genomes, supporting clinical diagnostics and precision oncology research.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.770509",
+    "date": "2026-12-05",
+    "authors": "Priestley, P., Shale, C., Watts, S., Garrety, T., van Toledo, J., Schoonderwoerd, J., Cao, J., Dentro, S., Hassaine, R., Jones, R., Koetsier, D., Lavers, T., Lee, H. W., Mendeville, M., Nguyen, L., van Beek, D., van Dijk, E., van der Pol, Y., Usset, J., Martinez-Jimenez, F., Hofmann, O., de Ligt, J., de Bruijn, E., Cuppen, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770509v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "tool",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6359,
+    "collected_at": "2026-12-06T01:51:30.086143+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.64898/2026.12.03.770509"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.05.771249",
+    "title": "Dimensionality Reduction and Feature Selection can Improve Genomic Prediction in Elite Soybean Germplasm",
+    "abstract": "Genomic prediction has become a powerful tool for genetic improvement in both plant and animal breeding, particularly for complex quantitative traits. While recent studies have incorporated advanced computation methods such as machine learning into genomic prediction frameworks, the role of dimensionality reduction and feature selection, both being feature engineering techniques from machine learning literature, remains relatively underexplored. With dimensionality reduction and feature selection, overfitting induced by high dimensionality can be mitigated, thereby improving prediction performance on unseen test data. In this study, we systematically evaluated a pipeline that combines an initial feature engineering step with downstream genomic prediction. Our experiments were conducted on 1,512 elite soybean breeding lines with yield data collected from 2015 to 2024 by the University of Georgia soybean breeding program. We demonstrated that adding the initial dimensionality reduction and feature selection step can improve prediction performance over direct genomic prediction. We also compared our pipeline with the least absolute shrinkage and selection operator (LASSO), a classical method with embedded feature selection capability, and demonstrated the advantages of our approach. The results demonstrate that dimensionality reduction and feature selection can substantially improve soybean genomic prediction for elite soybean breeding lines. These findings suggest that feature engineering deserves greater attention in soybean genomic prediction pipelines and warrant evaluation in other crops and populations. By adopting modern machine learning terminology and standardized pipeline development practices, we further aim for this study to serve as a bridge, attracting researchers from the computational sciences to genomic prediction research.",
+    "journal": "",
+    "doi": "10.64898/2026.12.05.771249",
+    "date": "2026-12-05",
+    "authors": "Liang, S., Vemuru, V. D., Rasheed, K., Liu, T., Li, B., Li, Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771249v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dimensionality reduction",
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6360,
+    "collected_at": "2026-12-06T01:51:30.086143+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.64898/2026.12.05.771249"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771335",
+    "title": "Epigenetic heterogeneity sown in embryogenesis can seed cancerdecades later",
+    "abstract": "In complex organisms, information on lineage commitment, cell type and history is transmitted from mother to daughter cell through the epigenome, including methylation of DNA. Most studies of CpG methylation in humans have assayed polyclonal tissue samples, obscuring cell-to-cell heterogeneity. We sequenced whole genome and methylome from 695 single-cell-derived colonies of blood cells across 6 individuals: 3 healthy controls and 3 women with breast cancer caused by BRCA1 promoter methylation. We developed an algorithm, Memento, to assign clonally acquired methylation changes to branches of the phylogenetic tree inferred from somatic mutations. We found that there is a short-lived period in early embryogenesis, starting before gastrulation but after X chromosome inactivation, during which extensive cell-to-cell heterogeneity in DNA methylation is laid down at 70,000 regions genome-wide. The unique pattern of methylation at these regions in each embryonic cell is then faithfully transmitted to descendant cells for the rest of life, with those descendants distributing across germ layers and organs. Regions carrying this embryonic heterogeneity, described as partially methylated regions in studies of bulk tissue, reveal 8 distinctive patterns of allele-specific methylation when studied at clonal resolution, varying by average methylation levels and spatial autocorrelation of methylation states. These regions are conserved across different individuals, are enriched for repressive chromatin marks linked to polycomb-mediated gene silencing and can cause allele-specific transcriptional effects. In the three women with breast cancer, BRCA1 promoter methylation was acquired in a single embryonic cell before gastrulation. The breast cancers each descended from that specific embryonic cell; had lost the unmethylated copy of BRCA1; and showed the hallmark mutational signatures of BRCA1 deficiency. Thus, there is a short-lived period of embryogenesis, before gastrulation, when each embryonic cell establishes its own distinctive profile of DNA methylation at tens of thousands of regions genome-wide that can instigate disease decades later.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771335",
+    "date": "2026-12-05",
+    "authors": "Kregar, L. D., Lee, J., Williams, N., Spencer Chapman, M., Mitchell, E., Nikolaienko, O., Lawson, A., Dawson, K., Pollard, M., Gansmo, L. B., Lonning, P. E., Martincorena, I., Laurenti, E., Yates, L., Knappskog, S., Nangalia, J., Campbell, P. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771335v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "phylogenetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6361,
+    "collected_at": "2026-12-06T01:51:30.086143+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.64898/2026.12.04.771335"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771374",
+    "title": "ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance",
+    "abstract": "Summary: ReVSeq Visuals is a modular framework for building interactive dashboards that combine read-level sequencing quality, phylogenetic context, and spatiotemporal metadata for co-circulating viruses. Requiring only minimal configuration, it extends established tools such as Nextclade and Nextstrain, giving public health professionals and collaborators in multi-center studies an up-to-date view of genomic surveillance data, as illustrated on respiratory viruses sampled in Switzerland from 2023 to 2025. Availability and Implementation: ReVSeq Visuals is freely available under the MIT license at https://github.com/charlynebuerki/ReVSeq-dashboard (DOI https://doi.org/10.5281/zenodo.23779064) and the Swiss dashboard is available at https://revseq.charlynebuerki.com/. It is mainly implemented in Python in a Django framework. Contact and Supplementary Information: Charlyne Burki (charlyne.buerki@bsse.ethz.ch), the dashboard-building tutorial is available at: https://charlynebuerki.github.io/ReVSeq-dashboard/README.html",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771374",
+    "date": "2026-12-05",
+    "authors": "Bürki, C., Neacsu, M., du Plessis, L., Stadler, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "sequence",
+        "viral",
+        "virus",
+        "viruses",
+        "visualization"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6362,
+    "collected_at": "2026-12-06T01:51:30.086143+00:00",
+    "collected_date": "2026-12-06",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-06",
+    "related_dois": [
+      "10.64898/2026.12.04.771374"
+    ]
   }
 ]

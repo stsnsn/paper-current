@@ -640,6 +640,13 @@
     ]
   },
   {
+    "name": "Antibodies (Basel, Switzerland)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Anti-cancer agents in medicinal chemistry",
     "scope": [
       "genomics",
@@ -1104,6 +1111,13 @@
     ]
   },
   {
+    "name": "Biomaterials advances",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Biomaterials science",
     "scope": [
       "ecology",
@@ -1154,6 +1168,13 @@
   },
   {
     "name": "Biometals : an international journal on the role of metal ions in biology, biochemistry, and medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biomimetics (Basel, Switzerland)",
     "scope": [
       "genomics",
       "microbiology"
@@ -1384,6 +1405,13 @@
     ]
   },
   {
+    "name": "BMC medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "BMC microbiology",
     "scope": [
       "ecology",
@@ -1449,6 +1477,13 @@
   },
   {
     "name": "Brain, behavior, and immunity",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Brain, behavior, & immunity - health",
     "scope": [
       "genomics",
       "microbiology"
@@ -2650,6 +2685,13 @@
     ]
   },
   {
+    "name": "Dentistry journal",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Developmental and comparative immunology",
     "scope": [
       "genomics",
@@ -2927,6 +2969,13 @@
     ]
   },
   {
+    "name": "Entropy (Basel, Switzerland)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Environmental geochemistry and health",
     "scope": [
       "ecology",
@@ -3058,6 +3107,13 @@
   },
   {
     "name": "Epilepsy & behavior : E&B",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The EPMA journal",
     "scope": [
       "genomics",
       "microbiology"
@@ -3605,6 +3661,13 @@
     ]
   },
   {
+    "name": "Gait & posture",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Gastroenterology research",
     "scope": [
       "genomics",
@@ -3613,6 +3676,13 @@
   },
   {
     "name": "Gastroenterology research and practice",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Gels (Basel, Switzerland)",
     "scope": [
       "genomics",
       "microbiology"
@@ -4040,6 +4110,13 @@
   },
   {
     "name": "Immunity, inflammation and disease",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Immunobiology",
     "scope": [
       "genomics",
       "microbiology"
@@ -6988,6 +7065,13 @@
     ]
   },
   {
+    "name": "Molecular therapy. Oncology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecular therapy : the journal of the American Society of Gene Therapy",
     "scope": [
       "genomics",
@@ -7273,6 +7357,13 @@
   },
   {
     "name": "Naunyn-Schmiedeberg's archives of pharmacology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Neoplasia (New York, N.Y.)",
     "scope": [
       "genomics",
       "microbiology"
@@ -7588,6 +7679,13 @@
   },
   {
     "name": "Ophthalmology and therapy",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Optics letters",
     "scope": [
       "genomics",
       "microbiology"
@@ -8326,6 +8424,13 @@
     ]
   },
   {
+    "name": "Radiology case reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Rapid communications in mass spectrometry : RCM",
     "scope": [
       "genomics",
@@ -8334,6 +8439,13 @@
   },
   {
     "name": "Recent patents on biotechnology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Redox biology",
     "scope": [
       "genomics",
       "microbiology"
@@ -8425,6 +8537,13 @@
   },
   {
     "name": "Research (Washington, D.C.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Respiratory medicine case reports",
     "scope": [
       "genomics",
       "microbiology"
@@ -8530,6 +8649,13 @@
     ]
   },
   {
+    "name": "RSC medicinal chemistry",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Science",
     "scope": [
       "ecology",
@@ -8589,6 +8715,13 @@
     ]
   },
   {
+    "name": "Seizure",
+    "scope": [
+      "ecology",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Seminars in liver disease",
     "scope": [
       "genomics",
@@ -8598,6 +8731,7 @@
   {
     "name": "Sensors (Basel, Switzerland)",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8779,6 +8913,13 @@
   },
   {
     "name": "Tissue barriers",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Tissue & cell",
     "scope": [
       "genomics",
       "microbiology"
@@ -9233,6 +9374,7 @@
   {
     "name": "Water science and technology : a journal of the International Association on Water Pollution Research",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
