@@ -380788,5 +380788,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "HBV関連肝細胞癌患者における術前HBV DNAは肝切除後の転帰と関連している",
     "abstract_ja": "背景B型肝炎ウイルス関連肝細胞癌（HBV-HCC）の周術期管理は依然として十分に確立されておらず、HBV-HCC患者は術後合併症のリスクが高い。本研究は、肝切除術を受けるHCC患者におけるHBV感染が術後転帰に及ぼす影響を検討することを目的とした。方法本後方視的研究には、肝切除術を受けたHCC患者962例を組み入れた。患者は慢性肝疾患周術期データベース（n = 360,767）から抽出した。主要評価項目は肝切除術後の肝不全とした。HBV-HCC患者を対象に、教師なしコンセンサスクラスタリングを実施した。次いで、SHAP解析を用いて術後転帰の悪化に関連する因子を同定した。制限付き3次スプラインおよびロジスティック回帰分析を用いて、肝切除術後の肝不全との関連を評価した。HBV DNA量、肝線維化、および肝機能障害に基づいてサブグループ解析を行った。結果HBV-HCC患者では、HBV非感染例と比較して肝不全の発生率が高かった（24.1% vs. 14.8%, p = 0.035）。また、重篤な合併症の発生率も高かった（29.6% vs. 18.5%, p = 0.019）。高いHBV DNA量（≥3.679 log10 IU/mL）は、術後肝不全のリスクが1.63倍に増加することと関連していた（95% CI: 1.14–2.34）。この関連は、著明な肝線維化（FIB-4 > 1.45 [OR: 2.01], APRI > 0.4 [OR: 1.87]）または肝機能障害［ALP > 147 U/L (OR: 3.89)］を有する患者においても認められた。術前抗ウイルス療法は、肝不全（OR: 0.30, 95% CI: 0.18–0.49）および重篤な合併症（OR: 0.33, 95% CI: 0.22–0.51）のリスク低下と関連していた。結論術前の高HBV DNA量は、HBV-HCC患者における肝切除術後肝不全のリスク増加と関連している。術前抗ウイルス療法は、肝不全および重篤な術後合併症のリスク低下と関連している。これらの知見は、肝切除術前のHBV複製の効果的な制御を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag645",
+    "title": "DiffKnock: diffusion-based knockoff inference for neural networks with applications to single-cell RNA-sequencing data.",
+    "abstract": "High-throughput single-cell RNA-sequencing (scRNA-seq) technologies have revolutionized our ability to characterize cellular heterogeneity and dissect gene regulatory mechanisms. These data, however, are inherently high-dimensional and correlated, posing substantial challenges for statistical inference and feature selection. Identifying disease-related genes, while rigorously controlling false discoveries, remains a key challenge in scRNA-seq data analysis. Traditional methods often rely on parametric assumptions, which may fail to capture complex relationships and can suffer from inflated false discovery rates (FDRs) in high-dimensional settings. We introduce DiffKnock, a diffusion-based knockoff framework for high-dimensional feature selection with finite-sample FDR control. DiffKnock addresses two key limitations of existing knockoff methods: preserving complex feature dependencies and detecting nonlinear associations. Our approach leverages diffusion models to generate valid knockoffs and employs neural network-based gradient and filter statistics to construct antisymmetric feature importance measures. Through simulations, DiffKnock demonstrates higher power than autoencoder-based, GAN-based, and Gaussian-based knockoff methods while maintaining target FDR, indicating superior performance in scenarios with complex nonlinear relationships. By applying the method to murine single-cell RNA-seq data of LPS-stimulated macrophages, we also identified canonical NF-$\\kappa $B target genes (Ccl3, Hmox1). In another application to Religious Orders Study and Rush Memory and Aging Project donor-level pseudobulk transcriptomic data, DiffKnock further identifies a strong microglial signal for CERAD score, with PTPRG emerging as the most stable selected gene under both gradient- and filter-based statistics. These results highlight that, by combining flexible deep generative models with rigorous statistics, DiffKnock is a powerful and reliable tool for analyzing scRNA-seq data and other high-dimensional structured data.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag645",
+    "date": "2026-11-01",
+    "authors": "Ge H, Xue W, Wu M, Lu Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076350",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13794127",
+    "pmid": "43076350",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "inference",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5287,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1093/bib/bbag645"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38315638f82867ceee7ebf9563888c0253240599247b4bd2d61176b5bf641e59",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f1e60206487b8317bc258ba4cb64308ce89ae7aba4d9d9dbcd9710eb0d57c5a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DiffKnock: ニューラルネットワークにおける拡散ベースのノックオフ推論とシングルセルRNAシーケンシングデータへの応用",
+    "abstract_ja": "ハイスループット単一細胞RNAシーケンシング（scRNA-seq）技術は、細胞の不均一性の特性解析や遺伝子調節機構の解明に革命をもたらした。しかし、これらのデータは本質的に高次元かつ相関しており、統計的推論や特徴量選択において大きな課題となっている。偽発見を厳格に制御しつつ、疾患関連遺伝子を同定することは、scRNA-seqデータ解析における依然として重要な課題である。従来の手法は多くの場合パラメトリックな仮定に依存しており、複雑な関係性を捉えきれない可能性があるほか、高次元環境下では偽発見率（FDR）が上昇することがある。本研究では、有限サンプルFDR制御を備えた高次元特徴量選択のための拡散ベースのノックオフフレームワーク「DiffKnock」を提案する。DiffKnockは、既存のノックオフ手法における2つの主要な限界、すなわち複雑な特徴量間の依存関係の保持と非線形な関連性の検出という課題に対処する。本アプローチでは、拡散モデルを活用して妥当なノックオフを生成し、ニューラルネットワークに基づく勾配統計およびフィルタ統計を用いて、反対称的な特徴量重要度指標を構築する。シミュレーションを通じて、DiffKnockは標的FDRを維持しつつ、オートエンコーダベース、GANベース、およびガウスベースのノックオフ手法よりも高い検出力を示し、複雑な非線形関係が存在するシナリオにおいて優れた性能を発揮することを実証した。さらに、LPS刺激マクロファージのマウス単一細胞RNA-seqデータに本手法を適用することで、正準なNF-$\\kappa $B標的遺伝子（Ccl3, Hmox1）を同定した。また、Religious Orders StudyおよびRush Memory and Aging Projectのドナーレベル擬似バルクトランスクリプトームデータへの別の適用において、DiffKnockはCERADスコアに対する強力なミクログリアシグナルをさらに同定し、勾配統計およびフィルタ統計の双方において、PTPRGが最も安定した選択遺伝子として現れた。これらの結果は、柔軟な深層生成モデルと厳格な統計手法を組み合わせることで、DiffKnockがscRNA-seqデータやその他の高次元構造化データを解析するための強力かつ信頼性の高いツールとなることを強調している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2031566",
+    "title": "Bupleurum polysaccharide attenuates DSS-induced colitis during recovery with a transferable microbiota-associated component of protection",
+    "abstract": "Inflammatory bowel disease involves mucosal injury, dysregulated inflammation, and gut microbial disturbances. Bupleurum polysaccharide (BP) has anti-inflammatory activity, but its effects on colitis recovery and the transferability of the associated protection remain unclear. We administered BP after dextran sulfate sodium (DSS) withdrawal in mice with DSS-induced colitis and evaluated its effects in a dose-ranging experiment and an independent validation experiment. In both efficacy experiments, BP reduced disease activity, colon shortening, and histological injury while increasing the areas positive for occludin and zonula occludens-1 (ZO-1). In the independent validation cohort, BP also enhanced colonic antioxidant defenses, reduced inflammation, and altered the fecal bacterial and fungal community compositions. Compared with material from colitic donors treated with phosphate-buffered saline (PBS), fecal material from BP-treated donors conferred greater protection against colitis in antibiotic-pretreated recipients. Recipient protection was accompanied by reduced proinflammatory gene expression, increased Il10 expression, and shifts in the relative abundances of three selected bacterial taxa that were consistent in direction with those observed after direct BP treatment. Colonic transcriptomics in the independent validation cohort implicated nuclear factor-κB (NF-κB) signaling in the response to BP, whereas immunoblotting supported reduced activation of the NF-κB pathway. Direct BP administration also exerted protective effects after antibiotic pretreatment. We determined whether BP also acted directly on epithelial cells by evaluating its effects on lipopolysaccharide (LPS)-stimulated NCM460 colonic epithelial cells, where it attenuated inflammatory responses and produced changes in protein levels consistent with reduced NF-κB activation. These findings demonstrate reproducible protection by BP during colitis recovery, with transferable microbiota-associated protective activity and direct epithelial anti-inflammatory effects associated with attenuated NF-κB signaling, supporting further preclinical evaluation of BP.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2031566",
+    "date": "2026-12-07",
+    "authors": "Jingtong Wu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2031566",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6367,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.2031566"
+    ],
+    "translation": {
+      "title": {
+        "hash": "938940dfa4d3e33729b9433660c79cf7beab6c7b4840301cbb95feacbcaee56d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "72712b658747bdfc788494a263346c7db8bebbd21b658df78c10b86389acccd1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブプレルム多糖類は、転移可能な微生物叢関連の保護成分により、回復期におけるDSS誘発性大腸炎を軽減する。",
+    "abstract_ja": "炎症性腸疾患には、粘膜損傷、炎症調節異常、および腸内細菌叢の乱れが関与している。柴胡多糖（BP）は抗炎症作用を有するが、大腸炎の回復およびそれに伴う保護効果の転移性については依然として不明である。我々は、デキストラン硫酸ナトリウム（DSS）誘発性大腸炎マウスに対し、DSS投与中止後にBPを投与し、用量範囲試験および独立検証試験においてその効果を評価した。両有効性試験において、BPは疾患活動性、結腸短縮、および組織学的損傷を減少させるとともに、オクルディンおよびゾヌラ・オクルデンス-1（ZO-1）陽性領域を増加させた。独立検証コホートにおいて、BPは結腸の抗酸化防御能を高め、炎症を減少させ、糞便中の細菌および真菌群集組成を変化させた。リン酸緩衝生理食塩水（PBS）で処理した大腸炎ドナー由来の検体と比較して、BP処理ドナー由来の糞便検体は、抗生物質前処置を受けたレシピエントにおいてより高い大腸炎保護効果を示した。レシピエントの保護効果には、炎症性遺伝子発現の減少、Il10発現の増加、および、BP直接投与後に観察されたものと方向性が一致する3つの選定細菌分類群の相対存在量の変化が伴っていた。独立検証コホートにおける結腸トランスクリプトミクスでは、BPへの反応に核内因子κB（NF-κB）シグナル伝達が関与していることが示唆され、一方でイムノブロッティングではNF-κB経路の活性化低下が確認された。BPの直接投与は、抗生物質前処置後においても保護効果を発揮した。我々は、リポ多糖（LPS）刺激によるNCM460結腸上皮細胞に対するBPの効果を評価することで、BPが上皮細胞にも直接作用するかどうかを検討した。その結果、BPは炎症反応を緩和し、NF-κB活性化の低下と一致するタンパク質レベルの変化をもたらした。これらの知見は、大腸炎回復期におけるBPによる再現性のある保護効果、転移可能な微生物叢関連の保護活性、およびNF-κBシグナル伝達の緩和に伴う直接的な上皮抗炎症効果を実証するものであり、BPのさらなる前臨床評価を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001903",
+    "title": "Same swab, same clone? Whole-genome analysis of extended-spectrum beta-lactamase-producing <i>Klebsiella pneumoniae</i> isolates from the same patient swabs confirms low intra-swab diversity.",
+    "abstract": "Background. If substantial genetic diversity among isolates from different colonies of the same patient swab (same-swab isolates) is frequent, whole-genome sequencing (WGS) in the context of hospital outbreak investigations would require separate analysis of multiple colonies. Here, we systematically assessed the genomic variability among extended-spectrum beta-lactamase (ESBL)-producing Klebsiella pneumoniae same-swab isolates to evaluate whether sequencing multiple pooled colonies affects the accuracy of transmission analyses.Methods. We performed WGS of 100 isolates of ESBL-producing K. pneumoniae obtained from 100 colonies derived from 10 rectal screening swabs collected from 10 different intensive care unit patients admitted to our hospital between May and December 2019 (labelled MB1-MB10). For each patient, the initial screening swab was cultured on selective agar plates, and 10 colonies were picked from the resulting plate and subjected to sequencing (same-swab isolates). Core genome multilocus sequence typing (cgMLST) using SeqSphere+ software was used to evaluate clonal concordance between same-swab isolates. Additionally, a target-free split k-mer analysis (SKA) was conducted to determine pairwise whole-genome single nucleotide variants (SNVs), and Roary was used for pan-genome analysis. Reference plasmids were constructed with Targeted Detection and Reconstruction of Plasmids for a subset of long-read sequenced isolates to analyse consistency of plasmids across same-swab isolates.Results. Across the 10 same-swab isolates obtained from each individual swab, the maximum pairwise genetic distance was 7 SNVs according to cgMLST and 20 SNVs according to SKA. All ten same-swab isolates per swab were grouped into the same genetic cluster and carried the same blaCTX-M variants. However, in one patient swab, the blaCTX-M variant was detected in only four same-swab isolates, which shared the same core genome and showed highly similar gene presence/absence profiles. Most of the reconstructed plasmids were detected consistently across all same-swab isolates.Conclusions. We observed only minimal genetic diversity among isolates recovered from the same patient swab on selective plates. Our findings suggest that pooled sequencing of multiple colonies of ESBL-producing K. pneumoniae may provide comparable information to a single-colony approach for core-genome-based transmission analyses. The observed heterogeneity in resistance gene and plasmid detection among otherwise highly similar isolates warrants further investigation using long-read sequencing.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001903",
+    "date": "2026-11-01",
+    "authors": "Rüther FD, Weber A, Denkel LA, Kola A, Geffers C, Maechler F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111392",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819230",
+    "pmid": "43111392",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5286,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mgen.0.001903"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bc5665cd25466de865e6d04040ee9450a6ddf6177cebddbd42002a3dc4de81ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3d3fd90b824b68bc6cbacf578354492d5b233a634c19459f494bb61d3a87ea87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "同一スワブ、同一クローンか？同一患者のスワブから得られた広域β-ラクタマーゼ産生<i>Klebsiella pneumoniae</i>分離株の全ゲノム解析により、スワブ内多様性が低いことが確認された。",
+    "abstract_ja": "背景。同一患者のスワブから得られた異なるコロニー由来の分離株（同一スワブ分離株）間で著しい遺伝的多様性が頻繁に認められる場合、院内アウトブレイク調査における全ゲノムシーケンシング（WGS）では、複数のコロニーを個別に解析する必要がある。本研究では、拡張スペクトラムβ-ラクタマーゼ（ESBL）産生Klebsiella pneumoniae同一スワブ分離株間のゲノム変動性を系統的に評価し、複数のプールコロニーをシーケンシングすることが伝播解析の精度に影響を及ぼすかどうかを検証した。方法。2019年5月から12月の間に当院に入院した10名の異なる集中治療室患者から採取した10本の直腸スクリーニングスワブに由来する100個のコロニーから得られた、ESBL産生K. pneumoniae分離株100株に対してWGSを実施した（MB1-MB10と表記）。各患者について、初回スクリーニングスワブを選択的寒天プレートで培養し、得られたプレートから10個のコロニーを採取してシーケンシングを行った（同一スワブ分離株）。同一スワブ分離株間のクローン一致性を評価するため、SeqSphere+ソフトウェアを用いたコアゲノムマルチローカスシーケンスタイピング（cgMLST）を実施した。さらに、ペアワイズ全ゲノム一塩基変異（SNV）を同定するためにターゲットフリー・スプリットk-mer解析（SKA）を行い、汎ゲノム解析にはRoaryを用いた。同一スワブ分離株間におけるプラスミドの一貫性を解析するため、ロングリードシーケンシング済み分離株のサブセットを用いてTargeted Detection and Reconstruction of Plasmidsによりリファレンスプラスミドを構築した。結果。個々のスワブから得られた10個の同一スワブ分離株において、最大ペアワイズ遺伝的距離は、cgMLSTでは7 SNV、SKAでは20 SNVであった。スワブあたり10個の同一スワブ分離株はすべて同一の遺伝的クラスターに分類され、同一のblaCTX-M変異を保有していた。しかし、ある患者のスワブでは、blaCTX-M変異が4つの同一スワブ分離株でのみ検出され、これらは同一のコアゲノムを共有し、遺伝子の存在・不在プロファイルが極めて類似していた。再構築されたプラスミドの大部分は、すべての同一スワブ分離株において一貫して検出された。結論。選択的プレート上で同一患者のスワブから回収された分離株間では、遺伝的多様性が極めて低いことが観察された。本知見は、ESBL産生K. pneumoniaeの複数コロニーのプールシーケンシングが、コアゲノムに基づく伝播解析において、単一コロニーアプローチと同等の情報を提供し得ることを示唆している。それ以外は極めて類似している分離株間で、耐性遺伝子およびプラスミドの検出に不均一性が認められたことは、ロングリードシーケンシングを用いたさらなる調査の必要性を示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001804",
+    "title": "Identification of uncharacterized <i>Escherichia coli</i> genes that confer resistance to T4 bacteriophage infection.",
+    "abstract": "Bacteriophage T4 is a substantially documented Escherichia coli phage. It is well established that the E. coli K-12 outer membrane porin OmpC is a major receptor for the phage, with LPS being described as a secondary receptor in the infection process. Despite this, little information is currently available regarding the importance of other host genes in the ability of T4 to infect and reproduce. Screening of an E. coli single-gene knockout mutant library (the Keio Collection) against T4 phage allowed the identification of genes previously not known to be essential for T4 infection. Knockout mutants were screened via 96-well plates to identify potential candidates, and successful mutants were confirmed via a complementation assay. Through this process, seven genes were identified that, when knocked out, conferred some degree of resistance to T4 infection, indicating that the T4 infection mechanism may contain nuances that have previously been overlooked. Of these seven genes identified (ompC, ompR, galU, rfaD, rfaE, ymfD and ymfE), the ymfD and ymfE genes are currently uncharacterized, with the results providing initial insights into their possible functions.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001804",
+    "date": "2026-11-01",
+    "authors": "White D, Cook J, Hayden A, Browning DF, Crow A, Sagona AP.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111845",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819227",
+    "pmid": "43111845",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5288,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mic.0.001804"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5dbffd9aaa5458b0ef02d3773fc16814b301649411c9b773c732b49734ad2052",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d0c07b8e82535dbcab4f90f4ea151254b93e07fac54c6eb40a735c6bb2d132e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:08:04.122841+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "T4バクテリオファージ感染に対する耐性を付与する未特性解析の<i>Escherichia coli</i>遺伝子の同定",
+    "abstract_ja": "バクテリオファージT4は、十分に報告されている大腸菌ファージである。大腸菌K-12外膜ポリンOmpCが本ファージの主要な受容体であり、LPSが感染過程における二次的な受容体として記載されていることは十分に確立されている。それにもかかわらず、T4の感染および複製能における他の宿主遺伝子の重要性については、現在ほとんど情報が得られていない。大腸菌単一遺伝子ノックアウト変異体ライブラリ（Keio Collection）を用いてT4ファージのスクリーニングを行った結果、従来はT4感染に必須ではないとされていた遺伝子を同定することができた。ノックアウト変異体を96ウェルプレートでスクリーニングして候補を絞り込み、相補性アッセイによって成功した変異体を確認した。この過程を通じて、ノックアウトするとT4感染に対してある程度の耐性を付与する7つの遺伝子が同定され、T4の感染機構にこれまで見落とされていた機微な要素が含まれている可能性が示された。同定されたこれら7つの遺伝子（ompC、ompR、galU、rfaD、rfaE、ymfD、ymfE）のうち、ymfDおよびymfE遺伝子は現時点では未解析であり、本結果はそれらの潜在的な機能に関する初期的な知見を提供するものである。"
   }
 ]
