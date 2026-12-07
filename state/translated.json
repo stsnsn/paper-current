@@ -381086,5 +381086,230 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "T4バクテリオファージ感染に対する耐性を付与する未特性解析の<i>Escherichia coli</i>遺伝子の同定",
     "abstract_ja": "バクテリオファージT4は、十分に報告されている大腸菌ファージである。大腸菌K-12外膜ポリンOmpCが本ファージの主要な受容体であり、LPSが感染過程における二次的な受容体として記載されていることは十分に確立されている。それにもかかわらず、T4の感染および複製能における他の宿主遺伝子の重要性については、現在ほとんど情報が得られていない。大腸菌単一遺伝子ノックアウト変異体ライブラリ（Keio Collection）を用いてT4ファージのスクリーニングを行った結果、従来はT4感染に必須ではないとされていた遺伝子を同定することができた。ノックアウト変異体を96ウェルプレートでスクリーニングして候補を絞り込み、相補性アッセイによって成功した変異体を確認した。この過程を通じて、ノックアウトするとT4感染に対してある程度の耐性を付与する7つの遺伝子が同定され、T4の感染機構にこれまで見落とされていた機微な要素が含まれている可能性が示された。同定されたこれら7つの遺伝子（ompC、ompR、galU、rfaD、rfaE、ymfD、ymfE）のうち、ymfDおよびymfE遺伝子は現時点では未解析であり、本結果はそれらの潜在的な機能に関する初期的な知見を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1963843",
+    "title": "Estradiol enhances urothelial host defense against uropathogenic Escherichia coli and reduces post-antibiotic bacterial persistence in a murine model",
+    "abstract": "BackgroundRecurrent urinary tract infections (rUTIs) are highly prevalent in postmenopausal women and are strongly associated with estrogen deficiency; however, the mechanisms by which 17β-estradiol (E2) enhances urothelial host defense remain incompletely understood. We investigated the role of E2 signaling in regulating antibacterial responses against uropathogenic Escherichia coli (UPEC) and evaluated the efficacy of localized E2 delivery on post-antibiotic bacterial burden in vivo.MethodsHuman bladder epithelial carcinoma-derived 5637 cells (HBEC 5637) were treated with E2 in the presence or absence of selective estrogen receptor (ER) antagonists. Intracellular bacterial burden, conditioned-media antibacterial activity, antimicrobial peptide (AMP) expression and secretion, UPEC adherence and invasion, and epithelial cell survival were assessed. In vivo efficacy and cellular immune responses were evaluated using intravesically administered E2-loaded, CPP-functionalized SHP nanogels (E2-SHP-CPP) in a murine post-antibiotic UPEC infection model.ResultsE2 significantly reduced UPEC burden in a concentration-dependent manner, while conditioned media from E2-treated cells reduced UPEC colony-forming units through epithelial cell-dependent mechanisms. Pharmacological inhibition using the ER alpha (ERα) and beta (ERβ) antagonist, fulvestrant, diminished these antibacterial effects, whereas selective inhibition of ERβ (PHTPP) and G protein-coupled ER (GPER, G-15) produced significantly smaller effects than fulvestrant. E2 also decreased UPEC adherence and invasion, enhanced urothelial cell survival during infection, and increased the expression and secretion of key AMPs in infected HBEC 5637, including secretory leukocyte protease inhibitor (SLPI), psoriasin (S100A7), human β-defensin-2 (hBD-2), and human β-defensin-3 (hBD-3). Fulvestrant attenuated E2-mediated effects on UPEC adherence and invasion, cell viability, and AMP responses. Intravesical delivery of E2-SHP-CPP significantly reduced murine bladder bacterial burden and was associated with a lower composite tissue inflammation score while increasing local bladder E2 concentrations. E2-SHP-CPP treatment was additionally associated with increased numbers of MPO-positive neutrophils, F4/80-positive macrophages, and mast cells, as well as enhanced BEC exfoliation.ConclusionThese findings provide mechanistic insight into the protective effects of E2 against UPEC and help clarify the role of specific ERs in E2-enhanced urothelial defense. Collectively, these results support further investigation of localized E2 delivery as an adjunctive strategy to prevent UTI.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1963843",
+    "date": "2026-12-07",
+    "authors": "Marsha K. Guess",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1963843",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6368,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.1963843"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8191385b671810b85fb7a293d76a85d4655008d8b2be3f9e5367cc94b77187ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6de35a9e2c10ae6f73a3208c081a6f3ebfa54628bb4b0e8a508e3472e1de7350",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エストラジオールは、マウスモデルにおいて尿路病原性大腸菌に対する尿路上皮宿主防御能を高め、抗生物質投与後の細菌持続性を低下させる。",
+    "abstract_ja": "背景 再発性尿路感染症（rUTI）は閉経後女性に非常に多く認められ、エストロゲン欠乏と強く関連しているが、17β-エストラジオール（E2）が尿路上皮の宿主防御能を増強する機序については十分に解明されていない。本研究では、尿路病原性大腸菌（UPEC）に対する抗菌応答の調節におけるE2シグナル伝達の役割を検討し、in vivoにおける抗菌薬投与後の細菌負荷に対する局所的なE2送達の有効性を評価した。方法 ヒト膀胱上皮癌由来の5637細胞（HBEC 5637）に対し、選択的エストロゲン受容体（ER）拮抗薬の存在下または非存在下でE2を投与した。細胞内細菌負荷、条件培地の抗菌活性、抗菌ペプチド（AMP）の発現および分泌、UPECの接着および浸潤、ならびに上皮細胞の生存率を評価した。in vivoでの有効性および細胞性免疫応答は、マウスの抗菌薬投与後UPEC感染モデルにおいて、膀胱内投与したE2搭載・CPP機能化SHPナノゲル（E2-SHP-CPP）を用いて評価した。結果 E2は濃度依存的にUPEC負荷を有意に減少させ、E2投与細胞由来の条件培地は、上皮細胞依存的な機序を介してUPECコロニー形成単位を減少させた。ERαおよびβ（ERβ）拮抗薬であるフルベストラントを用いた薬理学的阻害は、これらの抗菌効果を減弱させたが、ERβ選択的阻害（PHTPP）およびGタンパク質共役型ER（GPER, G-15）による効果は、フルベストラントよりも有意に小さかった。また、E2はUPECの接着および浸潤を減少させ、感染時の尿路上皮細胞の生存能を高め、分泌型ロイコサイトプロテアーゼ阻害剤（SLPI）、プソラシン（S100A7）、ヒトβ-ディフェンシン-2（hBD-2）、およびヒトβ-ディフェンシン-3（hBD-3）を含む、感染したHBEC 5637における主要なAMPの発現および分泌を増加させた。フルベストラントは、UPECの接着および浸潤、細胞生存率、およびAMP応答に対するE2介在性の効果を減弱させた。E2-SHP-CPPの膀胱内投与は、マウスの膀胱内細菌負荷を有意に減少させ、局所的な膀胱内E2濃度を上昇させるとともに、複合組織炎症スコアの低下と関連していた。さらに、E2-SHP-CPP投与は、MPO陽性好中球、F4/80陽性マクロファージ、およびマスト細胞の数の増加、ならびにBECの剥離促進と関連していた。結論 これらの知見は、UPECに対するE2の保護効果に関する機序的な洞察を与えるとともに、E2によって増強される尿路上皮防御における特定のERの役割を解明する一助となる。総じて、これらの結果は、尿路感染症（UTI）を予防するための補助的戦略として、局所的なE2送達のさらなる検討を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001798",
+    "title": "Biofilm-deficient mutants of <i>Pseudomonas aeruginosa</i> have WT levels of antibiotic tolerance in a model of cystic fibrosis lung infection.",
+    "abstract": "Opportunistic, biofilm-forming pathogens, such as Pseudomonas aeruginosa, can employ an array of strategies to reduce the impact of antibiotics on their survival. The biofilm matrix can prevent antibiotics from reaching bacteria embedded within it; general changes in metabolic activity alter susceptibility to specific drugs dependent on the target; changes in the membrane and the expression of channel or pump proteins embedded within it affect drug uptake and efflux; and production of antibiotic-degrading enzymes can remove the threat. In this study, we report that biofilm-deficient mutants of two well-studied lab strains of P. aeruginosa (PA14 and PAO1) have WT levels of tolerance to colistin and meropenem when allowed to establish mature populations in an ex vivo pig lung model of cystic fibrosis lung infection. This result was unexpected, given previous work in our lab that suggested physical protection of cells from colistin by the biofilm matrix was important for tolerance. The biofilm defects in the mutants were confirmed using electron and light microscopy, and cryogenic scanning electron microscopy was used to visualize the hydrated biofilm matrix in the WT. Using RNA sequencing of the PA14 WT and an isogenic mutant lacking the pel polysaccharide, we were able to identify a small number of differences in the responses of the two genotypes to the lung environment and to exposure to sub-bactericidal colistin in the lung model. Notably, there was differential upregulation of the MexXY-OprM and MexEF-OprN multidrug efflux pumps. Hence, mature biofilm structure is not essential for tolerance as other mechanisms may be sufficient in this environment. However, the relative roles of biofilm matrix vs. cellular changes in physiology in conferring antibiotic tolerance in this environment remain to be fully elucidated.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001798",
+    "date": "2026-11-01",
+    "authors": "Littler JL, Harrington NE, Walsh D, Garcia Maset R, Bakker SE, Parmenter C, Harrison F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111843",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819229",
+    "pmid": "43111843",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5291,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mic.0.001798"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e6cabeae3efad99f40521b84420602c71894b7ad8ce4f0bbde51cfb904cfbd10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e28869d947e7010240686085cbaa2fd3a798592b92442887472edf884d9d6b08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Pseudomonas aeruginosa</i>のバイオフィルム欠損変異株は、嚢胞性線維症による肺感染症モデルにおいてWTレベルの抗生物質耐性を示す。",
+    "abstract_ja": "Pseudomonas aeruginosaなどの日和見的なバイオフィルム形成性病原体は、抗生物質が生存に及ぼす影響を軽減するために、さまざまな戦略を用いることができる。バイオフィルムマトリックスは、内部に埋め込まれた細菌への抗生物質の到達を阻止し得る。代謝活性の全般的な変化は、標的に応じて特定の薬剤に対する感受性を変化させ、膜および内部に埋め込まれたチャネルタンパク質やポンプタンパク質の発現変化は、薬剤の取り込みと排出に影響を及ぼす。また、抗生物質分解酵素の産生によって脅威を取り除くことも可能である。本研究では、十分に研究されているP. aeruginosaの2つの実験室株（PA14およびPAO1）のバイオフィルム欠損変異株が、嚢胞性線維症肺感染症のex vivoブタ肺モデルにおいて成熟集団を形成することを許容した場合、コリスチンおよびメロペネムに対してWTレベルの耐性を示すことを報告する。バイオフィルムマトリックスによるコリスチンからの細胞の物理的保護が耐性に重要であることを示唆した当研究室の先行研究を踏まえると、この結果は予想外であった。変異株におけるバイオフィルムの欠損は、電子顕微鏡および光学顕微鏡を用いて確認され、WTにおける水和状態のバイオフィルムマトリックスの可視化には極低温走査電子顕微鏡が用いられた。PA14 WTおよび骨盤多糖類を欠くアイソジェニック変異株のRNAシーケンシングにより、肺モデルにおける肺環境および亜殺菌性コリスチンへの曝露に対する2つの遺伝子型の応答に、少数の相違があることを同定することができた。特筆すべきは、MexXY-OprMおよびMexEF-OprN多剤排出ポンプの発現が差異的に亢進していたことである。したがって、この環境では他のメカニズムで十分である可能性があり、成熟したバイオフィルム構造は耐性に必須ではない。しかしながら、この環境において抗生物質耐性を付与する際の、バイオフィルムマトリックスと細胞内変化の相対的な生理学的役割については、まだ十分に解明されていない。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2019412",
+    "title": "Arsenophonus ghosts in bed bug genomes: multiple origins and 50 million years of persistence",
+    "abstract": "IntroductionHorizontal gene transfer (HGT) from bacteria into insect genomes is well documented, but the best-characterized examples have often involved Wolbachia-derived transfers or horizontally acquired genes with demonstrated host functions. Much less is known about the long-term fate of short, fragmented, apparently nonfunctional symbiont-derived DNA after integration into host genomes.MethodsWe investigated Arsenophonus-derived sequences across Cimicidae using 14 previously published short-read genome assemblies representing 13 species, together with the chromosome-level Cimex lectularius Harlain genome. To investigate their evolutionary history across Cimicidae, we reconstructed phylogenetic relationships of 238 identified groups of homologous candidate sequences. We also examined genomic contexts and mapped original Illumina reads to assess evidence of integration into host genomes.ResultsAlthough no Arsenophonus genome was recovered from any of these species, Arsenophonus-derived sequences were detected across all sampled genomes. In Harlain, 169 non-redundant Arsenophonus-derived loci were identified, and genomic-context analyses provided direct evidence that these sequences are integrated into the nuclear genome. The resulting phylogenies were inconsistent with a single ancestral origin of the Arsenophonus-derived sequences across the family and instead indicated multiple evolutionary origins. Within two host lineages, Cacodmus and Cimicinae, however, homologous HGTs repeatedly recovered relationships compatible with the host phylogeny, indicating shared evolutionary histories within these lineages. We examined this pattern in greater detail in Cimicinae, where most shared HGTs formed an exclusive Cimicinae clade and phylogenetically informative loci largely recovered host-compatible relationships. Homologous HGTs also frequently occurred in corresponding genomic contexts in different species, with conserved host sequence flanking both sides of the transferred fragments. Direct mapping of the original Illumina reads confirmed the tested HGT–host junctions and showed host-like sequence coverage, supporting their genuine integration into the host genomes.DiscussionTogether, the phylogenetic, genomic-context, and raw-read evidence supports ancestral integration followed by long-term vertical inheritance of a substantial set of Arsenophonus-derived sequences in Cimicinae, with some remnants persisting for approximately 50 million years. Thus, even fragmented and apparently nonfunctional bacterial DNA can preserve a detectable record of ancient host–microbe associations over macroevolutionary timescales.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2019412",
+    "date": "2026-12-07",
+    "authors": "Václav Hypša",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2019412",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6369,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.2019412"
+    ],
+    "translation": {
+      "title": {
+        "hash": "400fa1a63f2cc7c6460dda82841e469a8f974cfdb95114cb80a900b3c3a96c0d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a17f46fd73c5d32d52ab7bc2570ce77efc4f584be81f2e6d09c295f21a22b4dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-07T12:12:09.500328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アルセノフォヌスがトコジラミのゲノムに残す痕跡：多様な起源と5,000万年にわたる存続",
+    "abstract_ja": "はじめに細菌から昆虫ゲノムへの水平遺伝子転移（HGT）については十分に報告されているが、最も詳細に解明されている例は、多くの場合、Wolbachia由来の転移や、宿主における機能が実証されている水平的に獲得された遺伝子である。宿主ゲノムに組み込まれた後、短鎖で断片化され、一見して機能を持たない共生生物由来のDNAが長期的にどのような運命をたどるかについては、はるかに知見が少ない。方法Cimicidae科の13種を代表する既報のショートリードゲノムアセンブリ14件と、染色体レベルのCimex lectularius Harlainゲノムを用いて、Arsenophonus由来の配列を調査した。Cimicidae科における進化史を調べるため、同定された238の相同候補配列群の系統関係を再構築した。また、ゲノムコンテキストを検討し、元のIlluminaリードをマッピングすることで、宿主ゲノムへの組み込みの証拠を評価した。結果これらの種のいずれからもArsenophonusゲノムは回収されなかったが、サンプリングしたすべてのゲノムにおいてArsenophonus由来の配列が検出された。Harlainでは、169個の非冗長なArsenophonus由来遺伝子座が同定され、ゲノムコンテキスト解析により、これらの配列が核ゲノムに組み込まれている直接的な証拠が得られた。得られた系統樹は、科全体でArsenophonus由来配列が単一の祖先起源を持つこととは整合せず、むしろ複数の進化的起源を示唆していた。しかし、2つの宿主系統であるCacodmusとCimicinaeにおいては、相同なHGTが繰り返し宿主の系統樹と整合する関係を復元し、これらの系統内で共通の進化史を持つことが示された。このパターンをCimicinaeにおいてより詳細に検討したところ、共有されたHGTの大部分がCimicinae独自のクレードを形成し、系統学的に情報量の多い遺伝子座の多くも宿主と整合する関係を復元した。また、異なる種においても対応するゲノムコンテキストで相同なHGTが頻繁に発生し、転移した断片の両側を保存された宿主配列が挟んでいた。元のIlluminaリードを直接マッピングすることで、検証したHGT–宿主接合部が確認され、宿主様の配列カバレッジが示されたことから、これらが宿主ゲノムに真正に組み込まれていることが裏付けられた。考察系統学的、ゲノムコンテキスト、および生リードの証拠を総合すると、Cimicinaeにおいて相当数のArsenophonus由来配列が祖先的な組み込みを経て長期的に垂直遺伝し、一部の残滓が約5,000万年にわたって存続したことが支持される。したがって、断片化され一見して機能を持たない細菌DNAであっても、大進化の時間スケールにわたって、古代の宿主–微生物間の共生関係の検出可能な記録を保持し得る。"
   }
 ]
