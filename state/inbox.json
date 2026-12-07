@@ -572793,5 +572793,301 @@
     "related_dois": [
       "10.1186/s40793-026-00992-7"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag671",
+    "title": "pepTrans: embedding-based transformer framework for multi-level peptide-protein interaction prediction.",
+    "abstract": "Accurately predicting peptide-protein interactions (PepPIs) is essential for understanding cellular communication and guiding peptide-based therapeutic design. However, existing computational methods often depend on handcrafted features or structural data, limiting their scalability and generalizability. In this study, we introduce pepTrans, a deep learning (DL) framework that supports binary interaction prediction and residue-level peptide-binding residue prediction through independently optimized task-specific modules using only sequence-derived information. By integrating transformer-based embeddings with task-specific convolutional neural network (CNN) architectures, pepTrans captures both local residue motifs and global interaction patterns, effectively eliminating the need for structural information or manual feature engineering. Comprehensive evaluations on a benchmark dataset and independent test sets show that pepTrans achieves performance comparable with CAMP (Convolutional Attention-based Neural Network for Multi-level PepPIs Prediction) across binary interaction and residue-level prediction tasks. Sequence-level generalization was further assessed under the benchmark-defined novel protein, novel peptide, and novel pair settings using full-length sequence-relatedness clustering, consistent with the established evaluation protocol; these settings are intended to quantify sequence-level separation rather than domain-level partitioning. Furthermore, pepTrans demonstrates competitive performance relative to the AlphaFold3-associated evaluation pipeline for identifying peptide-binding residues using only sequence-derived information. While CAMP achieved a slightly higher average AUC for peptide-binding residue prediction on the independent test set, pepTrans remained competitive across diverse evaluation settings. It also achieves better performance in diverse downstream tasks such as peptide-PBD (protein binding domain) interaction prediction, virtual screening, binding affinity prediction of peptide-protein pairs, and virtual alanine scanning. Notably, pepTrans achieves higher predictive performance than structure-based methods such as GalaxyPepDock and AutoDock CrankPep, while relying solely on sequence information. Overall, pepTrans offers a scalable, generalizable, and structure-independent framework for multi-level PepPI prediction, advancing the application of DL in peptide drug discovery and interaction modeling.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag671",
+    "date": "2026-11-01",
+    "authors": "Naqvi SKH, Cho H, Chong KT, Tayara H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43142659",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43142659",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "prediction",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "prediction",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5284,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1093/bib/bbag671"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001903",
+    "title": "Same swab, same clone? Whole-genome analysis of extended-spectrum beta-lactamase-producing <i>Klebsiella pneumoniae</i> isolates from the same patient swabs confirms low intra-swab diversity.",
+    "abstract": "Background. If substantial genetic diversity among isolates from different colonies of the same patient swab (same-swab isolates) is frequent, whole-genome sequencing (WGS) in the context of hospital outbreak investigations would require separate analysis of multiple colonies. Here, we systematically assessed the genomic variability among extended-spectrum beta-lactamase (ESBL)-producing Klebsiella pneumoniae same-swab isolates to evaluate whether sequencing multiple pooled colonies affects the accuracy of transmission analyses.Methods. We performed WGS of 100 isolates of ESBL-producing K. pneumoniae obtained from 100 colonies derived from 10 rectal screening swabs collected from 10 different intensive care unit patients admitted to our hospital between May and December 2019 (labelled MB1-MB10). For each patient, the initial screening swab was cultured on selective agar plates, and 10 colonies were picked from the resulting plate and subjected to sequencing (same-swab isolates). Core genome multilocus sequence typing (cgMLST) using SeqSphere+ software was used to evaluate clonal concordance between same-swab isolates. Additionally, a target-free split k-mer analysis (SKA) was conducted to determine pairwise whole-genome single nucleotide variants (SNVs), and Roary was used for pan-genome analysis. Reference plasmids were constructed with Targeted Detection and Reconstruction of Plasmids for a subset of long-read sequenced isolates to analyse consistency of plasmids across same-swab isolates.Results. Across the 10 same-swab isolates obtained from each individual swab, the maximum pairwise genetic distance was 7 SNVs according to cgMLST and 20 SNVs according to SKA. All ten same-swab isolates per swab were grouped into the same genetic cluster and carried the same blaCTX-M variants. However, in one patient swab, the blaCTX-M variant was detected in only four same-swab isolates, which shared the same core genome and showed highly similar gene presence/absence profiles. Most of the reconstructed plasmids were detected consistently across all same-swab isolates.Conclusions. We observed only minimal genetic diversity among isolates recovered from the same patient swab on selective plates. Our findings suggest that pooled sequencing of multiple colonies of ESBL-producing K. pneumoniae may provide comparable information to a single-colony approach for core-genome-based transmission analyses. The observed heterogeneity in resistance gene and plasmid detection among otherwise highly similar isolates warrants further investigation using long-read sequencing.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001903",
+    "date": "2026-11-01",
+    "authors": "Rüther FD, Weber A, Denkel LA, Kola A, Geffers C, Maechler F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111392",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819230",
+    "pmid": "43111392",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5286,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mgen.0.001903"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag645",
+    "title": "DiffKnock: diffusion-based knockoff inference for neural networks with applications to single-cell RNA-sequencing data.",
+    "abstract": "High-throughput single-cell RNA-sequencing (scRNA-seq) technologies have revolutionized our ability to characterize cellular heterogeneity and dissect gene regulatory mechanisms. These data, however, are inherently high-dimensional and correlated, posing substantial challenges for statistical inference and feature selection. Identifying disease-related genes, while rigorously controlling false discoveries, remains a key challenge in scRNA-seq data analysis. Traditional methods often rely on parametric assumptions, which may fail to capture complex relationships and can suffer from inflated false discovery rates (FDRs) in high-dimensional settings. We introduce DiffKnock, a diffusion-based knockoff framework for high-dimensional feature selection with finite-sample FDR control. DiffKnock addresses two key limitations of existing knockoff methods: preserving complex feature dependencies and detecting nonlinear associations. Our approach leverages diffusion models to generate valid knockoffs and employs neural network-based gradient and filter statistics to construct antisymmetric feature importance measures. Through simulations, DiffKnock demonstrates higher power than autoencoder-based, GAN-based, and Gaussian-based knockoff methods while maintaining target FDR, indicating superior performance in scenarios with complex nonlinear relationships. By applying the method to murine single-cell RNA-seq data of LPS-stimulated macrophages, we also identified canonical NF-$\\kappa $B target genes (Ccl3, Hmox1). In another application to Religious Orders Study and Rush Memory and Aging Project donor-level pseudobulk transcriptomic data, DiffKnock further identifies a strong microglial signal for CERAD score, with PTPRG emerging as the most stable selected gene under both gradient- and filter-based statistics. These results highlight that, by combining flexible deep generative models with rigorous statistics, DiffKnock is a powerful and reliable tool for analyzing scRNA-seq data and other high-dimensional structured data.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag645",
+    "date": "2026-11-01",
+    "authors": "Ge H, Xue W, Wu M, Lu Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076350",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13794127",
+    "pmid": "43076350",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "inference",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5287,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1093/bib/bbag645"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001804",
+    "title": "Identification of uncharacterized <i>Escherichia coli</i> genes that confer resistance to T4 bacteriophage infection.",
+    "abstract": "Bacteriophage T4 is a substantially documented Escherichia coli phage. It is well established that the E. coli K-12 outer membrane porin OmpC is a major receptor for the phage, with LPS being described as a secondary receptor in the infection process. Despite this, little information is currently available regarding the importance of other host genes in the ability of T4 to infect and reproduce. Screening of an E. coli single-gene knockout mutant library (the Keio Collection) against T4 phage allowed the identification of genes previously not known to be essential for T4 infection. Knockout mutants were screened via 96-well plates to identify potential candidates, and successful mutants were confirmed via a complementation assay. Through this process, seven genes were identified that, when knocked out, conferred some degree of resistance to T4 infection, indicating that the T4 infection mechanism may contain nuances that have previously been overlooked. Of these seven genes identified (ompC, ompR, galU, rfaD, rfaE, ymfD and ymfE), the ymfD and ymfE genes are currently uncharacterized, with the results providing initial insights into their possible functions.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001804",
+    "date": "2026-11-01",
+    "authors": "White D, Cook J, Hayden A, Browning DF, Crow A, Sagona AP.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111845",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819227",
+    "pmid": "43111845",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5288,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mic.0.001804"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mic.0.001798",
+    "title": "Biofilm-deficient mutants of <i>Pseudomonas aeruginosa</i> have WT levels of antibiotic tolerance in a model of cystic fibrosis lung infection.",
+    "abstract": "Opportunistic, biofilm-forming pathogens, such as Pseudomonas aeruginosa, can employ an array of strategies to reduce the impact of antibiotics on their survival. The biofilm matrix can prevent antibiotics from reaching bacteria embedded within it; general changes in metabolic activity alter susceptibility to specific drugs dependent on the target; changes in the membrane and the expression of channel or pump proteins embedded within it affect drug uptake and efflux; and production of antibiotic-degrading enzymes can remove the threat. In this study, we report that biofilm-deficient mutants of two well-studied lab strains of P. aeruginosa (PA14 and PAO1) have WT levels of tolerance to colistin and meropenem when allowed to establish mature populations in an ex vivo pig lung model of cystic fibrosis lung infection. This result was unexpected, given previous work in our lab that suggested physical protection of cells from colistin by the biofilm matrix was important for tolerance. The biofilm defects in the mutants were confirmed using electron and light microscopy, and cryogenic scanning electron microscopy was used to visualize the hydrated biofilm matrix in the WT. Using RNA sequencing of the PA14 WT and an isogenic mutant lacking the pel polysaccharide, we were able to identify a small number of differences in the responses of the two genotypes to the lung environment and to exposure to sub-bactericidal colistin in the lung model. Notably, there was differential upregulation of the MexXY-OprM and MexEF-OprN multidrug efflux pumps. Hence, mature biofilm structure is not essential for tolerance as other mechanisms may be sufficient in this environment. However, the relative roles of biofilm matrix vs. cellular changes in physiology in conferring antibiotic tolerance in this environment remain to be fully elucidated.",
+    "journal": "Microbiology",
+    "doi": "10.1099/mic.0.001798",
+    "date": "2026-11-01",
+    "authors": "Littler JL, Harrington NE, Walsh D, Garcia Maset R, Bakker SE, Parmenter C, Harrison F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111843",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819229",
+    "pmid": "43111843",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5291,
+    "collected_at": "2026-12-07T11:30:44.982521+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1099/mic.0.001798"
+    ]
   }
 ]
