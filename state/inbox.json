@@ -573089,5 +573089,343 @@
     "related_dois": [
       "10.1099/mic.0.001798"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995488",
+    "title": "Preoperative HBV DNA is associated with post-hepatectomy outcomes in patients with HBV-related hepatocellular carcinoma",
+    "abstract": "BackgroundThe perioperative management of hepatitis B virus-related hepatocellular carcinoma (HBV-HCC) remains poorly defined, and patients with HBV-HCC are at an increased risk of postoperative complications. This study aimed to explore the impact of HBV infection on postoperative outcomes in HCC patients undergoing hepatectomy.MethodsThis retrospective study included 962 HCC patients who underwent hepatectomy. Patients were identified from the Chronic Liver Diseases Perioperative Database (n = 360,767). The primary outcome was post-hepatectomy liver failure. Unsupervised consensus clustering was performed among HBV-HCC patients. SHAP analysis was then used to identify factors associated with worse postoperative outcomes. Restricted cubic splines and logistic regression analyses were used to assess their associations with post-hepatectomy liver failure. Subgroup analyses were performed according to HBV DNA load, liver fibrosis, and liver dysfunction.ResultsHBV-HCC patients had a higher rate of liver failure (24.1% vs. 14.8%, p = 0.035) than those without HBV infection. They also had a higher rate of severe complications (29.6% vs. 18.5%, p = 0.019). A high HBV DNA load (≥3.679 log10 IU/mL) was associated with a 1.63-fold increased risk of postoperative liver failure (95% CI: 1.14–2.34). This association was also observed in patients with significant liver fibrosis (FIB-4 > 1.45 [OR: 2.01], APRI > 0.4 [OR: 1.87]) or impaired liver function [ALP > 147 U/L (OR: 3.89)]. Preoperative antiviral therapy was associated with a lower risk of liver failure (OR: 0.30, 95% CI: 0.18–0.49) and severe complications (OR: 0.33, 95% CI: 0.22–0.51).ConclusionA high preoperative HBV DNA load is associated with an increased risk of post-hepatectomy liver failure in patients with HBV-HCC. Preoperative antiviral therapy is associated with lower risks of liver failure and severe postoperative complications. These findings support the effective control of HBV replication before hepatectomy.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995488",
+    "date": "2026-12-07",
+    "authors": "Bin Yi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995488",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6366,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995488"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2031566",
+    "title": "Bupleurum polysaccharide attenuates DSS-induced colitis during recovery with a transferable microbiota-associated component of protection",
+    "abstract": "Inflammatory bowel disease involves mucosal injury, dysregulated inflammation, and gut microbial disturbances. Bupleurum polysaccharide (BP) has anti-inflammatory activity, but its effects on colitis recovery and the transferability of the associated protection remain unclear. We administered BP after dextran sulfate sodium (DSS) withdrawal in mice with DSS-induced colitis and evaluated its effects in a dose-ranging experiment and an independent validation experiment. In both efficacy experiments, BP reduced disease activity, colon shortening, and histological injury while increasing the areas positive for occludin and zonula occludens-1 (ZO-1). In the independent validation cohort, BP also enhanced colonic antioxidant defenses, reduced inflammation, and altered the fecal bacterial and fungal community compositions. Compared with material from colitic donors treated with phosphate-buffered saline (PBS), fecal material from BP-treated donors conferred greater protection against colitis in antibiotic-pretreated recipients. Recipient protection was accompanied by reduced proinflammatory gene expression, increased Il10 expression, and shifts in the relative abundances of three selected bacterial taxa that were consistent in direction with those observed after direct BP treatment. Colonic transcriptomics in the independent validation cohort implicated nuclear factor-κB (NF-κB) signaling in the response to BP, whereas immunoblotting supported reduced activation of the NF-κB pathway. Direct BP administration also exerted protective effects after antibiotic pretreatment. We determined whether BP also acted directly on epithelial cells by evaluating its effects on lipopolysaccharide (LPS)-stimulated NCM460 colonic epithelial cells, where it attenuated inflammatory responses and produced changes in protein levels consistent with reduced NF-κB activation. These findings demonstrate reproducible protection by BP during colitis recovery, with transferable microbiota-associated protective activity and direct epithelial anti-inflammatory effects associated with attenuated NF-κB signaling, supporting further preclinical evaluation of BP.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2031566",
+    "date": "2026-12-07",
+    "authors": "Jingtong Wu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2031566",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6367,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.2031566"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1963843",
+    "title": "Estradiol enhances urothelial host defense against uropathogenic Escherichia coli and reduces post-antibiotic bacterial persistence in a murine model",
+    "abstract": "BackgroundRecurrent urinary tract infections (rUTIs) are highly prevalent in postmenopausal women and are strongly associated with estrogen deficiency; however, the mechanisms by which 17β-estradiol (E2) enhances urothelial host defense remain incompletely understood. We investigated the role of E2 signaling in regulating antibacterial responses against uropathogenic Escherichia coli (UPEC) and evaluated the efficacy of localized E2 delivery on post-antibiotic bacterial burden in vivo.MethodsHuman bladder epithelial carcinoma-derived 5637 cells (HBEC 5637) were treated with E2 in the presence or absence of selective estrogen receptor (ER) antagonists. Intracellular bacterial burden, conditioned-media antibacterial activity, antimicrobial peptide (AMP) expression and secretion, UPEC adherence and invasion, and epithelial cell survival were assessed. In vivo efficacy and cellular immune responses were evaluated using intravesically administered E2-loaded, CPP-functionalized SHP nanogels (E2-SHP-CPP) in a murine post-antibiotic UPEC infection model.ResultsE2 significantly reduced UPEC burden in a concentration-dependent manner, while conditioned media from E2-treated cells reduced UPEC colony-forming units through epithelial cell-dependent mechanisms. Pharmacological inhibition using the ER alpha (ERα) and beta (ERβ) antagonist, fulvestrant, diminished these antibacterial effects, whereas selective inhibition of ERβ (PHTPP) and G protein-coupled ER (GPER, G-15) produced significantly smaller effects than fulvestrant. E2 also decreased UPEC adherence and invasion, enhanced urothelial cell survival during infection, and increased the expression and secretion of key AMPs in infected HBEC 5637, including secretory leukocyte protease inhibitor (SLPI), psoriasin (S100A7), human β-defensin-2 (hBD-2), and human β-defensin-3 (hBD-3). Fulvestrant attenuated E2-mediated effects on UPEC adherence and invasion, cell viability, and AMP responses. Intravesical delivery of E2-SHP-CPP significantly reduced murine bladder bacterial burden and was associated with a lower composite tissue inflammation score while increasing local bladder E2 concentrations. E2-SHP-CPP treatment was additionally associated with increased numbers of MPO-positive neutrophils, F4/80-positive macrophages, and mast cells, as well as enhanced BEC exfoliation.ConclusionThese findings provide mechanistic insight into the protective effects of E2 against UPEC and help clarify the role of specific ERs in E2-enhanced urothelial defense. Collectively, these results support further investigation of localized E2 delivery as an adjunctive strategy to prevent UTI.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1963843",
+    "date": "2026-12-07",
+    "authors": "Marsha K. Guess",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1963843",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6368,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.1963843"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2019412",
+    "title": "Arsenophonus ghosts in bed bug genomes: multiple origins and 50 million years of persistence",
+    "abstract": "IntroductionHorizontal gene transfer (HGT) from bacteria into insect genomes is well documented, but the best-characterized examples have often involved Wolbachia-derived transfers or horizontally acquired genes with demonstrated host functions. Much less is known about the long-term fate of short, fragmented, apparently nonfunctional symbiont-derived DNA after integration into host genomes.MethodsWe investigated Arsenophonus-derived sequences across Cimicidae using 14 previously published short-read genome assemblies representing 13 species, together with the chromosome-level Cimex lectularius Harlain genome. To investigate their evolutionary history across Cimicidae, we reconstructed phylogenetic relationships of 238 identified groups of homologous candidate sequences. We also examined genomic contexts and mapped original Illumina reads to assess evidence of integration into host genomes.ResultsAlthough no Arsenophonus genome was recovered from any of these species, Arsenophonus-derived sequences were detected across all sampled genomes. In Harlain, 169 non-redundant Arsenophonus-derived loci were identified, and genomic-context analyses provided direct evidence that these sequences are integrated into the nuclear genome. The resulting phylogenies were inconsistent with a single ancestral origin of the Arsenophonus-derived sequences across the family and instead indicated multiple evolutionary origins. Within two host lineages, Cacodmus and Cimicinae, however, homologous HGTs repeatedly recovered relationships compatible with the host phylogeny, indicating shared evolutionary histories within these lineages. We examined this pattern in greater detail in Cimicinae, where most shared HGTs formed an exclusive Cimicinae clade and phylogenetically informative loci largely recovered host-compatible relationships. Homologous HGTs also frequently occurred in corresponding genomic contexts in different species, with conserved host sequence flanking both sides of the transferred fragments. Direct mapping of the original Illumina reads confirmed the tested HGT–host junctions and showed host-like sequence coverage, supporting their genuine integration into the host genomes.DiscussionTogether, the phylogenetic, genomic-context, and raw-read evidence supports ancestral integration followed by long-term vertical inheritance of a substantial set of Arsenophonus-derived sequences in Cimicinae, with some remnants persisting for approximately 50 million years. Thus, even fragmented and apparently nonfunctional bacterial DNA can preserve a detectable record of ancient host–microbe associations over macroevolutionary timescales.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2019412",
+    "date": "2026-12-07",
+    "authors": "Václav Hypša",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2019412",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6369,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.3389/fmicb.2026.2019412"
+    ]
+  },
+  {
+    "id": "10.1186/s40793-026-00995-4",
+    "title": "Long-term fertilization left detectable effects on vineyard soil biodiversity and multifunctionality",
+    "abstract": "Background\n                     The long-term persistence of microbial functional legacies in agroecosystems remains poorly understood. We investigated whether differences in soil microbial community composition and functional potential associated with long-term fertilization were still detectable in a Mediterranean vineyard soil four years after the cessation of a 20-year fertilization trial. Using genome-centric metagenomics, we reconstructed 200 metagenome-assembled genomes (MAGs) to map microbial life strategies via functional traits.\n                  \n                     Results\n                     While physicochemical differences among treatments were quantitatively modest, fertilization regimes were associated with clear differences in soil prokaryotic communities: 31% of MAGs showed significant differences in abundance among treatments, and up to 54% of MAG-based functional traits differed significantly among treatments. Long-term organic amendments were associated with higher abundances of Nitrososphaerales archaea with genes indicative of potential mixotrophic lifestyles. Conversely, mineral fertilization was associated with higher abundances of resource-acquisition and stress-tolerance traits. Notably, when microTrait analysis was performed at the scaffold level, the overall RDA was not statistically significant and none of the individual traits remained significantly different. Associations between soil properties and microbial functional traits further suggested links between microbial functional potential and gradients in soil carbon and nutrient availability, particularly for traits related to nitrogen acquisition and stress responses.\n                  \n                     Conclusions\n                     Four years after fertilization ceased, treatment-related differences remained detectable in several soil properties, prokaryotic populations and MAG-based functional traits. These findings indicate that genome-resolved microbial functional traits can provide complementary information to physicochemical indicators for assessing management-related differences in vineyard soils.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00995-4",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00995-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomics",
+        "microbial",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6370,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1186/s40793-026-00995-4"
+    ]
+  },
+  {
+    "id": "10.1186/s42523-026-00664-4",
+    "title": "Seasonal differences in diet, gut microbiome composition and functional potential of Tibetan argali (Ovis ammon hodgsoni) across two high-altitude regions",
+    "abstract": "Background\n                     Seasonal resource fluctuation can reshape host-associated microbiomes by altering dietary substrates available to gut microbial communities. This may be particularly relevant for wild ruminants inhabiting alpine and high-altitude environments, where vegetation composition and resource availability vary between summer and winter. However, it remains unclear how seasonal dietary shifts are linked to gut microbial restructuring and microbial functional potential in free-ranging wild ruminants, and whether these relationships are consistent across different ecological regions. Here, we integrated plant DNA metabarcoding and shotgun metagenomics to compare dietary composition, gut microbial communities and encoded functional potential in faecal samples collected from Tibetan argali in Ali and Gangba in August and December 2024.\n                  \n                     Results\n                     Tibetan argali in both regions exhibited seasonal differences in dietary composition, gut microbial community structure and microbial functional potential. In Ali, summer diets were dominated by Asteraceae and Poaceae, whereas winter diets showed a broader taxonomic composition. In Gangba, summer diets were characterised mainly by Orobanchaceae, Crassulaceae and Asteraceae, whereas winter diets were dominated by Polygonaceae, Asteraceae and Boraginaceae. Gut microbial communities in both regions were dominated by Bacillota and Bacteroidota, but seasonally differential genera were region specific. KEGG functional enrichment analyses revealed partly shared but region-specific seasonal patterns. Methane metabolism was enriched in winter in both regions, whereas carbohydrate transport, cellular biosynthesis and other metabolic pathways showed distinct enrichment patterns between regions. These differences represent variation in annotated functional potential rather than directly measured metabolic activity. Within-season analyses identified significant diet–microbiome associations in Ali, whereas comparable associations were not consistently supported in Gangba. Region-specific exploratory path models suggested a significant indirect season–diet–microbiome association in Ali, whereas the corresponding indirect association was not statistically supported in Gangba. Complementary multivariate analyses showed that dietary composition remained associated with microbial community structure in Ali after accounting for season, while this conditional association was not detected in Gangba. Genus-level taxonomic and KEGG functional profiles also showed significant conditional associations in both regions, although both were derived from the same metagenomic dataset.\n                  \n                     Conclusions\n                     Seasonal variation in dietary composition was associated with changes in gut microbial community structure in Tibetan argali, with distinct patterns observed across the sampled Ali and Gangba groups. These findings highlight heterogeneity in seasonal diet–microbiome relationships across the two high-altitude ecological contexts. However, given the observational sampling design and the limited number of sampling periods and social groups, these associations should not be interpreted as evidence of causal dietary effects, continuous seasonal dynamics or specific physiological adaptation mechanisms.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00664-4",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00664-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6371,
+    "collected_at": "2026-12-07T11:41:24.222915+00:00",
+    "collected_date": "2026-12-07",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-07",
+    "related_dois": [
+      "10.1186/s42523-026-00664-4"
+    ]
   }
 ]
