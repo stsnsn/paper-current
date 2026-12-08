@@ -381186,5 +381186,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アルセノフォヌスがトコジラミのゲノムに残す痕跡：多様な起源と5,000万年にわたる存続",
     "abstract_ja": "はじめに細菌から昆虫ゲノムへの水平遺伝子転移（HGT）については十分に報告されているが、最も詳細に解明されている例は、多くの場合、Wolbachia由来の転移や、宿主における機能が実証されている水平的に獲得された遺伝子である。宿主ゲノムに組み込まれた後、短鎖で断片化され、一見して機能を持たない共生生物由来のDNAが長期的にどのような運命をたどるかについては、はるかに知見が少ない。方法Cimicidae科の13種を代表する既報のショートリードゲノムアセンブリ14件と、染色体レベルのCimex lectularius Harlainゲノムを用いて、Arsenophonus由来の配列を調査した。Cimicidae科における進化史を調べるため、同定された238の相同候補配列群の系統関係を再構築した。また、ゲノムコンテキストを検討し、元のIlluminaリードをマッピングすることで、宿主ゲノムへの組み込みの証拠を評価した。結果これらの種のいずれからもArsenophonusゲノムは回収されなかったが、サンプリングしたすべてのゲノムにおいてArsenophonus由来の配列が検出された。Harlainでは、169個の非冗長なArsenophonus由来遺伝子座が同定され、ゲノムコンテキスト解析により、これらの配列が核ゲノムに組み込まれている直接的な証拠が得られた。得られた系統樹は、科全体でArsenophonus由来配列が単一の祖先起源を持つこととは整合せず、むしろ複数の進化的起源を示唆していた。しかし、2つの宿主系統であるCacodmusとCimicinaeにおいては、相同なHGTが繰り返し宿主の系統樹と整合する関係を復元し、これらの系統内で共通の進化史を持つことが示された。このパターンをCimicinaeにおいてより詳細に検討したところ、共有されたHGTの大部分がCimicinae独自のクレードを形成し、系統学的に情報量の多い遺伝子座の多くも宿主と整合する関係を復元した。また、異なる種においても対応するゲノムコンテキストで相同なHGTが頻繁に発生し、転移した断片の両側を保存された宿主配列が挟んでいた。元のIlluminaリードを直接マッピングすることで、検証したHGT–宿主接合部が確認され、宿主様の配列カバレッジが示されたことから、これらが宿主ゲノムに真正に組み込まれていることが裏付けられた。考察系統学的、ゲノムコンテキスト、および生リードの証拠を総合すると、Cimicinaeにおいて相当数のArsenophonus由来配列が祖先的な組み込みを経て長期的に垂直遺伝し、一部の残滓が約5,000万年にわたって存続したことが支持される。したがって、断片化され一見して機能を持たない細菌DNAであっても、大進化の時間スケールにわたって、古代の宿主–微生物間の共生関係の検出可能な記録を保持し得る。"
+  },
+  {
+    "id": "10.1186/s42523-026-00663-5",
+    "title": "Convergent lignocellulose degradation in terrestrial crabs is driven by distinct host genus-specific microbial communities",
+    "abstract": "Background\n                     Restrictions on the types of food available on land have repeatedly triggered the convergent evolution of herbivory in terrestrial animals. This pattern also holds true in many terrestrially adapted crabs, which have independently colonized land more than 17 times since the Cretaceous. Many clades of terrestrial crabs are now almost completely herbivorous, standing in contrast to the ancestral pattern of det​ritivory. While many bacteria possess efficient pathways for degrading lignin and cellulose, the role of gut microbiomes in facilitating these dietary shifts in terrestrial crabs remains poorly understood. To explore the relationship between microbial community structure and the ability of land crabs to digest lignocellulose, we conducted read-based and assembly-based metagenomic analyses on feces collected from the guts of 14 crab species across six genera, representing a gradient of terrestriality from the lower intertidal zone to forested habitats.\n                  \n                     Results\n                     We generated 129 metagenome-assembled genomes (MAGs) that represent key members of these gut microbial communities, establishing a foundational resource for future studies on crab-microbiome interactions. We found that host genus explained most of the variation in bacterial community composition, while degree of terrestrial adaptation (i.e. terrestrial grade) explained a smaller proportion. We also identified multiple bacterial genera that strikingly differed in relative abundance across terrestrial grades, crab genera, and diet type. Broad-scale functional analyses of general carbon metabolism across crabs revealed an absence of complete pathways in crabs from lower terrestrial grades, suggesting a functional divergence in gut communities linked to habitat transition. Fine-scale functional analyses of predicted carbohydrate-active enzyme (CAZyme) domains allowed us to connect specific MAGs to lignocellulose degradation pathway genes, demonstrating that different crab genera harbor distinct microbial taxa that may have similar CAZyme profiles in their guts.\n                  \n                     Conclusions\n                     This work provides a foundational metagenomic resource for genomic exploration of microbial communities in terrestrial crab guts. These results suggest that the gut microbiomes of terrestrially adapted crabs are structured primarily by host identity and may have convergently acquired microbes with similar functions to help perform lignocellulose degradation. Overall, different degrees of adaptation to terrestrial environments, including resulting dietary shifts, may be responsible for functional divergence in crab gut community assembly.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00663-5",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00663-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6387,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1186/s42523-026-00663-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2d690f5f23f26a6a3e90a7450a1d1aed0d268d92034a63b8069c58d017504ecc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d85e1dff6e632abfd6442d681a95479f8221c7e1e4312c09b6549629371e8d15",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "陸生カニにおける収斂的なリグノセルロース分解は、宿主属に特異的な異なる微生物群集によって駆動されている。",
+    "abstract_ja": "背景\n                     陸上で利用可能な食物の種類に対する制約は、陸生動物における植食性の収斂進化を繰り返し引き起こしてきた。このパターンは、白亜紀以降17回以上にわたって独立して陸上に進出した、陸生適応型の多くのカニにおいても同様である。現在、陸生カニの多くの系統群はほぼ完全に植食性となっており、これは祖先的なデトリタス食のパターンとは対照的である。多くの細菌がリグニンやセルロースを分解する効率的な経路を有しているが、陸生カニにおけるこうした食性転換を促進する腸内微生物叢の役割については、依然として十分に解明されていない。微生物群集構造と陸生カニのリグノセルロース消化能との関係を探るため、下潮間帯から森林生息地に至る陸生化の勾配を示す6属14種のカニの腸管から採取した糞便を対象に、リードベースおよびアセンブリベースのメタゲノム解析を実施した。\n                  \n                     結果\n                     これらの腸内微生物群集の主要メンバーを代表する129個のメタゲノムアセンブルゲノム（MAGs）を生成し、カニと微生物叢の相互作用に関する今後の研究のための基盤となるリソースを構築した。その結果、細菌群集組成の変動の大部分は宿主属によって説明される一方、陸生適応の程度（すなわち陸生グレード）による説明の割合はより小さいことが明らかになった。また、陸生グレード、カニの属、および食性タイプによって、相対存在量に顕著な差を示す複数の細菌属を同定した。カニ全般にわたる広範な炭素代謝の機能解析により、低陸生グレードのカニでは完全な経路が欠如していることが明らかになり、生息地の移行に関連した腸内群集の機能的分化が示唆された。予測された炭水化物活性酵素（CAZyme）ドメインの詳細な機能解析により、特定のMAGをリグノセルロース分解経路遺伝子に結びつけることができ、異なるカニ属がそれぞれ異なる微生物分類群を保有しており、それらの腸内で類似したCAZymeプロファイルを持つ可能性があることが示された。\n                  \n                     結論\n                     本研究は、陸生カニの腸管における微生物群集のゲノム探索のための基盤となるメタゲノムリソースを提供するものである。これらの結果は、陸生適応型カニの腸内微生物叢が主に宿主のアイデンティティによって構造化されており、リグノセルロース分解を助けるために類似した機能を持つ微生物を収斂的に獲得した可能性を示唆している。総じて、結果として生じる食性転換を含む、陸生環境への適応度の違いが、カニの腸内群集アセンブリにおける機能的分化の要因となっている可能性がある。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag883",
+    "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data",
+    "abstract": "AbstractMotivationSeveral different methods exist for multimodal integration of single cell RNA-seq (scRNA-seq) and chromatin accessibility (scATAC-seq) data. However, these methods either suffer from quadratic memory and runtime complexity, which hinders their applicability to large datasets, or trade off geometric fidelity for efficiency, which limits performance when modalities have disjoint features. Consequently, there is no existing framework that simultaneously preserves manifold structure and scales to organism-wide multimodal single cell datasets.ResultsWe present scSAGA (Single-Cell Sampled Gromov–Wasserstein Alignment), a geometry-preserving, scalable and memory-efficient method designed for integration of paired and unpaired scRNA-seq and scATAC-seq datasets. scSAGA combines (i) sparse kNN graph geometry with on-demand geodesic distances, (ii) plan-guided sampled Gromov–Wasserstein optimization, and (iii) a matrix-free joint embedding computed with sparse iterative linear algebra. Across paired and unpaired benchmark datasets from various organisms including Human PBMC and BMMC, mouse Alzheimer’s brain, Zebrafish, and Arabidopsis root, scSAGA achieves significantly improved one-to-one matching accuracy and/or modality mixing relative to well-established methods such as Pamona, SCOT, Seurat, LIGER, and GLUE, while also scaling to integrations exceeding one million cells with near-linear growth in runtime and memory. Furthermore, scSAGA yields stronger downstream clustering of the integrated multimodal data, resulting in more coherent clusters for cell-type identification. scSAGA is thus the first geometry-preserving, memory-efficient optimal transport framework capable of accurate and scalable single-cell multimodal integration.Code and Data AvailabilityCode is available at https://github.com/AluruLab/scSAGA, and on Zenodo at https://doi.org/10.5281/zenodo.22903413. The full list of datasets, along with details such as modality and number of cells, is provided in Supplementary Table 1.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag883",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag883/9200254?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6382,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bioinformatics/btag883"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8fda11c6f8f684adf9fc2e11714751cae86bebe89b1fd17659b7af922aec7586",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ad02cb5daa2b22d2349486f9895545b20022eab6b130fe53afe257b31f79d50a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scSAGA: マルチモーダル単一細胞データのスケーラブルかつメモリ効率の高い統合に向けた単一細胞サンプリングによるグロモフ・ワッサースタインアライメント",
+    "abstract_ja": "要旨動機シングルセルRNA-seq（scRNA-seq）データとクロマチンアクセシビリティ（scATAC-seq）データのマルチモーダル統合には、いくつかの異なる手法が存在する。しかし、これらの手法は、二次的なメモリおよび実行時間コストにより大規模データセットへの適用が困難であるか、あるいは効率性を優先して幾何学的忠実度を犠牲にしており、モーダリティ間で特徴量が重複しない場合に性能が制限される。そのため、多様体構造を保持しつつ、生物個体レベルのマルチモーダルシングルセルデータセットまでスケール可能なフレームワークは既存していない。結果我々は、ペアおよび非ペアのscRNA-seqおよびscATAC-seqデータセットの統合を目的として設計された、幾何学的構造を保持し、スケーラブルかつメモリ効率に優れた手法であるscSAGA（Single-Cell Sampled Gromov–Wasserstein Alignment）を提案する。scSAGAは、(i) オンデマンドの測地線距離を用いたスパースkNNグラフ幾何学、(ii) プラン誘導型のサンプリング済みGromov–Wasserstein最適化、および(iii) スパース反復線形代数を用いて計算される行列不要の共同埋め込みを組み合わせる。ヒトPBMCおよびBMMC、マウスアルツハイマー病脳、ゼブラフィッシュ、シロイヌナズナ根を含む様々な生物種のペアおよび非ペアのベンチマークデータセットにおいて、scSAGAは、Pamona、SCOT、Seurat、LIGER、GLUEといった確立された手法と比較して、1対1のマッチング精度および／またはモーダリティミキシングにおいて有意な向上を達成し、同時に、実行時間とメモリがほぼ線形に増加することで、100万細胞を超える統合規模までスケール可能である。さらに、scSAGAは統合されたマルチモーダルデータに対してより強力なダウンストリームクラスタリングを実現し、細胞種同定においてより一貫性のあるクラスタを形成する。したがって、scSAGAは、正確かつスケーラブルなシングルセル・マルチモーダル統合を可能にする、初の幾何学的構造を保持したメモリ効率に優れた最適輸送フレームワークである。コードおよびデータの利用可能性コードは https://github.com/AluruLab/scSAGA およびZenodo（https://doi.org/10.5281/zenodo.22903413）で公開されている。データセットの全リストならびにモーダリティや細胞数などの詳細は、補足表1に記載されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag656",
+    "title": "PheScape: dissecting multiscale phenotypic landscapes of spatial niches via diffusion bridge and hierarchical alignment of unmatched samples.",
+    "abstract": "Spatial multiomics integration has advanced the joint interpretation of tissue ecosystems and clinical outcomes. However, challenges such as distribution heterogeneity and limited sample correspondence across omics layers impede the construction of clinically interpretable phenotypic landscapes. Here, we propose PheScape, a diffusion framework that bridges multisource transcriptomics of unmatched samples to construct spatially resolved phenotypic landscapes of tissue niches. Specifically, PheScape aggregates information across transcriptomics via hierarchical distribution matching in latent space. Then, PheScape aligns unmatched samples by generating spatial anchors via a soft correspondence strategy coupled with geometric harmonization, which projects phenotypic information onto spatial niches. PheScape identifies Alzheimer-associated vulnerable niches co-localized with microglial activation, alongside hepatocellular niches with distinct survival outcomes and tertiary lymphoid structures-associated niches with prognosis-correlated spatial gradients. It further scores spatial niches by clinical stage in oral cancer and spatially resolved cisplatin sensitivity in ovarian cancer, linking differentiation heterogeneity to disease progression and revealing subclone-specific prognosis across tumor niches. These findings are validated by manual annotations and independent clinical evidence. Notably, PheScape excels at integrating unmatched multisource transcriptomics through its diffusion-based projection mechanism and facilitates spatial niche delineation, cellular composition inference, and prognosis association, making it a valuable tool for transcriptomics studies.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag656",
+    "date": "2026-11-01",
+    "authors": "Hu Y, Yang Q, Chen L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111271",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817915",
+    "pmid": "43111271",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5305,
+    "collected_at": "2026-12-08T01:57:51.512314+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bib/bbag656"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9eedc697d2d5d46448cbe32eb950de6fa10f01b0e27fd80ffacec6139f7ad59b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4aad2b5561f3036f26a34fd2db8f0833e11468ebb2d187c20eb12f6a4a526cb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PheScape：未対合サンプルの拡散ブリッジと階層的アライメントによる、空間的ニッチのマルチスケール表現型ランドスケープの解析",
+    "abstract_ja": "空間的マルチオミクス統合により、組織エコシステムと臨床転帰の共同解釈が進展してきた。しかし、分布の不均一性やオミクス層間におけるサンプル対応関係の限定的な状況といった課題が、臨床的に解釈可能な表現型ランドスケープの構築を妨げている。本研究では、未対応サンプルのマルチソーストランスクリプトミクスを橋渡しし、組織ニッチの空間的に分解された表現型ランドスケープを構築する拡散フレームワーク「PheScape」を提案する。具体的には、PheScapeは潜在空間における階層的分布マッチングを介して、トランスクリプトミクスにわたる情報を集約する。次いで、幾何学的調和を組み合わせたソフト対応戦略により空間アンカーを生成して未対応サンプルをアライメントし、表現型情報を空間的ニッチへと投影する。PheScapeは、ミクログリア活性化と共局在するアルツハイマー病関連の脆弱なニッチに加え、生存転帰が異なる肝細胞ニッチや、予後と相関する空間勾配を持つ三次リンパ系構造関連ニッチを同定する。さらに、口腔癌における臨床病期別空間ニッチおよび卵巣癌における空間的に分解されたシスプラチン感受性をスコア化し、分化の不均一性を疾患進行に結びつけるとともに、腫瘍ニッチ間におけるサブクローン特異的な予後を明らかにする。これらの知見は、手動アノテーションおよび独立した臨床的根拠によって検証されている。特筆すべきは、PheScapeが拡散ベースの投影機構を通じて未対応のマルチソーストランスクリプトミクスの統合に優れ、空間的ニッチの画定、細胞組成の推論、および予後との関連付けを促進する点であり、トランスクリプトミクス研究において有用なツールとなる。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag062",
+    "title": "Impact of ecotourism on the diversity of bacteria, archaea, and fungi in the freshwater stream of the Agua Azul Waterfalls in southeastern Mexico",
+    "abstract": "AbstractFreshwater streams harbor microbial communities that support ecosystem functioning. Due to their great biodiversity and geomorphological characteristics, these ecosystems are often very attractive ecotourism destinations, which makes them highly vulnerable to anthropogenic disturbances. The Agua Azul Waterfalls (Cascadas de Agua Azul, in Spanish), a major ecotourist destination located in Indigenous territories of southeastern Mexico (Chiapas, Mexico), offer a unique setting to investigate how sustained human activity influences microbial diversity and quality of water and sediments, as well as the role of local management in conserving biodiversity. To determine the sensitivity of the ecosystem to human presence, we took samples at sites encompassing gradients of ecotourism activity and performed an integrated analysis of the physicochemical properties, elemental composition, and microbial community structure of the water and sediment samples. We used more specific primers targeting the 16S rRNA genes of bacteria and archaea, and ITS2 markers for fungi. Areas associated with ecotourism activities showed changes in physicochemical parameters and microbial community composition, indicating localized human-induced impacts on this ecosystem. Although no significant differences were observed between zones, the detection of methanogenic archaea, ammonia-oxidizing archaea, sulfur-oxidizing bacteria, and saprophytic fungi in shallow sediments suggests that acetoclastic and hydrogenotrophic methanogenesis, nitrogen and sulfur cycles, cellulose degradation, and oxygen availability may influence key ecological processes within this ecosystem. Our findings highlight the potential of microbial diversity in combination with physicochemical parameters as a tool to detect early stages of human impacts on freshwater ecosystems and establish a basis for future monitoring and conservation efforts.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag062",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag062/9201280?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "archaea",
+        "bacteria",
+        "fungi",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6381,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsmc/xtag062"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d59ae5800696831844253e9864a1ad64aac627cd4cec2b8ff00e1f5ca1899e54",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "276a70cb33b11d8649af2f8ee9fea5a22501414a8a2ccbdb9a6eace06bc4aded",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:30:13.998838+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メキシコ南東部アグア・アズール滝の淡水渓流における細菌、古細菌、および真菌の多様性に及ぼすエコツーリズムの影響",
+    "abstract_ja": "要旨 淡水河川には、生態系の機能を支える微生物群集が生息している。その豊かな生物多様性と地形学的特性により、これらの生態系はしばしば非常に魅力的なエコツーリズムの目的地となるが、それゆえに人為的な攪乱に対して極めて脆弱である。メキシコ南東部（チアパス州）の先住民族居住地域に位置する主要なエコツーリズム目的地であるアグア・アズール滝（スペイン語：Cascadas de Agua Azul）は、持続的な人間活動が微生物の多様性や水・堆積物の質にどのような影響を及ぼすか、また、生物多様性の保全における地域管理の役割を調査するための類まれな環境を提供している。生態系の人間存在に対する感受性を明らかにするため、我々はエコツーリズム活動の勾配にわたる地点で試料を採取し、水および堆積物試料の物理化学的特性、元素組成、および微生物群集構造の統合解析を行った。細菌および古細菌の16S rRNA遺伝子を標的としたより特異的なプライマーと、真菌用のITS2マーカーを用いた。エコツーリズム活動に関連する区域では、物理化学的パラメータおよび微生物群集組成に変化が認められ、この生態系に対する局所的な人為的影響が示唆された。区域間で有意な差は認められなかったものの、浅層堆積物からメタン生成古細菌、アンモニア酸化古細菌、硫黄酸化細菌、および腐生真菌が検出されたことは、酢酸分解型および水素栄養型のメタン生成、窒素・硫黄循環、セルロース分解、および酸素利用可能性が、この生態系内の主要な生態学的プロセスに影響を及ぼしている可能性を示唆している。本研究の知見は、物理化学的パラメータと組み合わせた微生物多様性が、淡水生態系に対する人間活動の初期段階を検出するためのツールとして、また将来のモニタリングおよび保全活動の基盤を確立するための手段として持つ可能性を強調するものである。"
   }
 ]
