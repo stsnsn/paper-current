@@ -382067,5 +382067,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "小麦の連作長期化下におけるPinellia ternata根圏のジャスモン酸メチル濃縮は、バイオフィルム形成性根圏細菌を促進し、連作障害を軽減する。",
     "abstract_ja": "背景\n                     植物－土壌－微生物叢の相互作用は、非生物的および生物的ストレス下における植物の生育維持において中心的な役割を果たすが、農業管理がこれらの相互作用をどのように活用して連作障害（CCO）を軽減するのかについては、依然として十分に解明されていない。\n                  \n                     結果\n                     本研究では、アンプリコンシーケンシング、非標的メタボロミクス、温室および室内実験を統合し、小麦の長期休耕が根圏微生物叢の調節を通じて、Pinellia ternataにおけるCCOをどのように軽減するかを調査した。連作（CC）と比較して、小麦の長期休耕は土壌特性を改善し、SphingomonasおよびBacillusの濃縮に関連していた。また、根圏におけるFusariumの存在量の減少、メチルジャスモン酸（MeJA）レベルの上昇、および4-ヒドロキシ安息香酸（4HBA）のピーク強度の低下が認められた。in vitroにおいて、MeJAはSphingomonas sp. JN21およびPeribacillus sp. F16のバイオフィルム形成と運動性を刺激した。これら2株からなる合成微生物群集（SynCom）は、温室アッセイにおいて病害抵抗性を高め、アレロパシーストレスを軽減した。in situ土壌を用いた連作再播種実験では、SynComの接種により植物バイオマスが増加し、Fusarium oxysporumの存在量が減少した。勾配内部標準（RCA9）で校正したメタゲノム絶対定量により、SynCom処理を施した根圏において4HBA分解および二成分系遺伝子の濃縮が認められた一方、トランスクリプトーム解析ではジャスモン酸およびサリチル酸シグナル伝達の活性化が示された。\n                  \n                     結論\n                     これらの知見は、小麦の長期休耕に伴い根圏微生物叢の組成および代謝物プロファイルが変化し、それが非生物的および生物的ストレスに対する植物の回復力を高める可能性を示唆しており、薬用植物生産におけるCCOを軽減するための微生物叢ベースの戦略の基盤となるものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/femsre/fuag065",
+    "title": "Fungal Volatile Emissions as Insect Semiochemicals: From Biosynthesis to Applied Utility in Pest Management",
+    "abstract": "AbstractFungal volatile organic compounds (fVOCs) constitute an ecologically pervasive yet underappreciated source of semiochemicals that shape insect behaviour across trophic levels. While plant- and insect-derived volatiles have long dominated insect chemical ecology, growing evidence shows that fungi, including yeasts and filamentous species, produce diverse volatile bouquets that directly mediate insect behaviour in complex ecological interactions. This review synthesises current understanding of fVOCs from mechanistic, ecological and applied perspectives, highlighting their biochemical origins, ecological functions and translational potential. The biosynthetic pathways underlying major classes of fungal volatiles are examined alongside the environmental and biotic factors that shape their highly plastic emission profiles. The molecular and sensory mechanisms governing insect detection of microbial volatiles are then considered, emphasising conserved olfactory receptor systems responsive to widely distributed metabolites and emerging evidence for more specialised fVOC reception pathways. Ecological roles are integrated across trophic scales, including food and oviposition site selection, fungal–insect mutualisms, pathogen and toxin avoidance, and tri-trophic signalling among plants, herbivores and natural enemies. Collectively, this synthesis highlights the long-standing ecological importance of fVOCs in multitrophic interactions and their potential for development within sustainable pest and vector management.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag065",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag065/9200941?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6380,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsre/fuag065"
+    ],
+    "translation": {
+      "title": {
+        "hash": "98950fc8ee9f44a432b3a9cd935951fc1d0b370dcad4353cf965ca8adcbbc1f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "aae5f626aead34f013325cba91db12b490fcb4ad23969e07cd7d460d609ad4ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "昆虫のセミオケミカルとしての真菌揮発性物質：生合成から害虫防除への応用まで",
+    "abstract_ja": "要旨 真菌由来の揮発性有機化合物（fVOCs）は、栄養段階を問わず昆虫の行動を規定する、生態学的に広く分布しながらも十分に認識されていないセミオケミカルの供給源である。植物および昆虫由来の揮発性物質が長らく昆虫の化学生態学を支配してきたが、酵母や糸状菌を含む真菌が、複雑な生態学的相互作用において昆虫の行動を直接的に媒介する多様な揮発性物質群を生成することが、近年の知見により明らかになりつつある。本総説では、機構論的、生態学的、および応用的観点からfVOCsに関する現在の理解を統合し、その生化学的起源、生態学的機能、およびトランスレーショナルな可能性を明らかにする。主要な真菌揮発性物質クラスの根底にある生合成経路を、極めて可塑的な放出プロファイルを規定する環境的・生物的要因とともに検討する。次いで、微生物揮発性物質の昆虫による検知を司る分子および感覚機構について考察し、広く分布する代謝物に応答する保存された嗅覚受容体系と、より特化したfVOC受容経路に関する新たな知見を強調する。生態学的役割については、食物や産卵場所の選択、真菌と昆虫の相利共生、病原体や毒素の回避、および植物、草食動物、天敵間の三栄養段階シグナル伝達など、栄養段階全体にわたって統合的に検討する。総じて、本統合的考察は、多栄養段階相互作用におけるfVOCsの長年にわたる生態学的重要性と、持続可能な病害虫および媒介生物管理における開発の可能性を浮き彫りにするものである。"
+  },
+  {
+    "id": "10.1038/s41467-026-80040-7",
+    "title": "Structural basis of translation in transcription-translation coupling",
+    "abstract": "Bacteria couple transcription and translation for efficient protein expression. Here, the authors report cryo-EM structures of transcription-translation complexes at each translation stage, revealing how loosely coupled, tightly coupled, and collided states interconvert and accommodate ribosome movements.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80040-7",
+    "date": "2026-12-07",
+    "authors": "Chengyuan Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80040-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6385,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1038/s41467-026-80040-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e178707ca11cb4d139c9418175410945a33d1b3d821bea06b31fdb7d0e19a1b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8c39e5acff404b182afdff81f041e172675aef6b16d7a9bc6791dd6a82f1dc4e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "転写-翻訳共役における翻訳の構造的基盤",
+    "abstract_ja": "細菌は、効率的なタンパク質発現のために転写と翻訳を共役させている。本研究において、著者らは翻訳の各段階における転写・翻訳複合体のクライオ電子顕微鏡構造を報告し、疎結合状態、密結合状態、および衝突状態がどのように相互変換し、リボソームの運動に対応するかを明らかにした。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag302",
+    "title": "Signaling metabolites spatially organize a multispecies mutualism in the soil microbiome",
+    "abstract": "AbstractA plant-independent avenue for N2-fixation takes place in desert topsoils through a “C-for-N” mutualism between heterodiazotrophs and the cyanobacterium Microcoleus vaginatus. These partners come together within a diverse soil microbiome under conditions of N-limitation for the phototroph and C limitation for the heterotrophs. We hypothesized that extracellular chemical signaling might enable partner selection and collocation, though infomolecules shaping inter-microbial architecture were unknown. We show that the complex chemical composition of M. vaginatus’ exometabolome depends on its N-limitation status, thus potentially offering information to mutualists. In chemotactic assays, the exometabolome effectively repelled most native soil bacteria, particularly intensely when under N-limitation. Bacterial assemblages circumventing the repulsion were enriched in species that are rare in the soil microbiome, and that functionally resemble mutualistic cyanospheres (showing high N2-fixation potential, secretion of urea, and copiotrophy), setting the stage for a working symbiosis. Further, we could reproduce the enrichment of N2-fixers using mixtures of N-acetylglutamic acid, N-acetylmethionine, indole-3-acetic acid, and 5′-methylthioadenosine, all preferentially released by M. vaginatus under N-limitation. These signaling molecules did not result in an enrichment of urea producers, however. The results demonstrate that trans-species communication through specific infochemicals, together with already known quorum-sensing-like intraspecific communication in M. vaginatus, act as a tool to organize microbiomes spatially and to attain mutualistic partner specificity in an open, crowded background.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag302",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag302/9200302?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6372,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag302"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e9da3d9583415302ff57a42a37fa297020bdd135ecde90832b134a8eeaa55e71",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7725fcb951044c7da7a8751161374f3a318eb7d5396e91e597b85c3798dd192b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シグナル伝達代謝物が土壌微生物叢における多種共生を空間的に組織化する",
+    "abstract_ja": "要旨 砂漠の表土において、ヘテロジアゾトロフとシアノバクテリアMicrocoleus vaginatusとの間の「C-for-N」相利共生を通じて、植物非依存的なN2固定経路が機能している。これらのパートナーは、光栄養菌にとってのN制限およびヘテロ栄養菌にとってのC制限条件下で、多様な土壌微生物叢の中で共存する。我々は、細胞外化学シグナル伝達がパートナーの選択と共存を可能にするという仮説を立てたが、微生物間の構造を形成する情報分子については不明であった。本研究では、M. vaginatusのエキソメタボロームの複雑な化学組成がそのN制限状態に依存することを示し、これにより相利共生菌に情報が提供される可能性があることを明らかにした。走化性アッセイにおいて、エキソメタボロームは在来の土壌細菌の大部分を効果的に忌避し、特にN制限下でその傾向が顕著であった。この忌避を回避する細菌群集には、土壌微生物叢では稀な種や、機能的に相利共生シアノスフィア（高いN2固定能、尿素分泌、およびコピオトロフィ）に類似した種が濃縮されており、機能的な共生の基盤が形成されていた。さらに、N-アセチルグルタミン酸、N-アセチルメチオニン、インドール-3-酢酸、および5′-メチルチオアデノシンの混合物を用いてN2固定菌の濃縮を再現することができた。これらの物質はいずれも、N制限下でM. vaginatusによって優先的に放出される。しかしながら、これらのシグナル伝達分子は尿素産生菌の濃縮をもたらさなかった。本結果は、特定の情報化学物質を介した種間コミュニケーションが、M. vaginatusにおいて既に知られているクオラムセンシング様の種内コミュニケーションと相まって、微生物叢を空間的に組織化し、開放的で密集した環境において相利共生パートナー特異性を獲得するためのツールとして機能することを示している。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag304",
+    "title": "Perspective paper Immigration is not neutral: upstream species filtering determines microbial communities in wastewater treatment",
+    "abstract": "AbstractBiological wastewater treatment plants are essential for protecting human health, safeguarding the environment, and recovering resources. These systems rely on complex microbial communities in which immigration, contrary to common interpretation, determines the presence of all taxa in activated sludge plants given that new research shows that no resident population persists. DNA sequencing with sufficient coverage shows that all detected activated sludge taxa are present in the influent and that the neutral community model for activated sludge plants shows an overall poor fit. This lack of fit should not be misinterpreted against immigration-driven assembly, because all taxa are immigrants. By incorporating growth-fate assignments, we propose distinguishing two main categories: “passive immigrants”, comprising taxa that die off in activated sludge, and “active immigrants”, corresponding to the process-critical taxa that grow in the activated sludge. Moreover, immigration is neither homogeneous nor neutral but is structured by upstream source communities and nested upstream species filtering processes within sewer networks before wastewater enters the activated sludge system. Improving our interpretation and ultimately control of community assembly requires a holistic analysis beyond the activated sludge system to integrate immigrant population growth fates, sewer microbiome structure, and upstream source communities.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag304",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag304/9200301?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6373,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag304"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5af4996e6067b7c617d0462857c1930975f9b0067d8c50c2740ab2a22c93012a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea7ed4104055ec5b4ae670560eb6b30f0ba3638e024abcb165f80182747ba5fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:40:07.377068+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "展望論文 移民は中立ではない：上流の種フィルタリングが廃水処理における微生物群集を決定づける",
+    "abstract_ja": "要旨 生物学的廃水処理施設は、人の健康保護、環境保護、および資源回収において不可欠である。これらのシステムは複雑な微生物群集に依存しており、新たな研究により定着個体群は存続しないことが示されているため、一般的な解釈とは異なり、移入が活性汚泥処理施設における全分類群の存在を決定づけている。十分なカバレッジを持つDNAシーケンシングにより、検出されたすべての活性汚泥分類群が流入水中に存在していること、および活性汚泥処理施設の中性群集モデルが全体として適合度が低いことが示された。すべての分類群が移入個体であるため、この適合度の低さを、移入駆動型の群集形成によるものと誤認してはならない。増殖運命の割り当てを組み込むことで、我々は、活性汚泥中で死滅する分類群からなる「受動的移入個体」と、活性汚泥中で増殖するプロセスクリティカルな分類群に対応する「能動的移入個体」という2つの主要なカテゴリーを区別することを提案する。さらに、移入は均質でも中立でもなく、廃水が活性汚泥システムに流入する前に、下水道ネットワーク内の上流源群集および入れ子状の上流種ろ過プロセスによって構造化されている。我々の解釈を改善し、最終的に群集形成を制御するためには、移入個体群の増殖運命、下水道マイクロバイオーム構造、および上流源群集を統合した、活性汚泥システムを超えた包括的な解析が必要である。"
   }
 ]
