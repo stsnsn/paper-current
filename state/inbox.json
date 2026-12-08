@@ -574761,5 +574761,324 @@
     "related_dois": [
       "10.1128/aac.00859-26"
     ]
+  },
+  {
+    "id": "10.1093/nar/gkag1225",
+    "title": "UniProt: the Universal Protein Knowledgebase in 2027",
+    "abstract": "AbstractThe aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expanded knowledge of human enzymes and transporters, microproteins, biological pathways, and genetic variants. Functional coverage is further extended by rule-based automatic annotation systems and the Protein Natural Language Model, which annotate 91 493 387 and 26 857 UniProtKB/TrEMBL entries, respectively. We also explore the usefulness of AI on a curation project focused on Alzheimer’s disease variants. Large-scale integrations of genetic variation, proteomics, and immune epitopes further enrich annotations across human and other species. Finally, collaboration with the Common Fund Data Ecosystem has enabled protein-centric knowledge graph integration with other omics datasets, supporting cross-dataset analysis, hypothesis generation, and biological discovery.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1225",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1225/9201566?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "knowledgebase",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6390,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1225"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1167",
+    "title": "miRNATissueAtlas 2027 update: exploring miRNA expression comparability across human, mouse, and macaque",
+    "abstract": "AbstractAs miRNAs are becoming medically relevant, translating their expression between physiological tissue and model organisms like M. mulatta, M. musculus, in vitro systems like cell lines and organoids becomes important. We make this explorable with our updated miRNATissueAtlas, by uniformly processing short read sequencing data available publicly and from our lab, extending the dataset to 76 917 samples (H. sapiens, M. musculus, and M. mulatta). For M. mulatta, an unprecedented breath of 49 tissues is represented. We included organoids for humans from five different tissues. Label harmonization allows comparison of homologous miRNA expression between H. sapiens and 17 and 39 organs for M. mulatta and M. musculus, respectively. We make this explorable across different biotypes such as physiological tissues, cell lines, and organoids. Adding to the 9 classes of non-coding RNA, we also quantify the emerging tRNA-derived fragment (tRFs) non-coding RNA class. As such, this also represents the largest corpus of tRF expression currently available, totaling 15 321 fragments from three species. We made quality control metrics explorable, to help wet-lab biologists conduct data-driven experimental design. Finally, we included an API to enable both programmatic access and retrieval augmented generation. The updated miRNATissueAtlas 2027 is freely available at https://web.ccb.uni-saarland.de/mirnatissueatlas_2027.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1167",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1167/9201565?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6391,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1167"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1123",
+    "title": "The ModelSEED Biochemistry Database, 2026 update: grading multi-source thermodynamics",
+    "abstract": "AbstractThe ModelSEED Biochemistry Database (https://modelseed.org/biochem) supplies foundational mass- and charge-balanced reaction networks for metabolic reconstructions. Here, we present an update on the biochemistry where the database has been expanded to ${\\sim}46\\,000$ compounds, featuring ${\\sim}37\\,000$ metabolic structures, and ${\\sim}48\\,000$ reactions. We expanded our approach for handling thermodynamic data, enabling multiple sources of data to be derived, integrated, and presented to the wider research community. We now publish predictions of pKa, reaction energy (and respective uncertainties), and estimates of reaction direction from multiple independent sources. Reaction directions are graded gold, silver, or bronze according to the strength of supporting evidence, which is complemented by the prediction from an ensemble of large language models. These diverse sources empower users to understand agreements or discrepancies in directionality for ${\\sim}27,000$ reactions. Finally, to ensure data integrity, a new conflict-resolution pipeline reconciles structures across sources, documenting input from curators. Our work is publicly available at https://github.com/ModelSEED/ModelSEEDDatabase.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1123",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1123/9201562?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6392,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1123"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1200",
+    "title": "GENCODE 2027: reference gene annotation for human and mouse",
+    "abstract": "AbstractThe GENCODE project produces comprehensive, high-quality reference gene annotation for the human and mouse genomes. Here, we describe recent developments that substantially expand transcript annotation while improving its organization, interpretation, and application across genomes. We have systematically integrated long-read transcriptomic data into GENCODE using manually supervised computational workflows that apply stringent filters derived from expert human annotation. This has led to an increase in the number of annotated protein-coding transcripts of approximately three-fold in both human and mouse. To support users in navigating this increased transcript complexity, we continue to develop GENCODE Primary, a functionally derived subset of the comprehensive annotation, together with intragene transcript rankings. We have also developed a Nextflow pipeline, LEAP, to improve transcript termini using long-read data with experimentally supported transcription start and poly(A) sites. Further application of Ribo-seq data and comparative genomics is extending our representation of noncanonical translation and small proteins. GENCODE is increasingly being used as a reference for annotation beyond the primary human genome assembly, including Human Pangenome Reference Consortium haplotypes, and nonhuman primate genomes. These developments maintain GENCODE as a comprehensive reference resource while addressing the increasing biological and genomic complexity revealed by technological and scientific advances. GENCODE resources are freely available at our web portal www.gencodegenes.org, and via the Ensembl and UCSC genome browsers.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1200",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1200/9201561?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6393,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1200"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag134",
+    "title": "scDeepVariant: a population-informed deep learning framework for germline variant calling in single-cell RNA sequencing data",
+    "abstract": "AbstractSingle-cell RNA sequencing (scRNA-seq) provides unprecedented resolution of cellular heterogeneity while also capturing information on germline genetic variation, but accurate variant calling remains limited by sparse coverage, allelic imbalance, and RNA-specific artifacts. Existing single-cell methods, including cellSNP, scAllele, and Monopogen, address some of these challenges, yet either suffer from low sensitivity and precision or rely on linkage disequilibrium (LD) priors that restrict performance on rare variants. Here, we introduce scDeepVariant (scDV), a deep learning-based framework adapted from DeepVariant and trained on paired whole-genome sequencing and single-nucleus RNA sequencing data. We show that scDV can be effectively trained on sparse single-cell data and that augmenting models with allele frequency information from gnomAD or the 1000 Genomes Project consistently improves performance. Across benchmarks, scDV with allele frequency channels achieved higher precision and recall than six-channel configurations, surpassing existing methods at coverage depths above 10$\\times$ and demonstrating a pronounced advantage in rare variant detection, where LD-based refinement is most limited. These results establish scDV as a complementary approach for recovering germline variants at loci supported by scRNA-seq reads when matched DNA-based assays are unavailable and highlight the broader value of integrating population-scale information into deep learning frameworks for transcriptomic variant calling.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag134",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag134/9201563?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "genome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6394,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nargab/lqag134"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973563",
+    "title": "First European cocktails of water-borne lytic bacteriophages targeting Xanthomonas arboricola pv. pruni for sustainable bacterial spot biocontrol in Prunus plants",
+    "abstract": "Protecting crops from bacterial diseases is a major challenge for sustainable agriculture. Bacterial spot caused by Xanthomonas arboricola pv. pruni (Xap) threatens stone fruit and almond production, while restrictions on agrochemicals in the European Union have increased the need for safe alternatives. Bacteriophages (phages) are promising biotools for controlling bacterial plant pathogens. However, there is limited research on Xap-specific phages in Europe, particularly under Mediterranean conditions. The aim of this study was to isolate and characterize phages from environmental sources with lytic activity against Spanish Xap strains from different Prunus species and geographical locations. Six Xap phages were isolated from different environmental water samples and characterized using genomic, phylogenetic, morphological and biological analyses. These studies enabled three of the phages to be assigned to different species and revealed a putative novel genus of previously undescribed phages. In vitro assays confirmed their specificity and ability to infect and lyse multiple Spanish Xap strains, significantly reducing bacterial populations by phage-based biocontrol. Five of them were selected and combined into different four-phage cocktails. The selected phages demonstrated high stability in vitro and in planta. Following optimisation of foliar spray application, two selected cocktails significantly reduced bacterial spot in Prunus plants. To the best of our knowledge, these are the first European Xap-specific phage cocktails demonstrating significant suppression of bacterial spot lesions in Prunus plants. They can therefore be considered promising and sustainable biocontrol agents for managing bacterial spot in stone fruit and almond crops under Mediterranean climatic conditions. They could also be integrated into broader disease management strategies for woody crops and could help to reduce dependence on agrochemicals.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973563",
+    "date": "2026-12-08",
+    "authors": "Elena G. Biosca",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973563",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6395,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973563"
+    ]
   }
 ]
