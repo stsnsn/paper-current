@@ -382341,5 +382341,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "展望論文 移民は中立ではない：上流の種フィルタリングが廃水処理における微生物群集を決定づける",
     "abstract_ja": "要旨 生物学的廃水処理施設は、人の健康保護、環境保護、および資源回収において不可欠である。これらのシステムは複雑な微生物群集に依存しており、新たな研究により定着個体群は存続しないことが示されているため、一般的な解釈とは異なり、移入が活性汚泥処理施設における全分類群の存在を決定づけている。十分なカバレッジを持つDNAシーケンシングにより、検出されたすべての活性汚泥分類群が流入水中に存在していること、および活性汚泥処理施設の中性群集モデルが全体として適合度が低いことが示された。すべての分類群が移入個体であるため、この適合度の低さを、移入駆動型の群集形成によるものと誤認してはならない。増殖運命の割り当てを組み込むことで、我々は、活性汚泥中で死滅する分類群からなる「受動的移入個体」と、活性汚泥中で増殖するプロセスクリティカルな分類群に対応する「能動的移入個体」という2つの主要なカテゴリーを区別することを提案する。さらに、移入は均質でも中立でもなく、廃水が活性汚泥システムに流入する前に、下水道ネットワーク内の上流源群集および入れ子状の上流種ろ過プロセスによって構造化されている。我々の解釈を改善し、最終的に群集形成を制御するためには、移入個体群の増殖運命、下水道マイクロバイオーム構造、および上流源群集を統合した、活性汚泥システムを超えた包括的な解析が必要である。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag303",
+    "title": "Global biogeography and ecological significance of lake viromes",
+    "abstract": "AbstractViral disease epidemics have attracted widespread attention. However, our understanding of the global biogeography of viruses, particularly their ecological significance, is poor. Although lakes are critical for viral transmission between humans and the environment, viruses in lakes worldwide have been studied in only a few lakes. Here, we conducted a large-scale analysis of 706 lake metagenomes and compiled an up-to-date lake virome database comprising 42,141 vOTUs, more than half of which were previously uncharacterized. By categorizing lake viral communities into distinct “virometypes”, we characterized their global biogeographic patterns and revealed the pivotal role of anthropogenic pressures (e.g., water temperature and crop production) in impacting virome assembly. We also revealed that lake viruses have a broad range of hosts but a limited ability to undergo horizontal gene transfer; thus, they exert their ecological effects mainly by controlling whole microbial communities in a top-down manner and potentially modulating host metabolism via putative auxiliary metabolic genes. This study provides a foundational framework for broadly elucidating lake viral ecology and for incorporating viruses into surveillance strategies for lake ecosystem health.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag303",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag303/9200299?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6374,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag303"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4ef4922837295177b73122798d17e856172beb31d0741311f3834d684ab24fc1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c1a9012ae0cdac2371d5f4f8ff4a5725de3e9caddc6f804bb80d251e2dd4bd66",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "湖沼バイロームの世界的な生物地理学的・生態学的意義",
+    "abstract_ja": "要旨 ウイルス性疾患の流行は広く注目を集めている。しかし、ウイルスの世界的な生物地理学的特性、特にその生態学的意義に関する理解は不十分である。湖沼はヒトと環境間のウイルス伝播において極めて重要であるにもかかわらず、世界中の湖沼におけるウイルスの研究は、わずか数カ所の湖沼に限られてきた。本研究では、706箇所の湖沼メタゲノムの大規模解析を行い、42,141個のvOTUからなる最新の湖沼バイロームデータベースを構築した。その半数以上は従来未特性化であったものである。湖沼のウイルス群集を個別の「バイロームタイプ」に分類することで、その世界的な生物地理学的パターンを特性評価し、バイロームの構築に影響を及ぼす人為的圧力（例：水温や作物生産）が果たす極めて重要な役割を明らかにした。また、湖沼ウイルスは広範な宿主を持つ一方で、水平遺伝子伝達能は限定的であることも明らかにした。したがって、これらのウイルスは主に微生物群集全体をトップダウン方式で制御し、推定される補助代謝遺伝子を介して宿主の代謝を調節することで、生態学的影響を及ぼしている。本研究は、湖沼ウイルスの生態学を広範に解明し、湖沼生態系の健全性を監視する戦略にウイルスを組み込むための基礎的な枠組みを提供するものである。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag306",
+    "title": "Carbon acquisition ecological strategies link microbial community composition to soil carbon cycling",
+    "abstract": "AbstractSoil carbon cycling modulates ecosystem feedbacks to climate change but remains difficult to predict, partly due to the complex microbial communities mediating decomposition. The Carbon Acquisition Ecological Strategies framework hypothesizes that soil microorganisms specialize on distinct organic matter substrates, functioning as passive consumers of dissolved organic carbon, primary decomposers of plant litter, or secondary decomposers of microbial necromass. Here we show that soil microbial taxa exhibit substrate specialization consistent with carbon acquisition ecological strategies across forest, prairie, and steppe ecosystems, with 52–88% of the relative abundance of genera detected across all substrate treatments demonstrating preferential assimilation of dissolved organic carbon, plant litter, or microbial necromass. Despite substantial differences in community composition, taxa present in multiple ecosystems frequently retained consistent strategies: 69% of primary decomposers and 59% of secondary decomposers shared the same assignment between forest and prairie. Consistent with their distinct decomposer communities, substrates differed in decomposition kinetics and stabilization dynamics, with dissolved organic carbon mineralizing rapidly, litter-derived carbon remaining largely in particulate organic matter, and necromass-derived carbon preferentially recovered in mineral-associated organic matter. These findings indicate that carbon acquisition ecological strategies provide a tractable framework for linking shifts in microbial community composition to soil organic carbon cycling across ecosystems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag306",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag306/9200298?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6375,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag306"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6be57bb186e1a3fd86810e90181e78bfcd72559b02699172360b0c126ee260a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3b130b1703ae583ab1517b140d3a22b33f115fb5e32ab87c603d61287d818578",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭素獲得の生態学的戦略は、微生物群集組成と土壌炭素循環を結びつける。",
+    "abstract_ja": "要旨 土壌炭素循環は気候変動に対する生態系フィードバックを調節するが、その予測は依然として困難であり、その理由の一つとして、分解を媒介する微生物群集の複雑さが挙げられる。「炭素獲得生態戦略」フレームワークでは、土壌微生物が個別の有機物基質に特化し、溶存有機炭素の受動的消費者、植物リターの一次分解者、あるいは微生物ネクロマスの二次分解者として機能するという仮説を立てている。本研究では、森林、プレーリー、およびステップ生態系において、土壌微生物分類群が炭素獲得生態戦略と整合する基質特化を示すことを明らかにした。すべての基質処理で検出された属の相対存在量の52～88%が、溶存有機炭素、植物リター、または微生物ネクロマスの優先的な同化を示した。群集組成には顕著な差異があるものの、複数の生態系に存在する分類群は一貫した戦略を保持していることが多く、一次分解者の69%および二次分解者の59%が、森林とプレーリーの間で同一の割り当てを共有していた。これらの異なる分解者群集と整合するように、基質によって分解速度論および安定化動態が異なり、溶存有機炭素は急速に無機化し、リター由来の炭素は主に粒子状有機物に留まり、ネクロマス由来の炭素は鉱物随伴有機物に優先的に回収された。これらの知見は、炭素獲得生態戦略が、微生物群集組成の変化を生態系全体の土壌有機炭素循環に結びつけるための扱いやすい枠組みを提供することを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771144",
+    "title": "Metabolic flexibility enables bacterial adaptation to changing rhizosphere conditions",
+    "abstract": "The rhizosphere is shaped not only by plant-derived nutrients but also by intense competition within the resident microbiome. Transposon Insertion Sequencing (Tn-seq) has become a powerful approach for defining bacterial fitness determinants, yet how these requirements are modified by the surrounding microbial community remains poorly understood. Here, we used saturated transposon insertion sequencing (Tn-seq) in Agrobacterium pusense IRBG74 to compare the genetic requirements for rhizosphere colonisation of Lotus japonicus and barley, and to determine how these requirements are modified by the presence of a defined microbial community (DMC). Barley colonisation imposed greater biosynthetic requirements on IRBG74 than Lotus, particularly for amino acid, nucleotide, and coenzyme biosynthesis. Addition of a Lotus-derived defined microbial community (LjDMC56) increased the number of genes required by IRBG74 for colonisation of the Lotus rhizosphere. Notably, the genetic requirements observed in the presence of the microbial community more closely resembled those identified during barley colonisation than those observed during Lotus colonisation alone, with shared requirements for cobalamin, branched-chain amino acid, and purine biosynthesis. These requirements were also recapitulated under nutrient-limited growth, showing that restricted nutrient availability and microbial competition impose similar biosynthetic demands on IRBG74 despite representing distinct ecological pressures. By combining functional genomics with a defined ecological context, this study identifies metabolic flexibility and biosynthetic capacity as common and critical determinants of bacterial fitness under both nutritional limitation and microbial competition. Together, these findings provide a framework for understanding ecologically relevant rhizosphere competence and for the improved selection and design of robust microbial inoculants for agricultural applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771144",
+    "date": "2026-12-07",
+    "authors": "Villa Rodriguez, E. D., Ferguson, S., Gomez Repolles, A., Bourdon, S., Bonderup Bech, F., Perry, B., Lamouche, F., Kelly, S., Stougaard, J., Radutoiu, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771144v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6388,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.64898/2026.12.03.771144"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f599f768df17264ec8627efbdae39e7f793d156c1d692102efec5afc80f8ef59",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12cd935b2f0b4dc518133a934003effb0a5dc9d17c5ea55a284d81c5f6e93e6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝柔軟性により、細菌は変化する根圏環境に適応できる。",
+    "abstract_ja": "根圏は、植物由来の栄養素だけでなく、そこに生息する微生物叢内の激しい競争によっても形成される。トランスポゾン挿入シーケンシング（Tn-seq）は、細菌の適応度決定因子を定義するための強力な手法となっているが、これらの要求条件が周囲の微生物群集によってどのように修飾されるかについては、依然として十分に解明されていない。本研究では、Agrobacterium pusense IRBG74を用いて飽和型トランスポゾン挿入シーケンシング（Tn-seq）を行い、Lotus japonicusおよび大麦の根圏定着に必要な遺伝的要求条件を比較するとともに、特定の微生物群集（DMC）の存在によってこれらの要求条件がどのように修飾されるかを明らかにした。大麦の定着は、LotusよりもIRBG74に対してより大きな生合成要求を課し、特にアミノ酸、ヌクレオチド、および補酵素の生合成においてその傾向が顕著であった。Lotus由来の特定微生物群集（LjDMC56）を添加すると、IRBG74がLotusの根圏に定着するために必要とする遺伝子数が増加した。特筆すべきは、微生物群集の存在下で観察された遺伝的要求条件は、Lotus単独の定着時に観察されたものよりも、大麦の定着時に同定されたものに近く、コバラミン、分岐鎖アミノ酸、およびプリンの生合成に関する要求条件が共通していたことである。これらの要求条件は栄養制限下での生育においても再現され、限られた栄養供給と微生物競争という異なる生態学的圧力下にあるにもかかわらず、IRBG74に同様の生合成要求が課されることが示された。機能ゲノミクスと特定の生態学的コンテキストを組み合わせることで、本研究は、栄養制限と微生物競争の双方において、代謝柔軟性と生合成能が細菌の適応度における共通かつ決定的な決定因子であることを明らかにした。これらの知見を総合すると、生態学的に重要な根圏能、および農業用途に向けた堅牢な微生物接種剤の選択と設計を改善するための枠組みが提供される。"
+  },
+  {
+    "id": "10.64898/2026.12.02.769020",
+    "title": "Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease",
+    "abstract": "Muco-obstructive diseases are characterized by recurrent cycles of infection and inflammation that lead to progressive tissue damage. These changes are associated with an increased abundance of pathogenic bacteria in the sputum and bronchoalveolar lavage fluid of patients with cystic fibrosis (CF) and chronic obstructive pulmonary disease (COPD)1-5. Given the compositional changes in the airway microbiome and structural damage observed in advanced CF and COPD6, we hypothesized that distal lung tissue from patients with advanced CF and COPD would be dominated by bacterial pathogens. To test this hypothesis, metagenomic RNA sequencing (mNGS) was performed on distal lung tissue from 70 patients with advanced lung disease. Unlike bronchoalveolar lavage fluid and sputum1-4, distal lung tissue from patients with CF and COPD showed limited evidence of microbial colonization.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.769020",
+    "date": "2026-12-07",
+    "authors": "Levan, S. R., Wolters, P., Kukreja, J., Matthay, M. A., DeRisi, J. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.769020v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6389,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.64898/2026.12.02.769020"
+    ],
+    "translation": {
+      "title": {
+        "hash": "094546639e21196881c9250b3d21812754e1d67e96d1e3b2cd32a36edf66a4cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6478c87c9f8ab1dd94e1b716a1f320f9dd12c836d9b671cc8395eaabc0c85276",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:42:52.609827+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肺遠位組織の調査から明らかになった進行性肺疾患における微生物多様性の制限",
+    "abstract_ja": "粘液閉塞性疾患は、感染と炎症の反復的なサイクルを特徴とし、それが進行性の組織損傷を引き起こす。これらの変化は、嚢胞性線維症（CF）および慢性閉塞性肺疾患（COPD）患者の喀痰および気管支肺胞洗浄液における病原性細菌の増加に関連している1-5。進行したCFおよびCOPDにおいて認められる気道マイクロバイオームの組成変化と構造的損傷6を踏まえ、我々は、進行したCFおよびCOPD患者の肺遠位組織では細菌性病原体が優位に存在するという仮説を立てた。この仮説を検証するため、進行した肺疾患を有する患者70例の肺遠位組織に対してメタゲノムRNAシーケンシング（mNGS）を実施した。気管支肺胞洗浄液や喀痰1-4とは異なり、CFおよびCOPD患者の肺遠位組織では、微生物の定着を示す証拠は限定的であった。"
   }
 ]
