@@ -382632,5 +382632,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "肺遠位組織の調査から明らかになった進行性肺疾患における微生物多様性の制限",
     "abstract_ja": "粘液閉塞性疾患は、感染と炎症の反復的なサイクルを特徴とし、それが進行性の組織損傷を引き起こす。これらの変化は、嚢胞性線維症（CF）および慢性閉塞性肺疾患（COPD）患者の喀痰および気管支肺胞洗浄液における病原性細菌の増加に関連している1-5。進行したCFおよびCOPDにおいて認められる気道マイクロバイオームの組成変化と構造的損傷6を踏まえ、我々は、進行したCFおよびCOPD患者の肺遠位組織では細菌性病原体が優位に存在するという仮説を立てた。この仮説を検証するため、進行した肺疾患を有する患者70例の肺遠位組織に対してメタゲノムRNAシーケンシング（mNGS）を実施した。気管支肺胞洗浄液や喀痰1-4とは異なり、CFおよびCOPD患者の肺遠位組織では、微生物の定着を示す証拠は限定的であった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00579-26",
+    "title": "Dual-effective kinase inhibitors as potential treatment of giardiasis and cryptosporidiosis.",
+    "abstract": "A Bristol Myers Squibb library was screened to identify dual-active kinase inhibitors of Giardia and Cryptosporidium. Many compounds, particularly those with pyrrolopyrimidine cores, were active against both parasites. A 7H-pyrrolo[2,3-d]pyrimidin-2-amine inhibitor with favorable pharmacokinetic properties was effective in treating mice infected with Giardia or Cryptosporidium. Pharmacokinetic studies of the lower-gastrointestinal tract revealed effective concentrations of this compound in all sections. The finding suggests that kinase inhibitors could be developed as a dual-effective treatment for giardiasis/cryptosporidiosis.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00579-26",
+    "date": "2026-11-10",
+    "authors": "Hulverson MA, Michaels SA, Tran LT, Prabakaran M, Choi R, Weible LJ, Shen Y, Robinson D, Barrett LK, Van Voorhis WC, Fan E, Ojo KK.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007017",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825965",
+    "pmid": "43007017",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5315,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00579-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b7a05a81d9c982ebe486ad6ab728a3f983e0f666fcbe224ba2e9175f76ffdae4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a77d7e826622a25d577e865a3b5b8b7277f308a94d4e51afa8c37d33b1b19793",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジアルジア症およびクリプトスポリジウム症の治療候補となる二重効果キナーゼ阻害剤。",
+    "abstract_ja": "ジアルジアおよびクリプトスポリジウムの二重活性キナーゼ阻害剤を同定するため、ブリストル・マイヤーズ スクイブ社のライブラリーを用いたスクリーニングを行った。多くの化合物、特にピロロピリミジン骨格を有する化合物が、両寄生虫に対して活性を示した。良好な薬物動態特性を有する7H-ピロロ[2,3-d]ピリミジン-2-アミン阻害剤は、ジアルジアまたはクリプトスポリジウムに感染したマウスの治療に有効であった。下部消化管における薬物動態試験では、すべての部位において本化合物の有効濃度が認められた。この知見は、キナーゼ阻害剤がジアルジア症／クリプトスポリジウム症に対する二重有効治療法として開発され得ることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973563",
+    "title": "First European cocktails of water-borne lytic bacteriophages targeting Xanthomonas arboricola pv. pruni for sustainable bacterial spot biocontrol in Prunus plants",
+    "abstract": "Protecting crops from bacterial diseases is a major challenge for sustainable agriculture. Bacterial spot caused by Xanthomonas arboricola pv. pruni (Xap) threatens stone fruit and almond production, while restrictions on agrochemicals in the European Union have increased the need for safe alternatives. Bacteriophages (phages) are promising biotools for controlling bacterial plant pathogens. However, there is limited research on Xap-specific phages in Europe, particularly under Mediterranean conditions. The aim of this study was to isolate and characterize phages from environmental sources with lytic activity against Spanish Xap strains from different Prunus species and geographical locations. Six Xap phages were isolated from different environmental water samples and characterized using genomic, phylogenetic, morphological and biological analyses. These studies enabled three of the phages to be assigned to different species and revealed a putative novel genus of previously undescribed phages. In vitro assays confirmed their specificity and ability to infect and lyse multiple Spanish Xap strains, significantly reducing bacterial populations by phage-based biocontrol. Five of them were selected and combined into different four-phage cocktails. The selected phages demonstrated high stability in vitro and in planta. Following optimisation of foliar spray application, two selected cocktails significantly reduced bacterial spot in Prunus plants. To the best of our knowledge, these are the first European Xap-specific phage cocktails demonstrating significant suppression of bacterial spot lesions in Prunus plants. They can therefore be considered promising and sustainable biocontrol agents for managing bacterial spot in stone fruit and almond crops under Mediterranean climatic conditions. They could also be integrated into broader disease management strategies for woody crops and could help to reduce dependence on agrochemicals.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973563",
+    "date": "2026-12-08",
+    "authors": "Elena G. Biosca",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973563",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6395,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973563"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93b4ee3a45f0540803e5e3a31c35a87a1c227e2c277ea76d9a573c4e84f9a676",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7395e0b1ec83bd0199f432b2a6f26c090035277de89d29b34cbf97620dc7b5ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スモモ植物における持続可能な細菌斑点病生物防除に向けた、Xanthomonas arboricola pv. pruniを標的とする初の欧州製水系溶菌性バクテリオファージカクテル",
+    "abstract_ja": "細菌性病害から作物を保護することは、持続可能な農業における主要な課題である。Xanthomonas arboricola pv. pruni (Xap) による細菌性斑点病は、核果類やアーモンドの生産を脅かしており、一方で欧州連合における農薬規制により、安全な代替手段へのニーズが高まっている。バクテリオファージ（ファージ）は、細菌性植物病原体を制御するための有望なバイオツールである。しかし、欧州、特に地中海地域の条件下におけるXap特異的ファージに関する研究は限られている。本研究の目的は、異なるスモモ属の種および地理的地域に由来するスペイン産Xap株に対して溶菌活性を有するファージを、環境源から単離し、その特性を明らかにすることであった。異なる環境水試料から6種類のXapファージを単離し、ゲノム解析、系統解析、形態学的解析、および生物学的解析を用いて特性評価を行った。これらの研究により、3種類のファージが異なる種に帰属することが確認され、これまで記載されていなかったファージの推定上の新属が明らかになった。in vitroアッセイにより、それらの特異性と、複数のスペイン産Xap株に感染・溶菌させる能力が確認され、ファージベースの生物的防除によって細菌個体数が有意に減少した。このうち5種類を選定し、異なる4種のファージカクテルに組み合わせた。選定したファージは、in vitroおよびin plantaにおいて高い安定性を示した。葉面散布の最適化を行った結果、選定した2種類のカクテルにより、スモモ属植物の細菌性斑点病が有意に減少した。我々の知る限り、これらはスモモ属植物の細菌性斑点病病斑を有意に抑制することを示した、欧州初のXap特異的ファージカクテルである。したがって、地中海気候条件下における核果類およびアーモンド作物の細菌性斑点病管理において、有望かつ持続可能な生物的防除剤となり得ると考えられる。また、木本作物のより広範な病害管理戦略に組み込むことが可能であり、農薬への依存度を低減させる一助となる可能性がある。"
+  },
+  {
+    "id": "10.1093/nargab/lqag134",
+    "title": "scDeepVariant: a population-informed deep learning framework for germline variant calling in single-cell RNA sequencing data",
+    "abstract": "AbstractSingle-cell RNA sequencing (scRNA-seq) provides unprecedented resolution of cellular heterogeneity while also capturing information on germline genetic variation, but accurate variant calling remains limited by sparse coverage, allelic imbalance, and RNA-specific artifacts. Existing single-cell methods, including cellSNP, scAllele, and Monopogen, address some of these challenges, yet either suffer from low sensitivity and precision or rely on linkage disequilibrium (LD) priors that restrict performance on rare variants. Here, we introduce scDeepVariant (scDV), a deep learning-based framework adapted from DeepVariant and trained on paired whole-genome sequencing and single-nucleus RNA sequencing data. We show that scDV can be effectively trained on sparse single-cell data and that augmenting models with allele frequency information from gnomAD or the 1000 Genomes Project consistently improves performance. Across benchmarks, scDV with allele frequency channels achieved higher precision and recall than six-channel configurations, surpassing existing methods at coverage depths above 10$\\times$ and demonstrating a pronounced advantage in rare variant detection, where LD-based refinement is most limited. These results establish scDV as a complementary approach for recovering germline variants at loci supported by scRNA-seq reads when matched DNA-based assays are unavailable and highlight the broader value of integrating population-scale information into deep learning frameworks for transcriptomic variant calling.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag134",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag134/9201563?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "genome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6394,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nargab/lqag134"
+    ],
+    "translation": {
+      "title": {
+        "hash": "97119b0b05d5ddd1c06a11ee27c57262b4b7227b05dea24e493ace1620f8657f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7d3fdeb2f57831c1bd38cd4f3f44a1c8fac8225689c75c7cdac4272365e931fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scDeepVariant: シングルセルRNAシーケンシングデータにおける生殖細胞系列バリアントコールのための集団情報に基づく深層学習フレームワーク",
+    "abstract_ja": "要旨シングルセルRNAシーケンシング（scRNA-seq）は、細胞の不均一性を前例のない解像度で解析すると同時に、生殖細胞系列の遺伝的変異に関する情報も捉えることができるが、正確なバリアントコールは、カバレッジの疎密度、アレル不均衡、およびRNA特有のアーティファクトによって依然として制限されている。cellSNP、scAllele、Monopogenを含む既存のシングルセル手法は、これらの課題の一部に対処しているが、感度や精度が低いか、あるいは希少バリアントにおける性能を制限する連鎖不平衡（LD）事前分布に依存している。本研究では、DeepVariantを応用し、ペアワイズ全ゲノムシーケンシングおよび単一核RNAシーケンシングデータで学習させた深層学習ベースのフレームワークであるscDeepVariant（scDV）を提案する。我々は、scDVが疎なシングルセルデータに対しても効果的に学習可能であること、およびgnomADや1000 Genomes Projectからのアレル頻度情報でモデルを拡張することで一貫して性能が向上することを示す。各種ベンチマークにおいて、アレル頻度チャネルを備えたscDVは、6チャネル構成よりも高い精度と再現率を達成し、カバレッジ深度が10$\\times$を超える領域で既存手法を上回ったほか、LDベースの精緻化が最も制限される希少バリアント検出において顕著な優位性を示した。これらの結果は、対応するDNAベースのアッセイが利用できない場合に、scRNA-seqリードによって支持される遺伝子座の生殖細胞系列バリアントを復元するための補完的なアプローチとしてscDVを確立するものであり、トランスクリプトームバリアントコールのための深層学習フレームワークに集団規模の情報を統合することのより広範な価値を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1225",
+    "title": "UniProt: the Universal Protein Knowledgebase in 2027",
+    "abstract": "AbstractThe aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expanded knowledge of human enzymes and transporters, microproteins, biological pathways, and genetic variants. Functional coverage is further extended by rule-based automatic annotation systems and the Protein Natural Language Model, which annotate 91 493 387 and 26 857 UniProtKB/TrEMBL entries, respectively. We also explore the usefulness of AI on a curation project focused on Alzheimer’s disease variants. Large-scale integrations of genetic variation, proteomics, and immune epitopes further enrich annotations across human and other species. Finally, collaboration with the Common Fund Data Ecosystem has enabled protein-centric knowledge graph integration with other omics datasets, supporting cross-dataset analysis, hypothesis generation, and biological discovery.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1225",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1225/9201566?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "knowledgebase",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6390,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1225"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f8443787c359528ce0c35686477705987ad4065182b998f3b505fa6b11873e52",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7fd3cf360148138610b7445d48af6db6ce6cd4e2370a94be84b25cf1487a10e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:44:31.983191+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "UniProt: 2027年のユニバーサルタンパク質ナレッジベース",
+    "abstract_ja": "要旨UniProt (https://www.uniprot.org/) の目的は、機能情報がアノテーションされた、包括的かつ高品質で自由に利用可能なタンパク質配列セットをユーザーに提供することである。配列データの急速な増加に対応するため、UniProtは、広範な分類学的およびタンパク質多様性の網羅性を維持しつつ冗長性を低減する、スケーラブルなリファレンスプロテオーム選択ワークフローを実装した。UniProtリリース 2026_03（2026年9月）には、18万4千種からなる1億5,000万件のタンパク質エントリが含まれている。UniProtKBは選定された190の外部リソースからのデータを相互リンクしており、専門家によるキュレーションによって、ヒト酵素およびトランスポーター、マイクロタンパク質、生物学的パスウェイ、および遺伝的バリアントに関する知見が拡充された。機能網羅性は、ルールベースの自動アノテーションシステムおよびProtein Natural Language Modelによってさらに拡張されており、それぞれ91,493,387件および26,857件のUniProtKB/TrEMBLエントリにアノテーションを付与している。また、アルツハイマー病バリアントに焦点を当てたキュレーションプロジェクトにおけるAIの有用性についても検討した。遺伝的変異、プロテオミクス、および免疫エピトープの大規模な統合により、ヒトおよびその他の種にわたるアノテーションがさらに充実した。最後に、Common Fund Data Ecosystemとの連携により、タンパク質中心のナレッジグラフと他のオミクスデータセットとの統合が可能となり、データセット横断的な解析、仮説生成、および生物学的発見が支援されている。"
   }
 ]
