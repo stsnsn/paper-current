@@ -563529,7 +563529,7 @@
   {
     "id": "10.64898/2026.12.03.770509",
     "title": "Platform-agnostic comprehensive cancer genome analysis with integrated open-source tools using oncoanalyser",
-    "abstract": "Whole-genome and transcriptome sequencing increasingly drive cancer research and diagnostics, yet somatic analysis relies on fragmented single-purpose tools or closed solutions tuned to one sequencing chemistry. Here we describe a suite of open-source interoperating tools, wrapped in the nf-core oncoanalyser pipeline, for comprehensive analysis of tumour DNA and RNA. The tools call all somatic and germline variant classes; resolve purity, ploidy, complex rearrangements and biallelic drivers; and characterize mutational signatures, MSI, TMB, HRD, HLA type and loss, neoepitopes, immune repertoires, telomere length, viral integration and tissue of origin. Sample-specific error models allow identical callers and settings for Illumina, Ultima Genomics and Roche sequencing data, where 93% of SNVs were shared across platforms, with small-variant F1 scores of 0.84-0.97 on the HG008 truth set. Tumour-only, FFPE, panel and ctDNA modes broaden its use. The pipeline is suited to legacy cohort standardization at scale and routine interpretation of cancer genomes, supporting clinical diagnostics and precision oncology research.",
+    "abstract": "Whole-genome and transcriptome sequencing increasingly drive cancer research and diagnostics, yet somatic analysis relies on fragmented single-purpose tools or closed solutions tuned to one sequencing chemistry. We describe a suite of interoperating open-source tools, wrapped in the Nextflow oncoanalyser pipeline, for comprehensive tumour DNA and RNA analysis. The tools call all somatic and germline variant classes; resolve purity, ploidy, complex rearrangements and biallelic drivers; and characterize mutational signatures, MSI, TMB, HRD, HLA type and loss, neoepitopes, immune repertoires, telomere length, viral integration and tissue of origin. Sample-specific error models allow identical callers and settings for Illumina, Ultima Genomics and Roche data. 93% of SNVs in 6 cell lines were shared across platforms and small-variant F1 scores on the HG008 truth set were 0.84-0.97. We demonstrate utility for paired tumour-normal, tumour-only, FFPE, panel and ctDNA modes. The pipeline suits large-scale cohort standardization and routine interpretation of cancer genomes, supporting clinical diagnostics and precision oncology research.",
     "journal": "",
     "doi": "10.64898/2026.12.03.770509",
     "date": "2026-12-05",
@@ -573500,6 +573500,990 @@
     "first_seen": "2026-12-08",
     "related_dois": [
       "10.1093/bib/bbag653"
+    ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag302",
+    "title": "Signaling metabolites spatially organize a multispecies mutualism in the soil microbiome",
+    "abstract": "AbstractA plant-independent avenue for N2-fixation takes place in desert topsoils through a “C-for-N” mutualism between heterodiazotrophs and the cyanobacterium Microcoleus vaginatus. These partners come together within a diverse soil microbiome under conditions of N-limitation for the phototroph and C limitation for the heterotrophs. We hypothesized that extracellular chemical signaling might enable partner selection and collocation, though infomolecules shaping inter-microbial architecture were unknown. We show that the complex chemical composition of M. vaginatus’ exometabolome depends on its N-limitation status, thus potentially offering information to mutualists. In chemotactic assays, the exometabolome effectively repelled most native soil bacteria, particularly intensely when under N-limitation. Bacterial assemblages circumventing the repulsion were enriched in species that are rare in the soil microbiome, and that functionally resemble mutualistic cyanospheres (showing high N2-fixation potential, secretion of urea, and copiotrophy), setting the stage for a working symbiosis. Further, we could reproduce the enrichment of N2-fixers using mixtures of N-acetylglutamic acid, N-acetylmethionine, indole-3-acetic acid, and 5′-methylthioadenosine, all preferentially released by M. vaginatus under N-limitation. These signaling molecules did not result in an enrichment of urea producers, however. The results demonstrate that trans-species communication through specific infochemicals, together with already known quorum-sensing-like intraspecific communication in M. vaginatus, act as a tool to organize microbiomes spatially and to attain mutualistic partner specificity in an open, crowded background.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag302",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag302/9200302?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6372,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag302"
+    ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag304",
+    "title": "Perspective paper Immigration is not neutral: upstream species filtering determines microbial communities in wastewater treatment",
+    "abstract": "AbstractBiological wastewater treatment plants are essential for protecting human health, safeguarding the environment, and recovering resources. These systems rely on complex microbial communities in which immigration, contrary to common interpretation, determines the presence of all taxa in activated sludge plants given that new research shows that no resident population persists. DNA sequencing with sufficient coverage shows that all detected activated sludge taxa are present in the influent and that the neutral community model for activated sludge plants shows an overall poor fit. This lack of fit should not be misinterpreted against immigration-driven assembly, because all taxa are immigrants. By incorporating growth-fate assignments, we propose distinguishing two main categories: “passive immigrants”, comprising taxa that die off in activated sludge, and “active immigrants”, corresponding to the process-critical taxa that grow in the activated sludge. Moreover, immigration is neither homogeneous nor neutral but is structured by upstream source communities and nested upstream species filtering processes within sewer networks before wastewater enters the activated sludge system. Improving our interpretation and ultimately control of community assembly requires a holistic analysis beyond the activated sludge system to integrate immigrant population growth fates, sewer microbiome structure, and upstream source communities.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag304",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag304/9200301?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6373,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag304"
+    ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag303",
+    "title": "Global biogeography and ecological significance of lake viromes",
+    "abstract": "AbstractViral disease epidemics have attracted widespread attention. However, our understanding of the global biogeography of viruses, particularly their ecological significance, is poor. Although lakes are critical for viral transmission between humans and the environment, viruses in lakes worldwide have been studied in only a few lakes. Here, we conducted a large-scale analysis of 706 lake metagenomes and compiled an up-to-date lake virome database comprising 42,141 vOTUs, more than half of which were previously uncharacterized. By categorizing lake viral communities into distinct “virometypes”, we characterized their global biogeographic patterns and revealed the pivotal role of anthropogenic pressures (e.g., water temperature and crop production) in impacting virome assembly. We also revealed that lake viruses have a broad range of hosts but a limited ability to undergo horizontal gene transfer; thus, they exert their ecological effects mainly by controlling whole microbial communities in a top-down manner and potentially modulating host metabolism via putative auxiliary metabolic genes. This study provides a foundational framework for broadly elucidating lake viral ecology and for incorporating viruses into surveillance strategies for lake ecosystem health.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag303",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag303/9200299?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6374,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag303"
+    ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag306",
+    "title": "Carbon acquisition ecological strategies link microbial community composition to soil carbon cycling",
+    "abstract": "AbstractSoil carbon cycling modulates ecosystem feedbacks to climate change but remains difficult to predict, partly due to the complex microbial communities mediating decomposition. The Carbon Acquisition Ecological Strategies framework hypothesizes that soil microorganisms specialize on distinct organic matter substrates, functioning as passive consumers of dissolved organic carbon, primary decomposers of plant litter, or secondary decomposers of microbial necromass. Here we show that soil microbial taxa exhibit substrate specialization consistent with carbon acquisition ecological strategies across forest, prairie, and steppe ecosystems, with 52–88% of the relative abundance of genera detected across all substrate treatments demonstrating preferential assimilation of dissolved organic carbon, plant litter, or microbial necromass. Despite substantial differences in community composition, taxa present in multiple ecosystems frequently retained consistent strategies: 69% of primary decomposers and 59% of secondary decomposers shared the same assignment between forest and prairie. Consistent with their distinct decomposer communities, substrates differed in decomposition kinetics and stabilization dynamics, with dissolved organic carbon mineralizing rapidly, litter-derived carbon remaining largely in particulate organic matter, and necromass-derived carbon preferentially recovered in mineral-associated organic matter. These findings indicate that carbon acquisition ecological strategies provide a tractable framework for linking shifts in microbial community composition to soil organic carbon cycling across ecosystems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag306",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag306/9200298?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6375,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/ismejo/wrag306"
+    ]
+  },
+  {
+    "id": "10.1093/femsec/fiag131",
+    "title": "Extracellular electron uptake in a coculture of marine sediment microbes results in differential gene expression and changes in free heme abundances",
+    "abstract": "AbstractMarine sediments are biogeochemically dynamic environments in which physiologically distinct microorganisms occupy and connect adjacent redox niches. Among the metabolic strategies underpinning these communities is extracellular electron uptake (EEU)—the acquisition of electrons from reduced minerals or conductive surfaces to drive energy conservation and/or biosynthesis. To explore EEU in a multi-species context, we present comparative bioelectrochemical, transcriptomic, and metabolomic analyses of pure cultures and cocultures of Thioclava electrotropha ElOx9T and Idiomarina FeN1 during EEU. These two organisms are phylogenetically distant marine sediment bacteria previously co-enriched and isolated from cathodes. Both organisms exhibit extensive transcriptional changes during EEU. T. electrotropha induces a cytochrome c-multicopper oxidase operon and additional periplasmic c-type cytochromes; Idiomarina FeN1 upregulates the glyoxylate shunt in a pattern consistent with iron reallocation toward EEU machinery. In coculture, T. electrotropha invests in heme/iron acquisition while Idiomarina FeN1 transcriptionally shifts toward an expanded respiratory and translational capacity. Mean free heme abundance was lower in coculture, and coculture biofilms accumulated significantly more biomass than either pure culture without a corresponding increase in cathodic current. Together, these data identify heme and iron acquisition as an important response in coculture interaction that may reflect community-level dynamics on mineral surfaces in marine sediments.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag131",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag131/9200952?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbe",
+        "microbes",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6376,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsec/fiag131"
+    ]
+  },
+  {
+    "id": "10.1093/femsec/fiag135",
+    "title": "Cyanobacterial–phage population and cyanotoxin dynamics in a four-year riverine environmental study",
+    "abstract": "AbstractAquatic ecosystems worldwide are threatened by cyanobacterial blooms fueled by eutrophication and warming waters driven by the climate crisis. Cyanobacterial blooms of toxin-producing Microcystis aeruginosa are repeatedly observed in the temperate river Moselle. Biological control mechanisms such as phages specifically infecting cyanobacteria (cyanophages) are being discussed as potential regulators of such harmful blooms. We investigated the population dynamics of Microcystis and Ma-LMM01-like cyanophages in the Moselle using ddPCR quantification over a four-year period (2020-23). The toxigenic potential of Microcystis was assessed by quantifying the microcystin synthetase gene mcyE alongside microcystin measurements. Quantification of Microcystis using a specific 16S-rRNA marker (Mic-16S) revealed a continuous presence, even during non-bloom seasons, with peak abundance and bloom formation in late summer of 2020 and 2022. Particle-associated (>0.45 µm) copies of the Ma-LMM01-like phage marker gene g91 generally followed the Microcystis host seasonally and longitudinally, with a significant positive correlation. Likewise, the mcyE gene quantity showed a significant positive correlation with both Mic-16S and microcystin concentrations, suggesting mcyE quantification as a promising complementary tool for toxin risk assessment in fluvial systems. Together, these findings indicate persistent co-occurrence of Microcystis and Ma-LMM01-like phages but provide no evidence for phage-driven bloom collapse.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag135",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag135/9200939?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6377,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsec/fiag135"
+    ]
+  },
+  {
+    "id": "10.1093/femsle/fnag145",
+    "title": "Continuous adaptive evolution-based phage cocktail for controlling phage-resistant Aeromonas salmonicida infection in turbot (Scophthalmus maximus)",
+    "abstract": "AbstractPhage therapy offers a promising antibiotic alternative for aquaculture. However, continuous exposure to phages in aquatic environments can also lead to the emergence of phage‑resistant bacterial mutants, thereby compromising the efficacy of phage therapy. In this study, we performed continuous adaptive co‑evolution of Aeromonas salmonicida (A. salmonicida) strain AS01 and its specific phage ZHF, yielding five resistant mutants (RB1-5) and five evolved phages (EP1-5). We found that these EPs primarily targeting its corresponding phage‑resistant mutant with limited cross-reactivity against AS01 and other RBs. Moreover, a high frequency of mutations was observed on gene loci encoding tail proteins. We further showed that pre-evolved phage cocktail exhibited better bacteriostatic activity against both wild-type AS01 strain and the phage-resistant bacteria, as well as higher bacterial-killing ability in simulated aquatic environment, compared to the ancestral phage ZHF or individual evolved phages. In addition, we also evaluated the phage cocktail in vivo by utilizing a traumatic-immersion model in turbot, and found that phage cocktail containing EPs significantly protected turbot from As‑RBs (mixture of AS01 and phage‑resistant mutants). Collectively, these findings demonstrate the potential of a pre‑evolved phage cocktail to control phage‑resistant bacterial infection in turbot, thereby facilitating the application of phage therapy in aquaculture.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag145",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag145/9200945?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6378,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsle/fnag145"
+    ]
+  },
+  {
+    "id": "10.1093/femsre/fuag066",
+    "title": "Metabolite-coupled lysine acylations as regulatory switches of fungal virulence and antifungal resistance",
+    "abstract": "AbstractFungal pathogens of plants and humans must convert the metabolic conditions they encounter inside a host into rapid, reversible changes in protein function. Lysine acylations perform this conversion because their acyl donors are intermediates of central metabolism. Beyond acetylation, crotonylation (Kcr), succinylation (Ksu), lactylation (Kla), β-hydroxybutyrylation (Kbhb) and 2-hydroxyisobutyrylation (Khib) have recently emerged as a regulatory layer coupling metabolism to virulence and antifungal resistance. Here we synthesize this rapidly expanding field into a single conceptual framework, the metabolite–acylation–virulence axis, in which donor pools act as metabolic sensors, writers and erasers encode and directionally decode the marks, and reader proteins interpret them into phenotypic output. We systematically inventory the fungal toolkit of donors, writers, erasers and readers, highlighting fungus-specific components that offer selective-targeting opportunities. Comparing phytopathogenic and human-pathogenic fungi, from rice blast and Fusarium wilt to candidiasis and aspergillosis, we extract the recurring mechanisms that connect single acyl marks to infection phenotypes and show that the same axis underlies tolerance to azoles, polyenes and echinocandins. We argue that the axis’s partly fungus-specific, genetically validated enzymes constitute rational targets for selective fungicides and resistance-breaking antifungal adjuvants, and define the open problems whose solution would complete its wiring diagram.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag066",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag066/9200942?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6379,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsre/fuag066"
+    ]
+  },
+  {
+    "id": "10.1093/femsre/fuag065",
+    "title": "Fungal Volatile Emissions as Insect Semiochemicals: From Biosynthesis to Applied Utility in Pest Management",
+    "abstract": "AbstractFungal volatile organic compounds (fVOCs) constitute an ecologically pervasive yet underappreciated source of semiochemicals that shape insect behaviour across trophic levels. While plant- and insect-derived volatiles have long dominated insect chemical ecology, growing evidence shows that fungi, including yeasts and filamentous species, produce diverse volatile bouquets that directly mediate insect behaviour in complex ecological interactions. This review synthesises current understanding of fVOCs from mechanistic, ecological and applied perspectives, highlighting their biochemical origins, ecological functions and translational potential. The biosynthetic pathways underlying major classes of fungal volatiles are examined alongside the environmental and biotic factors that shape their highly plastic emission profiles. The molecular and sensory mechanisms governing insect detection of microbial volatiles are then considered, emphasising conserved olfactory receptor systems responsive to widely distributed metabolites and emerging evidence for more specialised fVOC reception pathways. Ecological roles are integrated across trophic scales, including food and oviposition site selection, fungal–insect mutualisms, pathogen and toxin avoidance, and tri-trophic signalling among plants, herbivores and natural enemies. Collectively, this synthesis highlights the long-standing ecological importance of fVOCs in multitrophic interactions and their potential for development within sustainable pest and vector management.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag065",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag065/9200941?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6380,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsre/fuag065"
+    ]
+  },
+  {
+    "id": "10.1093/femsmc/xtag062",
+    "title": "Impact of ecotourism on the diversity of bacteria, archaea, and fungi in the freshwater stream of the Agua Azul Waterfalls in southeastern Mexico",
+    "abstract": "AbstractFreshwater streams harbor microbial communities that support ecosystem functioning. Due to their great biodiversity and geomorphological characteristics, these ecosystems are often very attractive ecotourism destinations, which makes them highly vulnerable to anthropogenic disturbances. The Agua Azul Waterfalls (Cascadas de Agua Azul, in Spanish), a major ecotourist destination located in Indigenous territories of southeastern Mexico (Chiapas, Mexico), offer a unique setting to investigate how sustained human activity influences microbial diversity and quality of water and sediments, as well as the role of local management in conserving biodiversity. To determine the sensitivity of the ecosystem to human presence, we took samples at sites encompassing gradients of ecotourism activity and performed an integrated analysis of the physicochemical properties, elemental composition, and microbial community structure of the water and sediment samples. We used more specific primers targeting the 16S rRNA genes of bacteria and archaea, and ITS2 markers for fungi. Areas associated with ecotourism activities showed changes in physicochemical parameters and microbial community composition, indicating localized human-induced impacts on this ecosystem. Although no significant differences were observed between zones, the detection of methanogenic archaea, ammonia-oxidizing archaea, sulfur-oxidizing bacteria, and saprophytic fungi in shallow sediments suggests that acetoclastic and hydrogenotrophic methanogenesis, nitrogen and sulfur cycles, cellulose degradation, and oxygen availability may influence key ecological processes within this ecosystem. Our findings highlight the potential of microbial diversity in combination with physicochemical parameters as a tool to detect early stages of human impacts on freshwater ecosystems and establish a basis for future monitoring and conservation efforts.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag062",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag062/9201280?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "archaea",
+        "bacteria",
+        "fungi",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6381,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsmc/xtag062"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag883",
+    "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data",
+    "abstract": "AbstractMotivationSeveral different methods exist for multimodal integration of single cell RNA-seq (scRNA-seq) and chromatin accessibility (scATAC-seq) data. However, these methods either suffer from quadratic memory and runtime complexity, which hinders their applicability to large datasets, or trade off geometric fidelity for efficiency, which limits performance when modalities have disjoint features. Consequently, there is no existing framework that simultaneously preserves manifold structure and scales to organism-wide multimodal single cell datasets.ResultsWe present scSAGA (Single-Cell Sampled Gromov–Wasserstein Alignment), a geometry-preserving, scalable and memory-efficient method designed for integration of paired and unpaired scRNA-seq and scATAC-seq datasets. scSAGA combines (i) sparse kNN graph geometry with on-demand geodesic distances, (ii) plan-guided sampled Gromov–Wasserstein optimization, and (iii) a matrix-free joint embedding computed with sparse iterative linear algebra. Across paired and unpaired benchmark datasets from various organisms including Human PBMC and BMMC, mouse Alzheimer’s brain, Zebrafish, and Arabidopsis root, scSAGA achieves significantly improved one-to-one matching accuracy and/or modality mixing relative to well-established methods such as Pamona, SCOT, Seurat, LIGER, and GLUE, while also scaling to integrations exceeding one million cells with near-linear growth in runtime and memory. Furthermore, scSAGA yields stronger downstream clustering of the integrated multimodal data, resulting in more coherent clusters for cell-type identification. scSAGA is thus the first geometry-preserving, memory-efficient optimal transport framework capable of accurate and scalable single-cell multimodal integration.Code and Data AvailabilityCode is available at https://github.com/AluruLab/scSAGA, and on Zenodo at https://doi.org/10.5281/zenodo.22903413. The full list of datasets, along with details such as modality and number of cells, is provided in Supplementary Table 1.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag883",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag883/9200254?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6382,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bioinformatics/btag883"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag915",
+    "title": "Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings",
+    "abstract": "AbstractMotivationMultimodal single-cell perturbation screens offer a scalable approach for characterizing the effects of genetic and chemical interventions on cellular state. However, most existing representation-learning methods are tailored to a single perturbation modality and fail to explicitly incorporate external semantic knowledge, which limits their ability to generalize across datasets and perturbation types.ResultsWe introduce PertOmni, a CLIP-style multimodal representation-learning framework that aligns transcriptomic perturbation signatures with text-derived embeddings of curated genes and compound descriptions, as well as image-derived embeddings from Cell Painting images. PertOmni jointly trains a shared transcriptomic encoder and dataset-specific text encoders using a masked contrastive objective that emphasizes within-cell-line discrimination while mitigating confounding effects arising from cell line heterogeneity. We evaluate the produced joint embedding space on bi-directional retrieval, drug–gene interaction inference, and perturbation prediction across both small-molecule and CRISPRi perturbation datasets, and demonstrate consistent improvements over strong baseline methods.Availability and ImplementationSource code is available at https://github.com/VivLon/PertOmni_codes and archived on Zenodo at https://doi.org/10.5281/zenodo.23896407.Supplementary InformationSupplementary data are available as a separate file.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag915",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag915/9200253?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6383,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bioinformatics/btag915"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1965865",
+    "title": "The SmaSR two-component system modulates biofilm formation, bacterial motility, and stress responses in Stenotrophomonas maltophilia CYZ",
+    "abstract": "BackgroundStenotrophomonas maltophilia is an important multidrug-resistant pathogen that relies on diverse two-component systems (TCSs) to orchestrate its physiological functions. This pathogen also exhibits resistance to heat, oxidative stress, and high salinity. S. maltophilia CYZ was isolated from the sputum of an immunocompromised patient, and H2O2 and NaCl were selected as representative oxidative and osmotic stressors encountered in clinical settings. However, the regulatory role of the SmaSR TCS remains elusive.MethodsWe generated CYZΔsmaSR, a smaSR double-deletion mutant, and CYZ(pSmaSR), a smaSR double-overexpression strain, from S. maltophilia CYZ, and performed transcriptomic and proteomic analyses to identify differentially expressed genes and proteins associated with biological functions and stress responses. We also constructed single-deletion, overexpression, and complementation derivatives of smaS or smaR, and systematically evaluated all derivatives for phenotypes including antimicrobial resistance, biofilm formation, motility, heavy metal tolerance, H2O2 susceptibility, thermotolerance, and salt stress tolerance.ResultsS. maltophilia CYZ and its derivative strains exhibited comparable growth at 37 °C, indicating that deletion or overexpression of smaS, smaR, or smaSR did not affect normal growth. CYZ(pSmaSR) increased susceptibility to kanamycin and tobramycin, consistent with downregulated APH(3') protein levels. SmaR overexpression reduced biofilm-forming capacity, whereas CYZΔsmaSR(pSmaS) enhanced biofilm formation. In contrast, altered biofilm-forming capacity in smaS-deletion or overexpression strains was not statistically significant, suggesting that SmaR might exert a dominant negative regulatory effect on biofilm formation. Deletion of smaS enhanced motility, while SmaR overproduction may have no effect. H2O2 resistance was attenuated by overexpression of SmaS, SmaR, or SmaSR. CYZ(pSmaSR) exhibited greater thermotolerance but lower salt tolerance than CYZΔsmaSR. In CYZ(pSmaSR), GroL, MreB and DnaK-1 were upregulated, whereas BetL, BetT2 and KdpABC were downregulated. By contrast, CYZΔsmaSR showed only DnaK-1 upregulation and RpoN-1 downregulation, and these differentially expressed proteins may explain the observed phenotypic differences. Single smaS deletion also reduced salt stress tolerance, while individual overexpression of smaS or smaR improved thermotolerance. Moreover, NaCl induced the transcription of smaR, whether SmaR protein abundance is similarly increased requires further investigation.ConclusionThis study provides valuable insights into the regulatory roles of the SmaSR TCS in biological functions and stress responses in S. maltophilia.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1965865",
+    "date": "2026-12-07",
+    "authors": "Changle Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1965865",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6384,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.3389/fmicb.2026.1965865"
+    ]
+  },
+  {
+    "id": "10.1038/s41467-026-80040-7",
+    "title": "Structural basis of translation in transcription-translation coupling",
+    "abstract": "Bacteria couple transcription and translation for efficient protein expression. Here, the authors report cryo-EM structures of transcription-translation complexes at each translation stage, revealing how loosely coupled, tightly coupled, and collided states interconvert and accommodate ribosome movements.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80040-7",
+    "date": "2026-12-07",
+    "authors": "Chengyuan Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80040-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6385,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1038/s41467-026-80040-7"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02600-9",
+    "title": "Methyl jasmonate enrichment in Pinellia ternata rhizosphere under prolonged wheat monocropping promotes biofilm-forming rhizobacteria to alleviate continuous cropping obstacles",
+    "abstract": "Background\n                     Plant–soil–microbiome interplays are central to sustaining plant performance under abiotic and biotic stresses; however, how agricultural management harnesses these interactions to alleviate continuous cropping obstacles (CCOs) remains poorly understood.\n                  \n                     Results\n                     We integrated amplicon sequencing, untargeted metabolomics, greenhouse, and laboratory experiments to investigate how prolonged wheat restoration alleviates CCOs in Pinellia ternata through rhizosphere microbiome modulation. Compared with continuous cropping (CC), prolonged wheat restoration improved soil properties and was associated with the enrichment of Sphingomonas and Bacillus, accompanied by reduced Fusarium abundance, elevated methyl jasmonate (MeJA) levels, and decreased 4-hydroxybenzoic acid (4HBA) peak intensity in the rhizosphere. In vitro, MeJA stimulated biofilm formation and motility in Sphingomonas sp. JN21 and Peribacillus sp. F16. A synthetic microbial community (SynCom) composed of these two strains enhanced disease resistance and alleviated allelopathic stress in greenhouse assays. In a replanting experiment using CC in situ soil, SynCom inoculation increased plant biomass and reduced Fusarium oxysporum abundance. Gradient internal standard (RCA9)-calibrated metagenomic absolute quantification revealed enrichment of 4HBA degradation and two-component system genes in the SynCom-treated rhizosphere, while transcriptomic analysis indicated activation of jasmonic acid and salicylic acid signaling.\n                  \n                     Conclusions\n                     These findings suggest that prolonged wheat restoration is accompanied by shifts in rhizosphere microbiome composition and metabolite profiles that may enhance plant resilience to abiotic and biotic stresses, offering a foundation for microbiome-based strategies to mitigate CCOs in medicinal plant production.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02600-9",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02600-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6386,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1186/s40168-026-02600-9"
+    ]
+  },
+  {
+    "id": "10.1186/s42523-026-00663-5",
+    "title": "Convergent lignocellulose degradation in terrestrial crabs is driven by distinct host genus-specific microbial communities",
+    "abstract": "Background\n                     Restrictions on the types of food available on land have repeatedly triggered the convergent evolution of herbivory in terrestrial animals. This pattern also holds true in many terrestrially adapted crabs, which have independently colonized land more than 17 times since the Cretaceous. Many clades of terrestrial crabs are now almost completely herbivorous, standing in contrast to the ancestral pattern of det​ritivory. While many bacteria possess efficient pathways for degrading lignin and cellulose, the role of gut microbiomes in facilitating these dietary shifts in terrestrial crabs remains poorly understood. To explore the relationship between microbial community structure and the ability of land crabs to digest lignocellulose, we conducted read-based and assembly-based metagenomic analyses on feces collected from the guts of 14 crab species across six genera, representing a gradient of terrestriality from the lower intertidal zone to forested habitats.\n                  \n                     Results\n                     We generated 129 metagenome-assembled genomes (MAGs) that represent key members of these gut microbial communities, establishing a foundational resource for future studies on crab-microbiome interactions. We found that host genus explained most of the variation in bacterial community composition, while degree of terrestrial adaptation (i.e. terrestrial grade) explained a smaller proportion. We also identified multiple bacterial genera that strikingly differed in relative abundance across terrestrial grades, crab genera, and diet type. Broad-scale functional analyses of general carbon metabolism across crabs revealed an absence of complete pathways in crabs from lower terrestrial grades, suggesting a functional divergence in gut communities linked to habitat transition. Fine-scale functional analyses of predicted carbohydrate-active enzyme (CAZyme) domains allowed us to connect specific MAGs to lignocellulose degradation pathway genes, demonstrating that different crab genera harbor distinct microbial taxa that may have similar CAZyme profiles in their guts.\n                  \n                     Conclusions\n                     This work provides a foundational metagenomic resource for genomic exploration of microbial communities in terrestrial crab guts. These results suggest that the gut microbiomes of terrestrially adapted crabs are structured primarily by host identity and may have convergently acquired microbes with similar functions to help perform lignocellulose degradation. Overall, different degrees of adaptation to terrestrial environments, including resulting dietary shifts, may be responsible for functional divergence in crab gut community assembly.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00663-5",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00663-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6387,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1186/s42523-026-00663-5"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771144",
+    "title": "Metabolic flexibility enables bacterial adaptation to changing rhizosphere conditions",
+    "abstract": "The rhizosphere is shaped not only by plant-derived nutrients but also by intense competition within the resident microbiome. Transposon Insertion Sequencing (Tn-seq) has become a powerful approach for defining bacterial fitness determinants, yet how these requirements are modified by the surrounding microbial community remains poorly understood. Here, we used saturated transposon insertion sequencing (Tn-seq) in Agrobacterium pusense IRBG74 to compare the genetic requirements for rhizosphere colonisation of Lotus japonicus and barley, and to determine how these requirements are modified by the presence of a defined microbial community (DMC). Barley colonisation imposed greater biosynthetic requirements on IRBG74 than Lotus, particularly for amino acid, nucleotide, and coenzyme biosynthesis. Addition of a Lotus-derived defined microbial community (LjDMC56) increased the number of genes required by IRBG74 for colonisation of the Lotus rhizosphere. Notably, the genetic requirements observed in the presence of the microbial community more closely resembled those identified during barley colonisation than those observed during Lotus colonisation alone, with shared requirements for cobalamin, branched-chain amino acid, and purine biosynthesis. These requirements were also recapitulated under nutrient-limited growth, showing that restricted nutrient availability and microbial competition impose similar biosynthetic demands on IRBG74 despite representing distinct ecological pressures. By combining functional genomics with a defined ecological context, this study identifies metabolic flexibility and biosynthetic capacity as common and critical determinants of bacterial fitness under both nutritional limitation and microbial competition. Together, these findings provide a framework for understanding ecologically relevant rhizosphere competence and for the improved selection and design of robust microbial inoculants for agricultural applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771144",
+    "date": "2026-12-07",
+    "authors": "Villa Rodriguez, E. D., Ferguson, S., Gomez Repolles, A., Bourdon, S., Bonderup Bech, F., Perry, B., Lamouche, F., Kelly, S., Stougaard, J., Radutoiu, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771144v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6388,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.64898/2026.12.03.771144"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.02.769020",
+    "title": "Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease",
+    "abstract": "Muco-obstructive diseases are characterized by recurrent cycles of infection and inflammation that lead to progressive tissue damage. These changes are associated with an increased abundance of pathogenic bacteria in the sputum and bronchoalveolar lavage fluid of patients with cystic fibrosis (CF) and chronic obstructive pulmonary disease (COPD)1-5. Given the compositional changes in the airway microbiome and structural damage observed in advanced CF and COPD6, we hypothesized that distal lung tissue from patients with advanced CF and COPD would be dominated by bacterial pathogens. To test this hypothesis, metagenomic RNA sequencing (mNGS) was performed on distal lung tissue from 70 patients with advanced lung disease. Unlike bronchoalveolar lavage fluid and sputum1-4, distal lung tissue from patients with CF and COPD showed limited evidence of microbial colonization.",
+    "journal": "",
+    "doi": "10.64898/2026.12.02.769020",
+    "date": "2026-12-07",
+    "authors": "Levan, S. R., Wolters, P., Kukreja, J., Matthay, M. A., DeRisi, J. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.769020v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6389,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.64898/2026.12.02.769020"
     ]
   }
 ]
