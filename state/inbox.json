@@ -574485,5 +574485,281 @@
     "related_dois": [
       "10.64898/2026.12.02.769020"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00579-26",
+    "title": "Dual-effective kinase inhibitors as potential treatment of giardiasis and cryptosporidiosis.",
+    "abstract": "A Bristol Myers Squibb library was screened to identify dual-active kinase inhibitors of Giardia and Cryptosporidium. Many compounds, particularly those with pyrrolopyrimidine cores, were active against both parasites. A 7H-pyrrolo[2,3-d]pyrimidin-2-amine inhibitor with favorable pharmacokinetic properties was effective in treating mice infected with Giardia or Cryptosporidium. Pharmacokinetic studies of the lower-gastrointestinal tract revealed effective concentrations of this compound in all sections. The finding suggests that kinase inhibitors could be developed as a dual-effective treatment for giardiasis/cryptosporidiosis.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00579-26",
+    "date": "2026-11-10",
+    "authors": "Hulverson MA, Michaels SA, Tran LT, Prabakaran M, Choi R, Weible LJ, Shen Y, Robinson D, Barrett LK, Van Voorhis WC, Fan E, Ojo KK.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007017",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825965",
+    "pmid": "43007017",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5315,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00579-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1128/aac.01271-26",
+    "title": "Validating meropenem forecasts for the next dose during CRRT.",
+    "abstract": "",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.01271-26",
+    "date": "2026-11-10",
+    "authors": "Jiang Y, Chen R, Li P.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007044",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13826008",
+    "pmid": "43007044",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5318,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.01271-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1128/aac.01289-26",
+    "title": "Reply to Jiang et al., \"Validating meropenem forecasts for the next dose during CRRT\".",
+    "abstract": "",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.01289-26",
+    "date": "2026-11-10",
+    "authors": "Valadez A, Scheetz MH, Neely MN, Rhodes NJ.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007010",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825967",
+    "pmid": "43007010",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5319,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.01289-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "clinical trial, phase i",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00961-26",
+    "title": "SCY-247, a second-generation triterpenoid antifungal, shows low risk for clinically meaningful interactions with CYP3A4 substrates: results from a phase 1 midazolam drug-drug interaction study.",
+    "abstract": "SCY-247, an oral and intravenous second-generation triterpenoid antifungal, is being developed for treatment and prevention of invasive fungal infections caused by Candida, Aspergillus, and Pneumocystis species. In vitro studies indicated that SCY-247 is metabolized by cytochrome P450 (CYP) 3A4 and 3A5 and that SCY-247 has a lowered potential for CYP450-mediated drug-drug interactions compared with azoles. This phase 1 study in 12 healthy adult participants evaluated the effect of supra-therapeutic repeated doses of SCY-247 on the pharmacokinetics of midazolam, a sensitive substrate of CYP3A4. Participants received midazolam 2 mg oral solution once daily on Day 1 and Day 8. A loading dose of oral SCY-247 300 mg twice daily was administered on Day 3, followed by maintenance dosing of oral SCY-247 300 mg once daily on Days 4 to 9 (for a total of 7 days of SCY-247 dosing). When co-administered with midazolam, SCY-247 was well tolerated in healthy participants, and there were no serious or severe treatment-emergent adverse events. Geometric mean ratios (with and without SCY-247) for the maximum plasma concentration (Cmax) and area under the plasma concentration-time curve from 0 to infinity (AUC0-inf) were 1.26 and 1.44, respectively, classifying SCY-247 as a weak CYP3A4 inhibitor using regulatory criteria. Therefore, SCY-247 displayed weak inhibition of CYP3A4 at supra-therapeutic doses of 300 mg daily, in contrast to posaconazole and voriconazole, which are strong CYP3A4 inhibitors, and isavuconazole, a moderate CYP3A4 inhibitor. These data are supportive of improved clinical management for CYP3A4 drug-drug interactions with SCY-247 when compared to azoles, particularly relevant in the prophylaxis setting.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00961-26",
+    "date": "2026-11-09",
+    "authors": "Wring S, Argent C, Murphy G, Angulo D, Middle M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002077",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825962",
+    "pmid": "43002077",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5320,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00961-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00859-26",
+    "title": "<i>In vitro</i> activity of manogepix against <i>Candida</i> spp. displaying elevated echinocandin MIC results.",
+    "abstract": "Fosmanogepix is the prodrug of manogepix, an antifungal agent with a novel mechanism of action targeting the cell wall anchoring protein Gwt1. Fosmanogepix is currently in a Phase 3 clinical trial for the treatment of candidemia and invasive candidiasis (CIC). Echinocandins are first-line recommendations for empiric treatment of CIC, but resistance rates are rising, particularly in Candida glabrata. Given its unique mechanism of action, manogepix might retain activity against Candida spp. isolates that are non-susceptible to echinocandins, although supporting data are limited. Here, we collected 129 Candida spp. isolates from worldwide surveillance testing between 2017 and 2024 that were either resistant or non-wild type (WT) to ≥1 echinocandin when applying the Clinical and Laboratory Standards Institute breakpoints or epidemiological cutoff values. Isolates included 74 C. glabrata, 19 C. albicans, 14 C. auris, 14 C. tropicalis, 3 C. dubliniensis, 2 C. guilliermondii, and 1 each of C. krusei, C. lusitaniae, and C. parapsilosis. Sequencing of the gene encoding the echinocandin target was performed in all isolates and 75/129 (58.1%) had ≥1 alteration in a hotspot region of FKS1 and/or FKS2. Manogepix maintained low minimum inhibitory concentrations (MICs) across all isolates with only one C. auris isolate with a MIC above the prior WT-upper limit-defined value of 0.03 mg/L. This isolate had an alteration in Tac1B but wild-type Gwt1. All isolates were WT for amphotericin B and fluconazole resistance varied depending on species from 0% to 100%. The continued clinical development of manogepix for the treatment of CIC is warranted, including against resistant isolates based on these data.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00859-26",
+    "date": "2026-11-10",
+    "authors": "Winkler ML, Kimbrough JH, Edeker S, Klauer A, Karr MH, Rhomberg P, Castanheira M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007029",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825972",
+    "pmid": "43007029",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5321,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00859-26"
+    ]
   }
 ]
