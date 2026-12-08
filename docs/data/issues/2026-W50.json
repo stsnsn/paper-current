@@ -6,47 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-06T19:59:38.909491+09:00",
-        "papers": [
-          {
-            "id": "10.1016/j.isci.2026.118160",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1998627",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1961596",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79924-5",
-            "preprint": false
-          },
-          {
-            "id": "10.1099/mic.0.001800",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1862451",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-80260-x",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag651",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag670",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-07T04:52:36.329466+09:00",
         "papers": [
           {
@@ -196,34 +155,64 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-08T22:53:59.192840+09:00",
+        "papers": [
+          {
+            "id": "10.1128/aac.00859-26",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1973563",
+            "preprint": false
+          },
+          {
+            "id": "10.1128/aac.00961-26",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/nar/gkag1167",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/nar/gkag1200",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/nar/gkag1225",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/nar/gkag1123",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/nargab/lqag134",
+            "preprint": false
+          },
+          {
+            "id": "10.1128/aac.00579-26",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-07",
     "publication_mode": "daily",
-    "updated_at": "2026-12-08T11:47:19.654734+09:00",
-    "daily_updated_at": "2026-12-08T11:47:19.654734+09:00",
+    "updated_at": "2026-12-08T22:53:59.192840+09:00",
+    "daily_updated_at": "2026-12-08T22:53:59.192840+09:00",
     "week_ends_at": "2026-12-14T00:00:00+09:00",
     "added_ids": [
-      "10.1093/ismejo/wrag303",
-      "10.1093/ismejo/wrag306",
-      "10.1093/femsec/fiag135",
-      "10.64898/2026.12.03.771144",
-      "10.1093/femsle/fnag145",
-      "10.1186/s40168-026-02600-9",
-      "10.1093/femsec/fiag131",
-      "10.64898/2026.12.02.769020",
-      "10.1093/femsmc/xtag062",
-      "10.1093/bioinformatics/btag915",
-      "10.1093/femsre/fuag065",
-      "10.1093/bib/bbag653",
-      "10.1038/s41467-026-80040-7",
-      "10.1093/bioinformatics/btag883",
-      "10.1093/ismejo/wrag304",
-      "10.3389/fmicb.2026.1965865",
-      "10.1093/femsre/fuag066",
-      "10.1186/s42523-026-00663-5",
-      "10.1093/ismejo/wrag302",
-      "10.1093/bib/bbag656"
+      "10.1128/aac.00859-26",
+      "10.3389/fmicb.2026.1973563",
+      "10.1128/aac.00961-26",
+      "10.1093/nar/gkag1167",
+      "10.1093/nar/gkag1200",
+      "10.1093/nar/gkag1225",
+      "10.1093/nar/gkag1123",
+      "10.1093/nargab/lqag134",
+      "10.1128/aac.00579-26"
     ],
     "added_date": "2026-12-08"
   },
@@ -2986,6 +2975,719 @@
         "Briefings in Bioinformatics",
         "Human immunology",
         "Toxins"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC journals 4",
+          "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1128/aac.00859-26",
+      "title": "<i>In vitro</i> activity of manogepix against <i>Candida</i> spp. displaying elevated echinocandin MIC results.",
+      "abstract": "Fosmanogepix is the prodrug of manogepix, an antifungal agent with a novel mechanism of action targeting the cell wall anchoring protein Gwt1. Fosmanogepix is currently in a Phase 3 clinical trial for the treatment of candidemia and invasive candidiasis (CIC). Echinocandins are first-line recommendations for empiric treatment of CIC, but resistance rates are rising, particularly in Candida glabrata. Given its unique mechanism of action, manogepix might retain activity against Candida spp. isolates that are non-susceptible to echinocandins, although supporting data are limited. Here, we collected 129 Candida spp. isolates from worldwide surveillance testing between 2017 and 2024 that were either resistant or non-wild type (WT) to ≥1 echinocandin when applying the Clinical and Laboratory Standards Institute breakpoints or epidemiological cutoff values. Isolates included 74 C. glabrata, 19 C. albicans, 14 C. auris, 14 C. tropicalis, 3 C. dubliniensis, 2 C. guilliermondii, and 1 each of C. krusei, C. lusitaniae, and C. parapsilosis. Sequencing of the gene encoding the echinocandin target was performed in all isolates and 75/129 (58.1%) had ≥1 alteration in a hotspot region of FKS1 and/or FKS2. Manogepix maintained low minimum inhibitory concentrations (MICs) across all isolates with only one C. auris isolate with a MIC above the prior WT-upper limit-defined value of 0.03 mg/L. This isolate had an alteration in Tac1B but wild-type Gwt1. All isolates were WT for amphotericin B and fluconazole resistance varied depending on species from 0% to 100%. The continued clinical development of manogepix for the treatment of CIC is warranted, including against resistant isolates based on these data.",
+      "journal": "Antimicrobial Agents and Chemotherapy",
+      "doi": "10.1128/aac.00859-26",
+      "date": "2026-11-10",
+      "authors": "Winkler ML, Kimbrough JH, Edeker S, Klauer A, Karr MH, Rhomberg P, Castanheira M.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43007029",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13825972",
+      "pmid": "43007029",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Candida"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 5321,
+      "collected_at": "2026-12-08T13:11:46.088317+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "Europe PMC journals 4"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1128/aac.00859-26"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ed5f8edb03ae8a00d28c420a4068a64ccde466b5d91d71f63655158a320f625e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e94ec56415769cd0e634f62972edeae62f1c42c43a31be1dc1c6e64b3753f4e0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "エキノカンジンMIC値が上昇した<i>Candida</i>属菌に対するマノゲピクスの<i>in vitro</i>活性",
+      "abstract_ja": "Fosmanogepixは、細胞壁アンカータンパク質Gwt1を標的とする新規作用機序を有する抗真菌薬manogepixのプロドラッグである。Fosmanogepixは現在、カンジダ血症および侵襲性カンジダ症（CIC）の治療を目的とした第3相臨床試験に供されている。エキノカンジン系薬剤はCICの経験的治療における第一選択薬であるが、特にCandida glabrataにおいて耐性率が上昇している。その独自の作用機序から、manogepixはエキノカンジン系薬剤に感受性を示さないCandida属分離株に対しても活性を維持する可能性があるが、裏付けとなるデータは限られている。本研究では、2017年から2024年にかけての世界的なサーベイランス検査で得られたCandida属分離株129株を収集した。これらの株は、臨床検査標準協会（CLIS）のブレイクポイントまたは疫学的カットオフ値を適用した結果、1種類以上のエキノカンジン系薬剤に対して耐性または非野生型（WT）であった。分離株の内訳は、C. glabrata 74株、C. albicans 19株、C. auris 14株、C. tropicalis 14株、C. dubliniensis 3株、C. guilliermondii 2株、およびC. krusei、C. lusitaniae、C. parapsilosisがそれぞれ1株であった。すべての分離株に対してエキノカンジン標的遺伝子のシーケンシングを行ったところ、129株中75株（58.1%）においてFKS1および/またはFKS2のホットスポット領域に1つ以上の変異が認められた。manogepixはすべての分離株において低い最小発育阻止濃度（MIC）を維持したが、C. aurisの1株のみが、従来のWT上限値として定義された0.03 mg/Lを超えるMICを示した。この分離株はTac1Bに変異を有していたが、Gwt1は野生型であった。すべての分離株はアンフォテリシンBに対してWTであり、フルコナゾール耐性は菌種により0%から100%まで幅があった。これらのデータに基づき、耐性分離株に対する治療を含め、CIC治療に向けたmanogepixの臨床開発を継続することは妥当である。",
+      "answer_journal": "Antimicrobial Agents and Chemotherapy",
+      "question_type": "published",
+      "options": [
+        "Antimicrobial Agents and Chemotherapy",
+        "Human gene therapy",
+        "Epigenomics",
+        "Journal of biochemical and molecular toxicology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1973563",
+      "title": "First European cocktails of water-borne lytic bacteriophages targeting Xanthomonas arboricola pv. pruni for sustainable bacterial spot biocontrol in Prunus plants",
+      "abstract": "Protecting crops from bacterial diseases is a major challenge for sustainable agriculture. Bacterial spot caused by Xanthomonas arboricola pv. pruni (Xap) threatens stone fruit and almond production, while restrictions on agrochemicals in the European Union have increased the need for safe alternatives. Bacteriophages (phages) are promising biotools for controlling bacterial plant pathogens. However, there is limited research on Xap-specific phages in Europe, particularly under Mediterranean conditions. The aim of this study was to isolate and characterize phages from environmental sources with lytic activity against Spanish Xap strains from different Prunus species and geographical locations. Six Xap phages were isolated from different environmental water samples and characterized using genomic, phylogenetic, morphological and biological analyses. These studies enabled three of the phages to be assigned to different species and revealed a putative novel genus of previously undescribed phages. In vitro assays confirmed their specificity and ability to infect and lyse multiple Spanish Xap strains, significantly reducing bacterial populations by phage-based biocontrol. Five of them were selected and combined into different four-phage cocktails. The selected phages demonstrated high stability in vitro and in planta. Following optimisation of foliar spray application, two selected cocktails significantly reduced bacterial spot in Prunus plants. To the best of our knowledge, these are the first European Xap-specific phage cocktails demonstrating significant suppression of bacterial spot lesions in Prunus plants. They can therefore be considered promising and sustainable biocontrol agents for managing bacterial spot in stone fruit and almond crops under Mediterranean climatic conditions. They could also be integrated into broader disease management strategies for woody crops and could help to reduce dependence on agrochemicals.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1973563",
+      "date": "2026-12-08",
+      "authors": "Elena G. Biosca",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973563",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "bacteriophage",
+          "bacteriophages",
+          "phage",
+          "phages"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic",
+            "phylogen",
+            "phylogenetic"
+          ],
+          "evolution": [
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6395,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.3389/fmicb.2026.1973563"
+      ],
+      "translation": {
+        "title": {
+          "hash": "93b4ee3a45f0540803e5e3a31c35a87a1c227e2c277ea76d9a573c4e84f9a676",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7395e0b1ec83bd0199f432b2a6f26c090035277de89d29b34cbf97620dc7b5ea",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "スモモ植物における持続可能な細菌斑点病生物防除に向けた、Xanthomonas arboricola pv. pruniを標的とする初の欧州製水系溶菌性バクテリオファージカクテル",
+      "abstract_ja": "細菌性病害から作物を保護することは、持続可能な農業における主要な課題である。Xanthomonas arboricola pv. pruni (Xap) による細菌性斑点病は、核果類やアーモンドの生産を脅かしており、一方で欧州連合における農薬規制により、安全な代替手段へのニーズが高まっている。バクテリオファージ（ファージ）は、細菌性植物病原体を制御するための有望なバイオツールである。しかし、欧州、特に地中海地域の条件下におけるXap特異的ファージに関する研究は限られている。本研究の目的は、異なるスモモ属の種および地理的地域に由来するスペイン産Xap株に対して溶菌活性を有するファージを、環境源から単離し、その特性を明らかにすることであった。異なる環境水試料から6種類のXapファージを単離し、ゲノム解析、系統解析、形態学的解析、および生物学的解析を用いて特性評価を行った。これらの研究により、3種類のファージが異なる種に帰属することが確認され、これまで記載されていなかったファージの推定上の新属が明らかになった。in vitroアッセイにより、それらの特異性と、複数のスペイン産Xap株に感染・溶菌させる能力が確認され、ファージベースの生物的防除によって細菌個体数が有意に減少した。このうち5種類を選定し、異なる4種のファージカクテルに組み合わせた。選定したファージは、in vitroおよびin plantaにおいて高い安定性を示した。葉面散布の最適化を行った結果、選定した2種類のカクテルにより、スモモ属植物の細菌性斑点病が有意に減少した。我々の知る限り、これらはスモモ属植物の細菌性斑点病病斑を有意に抑制することを示した、欧州初のXap特異的ファージカクテルである。したがって、地中海気候条件下における核果類およびアーモンド作物の細菌性斑点病管理において、有望かつ持続可能な生物的防除剤となり得ると考えられる。また、木本作物のより広範な病害管理戦略に組み込むことが可能であり、農薬への依存度を低減させる一助となる可能性がある。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Cells",
+        "Journal of Bacteriology",
+        "Plants (Basel, Switzerland)",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC journals 4",
+          "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "clinical trial, phase i",
+        "journal article"
+      ],
+      "id": "10.1128/aac.00961-26",
+      "title": "SCY-247, a second-generation triterpenoid antifungal, shows low risk for clinically meaningful interactions with CYP3A4 substrates: results from a phase 1 midazolam drug-drug interaction study.",
+      "abstract": "SCY-247, an oral and intravenous second-generation triterpenoid antifungal, is being developed for treatment and prevention of invasive fungal infections caused by Candida, Aspergillus, and Pneumocystis species. In vitro studies indicated that SCY-247 is metabolized by cytochrome P450 (CYP) 3A4 and 3A5 and that SCY-247 has a lowered potential for CYP450-mediated drug-drug interactions compared with azoles. This phase 1 study in 12 healthy adult participants evaluated the effect of supra-therapeutic repeated doses of SCY-247 on the pharmacokinetics of midazolam, a sensitive substrate of CYP3A4. Participants received midazolam 2 mg oral solution once daily on Day 1 and Day 8. A loading dose of oral SCY-247 300 mg twice daily was administered on Day 3, followed by maintenance dosing of oral SCY-247 300 mg once daily on Days 4 to 9 (for a total of 7 days of SCY-247 dosing). When co-administered with midazolam, SCY-247 was well tolerated in healthy participants, and there were no serious or severe treatment-emergent adverse events. Geometric mean ratios (with and without SCY-247) for the maximum plasma concentration (Cmax) and area under the plasma concentration-time curve from 0 to infinity (AUC0-inf) were 1.26 and 1.44, respectively, classifying SCY-247 as a weak CYP3A4 inhibitor using regulatory criteria. Therefore, SCY-247 displayed weak inhibition of CYP3A4 at supra-therapeutic doses of 300 mg daily, in contrast to posaconazole and voriconazole, which are strong CYP3A4 inhibitors, and isavuconazole, a moderate CYP3A4 inhibitor. These data are supportive of improved clinical management for CYP3A4 drug-drug interactions with SCY-247 when compared to azoles, particularly relevant in the prophylaxis setting.",
+      "journal": "Antimicrobial Agents and Chemotherapy",
+      "doi": "10.1128/aac.00961-26",
+      "date": "2026-11-09",
+      "authors": "Wring S, Argent C, Murphy G, Angulo D, Middle M.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43002077",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13825962",
+      "pmid": "43002077",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Aspergillus",
+          "Candida",
+          "fungal"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 5320,
+      "collected_at": "2026-12-08T13:11:46.088317+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "Europe PMC journals 4"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1128/aac.00961-26"
+      ],
+      "translation": {
+        "title": {
+          "hash": "30daedb154ec7cb940a7fb5232789c183546b60f6414bd1137b0b9a3ca7a4c46",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0e17630e16cf8305454b5e3e7b05da36cb8398f22e50991c68a807bf5ed8302d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "第2世代トリテルペノイド系抗真菌薬であるSCY-247は、CYP3A4基質との臨床的に意義のある相互作用のリスクが低いことが示された：第1相ミダゾラム薬物相互作用試験の結果。",
+      "abstract_ja": "経口および静脈内投与用の第2世代トリテルペノイド系抗真菌薬であるSCY-247は、カンジダ属、アスペルギルス属、およびニューモシスチス属菌による侵襲性真菌感染症の治療および予防を目的として開発されている。in vitro試験により、SCY-247はシトクロムP450（CYP）3A4および3A5によって代謝されること、ならびにアゾール系薬剤と比較してCYP450介在性の薬物相互作用の可能性が低いことが示された。健常成人被験者12例を対象とした本第1相試験では、SCY-247の治療域を超える反復投与が、CYP3A4の感受性基質であるミダゾラムの薬物動態に及ぼす影響を評価した。被験者には、1日目および8日目にミダゾラム2 mg経口液を1日1回投与した。3日目にはSCY-247経口剤300 mgを1日2回投与する負荷量を投与し、続いて4～9日目にSCY-247経口剤300 mgを1日1回維持投与した（SCY-247の投与期間は計7日間）。ミダゾラムとの併用において、SCY-247は健常被験者で忍容性が良好であり、重篤または重度の治療下発現有害事象は認められなかった。最高血漿中濃度（Cmax）および0から無限大までの血漿中濃度-時間曲線下面積（AUC0-inf）の幾何平均比（SCY-247投与時および非投与時）は、それぞれ1.26および1.44であり、規制基準に基づきSCY-247は弱CYP3A4阻害薬に分類される。したがって、SCY-247は、強CYP3A4阻害薬であるポサコナゾールおよびボリコナゾール、ならびに中等度CYP3A4阻害薬であるイサブコナゾールとは対照的に、1日300 mgの治療域を超える用量において弱いCYP3A4阻害作用を示した。これらのデータは、アゾール系薬剤と比較して、SCY-247によるCYP3A4薬物相互作用の臨床管理が改善されることを支持するものであり、特に予防投与の場面で有用である。",
+      "answer_journal": "Antimicrobial Agents and Chemotherapy",
+      "question_type": "published",
+      "options": [
+        "Journal of biochemical and molecular toxicology",
+        "Antimicrobial Agents and Chemotherapy",
+        "Analytical methods : advancing methods and applications",
+        "Journal of food science"
+      ]
+    },
+    {
+      "id": "10.1093/nar/gkag1167",
+      "title": "miRNATissueAtlas 2027 update: exploring miRNA expression comparability across human, mouse, and macaque",
+      "abstract": "AbstractAs miRNAs are becoming medically relevant, translating their expression between physiological tissue and model organisms like M. mulatta, M. musculus, in vitro systems like cell lines and organoids becomes important. We make this explorable with our updated miRNATissueAtlas, by uniformly processing short read sequencing data available publicly and from our lab, extending the dataset to 76 917 samples (H. sapiens, M. musculus, and M. mulatta). For M. mulatta, an unprecedented breath of 49 tissues is represented. We included organoids for humans from five different tissues. Label harmonization allows comparison of homologous miRNA expression between H. sapiens and 17 and 39 organs for M. mulatta and M. musculus, respectively. We make this explorable across different biotypes such as physiological tissues, cell lines, and organoids. Adding to the 9 classes of non-coding RNA, we also quantify the emerging tRNA-derived fragment (tRFs) non-coding RNA class. As such, this also represents the largest corpus of tRF expression currently available, totaling 15 321 fragments from three species. We made quality control metrics explorable, to help wet-lab biologists conduct data-driven experimental design. Finally, we included an API to enable both programmatic access and retrieval augmented generation. The updated miRNATissueAtlas 2027 is freely available at https://web.ccb.uni-saarland.de/mirnatissueatlas_2027.",
+      "journal": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkag1167",
+      "date": "2026-12-08",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1167/9201565?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6391,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1093/nar/gkag1167"
+      ],
+      "translation": {
+        "title": {
+          "hash": "152332d333d9ce5de168d5a1a885321aebc0fb4420d879c4fef6780327cb7978",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ebd2bb76b223ec49101c5ca43514ed76017a4a774c7d953a686a2565fac480d6",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "miRNATissueAtlas 2027アップデート：ヒト、マウス、マカクにおけるmiRNA発現の比較可能性の検討",
+      "abstract_ja": "要旨 miRNAの医学的な重要性が高まる中、生理組織とM. mulattaやM. musculusなどのモデル生物、および細胞株やオルガノイドといったin vitro系との間で、その発現をマッピングすることが重要となっている。我々は、公開データおよび当研究室で利用可能なショートリードシーケンシングデータを統一的に処理し、データセットを76,917サンプル（H. sapiens、M. musculus、M. mulatta）まで拡張することで、更新版のmiRNATissueAtlasを通じてこの解析を可能にした。M. mulattaについては、前例のない49種類の組織が網羅されている。また、5種類の異なる組織由来のヒトオルガノイドを含めた。ラベルの統一化により、H. sapiensと、M. mulattaおよびM. musculusのそれぞれ17個および39個の臓器との間で、相同なmiRNAの発現を比較することが可能となった。これにより、生理組織、細胞株、オルガノイドといった異なるバイオタイプにわたる解析を実現している。9種類の非コードRNAクラスに加え、新たに出現したtRNA由来フラグメント（tRFs）非コードRNAクラスの定量化も行った。これにより、3種から計15,321個のフラグメントを含む、現在利用可能な最大規模のtRF発現コーパスが構築された。さらに、ウェットラボの生物学者がデータ駆動型の実験設計を行えるよう、品質管理指標を利用可能にした。最後に、プログラムによるアクセスと検索拡張生成の両方を可能にするAPIを導入した。更新版のmiRNATissueAtlas 2027は、https://web.ccb.uni-saarland.de/mirnatissueatlas_2027 にて無料で公開されている。",
+      "answer_journal": "Nucleic Acids Research",
+      "question_type": "published",
+      "options": [
+        "Non-coding RNA research",
+        "Virulence",
+        "Nucleic Acids Research",
+        "Analytica chimica acta"
+      ]
+    },
+    {
+      "id": "10.1093/nar/gkag1200",
+      "title": "GENCODE 2027: reference gene annotation for human and mouse",
+      "abstract": "AbstractThe GENCODE project produces comprehensive, high-quality reference gene annotation for the human and mouse genomes. Here, we describe recent developments that substantially expand transcript annotation while improving its organization, interpretation, and application across genomes. We have systematically integrated long-read transcriptomic data into GENCODE using manually supervised computational workflows that apply stringent filters derived from expert human annotation. This has led to an increase in the number of annotated protein-coding transcripts of approximately three-fold in both human and mouse. To support users in navigating this increased transcript complexity, we continue to develop GENCODE Primary, a functionally derived subset of the comprehensive annotation, together with intragene transcript rankings. We have also developed a Nextflow pipeline, LEAP, to improve transcript termini using long-read data with experimentally supported transcription start and poly(A) sites. Further application of Ribo-seq data and comparative genomics is extending our representation of noncanonical translation and small proteins. GENCODE is increasingly being used as a reference for annotation beyond the primary human genome assembly, including Human Pangenome Reference Consortium haplotypes, and nonhuman primate genomes. These developments maintain GENCODE as a comprehensive reference resource while addressing the increasing biological and genomic complexity revealed by technological and scientific advances. GENCODE resources are freely available at our web portal www.gencodegenes.org, and via the Ensembl and UCSC genome browsers.",
+      "journal": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkag1200",
+      "date": "2026-12-08",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1200/9201561?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "annotation",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome",
+            "genomic",
+            "pangenom",
+            "pangenome",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6393,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1093/nar/gkag1200"
+      ],
+      "translation": {
+        "title": {
+          "hash": "55f812a7f8e56578a198db7006c86de49432d21abb9661b10fd6b4d496a84c1c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:51:50.349094+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "eabae42d1d1d423462175a4b40475db0bd94662a7e1765c31a9705c8527ecdc1",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:51:50.349094+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "GENCODE 2027: ヒトおよびマウスのリファレンス遺伝子アノテーション",
+      "abstract_ja": "要旨 GENCODEプロジェクトは、ヒトおよびマウスゲノムの包括的かつ高品質なリファレンス遺伝子アノテーションを提供している。本稿では、トランスクリプトアノテーションを大幅に拡充するとともに、その構成、解釈、およびゲノム横断的な適用性を向上させた最近の進展について述べる。我々は、専門家によるヒトアノテーションから得られた厳格なフィルタを適用する手動監督型の計算ワークフローを用いて、ロングリード・トランスクリプトームデータをGENCODEに体系的に統合した。これにより、ヒトおよびマウスの双方において、アノテーション済みのタンパク質コードトランスクリプト数が約3倍に増加した。このトランスクリプトの複雑性の増大にユーザーが対応できるよう、包括的なアノテーションの機能的に導出されたサブセットであるGENCODE Primaryを、遺伝子内トランスクリプトランキングとともに開発し続けている。また、実験的に裏付けられた転写開始部位およびポリ(A)部位を持つロングリードデータを用いてトランスクリプト末端を改善するNextflowパイプライン「LEAP」を開発した。さらに、Ribo-seqデータおよび比較ゲノミクスのさらなる適用により、非正準翻訳および低分子タンパク質の表現を拡張している。GENCODEは、ヒトパンゲノムリファレンスコンソーシアムのハプロタイプや非ヒト霊長類ゲノムなど、ヒトゲノムの一次アセンブリを超えたアノテーションのリファレンスとしてますます活用されるようになっている。これらの進展により、技術的・科学的な進歩によって明らかになった生物学的およびゲノム的な複雑性の増大に対応しつつ、GENCODEは包括的なリファレンスリソースとしての地位を維持している。GENCODEのリソースは、ウェブポータル www.gencodegenes.org およびEnsemblおよびUCSCのゲノムブラウザを通じて無料で利用可能である。",
+      "answer_journal": "Nucleic Acids Research",
+      "question_type": "published",
+      "options": [
+        "Cell death and differentiation",
+        "Nucleic Acids Research",
+        "Biochimica et biophysica acta. Gene regulatory mechanisms",
+        "Cancer immunology, immunotherapy : CII"
+      ]
+    },
+    {
+      "id": "10.1093/nar/gkag1225",
+      "title": "UniProt: the Universal Protein Knowledgebase in 2027",
+      "abstract": "AbstractThe aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expanded knowledge of human enzymes and transporters, microproteins, biological pathways, and genetic variants. Functional coverage is further extended by rule-based automatic annotation systems and the Protein Natural Language Model, which annotate 91 493 387 and 26 857 UniProtKB/TrEMBL entries, respectively. We also explore the usefulness of AI on a curation project focused on Alzheimer’s disease variants. Large-scale integrations of genetic variation, proteomics, and immune epitopes further enrich annotations across human and other species. Finally, collaboration with the Common Fund Data Ecosystem has enabled protein-centric knowledge graph integration with other omics datasets, supporting cross-dataset analysis, hypothesis generation, and biological discovery.",
+      "journal": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkag1225",
+      "date": "2026-12-08",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1225/9201566?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "knowledgebase",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6390,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1093/nar/gkag1225"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f8443787c359528ce0c35686477705987ad4065182b998f3b505fa6b11873e52",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7fd3cf360148138610b7445d48af6db6ce6cd4e2370a94be84b25cf1487a10e4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "UniProt: 2027年のユニバーサルタンパク質ナレッジベース",
+      "abstract_ja": "要旨UniProt (https://www.uniprot.org/) の目的は、機能情報がアノテーションされた、包括的かつ高品質で自由に利用可能なタンパク質配列セットをユーザーに提供することである。配列データの急速な増加に対応するため、UniProtは、広範な分類学的およびタンパク質多様性の網羅性を維持しつつ冗長性を低減する、スケーラブルなリファレンスプロテオーム選択ワークフローを実装した。UniProtリリース 2026_03（2026年9月）には、18万4千種からなる1億5,000万件のタンパク質エントリが含まれている。UniProtKBは選定された190の外部リソースからのデータを相互リンクしており、専門家によるキュレーションによって、ヒト酵素およびトランスポーター、マイクロタンパク質、生物学的パスウェイ、および遺伝的バリアントに関する知見が拡充された。機能網羅性は、ルールベースの自動アノテーションシステムおよびProtein Natural Language Modelによってさらに拡張されており、それぞれ91,493,387件および26,857件のUniProtKB/TrEMBLエントリにアノテーションを付与している。また、アルツハイマー病バリアントに焦点を当てたキュレーションプロジェクトにおけるAIの有用性についても検討した。遺伝的変異、プロテオミクス、および免疫エピトープの大規模な統合により、ヒトおよびその他の種にわたるアノテーションがさらに充実した。最後に、Common Fund Data Ecosystemとの連携により、タンパク質中心のナレッジグラフと他のオミクスデータセットとの統合が可能となり、データセット横断的な解析、仮説生成、および生物学的発見が支援されている。",
+      "answer_journal": "Nucleic Acids Research",
+      "question_type": "published",
+      "options": [
+        "Nucleic Acids Research",
+        "Briefings in Bioinformatics",
+        "Cancer metastasis reviews",
+        "Annals of laboratory medicine"
+      ]
+    },
+    {
+      "id": "10.1093/nar/gkag1123",
+      "title": "The ModelSEED Biochemistry Database, 2026 update: grading multi-source thermodynamics",
+      "abstract": "AbstractThe ModelSEED Biochemistry Database (https://modelseed.org/biochem) supplies foundational mass- and charge-balanced reaction networks for metabolic reconstructions. Here, we present an update on the biochemistry where the database has been expanded to ${\\sim}46\\,000$ compounds, featuring ${\\sim}37\\,000$ metabolic structures, and ${\\sim}48\\,000$ reactions. We expanded our approach for handling thermodynamic data, enabling multiple sources of data to be derived, integrated, and presented to the wider research community. We now publish predictions of pKa, reaction energy (and respective uncertainties), and estimates of reaction direction from multiple independent sources. Reaction directions are graded gold, silver, or bronze according to the strength of supporting evidence, which is complemented by the prediction from an ensemble of large language models. These diverse sources empower users to understand agreements or discrepancies in directionality for ${\\sim}27,000$ reactions. Finally, to ensure data integrity, a new conflict-resolution pipeline reconciles structures across sources, documenting input from curators. Our work is publicly available at https://github.com/ModelSEED/ModelSEEDDatabase.",
+      "journal": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkag1123",
+      "date": "2026-12-08",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1123/9201562?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6392,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1093/nar/gkag1123"
+      ],
+      "translation": {
+        "title": {
+          "hash": "121b461f1dea2917ec0e163cd412dca4d0af6e61196de499a8a5aefcb0589a6d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f491a4e9134c57c4dd3937dd364cc0e2221316f4d55b06607a86c7db2e963d69",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:47:55.151204+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ModelSEED生化学データベース 2026年更新版：マルチソース熱力学の格付け",
+      "abstract_ja": "要旨 ModelSEED生化学データベース（https://modelseed.org/biochem）は、代謝再構築のための基礎的な質量・電荷バランス調整済み反応ネットワークを提供している。本稿では、本データベースを${\\sim}46\\,000$個の化合物、${\\sim}37\\,000$個の代謝構造、および${\\sim}48\\,000$個の反応へと拡張した生化学分野の最新状況について報告する。我々は熱力学データの取り扱い手法を拡張し、複数のデータソースの導出、統合、およびより広範な研究コミュニティへの提示を可能にした。今回、複数の独立したソースに基づくpKa、反応エネルギー（およびそれぞれの不確かさ）、および反応方向の推定値を公表する。反応方向は、裏付けとなる根拠の強さに応じてゴールド、シルバー、またはブロンズの等級付けがなされており、これは大規模言語モデルのアンサンブルによる予測によって補完されている。これらの多様なソースにより、ユーザーは${\\sim}27,000$個の反応における方向性の一致または不一致を把握することが可能となる。最後に、データの整合性を確保するため、新たな競合解決パイプラインがソース間の構造を整合させ、キュレーターからの入力を記録する。本研究の成果は、https://github.com/ModelSEED/ModelSEEDDatabase で公開されている。",
+      "answer_journal": "Nucleic Acids Research",
+      "question_type": "published",
+      "options": [
+        "Environmental science and pollution research international",
+        "Tropical diseases, travel medicine and vaccines",
+        "Cell Reports Methods",
+        "Nucleic Acids Research"
+      ]
+    },
+    {
+      "id": "10.1093/nargab/lqag134",
+      "title": "scDeepVariant: a population-informed deep learning framework for germline variant calling in single-cell RNA sequencing data",
+      "abstract": "AbstractSingle-cell RNA sequencing (scRNA-seq) provides unprecedented resolution of cellular heterogeneity while also capturing information on germline genetic variation, but accurate variant calling remains limited by sparse coverage, allelic imbalance, and RNA-specific artifacts. Existing single-cell methods, including cellSNP, scAllele, and Monopogen, address some of these challenges, yet either suffer from low sensitivity and precision or rely on linkage disequilibrium (LD) priors that restrict performance on rare variants. Here, we introduce scDeepVariant (scDV), a deep learning-based framework adapted from DeepVariant and trained on paired whole-genome sequencing and single-nucleus RNA sequencing data. We show that scDV can be effectively trained on sparse single-cell data and that augmenting models with allele frequency information from gnomAD or the 1000 Genomes Project consistently improves performance. Across benchmarks, scDV with allele frequency channels achieved higher precision and recall than six-channel configurations, surpassing existing methods at coverage depths above 10$\\times$ and demonstrating a pronounced advantage in rare variant detection, where LD-based refinement is most limited. These results establish scDV as a complementary approach for recovering germline variants at loci supported by scRNA-seq reads when matched DNA-based assays are unavailable and highlight the broader value of integrating population-scale information into deep learning frameworks for transcriptomic variant calling.",
+      "journal": "NAR Genomics and Bioinformatics",
+      "doi": "10.1093/nargab/lqag134",
+      "date": "2026-12-08",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag134/9201563?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "RNA",
+          "framework",
+          "genome",
+          "sequencing"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "genom",
+            "genome",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 6394,
+      "collected_at": "2026-12-08T13:22:27.791346+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "https://academic.oup.com/rss/site_6220/4033.xml"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1093/nargab/lqag134"
+      ],
+      "translation": {
+        "title": {
+          "hash": "97119b0b05d5ddd1c06a11ee27c57262b4b7227b05dea24e493ace1620f8657f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7d3fdeb2f57831c1bd38cd4f3f44a1c8fac8225689c75c7cdac4272365e931fc",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "scDeepVariant: シングルセルRNAシーケンシングデータにおける生殖細胞系列バリアントコールのための集団情報に基づく深層学習フレームワーク",
+      "abstract_ja": "要旨シングルセルRNAシーケンシング（scRNA-seq）は、細胞の不均一性を前例のない解像度で解析すると同時に、生殖細胞系列の遺伝的変異に関する情報も捉えることができるが、正確なバリアントコールは、カバレッジの疎密度、アレル不均衡、およびRNA特有のアーティファクトによって依然として制限されている。cellSNP、scAllele、Monopogenを含む既存のシングルセル手法は、これらの課題の一部に対処しているが、感度や精度が低いか、あるいは希少バリアントにおける性能を制限する連鎖不平衡（LD）事前分布に依存している。本研究では、DeepVariantを応用し、ペアワイズ全ゲノムシーケンシングおよび単一核RNAシーケンシングデータで学習させた深層学習ベースのフレームワークであるscDeepVariant（scDV）を提案する。我々は、scDVが疎なシングルセルデータに対しても効果的に学習可能であること、およびgnomADや1000 Genomes Projectからのアレル頻度情報でモデルを拡張することで一貫して性能が向上することを示す。各種ベンチマークにおいて、アレル頻度チャネルを備えたscDVは、6チャネル構成よりも高い精度と再現率を達成し、カバレッジ深度が10$\\times$を超える領域で既存手法を上回ったほか、LDベースの精緻化が最も制限される希少バリアント検出において顕著な優位性を示した。これらの結果は、対応するDNAベースのアッセイが利用できない場合に、scRNA-seqリードによって支持される遺伝子座の生殖細胞系列バリアントを復元するための補完的なアプローチとしてscDVを確立するものであり、トランスクリプトームバリアントコールのための深層学習フレームワークに集団規模の情報を統合することのより広範な価値を浮き彫りにしている。",
+      "answer_journal": "NAR Genomics and Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Aquatic Microbial Ecology",
+        "NAR Genomics and Bioinformatics",
+        "Angewandte Chemie (International ed. in English)",
+        "Journal of agricultural and food chemistry"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC journals 4",
+          "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "brief-report",
+        "journal article"
+      ],
+      "id": "10.1128/aac.00579-26",
+      "title": "Dual-effective kinase inhibitors as potential treatment of giardiasis and cryptosporidiosis.",
+      "abstract": "A Bristol Myers Squibb library was screened to identify dual-active kinase inhibitors of Giardia and Cryptosporidium. Many compounds, particularly those with pyrrolopyrimidine cores, were active against both parasites. A 7H-pyrrolo[2,3-d]pyrimidin-2-amine inhibitor with favorable pharmacokinetic properties was effective in treating mice infected with Giardia or Cryptosporidium. Pharmacokinetic studies of the lower-gastrointestinal tract revealed effective concentrations of this compound in all sections. The finding suggests that kinase inhibitors could be developed as a dual-effective treatment for giardiasis/cryptosporidiosis.",
+      "journal": "Antimicrobial Agents and Chemotherapy",
+      "doi": "10.1128/aac.00579-26",
+      "date": "2026-11-10",
+      "authors": "Hulverson MA, Michaels SA, Tran LT, Prabakaran M, Choi R, Weible LJ, Shen Y, Robinson D, Barrett LK, Van Voorhis WC, Fan E, Ojo KK.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43007017",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13825965",
+      "pmid": "43007017",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 5315,
+      "collected_at": "2026-12-08T13:11:46.088317+00:00",
+      "collected_date": "2026-12-08",
+      "sources": [
+        "Europe PMC journals 4"
+      ],
+      "first_seen": "2026-12-08",
+      "related_dois": [
+        "10.1128/aac.00579-26"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b7a05a81d9c982ebe486ad6ab728a3f983e0f666fcbe224ba2e9175f76ffdae4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a77d7e826622a25d577e865a3b5b8b7277f308a94d4e51afa8c37d33b1b19793",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-08T13:44:31.983191+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ジアルジア症およびクリプトスポリジウム症の治療候補となる二重効果キナーゼ阻害剤。",
+      "abstract_ja": "ジアルジアおよびクリプトスポリジウムの二重活性キナーゼ阻害剤を同定するため、ブリストル・マイヤーズ スクイブ社のライブラリーを用いたスクリーニングを行った。多くの化合物、特にピロロピリミジン骨格を有する化合物が、両寄生虫に対して活性を示した。良好な薬物動態特性を有する7H-ピロロ[2,3-d]ピリミジン-2-アミン阻害剤は、ジアルジアまたはクリプトスポリジウムに感染したマウスの治療に有効であった。下部消化管における薬物動態試験では、すべての部位において本化合物の有効濃度が認められた。この知見は、キナーゼ阻害剤がジアルジア症／クリプトスポリジウム症に対する二重有効治療法として開発され得ることを示唆している。",
+      "answer_journal": "Antimicrobial Agents and Chemotherapy",
+      "question_type": "published",
+      "options": [
+        "European journal of medicinal chemistry",
+        "Antimicrobial Agents and Chemotherapy",
+        "Journal of immunotherapy and precision oncology",
+        "Yi chuan = Hereditas"
       ]
     }
   ],
