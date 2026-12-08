@@ -382923,5 +382923,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "UniProt: 2027年のユニバーサルタンパク質ナレッジベース",
     "abstract_ja": "要旨UniProt (https://www.uniprot.org/) の目的は、機能情報がアノテーションされた、包括的かつ高品質で自由に利用可能なタンパク質配列セットをユーザーに提供することである。配列データの急速な増加に対応するため、UniProtは、広範な分類学的およびタンパク質多様性の網羅性を維持しつつ冗長性を低減する、スケーラブルなリファレンスプロテオーム選択ワークフローを実装した。UniProtリリース 2026_03（2026年9月）には、18万4千種からなる1億5,000万件のタンパク質エントリが含まれている。UniProtKBは選定された190の外部リソースからのデータを相互リンクしており、専門家によるキュレーションによって、ヒト酵素およびトランスポーター、マイクロタンパク質、生物学的パスウェイ、および遺伝的バリアントに関する知見が拡充された。機能網羅性は、ルールベースの自動アノテーションシステムおよびProtein Natural Language Modelによってさらに拡張されており、それぞれ91,493,387件および26,857件のUniProtKB/TrEMBLエントリにアノテーションを付与している。また、アルツハイマー病バリアントに焦点を当てたキュレーションプロジェクトにおけるAIの有用性についても検討した。遺伝的変異、プロテオミクス、および免疫エピトープの大規模な統合により、ヒトおよびその他の種にわたるアノテーションがさらに充実した。最後に、Common Fund Data Ecosystemとの連携により、タンパク質中心のナレッジグラフと他のオミクスデータセットとの統合が可能となり、データセット横断的な解析、仮説生成、および生物学的発見が支援されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00859-26",
+    "title": "<i>In vitro</i> activity of manogepix against <i>Candida</i> spp. displaying elevated echinocandin MIC results.",
+    "abstract": "Fosmanogepix is the prodrug of manogepix, an antifungal agent with a novel mechanism of action targeting the cell wall anchoring protein Gwt1. Fosmanogepix is currently in a Phase 3 clinical trial for the treatment of candidemia and invasive candidiasis (CIC). Echinocandins are first-line recommendations for empiric treatment of CIC, but resistance rates are rising, particularly in Candida glabrata. Given its unique mechanism of action, manogepix might retain activity against Candida spp. isolates that are non-susceptible to echinocandins, although supporting data are limited. Here, we collected 129 Candida spp. isolates from worldwide surveillance testing between 2017 and 2024 that were either resistant or non-wild type (WT) to ≥1 echinocandin when applying the Clinical and Laboratory Standards Institute breakpoints or epidemiological cutoff values. Isolates included 74 C. glabrata, 19 C. albicans, 14 C. auris, 14 C. tropicalis, 3 C. dubliniensis, 2 C. guilliermondii, and 1 each of C. krusei, C. lusitaniae, and C. parapsilosis. Sequencing of the gene encoding the echinocandin target was performed in all isolates and 75/129 (58.1%) had ≥1 alteration in a hotspot region of FKS1 and/or FKS2. Manogepix maintained low minimum inhibitory concentrations (MICs) across all isolates with only one C. auris isolate with a MIC above the prior WT-upper limit-defined value of 0.03 mg/L. This isolate had an alteration in Tac1B but wild-type Gwt1. All isolates were WT for amphotericin B and fluconazole resistance varied depending on species from 0% to 100%. The continued clinical development of manogepix for the treatment of CIC is warranted, including against resistant isolates based on these data.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00859-26",
+    "date": "2026-11-10",
+    "authors": "Winkler ML, Kimbrough JH, Edeker S, Klauer A, Karr MH, Rhomberg P, Castanheira M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007029",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825972",
+    "pmid": "43007029",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5321,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00859-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ed5f8edb03ae8a00d28c420a4068a64ccde466b5d91d71f63655158a320f625e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e94ec56415769cd0e634f62972edeae62f1c42c43a31be1dc1c6e64b3753f4e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エキノカンジンMIC値が上昇した<i>Candida</i>属菌に対するマノゲピクスの<i>in vitro</i>活性",
+    "abstract_ja": "Fosmanogepixは、細胞壁アンカータンパク質Gwt1を標的とする新規作用機序を有する抗真菌薬manogepixのプロドラッグである。Fosmanogepixは現在、カンジダ血症および侵襲性カンジダ症（CIC）の治療を目的とした第3相臨床試験に供されている。エキノカンジン系薬剤はCICの経験的治療における第一選択薬であるが、特にCandida glabrataにおいて耐性率が上昇している。その独自の作用機序から、manogepixはエキノカンジン系薬剤に感受性を示さないCandida属分離株に対しても活性を維持する可能性があるが、裏付けとなるデータは限られている。本研究では、2017年から2024年にかけての世界的なサーベイランス検査で得られたCandida属分離株129株を収集した。これらの株は、臨床検査標準協会（CLIS）のブレイクポイントまたは疫学的カットオフ値を適用した結果、1種類以上のエキノカンジン系薬剤に対して耐性または非野生型（WT）であった。分離株の内訳は、C. glabrata 74株、C. albicans 19株、C. auris 14株、C. tropicalis 14株、C. dubliniensis 3株、C. guilliermondii 2株、およびC. krusei、C. lusitaniae、C. parapsilosisがそれぞれ1株であった。すべての分離株に対してエキノカンジン標的遺伝子のシーケンシングを行ったところ、129株中75株（58.1%）においてFKS1および/またはFKS2のホットスポット領域に1つ以上の変異が認められた。manogepixはすべての分離株において低い最小発育阻止濃度（MIC）を維持したが、C. aurisの1株のみが、従来のWT上限値として定義された0.03 mg/Lを超えるMICを示した。この分離株はTac1Bに変異を有していたが、Gwt1は野生型であった。すべての分離株はアンフォテリシンBに対してWTであり、フルコナゾール耐性は菌種により0%から100%まで幅があった。これらのデータに基づき、耐性分離株に対する治療を含め、CIC治療に向けたmanogepixの臨床開発を継続することは妥当である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1167",
+    "title": "miRNATissueAtlas 2027 update: exploring miRNA expression comparability across human, mouse, and macaque",
+    "abstract": "AbstractAs miRNAs are becoming medically relevant, translating their expression between physiological tissue and model organisms like M. mulatta, M. musculus, in vitro systems like cell lines and organoids becomes important. We make this explorable with our updated miRNATissueAtlas, by uniformly processing short read sequencing data available publicly and from our lab, extending the dataset to 76 917 samples (H. sapiens, M. musculus, and M. mulatta). For M. mulatta, an unprecedented breath of 49 tissues is represented. We included organoids for humans from five different tissues. Label harmonization allows comparison of homologous miRNA expression between H. sapiens and 17 and 39 organs for M. mulatta and M. musculus, respectively. We make this explorable across different biotypes such as physiological tissues, cell lines, and organoids. Adding to the 9 classes of non-coding RNA, we also quantify the emerging tRNA-derived fragment (tRFs) non-coding RNA class. As such, this also represents the largest corpus of tRF expression currently available, totaling 15 321 fragments from three species. We made quality control metrics explorable, to help wet-lab biologists conduct data-driven experimental design. Finally, we included an API to enable both programmatic access and retrieval augmented generation. The updated miRNATissueAtlas 2027 is freely available at https://web.ccb.uni-saarland.de/mirnatissueatlas_2027.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1167",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1167/9201565?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6391,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1167"
+    ],
+    "translation": {
+      "title": {
+        "hash": "152332d333d9ce5de168d5a1a885321aebc0fb4420d879c4fef6780327cb7978",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ebd2bb76b223ec49101c5ca43514ed76017a4a774c7d953a686a2565fac480d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "miRNATissueAtlas 2027アップデート：ヒト、マウス、マカクにおけるmiRNA発現の比較可能性の検討",
+    "abstract_ja": "要旨 miRNAの医学的な重要性が高まる中、生理組織とM. mulattaやM. musculusなどのモデル生物、および細胞株やオルガノイドといったin vitro系との間で、その発現をマッピングすることが重要となっている。我々は、公開データおよび当研究室で利用可能なショートリードシーケンシングデータを統一的に処理し、データセットを76,917サンプル（H. sapiens、M. musculus、M. mulatta）まで拡張することで、更新版のmiRNATissueAtlasを通じてこの解析を可能にした。M. mulattaについては、前例のない49種類の組織が網羅されている。また、5種類の異なる組織由来のヒトオルガノイドを含めた。ラベルの統一化により、H. sapiensと、M. mulattaおよびM. musculusのそれぞれ17個および39個の臓器との間で、相同なmiRNAの発現を比較することが可能となった。これにより、生理組織、細胞株、オルガノイドといった異なるバイオタイプにわたる解析を実現している。9種類の非コードRNAクラスに加え、新たに出現したtRNA由来フラグメント（tRFs）非コードRNAクラスの定量化も行った。これにより、3種から計15,321個のフラグメントを含む、現在利用可能な最大規模のtRF発現コーパスが構築された。さらに、ウェットラボの生物学者がデータ駆動型の実験設計を行えるよう、品質管理指標を利用可能にした。最後に、プログラムによるアクセスと検索拡張生成の両方を可能にするAPIを導入した。更新版のmiRNATissueAtlas 2027は、https://web.ccb.uni-saarland.de/mirnatissueatlas_2027 にて無料で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "clinical trial, phase i",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00961-26",
+    "title": "SCY-247, a second-generation triterpenoid antifungal, shows low risk for clinically meaningful interactions with CYP3A4 substrates: results from a phase 1 midazolam drug-drug interaction study.",
+    "abstract": "SCY-247, an oral and intravenous second-generation triterpenoid antifungal, is being developed for treatment and prevention of invasive fungal infections caused by Candida, Aspergillus, and Pneumocystis species. In vitro studies indicated that SCY-247 is metabolized by cytochrome P450 (CYP) 3A4 and 3A5 and that SCY-247 has a lowered potential for CYP450-mediated drug-drug interactions compared with azoles. This phase 1 study in 12 healthy adult participants evaluated the effect of supra-therapeutic repeated doses of SCY-247 on the pharmacokinetics of midazolam, a sensitive substrate of CYP3A4. Participants received midazolam 2 mg oral solution once daily on Day 1 and Day 8. A loading dose of oral SCY-247 300 mg twice daily was administered on Day 3, followed by maintenance dosing of oral SCY-247 300 mg once daily on Days 4 to 9 (for a total of 7 days of SCY-247 dosing). When co-administered with midazolam, SCY-247 was well tolerated in healthy participants, and there were no serious or severe treatment-emergent adverse events. Geometric mean ratios (with and without SCY-247) for the maximum plasma concentration (Cmax) and area under the plasma concentration-time curve from 0 to infinity (AUC0-inf) were 1.26 and 1.44, respectively, classifying SCY-247 as a weak CYP3A4 inhibitor using regulatory criteria. Therefore, SCY-247 displayed weak inhibition of CYP3A4 at supra-therapeutic doses of 300 mg daily, in contrast to posaconazole and voriconazole, which are strong CYP3A4 inhibitors, and isavuconazole, a moderate CYP3A4 inhibitor. These data are supportive of improved clinical management for CYP3A4 drug-drug interactions with SCY-247 when compared to azoles, particularly relevant in the prophylaxis setting.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00961-26",
+    "date": "2026-11-09",
+    "authors": "Wring S, Argent C, Murphy G, Angulo D, Middle M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002077",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825962",
+    "pmid": "43002077",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5320,
+    "collected_at": "2026-12-08T13:11:46.088317+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1128/aac.00961-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "30daedb154ec7cb940a7fb5232789c183546b60f6414bd1137b0b9a3ca7a4c46",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0e17630e16cf8305454b5e3e7b05da36cb8398f22e50991c68a807bf5ed8302d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "第2世代トリテルペノイド系抗真菌薬であるSCY-247は、CYP3A4基質との臨床的に意義のある相互作用のリスクが低いことが示された：第1相ミダゾラム薬物相互作用試験の結果。",
+    "abstract_ja": "経口および静脈内投与用の第2世代トリテルペノイド系抗真菌薬であるSCY-247は、カンジダ属、アスペルギルス属、およびニューモシスチス属菌による侵襲性真菌感染症の治療および予防を目的として開発されている。in vitro試験により、SCY-247はシトクロムP450（CYP）3A4および3A5によって代謝されること、ならびにアゾール系薬剤と比較してCYP450介在性の薬物相互作用の可能性が低いことが示された。健常成人被験者12例を対象とした本第1相試験では、SCY-247の治療域を超える反復投与が、CYP3A4の感受性基質であるミダゾラムの薬物動態に及ぼす影響を評価した。被験者には、1日目および8日目にミダゾラム2 mg経口液を1日1回投与した。3日目にはSCY-247経口剤300 mgを1日2回投与する負荷量を投与し、続いて4～9日目にSCY-247経口剤300 mgを1日1回維持投与した（SCY-247の投与期間は計7日間）。ミダゾラムとの併用において、SCY-247は健常被験者で忍容性が良好であり、重篤または重度の治療下発現有害事象は認められなかった。最高血漿中濃度（Cmax）および0から無限大までの血漿中濃度-時間曲線下面積（AUC0-inf）の幾何平均比（SCY-247投与時および非投与時）は、それぞれ1.26および1.44であり、規制基準に基づきSCY-247は弱CYP3A4阻害薬に分類される。したがって、SCY-247は、強CYP3A4阻害薬であるポサコナゾールおよびボリコナゾール、ならびに中等度CYP3A4阻害薬であるイサブコナゾールとは対照的に、1日300 mgの治療域を超える用量において弱いCYP3A4阻害作用を示した。これらのデータは、アゾール系薬剤と比較して、SCY-247によるCYP3A4薬物相互作用の臨床管理が改善されることを支持するものであり、特に予防投与の場面で有用である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1123",
+    "title": "The ModelSEED Biochemistry Database, 2026 update: grading multi-source thermodynamics",
+    "abstract": "AbstractThe ModelSEED Biochemistry Database (https://modelseed.org/biochem) supplies foundational mass- and charge-balanced reaction networks for metabolic reconstructions. Here, we present an update on the biochemistry where the database has been expanded to ${\\sim}46\\,000$ compounds, featuring ${\\sim}37\\,000$ metabolic structures, and ${\\sim}48\\,000$ reactions. We expanded our approach for handling thermodynamic data, enabling multiple sources of data to be derived, integrated, and presented to the wider research community. We now publish predictions of pKa, reaction energy (and respective uncertainties), and estimates of reaction direction from multiple independent sources. Reaction directions are graded gold, silver, or bronze according to the strength of supporting evidence, which is complemented by the prediction from an ensemble of large language models. These diverse sources empower users to understand agreements or discrepancies in directionality for ${\\sim}27,000$ reactions. Finally, to ensure data integrity, a new conflict-resolution pipeline reconciles structures across sources, documenting input from curators. Our work is publicly available at https://github.com/ModelSEED/ModelSEEDDatabase.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1123",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1123/9201562?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6392,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1123"
+    ],
+    "translation": {
+      "title": {
+        "hash": "121b461f1dea2917ec0e163cd412dca4d0af6e61196de499a8a5aefcb0589a6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f491a4e9134c57c4dd3937dd364cc0e2221316f4d55b06607a86c7db2e963d69",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:47:55.151204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ModelSEED生化学データベース 2026年更新版：マルチソース熱力学の格付け",
+    "abstract_ja": "要旨 ModelSEED生化学データベース（https://modelseed.org/biochem）は、代謝再構築のための基礎的な質量・電荷バランス調整済み反応ネットワークを提供している。本稿では、本データベースを${\\sim}46\\,000$個の化合物、${\\sim}37\\,000$個の代謝構造、および${\\sim}48\\,000$個の反応へと拡張した生化学分野の最新状況について報告する。我々は熱力学データの取り扱い手法を拡張し、複数のデータソースの導出、統合、およびより広範な研究コミュニティへの提示を可能にした。今回、複数の独立したソースに基づくpKa、反応エネルギー（およびそれぞれの不確かさ）、および反応方向の推定値を公表する。反応方向は、裏付けとなる根拠の強さに応じてゴールド、シルバー、またはブロンズの等級付けがなされており、これは大規模言語モデルのアンサンブルによる予測によって補完されている。これらの多様なソースにより、ユーザーは${\\sim}27,000$個の反応における方向性の一致または不一致を把握することが可能となる。最後に、データの整合性を確保するため、新たな競合解決パイプラインがソース間の構造を整合させ、キュレーターからの入力を記録する。本研究の成果は、https://github.com/ModelSEED/ModelSEEDDatabase で公開されている。"
   }
 ]
