@@ -379107,7 +379107,7 @@
   {
     "id": "10.64898/2026.12.03.770509",
     "title": "Platform-agnostic comprehensive cancer genome analysis with integrated open-source tools using oncoanalyser",
-    "abstract": "Whole-genome and transcriptome sequencing increasingly drive cancer research and diagnostics, yet somatic analysis relies on fragmented single-purpose tools or closed solutions tuned to one sequencing chemistry. Here we describe a suite of open-source interoperating tools, wrapped in the nf-core oncoanalyser pipeline, for comprehensive analysis of tumour DNA and RNA. The tools call all somatic and germline variant classes; resolve purity, ploidy, complex rearrangements and biallelic drivers; and characterize mutational signatures, MSI, TMB, HRD, HLA type and loss, neoepitopes, immune repertoires, telomere length, viral integration and tissue of origin. Sample-specific error models allow identical callers and settings for Illumina, Ultima Genomics and Roche sequencing data, where 93% of SNVs were shared across platforms, with small-variant F1 scores of 0.84-0.97 on the HG008 truth set. Tumour-only, FFPE, panel and ctDNA modes broaden its use. The pipeline is suited to legacy cohort standardization at scale and routine interpretation of cancer genomes, supporting clinical diagnostics and precision oncology research.",
+    "abstract": "Whole-genome and transcriptome sequencing increasingly drive cancer research and diagnostics, yet somatic analysis relies on fragmented single-purpose tools or closed solutions tuned to one sequencing chemistry. We describe a suite of interoperating open-source tools, wrapped in the Nextflow oncoanalyser pipeline, for comprehensive tumour DNA and RNA analysis. The tools call all somatic and germline variant classes; resolve purity, ploidy, complex rearrangements and biallelic drivers; and characterize mutational signatures, MSI, TMB, HRD, HLA type and loss, neoepitopes, immune repertoires, telomere length, viral integration and tissue of origin. Sample-specific error models allow identical callers and settings for Illumina, Ultima Genomics and Roche data. 93% of SNVs in 6 cell lines were shared across platforms and small-variant F1 scores on the HG008 truth set were 0.84-0.97. We demonstrate utility for paired tumour-normal, tumour-only, FFPE, panel and ctDNA modes. The pipeline suits large-scale cohort standardization and routine interpretation of cancer genomes, supporting clinical diagnostics and precision oncology research.",
     "journal": "",
     "doi": "10.64898/2026.12.03.770509",
     "date": "2026-12-05",
@@ -379167,15 +379167,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "6fceae2a1c0c9e472f69ed30519f7f56d419dbecc120231f413a40cbfaa2073a",
+        "hash": "e533bb17821eecfb97b602f66a369a27ac0be56d08a91811b990a43a82307c48",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-06T02:16:00.313076+00:00",
+        "date": "2026-12-08T02:45:35.227085+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "oncoanalyserを用いたオープンソースツール統合によるプラットフォーム非依存の包括的がんゲノム解析",
-    "abstract_ja": "全ゲノムおよびトランスクリプトームシーケンシングががん研究や診断においてますます重要な役割を果たすようになっているが、体細胞解析は、断片的な単一目的ツールや、特定のシーケンシング化学法に最適化されたクローズドソリューションに依存している。本稿では、腫瘍DNAおよびRNAの包括的解析を目的として、nf-core oncoanalyserパイプラインに組み込まれた、オープンソースの相互運用可能なツール群について述べる。これらのツールは、すべての体細胞および生殖細胞系列のバリアントクラスをコールし、純度、倍数性、複雑な再構成、およびバイアレルドライバーを解析するとともに、変異シグネチャー、MSI、TMB、HRD、HLA型および喪失、ネオエピトープ、免疫レパトア、テロメア長、ウイルス組み込み、および由来組織を特性評価する。サンプル固有のエラーモデルにより、Illumina、Ultima Genomics、およびRocheのシーケンシングデータに対して同一のコーラーと設定を適用することが可能であり、プラットフォーム間でSNVの93%が共通し、HG008トゥルースセットにおける小バリアントのF1スコアは0.84～0.97であった。腫瘍のみ、FFPE、パネル、およびctDNAモードにより、その利用範囲が拡大する。本パイプラインは、大規模なレガシーコホートの標準化やがんゲノムのルーチン的な解釈に適しており、臨床診断および精密腫瘍学研究を支援する。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "全ゲノムおよびトランスクリプトームシーケンシングががん研究や診断においてますます重要な役割を果たすようになっているが、体細胞解析は、断片的な単一目的ツールや、特定のシーケンシング化学法に最適化されたクローズドソリューションに依存している。本稿では、包括的な腫瘍DNAおよびRNA解析のために、Nextflow oncoanalyserパイプラインに組み込まれた、相互運用可能なオープンソースツール群について述べる。これらのツールは、すべての体細胞および生殖細胞系列のバリアントクラスをコールし、純度、倍数性、複雑な再構成、およびバイアレルドライバーを解析するとともに、変異シグネチャー、MSI、TMB、HRD、HLA型および喪失、ネオエピトープ、免疫レパトア、テロメア長、ウイルス組み込み、および組織由来を特性評価する。サンプル固有のエラーモデルにより、Illumina、Ultima Genomics、およびRocheのデータに対して同一のコーラーと設定を適用することが可能である。6つの細胞株におけるSNVの93%がプラットフォーム間で共通しており、HG008トゥルースセットにおける小バリアントのF1スコアは0.84～0.97であった。我々は、腫瘍・正常ペア、腫瘍単独、FFPE、パネル、およびctDNAモードにおける有用性を実証する。本パイプラインは、大規模なコホートの標準化およびがんゲノムのルーチン解析に適しており、臨床診断および精密腫瘍学研究を支援する。"
   },
   {
     "id": "10.64898/2026.12.05.771249",
