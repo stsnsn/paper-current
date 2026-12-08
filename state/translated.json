@@ -13689,73 +13689,6 @@
     "discovery": []
   },
   {
-    "id": "10.1093/femsml/uqag033",
-    "title": "Characterization of syntons across bacterial genomes using non-redundant genomic contexts.",
-    "abstract": "Bacterial genomes are dynamic, shaped by gene gain, loss, and horizontal transfer; yet selection preserves the colocalization of functionally coupled genes into recurrent modules known as syntons. Many large-scale approaches do not explicitly account for phylogenetic relatedness between genomes which can inflate support for associations that are simply shared by close relatives. To address this, we introduce a scalable framework that clusters gene-family occurrences by genomic neighborhood and counts co-occurrences across distinct genomic contexts, reducing redundancy from vertical inheritance and uneven database sampling without explicit phylogenetic reconstruction. Applied to 32 791 RefSeq genomes comprising 123 million genes, this approach identifies 15 million syntons across 779 000 synton families, characterizing their diversity and revealing structured associations among antiphage defense systems. Leveraging this context-aware framework, we also introduce context residual entropy to quantify gene families neighborhood variability. By prioritizing independent evolutionary events over redundant genome-level counts, our approach provides a scalable, phylogenetic tree-free view of modular organization across bacterial genomes.",
-    "journal": "microLife",
-    "doi": "10.1093/femsml/uqag033",
-    "date": "2026-09-08",
-    "authors": "Hervé A, Cury J, Bernheim A.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42840438",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "evolution",
-          "phylogen"
-        ],
-        "evolution": [
-          "evolution",
-          "evolutionary",
-          "phylogenetic"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1093/femsml/uqag033"
-    ],
-    "translation": {
-      "title": {
-        "hash": "5713f213676c2ba8f5ed91742bd81e608322ec9911b9c844e29c676d16f5b578",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-05T21:44:02.852420+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "220e5f6709abaf053a376f3c6d28bf56490e980e62128af7e6c974ad500d1ed6",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-05T21:44:02.852420+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "非冗長なゲノムコンテキストを用いた細菌ゲノムにおけるシントンの特性解析",
-    "abstract_ja": "細菌ゲノムは、遺伝子の獲得、喪失、および水平伝播によって形作られる動的なものである。しかし、選択作用により、機能的に共役した遺伝子がシントンと呼ばれる反復的なモジュールへと共局在する構造が維持されている。多くの大規模手法では、ゲノム間の系統的関連性が明示的に考慮されておらず、その結果、単に近縁種間で共有されているに過ぎない関連性への支持が過大評価されることがある。この課題に対処するため、本研究では、ゲノム近傍に基づいて遺伝子ファミリーの出現をクラスタリングし、異なるゲノムコンテキストにおける共起回数をカウントすることで、明示的な系統再構築を行うことなく、垂直遺伝や不均一なデータベースサンプリングによる冗長性を低減するスケーラブルなフレームワークを提案する。1億2,300万個の遺伝子を含む32,791件のRefSeqゲノムに適用した結果、本手法は77万9,000のシントンファミリーにわたって1,500万個のシントンを同定し、その多様性を特性評価するとともに、抗ファージ防御システム間の構造化された関連性を明らかにした。このコンテキスト認識型フレームワークを活用し、さらに遺伝子ファミリーの近傍変動性を定量化するためのコンテキスト残差エントロピーを導入した。冗長なゲノムレベルのカウントよりも独立した進化事象を優先することで、本手法は細菌ゲノム全体におけるモジュール組織化について、スケーラブルで系統樹に依存しない視点を提供する。",
-    "discovery": []
-  },
-  {
     "id": "epmc:PMC:PMC13659003",
     "title": "Data-Driven Virus Discovery with Virushunter and Virusgatherer",
     "abstract": "",
@@ -58948,64 +58881,6 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "熱水レジームは、垂直プロファイル全域にわたる微生物叢パターンと、高山永久凍土の劣化に対するその応答を制御している。",
     "abstract_ja": "気候温暖化に伴う永久凍土の劣化に関連する生物地球化学的循環および潜在的なバイオセーフティ上のリスクを理解する上で、垂直プロファイルにわたる微生物叢の解明は極めて重要である。しかし、青海・チベット高原において、劣化に応答した主要なプロファイル層における微生物叢パターンに関する知見は依然として限られている。劣化勾配に沿って採取された深度15mの高山永久凍土コア6本、計150サンプルから得られたメタゲノムデータを用い、活性層、凍結フリンジ層、および凍結層を含む異なる主層にわたる微生物群集構造と機能的ポテンシャルを解析した。その結果、回収された微生物および機能的多様性はプロファイル深度とともに減少し、永久凍土の劣化に伴い活性層においてのみ低下することが明らかになった。興味深いことに、劣化に伴い、凍結フリンジ層ではPithoviridae、Caulimoviridae、および付着・バイオフィルム形成・免疫調節に関連する病原因子が濃縮され、同時にLavidaviridaeの相対存在量も増加した。劣化勾配に沿って、活性層では糖質分解活性酵素の多様性が減少した一方、活性層および凍結フリンジ層では、亜硝酸還元酵素遺伝子と亜酸化窒素還元酵素遺伝子の比が上昇した。熱水レジームが、垂直プロファイルおよび劣化勾配に沿った微生物叢分布を規定する主要な制御要因として浮かび上がった。特筆すべきは、熱水特性と微生物叢特性が共同して劣化過程における炭素・窒素の喪失を調節していたことである。以上の知見を総合すると、地球温暖化下における永久凍土の劣化に関する微生物叢パターン、炭素・窒素の喪失、およびバイオセキュリティについて極めて重要な洞察が得られる。",
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-76355-0",
-    "title": "Deep learning recognises antibiotic modes of action from brightfield images.",
-    "abstract": "The antimicrobial resistance crisis urgently calls for antibiotics with novel modes of action (MoAs). While growth inhibition assays can identify antibiotic molecules, they miss promising compounds below inhibitory concentrations and cannot reveal their MoA. Imaging-based profiling of drug-treated bacteria can inform on MoA, but current approaches generally require fluorescent labelling and/or inhibitory concentrations and it remains unclear whether compounds with novel MoAs can be robustly detected. Here, we demonstrate a deep learning approach to recognise antibiotic MoAs from unlabelled images. We train a convolutional neural network to predict treatment conditions from brightfield images of Escherichia coli exposed to antibiotics covering eight MoAs. Our approach can detect drug exposure at subinhibitory concentrations and allows near-perfect MoA recognition, even when trained on only eight images per treatment condition. Previously unseen compounds are assigned to their correct MoA with good accuracy if the MoA is represented in the training data, and our method can robustly detect MoA novelty in five out of six considered MoAs, enabling microscopy-based identification of new antibiotic classes. We also achieve near-perfect MoA recognition in Klebsiella pneumoniae, suggesting applicability to other species. Our approach complements growth inhibition assays and is poised to improve the search for innovative antibiotic compounds.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-76355-0",
-    "date": "2026-09-08",
-    "authors": "Krentzel D, Kho K, Petit J, Mahtal N, Delerue T, Huber ME, Zettor A, Chiaravalli J, Shorte SL, Brönstrup M, Wehenkel AM, Boneca IG, Zimmer C.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42860392",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "Escherichia",
-        "bacteria"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-76355-0"
-    ],
-    "translation": {
-      "title": {
-        "hash": "fbcb9b60496ff02ef0f346f0bf413b07e9e1f180d99cfb4293a256ada3b90569",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:15:03.023642+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "e20bd5ede19f35f5ed35f18b34bc39dda162ec939b51e47a03019e178c2b3ab9",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:15:03.023642+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "深層学習は、明視野画像から抗生物質の作用機序を認識する。",
-    "abstract_ja": "薬剤耐性危機により、新規作用機序（MoA）を有する抗生物質が急務となっている。増殖抑制アッセイによって抗生物質分子を同定することは可能だが、阻害濃度未満の有望な化合物を見逃すとともに、そのMoAを明らかにすることはできない。薬剤処理細菌のイメージングに基づくプロファイリングはMoAに関する知見をもたらし得るが、現行の手法では一般に蛍光標識および／または阻害濃度が必要であり、新規MoAを有する化合物を確実に検出できるかは依然として不明である。本研究では、ラベル未付与画像から抗生物質のMoAを認識する深層学習アプローチを提案する。我々は、8種類のMoAを網羅する、抗生物質に曝露された大腸菌（Escherichia coli）の明視野画像から、処理条件を予測するように畳み込みニューラルネットワークを訓練した。本手法は阻害濃度未満の濃度での薬剤曝露を検出でき、1つの処理条件につきわずか8枚の画像のみで訓練した場合でも、ほぼ完璧なMoA認識が可能である。学習データにMoAが表現されていれば、これまで未見の化合物も良好な精度で正しいMoAに割り当てられ、また本手法は、検討した6種類のMoAのうち5種類においてMoAの新規性を確実に検出でき、顕微鏡を用いた新たな抗生物質クラスの同定を可能にする。さらに、肺炎桿菌（Klebsiella pneumoniae）においてもほぼ完璧なMoA認識を達成しており、他の種への適用可能性が示唆される。本アプローチは増殖抑制アッセイを補完するものであり、革新的な抗生物質化合物の探索を向上させることが期待される。",
     "discovery": []
   },
   {

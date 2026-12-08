@@ -10809,66 +10809,6 @@
     "discovery": []
   },
   {
-    "id": "10.1093/femsml/uqag033",
-    "title": "Characterization of syntons across bacterial genomes using non-redundant genomic contexts.",
-    "abstract": "Bacterial genomes are dynamic, shaped by gene gain, loss, and horizontal transfer; yet selection preserves the colocalization of functionally coupled genes into recurrent modules known as syntons. Many large-scale approaches do not explicitly account for phylogenetic relatedness between genomes which can inflate support for associations that are simply shared by close relatives. To address this, we introduce a scalable framework that clusters gene-family occurrences by genomic neighborhood and counts co-occurrences across distinct genomic contexts, reducing redundancy from vertical inheritance and uneven database sampling without explicit phylogenetic reconstruction. Applied to 32 791 RefSeq genomes comprising 123 million genes, this approach identifies 15 million syntons across 779 000 synton families, characterizing their diversity and revealing structured associations among antiphage defense systems. Leveraging this context-aware framework, we also introduce context residual entropy to quantify gene families neighborhood variability. By prioritizing independent evolutionary events over redundant genome-level counts, our approach provides a scalable, phylogenetic tree-free view of modular organization across bacterial genomes.",
-    "journal": "microLife",
-    "doi": "10.1093/femsml/uqag033",
-    "date": "2026-09-08",
-    "authors": "Hervé A, Cury J, Bernheim A.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42840438",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "database",
-        "framework",
-        "gene",
-        "genomic",
-        "phylogenetic"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "evolution",
-          "genom",
-          "genome",
-          "genomic",
-          "phylogen",
-          "phylogenetic"
-        ],
-        "evolution": [
-          "evolution",
-          "evolutionary",
-          "phylogenetic"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1093/femsml/uqag033"
-    ],
-    "collection_order": 221,
-    "discovery": []
-  },
-  {
     "id": "epmc:PMC:PMC13659003",
     "title": "Data-Driven Virus Discovery with Virushunter and Virusgatherer",
     "abstract": "",
@@ -45835,48 +45775,6 @@
       "10.1038/s41467-026-77448-6"
     ],
     "collection_order": 1014,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-76355-0",
-    "title": "Deep learning recognises antibiotic modes of action from brightfield images.",
-    "abstract": "The antimicrobial resistance crisis urgently calls for antibiotics with novel modes of action (MoAs). While growth inhibition assays can identify antibiotic molecules, they miss promising compounds below inhibitory concentrations and cannot reveal their MoA. Imaging-based profiling of drug-treated bacteria can inform on MoA, but current approaches generally require fluorescent labelling and/or inhibitory concentrations and it remains unclear whether compounds with novel MoAs can be robustly detected. Here, we demonstrate a deep learning approach to recognise antibiotic MoAs from unlabelled images. We train a convolutional neural network to predict treatment conditions from brightfield images of Escherichia coli exposed to antibiotics covering eight MoAs. Our approach can detect drug exposure at subinhibitory concentrations and allows near-perfect MoA recognition, even when trained on only eight images per treatment condition. Previously unseen compounds are assigned to their correct MoA with good accuracy if the MoA is represented in the training data, and our method can robustly detect MoA novelty in five out of six considered MoAs, enabling microscopy-based identification of new antibiotic classes. We also achieve near-perfect MoA recognition in Klebsiella pneumoniae, suggesting applicability to other species. Our approach complements growth inhibition assays and is poised to improve the search for innovative antibiotic compounds.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-76355-0",
-    "date": "2026-09-08",
-    "authors": "Krentzel D, Kho K, Petit J, Mahtal N, Delerue T, Huber ME, Zettor A, Chiaravalli J, Shorte SL, Brönstrup M, Wehenkel AM, Boneca IG, Zimmer C.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42860392",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Escherichia",
-        "bacteria"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-76355-0"
-    ],
-    "collection_order": 1015,
     "discovery": []
   },
   {
@@ -573426,6 +573324,182 @@
     "first_seen": "2026-12-07",
     "related_dois": [
       "10.1186/s42523-026-00664-4"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2634836123",
+    "title": "When climate change does not make history.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2634836123",
+    "date": "2026-11-09",
+    "authors": "Andrus CFT.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002687",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43002687",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5304,
+    "collected_at": "2026-12-08T01:57:51.512314+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1073/pnas.2634836123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag656",
+    "title": "PheScape: dissecting multiscale phenotypic landscapes of spatial niches via diffusion bridge and hierarchical alignment of unmatched samples.",
+    "abstract": "Spatial multiomics integration has advanced the joint interpretation of tissue ecosystems and clinical outcomes. However, challenges such as distribution heterogeneity and limited sample correspondence across omics layers impede the construction of clinically interpretable phenotypic landscapes. Here, we propose PheScape, a diffusion framework that bridges multisource transcriptomics of unmatched samples to construct spatially resolved phenotypic landscapes of tissue niches. Specifically, PheScape aggregates information across transcriptomics via hierarchical distribution matching in latent space. Then, PheScape aligns unmatched samples by generating spatial anchors via a soft correspondence strategy coupled with geometric harmonization, which projects phenotypic information onto spatial niches. PheScape identifies Alzheimer-associated vulnerable niches co-localized with microglial activation, alongside hepatocellular niches with distinct survival outcomes and tertiary lymphoid structures-associated niches with prognosis-correlated spatial gradients. It further scores spatial niches by clinical stage in oral cancer and spatially resolved cisplatin sensitivity in ovarian cancer, linking differentiation heterogeneity to disease progression and revealing subclone-specific prognosis across tumor niches. These findings are validated by manual annotations and independent clinical evidence. Notably, PheScape excels at integrating unmatched multisource transcriptomics through its diffusion-based projection mechanism and facilitates spatial niche delineation, cellular composition inference, and prognosis association, making it a valuable tool for transcriptomics studies.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag656",
+    "date": "2026-11-01",
+    "authors": "Hu Y, Yang Q, Chen L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111271",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817915",
+    "pmid": "43111271",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5305,
+    "collected_at": "2026-12-08T01:57:51.512314+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bib/bbag656"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag653",
+    "title": "Interpretable anticancer drug response prediction in cell lines with tissue-specific gene weighting.",
+    "abstract": "Accurate prediction of anticancer drug response from molecular profiles is central to precision oncology, yet existing deep learning models typically ignore tissue-specific gene expression patterns and rely on post-hoc explanation methods, limiting both biological insight and clinical utility. Here, we propose a tissue-aware framework that integrates tissue-specific gene weighting derived via the Rank of Outlier in K-statistics algorithm with cross-attention-based multimodal learning. By reweighting gene expression according to tissue-specific patterns, this approach explicitly encodes tissue context into the prediction pipeline. On Genomics of Drug Sensitivity in Cancer benchmarks (114 215 pairs, 181 drugs, and 682 cell lines) under the pair-level transductive split, the model achieves ${R}^2$ = 0.947 (Pearson's r = 0.977), outperforming all reproduced baselines by a wide margin ($\\Delta{R}^2$ ≥ 0.132). Exploratory gene-importance analysis recovers known drug response determinants (e.g. BRAF at rank #2 of 35 830 combined genomic features for Dabrafenib; P < 10-4). A separate six tissue control study reduced mean squared error by 21.0% relative to unweighted inputs, with improvements in all six tissues across three seeds. These results demonstrate that, under the transductive evaluation in cancer cell lines, incorporating biological structure into model design yields pharmacogenomic models that are both highly accurate and interpretable through post-hoc, drug-conditioned gene-importance rankings. Source code is freely available at https://github.com/born-june04/drug-response-prediction.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag653",
+    "date": "2026-11-01",
+    "authors": "Lee J, Seo J, Ko Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43084576",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13801335",
+    "pmid": "43084576",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "framework",
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5306,
+    "collected_at": "2026-12-08T01:57:51.512314+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/bib/bbag653"
     ]
   }
 ]
