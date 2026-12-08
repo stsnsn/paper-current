@@ -381790,5 +381790,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ターボット（Scophthalmus maximus）におけるファージ耐性Aeromonas salmonicida感染制御のための連続的適応進化型ファージカクテル",
     "abstract_ja": "要旨ファージ療法は、水産養殖における有望な抗生物質の代替手段となり得る。しかし、水圏環境におけるファージへの継続的な曝露は、ファージ耐性菌変異体の出現を招く可能性があり、それによってファージ療法の有効性が損なわれる。本研究では、Aeromonas salmonicida (A. salmonicida) 株AS01とその特異的ファージZHFを用いて継続的な適応共進化を行い、5株の耐性変異体（RB1-5）と5株の進化型ファージ（EP1-5）を得た。これらのEPは、主に対応するファージ耐性変異体を標的としており、AS01や他のRBに対する交差反応性は限定的であった。さらに、尾部タンパク質をコードする遺伝子座において高い頻度の変異が認められた。また、事前進化させたファージカクテルは、祖先ファージZHFや個々の進化型ファージと比較して、野生型AS01株およびファージ耐性菌の双方に対してより優れた静菌活性を示し、模擬水圏環境においてより高い殺菌能を有することを明らかにした。加えて、ターボットを用いた外傷性浸漬モデルによりファージカクテルのin vivo評価を行ったところ、EPを含むファージカクテルが、As-RBs（AS01とファージ耐性変異体の混合物）からターボットを有意に保護することが認められた。総じて、これらの知見は、事前進化させたファージカクテルがターボットにおけるファージ耐性菌感染を制御する可能性を示しており、これにより水産養殖におけるファージ療法の適用が促進される。"
+  },
+  {
+    "id": "10.1093/femsec/fiag135",
+    "title": "Cyanobacterial–phage population and cyanotoxin dynamics in a four-year riverine environmental study",
+    "abstract": "AbstractAquatic ecosystems worldwide are threatened by cyanobacterial blooms fueled by eutrophication and warming waters driven by the climate crisis. Cyanobacterial blooms of toxin-producing Microcystis aeruginosa are repeatedly observed in the temperate river Moselle. Biological control mechanisms such as phages specifically infecting cyanobacteria (cyanophages) are being discussed as potential regulators of such harmful blooms. We investigated the population dynamics of Microcystis and Ma-LMM01-like cyanophages in the Moselle using ddPCR quantification over a four-year period (2020-23). The toxigenic potential of Microcystis was assessed by quantifying the microcystin synthetase gene mcyE alongside microcystin measurements. Quantification of Microcystis using a specific 16S-rRNA marker (Mic-16S) revealed a continuous presence, even during non-bloom seasons, with peak abundance and bloom formation in late summer of 2020 and 2022. Particle-associated (>0.45 µm) copies of the Ma-LMM01-like phage marker gene g91 generally followed the Microcystis host seasonally and longitudinally, with a significant positive correlation. Likewise, the mcyE gene quantity showed a significant positive correlation with both Mic-16S and microcystin concentrations, suggesting mcyE quantification as a promising complementary tool for toxin risk assessment in fluvial systems. Together, these findings indicate persistent co-occurrence of Microcystis and Ma-LMM01-like phages but provide no evidence for phage-driven bloom collapse.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag135",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag135/9200939?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6377,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsec/fiag135"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c2b9bed85ffc56daeef3291d756a157221d649f892b68f3f9b1c284fc13ebf58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c62e49195b55d5b5d2205c241a595fc6129b7e271acd63fc8abdca62c6b1899d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "4年間にわたる河川環境調査におけるシアノバクテリア・ファージ集団とシアノトキシンの動態",
+    "abstract_ja": "要旨 世界中の水圏生態系は、富栄養化および気候危機に伴う水温上昇によって促進されるシアノバクテリアの大発生による脅威にさらされている。温帯河川のモーゼル川では、毒素産生菌であるMicrocystis aeruginosaのシアノバクテリア大発生が繰り返し観察されている。ファージが特異的にシアノバクテリアに感染する（シアノファージ）といった生物学的制御機構が、こうした有害な大発生の潜在的な調節因子として議論されている。我々は、4年間（2020-23年）にわたるddPCR定量法を用いて、モーゼル川におけるMicrocystisおよびMa-LMM01様シアノファージの個体群動態を調査した。Microcystisの毒素産生能は、マイクロシスチンの測定と併せて、マイクロシスチン合成酵素遺伝子mcyEを定量することで評価した。特異的な16S-rRNAマーカー（Mic-16S）を用いたMicrocystisの定量により、大発生のない季節においても継続的に存在していることが明らかとなり、2020年および2022年の晩夏に個体数がピークに達し、大発生が形成された。粒子に随伴する（>0.45 µm）Ma-LMM01様ファージマーカー遺伝子g91のコピーは、概してMicrocystisの宿主に季節的および経時的に追随し、有意な正の相関を示した。同様に、mcyE遺伝子量もMic-16Sおよびマイクロシスチン濃度の双方と有意な正の相関を示し、河川系における毒素リスク評価のための有望な補完的ツールとしてmcyEの定量化が示唆された。以上の知見は、MicrocystisとMa-LMM01様ファージが持続的に共存していることを示しているが、ファージによる大発生の崩壊を示す証拠は得られなかった。"
+  },
+  {
+    "id": "10.1093/femsre/fuag066",
+    "title": "Metabolite-coupled lysine acylations as regulatory switches of fungal virulence and antifungal resistance",
+    "abstract": "AbstractFungal pathogens of plants and humans must convert the metabolic conditions they encounter inside a host into rapid, reversible changes in protein function. Lysine acylations perform this conversion because their acyl donors are intermediates of central metabolism. Beyond acetylation, crotonylation (Kcr), succinylation (Ksu), lactylation (Kla), β-hydroxybutyrylation (Kbhb) and 2-hydroxyisobutyrylation (Khib) have recently emerged as a regulatory layer coupling metabolism to virulence and antifungal resistance. Here we synthesize this rapidly expanding field into a single conceptual framework, the metabolite–acylation–virulence axis, in which donor pools act as metabolic sensors, writers and erasers encode and directionally decode the marks, and reader proteins interpret them into phenotypic output. We systematically inventory the fungal toolkit of donors, writers, erasers and readers, highlighting fungus-specific components that offer selective-targeting opportunities. Comparing phytopathogenic and human-pathogenic fungi, from rice blast and Fusarium wilt to candidiasis and aspergillosis, we extract the recurring mechanisms that connect single acyl marks to infection phenotypes and show that the same axis underlies tolerance to azoles, polyenes and echinocandins. We argue that the axis’s partly fungus-specific, genetically validated enzymes constitute rational targets for selective fungicides and resistance-breaking antifungal adjuvants, and define the open problems whose solution would complete its wiring diagram.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag066",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag066/9200942?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6379,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/femsre/fuag066"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac00271bb4067ddb9517fe2716d9b2d276e647203ec3e82dfa2c7aec5cf1e7e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38f3a349a00f24ca240ff30b83cd1b702efaa46a4b4fc22b52ce8c7653fc9dd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "真菌の病原性および抗真菌耐性の調節スイッチとしての代謝物共役型リジンアシル化",
+    "abstract_ja": "要旨 植物およびヒトの真菌病原体は、宿主内で遭遇する代謝条件を、タンパク質機能の迅速かつ可逆的な変化へと変換しなければならない。リシンアシル化は、アシル供与体が中心代謝の中間体であるため、この変換を担う。アセチル化に加え、クロトニル化（Kcr）、スクシニル化（Ksu）、ラクチニル化（Kla）、β-ヒドロキシブチリル化（Kbhb）、および2-ヒドロキシイソブチリル化（Khib）が、代謝を病原性および抗真菌耐性に結びつける調節層として近年登場している。本研究では、急速に拡大するこの分野を、「代謝物－アシル化－病原性軸」という単一の概念的枠組みへと統合する。この枠組みにおいて、供与体プールは代謝センサーとして機能し、ライターおよびイレーザーは標識を符号化し方向性を持って解読し、リーダータンパク質はそれらを表現型の出力へと解釈する。我々は、供与体、ライター、イレーザー、およびリーダーからなる真菌のツールキットを系統的に網羅し、選択的標的化の機会を提供する真菌特異的な構成要素を明らかにする。イネいもち病やフザリウム萎凋病から、カンジダ症やアスペルギルス症に至るまで、植物病原性真菌とヒト病原性真菌を比較し、単一のアシル標識を感染表現型へと結びつける共通のメカニズムを抽出するとともに、同一の軸がアゾール類、ポリエン類、およびエキノカンジン類への耐性の基盤となっていることを示す。我々は、この軸を構成する一部真菌特異的で遺伝的に検証された酵素が、選択的殺菌剤および耐性打破型抗真菌アジュバントの合理的な標的になると主張し、その解決によって配線図が完成する未解決課題を定義する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1965865",
+    "title": "The SmaSR two-component system modulates biofilm formation, bacterial motility, and stress responses in Stenotrophomonas maltophilia CYZ",
+    "abstract": "BackgroundStenotrophomonas maltophilia is an important multidrug-resistant pathogen that relies on diverse two-component systems (TCSs) to orchestrate its physiological functions. This pathogen also exhibits resistance to heat, oxidative stress, and high salinity. S. maltophilia CYZ was isolated from the sputum of an immunocompromised patient, and H2O2 and NaCl were selected as representative oxidative and osmotic stressors encountered in clinical settings. However, the regulatory role of the SmaSR TCS remains elusive.MethodsWe generated CYZΔsmaSR, a smaSR double-deletion mutant, and CYZ(pSmaSR), a smaSR double-overexpression strain, from S. maltophilia CYZ, and performed transcriptomic and proteomic analyses to identify differentially expressed genes and proteins associated with biological functions and stress responses. We also constructed single-deletion, overexpression, and complementation derivatives of smaS or smaR, and systematically evaluated all derivatives for phenotypes including antimicrobial resistance, biofilm formation, motility, heavy metal tolerance, H2O2 susceptibility, thermotolerance, and salt stress tolerance.ResultsS. maltophilia CYZ and its derivative strains exhibited comparable growth at 37 °C, indicating that deletion or overexpression of smaS, smaR, or smaSR did not affect normal growth. CYZ(pSmaSR) increased susceptibility to kanamycin and tobramycin, consistent with downregulated APH(3') protein levels. SmaR overexpression reduced biofilm-forming capacity, whereas CYZΔsmaSR(pSmaS) enhanced biofilm formation. In contrast, altered biofilm-forming capacity in smaS-deletion or overexpression strains was not statistically significant, suggesting that SmaR might exert a dominant negative regulatory effect on biofilm formation. Deletion of smaS enhanced motility, while SmaR overproduction may have no effect. H2O2 resistance was attenuated by overexpression of SmaS, SmaR, or SmaSR. CYZ(pSmaSR) exhibited greater thermotolerance but lower salt tolerance than CYZΔsmaSR. In CYZ(pSmaSR), GroL, MreB and DnaK-1 were upregulated, whereas BetL, BetT2 and KdpABC were downregulated. By contrast, CYZΔsmaSR showed only DnaK-1 upregulation and RpoN-1 downregulation, and these differentially expressed proteins may explain the observed phenotypic differences. Single smaS deletion also reduced salt stress tolerance, while individual overexpression of smaS or smaR improved thermotolerance. Moreover, NaCl induced the transcription of smaR, whether SmaR protein abundance is similarly increased requires further investigation.ConclusionThis study provides valuable insights into the regulatory roles of the SmaSR TCS in biological functions and stress responses in S. maltophilia.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1965865",
+    "date": "2026-12-07",
+    "authors": "Changle Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1965865",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6384,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.3389/fmicb.2026.1965865"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4205a5895b965eeeba4b970e0deb637759cef514bb7af6515c506d80746dd819",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bfa6962996f2dac900fdd32db13cf07537129a3bdbba7b2b31c1a90c521b1265",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SmaSR二成分系は、Stenotrophomonas maltophilia CYZにおけるバイオフィルム形成、細菌運動性、およびストレス応答を調節する。",
+    "abstract_ja": "背景Stenotrophomonas maltophiliaは、多様な二成分系（TCS）を利用して生理機能を制御する、重要な多剤耐性病原体である。本病原体はまた、熱、酸化ストレス、および高塩濃度に対する耐性も示す。免疫不全患者の喀痰からS. maltophilia CYZが単離され、臨床現場で遭遇する代表的な酸化ストレスおよび浸透圧ストレス因子としてH2O2およびNaClが選定された。しかし、SmaSR TCSの調節的役割は依然として不明である。方法S. maltophilia CYZから、smaSR二重欠失変異体であるCYZΔsmaSRおよびsmaSR二重過剰発現株であるCYZ(pSmaSR)を作製し、トランスクリプトーム解析およびプロテオーム解析を行い、生物学的機能およびストレス応答に関連する発現変動遺伝子およびタンパク質を同定した。また、smaSまたはsmaRの単一欠失、過剰発現、および相補変異体を作製し、すべての変異体について、抗菌薬耐性、バイオフィルム形成、運動性、重金属耐性、H2O2感受性、耐熱性、および塩ストレス耐性を含む表現型を系統的に評価した。結果S. maltophilia CYZおよびその派生株は37 °Cで同等の増殖を示し、smaS、smaR、またはsmaSRの欠失または過剰発現が正常な増殖に影響を与えないことが示された。CYZ(pSmaSR)は、APH(3')タンパク質レベルの低下と一致して、カナマイシンおよびトブラマイシンに対する感受性を亢進させた。SmaRの過剰発現はバイオフィルム形成能を低下させたが、CYZΔsmaSR(pSmaS)はバイオフィルム形成を亢進させた。対照的に、smaS欠失株または過剰発現株におけるバイオフィルム形成能の変化は統計的に有意ではなく、SmaRがバイオフィルム形成に対して支配的な負の調節効果を及ぼしている可能性が示唆された。smaSの欠失は運動性を亢進させたが、SmaRの過剰産生は影響を及ぼさなかった可能性がある。H2O2耐性は、SmaS、SmaR、またはSmaSRの過剰発現によって減弱した。CYZ(pSmaSR)は、CYZΔsmaSRよりも高い耐熱性を示したが、塩耐性は低かった。CYZ(pSmaSR)では、GroL、MreB、およびDnaK-1が発現亢進し、一方でBetL、BetT2、およびKdpABCは発現低下した。対照的に、CYZΔsmaSRではDnaK-1の発現亢進とRpoN-1の発現低下のみが認めら、これらの発現変動タンパク質が観察された表現型の差異を説明している可能性がある。単一のsmaS欠失も塩ストレス耐性を低下させたが、smaSまたはsmaRの個別の過剰発現は耐熱性を向上させた。さらに、NaClはsmaRの転写を誘導したが、SmaRタンパク質量も同様に増加するかどうかについてはさらなる検討が必要である。結論本研究は、S. maltophiliaにおける生物学的機能およびストレス応答におけるSmaSR TCSの調節的役割について、貴重な知見を提供するものである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02600-9",
+    "title": "Methyl jasmonate enrichment in Pinellia ternata rhizosphere under prolonged wheat monocropping promotes biofilm-forming rhizobacteria to alleviate continuous cropping obstacles",
+    "abstract": "Background\n                     Plant–soil–microbiome interplays are central to sustaining plant performance under abiotic and biotic stresses; however, how agricultural management harnesses these interactions to alleviate continuous cropping obstacles (CCOs) remains poorly understood.\n                  \n                     Results\n                     We integrated amplicon sequencing, untargeted metabolomics, greenhouse, and laboratory experiments to investigate how prolonged wheat restoration alleviates CCOs in Pinellia ternata through rhizosphere microbiome modulation. Compared with continuous cropping (CC), prolonged wheat restoration improved soil properties and was associated with the enrichment of Sphingomonas and Bacillus, accompanied by reduced Fusarium abundance, elevated methyl jasmonate (MeJA) levels, and decreased 4-hydroxybenzoic acid (4HBA) peak intensity in the rhizosphere. In vitro, MeJA stimulated biofilm formation and motility in Sphingomonas sp. JN21 and Peribacillus sp. F16. A synthetic microbial community (SynCom) composed of these two strains enhanced disease resistance and alleviated allelopathic stress in greenhouse assays. In a replanting experiment using CC in situ soil, SynCom inoculation increased plant biomass and reduced Fusarium oxysporum abundance. Gradient internal standard (RCA9)-calibrated metagenomic absolute quantification revealed enrichment of 4HBA degradation and two-component system genes in the SynCom-treated rhizosphere, while transcriptomic analysis indicated activation of jasmonic acid and salicylic acid signaling.\n                  \n                     Conclusions\n                     These findings suggest that prolonged wheat restoration is accompanied by shifts in rhizosphere microbiome composition and metabolite profiles that may enhance plant resilience to abiotic and biotic stresses, offering a foundation for microbiome-based strategies to mitigate CCOs in medicinal plant production.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02600-9",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02600-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6386,
+    "collected_at": "2026-12-08T02:08:28.188913+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1186/s40168-026-02600-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "208cd8c2ecb66c8b1775bdbb3f15e9651fc726943915b3a0688feb2049cba084",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5fa3bd66abd5bd28fa28c5ecdd7de4e97674af459389a0755e037b000a9d2ccc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T02:36:27.105626+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小麦の連作長期化下におけるPinellia ternata根圏のジャスモン酸メチル濃縮は、バイオフィルム形成性根圏細菌を促進し、連作障害を軽減する。",
+    "abstract_ja": "背景\n                     植物－土壌－微生物叢の相互作用は、非生物的および生物的ストレス下における植物の生育維持において中心的な役割を果たすが、農業管理がこれらの相互作用をどのように活用して連作障害（CCO）を軽減するのかについては、依然として十分に解明されていない。\n                  \n                     結果\n                     本研究では、アンプリコンシーケンシング、非標的メタボロミクス、温室および室内実験を統合し、小麦の長期休耕が根圏微生物叢の調節を通じて、Pinellia ternataにおけるCCOをどのように軽減するかを調査した。連作（CC）と比較して、小麦の長期休耕は土壌特性を改善し、SphingomonasおよびBacillusの濃縮に関連していた。また、根圏におけるFusariumの存在量の減少、メチルジャスモン酸（MeJA）レベルの上昇、および4-ヒドロキシ安息香酸（4HBA）のピーク強度の低下が認められた。in vitroにおいて、MeJAはSphingomonas sp. JN21およびPeribacillus sp. F16のバイオフィルム形成と運動性を刺激した。これら2株からなる合成微生物群集（SynCom）は、温室アッセイにおいて病害抵抗性を高め、アレロパシーストレスを軽減した。in situ土壌を用いた連作再播種実験では、SynComの接種により植物バイオマスが増加し、Fusarium oxysporumの存在量が減少した。勾配内部標準（RCA9）で校正したメタゲノム絶対定量により、SynCom処理を施した根圏において4HBA分解および二成分系遺伝子の濃縮が認められた一方、トランスクリプトーム解析ではジャスモン酸およびサリチル酸シグナル伝達の活性化が示された。\n                  \n                     結論\n                     これらの知見は、小麦の長期休耕に伴い根圏微生物叢の組成および代謝物プロファイルが変化し、それが非生物的および生物的ストレスに対する植物の回復力を高める可能性を示唆しており、薬用植物生産におけるCCOを軽減するための微生物叢ベースの戦略の基盤となるものである。\n                     \nビデオ抄録"
   }
 ]
