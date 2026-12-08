@@ -383198,5 +383198,80 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ModelSEED生化学データベース 2026年更新版：マルチソース熱力学の格付け",
     "abstract_ja": "要旨 ModelSEED生化学データベース（https://modelseed.org/biochem）は、代謝再構築のための基礎的な質量・電荷バランス調整済み反応ネットワークを提供している。本稿では、本データベースを${\\sim}46\\,000$個の化合物、${\\sim}37\\,000$個の代謝構造、および${\\sim}48\\,000$個の反応へと拡張した生化学分野の最新状況について報告する。我々は熱力学データの取り扱い手法を拡張し、複数のデータソースの導出、統合、およびより広範な研究コミュニティへの提示を可能にした。今回、複数の独立したソースに基づくpKa、反応エネルギー（およびそれぞれの不確かさ）、および反応方向の推定値を公表する。反応方向は、裏付けとなる根拠の強さに応じてゴールド、シルバー、またはブロンズの等級付けがなされており、これは大規模言語モデルのアンサンブルによる予測によって補完されている。これらの多様なソースにより、ユーザーは${\\sim}27,000$個の反応における方向性の一致または不一致を把握することが可能となる。最後に、データの整合性を確保するため、新たな競合解決パイプラインがソース間の構造を整合させ、キュレーターからの入力を記録する。本研究の成果は、https://github.com/ModelSEED/ModelSEEDDatabase で公開されている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1200",
+    "title": "GENCODE 2027: reference gene annotation for human and mouse",
+    "abstract": "AbstractThe GENCODE project produces comprehensive, high-quality reference gene annotation for the human and mouse genomes. Here, we describe recent developments that substantially expand transcript annotation while improving its organization, interpretation, and application across genomes. We have systematically integrated long-read transcriptomic data into GENCODE using manually supervised computational workflows that apply stringent filters derived from expert human annotation. This has led to an increase in the number of annotated protein-coding transcripts of approximately three-fold in both human and mouse. To support users in navigating this increased transcript complexity, we continue to develop GENCODE Primary, a functionally derived subset of the comprehensive annotation, together with intragene transcript rankings. We have also developed a Nextflow pipeline, LEAP, to improve transcript termini using long-read data with experimentally supported transcription start and poly(A) sites. Further application of Ribo-seq data and comparative genomics is extending our representation of noncanonical translation and small proteins. GENCODE is increasingly being used as a reference for annotation beyond the primary human genome assembly, including Human Pangenome Reference Consortium haplotypes, and nonhuman primate genomes. These developments maintain GENCODE as a comprehensive reference resource while addressing the increasing biological and genomic complexity revealed by technological and scientific advances. GENCODE resources are freely available at our web portal www.gencodegenes.org, and via the Ensembl and UCSC genome browsers.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1200",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1200/9201561?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6393,
+    "collected_at": "2026-12-08T13:22:27.791346+00:00",
+    "collected_date": "2026-12-08",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-08",
+    "related_dois": [
+      "10.1093/nar/gkag1200"
+    ],
+    "translation": {
+      "title": {
+        "hash": "55f812a7f8e56578a198db7006c86de49432d21abb9661b10fd6b4d496a84c1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:51:50.349094+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eabae42d1d1d423462175a4b40475db0bd94662a7e1765c31a9705c8527ecdc1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-08T13:51:50.349094+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GENCODE 2027: ヒトおよびマウスのリファレンス遺伝子アノテーション",
+    "abstract_ja": "要旨 GENCODEプロジェクトは、ヒトおよびマウスゲノムの包括的かつ高品質なリファレンス遺伝子アノテーションを提供している。本稿では、トランスクリプトアノテーションを大幅に拡充するとともに、その構成、解釈、およびゲノム横断的な適用性を向上させた最近の進展について述べる。我々は、専門家によるヒトアノテーションから得られた厳格なフィルタを適用する手動監督型の計算ワークフローを用いて、ロングリード・トランスクリプトームデータをGENCODEに体系的に統合した。これにより、ヒトおよびマウスの双方において、アノテーション済みのタンパク質コードトランスクリプト数が約3倍に増加した。このトランスクリプトの複雑性の増大にユーザーが対応できるよう、包括的なアノテーションの機能的に導出されたサブセットであるGENCODE Primaryを、遺伝子内トランスクリプトランキングとともに開発し続けている。また、実験的に裏付けられた転写開始部位およびポリ(A)部位を持つロングリードデータを用いてトランスクリプト末端を改善するNextflowパイプライン「LEAP」を開発した。さらに、Ribo-seqデータおよび比較ゲノミクスのさらなる適用により、非正準翻訳および低分子タンパク質の表現を拡張している。GENCODEは、ヒトパンゲノムリファレンスコンソーシアムのハプロタイプや非ヒト霊長類ゲノムなど、ヒトゲノムの一次アセンブリを超えたアノテーションのリファレンスとしてますます活用されるようになっている。これらの進展により、技術的・科学的な進歩によって明らかになった生物学的およびゲノム的な複雑性の増大に対応しつつ、GENCODEは包括的なリファレンスリソースとしての地位を維持している。GENCODEのリソースは、ウェブポータル www.gencodegenes.org およびEnsemblおよびUCSCのゲノムブラウザを通じて無料で利用可能である。"
   }
 ]
