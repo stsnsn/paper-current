@@ -576346,5 +576346,1496 @@
     "related_dois": [
       "10.1016/j.phrs.2026.109710"
     ]
+  },
+  {
+    "id": "10.1093/femsml/uqag044",
+    "title": "How Microbes Could Sustain Life on the Moon",
+    "abstract": "AbstractOur lives depend on microbial networks, a logic that extends to the design of homes beyond Earth. In establishing off-world habitats, we must meaningfully bring these networks with us. How different types of bioreactors might be arranged within a lunar base to support human life is explored in a design-led workshop, where the concept of microbial “metabolic design patterns” is introduced, defined as repeatable, relational solutions that organise life-support functions around human needs by sequencing bioreactors according to microbial metabolic contributions. By bringing together microbial ecology and architectural design, habitat construction moves beyond mere survival toward patterns that support everyday life, including spaces for cooking, growing food, sanitation, and rest. The workshop also developed a computational tool that uses scans of the human body to represent occupants as “holobionts,” complete with their microbial communities. The framework operates across three nested scales: macro (habitat ecology), meso (bioreactor configuration), and micro (microbial community assembly), and integrates a cognitive digital twin as the intelligent infrastructure for real-time metabolic coordination. Offering a pathway to human-centred, regenerative settlements in extreme environments, the bioreactor sequences shaped by metabolic pattern logic and holobiont imagery suggest possible designs for homes on Earth that are circular by nature, where bioreactor types work together to regeneratively sustain both human and microbial life.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag044",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag044/9201942?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6396,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/femsml/uqag044"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag842",
+    "title": "PhenoEncoder: A Discriminative Embedding to Genomic Data Compression",
+    "abstract": "AbstractMotivationExploring the heritability of complex genetic traits requires methods that can handle the genome’s vast scale and the intricate relationships among genetic markers. Widely accepted association studies overlook non-linear effects (epistasis), prompting the adoption of deep neural networks (DNNs) for their scalability and ability to detect complex relationships. However, the curse of dimensionality continues to limit the potential of DNNs, underscoring the critical need for dimensionality reduction for suitably sizing and shaping genetic inputs, while preserving epistasis. Linkage disequilibrium (LD), reflecting strong correlation between neighboring genetic loci, enables genome compression with minimal information loss. Using LD, the genome can be segmented into so-called haplotype blocks, which can be compressed using autoencoders. While autoencoders excel at preserving the main non-linear patterns, they risk losing phenotype-relevant information when dominated by other sources of genetic variation.MethodWe propose a novel approach, PhenoEncoder, that incorporates phenotypic variance directly into compression. PhenoEncoder employs multiple autoencoders, each dedicated to compressing one haplotype block. The window-based sparsity of the model eases computation by simultaneously processing multiple blocks. Concurrently, an auxiliary classifier predicts phenotype from compressed haplotype blocks. This design aims to maintain epistasis both within and between haplotype blocks through non-linearity in the autoencoders and the classifier. Through joint optimization of compression and classification losses, PhenoEncoder preserves disease-causing patterns during compression.ResultsApplied to protein expression and simulated complex phenotype datasets, PhenoEncoder demonstrated enhanced generalizability in downstream classification tasks compared to baseline autoencoder compression. Through phenotype-aware compression, PhenoEncoder emerges as a promising approach for discriminative genomic feature extraction.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag842",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag842/9201795?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6397,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag842"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag922",
+    "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+    "abstract": "AbstractMotivationDeep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures.ResultsHere, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection.AvailabilityThe source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag922",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "annotation",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6398,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag922"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag919",
+    "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+    "abstract": "AbstractSummaryThe rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular ‘middleware’ architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal ‘glue code’. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs.Availability and implementationGFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag919",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag919/9201377?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6399,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag919"
+    ]
+  },
+  {
+    "id": "10.1038/d41586-026-03923-1",
+    "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+    "abstract": "Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
+    "journal": "Nature",
+    "doi": "10.1038/d41586-026-03923-1",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.nature.com/articles/d41586-026-03923-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6400,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1038/d41586-026-03923-1"
+    ]
+  },
+  {
+    "id": "10.1371/journal.pbio.3004143",
+    "title": "HIV persistence and antiretroviral therapy are associated with distinct immune aging trajectories",
+    "abstract": "by Yubo Zhang, Vasiliki Matzaraki, Adriana Navas, Nadira Vadaq, Marc Blaauw, Wilhelm A. J. W. Vos, Albert L. Groenendijk, Louise van Eekeren, Janneke E. Stalenhoef, Anca-Lelia Riza, Ioana Streata, Vinod Kumar, Collins K. Boahen, Marvin A. H. Berrevoets, Casper Rokx, Mareva Delporte, Leo A. B. Joosten, Cheng-Jian Xu, Yang Li, Linos Vandekerckhove, André van der Ven, Mihai G. Netea\n\nChronic infections promote premature aging by persistent inflammation and immune exhaustion. Similar processes occur in people with HIV, providing a unique model to investigate immune aging, as the latent HIV reservoir persists despite effective antiretroviral therapy. Here, we constructed a plasma proteome-based immune aging clock and evaluated its performance against epigenetic, transcriptional and flow-cytometry profiles of circulating immune cells across two cohorts of people with HIV using antiretroviral therapy and cohorts of people without HIV. Using this clock, we find that immune aging is markedly accelerated compared to people without HIV and parallels established DNA methylation-based aging clocks. Acceleration of the proteome immune aging clock is strongly associated with flow-cytometry signatures of immunosenescence and correlates with latent HIV reservoir markers, suggesting a persistent imprint of viral persistence on immune aging trajectories. Antiretroviral therapy exposure showed heterogeneous associations with immune aging clock, with nucleoside reverse transcriptase inhibitors (NRTI) and protease inhibitors having opposite effects. Especially, the cumulative exposure of the NRTI lamivudine associated with lower immune age acceleration and a coordinated modulation of transcriptional programs opposing chronological aging. Together, these findings reveal heterogeneous associations between individual antiretroviral exposures and immune aging and identify lamivudine as exhibiting a particularly coherent molecular signature opposite to premature aging.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004143",
+    "date": "2026-12-08",
+    "authors": "Mihai G. Netea",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004143",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6401,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1371/journal.pbio.3004143"
+    ]
+  },
+  {
+    "id": "10.1371/journal.pbio.3003720",
+    "title": "A novel widespread pathway for disulfide bond formation in bacteria involves the methylamine utilization protein MauE",
+    "abstract": "by Cassandra P. Gonzalez, Antti Moilanen, Kati Korhonen, Nguyen Pham Anh Thu, Joonatan Hiltunen, Feras Hatahet, Mirva J. Saaranen, Lloyd W. Ruddock\n\nDisulfide bond formation is crucial to the structure and function of many proteins. It is known that there is diversity in the pathways for disulfide bond formation in bacteria and that there are gaps in our knowledge of these pathways. Using a combination of experimental and bioinformatic approaches, we show that some of these gaps can be filled by a newly discovered oxidative folding pathway centered on methylamine utilization protein E (MauE). MauE has previously been associated with the methylamine utilization (MAU) gene cluster, which is involved in methylamine metabolism. In particular, it is associated with the maturation of the small subunit of methylamine dehydrogenase. Here we show that MauE from Caldithrix abyssi and Desulfatibacillum aliphaticivorans can functionally replace disulfide bond formation protein B (DsbB) in Escherichia coli using two independent disulfide bond-dependent assays. Phylogenetic analysis across 35 different phyla demonstrates that MauE is potentially the second most common disulfide bond formation protein in bacterial disulfide bond formation pathways after DsbB. In addition, the distribution of MauE largely differs from the distribution of other MAU gene cluster markers supporting its role as a newly discovered generalist disulfide bond formation protein rather than being a specialized maturation factor for methylamine dehydrogenase. Like the well-characterized enzymes DsbB and VKOR, MauE probably acts via a thioredoxin-superfamily member as an intermediary protein and probably uses quinones as the terminal electron acceptor. Unlike DsbB and VKOR, MauE has only one cysteine-containing active site which must interact both with quinones and with the active site of the intermediary protein. We also reveal further gaps in disulfide bond pathways, as well as species which may contain redundancies in their disulfide bond pathways.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3003720",
+    "date": "2026-12-08",
+    "authors": "Lloyd W. Ruddock",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003720",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6402,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1371/journal.pbio.3003720"
+    ]
+  },
+  {
+    "id": "10.1101/gr.282195.126",
+    "title": "Cophylogenetic inference of virus-host interactions using CoEvoLink",
+    "abstract": "Advances in metagenomics have expanded viral discovery, revealing vast diversity across Earth's virosphere. Yet most virus-host interactions, which viruses infect which hosts, remain unrecorded. Identifying these interactions is essential for anticipating zoonotic spillover and advancing applications such as bacteriophage therapy. However, the diversity of viruses and hosts makes experimental mapping infeasible, motivating computational approaches. Most existing methods rely on supervised learning with sequence-derived features, such as codon usage bias or k-mer frequencies, and do not model the coevolutionary processes that shape virus-host interactions. We introduce CoEvoLink, a framework for predicting virus-host interactions that integrates sequence-based evidence with phylogenetic signal by modeling the viral and host coevolutionary histories. CoEvoLink infers likely but unobserved interactions by minimizing the evolutionary events required to explain them, yielding the most parsimonious interactions under a coevolutionary model. This generalizes classical maximum parsimony, typically defined on a single phylogeny, to virus and host phylogenies jointly. We incorporate sequence-based information by assigning each potential interaction a cost reflecting its likelihood from genomic features. By connecting parsimony on interaction matrices to maximum parsimony on phylogenetic networks, we derive a polynomial-time algorithm that balances parsimony with sequence-derived cost. We demonstrate CoEvoLink's effectiveness on simulated data under diverse coevolutionary models. Using CoEvoLink, we identify putative bat hosts of betacoronaviruses not yet cataloged in the VIRION database. On a metagenomic benchmark, CoEvoLink improves existing phage-host prediction tools using cophylogenetic information.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282195.126",
+    "date": "2026-12-08",
+    "authors": "Md Zarzees Uddin Shah Chowdhury",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/08/gr282195126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "framework",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "phage",
+        "phylogenetic",
+        "sequence",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6403,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1101/gr.282195.126"
+    ]
+  },
+  {
+    "id": "10.1186/s13059-026-04342-1",
+    "title": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits",
+    "abstract": "Spatial transcriptomics enables mapping of disease-associated molecular processes within tissues. We develop STEAM (Spatial Trait Enrichment Analysis with perMutation testing), a permutation-based framework integrating genetically implicated disease genes with spatial transcriptomic data. Across 31 human and mouse datasets spanning eight organs and 32 diseases, STEAM identifies trait-enriched structures and spatially coexpressed disease-gene subsets, recovers known biology, and reveals novel disease-associated niches. Integration with single-cell datasets demonstrates complementary insights into disease-relevant tissue organization. STEAM also enables the spatial prioritization of drug targets for repurposing. The STEAM R package provides a robust, generalizable framework for mapping trait-relevant tissue structures and cell types.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04342-1",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04342-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6404,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1186/s13059-026-04342-1"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771428",
+    "title": "A YeaG/YeaH/YcgB pathway degrades proteins spared by canonical proteases in nitrogen-starved E. coli",
+    "abstract": "Nitrogen-starved Escherichia coli degrades much of its cytoplasmic proteome, yet about 40% of this degradation persists without the proteases ClpP, Lon and HslV; a major degradation pathway remained to be discovered. Among tested candidate peptidases and unfoldases induced at the onset of starvation, deletion of yeaG impaired new protein synthesis in starved cells. Isotope labeling in nitrogen-limited chemostats showed that deleting yeaG, or mutating its predicted ATPase site, stabilizes cytoplasmic proteins. Co-evolution identified YcgB and YeaH as its partners; deleting either reproduces the phenotype. The YeaG pathway and the three canonical proteases degrade largely distinct sets of proteins, and together they account for about 90% of turnover. YeaG-pathway substrates carry four-fold less predicted disorder than substrates of the canonical proteases. Cells hold about one YeaH and half a YcgB per six YeaG, consistent with a hexameric ring carrying at most one of each, and four near-invariant YcgB residues form a predicted metal site. We propose that YeaG unfolds proteins that a peptidase, possibly YcgB linked by YeaH, cleaves.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771428",
+    "date": "2026-12-07",
+    "authors": "Ferguson, W., Solanki, A., Cruz, E. R., Silhavy, T. J., Wuehr, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771428v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6405,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771428"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771275",
+    "title": "The Rnf complex is essential for reduced ferredoxin production in Shewanella oneidensis MR-1",
+    "abstract": "Rnf is a membrane protein complex found in bacteria that transfers electrons between NAD(H) and ferredoxins and couples its redox reaction to proton or sodium ion translocation across the cell membrane. In the ion motive force-generating direction, Rnf oxidizes ferredoxins for NADH production. Alternatively, in the ion motive force-consuming direction, Rnf generates reduced ferredoxins from NADH. This activity is important to support a variety of pathways, including nitrogen fixation and acetogenic metabolism. In this work, we characterize the role of the Rnf complex in Shewanella oneidensis, an organism without nitrogen fixation or acetogenic pathways. We used CRISPRi-based knockdown to disrupt transcription of the rnf operon and found that Rnf is essential in S. oneidensis during aerobic growth. We used metabolomic analysis to identify pathways impacted by Rnf disruption and found that the methylerythritol phosphate (MEP) and shikimate pathways were most severely impacted. These pathways can plausibly be connected to each other and Rnf by a requirement for FeS cluster proteins, therefore, we propose that in S. oneidensis, one of the primary uses of Rnf-derived reduced ferredoxins may be FeS cluster biogenesis by the Isc pathway. Contribution to FeS cluster biogenesis is a previously unknown function of Rnf and could also have implications for its role in nitrogen fixation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771275",
+    "date": "2026-12-07",
+    "authors": "Cross, M. C. G., Rivera Vazquez, J., Amador-Noguez, D., TerAvest, M. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771275v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6406,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771275"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771307",
+    "title": "Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. \"Sodalinema alkaliphilum\"",
+    "abstract": "Cyanobacteria are among the most important primary producers on Earth. Their death releases the organic carbon and nitrogen that sustain food webs across ecosystems. Some cyanobacteria are multicellular and display altruistic programmed cell death, that can be triggered by viral infection. Here, we investigated rapid cell lysis in the alkaliphilic, filamentous, mat-forming cyanobacterium Candidatus \"Sodalinema alkaliphilum\", enriched from alkaline soda lakes. Metagenomic and metatranscriptomic analyses identified a large novel cyanophage, \"Sodapop\", obtained from the same lakes. Combined 'omics analysis of the cyanophage and its host, together with transmission electron microscopy, demonstrated that cell lysis did not result from a lytic phage infection, but rather from a phage-induced programmed cell death. Time-series metatranscriptomics showed activation of CRISPR-Cas defence followed by a STAND protein, dynamins, CBASS system, and membrane disruptors. Several of the abortive infection mechanisms observed in the cyanobacteria have direct homologs in eukaryotic immune and cell-death pathways. Our findings reveal a coordinated and redundant cell-death response that can overcome potential phage anti-defence strategies, positioning programmed cell death as an evolutionarily conserved mechanism and a potentially major driver of lysis in cyanophage-host dynamics.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771307",
+    "date": "2026-12-07",
+    "authors": "Khot, V., Haines, M., Mesman, R., Solanki, R., van Niftrik, L., Strous, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "metatranscriptomics",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6407,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771307"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.770599",
+    "title": "Long-term nitrogen additions and mycorrhizal hyphae jointly shape free-living diazotroph communities and their nitrogen fixation potential",
+    "abstract": "Arbuscular mycorrhizal fungal (AMF) hyphae create a distinct soil microhabitat, the hyphosphere, by altering carbon, water, and nutrient availability. These same conditions regulate nitrogenase in free-living diazotrophs, but while AMF and diazotroph communities frequently covary in soil, their correlations cannot show whether hyphae actively shape diazotroph communities and their free-living nitrogen fixation (FLNF) potential, or how long-term N fertilization alters the hyphosphere's influence on diazotroph community assembly. To address these questions, we installed paired in-growth cores that allowed or suppressed hyphae along a 16-year switchgrass (Panicum virgatum) N-fertilization gradient (0-196 kg N ha-1). Within in-growth cores, we characterized diazotroph (nifH) and AMF communities (LSU), extraradical hyphae (ERH) length, and FLNF potential. We found that long-term N gradually reduced diazotroph diversity by 30%, but AMF diversity and composition mainly shifted at high N. Hyphal access successfully doubled ERH length, produced drier soil with more organic matter, and depleted anaerobic Fe(III)-reducing diazotrophs, the same lineages also lost under high N. Hyphae-enriched cores contained a larger proportion of AMF-diazotroph associations, driven by negative co-occurrence with anaerobic diazotrophs. Long-term N, by contrast, pruned AMF-diazotroph networks through species loss, mainly of AMF taxa. FLNF potential was 3.3-fold lower in all fertilized plots (> 0 kg N ha-1) and was 49% higher in hyphae-suppressed cores, regardless of diazotroph diversity or community composition. Together, these results show that AMF hyphae structure diazotroph communities and FLNF by modifying the physical soil habitat, while long-term N suppresses FLNF regardless of shifts in diazotroph community composition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.770599",
+    "date": "2026-12-07",
+    "authors": "Kristy, B., Wheatley, L., Vander Stel, H., Evans, S. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770599v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6408,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.770599"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771216",
+    "title": "Host dependencies for therapeutic Pseudomonas aeruginosa jumbo phages",
+    "abstract": "Jumbo phages from the phiKZ-like family hold promise for antimicrobials due to their broad host range within P. aeruginosa. This study investigates the surface receptors and resistance evolution for model P. aeruginosa phage phiKZ and a closely related phage OMKO1 (oprM-knock out phage 1). OMKO1 in particular has been clinically prioritized due to its reported dependence on the OprM antibiotic efflux pump. Host genetic screens reveal that genes involved in type IV pilus and flagellar biosynthesis, along with various secondary factors like LPS, are required for phiKZ infection. Contrary to previous literature, drug efflux pump proteins did not emerge from independent genome-wide screens and targeted experiments revealed no dependence on OprM, MexAB, or homologous drug efflux pumps. Therefore OprM is not the primary receptor for OMKO1 or phiKZ. Phage-resistant mutants isolated under selection maintain antibiotic resistance but often lose or reduce twitching and swimming motility, and become resistant to other type IV pilus-specific phages. A type 2 secretion factor, XcpV, is also required for phage infection, likely due to a newly-identified role in flagellar and Type IV pilus function. Beyond cell-surface receptor mutations, a point mutation in protein chaperone GroEL blocks intracellular maturation of the proteinaceous phage nucleus assembled by this phage family. Therefore, OMKO1 resistance emerges readily and impacts the plaquing efficiency of unrelated phages, but does not rely on the OprM drug efflux pump under these conditions. These data highlight the difficulty in identifying truly receptor-orthogonal phages with desired evolutionary trade-offs for therapeutic applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771216",
+    "date": "2026-12-07",
+    "authors": "Musunuri, S., Yee, W.-X., Yuping, L., Choudhry, A., Banta, A., Peters, J., Bondy-Denomy, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771216v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6409,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771216"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771338",
+    "title": "Insights into the virome of the oriental rat flea Xenopsylla cheopis, the primary vector of the plague agent Yersinia pestis",
+    "abstract": "The oriental rat flea Xenopsylla cheopis is the principal vector of Yersinia pestis, however its virome is undescribed for the species. We re-analysed an RNA-seq library prepared from X. cheopis collected off the Oriental house rat Rattus tanezumi in Yunnan, China, which led to the identification of ten RNA viruses, a chaq-like RNA and one endogenous viral element. The RNA viruses comprise five picorna-like viruses, a virga-like virus, a chuvi-like virus, a bunya-like virus, two orthomyxo-like viruses and a galbut-like partitivirus. The closest relatives of four of these viruses were themselves recovered from fleas in Australia, Europe and China, and none shows affinity with vertebrate-infecting lineages. Virus-derived sequence from three lineages occurs in the X. cheopis genome, which to our knowledge is the first paleovirological survey reported for the Siphonaptera. This work provides the first glimpse of the Xenopsylla cheopis virome, revealing a distinct, actively replicating insect-specific viral community in the principal plague vector.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771338",
+    "date": "2026-12-07",
+    "authors": "Bejerman, N., Debat, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771338v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6410,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771338"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771303",
+    "title": "Proteomic characterization of Schyzocotyle acheilognathi exosomes and prediction of their potential host-interaction functions",
+    "abstract": "Exosomes are nanoscale membrane-bound vesicles secreted by cells into the extracellular environment, and parasite-derived exosomes play a pivotal role in host-parasite interactions by delivering functional proteins and regulatory molecules to host cells. Schyzocotyle acheilognathi is a widely distributed, invasive intestinal tapeworm of freshwater fish. However, the protein composition and potential host-interaction functions of its exosomes remain poorly understood. Here, we isolated and characterized exosomes from the culture supernatant of in vitro-maintained S. acheilognathi, and profiled their protein cargo using LC-MS/MS-based proteomics combined with Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) functional enrichment analyses. The isolated vesicles exhibited typical exosomal characteristics, and deduplication yielded 877 non-redundant proteins. Functional enrichment analyses revealed that these proteins were significantly enriched in processes such as multivesicular body organization and endosomal transport, ubiquitination and proteasomal homeostasis, endocytosis, and regulation of the actin cytoskeleton, as well as immune-related pathways including regulation of NF-{kappa}B activity, cytokine-mediated signaling, Toll-like receptor signaling, TGF-{beta} receptor signaling, and Fc{gamma}R-mediated phagocytosis. Together, these findings delineate the proteomic cargo and putative functional repertoire of S. acheilognathi exosomes, providing foundational data for identifying candidate parasite-host effector molecules and potential anthelmintic targets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771303",
+    "date": "2026-12-07",
+    "authors": "Shi, Y., Zhang, D., Jakovlic, I., Ma, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771303v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6411,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771303"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771298",
+    "title": "A Periplasmic Redox Shift during the Developmental Cycle of the Gram-Negative Bacterium Chlamydia trachomatis",
+    "abstract": "Gram-negative bacteria are characterized by a didermic membrane structure enclosing a peptidoglycan (PG) sacculus within the periplasm. The periplasm is considered an oxidizing environment due, in part, to the cysteine crosslinking activity of dithiol oxidoreductase systems such as DsbA/B, which are commonly constitutively expressed. Chlamydia trachomatis is a developmentally-regulated Gram-negative bacterium that lacks a PG sacculus and only expresses DsbA/B late in its developmental cycle when it transitions to an infectious form, termed an elementary body (EB). Because of this, we hypothesized that the periplasm of the non-infectious form, termed a reticulate body (RB), is uniquely reducing until DsbA/B are expressed. To test this, we altered DsbA/B levels in vivo, finding that overexpression of the dsbAB operon caused severe morphological defects and halted development. By measuring fluorescence of a periplasmic, oxidation-sensitive GFP, we found that GFP fluorescence was high in RBs and low in EBs. Furthermore, the periplasmic GFP fluorescence did not colocalize with RNA-FISH labeled hctB, an EB-specific factor, or dsbA transcripts. To understand the impacts of this periplasmic redox shift, we investigated the activity of the periplasmic localized tail-specific protease, Tsp, from C. trachomatis under reducing and oxidizing conditions. We compared wild-type and cysteine-free isoforms of Tsp and observed that oxidizing conditions impaired the activity and stability of wild-type but not cysteine-free Tsp. Overall, these data point to a periplasmic redox shift as critical for the reorganization of the RB to the EB, shedding light on a mechanism of secondary differentiation that had not been previously appreciated.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771298",
+    "date": "2026-12-07",
+    "authors": "Swoboda, A., Brooks, J., Cantrell, K., Ha, L., Swoboda, E., Taylor, S., Fisher, D. J., Ouellette, S. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771298v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6412,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771298"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.06.771694",
+    "title": "Mechanistic community modeling reconstructs and predicts drug-microbiome-drug interactions in the human gut",
+    "abstract": "The gut microbiome is a hidden pharmacological organ that chemically transforms a vast array of oral medications. Simultaneously, many non-antibiotic drugs exert potent off-target antibacterial effects, fundamentally reshaping the microbial community. The intersection of these two phenomena creates drug-microbiome-drug interactions (DMDIs), wherein one drug alters the microbiome to change the metabolism of a co-prescribed drug. Because these complex interactions evade classical liver-centric drug interaction models, and the combinatorial space of co-prescriptions is prohibitive for purely wet-lab discovery, mechanistic in silico triage is urgently needed. Here, we present a composable, genome-scale dynamic flux balance analysis framework (ODE) that predicts emergent community drug metabolism from existing genomes, measured enzyme kinetics, and drug susceptibility profiles. By introducing a generalized drug-transformation ecology layer that couples Michaelis-Menten kinetics to enzyme-carrying microbial guilds, our framework translates known single-organism parameters into dynamic community fluxes. Across a public benchmark of 1,480 well-characterized interactions, including digoxin inactivation and irinotecan reactivation, the model accurately recovers the direction of gut drug metabolism (AUROC=0.722). We applied this approach to mechanistically reconstruct a clinically critical DMDI: the interaction between the COMT inhibitor tolcapone and levodopa. Our model quantitatively reproduces how tolcapone's off-target iron sequestration starves susceptible commensals, driving the competitive release of the iron-independent Enterococcus faecalis and subsequently increasing emergent microbial levodopa decarboxylation by 1.38-fold (+38%) in silico. Mechanism decomposition confirms that both the iron competition and the shared carrying capacity are necessary to drive this emergent loss. Furthermore, we demonstrate that this framework identifies and quantifies the DMDI-susceptible sub-population directly from pre-treatment gut metagenomes across a 724-subject Parkinson's disease cohort (490 patients and 234 controls), revealing that a standard static gene-abundance marker mis-stratifies patient liability. Finally, we deploy in silico consortium design to nominate an iron-independent commensal keystone capable of suppressing the levodopa-degrading bloom, reducing predicted tolcapone-induced excess drug loss by 45%. By capturing the ecological dynamics of drug-induced competitive release, ODE establishes a predictive triage layer for clinical pharmacomicrobiomics, enabling the rational prioritization of combinatorial interactions and the design of personalized co-prescription strategies. Moving from reconstruction to prospective discovery, we combine experimental ex vivo human fecal community measurements (27- to 29-fold Eggerthella lenta suppression under high-dose entacapone) with a three-guild iron-competition layer to predict an unreported DMDI in which iron-chelating COMT inhibitors reduce [4Fe-4S]-dependent Cgr2 digoxin inactivation and raise digoxin exposure over an analytic transit timescale on the order of a week.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771694",
+    "date": "2026-12-07",
+    "authors": "Cumbo, F., Raubenolt, B., Joshi, J., Katzenmeyer, N., Isayan, M., Chaparro-Solano, H. M., Mata, I. F., Claesen, J., Blankenberg, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771694v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6413,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771694"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771516",
+    "title": "Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity",
+    "abstract": "Monkeypox virus (MPXV) remains a public health concern following the global Clade II outbreak of 2022 and the emergence of Clade Ib in Central Africa in 2023-2024. These events highlight the importance of evaluating whether molecular tools maintain analytical target reactivity across the evolving diversity of MPXV and related Orthopoxviruses (OPXV). The QIAstat-Dx(R) Viral Vesicular (VV) Panel is a Research Use Only (RUO) multiplex PCR panel with three assays targeting MPXV Clade I, MPXV Clade II, and a broad OPXV region. We evaluated its predicted and observed analytical target reactivity in two steps: (1) bioinformatic analysis of predicted target coverage and potential off-target reactivity using public MPXV and OPXV genomes meeting predefined criteria; and (2) laboratory testing of four external quality assessment panels, synthetic DNA constructs representing an OPXV target-region variant, and six characterised MPXV research specimens (Clades Ia, Ib, IIa and IIb). After sequence filtering and mismatch assessment, no plausible off-target reactivity candidates remained. All target-region analysable OPXV, MPXV Clade Ia and Clade II sequences were predicted to show the expected reactivity. Clade Ib, which carries a deletion overlapping the Clade I assay target, was predicted to react only with the OPXV assay. These findings describe predicted coverage, not clinical sensitivity or specificity. Laboratory results were consistent with the predictions, and both Clade Ib specimens showed the predicted OPXV-only pattern. In a few low-template samples, a clade-specific target remained reactive while the OPXV target was reactive in fewer replicates or not at all. Analytical sensitivity was not assessed. The multiplex design thus provides complementary target reactivity for Clade Ia and Clade II, whereas Clade Ib depends on a single target and cannot be distinguished from other OPXV by an OPXV-only result. The results describe analytical target reactivity under research-use conditions and do not establish diagnostic performance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771516",
+    "date": "2026-12-07",
+    "authors": "Wełeszczuk, J., Pierscinska, J., Kosinska-Selbi, B., Kowalczyk, J., Reister, S., Penarrubia, L., Pueyo, G., Jimenez-Guzman, S., Arroyo, A., Benitez, F., Blacha, A., Manissero, D., Destito, M., Bosman, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6414,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771516"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.05.771591",
+    "title": "Targeted Tat mRNA delivery transactivates HIV-1 and SHIV expression in vivo despite suppressive therapy",
+    "abstract": "Persistent viral reservoirs remain a barrier to an HIV cure in part due to their low viral gene expression, which facilitates evasion from host- and intervention-mediated clearance of infected cells. Prior efforts to drive viral gene expression under suppressive antiretroviral therapy have yielded inadequate potency or dose-limiting toxicity. Here, we describe anti-CD4-targeted Tat mRNA-lipid nanoparticles, which selectively reverse latency in cell lines and primary human cells. Further, we show that they reproducibly transactivate viral transcription following intravenous infusion in humanized mice and nonhuman primates, inducing viral transcription and viral load blips during antiretroviral therapy. These data demonstrate a rationally designed targeted mRNA gene therapy can precisely reactivate lentivirus expression both in vitro and in vivo.",
+    "journal": "",
+    "doi": "10.64898/2026.12.05.771591",
+    "date": "2026-12-07",
+    "authors": "Kreider, E. F., Wu, V. H., Pennino, F. P., Kim, H., Albertus, A., Nordin, J., Richard, J., Richard, K., Severi, F., Ramalingam, R., Sung, M. M. H., Bowman, C., Mallick, S., Zhu, L., Boodapati, S. L. T., Alam, M. S., Su, J., Uzosike, O., Hajilyani, M., Shuvaev, V. V., Fair, M., Register, E., Sharma, P., Yang, T. H. L., Papp, T., Ni, H., Parhiz, H., Kossenkov, A., Tebas, P., Mounzer, K., Bar, K. J., Tietjen, I., Uchil, P. D., Williams, W. B., Haynes, B. F., Lifson, J., Finzi, A., Lin, P. J. C., Tam, Y. K., Betts, M. R., Montaner, L. J., Ferrari, G., Kumar, P., Claiborne, D. T., Weissman, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771591v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6415,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.05.771591"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771483",
+    "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+    "abstract": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer-promoter (E-P) loops. Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible. Predicting how DNA sequence changes reshape these interactions is an even greater challenge. Here we show that XChroma, trained only on mouse embryonic stem cell Micro-C, accurately predicts 1-kb-resolution 3D contact maps in unseen human cell types and across mouse differentiation without contact-model fine-tuning. Combining XChroma with cell-type-specific sequence-to-accessibility predictors enables in silico mutagenesis from DNA sequence alone in unseen cell types. XChroma predicts E-P loops formed by synthetic DNA insertions that AlphaGenome cannot, and predicts structural changes following regulatory editing in human cells. During germline differentiation, we experimentally validated the functional importance of two regulatory elements implicated by XChroma-predicted E-P loops at the T (Brachyury) locus, as their deletion reduced early T expression and impaired germline specification. XChroma also predicts chromatin reorganization following acute CTCF depletion when provided with corresponding accessibility changes. Together, XChroma enables prediction of the 3D consequences of regulatory DNA edits in unseen cell types, thereby facilitating the discovery of functionally important regulatory elements.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771483",
+    "date": "2026-12-08",
+    "authors": "Yan, X., Nagano, M., Weng, B., Hong, C. K. Y., Ou, F., Hansen, A. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771483v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6416,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771483"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771182",
+    "title": "The annotated chromosome-level genome assembly of the water nymph worm Pristina leidyi (Annelida: Clitellata: Naididae), a model species for regeneration and asexual reproduction",
+    "abstract": "Clitellates, comprising a third of annelid diversity, inhabit freshwater and terrestrial habitats worldwide. Recent comparative macrosynteny studies have revealed that this lineage lost the conserved bilaterian structure shared by other annelids and show accelerated genome rearrangement. Genomic data from Naididae, a large family sister to other clitellates, is still largely lacking from the published record, but would allow further study of these changes. Within Naididae, which shows remarkable diversity of developmental capabilities and life-history strategies, Pristina leidyi (Pristininae) has been extensively studied for many aspects of its biology. Here, we present the first genome assembly of P. leidyi, a resource for developmental, evolutionary and functional genomic research in clitellates. The genome was assembled using PacBio long reads and Hi-C scaffolding, resulting in a 643.3 Mb assembly, including 21 chromosome-scale scaffolds, with an N50 of 27.5 Mb. Repetitive elements account for 38.14% of the genome, and 28,474 protein-coding genes are predicted. Assembly quality and gene content are broadly consistent with other annelid genomes, particularly clitellates. Gene family analysis reveals substantial turnover in P. leidyi, including expansions in families associated with cellular signalling, protein regulation, and cell-cell interactions. This high-quality genome provides a valuable resource for studies of annelid genome evolution, regeneration and asexual reproduction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771182",
+    "date": "2026-12-07",
+    "authors": "Achilleos, K., Alvarez-Campos, P., Bailie, M. A., Zattara, E. E., Garcia-Castro, H., Solana, J., Ozpolat, D., Kenny, N. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771182v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6417,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771182"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.771363",
+    "title": "A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)",
+    "abstract": "Cannabis sativa L. is a crop of immense economic and pharmacological importance, valued for its fiber, seed, and secondary metabolites production. Whole-genome sequencing data can accelerate breeding and genomic selection, and the identification of genes controlling chemical biosynthesis, stress tolerance, and agronomic characteristics. To investigate genetic diversity and productivity-related characteristics, we re-sequenced 537 diverse drug-type cannabis accessions representing different chemotypes, and generated a new chromosome-level, haplotype-resolved genome assembly of a female cannabis genotype, MK Ultra. The assembly has a contig N50 of 5.34 Mbp and a scaffold N50 of 78.59 Mbp, with over 95.4% of the genome anchored onto 10 pseudo-molecules. Whole-genome re-sequencing of the 537 cannabis accessions produced over 14.6 Tb of paired-end short read data, resulting in an average sequencing depth of 33.3x and a mean mapping rate of 95.3%. Following variant calling and quality filtration, we identified a total of 8.35 million single-nucleotide polymorphisms. This integrated genomic resource of a high-quality reference genome with a large variant dataset significantly enriches the genomic resources for C. sativa, providing an important foundation for understanding cannabis genomic diversity, determining the genetic architecture of agronomically and commercially relevant traits in this species, and enabling genomics-assisted breeding for cannabis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771363",
+    "date": "2026-12-07",
+    "authors": "Huang, K., Jahani, M., Bercovich, N., Giles, I., Bock, D., Wang, J., Elphinstone, C., Lazaro-Guevara, J. M., Grassa, C., Leckie, K., Celedon, J., Rieseberg, L. H., Todesco, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6418,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771363"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.04.768813",
+    "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
+    "abstract": "Pooled CRISPR screening is a key tool for drug target discovery and functional genomics. While methods such as SLICE enable primary T cell screening, quality control relies on cancer-derived essentials because a well-defined non-malignant T-cell essentialome is lacking. To address this, we performed genome-wide CRISPR screens in healthy donor T cells to define a high-confidence set of T cell-essential genes. As a rare resource derived from healthy, non-malignant T-cells, this dataset provides a specific QC standard for future T-cell screening and serves as a valuable resource for early drug discovery, enabling de-prioritisation of targets associated with pan-T-cell toxicity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.768813",
+    "date": "2026-12-07",
+    "authors": "Hillis, J., Aristodemou, A., Papadopoulos, A., Mastrokalou, C., Barrell, D., Ross-Thriepland, D., Kalinka, A., Walter, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "quality control"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6419,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.768813"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.03.771240",
+    "title": "A telomere-to-telomere genome assembly and agent-curated annotation of allotetraploid Lespedeza davurica illuminate rapid subgenome asymmetry and adaptive genome architecture",
+    "abstract": "Young allotetraploid plants illuminate how merged subgenomes diverge, yet high homeolog similarity and retrotransposon bursts confound assembly and annotation. Here we report the first gap-free telomere-to-telomere (T2T) reference genome in Lespedeza with an agent-curated annotation for allotetraploid Lespedeza davurica cv. 'Jinnong No. 1' (2n = 42, AABB), a drought-resilient dryland perennial forage legume. Combining cytogenetics with HiFi, ultra-long nanopore, Illumina, and Hi-C data resolved 21 pseudochromosomes totaling 1,242.84 Mb (scaffold N50 = 62.36 Mb; QV = 50.14; k-mer completeness = 98.85%), Gold-grade subgenome LAI (20.39 and 21.02), and all 42 telomeres. To fix polyploid annotation defects at scale, we developed AnnoLens, a GLM-5.3-flash vision-language agent governed by a deterministic rule engine. Across 20 benchmark loci, AnnoLens outperformed GSAman against an independent reference (mean CDS Jaccard 0.735 vs. 0.641; median 25 s vs. 177 s), refining 67,021 loci to 67,742 primary genes (83,898 transcripts; BUSCO 99.6% embryophyta_odb10, 99.3% fabales_odb12). Despite recent progenitor divergence (~4.5 million years ago [Mya]) and allopolyploidization (4.5-0.7 Mya), subgenomes A (710.26 Mb) and B (532.58 Mb; fused chrB3) evolved <1 Mya LTR bursts, seven-tissue B-subgenome transcriptional dominance, and intra-nuclear centromere bifurcation (11 F1/F3 A cores with a 300-kb chrA4 hypomethylation dip vs. 4 F5 and 6 satellite-depleted Gypsy B cores). Scaffold-controlled comparison with desert L. potaninii (translocations reduced from 206 Mb to 2.7 Mb) isolated ancestral flavonoid expansions, chrB3/chrB5 inversions, NLR turnover, and a chrA6 HSP20 cluster, advancing polyploid biology and dryland forage breeding.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771240",
+    "date": "2026-12-07",
+    "authors": "Li, Y., Wang, J., Zhang, J., Cai, H., Li, Y., Jia, Z., Xia, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771240v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6420,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771240"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.06.771789",
+    "title": "A chromosome-scale genome assembly of the blow fly Calliphora nigribarbis and insights into species-specific genome evolution through comparative calliphorid genomics",
+    "abstract": "The winter-active blow fly Calliphora nigribarbis is forensically and epidemiologically important, yet genomic resources for this species remain limited. Here, we generated a high-quality de novo genome assembly of C. nigribarbis and performed comparative genomic analyses across 11 dipteran species using a unified pipeline. The 852.9 Mb assembly achieved high contiguity and completeness, with a scaffold N50 of 147.7 Mb and a Benchmarking Universal Single-Copy Orthologs (BUSCO) score of 99.5%. Computational Analysis of gene Family Evolution (CAFE5) analysis identified 273 expanded and 300 contracted gene families in C. nigribarbis. The gene families expanded in C. nigribarbis were enriched in innate immune defense, and the gene families involved in lipid metabolism- and transport-related processes were contracted. In contrast, gene families involved in lipid metabolism- and transport-related processes were expanded in the closely related C. vomitoria. Notably, the same lipid metabolic process showed opposite patterns of gene family evolution between the two species. Transcriptomic profiling of these expanded genes further confirmed active antimicrobial defense mechanisms, supported by stage-specific expression patterns and local tandem duplications. These findings provide a robust genomic foundation for C. nigribarbis and reveal contrasting evolutionary trajectories in immune and metabolic networks that may underlie ecological and physiological divergence within Calliphora.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771789",
+    "date": "2026-12-07",
+    "authors": "Fujii, H., Toga, K., Bono, H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771789v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6421,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771789"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag319",
+    "title": "Correction to: Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters",
+    "abstract": "This is a correction to: Jean-Yves Dias, Victor Pochic, Samuel Chaffron, Pierre Gernez, Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters, ISME Communications, Volume 6, Issue 1, January 2026, ycag174, https://doi.org/10.1093/ismeco/ycag174",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag319",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/article/doi/10.1093/ismeco/ycag319/9192439?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatoms",
+        "diatom",
+        "dinoflagellate"
+      ],
+      "context": {
+        "marine": [
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6422,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/4180.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/ismeco/ycag319"
+    ]
   }
 ]

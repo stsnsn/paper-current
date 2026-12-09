@@ -983,6 +983,13 @@
     ]
   },
   {
+    "name": "Biochemistry. Biokhimiia",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Biochimica et biophysica acta. Gene regulatory mechanisms",
     "scope": [
       "genomics",
@@ -1581,6 +1588,13 @@
   },
   {
     "name": "British journal of clinical pharmacology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The British journal of dermatology",
     "scope": [
       "genomics",
       "microbiology"
@@ -2982,6 +2996,13 @@
     ]
   },
   {
+    "name": "Endocrine reviews",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Endocrinology, diabetes & metabolism",
     "scope": [
       "genomics",
@@ -3917,6 +3938,13 @@
   },
   {
     "name": "Glia",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Global cardiology science & practice",
     "scope": [
       "genomics",
       "microbiology"
@@ -7193,6 +7221,13 @@
     ]
   },
   {
+    "name": "Mutation research. Genetic toxicology and environmental mutagenesis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Mycobiology",
     "scope": [
       "genomics",
@@ -7945,6 +7980,13 @@
   },
   {
     "name": "Peritoneal dialysis international : journal of the International Society for Peritoneal Dialysis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Pesticide biochemistry and physiology",
     "scope": [
       "genomics",
       "microbiology"
