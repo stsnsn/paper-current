@@ -384074,5 +384074,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "未見の細胞種における3次元ゲノム構造の高解像度予測とin silico変異導入",
     "abstract_ja": "細胞種はほぼ同一のゲノムを共有しているが、一部は細胞種特異的なエンハンサー-プロモーター（E-P）ループを介して、異なる遺伝子発現プログラムを確立する。超高解像度3Dゲノムマッピングには数百万個の細胞のディープシーケンシングが必要であり、希少な発生状態や疾患状態は実験的に解析不能である。DNA配列の変化がこれらの相互作用をどのように再形成するかを予測することは、さらに大きな課題である。本研究では、マウス胚性幹細胞のMicro-Cのみで学習させたXChromaが、接触モデルの微調整を行うことなく、未解析のヒト細胞種およびマウスの分化過程にわたる1 kb解像度の3D接触マップを正確に予測することを示す。XChromaを細胞種特異的な配列-アクセシビリティ予測器と組み合わせることで、未解析の細胞種においてDNA配列のみからin silico変異導入が可能となる。XChromaは、AlphaGenomeでは予測できない合成DNA挿入によって形成されるE-Pループを予測し、ヒト細胞における調節編集後の構造変化を予測する。生殖細胞系列の分化過程において、XChromaが予測したE-Pループが関与する2つの調節エレメントがT（Brachyury）遺伝子座において機能的に重要であることを実験的に検証した。これらのエレメントの欠失により、初期のT発現が低下し、生殖細胞系列の指定が損なわれたためである。また、XChromaは、対応するアクセシビリティの変化を与えた場合に、急性のCTCF枯渇後のクロマチン再編成を予測する。総じて、XChromaは未解析の細胞種における調節DNA編集の3D的な影響の予測を可能にし、それによって機能的に重要な調節エレメントの発見を促進する。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771428",
+    "title": "A YeaG/YeaH/YcgB pathway degrades proteins spared by canonical proteases in nitrogen-starved E. coli",
+    "abstract": "Nitrogen-starved Escherichia coli degrades much of its cytoplasmic proteome, yet about 40% of this degradation persists without the proteases ClpP, Lon and HslV; a major degradation pathway remained to be discovered. Among tested candidate peptidases and unfoldases induced at the onset of starvation, deletion of yeaG impaired new protein synthesis in starved cells. Isotope labeling in nitrogen-limited chemostats showed that deleting yeaG, or mutating its predicted ATPase site, stabilizes cytoplasmic proteins. Co-evolution identified YcgB and YeaH as its partners; deleting either reproduces the phenotype. The YeaG pathway and the three canonical proteases degrade largely distinct sets of proteins, and together they account for about 90% of turnover. YeaG-pathway substrates carry four-fold less predicted disorder than substrates of the canonical proteases. Cells hold about one YeaH and half a YcgB per six YeaG, consistent with a hexameric ring carrying at most one of each, and four near-invariant YcgB residues form a predicted metal site. We propose that YeaG unfolds proteins that a peptidase, possibly YcgB linked by YeaH, cleaves.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771428",
+    "date": "2026-12-07",
+    "authors": "Ferguson, W., Solanki, A., Cruz, E. R., Silhavy, T. J., Wuehr, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771428v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6405,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771428"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bc4cca83eff1f860761bd756e245282bb6167fca80389348c18df989126e3c64",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2e050bed7fd5edd2609c6f47f9094982ace7d77a24bd8981b0c363c3343e95c8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "窒素飢餓状態の大腸菌において、YeaG/YeaH/YcgB経路は古典的プロテアーゼによって分解を免れたタンパク質を分解する。",
+    "abstract_ja": "窒素飢餓状態の大腸菌は、細胞質プロテオームの大部分を分解するが、この分解の約40%はプロテアーゼであるClpP、Lon、およびHslVを介さずに進行しており、主要な分解経路は依然として未解明のままである。飢餓開始時に誘導される候補ペプチダーゼおよびアンフォールダーゼを試験した結果、yeaGの欠損は飢餓細胞における新規タンパク質合成を阻害した。窒素制限ケモスタットにおける同位体標識により、yeaGの欠損、あるいはその予測ATPase部位の変異が細胞質タンパク質を安定化させることが示された。共進化により、YcgBとYeaHがそのパートナーであることが同定され、いずれかを欠損させるとその表現型が再現される。YeaG経路と3種類の正準プロテアーゼは、それぞれ大きく異なるタンパク質群を分解しており、これら合わせてターンオーバーの約90%を占める。YeaG経路の基質は、正準プロテアーゼの基質に比べて予測される無秩序性が4分の1である。細胞内には、YeaG 6個につきYeaHが約1個、YcgBが0.5個存在しており、これは六量体リングにそれぞれ最大1個ずつ存在することと整合し、またほぼ不変の4つのYcgB残基が予測される金属部位を形成している。我々は、YeaGが、おそらくYeaHによって連結されたペプチダーゼ（YcgB）によって切断されるタンパク質をアンフォールディングさせることを提案する。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771275",
+    "title": "The Rnf complex is essential for reduced ferredoxin production in Shewanella oneidensis MR-1",
+    "abstract": "Rnf is a membrane protein complex found in bacteria that transfers electrons between NAD(H) and ferredoxins and couples its redox reaction to proton or sodium ion translocation across the cell membrane. In the ion motive force-generating direction, Rnf oxidizes ferredoxins for NADH production. Alternatively, in the ion motive force-consuming direction, Rnf generates reduced ferredoxins from NADH. This activity is important to support a variety of pathways, including nitrogen fixation and acetogenic metabolism. In this work, we characterize the role of the Rnf complex in Shewanella oneidensis, an organism without nitrogen fixation or acetogenic pathways. We used CRISPRi-based knockdown to disrupt transcription of the rnf operon and found that Rnf is essential in S. oneidensis during aerobic growth. We used metabolomic analysis to identify pathways impacted by Rnf disruption and found that the methylerythritol phosphate (MEP) and shikimate pathways were most severely impacted. These pathways can plausibly be connected to each other and Rnf by a requirement for FeS cluster proteins, therefore, we propose that in S. oneidensis, one of the primary uses of Rnf-derived reduced ferredoxins may be FeS cluster biogenesis by the Isc pathway. Contribution to FeS cluster biogenesis is a previously unknown function of Rnf and could also have implications for its role in nitrogen fixation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771275",
+    "date": "2026-12-07",
+    "authors": "Cross, M. C. G., Rivera Vazquez, J., Amador-Noguez, D., TerAvest, M. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771275v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6406,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771275"
+    ],
+    "translation": {
+      "title": {
+        "hash": "22e3ab12256e17153df331e67f701af54bb436dbd5ad8d2e86bdb3a9ca877382",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d2746f3ebe02bb4b6fca2c9413cfb021c1a8a7a4afc3f3fe5b3642233b114a75",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Rnf複合体は、Shewanella oneidensis MR-1における還元型フェレドキシン産生に必須である。",
+    "abstract_ja": "Rnfは、細菌に見られる膜タンパク質複合体であり、NAD(H)とフェレドキシンの間で電子を伝達し、その酸化還元反応を細胞膜を介したプロトンまたはナトリウムイオンの輸送に共役させる。イオン駆動力生成方向では、Rnfはフェレドキシンを酸化してNADHを生成する。一方、イオン駆動力消費方向では、RnfはNADHから還元型フェレドキシンを生成する。この活性は、窒素固定や酢酸合成代謝を含む多様な経路を支える上で重要である。本研究では、窒素固定経路および酢酸合成経路を持たない生物であるShewanella oneidensisにおけるRnf複合体の役割を明らかにする。CRISPRiベースのノックダウンを用いてrnfオペロンの転写を阻害したところ、好気的増殖過程においてS. oneidensisではRnfが必須であることが判明した。メタボローム解析を用いてRnfの阻害によって影響を受ける経路を同定したところ、メチルエリスリトールリン酸（MEP）経路およびシキミ酸経路が最も深刻な影響を受けていることがわかった。これらの経路は、FeSクラスタータンパク質を必要とする点から、互いに、またRnfとも関連している可能性が高い。したがって、S. oneidensisにおいて、Rnf由来の還元型フェレドキシンの主要な用途の一つは、Isc経路によるFeSクラスター生合成である可能性を提案する。FeSクラスター生合成への寄与はRnfのこれまで未知であった機能であり、窒素固定における役割にも影響を及ぼす可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771307",
+    "title": "Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. \"Sodalinema alkaliphilum\"",
+    "abstract": "Cyanobacteria are among the most important primary producers on Earth. Their death releases the organic carbon and nitrogen that sustain food webs across ecosystems. Some cyanobacteria are multicellular and display altruistic programmed cell death, that can be triggered by viral infection. Here, we investigated rapid cell lysis in the alkaliphilic, filamentous, mat-forming cyanobacterium Candidatus \"Sodalinema alkaliphilum\", enriched from alkaline soda lakes. Metagenomic and metatranscriptomic analyses identified a large novel cyanophage, \"Sodapop\", obtained from the same lakes. Combined 'omics analysis of the cyanophage and its host, together with transmission electron microscopy, demonstrated that cell lysis did not result from a lytic phage infection, but rather from a phage-induced programmed cell death. Time-series metatranscriptomics showed activation of CRISPR-Cas defence followed by a STAND protein, dynamins, CBASS system, and membrane disruptors. Several of the abortive infection mechanisms observed in the cyanobacteria have direct homologs in eukaryotic immune and cell-death pathways. Our findings reveal a coordinated and redundant cell-death response that can overcome potential phage anti-defence strategies, positioning programmed cell death as an evolutionarily conserved mechanism and a potentially major driver of lysis in cyanophage-host dynamics.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771307",
+    "date": "2026-12-07",
+    "authors": "Khot, V., Haines, M., Mesman, R., Solanki, R., van Niftrik, L., Strous, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "metatranscriptomics",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6407,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771307"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d227d4c199ca6b8262d50fb15830e4d200afb8949376ac186f8ab2f842b7a519",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "665051905a5d93cab24d2fcd91b061f43a9fcf4f6ecc48f6dec633f3769e348b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファージ感染が糸状シアノバクテリア Ca. \"Sodalinema alkaliphilum\" において多面的な不全感染を誘発する",
+    "abstract_ja": "シアノバクテリアは、地球上で最も重要な一次生産者の一つである。これらの死滅により、生態系全体の食物網を支える有機炭素と窒素が放出される。一部のシアノバクテリアは多細胞性であり、ウイルス感染によって誘発され得る利他的なプログラム細胞死を示す。本研究では、アルカリソーダ湖から濃縮された好アルカリ性・糸状・マット形成性シアノバクテリアであるCandidatus \"Sodalinema alkaliphilum\"における急速な細胞溶解について調査した。メタゲノムおよびメタトランスクリプトーム解析により、同湖から得られた大型の新規シアノファージ「Sodapop」が同定された。このシアノファージとその宿主の統合的なオミクス解析、および透過型電子顕微鏡観察により、細胞溶解は溶菌性ファージの感染によるものではなく、むしろファージ誘導性のプログラム細胞死によるものであることが示された。時系列メタトランスクリプトミクスでは、CRISPR-Cas防御の活性化に続き、STANDタンパク質、ダイナミン、CBASシステム、および膜破壊因子が活性化することが示された。シアノバクテリアで観察された感染不全メカニズムのいくつかは、真核生物の免疫および細胞死経路に直接的な相同体を持つ。本研究の知見は、潜在的なファージ防御戦略を克服し得る協調的かつ冗長的な細胞死応答を明らかにするものであり、プログラム細胞死を進化的に保存されたメカニズムとして、またシアノファージと宿主の動態における溶解の主要な駆動因子となる可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.04.770599",
+    "title": "Long-term nitrogen additions and mycorrhizal hyphae jointly shape free-living diazotroph communities and their nitrogen fixation potential",
+    "abstract": "Arbuscular mycorrhizal fungal (AMF) hyphae create a distinct soil microhabitat, the hyphosphere, by altering carbon, water, and nutrient availability. These same conditions regulate nitrogenase in free-living diazotrophs, but while AMF and diazotroph communities frequently covary in soil, their correlations cannot show whether hyphae actively shape diazotroph communities and their free-living nitrogen fixation (FLNF) potential, or how long-term N fertilization alters the hyphosphere's influence on diazotroph community assembly. To address these questions, we installed paired in-growth cores that allowed or suppressed hyphae along a 16-year switchgrass (Panicum virgatum) N-fertilization gradient (0-196 kg N ha-1). Within in-growth cores, we characterized diazotroph (nifH) and AMF communities (LSU), extraradical hyphae (ERH) length, and FLNF potential. We found that long-term N gradually reduced diazotroph diversity by 30%, but AMF diversity and composition mainly shifted at high N. Hyphal access successfully doubled ERH length, produced drier soil with more organic matter, and depleted anaerobic Fe(III)-reducing diazotrophs, the same lineages also lost under high N. Hyphae-enriched cores contained a larger proportion of AMF-diazotroph associations, driven by negative co-occurrence with anaerobic diazotrophs. Long-term N, by contrast, pruned AMF-diazotroph networks through species loss, mainly of AMF taxa. FLNF potential was 3.3-fold lower in all fertilized plots (> 0 kg N ha-1) and was 49% higher in hyphae-suppressed cores, regardless of diazotroph diversity or community composition. Together, these results show that AMF hyphae structure diazotroph communities and FLNF by modifying the physical soil habitat, while long-term N suppresses FLNF regardless of shifts in diazotroph community composition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.770599",
+    "date": "2026-12-07",
+    "authors": "Kristy, B., Wheatley, L., Vander Stel, H., Evans, S. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770599v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6408,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.770599"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3d93b4dc0a102c4362feb1c8209c423518812f8a1d9db1302228d46f906cdb96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "84cd063e781e378efc466a8277590118951759ae2257255867ee022ea06843a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:49:19.378248+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "長期的な窒素添加と菌根菌糸は、自由生活性窒素固定菌群集とその窒素固定能を共同で形成する。",
+    "abstract_ja": "アーバスキュラー菌根菌（AMF）の菌糸は、炭素、水、および養分の利用可能性を変化させることで、菌糸圏という特有の土壌微小生息環境を形成する。同様の条件が自由生活性窒素固定菌のニトロゲナーゼ活性を調節するが、AMFと窒素固定菌群集は土壌中で頻繁に共起するものの、それらの相関関係からは、菌糸が窒素固定菌群集やその自由生活性窒素固定（FLNF）能を積極的に形作っているのか、あるいは長期的な窒素施肥が菌糸圏の窒素固定菌群集形成への影響をどのように変化させるのかが明らかにならない。これらの疑問を解明するため、我々は16年間にわたるスイッチグラス（Panicum virgatum）の窒素施肥勾配（0～196 kg N ha⁻¹）に沿って、菌糸の伸長を許容または抑制するペアのイングロースコアを設置した。イングロースコア内において、窒素固定菌（nifH）およびAMF群集（LSU）、外生菌糸（ERH）の長さ、およびFLNF能を特性評価した。その結果、長期的な窒素施肥により窒素固定菌の多様性は徐々に30%減少したが、AMFの多様性と組成は主に高窒素条件下でシフトした。菌糸の伸長はERHの長さを2倍に増加させ、有機物の多い乾燥した土壌を形成し、嫌気性Fe(III)還元型窒素固定菌を減少させたが、同様の系統は高窒素条件下でも減少した。菌糸で富化したコアでは、嫌気性窒素固定菌との負の共起により、AMF-窒素固定菌の共生関係の割合が高まった。対照的に、長期的な窒素施肥は、主にAMF分類群の種喪失を通じて、AMF-窒素固定菌ネットワークを刈り込んだ。FLNF能は、窒素固定菌の多様性や群集組成に関わらず、すべての施肥区（> 0 kg N ha⁻¹）で3.3倍低く、菌糸抑制コアでは49%高かった。以上の結果を総合すると、AMF菌糸は土壌の物理的生息環境を改変することで窒素固定菌群集とFLNFを構造化し、一方で長期的な窒素施肥は、窒素固定菌群集組成の変化に関わらずFLNFを抑制することが示された。"
   }
 ]
