@@ -386024,5 +386024,273 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "乳がん患者の腸内細菌叢における化学療法誘発性変化：最新のエビデンスの総説",
     "abstract_ja": "乳がんは世界中の女性において最も頻繁に診断されるがんであり、化学療法は依然として多くの患者にとって治療の不可欠な要素となっている。臨床的な有益性がある一方で、化学療法は治療耐容性や生活の質を損なう可能性のある重大な毒性を伴うことが多い。腸内細菌叢は、腸管恒常性、宿主代謝、および免疫機能において中心的な役割を担っており、化学療法がこの微生物生態系を著しく変化させるという証拠が蓄積されつつある。本総説では、乳がんにおける化学療法関連の腸内細菌叢の変化に関する現在のエビデンスをまとめ、その根底にある機序と臨床的意義について検討する。化学療法誘発性のディスバイオーシスには、微生物の組成、多様性、および機能の変化が伴い、これは微生物群集への直接的な影響、腸管バリアの完全性の破綻、免疫および炎症の調節不全、ならびに宿主代謝や栄養素利用能の変化に起因する可能性がある。さらに、腸内細菌叢の変化と化学療法関連毒性との関連性、およびバイオマーカーや治療標的としての可能性について論じる。食事調節、プレバイオティクス、プロバイオティクス、シンバイオティクス、および糞便微生物叢移植を含むマイクロバイオーム標的介入についても、その潜在的な有益性と安全性の観点から検討する。総じて、本総説は生態学的視点から臨床的および機序的なエビデンスを統合し、化学療法関連毒性における腸内細菌叢の役割に関する新たな知見を提供するとともに、乳がんにおける毒性管理および支持療法のためのマイクロバイオーム情報に基づくアプローチ開発の根拠を提示する。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771858",
+    "title": "Targeted Degradation of IL6ST as a Novel Strategy for IL-6 Signalling Suppression by Human Cytomegalovirus",
+    "abstract": "Human cytomegalovirus downregulates hundreds of host proteins during infection, but the viral genes responsible and the functional consequences for many of these targets remain unknown. Here we identify the shared IL-6 family cytokine signal-transducing receptor IL6ST as a novel target of the previously uncharacterised HCMV protein US15. Proteomic analysis of HCMV block deletion mutants together with SILAC-based interactome analysis identified US15 as a high-confidence interactor of IL6ST. US15 was both necessary and sufficient for IL6ST downregulation, and Bafilomycin A1 treatment rescued both IL6ST and US15 protein levels, suggesting a model in which US15 promotes IL6STs acidification-dependent lysosomal degradation. Functionally, US15-mediated IL6ST downregulation impaired IL-6 trans-signalling. IL-6 induced STAT1/3 phosphorylation was significantly inhibited in the presence of US15, and the downstream transcriptional target SOCS3 was significantly reduced. Overall, these findings identify US15 as a novel viral cytokine-signalling antagonist and establish targeted degradation of the shared signal-transducing receptor IL6ST as a previously unrecognised mechanism by which HCMV modulates IL-6 family cytokine signalling.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771858",
+    "date": "2026-12-09",
+    "authors": "Wang, X., Oliveira, M., Ravenhill, B., Fielding, C. A., Antrobus, R., Stanton, R. J., Weekes, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771858v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6434,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.07.771858"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4433721b21787953f20e7f2cd8083e32cab9521b78a23a79d9aed1159adca28d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ebae7161ba58d357931987488d447159c5c7ef1aaa80208c12ce83220271efee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトサイトメガロウイルスによるIL-6シグナル抑制の新規戦略としてのIL6STの標的分解",
+    "abstract_ja": "ヒトサイトメガロウイルスは感染時に数百種類の宿主タンパク質の発現を低下させるが、その原因となるウイルス遺伝子や、これら多くの標的に及ぼす機能的影響は依然として不明である。本研究では、これまで特性解析されていなかったHCMVタンパク質US15の新規標的として、共通のIL-6ファミリーサイトカインシグナル伝達受容体であるIL6STを同定した。HCMVブロック欠失変異体のプロテオーム解析とSILACベースのインタラクトーム解析により、US15がIL6STの高信頼度インターフェクターであることが同定された。US15はIL6STの発現低下に必要かつ十分であり、バフィロマイシンA1処理によりIL6STおよびUS15の両タンパク質レベルが回復したことから、US15がIL6STの酸性化依存的なリソソーム分解を促進するモデルが示唆された。機能的には、US15を介したIL6STの発現低下はIL-6トランスシグナル伝達を阻害した。IL-6誘導性のSTAT1/3リン酸化はUS15存在下で有意に抑制され、下流の転写標的であるSOCS3は有意に減少した。総じて、これらの知見はUS15を新規のウイルスサイトカインシグナル伝達アンタゴニストとして同定するとともに、共通のシグナル伝達受容体IL6STの標的分解が、HCMVがIL-6ファミリーサイトカインシグナル伝達を調節する、これまで認識されていなかった機序であることを明らかにした。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771813",
+    "title": "The Candida albicans transcription factor Bcr1 governs hyphal morphogenesis in human saliva",
+    "abstract": "Candida albicans is a common cause of diseases of the oral cavity including diseases of the mucosae such as oropharyngeal candidiasis or thrush, denture stomatitis, and severe childhood caries related to interkingdom biofilms. Saliva is a key component of the oral environment and is a complex fluid which is biochemically distinct from fluids found in other C. albicans niches such as the genitourinary tract and lower sections of the gastrointestinal tract. The role of a specific niche or host environment in the regulation and expression of C. albicans virulence traits is becoming more widely recognized. Hyphal morphogenesis is one of the most intensely studied C. albicans virulence trait and its regulation is highly dependent on environmental cues. Therefore, we compared the dynamics and transcriptional responses of saliva-induced C. albicans hypha formation to hypha induced by serum-supplemented tissue culture medium, a widely used induction medium thought to mimic other host conditions. We found that while the tempo of hypha induction is similar in the two conditions, the elongation phase observed in saliva is reduced leading to much shorter hypha than those formed in tissue culture media. Accordingly, the expression of the elongation regulators Hgc1 and Ume6 were reduced. We also found that Bcr1, a transcription factor which positively regulates hyphal morphogenesis in specific clinical isolates, is required for saliva-induced hypha formation in multiple clinical isolates. We further show that Bcr1 governs saliva-induced hyphal morphogenesis through a novel transcription factor circuit involving Brg1 and Rim101.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771813",
+    "date": "2026-12-09",
+    "authors": "Wakade, R. S., Kramara, J. J., Li, X., Ristow, L. C., Koo, H., Krysan, D. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771813v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6435,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771813"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4aa7b12694dea4bd97d57a6ee0e04d633ae97704f86f39d08068bf7098cfadc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "43cf8537d98fe90ca2c43b9d828ecf11631bdcb0a48194d064ef70116ecab4d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カンジダ・アルビカンスの転写因子Bcr1は、ヒト唾液における菌糸形態形成を制御する。",
+    "abstract_ja": "Candida albicansは、口咽頭カンジダ症や口腔カンジダ症、義歯性口内炎、および界間バイオフィルムに関連する重症小児う蝕などの粘膜疾患を含む、口腔疾患の一般的な原因である。唾液は口腔環境の主要な構成要素であり、泌尿生殖器系や消化管下部といった他のC. albicansのニッチに見られる液体とは生化学的に異なる複雑な液体である。C. albicansの病原性形質の調節および発現における、特定のニッチや宿主環境の役割は、ますます広く認識されつつある。菌糸形態形成はC. albicansの病原性形質の中で最も精力的に研究されているものの一つであり、その調節は環境シグナルに強く依存している。そこで我々は、唾液誘導性のC. albicans菌糸形成の動態および転写応答を、他の宿主条件を模倣すると考えられている広く用いられている誘導培地である血清添加組織培養培地によって誘導された菌糸と比較した。その結果、菌糸誘導の速度は両条件で同様であったものの、唾液中で観察された伸長相は短縮しており、組織培養培地で形成されたものよりも菌糸が著しく短くなっていることが判明した。これに伴い、伸長調節因子であるHgc1およびUme6の発現が低下していた。また、特定の臨床分離株において菌糸形態形成を正に調節する転写因子であるBcr1が、複数の臨床分離株における唾液誘導性菌糸形成に必要であることも判明した。さらに、Bcr1がBrg1およびRim101が関与する新規の転写因子回路を介して、唾液誘導性の菌糸形態形成を制御していることを示した。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771835",
+    "title": "Malpighian tubule endosymbionts drive tick blood digestion through revolving nitrogen toxicity",
+    "abstract": "As the primary organs of nitrogenous waste excretion in arthropods, Malpighian tubules (MTs) harbor diverse microbial communities, yet the functional roles of these symbionts remain largely unclear. Although ticks carry obligate Coxiella-like endosymbionts (CLEs) within their MTs, how CLEs shape host renal physiology and systemic metabolism is unknown. Here, we show that antibiotic-mediated clearance of CLEs in the hard tick Haemaphysalis longicornis leads to MTs hypertrophy, complete blockade of blood digestion, developmental arrest, and mortality. This tubular hypertrophy results from a failure in guanine synthesis, which is required to convert toxic metabolic ammonia into insoluble guanine for excretion. Specifically, CLEs fuel ticks de novo purine biosynthesis by supplying folate. Symbiont depletion drives systemic ammonia accumulation, triggering severe oxidative stress and DNA damage in both the MTs and the midgut (MG). This cellular distress impairs MG digestive protease activity, thereby disrupting blood-meal processing. Furthermore, pharmacological inhibition of tick glutamine synthetase, which coordinates early ammonia assimilation required for purine synthesis, disrupts nitrogen clearance and exhibits potent, target-based acaricidal activity. These findings define a vital symbiont folate purine metabolic axis that couples microbial nutrient provisioning to host nitrogen excretion, establishing the disruption of excretion pathways as a promising target for next-generation vector control.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771835",
+    "date": "2026-12-09",
+    "authors": "Zeng, W., Li, Y., Liang, C., Du, L., Zhou, H., Zhang, R., Ji, M., Wang, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771835v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6436,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.07.771835"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9a6b6d4de4de731600d8272be20f80f317289f95cc937a16d452af37d505da88",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5f101627561e97b443fabfba0ad5b109bb93f5179f6935f916b8b6816816e927",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルピーギ管内共生体は、回転性窒素毒性を介してマダニの血液消化を促進する。",
+    "abstract_ja": "節足動物における窒素性廃棄物排泄の主要器官であるマルピーギ管（MT）には多様な微生物群集が生息しているが、これらの共生生物の機能的役割は大部分が未解明である。マダニはMT内に絶対性コクシエラ様内共生生物（CLE）を保有しているが、CLEが宿主の腎生理学および全身代謝をどのように形成しているかは不明である。本研究では、マダニ（Haemaphysalis longicornis）における抗生物質介在性のCLEクリアランスが、MTの肥大、血液消化の完全遮断、発育停止、および死亡を引き起こすことを示す。この管状肥大は、毒性代謝アンモニアを排泄用の不溶性グアニンに変換するために必要なグアニン合成の不全に起因する。具体的には、CLEは葉酸を供給することでマダニのデノボ・プリン生合成を促進する。共生生物の枯渇は全身性のアンモニア蓄積を引き起こし、MTと中腸（MG）の両方で重度の酸化ストレスとDNA損傷を誘発する。この細胞障害はMGの消化プロテアーゼ活性を損ない、それによって血餌の処理を阻害する。さらに、プリン合成に必要な初期アンモニア同化を調整するマダニのグルタミン合成酵素を薬理学的に阻害すると、窒素クリアランスが阻害され、強力な標的指向性殺ダニ活性を示す。これらの知見は、微生物による栄養供給と宿主の窒素排泄を連動させる重要な共生生物葉酸-プリン代謝軸を定義するものであり、排泄経路の阻害を次世代の媒介生物制御における有望な標的として確立するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771800",
+    "title": "Genetic Basis of Cefiderocol Polyclonal Heteroresistance in Pseudomonas aeruginosa",
+    "abstract": "Pseudomonas aeruginosa is a Gram-negative, multidrug-resistant pathogen and one of the leading causes of chronic lung infections in individuals with cystic fibrosis (CF) or non-CF bronchiectasis. Clinical isolates from these patients frequently exhibit hypermutator phenotypes from mutations in DNA repair pathways. Previous studies have attributed hypermutability to antibiotic polyclonal heteroresistance, where population heterogeneity is driven by a fraction of drug-resistant, genetically distinct clones. In this study, we demonstrate that hypermutators drive cefiderocol (FDC) polyclonal heteroresistance across two panels of CF and non-CF isolates. FDC-resistant subpopulations within these strains predominantly harbor mutations in FDC uptake pathways (TonB-dependent receptors) rather than those that affect multidrug efflux or AmpC activity. FDC heteroresistance was also significantly associated with preexisting mutations that impair drug import, and in a laboratory strain of P. aeruginosa, disruption of the DNA mismatch repair system in a mutant with decreased FDC susceptibility recapitulated polyclonal heteroresistance. We also examined whether {beta}-lactamase inhibitors sensitized heteroresistant isolates to FDC. In the majority of strains tested, inhibition of AmpC by avibactam was sufficient to limit the emergence of FDC-resistant subpopulations, but greater suppressive activity was observed with the simultaneous inhibition of AmpC and penicillin binding protein 2 (PBP2) by the dual-action inhibitor zidebactam, demonstrating that synergistic inhibition of multiple PBPs may be an effective therapeutic strategy against polyclonal heteroresistance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771800",
+    "date": "2026-12-09",
+    "authors": "Kang, D., Gulde, G. W. F., Thronton, P. C., de Paula Baptista, R., Satlin, M. J., Wang, M., Kirienko, N., Cannon, C. L., Arias, C. A., Miller, W. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771800v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6437,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771800"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d322f156d2afa161a235d2bb3de1ef4ca59194dff008a29953ee64f44b45c332",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02e7798a119df3f181dec8ad249cdcd4889fe4a1a8b0fe6b15c79dda167adc58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:04:47.808339+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "緑膿菌におけるセフィデロコール多クローン性ヘテロ耐性の遺伝的基盤",
+    "abstract_ja": "緑膿菌はグラム陰性の多剤耐性病原体であり、嚢胞性線維症（CF）または非CF気管支拡張症患者における慢性肺感染症の主要な原因の一つである。これらの患者から得られた臨床分離株は、DNA修復経路の変異によるハイパーミューテーター表現型を頻繁に示す。先行研究では、このハイパーミュータビリティは、薬剤耐性を持つ遺伝的に異なるクローンの割合によって集団の不均一性が引き起こされる抗生物質ポリクローナルヘテロ耐性に起因するとされてきた。本研究では、ハイパーミューテーターがCFおよび非CF分離株の2つのパネルにおいて、セフィデロコール（FDC）ポリクローナルヘテロ耐性を駆動することを実証する。これらの株におけるFDC耐性サブポピュレーションは、多剤排出やAmpC活性に影響を与える変異よりも、主にFDC取り込み経路（TonB依存性受容体）の変異を保有している。FDCヘテロ耐性は、薬剤取り込みを阻害する既存の変異とも有意に関連しており、緑膿菌の実験室株において、FDC感受性が低下した変異株のDNAミスマッチ修復系の破綻は、ポリクローナルヘテロ耐性を再現した。また、{β}-ラクタマーゼ阻害剤がヘテロ耐性分離株をFDCに対して感受性化させるかどうかも検討した。試験した株の大部分において、アビバクタムによるAmpC阻害はFDC耐性サブポピュレーションの出現を制限するのに十分であったが、デュアルアクション阻害剤ジデバクタムによるAmpCとペニシリン結合タンパク質2（PBP2）の同時阻害では、より強い抑制活性が認められ、複数のPBPの相乗的な阻害がポリクローナルヘテロ耐性に対する有効な治療戦略となり得ることが示された。"
   }
 ]
