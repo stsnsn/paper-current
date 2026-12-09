@@ -386292,5 +386292,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "緑膿菌におけるセフィデロコール多クローン性ヘテロ耐性の遺伝的基盤",
     "abstract_ja": "緑膿菌はグラム陰性の多剤耐性病原体であり、嚢胞性線維症（CF）または非CF気管支拡張症患者における慢性肺感染症の主要な原因の一つである。これらの患者から得られた臨床分離株は、DNA修復経路の変異によるハイパーミューテーター表現型を頻繁に示す。先行研究では、このハイパーミュータビリティは、薬剤耐性を持つ遺伝的に異なるクローンの割合によって集団の不均一性が引き起こされる抗生物質ポリクローナルヘテロ耐性に起因するとされてきた。本研究では、ハイパーミューテーターがCFおよび非CF分離株の2つのパネルにおいて、セフィデロコール（FDC）ポリクローナルヘテロ耐性を駆動することを実証する。これらの株におけるFDC耐性サブポピュレーションは、多剤排出やAmpC活性に影響を与える変異よりも、主にFDC取り込み経路（TonB依存性受容体）の変異を保有している。FDCヘテロ耐性は、薬剤取り込みを阻害する既存の変異とも有意に関連しており、緑膿菌の実験室株において、FDC感受性が低下した変異株のDNAミスマッチ修復系の破綻は、ポリクローナルヘテロ耐性を再現した。また、{β}-ラクタマーゼ阻害剤がヘテロ耐性分離株をFDCに対して感受性化させるかどうかも検討した。試験した株の大部分において、アビバクタムによるAmpC阻害はFDC耐性サブポピュレーションの出現を制限するのに十分であったが、デュアルアクション阻害剤ジデバクタムによるAmpCとペニシリン結合タンパク質2（PBP2）の同時阻害では、より強い抑制活性が認められ、複数のPBPの相乗的な阻害がポリクローナルヘテロ耐性に対する有効な治療戦略となり得ることが示された。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771490",
+    "title": "An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA",
+    "abstract": "In natural habitats, each cell is likely to be exposed to multiple mobile genetic elements (MGE), with coinfecting MGEs displaying a spectrum of interactions from cooperative to antagonistic. Archaea are associated with a highly diverse mobilome, including viruses, plasmids and other types of MGEs. However, how archaeal MGEs interact with each other remains poorly understood. Here, we report the isolation of two virus-like MGEs, SoV and SoS, and characterize their interactions during co-infection of thermoacidophilic Sulfurisphaera hosts. SoV and SoS have linear dsDNA genomes of ~27 and ~6.5 kb, respectively, and share a subset of homologous genes. Proteomic analysis of the virus-like particles showed that the major structural proteins of both SoV and SoS are encoded by SoV, suggesting that SoS hijacks SoV structural proteins for intercellular spread. Cryo-EM analysis showed that SoV and SoS particles have a similar internal organization and genome compacted as protein-coated A-form DNA filaments. Infection experiments revealed that SoV is a bona fide virus, whereas the production of SoS is dependent on the presence of SoV. Notably, the nature of SoS interaction with SoV shifts from commensal-like regime to parasitism, depending on the SoS to SoV ratio. Transcriptomic analysis showed that SoV exhibits little transcriptional response to the presence of SoS in co-infected cells, whereas SoS adopts a radically distinct transcriptional program in the presence of SoV. Overall, we establish that SoV and SoS comprise a previously undescribed archaeal virus-satellite system and show that the nature of interactions between the two elements is context dependent, emphasizing the complexity of symbiotic relationships between coinfecting MGEs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771490",
+    "date": "2026-12-08",
+    "authors": "Sevillia, V., Sonani, R. R., Mochizuki, T., Egelman, E. H., Krupovic, M., Cvirkaite-Krupovic, V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771490v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6438,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771490"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2b775f12b9ec1bdd2bf9b1ea5c132cfd1006ff15228252f4e8a4843e8739bf82",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5ba466d9314e142a179df6e9c6ed0c31f0be8786d704234a5eb35e3e11edc394",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "古細菌衛星は、A型DNAを持つ好熱好酸性ウイルスの条件的寄生体である。",
+    "abstract_ja": "自然生息環境において、各細胞は複数の可動性遺伝要素（MGE）に曝露される可能性が高く、共感染するMGE間では、協調的なものから拮抗的なものまで多岐にわたる相互作用が見られる。古細菌は、ウイルス、プラスミド、およびその他の種類のMGEを含む、極めて多様なモジュロームを有している。しかし、古細菌のMGEが互いにどのように相互作用するのかについては、依然として十分に解明されていない。本研究では、2種類のウイルス様MGEであるSoVおよびSoSの単離を報告し、好熱好酸性のSulfurisphaera宿主における共感染時の相互作用を特性評価する。SoVおよびSoSは、それぞれ約27 kbおよび約6.5 kbの線状dsDNAゲノムを有し、相同遺伝子のサブセットを共有している。ウイルス様粒子のプロテオーム解析により、SoVとSoSの双方の主要な構造タンパク質がSoVによってコードされていることが示され、SoSが細胞間伝播のためにSoVの構造タンパク質を乗っ取っていることが示唆された。クライオ電子顕微鏡解析により、SoVおよびSoS粒子は類似した内部構造を持ち、ゲノムがタンパク質被覆型A形態DNAフィラメントとして凝縮していることが示された。感染実験の結果、SoVは真正のウイルスである一方、SoSの産生はSoVの存在に依存することが明らかになった。特筆すべきは、SoSとSoVの相互作用の性質が、SoSとSoVの比率に応じて、共生的な状態から寄生的な状態へと移行することである。トランスクリプトーム解析では、共感染細胞においてSoVはSoSの存在に対してほとんど転写応答を示さないのに対し、SoSはSoVの存在下で根本的に異なる転写プログラムを採用することが示された。総じて、我々はSoVとSoSがこれまで報告されていなかった古細菌のウイルス・サテライト系を構成することを立証し、これら2つの要素間の相互作用の性質がコンテキスト依存的であることを示し、共感染するMGE間の共生関係の複雑性を強調した。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771281",
+    "title": "MadR regulates cell envelope mycolic acid homeostasis and virulence in Mycobacterium marinum",
+    "abstract": "The lipid-rich cell envelope of Mycobacterium tuberculosis and other mycobacterial species confers low permeability to many antimicrobials and plays an important role in pathogenesis. Major constituents of this hydrophobic structure are mycolic acids which are critical for cell envelope integrity, viability and virulence. While core pathways for mycolate biosynthesis have been deciphered, how mycobacteria modulate cell envelope mycolic acid content and chemistry in response to environmental cues remains largely unknown. Here, we show that loss of MadR, a repressor of mycolic acid desaturases, alters the mycolic acid composition of the cell envelope of the surrogate strain Mycobacterium marinum, with marked consequences for bacterial physiology including increased sensitivity to envelope stress and antimicrobials, impaired survival under oxygen limitation and significantly reduced virulence. The mutant accumulated desaturated mycolates and exhibited reduced surface hydrophobicity, and delayed and defective biofilm formation. Transcriptomic profiling revealed that in addition to the genes encoding aerobic desaturases DesA1 and DesA2, a third desaturase gene, desA1_1, was also the target of MadR. This additional desaturase shows a limited distribution among mycolic acid producing actinobacteria indicating a lineage specific regulatory mechanism. The altered mycolate composition in the madR mutant also compromised the bacterium in the host with reduced survival in macrophages, and the strain was attenuated in zebrafish larvae. Together, these findings establish MadR as a key checkpoint for mycobacterial cell envelope homeostasis and virulence.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771281",
+    "date": "2026-12-08",
+    "authors": "Pullarakkattu Janardhanan, A., Peterson, E. J. R., Christinal Immanuel, S. R., Shanahan, J. K., Butler, R. E., Pan, M., Singh, A., Santosh Kumar, C. M., Stewart, G. R., Fujiwara, N., Baliga, N. S., Bhatt, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771281v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6439,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771281"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f1231296b012f7e5e238ad1dae190d0636ee5005f473114fbc0eaf195f769f31",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "62a898ca8e0893198f8ae707d434bdfb1b87033374204658646cdd3d679eecaa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MadRはMycobacterium marinumにおける細胞包膜ミコール酸の恒常性と病原性を制御する。",
+    "abstract_ja": "結核菌およびその他のマイコバクテリア種の脂質に富んだ細胞包膜は、多くの抗菌薬に対する透過性を低くしており、病原性において重要な役割を果たしている。この疎水性構造の主要構成成分はマイコール酸であり、細胞包膜の完全性、生存能、および病原性に不可欠である。マイコール酸生合成の中核的な経路は解明されているものの、マイコバクテリアが環境シグナルに応じて細胞包膜中のマイコール酸含有量や化学組成をどのように調節しているかについては、依然として大部分が不明である。本研究では、マイコール酸脱飽和酵素の抑制因子であるMadRの欠損が、サロゲート株Mycobacterium marinumの細胞包膜におけるマイコール酸組成を変化させ、包膜ストレスや抗菌薬に対する感受性の亢進、酸素制限下での生存能の低下、および病原性の著しい減弱など、細菌の生理機能に顕著な影響を及ぼすことを示す。この変異株は脱飽和型マイコール酸を蓄積し、表面疎水性の低下、ならびにバイオフィルム形成の遅延および不全を示した。トランスクリプトームプロファイリングにより、好気性脱飽和酵素DesA1およびDesA2をコードする遺伝子に加え、第3の脱飽和酵素遺伝子desA1_1もMadRの標的であることが明らかになった。この追加の脱飽和酵素は、マイコール酸産生放線菌の間で分布が限定的であり、系統特異的な調節機構であることが示唆される。madR変異株におけるマイコール酸組成の変化は、宿主における細菌の生存能を低下させてマクロファージ内での生存率を低下させたほか、ゼブラフィッシュ幼魚においても菌株の弱毒化をもたらした。以上の知見を総合すると、MadRはマイコバクテリアの細胞包膜恒常性と病原性における重要なチェックポイントであることが確立される。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771105",
+    "title": "Microbiome-Metabolome Interactions in Gastric Cancer Progression: Insights from Multi-Omics Analysis",
+    "abstract": "The host microbiota is closely associated with the development and progression of various solid tumors, including gastric cancer. This study aimed to investigate whether the gastric microbiota is altered in patients with gastric cancer and whether these alterations are potentially associated with immune dysregulation. We analyzed the microbiota of 33 gastric cancer tissues with lymphovascular invasion and 32 gastric mucosal tissues without lymphovascular invasion using 16S rRNA gene sequencing. We investigated the intratumoral microbiota and metabolic characteristics using 16S rRNA gene sequencing, bioinformatics tools, and untargeted metabolomics. Correlation analysis was used to identify interactions between key microbial taxa and metabolites.\n\nAmong 65 paired gastric cancer tissue samples analyzed (33 cases in the lymphovascular invasion-positive V1 group and 32 in the negative V0 group), the first two PCoA axes explained 18.88% and 14.83% of the variation, respectively. LEfSe analysis (LDA score >2) showed different candidate enriched taxa between the groups; taxa on the V1 side included Enterobacteriaceae, Enterobacter, and annotations related to Enterobacter species. In the targeted metabolomics analysis, 3-hydroxybutyrate (3-HB) was higher in V1 than in V0. In exploratory correlation analyses combining the two groups, GHCA was positively correlated with an Enterobacterales taxonomic record (Spearman {rho}=0.261, P=0.035, FDR=0.177). In the prognostic analyses, stratification by LVI, pT, and positive lymph node burden was associated with recurrence/progression outcomes. Subsequent network pharmacology and molecular dynamics screening identified the drug molecules OXCT1-D574-0246 and OXCT1-Pimozide.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771105",
+    "date": "2026-12-08",
+    "authors": "Gong, J., Wang, Q., Wang, Z., Shi, Y., Ren, M., Li, T., Wang, D., Li, G., Peng, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771105v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6440,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771105"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0256eb40d96a9c75d6507e34b8e6243f9e7753a5ca5b4820b0ae8cc151b0f4b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7162c16be58289d07004b53ada13c4ad8bff37e61ff2fc812e5e14ec3a8453e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胃癌進展におけるマイクロバイオーム・メタボローム相互作用：マルチオミクス解析から得られた知見",
+    "abstract_ja": "宿主微生物叢は、胃癌を含む様々な固形腫瘍の発生・進展と密接に関連している。本研究では、胃癌患者において胃微生物叢が変化しているか、またそれらの変化が免疫調節異常と関連している可能性について検討することを目的とした。リンパ管浸潤を伴う胃癌組織33例と、リンパ管浸潤を伴わない胃粘膜組織32例の微生物叢を、16S rRNA遺伝子シーケンシングを用いて解析した。腫瘍内微生物叢および代謝特性について、16S rRNA遺伝子シーケンシング、バイオインフォマティクスツール、および非標的メタボロミクスを用いて検討した。相関解析により、主要な微生物分類群と代謝物との相互作用を同定した。\n\n解析対象とした胃癌組織ペアサンプル65例（リンパ管浸潤陽性のV1群33例、陰性のV0群32例）において、最初の2つのPCoA軸はそれぞれ変動の18.88%および14.83%を説明した。LEfSe解析（LDAスコア >2）では、群間で異なる候補濃縮分類群が示され、V1側の分類群には腸内細菌科、Enterobacter属、およびEnterobacter属に関連するアノテーションが含まれていた。標的メタボロミクス解析では、3-ヒドロキシ酪酸（3-HB）がV0よりもV1で高値を示した。両群を組み合わせた探索的相関解析では、GHCAがEnterobacterales分類群の記録と正の相関を示した（Spearman {rho}=0.261, P=0.035, FDR=0.177）。予後解析では、LVI、pT、および陽性リンパ節負荷による層別化が、再発・進行転帰と関連していた。その後のネットワーク薬理学および分子動力学スクリーニングにより、薬剤分子としてOXCT1-D574-0246およびOXCT1-Pimozideが同定された。"
+  },
+  {
+    "id": "10.64898/2026.12.08.771856",
+    "title": "First large-scale characterization of food pellet microbiota in wild Sterechinus neumayeri across the Western Antarctic Peninsula: a transient, environmentally derived digestive community",
+    "abstract": "Gut microbiota is a key determinant of host fitness and a potential mediator of acclimation to environmental change. Despite its general importance, it remains understudied in wild marine species, including those inhabiting rapidly changing Antarctic ecosystems. Here, the first large-scale characterization of gut microbial communities in wild specimens of the Antarctic sea urchin Sterechinus neumayeri is provided, based on sampling across thirteen sites along a 600-km gradient of the Western Antarctic Peninsula. Using 16S rRNA metabarcoding, microbiota associated with food pellets (FP) - a digestive structure formed by encapsulated ingested material - was investigated through two main objectives: (i) characterize their structure and assemblage, and (ii) establish a foundation to evaluate their role in host trophic plasticity and acclimation. FP microbiota showed a high variability primarily structured at the individual level. Its highly diverse composition was markedly distinct from the monodominance of Candidatus Hepatoplasma in gut tissue microbiota. Source tracking further indicated that FP communities are largely environmentally derived from the surrounding environment, with sediment as a major source, and structured predominantly by diet, with limited influence of host intrinsic factors. These findings may support FP microbiota as a flexible digestive structure linking environmental microbial pools to host trophic plasticity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.771856",
+    "date": "2026-12-08",
+    "authors": "Bayat, M., George, I. F., De Ridder, C., Moreau, C., Lecocq, R., Michel, L., Danis, B., Lilli, G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771856v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6441,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.08.771856"
+    ],
+    "translation": {
+      "title": {
+        "hash": "685aede1e572fa60078dfc054d29e3dd6981085f8b5b8b3c4ca025fa718ed5fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fc6edc2ca25219edb7801dd53e9f9a954e1cd22cda7b2f77082bb484864743ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:07:39.029791+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "西南極半島における野生のSterechinus neumayeriの餌粒微生物叢の初の大規模特性解析：環境由来の一過性消化管群集",
+    "abstract_ja": "腸内微生物叢は、宿主の適応度を決定づける重要な因子であり、環境変化への順化における潜在的な媒介因子である。その全般的な重要性にもかかわらず、急速に変化する南極の生態系に生息する種を含む野生海洋生物種においては、依然として研究が進んでいない。本研究では、西南極半島の600kmにわたる勾配に沿った13地点でのサンプリングに基づき、南極ウニ Sterechinus neumayeri の野生個体における腸内微生物群集の初の大規模特性解析を行った。16S rRNAメタバーコーディングを用い、摂取物が包囲されて形成される消化構造である食物ペレット（FP）に関連する微生物叢について、主に(i) その構造と集合体の特性解析、および(ii) 宿主の栄養段階可塑性と順化における役割を評価するための基盤構築、という2つの目的から調査した。FP微生物叢は、主に個体レベルで構造化された高い変動性を示した。その極めて多様な組成は、腸管組織微生物叢における Candidatus Hepatoplasma の単占状態とは著しく異なっていた。さらに、ソーストラッキングにより、FP群集は主に堆積物を主要な供給源として周囲の環境に由来し、主に食餌によって構造化されており、宿主固有の因子の影響は限定的であることが示された。これらの知見は、FP微生物叢が環境中の微生物プールと宿主の栄養段階可塑性を結びつける柔軟な消化構造であることを支持するものである。"
   }
 ]
