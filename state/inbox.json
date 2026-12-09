@@ -577837,5 +577837,65 @@
     "related_dois": [
       "10.1093/ismeco/ycag319"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag666",
+    "title": "K-MAD: a knowledge-guided multi-agent framework for functional module discovery in cancer protein-protein interaction networks.",
+    "abstract": "Protein-protein interaction (PPI) networks help organize disease-associated molecular changes, but module interpretation depends on how disease context enters module discovery. We developed a knowledge-guided multi-agent framework (K-MAD) integrating literature-derived representations with PPI topology. K-MAD coordinates semantic representation, node prioritization, topology-supported edge reweighting, weighted community detection, and module characterization. It was benchmarked against PPI-Leiden, Louvain, Markov clustering (MCL), clustering with overlapping neighborhood expansion (ClusterONE), and molecular complex detection (MCODE) in hepatocellular carcinoma (HCC), colorectal adenocarcinoma, and melanoma using a common Reactome-based pathway evaluator and disease-specific direct Open Targets references. The HCC case study used GSE63898 for discovery, GSE25097 for external expression analysis, and The Cancer Genome Atlas Liver Hepatocellular Carcinoma (TCGA-LIHC) for clinically adjusted survival analysis. Across all three cancers, K-MAD achieved the highest fraction of disease-supported pathways among the six methods, although several baselines recovered more supported pathways in absolute number, indicating a trade-off between pathway concentration and coverage. In HCC, 191 genes formed 12 retained modules spanning proliferation, hepatic metabolism, immune/stress responses, and tissue remodeling; the partition separated cell-cycle execution from checkpoint-related regulation and distinguished complementary hepatic metabolic programs. GSE25097 supported recurrence of selected module-expression patterns. Among 339 TCGA-LIHC patients with complete covariates and 114 deaths, higher cell-cycle execution scores were associated with worse overall survival after adjustment for age, sex, stage, and grade (hazard ratio per standard deviation, 1.47; 95% confidence interval, 1.18-1.83; Benjamini-Hochberg-adjusted P = .00652); proportional-hazards diagnostics qualify this estimate as a summary association. K-MAD offers an interpretable framework for organizing disease-context PPI networks into functional modules, with competitive pathway concentration across cancers and setting-dependent statistical support.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag666",
+    "date": "2026-11-01",
+    "authors": "Chen J, Xu B, Li H, Zhong B, Li L, Lu H, Kong Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43131130",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13832465",
+    "pmid": "43131130",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5401,
+    "collected_at": "2026-12-09T11:21:13.985853+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bib/bbag666"
+    ]
   }
 ]
