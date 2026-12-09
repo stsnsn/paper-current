@@ -384651,5 +384651,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "グラム陰性菌クラミジア・トラコマチスの発育サイクルにおけるペリプラズム酸化還元シフト",
     "abstract_ja": "グラム陰性菌は、ペリプラズム内にペプチドグリカン（PG）サックルを囲む二重膜構造を特徴とする。ペリプラズムは、一般に構成的に発現しているDsbA/Bなどのジチオール酸化還元酵素系のシステイン架橋活性などの要因により、酸化的な環境であると考えられている。Chlamydia trachomatisは、PGサックルを欠き、感染性形態であるエレメンタリーボディ（EB）へと移行する発生サイクルの後期にのみDsbA/Bを発現する、発生調節を受けるグラム陰性菌である。このため、我々は、非感染性形態であるレティキュレートボディ（RB）のペリプラズムが、DsbA/Bが発現するまで特異的に還元的であるという仮説を立てた。これを検証するため、in vivoでDsbA/Bレベルを変化させたところ、dsbABオペロンの過剰発現が重篤な形態異常を引き起こし、発生を停止させることがわかった。ペリプラズム内の酸化感受性GFPの蛍光を測定したところ、GFP蛍光はRBで高く、EBで低いことが判明した。さらに、ペリプラズムのGFP蛍光は、EB特異的因子であるRNA-FISH標識hctBやdsbA転写産物と共局在しなかった。このペリプラズムの酸化還元シフトの影響を理解するため、還元条件および酸化条件下において、C. trachomatis由来のペリプラズム局在性テール特異的プロテアーゼTspの活性を調べた。Tspの野生型とシステイン非含有アイソフォームを比較したところ、酸化条件下では野生型Tspの活性と安定性が損なわれたが、システイン非含有Tspではそのような影響は見られなかった。総じて、これらのデータは、RBからEBへの再編成においてペリプラズムの酸化還元シフトが極めて重要であることを示しており、これまで認識されていなかった二次分化のメカニズムを明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771694",
+    "title": "Mechanistic community modeling reconstructs and predicts drug-microbiome-drug interactions in the human gut",
+    "abstract": "The gut microbiome is a hidden pharmacological organ that chemically transforms a vast array of oral medications. Simultaneously, many non-antibiotic drugs exert potent off-target antibacterial effects, fundamentally reshaping the microbial community. The intersection of these two phenomena creates drug-microbiome-drug interactions (DMDIs), wherein one drug alters the microbiome to change the metabolism of a co-prescribed drug. Because these complex interactions evade classical liver-centric drug interaction models, and the combinatorial space of co-prescriptions is prohibitive for purely wet-lab discovery, mechanistic in silico triage is urgently needed. Here, we present a composable, genome-scale dynamic flux balance analysis framework (ODE) that predicts emergent community drug metabolism from existing genomes, measured enzyme kinetics, and drug susceptibility profiles. By introducing a generalized drug-transformation ecology layer that couples Michaelis-Menten kinetics to enzyme-carrying microbial guilds, our framework translates known single-organism parameters into dynamic community fluxes. Across a public benchmark of 1,480 well-characterized interactions, including digoxin inactivation and irinotecan reactivation, the model accurately recovers the direction of gut drug metabolism (AUROC=0.722). We applied this approach to mechanistically reconstruct a clinically critical DMDI: the interaction between the COMT inhibitor tolcapone and levodopa. Our model quantitatively reproduces how tolcapone's off-target iron sequestration starves susceptible commensals, driving the competitive release of the iron-independent Enterococcus faecalis and subsequently increasing emergent microbial levodopa decarboxylation by 1.38-fold (+38%) in silico. Mechanism decomposition confirms that both the iron competition and the shared carrying capacity are necessary to drive this emergent loss. Furthermore, we demonstrate that this framework identifies and quantifies the DMDI-susceptible sub-population directly from pre-treatment gut metagenomes across a 724-subject Parkinson's disease cohort (490 patients and 234 controls), revealing that a standard static gene-abundance marker mis-stratifies patient liability. Finally, we deploy in silico consortium design to nominate an iron-independent commensal keystone capable of suppressing the levodopa-degrading bloom, reducing predicted tolcapone-induced excess drug loss by 45%. By capturing the ecological dynamics of drug-induced competitive release, ODE establishes a predictive triage layer for clinical pharmacomicrobiomics, enabling the rational prioritization of combinatorial interactions and the design of personalized co-prescription strategies. Moving from reconstruction to prospective discovery, we combine experimental ex vivo human fecal community measurements (27- to 29-fold Eggerthella lenta suppression under high-dose entacapone) with a three-guild iron-competition layer to predict an unreported DMDI in which iron-chelating COMT inhibitors reduce [4Fe-4S]-dependent Cgr2 digoxin inactivation and raise digoxin exposure over an analytic transit timescale on the order of a week.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771694",
+    "date": "2026-12-07",
+    "authors": "Cumbo, F., Raubenolt, B., Joshi, J., Katzenmeyer, N., Isayan, M., Chaparro-Solano, H. M., Mata, I. F., Claesen, J., Blankenberg, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771694v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6413,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771694"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6dcd899d07323ff219a1f0f7fa4d84e7ce722beadd7ca8a81fc3331da6d4f627",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "88b54ce09558bb134f0f84cd4965a637bdda0d8a5855fd2ac8fe03e69871f81d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メカニズムに基づくコミュニティモデリングによるヒト腸内の薬物－微生物叢－薬物相互作用の再構築と予測",
+    "abstract_ja": "腸内マイクロバイオームは、多種多様な経口薬を化学的に変換する隠れた薬理学的器官である。同時に、多くの非抗生物質薬が強力なオフターゲット抗菌効果を発揮し、微生物群集を根本的に変容させる。これら2つの現象の交差により、薬物-マイクロバイオーム-薬物相互作用（DMDI）が形成される。これは、ある薬物がマイクロバイオームを変化させることで、併用処方された薬物の代謝を変化させるものである。こうした複雑な相互作用は、従来の肝臓中心の薬物相互作用モデルでは捉えきれず、また併用処方の組み合わせ空間は純粋なウェットラボでの発見には手に負えないため、メカニズムに基づいたin silicoトリアージが急務となっている。本研究では、既存のゲノム、測定された酵素反応速度論、および薬物感受性プロファイルから、創発的な群集薬物代謝を予測する、構成可能なゲノムスケールの動的フラックスバランス解析フレームワーク（ODE）を提案する。ミカエリス・メンテン速度論を酵素担持微生物ギルドに結合させる一般化薬物変換生態学レイヤーを導入することで、本フレームワークは既知の単一生物パラメータを動的な群集フラックスへと変換する。ジゴキシンの不活化やイリノテカンの再活性化を含む、十分に特性解析された1,480件の相互作用からなる公開ベンチマークにおいて、本モデルは腸内薬物代謝の方向性を正確に再現した（AUROC=0.722）。我々はこのアプローチを適用し、臨床的に重要なDMDIであるCOMT阻害薬トルカポンとレボドパの相互作用をメカニズムレベルで再構築した。本モデルは、トルカポンのオフターゲットな鉄隔離が感受性のある常在菌を飢餓状態にし、鉄非依存性のEnterococcus faecalisの競合的放出を駆動し、その結果、in silicoにおいて創発的な微生物によるレボドパ脱炭酸を1.38倍（+38%）増加させる過程を定量的に再現した。メカニズム分解により、鉄競合と共有担持能の両方が、この創発的な喪失を駆動するために必要であることが確認された。さらに、本フレームワークが、724名のパーキンソン病コホート（患者490名、対照群234名）の治療前腸内メタゲノムから、DMDI感受性サブ集団を直接同定・定量化することを実証し、標準的な静的な遺伝子存在量マーカーが患者の感受性を誤って層別化していることを明らかにした。最後に、in silicoコンソーシアム設計を用いて、レボドパ分解ブルームを抑制可能な鉄非依存性の常在菌キーストーンを指名し、予測されるトルカポン誘発性の過剰な薬物喪失を45%減少させた。薬物誘発性の競合的放出の生態学的ダイナミクスを捉えることで、ODEは臨床ファーマコマイクロバイオミクスのための予測的トリアージレイヤーを確立し、組み合わせ相互作用の合理的な優先順位付けと個別化併用処方戦略の設計を可能にする。再構築から前向き探索へと移行し、実験的なex vivoヒト糞便群集測定（高用量エンタカポン下でのEggerthella lentaの27〜29倍の抑制）と、3ギルドの鉄競合レイヤーを組み合わせることで、鉄キレート作用を持つCOMT阻害薬が[4Fe-4S]依存的なCgr2によるジゴキシン不活化を減少させ、1週間程度の解析トランジットタイムスケールでジゴキシン曝露量を上昇させるという、未報告のDMDIを予測した。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771516",
+    "title": "Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity",
+    "abstract": "Monkeypox virus (MPXV) remains a public health concern following the global Clade II outbreak of 2022 and the emergence of Clade Ib in Central Africa in 2023-2024. These events highlight the importance of evaluating whether molecular tools maintain analytical target reactivity across the evolving diversity of MPXV and related Orthopoxviruses (OPXV). The QIAstat-Dx(R) Viral Vesicular (VV) Panel is a Research Use Only (RUO) multiplex PCR panel with three assays targeting MPXV Clade I, MPXV Clade II, and a broad OPXV region. We evaluated its predicted and observed analytical target reactivity in two steps: (1) bioinformatic analysis of predicted target coverage and potential off-target reactivity using public MPXV and OPXV genomes meeting predefined criteria; and (2) laboratory testing of four external quality assessment panels, synthetic DNA constructs representing an OPXV target-region variant, and six characterised MPXV research specimens (Clades Ia, Ib, IIa and IIb). After sequence filtering and mismatch assessment, no plausible off-target reactivity candidates remained. All target-region analysable OPXV, MPXV Clade Ia and Clade II sequences were predicted to show the expected reactivity. Clade Ib, which carries a deletion overlapping the Clade I assay target, was predicted to react only with the OPXV assay. These findings describe predicted coverage, not clinical sensitivity or specificity. Laboratory results were consistent with the predictions, and both Clade Ib specimens showed the predicted OPXV-only pattern. In a few low-template samples, a clade-specific target remained reactive while the OPXV target was reactive in fewer replicates or not at all. Analytical sensitivity was not assessed. The multiplex design thus provides complementary target reactivity for Clade Ia and Clade II, whereas Clade Ib depends on a single target and cannot be distinguished from other OPXV by an OPXV-only result. The results describe analytical target reactivity under research-use conditions and do not establish diagnostic performance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771516",
+    "date": "2026-12-07",
+    "authors": "Wełeszczuk, J., Pierscinska, J., Kosinska-Selbi, B., Kowalczyk, J., Reister, S., Penarrubia, L., Pueyo, G., Jimenez-Guzman, S., Arroyo, A., Benitez, F., Blacha, A., Manissero, D., Destito, M., Bosman, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6414,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771516"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4dd960680dc3f0ff92659bbf91062a897a64780661806de5c3e17c5563110730",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "927d1149d1287773b14b5d84cc32685a76ee7215da26df4aa300101ce28096bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "進化する状況におけるマルチプレックスPCR：MPXVおよびオルソポックスウイルス標的反応性のバイオインフォマティクスおよび実験室評価",
+    "abstract_ja": "サル痘ウイルス（MPXV）は、2022年の世界的なクレードIIのアウトブレイクおよび2023～2024年の中部アフリカにおけるクレードIbの出現を受け、依然として公衆衛生上の懸念事項となっている。これらの事象は、進化し続けるMPXVおよび関連オルソポックスウイルス（OPXV）の多様性において、分子ツールが解析標的の反応性を維持しているかを評価することの重要性を浮き彫りにしている。QIAstat-Dx(R) Viral Vesicular (VV) Panelは、MPXVクレードI、MPXVクレードII、および広範なOPXV領域を標的とする3つのアッセイを備えた研究用（RUO）マルチプレックスPCRパネルである。我々は、予測および実測の解析標的反応性を、以下の2段階で評価した：(1) 事前に定義された基準を満たす公開MPXVおよびOPXVゲノムを用いた、予測標的カバレッジおよび潜在的なオフターゲット反応性のバイオインフォマティクス解析、および(2) 4つの外部品質評価パネル、OPXV標的領域変異体を表す合成DNAコンストラクト、および6つの特性解析済みMPXV研究検体（クレードIa、Ib、IIaおよびIIb）を用いたラボ試験。配列フィルタリングおよびミスマッチ評価の結果、妥当なオフターゲット反応性候補は残らなかった。標的領域が解析可能なすべてのOPXV、MPXVクレードIaおよびクレードII配列において、期待される反応性が予測された。クレードIのアッセイ標的と重複する欠失を有するクレードIbは、OPXVアッセイにのみ反応すると予測された。これらの知見は予測カバレッジに関するものであり、臨床的な感度や特異性を示すものではない。ラボ試験の結果は予測と一致しており、両クレードIb検体ともに予測通りのOPXVのみのパターンを示した。少数の低テンプレートサンプルでは、クレード特異的標的が反応性を維持した一方で、OPXV標的はより少ないレプリケート数で反応するか、あるいは全く反応しなかった。解析感度は評価されなかった。したがって、このマルチプレックス設計はクレードIaおよびクレードIIに対して相補的な標的反応性を提供するが、クレードIbは単一の標的に依存しており、OPXVのみの結果によって他のOPXVと区別することはできない。本結果は、研究用条件下における解析標的反応性を記述したものであり、診断性能を確立するものではない。"
+  },
+  {
+    "id": "10.64898/2026.12.05.771591",
+    "title": "Targeted Tat mRNA delivery transactivates HIV-1 and SHIV expression in vivo despite suppressive therapy",
+    "abstract": "Persistent viral reservoirs remain a barrier to an HIV cure in part due to their low viral gene expression, which facilitates evasion from host- and intervention-mediated clearance of infected cells. Prior efforts to drive viral gene expression under suppressive antiretroviral therapy have yielded inadequate potency or dose-limiting toxicity. Here, we describe anti-CD4-targeted Tat mRNA-lipid nanoparticles, which selectively reverse latency in cell lines and primary human cells. Further, we show that they reproducibly transactivate viral transcription following intravenous infusion in humanized mice and nonhuman primates, inducing viral transcription and viral load blips during antiretroviral therapy. These data demonstrate a rationally designed targeted mRNA gene therapy can precisely reactivate lentivirus expression both in vitro and in vivo.",
+    "journal": "",
+    "doi": "10.64898/2026.12.05.771591",
+    "date": "2026-12-07",
+    "authors": "Kreider, E. F., Wu, V. H., Pennino, F. P., Kim, H., Albertus, A., Nordin, J., Richard, J., Richard, K., Severi, F., Ramalingam, R., Sung, M. M. H., Bowman, C., Mallick, S., Zhu, L., Boodapati, S. L. T., Alam, M. S., Su, J., Uzosike, O., Hajilyani, M., Shuvaev, V. V., Fair, M., Register, E., Sharma, P., Yang, T. H. L., Papp, T., Ni, H., Parhiz, H., Kossenkov, A., Tebas, P., Mounzer, K., Bar, K. J., Tietjen, I., Uchil, P. D., Williams, W. B., Haynes, B. F., Lifson, J., Finzi, A., Lin, P. J. C., Tam, Y. K., Betts, M. R., Montaner, L. J., Ferrari, G., Kumar, P., Claiborne, D. T., Weissman, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771591v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6415,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.05.771591"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7557df927239454e5b6ef904bc16f0f123d1ef04908c411ad98994f2b005424",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "592c3b25687624a6eeb27c4923539984a8e1ceae713d332f724efdce592c1847",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "標的型Tat mRNAデリバリーは、抑制療法下においてもin vivoでHIV-1およびSHIVの発現をトランス活性化する。",
+    "abstract_ja": "持続性ウイルスリザーバーは、ウイルス遺伝子発現が低いために宿主および介入による感染細胞の除去を回避しやすく、これがHIV完治への障壁となっている。抑制的抗レトロウイルス療法下でウイルス遺伝子発現を促進しようとするこれまでの試みでは、十分な効力が得られないか、あるいは用量制限毒性が認められた。本報では、細胞株およびヒト初代細胞において選択的に潜伏状態を解除する、抗CD4標的型Tat mRNA-脂質ナノ粒子について述べる。さらに、ヒト化マウスおよび非ヒト霊長類において、静脈内投与後にウイルス転写を再現性をもって再活性化させ、抗レトロウイルス療法中にウイルス転写およびウイルス量のスパイクを誘導することを示す。これらのデータは、合理的に設計された標的型mRNA遺伝子治療が、in vitroおよびin vivoの双方においてレンチウイルス発現を精密に再活性化できることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771182",
+    "title": "The annotated chromosome-level genome assembly of the water nymph worm Pristina leidyi (Annelida: Clitellata: Naididae), a model species for regeneration and asexual reproduction",
+    "abstract": "Clitellates, comprising a third of annelid diversity, inhabit freshwater and terrestrial habitats worldwide. Recent comparative macrosynteny studies have revealed that this lineage lost the conserved bilaterian structure shared by other annelids and show accelerated genome rearrangement. Genomic data from Naididae, a large family sister to other clitellates, is still largely lacking from the published record, but would allow further study of these changes. Within Naididae, which shows remarkable diversity of developmental capabilities and life-history strategies, Pristina leidyi (Pristininae) has been extensively studied for many aspects of its biology. Here, we present the first genome assembly of P. leidyi, a resource for developmental, evolutionary and functional genomic research in clitellates. The genome was assembled using PacBio long reads and Hi-C scaffolding, resulting in a 643.3 Mb assembly, including 21 chromosome-scale scaffolds, with an N50 of 27.5 Mb. Repetitive elements account for 38.14% of the genome, and 28,474 protein-coding genes are predicted. Assembly quality and gene content are broadly consistent with other annelid genomes, particularly clitellates. Gene family analysis reveals substantial turnover in P. leidyi, including expansions in families associated with cellular signalling, protein regulation, and cell-cell interactions. This high-quality genome provides a valuable resource for studies of annelid genome evolution, regeneration and asexual reproduction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771182",
+    "date": "2026-12-07",
+    "authors": "Achilleos, K., Alvarez-Campos, P., Bailie, M. A., Zattara, E. E., Garcia-Castro, H., Solana, J., Ozpolat, D., Kenny, N. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771182v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6417,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771182"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7777ad69aba007d7ab6ae0d450c89eb61d7902f1b466be8d3348f5242abb06b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f90f55abb09baec2a78e6683a2c901a8dc7754b940a01db8cd6320224340cfd8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:55:20.985079+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "再生と無性生殖のモデル種であるミズミミズ Pristina leidyi (Annelida: Clitellata: Naididae) のアノテーション済み染色体レベルゲノムアセンブリ",
+    "abstract_ja": "環形動物は、環形動物の多様性の3分の1を占め、世界中の淡水域および陸域に生息している。近年の比較大系統学的研究により、本系統は他の環形動物に共通する保存された左右相称構造を失い、ゲノム再編成が加速していることが明らかになった。他の環形動物の姉妹群であるナイディダエ科のゲノムデータは、公表されている記録において依然として大幅に不足しているが、これらの変化に関するさらなる研究を可能にするものである。発生能力と生活史戦略において顕著な多様性を示すナイディダエ科の中でも、Pristina leidyi（Pristininae）はその生物学の多くの側面について広範に研究されてきた。本報では、環形動物の発生、進化、および機能ゲノム研究のためのリソースとなる、P. leidyiの初のゲノムアセンブリを提示する。本ゲノムはPacBioロングリードとHi-Cスキャフォールディングを用いてアセンブルされ、21本の染色体スケールスキャフォールドを含む643.3 Mbのアセンブリとなり、N50は27.5 Mbであった。反復配列はゲノムの38.14%を占め、28,474個のタンパク質コード遺伝子が予測されている。アセンブリの品質および遺伝子内容は、他の環形動物のゲノム、特に環形動物のゲノムと概ね一致している。遺伝子ファミリー解析により、P. leidyiにおいて大幅な入れ替わりが認められ、細胞シグナル伝達、タンパク質調節、および細胞間相互作用に関連するファミリーの拡大が示された。この高品質なゲノムは、環形動物のゲノム進化、再生、および無性生殖の研究にとって貴重なリソースとなる。"
   }
 ]
