@@ -384363,5 +384363,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "長期的な窒素添加と菌根菌糸は、自由生活性窒素固定菌群集とその窒素固定能を共同で形成する。",
     "abstract_ja": "アーバスキュラー菌根菌（AMF）の菌糸は、炭素、水、および養分の利用可能性を変化させることで、菌糸圏という特有の土壌微小生息環境を形成する。同様の条件が自由生活性窒素固定菌のニトロゲナーゼ活性を調節するが、AMFと窒素固定菌群集は土壌中で頻繁に共起するものの、それらの相関関係からは、菌糸が窒素固定菌群集やその自由生活性窒素固定（FLNF）能を積極的に形作っているのか、あるいは長期的な窒素施肥が菌糸圏の窒素固定菌群集形成への影響をどのように変化させるのかが明らかにならない。これらの疑問を解明するため、我々は16年間にわたるスイッチグラス（Panicum virgatum）の窒素施肥勾配（0～196 kg N ha⁻¹）に沿って、菌糸の伸長を許容または抑制するペアのイングロースコアを設置した。イングロースコア内において、窒素固定菌（nifH）およびAMF群集（LSU）、外生菌糸（ERH）の長さ、およびFLNF能を特性評価した。その結果、長期的な窒素施肥により窒素固定菌の多様性は徐々に30%減少したが、AMFの多様性と組成は主に高窒素条件下でシフトした。菌糸の伸長はERHの長さを2倍に増加させ、有機物の多い乾燥した土壌を形成し、嫌気性Fe(III)還元型窒素固定菌を減少させたが、同様の系統は高窒素条件下でも減少した。菌糸で富化したコアでは、嫌気性窒素固定菌との負の共起により、AMF-窒素固定菌の共生関係の割合が高まった。対照的に、長期的な窒素施肥は、主にAMF分類群の種喪失を通じて、AMF-窒素固定菌ネットワークを刈り込んだ。FLNF能は、窒素固定菌の多様性や群集組成に関わらず、すべての施肥区（> 0 kg N ha⁻¹）で3.3倍低く、菌糸抑制コアでは49%高かった。以上の結果を総合すると、AMF菌糸は土壌の物理的生息環境を改変することで窒素固定菌群集とFLNFを構造化し、一方で長期的な窒素施肥は、窒素固定菌群集組成の変化に関わらずFLNFを抑制することが示された。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771216",
+    "title": "Host dependencies for therapeutic Pseudomonas aeruginosa jumbo phages",
+    "abstract": "Jumbo phages from the phiKZ-like family hold promise for antimicrobials due to their broad host range within P. aeruginosa. This study investigates the surface receptors and resistance evolution for model P. aeruginosa phage phiKZ and a closely related phage OMKO1 (oprM-knock out phage 1). OMKO1 in particular has been clinically prioritized due to its reported dependence on the OprM antibiotic efflux pump. Host genetic screens reveal that genes involved in type IV pilus and flagellar biosynthesis, along with various secondary factors like LPS, are required for phiKZ infection. Contrary to previous literature, drug efflux pump proteins did not emerge from independent genome-wide screens and targeted experiments revealed no dependence on OprM, MexAB, or homologous drug efflux pumps. Therefore OprM is not the primary receptor for OMKO1 or phiKZ. Phage-resistant mutants isolated under selection maintain antibiotic resistance but often lose or reduce twitching and swimming motility, and become resistant to other type IV pilus-specific phages. A type 2 secretion factor, XcpV, is also required for phage infection, likely due to a newly-identified role in flagellar and Type IV pilus function. Beyond cell-surface receptor mutations, a point mutation in protein chaperone GroEL blocks intracellular maturation of the proteinaceous phage nucleus assembled by this phage family. Therefore, OMKO1 resistance emerges readily and impacts the plaquing efficiency of unrelated phages, but does not rely on the OprM drug efflux pump under these conditions. These data highlight the difficulty in identifying truly receptor-orthogonal phages with desired evolutionary trade-offs for therapeutic applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771216",
+    "date": "2026-12-07",
+    "authors": "Musunuri, S., Yee, W.-X., Yuping, L., Choudhry, A., Banta, A., Peters, J., Bondy-Denomy, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771216v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6409,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771216"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9c045c51314b060b615df6314655cf2a3ff05fc0f0987e9f79d1d52cd6c8c65f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a6802c6712eabbf9c58742fe7f3bf95aa3f9cd7ff19c0401e01b202670cd7a08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "治療用シュードモナス・エルギノサエ・ジャンボファージの宿主依存性",
+    "abstract_ja": "phiKZ様ファミリーに属するジャンボファージは、P. aeruginosaにおける宿主範囲が広いため、抗菌薬としての有望性が期待されている。本研究では、モデルP. aeruginosaファージであるphiKZおよび近縁ファージOMKO1（oprMノックアウトファージ1）の表面受容体と耐性進化について検討した。特にOMKO1は、OprM抗生物質排出ポンプへの依存性が報告されているため、臨床的に優先的に検討されてきた。宿主遺伝子スクリーニングの結果、IV型線毛および鞭毛の生合成に関与する遺伝子に加え、LPSなどの様々な二次因子がphiKZの感染に必要であることが明らかになった。先行文献とは異なり、独立したゲノムワイドスクリーニングでは薬剤排出ポンプタンパク質は検出されず、また標的実験においてもOprM、MexAB、あるいは相同な薬剤排出ポンプへの依存性は認められなかった。したがって、OprMはOMKO1およびphiKZの主要な受容体ではない。選択下で単離されたファージ耐性変異体は、抗生物質耐性を維持するものの、しばしば筋攣縮運動や遊泳運動能を喪失または低下させ、他のIV型線毛特異的ファージに対しても耐性を示すようになる。また、ファージ感染にはタイプ2分泌因子XcpVも必要であり、これは鞭毛およびIV型線毛の機能において新たに同定された役割によるものと考えられる。細胞表面受容体の変異に加え、タンパク質シャペロンGroELの点変異により、本ファージファミリーによって構築されるタンパク質性ファージ核の細胞内成熟が阻害される。したがって、OMKO1耐性は容易に出現し、無関係なファージのプラーク形成効率に影響を及ぼすが、これらの条件下ではOprM薬剤排出ポンプに依存しない。これらのデータは、治療応用において望ましい進化的トレードオフを備えた、真に受容体直交的なファージを同定することの困難さを浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771338",
+    "title": "Insights into the virome of the oriental rat flea Xenopsylla cheopis, the primary vector of the plague agent Yersinia pestis",
+    "abstract": "The oriental rat flea Xenopsylla cheopis is the principal vector of Yersinia pestis, however its virome is undescribed for the species. We re-analysed an RNA-seq library prepared from X. cheopis collected off the Oriental house rat Rattus tanezumi in Yunnan, China, which led to the identification of ten RNA viruses, a chaq-like RNA and one endogenous viral element. The RNA viruses comprise five picorna-like viruses, a virga-like virus, a chuvi-like virus, a bunya-like virus, two orthomyxo-like viruses and a galbut-like partitivirus. The closest relatives of four of these viruses were themselves recovered from fleas in Australia, Europe and China, and none shows affinity with vertebrate-infecting lineages. Virus-derived sequence from three lineages occurs in the X. cheopis genome, which to our knowledge is the first paleovirological survey reported for the Siphonaptera. This work provides the first glimpse of the Xenopsylla cheopis virome, revealing a distinct, actively replicating insect-specific viral community in the principal plague vector.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771338",
+    "date": "2026-12-07",
+    "authors": "Bejerman, N., Debat, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771338v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6410,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771338"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5a0db365fbf1ab3037f40488df8d43ced2b2a486a6ba0e03197f7a33104b53e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3e3118330ffe8dfe5233cab37b133f5ae39a4878a2ba7e9c10e6c6a83db1693e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ペスト菌 Yersinia pestis の主要媒介動物であるオリエンタルネズミノミ Xenopsylla cheopis のウイルス叢に関する知見",
+    "abstract_ja": "オリエンタルネズミノミ（Xenopsylla cheopis）はペスト菌（Yersinia pestis）の主要な媒介生物であるが、本種のウイルス叢は未記載である。我々は、中国雲南省でオリエンタルハウスラット（Rattus tanezumi）から採取したX. cheopisを用いて調製したRNA-seqライブラリを再解析し、10種類のRNAウイルス、chaq様RNA、および1つの内在性ウイルスエレメントを同定した。これらのRNAウイルスは、5種類のpicorna様ウイルス、1種類のvirga様ウイルス、1種類のchuvi様ウイルス、1種類のbunya様ウイルス、2種類のorthomyxo様ウイルス、および1種類のgalbut様パルティティウイルスで構成されている。これらのうち4種類のウイルスの最も近縁な系統は、オーストラリア、ヨーロッパ、および中国のノミから回収されており、脊椎動物感染系統との親和性を示すものはなかった。X. cheopisのゲノムには3つの系統由来のウイルス配列が認められており、我々の知る限り、これはSiphonapteraにおいて報告された初の古ウイルス学的調査である。本研究はXenopsylla cheopisのウイルス叢を初めて垣間見せるものであり、主要なペスト媒介生物において、明確に分化し活発に複製を行う昆虫特異的なウイルス群集が存在することを明らかにした。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771303",
+    "title": "Proteomic characterization of Schyzocotyle acheilognathi exosomes and prediction of their potential host-interaction functions",
+    "abstract": "Exosomes are nanoscale membrane-bound vesicles secreted by cells into the extracellular environment, and parasite-derived exosomes play a pivotal role in host-parasite interactions by delivering functional proteins and regulatory molecules to host cells. Schyzocotyle acheilognathi is a widely distributed, invasive intestinal tapeworm of freshwater fish. However, the protein composition and potential host-interaction functions of its exosomes remain poorly understood. Here, we isolated and characterized exosomes from the culture supernatant of in vitro-maintained S. acheilognathi, and profiled their protein cargo using LC-MS/MS-based proteomics combined with Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) functional enrichment analyses. The isolated vesicles exhibited typical exosomal characteristics, and deduplication yielded 877 non-redundant proteins. Functional enrichment analyses revealed that these proteins were significantly enriched in processes such as multivesicular body organization and endosomal transport, ubiquitination and proteasomal homeostasis, endocytosis, and regulation of the actin cytoskeleton, as well as immune-related pathways including regulation of NF-{kappa}B activity, cytokine-mediated signaling, Toll-like receptor signaling, TGF-{beta} receptor signaling, and Fc{gamma}R-mediated phagocytosis. Together, these findings delineate the proteomic cargo and putative functional repertoire of S. acheilognathi exosomes, providing foundational data for identifying candidate parasite-host effector molecules and potential anthelmintic targets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771303",
+    "date": "2026-12-07",
+    "authors": "Shi, Y., Zhang, D., Jakovlic, I., Ma, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771303v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6411,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771303"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7ca3134a82a804b003263563617eb95b820139495e1504de6ddb40797d89af4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "10fc87e86babd2234683f123bed08c0c6040d4cbb58d587df5d8e7bfd8076493",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Schizocotyle acheilognathi エクソソームのプロテオーム特性解析と潜在的な宿主相互作用機能の予測",
+    "abstract_ja": "エクソソームは、細胞から細胞外環境に分泌されるナノスケールの膜結合型小胞であり、寄生虫由来のエクソソームは、機能的なタンパク質や調節分子を宿主細胞に届けることで、宿主－寄生虫間の相互作用において極めて重要な役割を果たす。Schizocotyle acheilognathiは、淡水魚に広く分布する侵襲性の腸管条虫である。しかし、そのエクソソームのタンパク質組成や潜在的な宿主相互作用機能については、十分に解明されていない。本研究では、in vitroで維持したS. acheilognathiの培養上清からエクソソームを単離・特性解析し、LC-MS/MSベースのプロテオミクスとGene Ontology (GO) およびKyoto Encyclopedia of Genes and Genomes (KEGG) の機能エンリッチメント解析を組み合わせて、そのタンパク質積荷をプロファイリングした。単離した小胞は典型的なエクソソーム特性を示し、重複除去により877個の非冗長タンパク質が得られた。機能エンリッチメント解析の結果、これらのタンパク質は、多胞体形成とエンドソーム輸送、ユビキチン化とプロテアソーム恒常性、エンドサイトーシス、アクチン細胞骨格の調節などのプロセスに加え、NF-{kappa}B活性の調節、サイトカイン介在性シグナル伝達、Toll様受容体シグナル伝達、TGF-{beta}受容体シグナル伝達、Fc{gamma}R介在性貪食などの免疫関連経路において有意に濃縮されていた。これらの知見を総合すると、S. acheilognathiエクソソームのプロテオーム積荷と推定される機能レパートリーが明らかになり、寄生虫－宿主エフェクター分子候補および潜在的な駆虫標的を同定するための基礎データが得られる。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771298",
+    "title": "A Periplasmic Redox Shift during the Developmental Cycle of the Gram-Negative Bacterium Chlamydia trachomatis",
+    "abstract": "Gram-negative bacteria are characterized by a didermic membrane structure enclosing a peptidoglycan (PG) sacculus within the periplasm. The periplasm is considered an oxidizing environment due, in part, to the cysteine crosslinking activity of dithiol oxidoreductase systems such as DsbA/B, which are commonly constitutively expressed. Chlamydia trachomatis is a developmentally-regulated Gram-negative bacterium that lacks a PG sacculus and only expresses DsbA/B late in its developmental cycle when it transitions to an infectious form, termed an elementary body (EB). Because of this, we hypothesized that the periplasm of the non-infectious form, termed a reticulate body (RB), is uniquely reducing until DsbA/B are expressed. To test this, we altered DsbA/B levels in vivo, finding that overexpression of the dsbAB operon caused severe morphological defects and halted development. By measuring fluorescence of a periplasmic, oxidation-sensitive GFP, we found that GFP fluorescence was high in RBs and low in EBs. Furthermore, the periplasmic GFP fluorescence did not colocalize with RNA-FISH labeled hctB, an EB-specific factor, or dsbA transcripts. To understand the impacts of this periplasmic redox shift, we investigated the activity of the periplasmic localized tail-specific protease, Tsp, from C. trachomatis under reducing and oxidizing conditions. We compared wild-type and cysteine-free isoforms of Tsp and observed that oxidizing conditions impaired the activity and stability of wild-type but not cysteine-free Tsp. Overall, these data point to a periplasmic redox shift as critical for the reorganization of the RB to the EB, shedding light on a mechanism of secondary differentiation that had not been previously appreciated.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771298",
+    "date": "2026-12-07",
+    "authors": "Swoboda, A., Brooks, J., Cantrell, K., Ha, L., Swoboda, E., Taylor, S., Fisher, D. J., Ouellette, S. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771298v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6412,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771298"
+    ],
+    "translation": {
+      "title": {
+        "hash": "daeab87dccbb043b74b511a90419f7b5bdef509944f0912c6267a8f07d98c38e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf67281a15d5d7be23f7c61b2b0db6c59995674b693690a71f8dd7ea8b3471a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:52:20.031007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グラム陰性菌クラミジア・トラコマチスの発育サイクルにおけるペリプラズム酸化還元シフト",
+    "abstract_ja": "グラム陰性菌は、ペリプラズム内にペプチドグリカン（PG）サックルを囲む二重膜構造を特徴とする。ペリプラズムは、一般に構成的に発現しているDsbA/Bなどのジチオール酸化還元酵素系のシステイン架橋活性などの要因により、酸化的な環境であると考えられている。Chlamydia trachomatisは、PGサックルを欠き、感染性形態であるエレメンタリーボディ（EB）へと移行する発生サイクルの後期にのみDsbA/Bを発現する、発生調節を受けるグラム陰性菌である。このため、我々は、非感染性形態であるレティキュレートボディ（RB）のペリプラズムが、DsbA/Bが発現するまで特異的に還元的であるという仮説を立てた。これを検証するため、in vivoでDsbA/Bレベルを変化させたところ、dsbABオペロンの過剰発現が重篤な形態異常を引き起こし、発生を停止させることがわかった。ペリプラズム内の酸化感受性GFPの蛍光を測定したところ、GFP蛍光はRBで高く、EBで低いことが判明した。さらに、ペリプラズムのGFP蛍光は、EB特異的因子であるRNA-FISH標識hctBやdsbA転写産物と共局在しなかった。このペリプラズムの酸化還元シフトの影響を理解するため、還元条件および酸化条件下において、C. trachomatis由来のペリプラズム局在性テール特異的プロテアーゼTspの活性を調べた。Tspの野生型とシステイン非含有アイソフォームを比較したところ、酸化条件下では野生型Tspの活性と安定性が損なわれたが、システイン非含有Tspではそのような影響は見られなかった。総じて、これらのデータは、RBからEBへの再編成においてペリプラズムの酸化還元シフトが極めて重要であることを示しており、これまで認識されていなかった二次分化のメカニズムを明らかにするものである。"
   }
 ]
