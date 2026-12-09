@@ -46,11 +46,11 @@
     "2026-W47": "833f0df00b4d3fd5c4a4e57384f49fcfd69faec1b947795fb3c4b205f942e967",
     "2026-W48": "5e705395c89efd06cc78296a06459ad5a7cc6c3c640c2e62305f75c036366d14",
     "2026-W49": "eaea57544470de4faaa43136b53685f69fef36fb92cc6e48c20a3f2152efdab7",
-    "2026-W50": "c1dfc334cb6b0504733b23f2d5c9ef5c7a85c7dcf0639151f4566770eb09df88"
+    "2026-W50": "13a2455344a6b2fb88aeb21cc5fa8d3bc0dadb8d6a3c55b49b2b821cd92a60d2"
   },
   "last_local_collect": "2026-11-10T01:46:09.703825+00:00",
   "cloud_bootstrapped_at": "2026-11-06T15:23:20.121772+00:00",
-  "last_cloud_publication_check": "2026-12-08T13:55:24.565305+00:00",
+  "last_cloud_publication_check": "2026-12-09T01:03:07.942656+00:00",
   "source_collection_baseline": "2026-11-05T21:29:53.482621+00:00",
   "last_collection_attempt": "2026-12-09T00:19:09.723058+00:00",
   "collection_exit_code": "timeout",
@@ -259,6 +259,5 @@
     "budget_exhausted": true,
     "updated_at": "2026-12-09T00:18:55.427042+00:00"
   },
-  "last_publication_slot": "2026-12-08T21:12:00+09:00",
-  "pending_publication_slot": "2026-12-09T09:12:00+09:00"
+  "last_publication_slot": "2026-12-09T09:12:00+09:00"
 }
