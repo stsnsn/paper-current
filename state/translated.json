@@ -385752,5 +385752,277 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KITE：アノテーションを超えたトランスクリプトーム解析およびバイオマーカー探索のためのスケーラブルなk-merベースのパイプライン",
     "abstract_ja": "要旨 ハイスループットRNAシーケンシングにより、アノテーション済みゲノムの枠を超え、未アノテーションのスプライスバリアント、変異、および融合転写物を含む転写の複雑性が明らかになっている。従来のリファレンスベースのワークフローでは、こうした未アノテーションの特徴や配列レベルのバリアントが本質的に見逃されるため、急性骨髄性白血病（AML）のような不均一な疾患における発見が制限されている。本研究では、生のRNA-seqデータから識別能の高いトランスクリプトームシグネチャーを同定する、完全リファレンスフリーかつk-merベースの、スケーラブルで解釈可能なトランスクリプトーム解析パイプラインであるKITE（K-mer Integration for Transcriptomic Exploration）を提案する。KITEは、大規模な高効率k-merカウント（kCount）、出現頻度および存在量に基づく差分選択による次元削減（kFilter）、およびSHAPベースの解釈可能性を備えた勾配ブースティング決定木を適用して予測的なk-merシグネチャーを抽出する機械学習モジュール（kML）の3つのモジュールで構成される。我々は、5つのAMLコホートから得られた1,298件のRNA-seqサンプルを用いてKITEを評価し、患者のNPM1変異ステータスを予測した。KITEは96%の精度を達成し、標準的な差分遺伝子発現ワークフローを上回った。特筆すべきは、本パイプラインが、NPM1変異自体およびNPM1変異と共起する反復的なRPL27A欠失シグネチャーを含む、配列特異的なマーカーを同定したことである。これらの結果は、解析ワークフロー全体を通じて個々のk-merを保持することで、正準的および非正準的なトランスクリプトーム変化の両方を偏りなく検出できることを示している。KITEは、がんやその他の疾患における大規模なRNA-seq解析およびバイオマーカー探索のための、スケーラブルで解釈可能、かつアノテーションに依存しないパイプラインを提供する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2055693",
+    "title": "Antifungal mechanism of Pinus pumila needle essential oil against Fusarium solani revealed by physiological and transcriptomic analyses",
+    "abstract": "Fusarium solani was a widely distributed plant-pathogenic fungus that caused serious diseases in various crops. Pinus pumila needle essential oil (PNEO), which was rich in terpenoid compounds, exhibited promising antifungal activity. This study aimed to elucidate the antifungal mechanism of PNEO against F. solani. The results showed that PNEO disrupted fungal membrane integrity and permeability, as evidenced by increased leakage of intracellular nucleic acids and proteins, elevated conductivity, decreased ergosterol content, enhanced PI fluorescence, and pronounced hyphal damage. In addition, PNEO reduced ATP content, ATPase activity, and the activities of key enzymes involved in the tricarboxylic acid cycle, indicating that cellular energy metabolism was impaired. Meanwhile, the activities of CAT, POD, and SOD were significantly decreased, whereas MDA content was significantly increased, indicating that PNEO weakened the antioxidant defense of F. solani. Transcriptomic analysis identified 4,007 differentially expressed genes, including 1,462 upregulated and 2,545 downregulated genes. These DEGs were mainly enriched in pathways including ABC transporters, steroid biosynthesis, glycolysis/gluconeogenesis, pyruvate metabolism, and fructose and mannose metabolism. Overall, the antifungal action of PNEO against F. solani was associated with disruption of membrane function and sterol homeostasis, as well as alterations in transmembrane transport and energy metabolism. These findings provided a theoretical basis for the development and application of PNEO as a plant-derived antifungal agent.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2055693",
+    "date": "2026-12-09",
+    "authors": "Qi Lu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2055693",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6426,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.3389/fmicb.2026.2055693"
+    ],
+    "translation": {
+      "title": {
+        "hash": "44ee6b84e3daf675144f97d0447050bc580bf3f51d42a86fe3be72972176c043",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d8e1604f6a52aff437905a91375f83531e57356b8ba226e763ab18ec22130082",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生理学的およびトランスクリプトーム解析により明らかになったPinus pumila針精油のFusarium solaniに対する抗真菌作用機序",
+    "abstract_ja": "Fusarium solaniは、様々な作物に深刻な病害を引き起こす、広く分布する植物病原性真菌である。テルペノイド化合物を豊富に含むPinus pumila針葉精油（PNEO）は、有望な抗真菌活性を示した。本研究では、F. solaniに対するPNEOの抗真菌メカニズムを解明することを目的とした。その結果、細胞内核酸およびタンパク質の漏出増加、導電率の上昇、エルゴステロール含有量の減少、PI蛍光の増強、および顕著な菌糸損傷が認められ、PNEOが真菌の膜の完全性と透過性を阻害することが示された。さらに、PNEOはATP含有量、ATPase活性、およびトリカルボン酸回路に関与する主要酵素の活性を低下させ、細胞のエネルギー代謝が障害されたことが示された。一方、CAT、POD、およびSODの活性は有意に低下し、MDA含有量は有意に増加したことから、PNEOがF. solaniの抗酸化防御機能を弱めたことが示された。トランスクリプトーム解析により、1,462個の発現上昇遺伝子と2,545個の発現低下遺伝子を含む、4,007個の発現変動遺伝子が同定された。これらの発現変動遺伝子は、主にABCトランスポーター、ステロイド生合成、解糖系／糖新生、ピルビン酸代謝、およびフルクトース・マンノース代謝を含む経路に濃縮されていた。総じて、F. solaniに対するPNEOの抗真菌作用は、膜機能およびステロール恒常性の阻害、ならびに膜貫通輸送とエネルギー代謝の変化に関連していた。これらの知見は、植物由来抗真菌剤としてのPNEOの開発および応用に向けた理論的根拠を提供するものである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02604-5",
+    "title": "Predatory myxobacterium enhances keystone species-mediated control of Fusarium wilt",
+    "abstract": "Background\n                     Myxobacteria are predatory microorganisms and keystone species in soil microbial food webs; however, their effects on microbial community assembly and plant health remain poorly understood. Here, synthetic communities (SynComs) with or without the myxobacterium Corallococcus sp. EGB were constructed to investigate the effects of myxobacterial predation on the bacterial community and plant health.\n                  \n                     Results\n                     A total of 3,525 bacterial isolates were isolated from cucumber rhizosphere soil, of which 273 of the 300 tested isolates (91.0%) were susceptible to EGB predation, with greater predatory activity observed against gram-negative bacteria. Six SynComs were subsequently constructed based on their interactions with EGB and Fusarium oxysporum f. sp. cucumerinum (FOC). EGB progressively reshaped bacterial community succession, increased the relative contribution of deterministic processes to community assembly, and reduced the average variation degree (AVD) in community composition. The cucumber disease index decreased from 70.2% to 14.3% following EGB treatment, corresponding a disease control efficacy of 79.6%. Flavobacterium and Chitinophaga were enriched in the EGB-regulated communities and negatively associated with both disease severity and FOC abundance. Their coculture increased resistance to EGB predation, and antimicrobial metabolite production and synergistically suppressed FOC growth. Consistently, the Flavobacterium–Chitinophaga consortium reduced the cucumber disease index to 17.3% and enhanced plant immune responses.\n                  \n                     Conclusion\n                     The predatory myxobacterium EGB acts as a selective ecological force that reshapes bacterial community assembly and temporal dynamics, facilitating the enrichment of functionally important taxa. The resulting Flavobacterium–Chitinophaga consortium contributes to Fusarium wilt suppression through synergistic microbial interactions, increased antifungal activity and the activation of plant immunity. These findings link predator-mediated community assembly with microbiome-associated disease suppression and provide a framework for developing predatory myxobacteria-based approaches for plant disease management.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02604-5",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02604-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6430,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1186/s40168-026-02604-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "41f8a382ea9a6a030ba022ad20b0c34aaac1574970f89760288823bf0e378048",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a6a7dfbdc0379341e8d865fe96fff8342f7617d68b2650bc1e6e350cf583a453",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "捕食性粘液細菌は、フザリウム萎凋病のキーストーン種による制御を強化する。",
+    "abstract_ja": "背景\n                     粘液細菌は捕食性微生物であり、土壌微生物食物網におけるキーストーン種であるが、微生物群集の形成や植物の健康に及ぼす影響については十分に解明されていない。本研究では、粘液細菌Corallococcus sp. EGBの有無による合成群集（SynComs）を構築し、粘液細菌による捕食が細菌群集および植物の健康に及ぼす影響を検討した。\n                  \n                     結果\n                     キュウリの根圏土壌から計3,525株の細菌分離株を回収し、試験した300株のうち273株（91.0%）がEGBによる捕食感受性を示し、特にグラム陰性菌に対して強い捕食活性が認められた。続いて、EGBおよびFusarium oxysporum f. sp. cucumerinum（FOC）との相互作用に基づき、6つのSynComsを構築した。EGBは細菌群集の遷移を段階的に再形成し、群集形成における決定論的プロセスの相対的寄与度を高めるとともに、群集組成の平均変動度（AVD）を低下させた。キュウリの病害指数はEGB処理により70.2%から14.3%に低下し、病害防除効率は79.6%となった。FlavobacteriumおよびChitinophagaはEGB調節群集において濃縮され、病害の重症度およびFOCの存在量の双方と負の相関を示した。これらの共培養はEGB捕食に対する抵抗性を高め、抗菌代謝物の産生およびFOCの増殖を相乗的に抑制した。同様に、Flavobacterium–Chitinophagaコンソーシアムはキュウリの病害指数を17.3%まで低下させ、植物の免疫応答を増強した。\n                  \n                     結論\n                     捕食性粘液細菌EGBは、細菌群集の形成と時間的動態を再形成する選択的な生態学的力として機能し、機能的に重要な分類群の濃縮を促進する。その結果として形成されるFlavobacterium–Chitinophagaコンソーシアムは、相乗的な微生物相互作用、抗真菌活性の向上、および植物免疫の活性化を通じて、フザリウム萎凋病の抑制に寄与する。これらの知見は、捕食者を介した群集形成とマイクロバイオーム関連の病害抑制を結びつけるものであり、植物病害管理のための捕食性粘液細菌に基づくアプローチ開発の枠組みを提供するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2017307",
+    "title": "Leuconostoc-derived bioactive molecules: molecular mechanisms, preclinical evidence, and translational challenges",
+    "abstract": "Leuconostoc species are heterofermentative lactic acid bacteria with potential applications in functional foods and the development of probiotic and postbiotic products. This review critically examines the bioactive molecules produced by Leuconostoc, their proposed mechanisms of action, and the strength and limitations of the evidence supporting their health-related applications. Major research themes include exopolysaccharides, particularly dextrans; fermentation-derived metabolites; modulation of intestinal barrier integrity and host immune responses; metabolic regulation; antimicrobial and anti-adhesion activity; and interactions between intestinal microbial metabolism and distant inflammatory processes. Reported effects vary by strain, product composition, experimental model, and disease context, and findings obtained using purified molecules or cell-free preparations cannot automatically be attributed to viable bacteria or to the genus as a whole. The evidence base remains predominantly preclinical, comprising in vitro experiments and animal models. Clinical development is beginning to address this translational gap: Leuconostoc sp. (LB-P8) is being evaluated in a registered Phase II study for primary sclerosing cholangitis, whereas CJRB-101, a defined Leuconostoc mesenteroides-based live biotherapeutic product, has been investigated in a human Phase I study in combination with pembrolizumab. The findings represent distinct stages of clinical investigation and do not establish efficacy for Leuconostoc generally or for any individual metabolite. Further priorities include comparative strain characterization, mechanistic validation, standardized product characterization, controlled clinical evaluation, and systematic assessment of strain-specific safety, including antimicrobial-resistance determinants and potential opportunistic pathogenicity. Overall, Leuconostoc represents a promising research and biotechnology platform, but its therapeutic relevance will depend on reproducible strain- and product-specific evidence, rigorous safety assessment, and adequately controlled clinical trials.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2017307",
+    "date": "2026-12-09",
+    "authors": "Abthal Ismaayl Alshmrty",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2017307",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6427,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.3389/fmicb.2026.2017307"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7651f3a755333fc21592fa38f69111b70e1c2156362ba8491304dc5c2ed9bdfd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "541fed475f50059103cce4993f62783647c74d7043dd3d420aeb90cbdf547100",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Leuconostoc由来の生物活性分子：分子機構、前臨床的エビデンス、およびトランスレーショナルな課題",
+    "abstract_ja": "Leuconostoc属菌は、機能性食品やプロバイオティクスおよびポストバイオティクス製品の開発への応用が期待されるヘテロ発酵性乳酸菌である。本総説では、Leuconostocが産生する生物活性分子、その推定される作用機序、および健康関連への応用を裏付けるエビデンスの強度と限界について批判的に検討する。主要な研究テーマには、エキソ多糖類（特にデキストラン）、発酵由来代謝物、腸管バリアの完全性および宿主免疫応答の調節、代謝調節、抗菌活性および抗接着活性、ならびに腸内微生物代謝と遠隔部位の炎症プロセスとの相互作用が含まれる。報告されている効果は、菌株、製品組成、実験モデル、および疾患の背景によって異なり、精製分子や無細胞調製物を用いて得られた知見を、直ちに生菌または属全体に帰属させることはできない。エビデンス基盤は依然として主に前臨床段階にあり、in vitro実験および動物モデルで構成されている。臨床開発はこのトランスレーショナル・ギャップの解消に着手しつつあり、Leuconostoc sp. (LB-P8) は原発性硬化性胆管炎を対象とした登録済みの第II相試験で評価されており、一方で、Leuconostoc mesenteroidesを基盤とする定義済みの生体内バイオ治療薬であるCJRB-101は、ペムブロリズマブとの併用によるヒト第I相試験で検討されている。これらの知見は臨床研究の異なる段階を示すものであり、Leuconostoc全般、あるいは個々の代謝物に対する有効性を確立するものではない。今後の優先事項には、菌株の比較特性解析、機序の検証、標準化された製品特性解析、対照臨床評価、および抗菌薬耐性決定因子や潜在的な日和見病原性を含む菌株特異的な安全性の系統的評価が含まれる。総じて、Leuconostocは有望な研究およびバイオテクノロジープラットフォームであるが、その治療上の意義は、再現性のある菌株および製品特異的なエビデンス、厳格な安全性評価、および適切に管理された臨床試験に依存することになる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2012164",
+    "title": "Chemotherapy-induced alterations in the gut microbiota of breast cancer patients: a review of current evidence",
+    "abstract": "Breast cancer is the most commonly diagnosed cancer among women worldwide, and chemotherapy remains an essential component of treatment for many patients. Despite its clinical benefits, chemotherapy is frequently associated with substantial toxicities that can compromise treatment tolerance and quality of life. The gut microbiota plays a central role in intestinal homeostasis, host metabolism, and immune function, and increasing evidence indicates that chemotherapy substantially alters this microbial ecosystem. This review summarizes current evidence on chemotherapy-associated gut microbiota alterations in breast cancer and examines their underlying mechanisms and clinical implications. Chemotherapy-induced dysbiosis involves changes in microbial composition, diversity, and function, potentially arising from direct effects on microbial communities, disruption of intestinal barrier integrity, immune and inflammatory dysregulation, and altered host metabolism and nutrient availability. We further discuss the associations between gut microbiota alterations and chemotherapy-related toxicities, as well as their potential as biomarkers and therapeutic targets. Microbiome-targeted interventions, including dietary modulation, prebiotics, probiotics, synbiotics, and fecal microbiota transplantation, are also discussed with consideration of their potential benefits and safety. Overall, this review integrates clinical and mechanistic evidence from an ecological perspective, providing new insights into the role of the gut microbiota in chemotherapy-related toxicity and a rationale for developing microbiome-informed approaches to toxicity management and supportive care in breast cancer.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2012164",
+    "date": "2026-12-09",
+    "authors": "Nan Qin",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2012164",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6428,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.3389/fmicb.2026.2012164"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3c4c168308ce071f20844c3d35e9e8b66da397cc3f79c6d7ff8bea512a912b28",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dbeceb159aec830ad7f6063276db4076ccf9e2b67ea7ebaaf95f4d28d9a8caf4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:01:39.126424+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乳がん患者の腸内細菌叢における化学療法誘発性変化：最新のエビデンスの総説",
+    "abstract_ja": "乳がんは世界中の女性において最も頻繁に診断されるがんであり、化学療法は依然として多くの患者にとって治療の不可欠な要素となっている。臨床的な有益性がある一方で、化学療法は治療耐容性や生活の質を損なう可能性のある重大な毒性を伴うことが多い。腸内細菌叢は、腸管恒常性、宿主代謝、および免疫機能において中心的な役割を担っており、化学療法がこの微生物生態系を著しく変化させるという証拠が蓄積されつつある。本総説では、乳がんにおける化学療法関連の腸内細菌叢の変化に関する現在のエビデンスをまとめ、その根底にある機序と臨床的意義について検討する。化学療法誘発性のディスバイオーシスには、微生物の組成、多様性、および機能の変化が伴い、これは微生物群集への直接的な影響、腸管バリアの完全性の破綻、免疫および炎症の調節不全、ならびに宿主代謝や栄養素利用能の変化に起因する可能性がある。さらに、腸内細菌叢の変化と化学療法関連毒性との関連性、およびバイオマーカーや治療標的としての可能性について論じる。食事調節、プレバイオティクス、プロバイオティクス、シンバイオティクス、および糞便微生物叢移植を含むマイクロバイオーム標的介入についても、その潜在的な有益性と安全性の観点から検討する。総じて、本総説は生態学的視点から臨床的および機序的なエビデンスを統合し、化学療法関連毒性における腸内細菌叢の役割に関する新たな知見を提供するとともに、乳がんにおける毒性管理および支持療法のためのマイクロバイオーム情報に基づくアプローチ開発の根拠を提示する。"
   }
 ]
