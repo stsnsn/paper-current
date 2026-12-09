@@ -383508,5 +383508,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "「珪藻対渦鞭毛藻：フランス沿岸海域におけるブルームが植物プランクトンの多様性と群集構造に及ぼす影響の時間的ネットワーク解析」の訂正",
     "abstract_ja": "本論文は、Jean-Yves Dias, Victor Pochic, Samuel Chaffron, Pierre Gernez, Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters, ISME Communications, Volume 6, Issue 1, January 2026, ycag174, https://doi.org/10.1093/ismeco/ycag174 の訂正である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag922",
+    "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+    "abstract": "AbstractMotivationDeep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures.ResultsHere, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection.AvailabilityThe source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag922",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "annotation",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6398,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag922"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c2a1d700fab60544d6fd67fbb71f1040ff3090fa79604672851ad0184bc7c136",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e5c168f76dd523530fe2f344178c36774484d6d8bb715cfaa11a71a105a4c177",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RBP-FAM: グラフニューラルネットワークとAlphaFold3由来表現を用いたRNA結合タンパク質の配列入力型機能アノテーション",
+    "abstract_ja": "要旨動機深層学習モデルは、RNA結合タンパク質（RBP）の計算解析において中核的な役割を担うようになっている。しかしながら、タンパク質-RNA界面の構造的複雑性と、高品質な実験構造の入手可能性が限られていることから、RNA結合残基の正確な同定およびタンパク質-RNA結合親和性の予測は依然として困難な課題である。結果本研究では、実験的に決定された構造に依存することなく、タンパク質またはタンパク質-RNAペア配列からRNA結合残基を予測し、タンパク質-RNA結合親和性を推定するRBP機能アノテーションフレームワーク「RBP-FAM（RBP Functional Annotation Model）」を提案する。RBP-FAMは、AlphaFold3から得られた表現と信頼度指標をグラフニューラルネットワークと統合し、in silicoで推論されたより広範な構造的コンテキスト内における局所的な残基間相互作用をモデル化する。各種ベンチマークデータセットにおいて、RBP-FAMは両タスクで最先端の性能を達成した。また、解釈可能な残基レベルのアトリビューションを提供し、結合部位および結合親和性の予測に対する残基の寄与を定量化する。ケーススタディとして、新たに報告されたMERSコロナウイルス校正エキソリボヌクレアーゼおよびそのRNAバインダーにRBP-FAMを適用したところ、最高水準の性能を示した。これらの結果を総合すると、AlphaFold3由来の表現をRBP機能アノテーションに直接活用でき、RBP-RNA相互作用の研究や、RNAアプタマー選択などの応用を支援する、スケーラブルで解釈可能なアプローチが提供されることが実証された。利用可能性RBP-FAMのソースコードおよびデータセットは、それぞれ https://github.com/ChaoyuCao/RBP-FAM および https://doi.org/10.5281/zenodo.24863357 で公開されている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1093/femsml/uqag044",
+    "title": "How Microbes Could Sustain Life on the Moon",
+    "abstract": "AbstractOur lives depend on microbial networks, a logic that extends to the design of homes beyond Earth. In establishing off-world habitats, we must meaningfully bring these networks with us. How different types of bioreactors might be arranged within a lunar base to support human life is explored in a design-led workshop, where the concept of microbial “metabolic design patterns” is introduced, defined as repeatable, relational solutions that organise life-support functions around human needs by sequencing bioreactors according to microbial metabolic contributions. By bringing together microbial ecology and architectural design, habitat construction moves beyond mere survival toward patterns that support everyday life, including spaces for cooking, growing food, sanitation, and rest. The workshop also developed a computational tool that uses scans of the human body to represent occupants as “holobionts,” complete with their microbial communities. The framework operates across three nested scales: macro (habitat ecology), meso (bioreactor configuration), and micro (microbial community assembly), and integrates a cognitive digital twin as the intelligent infrastructure for real-time metabolic coordination. Offering a pathway to human-centred, regenerative settlements in extreme environments, the bioreactor sequences shaped by metabolic pattern logic and holobiont imagery suggest possible designs for homes on Earth that are circular by nature, where bioreactor types work together to regeneratively sustain both human and microbial life.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag044",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag044/9201942?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6396,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/femsml/uqag044"
+    ],
+    "translation": {
+      "title": {
+        "hash": "146504b165947306b1ce344198c6301d90999c2499497f0c5a07611b72bf30c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fd528fd93ebdc7635882c4f7293246fbdb4d4f76709f2008893fa9f11eecbd3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物が月面で生命を維持する仕組み",
+    "abstract_ja": "要旨 私たちの生命は微生物ネットワークに依存しており、この論理は地球外の住宅設計にも及ぶ。地球外の居住環境を構築する際、こうしたネットワークを有意義に取り入れる必要がある。月面基地内で人間の生命を支えるために、異なる種類のバイオリアクターをどのように配置すべきかについて、デザイン主導のワークショップで検討が行われた。本ワークショップでは、微生物の「代謝設計パターン」という概念が導入された。これは、微生物の代謝寄与に応じてバイオリアクターを配列し、人間のニーズに合わせて生命維持機能を組織化する、再現可能かつ関係性に基づいた解決策と定義される。微生物生態学と建築設計を融合させることで、居住環境の構築は単なる生存の域を超え、調理、食料栽培、衛生、休息のための空間を含む、日常生活を支えるパターンへと進化する。また、本ワークショップでは、人体のスキャンデータを用いて居住者を微生物群集を伴う「ホロビオント」として表現する計算ツールを開発した。このフレームワークは、マクロ（居住環境生態学）、メゾ（バイオリアクター構成）、ミクロ（微生物群集の集合）という3つの入れ子構造のスケールで機能し、リアルタイムの代謝協調を実現するインテリジェント・インフラストラクチャとして認知的デジタルツインを統合している。極限環境における人間中心の再生型集落への道を提示する、代謝パターンの論理とホロビオントのイメージによって形作られたバイオリアクターの配列は、バイオリアクターの種類が相互に作用して人間と微生物双方の生命を再生的に維持するという、本質的に循環的な地球上の住宅設計の可能性を示唆している。"
+  },
+  {
+    "id": "10.1038/d41586-026-03923-1",
+    "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+    "abstract": "Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
+    "journal": "Nature",
+    "doi": "10.1038/d41586-026-03923-1",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.nature.com/articles/d41586-026-03923-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6400,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1038/d41586-026-03923-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "521791bb87839a629d95025bec68d85fe14a58c03c6fd5850c8d9b803b6ef718",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "da0b3842f660c755b4d50f590c311d59e5ccaa71000ab1023b6609dfea7ca585",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "水産養殖場が河川の薬剤耐性微生物の急増を招いている。",
+    "abstract_ja": "ペニシリンを含む抗生物質の一群に対する耐性を引き起こし得る遺伝子が、世界中の水域から採取された試料のほぼ80%から検出された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79023-5",
+    "title": "Steering directional charge migration via ordered self-assembled molecular layers for efficient BiVO<sub>4</sub>-silicon artificial leaf.",
+    "abstract": "The BiVO4-silicon artificial leaf represents an attractive candidate for unbiased photoelectrochemical water splitting device, yet its efficiency remains limited by sluggish charge transport in the BiVO4 photoanode. Here we propose a self-assembled molecular-bridge strategy to establish ordered and fast pathways for efficient charge transport between BiVO4 and NiFeCo layered double hydroxide (NiFeCo-LDH) oxygen evolution cocatalysts. To clarify the role of dipole strength, we compare two self-assembled monolayer layers with distinct dipole moments: [4-(9H-carbazol-9-yl)ethyl]phosphonic acid (4PACZ ~ 1.83 Debye) and [4-(7H-dibenzo[c,g]carbazol-7-yl)butyl]phosphonic acid (4PADCB ~ 2.54 Debye). The larger dipole of 4PADCB generates a stronger interfacial electric field, which drives directional hole extraction and suppresses recombination. Consequently, the optimized BiVO4/4PADCB/NiFeCo-LDH photoanode achieves a photocurrent density of 6.35 mA cm-2 at 1.23 V versus a reversible hydrogen electrode, which is competitive with other reported BiVO4-based systems modified with organic interfacial layers. Furthermore, by integrating the photoanode with a silicon solar cell, a standalone artificial leaf (1.5 cm2 area) is constructed, achieving a solar-to-hydrogen conversion efficiency of 8.75% and stable operation for over 60 hours. This work establishes a clear link between molecular dipole strength and interfacial charge separation, providing a generalizable design principle for molecular interface engineering in photoelectrochemical water splitting.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79023-5",
+    "date": "2026-10-31",
+    "authors": "Zhao M, Wu H, Sun X, Liu W, Li Z, Li B, Yuan ZY, Wang J, Hao Y, Ma T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43113651",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13820789",
+    "pmid": "43113651",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5363,
+    "collected_at": "2026-12-09T00:08:33.532185+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1038/s41467-026-79023-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c5608f4493e8279d736f27e2d2277599ca4288b93ce71b021ca8074b20c1f945",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2a88959d648ce1d0d95be222c009ac1a5cc78c4fc5cf8045ec6dd5381500c700",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:43:28.216393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "効率的なBiVO<sub>4</sub>-シリコン人工葉に向けた、秩序ある自己組織化分子層による方向性電荷移動の制御",
+    "abstract_ja": "BiVO4-ケイ素人工葉は、偏りのない光電気化学水分解デバイスの有望な候補であるが、その効率はBiVO4光アノードにおける電荷輸送の遅さによって制限されている。本研究では、BiVO4とNiFeCo層状二水酸化物（NiFeCo-LDH）酸素発生共触媒との間で効率的な電荷輸送のための秩序ある高速経路を確立する、自己組織化分子ブリッジ戦略を提案する。双極子強度の役割を明らかにするため、異なる双極子モーメントを持つ2種類の自己組織化単層層、すなわち[4-(9H-carbazol-9-yl)ethyl]ホスホン酸（4PACZ ~ 1.83 Debye）と[4-(7H-dibenzo[c,g]carbazol-7-yl)butyl]ホスホン酸（4PADCB ~ 2.54 Debye）を比較した。4PADCBのより大きな双極子はより強い界面電場を発生させ、これが方向性のある正孔抽出を促進し、再結合を抑制する。その結果、最適化されたBiVO4/4PADCB/NiFeCo-LDH光アノードは、可逆的水素電極に対して1.23 Vで6.35 mA cm-2の光電流密度を達成し、これは有機界面層で修飾された他の報告済みのBiVO4ベースのシステムに匹敵する。さらに、この光アノードをシリコン太陽電池と統合することで、独立した人工葉（面積1.5 cm2）が構築され、8.75%の太陽光-水素変換効率と60時間以上の安定動作を実現した。本研究は、分子双極子強度と界面電荷分離との明確な関連性を確立し、光電気化学水分解における分子界面工学のための汎用的な設計原理を提供するものである。"
   }
 ]
