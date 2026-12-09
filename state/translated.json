@@ -384944,5 +384944,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "再生と無性生殖のモデル種であるミズミミズ Pristina leidyi (Annelida: Clitellata: Naididae) のアノテーション済み染色体レベルゲノムアセンブリ",
     "abstract_ja": "環形動物は、環形動物の多様性の3分の1を占め、世界中の淡水域および陸域に生息している。近年の比較大系統学的研究により、本系統は他の環形動物に共通する保存された左右相称構造を失い、ゲノム再編成が加速していることが明らかになった。他の環形動物の姉妹群であるナイディダエ科のゲノムデータは、公表されている記録において依然として大幅に不足しているが、これらの変化に関するさらなる研究を可能にするものである。発生能力と生活史戦略において顕著な多様性を示すナイディダエ科の中でも、Pristina leidyi（Pristininae）はその生物学の多くの側面について広範に研究されてきた。本報では、環形動物の発生、進化、および機能ゲノム研究のためのリソースとなる、P. leidyiの初のゲノムアセンブリを提示する。本ゲノムはPacBioロングリードとHi-Cスキャフォールディングを用いてアセンブルされ、21本の染色体スケールスキャフォールドを含む643.3 Mbのアセンブリとなり、N50は27.5 Mbであった。反復配列はゲノムの38.14%を占め、28,474個のタンパク質コード遺伝子が予測されている。アセンブリの品質および遺伝子内容は、他の環形動物のゲノム、特に環形動物のゲノムと概ね一致している。遺伝子ファミリー解析により、P. leidyiにおいて大幅な入れ替わりが認められ、細胞シグナル伝達、タンパク質調節、および細胞間相互作用に関連するファミリーの拡大が示された。この高品質なゲノムは、環形動物のゲノム進化、再生、および無性生殖の研究にとって貴重なリソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771363",
+    "title": "A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)",
+    "abstract": "Cannabis sativa L. is a crop of immense economic and pharmacological importance, valued for its fiber, seed, and secondary metabolites production. Whole-genome sequencing data can accelerate breeding and genomic selection, and the identification of genes controlling chemical biosynthesis, stress tolerance, and agronomic characteristics. To investigate genetic diversity and productivity-related characteristics, we re-sequenced 537 diverse drug-type cannabis accessions representing different chemotypes, and generated a new chromosome-level, haplotype-resolved genome assembly of a female cannabis genotype, MK Ultra. The assembly has a contig N50 of 5.34 Mbp and a scaffold N50 of 78.59 Mbp, with over 95.4% of the genome anchored onto 10 pseudo-molecules. Whole-genome re-sequencing of the 537 cannabis accessions produced over 14.6 Tb of paired-end short read data, resulting in an average sequencing depth of 33.3x and a mean mapping rate of 95.3%. Following variant calling and quality filtration, we identified a total of 8.35 million single-nucleotide polymorphisms. This integrated genomic resource of a high-quality reference genome with a large variant dataset significantly enriches the genomic resources for C. sativa, providing an important foundation for understanding cannabis genomic diversity, determining the genetic architecture of agronomically and commercially relevant traits in this species, and enabling genomics-assisted breeding for cannabis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771363",
+    "date": "2026-12-07",
+    "authors": "Huang, K., Jahani, M., Bercovich, N., Giles, I., Bock, D., Wang, J., Elphinstone, C., Lazaro-Guevara, J. M., Grassa, C., Leckie, K., Celedon, J., Rieseberg, L. H., Todesco, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6418,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771363"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d4e050fe5f6b69cf3e1cc18fa6660ae77ee82a14040b1bbee6ca6d2ef5215129",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4c3f5d1d89a8253249757a1e2f76da212c76bc06885d533e54305c4502c4091a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬物型カンナビス（Cannabis sativa L.）の537種類からなる多様性パネルの二倍体ゲノムアセンブリおよび全ゲノムシーケンシング",
+    "abstract_ja": "Cannabis sativa L.は、繊維、種子、および二次代謝物の生産において価値が高い、経済的・薬理学的に極めて重要な作物である。全ゲノムシーケンシングデータは、育種やゲノム選抜、ならびに化学的生合成、ストレス耐性、および農学的特性を制御する遺伝子の同定を加速させることができる。遺伝的多様性および生産性関連特性を調査するため、我々は異なるケモタイプを代表する537系統の多様な薬物型カンナビス個体群を再シーケンシングし、雌性カンナビス遺伝子型MK Ultraの新たな染色体レベル・ハプロタイプ解析済みゲノムアセンブリを構築した。このアセンブリは、コンティグN50が5.34 Mbp、スキャフォールドN50が78.59 Mbpであり、ゲノムの95.4%以上が10個の擬似分子にアンカーされている。537系統のカンナビス個体群の全ゲノム再シーケンシングにより、14.6 Tbを超えるペアエンド・ショートリードデータが得られ、平均シーケンシング深度は33.3倍、平均マッピング率は95.3%となった。バリアントコールおよび品質フィルタリングを経て、計835万個の一塩基多型を同定した。大規模なバリアントデータセットを備えたこの高品質なリファレンスゲノムの統合ゲノムリソースは、C. sativaのゲノムリソースを大幅に拡充するものであり、カンナビスのゲノム多様性の理解、本種における農学的・商業的に重要な形質の遺伝的構造の解明、およびカンナビスのゲノミクス支援育種のための重要な基盤となる。"
+  },
+  {
+    "id": "10.64898/2026.12.04.768813",
+    "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
+    "abstract": "Pooled CRISPR screening is a key tool for drug target discovery and functional genomics. While methods such as SLICE enable primary T cell screening, quality control relies on cancer-derived essentials because a well-defined non-malignant T-cell essentialome is lacking. To address this, we performed genome-wide CRISPR screens in healthy donor T cells to define a high-confidence set of T cell-essential genes. As a rare resource derived from healthy, non-malignant T-cells, this dataset provides a specific QC standard for future T-cell screening and serves as a valuable resource for early drug discovery, enabling de-prioritisation of targets associated with pan-T-cell toxicity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.768813",
+    "date": "2026-12-07",
+    "authors": "Hillis, J., Aristodemou, A., Papadopoulos, A., Mastrokalou, C., Barrell, D., Ross-Thriepland, D., Kalinka, A., Walter, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "quality control"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6419,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.768813"
+    ],
+    "translation": {
+      "title": {
+        "hash": "371baf9451263b76620e7335d1a3764e85f17ebb3acf2a4c0a6d991e4678a96d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c435dd0d950e83ff1854207bdf704b0557d3bca7bde7b2dfcbbab5a895cbd78e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "T細胞スクリーニングの品質管理および標的優先順位付けのためのゲノムワイド必須性マップ",
+    "abstract_ja": "プール型CRISPRスクリーニングは、薬物標的探索および機能ゲノミクスにおける重要なツールである。SLICEなどの手法により一次T細胞スクリーニングが可能である一方、明確に定義された非悪性T細胞必須ゲノムが欠如しているため、品質管理はがん由来の必須遺伝子に依存している。この課題に対処するため、我々は健常ドナーT細胞を用いてゲノムワイドCRISPRスクリーニングを実施し、高信頼度のT細胞必須遺伝子セットを定義した。健常な非悪性T細胞由来の希少なリソースである本データセットは、今後のT細胞スクリーニングにおける特定のQC標準を提供するとともに、早期薬物探索のための貴重なリソースとなり、汎T細胞毒性に関連する標的の優先順位付けを可能にする。"
+  },
+  {
+    "id": "10.64898/2026.12.03.771240",
+    "title": "A telomere-to-telomere genome assembly and agent-curated annotation of allotetraploid Lespedeza davurica illuminate rapid subgenome asymmetry and adaptive genome architecture",
+    "abstract": "Young allotetraploid plants illuminate how merged subgenomes diverge, yet high homeolog similarity and retrotransposon bursts confound assembly and annotation. Here we report the first gap-free telomere-to-telomere (T2T) reference genome in Lespedeza with an agent-curated annotation for allotetraploid Lespedeza davurica cv. 'Jinnong No. 1' (2n = 42, AABB), a drought-resilient dryland perennial forage legume. Combining cytogenetics with HiFi, ultra-long nanopore, Illumina, and Hi-C data resolved 21 pseudochromosomes totaling 1,242.84 Mb (scaffold N50 = 62.36 Mb; QV = 50.14; k-mer completeness = 98.85%), Gold-grade subgenome LAI (20.39 and 21.02), and all 42 telomeres. To fix polyploid annotation defects at scale, we developed AnnoLens, a GLM-5.3-flash vision-language agent governed by a deterministic rule engine. Across 20 benchmark loci, AnnoLens outperformed GSAman against an independent reference (mean CDS Jaccard 0.735 vs. 0.641; median 25 s vs. 177 s), refining 67,021 loci to 67,742 primary genes (83,898 transcripts; BUSCO 99.6% embryophyta_odb10, 99.3% fabales_odb12). Despite recent progenitor divergence (~4.5 million years ago [Mya]) and allopolyploidization (4.5-0.7 Mya), subgenomes A (710.26 Mb) and B (532.58 Mb; fused chrB3) evolved <1 Mya LTR bursts, seven-tissue B-subgenome transcriptional dominance, and intra-nuclear centromere bifurcation (11 F1/F3 A cores with a 300-kb chrA4 hypomethylation dip vs. 4 F5 and 6 satellite-depleted Gypsy B cores). Scaffold-controlled comparison with desert L. potaninii (translocations reduced from 206 Mb to 2.7 Mb) isolated ancestral flavonoid expansions, chrB3/chrB5 inversions, NLR turnover, and a chrA6 HSP20 cluster, advancing polyploid biology and dryland forage breeding.",
+    "journal": "",
+    "doi": "10.64898/2026.12.03.771240",
+    "date": "2026-12-07",
+    "authors": "Li, Y., Wang, J., Zhang, J., Cai, H., Li, Y., Jia, Z., Xia, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771240v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6420,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.03.771240"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b1ca6aa40ec13c8c2682c0eb0bd832e51c9736a1c246ce9384433b58f0ca4d82",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e92f56d341934f2bcbb61ce4252276cd360f2a82f8e5579026da5e80b42b624f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異質四倍体Lespedeza davuricaのテロメア間ゲノムアセンブリおよびエージェントキュレーションによるアノテーションは、迅速なサブゲノム非対称性と適応的ゲノム構造を明らかにする。",
+    "abstract_ja": "若齢のアロトプライド植物は、融合したサブゲノムがどのように分岐するかを明らかにするが、高い相同性やレトロトランスポゾンのバーストが、アセンブリやアノテーションを困難にしている。本研究では、乾燥耐性を持つ乾燥地性多年生飼料マメ科植物であるアロトプライド種 Lespedeza davurica cv. 'Jinnong No. 1' (2n = 42, AABB) について、エージェントキュレーションによるアノテーションを備えた、Lespedeza 初のギャップフリーなテロメア間（T2T）リファレンスゲノムを報告する。細胞遺伝学的解析に HiFi、超長ナノポア、Illumina、および Hi-C データを組み合わせることで、計 1,242.84 Mb の 21 本の擬似染色体（スキャフォールド N50 = 62.36 Mb; QV = 50.14; k-mer 完全性 = 98.85%）、Gold グレードのサブゲノム LAI（20.39 および 21.02）、および全 42 本のテロメアを同定した。多倍体アノテーションの欠陥を大規模に修正するため、決定論的ルールエンジンによって制御される GLM-5.3-flash ビジョン・言語エージェントである AnnoLens を開発した。20 のベンチマーク遺伝子座において、AnnoLens は独立したリファレンスに対し GSAman を上回る性能を示し（平均 CDS Jaccard 0.735 vs. 0.641; 中央値 25 s vs. 177 s）、67,021 の遺伝子座を 67,742 の一次遺伝子（83,898 転写産物; BUSCO 99.6% embryophyta_odb10, 99.3% fabales_odb12）へと精緻化した。最近の祖先系統の分岐（約 450 万年前 [Mya]）およびアロポリプライゼーション（4.5-0.7 Mya）にもかかわらず、サブゲノム A (710.26 Mb) および B (532.58 Mb; fused chrB3) では、1 Mya 未満の LTR バースト、7 組織にわたる B サブゲノムの転写優位性、および核内セントロメアの二分化（F1/F3 A コア 11 個で 300-kb の chrA4 低メチル化ディップが見られるのに対し、F5 および 6 個のサテライト欠失 Gypsy B コアでは 4 個）が進化した。砂漠性 L. potaninii（転座が 206 Mb から 2.7 Mb に減少）とのスキャフォールド制御下での比較により、祖先的なフラボノイドの拡大、chrB3/chrB5 のインバージョン、NLR ターンオーバー、および chrA6 HSP20 クラスターが単離され、多倍体生物学および乾燥地性飼料作物の育種が進展した。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771789",
+    "title": "A chromosome-scale genome assembly of the blow fly Calliphora nigribarbis and insights into species-specific genome evolution through comparative calliphorid genomics",
+    "abstract": "The winter-active blow fly Calliphora nigribarbis is forensically and epidemiologically important, yet genomic resources for this species remain limited. Here, we generated a high-quality de novo genome assembly of C. nigribarbis and performed comparative genomic analyses across 11 dipteran species using a unified pipeline. The 852.9 Mb assembly achieved high contiguity and completeness, with a scaffold N50 of 147.7 Mb and a Benchmarking Universal Single-Copy Orthologs (BUSCO) score of 99.5%. Computational Analysis of gene Family Evolution (CAFE5) analysis identified 273 expanded and 300 contracted gene families in C. nigribarbis. The gene families expanded in C. nigribarbis were enriched in innate immune defense, and the gene families involved in lipid metabolism- and transport-related processes were contracted. In contrast, gene families involved in lipid metabolism- and transport-related processes were expanded in the closely related C. vomitoria. Notably, the same lipid metabolic process showed opposite patterns of gene family evolution between the two species. Transcriptomic profiling of these expanded genes further confirmed active antimicrobial defense mechanisms, supported by stage-specific expression patterns and local tandem duplications. These findings provide a robust genomic foundation for C. nigribarbis and reveal contrasting evolutionary trajectories in immune and metabolic networks that may underlie ecological and physiological divergence within Calliphora.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771789",
+    "date": "2026-12-07",
+    "authors": "Fujii, H., Toga, K., Bono, H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771789v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6421,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.06.771789"
+    ],
+    "translation": {
+      "title": {
+        "hash": "277a16441db377fdd6bf5dda08d355480cb2e7cf91695791c341de852a5a2531",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "89e3ec2c8eab1ac6bb090e03e688f4aa7bdf19065b741eea2fa2ab7f00196b49",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:58:49.239572+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クロバエ Calliphora nigribarbis の染色体スケールのゲノムアセンブリと、比較クロバエゲノム解析による種特異的なゲノム進化の知見",
+    "abstract_ja": "冬季活動性のクロバエ Calliphora nigribarbis は、法医学的および疫学的に重要であるが、本種に関するゲノム資源は依然として限られている。本研究では、C. nigribarbis の高品質なde novoゲノムアセンブリを構築し、統一パイプラインを用いて11種の双翅目生物にわたる比較ゲノム解析を行った。852.9 Mbのアセンブリは高い連続性と完全性を達成し、スキャフォールドN50は147.7 Mb、Benchmarking Universal Single-Copy Orthologs (BUSCO) スコアは99.5%であった。Gene Family Evolution (CAFE5) の計算解析により、C. nigribarbis において273個の遺伝子ファミリーの拡大と300個の遺伝子ファミリーの縮小が同定された。C. nigribarbis で拡大した遺伝子ファミリーは自然免疫防御に富み、脂質代謝および輸送関連プロセスに関与する遺伝子ファミリーは縮小していた。対照的に、近縁種である C. vomitoria では、脂質代謝および輸送関連プロセスに関与する遺伝子ファミリーが拡大していた。特筆すべきは、同一の脂質代謝プロセスにおいて、両種間で相反する遺伝子ファミリー進化のパターンが認められた点である。これらの拡大遺伝子のトランスクリプトームプロファイリングにより、ステージ特異的な発現パターンと局所的なタンデム重複に裏付けられた、能動的な抗菌防御機構がさらに確認された。これらの知見は、C. nigribarbis の強固なゲノム基盤を提供するとともに、Calliphora 属内における生態学的・生理学的分化の根底にある可能性のある、免疫および代謝ネットワークにおける対照的な進化軌跡を明らかにするものである。"
   }
 ]
