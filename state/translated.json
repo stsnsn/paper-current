@@ -385464,5 +385464,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "2型糖尿病の不一致カップルにおける解剖学的生息環境と配偶者関連マイクロバイオームの類似性：探索的多施設ショットガンメタゲノム研究",
     "abstract_ja": "はじめにヒトマイクロバイオームの組成は、解剖学的部位や個人によって異なり、2型糖尿病（T2DM）に関連する微生物学的差異の解釈を困難にしている。方法T2DMの判定結果が異なるが、30～50年間同居している7組の夫婦を対象に、探索的なショットガン・メタゲノム研究を実施した。52検体の糞便、口腔、指先、および眉間の検体から得られた種レベルおよびMetaCycパスウェイプロファイルを解析し、解剖学的部位および疾患に関連する変動、分類学的・機能的対応関係、および配偶者間の類似性を検討した。結果および考察解剖学的部位はマイクロバイオーム組成の最も強い測定相関因子であり、限界PERMANOVAモデルにおいて、種レベルの変動の38.7％、パスウェイレベルの変動の57.4％を説明したのに対し、T2DMの判定結果に関連する割合は約1％であった。部位特異的な解析では、コミュニティ全体の組成においてT2DMに関連する有意な差異は認められなかった。探索的な差次的存在量スクリーニングでは、偽発見率の閾値 q < 0.25 において2種および10個のMetaCycパスウェイが同定されたが、q < 0.05 を満たすものはなかった。種レベルおよびパスウェイレベルの距離行列は、多重検定補正後においても糞便および眉間の検体で正の相関を示したが、置換法に基づく推論は依然として探索的な段階に留まった。観察された種豊富度と検出されたパスウェイの比も身体部位によって異なり、指先検体では糞便および口腔検体よりも高い値を示した。疾患ステータスを保持したマッチングによる厳密な無作為化を行った結果、指先の種プロファイルにおいて、マッチングの帰無仮説下で予想されたよりも高い配偶者間の類似性が認められた（P = 0.0006, q = 0.007）。口腔の種プロファイルでは、多重検定補正後も維持されない名目上の関連性が認められた。これらの知見は、本コホートにおいて解剖学的部位がマイクロバイオーム構造の最も明確な要因であることを示しており、指先の種プロファイルにおける配偶者間の類似性の証拠を提示するものである。これらのパターンの再現性を評価し、糖尿病、治療、および家庭内での共通曝露の寄与を明らかにするためには、より大規模な縦断的研究が必要である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70523",
+    "title": "Corticiaceae sp. ZJ06 Drives Microbiome Reassembly for Multi‐Metal Stabilization and Soil Functional Recovery",
+    "abstract": "Corticiaceae sp. ZJ06 enabled synergistic Cd–Pb stabilization and soil ecological function recovery. Mechanistic investigations demonstrated that fungal inoculation reshaped microbial community structure and activated key biological carbon, nitrogen, phosphorus and sulfur cycling pathways, highlighting a microbiome‐based strategy for ecological restoration of multi‐metal contaminated soils.\n\nABSTRACT\nCadmium (Cd) and lead (Pb) co‐contamination severely damages soil ecosystems, but conventional remediation prioritizes metal removal over soil functional recovery. We isolated a heavy metal‐tolerant strain Corticiaceae sp. ZJ06 from polluted farmland. In vitro assays confirmed its plant growth‐promoting traits and a 60‐day pot experiment with contaminated soil (CK‐2) as control was performed to test its remediation capacity. The fungus grew rapidly and tolerated high Cd/Pb levels. Compared with CK‐2, DTPA‐extractable Cd and Pb dropped by 85.8% and 60.2% in the remediated soil, with residual metals accounting for 76% of total Cd and 61% of total Pb, demonstrating effective immobilization. Fungal inoculation substantially improved soil fertility indicators, including SOM, TN, AN, AP, AK and CEC, increasing by 30%, 15.7%, 86.5%, 28.7%, 204% and 40.8%, respectively. Microbial diversity was greatly enhanced, accompanied by marked enrichment of the functional phylum Basidiomycota. Metagenomic analysis revealed enrichment of genes linked to nitrogen fixation, phosphate solubilization and potassium mobilization. Reactivated carbon, nitrogen, phosphorus and sulfur metabolic pathways jointly drove ecological restoration of contaminated soil. The fungal inoculation synchronously lowered metal bioavailability, boosted nutrient cycling, improved carbon sequestration and revived microbial activity. This work offers a viable microbial approach for remediating multi‐heavy‐metal polluted agricultural soils.\n\nCorticiaceae sp. ZJ06 enabled synergistic Cd–Pb stabilization and soil ecological function recovery. Mechanistic investigations demonstrated that fungal inoculation reshaped microbial community structure and activated key biological carbon, nitrogen, phosphorus and sulfur cycling pathways, highlighting a microbiome-based strategy for ecological restoration of multi-metal contaminated soils.\n\nABSTRACT\nCadmium (Cd) and lead (Pb) co-contamination severely damages soil ecosystems, but conventional remediation prioritizes metal removal over soil functional recovery. We isolated a heavy metal-tolerant strain Corticiaceae sp. ZJ06 from polluted farmland. In vitro assays confirmed its plant growth-promoting traits and a 60-day pot experiment with contaminated soil (CK-2) as control was performed to test its remediation capacity. The fungus grew rapidly and tolerated high Cd/Pb levels. Compared with CK-2, DTPA-extractable Cd and Pb dropped by 85.8% and 60.2% in the remediated soil, with residual metals accounting for 76% of total Cd and 61% of total Pb, demonstrating effective immobilization. Fungal inoculation substantially improved soil fertility indicators, including SOM, TN, AN, AP, AK and CEC, increasing by 30%, 15.7%, 86.5%, 28.7%, 204% and 40.8%, respectively. Microbial diversity was greatly enhanced, accompanied by marked enrichment of the functional phylum Basidiomycota. Metagenomic analysis revealed enrichment of genes linked to nitrogen fixation, phosphate solubilization and potassium mobilization. Reactivated carbon, nitrogen, phosphorus and sulfur metabolic pathways jointly drove ecological restoration of contaminated soil. The fungal inoculation synchronously lowered metal bioavailability, boosted nutrient cycling, improved carbon sequestration and revived microbial activity. This work offers a viable microbial approach for remediating multi-heavy-metal polluted agricultural soils.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70523",
+    "date": "2026-12-09",
+    "authors": "Kailu Zhang, \nJianshan Huang, \nHan Hu, \nJun Chen, \nWei Zhang, \nLixun Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70523?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6432,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1111/1462-2920.70523"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f4bc156a1852e6a36feeec1541edc798c85dc00ed50a88e9a40a7717640af82b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "752f44a813254ef60a33ed06fc14c1257ba0b58a4a05c47443e903e5e210df98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Corticiaceae sp. ZJ06は、多金属安定化および土壌機能回復に向けた微生物叢の再構成を促進する。",
+    "abstract_ja": "Corticiaceae sp. ZJ06は、Cd–Pbの相乗的な安定化と土壌生態機能の回復を実現した。メカニズム解析により、菌類接種が微生物群集構造を再構築し、主要な生物的炭素・窒素・リン・硫黄循環経路を活性化させることが実証され、多金属汚染土壌の生態学的復元に向けたマイクロバイオームに基づく戦略が提示された。\n\n要旨\nカドミウム（Cd）および鉛（Pb）の共汚染は土壌生態系に深刻な被害をもたらすが、従来の浄化手法では土壌機能の回復よりも金属除去が優先されてきた。本研究では、汚染農地から重金属耐性株であるCorticiaceae sp. ZJ06を単離した。in vitroアッセイにより植物成長促進特性を確認し、対照として汚染土壌（CK-2）を用いた60日間のポット実験を行い、その浄化能を検証した。本菌は急速に増殖し、高レベルのCd/Pb濃度に対しても耐性を示した。CK-2と比較して、浄化土壌ではDTPA抽出可能なCdおよびPbがそれぞれ85.8%および60.2%減少し、残留金属は全Cdの76%、全Pbの61%を占めており、効果的な固定化が示された。菌類接種は、SOM、TN、AN、AP、AK、CECを含む土壌肥沃度指標を著しく改善し、それぞれ30%、15.7%、86.5%、28.7%、204%、40.8%増加した。微生物多様性は大幅に向上し、それに伴い機能門である担子菌門（Basidiomycota）の顕著な富集が認められた。メタゲノム解析により、窒素固定、リン酸可溶化、およびカリウム動員に関連する遺伝子の富集が明らかになった。再活性化された炭素、窒素、リン、硫黄の代謝経路が相乗的に作用し、汚染土壌の生態学的復元を促進した。菌類接種は、金属の生体利用能を低下させ、栄養循環を促進し、炭素隔離を改善し、微生物活性を回復させた。本研究は、多重金属汚染農業土壌を浄化するための有効な微生物学的アプローチを提示するものである。\n\nCorticiaceae sp. ZJ06は、Cd–Pbの相乗的な安定化と土壌生態機能の回復を実現した。メカニズム解析により、菌類接種が微生物群集構造を再構築し、主要な生物的炭素・窒素・リン・硫黄循環経路を活性化させることが実証され、多金属汚染土壌の生態学的復元に向けたマイクロバイオームに基づく戦略が提示された。\n\n要旨\nカドミウム（Cd）および鉛（Pb）の共汚染は土壌生態系に深刻な被害をもたらすが、従来の浄化手法では土壌機能の回復よりも金属除去が優先されてきた。本研究では、汚染農地から重金属耐性株であるCorticiaceae sp. ZJ06を単離した。in vitroアッセイにより植物成長促進特性を確認し、対照として汚染土壌（CK-2）を用いた60日間のポット実験を行い、その浄化能を検証した。本菌は急速に増殖し、高レベルのCd/Pb濃度に対しても耐性を示した。CK-2と比較して、浄化土壌ではDTPA抽出可能なCdおよびPbがそれぞれ85.8%および60.2%減少し、残留金属は全Cdの76%、全Pbの61%を占めており、効果的な固定化が示された。菌類接種は、SOM、TN、AN、AP、AK、CECを含む土壌肥沃度指標を著しく改善し、それぞれ30%、15.7%、86.5%、28.7%、204%、40.8%増加した。微生物多様性は大幅に向上し、それに伴い機能門である担子菌門（Basidiomycota）の顕著な富集が認められた。メタゲノム解析により、窒素固定、リン酸可溶化、およびカリウム動員に関連する遺伝子の富集が明らかになった。再活性化された炭素、窒素、リン、硫黄の代謝経路が相乗的に作用し、汚染土壌の生態学的復元を促進した。菌類接種は、金属の生体利用能を低下させ、栄養循環を促進し、炭素隔離を改善し、微生物活性を回復させた。本研究は、多重金属汚染農業土壌を浄化するための有効な微生物学的アプローチを提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2030987",
+    "title": "Context dependence of bacterial anti-phage defences: bacterial physiology, ecological cues and defence system crosstalk",
+    "abstract": "Bacteria encode a remarkable diversity of anti-phage defence systems that protect them against viral infection. However, the presence of a defence system does not necessarily predict its effectiveness, as defence activity can depend on the physiological and ecological context in which phage infection occurs. Understanding this context dependence is particularly important because anti-phage defences can impose fitness costs, creating trade-offs between protection and bacterial growth. In this mini-review, we discuss how environmental conditions shape bacterial anti-phage immunity through different processes. First, environmental factors such as temperature, oxygen availability, nutrient conditions and antibiotics can modulate defence activity by altering bacterial physiology or defence system expression. Second, ecological interactions, including competition with other microorganisms and variation in phage abundance and infection history, can influence the relative benefits of different resistance strategies and the effectiveness of bacterial immunity. Third, interactions between coexisting defence systems enhance protection, restrict phage escape or coordinate defence activation. Together, these findings highlight that anti-phage immunity is not a fixed property determined solely by bacterial genotype, but a context-dependent trait shaped by physiological, ecological and molecular interactions. Therefore, understanding when and under which conditions defence systems are active will be essential for predicting phage–bacteria interactions and improving the rational design of phage-based therapies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2030987",
+    "date": "2026-12-09",
+    "authors": "Sara Federici",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2030987",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microorganism",
+        "microorganisms",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6425,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.3389/fmicb.2026.2030987"
+    ],
+    "translation": {
+      "title": {
+        "hash": "52d551276c4cd41fe7013b679eeb3de6b210d9e86b68f08c839f5dd835738f21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a7ccab39716683dd9f96f057bec0e1b4059144f9aab27d15bba594ac1b9538a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌の抗ファージ防御機構の文脈依存性：細菌生理学、生態学的シグナル、および防御システム間の相互作用",
+    "abstract_ja": "細菌は、ウイルス感染から身を守るため、極めて多様な抗ファージ防御システムを有している。しかし、防御システムの存在が必ずしもその有効性を予測するわけではない。というのも、防御活性はファージ感染が起こる生理学的・生態学的な文脈に依存し得るからである。この文脈依存性を理解することは特に重要である。なぜなら、抗ファージ防御は適応度のコストを伴い、防御と細菌の増殖との間にトレードオフを生じさせる可能性があるからである。本ミニレビューでは、環境条件がさまざまなプロセスを通じて細菌の抗ファージ免疫をどのように形作るかについて論じる。第一に、温度、酸素供給量、栄養条件、抗生物質といった環境要因は、細菌の生理機能や防御システムの発現を変化させることで、防御活性を調節し得る。第二に、他の微生物との競争や、ファージの存在量および感染歴の変動を含む生態学的相互作用は、異なる耐性戦略の相対的な利点や細菌免疫の有効性に影響を及ぼし得る。第三に、共存する防御システム間の相互作用は、防御を強化し、ファージの脱出を制限し、あるいは防御の活性化を協調させる。これらの知見を総合すると、抗ファージ免疫は細菌の遺伝子型のみによって決定される固定的な特性ではなく、生理学的、生態学的、および分子レベルの相互作用によって形作られる文脈依存的な形質であることが浮き彫りになる。したがって、防御システムがいつ、どのような条件下で活性化するのかを理解することは、ファージと細菌の相互作用を予測し、ファージベースの治療法の合理的設計を改善する上で不可欠となるだろう。"
+  },
+  {
+    "id": "10.1186/s40168-026-02599-z",
+    "title": "Host genetics contributes to microbiome maturation trajectories and pathway-level function in swine",
+    "abstract": "Background\n                     The gut microbiome matures with host age across mammals, and how fast and how completely an individual’s community matures is linked to host energy metabolism, growth, and disease resilience. Whether per-animal summaries of that maturation are themselves heritable traits has not been tested in any production species. We profiled the fecal microbiome of 78 swine progeny from a nested half-sib pedigree (seven sires across 13 litters) by whole-genome shotgun sequencing at eight timepoints between weeks 3 and 24 post-weaning, recovering 633 metagenome-assembled genomes (MAGs) and 7048 KEGG orthologs (KOs). From each animal’s longitudinal profile, we derived 24 maturation descriptors in six classes and estimated their additive heritability under a pedigree-based animal model. We then tested whether heritability changes with age, by random regression and age-window refits, and whether it depends on biological scale, by comparing per-MAG, per-KO, and per-KEGG-module estimates.\n                  \n                     Results\n                     Per-animal maturation descriptors were heritable. Eleven of 21 were significant ($$p\\le 0.05$$), spanning all three independent trait clusters, and the paternal half-sib families accounted for 24.7% of among-animal variance ($$p<0.001$$); no litter variance component was significant under the animal model. Three descriptors cleared the family-wise threshold, with heritabilities of 0.44–0.51: the microbiome-for-age z-score (MAZ mean), the Aitchison convergence slope, and volatility. MAZ mean was heritable at weeks 3–12 ($${h}^{2}$$ = 0.36) and the Bray–Curtis and Aitchison slopes at weeks 15–24 ($${h}^{2}$$ = 0.29–0.35); random regression did not detect an increase in heritability with age. Heritability was highest at the pathway level, where the module median (0.32) exceeded the 0.22 expected under random aggregation; equivalent aggregation of taxa did not reproduce this elevation. Projected selection responses were comparable to those of moderately heritable production traits.\n                  \n                     Conclusions\n                     Per-animal descriptors of gut microbiome maturation carry additive genetic variance in a pedigreed swine cohort. The heritable signal is strongest in the trajectory descriptors and in pathway-level function, rather than in single-timepoint abundances. Microbiome age was heritable early after weaning and convergence rate later. Replication in larger genotyped pedigrees paired with host-performance records is required before these traits can be considered for selection, for which they provide an initial quantitative basis.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02599-z",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02599-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6429,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1186/s40168-026-02599-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1863230d729662f8cf7b72fedc66708e2fd5894d6d2c85c183a898c17576208e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0662db98a0abde598be23c423c23c785e0b8d8221532dbe20d0da0a44920359",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主の遺伝的要因は、ブタのマイクロバイオーム成熟軌跡およびパスウェイレベルの機能に寄与する。",
+    "abstract_ja": "背景\n                     腸内マイクロバイオームは哺乳類において宿主の加齢に伴い成熟し、個体のコミュニティがどの程度の速さで、かつどの程度完全に成熟するかは、宿主のエネルギー代謝、成長、および疾患耐性に関連している。こうした成熟過程の個体ごとの要約自体が遺伝形質であるかどうかは、いかなる生産種においても検証されていない。本研究では、入れ子状の半同系血統（13産子にわたる7頭の種雄豚）から得られた78頭の豚後代の糞便マイクロバイオームを、離乳後3週から24週までの8時点において全ゲノムショットガンシーケンシングにより解析し、633個のメタゲノムアセンブルゲノム（MAG）と7,048個のKEGGオルソログ（KO）を抽出した。各個体の縦断的プロファイルから、6つのクラスに分類される24個の成熟記述子を導出し、血統ベースの動物モデルを用いてそれらの相加的遺伝率を推定した。次いで、ランダム回帰および年齢ウィンドウ再適合法を用いて遺伝率が加齢に伴い変化するかを検証し、またMAG、KO、およびKEGGモジュールごとの推定値を比較することで、それが生物学的スケールに依存するかどうかを検証した。\n                  \n                     結果\n                     個体ごとの成熟記述子は遺伝性を示した。21個のうち11個が有意（$$p\\le 0.05$$）であり、3つの独立した形質クラスターすべてにわたっていた。また、父系半同系家族は個体間分散の24.7%を占めていた（$$p<0.001$$）。動物モデルにおいて、産子間分散成分に有意なものはなかった。3つの記述子が家族レベルの閾値をクリアし、遺伝率は0.44～0.51であった：microbiome-for-age zスコア（MAZ平均）、Aitchison収束勾配、およびボラティリティである。MAZ平均は3～12週時点で遺伝性が認められ（$${h}^{2}$$ = 0.36）、Bray–CurtisおよびAitchison勾配は15～24週時点で遺伝性が認められた（$${h}^{2}$$ = 0.29–0.35）。ランダム回帰では、加齢に伴う遺伝率の上昇は検出されなかった。遺伝率はパスウェイレベルで最大となり、モジュール中央値（0.32）はランダム集約で期待される0.22を上回った。分類群の同等な集約では、この上昇は再現されなかった。予測された選抜応答は、中程度の遺伝率を持つ生産形質のそれと同程度であった。\n                  \n                     結論\n                     血統付き豚コホートにおいて、腸内マイクロバイオーム成熟の個体別記述子は相加的な遺伝的分散を持つ。遺伝性シグナルは、単一時点の存在量よりも、軌跡記述子およびパスウェイレベルの機能において最も強い。マイクロバイオーム年齢は離乳後早期に遺伝し、収束率はその後に遺伝した。これらの形質を選抜の検討対象とするには、宿主のパフォーマンス記録と組み合わせた、より大規模な遺伝子型付き血統での再現が必要であり、本研究の結果はそのための初期的な定量的根拠となる。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/nargab/lqag144",
+    "title": "KITE: a scalable k-mer-based pipeline for transcriptomic analysis and biomarker discovery beyond annotation",
+    "abstract": "AbstractHigh-throughput RNA sequencing has revealed transcriptional complexity that extends beyond annotated genomes, including unannotated splice variants, mutations, and fusion transcripts. Conventional reference-based workflows inherently miss these unannotated features or sequence-level variants, limiting discovery in heterogeneous diseases such as acute myeloid leukemia (AML). Here, we present KITE (K-mer Integration for Transcriptomic Exploration), a fully reference-free, k-mer-based pipeline for scalable and interpretable transcriptome analysis that identifies discriminative transcriptomic signatures from raw RNA-seq data. KITE consists of three modules: large-scale high-efficiency k-mer counting (kCount), dimensionality reduction through occurrence and abundance-based differential selection (kFilter), and a machine learning module (kML) which applies gradient-boosting decision trees with SHAP-based interpretability to extract predictive k-mer signatures. We evaluated KITE using 1298 RNA-seq samples from five AML cohorts to predict patients NPM1 mutation status. KITE achieved 96% accuracy, exceeding standard differential gene expression workflows. Notably, the pipeline identified sequence-specific markers, including the NPM1 mutation itself and recurrent RPL27A deletion signatures co-occurring with NPM1 mutation. These results demonstrate that retaining individual k-mers throughout the whole analytical workflow enables unbiased detection of both canonical and noncanonical transcriptomic alterations. KITE provides a scalable, interpretable, and annotation-independent pipeline for large-scale RNA-seq analysis and biomarker discovery in cancer and other diseases.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag144",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag144/9202521?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "annotation",
+        "pipeline",
+        "transcriptome",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6423,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/nargab/lqag144"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f01ffeb905ea5040bfe09c11eee92b99ec64247f31396434464f6c75026be639",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "102d18a682c315fc10909951bd23a8f9695dab77efdf989914e439c98ecaddee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:57:19.853576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KITE：アノテーションを超えたトランスクリプトーム解析およびバイオマーカー探索のためのスケーラブルなk-merベースのパイプライン",
+    "abstract_ja": "要旨 ハイスループットRNAシーケンシングにより、アノテーション済みゲノムの枠を超え、未アノテーションのスプライスバリアント、変異、および融合転写物を含む転写の複雑性が明らかになっている。従来のリファレンスベースのワークフローでは、こうした未アノテーションの特徴や配列レベルのバリアントが本質的に見逃されるため、急性骨髄性白血病（AML）のような不均一な疾患における発見が制限されている。本研究では、生のRNA-seqデータから識別能の高いトランスクリプトームシグネチャーを同定する、完全リファレンスフリーかつk-merベースの、スケーラブルで解釈可能なトランスクリプトーム解析パイプラインであるKITE（K-mer Integration for Transcriptomic Exploration）を提案する。KITEは、大規模な高効率k-merカウント（kCount）、出現頻度および存在量に基づく差分選択による次元削減（kFilter）、およびSHAPベースの解釈可能性を備えた勾配ブースティング決定木を適用して予測的なk-merシグネチャーを抽出する機械学習モジュール（kML）の3つのモジュールで構成される。我々は、5つのAMLコホートから得られた1,298件のRNA-seqサンプルを用いてKITEを評価し、患者のNPM1変異ステータスを予測した。KITEは96%の精度を達成し、標準的な差分遺伝子発現ワークフローを上回った。特筆すべきは、本パイプラインが、NPM1変異自体およびNPM1変異と共起する反復的なRPL27A欠失シグネチャーを含む、配列特異的なマーカーを同定したことである。これらの結果は、解析ワークフロー全体を通じて個々のk-merを保持することで、正準的および非正準的なトランスクリプトーム変化の両方を偏りなく検出できることを示している。KITEは、がんやその他の疾患における大規模なRNA-seq解析およびバイオマーカー探索のための、スケーラブルで解釈可能、かつアノテーションに依存しないパイプラインを提供する。"
   }
 ]
