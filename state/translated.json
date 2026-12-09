@@ -58822,68 +58822,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77448-6",
-    "title": "Hydrothermal regimes regulate microbiome patterns across vertical profile and their responses to alpine permafrost degradation.",
-    "abstract": "Deciphering microbiomes across vertical profiles is critical for understanding biogeochemical cycling and potential biosafety hazards associated with permafrost degradation under climate warming. However, knowledge about microbiome patterns over key profile layers in response to degradation remains limited in the Qinghai-Tibet Plateau. Using metagenomic data obtained from 150 samples of six 15 m-depth alpine permafrost cores along a degradation gradient, we analyzed microbial community structure and functional potential across different main-layers, including the active, frozen fringe, and frozen layers. We found the recovered microbial and functional diversity decreased with profile depth, and declined only in the active layer as permafrost degraded. Interestingly, Pithoviridae, Caulimoviridae, and virulence factors related to adhesion, biofilm formation, and immune regulation were enriched in the frozen fringe layer, along with increasing relative abundance of Lavidaviridae under the degradation. Along the degradation gradient, carbohydrate-active enzymes diversity decreased in the active layer, while the ratio of nitrite reductase genes to nitrous oxide reductase genes increased in the active and the frozen fringe layers. Hydrothermal regimes emerged as the primary controls shaping microbiome distributions across the vertical profile and along the degradation gradient. Notably, hydrothermal and microbiome attributes jointly regulated carbon/nitrogen loss during the degradation. Taken together, these findings offer crucial insights into microbiome patterns, carbon/nitrogen loss and biosecurity concerning permafrost degradation under global warming.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77448-6",
-    "date": "2026-09-09",
-    "authors": "Chen S, Bahadur A, Zhu J, Liu E, Gu Y, Liang H, Zhang W, Li S, Li A, Wei P, Liu Q, Wu T, Yang P, Zou Y, Han M, Malard LA.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42850249",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "metagenomic",
-        "microbial",
-        "microbiome",
-        "microbiomes"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77448-6"
-    ],
-    "translation": {
-      "title": {
-        "hash": "359fb0f4f8e2c42184608928c6dee4f52168194f6639b6a0256b85fa1565c714",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:13:21.025974+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "e8a26a1a7210e6b6e5e1ab63f924458e51e1e6c5e48dcd24deb2c0124c84999b",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:13:21.025974+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "熱水レジームは、垂直プロファイル全域にわたる微生物叢パターンと、高山永久凍土の劣化に対するその応答を制御している。",
-    "abstract_ja": "気候温暖化に伴う永久凍土の劣化に関連する生物地球化学的循環および潜在的なバイオセーフティ上のリスクを理解する上で、垂直プロファイルにわたる微生物叢の解明は極めて重要である。しかし、青海・チベット高原において、劣化に応答した主要なプロファイル層における微生物叢パターンに関する知見は依然として限られている。劣化勾配に沿って採取された深度15mの高山永久凍土コア6本、計150サンプルから得られたメタゲノムデータを用い、活性層、凍結フリンジ層、および凍結層を含む異なる主層にわたる微生物群集構造と機能的ポテンシャルを解析した。その結果、回収された微生物および機能的多様性はプロファイル深度とともに減少し、永久凍土の劣化に伴い活性層においてのみ低下することが明らかになった。興味深いことに、劣化に伴い、凍結フリンジ層ではPithoviridae、Caulimoviridae、および付着・バイオフィルム形成・免疫調節に関連する病原因子が濃縮され、同時にLavidaviridaeの相対存在量も増加した。劣化勾配に沿って、活性層では糖質分解活性酵素の多様性が減少した一方、活性層および凍結フリンジ層では、亜硝酸還元酵素遺伝子と亜酸化窒素還元酵素遺伝子の比が上昇した。熱水レジームが、垂直プロファイルおよび劣化勾配に沿った微生物叢分布を規定する主要な制御要因として浮かび上がった。特筆すべきは、熱水特性と微生物叢特性が共同して劣化過程における炭素・窒素の喪失を調節していたことである。以上の知見を総合すると、地球温暖化下における永久凍土の劣化に関する微生物叢パターン、炭素・窒素の喪失、およびバイオセキュリティについて極めて重要な洞察が得られる。",
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
