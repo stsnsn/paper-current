@@ -386579,5 +386579,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "西南極半島における野生のSterechinus neumayeriの餌粒微生物叢の初の大規模特性解析：環境由来の一過性消化管群集",
     "abstract_ja": "腸内微生物叢は、宿主の適応度を決定づける重要な因子であり、環境変化への順化における潜在的な媒介因子である。その全般的な重要性にもかかわらず、急速に変化する南極の生態系に生息する種を含む野生海洋生物種においては、依然として研究が進んでいない。本研究では、西南極半島の600kmにわたる勾配に沿った13地点でのサンプリングに基づき、南極ウニ Sterechinus neumayeri の野生個体における腸内微生物群集の初の大規模特性解析を行った。16S rRNAメタバーコーディングを用い、摂取物が包囲されて形成される消化構造である食物ペレット（FP）に関連する微生物叢について、主に(i) その構造と集合体の特性解析、および(ii) 宿主の栄養段階可塑性と順化における役割を評価するための基盤構築、という2つの目的から調査した。FP微生物叢は、主に個体レベルで構造化された高い変動性を示した。その極めて多様な組成は、腸管組織微生物叢における Candidatus Hepatoplasma の単占状態とは著しく異なっていた。さらに、ソーストラッキングにより、FP群集は主に堆積物を主要な供給源として周囲の環境に由来し、主に食餌によって構造化されており、宿主固有の因子の影響は限定的であることが示された。これらの知見は、FP微生物叢が環境中の微生物プールと宿主の栄養段階可塑性を結びつける柔軟な消化構造であることを支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772071",
+    "title": "A hexose phosphate utilization cluster enables targeted enrichment of Phocaeicola vulgatus in gut microbial communities",
+    "abstract": "Identifying metabolic capabilities that distinguish gut bacterial species could enable targeted manipulation of microbiome composition. Here, we used randomly barcoded transposon sequencing (RB-TnSeq) to profile gene fitness in Phocaeicola vulgatus across 38 carbon substrates, including simple sugars, human milk oligosaccharides, and sugar phosphates, and in mice fed two different diets. These experiments revealed diet-dependent differences in the importance of sialic acid and N-acetyl-D-galactosamine metabolism for P. vulgatus fitness in vivo. The in vitro screen also identified a previously uncharacterized three-gene hexose-phosphate (HXP) utilization cluster encoding a porin, phosphatase, and putative regulatory protein. Expression of two HXP genes was induced by glucose-6-phosphate, and deletion of the cluster abolished growth on this substrate. Moreover, transferring the cluster to Bacteroides thetaiotaomicron, which cannot natively utilize hexose phosphates, conferred the ability to grow on multiple hexose phosphates. Comparative genomics revealed that the HXP cluster is rare among gut Bacteroidota and largely restricted to P. vulgatus and Phocaeicola dorei. Supplementation with hexose phosphates selectively enriched P. vulgatus in a complex synthetic gut community in vitro, with the HXP cluster providing a competitive advantage under these conditions. Together, these findings demonstrate how species-restricted metabolic capabilities can be leveraged to selectively enrich target members of gut communities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772071",
+    "date": "2026-12-08",
+    "authors": "Tripathi, S., Weinberg, B. L., Trotter, V. V., Price, M. N., Carlson, H. K., Kazakov, A., Wilke, A. K., McKeithen-Mead, S. A., Ambat, A., Shiver, A. L., Higginbottom, S. K., Sonnenburg, J. L., Huang, K. C., Deutschbauer, A. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772071v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6442,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.07.772071"
+    ],
+    "translation": {
+      "title": {
+        "hash": "889a4ed11b7b5a8cb6ca2e4fc7a5ddc603dbf602d29ec29f11f24871cd6b16b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4c8c92b4fb626bfb7234343071de1022d2f5b55d9783a2031150114030336c7a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "六炭糖リン酸利用クラスターにより、腸内微生物群集におけるPhocaeicola vulgatusの標的的な濃縮が可能となる。",
+    "abstract_ja": "腸内細菌種を区別する代謝能を同定することで、マイクロバイオーム組成の標的制御が可能になる可能性がある。本研究では、ランダムバーコーディングトランスポゾンシーケンシング（RB-TnSeq）を用い、単糖類、ヒト乳オリゴ糖、糖リン酸を含む38種類の炭素基質、および2種類の異なる飼料を給餌したマウスにおけるPhocaeicola vulgatusの遺伝子適応度を解析した。これらの実験により、in vivoにおけるP. vulgatusの適応度に対するシアル酸およびN-アセチル-D-ガラクトサミン代謝の重要性に、飼料依存的な差異があることが明らかになった。また、in vitroスクリーニングにより、ポリン、ホスファターゼ、および推定調節タンパク質をコードする、これまで特性解析されていなかった3遺伝子からなる六糖リン酸（HXP）利用クラスターが同定された。2つのHXP遺伝子の発現はグルコース-6-リン酸によって誘導され、同クラスターの欠損によりこの基質上での増殖が消失した。さらに、六糖リン酸を本来的に利用できないBacteroides thetaiotaomicronに同クラスターを転移させたところ、複数の六糖リン酸上での増殖能が付与された。比較ゲノミクスにより、HXPクラスターは腸内バクテロイデス門において稀であり、主にP. vulgatusおよびPhocaeicola doreiに限定されていることが明らかになった。in vitroの複雑な合成腸内コミュニティにおいて、六糖リン酸を補充するとP. vulgatusが選択的に濃縮され、これらの条件下ではHXPクラスターが競争上の優位性をもたらすことが示された。以上の知見を総合すると、種特異的な代謝能を活用して、腸内コミュニティの標的メンバーを選択的に濃縮する方法が実証される。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771997",
+    "title": "Searching for generalists: a growth-based framework for assessing phylogenetically diverse soil bacteria across the industrial inoculant production pipeline",
+    "abstract": "Microbial inoculants could shift agriculture towards enhanced sustainability by reducing reliance on chemical fertilizers and pesticides, and enhancing soil and plant health in ways that synthetic inputs cannot. However, many inoculants suffer from unpredictable establishment and in-field function. To overcome this uptake barrier, we must focus on environmental compatibility - specifically with respect to conditions inoculants will be exposed to during industrial production. Current inoculant development efforts focus on desired plant growth-promoting traits. However, an effective inoculant must also have high fitness across highly variable production and application landscapes - including the industrial production pipeline and recipient fields. With 197 isolates from the recently-established Canadian Collection of Agricultural Soil Microbes - representing over 60 genera - we sought to evaluate microbial performance in several often-overlooked environments of the industrial pipeline: batch cultivation, storage, and in-soil application. We developed a growth-based framework to assess microbial performance across production stages, categorizing potential inoculants as industrial pipeline generalists or single-stage specialists. We observed diverse performance outcomes across environments. Interestingly, many isolates are pipeline generalists, including diverse taxa with industrial potential that is similar to (or better than) commonly commercialized taxa. This screening approach demonstrates the importance of explicitly evaluating environmental compatibility of candidate strains for inoculum development, given that these traits cannot be easily predicted from a microbe's taxonomic identity. This research also demonstrates the likelihood of inoculant success without modification, identifying a number of pipeline generalists with strong potential for commercial development - particularly within the genera Pseudomonas and Arthrobacter. Ultimately, this framework provides a scalable approach to screen large culture collections for habitat generalists that are well suited to industrial production, across any biotechnology context where effective microbial products must be suited to diverse production and application environments.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771997",
+    "date": "2026-12-08",
+    "authors": "Hemara, L. M., Bakker, M. G., Oresnik, I. J., diCenzo, G. C., Bell, T. H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771997v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "framework",
+        "gene",
+        "microbe",
+        "microbes",
+        "microbial",
+        "phylogenetic",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6443,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.07.771997"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d9b3d764b550efcbef076afda6030f394342ca439c048d09195475eb1be18ad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efcf59af5af25e11a116d40df16f1f9514b3ef6570b96e93179f5654814789a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジェネラリストの探索：工業的接種菌生産パイプライン全体における系統的に多様な土壌細菌を評価するための成長ベースのフレームワーク",
+    "abstract_ja": "微生物接種剤は、化学肥料や農薬への依存度を低減し、合成資材では不可能な方法で土壌および植物の健全性を向上させることで、農業の持続可能性を高める方向へと転換させ得る。しかし、多くの接種剤は、定着や圃場での機能が予測困難であるという課題を抱えている。この定着障壁を克服するためには、環境適合性――具体的には、工業生産過程で接種剤がさらされる条件――に着目する必要がある。現在の接種剤開発の取り組みは、植物の成長促進に望ましい形質に焦点を当てている。しかし、効果的な接種剤には、工業生産パイプラインや接種対象圃場を含む、変動の激しい生産・施用環境全体において高い適応性が求められる。我々は、最近設立されたカナダ農業土壌微生物コレクション（Canadian Collection of Agricultural Soil Microbes）から得られた、60属以上に及ぶ197株の分離株を用い、工業生産パイプラインにおいて見落とされがちな複数の環境――バッチ培養、貯蔵、および土壌施用――における微生物の性能評価を試みた。我々は、生産段階にわたる微生物性能を評価するための成長ベースのフレームワークを開発し、潜在的な接種剤を「工業パイプライン・ジェネラリスト」または「単一段階スペシャリスト」として分類した。その結果、環境によって多様な性能結果が観察された。興味深いことに、多くの分離株がパイプライン・ジェネラリストであり、その中には、一般的に商業化されている菌株と同等（あるいはそれ以上）の工業的ポテンシャルを持つ多様な分類群が含まれていた。このスクリーニング手法は、微生物の分類学的同一性からこれらの形質を容易に予測することはできないため、接種剤開発において候補株の環境適合性を明示的に評価することの重要性を示している。また、本研究は、改変を加えなくても接種剤が成功する可能性を示しており、特にPseudomonas属およびArthrobacter属において、商業開発に強いポテンシャルを持つパイプライン・ジェネラリストを多数同定した。最終的に、このフレームワークは、効果的な微生物製品が多様な生産・施用環境に適応しなければならないあらゆるバイオテクノロジーの文脈において、工業生産に適した生息環境ジェネラリストを大規模な培養コレクションからスクリーニングするための、拡張可能なアプローチを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772209",
+    "title": "Biogeography and environmental drivers of bacterioplankton communities across Swiss alpine lakes",
+    "abstract": "Bacterioplankton are sensitive indicators of ecosystem perturbations, but they have been little studied in the context of alpine lake water quality monitoring. We characterized bacterioplankton present in 57 Swiss alpine lakes using 16S rRNA gene amplicon sequencing, integrated with geochemical, spatial, and catchment analyses. Catchment weathering group (derived from Ca/Na and Mg/Na molar ratios in the Gaillardet diagram) was the strongest predictor of bacterial community composition. Three geochemical lake types were identified by k-means clustering: a high-conductivity cluster, a metal and nutrient-enriched group, and a dilute low-solute group. Shannon diversity (but not Chao1 richness) correlated significantly with ionic concentrations associated with mafic weathering (Na, K, Mg, S) and differed significantly among weathering groups. A hierarchical community classification identified a universal core of 23 cosmopolitan OTUs present across all lake types. Accessory microbiome analyses revealed enrichment of Algoriphagus and Rudanella in high-conductivity lakes and of the iron oxidizer Leptothrix in metal- and nutrient-enriched lakes, with fecal indicators detected at one lake. After controlling for water chemistry, geographic distance remained a significant predictor of community dissimilarity. Together, these findings demonstrate that catchment weathering leaves a measurable imprint on alpine lake bacterioplankton through both community composition and predicted functional profile, and that the high-conductivity lakes harbor a persistent community larger than expected by chance, whereas the small number of metal- and nutrient-enriched lakes limits conclusions about their community filtering.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772209",
+    "date": "2026-12-08",
+    "authors": "Carratala, A., Astorch-Cardona, A., Morales, L., Aubuoy, J., Monbaron, L., Berg, J.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772209v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "bacterioplankton",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "bacterioplankton",
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6444,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.08.772209"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eaa35c56ed6185056f66e5b957d59a1fc9bb78e35887b9545bbd6d6a806554d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6493acaf7bb3627444db3f8555025309397368735af24f3194d5e3b3e066c093",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スイスのアルプス湖における細菌プランクトン群集の生物地理学的・環境的駆動要因",
+    "abstract_ja": "細菌プランクトンは生態系攪乱の感度の高い指標であるが、高山湖の水質モニタリングの文脈における研究はほとんど行われていない。本研究では、16S rRNA遺伝子アンプリコンシーケンシングを用い、地球化学的、空間的、および流域解析と統合することで、スイスの高山湖57カ所に存在する細菌プランクトンの特性評価を行った。流域の風化グループ（ガイラデ図におけるCa/NaおよびMg/Naのモル比から導出）は、細菌群集組成の最も強力な予測因子であった。k-meansクラスタリングにより、高導電率クラスター、金属および栄養塩富化グループ、および希薄低溶質グループという3つの地球化学的湖タイプが同定された。シャノン多様性（ただしChao1リッチネスは除く）は、塩基性風化に関連するイオン濃度（Na, K, Mg, S）と有意に相関し、風化グループ間で有意な差が認められた。階層的群集分類により、すべての湖タイプに存在する23種の汎地球的なOTUからなる普遍的なコアが同定された。付随的マイクロバイオーム解析の結果、高導電率湖ではAlgoriphagusおよびRudanellaが、金属および栄養塩富化湖では鉄酸化菌Leptothrixの富化が認められ、1つの湖では糞便指標が検出された。水質化学的条件を制御した後でも、地理的距離は群集の非類似性の有意な予測因子であり続けた。以上の知見を総合すると、流域の風化は群集組成と予測される機能プロファイルの両面を通じて、高山湖の細菌プランクトンに測定可能な痕跡を残すこと、また、高導電率湖には偶然の期待値を上回る規模の持続的な群集が存在する一方で、金属および栄養塩富化湖の数は少ないため、それらの群集フィルタリングに関する結論には限界があることが示される。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771453",
+    "title": "How much does cell state matter for regulatory genome segmentation? A leak-free benchmark with transcriptome-weighted label baselines",
+    "abstract": "Sequence-based genome annotators such as SegmentNT predict regulatory elements as if they were the same in every cell, whereas the ENCODE registry classifies each candidate cis-regulatory element separately in every biosample. Here we quantify what this mismatch costs and what a cell-aware method has to beat. We built a benchmark from 162 fully classified ENCODE v4 biosamples (64 ontology terms) that combines SegmentNT's chromosome split with a paralog-based homology purge, holds out biosamples by ontology term or by organ, and uses the ontology term as the unit of statistical inference. Genome-wide, a perfect reproduction of the registry union labels would reach a term-averaged Matthews correlation coefficient (MCC) of only 0.14 for enhancer-like and 0.19 for accessible elements in an individual biosample. Predictors that never read DNA do much better. A constitutive prior reaches 0.46 and 0.58. A similarity-weighted vote over the transcriptionally nearest profiled biosamples (RNA kNN) reaches 0.56 and 0.67 when whole ontology terms are held out, an improvement over the prior of +0.10 and +0.09 (Holm-adjusted p < 0.0001 for both channels). RNA kNN also exceeds a cell-agnostic oracle bound, which approximates the best answer that can be shared by all cell states, including when whole organs are held out. Its advantage persists when biosamples from the same donor are also held out and disappears when the transcriptome similarities are permuted. As an example of use, a transcriptome-conditioned segmentation model trained at reduced compute appeared to improve on a prompt-free model, but a model trained on shuffled prompts matched it. We release the splits, labels, predictors and evaluation code, and propose that cell-aware regulatory annotators report results against RNA kNN, the cell-agnostic oracle bound and a shuffled-prompt control.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771453",
+    "date": "2026-12-08",
+    "authors": "Pandey, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771453v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "benchmark",
+        "genome",
+        "predictor",
+        "transcriptome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6445,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771453"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36668a10247938edeed79a548ca2eb463c681fe2c99fc27b0bf87125ead0d567",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "32fdf30134aac088c03865c8f5e3c4c8c67803ee238751f0051579f03d453723",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T12:10:42.976581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムの調節的セグメンテーションにおいて、細胞状態はどの程度重要か？トランスクリプトーム重み付きラベルベースラインを用いたリークフリーなベンチマーク",
+    "abstract_ja": "SegmentNTのような配列ベースのゲノムアノテーターは、調節エレメントをあたかもすべての細胞で同一であるかのように予測するのに対し、ENCODEレジストリでは、各候補シス調節エレメントを個々のバイオサンプルごとに個別に分類している。本研究では、この不一致がもたらすコストと、細胞認識型手法がこれをどの程度上回るかを定量化する。我々は、完全に分類済みのENCODE v4バイオサンプル162件（オントロジー用語64件）を用いてベンチマークを構築した。このベンチマークは、SegmentNTの染色体分割とパラログベースのホモロジーパージを組み合わせ、オントロジー用語または臓器ごとにバイオサンプルを除外し、オントロジー用語を統計的推論の単位として用いている。ゲノム全域において、レジストリのユニオンラベルを完全に再現した場合、個々のバイオサンプルにおける用語平均のMatthews相関係数（MCC）は、エンハンサー様エレメントでわずか0.14、アクセシブルエレメントで0.19にとどまる。DNAを全く読み取らない予測器は、はるかに高い性能を示す。構成的事前分布では0.46および0.58に達する。転写的に最も近いプロファイリング済みバイオサンプルに対する類似度加重投票（RNA kNN）では、オントロジー用語全体を除外した場合、0.56および0.67に達し、事前分布の+0.10および+0.09から改善している（両チャネルともHolm調整済みp < 0.0001）。RNA kNNはまた、臓器全体を除外した場合を含め、すべての細胞状態で共有可能な最良の回答を近似する、細胞非依存的なオラクル境界をも上回る。この優位性は、同一ドナー由来のバイオサンプルを除外した場合でも維持され、トランスクリプトームの類似度が置換されると消失する。活用例として、計算量を削減して学習させたトランスクリプトーム条件付きセグメンテーションモデルは、プロンプトなしのモデルよりも性能が向上したように見えたが、シャッフルされたプロンプトで学習させたモデルがそれに匹敵した。我々は分割データ、ラベル、予測器、および評価コードを公開し、細胞認識型調節アノテーターが、RNA kNN、細胞非依存的なオラクル境界、およびシャッフルプロンプト対照を用いて結果を報告することを提案する。"
   }
 ]
