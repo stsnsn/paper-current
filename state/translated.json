@@ -373688,8 +373688,8 @@
   },
   {
     "id": "10.1093/femsle/fnag098",
-    "title": "Soil Microbial Community Assembly in Nvshan Volcanic Ecosystems: Insights from Vegetation-Driven Differences in Taxonomic Composition and Co-occurrence Networks",
-    "abstract": "AbstractVolcanic ecosystems are model systems for microbial assembly, given their distinct environmental filters and simplified ecology. This study systematically compared microbial diversity, co-occurrence network architecture, and ecosystem multifunctionality between vegetated and non-vegetated zones within a volcanic landscape. Soils in vegetated areas showed significantly elevated levels of soil organic carbon and alkaline available phosphorus, along with increased fungal richness. In contrast, bacterial α-diversity remained statistically similar across the vegetated and non-vegetated zones. The absolute abundance of the cbbL gene differed substantially between locations (P < 0.0001), while the phoD gene abundance varied to a lesser extent (0.01 < P < 0.05). Core microbial assemblages were dominated by fungal phyla such as Ascomycota and Basidiomycota, and bacterial phyla including Actinomycetota and Pseudomonadota, with key genera comprising Neocosmospora, Corticiales_gen._incertae_sedis, norank_o_Gaiellales, and norank_o_Vicinamibacterales. Differential abundance analysis identified a greater number of microbial biomarkers in vegetated areas. Co-occurrence network analysis revealed higher topological complexity in fungal networks from vegetated areas, whereas bacterial networks in non-vegetated areas exhibited higher node and edge connectivity. Soil organic carbon was established as the dominant environmental driver of microbial community composition. These findings highlight the importance of vegetation in mediating microbial community assembly through nutrient dynamics in volcanic environments.",
+    "title": "Soil microbial community assembly in Nvshan Volcanic Ecosystems: insights from vegetation-driven differences in taxonomic composition and co-occurrence networks",
+    "abstract": "AbstractVolcanic ecosystems are model systems for microbial assembly, given their distinct environmental filters and simplified ecology. This study systematically compared microbial diversity, co-occurrence network architecture, and ecosystem multifunctionality between vegetated and non-vegetated zones within a volcanic landscape. Soils in vegetated areas showed significantly elevated levels of soil organic carbon and alkaline available phosphorus, along with increased fungal richness. In contrast, bacterial α-diversity remained statistically similar across the vegetated and non-vegetated zones. The absolute abundance of the cbbL gene differed substantially between locations (P < 0.0001), while the phoD gene abundance varied to a lesser extent (0.01 < P < 0.05). Core microbial assemblages were dominated by fungal phyla such as Ascomycota and Basidiomycota, and bacterial phyla including Actinomycetota and Pseudomonadota, with key genera comprising Neocosmospora, Corticiales_gen._incertae_sedis, norank_o_Gaiellales, and norank_o_Vicinamibacterales. Differential abundance analysis identified a greater number of microbial biomarkers in vegetated areas. Co-occurrence network analysis revealed higher topological complexity in fungal networks from vegetated areas, whereas bacterial networks in non-vegetated areas exhibited higher node and edge connectivity. Soil organic carbon was established as the dominant environmental driver of microbial community composition. These findings highlight the importance of vegetation in mediating microbial community assembly through nutrient dynamics in volcanic environments.",
     "journal": "FEMS Microbiology Letters",
     "doi": "10.1093/femsle/fnag098",
     "date": "2026-12-04",
@@ -373697,7 +373697,7 @@
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag098/9190621?rss=1",
+    "source_url": "https://academic.oup.com/femsle/article/doi/10.1093/femsle/fnag098/9190621?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -373726,12 +373726,18 @@
         "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5385/3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 6265,
     "collected_at": "2026-12-04T19:12:52.464796+00:00",
     "collected_date": "2026-12-05",
     "sources": [
+      "https://academic.oup.com/rss/site_5385/3246.xml",
       "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
     ],
     "first_seen": "2026-12-04",
@@ -373740,21 +373746,21 @@
     ],
     "translation": {
       "title": {
-        "hash": "3bc38c5ca817ea7d873f39eacc0ac2f02dca842f9047eec9f3eb0ee21fe247ae",
+        "hash": "072709a1477a70effc091639d945737794ec9057f140c4a11deaa86eace809c5",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-04T19:36:54.490058+00:00",
+        "date": "2026-12-09T11:53:17.095217+00:00",
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "99088bb555a5df9455350640266e9c2fba3f8dd8d3b560147141bc133bf10f35",
+        "hash": "559db383524db65ac5661a9736dd383a38d3633a417d3d9316ea3b892c298cde",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-04T19:36:54.490058+00:00",
+        "date": "2026-12-09T11:53:17.095217+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ンヴシャン火山生態系における土壌微生物群集の形成：植生に起因する分類学的組成および共起ネットワークの差異から得られる知見",
-    "abstract_ja": "要旨火山生態系は、その特有の環境フィルターと簡略化された生態特性から、微生物群集形成のモデル系となる。本研究では、火山景観内の植生区域と非植生区域において、微生物多様性、共起ネットワーク構造、および生態系の多機能性を系統的に比較した。植生区域の土壌では、土壌有機炭素およびアルカリ性可給態リンのレベルが有意に高く、菌類の豊富さも増加していた。対照的に、細菌のα多様性は、植生区域と非植生区域の間で統計的に同程度であった。cbbL遺伝子の絶対存在量は地点間で顕著な差が認められた一方（P < 0.0001）、phoD遺伝子の存在量の差はより小さかった（0.01 < P < 0.05）。主要な微生物群集は、子嚢菌門や担子菌門などの菌類門、および放線菌門やシュードモナス門を含む細菌門が支配的であり、主要な属としてNeocosmospora、Corticiales_gen._incertae_sedis、norank_o_Gaiellales、およびnorank_o_Vicinamibacteralesが挙げられた。存在量差解析により、植生区域においてより多くの微生物バイオマーカーが同定された。共起ネットワーク解析の結果、植生区域の菌類ネットワークでは位相的複雑性が高い一方、非植生区域の細菌ネットワークではノードおよびエッジの連結性が高いことが明らかになった。土壌有機炭素が、微生物群集組成の支配的な環境要因であることが示された。これらの知見は、火山環境における栄養動態を介して微生物群集形成を媒介する植生の重要性を浮き彫りにしている。"
+    "abstract_ja": "要旨火山生態系は、その特有の環境フィルターと簡略化された生態特性から、微生物群集形成のモデル系となる。本研究では、火山景観内の植生区域と非植生区域において、微生物多様性、共起ネットワーク構造、および生態系の多機能性を系統的に比較した。植生区域の土壌では、土壌有機炭素およびアルカリ性可給態リンのレベルが有意に高く、菌類の豊富さも増加していた。対照的に、細菌のα多様性は、植生区域と非植生区域の間で統計的に同程度であった。cbbL遺伝子の絶対存在量は地点間で顕著な差が認められた一方（P < 0.0001）、phoD遺伝子の存在量の差はより小さかった（0.01 < P < 0.05）。主要な微生物群集は、子嚢菌門や担子菌門などの菌類門、および放線菌門やシュードモナス門を含む細菌門が支配的であり、主要な属としてNeocosmospora、Corticiales_gen._incertae_sedis、norank_o_Gaiellales、およびnorank_o_Vicinamibacteralesが挙げられた。存在量の差による解析では、植生区域においてより多くの微生物バイオマーカーが同定された。共起ネットワーク解析の結果、植生区域の菌類ネットワークでは位相的複雑性が高い一方、非植生区域の細菌ネットワークではノードおよびエッジの連結性が高いことが明らかになった。土壌有機炭素が、微生物群集組成の支配的な環境要因であることが示された。これらの知見は、火山環境における栄養動態を介して微生物群集形成を媒介する植生の重要性を浮き彫りにしている。"
   },
   {
     "discovery": [
@@ -385238,5 +385244,225 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "クロバエ Calliphora nigribarbis の染色体スケールのゲノムアセンブリと、比較クロバエゲノム解析による種特異的なゲノム進化の知見",
     "abstract_ja": "冬季活動性のクロバエ Calliphora nigribarbis は、法医学的および疫学的に重要であるが、本種に関するゲノム資源は依然として限られている。本研究では、C. nigribarbis の高品質なde novoゲノムアセンブリを構築し、統一パイプラインを用いて11種の双翅目生物にわたる比較ゲノム解析を行った。852.9 Mbのアセンブリは高い連続性と完全性を達成し、スキャフォールドN50は147.7 Mb、Benchmarking Universal Single-Copy Orthologs (BUSCO) スコアは99.5%であった。Gene Family Evolution (CAFE5) の計算解析により、C. nigribarbis において273個の遺伝子ファミリーの拡大と300個の遺伝子ファミリーの縮小が同定された。C. nigribarbis で拡大した遺伝子ファミリーは自然免疫防御に富み、脂質代謝および輸送関連プロセスに関与する遺伝子ファミリーは縮小していた。対照的に、近縁種である C. vomitoria では、脂質代謝および輸送関連プロセスに関与する遺伝子ファミリーが拡大していた。特筆すべきは、同一の脂質代謝プロセスにおいて、両種間で相反する遺伝子ファミリー進化のパターンが認められた点である。これらの拡大遺伝子のトランスクリプトームプロファイリングにより、ステージ特異的な発現パターンと局所的なタンデム重複に裏付けられた、能動的な抗菌防御機構がさらに確認された。これらの知見は、C. nigribarbis の強固なゲノム基盤を提供するとともに、Calliphora 属内における生態学的・生理学的分化の根底にある可能性のある、免疫および代謝ネットワークにおける対照的な進化軌跡を明らかにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag666",
+    "title": "K-MAD: a knowledge-guided multi-agent framework for functional module discovery in cancer protein-protein interaction networks.",
+    "abstract": "Protein-protein interaction (PPI) networks help organize disease-associated molecular changes, but module interpretation depends on how disease context enters module discovery. We developed a knowledge-guided multi-agent framework (K-MAD) integrating literature-derived representations with PPI topology. K-MAD coordinates semantic representation, node prioritization, topology-supported edge reweighting, weighted community detection, and module characterization. It was benchmarked against PPI-Leiden, Louvain, Markov clustering (MCL), clustering with overlapping neighborhood expansion (ClusterONE), and molecular complex detection (MCODE) in hepatocellular carcinoma (HCC), colorectal adenocarcinoma, and melanoma using a common Reactome-based pathway evaluator and disease-specific direct Open Targets references. The HCC case study used GSE63898 for discovery, GSE25097 for external expression analysis, and The Cancer Genome Atlas Liver Hepatocellular Carcinoma (TCGA-LIHC) for clinically adjusted survival analysis. Across all three cancers, K-MAD achieved the highest fraction of disease-supported pathways among the six methods, although several baselines recovered more supported pathways in absolute number, indicating a trade-off between pathway concentration and coverage. In HCC, 191 genes formed 12 retained modules spanning proliferation, hepatic metabolism, immune/stress responses, and tissue remodeling; the partition separated cell-cycle execution from checkpoint-related regulation and distinguished complementary hepatic metabolic programs. GSE25097 supported recurrence of selected module-expression patterns. Among 339 TCGA-LIHC patients with complete covariates and 114 deaths, higher cell-cycle execution scores were associated with worse overall survival after adjustment for age, sex, stage, and grade (hazard ratio per standard deviation, 1.47; 95% confidence interval, 1.18-1.83; Benjamini-Hochberg-adjusted P = .00652); proportional-hazards diagnostics qualify this estimate as a summary association. K-MAD offers an interpretable framework for organizing disease-context PPI networks into functional modules, with competitive pathway concentration across cancers and setting-dependent statistical support.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag666",
+    "date": "2026-11-01",
+    "authors": "Chen J, Xu B, Li H, Zhong B, Li L, Lu H, Kong Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43131130",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13832465",
+    "pmid": "43131130",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5401,
+    "collected_at": "2026-12-09T11:21:13.985853+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bib/bbag666"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2c6afb566287b07656b4808bb8625761b7f215dd8e8b7f2c85487a15b07fc70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fc4a8df941e9837a57af6c58071da34fc10b2a3aff39b52bbfd3c5e4616f9fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "K-MAD：がんタンパク質間相互作用ネットワークにおける機能モジュール探索のための知識誘導型マルチエージェントフレームワーク",
+    "abstract_ja": "タンパク質間相互作用（PPI）ネットワークは、疾患に関連する分子変化の整理に寄与するが、モジュールの解釈は疾患コンテキストがどのようにモジュール探索に組み込まれるかに依存する。我々は、文献由来の表現とPPIトポロジーを統合した、知識誘導型マルチエージェントフレームワーク（K-MAD）を開発した。K-MADは、意味的表現、ノードの優先順位付け、トポロジーに基づくエッジの再重み付け、重み付きコミュニティ検出、およびモジュール特性評価を統合的に扱う。本フレームワークを、共通のReactomeベースのパスウェイ評価器および疾患特異的な直接Open Targetsリファレンスを用い、肝細胞癌（HCC）、大腸腺癌、およびメラノーマにおいて、PPI-Leiden、Louvain、マルコフクラスタリング（MCL）、オーバーラップ近傍拡張を用いたクラスタリング（ClusterONE）、および分子複合体検出（MCODE）と比較検証した。HCCのケーススタディでは、探索にGSE63898を、外部発現解析にGSE25097を、臨床的に調整された生存解析にThe Cancer Genome Atlas Liver Hepatocellular Carcinoma (TCGA-LIHC)を用いた。これら3種類の癌すべてにおいて、K-MADは6つの手法の中で疾患支持パスウェイの割合が最も高かったが、いくつかのベースラインでは絶対数としてより多くの支持パスウェイが検出されており、パスウェイの集中度とカバレッジの間にトレードオフがあることが示された。HCCでは、191個の遺伝子が、増殖、肝代謝、免疫/ストレス応答、および組織リモデリングにわたる12個の保持モジュールを形成しており、この分割によって細胞周期の実行とチェックポイント関連調節が分離され、相補的な肝代謝プログラムが区別された。GSE25097は、選択されたモジュール発現パターンの再発を支持した。完全な共変量を有するTCGA-LIHC患者339例および死亡者114例において、年齢、性別、病期、およびグレードで調整した後の全生存期間は、細胞周期実行スコアが高いほど不良であった（標準偏差あたりのハザード比 1.47、95%信頼区間 1.18-1.83、Benjamini-Hochberg調整後 P = .00652）。比例ハザード診断により、この推定値は要約関連として位置づけられる。K-MADは、疾患コンテキストのPPIネットワークを機能的モジュールへと整理するための解釈可能なフレームワークを提供し、癌種間での競争力のあるパスウェイ集中度と、設定に依存した統計的支持を実現する。"
+  },
+  {
+    "id": "10.1111/1462-2920.70520",
+    "title": "Oyster Gut as a Potential Ecological Hub: Threshold‐Like Increase in Plasmid Conjugation Under Low‐Dose Tetracycline and Involvement of the Rare Biosphere",
+    "abstract": "Host–tetracycline–time interaction in the oyster gut is associated with a threshold‐like increase in the apparent conjugative transfer frequency of RP4. Rare‐biosphere taxa emerge as previously overlooked recipients, suggesting a cryptic route of plasmid dissemination in coastal aquaculture.\n\nABSTRACT\nFilter‐feeding bivalves concentrate microorganisms and chemical residues into their guts, creating a microhabitat distinct from the surrounding water column. However, whether this compartment acts as an ecological hotspot modulating plasmid‐mediated conjugative transfer remains unclear. Here, in oyster‐aquaculture microcosms, we tracked conjugation of dual‐fluorescence‐labelled Escherichia coli carrying the RP4 plasmid under environmentally relevant tetracycline (100 ng/L). The oyster gut functioned as an ecological refuge, maintaining donor abundance 10–1000‐fold higher than seawater. Oyster farming promoted bacterial diversity in the water column, but tetracycline abolished this gain, whereas the gut community remained buffered. Network analysis revealed a fragmented gut microbiota topology, contrasting with the resilient seawater network. Crucially, the apparent conjugative transfer frequency showed a threshold‐like increase of 1–2 orders of magnitude only in the gut under tetracycline stress between Days 9 and 12. Transconjugant profiles shifted from Gram‐negative environmental bacteria in the seawater to Gram‐positive symbionts in the gut, and many belonged to previously undetected rare biosphere members, suggesting that low‐abundance taxa act as active participants in plasmid transfer. These findings suggest that a host–antibiotic–time interaction may govern plasmid transfer in a threshold‐like manner, highlighting the oyster gut as an overlooked compartment modulating horizontal gene transfer in coastal ecosystems.\n\nHost–tetracycline–time interaction in the oyster gut is associated with a threshold-like increase in the apparent conjugative transfer frequency of RP4. Rare-biosphere taxa emerge as previously overlooked recipients, suggesting a cryptic route of plasmid dissemination in coastal aquaculture.\n\nABSTRACT\nFilter-feeding bivalves concentrate microorganisms and chemical residues into their guts, creating a microhabitat distinct from the surrounding water column. However, whether this compartment acts as an ecological hotspot modulating plasmid-mediated conjugative transfer remains unclear. Here, in oyster-aquaculture microcosms, we tracked conjugation of dual-fluorescence-labelled Escherichia coli carrying the RP4 plasmid under environmentally relevant tetracycline (100 ng/L). The oyster gut functioned as an ecological refuge, maintaining donor abundance 10–1000-fold higher than seawater. Oyster farming promoted bacterial diversity in the water column, but tetracycline abolished this gain, whereas the gut community remained buffered. Network analysis revealed a fragmented gut microbiota topology, contrasting with the resilient seawater network. Crucially, the apparent conjugative transfer frequency showed a threshold-like increase of 1–2 orders of magnitude only in the gut under tetracycline stress between Days 9 and 12. Transconjugant profiles shifted from Gram-negative environmental bacteria in the seawater to Gram-positive symbionts in the gut, and many belonged to previously undetected rare biosphere members, suggesting that low-abundance taxa act as active participants in plasmid transfer. These findings suggest that a host–antibiotic–time interaction may govern plasmid transfer in a threshold-like manner, highlighting the oyster gut as an overlooked compartment modulating horizontal gene transfer in coastal ecosystems.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70520",
+    "date": "2026-12-09",
+    "authors": "Xiang Long, \nXiyuan Feng, \nLinhao Chen, \nXiaolong Wang, \nXin Li, \nDaqing Mao, \nYi Luo",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70520?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6431,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1111/1462-2920.70520"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94dad2fb04f3443cf8f852f2a3da9d7bab8dd5c40b4805842f4541b926e3f984",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1e79063991267eba0b984f3c74fc8c7893e4750297d53fd70cfecf2ab38ce4b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生態学的ハブとなり得るカキの腸管：低用量テトラサイクリン投与下におけるプラスミド接合の閾値様増加と希少生物圏の関与",
+    "abstract_ja": "カキ腸管内における宿主－テトラサイクリン－時間の相互作用は、RP4の見かけ上の接合伝達頻度の閾値様の増加に関連している。これまで見落とされていた受領体として希少生物圏分類群が浮上しており、沿岸養殖におけるプラスミド拡散の隠蔽的な経路が示唆される。\n\n要旨\n濾過摂食性の二枚貝は、微生物や化学残留物を腸管内に濃縮し、周囲の水柱とは異なる微小生息環境を形成する。しかし、この区画がプラスミド媒介性の接合伝達を調節する生態学的ホットスポットとして機能しているかは不明である。本研究では、カキ養殖のマイクロコスムにおいて、環境的に妥当なテトラサイクリン（100 ng/L）条件下で、RP4プラスミドを保持する二重蛍光標識大腸菌の接合を追跡した。カキ腸管は生態学的避難所として機能し、ドナーの存在量を海水よりも10～1000倍高く維持した。カキ養殖は水柱中の細菌多様性を増進させたが、テトラサイクリンはこの獲得効果を消失させた一方で、腸管コミュニティは緩衝状態を維持した。ネットワーク解析により、強靭な海水ネットワークとは対照的な、断片化した腸管微生物叢のトポロジーが明らかになった。極めて重要なことに、見かけ上の接合伝達頻度は、9～12日目のテトラサイクリンストレス下において、腸管内でのみ1～2桁の閾値様の増加を示した。接合体プロファイルは、海水中のグラム陰性環境細菌から腸管内のグラム陽性共生菌へと移行し、その多くはこれまで検出されていなかった希少生物圏構成員に属していた。このことは、存在量の少ない分類群がプラスミド伝達の能動的な関与者として機能していることを示唆している。これらの知見は、宿主－抗生物質－時間の相互作用が閾値様の様式でプラスミド伝達を制御している可能性を示唆しており、沿岸生態系における水平遺伝子伝達を調節する、これまで見落とされていた区画としてカキ腸管を浮き彫りにしている。\n\nカキ腸管内における宿主－テトラサイクリン－時間の相互作用は、RP4の見かけ上の接合伝達頻度の閾値様の増加に関連している。これまで見落とされていた受領体として希少生物圏分類群が浮上しており、沿岸養殖におけるプラスミド拡散の隠蔽的な経路が示唆される。\n\n要旨\n濾過摂食性の二枚貝は、微生物や化学残留物を腸管内に濃縮し、周囲の水柱とは異なる微小生息環境を形成する。しかし、この区画がプラスミド媒介性の接合伝達を調節する生態学的ホットスポットとして機能しているかは不明である。本研究では、カキ養殖のマイクロコスムにおいて、環境的に妥当なテトラサイクリン（100 ng/L）条件下で、RP4プラスミドを保持する二重蛍光標識大腸菌の接合を追跡した。カキ腸管は生態学的避難所として機能し、ドナーの存在量を海水よりも10～1000倍高く維持した。カキ養殖は水柱中の細菌多様性を増進させたが、テトラサイクリンはこの獲得効果を消失させた一方で、腸管コミュニティは緩衝状態を維持した。ネットワーク解析により、強靭な海水ネットワークとは対照的な、断片化した腸管微生物叢のトポロジーが明らかになった。極めて重要なことに、見かけ上の接合伝達頻度は、9～12日目のテトラサイクリンストレス下において、腸管内でのみ1～2桁の閾値様の増加を示した。接合体プロファイルは、海水中のグラム陰性環境細菌から腸管内のグラム陽性共生菌へと移行し、その多くはこれまで検出されていなかった希少生物圏構成員に属していた。このことは、存在量の少ない分類群がプラスミド伝達の能動的な関与者として機能していることを示唆している。これらの知見は、宿主－抗生物質－時間の相互作用が閾値様の様式でプラスミド伝達を制御している可能性を示唆しており、沿岸生態系における水平遺伝子伝達を調節する、これまで見落とされていた区画としてカキ腸管を浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2000179",
+    "title": "Anatomical habitat and spouse-associated microbiome similarity in couples discordant for type 2 diabetes: an exploratory multi-site shotgun metagenomic study",
+    "abstract": "IntroductionHuman microbiome composition varies across anatomical habitat and individuals, complicating the interpretation of microbial differences associated with type 2 diabetes mellitus (T2DM).MethodsWe conducted an exploratory shotgun metagenomic study of seven couples discordant for T2DM who had cohabited for 30–50 years. Species-level and MetaCyc pathway profiles from 52 fecal, oral, fingertip, and glabella samples were analyzed to examine anatomical and disease-associated variation, taxonomic–functional correspondence, and spouse-associated similarity.Results and discussionAnatomical habitat was the strongest measured correlate of microbiome composition, accounting for 38.7% of species-level variation and 57.4% of pathway-level variation in marginal PERMANOVA models, compared with approximately 1% associated with T2DM status. Site-specific analyses did not detect significant T2DM-associated differences in overall community composition. Exploratory differential abundance screening identified two species and ten MetaCyc pathways at a false discovery rate threshold of q < 0.25, but none met q < 0.05. Species-level and pathway-level distance matrices showed positive correlations in fecal and glabella samples after multiple-testing correction, although permutation-based inference remained exploratory. The ratio of observed species richness to detected pathways also varied across body sites, with higher values in fingertip samples than in fecal and oral samples. Exact randomization over disease-status-preserving matchings showed greater spouse-associated similarity in fingertip species profiles than expected under the matching null (P = 0.0006, q = 0.007). Oral species profiles showed a nominal association that did not survive multiple-testing correction. These findings identify anatomical habitat as the clearest source of microbiome structure in this cohort and provide evidence of spouse-associated similarity in fingertip species profiles. Larger longitudinal studies are needed to assess the reproducibility of these patterns and clarify the contributions of diabetes, treatment, and shared household exposures.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2000179",
+    "date": "2026-12-09",
+    "authors": "Yuan Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2000179",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6424,
+    "collected_at": "2026-12-09T11:31:44.859353+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.3389/fmicb.2026.2000179"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ef97498f356c083a887f21e07568f67b396ea9c18320941caeca85c6cdfd2e1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6900095e42f7946bad05da7774e688dd7a3eee8c3006c98250a4d6ac98c2b54f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T11:53:17.095217+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2型糖尿病の不一致カップルにおける解剖学的生息環境と配偶者関連マイクロバイオームの類似性：探索的多施設ショットガンメタゲノム研究",
+    "abstract_ja": "はじめにヒトマイクロバイオームの組成は、解剖学的部位や個人によって異なり、2型糖尿病（T2DM）に関連する微生物学的差異の解釈を困難にしている。方法T2DMの判定結果が異なるが、30～50年間同居している7組の夫婦を対象に、探索的なショットガン・メタゲノム研究を実施した。52検体の糞便、口腔、指先、および眉間の検体から得られた種レベルおよびMetaCycパスウェイプロファイルを解析し、解剖学的部位および疾患に関連する変動、分類学的・機能的対応関係、および配偶者間の類似性を検討した。結果および考察解剖学的部位はマイクロバイオーム組成の最も強い測定相関因子であり、限界PERMANOVAモデルにおいて、種レベルの変動の38.7％、パスウェイレベルの変動の57.4％を説明したのに対し、T2DMの判定結果に関連する割合は約1％であった。部位特異的な解析では、コミュニティ全体の組成においてT2DMに関連する有意な差異は認められなかった。探索的な差次的存在量スクリーニングでは、偽発見率の閾値 q < 0.25 において2種および10個のMetaCycパスウェイが同定されたが、q < 0.05 を満たすものはなかった。種レベルおよびパスウェイレベルの距離行列は、多重検定補正後においても糞便および眉間の検体で正の相関を示したが、置換法に基づく推論は依然として探索的な段階に留まった。観察された種豊富度と検出されたパスウェイの比も身体部位によって異なり、指先検体では糞便および口腔検体よりも高い値を示した。疾患ステータスを保持したマッチングによる厳密な無作為化を行った結果、指先の種プロファイルにおいて、マッチングの帰無仮説下で予想されたよりも高い配偶者間の類似性が認められた（P = 0.0006, q = 0.007）。口腔の種プロファイルでは、多重検定補正後も維持されない名目上の関連性が認められた。これらの知見は、本コホートにおいて解剖学的部位がマイクロバイオーム構造の最も明確な要因であることを示しており、指先の種プロファイルにおける配偶者間の類似性の証拠を提示するものである。これらのパターンの再現性を評価し、糖尿病、治療、および家庭内での共通曝露の寄与を明らかにするためには、より大規模な縦断的研究が必要である。"
   }
 ]
