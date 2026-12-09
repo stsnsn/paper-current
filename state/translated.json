@@ -383211,5 +383211,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "GENCODE 2027: ヒトおよびマウスのリファレンス遺伝子アノテーション",
     "abstract_ja": "要旨 GENCODEプロジェクトは、ヒトおよびマウスゲノムの包括的かつ高品質なリファレンス遺伝子アノテーションを提供している。本稿では、トランスクリプトアノテーションを大幅に拡充するとともに、その構成、解釈、およびゲノム横断的な適用性を向上させた最近の進展について述べる。我々は、専門家によるヒトアノテーションから得られた厳格なフィルタを適用する手動監督型の計算ワークフローを用いて、ロングリード・トランスクリプトームデータをGENCODEに体系的に統合した。これにより、ヒトおよびマウスの双方において、アノテーション済みのタンパク質コードトランスクリプト数が約3倍に増加した。このトランスクリプトの複雑性の増大にユーザーが対応できるよう、包括的なアノテーションの機能的に導出されたサブセットであるGENCODE Primaryを、遺伝子内トランスクリプトランキングとともに開発し続けている。また、実験的に裏付けられた転写開始部位およびポリ(A)部位を持つロングリードデータを用いてトランスクリプト末端を改善するNextflowパイプライン「LEAP」を開発した。さらに、Ribo-seqデータおよび比較ゲノミクスのさらなる適用により、非正準翻訳および低分子タンパク質の表現を拡張している。GENCODEは、ヒトパンゲノムリファレンスコンソーシアムのハプロタイプや非ヒト霊長類ゲノムなど、ヒトゲノムの一次アセンブリを超えたアノテーションのリファレンスとしてますます活用されるようになっている。これらの進展により、技術的・科学的な進歩によって明らかになった生物学的およびゲノム的な複雑性の増大に対応しつつ、GENCODEは包括的なリファレンスリソースとしての地位を維持している。GENCODEのリソースは、ウェブポータル www.gencodegenes.org およびEnsemblおよびUCSCのゲノムブラウザを通じて無料で利用可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag842",
+    "title": "PhenoEncoder: A Discriminative Embedding to Genomic Data Compression",
+    "abstract": "AbstractMotivationExploring the heritability of complex genetic traits requires methods that can handle the genome’s vast scale and the intricate relationships among genetic markers. Widely accepted association studies overlook non-linear effects (epistasis), prompting the adoption of deep neural networks (DNNs) for their scalability and ability to detect complex relationships. However, the curse of dimensionality continues to limit the potential of DNNs, underscoring the critical need for dimensionality reduction for suitably sizing and shaping genetic inputs, while preserving epistasis. Linkage disequilibrium (LD), reflecting strong correlation between neighboring genetic loci, enables genome compression with minimal information loss. Using LD, the genome can be segmented into so-called haplotype blocks, which can be compressed using autoencoders. While autoencoders excel at preserving the main non-linear patterns, they risk losing phenotype-relevant information when dominated by other sources of genetic variation.MethodWe propose a novel approach, PhenoEncoder, that incorporates phenotypic variance directly into compression. PhenoEncoder employs multiple autoencoders, each dedicated to compressing one haplotype block. The window-based sparsity of the model eases computation by simultaneously processing multiple blocks. Concurrently, an auxiliary classifier predicts phenotype from compressed haplotype blocks. This design aims to maintain epistasis both within and between haplotype blocks through non-linearity in the autoencoders and the classifier. Through joint optimization of compression and classification losses, PhenoEncoder preserves disease-causing patterns during compression.ResultsApplied to protein expression and simulated complex phenotype datasets, PhenoEncoder demonstrated enhanced generalizability in downstream classification tasks compared to baseline autoencoder compression. Through phenotype-aware compression, PhenoEncoder emerges as a promising approach for discriminative genomic feature extraction.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag842",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag842/9201795?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6397,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag842"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c96974b9d78e304b6fc0a054f09e97a66ef84a8092cc0fd92535c5e934c7c330",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "727496674ae9c8090ba1b8d6fb6e686c27bd1d481e2ed98bd990f867761cb398",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PhenoEncoder: ゲノムデータ圧縮のための識別的埋め込み表現",
+    "abstract_ja": "要旨動機複雑な遺伝形質の遺伝率を探究するには、ゲノムの膨大な規模と遺伝マーカー間の複雑な関係性を扱える手法が必要である。広く用いられている関連解析研究では非線形効果（エピスタシス）が見落とされがちなため、そのスケーラビリティと複雑な関係性の検出能力から、深層ニューラルネットワーク（DNN）が採用されてきた。しかし、次元の呪いが依然としてDNNの潜在能力を制限しており、エピスタシスを維持しつつ、遺伝的入力を適切にサイズ調整し構造化するための次元削減が極めて重要であることが浮き彫りになっている。隣接する遺伝子座間の強い相関を反映する連鎖不平衡（LD）は、情報損失を最小限に抑えたゲノム圧縮を可能にする。LDを用いることで、ゲノムをいわゆるハプロタイプブロックに分割でき、これらをオートエンコーダを用いて圧縮することが可能となる。オートエンコーダは主要な非線形パターンの保持に優れているが、他の遺伝的変異源が支配的な場合には、表現型に関連する情報を失うリスクがある。方法我々は、表現型の分散を圧縮に直接組み込む新たなアプローチ「PhenoEncoder」を提案する。PhenoEncoderは複数のオートエンコーダを採用し、それぞれが単一のハプロタイプブロックの圧縮を担う。モデルのウィンドウベースのスパース性により、複数のブロックを同時に処理することで計算負荷を軽減できる。並行して、補助的な分類器が圧縮されたハプロタイプブロックから表現型を予測する。この設計は、オートエンコーダと分類器の非線形性を通じて、ハプロタイプブロック内およびブロック間の両方でエピスタシスを維持することを目的としている。圧縮損失と分類損失の共同最適化により、PhenoEncoderは圧縮過程においても疾患原因パターンを保持する。結果タンパク質発現およびシミュレーションによる複雑な表現型データセットに適用したところ、PhenoEncoderはベースラインのオートエンコーダ圧縮と比較して、ダウンストリームの分類タスクにおいて優れた汎化性能を示した。表現型を考慮した圧縮により、PhenoEncoderは識別的なゲノム特徴量抽出のための有望なアプローチとして期待される。"
+  },
+  {
+    "id": "10.1186/s13059-026-04342-1",
+    "title": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits",
+    "abstract": "Spatial transcriptomics enables mapping of disease-associated molecular processes within tissues. We develop STEAM (Spatial Trait Enrichment Analysis with perMutation testing), a permutation-based framework integrating genetically implicated disease genes with spatial transcriptomic data. Across 31 human and mouse datasets spanning eight organs and 32 diseases, STEAM identifies trait-enriched structures and spatially coexpressed disease-gene subsets, recovers known biology, and reveals novel disease-associated niches. Integration with single-cell datasets demonstrates complementary insights into disease-relevant tissue organization. STEAM also enables the spatial prioritization of drug targets for repurposing. The STEAM R package provides a robust, generalizable framework for mapping trait-relevant tissue structures and cell types.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04342-1",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04342-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6404,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1186/s13059-026-04342-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8bdcc27de12ab2bf7f23dee37d0007bea0c5971e28fbc9319fe0219870fe6253",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eaf7a5f6da7163def9588cbb5f6a22bfa7351effcc16344ecb1614da821c9527",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "STEAM：遺伝的に関与が示唆される遺伝子の空間的拡充による、複雑な形質の推定原因組織構造の同定",
+    "abstract_ja": "空間トランスクリプトミクスにより、組織内における疾患関連の分子プロセスのマッピングが可能となる。我々は、遺伝的に関与が示唆されている疾患遺伝子と空間トランスクリプトームデータを統合する、置換法に基づくフレームワークであるSTEAM（Spatial Trait Enrichment Analysis with perMutation testing）を開発した。8つの臓器と32の疾患にわたるヒトおよびマウスの31のデータセットを用いて、STEAMは形質濃縮構造および空間的に共発現する疾患遺伝子サブセットを同定し、既知の生物学的メカニズムを解明するとともに、新たな疾患関連ニッチを明らかにした。シングルセルデータセットとの統合により、疾患に関連する組織構造に関する相補的な知見が得られた。また、STEAMはドラッグリポジショニングに向けた薬物標的の空間的優先順位付けを可能にする。STEAM Rパッケージは、形質に関連する組織構造および細胞種をマッピングするための、堅牢で汎用的なフレームワークを提供する。"
+  },
+  {
+    "id": "10.1101/gr.282195.126",
+    "title": "Cophylogenetic inference of virus-host interactions using CoEvoLink",
+    "abstract": "Advances in metagenomics have expanded viral discovery, revealing vast diversity across Earth's virosphere. Yet most virus-host interactions, which viruses infect which hosts, remain unrecorded. Identifying these interactions is essential for anticipating zoonotic spillover and advancing applications such as bacteriophage therapy. However, the diversity of viruses and hosts makes experimental mapping infeasible, motivating computational approaches. Most existing methods rely on supervised learning with sequence-derived features, such as codon usage bias or k-mer frequencies, and do not model the coevolutionary processes that shape virus-host interactions. We introduce CoEvoLink, a framework for predicting virus-host interactions that integrates sequence-based evidence with phylogenetic signal by modeling the viral and host coevolutionary histories. CoEvoLink infers likely but unobserved interactions by minimizing the evolutionary events required to explain them, yielding the most parsimonious interactions under a coevolutionary model. This generalizes classical maximum parsimony, typically defined on a single phylogeny, to virus and host phylogenies jointly. We incorporate sequence-based information by assigning each potential interaction a cost reflecting its likelihood from genomic features. By connecting parsimony on interaction matrices to maximum parsimony on phylogenetic networks, we derive a polynomial-time algorithm that balances parsimony with sequence-derived cost. We demonstrate CoEvoLink's effectiveness on simulated data under diverse coevolutionary models. Using CoEvoLink, we identify putative bat hosts of betacoronaviruses not yet cataloged in the VIRION database. On a metagenomic benchmark, CoEvoLink improves existing phage-host prediction tools using cophylogenetic information.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282195.126",
+    "date": "2026-12-08",
+    "authors": "Md Zarzees Uddin Shah Chowdhury",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/08/gr282195126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "framework",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "phage",
+        "phylogenetic",
+        "sequence",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6403,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1101/gr.282195.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0b46567491636b3322a811a67f4be8d5d8d0786b46fdc869649c54ef42e2a3cd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b159f6a41abdc8ede558bc76e523957ac0fc2aae23a18a5abbaa37578f10a2c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CoEvoLinkを用いたウイルス・宿主相互作用の共系統学的推論",
+    "abstract_ja": "メタゲノミクスの進展によりウイルスの発見範囲が拡大し、地球のウイルス圏における膨大な多様性が明らかとなった。しかし、ウイルスがどの宿主に感染するかという宿主・ウイルス間相互作用の大部分は、依然として記録されていない。こうした相互作用を特定することは、人獣共通感染症のスピルオーバーを予測し、バクテリオファージ療法などの応用を推進する上で不可欠である。しかし、ウイルスと宿主の多様性ゆえに実験的なマッピングは困難であり、計算科学的アプローチの導入が求められている。既存手法の多くは、コドン使用バイアスやk-mer頻度といった配列由来の特徴量を用いた教師あり学習に依存しており、ウイルス・宿主間相互作用を形作る共進化プロセスをモデル化していない。本研究では、ウイルスと宿主の共進化履歴をモデル化することで、配列に基づく証拠と系統シグナルを統合し、ウイルス・宿主間相互作用を予測するフレームワーク「CoEvoLink」を提案する。CoEvoLinkは、相互作用を説明するために必要な進化イベントを最小化することで、起こり得るが未観測の相互作用を推論し、共進化モデルの下で最も節約的な相互作用を導き出す。これは、通常単一の系統樹で定義される古典的な最大節約法を、ウイルスと宿主の系統樹に同時に一般化したものである。また、各潜在的な相互作用にゲノム特徴量から得られる尤度を反映したコストを割り当てることで、配列に基づく情報を組み込んでいる。相互作用行列上の節約性と系統ネットワーク上の最大節約性を結びつけることで、節約性と配列由来のコストのバランスを取った多項式時間アルゴリズムを導出した。多様な共進化モデルを用いたシミュレーションデータにより、CoEvoLinkの有効性を実証した。CoEvoLinkを用いて、VIRIONデータベースにまだ登録されていないベータコロナウイルスの推定コウモリ宿主を特定した。メタゲノムベンチマークにおいて、CoEvoLinkは共系統情報を用いることで、既存のファージ・ホスト予測ツールの性能を向上させた。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag319",
+    "title": "Correction to: Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters",
+    "abstract": "This is a correction to: Jean-Yves Dias, Victor Pochic, Samuel Chaffron, Pierre Gernez, Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters, ISME Communications, Volume 6, Issue 1, January 2026, ycag174, https://doi.org/10.1093/ismeco/ycag174",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag319",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/article/doi/10.1093/ismeco/ycag319/9192439?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatoms",
+        "diatom",
+        "dinoflagellate"
+      ],
+      "context": {
+        "marine": [
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6422,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/4180.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/ismeco/ycag319"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4bcc1dadcc3945535ad3e3ac9efe048e4c2059f5431feb8defc9db35b3cc74d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7d81ae2a605b72e83c8f1b6351dd18134cbbd10a25e49e1e912bde722de0d320",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:40:50.393521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "「珪藻対渦鞭毛藻：フランス沿岸海域におけるブルームが植物プランクトンの多様性と群集構造に及ぼす影響の時間的ネットワーク解析」の訂正",
+    "abstract_ja": "本論文は、Jean-Yves Dias, Victor Pochic, Samuel Chaffron, Pierre Gernez, Diatoms vs dinoflagellates: a temporal network analysis of bloom impacts on phytoplankton diversity and community structure in French coastal waters, ISME Communications, Volume 6, Issue 1, January 2026, ycag174, https://doi.org/10.1093/ismeco/ycag174 の訂正である。"
   }
 ]
