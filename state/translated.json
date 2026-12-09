@@ -383793,5 +383793,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "効率的なBiVO<sub>4</sub>-シリコン人工葉に向けた、秩序ある自己組織化分子層による方向性電荷移動の制御",
     "abstract_ja": "BiVO4-ケイ素人工葉は、偏りのない光電気化学水分解デバイスの有望な候補であるが、その効率はBiVO4光アノードにおける電荷輸送の遅さによって制限されている。本研究では、BiVO4とNiFeCo層状二水酸化物（NiFeCo-LDH）酸素発生共触媒との間で効率的な電荷輸送のための秩序ある高速経路を確立する、自己組織化分子ブリッジ戦略を提案する。双極子強度の役割を明らかにするため、異なる双極子モーメントを持つ2種類の自己組織化単層層、すなわち[4-(9H-carbazol-9-yl)ethyl]ホスホン酸（4PACZ ~ 1.83 Debye）と[4-(7H-dibenzo[c,g]carbazol-7-yl)butyl]ホスホン酸（4PADCB ~ 2.54 Debye）を比較した。4PADCBのより大きな双極子はより強い界面電場を発生させ、これが方向性のある正孔抽出を促進し、再結合を抑制する。その結果、最適化されたBiVO4/4PADCB/NiFeCo-LDH光アノードは、可逆的水素電極に対して1.23 Vで6.35 mA cm-2の光電流密度を達成し、これは有機界面層で修飾された他の報告済みのBiVO4ベースのシステムに匹敵する。さらに、この光アノードをシリコン太陽電池と統合することで、独立した人工葉（面積1.5 cm2）が構築され、8.75%の太陽光-水素変換効率と60時間以上の安定動作を実現した。本研究は、分子双極子強度と界面電荷分離との明確な関連性を確立し、光電気化学水分解における分子界面工学のための汎用的な設計原理を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag919",
+    "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+    "abstract": "AbstractSummaryThe rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular ‘middleware’ architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal ‘glue code’. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs.Availability and implementationGFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag919",
+    "date": "2026-12-07",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag919/9201377?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6399,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1093/bioinformatics/btag919"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1c33ac2ef404cb406d93a5f7565b6cc1b2b4400324d476888879e34a34be6ddc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7371872e6d891be137de6ecf2d8485b5bb53223a552f341b17007bb91cd1898b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GFMBench-API: ゲノム基盤モデルのベンチマーク用標準化インターフェース",
+    "abstract_ja": "要旨概要ゲノム基盤モデル（GFM）の急速な普及に伴い、標準化された評価フレームワークへの切実なニーズが生じている。現在のベンチマーク手法は断片化していることが多く、モデル固有の前処理や一貫性のない指標実装に依存しているため、再現性のある比較を妨げている。本稿では、GFMの評価ライフサイクルを統一するために設計された高レベルなPythonインターフェースであるGFMBench-APIを提案する。GFMBench-APIは、モデル固有のトークン化および埋め込みロジックを、タスク固有のデータストリームや性能指標から分離するモジュール式の「ミドルウェア」アーキテクチャを提供する。調節エレメント予測、バリアント効果スコアリング、長距離相互作用マッピングといった一般的なゲノムタスクの入出力スキーマを標準化することで、GFMBench-APIは研究者が最小限の「グルーコード」で新しいモデルやタスクを統合することを可能にする。本インターフェースは評価間の数学的な一貫性を確保し、GFMの透明かつ体系的なベンチマークのための強固な基盤を提供する。利用可能性と実装GFMBench-APIはPythonで実装されており、GitHub（https://github.com/NVIDIA/GFMBench-api）で公開されているほか、Zenodo（https://doi.org/10.5281/zenodo.23299168）にアーカイブされ、オープンソース利用向けにApache License 2.0の下でリリースされている。リポジトリは積極的にメンテナンスされており、コミュニティからの貢献を受け付けている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004143",
+    "title": "HIV persistence and antiretroviral therapy are associated with distinct immune aging trajectories",
+    "abstract": "by Yubo Zhang, Vasiliki Matzaraki, Adriana Navas, Nadira Vadaq, Marc Blaauw, Wilhelm A. J. W. Vos, Albert L. Groenendijk, Louise van Eekeren, Janneke E. Stalenhoef, Anca-Lelia Riza, Ioana Streata, Vinod Kumar, Collins K. Boahen, Marvin A. H. Berrevoets, Casper Rokx, Mareva Delporte, Leo A. B. Joosten, Cheng-Jian Xu, Yang Li, Linos Vandekerckhove, André van der Ven, Mihai G. Netea\n\nChronic infections promote premature aging by persistent inflammation and immune exhaustion. Similar processes occur in people with HIV, providing a unique model to investigate immune aging, as the latent HIV reservoir persists despite effective antiretroviral therapy. Here, we constructed a plasma proteome-based immune aging clock and evaluated its performance against epigenetic, transcriptional and flow-cytometry profiles of circulating immune cells across two cohorts of people with HIV using antiretroviral therapy and cohorts of people without HIV. Using this clock, we find that immune aging is markedly accelerated compared to people without HIV and parallels established DNA methylation-based aging clocks. Acceleration of the proteome immune aging clock is strongly associated with flow-cytometry signatures of immunosenescence and correlates with latent HIV reservoir markers, suggesting a persistent imprint of viral persistence on immune aging trajectories. Antiretroviral therapy exposure showed heterogeneous associations with immune aging clock, with nucleoside reverse transcriptase inhibitors (NRTI) and protease inhibitors having opposite effects. Especially, the cumulative exposure of the NRTI lamivudine associated with lower immune age acceleration and a coordinated modulation of transcriptional programs opposing chronological aging. Together, these findings reveal heterogeneous associations between individual antiretroviral exposures and immune aging and identify lamivudine as exhibiting a particularly coherent molecular signature opposite to premature aging.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004143",
+    "date": "2026-12-08",
+    "authors": "Mihai G. Netea",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004143",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6401,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1371/journal.pbio.3004143"
+    ],
+    "translation": {
+      "title": {
+        "hash": "65cfb7cbfd9a073843dabf333893f8f76de3d4c8ad7ea43399d958c894b53de1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fab98e1a796abe1d40448220319b314a72d0d2277f686ac787e04260e2d472f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HIVの持続感染と抗レトロウイルス療法は、それぞれ異なる免疫老化の軌跡と関連している。",
+    "abstract_ja": "Yubo Zhang, Vasiliki Matzaraki, Adriana Navas, Nadira Vadaq, Marc Blaauw, Wilhelm A. J. W. Vos, Albert L. Groenendijk, Louise van Eekeren, Janneke E. Stalenhoef, Anca-Lelia Riza, Ioana Streata, Vinod Kumar, Collins K. Boahen, Marvin A. H. Berrevoets, Casper Rokx, Mareva Delporte, Leo A. B. Joosten, Cheng-Jian Xu, Yang Li, Linos Vandekerckhove, André van der Ven, Mihai G. Netea 著\n\n慢性感染症は、持続的な炎症と免疫疲弊によって早期老化を促進する。同様のプロセスはHIV感染者においても生じており、効果的な抗レトロウイルス療法にもかかわらず潜在的なHIVリザーバーが持続するため、免疫老化を調査するための独自のモデルとなる。本研究では、血漿プロテオームに基づく免疫老化クロックを構築し、抗レトロウイルス療法を受けているHIV感染者の2つのコホートおよびHIV非感染者のコホートを対象に、循環免疫細胞のエピジェネティック、転写、およびフローサイトメトリープロファイルに対するその性能を評価した。このクロックを用いた結果、免疫老化はHIV非感染者と比較して著しく加速しており、確立されたDNAメチル化に基づく老化クロックと並行していることが明らかになった。プロテオーム免疫老化クロックの加速は、免疫老化のフローサイトメトリーシグネチャーと強く関連しており、潜在的なHIVリザーバーマーカーとも相関していることから、ウイルスの持続性が免疫老化の軌跡に持続的な刻印を残していることが示唆された。抗レトロウイルス療法への曝露は免疫老化クロックと不均一な関連を示し、ヌクレオシド逆転写酵素阻害薬（NRTI）とプロテアーゼ阻害薬では相反する効果が認められた。特に、NRTIラミブジンの累積曝露は、免疫老化の加速の抑制、および暦年齢による老化に拮抗する転写プログラムの協調的な調節に関連していた。これらの知見を総合すると、個々の抗レトロウイルス薬への曝露と免疫老化との間に不均一な関連があることが明らかになり、ラミブジンが早期老化とは相反する、特に一貫した分子シグネチャーを示すことが特定された。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3003720",
+    "title": "A novel widespread pathway for disulfide bond formation in bacteria involves the methylamine utilization protein MauE",
+    "abstract": "by Cassandra P. Gonzalez, Antti Moilanen, Kati Korhonen, Nguyen Pham Anh Thu, Joonatan Hiltunen, Feras Hatahet, Mirva J. Saaranen, Lloyd W. Ruddock\n\nDisulfide bond formation is crucial to the structure and function of many proteins. It is known that there is diversity in the pathways for disulfide bond formation in bacteria and that there are gaps in our knowledge of these pathways. Using a combination of experimental and bioinformatic approaches, we show that some of these gaps can be filled by a newly discovered oxidative folding pathway centered on methylamine utilization protein E (MauE). MauE has previously been associated with the methylamine utilization (MAU) gene cluster, which is involved in methylamine metabolism. In particular, it is associated with the maturation of the small subunit of methylamine dehydrogenase. Here we show that MauE from Caldithrix abyssi and Desulfatibacillum aliphaticivorans can functionally replace disulfide bond formation protein B (DsbB) in Escherichia coli using two independent disulfide bond-dependent assays. Phylogenetic analysis across 35 different phyla demonstrates that MauE is potentially the second most common disulfide bond formation protein in bacterial disulfide bond formation pathways after DsbB. In addition, the distribution of MauE largely differs from the distribution of other MAU gene cluster markers supporting its role as a newly discovered generalist disulfide bond formation protein rather than being a specialized maturation factor for methylamine dehydrogenase. Like the well-characterized enzymes DsbB and VKOR, MauE probably acts via a thioredoxin-superfamily member as an intermediary protein and probably uses quinones as the terminal electron acceptor. Unlike DsbB and VKOR, MauE has only one cysteine-containing active site which must interact both with quinones and with the active site of the intermediary protein. We also reveal further gaps in disulfide bond pathways, as well as species which may contain redundancies in their disulfide bond pathways.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3003720",
+    "date": "2026-12-08",
+    "authors": "Lloyd W. Ruddock",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003720",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6402,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.1371/journal.pbio.3003720"
+    ],
+    "translation": {
+      "title": {
+        "hash": "de558a01046597fc4780b292020125377dd2ff588a5325af9bdbfdf7d8bfbbba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7d8f2c5df66e115c0e6d8fe64a4414d8a1408089f7984c197a7b7c5433f750b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌におけるジスルフィド結合形成の新たな広範な経路には、メチルアミン利用タンパク質MauEが関与している。",
+    "abstract_ja": "Cassandra P. Gonzalez, Antti Moilanen, Kati Korhonen, Nguyen Pham Anh Thu, Joonatan Hiltunen, Feras Hatahet, Mirva J. Saaranen, Lloyd W. Ruddock 著\n\nジスルフィド結合の形成は、多くのタンパク質の構造と機能において極めて重要である。細菌におけるジスルフィド結合形成経路には多様性が存在し、これらの経路に関する知見には空白があることが知られている。我々は、実験的手法とバイオインフォマティクス的手法を組み合わせることで、メチルアミン利用タンパク質E（MauE）を中心とする新たに発見された酸化的フォールディング経路によって、これらの空白の一部を埋められることを示す。MauEはこれまで、メチルアミン代謝に関与するメチルアミン利用（MAU）遺伝子クラスターに関連付けられてきた。特に、メチルアミン脱水素酵素の小サブユニットの成熟に関与している。本研究では、Caldithrix abyssiおよびDesulfatibacillum aliphaticivorans由来のMauEが、2つの独立したジスルフィド結合依存性アッセイを用いて、Escherichia coliにおけるジスルフィド結合形成タンパク質B（DsbB）を機能的に代替できることを示す。35の異なる門にわたる系統解析により、MauEは細菌のジスルフィド結合形成経路において、DsbBに次いで2番目に頻度の高いジスルフィド結合形成タンパク質である可能性が示された。さらに、MauEの分布は、メチルアミン脱水素酵素の特化した成熟因子ではなく、新たに発見されたジェネラリスト型ジスルフィド結合形成タンパク質としての役割を裏付ける他のMAU遺伝子クラスターマーカーの分布とは大きく異なる。十分に特性解析されている酵素であるDsbBおよびVKORと同様に、MauEはおそらくチオレドキシンスーパーファミリーのメンバーを中間タンパク質として介して作用し、キノンを終端電子受容体として利用すると考えられる。DsbBおよびVKORとは異なり、MauEはシステインを含む活性部位を1つしか持たず、この部位はキノンと中間タンパク質の活性部位の両方と相互作用する必要がある。また、我々はジスルフィド結合経路におけるさらなる空白や、ジスルフィド結合経路に冗長性を持つ可能性のある種についても明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.04.771483",
+    "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+    "abstract": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer-promoter (E-P) loops. Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible. Predicting how DNA sequence changes reshape these interactions is an even greater challenge. Here we show that XChroma, trained only on mouse embryonic stem cell Micro-C, accurately predicts 1-kb-resolution 3D contact maps in unseen human cell types and across mouse differentiation without contact-model fine-tuning. Combining XChroma with cell-type-specific sequence-to-accessibility predictors enables in silico mutagenesis from DNA sequence alone in unseen cell types. XChroma predicts E-P loops formed by synthetic DNA insertions that AlphaGenome cannot, and predicts structural changes following regulatory editing in human cells. During germline differentiation, we experimentally validated the functional importance of two regulatory elements implicated by XChroma-predicted E-P loops at the T (Brachyury) locus, as their deletion reduced early T expression and impaired germline specification. XChroma also predicts chromatin reorganization following acute CTCF depletion when provided with corresponding accessibility changes. Together, XChroma enables prediction of the 3D consequences of regulatory DNA edits in unseen cell types, thereby facilitating the discovery of functionally important regulatory elements.",
+    "journal": "",
+    "doi": "10.64898/2026.12.04.771483",
+    "date": "2026-12-08",
+    "authors": "Yan, X., Nagano, M., Weng, B., Hong, C. K. Y., Ou, F., Hansen, A. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771483v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6416,
+    "collected_at": "2026-12-09T00:19:10.280565+00:00",
+    "collected_date": "2026-12-09",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-09",
+    "related_dois": [
+      "10.64898/2026.12.04.771483"
+    ],
+    "translation": {
+      "title": {
+        "hash": "aebe56ee8e1512238d7f3b2b5267ebe7eccade16d7b70cbc6bb62345409712f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ff3cf84631f2221966890aa0b124d5065ecd0428ce54fc2bc46f758c206c76ac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-09T00:46:11.218645+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "未見の細胞種における3次元ゲノム構造の高解像度予測とin silico変異導入",
+    "abstract_ja": "細胞種はほぼ同一のゲノムを共有しているが、一部は細胞種特異的なエンハンサー-プロモーター（E-P）ループを介して、異なる遺伝子発現プログラムを確立する。超高解像度3Dゲノムマッピングには数百万個の細胞のディープシーケンシングが必要であり、希少な発生状態や疾患状態は実験的に解析不能である。DNA配列の変化がこれらの相互作用をどのように再形成するかを予測することは、さらに大きな課題である。本研究では、マウス胚性幹細胞のMicro-Cのみで学習させたXChromaが、接触モデルの微調整を行うことなく、未解析のヒト細胞種およびマウスの分化過程にわたる1 kb解像度の3D接触マップを正確に予測することを示す。XChromaを細胞種特異的な配列-アクセシビリティ予測器と組み合わせることで、未解析の細胞種においてDNA配列のみからin silico変異導入が可能となる。XChromaは、AlphaGenomeでは予測できない合成DNA挿入によって形成されるE-Pループを予測し、ヒト細胞における調節編集後の構造変化を予測する。生殖細胞系列の分化過程において、XChromaが予測したE-Pループが関与する2つの調節エレメントがT（Brachyury）遺伝子座において機能的に重要であることを実験的に検証した。これらのエレメントの欠失により、初期のT発現が低下し、生殖細胞系列の指定が損なわれたためである。また、XChromaは、対応するアクセシビリティの変化を与えた場合に、急性のCTCF枯渇後のクロマチン再編成を予測する。総じて、XChromaは未解析の細胞種における調節DNA編集の3D的な影響の予測を可能にし、それによって機能的に重要な調節エレメントの発見を促進する。"
   }
 ]
