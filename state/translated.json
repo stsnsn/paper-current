@@ -389524,5 +389524,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "単量体および高分子状の植物炭水化物は、土壌微生物群集において異なる個体群動態および代謝動態を駆動する。",
     "abstract_ja": "植物由来の炭素は、加水分解を必要とする遊離モノマーまたはポリマーとして土壌に取り込まれるが、それらが共通の微生物応答を遅延させるのか、あるいは群集機能を転換させるのかは未解明である。我々は、草地土壌にU-13Cヘミセルロース、または共供給したグルコースおよびキシロース（それぞれ個別にU-13C標識）を最大4週間にわたって添加し、定量的安定同位体プロービング、メタトランスクリプトミクス、13C-エキソメタボロミクス、および13CO2分析を用いて炭素を追跡した。モノマーおよびポリマーで修飾された群集は、異なる時間分解転写状態にあり、異なる速度で共通の進行をたどるのではなく、分岐した軌跡を辿った。モノマーは初期の増殖関連プログラムを誘導し、続いて遷移および炭素リサイクルプログラムを誘導したのに対し、ヘミセルロースはポリマー獲得機能を維持した。細菌によるDNAへの13C同化は真菌による取り込みに先行し、グルコース由来の炭素はキシロース由来の炭素よりも約10倍速くトリカルボン酸回路中間体に取り込まれた。これらの知見を総合すると、複雑な微生物群集における基質依存的な転写、分類群特異的な13C同化、および代謝の時間的シグネチャーが特定され、中心代謝への炭素取り込み速度が糖の種類に関連していることが示された。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772059",
+    "title": "Genetic and structural analyses elucidate residues critical for the function of MraZ, a widely conserved bacterial transcriptional regulator",
+    "abstract": "In nearly all bacteria, division and cell wall (dcw) gene cluster encodes for proteins involved in cell division and peptidoglycan synthesis. Thus, expression of dcw cluster genes serves as a pivotal checkpoint governing cell cycle progression. Across diverse bacterial phyla, the transcription factor responsible for this is MraZ. Intriguingly, mraZ is the first gene of the dcw cluster and its expression is subject to auto-regulation. Accordingly, increased accumulation of MraZ leads to decreased transcription of dcw genes in the Gram-positive model bacterium Bacillus subtilis. More specifically, we previously reported that overproduction of MraZ is lethal due to severe inhibition of cell division. Disrupting the DNA-binding ability of MraZ abolished the toxic phenotype. Although widely conserved, the mechanistic details of MraZ-DNA interaction remains unclear. MraZ is a non-canonical DNA binding protein similar to AbrB/SpoVT/MazE and lacks the helix-turn-helix motif commonly found in most transcription factors. Instead, MraZ forms an octamer or larger complexes and engages DNA using a cradle-like surface. However, it was recently proposed that to fully engage the MraZ binding region of DNA, the oligomeric complex must open up, yet the nature of factors favoring complex relaxation are undefined. To help address this important knowledge gap, we exploited the MraZ-dependent lethal phenotype in B. subtilis and isolated bypass mutants within mraZ. Unsurprisingly, one of the mutation mapped to the DNA-binding cradle of MraZ, but the specific influence of the remaining mutations were unclear. To clarify this, we solved the crystal structure of the B. subtilis MraZ octamer thereby providing the first experimentally determined structure of this protein from a Gram-positive organism. With the aid of this information, we infer that other bypass mutations negatively impact oligomerization. Furthermore, bioinformatics analysis revealed that the C-terminal amino acids of MraZ is unstructured in B. subtilis and other organisms. Therefore, using systematic truncation analysis, we demonstrate that this disordered region finetunes the function of the MraZ repressor. In sum, our data adds credence to the notion that MraZ oligomerization is a prerequisite for its repressor function and sheds light on the critical physiologically-relevant regulatory function of the unstructured C-terminal residues.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772059",
+    "date": "2026-12-09",
+    "authors": "Resendes, K., Malinda, H., Bjarterot-White, M., Ruiz-Houston, K., Wojtkowiak, A., Suits, L., Hough-Neidig, A., Davenport, M., Lewandowski, E., Chen, Y., Eswara, P. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772059v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6522,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772059"
+    ],
+    "translation": {
+      "title": {
+        "hash": "890bbc30e5376297ea684797223782f5318fa328c6c526afd3e8f9b9b9face9e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb00adc8dc389b71e29a26500038cbf22e92a1d960d76fcddae1d4d29d283260",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝学的・構造的解析により、広範に保存された細菌転写調節因子MraZの機能に重要な残基を解明した",
+    "abstract_ja": "ほぼすべての細菌において、分裂・細胞壁（dcw）遺伝子クラスターは、細胞分裂およびペプチドグリカン合成に関与するタンパク質をコードしている。したがって、dcwクラスター遺伝子の発現は、細胞周期の進行を制御する極めて重要なチェックポイントとして機能する。多様な細菌門において、この役割を担う転写因子はMraZである。興味深いことに、mraZはdcwクラスターの最初の遺伝子であり、その発現は自己調節を受けている。そのため、グラム陽性モデル細菌であるBacillus subtilisにおいて、MraZの蓄積増加はdcw遺伝子の転写低下をもたらす。より具体的には、我々は以前、MraZの過剰産生が細胞分裂の著しい阻害により致死的となることを報告した。MraZのDNA結合能を阻害することで、この毒性表現型は消失した。広く保存されているものの、MraZとDNAの相互作用のメカニズム的な詳細は依然として不明である。MraZはAbrB/SpoVT/MazEに類似した非カノニカルなDNA結合タンパク質であり、ほとんどの転写因子に一般的に見られるヘリックス-ターン-ヘリックスモチーフを欠いている。その代わり、MraZはオクタマーまたはそれ以上のサイズの複合体を形成し、クレードル様の表面を用いてDNAに結合する。しかし、DNAのMraZ結合領域に完全に結合するためには、オリゴマー複合体が開傘する必要があることが最近提唱されたが、複合体の弛緩を促進する因子の性質は未解明である。この重要な知見の空白を埋めるため、我々はB. subtilisにおけるMraZ依存性致死表現型を利用し、mraZ内のバイパス変異体を単離した。予想通り、変異体の一つはMraZのDNA結合クレードルにマッピングされたが、残りの変異体の具体的な影響は不明であった。これを解明するため、我々はB. subtilis MraZオクタマーの結晶構造を決定し、これによりグラム陽性菌由来のこのタンパク質として初めて実験的に決定された構造を提示した。この情報に基づき、我々は他のバイパス変異体がオリゴマー化に悪影響を及ぼすと推論する。さらに、バイオインフォマティクス解析により、B. subtilisおよび他の生物において、MraZのC末端アミノ酸は非構造化であることが明らかになった。したがって、系統的な切断解析を用いることで、この無秩序領域がMraZリプレッサーの機能を微調整することを実証した。総括すると、我々のデータは、MraZのオリゴマー化がそのリプレッサー機能の前提条件であるという考えを裏付けるものであり、非構造化C末端残基の生理学的に重要な調節機能を明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772140",
+    "title": "SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions",
+    "abstract": "Human cytomegalovirus (HCMV) is the most common viral congenital infection and a major cause of disease in immunocompromised patients. In these groups, individuals frequently carry more than one genetically distinct HCMV strain, and strain composition can shift over time. Routine qPCR quantifies viral load but provides no information on strain composition, whereas whole-genome and target-enrichment sequencing generally require viral loads greater than those present in routine diagnostic specimens. We developed SubARTIC, a multi-locus amplicon sequencing assay that profiles HCMV populations at five hypervariable loci (RL5A, RL6, UL11, UL73 and UL120), selected from 11 candidate loci listed in 333 publicly available HCMV genomes. Amplicons were sequenced on an Illumina MiSeq and analyzed with a containerized Nextflow/QIIME 2 workflow and a custom multi-strain reference database. Performance was evaluated using defined mixtures of four laboratory strains, mixtures of three clinical isolates, serially passaged mixtures, and longitudinal breast milk and infant urine samples from three mother-infant dyads. SubARTIC recovered laboratory-strain mixtures from as little as 50 genome copies of input template per reaction. Quantitative accuracy was strongly locus dependent but combining loci reduced variability between estimates and increased detected strain richness. In serially passaged and dyad samples, SubARTIC tracked temporal shifts in dominant and minor strains. Overall, SubARTIC provides a reproducible framework for longitudinal HCMV strain profiling.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772140",
+    "date": "2026-12-09",
+    "authors": "Chen, J.-W., Zhou, D., Britt, W. J., Marquez-Lago, T. T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772140v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6523,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772140"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cddef9a3bdb63e7251a54fc0959571658868f0c921811a29489957e2c83606ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5565c129abbe989459c593165c8a7cebae65040e5d39f07be349dc2b38ecea5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SubARTIC: HCMV株および分布を判別する新規アンプリコン法",
+    "abstract_ja": "ヒトサイトメガロウイルス（HCMV）は、最も頻度の高いウイルス性先天性感染症であり、免疫不全患者における主要な疾患原因となっている。これらの患者群では、遺伝的に異なる複数のHCMV株を保有していることが多く、株の構成は経時的に変化することがある。ルーチンのqPCRではウイルス量の定量は可能だが、株の構成に関する情報は得られない。一方、全ゲノムシーケンシングやターゲット濃縮シーケンシングでは、通常、ルーチンの診断検体に含まれる量を上回るウイルス量が必要となる。我々は、公開されている333個のHCMVゲノムにリストされている11個の候補遺伝子座から選定した5つの超可変遺伝子座（RL5A、RL6、UL11、UL73、UL120）においてHCMV集団をプロファイリングする、マルチ遺伝子座アンプリコンシーケンシングアッセイ「SubARTIC」を開発した。アンプリコンはIllumina MiSeqでシーケンシングされ、コンテナ化されたNextflow/QIIME 2ワークフローおよびカスタムのマルチ株リファレンスデータベースを用いて解析された。性能評価は、4つの実験室株の定義済み混合物、3つの臨床分離株の混合物、連続継代混合物、および3組の母子ペアから得られた経時的な母乳および乳児尿サンプルを用いて行った。SubARTICは、1反応あたりわずか50コピーの入力テンプレートから、実験室株の混合物を回収することができた。定量精度は遺伝子座に強く依存していたが、遺伝子座を組み合わせることで推定値間のばらつきが低減し、検出される株の豊富さが向上した。連続継代サンプルおよび母子ペアサンプルにおいて、SubARTICは優占株およびマイナー株の経時的な変動を追跡した。総じて、SubARTICは経時的なHCMV株プロファイリングのための再現性のあるフレームワークを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.07.770469",
+    "title": "Direct effects of immunosuppressive drugs on respiratory syncytial virus replication in human airway cells",
+    "abstract": "Respiratory syncytial virus (RSV) can cause severe disease in immunosuppressed patients but the direct effects of maintenance immunosuppressants on RSV replication in human airway epithelium remain poorly defined. We screened seven clinically used immunosuppressant drugs and three commonly co-administered drugs in A549 cells, using ziresovir as an antiviral reference. Mycophenolate mofetil (MMF) was the only compound with selective, concentration-dependent antiviral activity (IC50 1.15 {micro}M at 48 h post-infection; CC50 >100 {micro}M; selectivity index >87) whereas the others lacked comparable selective activity up to 100 {micro}M. Using well-differentiated primary human airway epithelial cells, MMF reduced RSV RNA copies by one to two orders of magnitude at concentrations of 2 {micro}M and above. Prednisolone increased the proportion of infected A549 cells but did not affect infection in primary airway epithelium. Transcriptome analysis showed that prednisolone suppressed cell cycle and DNA replication programs but left the interferon response to RSV unchanged. In interferon-stimulated response element (ISRE) reporter cells, ribavirin, MMF and its active metabolite mycophenolic acid (MPA) suppressed infection while ISRE activity persisted, and JAK-STAT blockade with ruxolitinib abolished ISRE activity without significantly changing MPA potency. MMF and MPA potentiated ribavirin within a narrow concentration window. These findings identify MMF as the only selectively active compound in this screen, confirm its antiviral activity in a differentiated primary human airway model, and show that MPA activity persists despite JAK-STAT blockade. Concentrations inhibiting RSV in vitro overlap with plasma concentrations measured under standard mycophenolate dosing, although airway tissue concentrations are unknown.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.770469",
+    "date": "2026-12-09",
+    "authors": "Hinze, C. A., Okpako, E., Lauber, C., Wiegmann, B., Haid, S., Pietschmann, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.770469v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6524,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.770469"
+    ],
+    "translation": {
+      "title": {
+        "hash": "545a3dd830254a17ccc11f6cf3886b4242ad600be99c75058b5170994094db5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "583ac26f6a5b300f0bc055d9447ee164d6981befe14f2d5df1210417768bd995",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト気道細胞における呼吸器合胞体ウイルスの複製に対する免疫抑制薬の直接的影響",
+    "abstract_ja": "呼吸器合胞体ウイルス（RSV）は、免疫抑制状態の患者において重篤な疾患を引き起こす可能性があるが、ヒト気道上皮におけるRSV複製に対する維持免疫抑制剤の直接的な影響については、依然として十分に解明されていない。本研究では、抗ウイルス薬の参照としてジレソビルを用い、臨床的に使用されている7種類の免疫抑制剤および一般的に併用される3種類の薬剤をA549細胞でスクリーニングした。マイコフェノール酸モフェチル（MMF）は、選択的かつ濃度依存的な抗ウイルス活性（感染後48時間でIC50 1.15 {micro}M、CC50 >100 {micro}M、選択性指数 >87）を示した唯一の化合物であり、他の薬剤は100 {micro}Mまで同等の選択的活性を示さなかった。分化が十分に進んだヒト初代気道上皮細胞を用いたところ、MMFは2 {micro}M以上の濃度でRSV RNAコピー数を1〜2桁減少させた。プレドニゾロンは感染A549細胞の割合を増加させたが、初代気道上皮における感染には影響を及ぼさなかった。トランスクリプトーム解析により、プレドニゾロンは細胞周期およびDNA複製プログラムを抑制したが、RSVに対するインターフェロン応答は変化させないことが示された。インターフェロン刺激応答エレメント（ISRE）レポーター細胞において、リバビリン、MMFおよびその活性代謝物であるマイコフェノール酸（MPA）は感染を抑制した一方でISRE活性は持続し、ルキソリチニブによるJAK-STAT遮断はMPAの効力を有意に変化させることなくISRE活性を消失させた。MMFおよびMPAは、狭い濃度範囲においてリバビリンの作用を増強した。これらの知見により、本スクリーニングにおいて選択的に活性を示す化合物はMMFのみであることが特定され、分化が進んだヒト初代気道モデルにおけるその抗ウイルス活性が確認され、またJAK-STAT遮断にもかかわらずMPAの活性が持続することが示された。in vitroでRSVを抑制する濃度は、標準的なマイコフェノール酸投与下で測定された血漿中濃度と重複しているが、気道組織中の濃度は不明である。"
+  },
+  {
+    "id": "10.64898/2026.12.06.769917",
+    "title": "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins",
+    "abstract": "Small proteins encoded by bacteria and phages remain largely unexplored because their short, divergent sequences evade conventional annotation, and existing classifiers require flanking nucleotide context. We developed the MiniProt Suite, protein-embedding classifiers using amino acid sequence alone, comprising MetaMiniProt and PhageMiniProt, the first small-protein classifier trained specifically on phage sequences. MetaMiniProt classifies 17.4 million Global Microbial SmORF Catalog clusters, while PhageMiniProt uncovers 2.62 million viral candidates in IMG/VR 4.0, with 28.5% predicted secreted or membrane-associated. PhageMiniProt reveals 34,811 candidate antimicrobial peptides, including 10,858 lacking identical matches in published AMP catalogs, and 818 entericidin-family proteins, the first entericidins reported in any virus; expression in Escherichia coli confirms strong toxicity for a novel antimicrobial and three of four entericidins. In the early-life gut virome, it maps 21,325 clusters with age-associated richness and phage antimicrobial matches across 1,013 infant samples. Our open models, catalogs, and web interface accelerate bioactive small-protein discovery.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.769917",
+    "date": "2026-12-09",
+    "authors": "Fremin, B. J., Wu, R. S., Guerra, N. I., Ronda, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.769917v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "classification",
+        "microbial",
+        "phage",
+        "phages",
+        "protein",
+        "viral",
+        "virome",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6525,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.06.769917"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ac916395eec0c309067bd9fd0dff94a69d4f7f7494e30203ddec858c0c15ea1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08d9ef5aa3f03581c5f8f2ca014372c803104994a6779fbb600603b783f9b7af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:00:18.506992+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物およびウイルスの低分子タンパク質のタンパク質言語モデル分類により、ファージ抗微生物ペプチドおよびエンテルシジンが同定された",
+    "abstract_ja": "細菌やファージによってコードされる小型タンパク質は、その短く分岐した配列が従来のアノテーションを逃れやすく、また既存の分類器が隣接ヌクレオチドのコンテキストを必要とするため、大部分が未解明のままである。我々は、アミノ酸配列のみを用いるタンパク質埋め込み型分類器であるMiniProt Suiteを開発した。これには、MetaMiniProtと、ファージ配列に特化して学習させた初の小型タンパク質分類器であるPhageMiniProtが含まれる。MetaMiniProtはGlobal Microbial SmORF Catalogの1,740万個のクラスターを分類し、PhageMiniProtはIMG/VR 4.0において262万個のウイルス候補を検出し、その28.5%が分泌型または膜関連であると予測された。PhageMiniProtは34,811個の抗微生物ペプチド候補を明らかにし、そのうち10,858個は既報のAMPカタログに同一の一致例がなく、818個はエンテシジンファミリータンパク質であり、これはウイルスにおいて初めて報告されたエンテシジンである。大腸菌（Escherichia coli）での発現により、新規抗微生物薬および4種類のエンテシジンのうち3種類に対する強い毒性が確認された。初期期の腸内バイロームにおいて、1,013個の乳児サンプルを対象に、年齢に伴う豊富さとファージ抗微生物薬との一致を示す21,325個のクラスターをマッピングした。我々のオープンモデル、カタログ、およびウェブインターフェースは、生物活性を持つ小型タンパク質の発見を加速させる。"
   }
 ]
