@@ -389245,5 +389245,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "SARS-CoV-2抗原ゲノムの解析により、ウイルスRNAのスタンド特異的な制御が明らかとなった",
     "abstract_ja": "抗原ゲノムRNA（-vRNA）は、プラス鎖RNAウイルスの極めて重要な複製中間体である。しかし、その存在量の少なさが、詳細な特性解析の妨げとなっている。本研究では、コロナウイルス抗原ゲノムの高解像度プロファイリングを可能にするストランド特異的手法（-vRNA Tiled-ClickSeq）を開発した。SARS-CoV-2において、-vRNA TCSは抗原ゲノムの検出能を1600倍以上に向上させ、-vRNAが単なるRNA合成の鏡像テンプレートではないことを明らかにした。むしろ、抗原ゲノムとゲノム（+vRNA）は、異なる変異パターン、サブゲノムmRNA組成、および組換えランドスケープを示した。相補的な3'-ヒドロキシルシーケンシング法を用いて、ウイルスエンドリボヌクレアーゼNSP15が-vRNAを優先的に調節し、-vRNAの切断とUリッチ組換えを制御していることを示した。また、より長く二峰性に分布する+vRNAポリ(A)テールと、組換えウイルス配列に挟まれたより短く不均一な-vRNAポリ(U)ヘッダーという、異なるRNA終端構造を同定した。最後に、-vRNA TCSのウエストナイルウイルスおよびチクングニアウイルスへの適用可能性を実証した。これらのデータは、抗原ゲノムがRNAウイルス生物学において明確に制御されており、かつ十分に探索されていない次元であることを裏付けるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771897",
+    "title": "Prolonged Exposure to Extracellular Polyphosphate Alters Myosin II Localization, Lysosomal Activity, and mRNA Stability in Dictyostelium discoideum",
+    "abstract": "Inorganic polyphosphate (polyP) secreted by some bacterial pathogens and produced endogenously as an extracellular signal by Dictyostelium discoideum inhibits phagosome acidification and reduces the killing of ingested bacteria, but the downstream mechanisms are poorly understood. At ~200 {micro}g/mL, polyP also causes chemorepulsion of D. discoideum cells, and we previously examined how this affects the proteome and phosphoproteome of cells. At 15 {micro}g/mL, polyP inhibits D. discoideum phagosome acidification and bacterial killing without inducing chemorepulsion. To elucidate how D. discoideum responds to 15 {micro}g/mL polyP, we performed proteomics and phosphoproteomics. Out of 4,064 quantified proteins, polyP increased levels of 87 proteins and decreased levels of 101 proteins. Of 359 phosphoproteins quantified, 11 showed increased and four showed decreased phosphopeptide abundance. Many of the polyP-regulated proteins are associated with ribosome processing, kinase signaling, and mRNA surveillance. PolyP also affected phosphorylation of signal transduction, cytoskeleton, translation, and RNA-associated proteins. In polyP-treated cells, decreased levels of V-ATPase catalytic subunit A were accompanied by reduced lysosomal {beta}-hexosaminidase activity, and increased abundance of a myosin II heavy-chain phosphopeptide was accompanied by redistribution of myosin II from the cell cortex to the cytoplasm. After transcription was inhibited, DDB_G0281067 and gpdA mRNA levels fell in untreated cells. More of each transcript remained on average in polyP-treated cells at 120 minutes, but a difference between treatments was not demonstrated. Together, this work supports the idea that extracellular polyP may reprogram host cellular pathways regulating cytoskeletal organization, lysosomal activity, and mRNA turnover to reduce the killing of ingested bacteria.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771897",
+    "date": "2026-12-09",
+    "authors": "Shrestha, S. K., Tennakoon, A., Khader, A. A. H., Gomer, R. H., Rijal, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771897v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6518,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.771897"
+    ],
+    "translation": {
+      "title": {
+        "hash": "04f90764ae78f51da61df637bf479240801776db954ac2e3c0cebe36c98f3736",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "989e50351d92761e02b498bbe24e4453d33eb9db3ca1ce700688b91ef6f154a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞外ポリリン酸への長期曝露は、Dictyostelium discoideumにおけるミオシンIIの局在、リソソーム活性、およびmRNA安定性を変化させる",
+    "abstract_ja": "一部の細菌病原体が分泌し、またDictyostelium discoideumが細胞外シグナルとして内因的に産生する無機ポリリン酸（polyP）は、ファゴソームの酸性化を抑制し、取り込まれた細菌の殺傷を減少させるが、その下流メカニズムは十分に解明されていない。約200 {micro}g/mLの濃度において、polyPはD. discoideum細胞の化学的反発も引き起こし、我々は以前、これが細胞のプロテオームおよびホスホプロテオームにどのような影響を及ぼすかを検討した。15 {micro}g/mLの濃度では、polyPは化学的反発を誘発することなく、D. discoideumのファゴソーム酸性化および細菌の殺傷を抑制する。D. discoideumが15 {micro}g/mLのpolyPにどのように応答するかを明らかにするため、我々はプロテオミクスおよびホスホプロテオミクス解析を行った。定量した4,064種類のタンパク質のうち、polyPは87種類のタンパク質のレベルを上昇させ、101種類のタンパク質のレベルを低下させた。定量した359種類のホスホタンパク質のうち、11種類でホスホペプチド量の増加が、4種類で減少が認められた。polyPによって調節されるタンパク質の多くは、リボソームプロセシング、キナーゼシグナル伝達、およびmRNAサーベイランスに関連している。また、polyPはシグナル伝達、細胞骨格、翻訳、およびRNA関連タンパク質のリン酸化にも影響を及ぼした。polyP処理細胞では、V-ATPase触媒サブユニットAのレベル低下に伴いリソソーム{β}-ヘキソサミニダーゼ活性が低下し、ミオシンII重鎖ホスホペプチドの量増加に伴い、ミオシンIIが細胞皮質から細胞質へと再分布した。転写が抑制された後、未処理細胞ではDDB_G0281067およびgpdAのmRNAレベルが低下した。120分後、polyP処理細胞では各転写産物が平均してより多く残存していたが、処理間の差は認められなかった。以上の結果を総合すると、細胞外polyPが、細胞骨格の構築、リソソーム活性、およびmRNAターンオーバーを調節する宿主細胞経路をリプログラミングすることで、取り込まれた細菌の殺傷を減少させる可能性があるという考えが支持される。"
+  },
+  {
+    "id": "10.64898/2026.12.09.770726",
+    "title": "Retron-mediated reversal of mcr-1 restores colistin susceptibility in Escherichia coli",
+    "abstract": "Antimicrobial resistance (AMR) is a growing threat to global health, creating an urgent need for approaches that can directly reverse bacterial resistance. Here, we demonstrate that retron-mediated recombineering can directly rewrite resistance determinants within bacterial populations, providing an alternative to strategies that rely on the elimination of resistant bacteria. Unlike bactericidal genome-editing approaches, retron-mediated editing enables the progressive conversion of resistant populations through targeted genetic modification. Using the mobile colistin resistance gene (mcr-1) as a model target, we engineered a retron-based editing system capable of introducing targeted mutations into both chromosomal and plasmid-encoded copies of mcr-1 in Escherichia coli. Retron-mediated editing rapidly reduced the frequency of colistin- resistant cells in populations carrying mcr-1, with editing efficiencies approaching 99% within 24 hours. We further demonstrate the horizontal transfer of an mcr-1-targeting retron editing system using a mobilizable plasmid, providing proof-of-principle for the dissemination of resistance-targeting editing machinery between bacterial populations. Collectively, these findings establish retron-mediated recombineering as a programmable approach for rewriting antimicrobial resistance determinants.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.770726",
+    "date": "2026-12-09",
+    "authors": "Kaur, D., MacLean, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.770726v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6519,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.770726"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5fd46d39c8468f024e50e179ff91c043c8341221d3c848cd7bc8c9f46bdee572",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0ed2fec665fd64488afe786ba999270075f622e0d918bb45c04f4b42473a82bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "レトロン介在性のmcr-1逆転は、大腸菌におけるコリスチン感受性を回復させる。",
+    "abstract_ja": "薬剤耐性（AMR）は世界的な健康に対する脅威となりつつあり、細菌の耐性を直接的に逆転させることができる手法が急務となっている。本研究では、レトロン媒介型リコンビーナミングが細菌集団内の耐性決定因子を直接的に書き換えられることを実証し、耐性菌の排除に依存する戦略に代わる手法を提示する。殺菌的なゲノム編集手法とは異なり、レトロン媒介型編集は、標的を絞った遺伝子改変を通じて耐性集団の漸進的な転換を可能にする。可動性のコリスチン耐性遺伝子（mcr-1）をモデル標的として用い、大腸菌（Escherichia coli）のmcr-1の染色体およびプラスミドコードコピーの両方に標的変異を導入可能なレトロンベースの編集システムを設計した。レトロン媒介型編集は、mcr-1を保持する集団においてコリスチン耐性細胞の頻度を急速に減少させ、編集効率は24時間以内に99%に達した。さらに、可動性プラスミドを用いてmcr-1を標的とするレトロン編集システムの水平伝播を実証し、細菌集団間で耐性標的編集機構を普及させるための原理実証を行った。総じて、これらの知見は、レトロン媒介型リコンビーナミングが薬剤耐性決定因子を書き換えるためのプログラム可能な手法であることを立証するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772043",
+    "title": "Inducible nucleoporin blockades reveal distinct nuclear import pathways which differentially impact post-nuclear import steps of infection",
+    "abstract": "To enter the nucleus during infection, the HIV-1 capsid facilitates interactions with constituents of nuclear pore complex (NPC) to promote nuclear entry and trafficking to preferred integration sites. It is known that altering the ability of capsid to engage specific host factors during infection can alter the nuclear import pathway and post-nuclear trafficking of the core prior to integration, although the nature of these pathways remains poorly understood. To better understand these pathways, we adapted our previously established NPC blockade system to allow inducible dimerization of individual nucleoporins located throughout the NPC basket. Using this approach, we observed that the ability of the viral capsid to interact with cyclophilin A and CPSF6 influenced the sensitivity of HIV-1 to numerous blockades. Surprisingly, the inhibition of infection did not always reflect a defect in nuclear entry. Perturbation of certain nucleoporins affected viral integration, while others altered the distribution of viral complexes within the nucleus and reduced viral gene expression without significantly affecting integration. These findings provide evidence that some nuclear import pathways influence the subsequent fate of the viral genome inside the nucleus.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772043",
+    "date": "2026-12-09",
+    "authors": "Dharan, A., Garcia, A., Ahn, A., Campbell, E. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772043v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6520,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772043"
+    ],
+    "translation": {
+      "title": {
+        "hash": "75308118001b4ca22cfac260bc86591429d83ed58f49f4d4eb232b060916a562",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "84d6ec35d30e153c1ef189161a9a10ab6061d2c0219fb888593ae40c9f33f34f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "誘導性ヌクレオポリン遮断により、感染後の核内取り込み段階に異なる影響を及ぼす、個別の核内取り込み経路が明らかとなる。",
+    "abstract_ja": "感染時に核内へ進入するため、HIV-1カプシドは核膜孔複合体（NPC）構成因子との相互作用を促進し、核内への進入および好適な組み込み部位への輸送を促す。感染時にカプシドが特定の宿主因子と結合する能力を変化させると、組み込みに先立つ核内取り込み経路およびコアの核内輸送が変化することが知られているが、これらの経路の性質については依然として十分に解明されていない。これらの経路をより深く理解するため、我々は、NPCバスケット全体に分布する個々のヌクレオポリンの誘導性二量体化を可能にするよう、以前に確立したNPC遮断系を改変した。この手法を用いて、ウイルスカプシドのシクロフィリンAおよびCPSF6との相互作用能が、数多くの遮断剤に対するHIV-1の感受性に影響を与えることを観察した。驚くべきことに、感染の抑制が必ずしも核内進入の欠陥を反映していたわけではなかった。特定のヌクレオポリンの撹乱はウイルスの組み込みに影響を及ぼした一方で、他のヌクレオポリンは核内におけるウイルス複合体の分布を変化させ、組み込みに有意な影響を与えることなくウイルス遺伝子の発現を低下させた。これらの知見は、一部の核内取り込み経路が、核内におけるウイルスゲノムのその後の運命に影響を与えるという証拠を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772010",
+    "title": "Monomeric and polymeric plant carbohydrates drive distinct population and metabolic dynamics in a soil microbial community",
+    "abstract": "Plant-derived carbon enters soils as free monomers or polymers requiring hydrolysis, yet whether they delay a shared microbial response or redirect community function remains unknown. We amended grassland soil for up to four weeks with U-13C hemicellulose or co-supplied glucose and xylose, each U-13C-labeled separately, and tracked carbon using quantitative stable isotope probing, metatranscriptomics, 13C-exometabolomics, and 13CO2 analyses. Monomer- and polymer-amended communities occupied distinct time-resolved transcriptional states, following divergent trajectories rather than a shared progression at different rates. Monomers induced an early growth-associated program followed by a succession and carbon recycling program, whereas hemicellulose maintained polymer-acquisition functions. Bacterial 13C assimilation into DNA preceded fungal incorporation, and glucose-derived carbon entered tricarboxylic acid cycle intermediates ~10-fold faster than xylose-derived carbon. Together, these findings identify substrate-dependent temporal signatures of transcription, taxon-specific 13C assimilation, and metabolism across a complex microbial community, and link the rate of carbon entry into central metabolism to sugar identity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772010",
+    "date": "2026-12-09",
+    "authors": "Zeichner, S. S., Chen, X., Estera-Molina, K., Allen, G. M., Wollard, J. R., Kimbrel, J. A., Blazewicz, S. J., Aristilde, L., Shih, P. M., Pett-Ridge, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772010v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6521,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772010"
+    ],
+    "translation": {
+      "title": {
+        "hash": "324e8962b53a987bcb0293db908adaffc193a5777028d4bec34b45eadf7f8fbe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e5769640b5253a8eb3a850c45164665ad78448375738e8169d1cc8324d15d5fd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:57:29.498786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単量体および高分子状の植物炭水化物は、土壌微生物群集において異なる個体群動態および代謝動態を駆動する。",
+    "abstract_ja": "植物由来の炭素は、加水分解を必要とする遊離モノマーまたはポリマーとして土壌に取り込まれるが、それらが共通の微生物応答を遅延させるのか、あるいは群集機能を転換させるのかは未解明である。我々は、草地土壌にU-13Cヘミセルロース、または共供給したグルコースおよびキシロース（それぞれ個別にU-13C標識）を最大4週間にわたって添加し、定量的安定同位体プロービング、メタトランスクリプトミクス、13C-エキソメタボロミクス、および13CO2分析を用いて炭素を追跡した。モノマーおよびポリマーで修飾された群集は、異なる時間分解転写状態にあり、異なる速度で共通の進行をたどるのではなく、分岐した軌跡を辿った。モノマーは初期の増殖関連プログラムを誘導し、続いて遷移および炭素リサイクルプログラムを誘導したのに対し、ヘミセルロースはポリマー獲得機能を維持した。細菌によるDNAへの13C同化は真菌による取り込みに先行し、グルコース由来の炭素はキシロース由来の炭素よりも約10倍速くトリカルボン酸回路中間体に取り込まれた。これらの知見を総合すると、複雑な微生物群集における基質依存的な転写、分類群特異的な13C同化、および代謝の時間的シグネチャーが特定され、中心代謝への炭素取り込み速度が糖の種類に関連していることが示された。"
   }
 ]
