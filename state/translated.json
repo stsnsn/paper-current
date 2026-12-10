@@ -388660,5 +388660,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KASPAH Klebsiella pneumoniae種複合体コレクションによる高品質なゲノムリソース",
     "abstract_ja": "Klebsiella pneumoniae種複合体（KpSC）は、多剤耐性臨床感染症の主要な原因であり、その要因の多くは、ショートリードシーケンシング単独では解析が困難な可動性遺伝因子にある。本研究では、オーストラリアのメルボルンで得られた296株のKpSC分離株（臨床株および保菌株）からなる、極めて連続性の高いゲノムリソースを提示する。これらの分離株は、Oxford Nanopore Technologies（ONT）およびIlluminaのペアリードを用いてシーケンシングされた。各分離株は統一的なパイプラインで処理され、Nanoporeのみのアセンブリ、Illuminaのみのアセンブリ、および精製済みハイブリッドアセンブリが作成された。両プラットフォーム間の一致性を系統的に検証し、コンタミネーションのスクリーニングを行った結果、21株を再シーケンシングし、フラグが立てられた9つのライブラリを修復した。検証不能であった2株は除外された。全296株のハイブリッドアセンブリは単一の染色体コンティグに分解され、その93.6%がクロージャーした。本コレクションは、本複合体の3種（4分類群）にわたる212種類の配列タイプと96箇所のカプシド遺伝子座を網羅している。十分に特性解析された臨床コレクションに対し、ONTリード、パラレルアセンブリ、および分離株ごとのメタデータを提供することで、本リソースは可動性遺伝因子を含むKpSCの多様性に関する高解像度研究を支援する。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772105",
+    "title": "Azoreductase-mediated electron transfer drives pyocyanin resistance and enhances facilitated fermentation",
+    "abstract": "Pathogenic bacteria frequently exist in polymicrobial environments where adaptations to other species may alter virulence and community fitness. Here we investigate adaptive mechanisms of Staphylococcus aureus to pyocyanin (PYO), an antimicrobial redox-active toxin produced by Pseudomonas aeruginosa, which is often co-isolated with S. aureus from chronic wound and lung infections. Through experimental evolution, we identified that increased expression of azoR, encoding a putative azoreductase from a widely prevalent enzyme family with largely uncharacterized physiological function, confers resistance to both PYO and P. aeruginosa spent medium. We show that azoR overexpression enhances electron transport chain activity and redox balance in the presence of PYO. Further, AzoR mediates electron transfer in vitro from NADH to PYO and to menadione, a soluble form of the native respiratory menaquinone, revealing a previously underappreciated NADH dehydrogenase activity of azoreductases. Surprisingly, subinhibitory PYO concentrations promote S. aureus growth under fermentative conditions, with PYO acting as an alternative, interspecies electron shuttle to facilitate fermentation in respiration-deficient mutants, a process further enhanced by azoR overexpression. Our work thus reveals NADH dehydrogenase activity as a putative physiological function for AzoR which mediates PYO resistance during both respiration and facilitated fermentation, furthering our understanding of polymicrobial interactions, as well as pathogen metabolism and adaptation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772105",
+    "date": "2026-12-09",
+    "authors": "Martini, A. M., Silva, K. P. T., Khare, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772105v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6510,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.08.772105"
+    ],
+    "translation": {
+      "title": {
+        "hash": "471ab5319f29319572010ed737b2811bd276cd22db5aa7e911dd0c5d3b84ce4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39f3be744ad002441fe70b074acfc849b2bb4d24a1c493f3332063b9bbcb6571",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アゾレダクターゼ介在性の電子伝達がピオシアニン耐性を誘導し、促進発酵を亢進させる",
+    "abstract_ja": "病原細菌は、他種への適応によって病原性や群集適応度が変化し得る多微生物環境にしばしば存在する。本研究では、慢性創傷および肺感染症においてS. aureusと共に共分離されることが多い、Pseudomonas aeruginosaが産生する抗菌性酸化還元活性毒素であるピオシアニン（PYO）に対するStaphylococcus aureusの適応機構を調査した。実験的進化解析を通じて、生理学的機能がほとんど解明されていない広範な酵素ファミリーに属する推定アゾレダクターゼをコードするazoRの発現亢進が、PYOおよびP. aeruginosaの使用済み培地の双方に対する耐性を付与することを明らかにした。我々は、PYO存在下においてazoRの過剰発現が電子伝達系活性と酸化還元バランスを亢進させることを示した。さらに、AzoRはin vitroにおいてNADHからPYO、および天然の呼吸系メナキノンの可溶性形態であるメナジオンへの電子伝達を媒介し、これまで十分に認識されていなかったアゾレダクターゼのNADH脱水素酵素活性を明らかにした。驚くべきことに、亜阻害濃度のPYOは発酵条件下でS. aureusの増殖を促進し、PYOは呼吸欠損変異体において発酵を促進する代替的な種間電子シャトルとして機能し、このプロセスはazoRの過剰発現によってさらに増強された。以上の研究により、NADH脱水素酵素活性が、呼吸および促進された発酵の双方においてPYO耐性を媒介するAzoRの推定生理学的機能であることが明らかとなり、多微生物間相互作用ならびに病原体の代謝と適応に関する理解がさらに深まった。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772042",
+    "title": "Rewiring the soil-plant axis to strengthen grapevine resistance against trunk diseases: From soil microbiomes to systemic immunity in grapevine",
+    "abstract": "Promoted by climate change, Grapevine Trunk Diseases (GTDs) pose a major threat to viticulture. While resistance breeding against GTDs is difficult, we tested whether activating soil with compost and biochar can prime grapevine resistance against the aggressive GTD pathogen Neofusicoccum parvum. Combining in-planta infection assays, metagenomics and metabolomics, with cellular assays, we show restricted wood colonisation, decreased formation of 4-hydroxyphenylacetic acid, a fungal suppressor of plant immunity, and higher stilbene levels in wood and roots. This systemic plant response correlated with shifts in wood and rhizomicrobiome communities. Upon soil activation, motile, Gram-negative bacteria proliferated, followed by accumulation of microbial elicitors (cyclic AMP, xanthine, UDP-GlcNAc, squalene, pipecolic acid), triggering distinct immune pathways in grapevine. Thus, soil activation represents a fast, sustainable approach for grapevine resistance against GTDs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772042",
+    "date": "2026-12-09",
+    "authors": "Khattab, I. M., Nick, P., Kaster, A.-K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772042v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungal",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6511,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.772042"
+    ],
+    "translation": {
+      "title": {
+        "hash": "deafcad151358d9081dd479607ff0f96ba887097180cb5836b85e634f984096d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cfda47fb917d5ea469be6290bd2b1fa332903346ce4c62a763d0bea6305326aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "土壌－植物軸の再構築によるブドウ樹の幹病害抵抗性の強化：土壌微生物叢からブドウ樹の全身性免疫まで",
+    "abstract_ja": "気候変動によって助長されるブドウ幹病（GTDs）は、ブドウ栽培にとって重大な脅威となっている。GTDsに対する抵抗性育種は困難であるが、本研究では、堆肥とバイオ炭を用いて土壌を活性化させることで、強侵襲性のGTD病原体であるNeofusicoccum parvumに対するブドウの抵抗性をプライミングできるかを検証した。植物体内感染アッセイ、メタゲノミクスおよびメタボロミクスを細胞アッセイと組み合わせることで、木材への定着の抑制、植物免疫の抑制因子である4-ヒドロキシフェニル酢酸の生成減少、ならびに木材および根におけるスチルベンレベルの上昇を示した。この植物体全体の応答は、木材および根圏微生物叢の変化と相関していた。土壌活性化に伴い、運動性のグラム陰性菌が増殖し、続いて微生物誘導因子（サイクリックAMP、キサンチン、UDP-GlcNAc、スクアレン、ピペコール酸）が蓄積し、ブドウにおいて異なる免疫経路が誘発された。したがって、土壌活性化は、GTDsに対するブドウの抵抗性を高めるための、迅速かつ持続可能なアプローチとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772476",
+    "title": "16S rRNA gene sequencing for high-resolution and broad-coverage profiling of prokaryotic diversity",
+    "abstract": "Background DNA metabarcoding (amplicon sequencing) of the 16S rRNA gene has been widely used as a standard tool in microbiome research. However, commonly used PCR primer pairs vary in their coverage of poorly characterized microbial-dark-matter taxa. Moreover, the information obtainable from 16S rRNA gene sequencing has been constrained by the amplicon lengths compatible with short-read sequencing platforms. Results By integrating 16S rRNA gene sequence information from the SILVA database, we redesigned metabarcoding PCR primers to improve taxonomic coverage of poorly characterized microbial taxa, including the bacterial phylum Minisyncoccota and archaeal lineages within Nanobdellati. We then systematically evaluated previously published and newly designed primers through an in silico analysis of 365,137 eligible SILVA sequences. We further conducted amplicon sequencing experiments comparing approaches targeting the V4-V5 region (ca. 400 bp) with those targeting the V4-V8 region (ca. 900 bp) using the Illumina MiSeq i100 platform. This experimental evaluation, based on mock communities and samples representing animal-associated, plant-associated, terrestrial, and aquatic microbiomes, revealed trade-offs associated with primer selection and amplicon length. Whereas V4-V5 sequencing generally yielded higher taxonomic richness, V4-V8 sequencing improved genus-level taxonomic assignment and phylogenetic resolution. Conclusions This study provides a systematic evaluation of 16S rRNA amplicon sequencing approaches, highlighting the benefits and limitations of improved primer coverage and extended amplicon lengths for profiling prokaryotic diversity. The methodological insights provide a basis for selecting appropriate primers and target regions to investigate microbiome diversity and ecological dynamics across medical, agricultural, environmental, and industrial systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772476",
+    "date": "2026-12-09",
+    "authors": "Hayashi, I., Fujita, H., Akimoto, H., Wu, C., Fujino, M., Murata, A., Inoue, K., Noguchi, M., Kageyama, T., Katoh, T., Katayama, T., Toju, H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772476v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "DNA",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6512,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.772476"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64615e773ffcbf15a7269786d134b85ce28cca1dcca557839fac28744ff11d7e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "517d81904e119d27ee87e57ed101b9cb1f610829f13be5ff602904aad090b93d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "原核生物の多様性を高解像度かつ広範にプロファイリングするための16S rRNA遺伝子シーケンシング",
+    "abstract_ja": "16S rRNA遺伝子のバックグラウンドDNAメタバーコーディング（アンプリコンシーケンシング）は、マイクロバイオーム研究における標準的なツールとして広く用いられてきた。しかし、一般的に使用されているPCRプライマーペアは、十分に特性解析されていない微生物ダークマター分類群の網羅性においてばらつきがある。さらに、16S rRNA遺伝子シーケンシングから得られる情報は、ショートリードシーケンシングプラットフォームに適合するアンプリコン長によって制約を受けてきた。結果 SILVAデータベースの16S rRNA遺伝子配列情報を統合し、細菌門MinisyncoccotaやNanobdellati内の古細菌系統を含む、十分に特性解析されていない微生物分類群の分類学的網羅性を向上させるため、メタバーコーディングPCRプライマーを再設計した。次いで、適格な365,137個のSILVA配列のin silico解析を通じて、既報のプライマーおよび新たに設計したプライマーを系統的に評価した。さらに、Illumina MiSeq i100プラットフォームを用い、V4-V5領域（約400 bp）を標的とする手法とV4-V8領域（約900 bp）を標的とする手法を比較するアンプリコンシーケンシング実験を行った。擬似コミュニティならびに動物関連、植物関連、陸域、および水域のマイクロバイオームを代表するサンプルに基づくこの実験的評価により、プライマー選択とアンプリコン長に関連するトレードオフが明らかになった。V4-V5シーケンシングは一般に分類学的多様性が高かったのに対し、V4-V8シーケンシングは属レベルの分類学的割り当ておよび系統発生的解像度を向上させた。結論 本研究は、16S rRNAアンプリコンシーケンシング手法の系統的な評価を行い、原核生物の多様性のプロファイリングにおけるプライマー網羅性の向上およびアンプリコン長の延長の利点と限界を明らかにした。本研究の方法論的知見は、医療、農業、環境、および産業システムにわたるマイクロバイオームの多様性と生態学的動態を調査するための、適切なプライマーおよび標的領域を選択するための基礎となるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.771052",
+    "title": "Spatiotemporal characterization of the faecal virome in wild rodents from the United Kingdom",
+    "abstract": "Wild rodents harbour diverse and dynamic viral communities, which include viruses relevant to human and animal health. Understanding the factors shaping their viromes is therefore an important step in disentangling virus and transmission ecology in wildlife populations. The composition of wild rodent viromes is influenced by several factors, including location, host community structure, and seasonality. However, most studies have focused on single host species, sites, or limited sampling periods, restricting our understanding of how these factors interact to shape wildlife viromes. To address these gaps, we investigated: (1) how viral diversity, abundance, and sharing are influenced by host species and geographic location; (2) the temporal structure of viral community composition; and (3) what the evolutionary relationships of the most abundant viruses suggest about patterns of viral spread and persistence. We collected faecal samples from 79 wild rodents (Apodemus sylvaticus and Mus musculus) across four UK locations, with longitudinal sampling at two sites to capture temporal and seasonal variation. Using a metagenomic and vOTU-based approach, we characterised vertebrate-associated viral communities across pooled samples. We identified 15 vertebrate-associated viral families, dominated by Astroviridae, Coronaviridae, and Picornaviridae, with the latter accounting for more than 90% of viral abundance in our dataset. Viral diversity and abundance varied markedly among sites, host species, and sampling timepoints. We detected seasonal clustering in virome composition, with marked turnover during the autumn-winter transition and notable gains and losses of viral taxa. These findings indicate that host species, geographic location, and season each contribute to structuring rodent virome composition, underscoring the value of multi-site, longitudinal sampling designs for capturing viral community dynamics in wildlife.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.771052",
+    "date": "2026-12-09",
+    "authors": "Paez-Triana, L., Mather, E., Ringwaldt, E., Raulo, A., Mair, I., Else, K., Knowles, S., Bergner, L., Mable, B. K., Faust, C. L., Raghwani, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771052v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6513,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.08.771052"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd276f054b696e0fe2936335c005d6bb3d693592f4e6cd3f60124a46245cdd6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb83f2e3e3aa5ff7e59744b76af470aff5a3db1cb4d50f43688c7c4c8a0c9d60",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:51:33.565784+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "英国の野生齧歯類における糞便バイロームの時空間的特性解析",
+    "abstract_ja": "野生齧歯類は、ヒトや動物の健康に関連するウイルスを含む、多様かつ動的なウイルス群集を宿している。したがって、そのウイルス叢を形成する要因を理解することは、野生動物個体群におけるウイルスおよび伝播生態学を解明する上で重要なステップとなる。野生齧歯類のウイルス叢の組成は、生息地、宿主群集構造、および季節性など、複数の要因によって影響を受ける。しかし、ほとんどの研究は単一の宿主種、地点、あるいは限定的なサンプリング期間に焦点を当てており、これらの要因がどのように相互作用して野生動物のウイルス叢を形成しているかという理解が制限されてきた。こうした知見の空白を埋めるため、我々は以下について調査した：(1) ウイルスの多様性、存在量、および共有が、宿主種や地理的位置によってどのように影響を受けるか、(2) ウイルス群集組成の時間的構造、および (3) 最も存在量の多いウイルスの進化的関係が、ウイルスの拡散と持続性のパターンについて何を示唆するか。我々は、英国の4地点において79頭の野生齧歯類（Apodemus sylvaticusおよびMus musculus）から糞便サンプルを採取し、時間的・季節的な変動を捉えるため、2つの地点で経時的なサンプリングを実施した。メタゲノムおよびvOTUに基づく手法を用い、プールされたサンプル全体から脊椎動物関連ウイルス群集を特性評価した。その結果、15の脊椎動物関連ウイルス科を同定し、Astroviridae、Coronaviridae、およびPicornaviridaeが支配的であり、後者がデータセットにおけるウイルス存在量の90%以上を占めていた。ウイルスの多様性と存在量は、地点、宿主種、およびサンプリング時点によって著しく異なっていた。ウイルス叢の組成には季節的なクラスターが認められ、秋から冬への移行期に顕著な入れ替わりが生じるとともに、ウイルス分類群の著しい増減が確認された。これらの知見は、宿主種、地理的位置、および季節がそれぞれ齧歯類のウイルス叢組成の構造形成に寄与していることを示しており、野生動物におけるウイルス群集動態を捉える上で、複数地点・経時的なサンプリング設計の有用性を強調するものである。"
   }
 ]
