@@ -390091,5 +390091,314 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "変異効果の高解像度フェノタイピングに向けた単一細胞プライム編集",
     "abstract_ja": "機能的ゲノミクススクリーニングをシングルセルRNAシーケンシング（scRNA-seq）に連動させるPerturb-seqなどの手法は、細胞コンテキストにわたる遺伝子機能の詳細な記述を可能にする。しかし、これらの手法は主に、既知の数百万に及ぶ疾患関連遺伝子変異の多様性を反映しない摂動タイプに限定されている。プライム編集（PE）は実質的にあらゆるタイプの変異を導入できるが、編集効率の低さなどの技術的制約により、scRNA-seq連動型スクリーニングには活用されてこなかった。本研究では、細胞工学によってPEの低効率を克服し、個々の遺伝子変異をその転写上の帰結に結びつける手法であるシングルセルPE Perturb-seq（scPE-seq）を開発した。我々はこの手法を、複数の種類のがんや神経発達障害症候群において繰り返し変異が生じる必須スプライソソーム遺伝子SF3B1の86種類の変異のプロファイリングに適用した。トランスクリプトームを改変する変異は、機能喪失、十分に研究されているK700E変異と同様の機能変化、およびこれまで特性解析されていなかった異なる表現型を持つ変異に分類された。したがって、scPE-seqによる変異スクリーニングは、適応度スクリーニングでは見逃されていた影響を捉え、系統的な研究が可能な変異表現型の多様性を拡大するとともに、疾患変異がタンパク質機能や細胞状態を変化させる多様な経路を明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771727",
+    "title": "Benchmarking DNA sequence models on molecular features underlying enhancer-promoter communication",
+    "abstract": "Long-context DNA sequence models show promise at linking distal regulatory variants and enhancers to target genes. However, datasets to benchmark these capabilities are limited, and it is unclear how well these models learn molecular features known to govern enhancer-promoter communication. Here, we use newly emerging genomic perturbation datasets to evaluate the ability of recent DNA sequence models such as AlphaGenome 1, AlphaGenome 2, and Cerberus to predict the effects of distal variants and elements on gene expression, as well as key intermediate molecular features. Evaluated against CRISPR datasets of distal elements, both AlphaGenome models significantly outperformed simpler models in K562 cells, a cell line that is heavily represented in the models' training data, but the difference was significant only for AlphaGenome 2 in another CRISPRi dataset from other cell types. In CRISPR prime editing datasets measuring sequence edits or deletions, sequence model predictions of distal edits showed low concordance with measured effects on expression. Examining underlying molecular parameters, AlphaGenome 1 performed better at predicting enhancer activity and basal promoter activity than promoter responsiveness and CTCF-mediated gene expression. Together, these results suggest that predicting distal regulatory effects requires more than longer sequence context: models must also learn how the sequences in and around enhancers and promoters encode key regulatory parameters. We propose that mechanism-focused benchmarks, such as those presented here, will help to evaluate model performance, interpret model reasoning, and identify opportunities for improvement.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771727",
+    "date": "2026-12-09",
+    "authors": "Pritchard, S. K., Sheth, M. U., Gschwind, A. R., Tan, Y., Kundaje, A., Engreitz, J. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771727v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "benchmark",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6530,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.06.771727"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e1775742cad6c796ebff04d9f12832ef6736b0ac0e1da4ff184beda5666e6f4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd0a057e83f1d6ee5970b9c54c612aea406b0ec951a9bcf68d63266d3465bc6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エンハンサー・プロモーター間の相互作用の基盤となる分子特徴に基づくDNA配列モデルのベンチマーク評価",
+    "abstract_ja": "ロングコンテキストDNA配列モデルは、遠位調節バリアントやエンハンサーを標的遺伝子に結びつける上で有望である。しかし、これらの能力をベンチマークするためのデータセットは限られており、これらのモデルがエンハンサー-プロモーター間の相互作用を制御することが知られている分子特徴をどの程度学習できているかは不明である。本研究では、新たに登場しつつあるゲノム摂動データセットを用いて、AlphaGenome 1、AlphaGenome 2、Cerberusといった最新のDNA配列モデルが、遠位バリアントやエレメントが遺伝子発現に及ぼす影響、および主要な中間分子特徴を予測する能力を評価する。遠位エレメントのCRISPRデータセットを用いて評価したところ、両AlphaGenomeモデルは、モデルの学習データに多く含まれている細胞株であるK562細胞において、より単純なモデルを大幅に上回る性能を示したが、別の細胞種のCRISPRデータセットでは、AlphaGenome 2においてのみ有意な差が認められた。配列の編集や欠失を測定するCRISPRプライム編集データセットでは、遠位編集に関する配列モデルの予測は、発現への測定された影響との一致度が低かった。基礎となる分子パラメータを検討したところ、AlphaGenome 1は、プロモーター応答性やCTCF介在性遺伝子発現よりも、エンハンサー活性および基底プロモーター活性の予測において優れた性能を示した。以上の結果を総合すると、遠位調節効果の予測には、単に配列コンテキストが長いだけでは不十分であり、モデルはエンハンサーやプロモーターおよびその周辺の配列が主要な調節パラメータをどのように符号化しているかについても学習する必要があることが示唆される。我々は、本研究で提示したようなメカニズムに焦点を当てたベンチマークが、モデルの性能評価、モデルの推論の解釈、および改善の機会の特定に役立つことを提案する。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771757",
+    "title": "An improved sunflower genome assembly enabled by plant Strand-seq",
+    "abstract": "Sunflower (Helianthus annuus L.) is one of the world's main oilseed crops and a classic model system for studies of adaptation, speciation, and domestication. The sunflower genome is large (~3 Gbp) and complex, with >80% being composed of recently diverged repetitive sequences; this has presented challenges to the generation of truly complete genome assemblies, which are fundamental for both research and breeding efforts in this species. Here, we use a newly developed plant Strand-seq approach, in combination with PacBio HiFi, Oxford Nanopore, and Hi-C data, to generate HA412HOv3, a near-gapless assembly of the reference cultivated sunflower genotype HA412HO. To our knowledge, this represents the first use of Strand-seq to support genome assembly outside animals. Strand-seq provided chromosome-wide, orientation-specific information that complemented long-read sequencing and Hi-C scaffolding, supporting contig placement and the correction of misoriented regions, and validating the structure of the new reference. The resulting assembly substantially improves contiguity, closes thousands of gaps, recovers most telomeric regions, and provides a more complete representation of repetitive and structurally complex regions of the sunflower genome. HA412HOv3 will provide an improved foundation for genetic, genomic, evolutionary, and breeding studies in sunflower, including analyses of structural variation and pangenomic diversity. More broadly, our results demonstrate that plant Strand-seq can provide valuable orthogonal information to improve genome assemblies and detect structural variation in large, repetitive genomes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771757",
+    "date": "2026-12-09",
+    "authors": "Gonzalez Segovia, E. G., Zhang, X., Hanlon, V. C. T., Moxley, D. R., Elphinstone, C., Haib, R., Wang, J., Wang, Y., Chan, D. D., Hubner, S., Lansdorp, P. M., Rieseberg, L. H., Todesco, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771757v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6531,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.771757"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a7656915db3c1ed10c81ddb3606a9bb4b051ed12f5d3b253d1bddf37c65e153",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "829a1e8db1a6ea1b89d535183355a481d8e861b830fd83593b7c1233d2aaff6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物のStrand-seqにより実現したヒマワリゲノムアセンブリの改良",
+    "abstract_ja": "ヒマワリ（Helianthus annuus L.）は世界の主要な油糧作物の一つであり、適応、種分化、および栽培化の研究における古典的なモデル系である。ヒマワリのゲノムは大規模（約3 Gbp）かつ複雑であり、その80%以上が最近分岐した反復配列で構成されている。このため、本種の研究および育種の双方において不可欠な、真に完全なゲノムアセンブリの構築が課題となってきた。本研究では、新たに開発した植物用Strand-seq手法を、PacBio HiFi、Oxford Nanopore、およびHi-Cデータと組み合わせて用い、参照栽培種ヒマワリの遺伝子型HA412HOのほぼギャップのないアセンブリであるHA412HOv3を作製した。我々の知る限り、これは動物以外でゲノムアセンブリを支援するためにStrand-seqを用いた初の事例である。Strand-seqは、ロングリードシーケンシングおよびHi-Cスキャフォールディングを補完する、染色体全域にわたる配向特異的な情報を提供し、コンティグの配置や配向異常領域の補正を支援し、新たな参照配列の構造を検証した。得られたアセンブリは、連続性を大幅に向上させ、数千箇所のギャップを閉鎖し、ほとんどのテロメア領域を復元するとともに、ヒマワリゲノムの反復領域および構造的に複雑な領域をより完全に再現した。HA412HOv3は、構造変異やパンゲノミック多様性の解析を含む、ヒマワリの遺伝学的、ゲノム学的、進化学的、および育種学的研究のための改良された基盤となる。より広範には、本研究の結果は、植物用Strand-seqがゲノムアセンブリの改善や、大規模な反復ゲノムにおける構造変異の検出に有用な直交的情報を提供し得ることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772101",
+    "title": "Closing the exon-edge gap: disease-specific variant interpretation for NF1 that flags missed splicing defects for RNA testing",
+    "abstract": "Background. Rare-disease variants are interpreted with genome-wide predictors and gene-specific ClinGen expert-panel rules. In NF1, many disease-causing variants act on splicing. We tested both against NF1's own RNA, laboratory, population and clinical data. Methods. We built an open NF1 interpretation pipeline and tested splicing predictors (SpliceAI, Pangolin, MaxEntScan, AlphaGenome), missense predictors (AlphaMissense, REVEL) and protein stability and structure (ThermoMPNN, FoldX) against published RNA and minigene results, laboratory function assays, gnomAD and ClinVar, including variants of uncertain significance followed from January 2022 to November 2026. Scores were mapped to the ClinGen NF1 evidence codes (secondary analysis). Primary rules were fixed before testing, later analyses are labelled, and the pipeline was re-run independently. Results. On unseen ClinVar variants, Pangolin at exon edges with SpliceAI elsewhere caught 95 of 96 pathogenic splicing variants against 83 for SpliceAI, with 30 against 16 false alarms among 2,992 benign variants. In two RNA-tested sets and the ClinVar set, the panel's splicing rule gave no pathogenic code to 10 of 37, 23 of 44 (4 unscorable) and 17 of 89 (8 not codable) exon-edge defects; Pangolin flagged 10, 19 and 17 of these. Pangolin flagged 34 of 348 exon-edge variants seen in two or more gnomAD individuals, against 7 for SpliceAI, but only 2 of 98 seen ten or more times (post hoc); flags of every rule concentrated in the rarest variants. For missense variants, REVEL had a higher area under the curve than AlphaMissense on laboratory truth (0.885 against 0.811; n = 68), and adding stability and structure failed its pre-set pass mark. Of 3,012 NF1 single-nucleotide variants of uncertain significance in January 2022, 95% were unresolved in November 2026. Among 125 later resolved, today's panel codes pointed the wrong way once, and Pangolin flagged all 5 later-pathogenic exon-edge variants that lacked a splicing code. Conclusions. The ClinGen NF1 codes are a sound base but under-call splicing defects at exon edges. A second splicing predictor there works best as a trigger for RNA testing rather than as evidence, and protein stability and structure as context. Gene-specific truth, rules fixed in advance and independent re-runs may transfer to other genes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772101",
+    "date": "2026-12-09",
+    "authors": "Patil, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772101v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "pipeline",
+        "predictor",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6532,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.08.772101"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1c5a380f12f2e2b0a4d7a71bff1a09d5699eaa52c4747d8eb0984b5f255c40c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "472aa775813b7d496a6d8ea7c6fc4608d9f8c1b7a8520ae50262dc3e151939e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エクソン端ギャップの解消：RNA検査におけるスプライシング異常の見落としを検出するNF1の疾患特異的バリアント解釈",
+    "abstract_ja": "背景。希少疾患バリアントの解析には、ゲノムワイドな予測因子および遺伝子特異的なClinGenエキスパートパネルルールが用いられる。NF1においては、疾患の原因となる多くのバリアントがスプライシングに影響を及ぼす。本研究では、NF1固有のRNA、研究室、集団、および臨床データのすべてを用いて検証を行った。方法。オープンなNF1解析パイプラインを構築し、スプライシング予測因子（SpliceAI、Pangolin、MaxEntScan、AlphaGenome）、ミスセンス予測因子（AlphaMissense、REVEL）、およびタンパク質の安定性と構造（ThermoMPNN、FoldX）を、既報のRNAおよびミニジーンの結果、研究室の機能アッセイ、gnomAD、およびClinVar（2022年1月から2026年11月までに追跡された意義不明のバリアントを含む）に対して検証した。スコアはClinGen NF1エビデンスコードにマッピングされた（二次解析）。一次ルールは検証前に固定し、後続の解析にはラベルを付与し、パイプラインは独立して再実行した。結果。未解析のClinVarバリアントにおいて、エクソン境界におけるPangolin（SpliceAI）およびその他の領域におけるSpliceAIは、病原性スプライシングバリアント96例中95例を検出し、SpliceAIでは83例、良性バリアント2,992例中16例の誤警報に対し30例を検出した。RNAで検証した2つのセットおよびClinVarセットにおいて、パネルのスプライシングルールは、エクソン境界の欠陥37例中10例、44例中23例（4例はスコア判定不能）、89例中17例（8例はコード不能）に対して病原性コードを付与しなかった。Pangolinはこのうち10例、19例、17例をフラグ付けした。Pangolinは、2名以上のgnomAD個体で認められたエクソン境界バリアント348例中34例をフラグ付けしたが、SpliceAIでは7例であった。一方、10回以上認められた98例（事後解析）では、わずか2例のみがフラグ付けされた。すべてのルールのフラグ付けは、最も稀なバリアントに集中していた。ミスセンスバリアントについては、研究室の真値においてREVELがAlphaMissenseよりも高い曲線下面積を示した（0.885対0.811; n = 68）。また、安定性と構造を追加しても、事前に設定した合格基準に達しなかった。2022年1月時点で意義不明であったNF1の一塩基変異3,012例のうち、2026年11月時点で95%が未解決のままであった。その後解決した125例のうち、現在のパネルコードが一度誤った判定を下し、スプライシングコードが付与されなかった後続の病原性エクソン境界バリアント5例すべてをPangolinがフラグ付けした。結論。ClinGen NF1コードは堅実な基盤であるが、エクソン境界のスプライシング欠陥の判定が不十分である。同領域における第2のスプライシング予測因子は、エビデンスとしてよりもRNA検証のトリガーとして機能するのが最適であり、タンパク質の安定性と構造はコンテキストとして機能する。遺伝子特異的な真値、事前に固定されたルール、および独立した再実行の結果は、他の遺伝子にも適用できる可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772470",
+    "title": "Bidirectional Chromatin Mechanics, a Histone Paralog Dosage Transition, and Pre-Eukaryotic Intragenomic Architecture Across 127 Genomes",
+    "abstract": "Periodic nucleotide oscillations near the $sim$10--11~bp B-DNA helical repeat have been studied for four decades, yet single-channel power spectra and dinucleotide autocorrelations conflate protein amphipathic $alpha$-helices ($sim$3.6~aa/turn $times$ 3~bp $= 10.8$~bp) with DNA mechanical bending around chromatin proteins or supercoiled nucleoids. Here we project the four-channel nucleotide cross-spectral matrix into its exact full-rank chemical basis---Weak/Strong ($mathrm{WS}$, reverse-complement even), Purine/Pyrimidine ($mathrm{RY}$, RC-odd), and Keto/Amino ($mathrm{KM}$, RC-odd)---normalized against a GC-stratified analytical Markov-1 null with repeat-window trimming, and combine it with per-gene amino-acid-preserving monocodon and dicodon-preserving synonymous shuffling and ATG-aligned metagene profiling across 127 complete and chromosome-scale genomes (59 Archaea, 38 Bacteria including sheathing-histone Bdellovibrionota, Leptospiraceae, Cyanobacteria, Planctomycetota, an Alphaproteobacterial predatory-lifestyle control, and clade-matched sister controls, 16 giant DNA viruses, 6 Eukarya, and 8 Alveolata). Across all domains, synonymous shuffling proves that $mathrm{RY}$ isolates protein $alpha$-helices (80--101% retained), whereas $mathrm{WS}$ at 9.8--10.6~bp isolates a DNA-level chromatin mechanics code multiplexed onto wobble codon positions. Six findings establish a unified framework. First, official Pfam HMMER3 (texttt{PF00125}, texttt{PF00808}, texttt{PF09123}; curated texttt{--cut_ga} gathering thresholds) proteome profiling across all 59 archaea uncovers a sharp textbf{histone paralog dosage transition at $n_{mathrm{hist}} ge 2$}: single-histone archaea ($n=1$, $N=16$, including all six Thaumarchaeota, Thorarchaeia, and Odinarchaeia) exhibit low median histone codon adaptation (35.6th percentile) and flat median $mathrm{WS}_{10} = +2.7%$ (comparable to $n=0$, $N=18$, $+4.5%$), whereas $n_{mathrm{hist}} ge 2$ ($N=25$) drives high expression (80--99th percentile) and progressive 10~bp imprinting ($+14.1%$ at $n=2$, $+17.4%$ at $n=3$, $+38.1%$ at $n ge 4$; Spearman $rho = +0.812$, $p = 1.17 times 10^{-10}$; $Deltamathrm{WS}_{10}$ $rho = +0.829$, $p = 2.14 times 10^{-11}$). Second, non-circular PGLS on the pruned official textbf{GTDB Release 226 texttt{ar53}} concatenated 53-marker maximum-likelihood archaeal phylogeny ($n=56$ unique species, corroborated on aligned K2P 16S non-clock Neighbor-Joining, $n=55$) refutes hyperthermophily (negative conditional effect, $beta = -9.1%$) and establishes Pfam histone dosage $log(1+n_{mathrm{hist}})$ as the dominant predictor of $mathrm{WS}_{10}$ (GTDB Pagel-ML $p = 4.26 times 10^{-8}$; Ornstein--Uhlenbeck+nugget $p = 3.24 times 10^{-8}$), synonymous $Deltamathrm{WS}_{10}$ ($p = 2.26 times 10^{-8}$), and wobble $mathrm{pos3}$ ($p = 7.19 times 10^{-7}$). Third, direct validation against mass-spectrometry proteomics of 15 archaea (Hocher et~al. 2022) confirms that $mathrm{WS}_{10}$ ($r = +0.812$, $p = 2.33 times 10^{-4}$), $Deltamathrm{WS}_{10}$ ($r = +0.780$), and histone CAI ($r = +0.945$, $p = 1.16 times 10^{-7}$) track textit{in vivo} histone abundance---persisting strictly within the $n = 10$ histone-positive species ($mathrm{WS}_{10}$ $r = +0.806$, $p = 4.82 times 10^{-3}$; $Deltamathrm{WS}_{10}$ $r = +0.810$, $p = 4.47 times 10^{-3}$; GTDB texttt{ar53} PGLS controlling for OGT+GC%: $p = 0.017$; Alba negative control: $r = +0.118$, $p = 0.67$)---while mesophilic crown Asgard archaea (Heimdallarchaeia, Hodarchaeales, Lokiarchaeia; $6text{--}10$ Pfam paralogs, $mathrm{WS}$ peaks $+56.5%$ to $+104.8%$) decoupled high-dosage chromatinization from hyperthermophily prior to eukaryogenesis. Fourth, textbf{bacterial straight-DNA sheathing histones reverse the sign of the 10~bp code}: across seven Bdellovibrionota spanning four genera (textit{Bdellovibrio}, textit{Halobacteriovorax}, textit{Bacteriovorax}, textit{Peredibacter}; all 7/7 encoding conserved HBb histone folds via gapped alignment), long-range synonymous selection carves an un-flank-normalized textbf{anti-curvature spectral notch} at 10.0--10.5~bp (median $mathrm{WS}_{10} = -14.1%$, monocodon $Deltamathrm{WS}_{10} = -11.6%$, textbf{dicodon-preserving} $Deltamathrm{WS}_{10} = -5.3%$ to $-15.6%$, $mathrm{pos3} = -6.3%$; perfect separation from seven sister Myxococcota/Deltaproteobacteria, $p = 5.83 times 10^{-4}$, AUC $= 1.00$; GC-controlled OLS vs. 12 H$-$ bacteria, $p = 1.34 times 10^{-4}$), absent in the independent Alphaproteobacterial obligate predator textit{Micavibrio aeruginosavorus} ($mathrm{WS}_{10} = +1.5%$, $Deltamathrm{WS}_{10,mathrm{dicod}} = -3.1%$, gene-body $mathrm{WS}_{10} = 0.995$). Fifth, textbf{intragenomic chromatin architecture obeys mirror symmetry, directly confirmed inside deep coding interiors with 20-kb block-clustered standard errors}: wrapping archaea ($n_{mathrm{hist}}ge 2$) encode a eukaryotic-like promoter NDR ($-44$~bp) $to$ $+1$ jump ($+0.130$ vs. $+0.025$, $p = 3.24 times 10^{-6}$), a GC+length-controlled expression-repression gradient (partial $t = -2.03$ vs. $-0.29$, $p = 2.36 times 10^{-5}$; ribosomal genes purged, $p = 2.92 times 10^{-3}$), and a proximal dicodon-sensitive ATG-locked 10.04~bp rotational wave in Hodarchaeales ($[+30, +158)$~bp: $28.19times$; $[+30, +542)$: $10.70times to 2.65times$ under dicodon shuffle), whereas Bdellovibrionota sheathing histones invert both axes---neutral promoters plunging downward into anti-curved gene bodies ($-0.140$, GC-controlled $p = 1.48 times 10^{-6}$, dicodon-adjusted synonymous drop $-0.052$ to $-0.103$) and an inverted expression slope (partial $t = +1.71$ vs. $-2.03$, $p = 6.88 times 10^{-6}$). Overlaying pure-sequence $mathrm{WS}_{10}$ onto Marinov et~al.'s (2025) public texttt{bac-ATAC} and texttt{KAS-seq} tracks in textit{Bacteriovorax}/textit{Peredibacter} A3.12 ($4.00$~Mb synteny-locked, $3{,}446$ genes) confirms the exact inverted sign textit{in vivo} after restricting strictly to deep coding interiors ($ge 150$~bp from any gene boundary), controlling for GC, $mathrm{GC}^2$, AA/TT content, and genomic position, and clustering SEs in 20-kb genomic blocks: higher $mathrm{WS}_{10}$ predicts emph{more open} chromatin in texttt{bac-ATAC} (128 blocks: $t = +2.60$, $p = 0.010$; $3{,}446$ genes, 201 blocks: $t = +2.55$, $p = 0.011$) and higher texttt{KAS-seq} activity ($t = +3.02$, $p = 0.003$)---the exact opposite sign of yeast textit{in vitro} MNase-seq in matched deep-coding non-overlapping 256-bp windows ($20{,}215$ windows, 596 blocks: $t = -2.15$, $p = 0.032$). Sixth, evolutionary boundary and multi-phylum scans reveal that histone-encoding giant viruses ($n=7$) and dinoflagellates ($n=3$) lack a wobble 10~bp code, while textbf{eukaryotic textit{Plasmodium falciparum}} independently converges on the full Quadrant-IV anti-curvature architecture (coding $mathrm{WS}_{10} = -24.4%$, non-poly-Asn $-19.5%$, dicodon $Deltamathrm{WS}_{10} = -14.4%$, ATG plunge $-0.164$, expression $t = +3.54$, $p = 4.11 times 10^{-4}$) and Planctomycetota textit{Rhodopirellula baltica} exhibits a dicodon-immune global notch ($-18.1%$, $Deltamathrm{WS}_{10,mathrm{dicod}} = -14.0%$) alongside an ultra-expressed texttt{KKATKKAA} H1-like protein.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772470",
+    "date": "2026-12-09",
+    "authors": "Bergach, M. A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772470v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "dinoflagellate",
+        "virus",
+        "viruses",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6533,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.08.772470"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb9ac1def12a0b9db10295d292594311a2be83aa00702e256868a56889db53f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "59adbb0b39b0c4cdccb08d749830a1007c10762aa9ace63aeb391492a628ce0b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:06:28.053106+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "双方向クロマチン機構、ヒストンパラログの用量遷移、および127ゲノムにわたる前真核生物のゲノム内構造",
+    "abstract_ja": "$sim$10--11~bpのB-DNAヘリックスリピート近傍における周期的なヌクレオチド振動は40年にわたり研究されてきたが、単一チャネルのパワースペクトルとジヌクレオチド自己相関は、タンパク質の両親媒性$\\alpha$-ヘリックス（$sim$3.6~aa/ターン $times$ 3~bp $= 10.8$~bp）と、クロマチンタンパク質周囲または超らせん状態のヌクレオイド周囲のDNA機械的屈曲とを混同している。本研究では、4チャネルのヌクレオチド交差スペクトル行列を、リピートウィンドウのトリミングを施したGC層別解析マルコフ-1ヌルモデル（弱/強（$mathrm{WS}$、逆相補体）、プリン/ピリミジン（$mathrm{RY}$、RC-奇数）、ケト/アミノ（$mathrm{KM}$、RC-奇数））で正規化した正確なフルランク化学基底へと投影し、これを127個の完全なゲノムおよび染色体スケールゲノム（古細菌59種、シアティングヒストンを含む細菌38種、レプトスピラ科、シアノバクテリア、プランクトミケトータ、アルファプロテオバクテリアの捕食性生活様式制御因子、およびクレード一致の姉妹対照群、巨大DNAウイルス16種、真核生物6種、アルベオラータ8種）にわたる、遺伝子ごとのアミノ酸保存型モノコドンおよびジコドン保存型同義文字シャッフル、ならびにATGアライメント済みメタジーンプロファイリングと組み合わせる。全ドメインにおいて、同義文字シャッフルは$mathrm{RY}$がタンパク質$\\alpha$-ヘリックスを分離すること（80--101%保持）を証明する一方、$mathrm{WS}$は9.8--10.6~bpにおいて、ウォブルコドン位置に多重化されたDNAレベルのクロマチン力学コードを分離する。6つの知見が統一的な枠組みを確立する。第一に、全59種の古細菌にわたる公式Pfam HMMER3（texttt{PF00125}, texttt{PF00808}, texttt{PF09123}; キュレート済みtexttt{--cut_ga}閾値）によるプロテオームプロファイリングにより、鋭いtextbf{ヒストンパラログ用量遷移が$n_{mathrm{hist}} ge 2$}が明らかになった。単一ヒストン古細菌（$n=1$, $N=16$, すべてのThaumarchaeota、Thorarchaeia、Odinarchaeiaを含む）では、ヒストンコドン適応の中央値が低く（35.6パーセンタイル）、$mathrm{WS}_{10} = +2.7%$という平坦な中央値を示した（$n=0$, $N=18$, $+4.5%$に相当）。一方、$n_{mathrm{hist}} ge 2$（$N=25$）は高い発現（80--99パーセンタイル）と漸進的な10~bpインプリント（$n=2$で$+14.1%$, $n=3$で$+17.4%$, $n ge 4$で$+38.1%$; Spearman $rho = +0.812$, $p = 1.17 times 10^{-10}$; $Deltamathrm{WS}_{10}$ $rho = +0.829$, $p = 2.14 times 10^{-11}$）を示した。第二に、剪定された公式textbf{GTDB Release 226 texttt{ar53}}の非円形PGLSと組み合わせた53マーカー最大尤度古細菌系統樹（$n=56$固有種、アライメント済みK2P 16S非クロック隣接結合で検証済み、$n=55$）は、超高温好熱性（負の条件付き効果、$beta = -9.1%$）を否定し、Pfamヒストン用量 $log(1+n_{mathrm{hist}})$ が$mathrm{WS}_{10}$の支配的な予測因子であること（GTDB Pagel-ML $p = 4.26 times 10^{-8}$; Ornstein--Uhlenbeck+nugget $p = 3.24 times 10^{-8}$）、同義的な$Deltamathrm{WS}_{10}$（$p = 2.26 times 10^{-8}$）、およびウォブル$mathrm{pos3}$（$p = 7.19 times 10^{-7}$）であることを立証した。第三に、15種の古細菌（Hocher et~al. 2022）の質量分析プロテオミクスによる直接的な検証により、$mathrm{WS}_{10}$（$r = +0.812$, $p = 2.33 times 10^{-4}$）、$Deltamathrm{WS}_{10}$（$r = +0.780$）、およびヒストンCAI（$r = +0.945$, $p = 1.16 times 10^{-7}$）がin vivoのヒストン存在量を追跡していることが確認された。これらは厳密に$n = 10$のヒストン陽性種（$mathrm{WS}_{10}$ $r = +0.806$, $p = 4.82 times 10^{-3}$; $Deltamathrm{WS}_{10}$ $r = +0.810$, $p = 4.47 times 10^{-3}$; GC制御のOLS vs. 12 H$-$細菌, $p = 1.34 times 10^{-4}$）内に留まっている。一方、中温性のクラウンAsgard古細菌（Heimdallarchaeia, Hodarchaeales, Lokiarchaeia; Pfamパラログ6種, $mathrm{WS}$ピーク $+56.5%$から$+104.8%$）は、真核生物形成前に高用量のクロマチン化を超高温好熱性と切り離していた。第四に、textbf{細菌の直線状DNAシアティングヒストンは10~bpコードの符号を反転させる}。4属にわたる7種のBdellovibrionota（textit{Bdellovibrio}, textit{Halobacteriovorax}, textit{Bacteriovorax}, textit{Peredibacter}; すべて7/7がギャップ付きアライメントにより保存されたHBbヒストンフォールドをコード）において、長距離同義文字選択が10.0--10.5~bpにアンフランク正規化されたtextbf{反曲率スペクトルノッチ}を刻み込む（中央値 $mathrm{WS}_{10} = -14.1%$, モノコドン $Deltamathrm{WS}_{10} = -11.6%$, textbf{ジコドン保存} $Deltamathrm{WS}_{10} = -5.3%$から$-15.6%$, $mathrm{pos3} = -6.3%$; 主要な姉妹群であるMyxococcota/Deltaproteobacteriaとは完全に分離（$p = 5.83 times 10^{-4}$, AUC $= 1.00$; GC制御のOLS vs. 12 H$-$細菌, $p = 1.34 times 10^{-4}$）し、独立したアルファプロテオバクテリアの絶対捕食者textit{Micavibrio aeruginosavorus}（$mathrm{WS}_{10} = +1.5%, Deltamathrm{WS}_{10,mathrm{dicod}} = -3.1%, 遺伝子ボディ $mathrm{WS}_{10} = 0.995$）では認められない（第五に、textbf{イントラゲノムクロマチン構造は鏡像対称性に従い、20-kbブロッククラスター化された標準誤差を伴う深層コーディング内部で直接的に確認される}。ラップア古細菌（$n_{mathrm{hist}}ge 2$）は、真核生物様のプロモーターNDR（$-44$~bp）から$+1$ジャンプ（$+0.130$ vs. $+0.025$, $p = 3.24 times 10^{-6}$）、GC+長さ制御の発現抑制勾配（部分 $t = -2.03$ vs. $-0.29$, $p = 2.36 times 10^{-5}$; リボソーム遺伝子は除去済み, $p = 2.92 times 10^{-3}$）、およびHodarchaealesにおける近位ジコドン感受性ATGロック型10.04~bp回転波（$[+30, +158)$~bp: $28.19times$; $[+30, +542)$: ジコドンシャッフル下で$10.70times$から2.65倍）をコードしている。一方、Bdellovibrionotaのシアティングヒストンは両軸を反転させる。すなわち、中性プロモーターが反曲率遺伝子ボディへと下降し（$-0.140$, GC制御 $p = 1.48 times 10^{-6}$, ジコドン調整後の同義文字ドロップ $-0.052$から$-0.103$）、発現勾配が反転している（部分 $t = +1.71$ vs. $-2.03$, $p = 6.88 times 10^{-6}$）。純粋な配列の$mathrm{WS}_{10}$を、Marinov et~al. (2025) のtexttt{bac-ATAC}およびtexttt{KAS-seq}トラック（textit{Bacteriovorax}/textit{Peredibacter} A3.12; 4.00~Mbシンテニーロック済み, 3,446遺伝子）に重ね合わせると、深層コーディング内部（あらゆる遺伝子境界から$ge 150$~bp）に厳密に制限し、GC、$mathrm{GC}^2}$、AA/TT含有量、およびゲノム位置を制御し、SEを20-kbゲノムブロックにクラスター化した場合に、正確な反転符号がin vivoで確認された。より高い$mathrm{WS}_{10}$は、texttt{bac-ATAC}においてより「オープンな」クロマチン（128ブロック: $t = +2.60$, $p = 0.010$; 3,446遺伝子, 201ブロック: $t = +2.55$, $p = 0.011$）およびより高いtexttt{KAS-seq}活性（$t = +3.02$, $p = 0.003$）を予測する。これは、マッチした深層コーディング非重複256-bpウィンドウ（20{,}215ウィンドウ, 596ブロック: $t = -2.15$, $p = 0.032$）における酵母のtextit{in vitro} MNase-seqと正反対の符号である。第六に、進化的境界およびマルチフィラムスキャンにより、ヒストンをコードする巨大ウイルス（$n=7$）およびdinoflagellates（$n=3$）にはウォブル10~bpコードが欠如していることが判明した。一方、textbf{真核生物のtextit{Plasmodium falciparum}}は独立して完全な第IV象限の反曲率構造（コード $mathrm{WS}_{10} = -24.4%$, 非ポリ-Asn $-19.5%$, ジコドン $Deltamathrm{WS}_{10} = -14.4%$, ATG降下 $-0.164$, 発現 $t = +3.54$, $p = 4.11 times 10^{-4}$）に収束し、Planctomycetotaのtextit{Rhodopirellula baltica}は、超発現したtexttt{KKATKKAA} H1様タンパク質と共に、ジコドン免疫性のグローバルノッチ（$-18.1%$, $Deltamathrm{WS}_{10,mathrm{dicod}} = -14.0%$）を示す。"
   }
 ]
