@@ -386696,5 +386696,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノムの調節的セグメンテーションにおいて、細胞状態はどの程度重要か？トランスクリプトーム重み付きラベルベースラインを用いたリークフリーなベンチマーク",
     "abstract_ja": "SegmentNTのような配列ベースのゲノムアノテーターは、調節エレメントをあたかもすべての細胞で同一であるかのように予測するのに対し、ENCODEレジストリでは、各候補シス調節エレメントを個々のバイオサンプルごとに個別に分類している。本研究では、この不一致がもたらすコストと、細胞認識型手法がこれをどの程度上回るかを定量化する。我々は、完全に分類済みのENCODE v4バイオサンプル162件（オントロジー用語64件）を用いてベンチマークを構築した。このベンチマークは、SegmentNTの染色体分割とパラログベースのホモロジーパージを組み合わせ、オントロジー用語または臓器ごとにバイオサンプルを除外し、オントロジー用語を統計的推論の単位として用いている。ゲノム全域において、レジストリのユニオンラベルを完全に再現した場合、個々のバイオサンプルにおける用語平均のMatthews相関係数（MCC）は、エンハンサー様エレメントでわずか0.14、アクセシブルエレメントで0.19にとどまる。DNAを全く読み取らない予測器は、はるかに高い性能を示す。構成的事前分布では0.46および0.58に達する。転写的に最も近いプロファイリング済みバイオサンプルに対する類似度加重投票（RNA kNN）では、オントロジー用語全体を除外した場合、0.56および0.67に達し、事前分布の+0.10および+0.09から改善している（両チャネルともHolm調整済みp < 0.0001）。RNA kNNはまた、臓器全体を除外した場合を含め、すべての細胞状態で共有可能な最良の回答を近似する、細胞非依存的なオラクル境界をも上回る。この優位性は、同一ドナー由来のバイオサンプルを除外した場合でも維持され、トランスクリプトームの類似度が置換されると消失する。活用例として、計算量を削減して学習させたトランスクリプトーム条件付きセグメンテーションモデルは、プロンプトなしのモデルよりも性能が向上したように見えたが、シャッフルされたプロンプトで学習させたモデルがそれに匹敵した。我々は分割データ、ラベル、予測器、および評価コードを公開し、細胞認識型調節アノテーターが、RNA kNN、細胞非依存的なオラクル境界、およびシャッフルプロンプト対照を用いて結果を報告することを提案する。"
+  },
+  {
+    "id": "10.1186/s42523-026-00665-3",
+    "title": "Linking nasopharyngeal bacterial microbiota to clinical, ultrasonographic and bacteriological diagnosis of calf respiratory disease",
+    "abstract": "Background\n                     Bovine respiratory disease (BRD) is a major cause of calf morbidity, mortality, and antimicrobial use, but field diagnosis remains challenging because clinical signs and thoracic ultrasonography (TUS) do not establish bacterial aetiology, while lower-airway sampling is impractical for routine use. We aimed to identify upper-airway bacteriome signatures associated with clinically relevant BRD phenotypes and whether a scalable sampling approach could approximate lower-airway microbiome status. We first compared microbiomes from nasal swabs (NS), deep nasopharyngeal swabs (DNS), and non-endoscopic bronchoalveolar lavage (nBAL) from the same calves, and then classified calves using clinical examination, TUS, and nBAL bacteriology.\n                  \n                     Results\n                     The study included 152 calves from Norwegian dairy and fattening herds. In a paired subset of 30 calves, DNS community structure was more similar to nBAL than to NS, supporting DNS as an informative upper-airway proxy for lower-airway microbiome composition. In DNS, an integrated classification combining clinical examination, TUS and nBAL bacteriology explained more community variation than each component alone. Of 146 calves, 101 met one of three operational group definitions: 38 healthy calves, 30 calves with culture-negative respiratory disease, and 33 clinically diseased, TUS-positive calves with pathogen-positive nBAL culture (bacterial pneumonia). The remaining 45 calves, with other combinations of findings, were excluded from group comparisons. In pooled analyses, DNS community composition differed significantly between healthy and bacterial-pneumonia calves and between bacterial-pneumonia and culture-negative respiratory-disease calves, whereas healthy and culture-negative respiratory-disease calves did not differ significantly. However, this association was not significant when permutations were restricted within farm, indicating a strong farm effect. At species level, Pasteurella multocida and Histophilus somni remained significantly associated with bacterial pneumonia after adjustment for farm, age, and sex.\n                  \n                     Conclusions\n                     DNS approximated lower-airway bacteriome composition better than NS and captured bacterial pneumonia-associated signals in calves with concordant clinical, ultrasonographic, and bacteriological findings. P. multocida and H. somni emerged as candidate upper-airway biomarkers of bacterial pneumonia. If confirmed in independent cohorts and linked to useful thresholds, DNS-based biomarkers could complement clinical and ultrasonographic assessment, supporting precision treatment and antimicrobial stewardship by distinguishing calves with bacterial pneumonia from those with respiratory disease of uncertain bacterial relevance.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00665-3",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00665-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6506,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1186/s42523-026-00665-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e7226fb1673b75a9e0604b1a794252530f4f79e1946097f98628157afa9e86e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0351e2aa524b81006b871c461c2e0d43af1fcb283e3affab98e39ee7a2ff626f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "仔牛呼吸器疾患の臨床的、超音波検査的および細菌学的診断における鼻咽頭細菌叢の関連付け",
+    "abstract_ja": "背景\n                     牛呼吸器疾患（BRD）は、子牛の罹患、死亡、および抗菌薬使用の主要な原因であるが、臨床徴候や胸部超音波検査（TUS）では細菌性の病因を特定できず、また下気道サンプリングは日常的な使用には実用的ではないため、現場診断は依然として困難である。本研究では、臨床的に意義のあるBRD表現型に関連する上気道バクテリオームシグネチャーを同定し、スケーラブルなサンプリング手法が下気道マイクロバイオームの状態を近似できるかを検証することを目的とした。まず、同一の子牛から採取した鼻腔スワブ（NS）、深部鼻咽頭スワブ（DNS）、および非内視鏡的気管支肺胞洗浄（nBAL）によるマイクロバイオームを比較し、次いで臨床検査、TUS、およびnBAL細菌学的検査を用いて子牛を分類した。\n                  \n                     結果\n                     本研究には、ノルウェーの乳用および肥育牛群から152頭の子牛が組み入れられた。30頭のペアサブセットにおいて、DNSの群集構造はNSよりもnBALに類似しており、DNSが下気道マイクロバイオーム組成の有用な上気道プロキシとなることが支持された。DNSでは、臨床検査、TUS、およびnBAL細菌学的検査を組み合わせた統合分類が、各構成要素単独よりも多くの群集変動を説明した。146頭の子牛のうち、101頭が3つの運用グループ定義のいずれかに該当した：健常な子牛38頭、培養陰性の呼吸器疾患子牛30頭、および臨床的に疾患がありTUS陽性で、かつnBAL培養で病原体陽性（細菌性肺炎）となった子牛33頭である。その他の所見の組み合わせを持つ残りの45頭は、グループ間比較から除外された。プール解析において、DNS群集組成は、健常な子牛と細菌性肺炎子牛の間、および細菌性肺炎子牛と培養陰性の呼吸器疾患子牛の間で有意に異なっていたが、健常な子牛と培養陰性の呼吸器疾患子牛の間には有意な差は認められなかった。しかし、農場内で置換を制限した場合、この関連性は有意ではなく、強い農場効果が認められた。種レベルでは、農場、年齢、および性別で調整した後も、Pasteurella multocidaおよびHistophilus somniが細菌性肺炎と有意に関連していた。\n                  \n                     結論\n                     DNSはNSよりも下気道バクテリオーム組成をより良好に近似し、臨床、超音波検査、および細菌学的所見が一致する子牛において、細菌性肺炎に関連するシグナルを捕捉した。P. multocidaおよびH. somniは、細菌性肺炎の上気道バイオマーカー候補として浮上した。独立したコホートで確認され、有用な閾値と関連付けられれば、DNSに基づくバイオマーカーは臨床および超音波検査による評価を補完し、細菌性肺炎の子牛と細菌性の関連性が不確実な呼吸器疾患の子牛を区別することで、精密治療および抗菌薬適正使用を支援することができる。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag921",
+    "title": "FIBRA+: An Analysis-Ready FASTQ Compression Framework Enabling Fine-Grained Random Access and Reconstruction-Free Pattern Matching",
+    "abstract": "AbstractMotivationThe exponential growth of high-throughput sequencing data across genomics, transcriptomics, and personalized medicine poses significant challenges for the efficient storage and analysis of FASTQ files. Conventional compression tools treat genomic data as opaque byte streams, necessitating costly full-file decompression before any downstream analysis can proceed.ResultsTo overcome this critical bottleneck between storage efficiency and analytical accessibility, we propose FIBRA+, an analysis-ready lossless compression framework. FIBRA+ builds on dynamic Fibonacci encoding and heuristically pruned wavelet trees for lossless compression and fine-grained random access, and extends them with a decoupled hybrid index and three-stage filtering mechanism for exact pattern matching of base sequences directly on the compressed representation, without reconstructing complete reads. Experiments on diverse real FASTQ datasets yield an average compression ratio of 17.08% and an average compression speed of 22.7 MB/s, the highest average speed among the compared tools. For random access, FIBRA+ locates the target block through its index and performs selective within-block decoding without reconstructing the entire FASTQ file. In benchmarks, average per-query times, calculated from the total time for 1,000 queries per run, are on the millisecond scale, with FIBRA+ outperforming Spring and BGZF on medium-sized and large datasets. For pattern matching, coordinate-level validation on 1,000 queries confirms exact matching with zero false positives and false negatives. On the largest dataset (39.36 GB), FIBRA+ achieves speedups of approximately 5× over BEETL, 2.6× over zgrep, and 1.1 to 1.2× over CIndex.Availability and ImplementationThe source code is available at https://github.com/Mzzhou1/FIBRA and archived at https://doi.org/10.5281/zenodo.24851355.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag921",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag921/9204590?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genomic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6452,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/bioinformatics/btag921"
+    ],
+    "translation": {
+      "title": {
+        "hash": "76960c3a33d64978c66b8cfd5380fc1ca606212fd860011edfc68970260d84ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0af27668ac5593582a35216f85f9302a63d8713391bdb97815036836c2f1f73b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FIBRA+: きめ細かなランダムアクセスと再構成不要なパターンマッチングを実現する解析対応型FASTQ圧縮フレームワーク",
+    "abstract_ja": "要旨動機ゲノミクス、トランスクリプトミクス、および個別化医療におけるハイスループットシーケンシングデータの指数関数的な増加により、FASTQファイルの効率的な保存と解析に重大な課題が生じている。従来の圧縮ツールはゲノムデータを不透明なバイトストリームとして扱うため、後続の解析を進める前にコストのかかるファイル全体の解凍が必要となる。結果保存効率と解析上のアクセシビリティの間にあるこの重大なボトルネックを克服するため、我々は解析準備済みの可逆圧縮フレームワークであるFIBRA+を提案する。FIBRA+は、動的フィボナッチ符号化とヒューリスティックに剪定されたウェーブレットツリーを基盤として可逆圧縮と細粒度ランダムアクセスを実現し、さらに、完全なリードを再構成することなく、圧縮表現上で直接塩基配列の厳密なパターンマッチングを行うためのデカップリング型ハイブリッドインデックスと3段階フィルタリング機構を拡張的に導入している。多様な実FASTQデータセットを用いた実験では、平均圧縮率17.08%、平均圧縮速度22.7 MB/sを達成し、比較対象のツールの中で最高の平均速度を記録した。ランダムアクセスにおいて、FIBRA+はインデックスを介してターゲットブロックを特定し、FASTQファイル全体を再構成することなくブロック内での選択的デコーディングを行う。ベンチマークにおいて、1ランあたり1,000クエリの総時間から算出した平均クエリ時間はミリ秒オーダーであり、中規模および大規模データセットにおいてFIBRA+はSpringおよびBGZFを上回る性能を示した。パターンマッチングについては、1,000クエリに対する座標レベルの検証により、偽陽性および偽陰性がゼロの厳密な一致が確認された。最大規模のデータセット（39.36 GB）において、FIBRA+はBEETL比で約5倍、zgrep比で2.6倍、CIndex比で1.1～1.2倍の高速化を達成した。利用可能性と実装ソースコードは https://github.com/Mzzhou1/FIBRA で公開されており、https://doi.org/10.5281/zenodo.24851355 にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag674",
+    "title": "A hyperspherical deep Bayesian model for interpretable clustering and relationship prediction in microbiome multi-omics integration.",
+    "abstract": "The microbiome plays a significant role in the development and progression of many diseases, yet extracting interpretable insights from multi-omics data remains challenging. Existing approaches face a recurring practical trade-off: deep learning methods achieve high predictive performance but lack uncertainty quantification, whereas probabilistic methods provide interpretable results but require data-type-specific likelihood functions that limit generalization across diverse omics modalities. Here, we introduce DBayesCM (Deep Bayesian Clustering for Multi-omics), which combines deep learning modeling with Bayesian nonparametric methods. DBayesCM employs separate encoders to project microbiome and host omics data into a shared latent space, where an infinite mixture model with a Dirichlet process prior determines the number of clusters automatically while quantifying the uncertainty of each sample's assignment. Spike-and-slab priors identify discriminative features, and a Bayesian neural network estimates probabilistic co-occurrence between microbial species and host omics features. We evaluate two variants that differ in the assumed latent-space distributions for both the per-sample variational posterior and the cluster components: DBayesCM-vMF uses a von Mises-Fisher posterior and corresponding mixture components on the unit hypersphere, whereas DBayesCM-GMM uses a Gaussian posterior and Gaussian mixture in Euclidean space. In simulation studies, the hyperspherical variant more consistently recovered the true number of clusters, and ablation analyses indicated that this performance gain was attributable to placing both the posterior and the mixture model on the hypersphere. Applied to colorectal, breast, and kidney cancer cohorts spanning metagenomics, host metabolomics, RNA-seq, and miRNA data, and to an obstructive sleep apnea model, DBayesCM ranked consistently high among the existing methods while uniquely combining data-driven cluster-number determination, sample-level uncertainty, and interpretable feature selection within a single framework. DBayesCM reveals conditional probabilistic co-occurrence between core microbial species and host omics features, enabling uncertainty-aware exploration of microbiome-host relationships across diverse diseases.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag674",
+    "date": "2026-11-01",
+    "authors": "Dang T, Lysenko A, Tsunoda T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43158134",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43158134",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5402,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/bib/bbag674"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fc294a8d4fecc7c40752e1453b1a7e2252b6bea7ba756f338f5a97a92bd5dfd3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e1a41bf8958198d9503cb91a08893876ad3124de2b76b3f31069d7e19cda0a16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロバイオーム・マルチオミクス統合における解釈可能なクラスタリングおよび関係性予測のための超球面深層ベイズモデル",
+    "abstract_ja": "マイクロバイオームは多くの疾患の発症と進行において重要な役割を果たすが、マルチオミクスデータから解釈可能な知見を抽出することは依然として困難な課題である。既存の手法は、深い学習手法は高い予測性能を実現する一方で不確実性の定量化に欠け、確率的手法は解釈可能な結果を提供するものの、多様なオミクスモダリティにわたる汎化性能を制限するデータ型固有の尤度関数を必要とするという、繰り返し現れる実用的なトレードオフに直面している。本研究では、深層学習モデリングとベイズ非パラメトリック手法を組み合わせたDBayesCM（Deep Bayesian Clustering for Multi-omics）を提案する。DBayesCMは、マイクロバイオームと宿主オミクスデータを共有潜在空間に投影するために個別のエンコーダを採用しており、そこではディリクレ過程事前分布を用いた無限混合モデルが、各サンプルの割り当ての不確実性を定量化しつつ、クラスター数を自動的に決定する。スパイク・アンド・スラブ事前分布が識別特徴を特定し、ベイズニューラルネットワークが微生物種と宿主オミクス特徴間の確率的な共起を推定する。我々は、サンプルごとの変分事後分布とクラスター成分の双方において、想定する潜在空間分布が異なる2つのバリアントを評価する。DBayesCM-vMFは、単位超球面上でフォン・ミーゼス・フィッシャー事後分布とそれに対応する混合成分を用いる一方、DBayesCM-GMMはユークリッド空間上でガウス事後分布とガウス混合モデルを用いる。シミュレーション研究において、超球面バリアントは真のクラスター数をより一貫して再現し、アブレーション解析により、この性能向上は事後分布と混合モデルの両方を超球面上に配置したことに起因することが示された。メタゲノミクス、宿主メタボロミクス、RNA-seq、およびmiRNAデータにわたる大腸がん、乳がん、腎がんのコホート、および閉塞性睡眠時無呼吸症候群モデルに適用した結果、DBayesCMは既存手法の中で一貫して高い順位を示し、データ駆動型のクラスター数決定、サンプルレベルの不確実性、および解釈可能な特徴選択を単一のフレームワーク内で独自に統合した。DBayesCMは、主要な微生物種と宿主オミクス特徴間の条件付き確率的な共起を明らかにし、多様な疾患にわたるマイクロバイオームと宿主の関係の不確実性を考慮した探索を可能にする。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.012",
+    "title": "Telomerase-style immunity in bacteria",
+    "abstract": "Bacterial defense-associated reverse transcriptases (DRTs) protect against phages. Tang et al. report in Nature that DRT10 performs protein-primed, boundary-delimited tandem-repeat complementary DNA synthesis using its noncoding RNA. These findings reveal mechanistic parallels between DRTs and eukaryotic telomerase, thus suggesting a conserved ancestral mechanism adapted for bacterial antiviral immunity and eukaryotic genome maintenance.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.012",
+    "date": "2026-12-09",
+    "authors": "Keshav Sharma, Amar Deep",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00476-2?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6496,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.012"
+    ],
+    "translation": {
+      "title": {
+        "hash": "16956f3f22b5600e8ea2f6f402a7d3aa662c9afa5b3287a247a04c5644d837f5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f69371230a0c0488ed15bc692bf82f256cbd91ff1679139098c2e50d13318cd6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:30:58.720232+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌におけるテロメラーゼ型免疫",
+    "abstract_ja": "細菌の防御関連逆転写酵素（DRT）は、ファージから生体を保護する。TangらはNature誌において、DRT10が非コードRNAを用いて、タンパク質プライミングによる境界限定型タンデムリピート相補的DNA合成を行うことを報告している。これらの知見は、DRTと真核生物のテロメラーゼとの間に機構的な類似性があることを明らかにしており、細菌の抗ウイルス免疫および真核生物のゲノム維持に適応した、保存された祖先的機構の存在を示唆している。"
   }
 ]
