@@ -386987,5 +386987,271 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細菌におけるテロメラーゼ型免疫",
     "abstract_ja": "細菌の防御関連逆転写酵素（DRT）は、ファージから生体を保護する。TangらはNature誌において、DRT10が非コードRNAを用いて、タンパク質プライミングによる境界限定型タンデムリピート相補的DNA合成を行うことを報告している。これらの知見は、DRTと真核生物のテロメラーゼとの間に機構的な類似性があることを明らかにしており、細菌の抗ウイルス免疫および真核生物のゲノム維持に適応した、保存された祖先的機構の存在を示唆している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag926",
+    "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery",
+    "abstract": "AbstractMotivationAs biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as agent harnessing and loop engineering without introducing hallucination or workflow fragmentation. Researchers, regardless of technical expertise, need tools that streamline complex data analysis and deliver meaningful, actionable insights grounded in both data and established biomedical knowledge. EcoXAI addresses this by introducing a modular, customizable, containerized multi-agent system that structures analysis into explicit pipeline execution stages, lowering the computational barrier for clinical and translational researchers.ResultEcoXAI replaces monolithic AI text interfaces with an autonomous execution-driven framework with specialized bioinformatics agents for delivering proactive, data-driven insights grounded in established biological knowledge. Unlike purely LLM-driven or less integrated AI solutions prone to hallucinations or biologically implausible outcomes, EcoXAI’s multi-agent framework, which leverages modern agentic management and explicit knowledge graph integration, provides greater transparency and verifiability in its reasoning. In our use case in drug repurposing for Alzheimer’s Disease, EcoXAI evaluated 103 drug candidates and identified 79 novel candidates whose predictive models exceeded a randomized baseline, including the CCR5 antagonist Maraviroc, whose generated hypothesis was subsequently supported by the literature. These results demonstrate the potential of knowledge graph-grounded AI agents to accelerate hypothesis-driven biomedical research.Availability and implementationEcoXAI is available on GitHub at: https://github.com/EpistasisLab/EcoXAI.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag926",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag926/9204589?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6453,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/bioinformatics/btag926"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6603e9718dcecc906dcff5985856313fecb9c3e42cc55ac48b088bfdbbd990f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "252de93636accf6e365777242916e664853df951ec9bf3fb1485703ca3751a21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EcoXAI: 説明可能な人工知能と生物医学探索のための自律型エージェント・エコシステム",
+    "abstract_ja": "概要動機生物医学データセットやナレッジグラフの規模、複雑性、および異質性が増大し続ける中、それらから実用的な知見を導き出し抽出することは、研究者にとって大きなボトルネックとなっている。ハルシネーションやワークフローの断片化を招くことなく、エージェント・ハーネシングやループ・エンジニアリングといったエージェント型AIの最新の進展を活用できる自律的な分析ソリューションへの明確なニーズが存在する。技術的な専門知識の有無にかかわらず、研究者は複雑なデータ分析を効率化し、データと確立された生物医学知識の両方に基づいた有意義で実用的な知見を提供するツールを必要としている。EcoXAIは、分析を明示的なパイプライン実行ステージに構造化した、モジュール式でカスタマイズ可能なコンテナ化マルチエージェントシステムを導入することでこの課題に対処し、臨床およびトランスレーショナル研究者の計算コストの障壁を低減する。成果EcoXAIは、モノリシックなAIテキストインターフェースを、確立された生物学的知識に基づいたプロアクティブでデータ駆動型の知見を提供する、特化型バイオインフォマティクス・エージェントを備えた自律的な実行駆動型フレームワークに置き換える。ハルシネーションや生物学的に不自然な結果を招きやすい、純粋なLLM駆動型や統合度の低いAIソリューションとは異なり、最新のエージェント管理と明示的なナレッジグラフ統合を活用したEcoXAIのマルチエージェントフレームワークは、その推論においてより高い透明性と検証可能性を提供する。アルツハイマー病のドラッグ・リパーパシングという我々のユースケースにおいて、EcoXAIは103種類の候補薬を評価し、予測モデルがランダム化ベースラインを上回った79種類の新規候補薬を特定した。その中には、生成された仮説がその後文献によって裏付けられたCCR5アンタゴニストのMaravirocが含まれていた。これらの結果は、ナレッジグラフに基づいたAIエージェントが、仮説駆動型の生物医学研究を加速させる可能性を実証している。利用可能性と実装EcoXAIはGitHubにて公開されている：https://github.com/EpistasisLab/EcoXAI。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.010",
+    "title": "Gut microbes tap the brakes on cholesterol",
+    "abstract": "The gut microbiota influences host cholesterol homeostasis, but the underlying mechanisms remain unclear. In a recent Nature study, Yin et al. identify the microbial odd-chain fatty acid pentadecanoic acid (PA, C15:0) as an inhibitor of HMG-CoA reductase (HMGCR) that lowers circulating cholesterol levels and alleviates atherosclerosis in mice.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.010",
+    "date": "2026-12-09",
+    "authors": "Hua Wang, Kazuyuki Kasahara",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00474-9?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6497,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.010"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cbfe9f6f50375c199dca63fc7bf38531e6ef22423bb89e3cbd4e49db69c4a416",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "253c80d70d887fa3c7b57f4717147642c58eff12c43cbe85c6a39197c461880f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌がコレステロールの働きを抑制する",
+    "abstract_ja": "腸内細菌叢は宿主のコレステロール恒常性に影響を与えるが、その根底にあるメカニズムは依然として不明である。最近のNature誌の研究において、Yinらは、微生物由来の奇数鎖脂肪酸であるペンタデカン酸（PA, C15:0）を、血中コレステロール値を低下させ、マウスの動脈硬化を緩和するHMG-CoA還元酵素（HMGCR）の阻害因子として同定した。"
+  },
+  {
+    "id": "10.1093/femsec/fiag136",
+    "title": "Community succession and physiological transformation of red-pigmented algae during the snow-to-ice transition on a glacier in Alaska",
+    "abstract": "AbstractRed-pigmented snow algae frequently bloom on glacier surfaces and persist on bare ice even after the seasonal snowpack disappears. However, the morphological shifts, community dynamics, and physiological adaptations during this transition remain poorly understood. We investigated changes in cell morphology, community structure, and pigment content of red snow algae on Gulkana Glacier, Alaska, during the 2022 melt season. While red-pigmented snow algae dominated the snowpack, a major community shift occurred upon bare-ice exposure, where glacier algae (Ancylonema spp.) became the predominant group. Although the morphological composition of the red-pigmented algae—dominated throughout by red spherical cysts—remained consistent across the transition from snow to ice, metabarcoding (18S V4–V5 region) revealed a pronounced taxonomic succession, from Chloromonas-dominated on snow to Chlainomonas-dominated assemblages on bare ice. Furthermore, mean cell diameter increased significantly (from 10.8 ± 2.0 μm to 18.1 ± 6.2 μm). Although biovolume-normalized astaxanthin density (measured via HPLC) remained statistically invariant across the melt season, cell enlargement increased per-cell pigment loads, thereby maintaining a stable bulk astaxanthin pool despite declining cell concentrations. These results demonstrate a drastic taxonomic restructuring and allometric size shift during the snow-to-ice transition, indicating that persistent snow algae—alongside proliferating glacier algae—continue to contribute to the light-absorbing pigment pool and surface darkening throughout the melt season.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag136",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag136/9204685?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6449,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsec/fiag136"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0bab7d738551e2ac490ae6991daa15f46764a820d8d39c452813b17db200d341",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b4a1ae484d977bf602c4b72113d3e033a7e517888a0319b6ff4859e4268ffcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アラスカの氷河における雪氷移行期の紅色素藻の群落遷移と生理的変容",
+    "abstract_ja": "要旨 赤色色素を持つ雪藻は、氷河表面に頻繁にブルームし、季節的な積雪が消失した後も裸氷上で生存し続ける。しかし、この移行期における形態的変化、群集動態、および生理的適応については、十分に解明されていない。我々は、2022年の融解期におけるアラスカ州グルカナ氷河の赤色雪藻について、細胞形態、群集構造、および色素含有量の変化を調査した。赤色色素を持つ雪藻が積雪層で優占していたが、裸氷が露出すると大きな群集シフトが生じ、氷河藻類（Ancylonema spp.）が優占群となった。赤色色素を持つ藻類の形態組成は、雪から氷への移行過程を通じて、一貫して赤色の球状シストが優占していたが、メタバーコーディング（18S V4–V5領域）により、雪上のChloromonas優占型から裸氷上のChlainomonas優占型アセンブラージュへと、顕著な分類学的遷移が認められた。さらに、平均細胞径は有意に増大した（10.8 ± 2.0 μmから18.1 ± 6.2 μmへ）。HPLC法で測定したバイオボリューム正規化アスタキサンチン密度は、融解期を通じて統計的に不変であったが、細胞の大型化が細胞あたりの色素負荷量を増加させ、その結果、細胞濃度の低下にもかかわらず、バルクのアスタキサンチンプールが安定的に維持された。これらの結果は、雪から氷への移行期における劇的な分類学的再構成とアロメトリックサイズのシフトを示しており、生存し続ける雪藻が、増殖する氷河藻類とともに、融解期を通じて光吸収色素プールと表面の暗色化に寄与し続けていることを示唆している。"
+  },
+  {
+    "id": "10.1093/femsle/fnag144",
+    "title": "Neutral integration sites for stable gene expression in Methanococcus maripaludis JJ",
+    "abstract": "AbstractMethanogens are major producers of the potent greenhouse gas methane and key players in the global carbon cycle. Hydrogenotrophic methanogens are utilized for biomethanation and are promising host organisms for engineered biocatalytic CO2 conversions to value-added products, owing to their ability to fix CO2 via their energy metabolism. Methanococcus maripaludis strain JJ is currently the model methanogen where genetic manipulations can be most efficiently performed, facilitating studies of archaeal genetics, physiology and enzymology. Integrating multiple genes into the chromosome, however, requires the existence of neutral sites for stable genomic integration. Our aim was to identify sites that enable stable gene expression without altering the physiology of M. maripaludis. To this end, we integrated a β-glucuronidase (EC 3.2.1.31) reporter gene at different genomic loci using a CRISPR/Cas12a-based genome editing tool. We identified seven suitable genomic sites that were edited efficiently and did not alter the growth of M. maripaludis JJ on either formate or H2 and CO2 as substrates. The inserted reporter gene was reliably expressed at comparable levels for all sites. To support future metabolic engineering in M. maripaludis, we provide CRISPR/Cas12a plasmid and repair suicide vector maps for each site.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag144",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag144/9204666?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "methanogen",
+        "methanogens"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6451,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsle/fnag144"
+    ],
+    "translation": {
+      "title": {
+        "hash": "466a9962322d20e15d17d99cb73004588ed02216d5f2796c87e342338f813e35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "71618564bb4014b4d15ce2afe6b1f79490a38a6b6994038e4f63c70e7b3bcc6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:34:25.024329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Methanococcus maripaludis JJにおける安定な遺伝子発現のための中立的統合部位",
+    "abstract_ja": "要旨メタン生成菌は、強力な温室効果ガスであるメタンの主要な産生源であり、地球規模の炭素循環において重要な役割を担っている。水素栄養性メタン生成菌はバイオメタン化に利用されており、エネルギー代謝を介してCO2を固定する能力を有することから、付加価値産物への工学的生物触媒CO2変換における有望な宿主生物である。Methanococcus maripaludis JJ株は現在、遺伝子操作を最も効率的に実施できるモデルメタン生成菌であり、古細菌の遺伝学、生理学、および酵素学の研究を促進している。しかし、複数の遺伝子を染色体に組み込むには、安定したゲノム組み込みのための中立部位の存在が必要である。本研究の目的は、M. maripaludisの生理機能を変化させることなく、安定した遺伝子発現を可能にする部位を同定することであった。この目的のため、CRISPR/Cas12aベースのゲノム編集ツールを用いて、異なるゲノム座位にβ-グルクロニダーゼ（EC 3.2.1.31）レポーター遺伝子を組み込んだ。その結果、効率的に編集され、かつギ酸またはH2およびCO2を基質とした場合のM. maripaludis JJの増殖に影響を与えない7つの適切なゲノム部位を同定した。挿入されたレポーター遺伝子は、すべての部位において同等のレベルで安定的に発現した。M. maripaludisにおける今後の代謝工学を支援するため、各部位のCRISPR/Cas12aプラスミドおよび修復自殺ベクターマップを提供する。"
   }
 ]
