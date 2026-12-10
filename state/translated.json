@@ -388101,5 +388101,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ProFinder：非モデル種における遺伝的ツール開発に向けた、細菌系統樹全域にわたる候補構成プロモーターの予測",
     "abstract_ja": "非モデル細菌における信頼性の高い構成的プロモーターが不足しており、これが遺伝的ツール開発のボトルネックとなっている。既存の計算論的プロモーター予測手法は、モデルとなるガンマプロテオバクテリアを用いて学習されており、系統的に遠縁な、あるいは組成的に非典型的なゲノムでは性能が低下する。本研究では、プロモーター予測のために生物学的知見に基づく3つの基準――保存された98遺伝子の構成的マーカーパネル、経験的に導出された遺伝子間探索ウィンドウ、および多様な系統から構築された72モチーフからなるσ70モチーフカタログ――を統合した計算手法「ProFinder」を提案する。入力となる細菌アセンブリから、ProFinderは推定構成的プロモーターの順位付きショートリストを返す。本手法は全ゲノム分類器と同等の精度を示し、GCの極端な値に対してもより頑健である。名称が付与された149の門にわたる56 700の細菌ゲノムに適用したところ、ProFinderは99.998%の確率で候補プロモーターを検出し、細菌系統樹全体にわたる遺伝的ツール開発を加速させる、事前計算済みの構成的プロモーター部位の汎細菌カタログを提供した。ProFinderは https://services-ab.cs.uni-tuebingen.de/profinder/ から利用可能である。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.006",
+    "title": "Bile acids balance the gut microbiota",
+    "abstract": "Bile acids in the gut contribute to digestion and signaling and have the potential to affect the population balance of bacteria. In this issue, Hasegawa et al. show that a family of bile acid-modifying enzymes favor expansion of gut commensals and prevent colonization by the pathogen vancomycin-resistant Enterococcus faecalis.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.006",
+    "date": "2026-12-09",
+    "authors": "Holly R. Neubauer, Peter T. McKenney",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00470-1?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6501,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.006"
+    ],
+    "translation": {
+      "title": {
+        "hash": "48ca950043d9111458b0915dc803976e1a4edbcfd8e4a7e95a2f76b797ece1d3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6be871c23c12ce4d4c7ca06de1bf73db06d92cd162911ef5b50181bb4a03b688",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胆汁酸は腸内細菌叢のバランスを整える。",
+    "abstract_ja": "腸内の胆汁酸は消化やシグナル伝達に寄与し、細菌叢のバランスに影響を及ぼす可能性がある。本号において、Hasegawaらは、胆汁酸修飾酵素ファミリーが腸内常在菌の増殖を促進し、病原体であるバンコマイシン耐性Enterococcus faecalisの定着を抑制することを明らかにした。"
+  },
+  {
+    "id": "10.1186/s40168-026-02605-4",
+    "title": "Hypoxia-associated gut microbiota contributes to cognitive impairment through imidazole propionate–I1R signaling",
+    "abstract": "Background\n                     Although hypoxia (HYP) is a major contributor to cognitive impairment (CI), current prevention and intervention strategies still focus predominantly on classical neurological risk factors, leaving this pathogenic mechanism insufficiently understood and poorly targeted. While the gut microbiome has emerged as a potential mediator of systemic dysfunction, the specific microbial functions and metabolites that mechanistically link HYP-associated dysbiosis to CI remain unclear. Here, we assessed how the HYP-associated gut microbiome contributes to cognitive decline.\n                  \n                     Results\n                     We identified a HYP-remodeled gut microbial community characterized by increased abundance of Muribaculum intestinale and elevated levels of imidazole propionate (ImP), a microbial metabolite generated from urocanate by urocanate reductase (UrdA). Administration of live M. intestinale or Escherichia coli heterologously expressing UrdA increased systemic and hippocampal tissue ImP levels and induced cognitive deficits accompanied by hippocampal neuronal injury. Complementary UrdA loss-of-function experiments in the heterologous E. coli system further supported a functional contribution of UrdA-associated ImP production to these phenotypes. We further found that neuronal I1R/NISCH signaling contributes to the cognitive and neuronal effects of ImP, as pharmacological I1R blockade and neuron-targeted Nisch knockdown attenuated ImP-associated CI. Mechanistically, ImP was associated with PLA2G10 upregulation, altered phospholipid profiles, lipid peroxidation, and ferroptotic neuronal injury.\n                  \n                     Conclusions\n                     Overall, our findings support an association between the functional output of a HYP-associated gut microbial community and neuronal injury, highlight a potential contribution of M. intestinale-associated ImP production and I1R signaling to HYP-associated cognitive decline, and provide a framework for further investigation of microbiome- and metabolite-based biomarkers and therapeutic strategies for CI.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02605-4",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02605-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6505,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1186/s40168-026-02605-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2e02d9f58994acc4bbe450e2f700ef5b5bb87c659324da640fc25da1aebd77b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7ae97ba07f0237f9f6fa236c5ef23504af9de1ec84c668225cee03c1d1537d93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "低酸素関連腸内細菌叢は、イミダゾールプロピオン酸–I1Rシグナル伝達を介して認知機能障害に寄与する。",
+    "abstract_ja": "背景\n                     低酸素症（HYP）は認知機能障害（CI）の主要な要因であるが、現在の予防および介入戦略は依然として主に古典的な神経学的リスク因子に焦点を当てており、この病態形成メカニズムは十分に解明されておらず、標的化も不十分である。腸内細菌叢は全身性機能不全の潜在的な媒介因子として浮上しているが、HYP関連のディスバイオーシスをCIに機序的に結びつける特定の微生物機能および代謝物は依然として不明である。本研究では、HYP関連の腸内細菌叢が認知機能低下にどのように寄与するかを評価した。\n                  \n                     結果\n                     我々は、Muribaculum intestinaleの存在量増加と、ウロカネート還元酵素（UrdA）によってウロカネートから生成される微生物代謝物であるイミダゾールプロピオン酸（ImP）のレベル上昇を特徴とする、HYPによってリモデリングされた腸内微生物群集を同定した。生きたM. intestinaleまたはUrdAを異種発現させたEscherichia coliを投与すると、全身および海馬組織のImPレベルが上昇し、海馬ニューロン損傷を伴う認知機能障害が誘発された。異種E. coli系における相補的なUrdA機能喪失実験により、これらの表現型に対するUrdA関連ImP産生の機能的寄与がさらに裏付けられた。さらに、薬理学的I1R遮断およびニューロン標的型NischノックダウンがImP関連CIを軽減したことから、ニューロンのI1R/NISCHシグナル伝達がImPの認知およびニューロンへの影響に寄与していることが判明した。機序的には、ImPはPLA2G10の発現上昇、リン脂質プロファイルの変化、脂質過酸化、およびフェロトーシスによるニューロン損傷に関連していた。\n                  \n                     結論\n                     全体として、我々の知見は、HYP関連の腸内微生物群集の機能的出力とニューロン損傷との関連性を支持し、M. intestinale関連のImP産生およびI1Rシグナル伝達がHYP関連の認知機能低下に寄与する可能性を浮き彫りにするとともに、CIに対する微生物叢および代謝物ベースのバイオマーカーおよび治療戦略のさらなる検討のための枠組みを提供するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004145",
+    "title": "Dynamic binding to proteoglycans in airway epithelium drives SARS-CoV-2 evolution",
+    "abstract": "by Bo Meng, Pan Liu, Mazharul Altaf, Wenrui Guo, Mark Tsz Kin Cheng, Sathuwarman Raveenthiraraj, Alice Chernaik, Tomokazu Tamura, Takasuke Fukuhara, Frank McCaughan, Xiangxi Wang, Ravindra K. Gupta\n\nDiverse viruses have explored ubiquitously expressed proteoglycans as attachment factors for cell entry, leading to tropism expansion. SARS-CoV-2 has evolved multiple positively charged residues over the course of the pandemic, some of which coincide with the heparan sulfate (HS) binding site on spike, including a pocket at N354 that is modified by the K356T mutation via N354-linked glycosylation. Convergent evolution at K356T has occurred across the global SARS-CoV-2 phylogeny. BA.2.86 subvariants have dominated globally for 3 years and therefore BA.2.86 must have critical features for adaptation to infection and transmission. Here we found that despite a more rapid and pronounced replication than early VOCs, Omicron BA.2.86 (bearing K356T) has become susceptible to trapping by surface proteoglycans in the airway epithelium due to higher spike-HS binding affinity, thereby limiting infection. K356T spike synergises with ACE2 binding and augments virus entry in low-ACE2 expressing cells. However, when ACE2 is abundant, HS becomes inhibitory; this is mitigated by rapid TMPRSS2-dependent fusion of viral and cell membranes during entry through K356T. Our study reveals context-dependent roles of HS in orchestrating the intricate interplay between viral glycoprotein and proteinaceous receptors that together dictate entry efficiency, tissue tropism and potentially human-to-human transmission.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004145",
+    "date": "2026-12-09",
+    "authors": "Ravindra K. Gupta",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004145",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6507,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1371/journal.pbio.3004145"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1dbaec12556558f71a12fefb86317b5ccfdd0f87786e47f0f1b0a84571aa99f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e5183a8e2ca74409d1f852a9c919add55c59b7ca353c1cf5f16e966d12a717cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "気道上皮のプロテオグリカンへの動的結合がSARS-CoV-2の進化を駆動する",
+    "abstract_ja": "Bo Meng, Pan Liu, Mazharul Altaf, Wenrui Guo, Mark Tsz Kin Cheng, Sathuwarman Raveenthiraraj, Alice Chernaik, Tomokazu Tamura, Takasuke Fukuhara, Frank McCaughan, Xiangxi Wang, Ravindra K. Gupta 著\n\n多様なウイルスが、細胞侵入の付着因子として遍在的に発現するプロテオグリカンを利用しており、それがトロピズムの拡大をもたらしている。SARS-CoV-2はパンデミックの過程で複数の正電荷残基を進化させており、その一部はスパイクのヘパラン硫酸（HS）結合部位と一致している。これには、N354-連結型糖鎖付加によるK356T変異で修飾されたN354部位のポケットが含まれる。K356Tにおける収斂進化は、世界的なSARS-CoV-2系統樹全体にわたって起こっている。BA.2.86亜系統は3年間にわたり世界的に優勢であり、したがってBA.2.86は感染および伝播への適応に不可欠な特徴を備えているに違いない。本研究では、初期のVOCよりも迅速かつ顕著な複製を行うにもかかわらず、オミクロン株BA.2.86（K356T保有株）はスパイク-HS結合親和性が高いため、気道上皮の表面プロテオグリカンによる捕捉を受けやすくなり、それによって感染が制限されることを見出した。K356TスパイクはACE2結合と相乗的に作用し、低ACE2発現細胞におけるウイルス侵入を増強する。しかし、ACE2が豊富に存在する場合、HSは阻害的に作用する。これは、K356Tを介した侵入時に、ウイルス膜と細胞膜がTMPRSS2依存的に迅速に融合することで緩和される。本研究は、ウイルス糖タンパク質とタンパク質性受容体との間の複雑な相互作用を制御するHSの文脈依存的な役割を明らかにするものであり、これらの相互作用が一体となって、侵入効率、組織トロピズム、および潜在的なヒト間伝播を決定づけている。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag307",
+    "title": "Pseudomonas aeruginosa-specific quorum sensing inhibitor alters interactions with other microbial species and prevents autolysis",
+    "abstract": "AbstractAntivirulence agents are emerging as a promising anti-infective treatment strategy that reduces virulence without affecting bacterial viability. How these compounds affect bacterial ecology and interactions in polymicrobial infections remains little understood. Here, we investigate the use of a previously described compound to modulate interspecies antagonism, survival of antibiotic exposure, and autolysis. The compound is specific to Pseudomonas aeruginosa and targets the Pseudomonas quinolone signal (PQS) quorum sensing system, which is a key regulator of bacterial virulence impacting also interspecies interactions and lysis. Our transcriptomic and metabolomic analyses revealed reduced expression of genes and metabolites involved in microbial interactions. PQS inhibition decreased the ability of P. aeruginosa to inhibit co-occurring microorganisms, including Staphylococcus aureus, and reduced S. aureus survival of antibiotic exposure by blocking secondary metabolites such as 4-hydroxy-2-heptylquinoline-N-oxide (HQNO). In addition, inhibitor treatment reduced autolysis in P. aeruginosa. Together, these findings show that targeting the PQS system reshapes microbe-microbe interactions and bacterial autolysis, highlighting broader ecological effects of targeted antivirulence therapies for polymicrobial communities. These insights will inform the future development of pharmacological interventions for mixed microbial communities across ecosystems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag307",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag307/9204692?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6446,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismejo/wrag307"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64821c7b06ccd24eb0cd3606db7081354545f76d657c878d3b73c4aec3cf7be3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "65f6ffdf3f0d4cc8305a907b453868f8dcb8f942d00adef5c0a605170efa4451",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:46:10.602606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "緑膿菌特異的クオラムセンシング阻害剤は、他の微生物種との相互作用を変化させ、自己融解を抑制する。",
+    "abstract_ja": "要旨抗ウイルス性抗原活性阻害剤は、細菌の生存能に影響を与えることなく病原性を低減させる、有望な抗感染症治療戦略として台頭しつつある。これらの化合物が細菌の生態や多菌種感染症における相互作用にどのような影響を及ぼすかについては、依然として十分に解明されていない。本研究では、既報の化合物を用いて、種間拮抗作用、抗生物質曝露時の生存、および自己融解を調節する作用について検討した。この化合物はPseudomonas aeruginosaに特異的であり、種間相互作用や溶菌にも影響を及ぼす細菌の病原性の主要な調節因子であるPseudomonas quinolone signal (PQS) クオラムセンシング系を標的とする。トランスクリプトーム解析およびメタボローム解析の結果、微生物間相互作用に関与する遺伝子および代謝物の発現低下が認められた。PQSの阻害は、Staphylococcus aureusを含む共存微生物に対するP. aeruginosaの抑制能を低下させ、4-ヒドロキシ-2-ヘプチルキノリン-N-オキシド (HQNO) などの二次代謝物を遮断することで、抗生物質曝露時におけるS. aureusの生存率を低下させた。さらに、阻害剤処理はP. aeruginosaの自己融解を減少させた。以上の知見を総合すると、PQS系を標的とすることで微生物間相互作用および細菌の自己融解が再編成されることが示され、多菌種群集に対する標的型抗ウイルス性抗原活性阻害療法のより広範な生態学的効果が浮き彫りとなった。これらの知見は、生態系全体における混合微生物群集に対する薬理学的介入の今後の開発に資するものである。"
   }
 ]
