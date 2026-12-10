@@ -387526,5 +387526,277 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "後方視的観察研究による雇用主コホートにおける腸内細菌叢、遺伝的リスク、および肥満の関連",
     "abstract_ja": "肥満は、遺伝的要因と腸内細菌叢の要因の双方によって形成される複雑な代謝性疾患であり、健康および経済面に重大な影響を及ぼす。自己保険加入の雇用主コホートを対象とした本観察的横断研究では、腸内細菌叢および宿主の遺伝データを統合し、肥満に関連する微生物学的および遺伝学的シグネチャーを同定した。腸内細菌叢プロファイル（n = 3,283）およびポリジェニックスコア（PGS; n = 2,851）について、BMIとの関連を解析した。回帰モデルを用いて、48の細菌分類群と35のPICRUSt2推論に基づく微生物代謝経路を同定し、それらの存在量がベースラインBMIと有意に関連していることを示した［局所偽発見率（lfdr） < 0.05］。BMIと負の関連を示した分類群には、Oscillospiraceae（β = −0.00995, 95% CI −0.0133 to −0.00656, lfdr = 2.9 × 10−7）およびUCG-005（β = −0.0147, 95% CI −0.0194 to −0.00989, lfdr = 1.5 × 10−7）が含まれていた一方、Lachnoclostridium（β = 0.0120, 95% CI 0.00867–0.0154, lfdr = 1.4 × 10−10）およびDorea（β = 0.00958, 95% CI 0.00605–0.0131, lfdr = 2.6 × 10−6）は正の関連を示した。推論された経路の中では、アルギニン分解IIIがBMIと最も強い負の関連を示した（β = −0.0196, 95% CI −0.0245 to −0.0147, lfdr = 2.1 × 10−12）。縦断的データ（n = 176）では、微生物学的特徴の変化はBMIの変化と有意な関連を示さなかった。検討した105のポリジェニックスコアのうち、BMI PGSのみがベースラインBMIと関連していた（β = 0.021, 95% CI 0.016–0.026, p = 5.1 × 10−15, lfdr = 2.1 × 10−11）。BMI PGSに限定した探索的交互作用解析では、Eisenbergiellaの存在量がBMI PGSと負の交互作用を示した（β = −0.99, 95% CI −1.52 to −0.46, p = 2.5 × 10−4, lfdr = 0.023）。BMI PGSとBMIの正の関連は、Eisenbergiellaの存在量が多い参加者においてより弱かった。これらの知見は、遺伝的要因と腸内細菌叢組成がそれぞれBMIと関連していることを裏付けるものであり、遺伝的リスクとBMIの関連が細菌叢組成によって異なるという仮説を提起する。横断的な細菌叢－BMI関連は、複数の潜在的な交絡因子を調整しても頑健であり、探索的交互作用を含むすべての関連は観察的なものであるため、独立した検証が必要である。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.013",
+    "title": "Electrifying the gut",
+    "abstract": "In this issue of Cell Host & Microbe, Zeng et al. report that vagus nerve stimulation remodels the microbiota of patients with drug-resistant epilepsy, enriching Akkermansia muciniphila and redistributing butyrate between the lumen and circulation. In mice, these microbes and metabolites reduce seizures, and their effects require intact vagal signaling.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.013",
+    "date": "2026-12-09",
+    "authors": "Virginie Mansuy-Aubert",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00477-4?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6499,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.013"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36ba223229719744a715848327c75c1746e51999f802ca0f339f1400285fc8fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "88b511d22349096fbe717ae2f262fab898c4de02b7fce8e9c0a48c3fb857bf88",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸を活性化する",
+    "abstract_ja": "『Cell Host & Microbe』誌の本号において、Zengらは、迷走神経刺激が薬剤耐性てんかん患者の微生物叢をリモデリングし、Akkermansia muciniphilaを増多させるとともに、管腔と循環の間で酪酸の再分配を引き起こすことを報告している。マウスにおいて、これらの微生物および代謝物は発作を軽減し、その効果には正常な迷走神経シグナル伝達が不可欠である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1962018",
+    "title": "The calcium channel TRPV4 and its role in infection immunity",
+    "abstract": "Transient receptor potential vanilloid-type 4 (TRPV4) cationic ion channel, a member of the TRP channel family, is predominantly expressed in various organ specific immune cells in all mammalian species. Ion channels maintain cellular Ca2+ homeostasis in response to changes in exogenous conditions such as temperature, mechanical stress, osmolarity, lipid mediator levels, and pH. Among the various calcium ion channels, modulation of TRPV4 has recently been shown as an immune evasion mechanism by several pathogens such as Mycobacterium tuberculosis (Mtb). TRPV4-mediated Ca2+ levels is associated with TB disease manifestations, however underlying molecular mechanisms of interactions between TRPV4, pathogen and the immune cells are still poorly understood. TB pathogenesis is driven by the pathogen’s repertoire of immune modulation to avoid killing by host cells. Modulation of TRPV4 perturbs cytosolic Ca2+ balance during Mtb infection. Ca2+ regulates several signalling cascades to promote host immunity, however perturbation in cytosolic Ca2+ levels favours Mtb survival and persistence. In this comprehensive review, we systematically discussed the role of TRPV4 in the context of pulmonary infections with a more focus on interaction between Mtb and host immune cell, and TRPV4 as a putative target for host-directed therapies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1962018",
+    "date": "2026-12-09",
+    "authors": "Avinash Sonawane",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1962018",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6456,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.3389/fmicb.2026.1962018"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1da4fb1ecc1c57d7a367ae7488e849c3142968a56763a5d80a8c37d08495ddbd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e4981ac03138c210ab6ac6e63c23a4cab64a46d1f263e947c58f96e9874dcdf3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カルシウムチャネルTRPV4と感染免疫におけるその役割",
+    "abstract_ja": "TRPチャネルファミリーの一員である一過性受容体電位バニロイド型4（TRPV4）カチオン性イオンチャネルは、すべての哺乳類種において、各種臓器特異的な免疫細胞に主に発現している。イオンチャネルは、温度、機械的ストレス、浸透圧、脂質メディエーター濃度、およびpHといった外因性条件の変化に応じて、細胞内のCa2+恒常性を維持する。さまざまなカルシウムイオンチャネルの中でも、近年、結核菌（Mtb）などの複数の病原体による免疫逃避機構として、TRPV4の調節が示されている。TRPV4を介したCa2+濃度は結核の病態発現に関連しているが、TRPV4、病原体、および免疫細胞間の相互作用の根底にある分子メカニズムについては、依然として十分に解明されていない。結核の病態形成は、宿主細胞による殺傷を回避するための病原体の免疫調節レパートリーによって駆動される。TRPV4の調節は、Mtb感染時に細胞質Ca2+バランスを乱す。Ca2+は宿主免疫を促進する複数のシグナル伝達カスケードを調節するが、細胞質Ca2+濃度の乱れはMtbの生存と持続性に有利に働く。本包括的レビューでは、肺感染症におけるTRPV4の役割について、特にMtbと宿主免疫細胞との相互作用、および宿主指向性療法の推定標的としてのTRPV4に焦点を当てて体系的に考察する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag359",
+    "title": "A mass-transfer-constrained thermodynamic model reveals how fluid flow reshapes interspecies electron transfer during syntrophic propionate oxidation",
+    "abstract": "AbstractSyntrophic propionate oxidation in methanogenic environments depends on interspecies electron transfer via hydrogen and formate, yet the physical factors governing the relative use of these electron carriers remain poorly understood. Here, we investigated how fluid flow reshapes electron-transfer energetics and pathway expression in the obligately syntrophic propionate oxidizer Pelotomaculum schinkii grown in coculture with Methanospirillum hungatei. We combined coculture physiology, transcriptomics, and a mass-transfer-constrained thermodynamic model to estimate H₂ and formate concentrations near the P. schinkii cell surface and calculate the Gibbs free-energy changes associated with H₂- and formate-mediated propionate oxidation under different mixing conditions. Under the unmixed condition, formate-mediated propionate oxidation was thermodynamically more favourable than the H₂-mediated pathway, consistent with elevated expression of genes involved in formate production. Mixing altered both process energetics and gene expression. H₂-mediated propionate oxidation was more sensitive to mixing than the formate-mediated pathway. The expression of major hydrogenases and formate dehydrogenases closely tracked these pathway-specific energetic shifts. The relative use of formate- and H₂-mediated electron transfer by syntrophs also varied in anaerobic digesters. Together, these findings provide new insights into syntrophic propionate degradation and its thermodynamic constraints.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag359",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag359/9204568?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogenic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6447,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag359"
+    ],
+    "translation": {
+      "title": {
+        "hash": "840f42eda1b2d0c63690d5ae714e16ed4022bbc69fb5f204a0ce32580431bc05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ec847eacbe5b3c87505d536a4f1b1a8f18f36b7462ef14272451ac030bf6f883",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "物質移動制約熱力学モデルが明かす、共生的プロピオン酸酸化における流体流れが種間電子移動を変容させる仕組み",
+    "abstract_ja": "要旨 メタン生成環境における共生型プロピオン酸酸化は、水素およびギ酸を介した種間電子伝達に依存しているが、これらの電子キャリアの相対的な利用を支配する物理的要因については十分に解明されていない。本研究では、Methanospirillum hungateiとの共培養で生育させた絶対共生型プロピオン酸酸化菌Pelotomaculum schinkiiにおいて、流体の流れが電子伝達のエネルギー論および経路発現をどのように変化させるかを検討した。共培養生理学、トランスクリプトミクス、および物質移動制約熱力学モデルを組み合わせて、P. schinkii細胞表面近傍のH₂およびギ酸濃度を推定し、異なる混合条件下におけるH₂およびギ酸介在性プロピオン酸酸化に伴うギブス自由エネルギー変化を算出した。非混合条件下では、ギ酸介在性プロピオン酸酸化はH₂介在性経路よりも熱力学的に有利であり、これはギ酸産生に関与する遺伝子の発現亢進と一致していた。混合は、プロセスのエネルギー論と遺伝子発現の双方を変化させた。H₂介在性プロピオン酸酸化は、ギ酸介在性経路よりも混合の影響を受けやすかった。主要なヒドロゲナーゼおよびギ酸脱水素酵素の発現は、これらの経路特異的なエネルギー論的シフトに密接に連動していた。また、嫌気性消化菌においても、共生菌によるギ酸介在性およびH₂介在性電子伝達の相対的な利用は異なっていた。以上の知見を総合すると、共生型プロピオン酸分解とその熱力学的制約に関する新たな知見が得られる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1128/jb.00310-26",
+    "title": "Bacterial adaptation is associated with tryptophan metabolism and persistence of nontypeable <i>Haemophilus influenzae</i>.",
+    "abstract": "Bacterial adaptation to the nutritional environment of the host is critical for infection. We hypothesize that responses to nutrient stress through microevolution enhance invasion, intracellular bacterial community (IBC) formation, and persistence of nontypeable Haemophilus influenzae (NTHI). We previously identified a mutant that arose during prolonged nutrient deprivation and exhibited in vitro persistence and increased IBC formation during experimental otitis media (OM). A single mutation in the gene encoding cyclic AMP phosphodiesterase reprioritizes NTHI metabolism during biofilm growth in this evolved strain with a significant increase in all proteins involved in tryptophan biosynthesis. Given the importance of tryptophan and tryptophan metabolites in host immunity and bacterial virulence, we evaluated the contribution of tryptophan biosynthesis and import on NTHI pathogenesis. Through mutational analyses, NTHI viability in vitro is dependent on tryptophan biosynthesis but independent of tryptophan import. We also observed decreased persistence of IBCs in the absence of tryptophan biosynthesis. In an experimental model of OM, both tryptophan biosynthesis and import mutant strains demonstrated increased fitness compared to the parental strain. The NTHI trp operon has a distinct organization from Escherichia coli and contains an ortholog of ydfG, an NADP-dependent 3-hydroxyl acid dehydrogenase, that contributes to oxidative stress resistance. This ydfG ortholog exhibits greater frequency in mucosal-associated NTHI strains, as compared with commensal or invasive strains. Understanding the underlying mechanisms that NTHI use to respond and survive within the host environment, particularly tryptophan biosynthesis, will inform the development of therapeutics to attenuate current NTHI infections and limit recurrent episodes of OM.IMPORTANCEBacteria exquisitely adapt to environmental cues to survive and, in some cases, cause disease. We observed that bacteria starved for heme-iron evolve to increase the expression of tryptophan biosynthesis genes. We determined that loss of tryptophan biosynthesis decreased intracellular bacterial survival. In an experimental model of middle ear infection, both tryptophan biosynthesis and import mutant strains demonstrated increased fitness compared to the parental strain. We determined that the organization of tryptophan biosynthesis and transport genes is distinct and contains a gene that encodes a protein that contributes to oxidative stress resistance. This gene exhibits greater frequency in mucosal-associated NTHI strains, as compared with commensal or invasive strains. These data reveal coordination of tryptophan metabolism with oxidative stress resistance for bacterial persistence.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00310-26",
+    "date": "2026-11-10",
+    "authors": "Majumdar A, Harrison A, Williams EM, Mell JC, Jennings RN, Justice SS, Mason KM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007048",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43007048",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5408,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1128/jb.00310-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d8916fab6733a4c9efcf67c02373be2878281b0edbf023bad4deff3746ba1653",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "03bcdbd7c693a5a7db1277d0673dadfc9cc138683673173496d17fda894aa9f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:40:32.421049+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌の適応は、トリプトファン代謝および型別不能な<i>Haemophilus influenzae</i>の持続性と関連している。",
+    "abstract_ja": "細菌が宿主の栄養環境に適応することは、感染において極めて重要である。我々は、微生物進化を通じた栄養ストレスへの応答が、非型別化インフルエンザ菌（NTHI）の侵入、細胞内細菌群集（IBC）の形成、および持続性を促進するという仮説を立てている。我々は以前、長期の栄養欠乏下で出現し、実験的中耳炎（OM）においてin vitroでの持続性とIBC形成の亢進を示す変異株を同定した。サイクリックAMPホスホジエステラーゼをコードする遺伝子の単一変異により、この進化株ではバイオフィルム増殖時のNTHI代謝の優先順位が再設定され、トリプトファン生合成に関与するすべてのタンパク質が有意に増加した。トリプトファンおよびその代謝物が宿主の免疫および細菌の病原性において重要であることを踏まえ、我々はトリプトファン生合成および取り込みがNTHIの病原性に及ぼす寄与を評価した。変異解析の結果、in vitroにおけるNTHIの生存能はトリプトファン生合成に依存するが、トリプトファン取り込みには依存しないことが明らかになった。また、トリプトファン生合成がない場合、IBCの持続性が低下することも観察された。OMの実験モデルにおいて、トリプトファン生合成および取り込みの両方の変異株は、親株と比較して適応度の向上を示した。NTHIのtrpオペロンは大腸菌（Escherichia coli）とは異なる構造を持ち、酸化ストレス耐性に寄与するNADP依存性3-ヒドロキシ酸脱水素酵素であるydfGのオルソログを含んでいる。このydfGオルソログは、常在菌株や侵襲性株と比較して、粘膜関連NTHI株においてより高い頻度で認められる。NTHIが宿主環境内で応答し生存するために用いる根本的なメカニズム、特にトリプトファン生合成を理解することは、現在のNTHI感染を軽減し、OMの再発を制限するための治療薬の開発に寄与するであろう。重要性細菌は生存のために環境シグナルに極めて精緻に適応し、場合によっては疾患を引き起こす。我々は、ヘム鉄を欠乏した細菌がトリプトファン生合成遺伝子の発現を亢進させるように進化することを観察した。トリプトファン生合成の喪失が細胞内細菌の生存率を低下させることを明らかにした。中耳炎の実験モデルにおいて、トリプトファン生合成および取り込みの両方の変異株は、親株と比較して適応度の向上を示した。トリプトファン生合成および輸送遺伝子の構造は異なり、酸化ストレス耐性に寄与するタンパク質をコードする遺伝子を含んでいることを明らかにした。この遺伝子は、常在菌株や侵襲性株と比較して、粘膜関連NTHI株においてより高い頻度で認められる。これらのデータは、細菌の持続性において、トリプトファン代謝と酸化ストレス耐性が協調的に機能していることを明らかにしている。"
   }
 ]
