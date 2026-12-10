@@ -390400,5 +390400,151 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "双方向クロマチン機構、ヒストンパラログの用量遷移、および127ゲノムにわたる前真核生物のゲノム内構造",
     "abstract_ja": "$sim$10--11~bpのB-DNAヘリックスリピート近傍における周期的なヌクレオチド振動は40年にわたり研究されてきたが、単一チャネルのパワースペクトルとジヌクレオチド自己相関は、タンパク質の両親媒性$\\alpha$-ヘリックス（$sim$3.6~aa/ターン $times$ 3~bp $= 10.8$~bp）と、クロマチンタンパク質周囲または超らせん状態のヌクレオイド周囲のDNA機械的屈曲とを混同している。本研究では、4チャネルのヌクレオチド交差スペクトル行列を、リピートウィンドウのトリミングを施したGC層別解析マルコフ-1ヌルモデル（弱/強（$mathrm{WS}$、逆相補体）、プリン/ピリミジン（$mathrm{RY}$、RC-奇数）、ケト/アミノ（$mathrm{KM}$、RC-奇数））で正規化した正確なフルランク化学基底へと投影し、これを127個の完全なゲノムおよび染色体スケールゲノム（古細菌59種、シアティングヒストンを含む細菌38種、レプトスピラ科、シアノバクテリア、プランクトミケトータ、アルファプロテオバクテリアの捕食性生活様式制御因子、およびクレード一致の姉妹対照群、巨大DNAウイルス16種、真核生物6種、アルベオラータ8種）にわたる、遺伝子ごとのアミノ酸保存型モノコドンおよびジコドン保存型同義文字シャッフル、ならびにATGアライメント済みメタジーンプロファイリングと組み合わせる。全ドメインにおいて、同義文字シャッフルは$mathrm{RY}$がタンパク質$\\alpha$-ヘリックスを分離すること（80--101%保持）を証明する一方、$mathrm{WS}$は9.8--10.6~bpにおいて、ウォブルコドン位置に多重化されたDNAレベルのクロマチン力学コードを分離する。6つの知見が統一的な枠組みを確立する。第一に、全59種の古細菌にわたる公式Pfam HMMER3（texttt{PF00125}, texttt{PF00808}, texttt{PF09123}; キュレート済みtexttt{--cut_ga}閾値）によるプロテオームプロファイリングにより、鋭いtextbf{ヒストンパラログ用量遷移が$n_{mathrm{hist}} ge 2$}が明らかになった。単一ヒストン古細菌（$n=1$, $N=16$, すべてのThaumarchaeota、Thorarchaeia、Odinarchaeiaを含む）では、ヒストンコドン適応の中央値が低く（35.6パーセンタイル）、$mathrm{WS}_{10} = +2.7%$という平坦な中央値を示した（$n=0$, $N=18$, $+4.5%$に相当）。一方、$n_{mathrm{hist}} ge 2$（$N=25$）は高い発現（80--99パーセンタイル）と漸進的な10~bpインプリント（$n=2$で$+14.1%$, $n=3$で$+17.4%$, $n ge 4$で$+38.1%$; Spearman $rho = +0.812$, $p = 1.17 times 10^{-10}$; $Deltamathrm{WS}_{10}$ $rho = +0.829$, $p = 2.14 times 10^{-11}$）を示した。第二に、剪定された公式textbf{GTDB Release 226 texttt{ar53}}の非円形PGLSと組み合わせた53マーカー最大尤度古細菌系統樹（$n=56$固有種、アライメント済みK2P 16S非クロック隣接結合で検証済み、$n=55$）は、超高温好熱性（負の条件付き効果、$beta = -9.1%$）を否定し、Pfamヒストン用量 $log(1+n_{mathrm{hist}})$ が$mathrm{WS}_{10}$の支配的な予測因子であること（GTDB Pagel-ML $p = 4.26 times 10^{-8}$; Ornstein--Uhlenbeck+nugget $p = 3.24 times 10^{-8}$）、同義的な$Deltamathrm{WS}_{10}$（$p = 2.26 times 10^{-8}$）、およびウォブル$mathrm{pos3}$（$p = 7.19 times 10^{-7}$）であることを立証した。第三に、15種の古細菌（Hocher et~al. 2022）の質量分析プロテオミクスによる直接的な検証により、$mathrm{WS}_{10}$（$r = +0.812$, $p = 2.33 times 10^{-4}$）、$Deltamathrm{WS}_{10}$（$r = +0.780$）、およびヒストンCAI（$r = +0.945$, $p = 1.16 times 10^{-7}$）がin vivoのヒストン存在量を追跡していることが確認された。これらは厳密に$n = 10$のヒストン陽性種（$mathrm{WS}_{10}$ $r = +0.806$, $p = 4.82 times 10^{-3}$; $Deltamathrm{WS}_{10}$ $r = +0.810$, $p = 4.47 times 10^{-3}$; GC制御のOLS vs. 12 H$-$細菌, $p = 1.34 times 10^{-4}$）内に留まっている。一方、中温性のクラウンAsgard古細菌（Heimdallarchaeia, Hodarchaeales, Lokiarchaeia; Pfamパラログ6種, $mathrm{WS}$ピーク $+56.5%$から$+104.8%$）は、真核生物形成前に高用量のクロマチン化を超高温好熱性と切り離していた。第四に、textbf{細菌の直線状DNAシアティングヒストンは10~bpコードの符号を反転させる}。4属にわたる7種のBdellovibrionota（textit{Bdellovibrio}, textit{Halobacteriovorax}, textit{Bacteriovorax}, textit{Peredibacter}; すべて7/7がギャップ付きアライメントにより保存されたHBbヒストンフォールドをコード）において、長距離同義文字選択が10.0--10.5~bpにアンフランク正規化されたtextbf{反曲率スペクトルノッチ}を刻み込む（中央値 $mathrm{WS}_{10} = -14.1%$, モノコドン $Deltamathrm{WS}_{10} = -11.6%$, textbf{ジコドン保存} $Deltamathrm{WS}_{10} = -5.3%$から$-15.6%$, $mathrm{pos3} = -6.3%$; 主要な姉妹群であるMyxococcota/Deltaproteobacteriaとは完全に分離（$p = 5.83 times 10^{-4}$, AUC $= 1.00$; GC制御のOLS vs. 12 H$-$細菌, $p = 1.34 times 10^{-4}$）し、独立したアルファプロテオバクテリアの絶対捕食者textit{Micavibrio aeruginosavorus}（$mathrm{WS}_{10} = +1.5%, Deltamathrm{WS}_{10,mathrm{dicod}} = -3.1%, 遺伝子ボディ $mathrm{WS}_{10} = 0.995$）では認められない（第五に、textbf{イントラゲノムクロマチン構造は鏡像対称性に従い、20-kbブロッククラスター化された標準誤差を伴う深層コーディング内部で直接的に確認される}。ラップア古細菌（$n_{mathrm{hist}}ge 2$）は、真核生物様のプロモーターNDR（$-44$~bp）から$+1$ジャンプ（$+0.130$ vs. $+0.025$, $p = 3.24 times 10^{-6}$）、GC+長さ制御の発現抑制勾配（部分 $t = -2.03$ vs. $-0.29$, $p = 2.36 times 10^{-5}$; リボソーム遺伝子は除去済み, $p = 2.92 times 10^{-3}$）、およびHodarchaealesにおける近位ジコドン感受性ATGロック型10.04~bp回転波（$[+30, +158)$~bp: $28.19times$; $[+30, +542)$: ジコドンシャッフル下で$10.70times$から2.65倍）をコードしている。一方、Bdellovibrionotaのシアティングヒストンは両軸を反転させる。すなわち、中性プロモーターが反曲率遺伝子ボディへと下降し（$-0.140$, GC制御 $p = 1.48 times 10^{-6}$, ジコドン調整後の同義文字ドロップ $-0.052$から$-0.103$）、発現勾配が反転している（部分 $t = +1.71$ vs. $-2.03$, $p = 6.88 times 10^{-6}$）。純粋な配列の$mathrm{WS}_{10}$を、Marinov et~al. (2025) のtexttt{bac-ATAC}およびtexttt{KAS-seq}トラック（textit{Bacteriovorax}/textit{Peredibacter} A3.12; 4.00~Mbシンテニーロック済み, 3,446遺伝子）に重ね合わせると、深層コーディング内部（あらゆる遺伝子境界から$ge 150$~bp）に厳密に制限し、GC、$mathrm{GC}^2}$、AA/TT含有量、およびゲノム位置を制御し、SEを20-kbゲノムブロックにクラスター化した場合に、正確な反転符号がin vivoで確認された。より高い$mathrm{WS}_{10}$は、texttt{bac-ATAC}においてより「オープンな」クロマチン（128ブロック: $t = +2.60$, $p = 0.010$; 3,446遺伝子, 201ブロック: $t = +2.55$, $p = 0.011$）およびより高いtexttt{KAS-seq}活性（$t = +3.02$, $p = 0.003$）を予測する。これは、マッチした深層コーディング非重複256-bpウィンドウ（20{,}215ウィンドウ, 596ブロック: $t = -2.15$, $p = 0.032$）における酵母のtextit{in vitro} MNase-seqと正反対の符号である。第六に、進化的境界およびマルチフィラムスキャンにより、ヒストンをコードする巨大ウイルス（$n=7$）およびdinoflagellates（$n=3$）にはウォブル10~bpコードが欠如していることが判明した。一方、textbf{真核生物のtextit{Plasmodium falciparum}}は独立して完全な第IV象限の反曲率構造（コード $mathrm{WS}_{10} = -24.4%$, 非ポリ-Asn $-19.5%$, ジコドン $Deltamathrm{WS}_{10} = -14.4%$, ATG降下 $-0.164$, 発現 $t = +3.54$, $p = 4.11 times 10^{-4}$）に収束し、Planctomycetotaのtextit{Rhodopirellula baltica}は、超発現したtexttt{KKATKKAA} H1様タンパク質と共に、ジコドン免疫性のグローバルノッチ（$-18.1%$, $Deltamathrm{WS}_{10,mathrm{dicod}} = -14.0%$）を示す。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772033",
+    "title": "Single-molecule tandem repeat profiling with TRIDENT reveals inverted-repeat asymmetry and within-sample diversity in complete HSV-1 genomes",
+    "abstract": "Tandem repeats are among the most variable features of DNA genomes, yet the lack of repeat genotyping tools compatible with non-diploid organisms makes their exploration impractical in microbial systems like human herpes simplex virus type 1 (HSV-1). To address this gap, we developed TRIDENT, a profile hidden Markov model-based tool that deconvolutes multi-motif repeat architectures across thousands of individual reads and reconstructs within-sample repeat population structures without assumptions of ploidy. TRIDENT recovered expected repeat architectures and allele frequencies from synthetic mixtures of known composition, and reproduced manually curated repeat population structures in Marek's disease virus. We then assessed tandem repeat variation genome-wide across five strains of HSV-1 subjected to deep (>1,000x) whole-genome PacBio HiFi sequencing. In addition to enabling a revised catalog of 28 HSV-1 tandem repeat loci that incorporates two previously unreported repeat sets, TRIDENT revealed strain-specific repeat architectures that alter the number of CTCF-binding sites and G-quadruplex-forming sequences associated with a given locus. Within-sample diversity was extensive, with several loci showing multiple co-existing repeat alleles in at least one strain. Additionally, the two inverted copies of one repeat locus differed in architecture in all five strains, and in diversity in four of them, contradicting the assumption that structurally repeated regions in herpesvirus genomes are identical. TRIDENT also resolved differences at five repeat loci between two HSV-1 strains with near-identical short-read assemblies but distinct virulence phenotypes. TRIDENT brings repeat variation within reach of comparative genomics in microbes and other non-diploid biological systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772033",
+    "date": "2026-12-09",
+    "authors": "Ortigas-Vasquez, A. L., Bowen, C. D., Renner, D. W., Bankevich, A., Szpara, M. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772033v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6534,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772033"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fe7beb7a056fbfd90785d7441e313973bb949cecd971213343fb39a1cc431b95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:14:44.066737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "19985c99110d15e3d0757b9ad20e3e356d6cebd6a43d7035c68074c3d32a00c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:14:44.066737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TRIDENTを用いた単分子タンデムリピートプロファイリングにより、完全なHSV-1ゲノムにおける反転リピートの非対称性とサンプル内多様性が明らかになった。",
+    "abstract_ja": "タンデムリピートはDNAゲノムにおいて最も変動性の高い特徴の一つであるが、非二倍体生物に対応したリピートジェノタイピングツールが不足しているため、ヒト単純ヘルペスウイルス1型（HSV-1）のような微生物系における探索は実用的ではない。このギャップを埋めるため、我々はTRIDENTを開発した。これは、数千個の個別リードにわたるマルチモチーフリピート構造を逆畳み込みし、倍数性に関する仮定を設けることなくサンプル内リピート集団構造を再構成する、プロファイル隠れマルコフモデルに基づくツールである。TRIDENTは、既知の組成を持つ合成混合物から期待されるリピート構造とアレル頻度を復元し、Marek病ウイルスにおいて手動でキュレーションされたリピート集団構造を再現した。次に、ディープ（>1,000倍）全ゲノムPacBio HiFiシーケンシングに供したHSV-1の5株を対象に、ゲノムワイドなタンデムリピート変異を評価した。これまで報告されていなかった2つのリピートセットを組み込んだ28箇所のHSV-1タンデムリピート遺伝子座の改訂カタログを作成しただけでなく、TRIDENTは、特定の遺伝子座に関連してCTCF結合部位やG-四重鎖形成配列の数を変化させる株特異的なリピート構造を明らかにした。サンプル内多様性は広範であり、複数の遺伝子座において少なくとも1つの株で複数のリピートアレルが共存していた。さらに、あるリピート遺伝子座の2つの逆位コピーは、5株すべてにおいて構造が異なり、そのうち4株では多様性も異なっており、ヘルペスウイルスゲノムにおける構造的に反復する領域は同一であるという仮定に反する結果となった。また、TRIDENTは、ショートリードアセンブリがほぼ同一でありながら病原性表現型が異なる2つのHSV-1株間における、5つのリピート遺伝子座の差異を解明した。TRIDENTは、微生物やその他の非二倍体生物系における比較ゲノミクスにおいて、リピート変異を容易に解析可能にする。"
+  },
+  {
+    "id": "10.64898/2026.12.05.771637",
+    "title": "Complete MHC Haplotypes Expand the Genomic Resource for Sooty Mangabey Immunogenetics",
+    "abstract": "The Caty-1.0 genome is a foundational resource for the immunobiology of the sooty mangabey (Cercocebus atys), a natural host of simian immunodeficiency virus (SIV) that generally avoids progressive immunodeficiency. We extend this resource with complete, haplotype-resolved sequences of the highly duplicated major histocompatibility complex (MHC). Three related animals, including FAK, the Caty-1.0 reference donor and a founder of a major colony lineage, yielded six independently assembled, gap-free MHC chromosomes (5.05-5.69 Mb) representing three distinct inherited haplotypes (P, T, and U). Genome-wide kinship analysis confirmed the pedigree; independently reconstructed transmitted haplotypes and read-based checks (one discordant consensus position in 31.7 Mb; no read-contradicted phase links) supported sequence accuracy and phase. The three haplotypes differed in class I A/G and B segment arrangements, DRB cassette number, and immune-gene content. Duplicated class I regions shared extended homologous sequence with rhesus and cynomolgus macaques despite different gene-copy arrangements. Relative to the two FAK chromosomes, 0.92 Mb (T) and 1.19 Mb (U) were collapsed into other copies or unassembled in the Caty-1.0 MHC scaffolds, and 9 of 19 class I coding genes on T and 12 of 23 on U lacked an intact, separately localized counterpart; most of the missing sequence was detectable in a subset of the original Illumina reads, reflecting the assembly methods then available rather than the sequencing itself. Building on Caty-1.0, current long-read sequencing allows complete, phased MHC chromosomes to be assembled from an animals own in silico-selected whole-genome reads, extending this reference toward studies of sooty mangabey immunity and SIV.",
+    "journal": "",
+    "doi": "10.64898/2026.12.05.771637",
+    "date": "2026-12-09",
+    "authors": "Pyo, C. W., Thomas, A. S., Geraghty, D. E. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771637v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "resource",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6535,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.05.771637"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a91ce495bc39563c059fda7d1aaffd3e58cf6c4ff7519a54c14626dd2178b3ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:14:44.066737+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "82f233c62bb1e5f218c5c1d3ad7165321b3a7d444c0f783f02bb4f6687703d05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:14:44.066737+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MHCハプロタイプの完全網羅：クロマンガベイ免疫遺伝学のためのゲノムリソースの拡充",
+    "abstract_ja": "Caty-1.0ゲノムは、一般に進行性免疫不全を回避するサル免疫不全ウイルス（SIV）の自然宿主であるスーティーマンガベイ（Cercocebus atys）の免疫生物学における基盤的リソースである。本研究では、このリソースを拡張し、高度に重複した主要組織適合性複合体（MHC）の完全かつハプロタイプ解析済み配列を提示する。FAK、Caty-1.0リファレンスドナー、および主要なコロニー系統の創始者を含む3頭の関連個体から、3つの異なる遺伝的ハプロタイプ（P、T、U）を代表する、独立してアセンブルされたギャップのないMHC染色体6本（5.05-5.69 Mb）が得られた。ゲノムワイドな系統解析によりこの系譜が確認され、独立して再構築された伝播ハプロタイプおよびリードベースの検証（31.7 Mbに1箇所の不一致なコンセンサス位置があり、リードと矛盾する位相リンクは認められなかった）により、配列の正確性と位相が裏付けられた。これら3つのハプロタイプは、クラスIのA/GおよびBセグメントの配置、DRBカセット番号、および免疫遺伝子含有量において異なっていた。重複したクラスI領域は、遺伝子コピーの配置が異なるにもかかわらず、アカゲザルおよびカニクイザルと伸長した相同配列を共有していた。2本のFAK染色体と比較して、0.92 Mb（T）および1.19 Mb（U）は他のコピーに統合されたか、あるいはCaty-1.0のMHCスキャフォールド内でアセンブルされず、T上のクラスIコーディング遺伝子19個のうち9個、およびU上の23個のうち12個は、完全で個別に局在した対応遺伝子を欠いていた。欠損配列の大部分は元のIlluminaリードのサブセットで検出可能であり、これはシーケンシング自体ではなく、当時利用可能であったアセンブル手法を反映したものである。Caty-1.0を基盤として、現在のロングリードシーケンシングにより、動物自身のin silicoで選択された全ゲノムリードから完全かつ位相解析済みのMHC染色体をアセンブルすることが可能となり、このリファレンスをスーティーマンガベイの免疫およびSIVの研究へと拡張することができる。"
   }
 ]
