@@ -390825,5 +390825,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "文脈依存的な局在化は、細菌－海綿共生における真核生物様タンパク質の二重機能を示唆している。",
     "abstract_ja": "要旨 海綿動物は、自由生活性微生物を効率的に貪食しつつ、細菌共生体の安定した群集を維持するように進化してきたため、宿主と微生物の相互作用の進化と生態を理解する上で重要なモデルとなっている。この識別がどのように行われるかは不明であるが、海綿動物の微生物共生体はしばしば真核生物様タンパク質（ELP）をコードしており、これらは宿主との相互作用を媒介する役割を担っていると考えられている。しかし、こうした共生体ELPが海綿動物の宿主とどのように相互作用するのかについては、依然として十分に解明されていない。本研究では、海綿動物Cymbastela concentricaにおいて、SSA4と呼ばれるELPおよびそのコードタンパク質であるgammaproteobacterium UBA9145 spCc1の細胞内局在と宿主との相互作用を明らかにする。蛍光in situハイブリダイゼーションおよび相関光電子顕微鏡法を用いて、UBA9145 spCc1が海綿組織内の細胞外および細胞内ニッチの両方を占めることを示す。細胞外環境において、SSA4は細菌の周囲に殻を形成し、結合アッセイおよび免疫組織化学に基づき、抗菌活性および／または自己認識において潜在的な役割を果たす可能性のある海綿動物レクチンと相互作用する。対照的に、細胞内細菌においては、SSA4とレクチンとの間に検出可能な相互作用は認められないが、UBA9145 spCc1は活発に増殖しているようであり、これは細胞内生存を促進するというSSA4の既知の役割と一致している。以上の知見を総合すると、SSA4はコンテキスト依存的な二重機能を有していることが示唆される。すなわち、細胞外界面において宿主レクチンと結合する一方で、貪食後の共生体の持続性を促進し、それによって細菌と海綿動物の共生を支えているのである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1959366",
+    "title": "Antibacterial natural products from microorganisms of extreme habitats: a narrative review with a focus on marine sources",
+    "abstract": "As the global burden of antimicrobial resistance (AMR) continues to increase, infections caused by multidrug-resistant bacteria have become a major threat to public health, while the effectiveness of conventional antibiotics is progressively diminishing. The discovery of new lead compounds is therefore urgently needed to combat drug-resistant pathogens. Microorganisms inhabiting extreme environments are exposed to distinctive evolutionary pressures imposed by abiotic stressors, including high hydrostatic pressure, low temperature, nutrient limitation, and high salinity. These conditions may drive the development of specialized metabolic and regulatory systems, thereby promoting the biosynthesis of structurally diverse and biologically active secondary metabolites. Microorganisms from extreme habitats are consequently considered promising sources of novel antimicrobial natural products. This review summarizes and synthesizes research advances over the past decade concerning antibacterial substances produced by microorganisms from extreme environments. Three habitat categories were included in the narrative synthesis: extreme marine environments, hot springs, and caves. Extreme marine environments constitute the primary evidence base, whereas hot spring and cave studies are discussed as supplementary examples of antibacterial discovery in selected terrestrial extreme habitats. The review also summarizes recent advances in genome mining and artificial intelligence-assisted strategies for the discovery of antibacterial compounds. The available evidence is strongly weighted toward extreme marine environments, while studies of microorganisms from hot springs and caves remain relatively limited and are largely based on crude-extract screening. Moreover, most published studies rely primarily on in vitro growth-inhibition assays; compound identification, mechanism-of-action studies, cytotoxicity evaluation, and in vivo validation remain comparatively underreported. These limitations hinder the effective translation of biosynthetic potential into validated antibacterial candidates. Accordingly, this review provides a comprehensive overview of recent advances in mining antimicrobial metabolites from microorganisms in extreme habitats, offering a valuable reference for the rational design of future anti-infective natural product research.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1959366",
+    "date": "2026-12-10",
+    "authors": "Fusheng Sun",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1959366",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6546,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.3389/fmicb.2026.1959366"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b12aeb42b439a269d0897d42b0291787ac00d049d0cae0d5ea040fd29ccdba32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a306b2da742ead6582ec9da219271ca435b6fd87c76e166928a54f7d1e72f4b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "極限環境微生物由来の抗菌天然物：海洋由来物質を中心としたナラティブレビュー",
+    "abstract_ja": "薬剤耐性（AMR）の世界的な負荷が増大し続ける中、多剤耐性菌による感染症は公衆衛生上の重大な脅威となっており、一方で従来の抗生物質の有効性は次第に低下している。したがって、薬剤耐性病原体に対抗するためには、新たなリード化合物の発見が急務となっている。極限環境に生息する微生物は、高静水圧、低温、栄養制限、高塩分といった非生物的ストレス要因による特有の進化的圧力にさらされている。こうした条件は、特化した代謝・調節系の発達を促し、それによって構造的に多様で生物学的に活性な二次代謝物の生合成を促進する可能性がある。その結果として、極限生息地由来の微生物は、新規抗菌天然物の有望な供給源であると考えられている。本総説では、極限環境由来の微生物が産生する抗菌物質に関する過去10年間の研究進展をまとめ、統合的に考察する。ナラティブ・シンセシスには、極限海洋環境、温泉、洞窟という3つの生息地カテゴリーを含めた。極限海洋環境が主要なエビデンス基盤となる一方、温泉および洞窟の研究は、選定された陸上の極限生息地における抗菌物質発見の補足的な事例として論じる。また、本総説では、ゲノムマイニングおよび人工知能支援による抗菌化合物発見戦略の最近の進展についてもまとめる。利用可能なエビデンスは極限海洋環境に強く偏っており、温泉や洞窟由来の微生物に関する研究は依然として比較的限定的で、主に粗抽出物スクリーニングに基づいている。さらに、公表されている研究の大部分は主にin vitro増殖抑制アッセイに依存しており、化合物同定、作用機序研究、細胞毒性評価、およびin vivo検証は比較的報告が少ない。これらの限界が、生合成ポテンシャルを検証済みの抗菌候補化合物へと効果的に転換することを妨げている。したがって、本総説では、極限生息地の微生物からの抗菌代謝物マイニングにおける最近の進展を包括的に概説し、今後の抗感染症天然物研究の合理的設計に向けた貴重な指針を提示する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag365",
+    "title": "Testing island biogeography theory in biotic islands: Microbial communities in epiphytic bird’s nest fern",
+    "abstract": "AbstractBiotic insular systems differ from conventional islands in that patch properties change as habitat-forming organisms grow, raising questions about the applicability of island biogeography theory (IBT). Using epiphytic bird’s nest ferns (Asplenium nidus) as a model system, we tested whether fungal and bacterial communities exhibit species–area relationships and evaluated the roles of passive sampling, disproportionate effects, environmental heterogeneity, and assessed potential isolation effects using distance–decay patterns in community similarity. We treated individual ferns as microbial islands and sampled 24 individuals spanning three size classes. Microbial communities across litter layers were characterized using high-throughput sequencing, and humus chemistry was measured to quantify microhabitat variation. We applied a multi-scale rarefaction framework to partition diversity components and used distance–decay relationships to assess spatial structuring of microbial communities. Both fungal and bacterial communities exhibited positive species–area relationships. Fungal richness patterns were consistent with both disproportionate effects and environmental heterogeneity, whereas bacterial richness was primarily consistent with environmental heterogeneity. Larger ferns exhibited greater pH heterogeneity across litter layers, which was associated with increased species turnover, indicating that decomposition-driven gradients may contribute to microbial diversity. Both communities showed distance–decay patterns in community composition, although the spatial dimensions associated with turnover differed between fungi and bacteria, with horizontal and vertical separation being important, respectively. Our results demonstrate that organism-driven habitat development is associated with environmental heterogeneity that links area to diversity, while distance-dependent community turnover is also evident within this biotic-island system, providing support for the applicability of island biogeographic predictions to biotic island systems.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag365",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag365/9212224?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6538,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag365"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9c0eb264982f7af0c3b3ecd5438bebd4ac7a275f769285f42a48d0a1e0310237",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "41ee8c1ec89a5f5e88f7cad8450c26b72913d5915014a4cf405fa80617c561a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生物島における島嶼生物地理学理論の検証：着生鳥類巣シダの微生物群集",
+    "abstract_ja": "要旨 生物的島嶼系は、生息地形成生物の成長に伴いパッチ特性が変化する点で従来の島嶼とは異なり、島嶼生物地理学理論（IBT）の適用可能性に疑問を投げかけている。着生性の鳥の巣シダ（Asplenium nidus）をモデル系として用い、真菌および細菌群集が種－面積関係を示すかどうかを検証するとともに、受動的サンプリング、不均衡効果、環境不均一性の役割を評価し、群集類似度における距離減衰パターンを用いて潜在的な隔離効果を評価した。個々のシダを微生物島として扱い、3つのサイズクラスにわたる24個体をサンプリングした。リター層にわたる微生物群集をハイスループットシーケンシングを用いて特性評価し、腐植化学を測定して微小生息環境の変動を定量化した。多尺度稀薄化フレームワークを適用して多様性成分を区分し、距離減衰関係を用いて微生物群集の空間構造を評価した。真菌および細菌の両群集において、正の種－面積関係が認められた。真菌の富度パターンは不均衡効果と環境不均一性の両方と一致したが、細菌の富度は主に環境不均一性と一致した。大型のシダではリター層間でpHの不均一性がより顕著であり、これは種のターンオーバーの増加に関連していた。このことは、分解駆動型の勾配が微生物多様性に寄与している可能性を示唆している。両群集ともに群集組成において距離減衰パターンを示したが、ターンオーバーに関連する空間的次元は真菌と細菌で異なり、それぞれ水平方向および垂直方向の分離が重要であった。本研究の結果は、生物主導の生息地形成が、面積と多様性を結びつける環境不均一性と関連していることを示すとともに、この生物的島嶼系において距離依存的な群集ターンオーバーも明らかであり、生物的島嶼系に対する島嶼生物地理学的予測の適用可能性を支持するものである。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag031",
+    "title": "Selection strategies for nutrient cycling in seagrass microbiome",
+    "abstract": "AbstractSeagrass meadows host diverse microbiomes that drive nutrient cycling, influencing plant health and ecosystem function. Understanding how host selection shapes the distribution of functional traits among microbial taxa of the plant microbiome is essential to anticipate how seagrass ecosystems respond to disturbance. In an equatorial Halophila ovalis meadow, predicted gene abundance from 16S rRNA gene metabarcoding with PICRUSt2 was compared with protein variant richness, obtained by translating separately sequenced amplicons of four key nitrogen and sulfur cycling genes (nifH, soxB, aprA, dsrA) across seagrass phylloplane, rhizoplane and sediment. Relationships between predicted abundance and protein richness differed between genes and niches. These gene- and niche-specific relationships reveal signatures of three host selection strategies: (1) functional dominance by nifH and aprA in the rhizoplane, (2) niche complementarity by soxB in the rhizoplane, and (3) functional insurance by dsrA (rhizoplane) and soxB (phylloplane). We propose a framework in which host selection structures these three strategies to shape the microbiome’s genetic potential for nutrient cycling.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag031",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag031/9212256?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "framework",
+        "gene",
+        "genetic",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA",
+          "framework",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6542,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismehm/aazag031"
+    ],
+    "translation": {
+      "title": {
+        "hash": "02040878ae2adb7ab0fa476aa3fca53f53cea4611f30b0ad2be098b755cab29f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "64cc20e1ee51e44c29257898feec2b7950307a6bccad808f1b5d786e86f65698",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "海草マイクロバイオームにおける栄養循環の選択戦略",
+    "abstract_ja": "要旨 海草藻場には、栄養循環を駆動し、植物の健全性と生態系機能に影響を及ぼす多様な微生物叢が存在する。宿主選択が植物微生物叢の微生物分類群間における機能的形質の分布をどのように規定しているかを理解することは、海草生態系が攪乱にどのように応答するかを予測する上で不可欠である。赤道域のHalophila ovalis藻場において、PICRUSt2を用いた16S rRNA遺伝子メタバーコーディングにより予測された遺伝子存在量を、海草の葉層、根圏、および堆積物にわたって個別に配列決定した4つの主要な窒素・硫黄循環遺伝子（nifH, soxB, aprA, dsrA）のアンプリコンを翻訳して得られたタンパク質バリアント豊富度と比較した。予測存在量とタンパク質豊富度の関係は、遺伝子およびニッチによって異なっていた。これらの遺伝子およびニッチ特異的な関係は、3つの宿主選択戦略のシグネチャーを明らかにしている：(1) 根圏におけるnifHおよびaprAによる機能的優位性、(2) 根圏におけるsoxBによるニッチ相補性、および(3) dsrA（根圏）およびsoxB（葉圏）による機能的保険である。我々は、宿主選択がこれら3つの戦略を構造化し、栄養循環に対する微生物叢の遺伝的ポテンシャルを規定するという枠組みを提案する。"
+  },
+  {
+    "id": "10.1093/femsml/uqag043",
+    "title": "High-dimensional single cell phenotypic profiling of phage ORFan proteins in Pseudomonas aeruginosa",
+    "abstract": "AbstractPhage-encoded early proteins alter host physiology to support viral replication. Yet, most of these proteins remain functionally unannotated as “phage ORFans”. While their characterization has largely relied on bulk interaction mapping and population-level assays, their effects at single-cell resolution remain underexplored. Here, we combined high-dimensional single-cell microscopy with quantitative feature extraction and statistical analysis to systematically characterize the phenotypic effects of eight early phiKMV gene products when recombinantly expressed in Pseudomonas aeruginosa PAO1. Single-cell phenotyping identified a robust hierarchy of phenotypic disruption, with gp04 and gp05 producing the strongest effects on host-cell organization. Despite these pronounced phenotypes, the scaling relationship between cell size and nucleoid size remained preserved. Expression of gp04 induced filamentous growth accompanied by multi-nucleoid accumulation. In contrast, gp05 expression produced enlarged cells containing a single expanded nucleoid that remained proportionally coupled to cell size despite altered nucleoid organization. Biochemical characterization identified gp05 as a non-sequence-specific nucleic acid-binding protein that interacts with both phage and host DNA. Binding efficiency varied across the substrates tested, with preferential binding to supercoiled relative to linearized plasmid DNA. To our knowledge, this represents the first experimental characterization of this previously uncharacterized ORFan protein. Together, these results show that individual early phiKMV proteins can induce distinct cellular phenotypes in P. aeruginosa PAO1 and illustrate the value of quantitative single-cell phenotyping for investigating phage proteins that lack informative sequence- or structure-based annotations.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag043",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag043/9211941?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6544,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsml/uqag043"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e453f349e58ad1e49f7fbe2c4fcd7d0ca6a0d451dfcd55759f8af1a383dd7d3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12afa4884961617443058474420bd8f36ca5887457cacffc9c46e2775bf0cf5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:42:52.045274+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "緑膿菌におけるファージORFanタンパク質の高次元単一細胞表現型プロファイリング",
+    "abstract_ja": "要旨ファージがコードする初期タンパク質は、ウイルス複製を支えるために宿主の生理機能を変化させる。しかし、これらのタンパク質の大部分は「ファージORFan」として機能的にアノテーションされていない。その特性解析は主にバルク相互作用マッピングや集団レベルのアッセイに依存してきたが、単一細胞解像度における影響については十分に解明されていない。本研究では、高次元単一細胞顕微鏡法と定量的特徴抽出および統計解析を組み合わせ、Pseudomonas aeruginosa PAO1において組換え的に発現させた8種類の初期phiKMV遺伝子産物の表現型への影響を系統的に解析した。単一細胞フェノタイピングにより、表現型の乱れに強固な階層構造が認められ、gp04およびgp05が宿主細胞の組織化に最も強い影響を及ぼすことが明らかになった。これらの顕著な表現型にもかかわらず、細胞サイズとヌクレオイドサイズのスケーリング関係は維持されていた。gp04の発現は、複数のヌクレオイドの蓄積を伴う糸状成長を誘導した。対照的に、gp05の発現では、単一の拡張したヌクレオイドを含む細胞の肥大化が認められ、ヌクレオイドの組織化は変化したものの、そのヌクレオイドは細胞サイズに比例して連動していた。生化学的特性解析により、gp05はファージおよび宿主DNAの両方と相互作用する、配列非特異的な核酸結合タンパク質であることが同定された。結合効率は試験した基質によって異なり、線状化したプラスミドDNAよりも超らせん化したDNAに対して優先的に結合した。我々の知る限り、これはこれまで特性解析されていなかったこのORFanタンパク質の初の実験的特性解析である。以上の結果を総合すると、個々の初期phiKMVタンパク質がP. aeruginosa PAO1において異なる細胞表現型を誘導し得ることが示され、また、有益な配列または構造ベースのアノテーションを欠くファージタンパク質を調査する上での定量的単一細胞フェノタイピングの有用性が実証された。"
   }
 ]
