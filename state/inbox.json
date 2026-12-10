@@ -583924,5 +583924,776 @@
     "related_dois": [
       "10.1038/s41467-026-78888-w"
     ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag311",
+    "title": "Multi-layer functional reprogramming of rhizosphere microbes",
+    "abstract": "AbstractThe rhizosphere microbiome is crucial for plant growth. However, beyond direct interactions with plants, microbes reprogram their gene expression and alter their functional outputs in response to ecological contexts. Current understanding of the mechanism that governs microbial functional reprogramming in rhizosphere is limited. Here, we propose an integrated conceptual framework that redefines our understanding of how rhizosphere microbes employ a multi-layer functional reprogramming strategy, integrating predominant regulatory modes of signal-triggered short-term regulation (within one generation), epigenetic modification-dominated mid-term adaptation (spanning several generations), and genetic variation-induced long-term evolution (beyond multiple generations) to optimize their functional outputs. Short-term regulation, influenced by recurring environmental cues, can initiate epigenetic reprogramming, creating a functional memory that primes future responses. This adaptable memory then facilitates evolutionary processes, establishing specifically improved beneficial traits. Although intended as a heuristic analytical simplification to dissect distinct states of microbial functional reprogramming, this framework indicates that rhizosphere microbial functional reprogramming does not fall into mutually exclusive temporal categories but is continuously shaped by a dynamic interplay among these layers. This framework prompts further thinking about why and how rhizosphere microbes selectively deploy their diverse capabilities. Future work on understanding this multi-layer reprogramming is critical for harnessing the potential in rhizosphere engineering to enhance agricultural productivity and ecological resilience.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag311",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag311/9212223?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6536,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismejo/wrag311"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag364",
+    "title": "A context-dependent localization indicates a dual function of a eukaryotic-like protein in bacteria-sponge symbiosis",
+    "abstract": "AbstractSponges have emerged as important models to understand the evolution and ecology of host-microbe interactions as they have evolved to efficiently phagocytise free-living microbes yet also maintain stable communities of bacterial symbionts. How this discrimination occurs is unclear, however microbial symbionts of sponges often encode eukaryotic-like proteins (ELPs), which have been implicated in mediating host interactions. Yet how such symbiont ELPs interact with a sponge host remains poorly understood. Here, we define the cellular localization and host interactions of an ELP called SSA4 and its encoding gammaproteobacterium UBA9145 spCc1 in the sponge Cymbastela concentrica. Using fluorescence in situ hybridization and correlative light and electron microscopy, we show that UBA9145 spCc1 occupies both extracellular and intracellular niches within the sponge tissue. In extracellular settings, SSA4 forms a shell around the bacterium and based on binding assays and immunohistochemistry interacts with a sponge lectin, which might have a potential role in antibacterial activities and/or self-recognition. In contrast, for intracellular bacteria there is no detectable interactions between SSA4 and the lectin, but UBA9145 spCc1 appears to actively proliferate, which is consistent with previously recognised role of SSA4 to facility intracellular survival. Together, these findings indicate context-dependent dual function for SSA4: engaging a host lectin at the extracellular interface while promoting symbiont persistence after phagocytosis, thereby supporting a symbiosis of a bacterium with a sponge.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag364",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag364/9212225?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6537,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag364"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag365",
+    "title": "Testing island biogeography theory in biotic islands: Microbial communities in epiphytic bird’s nest fern",
+    "abstract": "AbstractBiotic insular systems differ from conventional islands in that patch properties change as habitat-forming organisms grow, raising questions about the applicability of island biogeography theory (IBT). Using epiphytic bird’s nest ferns (Asplenium nidus) as a model system, we tested whether fungal and bacterial communities exhibit species–area relationships and evaluated the roles of passive sampling, disproportionate effects, environmental heterogeneity, and assessed potential isolation effects using distance–decay patterns in community similarity. We treated individual ferns as microbial islands and sampled 24 individuals spanning three size classes. Microbial communities across litter layers were characterized using high-throughput sequencing, and humus chemistry was measured to quantify microhabitat variation. We applied a multi-scale rarefaction framework to partition diversity components and used distance–decay relationships to assess spatial structuring of microbial communities. Both fungal and bacterial communities exhibited positive species–area relationships. Fungal richness patterns were consistent with both disproportionate effects and environmental heterogeneity, whereas bacterial richness was primarily consistent with environmental heterogeneity. Larger ferns exhibited greater pH heterogeneity across litter layers, which was associated with increased species turnover, indicating that decomposition-driven gradients may contribute to microbial diversity. Both communities showed distance–decay patterns in community composition, although the spatial dimensions associated with turnover differed between fungi and bacteria, with horizontal and vertical separation being important, respectively. Our results demonstrate that organism-driven habitat development is associated with environmental heterogeneity that links area to diversity, while distance-dependent community turnover is also evident within this biotic-island system, providing support for the applicability of island biogeographic predictions to biotic island systems.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag365",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag365/9212224?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6538,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag365"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag363",
+    "title": "Anaerobic methane oxidation by ANME-2a at 2 M chloride in the Orca Basin halocline",
+    "abstract": "AbstractAnaerobic methane oxidation, typically mediated by consortia of archaea and bacteria, is a key process in the global methane cycle, but little is known about its upper salinity limits. We characterized the microbial methane cycle in the anoxic, hypersaline Orca Basin using metagenomics, metatranscriptomics, fluorescence in situ hybridization, and geochemical measurements at sub-meter resolution. In the brine, we detected transcriptional activity of the halophilic methylotrophic methanogen Methanohalophilus, consistent with a biological source for Orca Basin methane. In the particle-rich halocline (~2 M Cl-; ~2235 meters depth), high mcrA transcription by a novel ANME-2a species was co-located with a positive shift in δ13C-CH4 consistent with anaerobic oxidation of methane. ANME-2a also transcribed genes for biosynthesis of the osmolyte N(ε)-acetyl-β-L-lysine, supporting adaptation to hypersaline conditions. At the same depth, consortia of sarcina-like archaea, likely ANME-2a, were observed in association with vibrioid and filamentous bacteria. Members of a halotolerant Desulfobulbales genus (family SURF-16, which includes the previously identified ANME partner Seep-DBB) were active at the same depth. At and above the oxic-anoxic interface, aerobic methane oxidation appears to be mediated by three genera of uncultivated Methylococcales bacteria. Our results extend the known upper salinity range of ANME-2a to ~2 M Cl- and reveal the key microbial players in the methane bio-filter between the Orca Basin brine and overlying seawater.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag363",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag363/9204756?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "methanogen",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6539,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag363"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag360",
+    "title": "Validation and application of absolute quantification in oral and gut microbiome profiling",
+    "abstract": "AbstractIncreasing awareness of compositionality limitations in microbiome data has highlighted absolute microbiome quantification as a breakthrough. Previous studies have introduced methods such as droplet digital PCR (ddPCR), quantitative PCR (qPCR), flow cytometry, and spike-in techniques; however, they lack comprehensive comparisons, detailed methodologies, and validation using diverse mock communities, limiting their reliability. We optimized the experimental conditions for each quantification method and evaluated their accuracy and precision using DNA- and cell-based mock communities with technical replicates. In DNA mock communities, qPCR yielded values closest to the expected loads (observed/expected, 1.11×) with the lowest overall technical variation (coefficient of variation, 5.1%), ddPCR showed the lowest variation among replicate wells (2.4%) but underestimated the loads (0.70×), and DNA spike-in overestimated them (7.04×). In the cell mock community, DNA extraction recovered only 34% of the cells and was the dominant source of error for DNA-based methods. Using mock communities with known composition, we further showed that differences in total microbial load cause relative abundance to identify unchanged taxa as differentially abundant. We applied these methods to bovine (fecal samples from healthy and diarrheal calves) and human samples (saliva and fecal samples from healthy individuals and patients with Crohn’s disease) to compare their performance in diverse biological contexts. ddPCR and qPCR yielded the most consistent estimates across all sample types (median 1.1–1.5-fold difference), whereas the other methods diverged in a sample type-dependent manner, with the largest discrepancies in saliva. Our findings collectively underscore the fact that the choice of quantification method profoundly influences biological interpretation, highlighting the need for caution when comparing or integrating microbiome datasets across studies.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag360",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag360/9204753?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6540,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag360"
+    ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag355",
+    "title": "Aquatic Fungi Shift to Labile Dissolved Organic Carbon as Leaf Litter Decomposition Progresses",
+    "abstract": "AbstractAquatic fungi are central actors in the decomposition of terrestrial plant material into fungal biomass in running waters. However, their continued metabolic activity after labile carbon (C) content from leaf litter is depleted raises the question of alternative C sources. Here, a potential alternative to plant litter is dissolved organic carbon (DOC). DOC has previously been suggested as a possible C source following litter C depletion, but the extent and mechanism of its assimilation in aquatic fungi remain unclear. In this work, we used single-cell Raman spectroscopy alongside 13C-labelled labile DOC (acetate) to evaluate DOC assimilation into aquatic fungi. We found that fungi grown on alder leaves in water containing 13C-labelled DOC showed downshifts at 1154 and 1515 cm-1 in Raman spectral bands associated with C-rich carotenoid structures, indicating fungal assimilation of the 13C-labelled DOC. We also found DOC assimilation to be limited within the first few days of exposure to DOC, with an initial shift in the Raman spectral profile after 7 days, and a 68% 13C-substitution in carotenoid structures after 22 days. These findings thus demonstrate large-scale DOC assimilation in litter-associated aquatic fungi as leaf litter decomposition progresses. Similar methods could be used to quantify how these dynamics shift using different sources of leaf C and DOC.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag355",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag355/9204750?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6541,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag355"
+    ]
+  },
+  {
+    "id": "10.1093/ismehm/aazag031",
+    "title": "Selection strategies for nutrient cycling in seagrass microbiome",
+    "abstract": "AbstractSeagrass meadows host diverse microbiomes that drive nutrient cycling, influencing plant health and ecosystem function. Understanding how host selection shapes the distribution of functional traits among microbial taxa of the plant microbiome is essential to anticipate how seagrass ecosystems respond to disturbance. In an equatorial Halophila ovalis meadow, predicted gene abundance from 16S rRNA gene metabarcoding with PICRUSt2 was compared with protein variant richness, obtained by translating separately sequenced amplicons of four key nitrogen and sulfur cycling genes (nifH, soxB, aprA, dsrA) across seagrass phylloplane, rhizoplane and sediment. Relationships between predicted abundance and protein richness differed between genes and niches. These gene- and niche-specific relationships reveal signatures of three host selection strategies: (1) functional dominance by nifH and aprA in the rhizoplane, (2) niche complementarity by soxB in the rhizoplane, and (3) functional insurance by dsrA (rhizoplane) and soxB (phylloplane). We propose a framework in which host selection structures these three strategies to shape the microbiome’s genetic potential for nutrient cycling.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag031",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag031/9212256?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "framework",
+        "gene",
+        "genetic",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA",
+          "framework",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6542,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismehm/aazag031"
+    ]
+  },
+  {
+    "id": "10.1093/femsle/fnag146",
+    "title": "Cooperation for nitrogen fixation: the relationship between Raphidiopsis raciborskii and its associated Rhizobiales",
+    "abstract": "AbstractRaphidiopsis raciborskii is a globally distributed cyanobacterium of ecological and public health concern due to its toxin production and capacity to thrive under nitrogen-limited conditions. Although classified as a diazotroph, endogenous nitrogen fixation by R. raciborskii has been estimated to cover less than 10% of its total assimilated nitrogen. In a previous study, we found that Rhizobiales reached up to 20% relative abundance in the phycosphere of a saxitoxin-producing R. raciborskii MVCC19 strain under nitrogen-free culture conditions, raising questions about the actual role of heterocysts in nitrogen fixation by this cyanobacterium. Here, we used a metatranscriptomic approach to characterize the taxonomic composition and metabolic activity of the microbiome associated with R. raciborskii MVCC19. Transcripts were predominantly affiliated with Proteobacteria, being Rhizobiales the most transcriptionally active group. Functional analyses revealed that R. raciborskii transcripts were mainly involved in photosynthesis, CO₂ fixation, and carbohydrate metabolism, whereas the microbiome was enriched in nitrogen metabolism, redox processes, and protein synthesis. Nitrogen fixation transcripts were primarily assigned to Rhizobiales, suggesting these organisms could play a role to nitrogen fixation within the phycosphere. Fluorescence in-situ hybridization confirmed the physical association between Rhizobiales and the cyanobacterial filaments. These results suggest that Rhizobiales contribute to the adaptation of R. raciborskii to low-nitrogen environments.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag146",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag146/9211950?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6543,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsle/fnag146"
+    ]
+  },
+  {
+    "id": "10.1093/femsml/uqag043",
+    "title": "High-dimensional single cell phenotypic profiling of phage ORFan proteins in Pseudomonas aeruginosa",
+    "abstract": "AbstractPhage-encoded early proteins alter host physiology to support viral replication. Yet, most of these proteins remain functionally unannotated as “phage ORFans”. While their characterization has largely relied on bulk interaction mapping and population-level assays, their effects at single-cell resolution remain underexplored. Here, we combined high-dimensional single-cell microscopy with quantitative feature extraction and statistical analysis to systematically characterize the phenotypic effects of eight early phiKMV gene products when recombinantly expressed in Pseudomonas aeruginosa PAO1. Single-cell phenotyping identified a robust hierarchy of phenotypic disruption, with gp04 and gp05 producing the strongest effects on host-cell organization. Despite these pronounced phenotypes, the scaling relationship between cell size and nucleoid size remained preserved. Expression of gp04 induced filamentous growth accompanied by multi-nucleoid accumulation. In contrast, gp05 expression produced enlarged cells containing a single expanded nucleoid that remained proportionally coupled to cell size despite altered nucleoid organization. Biochemical characterization identified gp05 as a non-sequence-specific nucleic acid-binding protein that interacts with both phage and host DNA. Binding efficiency varied across the substrates tested, with preferential binding to supercoiled relative to linearized plasmid DNA. To our knowledge, this represents the first experimental characterization of this previously uncharacterized ORFan protein. Together, these results show that individual early phiKMV proteins can induce distinct cellular phenotypes in P. aeruginosa PAO1 and illustrate the value of quantitative single-cell phenotyping for investigating phage proteins that lack informative sequence- or structure-based annotations.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag043",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag043/9211941?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6544,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsml/uqag043"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1893885",
+    "title": "Natural products and ethnomedicines for gut-brain axis-related insomnia: from central neural regulation to gut microbial-metabolic remodeling",
+    "abstract": "Insomnia is a common sleep disorder characterized by persistent sleep difficulties and daytime functional impairment. Its pathophysiology is multifactorial, and clinical management remains challenging. In recent years, the microbiota-gut-brain axis (MGBA) has emerged as an important regulator of the sleep and wake cycle. This review summarizes the mechanisms through which gut-brain axis dysregulation is associated with insomnia. Particular attention is given to the coordinated associations among gut microbiota remodeling, microbial metabolism, immune and neuroendocrine signaling, and downstream neural responses following natural product intervention. Current evidence indicates that natural product intervention is frequently accompanied by improvements in intestinal barrier function and alterations in short-chain fatty acid production and tryptophan metabolism. These changes are associated with immune regulation, neuroendocrine communication, neuroinflammatory responses, and sleep-related neural function. The review also discusses how differences in blood-brain barrier permeability may influence whether natural product components act predominantly through direct central actions or gut-dependent peripheral pathways. Finally, by reviewing the limitations of current studies in proving causal relationships, rhythm synchronization, and clinical application, the review further identifies major gaps in causal validation, circadian assessment, experimental modeling, and clinical translation, and outlines priorities for future mechanism-based research.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1893885",
+    "date": "2026-12-10",
+    "authors": "Guomin Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1893885",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6545,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.3389/fmicb.2026.1893885"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1959366",
+    "title": "Antibacterial natural products from microorganisms of extreme habitats: a narrative review with a focus on marine sources",
+    "abstract": "As the global burden of antimicrobial resistance (AMR) continues to increase, infections caused by multidrug-resistant bacteria have become a major threat to public health, while the effectiveness of conventional antibiotics is progressively diminishing. The discovery of new lead compounds is therefore urgently needed to combat drug-resistant pathogens. Microorganisms inhabiting extreme environments are exposed to distinctive evolutionary pressures imposed by abiotic stressors, including high hydrostatic pressure, low temperature, nutrient limitation, and high salinity. These conditions may drive the development of specialized metabolic and regulatory systems, thereby promoting the biosynthesis of structurally diverse and biologically active secondary metabolites. Microorganisms from extreme habitats are consequently considered promising sources of novel antimicrobial natural products. This review summarizes and synthesizes research advances over the past decade concerning antibacterial substances produced by microorganisms from extreme environments. Three habitat categories were included in the narrative synthesis: extreme marine environments, hot springs, and caves. Extreme marine environments constitute the primary evidence base, whereas hot spring and cave studies are discussed as supplementary examples of antibacterial discovery in selected terrestrial extreme habitats. The review also summarizes recent advances in genome mining and artificial intelligence-assisted strategies for the discovery of antibacterial compounds. The available evidence is strongly weighted toward extreme marine environments, while studies of microorganisms from hot springs and caves remain relatively limited and are largely based on crude-extract screening. Moreover, most published studies rely primarily on in vitro growth-inhibition assays; compound identification, mechanism-of-action studies, cytotoxicity evaluation, and in vivo validation remain comparatively underreported. These limitations hinder the effective translation of biosynthetic potential into validated antibacterial candidates. Accordingly, this review provides a comprehensive overview of recent advances in mining antimicrobial metabolites from microorganisms in extreme habitats, offering a valuable reference for the rational design of future anti-infective natural product research.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1959366",
+    "date": "2026-12-10",
+    "authors": "Fusheng Sun",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1959366",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6546,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.3389/fmicb.2026.1959366"
+    ]
+  },
+  {
+    "id": "10.1038/d41586-026-04030-x",
+    "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+    "abstract": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+    "journal": "Nature",
+    "doi": "10.1038/d41586-026-04030-x",
+    "date": "2026-12-10",
+    "authors": "Ewen Callaway",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/d41586-026-04030-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6547,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/d41586-026-04030-x"
+    ]
+  },
+  {
+    "id": "10.1038/s41467-026-80225-0",
+    "title": "Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili",
+    "abstract": "Researchers discovered that an archaeon living in extreme environments builds type IV surface filaments by stochastic assembly of two different proteins, creating an irregular surface while preserving the underlying core structure.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80225-0",
+    "date": "2026-12-10",
+    "authors": "Edward H. Egelman",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80225-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6548,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/s41467-026-80225-0"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70519",
+    "title": "Proteomic Insights Into Energy Conservation, Methylotrophic Growth and Pyrrolysine Utilization of Methanomassiliicoccus luminyensis",
+    "abstract": "This study presents the first comparative whole‐cell proteome analysis of Methanomassiliicoccus luminyensis. The data reveal a strong preference for methanol, substrate‐dependent expression of the pyrrolysine machinery, insights into pyrrolysine incorporation and a potentially broader role of Ech in ferredoxin cycling.\n\nABSTRACT\nHydrogen (H2)‐dependent methylotrophic methanogenesis has emerged as a widespread pathway of methane production and was first described with the isolation of Methanomassiliicoccus luminyensis more than a decade ago. This methanogen utilizes methylated compounds such as methanol (MeOH) and trimethylamine (TMA) via substrate‐specific methyltransferases as electron acceptors and requires H2 for the reduction to methane. However, a comprehensive comparison of the involved pathways under different growth conditions has not yet been conducted. Here, we applied comparative proteomics for M. luminyensis grown with MeOH, MeOH and acetate, MeOH and TMA and TMA alone, complemented by physiological growth analyses. Across all conditions, methyl: coenzyme M reductase (Mcr) and the MeOH methyltransferase system (Mta) were the most abundant proteins. Methyltransferases specific for TMA, dimethylamine and monomethylamine were detected predominantly during growth on TMA, together with the pyrrolysine biosynthesis machinery. Interestingly, amber codon readthroughs (Pyl‐extensions) could be detected in the data set. Notably, the energy‐converting hydrogenase Ech1, together with the Fpo‐like complex and heterodisulfide reductase subunit D (HdrD), were detected, suggesting that additional aspects of energy conservation in M. luminyensis remain to be clarified.\n\nThis study presents the first comparative whole-cell proteome analysis of Methanomassiliicoccus luminyensis. The data reveal a strong preference for methanol, substrate-dependent expression of the pyrrolysine machinery, insights into pyrrolysine incorporation and a potentially broader role of Ech in ferredoxin cycling.\n\nABSTRACT\nHydrogen (H2)-dependent methylotrophic methanogenesis has emerged as a widespread pathway of methane production and was first described with the isolation of Methanomassiliicoccus luminyensis more than a decade ago. This methanogen utilizes methylated compounds such as methanol (MeOH) and trimethylamine (TMA) via substrate-specific methyltransferases as electron acceptors and requires H2 for the reduction to methane. However, a comprehensive comparison of the involved pathways under different growth conditions has not yet been conducted. Here, we applied comparative proteomics for M. luminyensis grown with MeOH, MeOH and acetate, MeOH and TMA and TMA alone, complemented by physiological growth analyses. Across all conditions, methyl: coenzyme M reductase (Mcr) and the MeOH methyltransferase system (Mta) were the most abundant proteins. Methyltransferases specific for TMA, dimethylamine and monomethylamine were detected predominantly during growth on TMA, together with the pyrrolysine biosynthesis machinery. Interestingly, amber codon readthroughs (Pyl-extensions) could be detected in the data set. Notably, the energy-converting hydrogenase Ech1, together with the Fpo-like complex and heterodisulfide reductase subunit D (HdrD), were detected, suggesting that additional aspects of energy conservation in M. luminyensis remain to be clarified.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70519",
+    "date": "2026-12-10",
+    "authors": "Katrina Funkner, \nAndrea Söllinger, \nFabian Schäfer, \nMicha Hannich, \nJürgen Bartel, \nAnnett Mikolasch, \nKatharina J. Hoff, \nPierre‐Alexander Mücke, \nAnke Trautwein‐Schult, \nDörte Becher, \nTim Urich",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70519?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogenesis"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6549,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1111/1462-2920.70519"
+    ]
   }
 ]
