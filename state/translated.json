@@ -390546,5 +390546,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "MHCハプロタイプの完全網羅：クロマンガベイ免疫遺伝学のためのゲノムリソースの拡充",
     "abstract_ja": "Caty-1.0ゲノムは、一般に進行性免疫不全を回避するサル免疫不全ウイルス（SIV）の自然宿主であるスーティーマンガベイ（Cercocebus atys）の免疫生物学における基盤的リソースである。本研究では、このリソースを拡張し、高度に重複した主要組織適合性複合体（MHC）の完全かつハプロタイプ解析済み配列を提示する。FAK、Caty-1.0リファレンスドナー、および主要なコロニー系統の創始者を含む3頭の関連個体から、3つの異なる遺伝的ハプロタイプ（P、T、U）を代表する、独立してアセンブルされたギャップのないMHC染色体6本（5.05-5.69 Mb）が得られた。ゲノムワイドな系統解析によりこの系譜が確認され、独立して再構築された伝播ハプロタイプおよびリードベースの検証（31.7 Mbに1箇所の不一致なコンセンサス位置があり、リードと矛盾する位相リンクは認められなかった）により、配列の正確性と位相が裏付けられた。これら3つのハプロタイプは、クラスIのA/GおよびBセグメントの配置、DRBカセット番号、および免疫遺伝子含有量において異なっていた。重複したクラスI領域は、遺伝子コピーの配置が異なるにもかかわらず、アカゲザルおよびカニクイザルと伸長した相同配列を共有していた。2本のFAK染色体と比較して、0.92 Mb（T）および1.19 Mb（U）は他のコピーに統合されたか、あるいはCaty-1.0のMHCスキャフォールド内でアセンブルされず、T上のクラスIコーディング遺伝子19個のうち9個、およびU上の23個のうち12個は、完全で個別に局在した対応遺伝子を欠いていた。欠損配列の大部分は元のIlluminaリードのサブセットで検出可能であり、これはシーケンシング自体ではなく、当時利用可能であったアセンブル手法を反映したものである。Caty-1.0を基盤として、現在のロングリードシーケンシングにより、動物自身のin silicoで選択された全ゲノムリードから完全かつ位相解析済みのMHC染色体をアセンブルすることが可能となり、このリファレンスをスーティーマンガベイの免疫およびSIVの研究へと拡張することができる。"
+  },
+  {
+    "id": "10.1111/1462-2920.70519",
+    "title": "Proteomic Insights Into Energy Conservation, Methylotrophic Growth and Pyrrolysine Utilization of Methanomassiliicoccus luminyensis",
+    "abstract": "This study presents the first comparative whole‐cell proteome analysis of Methanomassiliicoccus luminyensis. The data reveal a strong preference for methanol, substrate‐dependent expression of the pyrrolysine machinery, insights into pyrrolysine incorporation and a potentially broader role of Ech in ferredoxin cycling.\n\nABSTRACT\nHydrogen (H2)‐dependent methylotrophic methanogenesis has emerged as a widespread pathway of methane production and was first described with the isolation of Methanomassiliicoccus luminyensis more than a decade ago. This methanogen utilizes methylated compounds such as methanol (MeOH) and trimethylamine (TMA) via substrate‐specific methyltransferases as electron acceptors and requires H2 for the reduction to methane. However, a comprehensive comparison of the involved pathways under different growth conditions has not yet been conducted. Here, we applied comparative proteomics for M. luminyensis grown with MeOH, MeOH and acetate, MeOH and TMA and TMA alone, complemented by physiological growth analyses. Across all conditions, methyl: coenzyme M reductase (Mcr) and the MeOH methyltransferase system (Mta) were the most abundant proteins. Methyltransferases specific for TMA, dimethylamine and monomethylamine were detected predominantly during growth on TMA, together with the pyrrolysine biosynthesis machinery. Interestingly, amber codon readthroughs (Pyl‐extensions) could be detected in the data set. Notably, the energy‐converting hydrogenase Ech1, together with the Fpo‐like complex and heterodisulfide reductase subunit D (HdrD), were detected, suggesting that additional aspects of energy conservation in M. luminyensis remain to be clarified.\n\nThis study presents the first comparative whole-cell proteome analysis of Methanomassiliicoccus luminyensis. The data reveal a strong preference for methanol, substrate-dependent expression of the pyrrolysine machinery, insights into pyrrolysine incorporation and a potentially broader role of Ech in ferredoxin cycling.\n\nABSTRACT\nHydrogen (H2)-dependent methylotrophic methanogenesis has emerged as a widespread pathway of methane production and was first described with the isolation of Methanomassiliicoccus luminyensis more than a decade ago. This methanogen utilizes methylated compounds such as methanol (MeOH) and trimethylamine (TMA) via substrate-specific methyltransferases as electron acceptors and requires H2 for the reduction to methane. However, a comprehensive comparison of the involved pathways under different growth conditions has not yet been conducted. Here, we applied comparative proteomics for M. luminyensis grown with MeOH, MeOH and acetate, MeOH and TMA and TMA alone, complemented by physiological growth analyses. Across all conditions, methyl: coenzyme M reductase (Mcr) and the MeOH methyltransferase system (Mta) were the most abundant proteins. Methyltransferases specific for TMA, dimethylamine and monomethylamine were detected predominantly during growth on TMA, together with the pyrrolysine biosynthesis machinery. Interestingly, amber codon readthroughs (Pyl-extensions) could be detected in the data set. Notably, the energy-converting hydrogenase Ech1, together with the Fpo-like complex and heterodisulfide reductase subunit D (HdrD), were detected, suggesting that additional aspects of energy conservation in M. luminyensis remain to be clarified.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70519",
+    "date": "2026-12-10",
+    "authors": "Katrina Funkner, \nAndrea Söllinger, \nFabian Schäfer, \nMicha Hannich, \nJürgen Bartel, \nAnnett Mikolasch, \nKatharina J. Hoff, \nPierre‐Alexander Mücke, \nAnke Trautwein‐Schult, \nDörte Becher, \nTim Urich",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70519?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogenesis"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6549,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1111/1462-2920.70519"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d2260ffb77f265a6409134421c160c5890b09cccdbf874e95ba8fb5df1e3799",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "aed96a4c6c415cb1af97b7054d78e2f27243523fce70590a36f797e5e6d12d88",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Methanomassiliicoccus luminyensisのエネルギー保存、メタン栄養増殖、およびピロリシン利用に関するプロテオーム解析",
+    "abstract_ja": "本研究では、Methanomassiliicoccus luminyensisの初の比較全細胞プロテオーム解析の結果を報告する。得られたデータは、メタノールに対する強い選好性、ピロリシン機構の基質依存的な発現、ピロリシン取り込みに関する知見、およびフェレドキシン循環におけるEchの潜在的により広範な役割を明らかにしている。\n\n要旨\n水素（H2）依存性メチル栄養型メタン生成は、広範なメタン産生経路として確立されており、10年以上前にMethanomassiliicoccus luminyensisの単離によって初めて報告された。このメタン生成菌は、基質特異的なメチルトランスフェラーゼを介して、メタノール（MeOH）やトリメチルアミン（TMA）などのメチル化化合物を電子受容体として利用し、メタンへの還元にはH2を必要とする。しかし、異なる生育条件下における関与経路の包括的な比較はこれまで行われてこなかった。本研究では、MeOH、MeOHおよび酢酸、MeOHおよびTMA、ならびにTMA単独で生育させたM. luminyensisに対し、比較プロテオミクスを適用し、生理学的生育解析を併用した。すべての条件において、メチル：コエンザイムM還元酵素（Mcr）およびMeOHメチルトランスフェラーゼ系（Mta）が最も豊富なタンパク質であった。TMA、ジメチルアミン、およびモノメチルアミンに特異的なメチルトランスフェラーゼは、ピロリシン生合成機構とともに、主にTMAでの生育中に検出された。興味深いことに、データセットにおいてアンバーコドンのリードスルー（Pyl-extensions）が検出された。特筆すべきは、エネルギー変換型ヒドロゲナーゼEch1が、Fpo様複合体およびヘテロジスルフィド還元酵素サブユニットD（HdrD）とともに検出されたことであり、これはM. luminyensisにおけるエネルギー保存のさらなる側面が未解明であることを示唆している。\n\n本研究では、Methanomassiliicoccus luminyensisの初の比較全細胞プロテオーム解析の結果を報告する。得られたデータは、メタノールに対する強い選好性、ピロリシン機構の基質依存的な発現、ピロリシン取り込みに関する知見、およびフェレドキシン循環におけるEchの潜在的により広範な役割を明らかにしている。\n\n要旨\n水素（H2）依存性メチル栄養型メタン生成は、広範なメタン産生経路として確立されており、10年以上前にMethanomassiliicoccus luminyensisの単離によって初めて報告された。このメタン生成菌は、基質特異的なメチルトランスフェラーゼを介して、メタノール（MeOH）やトリメチルアミン（TMA）などのメチル化化合物を電子受容体として利用し、メタンへの還元にはH2を必要とする。しかし、異なる生育条件下における関与経路の包括的な比較はこれまで行われてこなかった。本研究では、MeOH、MeOHおよび酢酸、MeOHおよびTMA、ならびにTMA単独で生育させたM. luminyensisに対し、比較プロテオミクスを適用し、生理学的生育解析を併用した。すべての条件において、メチル：コエンザイムM還元酵素（Mcr）およびMeOHメチルトランスフェラーゼ系（Mta）が最も豊富なタンパク質であった。TMA、ジメチルアミン、およびモノメチルアミンに特異的なメチルトランスフェラーゼは、ピロリシン生合成機構とともに、主にTMAでの生育中に検出された。興味深いことに、データセットにおいてアンバーコドンのリードスルー（Pyl-extensions）が検出された。特筆すべきは、エネルギー変換型ヒドロゲナーゼEch1が、Fpo様複合体およびヘテロジスルフィド還元酵素サブユニットD（HdrD）とともに検出されたことであり、これはM. luminyensisにおけるエネルギー保存のさらなる側面が未解明であることを示唆している。"
+  },
+  {
+    "id": "10.1093/femsle/fnag146",
+    "title": "Cooperation for nitrogen fixation: the relationship between Raphidiopsis raciborskii and its associated Rhizobiales",
+    "abstract": "AbstractRaphidiopsis raciborskii is a globally distributed cyanobacterium of ecological and public health concern due to its toxin production and capacity to thrive under nitrogen-limited conditions. Although classified as a diazotroph, endogenous nitrogen fixation by R. raciborskii has been estimated to cover less than 10% of its total assimilated nitrogen. In a previous study, we found that Rhizobiales reached up to 20% relative abundance in the phycosphere of a saxitoxin-producing R. raciborskii MVCC19 strain under nitrogen-free culture conditions, raising questions about the actual role of heterocysts in nitrogen fixation by this cyanobacterium. Here, we used a metatranscriptomic approach to characterize the taxonomic composition and metabolic activity of the microbiome associated with R. raciborskii MVCC19. Transcripts were predominantly affiliated with Proteobacteria, being Rhizobiales the most transcriptionally active group. Functional analyses revealed that R. raciborskii transcripts were mainly involved in photosynthesis, CO₂ fixation, and carbohydrate metabolism, whereas the microbiome was enriched in nitrogen metabolism, redox processes, and protein synthesis. Nitrogen fixation transcripts were primarily assigned to Rhizobiales, suggesting these organisms could play a role to nitrogen fixation within the phycosphere. Fluorescence in-situ hybridization confirmed the physical association between Rhizobiales and the cyanobacterial filaments. These results suggest that Rhizobiales contribute to the adaptation of R. raciborskii to low-nitrogen environments.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag146",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag146/9211950?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6543,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/femsle/fnag146"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8499dbb2864878f94cb2db1fd363af16fbe6ffbe6c8c6b09b250381348a1bd6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ba81a68d665b23f1ca1c700a39ed99526299d687ca7735ec128e9a5f75dfd9fe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "窒素固定の協力：Raphidiopsis raciborskiiとそれに付随する根粒菌綱との関係",
+    "abstract_ja": "要旨Raphidiopsis raciborskiiは、毒素産生能および窒素制限条件下での増殖能力により、生態学的および公衆衛生上の懸念がある世界的に分布するシアノバクテリアである。ジアゾトロフに分類されるものの、R. raciborskiiによる内因性窒素固定は、総同化窒素量の10%未満であると推定されている。先行研究において、我々は、窒素非存在培養条件下で、サキシトキシン産生株であるR. raciborskii MVCC19のフィコスフィアにおいてRhizobialesが相対存在量で最大20%に達することを見出し、本シアノバクテリアの窒素固定におけるヘテロシストの実際の役割について疑問を呈した。本研究では、メタトランスクリプトーム解析手法を用いて、R. raciborskii MVCC19に関連するマイクロバイオームの分類学的組成および代謝活性を特性評価した。転写産物は主にProteobacteriaに属しており、Rhizobialesが最も転写活性の高いグループであった。機能解析の結果、R. raciborskiiの転写産物は主に光合成、CO₂固定、および炭水化物代謝に関与していた一方、マイクロバイオームは窒素代謝、酸化還元プロセス、およびタンパク質合成に富んでいた。窒素固定転写産物は主にRhizobialesに帰属し、これらの生物がフィコスフィアにおける窒素固定において役割を果たしている可能性が示唆された。蛍光in-situハイブリダイゼーションにより、Rhizobialesとシアノバクテリアのフィラメントとの物理的な関連性が確認された。これらの結果は、Rhizobialesが低窒素環境へのR. raciborskiiの適応に寄与していることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1893885",
+    "title": "Natural products and ethnomedicines for gut-brain axis-related insomnia: from central neural regulation to gut microbial-metabolic remodeling",
+    "abstract": "Insomnia is a common sleep disorder characterized by persistent sleep difficulties and daytime functional impairment. Its pathophysiology is multifactorial, and clinical management remains challenging. In recent years, the microbiota-gut-brain axis (MGBA) has emerged as an important regulator of the sleep and wake cycle. This review summarizes the mechanisms through which gut-brain axis dysregulation is associated with insomnia. Particular attention is given to the coordinated associations among gut microbiota remodeling, microbial metabolism, immune and neuroendocrine signaling, and downstream neural responses following natural product intervention. Current evidence indicates that natural product intervention is frequently accompanied by improvements in intestinal barrier function and alterations in short-chain fatty acid production and tryptophan metabolism. These changes are associated with immune regulation, neuroendocrine communication, neuroinflammatory responses, and sleep-related neural function. The review also discusses how differences in blood-brain barrier permeability may influence whether natural product components act predominantly through direct central actions or gut-dependent peripheral pathways. Finally, by reviewing the limitations of current studies in proving causal relationships, rhythm synchronization, and clinical application, the review further identifies major gaps in causal validation, circadian assessment, experimental modeling, and clinical translation, and outlines priorities for future mechanism-based research.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1893885",
+    "date": "2026-12-10",
+    "authors": "Guomin Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1893885",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6545,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.3389/fmicb.2026.1893885"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0335cdbc4a7911de0ebe2368ab0317da8026be3cbe51f0f84be13c4f402b63eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b3a350509733971863a2d3211e222e5ba69a9692e7a1ed249cf68110d6228ac7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸脳相関関連不眠症に対する天然物および民族薬：中枢神経調節から腸内細菌・代謝リモデリングまで",
+    "abstract_ja": "不眠症は、持続的な睡眠困難と日中の機能障害を特徴とする一般的な睡眠障害である。その病態生理は多因子性であり、臨床管理は依然として困難である。近年、微生物叢-腸脳軸（MGBA）が睡眠・覚醒サイクルの重要な調節因子として注目されている。本総説では、腸脳軸の調節不全が不眠症に関連するメカニズムについて概説する。特に、腸内微生物叢のリモデリング、微生物代謝、免疫・神経内分泌シグナル伝達、および天然物介入後の下流神経応答の協調的な関連性に着目する。現在のエビデンスでは、天然物介入に伴い、腸管バリア機能の改善や、短鎖脂肪酸産生およびトリプトファン代謝の変化が頻繁に認められることが示されている。これらの変化は、免疫調節、神経内分泌伝達、神経炎症反応、および睡眠関連神経機能に関連している。また、血液脳関門の透過性の差異が、天然物成分が主に直接的な中枢作用を介して作用するのか、あるいは腸管依存的な末梢経路を介して作用するのかにどのように影響するかについても考察する。最後に、因果関係の立証、リズム同期、および臨床応用における現行研究の限界を検討することで、因果関係の検証、概日リズム評価、実験モデリング、および臨床応用における主要なギャップをさらに特定し、今後のメカニズムに基づく研究の優先事項を提示する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag364",
+    "title": "A context-dependent localization indicates a dual function of a eukaryotic-like protein in bacteria-sponge symbiosis",
+    "abstract": "AbstractSponges have emerged as important models to understand the evolution and ecology of host-microbe interactions as they have evolved to efficiently phagocytise free-living microbes yet also maintain stable communities of bacterial symbionts. How this discrimination occurs is unclear, however microbial symbionts of sponges often encode eukaryotic-like proteins (ELPs), which have been implicated in mediating host interactions. Yet how such symbiont ELPs interact with a sponge host remains poorly understood. Here, we define the cellular localization and host interactions of an ELP called SSA4 and its encoding gammaproteobacterium UBA9145 spCc1 in the sponge Cymbastela concentrica. Using fluorescence in situ hybridization and correlative light and electron microscopy, we show that UBA9145 spCc1 occupies both extracellular and intracellular niches within the sponge tissue. In extracellular settings, SSA4 forms a shell around the bacterium and based on binding assays and immunohistochemistry interacts with a sponge lectin, which might have a potential role in antibacterial activities and/or self-recognition. In contrast, for intracellular bacteria there is no detectable interactions between SSA4 and the lectin, but UBA9145 spCc1 appears to actively proliferate, which is consistent with previously recognised role of SSA4 to facility intracellular survival. Together, these findings indicate context-dependent dual function for SSA4: engaging a host lectin at the extracellular interface while promoting symbiont persistence after phagocytosis, thereby supporting a symbiosis of a bacterium with a sponge.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag364",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag364/9212225?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6537,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag364"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6439bc0d2e2e51181d8d93502fe857ae0514614daf5b3b7e6cd8177aaa0e37b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9c79ad1e2822eafd3c922b6930bf1b6158376475e78e962cc7d275ff26dab97f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:38:31.240338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "文脈依存的な局在化は、細菌－海綿共生における真核生物様タンパク質の二重機能を示唆している。",
+    "abstract_ja": "要旨 海綿動物は、自由生活性微生物を効率的に貪食しつつ、細菌共生体の安定した群集を維持するように進化してきたため、宿主と微生物の相互作用の進化と生態を理解する上で重要なモデルとなっている。この識別がどのように行われるかは不明であるが、海綿動物の微生物共生体はしばしば真核生物様タンパク質（ELP）をコードしており、これらは宿主との相互作用を媒介する役割を担っていると考えられている。しかし、こうした共生体ELPが海綿動物の宿主とどのように相互作用するのかについては、依然として十分に解明されていない。本研究では、海綿動物Cymbastela concentricaにおいて、SSA4と呼ばれるELPおよびそのコードタンパク質であるgammaproteobacterium UBA9145 spCc1の細胞内局在と宿主との相互作用を明らかにする。蛍光in situハイブリダイゼーションおよび相関光電子顕微鏡法を用いて、UBA9145 spCc1が海綿組織内の細胞外および細胞内ニッチの両方を占めることを示す。細胞外環境において、SSA4は細菌の周囲に殻を形成し、結合アッセイおよび免疫組織化学に基づき、抗菌活性および／または自己認識において潜在的な役割を果たす可能性のある海綿動物レクチンと相互作用する。対照的に、細胞内細菌においては、SSA4とレクチンとの間に検出可能な相互作用は認められないが、UBA9145 spCc1は活発に増殖しているようであり、これは細胞内生存を促進するというSSA4の既知の役割と一致している。以上の知見を総合すると、SSA4はコンテキスト依存的な二重機能を有していることが示唆される。すなわち、細胞外界面において宿主レクチンと結合する一方で、貪食後の共生体の持続性を促進し、それによって細菌と海綿動物の共生を支えているのである。"
   }
 ]
