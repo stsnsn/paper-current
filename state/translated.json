@@ -388384,5 +388384,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "緑膿菌特異的クオラムセンシング阻害剤は、他の微生物種との相互作用を変化させ、自己融解を抑制する。",
     "abstract_ja": "要旨抗ウイルス性抗原活性阻害剤は、細菌の生存能に影響を与えることなく病原性を低減させる、有望な抗感染症治療戦略として台頭しつつある。これらの化合物が細菌の生態や多菌種感染症における相互作用にどのような影響を及ぼすかについては、依然として十分に解明されていない。本研究では、既報の化合物を用いて、種間拮抗作用、抗生物質曝露時の生存、および自己融解を調節する作用について検討した。この化合物はPseudomonas aeruginosaに特異的であり、種間相互作用や溶菌にも影響を及ぼす細菌の病原性の主要な調節因子であるPseudomonas quinolone signal (PQS) クオラムセンシング系を標的とする。トランスクリプトーム解析およびメタボローム解析の結果、微生物間相互作用に関与する遺伝子および代謝物の発現低下が認められた。PQSの阻害は、Staphylococcus aureusを含む共存微生物に対するP. aeruginosaの抑制能を低下させ、4-ヒドロキシ-2-ヘプチルキノリン-N-オキシド (HQNO) などの二次代謝物を遮断することで、抗生物質曝露時におけるS. aureusの生存率を低下させた。さらに、阻害剤処理はP. aeruginosaの自己融解を減少させた。以上の知見を総合すると、PQS系を標的とすることで微生物間相互作用および細菌の自己融解が再編成されることが示され、多菌種群集に対する標的型抗ウイルス性抗原活性阻害療法のより広範な生態学的効果が浮き彫りとなった。これらの知見は、生態系全体における混合微生物群集に対する薬理学的介入の今後の開発に資するものである。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.005",
+    "title": "A “tail” of two inflammations",
+    "abstract": "Vaccine side effects fuel hesitancy, yet why some people react badly is unclear. In a recent Science paper, Huus et al. show that a diet-shaped, flagellin-rich gut microbiome primes post-vaccination fever through innate immune sensing—while leaving antibody responses largely untouched, raising the prospect of taming reactogenicity without sacrificing protection.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.005",
+    "date": "2026-12-09",
+    "authors": "Thomas Hagan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00469-5?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6502,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.005"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8106ddc2c13fe595d7892b35aaaecf5002e0bfb1e10a9fd4ae1b3a729c23ad59",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b8111f01fd601cfdf17f863aae2bf72498eb60f00b6462cac1e55e0ed6434a6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "二つの炎症の「尾」",
+    "abstract_ja": "ワクチンの副反応が接種躊躇を助長しているが、なぜ一部の人々に重篤な反応が現れるのかは明らかではない。最近のScience誌の論文において、Huusらは、食事によって形成されたフラジェリン豊富な腸内細菌叢が、自然免疫の感知を介してワクチン接種後の発熱を誘発する一方で、抗体応答にはほとんど影響を及ぼさないことを示した。これにより、保護効果を損なうことなく反応原性を制御できる可能性が浮上している。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004135",
+    "title": "Stop-loss RNA editing of the DIM-2 DNA methyltransferase transcript preserves gene integrity during repeat-induced genome defense",
+    "abstract": "by Xiaonan Chen, Jingxuan Chen, Ruonan Yao, Xue Zhao, Zhonghua Lu, Junze Jiang, Lan Xue, Xiaohui Zhang, Ju Huang, Laurence D. Hurst, Sihai Yang, Long Wang\n\nGenome evolution is shaped by a tension between mechanisms that defend genomes against repetitive DNA and the need to preserve functional gene integrity. In fungi, repeat-induced point mutation (RIP) and repeat-associated DNA methylation constitute major components of genome defense, but would impose substantial costs if not precisely targeted. Here, we show that A-to-I RNA editing helps resolve this conflict in Neurospora crassa by acting as a life-stage-specific regulator of RIP-like hypermutagenicity, restricting mutational targeting through stop-loss editing (in which RNA editing converts a stop codon into a sense codon) in the mRNA of DIM-2, a DNA methyltransferase involved in RIP mutagenesis. During asexual growth, the absence of RNA editing maintains a canonical DIM-2 DNA methyltransferase whose action is associated with repeat-rich genomic regions. During sexual reproduction, stop-loss editing of dim-2 RNA converts UAG to UGG and is predicted to generate a C-terminally extended isoform. This edit has the effect of remodeling both DNA methylation output and the spatial distribution of RIP-like hypermutation. Failure to edit dim-2 causes mutations to spread into non-duplicated, gene-rich regions, imposing a severe genome-wide burden. In contrast, stop-loss editing restricts hypermutation largely to repeat compartments thus limiting collateral damage. This case history provides an unusual instance in which all stop codons are not functionally equivalent, dim-2 constructs bearing TAA being potent genome-wide mutators, while having native TAG restricts, on editing, mutational activity to repeats.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004135",
+    "date": "2026-12-09",
+    "authors": "Long Wang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004135",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6508,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1371/journal.pbio.3004135"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f35f99f4be773f7ae83b7b5bd451b82447210dc8fe78f1a853fe821ac39a086f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0e15696567bf79d32e3be51f58c46de909626339c0da9a285eead84a0f44d67",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DIM-2 DNAメチルトランスフェラーゼ転写産物のストップロスRNA編集は、反復誘導性ゲノム防御において遺伝子の完全性を維持する。",
+    "abstract_ja": "Xianan Chen, Jingxuan Chen, Ruonan Yao, Xue Zhao, Zhonghua Lu, Junze Jiang, Lan Xue, Xiaohui Zhang, Ju Huang, Laurence D. Hurst, Sihai Yang, Long Wang 著\n\nゲノム進化は、反復DNAからゲノムを保護する機構と、機能的な遺伝子の完全性を維持する必要性との間の緊張関係によって形作られている。真菌類において、反復誘導型点突然変異（RIP）および反復関連DNAメチル化はゲノム防御の主要な構成要素であるが、これらが精密に標的化されなければ、多大なコストを伴うことになる。本研究では、A-to-I RNA編集がNeurospora crassaにおいて、RIP様超変異能の生活史段階特異的な調節因子として機能することで、この対立の解消に寄与することを示す。具体的には、RIP変異誘発に関与するDNAメチルトランスフェラーゼであるDIM-2のmRNAにおいて、ストップロス編集（RNA編集により終止コドンを意味コドンに変換する処理）を通じて、変異の標的化を制限する。無性生殖期には、RNA編集が行われないことで、反復配列が豊富なゲノム領域に関連する典型的なDIM-2 DNAメチルトランスフェラーゼが維持される。有性生殖期には、dim-2 RNAのストップロス編集によってUAGがUGGに変換され、C末端が伸長したアイソフォームが生成されると予測される。この編集は、DNAメチル化の出力とRIP様超変異の空間的分布の双方をリモデリングする効果を持つ。dim-2の編集が行われない場合、変異が非重複の遺伝子豊富な領域へと拡散し、ゲノム全域にわたる深刻な負荷となる。対照的に、ストップロス編集は超変異を概ね反復コンパートメントに限定し、それによって付随的損傷を抑制する。本症例報告は、すべての終止コドンが機能的に同等ではないという異例の事例を提示している。すなわち、TAAを有するdim-2構築体は強力なゲノム全域変異因子となる一方で、天然のTAGは編集によって変異活性を反復配列に限定するのである。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.001",
+    "title": "Maternal diet and breast milk: Multi-omics findings",
+    "abstract": "Recent studies in Science by Jauhal et al. and Dailey-Chwalibog et al. use large-scale, multi-omics profiling of human milk to link maternal nutrition with infant growth, revealing biomarkers such as C5 and pantothenic acid that reflect mammary function and potential nutritional interventions.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.001",
+    "date": "2026-12-09",
+    "authors": "Josef Neu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00446-4?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6503,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.001"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e6a5c8549666bf277902753ff1834117fdd554291e348b58100475bc8f3e5bb6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0d4d725485f9d5000fc0f29a2d40cd0bb72bdb8ac22e8b9d15f79c5a9c0284f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "母体の食事と母乳：マルチオミクスによる知見",
+    "abstract_ja": "JauhalらおよびDailey-ChwalibogらによるScience誌の最近の研究では、ヒト乳汁の大規模なマルチオミクスプロファイリングを用いて、母体の栄養状態と乳児の成長との関連性を明らかにしている。これにより、乳腺機能や潜在的な栄養介入を反映するC5やパントテン酸などのバイオマーカーが同定された。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771855",
+    "title": "A high-quality genome resource from the KASPAH Klebsiella pneumoniae species complex collection",
+    "abstract": "The Klebsiella pneumoniae species complex (KpSC) is a leading cause of multidrug-resistant clinical infections, driven largely by mobile genetic elements that are difficult to resolve using short-read sequencing alone. Here we present a highly contiguous genome resource of 296 KpSC isolates (clinical and carriage) from Melbourne, Australia, sequenced with paired Oxford Nanopore Technologies (ONT) and Illumina reads. Each isolate was processed through a uniform pipeline to produce a Nanopore-only, an Illumina-only and a polished hybrid assembly. We systematically checked agreement between the two platforms and screened for contamination, resequencing 21 isolates and remediating nine flagged libraries; two isolates that could not be verified were excluded. All 296 hybrid assemblies resolved to a single chromosomal contig, 93.6% of them closed, and the collection spans 212 sequence types and 96 capsule loci across three species (four taxa) of the complex. By providing ONT reads, parallel assemblies and per-isolate metadata for a well-characterised clinical collection, this resource supports high-resolution studies of KpSC diversity, including its mobile genetic elements.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771855",
+    "date": "2026-12-09",
+    "authors": "Ciuchcinski, K., Klajmon, A., Otwinowska, A., Malerczyk, J., Leconte, J., Judd, L. M., Jenney, A., Maciejewska, B., Drulis-Kawa, Z., Jarosz, A., Holt, K., Mostowy, R. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771855v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "resource",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6509,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.771855"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b0ac2b46d3e87af21ececd3ff65edb1952dbe7ffca415a2066908c5fa8c402d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "88e9f050821341c1da8ed4b2c2fe74a7007f5d88a5d3f98de2b0584ccec3d457",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:49:05.317560+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KASPAH Klebsiella pneumoniae種複合体コレクションによる高品質なゲノムリソース",
+    "abstract_ja": "Klebsiella pneumoniae種複合体（KpSC）は、多剤耐性臨床感染症の主要な原因であり、その要因の多くは、ショートリードシーケンシング単独では解析が困難な可動性遺伝因子にある。本研究では、オーストラリアのメルボルンで得られた296株のKpSC分離株（臨床株および保菌株）からなる、極めて連続性の高いゲノムリソースを提示する。これらの分離株は、Oxford Nanopore Technologies（ONT）およびIlluminaのペアリードを用いてシーケンシングされた。各分離株は統一的なパイプラインで処理され、Nanoporeのみのアセンブリ、Illuminaのみのアセンブリ、および精製済みハイブリッドアセンブリが作成された。両プラットフォーム間の一致性を系統的に検証し、コンタミネーションのスクリーニングを行った結果、21株を再シーケンシングし、フラグが立てられた9つのライブラリを修復した。検証不能であった2株は除外された。全296株のハイブリッドアセンブリは単一の染色体コンティグに分解され、その93.6%がクロージャーした。本コレクションは、本複合体の3種（4分類群）にわたる212種類の配列タイプと96箇所のカプシド遺伝子座を網羅している。十分に特性解析された臨床コレクションに対し、ONTリード、パラレルアセンブリ、および分離株ごとのメタデータを提供することで、本リソースは可動性遺伝因子を含むKpSCの多様性に関する高解像度研究を支援する。"
   }
 ]
