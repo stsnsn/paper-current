@@ -583745,5 +583745,184 @@
     "related_dois": [
       "10.64898/2026.12.05.771637"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1021/acssynbio.6c00837",
+    "title": "CKAN-SDBPI: Single-Stranded and Double-Stranded DNA-Binding Protein Identifier Using Convolutional Kolmogorov-Arnold Network with Local and Global-Features Fusion.",
+    "abstract": "Single-stranded and double-stranded DNA-binding proteins play essential roles in DNA metabolism, regulation, and genome maintenance; however, accurate computational identification of these proteins remains challenging due to limited feature representation, complex sequence function relationships, and imbalanced classification distributions. Here, we propose CKAN-SDBPI, a multimodal deep learning framework that integrates global contextual protein representations with local structural-frequency descriptors for SSB/DSB protein identification. The proposed CKAN-SDBPI employs Ankh protein language model embeddings to capture global sequence information and RECM-DWT descriptors to characterize local structural-frequency patterns. These complementary representations are fused through a Convolutional Kolmogorov-Arnold Network (CKAN) to learn nonlinear interactions between heterogeneous feature spaces, while the SMOTETomek strategy is incorporated to improve balanced learning under class imbalance. CKAN-SDBPI was comprehensively evaluated using 5-fold cross-validation, an independent PDB401 test dataset, comparison with existing state-of-the-art predictors, and extensive ablation analyses. CKAN-SDBPI achieved robust predictive performance across validation experiments and demonstrated improved generalization capability on the independent test dataset. The independent evaluation showed that the proposed framework achieved an accuracy of 86.06%, MCC of 0.6238, AUC of 0.8911, and AUPRC of 0.9623. Moreover, ablation studies confirmed the contributions of SMOTETomek-based imbalance handling and CKAN-driven nonlinear feature fusion to the overall performance. Overall, these findings support CKAN-SDBPI as a promising computational method for sequence-based discrimination between SSBs and DSBs.",
+    "journal": "ACS synthetic biology",
+    "doi": "10.1021/acssynbio.6c00837",
+    "date": "2026-11-01",
+    "authors": "Arshad K, Arif M, Yu DJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43061981",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43061981",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5413,
+    "collected_at": "2026-12-10T18:05:33.652565+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1021/acssynbio.6c00837"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1158/0008-5472.can-26-1480",
+    "title": "The Multimodal Pretraining Framework CarHE Predicts Spatial Transcriptomics in Tumors from Routine Pathology Images.",
+    "abstract": "Spatial transcriptomic (ST) analyses provide spatially resolved gene expression data that can provide insights into complex biological processes. However, current ST approaches remain financially prohibitive and restricted in resolution, scalability, and gene coverage, limiting broader adoption for large-scale studies. In this study, we developed Contrastive Alignment of gene expRession for hematoxylin and eosin (H&E) images (CarHE), a multimodal pretraining framework that infers high-dimensional ST profiles from routine H&E-stained slides. By using contrastive learning to align cell type-specific transcriptomic information with histologic features, CarHE achieved high prediction accuracy across evaluated datasets and ST platforms. CarHE approximated spatially organized pathologic microenvironment features consistent with tertiary lymphoid structure-associated regions in breast cancer, lung cancer, melanoma, and clear-cell renal cell carcinoma. Additionally, CarHE inferred approximated three-dimensional (3D) ST context from two-dimensional (2D) images, providing more informative neighborhood context than 2D visualization. In a cohort of 880 patients with lung cancer, CarHE-derived features were associated with disease-free survival and outperformed current approaches. Overall, CarHE provides a cost-effective and scalable framework for H&E-based spatial inference, supporting further validation toward translational research applications.SignificanceCarHE infers spatial transcriptomics landscapes from routine H&E slides that associate with patient outcomes, providing a powerful tool for localizing immune niches and microenvironmental programs within standard histological workflows.",
+    "journal": "Cancer research",
+    "doi": "10.1158/0008-5472.can-26-1480",
+    "date": "2026-11-01",
+    "authors": "Zou J, Xiao K, Chen Z, Pei J, Xu J, Chen T, Hou L, Wu C, She Y, Yuan Z, Chen L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42615562",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42615562",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "framework",
+        "gene",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5420,
+    "collected_at": "2026-12-10T18:05:33.652565+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1158/0008-5472.can-26-1480"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78888-w",
+    "title": "Relaxase asymmetry drives initiation of bacterial conjugation.",
+    "abstract": "Bacterial conjugation drives horizontal gene transfer and accelerates the spread of antibiotic resistance. In F-plasmid systems, the bifunctional relaxase-helicase TraI initiates transfer by nicking plasmid DNA through its trans-esterase activity and subsequently unwinding the plasmid via its helicase domains. Previous evidence suggested that two TraI molecules act cooperatively, yet how their activities are spatially and temporally coordinated has remained unclear. Here, we report the cryo-EM structure of a functionally asymmetric TraI homodimer and show that dimerisation is mediated predominantly by single-stranded DNA. Trans-esterasedriven duplex melting at the origin of transfer by one TraI molecule enables helicase loading by a second TraI molecule onto the transfer strand of the intact plasmid. Although the trans-esterase domain is intrinsically active, the host factor IHF inhibits nicking until helicase loading occurs. These findings uncover a regulatory loop coupling strand nicking with helicase engagement, defining a unified mechanism for initiating conjugative DNA processing.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78888-w",
+    "date": "2026-11-03",
+    "authors": "Gorenkin D, Liang R, Patkowski JB, Bodet-Lefèvre S, Costa TRD, Ilangovan A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43149589",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13845195",
+    "pmid": "43149589",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5440,
+    "collected_at": "2026-12-10T18:05:33.652565+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/s41467-026-78888-w"
+    ]
   }
 ]
