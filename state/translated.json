@@ -389807,5 +389807,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物およびウイルスの低分子タンパク質のタンパク質言語モデル分類により、ファージ抗微生物ペプチドおよびエンテルシジンが同定された",
     "abstract_ja": "細菌やファージによってコードされる小型タンパク質は、その短く分岐した配列が従来のアノテーションを逃れやすく、また既存の分類器が隣接ヌクレオチドのコンテキストを必要とするため、大部分が未解明のままである。我々は、アミノ酸配列のみを用いるタンパク質埋め込み型分類器であるMiniProt Suiteを開発した。これには、MetaMiniProtと、ファージ配列に特化して学習させた初の小型タンパク質分類器であるPhageMiniProtが含まれる。MetaMiniProtはGlobal Microbial SmORF Catalogの1,740万個のクラスターを分類し、PhageMiniProtはIMG/VR 4.0において262万個のウイルス候補を検出し、その28.5%が分泌型または膜関連であると予測された。PhageMiniProtは34,811個の抗微生物ペプチド候補を明らかにし、そのうち10,858個は既報のAMPカタログに同一の一致例がなく、818個はエンテシジンファミリータンパク質であり、これはウイルスにおいて初めて報告されたエンテシジンである。大腸菌（Escherichia coli）での発現により、新規抗微生物薬および4種類のエンテシジンのうち3種類に対する強い毒性が確認された。初期期の腸内バイロームにおいて、1,013個の乳児サンプルを対象に、年齢に伴う豊富さとファージ抗微生物薬との一致を示す21,325個のクラスターをマッピングした。我々のオープンモデル、カタログ、およびウェブインターフェースは、生物活性を持つ小型タンパク質の発見を加速させる。"
+  },
+  {
+    "id": "10.64898/2026.12.06.771708",
+    "title": "Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice",
+    "abstract": "Interferon is essential for controlling viral infection and limiting pathogenesis. While mice are the most broadly used animal model to study viral pathogenesis, these models often ablate type I interferon signaling, underscoring the im-portance of murine interferon-induced genes in viral control. Here, using an interferon-based genome-wide CRISPR screen in mouse cells, we show that galectin 8 (Lgals8) is an antiviral effector against the human enterovirus cox-sackievirus B3 (CVB3). Human galectin 8 also inhibits multiple enteroviruses, and this activity requires co-expression of both human galectin 8 isoforms, each of which must retain glycan-binding capacity. Mechanistically, galectin 8 restricts CVB3 entry, but does so independently of NDP52 and ATG7, in contrast to its established role in the autophagic clearance of other pathogens. In an oral infection model in mouse pups, loss of galectin 8 results in increased CVB3 burden in the gastrointestinal tract and dissemination to secondary organs. These findings support a potentially unique antiviral mech-anism for galectin 8 and establish a Lgals8 knockout model to study enterovirus infection in vivo without ablation of type I interferon.",
+    "journal": "",
+    "doi": "10.64898/2026.12.06.771708",
+    "date": "2026-12-09",
+    "authors": "Wells, A. I., Perez, E. R., Caballero Van Dyke, M. C., Menard, J., Hartenbower, K., Moore, C. C., Yu, Z., Xing, C., Schoggins, J. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771708v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6526,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.06.771708"
+    ],
+    "translation": {
+      "title": {
+        "hash": "434f04bc03d82398053ed64d738733c265c3a88b12ae2e3720e7cc993dc246d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "11970cad7b89d73b10afc7ea289b12ae571844167c7301ffe9306662c3e07467",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ガレクチン8は、in vitroにおいて2つのアイソフォームによるATG7非依存的な機構でエンテロウイルスの侵入を制限し、マウスにおけるウイルスの拡散を抑制する。",
+    "abstract_ja": "インターフェロンは、ウイルス感染の制御および病態形成の抑制に不可欠である。ウイルスの病態形成を研究する上でマウスは最も広く用いられている動物モデルであるが、これらのモデルではI型インターフェロンシグナル伝達がしばしば消失しており、ウイルス制御におけるマウスのインターフェロン誘導遺伝子の重要性が浮き彫りになっている。本研究では、マウス細胞を用いたインターフェロンベースのゲノムワイドCRISPRスクリーニングにより、ガレクチン8（Lgals8）がヒトエンテロウイルスであるコクサッキーウイルスB3（CVB3）に対する抗ウイルスエフェクターであることを示す。ヒトガレクチン8は複数のエンテロウイルスに対しても阻害作用を示し、この活性にはヒトガレクチン8の両アイソフォームの共発現が必要であり、それぞれのアイソフォームが糖鎖結合能を保持していなければならない。機序的には、ガレクチン8はCVB3の侵入を制限するが、これは他の病原体のオートファジーによる除去における既知の役割とは対照的に、NDP52およびATG7とは独立して行われる。マウス仔マウスの経口感染モデルにおいて、ガレクチン8の欠損は消化管内でのCVB3負荷の増加および二次臓器への拡散をもたらす。これらの知見は、ガレクチン8が持つ潜在的にユニークな抗ウイルス機序を支持するものであり、I型インターフェロンの消失を伴わずに生体内でエンテロウイルス感染を研究するためのLgals8ノックアウトモデルを確立するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771318",
+    "title": "Composition and organization of the apical complex in Perkinsus chesapeaki reveals its pre-apicomplexan origin",
+    "abstract": "Perkinsus species are marine parasites that cause high mortalities in wild and farmed bivalves worldwide, with major ecological and economic consequences. Although they are more closely related to the largely free-living dinoflagellates than to the parasitic apicomplexans, perkinsids possess an apical complex similar to the one that apicomplexans use to invade host cells. Perkinsus, therefore, offers a unique window into the origin and evolution of this structure, and how it might have contributed to the independent transitions to parasitism seen throughout the Myzozoa. The perkinsid apical complex, however, has been described almost exclusively at the ultrastructural level, and its molecular composition and function remain unknown. Here, we optimized in vitro zoosporulation of Perkinsus chesapeaki to purify its apical complex-bearing zoospores. Cryo-electron tomography revealed new structural detail of this apparatus, and differential proteomics across four life stages defined the zoospore-specific proteome, including candidate apical complex effector proteins. Spatial proteomics assigned 4499 proteins to 24 subcellular niches and resolved four zoospore-specific clusters with hallmarks of apical complex compartments. Combining orthology, functional annotation and structural homology, we identify a molecular machinery that shares many common properties with the apicomplexan apical complex.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771318",
+    "date": "2026-12-09",
+    "authors": "Dos Santos Pacheco, N., Chisholm, S. A., Brinkworth, A., Flores, V., Chelaghma, S., Ferreira, J. L., Waller, R. F.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771318v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dinoflagellate"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "annotation",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6527,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.771318"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d6f5255cd9a308ceb69a61ebcaf8913c810c4e1691778414201a1e0b584ccdb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18655bf12522b0701b54a1e5b616da9cec10f4c9de2635b77fa79e005a861cf9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Perkinsus chesapeakiの頂端複合体の構成と組織化は、そのアピコンプレックス前起源を明らかにしている。",
+    "abstract_ja": "ペルキンサス属は海洋性寄生生物であり、世界中の野生および養殖の二枚貝において高い死亡率を引き起こし、重大な生態学的・経済的影響を及ぼしている。寄生性アピコンプレックス門よりも、大部分が自由生活性である渦鞭毛藻類により近縁であるものの、ペルキンサス類は、アピコンプレックス門が宿主細胞に侵入する際に用いるものと同様の頂端複合体を有している。したがって、ペルキンサス属は、この構造の起源と進化、およびそれがミゾゾア門全体に見られる寄生への独立した移行にどのように寄与した可能性があるかを探るための独自の手がかりとなる。しかし、ペルキンサス類の頂端複合体はほぼ専ら超微構造レベルで記述されており、その分子組成と機能は依然として不明である。本研究では、ペルキンサス・チェサペアキのin vitro動物胞子形成を最適化し、頂端複合体を有する動物胞子を精製した。クライオ電子トモグラフィーによりこの装置の新たな構造的詳細が明らかになり、4つの生活史段階にわたる差分プロテオミクスによって、候補となる頂端複合体エフェクタータンパク質を含む動物胞子特異的なプロテオームが定義された。空間プロテオミクスにより、4,499個のタンパク質が24の細胞内ニッチに割り当てられ、頂端複合体コンパートメントの特徴を持つ4つの動物胞子特異的クラスターが同定された。オーソロジー、機能アノテーション、および構造相同性を組み合わせることで、我々はアピコンプレックス門の頂端複合体と多くの共通特性を持つ分子機構を同定した。"
+  },
+  {
+    "id": "10.64898/2026.12.07.771848",
+    "title": "Preservation conditions of cow rumen fluid impact differently the diversity and taxonomic composition of the rumen bacteria when analyzed by rDNA or rRNA amplicon profiling.",
+    "abstract": "Effective preservation of rumen fluid for downstream analysis is required, particularly when large-scale or longitudinal studies are carried out which do not allow quick DNA (or RNA) extractions after sampling. Rumen samples are then generally frozen and archived for future use. However, the microbiota composition and diversity evolves with storage time, and preservation methods that maintain the integrity of bacterial profiles after freezing are still to be found. In the present work we tested the effect of storage time from 1 to 12 months, and several factors such as temperature of storage and thawing, pelletization of samples or the presence of a nucleic acid protectant, on rumen bacterial composition and diversity assessed by DNA-based and RNA-based amplicon profiling. For both approaches, the bacterial profiles were rather close between fresh and preserved samples, however the storage time had a major effect on the alpha and beta-diversity of the microbiota analyzed through 16S-DNA amplicon sequencing (DNA-based), the Bray-curtis distance between stored and fresh samples being increased with storage time. Differential analyses using ALDEx2 identified several species as markers of fresh rumen samples, while numerous ASVs were depleted after one month-storage. These depleted ASVs were mostly affiliated to Gram-negative bacterial genera such as Fibrobacter, Prevotella, Succinivibrio, Anaerovibrio, Treponema, Ruminobacter and Victivallaceae_species. RNA-based amplicon profiling of the samples showed that pelletization and use of the protectant impacted greatly the alpha diversity, and the model averaging approach indicated that the effect of the protectant alone could explain 96% of the model variation. ALDEx2 analysis showed that 54 ASVs were depleted in the samples with protectant compared to fresh samples, highlighting important changes in bacterial community structure. The animal donor effect was observed whatever the preservation time and method, both with DNA and RNA-based amplicon profiling. However, DNA or RNA-based approaches led to differences in several taxa relative abundance in stored samples, such as Fibrobacterota or Ruminococcaceae. Our results suggest that storage of rumen fluid samples should not exceed one month to maintain bacterial profiles close to those of fresh samples, for DNA or RNA-based profiling. Also, even though the protectant used allowed better preservation of RNA integrity, our study suggests that it could significantly impact the alpha and beta diversity of the bacterial community analysed by cDNA amplicon sequencing.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.771848",
+    "date": "2026-12-09",
+    "authors": "Duniere, L., Ruiz, P., Chaucheyras-Durand, F., FORANO, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771848v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6528,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.771848"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d6ed824f1f45f0a9464c5ca6972fa9c6ca7b19e8076ed2db00ac9ffe2d23fc99",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "925fc522fb37c4a21e2c683f977f4be706efc6da10119af588e8ee37a3f01fee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウシのルーメン液の保存条件は、rDNAまたはrRNAアンプリコンプロファイリングによる解析において、ルーメン細菌の多様性および分類学的組成に異なる影響を及ぼす。",
+    "abstract_ja": "下流の解析に向けたルーメン液の効果的な保存は、特にサンプリング後の迅速なDNA（またはRNA）抽出が不可能な大規模研究や縦断的研究を実施する場合に不可欠である。ルーメン試料は通常、凍結保存され、将来の利用に備えてアーカイブされる。しかし、微生物叢の組成と多様性は保存期間に応じて変化するため、凍結後も細菌プロファイルの完全性を維持する保存法はいまだ確立されていない。本研究では、保存期間を1か月から12か月まで変化させた際の影響、および保存・融解温度、試料のペレット化、核酸保護剤の有無といった複数の要因が、DNAベースおよびRNAベースのアンプリコンプロファイリングによって評価したルーメン細菌の組成と多様性に及ぼす影響を検証した。いずれの手法においても、新鮮な試料と保存試料の細菌プロファイルは比較的近似していたが、保存期間は16S-DNAアンプリコンシーケンシング（DNAベース）で解析した微生物叢のαおよびβ多様性に大きな影響を及ぼし、保存期間の経過とともに保存試料と新鮮試料との間のBray-Curtis距離が増大した。ALDEx2を用いた差異解析により、いくつかの種が新鮮なルーメン試料のマーカーとして同定された一方、多数のASVが1か月の保存後に減少した。これらの減少したASVの多くは、Fibrobacter、Prevotella、Succinivibrio、Anaerovibrio、Treponema、Ruminobacter、およびVictivallaceae属などのグラム陰性細菌属に属していた。試料のRNAベースのアンプリコンプロファイリングでは、ペレット化と保護剤の使用がα多様性に大きな影響を与えることが示され、モデル平均化手法により、保護剤単独の効果がモデル変動の96%を説明できることが示された。ALDEx2解析の結果、保護剤を用いた試料では新鮮な試料と比較して54種類のASVが減少しており、細菌群集構造における重要な変化が浮き彫りとなった。動物ドナー効果は、保存期間や保存法に関わらず、DNAベースおよびRNAベースのアンプリコンプロファイリングの双方で認められた。しかし、DNAまたはRNAベースの手法では、FibrobacterotaやRuminococcaceaeなど、保存試料におけるいくつかの分類群の相対存在量に差異が生じた。我々の結果は、DNAまたはRNAベースのプロファイリングにおいて細菌プロファイルを新鮮な試料に近い状態に維持するためには、ルーメン液試料の保存期間を1か月を超えないようにすべきであることを示唆している。また、使用した保護剤によってRNAの完全性がより良好に保存されたものの、本研究の結果は、それがcDNAアンプリコンシーケンシングで解析した細菌群集のαおよびβ多様性に有意な影響を及ぼし得ることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.09.771837",
+    "title": "Single-cell prime editing for high-resolution phenotyping of variant effects",
+    "abstract": "Methods such as Perturb-seq that couple functional genomics screens to single-cell RNA sequencing (scRNA-seq) generate rich descriptions of gene function across cellular contexts. However, they are mostly confined to perturbation types that do not reflect the diversity of the millions of known disease-associated genetic variants. Prime editing (PE) can introduce virtually any type of variant, but has not been exploited for scRNA-seq-coupled screens due to technical limitations, such as low editing efficiency. Here we develop single-cell PE Perturb-seq (scPE-seq), a method that overcomes low PE efficiency through cellular engineering and links individual genetic variants to their transcriptional consequences. We apply this to profile 86 variants in SF3B1, an essential spliceosomal gene recurrently mutated in multiple types of cancers and neurodevelopmental syndromes. Transcriptome-altering variants resolved into loss of function, change of function similar to the well-studied K700E mutation, and previously uncharacterized variants with distinct phenotypes. Variant scanning with scPE-seq thus captures effects missed by fitness screens, expanding the diversity of variant phenotypes open to systematic study and uncovering the multiple routes by which disease variants alter protein function and cell state.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771837",
+    "date": "2026-12-09",
+    "authors": "Gouley, M., Hugi, F., Mallona, I., Meijs, A., Farouni, R., Strano, A., Platt, R. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771837v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6529,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.771837"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c9a1254dd63ee1a97ffbe0b4648af46699da8a7744a655438491e2ba1b7fb72e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "018136ba299b9ef3ca2b546981d01c5f592cccebbef51ce37202490bb17393a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T04:03:28.350725+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "変異効果の高解像度フェノタイピングに向けた単一細胞プライム編集",
+    "abstract_ja": "機能的ゲノミクススクリーニングをシングルセルRNAシーケンシング（scRNA-seq）に連動させるPerturb-seqなどの手法は、細胞コンテキストにわたる遺伝子機能の詳細な記述を可能にする。しかし、これらの手法は主に、既知の数百万に及ぶ疾患関連遺伝子変異の多様性を反映しない摂動タイプに限定されている。プライム編集（PE）は実質的にあらゆるタイプの変異を導入できるが、編集効率の低さなどの技術的制約により、scRNA-seq連動型スクリーニングには活用されてこなかった。本研究では、細胞工学によってPEの低効率を克服し、個々の遺伝子変異をその転写上の帰結に結びつける手法であるシングルセルPE Perturb-seq（scPE-seq）を開発した。我々はこの手法を、複数の種類のがんや神経発達障害症候群において繰り返し変異が生じる必須スプライソソーム遺伝子SF3B1の86種類の変異のプロファイリングに適用した。トランスクリプトームを改変する変異は、機能喪失、十分に研究されているK700E変異と同様の機能変化、およびこれまで特性解析されていなかった異なる表現型を持つ変異に分類された。したがって、scPE-seqによる変異スクリーニングは、適応度スクリーニングでは見逃されていた影響を捉え、系統的な研究が可能な変異表現型の多様性を拡大するとともに、疾患変異がタンパク質機能や細胞状態を変化させる多様な経路を明らかにする。"
   }
 ]
