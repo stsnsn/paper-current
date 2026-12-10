@@ -391121,5 +391121,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "緑膿菌におけるファージORFanタンパク質の高次元単一細胞表現型プロファイリング",
     "abstract_ja": "要旨ファージがコードする初期タンパク質は、ウイルス複製を支えるために宿主の生理機能を変化させる。しかし、これらのタンパク質の大部分は「ファージORFan」として機能的にアノテーションされていない。その特性解析は主にバルク相互作用マッピングや集団レベルのアッセイに依存してきたが、単一細胞解像度における影響については十分に解明されていない。本研究では、高次元単一細胞顕微鏡法と定量的特徴抽出および統計解析を組み合わせ、Pseudomonas aeruginosa PAO1において組換え的に発現させた8種類の初期phiKMV遺伝子産物の表現型への影響を系統的に解析した。単一細胞フェノタイピングにより、表現型の乱れに強固な階層構造が認められ、gp04およびgp05が宿主細胞の組織化に最も強い影響を及ぼすことが明らかになった。これらの顕著な表現型にもかかわらず、細胞サイズとヌクレオイドサイズのスケーリング関係は維持されていた。gp04の発現は、複数のヌクレオイドの蓄積を伴う糸状成長を誘導した。対照的に、gp05の発現では、単一の拡張したヌクレオイドを含む細胞の肥大化が認められ、ヌクレオイドの組織化は変化したものの、そのヌクレオイドは細胞サイズに比例して連動していた。生化学的特性解析により、gp05はファージおよび宿主DNAの両方と相互作用する、配列非特異的な核酸結合タンパク質であることが同定された。結合効率は試験した基質によって異なり、線状化したプラスミドDNAよりも超らせん化したDNAに対して優先的に結合した。我々の知る限り、これはこれまで特性解析されていなかったこのORFanタンパク質の初の実験的特性解析である。以上の結果を総合すると、個々の初期phiKMVタンパク質がP. aeruginosa PAO1において異なる細胞表現型を誘導し得ることが示され、また、有益な配列または構造ベースのアノテーションを欠くファージタンパク質を調査する上での定量的単一細胞フェノタイピングの有用性が実証された。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag363",
+    "title": "Anaerobic methane oxidation by ANME-2a at 2 M chloride in the Orca Basin halocline",
+    "abstract": "AbstractAnaerobic methane oxidation, typically mediated by consortia of archaea and bacteria, is a key process in the global methane cycle, but little is known about its upper salinity limits. We characterized the microbial methane cycle in the anoxic, hypersaline Orca Basin using metagenomics, metatranscriptomics, fluorescence in situ hybridization, and geochemical measurements at sub-meter resolution. In the brine, we detected transcriptional activity of the halophilic methylotrophic methanogen Methanohalophilus, consistent with a biological source for Orca Basin methane. In the particle-rich halocline (~2 M Cl-; ~2235 meters depth), high mcrA transcription by a novel ANME-2a species was co-located with a positive shift in δ13C-CH4 consistent with anaerobic oxidation of methane. ANME-2a also transcribed genes for biosynthesis of the osmolyte N(ε)-acetyl-β-L-lysine, supporting adaptation to hypersaline conditions. At the same depth, consortia of sarcina-like archaea, likely ANME-2a, were observed in association with vibrioid and filamentous bacteria. Members of a halotolerant Desulfobulbales genus (family SURF-16, which includes the previously identified ANME partner Seep-DBB) were active at the same depth. At and above the oxic-anoxic interface, aerobic methane oxidation appears to be mediated by three genera of uncultivated Methylococcales bacteria. Our results extend the known upper salinity range of ANME-2a to ~2 M Cl- and reveal the key microbial players in the methane bio-filter between the Orca Basin brine and overlying seawater.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag363",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag363/9204756?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "methanogen",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6539,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag363"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bc6d8b0f2d1e50cdc342e8c0d70c7445243cecbe4f1309d4ba6c4fb223cbf2b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "125c0022b747a4b0fd8abfb1372f674100a7183bdaa8e00967b4fbc2b4e2c78b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オルカ盆地ハロクラインにおける2 M塩化物中のANME-2aによる嫌気的メタン酸化",
+    "abstract_ja": "要旨 通常、古細菌と細菌のコンソーシアムによって媒介される嫌気性メタン酸化は、地球規模のメタン循環における重要なプロセスであるが、その上限塩分濃度についてはほとんど解明されていない。我々は、無酸素かつ高塩分のオルカ盆地において、メタゲノミクス、メタトランスクリプトミクス、蛍光in situハイブリダイゼーション、およびサブメートル分解能の地球化学的測定を用いて、微生物によるメタン循環の特性解析を行った。塩水域では、好塩性メチル栄養性メタン生成菌であるMethanohalophilusの転写活性が検出され、これはオルカ盆地のメタンの生物学的供給源と整合する。粒子が豊富なハロクライン（~2 M Cl-; 深度~2235メートル）では、新規のANME-2a種による高いmcrA転写が、メタンの嫌気性酸化と一致するδ13C-CH4の正のシフトと同時に認められた。ANME-2aはまた、浸透圧成分であるN(ε)-アセチル-β-L-リシンの生合成遺伝子を転写しており、高塩分条件への適応を裏付けている。同深度では、サルキナ様古細菌のコンソーシアム（おそらくANME-2a）が、ビブリオ様細菌および糸状細菌と共に観察された。好塩性のDesulfobulbales属（SURF-16科。既報のANMEパートナーであるSeep-DBBを含む）のメンバーも、同深度で活性を示していた。好気的・無酸素境界面およびその上方では、好気性メタン酸化は、未培養のMethylococcales属細菌3属によって媒介されていると考えられる。本研究の結果は、ANME-2aの既知の上限塩分範囲を~2 M Cl-まで拡張し、オルカ盆地の塩水と上層の海水との間のメタン生物ろ過における主要な微生物因子を明らかにした。"
+  },
+  {
+    "id": "10.1038/d41586-026-04030-x",
+    "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+    "abstract": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+    "journal": "Nature",
+    "doi": "10.1038/d41586-026-04030-x",
+    "date": "2026-12-10",
+    "authors": "Ewen Callaway",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/d41586-026-04030-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6547,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/d41586-026-04030-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6e05959f3bc89c72d19e60112f88244ceb54651706405b656846b674b03bea0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "282c7bf1d728f96d303b8f9bc79a840709cf4c17c704a10aeb82c04470da422f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "世界で最も急速に増殖している細菌が生物学者に教えてくれる進化の謎",
+    "abstract_ja": "特殊な容器内で絶えず増殖する細菌は、細胞複製が著しく高速化している。"
+  },
+  {
+    "id": "10.1038/s41467-026-80225-0",
+    "title": "Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili",
+    "abstract": "Researchers discovered that an archaeon living in extreme environments builds type IV surface filaments by stochastic assembly of two different proteins, creating an irregular surface while preserving the underlying core structure.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80225-0",
+    "date": "2026-12-10",
+    "authors": "Edward H. Egelman",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80225-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6548,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/s41467-026-80225-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "384acb8d76d68212c187c0764da3cfd80c79d3aa879c97514993e9f495cbc957",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3c37cf800648a041af14445c401b9d799fde8cf069d7c0bd52c122d1b18612f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2つの主要なpilinの確率的共構築が、古細菌のタイプIV piliの構造的多様性を拡大する",
+    "abstract_ja": "研究者らは、極限環境に生息する古細菌が、2種類の異なるタンパク質を確率的に集合させることでタイプIV表面フィラメントを構築し、基盤となるコア構造を維持しつつ不規則な表面を形成することを突き止めた。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag311",
+    "title": "Multi-layer functional reprogramming of rhizosphere microbes",
+    "abstract": "AbstractThe rhizosphere microbiome is crucial for plant growth. However, beyond direct interactions with plants, microbes reprogram their gene expression and alter their functional outputs in response to ecological contexts. Current understanding of the mechanism that governs microbial functional reprogramming in rhizosphere is limited. Here, we propose an integrated conceptual framework that redefines our understanding of how rhizosphere microbes employ a multi-layer functional reprogramming strategy, integrating predominant regulatory modes of signal-triggered short-term regulation (within one generation), epigenetic modification-dominated mid-term adaptation (spanning several generations), and genetic variation-induced long-term evolution (beyond multiple generations) to optimize their functional outputs. Short-term regulation, influenced by recurring environmental cues, can initiate epigenetic reprogramming, creating a functional memory that primes future responses. This adaptable memory then facilitates evolutionary processes, establishing specifically improved beneficial traits. Although intended as a heuristic analytical simplification to dissect distinct states of microbial functional reprogramming, this framework indicates that rhizosphere microbial functional reprogramming does not fall into mutually exclusive temporal categories but is continuously shaped by a dynamic interplay among these layers. This framework prompts further thinking about why and how rhizosphere microbes selectively deploy their diverse capabilities. Future work on understanding this multi-layer reprogramming is critical for harnessing the potential in rhizosphere engineering to enhance agricultural productivity and ecological resilience.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag311",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag311/9212223?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6536,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismejo/wrag311"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc8ef610abc6f1681be4de3a969e1b83f87c7c77007eb6678e494dde776e1bb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "570962e128bfb05e169c62d67fa869892dc1ef63827bd9413342b896b3b23146",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:46:40.490983+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "根圏微生物の多層的機能リプログラミング",
+    "abstract_ja": "要旨 根圏マイクロバイオームは植物の成長において極めて重要である。しかし、微生物は植物との直接的な相互作用にとどまらず、生態学的文脈に応じて遺伝子発現を再プログラムし、その機能的出力を変化させる。根圏における微生物の機能的再プログラミングを支配するメカニズムに関する現在の理解は限られている。本研究では、根圏微生物がいかにして多層的な機能的再プログラミング戦略を駆使して機能的出力を最適化しているかという理解を再定義する、統合的な概念的枠組みを提案する。この枠組みでは、シグナル誘発型の短期的調節（1世代以内）、エピジェネティック修飾が支配的な中期的適応（数世代にわたる）、および遺伝的変異によって誘導される長期的進化（複数世代を超える）という、主要な調節様式を統合する。繰り返し現れる環境シグナルの影響を受ける短期的調節は、エピジェネティックな再プログラミングを開始させ、将来の応答の素となる機能的記憶を形成する。この適応可能な記憶がその後の進化プロセスを促進し、特異的に改良された有益な形質を確立させる。本枠組みは、微生物の機能的再プログラミングの異なる状態を解析するためのヒューリスティックな分析的簡略化として意図されたものであるが、根圏微生物の機能的再プログラミングが互いに排他的な時間的カテゴリーに属するのではなく、これらの層間の動的な相互作用によって絶えず形作られていることを示している。この枠組みは、根圏微生物がなぜ、そしてどのようにその多様な能力を選択的に展開するのかについて、さらなる考察を促すものである。この多層的な再プログラミングの理解に向けた今後の研究は、農業生産性と生態学的レジリエンスを向上させるための根圏工学の可能性を活用する上で極めて重要である。"
   }
 ]
