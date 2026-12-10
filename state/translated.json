@@ -388972,5 +388972,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "英国の野生齧歯類における糞便バイロームの時空間的特性解析",
     "abstract_ja": "野生齧歯類は、ヒトや動物の健康に関連するウイルスを含む、多様かつ動的なウイルス群集を宿している。したがって、そのウイルス叢を形成する要因を理解することは、野生動物個体群におけるウイルスおよび伝播生態学を解明する上で重要なステップとなる。野生齧歯類のウイルス叢の組成は、生息地、宿主群集構造、および季節性など、複数の要因によって影響を受ける。しかし、ほとんどの研究は単一の宿主種、地点、あるいは限定的なサンプリング期間に焦点を当てており、これらの要因がどのように相互作用して野生動物のウイルス叢を形成しているかという理解が制限されてきた。こうした知見の空白を埋めるため、我々は以下について調査した：(1) ウイルスの多様性、存在量、および共有が、宿主種や地理的位置によってどのように影響を受けるか、(2) ウイルス群集組成の時間的構造、および (3) 最も存在量の多いウイルスの進化的関係が、ウイルスの拡散と持続性のパターンについて何を示唆するか。我々は、英国の4地点において79頭の野生齧歯類（Apodemus sylvaticusおよびMus musculus）から糞便サンプルを採取し、時間的・季節的な変動を捉えるため、2つの地点で経時的なサンプリングを実施した。メタゲノムおよびvOTUに基づく手法を用い、プールされたサンプル全体から脊椎動物関連ウイルス群集を特性評価した。その結果、15の脊椎動物関連ウイルス科を同定し、Astroviridae、Coronaviridae、およびPicornaviridaeが支配的であり、後者がデータセットにおけるウイルス存在量の90%以上を占めていた。ウイルスの多様性と存在量は、地点、宿主種、およびサンプリング時点によって著しく異なっていた。ウイルス叢の組成には季節的なクラスターが認められ、秋から冬への移行期に顕著な入れ替わりが生じるとともに、ウイルス分類群の著しい増減が確認された。これらの知見は、宿主種、地理的位置、および季節がそれぞれ齧歯類のウイルス叢組成の構造形成に寄与していることを示しており、野生動物におけるウイルス群集動態を捉える上で、複数地点・経時的なサンプリング設計の有用性を強調するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772553",
+    "title": "ALON: Abundance-based latitudinal distribution assignment, applied to global ocean metagenomes",
+    "abstract": "Understanding the biogeography of marine taxa is key to resolving the drivers of diversity and ecosystem function, and provides a baseline to predict microbial responses to climate change. However, for planktonic microbes, defining biogeographic patterns is challenging because of dispersal, water mass mixing, and sparsity of data. Molecular datasets are growing, but currently there is no robust, systematic approach to delineate the latitudinal ranges of microbial taxa. Here, we developed ALON (Abundance-based Latitudinal distributiON), an R-based workflow based on empirical per-latitude abundances. ALON uses generalized additive models (GAMs) to partition the distribution of taxa into latitudinal bins through abundance-based peak detection, identifying exclusive or preferential ranges, and accounting for factors such as filter size-fraction, bi-hemispherical distributions, and low or sporadic observations outside peak areas. Applying ALON to relative abundances of prokaryotes and eukaryotes from 4,791 metagenomic global ocean epipelagic samples assigned latitudinal bins to 36.6% (n=24,089) and 1.5% (n=70) of OTUs, respectively. ALON captured the well-known high-latitude prevalence of Micromonas and the tropical predominance of Prochlorococcus, and identified novel patterns such as bi-hemispherical high-latitude distributions of SAR92 (HTCC2207) and chlorophyte Chloropicon mariensis predominance in the tropics. ALON also highlighted high degrees of variation within taxa, for example Pelagibacter. Overall, of 673 prokaryotic OTUs with peaks in both polar zones ([≥]60 {degrees} N/S), only 42 were detected there exclusively, whereas 473 of 1,480 OTUs were exclusive to high latitudes ([≥]45 {degrees} N/S), showing that estimates of bipolarity depend strongly on how it is defined. ALON provides a systematic framework that can support, e.g., comparative studies of tropical vs polar taxa regarding genetic diversity and adaptations, as well as for trait- and species-area calculations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772553",
+    "date": "2026-12-09",
+    "authors": "Calayag, A. M., Wietz, M., Needham, D.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772553v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "watchlist_keyword",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pelagibacter"
+      ],
+      "context": {
+        "marine": [
+          "Pelagibacter"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6514,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.772553"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4590ef30955a04aa78085400f0dd631fcd427215ff825e00b0aca0eecba7babb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "687799107acdd95ef4e76d6e4ffacebf379bac8a6eba6ed9c73b495606e11026",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ALON: 全球海洋メタゲノムに適用する存在量に基づく緯度分布割り当て",
+    "abstract_ja": "海洋分類群の生物地理学的特性を理解することは、多様性と生態系機能の駆動要因を解明する上で不可欠であり、気候変動に対する微生物の応答を予測するための基盤となる。しかし、プランクトン性微生物においては、分散、水塊の混合、およびデータの希少性のため、生物地理学的パターンの定義が困難である。分子データセットは増加しつつあるが、現時点では微生物分類群の緯度分布を画定するための堅牢かつ体系的な手法は存在しない。本研究では、緯度ごとの経験的な存在量に基づくRベースのワークフローであるALON（Abundance-based Latitudinal distribution）を開発した。ALONは一般化加法モデル（GAMs）を用い、存在量に基づくピーク検出を通じて分類群の分布を緯度ビンに分割し、排他的または優先的な分布域を特定するとともに、フィルターサイズ分率、両半球分布、およびピーク域外での低頻度または散発的な観測などの要因を考慮する。原核生物および真核生物の相対存在量にALONを適用した結果、メタゲノム全球海洋表層サンプル4,791点のうち、それぞれ36.6%（n=24,089）および1.5%（n=70）のOTUに緯度ビンが割り当てられた。ALONは、Micromonasの高緯度における顕著な分布とProchlorococcusの熱帯地域での優占という既知の傾向を捉え、さらにSAR92（HTCC2207）の高緯度における両半球分布や、熱帯地域における緑藻Chloropicon mariensisの優占といった新たなパターンを特定した。また、ALONはPelagibacterなどの分類群内における高い変異性を浮き彫りにした。全体として、両極域（[≥]60 {degrees} N/S）の両方にピークを持つ原核生物OTU 673点のうち、そこでのみ検出されたのはわずか42点であったのに対し、1,480点のOTUのうち473点が高緯度（[≥]45 {degrees} N/S）に限定されており、双極性の推定はその定義に強く依存することが示された。ALONは、例えば遺伝的多様性や適応に関する熱帯型と極域型分類群の比較研究や、形質および種の分布域の算出を支援できる体系的なフレームワークを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772022",
+    "title": "Exometabolite Profiling Reveals Phenylacetate Catabolism in Haloferax volcanii",
+    "abstract": "Despite major advances in our understanding of haloarchaeal biology, secondary metabolism and the production of extracellular metabolites remain poorly understood. Characterizing these molecules is essential for uncovering the metabolic strategies, environmental adaptations, and cell-cell communication mechanisms of haloarchaea. In this study, we provide a bottom-up investigation of exometabolites in the model organism Haloferax volcanii. Different growth media were screened for their metabolic diversity and a whey simulation medium, mimicking the composition of dairy whey, was selected for in-depth analysis. Seven aromatic metabolites were identified: phenylacetic acid, 4-hydroxyphenylacetic acid, 4-hydroxybenzoic acid, phenyllactic acid, N-acetyl-phenylalanine, N-acetyl-tryptophan and 3-hydroxyacetyl indole. Effects on growth and cellular morphology were monitored for all the identified compounds. Based on evidence for their regulatory roles in other organisms, four compounds were selected for investigation of their effects on the H. volcanii transcriptome. The addition of phenylacetic acid (PAA) upregulated three putative PAA pathway genes: paaA, paaB and paaC. Bioinformatic analysis subsequently identified a gene cluster spanning from HVO_A0505 to HVO_A0525 that encodes an almost complete PAA catabolic pathway. RT-qPCR analysis of several of these putative PAA pathway genes in both PAA synthesis and degradation conditions confirmed that the pathway is actively transcribed and tightly regulated in response to the tested conditions. These findings provide the first experimental evidence of an active aerobic hybrid PAA pathway in (halo)archaea and expand our understanding of archaeal aromatic compound catabolism.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772022",
+    "date": "2026-12-09",
+    "authors": "Vanden Haute, C., Volkov, A. N., Gansemans, Y., Van Nieuwerburgh, F., Letzel, M. C., Peeters, E., Hennecke, U.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772022v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6515,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.07.772022"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d039b67fffb51e4d5bdfbcb8d3ad2ee238b0d90529ae481e0ece847e957dadb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7f1d79ee2de193e6b85b88c33e53728c72d2842b444bfe8f897696351f552d5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エキソ代謝物プロファイリングにより明らかになったHaloferax volcaniiにおけるフェニル酢酸異化作用",
+    "abstract_ja": "ハロアーキアの生物学に関する理解は大きく進展したものの、二次代謝および細胞外代謝産物の産生については依然として十分に解明されていない。これらの分子の特性解析は、ハロアーキアの代謝戦略、環境適応、および細胞間コミュニケーション機構を解明する上で不可欠である。本研究では、モデル生物であるHaloferax volcaniiにおけるエキソ代謝産物のボトムアップ解析を行った。異なる増殖培地を用いて代謝多様性をスクリーニングし、乳清の組成を模したホエイ模擬培地を詳細な解析対象として選定した。その結果、フェニル酢酸、4-ヒドロキシフェニル酢酸、4-ヒドロキシ安息香酸、フェニル乳酸、N-アセチルフェニルアラニン、N-アセチルトリプトファン、および3-ヒドロキシアセチルインドールの7種類の芳香族代謝産物を同定した。同定したすべての化合物について、増殖および細胞形態への影響をモニタリングした。他の生物における調節的役割を示す根拠に基づき、4種類の化合物をH. volcaniiのトランスクリプトームへの影響解析対象として選定した。フェニル酢酸（PAA）の添加により、推定PAA経路遺伝子であるpaaA、paaB、およびpaaCの3つが発現亢進した。続いてバイオインフォマティクス解析を行った結果、HVO_A0505からHVO_A0525にわたる、ほぼ完全なPAA異化経路をコードする遺伝子クラスターを同定した。PAA合成および分解の両条件下でこれら推定PAA経路遺伝子のいくつかについてRT-qPCR解析を行ったところ、当該経路が能動的に転写されており、試験条件に応じて厳密に調節されていることが確認された。これらの知見は、（ハロ）アーキアにおける能動的な好気性ハイブリッドPAA経路の初の実験的証拠となるものであり、アーキアの芳香族化合物異化に関する理解を広げるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.771852",
+    "title": "A fimbria-promoted enlarged vacuolar niche enhances intracellular replication and modulates cell egress of Yersinia",
+    "abstract": "Although traditionally considered extracellular pathogens, human-pathogenic Yersinia spp. can adopt an intracellular lifestyle, but the underlying mechanisms and their contribution to pathogenesis remain poorly understood. Here, we show that Yersinia establishes enlarged, replication-permissive vacuoles in human epithelial cells and macrophages through Psa fimbriae (pH6 antigen) composed of the adhesin PsaA. When displayed on the bacterial surface or delivered via outer membrane vesicles, PsaA promotes vacuolar expansion by restricting ion exchange and increasing intravacuolar osmotic pressure. Beyond establishing this replicative niche, PsaA facilitates subsequent vacuolar escape and efficient cytosolic replication in macrophages. Transcriptional profiling revealed a metabolically active wild-type state characterized by enhanced phosphate/phosphonate uptake and lipid phosphate utilization, accompanied by a more inflammatory macrophage response, while [Delta]psaA bacteria, confined to tight-fitting vacuoles, were nutrient-deprived and stressed in macrophages, eliciting stronger interferon-associated antimicrobial responses. Psa fimbriae further enhance bacterial egress and transfer, as well as uptake by neighboring macrophages. Consistent with a role in dissemination, [Delta]psaA bacteria showed reduced colonization of deeper tissues in mice. Together, our findings identify Psa fimbriae as key determinants of intracellular vacuolar niche expansion, and reveal how fimbriae-dependent vacuolar remodeling links intracellular adaptation and replication to host cell egress and bacterial dissemination.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.771852",
+    "date": "2026-12-09",
+    "authors": "Lueneberg, L., Gerdes, C. S., Greune, L., Fernandes, J. M., Buettner, L., Heroven, A. K., Rueter, C., Wessel, P., Dersch, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771852v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6516,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.08.771852"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d945b504c5b5868d07054af60d9be11b9bfa338fd770423221ba3da017c2069e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3fa1b726cf67def0151d2bed0992f8f04513dc9b255e1f68c205c2ffb747beab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "線毛によって促進される液胞ニッチの拡大は、細胞内複製を増強し、エルシニア属菌の細胞外脱出を調節する。",
+    "abstract_ja": "従来は細胞外病原体と考えられてきたが、ヒト病原性Yersinia属菌は細胞内生活様式をとり得るものの、その根底にあるメカニズムや病態形成への寄与については十分に解明されていない。本研究では、YersiniaがアドヘシンPsaAからなるPsaフィブリア（pH6抗原）を介して、ヒト上皮細胞およびマクロファージに拡大した複製許容性液胞を形成することを示す。PsaAを細菌表面に提示させるか、あるいは外膜小胞を介して送達させると、イオン交換を制限し液胞内浸透圧を上昇させることで、液胞の拡大が促進される。この複製ニッチの形成にとどまらず、PsaAはその後の液胞脱出およびマクロファージにおける効率的な細胞質複製を促進する。転写プロファイリングにより、リン酸/ホスホネート取り込みと脂質リン酸利用の亢進を特徴とする代謝活性の高い野生型状態が明らかになり、それに伴いより炎症性の強いマクロファージ応答が認められた一方、密着した液胞に閉じ込められた[Delta]psaA菌は、マクロファージ内で栄養欠乏状態となりストレスを受け、より強力なインターフェロン関連抗菌応答を惹起した。Psaフィブリアは、細菌の脱出と輸送、および隣接するマクロファージによる取り込みをさらに促進する。播種における役割と一致して、[Delta]psaA菌はマウスの深部組織への定着が低下していた。以上の知見を総合すると、Psaフィブリアが細胞内液胞ニッチ拡大の主要な決定因子であることが特定され、フィブリア依存的な液胞リモデリングが、細胞内適応および複製を宿主細胞からの脱出および細菌の播種にどのように結びつけているかが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772044",
+    "title": "Resolving the SARS-CoV-2 antigenome reveals stand-specific regulation of viral RNAs",
+    "abstract": "Antigenomic RNA (-vRNA) is a critical replication intermediate of positive-sense RNA viruses. Yet its low abundance limits in-depth characterization. Here, we developed a strand-specific approach (-vRNA Tiled-ClickSeq) that enables high-resolution profiling of the coronavirus antigenome. With SARS-CoV-2, -vRNA TCS increased antigenome detection by >1600-fold and revealed that -vRNA is not simply a mirrored template for RNA synthesis. Instead, antigenome and genome (+vRNA) exhibited distinct mutational patterns, subgenomic mRNA compositions, and recombination landscapes. Using a complementary 3'-hydroxyl sequencing method, we showed that viral endoribonuclease NSP15 preferentially modulated -vRNA, shaping -vRNA cleavage and U-rich recombination. We also identified distinct RNA termination architectures, with longer, bimodally distributed +vRNA poly(A) tails and shorter, heterogenous -vRNA poly(U) headers flanked by recombinant viral sequences. Finally, we demonstrate the applicability of -vRNA TCS to West Nile virus and Chikungunya virus. These data establish the antigenome as a distinctly regulated and underexplored dimension of RNA virus biology.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772044",
+    "date": "2026-12-09",
+    "authors": "Zhou, Y., Malakar, S., Varadan, A. C., Ahearn, Y. P., Langsjoen, R. M., Sotcheff, S., Lokugamage, N., Morgan, A. L., Lokugamage, K. G., Neufeldt, C. J., Suthar, M. S., Routh, A. L., Menachery, V. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772044v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6517,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.64898/2026.12.09.772044"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c54ff7a264048e19ef32478f50ce577dfb7bfd6e9928319939f50c48432105ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "37856f8be3d1f34621bfa6fd92be5b2bd1b1602b98bac94051023477b8e0ad25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:54:31.055098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SARS-CoV-2抗原ゲノムの解析により、ウイルスRNAのスタンド特異的な制御が明らかとなった",
+    "abstract_ja": "抗原ゲノムRNA（-vRNA）は、プラス鎖RNAウイルスの極めて重要な複製中間体である。しかし、その存在量の少なさが、詳細な特性解析の妨げとなっている。本研究では、コロナウイルス抗原ゲノムの高解像度プロファイリングを可能にするストランド特異的手法（-vRNA Tiled-ClickSeq）を開発した。SARS-CoV-2において、-vRNA TCSは抗原ゲノムの検出能を1600倍以上に向上させ、-vRNAが単なるRNA合成の鏡像テンプレートではないことを明らかにした。むしろ、抗原ゲノムとゲノム（+vRNA）は、異なる変異パターン、サブゲノムmRNA組成、および組換えランドスケープを示した。相補的な3'-ヒドロキシルシーケンシング法を用いて、ウイルスエンドリボヌクレアーゼNSP15が-vRNAを優先的に調節し、-vRNAの切断とUリッチ組換えを制御していることを示した。また、より長く二峰性に分布する+vRNAポリ(A)テールと、組換えウイルス配列に挟まれたより短く不均一な-vRNAポリ(U)ヘッダーという、異なるRNA終端構造を同定した。最後に、-vRNA TCSのウエストナイルウイルスおよびチクングニアウイルスへの適用可能性を実証した。これらのデータは、抗原ゲノムがRNAウイルス生物学において明確に制御されており、かつ十分に探索されていない次元であることを裏付けるものである。"
   }
 ]
