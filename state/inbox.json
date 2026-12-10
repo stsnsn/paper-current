@@ -45596,140 +45596,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77720-9",
-    "title": "The hijacking of a wheat Exo70-like protein by a fungal pathogen triggers disease.",
-    "abstract": "Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene Tsc2 through positional cloning, mutagenesis, and transgenic complementation. Tsc2 encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in Tsc2 occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of Tsc2 through conventional breeding using a diagnostic marker or disruption of Tsc2 by gene editing can be used to improve tan spot resistance in wheat.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77720-9",
-    "date": "2026-09-10",
-    "authors": "Singh G, Running KLD, Zhang Z, Seneviratne S, Acharya K, Roth TM, Peters Haugrud AR, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, Faris JD.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42864332",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "fungal"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77720-9"
-    ],
-    "collection_order": 1011,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-77594-x",
-    "title": "Oxidative stress-responsive cell wall remodeling depends on phosphate in Candida albicans.",
-    "abstract": "The growing number of patients susceptible to invasive Candida albicans infections has intensified the need for effective antifungal targets in pathways essential for fungal growth and pathogenesis. Among these pathways, phosphate homeostasis has emerged as a significant determinant of virulence, yet how phosphate availability shapes cell wall structure in response to host-derived oxidative stress remains unclear. During commensal growth, C. albicans cells typically enjoy phosphate repletion and a neutral redox environment. Transitioning to invade host tissues, they simultaneously experience phosphate deprivation and intense extrinsic oxidative stress. Here, we employ solid-state NMR to render details of cell wall remodeling in response to oxidative stress, in its dependence on phosphate. Phosphate deprived cells remodel the rigid wall core and reduce hydration and polymer mobility in the absence of oxidative stress. During hydrogen peroxide exposure, highly mobile outer polysaccharides are primary interactors. In wildtype cells, some of these polymers are recruited into the rigid core, reinforcing the wall scaffold, whereas phosphate transport mutants fail to undergo this remodeling. These findings establish phosphate acquisition as a component of oxidative defense and link nutrient sensing and -availability to the mechanical resilience of the fungal cell wall, revealing an architectural vulnerability with relevance for antifungal development.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77594-x",
-    "date": "2026-09-10",
-    "authors": "Jacob A, Qi W, Yarava JR, Barkarar M, Withrow A, Karai A, Vermaas JV, Köhler JR, Wang T.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42860394",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Candida",
-        "fungal"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77594-x"
-    ],
-    "collection_order": 1012,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-77455-7",
-    "title": "Fecal microbiota transplantation for the decolonization of mucosal adherent-invasive Escherichia coli in Crohn's disease: an open-label pilot study.",
-    "abstract": "Adherent-invasive Escherichia coli (AIEC) is implicated in Crohn's disease (CD) pathogenesis, but whether fecal microbiota transplantation (FMT) clears mucosal AIEC and alters fecal and mucosal microbiomes has not been studied. In this open-label pilot study, thirty adults with CD and seropositivity for serum anti-E.coli antibody (AEcAb) received a single colonoscopic FMT from one of two donors (ClinicalTrials.gov identifier NCT05611866). The primary outcome was adverse events (AEs) within 12 weeks after FMT; secondary outcomes included changes in mucosal AIEC, clinical measures, and fecal and mucosal microbiome profiles. Shotgun metagenomic sequencing for fecal samples and 16S rRNA sequencing for ileal mucosal samples were performed at baseline and after FMT. Baseline AEcAb levels were higher in patients with mucosal AIEC colonization (p = 0.019) and remained elevated after FMT. No FMT-related serious adverse events were reported. FMT was associated with mucosal AIEC decolonization in all 8 evaluable baseline-positive patients. Mucosal alpha diversity increased after FMT (p = 0.023), which correlated with reduced fecal calprotectin (p = 0.034). Microbial pathway profiles in CD patients resembled those of their respective donors with reduced donor-recipient dissimilarity post-FMT (p = 0.030), particularly among recipients with mucosal AIEC decolonization (p = 0.039). In conclusion, this open-label pilot study demonstrates the feasibility of FMT for modulating mucosal AIEC colonization in CD and highlights the importance of capturing microbial changes at the disease site that may be undetectable in fecal samples.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77455-7",
-    "date": "2026-09-10",
-    "authors": "Xu Z, Jiang H, Huang W, Chan A, Lin Y, Chan T, Lui RN, Wong MTL, Mak JWY, Chan FKL, Chevarin C, Colombel JF, Buisson A, Ng SC.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42860401",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "Escherichia",
-        "metagenom",
-        "metagenomic",
-        "microbial",
-        "microbiome",
-        "microbiomes",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77455-7"
-    ],
-    "collection_order": 1013,
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
@@ -579129,6 +578995,197 @@
     "first_seen": "2026-12-09",
     "related_dois": [
       "10.64898/2026.12.04.771453"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag674",
+    "title": "A hyperspherical deep Bayesian model for interpretable clustering and relationship prediction in microbiome multi-omics integration.",
+    "abstract": "The microbiome plays a significant role in the development and progression of many diseases, yet extracting interpretable insights from multi-omics data remains challenging. Existing approaches face a recurring practical trade-off: deep learning methods achieve high predictive performance but lack uncertainty quantification, whereas probabilistic methods provide interpretable results but require data-type-specific likelihood functions that limit generalization across diverse omics modalities. Here, we introduce DBayesCM (Deep Bayesian Clustering for Multi-omics), which combines deep learning modeling with Bayesian nonparametric methods. DBayesCM employs separate encoders to project microbiome and host omics data into a shared latent space, where an infinite mixture model with a Dirichlet process prior determines the number of clusters automatically while quantifying the uncertainty of each sample's assignment. Spike-and-slab priors identify discriminative features, and a Bayesian neural network estimates probabilistic co-occurrence between microbial species and host omics features. We evaluate two variants that differ in the assumed latent-space distributions for both the per-sample variational posterior and the cluster components: DBayesCM-vMF uses a von Mises-Fisher posterior and corresponding mixture components on the unit hypersphere, whereas DBayesCM-GMM uses a Gaussian posterior and Gaussian mixture in Euclidean space. In simulation studies, the hyperspherical variant more consistently recovered the true number of clusters, and ablation analyses indicated that this performance gain was attributable to placing both the posterior and the mixture model on the hypersphere. Applied to colorectal, breast, and kidney cancer cohorts spanning metagenomics, host metabolomics, RNA-seq, and miRNA data, and to an obstructive sleep apnea model, DBayesCM ranked consistently high among the existing methods while uniquely combining data-driven cluster-number determination, sample-level uncertainty, and interpretable feature selection within a single framework. DBayesCM reveals conditional probabilistic co-occurrence between core microbial species and host omics features, enabling uncertainty-aware exploration of microbiome-host relationships across diverse diseases.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag674",
+    "date": "2026-11-01",
+    "authors": "Dang T, Lysenko A, Tsunoda T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43158134",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43158134",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5402,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/bib/bbag674"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1318",
+    "title": "ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species.",
+    "abstract": "Reliable constitutive promoters for non-model bacteria are lacking, resulting in a bottleneck for genetic tool development. Existing computational promoter predictors are trained on model Gammaproteobacteria and degrade on phylogenetically distant or compositionally atypical genomes. Here, we present ProFinder, a computational method that integrates three biologically informed criteria for promoter prediction: a conserved 98-gene constitutive marker panel, an empirically derived intergenic search window, and a 72-motif σ70 motif catalogue built from diverse lineages. From an input bacterial assembly, ProFinder returns a ranked shortlist of putative constitutive promoters. It matches the precision of full-genome classifiers and is more robust to GC extremes. Applied to 56 700 bacterial genomes spanning 149 named phyla, ProFinder returned candidate promoters for 99.998%, delivering a pan-bacterial catalogue of pre-computed constitutive promoter parts to accelerate genetic tool development across the bacterial tree. ProFinder can be accessed at https://services-ab.cs.uni-tuebingen.de/profinder/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1318",
+    "date": "2026-11-01",
+    "authors": "Gautam A, Marsh JW.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43152177",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13845322",
+    "pmid": "43152177",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "gene",
+        "genetic",
+        "method",
+        "prediction",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5403,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/nar/gkag1318"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 3",
+        "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1128/jb.00310-26",
+    "title": "Bacterial adaptation is associated with tryptophan metabolism and persistence of nontypeable <i>Haemophilus influenzae</i>.",
+    "abstract": "Bacterial adaptation to the nutritional environment of the host is critical for infection. We hypothesize that responses to nutrient stress through microevolution enhance invasion, intracellular bacterial community (IBC) formation, and persistence of nontypeable Haemophilus influenzae (NTHI). We previously identified a mutant that arose during prolonged nutrient deprivation and exhibited in vitro persistence and increased IBC formation during experimental otitis media (OM). A single mutation in the gene encoding cyclic AMP phosphodiesterase reprioritizes NTHI metabolism during biofilm growth in this evolved strain with a significant increase in all proteins involved in tryptophan biosynthesis. Given the importance of tryptophan and tryptophan metabolites in host immunity and bacterial virulence, we evaluated the contribution of tryptophan biosynthesis and import on NTHI pathogenesis. Through mutational analyses, NTHI viability in vitro is dependent on tryptophan biosynthesis but independent of tryptophan import. We also observed decreased persistence of IBCs in the absence of tryptophan biosynthesis. In an experimental model of OM, both tryptophan biosynthesis and import mutant strains demonstrated increased fitness compared to the parental strain. The NTHI trp operon has a distinct organization from Escherichia coli and contains an ortholog of ydfG, an NADP-dependent 3-hydroxyl acid dehydrogenase, that contributes to oxidative stress resistance. This ydfG ortholog exhibits greater frequency in mucosal-associated NTHI strains, as compared with commensal or invasive strains. Understanding the underlying mechanisms that NTHI use to respond and survive within the host environment, particularly tryptophan biosynthesis, will inform the development of therapeutics to attenuate current NTHI infections and limit recurrent episodes of OM.IMPORTANCEBacteria exquisitely adapt to environmental cues to survive and, in some cases, cause disease. We observed that bacteria starved for heme-iron evolve to increase the expression of tryptophan biosynthesis genes. We determined that loss of tryptophan biosynthesis decreased intracellular bacterial survival. In an experimental model of middle ear infection, both tryptophan biosynthesis and import mutant strains demonstrated increased fitness compared to the parental strain. We determined that the organization of tryptophan biosynthesis and transport genes is distinct and contains a gene that encodes a protein that contributes to oxidative stress resistance. This gene exhibits greater frequency in mucosal-associated NTHI strains, as compared with commensal or invasive strains. These data reveal coordination of tryptophan metabolism with oxidative stress resistance for bacterial persistence.",
+    "journal": "Journal of Bacteriology",
+    "doi": "10.1128/jb.00310-26",
+    "date": "2026-11-10",
+    "authors": "Majumdar A, Harrison A, Williams EM, Mell JC, Jennings RN, Justice SS, Mason KM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43007048",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43007048",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5408,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC journals 3"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1128/jb.00310-26"
     ]
   }
 ]
