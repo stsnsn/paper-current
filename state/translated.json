@@ -387798,5 +387798,308 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細菌の適応は、トリプトファン代謝および型別不能な<i>Haemophilus influenzae</i>の持続性と関連している。",
     "abstract_ja": "細菌が宿主の栄養環境に適応することは、感染において極めて重要である。我々は、微生物進化を通じた栄養ストレスへの応答が、非型別化インフルエンザ菌（NTHI）の侵入、細胞内細菌群集（IBC）の形成、および持続性を促進するという仮説を立てている。我々は以前、長期の栄養欠乏下で出現し、実験的中耳炎（OM）においてin vitroでの持続性とIBC形成の亢進を示す変異株を同定した。サイクリックAMPホスホジエステラーゼをコードする遺伝子の単一変異により、この進化株ではバイオフィルム増殖時のNTHI代謝の優先順位が再設定され、トリプトファン生合成に関与するすべてのタンパク質が有意に増加した。トリプトファンおよびその代謝物が宿主の免疫および細菌の病原性において重要であることを踏まえ、我々はトリプトファン生合成および取り込みがNTHIの病原性に及ぼす寄与を評価した。変異解析の結果、in vitroにおけるNTHIの生存能はトリプトファン生合成に依存するが、トリプトファン取り込みには依存しないことが明らかになった。また、トリプトファン生合成がない場合、IBCの持続性が低下することも観察された。OMの実験モデルにおいて、トリプトファン生合成および取り込みの両方の変異株は、親株と比較して適応度の向上を示した。NTHIのtrpオペロンは大腸菌（Escherichia coli）とは異なる構造を持ち、酸化ストレス耐性に寄与するNADP依存性3-ヒドロキシ酸脱水素酵素であるydfGのオルソログを含んでいる。このydfGオルソログは、常在菌株や侵襲性株と比較して、粘膜関連NTHI株においてより高い頻度で認められる。NTHIが宿主環境内で応答し生存するために用いる根本的なメカニズム、特にトリプトファン生合成を理解することは、現在のNTHI感染を軽減し、OMの再発を制限するための治療薬の開発に寄与するであろう。重要性細菌は生存のために環境シグナルに極めて精緻に適応し、場合によっては疾患を引き起こす。我々は、ヘム鉄を欠乏した細菌がトリプトファン生合成遺伝子の発現を亢進させるように進化することを観察した。トリプトファン生合成の喪失が細胞内細菌の生存率を低下させることを明らかにした。中耳炎の実験モデルにおいて、トリプトファン生合成および取り込みの両方の変異株は、親株と比較して適応度の向上を示した。トリプトファン生合成および輸送遺伝子の構造は異なり、酸化ストレス耐性に寄与するタンパク質をコードする遺伝子を含んでいることを明らかにした。この遺伝子は、常在菌株や侵襲性株と比較して、粘膜関連NTHI株においてより高い頻度で認められる。これらのデータは、細菌の持続性において、トリプトファン代謝と酸化ストレス耐性が協調的に機能していることを明らかにしている。"
+  },
+  {
+    "id": "10.1016/j.chom.2026.11.004",
+    "title": "Putting a DAMPA on gut inflammation",
+    "abstract": "The gut microbiota has the capacity to metabolize drugs that pass through the intestinal lumen. In this issue of Cell Host & Microbe, Cho et al. show that a methotrexate breakdown product, deoxyaminopteroic acid (DAMPA), long considered inert, acts on the intestinal epithelium to sustain mitochondrial respiration but that inflammation suppresses DAMPA production.",
+    "journal": "Cell Host & Microbe",
+    "doi": "10.1016/j.chom.2026.11.004",
+    "date": "2026-12-09",
+    "authors": "Lucas Rebiffé, Filipe De Vadder",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00449-X?rss=yes",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.cell.com/cell-host-microbe/current.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6500,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.cell.com/cell-host-microbe/current.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1016/j.chom.2026.11.004"
+    ],
+    "translation": {
+      "title": {
+        "hash": "905aba07cde5c5e911032c1b371525017bb29e2f4c8be5d6c4e3763067cc288d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a40c47e982a3c446672b275d06343bec2b2f997204292c4d4ec842ccfc9a40c1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸の炎症にDAMPAを",
+    "abstract_ja": "腸内細菌叢は、腸管腔を通過する薬物を代謝する能力を有している。Cell Host & Microbe誌の本号において、Choらは、長らく不活性と考えられてきたメトトレキサートの分解産物であるデオキシアミノプテロ酸（DAMPA）が、腸上皮に作用してミトコンドリア呼吸を維持する一方で、炎症がDAMPAの産生を抑制することを示した。"
+  },
+  {
+    "id": "10.1186/s40168-026-02584-6",
+    "title": "Integrated microbiome-metabolome profiling reveals conserved skin microbiome assembly rules and synergistic regulation for lipid homeostasis by C. acnes and M. restricta",
+    "abstract": "Background\n                     Developing a general framework to understand host–microbe interactions requires deep insights into the ecological principles governing community assembly, which remain poorly defined in the skin. We therefore applied the framework of classical, macro-scale ecology, in which a community is studied together with the abiotic environment that filters it, to the skin surface at fine resolution: in 170 healthy women from a remote, non-industrialized rural area of Yunnan, China, we profiled the biotic component (the cheek microbiome) by shotgun metagenomic sequencing, and the abiotic component (the chemical microenvironment it inhabits) by absolute quantitative lipidomics and water-soluble metabolomics. \n                  \n                     Results\n                     Sloan neutral modelling of these metagenomes fitted poorly (R2 = 0.21), with core taxa deviating from neutral expectation, indicating that niche-based selection rather than stochastic colonization assembles the community. Surface lipids, not hydrophilics, primarily filter these core species and thereby govern community diversity: the water-soluble metabolome was nearly invariant across individuals, whereas 340 of 693 lipid molecules were associated with Shannon diversity, most of them negatively. A high-resolution microbe–metabolite association analysis resolved two opposing modules, one lipophilic and one oligotrophic, which, augmented with genomic and functional enzymatic evidence, reveal core taxa’s ecological adaptation mechanisms. Critically, C. acnes and M. restricta emerge as candidate ecosystem engineers on skin: expressing diverse lipases capable of hydrolyzing triglycerides into FFAs, they synergistically govern the TG–FFA balance that constitutes ~ 85% of skin surface lipids and thereby maintain lipid homeostasis. While functioning as “public goods” to support auxotrophic members, FFAs accompany reduced overall biodiversity. A cross-feeding interaction predicted by these analyses was tested directly in vitro: C. acnes facilitated M. restricta growth under lipid-limited conditions, with quantitative lipidomics of cell-free supernatant showing that C. acnes release the corresponding TG-derived FFAs on which this auxotroph depends. \n                  \n                     Conclusions\n                     This work outlines an ecological framework for skin microbial assembly in which surface lipids constitute a measurable niche dimension: the lipid environment selects the resident community, and the community remodels that environment in turn. Skin lipids therefore emerge as candidate targets for microbiome-directed intervention.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02584-6",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02584-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "metabolome",
+        "metagenom",
+        "metagenomes",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6504,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1186/s40168-026-02584-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ff69a06685db2350ab86a90cd7a9c58031dcc70c02e5f3fb326711722291019e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea7898522bcaf51e0e123cc411f292d889a52c5bdd9ca4d3ab93fd6e33434b9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合的マイクロバイオーム・メタボロームプロファイリングにより明らかになった、C. acnesおよびM. restrictaによる皮膚マイクロバイオームの保存された構成規則と脂質恒常性の相乗的調節",
+    "abstract_ja": "背景\n                     宿主と微生物の相互作用を理解するための汎用的な枠組みを構築するには、皮膚において未だ十分に解明されていない、コミュニティ形成を支配する生態学的原理に関する深い知見が必要である。そこで我々は、コミュニティとそれを絞り込む非生物的環境を併せて研究する古典的なマクロスケール生態学の枠組みを、皮膚表面という微小な解像度に適用した。中国雲南省の遠隔地にある非工業化農村地域の健康な女性170名を対象に、ショットガンメタゲノムシーケンシングにより生物的構成要素（頬部マイクロバイオーム）を、絶対定量リピドミクスおよび水溶性メタボロミクスにより非生物的構成要素（それが生息する化学的微小環境）をプロファイリングした。\n                  \n                     結果\n                     これらのメタゲノムに対するSloan中性モデリングの適合度は低く（R2 = 0.21）、コア分類群が中性の期待値から逸脱していた。これは、確率的な定着ではなく、ニッチに基づく選択がコミュニティを形成していることを示唆している。親水性物質ではなく表面脂質が主にこれらのコア種をろ過し、それによってコミュニティの多様性を支配している。水溶性メタボロームは個体間でほぼ不変であった一方、693個の脂質分子のうち340個がシャノン多様性と関連しており、その大部分は負の相関を示した。高解像度の微生物－代謝物関連解析により、親油性と貧栄養性という2つの相反するモジュールが同定され、これらにゲノムおよび機能的な酵素学的証拠を加えることで、コア分類群の生態学的適応メカニズムが明らかになった。極めて重要な点として、C. acnesとM. restrictaが皮膚におけるエコシステム・エンジニアの候補として浮上した。これらはトリグリセリドをFFAへと加水分解できる多様なリパーゼを発現しており、皮膚表面脂質の約85%を占めるTG－FFAバランスを相乗的に制御することで、脂質恒常性を維持している。FFAは従属栄養菌をサポートする「公共財」として機能する一方で、全体的な生物多様性の低下を伴う。これらの解析で予測されたクロスフィーディング相互作用をin vitroで直接検証したところ、脂質制限条件下でC. acnesがM. restrictaの増殖を促進した。無細胞上清の定量リピドミクスにより、C. acnesが、この従属栄養菌が依存する対応するTG由来FFAを放出していることが示された。\n                  \n                     結論\n                     本研究は、表面脂質が測定可能なニッチ次元を構成するという、皮膚微生物形成の生態学的枠組みを提示した。すなわち、脂質環境が常在コミュニティを選択し、コミュニティが今度はその環境を再構築するというものである。したがって、皮膚脂質はマイクロバイオーム指向型介入の候補ターゲットとして浮上する。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1038/d41586-026-03688-7",
+    "title": "Breakthrough in self-assembly process could usher in next-generation displays",
+    "abstract": "The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
+    "journal": "Nature",
+    "doi": "10.1038/d41586-026-03688-7",
+    "date": "2026-12-09",
+    "authors": "Massimo Mastrangeli",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/d41586-026-03688-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6457,
+    "collected_at": "2026-12-10T03:09:13.652859+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/d41586-026-03688-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f50a515d08d7945a9b84562430fc185f47bd0606aa84b2598492eb19c8398b4b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "09efba957d5555b7c1db9ed87a047032fad2f8d8da65d8625bd79a5196a3eb0e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自己組み立てプロセスの画期的な進展が、次世代ディスプレイの幕開けとなる可能性がある。",
+    "abstract_ja": "はんだ駆動型流体自己実装と呼ばれる手法を用いて電子ディスプレイを構成する際に組み立て可能な最小LEDの記録が更新された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1318",
+    "title": "ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species.",
+    "abstract": "Reliable constitutive promoters for non-model bacteria are lacking, resulting in a bottleneck for genetic tool development. Existing computational promoter predictors are trained on model Gammaproteobacteria and degrade on phylogenetically distant or compositionally atypical genomes. Here, we present ProFinder, a computational method that integrates three biologically informed criteria for promoter prediction: a conserved 98-gene constitutive marker panel, an empirically derived intergenic search window, and a 72-motif σ70 motif catalogue built from diverse lineages. From an input bacterial assembly, ProFinder returns a ranked shortlist of putative constitutive promoters. It matches the precision of full-genome classifiers and is more robust to GC extremes. Applied to 56 700 bacterial genomes spanning 149 named phyla, ProFinder returned candidate promoters for 99.998%, delivering a pan-bacterial catalogue of pre-computed constitutive promoter parts to accelerate genetic tool development across the bacterial tree. ProFinder can be accessed at https://services-ab.cs.uni-tuebingen.de/profinder/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1318",
+    "date": "2026-11-01",
+    "authors": "Gautam A, Marsh JW.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43152177",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13845322",
+    "pmid": "43152177",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "gene",
+        "genetic",
+        "method",
+        "prediction",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5403,
+    "collected_at": "2026-12-10T02:58:39.483495+00:00",
+    "collected_date": "2026-12-10",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/nar/gkag1318"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c5f17cc863ddef19bc83b79f7e204395e3b049f920e4505a760ec4a43b8758ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "27cc94dac19ef546a1d790d2c6eae39ae914400bb2e01960a3cade8960b7bf86",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T03:43:31.451585+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ProFinder：非モデル種における遺伝的ツール開発に向けた、細菌系統樹全域にわたる候補構成プロモーターの予測",
+    "abstract_ja": "非モデル細菌における信頼性の高い構成的プロモーターが不足しており、これが遺伝的ツール開発のボトルネックとなっている。既存の計算論的プロモーター予測手法は、モデルとなるガンマプロテオバクテリアを用いて学習されており、系統的に遠縁な、あるいは組成的に非典型的なゲノムでは性能が低下する。本研究では、プロモーター予測のために生物学的知見に基づく3つの基準――保存された98遺伝子の構成的マーカーパネル、経験的に導出された遺伝子間探索ウィンドウ、および多様な系統から構築された72モチーフからなるσ70モチーフカタログ――を統合した計算手法「ProFinder」を提案する。入力となる細菌アセンブリから、ProFinderは推定構成的プロモーターの順位付きショートリストを返す。本手法は全ゲノム分類器と同等の精度を示し、GCの極端な値に対してもより頑健である。名称が付与された149の門にわたる56 700の細菌ゲノムに適用したところ、ProFinderは99.998%の確率で候補プロモーターを検出し、細菌系統樹全体にわたる遺伝的ツール開発を加速させる、事前計算済みの構成的プロモーター部位の汎細菌カタログを提供した。ProFinderは https://services-ab.cs.uni-tuebingen.de/profinder/ から利用可能である。"
   }
 ]
