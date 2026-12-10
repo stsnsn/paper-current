@@ -391419,5 +391419,217 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "根圏微生物の多層的機能リプログラミング",
     "abstract_ja": "要旨 根圏マイクロバイオームは植物の成長において極めて重要である。しかし、微生物は植物との直接的な相互作用にとどまらず、生態学的文脈に応じて遺伝子発現を再プログラムし、その機能的出力を変化させる。根圏における微生物の機能的再プログラミングを支配するメカニズムに関する現在の理解は限られている。本研究では、根圏微生物がいかにして多層的な機能的再プログラミング戦略を駆使して機能的出力を最適化しているかという理解を再定義する、統合的な概念的枠組みを提案する。この枠組みでは、シグナル誘発型の短期的調節（1世代以内）、エピジェネティック修飾が支配的な中期的適応（数世代にわたる）、および遺伝的変異によって誘導される長期的進化（複数世代を超える）という、主要な調節様式を統合する。繰り返し現れる環境シグナルの影響を受ける短期的調節は、エピジェネティックな再プログラミングを開始させ、将来の応答の素となる機能的記憶を形成する。この適応可能な記憶がその後の進化プロセスを促進し、特異的に改良された有益な形質を確立させる。本枠組みは、微生物の機能的再プログラミングの異なる状態を解析するためのヒューリスティックな分析的簡略化として意図されたものであるが、根圏微生物の機能的再プログラミングが互いに排他的な時間的カテゴリーに属するのではなく、これらの層間の動的な相互作用によって絶えず形作られていることを示している。この枠組みは、根圏微生物がなぜ、そしてどのようにその多様な能力を選択的に展開するのかについて、さらなる考察を促すものである。この多層的な再プログラミングの理解に向けた今後の研究は、農業生産性と生態学的レジリエンスを向上させるための根圏工学の可能性を活用する上で極めて重要である。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag360",
+    "title": "Validation and application of absolute quantification in oral and gut microbiome profiling",
+    "abstract": "AbstractIncreasing awareness of compositionality limitations in microbiome data has highlighted absolute microbiome quantification as a breakthrough. Previous studies have introduced methods such as droplet digital PCR (ddPCR), quantitative PCR (qPCR), flow cytometry, and spike-in techniques; however, they lack comprehensive comparisons, detailed methodologies, and validation using diverse mock communities, limiting their reliability. We optimized the experimental conditions for each quantification method and evaluated their accuracy and precision using DNA- and cell-based mock communities with technical replicates. In DNA mock communities, qPCR yielded values closest to the expected loads (observed/expected, 1.11×) with the lowest overall technical variation (coefficient of variation, 5.1%), ddPCR showed the lowest variation among replicate wells (2.4%) but underestimated the loads (0.70×), and DNA spike-in overestimated them (7.04×). In the cell mock community, DNA extraction recovered only 34% of the cells and was the dominant source of error for DNA-based methods. Using mock communities with known composition, we further showed that differences in total microbial load cause relative abundance to identify unchanged taxa as differentially abundant. We applied these methods to bovine (fecal samples from healthy and diarrheal calves) and human samples (saliva and fecal samples from healthy individuals and patients with Crohn’s disease) to compare their performance in diverse biological contexts. ddPCR and qPCR yielded the most consistent estimates across all sample types (median 1.1–1.5-fold difference), whereas the other methods diverged in a sample type-dependent manner, with the largest discrepancies in saliva. Our findings collectively underscore the fact that the choice of quantification method profoundly influences biological interpretation, highlighting the need for caution when comparing or integrating microbiome datasets across studies.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag360",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag360/9204753?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6540,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag360"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b761581b6e918a476cba86efd762c0765186990aa2eac54843af087095e1cc1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "454bc61b1911eacfbf667aefca192225754c3b78433a2caa204786ed11f8652d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口腔および腸内マイクロバイオームプロファイリングにおける絶対定量法の検証と応用",
+    "abstract_ja": "要旨マイクロバイオームデータにおける組成性の限界に対する認識が高まったことで、マイクロバイオームの絶対定量が画期的な手法として注目されている。これまでの研究では、ドロップレットデジタルPCR（ddPCR）、定量PCR（qPCR）、フローサイトメトリー、スパイクイン法などの手法が導入されてきたが、包括的な比較や詳細な手法、および多様なモックコミュニティを用いた検証が不足しており、信頼性に限界があった。本研究では、各定量法の実験条件を最適化し、テクニカルレプリカを用いたDNAおよび細胞ベースのモックコミュニティを用いて、その正確性と精密度を評価した。DNAモックコミュニティにおいて、qPCRは全体的なテクニカルバリアンスが最も低く（変動係数 5.1%）、期待される負荷量に最も近い値（観測値/期待値 1.11×）を示した。ddPCRはレプリカウェル間でのバリアンスが最も低かった（2.4%）ものの、負荷量を過小評価し（0.70×）、DNAスパイクイン法は過大評価した（7.04×）。細胞モックコミュニティでは、DNA抽出で回収された細胞は34%に留まり、DNAベースの手法における主要な誤差要因となった。組成が既知のモックコミュニティを用いて、総微生物負荷量の差が相対存在量に影響し、未変化の分類群を差異的に豊富なものとして同定できることを示した。これらの手法をウシ（健康な仔牛および下痢症状のある仔牛の糞便サンプル）およびヒト（健康な被験者およびクローン病患者の唾液および糞便サンプル）のサンプルに適用し、多様な生物学的コンテキストにおける性能を比較した。ddPCRとqPCRは、すべてのサンプルタイプにおいて最も一貫した推定値（中央値 1.1～1.5倍の差）を示したが、その他の手法はサンプルタイプに応じて乖離が生じ、特に唾液において最大の乖離が認められた。本研究の知見は、定量法の選択が生物学的解釈に多大な影響を及ぼすという事実を総じて強調するものであり、研究間でマイクロバイオームデータセットを比較または統合する際には注意が必要であることを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78888-w",
+    "title": "Relaxase asymmetry drives initiation of bacterial conjugation.",
+    "abstract": "Bacterial conjugation drives horizontal gene transfer and accelerates the spread of antibiotic resistance. In F-plasmid systems, the bifunctional relaxase-helicase TraI initiates transfer by nicking plasmid DNA through its trans-esterase activity and subsequently unwinding the plasmid via its helicase domains. Previous evidence suggested that two TraI molecules act cooperatively, yet how their activities are spatially and temporally coordinated has remained unclear. Here, we report the cryo-EM structure of a functionally asymmetric TraI homodimer and show that dimerisation is mediated predominantly by single-stranded DNA. Trans-esterasedriven duplex melting at the origin of transfer by one TraI molecule enables helicase loading by a second TraI molecule onto the transfer strand of the intact plasmid. Although the trans-esterase domain is intrinsically active, the host factor IHF inhibits nicking until helicase loading occurs. These findings uncover a regulatory loop coupling strand nicking with helicase engagement, defining a unified mechanism for initiating conjugative DNA processing.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78888-w",
+    "date": "2026-11-03",
+    "authors": "Gorenkin D, Liang R, Patkowski JB, Bodet-Lefèvre S, Costa TRD, Ilangovan A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43149589",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13845195",
+    "pmid": "43149589",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5440,
+    "collected_at": "2026-12-10T18:05:33.652565+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1038/s41467-026-78888-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "623884e4085469298d777c826234308ed91056148ea28ada7d60e7775697d5a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4e22f7bfe9b1e5d5578cdc4efd79d1eb8729fd6d049395306c9b63ed8a1b6730",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "リラクサーゼの非対称性が細菌の接合開始を駆動する。",
+    "abstract_ja": "細菌の接合は水平遺伝子伝達を促進し、抗生物質耐性の拡大を加速させる。Fプラスミド系では、二機能性リラクサー・ヘリカーゼTraIが、トランスエステラーゼ活性によってプラスミドDNAにニックを形成し、続いてヘリカーゼドメインを介してプラスミドをほどくことで、伝達を開始する。これまでの知見では、2つのTraI分子が協調的に作用することが示唆されていたが、それらの活性が空間的・時間的にどのように協調しているかは不明であった。本研究では、機能的に非対称なTraIホモ二量体のクライオ電子顕微鏡構造を報告し、二量体形成が主に一本鎖DNAによって媒介されることを示す。一方のTraI分子による伝達起点でのトランスエステラーゼ駆動型二本鎖融解により、もう一方のTraI分子が完全なプラスミドの伝達鎖へとヘリカーゼをロードすることが可能となる。トランスエステラーゼドメインは本来活性を有するが、宿主因子IHFは、ヘリカーゼのロードが起こるまでニック形成を阻害する。これらの知見は、鎖のニック形成とヘリカーゼの関与を結びつける調節ループを明らかにし、接合性DNAプロセシングを開始するための統一的な機構を定義するものである。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag355",
+    "title": "Aquatic Fungi Shift to Labile Dissolved Organic Carbon as Leaf Litter Decomposition Progresses",
+    "abstract": "AbstractAquatic fungi are central actors in the decomposition of terrestrial plant material into fungal biomass in running waters. However, their continued metabolic activity after labile carbon (C) content from leaf litter is depleted raises the question of alternative C sources. Here, a potential alternative to plant litter is dissolved organic carbon (DOC). DOC has previously been suggested as a possible C source following litter C depletion, but the extent and mechanism of its assimilation in aquatic fungi remain unclear. In this work, we used single-cell Raman spectroscopy alongside 13C-labelled labile DOC (acetate) to evaluate DOC assimilation into aquatic fungi. We found that fungi grown on alder leaves in water containing 13C-labelled DOC showed downshifts at 1154 and 1515 cm-1 in Raman spectral bands associated with C-rich carotenoid structures, indicating fungal assimilation of the 13C-labelled DOC. We also found DOC assimilation to be limited within the first few days of exposure to DOC, with an initial shift in the Raman spectral profile after 7 days, and a 68% 13C-substitution in carotenoid structures after 22 days. These findings thus demonstrate large-scale DOC assimilation in litter-associated aquatic fungi as leaf litter decomposition progresses. Similar methods could be used to quantify how these dynamics shift using different sources of leaf C and DOC.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag355",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag355/9204750?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6541,
+    "collected_at": "2026-12-10T18:16:17.461891+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-10",
+    "related_dois": [
+      "10.1093/ismeco/ycag355"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e87121ab9e7cf8d752b9e45897fe9271b1c65547e6c47f009f49dc0a15ea546e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "14a43a20c8b89999c946e43fc2f12e5f73c682163c531b04281016c648891b09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-10T18:49:39.318858+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "落葉分解の進行に伴い水生菌類が不安定な溶存有機炭素へ移行する",
+    "abstract_ja": "要旨 水生菌類は、流水中における陸生植物遺骸の菌類バイオマスへの分解において中心的な役割を担っている。しかし、落葉由来の不安定な炭素（C）含有量が枯渇した後も代謝活性が持続することから、代替的なC源の存在が問われている。本研究では、植物遺骸に代わる潜在的な供給源として、溶存有機炭素（DOC）に着目した。DOCは従来、遺骸中のC枯渇後のC源となり得ると示唆されてきたが、水生菌類におけるその同化の程度やメカニズムは依然として不明である。本研究では、単細胞ラマン分光法と13C標識不安定なDOC（酢酸）を用い、水生菌類へのDOC同化を評価した。その結果、13C標識DOCを含む水中のハンノキ葉上で生育させた菌類において、Cに富むカロテノイド構造に関連するラマンスペクトルバンドの1154 cm⁻¹および1515 cm⁻¹にシフトが認められ、13C標識DOCの菌類による同化が示された。また、DOC同化はDOC曝露後の最初の数日間に限定されており、7日後にラマンスペクトルプロファイルに初期シフトが生じ、22日後にはカロテノイド構造において68%の13C置換が確認された。以上の知見は、落葉の分解が進むにつれて、遺骸に関連する水生菌類において大規模なDOC同化が起こることを示している。同様の手法を用いることで、異なる葉由来のCおよびDOC源を用いて、これらの動態がどのように変化するかを定量化することが可能である。"
   }
 ]
