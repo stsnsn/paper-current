@@ -394194,5 +394194,73 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ポリオウイルス感染初期における遺伝子発現と接種源調製への依存性：教訓的事例",
     "abstract_ja": "細胞間における宿主遺伝子発現の変動は、各細胞がウイルス感染をどの程度容易に許容するかに影響を与える。我々は、ポリオウイルス曝露後数分以内にどの遺伝子が応答し、それらの遺伝子がその後においても発現上昇を示すかを検討した。単細胞RNAシーケンシングを用いて、グアニジン塩酸塩を含む従来型ポリオウイルス接種液に曝露した細胞のプロファイル解析を行い、複製を阻止しつつ流入ゲノムの翻訳を可能にした。30分後までに、接種液に曝露した細胞は、擬似細胞と比較して明確なトランスクリプトームプロファイルを示した。FOS、JUN、EGR1、およびIER2が強く誘導され、細胞間で顕著な変動が認められた。いくつかの脂質代謝関連転写産物も、ゲノム複製前に増加した。独立した6時間の実験において、これら4つの即時早期遺伝子はすべて発現上昇しており、捕捉された総RNA量を照合した結果、FOSの増加が明らかとなった。一部の宿主転写産物は、細胞関連ウイルスRNAに応じて変動した。インターフェロン刺激遺伝子の協調的な誘導はほとんど認められなかった。接種液は、ポリオウイルス受容体を欠損した細胞においてFOSおよびEGR1を誘導した。未感染の産生細胞ライセートは、これら4つの遺伝子すべてを誘導した。従来型接種液は、非溶菌放出時に回収された上清よりも大きなFOS応答を惹起した。別の実験では、FOSノックアウトにより感染収量が約10分の1に減少し、発症後のレポーター蛍光の上昇が遅延し、ウイルス誘導性の複数の膜プロファイルが変化した。41件のエンテロウイルスRNAシーケンシング報告を対象とした調査において、評価可能な32件の研究のうち、産生系と回収材料の両方を記録していたのはわずか7件であった。一致する産生細胞コントロールを記録した報告はなかった。したがって、ウイルスに随伴する物質がプロウイルス宿主因子を誘導し得る。これらの知見は、感染に対する宿主遺伝子発現応答の解釈および再現性を妨げる可能性のある報告上の空白を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772307",
+    "title": "RiGHoR: A Robust Statistical Framework for Detecting Celltype-specific gene expression alteration in Multi-sample Single-cell Studies",
+    "abstract": "Multi-sample single-cell and single-nucleus RNA sequencing (sc/snRNA-seq) extends single-cell transcriptomics from cellular profiling to population-level inference across biological conditions and phenotypes. Cell-level analyses of these data, however, are challenged by donor-level dependence, pseudoreplication, restrictive distributional assumptions, and computational burden. Benchmarking studies have therefore favored pseudobulk strategies, which aggregate cell-level counts within each donor and celltype, preserving biological samples as the units of inference. Yet pseudobulk aggregation does not remove the statistical complexities of sc/snRNA-seq data. Profiles constructed from fewer cells can have lower total counts and greater technical variability, and pseudobulk data can exhibit variable library sizes, group heteroscedasticity, outliers, and gene-specific departures from commonly assumed parametric distributions. These features are not jointly accommodated by standard bulk RNA-seq models routinely applied to pseudobulk data. Here, we introduce RiGHoR, a distribution-agnostic semiparametric framework for cell-type-specific inference in multi-sample sc/snRNA-seq studies. RiGHoR uses rank-based regression with adaptive gene-specific scores to accommodate residual skewness and tail behavior and reduce sensitivity to outliers and group heteroscedasticity all without imposing a prespecified distribution on gene expression. Across extensive simulations varying biological sample size, cells per sample, group proportions, outcome distributions, and heteroscedasticity, RiGHoR maintains well-calibrated type-I error and false discovery rate while achieving consistently strong statistical power relative to cell-level and pseudobulk methods. RiGHoR also performs favorably in multigroup and continuous-exposure settings. Applied to population-level Alzheimer's disease snRNA-seq data, RiGHoR identifies biologically interpretable astrocyte-specific transcriptional signals, including genes not detected by the other approaches considered. RiGHoR is available as an open-source R package at https://github.com/QuireMatics/RiGHoR.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772307",
+    "date": "2026-12-10",
+    "authors": "Chatterjee, S., Meshram, S., Li, M., Arunkumar, G., Fadikar, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772307v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6628,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772307"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eef74b1d13c8887991499fdb96f9ddbe3071f34d71b9341c40593ad0434e6345",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:08:27.469504+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "75a8033128fde4d458af691bfbd19c3f11d2ea82f1e536b89bebddf127ad6f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:08:27.469504+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RiGHoR: 多サンプル単一細胞研究における細胞種特異的な遺伝子発現変動を検出するための堅牢な統計的枠組み",
+    "abstract_ja": "マルチサンプル単一細胞および単一核RNAシーケンシング（sc/snRNA-seq）は、単一細胞トランスクリプトミクスを、細胞プロファイリングから、生物学的条件や表現型にわたる集団レベルの推論へと拡張するものである。しかし、これらのデータの細胞レベル解析は、ドナーレベルの依存性、擬似複製、制限的な分布仮定、および計算負荷といった課題を抱えている。そのため、ベンチマーク研究では、各ドナーおよび細胞タイプ内で細胞レベルのカウントを集約し、生物学的サンプルを推論の単位として保持する擬似バルク戦略が支持されてきた。とはいえ、擬似バルク集約では、sc/snRNA-seqデータの統計的な複雑性を解消することはできない。より少ない細胞数から構築されたプロファイルは、総カウントが低くなり、技術的変動が大きくなる可能性があり、また擬似バルクデータでは、ライブラリサイズの変動、群間不均一分散、外れ値、および一般的に想定されるパラメトリック分布からの遺伝子特異的な逸脱が見られることがある。これらの特徴は、擬似バルクデータに日常的に適用される標準的なバルクRNA-seqモデルでは同時に考慮されない。本研究では、マルチサンプルsc/snRNA-seq研究における細胞タイプ特異的な推論のための、分布に依存しないセミパラメトリックフレームワークであるRiGHoRを提案する。RiGHoRは、適応型遺伝子特異的スコアを用いたランクベース回帰により、遺伝子発現にあらかじめ指定された分布を課すことなく、残差のスキューや裾の挙動を吸収し、外れ値や群間不均一分散に対する感度を低減させる。生物学的サンプルサイズ、サンプルあたりの細胞数、群の割合、アウトカム分布、および不均一分散を変化させた広範なシミュレーションにおいて、RiGHoRは適切に較正された第一種過誤率と偽発見率を維持しつつ、細胞レベルおよび擬似バルク手法と比較して一貫して高い統計的検出力を達成した。また、RiGHoRは多群および連続曝露設定においても良好な性能を示す。集団レベルのアルツハイマー病snRNA-seqデータに適用したところ、RiGHoRは、検討した他の手法では検出されなかった遺伝子を含む、生物学的に解釈可能なアストロサイト特異的な転写シグナルを同定した。RiGHoRは、オープンソースのRパッケージとして https://github.com/QuireMatics/RiGHoR で公開されている。"
   }
 ]
