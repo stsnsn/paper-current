@@ -393328,5 +393328,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AVN-944とミンデウデシビルの併用は、in vitroにおいてヒトメタニューモウイルス感染を減弱させる。",
     "abstract_ja": "ヒトメタニューモウイルス（hMPV）は、ウイルス特異的な治療選択肢が限られている重要な呼吸器病原体である。我々は、イノシン一リン酸脱水素酵素阻害剤であるAVN-944（AVN）と、ウイルスRNAポリメラーゼ指向性抗ウイルス薬ミンデウデシビル（MIN）の併用療法について、ヒト網膜色素上皮（RPE）細胞および網膜オルガノイド（hROs）を用いて評価した。比較のため、単剤およびビドフルディムス（VID）-MIN併用療法を含めた。AVN-MINは、両モデルにおいてhMPV感染を減少させた。Bliss過剰量は、VID-MINよりもAVN-MINで大きかった。AVN-MIN処理したRPE培養液からの上清の移入は、レシピエント細胞におけるhMPV感染の減少と関連していた。AVNにMINを添加すると、インターフェロン関連および炎症性の転写シグネチャーが減弱した。AVN-MINは、細胞外中心炭素代謝物の変化と関連していた。これらの知見は、前臨床および臨床試験におけるhMPVに対するAVN-MINのさらなる評価を支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772347",
+    "title": "A temporally regulated interaction between YTHDF2 and a viral nuclease reduces Kaposi's sarcoma-associated herpesvirus RNA synthesis",
+    "abstract": "Here, we reveal that the cellular m6A reader protein YTHDF2 functions as a stage-specific antiviral regulator of a human gammaherpesvirus-encoded nuclease. By engineering a degron tag at the endogenous YTHDF2 locus to enable acute protein depletion, we found that YTHDF2 plays a pro-viral role early but an antiviral role at the mid stage of the Kaposi's sarcoma-associated herpesvirus (KSHV) lytic cycle. This antiviral activity was linked to the interaction of YTHDF2 with the KSHV-encoded bifunctional nuclease SOX. We mapped the YTHDF2-SOX interaction interface, showing that an unstructured region within the YTHDF2 amino terminal domain bound residues within the SOX active site, thereby impairing SOX catalytic activity. Notably, this did not restrict SOX-induced mRNA decay but instead reduced KSHV RNA synthesis. YTHDF2 enhanced SOX DNA binding in vitro, suggesting that a DNA-associated, nuclease-restrained SOX-YTHDF2 complex impedes KSHV transcription. These findings extend YTHDF2's antiviral functions beyond m6A-dependent RNA decay to time- and activity-specific restriction of a multifunctional viral nuclease.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772347",
+    "date": "2026-12-10",
+    "authors": "Sarkar, R., Mendez, A., Tokamov, S., Shah, S. B., Glaunsinger, B. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772347v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6616,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772347"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bc7f2df8a4a51ae7dd1e03f71f4951003fd1bd73cc3b07b4f3e2178677a7395e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13e1cc778339282690a35abeb1453b4713acc3f349d2c1746712c5824ffd6362",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "YTHDF2とウイルスヌクレアーゼとの時間的に制御された相互作用は、カポジ肉腫関連ヘルペスウイルスのRNA合成を低下させる。",
+    "abstract_ja": "本研究では、細胞内m6Aリーダータンパク質YTHDF2が、ヒトガンマヘルペスウイルスがコードするヌクレアーゼのステージ特異的な抗ウイルス調節因子として機能することを明らかにした。内因性YTHDF2遺伝子座の末端に急性タンパク質枯渇を可能にするデグロンタグを設計したところ、YTHDF2はカポジ肉腫関連ヘルペスウイルス（KSHV）の溶解サイクルの初期段階では親ウイルス的な役割を、中期段階では抗ウイルス的な役割を果たすことが判明した。この抗ウイルス活性は、YTHDF2とKSHVがコードする二機能性ヌクレアーゼSOXとの相互作用に関連していた。我々はYTHDF2-SOX相互作用界面をマッピングし、YTHDF2のアミノ末端ドメイン内の非構造領域がSOX活性部位内の残基に結合することで、SOXの触媒活性を阻害することを示した。特筆すべきは、これがSOX誘導性のmRNA分解を制限するのではなく、むしろKSHV RNA合成を減少させた点である。YTHDF2はin vitroでSOXのDNA結合を増強したことから、DNAに結合しヌクレアーゼが抑制されたSOX-YTHDF2複合体がKSHVの転写を阻害することが示唆された。これらの知見は、YTHDF2の抗ウイルス機能をm6A依存的なRNA分解にとどまらず、多機能なウイルスヌクレアーゼの時間および活性特異的な制限へと拡張するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.771918",
+    "title": "Host-associated bacteria modulate microalgal resilience across the pollutant chemical space",
+    "abstract": "Chemical pollutants reach every corner of the ocean, but their effects on foundational phytoplankton and their ecological interactions remain largely unknown. We screened 670 contaminants, spanning pesticides, pharmaceuticals, industrial chemicals, personal care products and food additives, against the cosmopolitan diatom Chaetoceros neogracilis, with or without its close-to-nature microbiome. 16% of compounds reduced diatom growth, despite only 1% being classified as algicidal, revealing widespread off-target toxicity. Beyond providing modest but broad protection against chemical pollution, the microbiome reversed effects of 19 compounds from lethal to non-lethal or vice versa. Using bacterial synthetic communities to investigate the underlying mechanisms, we show that Halopseudomonas litoralis and Limnobacter thiooxidans protect the diatom by degrading 4-aminophenol, a prevalent metabolite of acetaminophen (paracetamol). These findings suggest that associated bacteria may act as bioremediation partners, safeguarding algal fitness in a polluted ocean.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771918",
+    "date": "2026-12-10",
+    "authors": "Zwahlen, S. M., Pahl, V., Jacoby, R., Moog, K., Planat, L., Beavis, T., Benito Vaquerizo, S., Zimmermann-Kogadeeva, M., Zimmermann, M., Vincent, F.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771918v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterial",
+        "diatom",
+        "microalgal",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "ocean",
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6617,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.771918"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d1a772aa5a579add873ade7670b9f758d133d6381eb7ca1ec56dc9caa8dbbf6f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "865c369924b1b3950a66a08433de1cb34001403c7fd6707b60feeb4493a7f499",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主関連細菌は、汚染物質の化学空間全体にわたって微細藻類の回復力を調節する。",
+    "abstract_ja": "化学汚染物質は海洋の隅々まで到達しているが、その基盤となる植物プランクトンへの影響や生態学的相互作用については、依然として大部分が不明である。本研究では、農薬、医薬品、工業化学物質、パーソナルケア製品、食品添加物にわたる670種類の汚染物質を対象に、自然界に近いマイクロバイオームの有無にかかわらず、汎世界的な珪藻であるChaetoceros neogracilisを用いてスクリーニングを行った。藻類殺滅剤に分類された化合物はわずか1%であったにもかかわらず、化合物の16%が珪藻の成長を抑制し、広範なオフターゲット毒性が明らかになった。化学汚染に対して限定的ながらも広範な保護効果をもたらすだけでなく、マイクロバイオームは19種類の化合物の作用を致死性から非致死性へ、あるいはその逆に逆転させた。細菌の合成群集を用いて根底にあるメカニズムを調査した結果、Halopseudomonas litoralisおよびLimnobacter thiooxidansが、アセトアミノフェン（パラセタモール）の主要な代謝物である4-アミノフェノールを分解することで珪藻を保護することを示した。これらの知見は、共生細菌がバイオレメディエーションのパートナーとして機能し、汚染された海洋における藻類の適応度を維持している可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772453",
+    "title": "Thapsigargin induces antiviral responses and limits human metapneumovirus spread from infected to non-infected cells",
+    "abstract": "Human metapneumovirus (hMPV) remains an important respiratory pathogen for which no virus-specific antiviral treatment is approved. We investigated thapsigargin (TG) and TG combined with the RNA-polymerase-directed antiviral mindeudesivir (MIN) in human retinal pigment epithelial (RPE) cell and cardiac organoids (hCOs). At a multiplicity of infection of 0.01, TG restricted hMPV-GFP reporter expression to infected RPE cells at concentrations preserving cell viability. These effects were accompanied by transcriptional, protein and extracellular metabolite changes associated with TG-mediated inflammatory, antiviral and endoplasmic-reticulum stress responses. TG reduced both hMPV-GFP and SARS-CoV-2-mCherry infection in A549-ACE2 cells. In hCOs, TG combined with MIN produced a stronger reduction in hMPV-GFP infection than either compound alone. RNA profiling also showed lower hMPV-associated signals under treatment. These findings support further evaluation of TG as a host-directed partner for virus-directed antivirals against RNA viruses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772453",
+    "date": "2026-12-10",
+    "authors": "Ravlo, E., Saether, R. R., Ianevski, A., Schjolberg, J.-O., Lysvand, H., Rasheed, K., Fjeldstad, S. A., Skjelle, M. A., Wiik, E., Lademo, A. H., Dahle, M. T., Vaananen, J. T., Ahlnas, T., Nieminen, A. I., Makela, A. M., Bjoras, M., Kainov, D. E. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772453v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6618,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772453"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c62f47e9d15bd58048492832fea342fcdab636a4bdea08de9a12bcb68e48d359",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "614d90c7b0f77ff1d84fcf7727511b0a433b32d6afef2c509e215e89e8ae72ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タプシガルギンは抗ウイルス応答を誘導し、ヒトメタニューモウイルスの感染細胞から非感染細胞への拡散を抑制する。",
+    "abstract_ja": "ヒトメタニューモウイルス（hMPV）は、ウイルス特異的な抗ウイルス治療法が承認されていない重要な呼吸器病原体である。我々は、ヒト網膜色素上皮（RPE）細胞および心臓オルガノイド（hCOs）において、タプシガルギン（TG）ならびにTGとRNAポリメラーゼ指向性抗ウイルス薬ミンデウデシビル（MIN）の併用について検討した。感染多重度0.01において、TGは細胞生存能を維持した濃度で、hMPV-GFPレポーターの発現を感染RPE細胞に限定した。これらの効果には、TG介在性の炎症、抗ウイルス、および小胞体ストレス応答に関連する転写、タンパク質、および細胞外代謝産物の変化が伴っていた。TGは、A549-ACE2細胞においてhMPV-GFPおよびSARS-CoV-2-mCherryの両方の感染を減少させた。hCOsでは、TGとMINの併用により、いずれかの化合物単独よりも強力なhMPV-GFP感染の減少が認められた。RNAプロファイリングにおいても、処理下でhMPV関連シグナルの低下が認められた。これらの知見は、RNAウイルスに対するウイルス指向性抗ウイルス薬の宿主指向性パートナーとして、TGをさらに評価することを支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772591",
+    "title": "Synanthropic Flies as an Underexplored Reservoir of Lytic Bacteriophages Targeting Antibiotic-Resistant Bacteria",
+    "abstract": "Hospital-associated flies are recognised carriers of antimicrobial-resistant bacteria, but their associated bacteriophages remain largely unexplored. Here, we reveal extensive bacteriophage diversity associated with 1,819 flies collected in Nigerian hospitals. We recovered 144 phages targeting Gram-negative pathogens, with 138 distinct genomes spanning 13 families, 34 genera and more than 100 putative novel species. Comparative genomics revealed substantial genetic diversity within established viral lineages, while genomic evidence supported a predominantly virulent lifestyle. Phage infectivity was largely structured by bacterial species, yet extended across genetically distinct multidrug-resistant lineages, including internationally disseminated high-risk clones of Escherichia coli, Enterobacter spp., Klebsiella pneumoniae and Pseudomonas aeruginosa. Productive infection was confirmed in 80.7% of phage-host combinations selected for quantitative infectivity assessment. Our findings identify hospital-associated flies as an overlooked reservoir of viable and functionally diverse bacteriophages, linking insect-associated viral ecology with the discovery of antibacterial agents targeting clinically important pathogens and expanding opportunities for addressing antimicrobial resistance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772591",
+    "date": "2026-12-10",
+    "authors": "Martins, W. M. B. S., Rubio, C. O., Lankapalli, A. K., Cook, K., Iannetelli, T., Premchand-Branker, S., Portal, E., Jordao, G., Farley, C., Li, M., Beard, T., Zhou, Y., Farzana, R., Iregbu, K., Oboh, O., Afegbua, S. L., Aliyu, A., Mohammed, Y., Abubakar, J., Nwafia, I., Paul, N., Oduyebo, O., Oginni, K. A., Ibrahim, A., Tanko, Z., Idris, A. M., Achi, C., Walsh, T., Sands, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772591v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6619,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772591"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7f7343000e2cf25ae855b9ec4c668f8b6fb49e6364eca1e5c0df7248d3897aa0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f942e3428e2f53e71881e9d032e96a4f41a194cbbe9bc7b2d7cf6244d275f09d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:59:53.680913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗生物質耐性菌を標的とする溶菌性バクテリオファージの未開拓リザーバーとしてのシナノプティックハエ",
+    "abstract_ja": "院内感染性ハエは薬剤耐性菌の既知の媒介者であるが、それらに付随するバクテリオファージについてはほとんど解明されていない。本研究では、ナイジェリアの病院で採集された1,819匹のハエに関連する広範なバクテリオファージの多様性を明らかにした。グラム陰性病原体を標的とする144種のファージを回収し、13科34属、100種以上の推定新種にわたる138個の固有のゲノムを同定した。比較ゲノミクスにより、確立されたウイルス系統内に相当な遺伝的多様性が存在することが明らかになった一方、ゲノム学的証拠は、主に強毒な生活様式であることを支持した。ファージの感染性は主に細菌種によって規定されていたが、国際的に拡散しているEscherichia coli、Enterobacter spp.、Klebsiella pneumoniae、およびPseudomonas aeruginosaの高リスククローンを含む、遺伝的に異なる多剤耐性系統にわたっていた。定量的感染性評価のために選定したファージと宿主の組み合わせの80.7%において、生産的な感染が確認された。本研究の知見は、院内感染性ハエが生存可能で機能的に多様なバクテリオファージの見落とされていたリザーバーであることを示しており、昆虫に関連するウイルス生態学を、臨床的に重要な病原体を標的とする抗菌薬の発見へと結びつけ、薬剤耐性への対処に向けた機会を拡大するものである。"
   }
 ]
