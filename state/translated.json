@@ -392758,5 +392758,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "カルスト土壌における重金属（類）ストレスへの微生物の適応：生物地球化学的循環との関連およびバイオレメディエーションへの示唆",
     "abstract_ja": "カルスト土壌は、炭酸塩由来の緩衝作用、不均質な鉱物表面、浅い土壌断面、および迅速な地下連通性が相まって、金属の化学種分化と微生物の曝露を形作る特徴的な生物地球化学的システムである。重金属（様物質）は金属耐性遺伝子（MRG）を選抜し得るが、耐性が必ずしも生態学的な回復や修復の成功を示すわけではない。本総説では、カルスト土壌および関連する金属汚染陸域システムにおける金属ストレスへの微生物適応に関するエビデンスを、耐性機構とその遺伝的流動性、金属変換と炭素・窒素・リン・硫黄・鉄の循環との連関、および機構ベースのバイオレメディエーションへのマルチオミクスの寄与という、相互に関連する3つの次元に焦点を当てて統合的に提示する。微生物は、調節された取り込みと排出、細胞内隔離、酵素的変換、細胞外高分子物質、バイオフィルム形成、酸化ストレス管理、および群集レベルの資源交換を通じて応答する。これらのプロセスは、金属の移動性を変化させると同時に、微生物の炭素利用幅、酵素活性、栄養塩のターンオーバー、および土壌有機物の安定性を変化させる可能性がある。近年のカルスト研究では、微生物の機能的脆弱性を診断する上で、利用可能な金属混合物が総濃度よりも有用な情報となり得ることが示されている。一方で、より広範な土壌データからは、炭素貯蔵に対する金属の影響は文脈に依存し、生態系機能の向上ではなく分解の阻害を反映している可能性があることが示されている。メタゲノミクスおよびゲノム解像度アプローチにより、MRGや生物地球化学的経路を同定できる。これらの経路がin situで活性を持ち、かつ有意であるかどうかを確立するには、トランスクリプトミクス、プロテオミクス、メタボロミクス、および金属化学種分化の測定が必要である。我々は、曝露、遺伝子担持、遺伝子発現、代謝活性、元素フラックス、および生態学的成果を結びつける統合的な枠組みを提案する。カルスト景観においては、効果的な修復を、金属の固定化や植物による取り込みだけでなく、下流の輸送リスク、栄養塩循環の回復、レジストームの共選択、および修復産物の長期安定性によっても評価すべきである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2050923",
+    "title": "Recent advances in epidemiology and molecular detection technologies for common pathogens of gastrointestinal infectious diseases",
+    "abstract": "Gastrointestinal infectious diseases are a major global public health issue. Their prevalence and transmission are influenced by environmental, socioeconomic, and evolutionary factors related to pathogens. In recent years, rapid advancements in molecular biology technologies have led to significant epidemiological research and surveillance breakthroughs. This article presents a narrative review focusing on the epidemiological characteristics of major pathogens that cause gastrointestinal infectious diseases. It also analyzes the current applications of existing molecular biology technologies, as well as the breakthroughs in the rapid diagnosis and detection of trace amounts of pathogens that have been achieved by emerging technologies. Additionally, the article explores the applications and prospects of molecular epidemiology in pathogen tracing, transmission chain tracking, and antimicrobial resistance surveillance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2050923",
+    "date": "2026-12-11",
+    "authors": "Zhanli Wang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2050923",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6562,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2050923"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5cf5c51e5e5008a81581fd60f11b280d364a70e1b4b1848c7c1abaa44026b2e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99b1ecaa82ee2dbde51ff19418a8dff40c889759f038fb8ef124c3fb347e1ee7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "消化器感染症の共通病原体に関する疫学および分子検出技術の最近の進展",
+    "abstract_ja": "消化器感染症は、世界的な公衆衛生上の重大な課題である。その有病率や伝播は、病原体に関連する環境的、社会経済的、および進化的な要因の影響を受ける。近年、分子生物学技術の急速な進展により、疫学研究およびサーベイランスにおいて著しい飛躍的進歩がもたらされた。本稿では、消化器感染症を引き起こす主要な病原体の疫学的特性に焦点を当てたナラティブレビューを提示する。また、既存の分子生物学技術の現在の応用事例や、新興技術によって実現した微量病原体の迅速診断・検出における画期的な進展についても分析する。さらに、病原体の追跡、伝播経路の解析、および薬剤耐性サーベイランスにおける分子疫学の応用と展望について考察する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2002282",
+    "title": "Integrative transcriptome and WGCNA identify the PAL/TAL-encoding BsPT gene family and co-expression hub genes associated with Serendipita indica-promoted militarine accumulation in Bletilla striata",
+    "abstract": "Bletilla striata is a medicinal orchid whose dried tubers accumulate militarine, a phenolic glucoside with broad pharmacological activities; however, wild resources are depleted and militarine content remains low. The basidiomycete endophyte Serendipita indica promotes growth and secondary metabolism in many hosts, yet how it reprograms militarine biosynthesis in B. striata is unknown. Here, we established a single-endophyte-host callus co-culture system and profiled time-course (5-, 10-, and 15-days post-inoculation, dpi) transcriptomes together with metabolite measurements. At 10 dpi, S. indica treatment increased militarine content to 1.87 times that of the control. De novo RNA-Seq and weighted gene co-expression network analysis (WGCNA) pinpointed a tan module strongly correlated with militarine, enriched in phenylpropanoid, shikimate and plant-hormone signaling pathways. Characterization of the phenylalanine/tyrosine ammonia-lyase family identified 14 BsPT genes; phylogenetic, structural and phosphorylation-site analyses suggested family diversification and endophyte-associated expression changes. Within the tan module, 10 hub genes (including PAL, TAL, CYP73A, ALDH7A and PP2C) tracked militarine accumulation, and BsPT8 and BsPT11 peaked at 10 dpi under fungal induction. RT-qPCR across all libraries corroborated the RNA-Seq profiles (r = 0.97). The 10-dpi peak coincided with the largest number of DEGs, whereas the 15-dpi decline was accompanied by enrichment of cellular senescence, indicating a phase-dependent host transcriptomic response. To our knowledge, this is the first transcriptomic dissection of a single-endophyte-host interaction linking host phenylpropanoid gene expression to militarine accumulation in a non-model medicinal orchid. Our results nominate BsPT8/11 and tan-module hub genes as candidate genes for future validation and provide a fungal-induction framework together with candidate gene targets for militarine production. Importantly, the findings presented here are correlational in nature; the functional roles of the identified candidate genes (e.g., BsPT8/11 and the tan-module hub genes) in militarine biosynthesis remain to be verified through targeted functional experiments in follow-up studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2002282",
+    "date": "2026-12-11",
+    "authors": "Delin Xu",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2002282",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6564,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2002282"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3846a8fb41102f3cf060c3d85e1b420fa781375751095a68c11faae31f9e5178",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8c2b74c6298ed25c790ce15a12fa13f183cc75c8cc7175470b10abfef8bb7cc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合トランスクリプトーム解析およびWGCNAにより、Bletilla striataにおけるSerendipita indica誘導性のミリタリン蓄積に関連するPAL/TAL符号化BsPT遺伝子ファミリーおよび共発現ハブ遺伝子を同定した。",
+    "abstract_ja": "Bletilla striataは薬用ランであり、乾燥させた塊茎には広範な薬理活性を有するフェノール性配糖体であるミリタリンが蓄積するが、野生資源は枯渇しており、ミリタリン含有量は依然として低い。担子菌類内生菌であるSerendipita indicaは多くの宿主において成長と二次代謝を促進するが、B. striataにおいてミリタリン生合成をどのようにリプログラミングするのかは不明である。本研究では、単一内生菌-宿主カルス共培養系を構築し、代謝物測定と併せてタイムコース（接種後5、10、および15日、dpi）のトランスクリプトームを解析した。10 dpiにおいて、S. indica処理によりミリタリン含有量は対照群の1.87倍に増加した。de novo RNA-Seqおよび重み付き遺伝子共発現ネットワーク解析（WGCNA）により、ミリタリンと強く相関し、フェニルプロパノイド、シキミ酸、および植物ホルモンシグナル伝達経路に富むtanモジュールが同定された。フェニルアラニン/チロシンアンモニアリアーゼファミリーの特性解析により14個のBsPT遺伝子が同定され、系統解析、構造解析、およびリン酸化部位解析により、ファミリーの多様化と内生菌関連の発現変化が示唆された。tanモジュール内では、10個のハブ遺伝子（PAL、TAL、CYP73A、ALDH7A、PP2Cを含む）がミリタリンの蓄積を追跡し、真菌誘導下でBsPT8およびBsPT11が10 dpiでピークに達した。全ライブラリにわたるRT-qPCRにより、RNA-Seqプロファイルが裏付けられた（r = 0.97）。10 dpiのピークは最も多くのDEGsと一致し、一方で15 dpiの減少には細胞老化の亢進が伴っており、宿主の相依存的なトランスクリプトーム応答が示された。我々の知る限り、本研究は、非モデル薬用ランにおいて、宿主のフェニルプロパノイド遺伝子発現とミリタリン蓄積を結びつける単一内生菌-宿主相互作用の初のトランスクリプトーム解析である。本結果は、BsPT8/11およびtanモジュールハブ遺伝子を今後の検証に向けた候補遺伝子として提示するとともに、ミリタリン産生のための真菌誘導フレームワークと候補遺伝子標的を提供するものである。重要な点として、ここで提示した知見は相関的な性質のものであり、ミリタリン生合成における同定された候補遺伝子（例：BsPT8/11およびtanモジュールハブ遺伝子）の機能的役割については、後続研究における標的機能実験を通じて検証される必要がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024933",
+    "title": "Leveraging biological sequence language models for taxonomic classification and regulatory engineering in non-model microbes",
+    "abstract": "Non-model microbes have metabolic and physiological traits that could broaden synthetic biology. However, one of the several factors limiting their use is difficulty in resolving their taxonomy and understanding their genetic parts. Since biological language models (BioLMs) are trained on large nucleotide or protein databases, they generate representations that offer an alternative route to taxonomic and functional analysis. Here, we discuss how recent advances in BioLMs can support two goals: taxonomic classification, which informs reference organism selection, and promoter activity prediction, which is crucial for controlling gene expression. We illustrate these advances through two computational case studies. For type I methanotrophs, classification models built on BioLM-derived representations achieved mean balanced accuracies above 0.95 at the genus level. Unsupervised analyses further separated two closely related species whose average nucleotide identity lies near 95% species boundary. These results suggest that BioLMs could complement phylogenomic analysis when choosing reference species for metabolic modeling and transfer of genetic parts. For regulatory engineering, BioLM embeddings were used to build a promoter activity prediction model for Saccharomyces cerevisiae. The model achieved a squared Pearson correlation (r2) of 0.88, comparable to that of the DREAM Challenge reference model (0.88). This could provide a starting point for transfer learning to Komagataella phaffii, for which promoter activity data is limited. Overall, these examples suggest that BioLM-based representations can facilitate host characterization and regulatory engineering, making it easier to study non-model microbial chassis. Integrating BioLMs with phylogenomic data and experimental validation could advance the engineering of non-model microbes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024933",
+    "date": "2026-12-11",
+    "authors": "Jaeyoung Choi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024933",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "classification",
+        "methanotroph",
+        "methanotrophs",
+        "microbe",
+        "microbes",
+        "microbial",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6565,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024933"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e10d35f6b509133025c7b4d1565e2930caaf18e168af1dbeaeeddfe68f35030",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2e6b604b25b3b78a2e4e6cd8a45138cf329fe2816c8910b0100fc8c65110ddb6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "非モデル微生物の分類学分類および調節工学における生物学的配列言語モデルの活用",
+    "abstract_ja": "非モデル微生物は、合成生物学の領域を拡大し得る代謝的・生理学的特性を有している。しかし、その利用を制限する複数の要因の一つに、分類の確定および遺伝的構成要素の理解が困難であるという点が挙げられる。生物学的言語モデル（BioLMs）は大規模な塩基配列またはタンパク質データベースを用いて学習されるため、分類学的・機能的解析への代替的なアプローチとなる表現を生成する。本稿では、BioLMsにおける近年の進展が、参照生物の選定に資する分類学的分類と、遺伝子発現の制御に不可欠なプロモーター活性予測という2つの目標をどのように支援し得るかについて論じる。これらの進展を、2つの計算科学的ケーススタディを通じて例示する。タイプIメタン酸化菌において、BioLM由来の表現に基づいて構築された分類モデルは、属レベルで0.95を超える平均バランス正解率を達成した。教師なし解析により、平均塩基配列同一性が種境界の95%付近にある近縁な2種をさらに分離することができた。これらの結果は、代謝モデリングや遺伝的構成要素の転移のための参照種を選定する際、BioLMsが系統ゲノム解析を補完し得ることを示唆している。調節工学においては、BioLMの埋め込み表現を用いてSaccharomyces cerevisiaeのプロモーター活性予測モデルを構築した。このモデルはピアソン相関係数（r2）0.88を達成し、これはDREAM Challengeの参照モデル（0.88）と同等の値であった。これは、プロモーター活性データが限られているKomagataella phaffiiへの転移学習の出発点となり得る。総じて、これらの例は、BioLMベースの表現が宿主の特性解析や調節工学を促進し、非モデル微生物のシャシーの研究をより容易にすることを示唆している。BioLMsを系統ゲノムデータおよび実験的検証と統合することで、非モデル微生物の工学的解析を進展させることができるだろう。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980006",
+    "title": "Construction of a prognostic prediction model for long-term risk stratification in acute coronary syndrome based on clinical phenotypes and gut microbiome",
+    "abstract": "Long-term outcomes vary greatly in Acute Coronary Syndrome (ACS) patients, severely impacting their lifespan and quality of life. Gut microbiota relates to host metabolism and immunity, yet its prognostic value in ACS remains unclear. A cohort comprising 61 healthy controls (HC) and 46 ACS patients (stratified into subgroups by GRACE risk scores) was enrolled and tracked for 5-year follow-up outcomes. Metagenomic sequencing was conducted using their initial fecal sample, and multidimensional analyses were utilised to characterise linked shifts across the “microbiota-pathway-clinical risk” axis. Furthermore, LASSO regression was applied for feature dimensionality reduction, combined with a random forest algorithm to construct a 5-year prognostic model, and the model’s efficacy was evaluated through cross-validation and optimal cutoff value analysis. Compared to healthy controls (HC), ACS patients exhibited a significant reduction in gut microbial alpha diversity (Shannon index, p < 0.001) and distinct beta diversity spatial separation (PERMANOVA, p < 0.001). Taxonomically, the ACS group showed a depletion of SCFA-producing bacteria (e.g., Faecalibacterium prausnitzii) and an enrichment of opportunistic pathogens (e.g., Klebsiella pneumoniae and Escherichia coli). Notably, the relative abundances of these pathogens positively correlated with the GRACE score (p < 0.001). Functionally, pro-inflammatory inferred functional pathways, especially lipopolysaccharide (LPS) biosynthesis and bacterial secretion systems, were significantly upregulated in the high-risk subgroup (p < 0.05). Furthermore, the abundance of pathways positively associated with clinical risk exhibited a positive linear correlation with GRACE scores (R = 0.483, p = 1.19e-03). A mixed prognostic model integrating the clinical Risk Level and core predictive microbial features (e.g., Bifidobacterium longum, Bifidobacterium bifidum and Collinsella masaakensis) achieved an AUC of 0.90 (95% CI: 0.68–1.00) for predicting 5-year adverse events, with a sensitivity of 93.3% and a specificity of 94.4% at the optimal probability cutoff of 47.0%. The structural dysbiosis and functional features of the gut microbiome are closely associated with the clinical severity of ACS. A prognostic model integrating “microbial species characteristics and clinical phenotype” showed high application value in the risk stratification assessment of long-term adverse prognoses for ACS patients.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980006",
+    "date": "2026-12-11",
+    "authors": "Ruirui Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980006",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6566,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980006"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1c8ba268b32d8cb8ea4e20323d049d0d21747a9a2b3be9e85c4d2847541fd294",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4848da4d626ce79d461aae7dcc1ab9fc5d368ffe18afe3dd2b4d7aaa90dca0e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:53:06.141680+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床表現型と腸内細菌叢に基づく急性冠症候群の長期リスク層別化のための予後予測モデルの構築",
+    "abstract_ja": "急性冠症候群（ACS）患者における長期予後は個人差が大きく、寿命や生活の質に深刻な影響を及ぼす。腸内細菌叢は宿主の代謝や免疫に関与しているが、ACSにおける予後的価値は依然として不明である。健常対照群（HC）61例とACS患者46例（GRACEリスクスコアによりサブグループに分類）からなるコホートを登録し、5年間の追跡予後評価を行った。初回便検体を用いてメタゲノムシーケンシングを実施し、多次元解析を用いて「微生物叢－パスウェイ－臨床リスク」軸に沿った関連シフトを特性評価した。さらに、特徴量の次元削減にLASSO回帰を適用し、ランダムフォレストアルゴリズムと組み合わせて5年間の予後モデルを構築し、交差検証および最適カットオフ値解析によりモデルの有効性を評価した。健常対照群（HC）と比較して、ACS患者では腸内微生物のα多様性の有意な減少（Shannon指数、p < 0.001）と、β多様性の顕著な空間的分離（PERMANOVA、p < 0.001）が認められた。分類学的には、ACS群においてSCFA産生菌（例：Faecalibacterium prausnitzii）の減少と、日和見病原体（例：Klebsiella pneumoniaeおよびEscherichia coli）の増加が認められた。特筆すべき点として、これらの病原体の相対存在量はGRACEスコアと正の相関を示した（p < 0.001）。機能的には、高リスクサブグループにおいて、炎症促進性と推測される機能パスウェイ、特にリポ多糖（LPS）生合成および細菌分泌系が有意に亢進していた（p < 0.05）。さらに、臨床リスクと正の関連を示すパスウェイの存在量は、GRACEスコアと正の線形相関を示した（R = 0.483, p = 1.19e-03）。臨床的リスクレベルと主要な予測微生物特徴量（例：Bifidobacterium longum、Bifidobacterium bifidum、Collinsella masaakensis）を統合した混合予後モデルは、5年間の有害事象予測においてAUC 0.90（95% CI: 0.68–1.00）を達成し、最適確率カットオフ値47.0%における感度は93.3%、特異度は94.4%であった。腸内マイクロバイオームの構造的ディスバイオーシスおよび機能的特徴は、ACSの臨床的重症度と密接に関連している。「微生物種の特性と臨床表現型」を統合した予後モデルは、ACS患者における長期的な不良予後のリスク層別評価において高い有用性を示した。"
   }
 ]
