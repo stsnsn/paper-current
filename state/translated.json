@@ -392193,5 +392193,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "幼児期う蝕における口腔微生物叢の乱れ",
     "abstract_ja": "目的 幼児期う蝕（ECC）は、子どもの健康に重大な影響を及ぼす頻度の高い慢性疾患である。ECCの病態形成における唾液マイクロバイオームの役割は、特に菌種レベルにおいて十分に解明されていない。本研究では、高解像度シーケンシングを用いて、ECCを有する就学前児童の唾液マイクロバイオームを包括的に特性評価することを目的とした。方法 ECCを有する児童30名（dmft ≥ 4）および健常対照群20名（dmft = 0）から唾液検体を採取した。唾液微生物叢のプロファイル解析のため、全長16S rRNA遺伝子シーケンシングを実施した。微生物多様性、コミュニティ組成、差次的存在量、キーストーン分類群、およびバイオマーカー候補性を、PCoA、LEfSe、およびROC曲線解析を含む複数のバイオインフォマティクス手法を用いて解析した。結果 群間で多様性に有意な差は認められなかった。Leptotrichia wadei、Leptotrichia hofstadii、およびPrevotella veroralisはECC群で有意に濃縮されていた一方、Actinomyces graevenitziiおよびTM7 phylum sp. oral clone FR058は減少していた。Leptotrichia wadeiはう蝕罹患経験と正の相関を示し、中等度から高い診断能（AUC = 0.84, 95% CI: 0.74–0.95）を示した。次いでTM7 phylum sp. oral clone FR058（AUC = 0.72, 95% CI: 0.56–0.87）、A. graevenitzii（AUC = 0.71, 95% CI: 0.56–0.86）の順であった。キーストーン分類群の解析により、構造的に重要なコンテキスト依存性分類群が同定された。ニュートラルコミュニティモデリングの結果、ニュートラルなプロセスはコミュニティ形成において支配的ではなく、一定の役割を果たしていることが示された。結論 ECCは、唾液マイクロバイオームの組成に著しい変化を伴う。Leptotrichia wadei、A. graevenitzii、およびTM7 phylum sp. oral clone FR058は、ECCスクリーニングの潜在的な候補マーカーとなる。これらの知見は、ECCの微生物生態学に関する理解を深めるとともに、マイクロバイオームに基づく診断および予防戦略の基盤となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034266",
+    "title": "Contrasting bacterial and fungal community patterns across natural ecosystems, uncultivated land and tea plantations",
+    "abstract": "IntroductionVariation in soil resource conditions across natural and managed ecosystems may be associated with differences in belowground microbial communities, yet the relationships between soil properties and bacterial and fungal community patterns across natural habitats and tea plantations remain insufficiently characterized.MethodsHere, we compared soil physicochemical properties and bacterial and fungal communities across five sampled sites with contrasting land uses in southwestern China, including Forest, alpine meadow (AM), uncultivated land (UL), ancient tea plantation (ATP), and managed tea plantation (MTP).ResultsSoil total carbon and nitrogen were significantly higher at Forest than at UL, whereas MTP had higher soil pH(KCl) and available potassium than ATP (p < 0.05). Bacterial richness varied among sites, with significantly higher richness at MTP than at ATP (p < 0.05). Fungal richness was significantly higher at UL, ATP, and MTP than at Forest and AM. Bacterial and fungal community composition also differed among the sampled sites (PERMANOVA, R2 = 0.807 and 0.793, respectively, both p = 0.001). Among the dominant microbial phyla, Acidobacteria was more abundant at Forest, AM, and ATP than at UL and MTP, whereas Actinobacteria was most abundant at UL. Ascomycota was most abundant at MTP, while Basidiomycota was most abundant at Forest. Mantel tests further revealed significant associations between bacterial and fungal community composition and soil total carbon, total nitrogen, and dissolved organic carbon and nitrogen.DiscussionTogether, these findings provide insights into the variation in soil bacterial and fungal communities and their associations with soil resource conditions across natural ecosystems and tea plantation systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034266",
+    "date": "2026-12-11",
+    "authors": "Jianyun Ruan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034266",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6554,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034266"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6140fa6b33e7fc13f9c024a24bcc40d20a09243f66e6f0cbd179502987ed7146",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f337dd596b0d03f259f711dcb36f7a357df8e5407272446f448092d160564282",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自然生態系、未耕作地、および茶園における細菌群集と真菌群集の対照的なパターン",
+    "abstract_ja": "はじめに自然生態系および管理生態系における土壌資源条件の変動は、地下微生物群集の差異に関連している可能性があるが、自然生息地と茶園における土壌特性と細菌・真菌群集パターンとの関係については、いまだ十分に解明されていない。方法本研究では、中国南西部の土地利用が対照的な5つの調査地点（森林、高山草原（AM）、未耕作地（UL）、古茶園（ATP）、および管理茶園（MTP））において、土壌の物理化学的特性ならびに細菌・真菌群集を比較した。結果土壌の全炭素量および全窒素量は森林においてULよりも有意に高く、一方でMTPはATPよりも土壌pH（KCl）および有効カリウム量が高かった（p < 0.05）。細菌の豊富さは地点間で異なり、MTPはATPよりも有意に豊富であった（p < 0.05）。真菌の豊富さは、森林およびAMよりもUL、ATP、MTPにおいて有意に高かった。細菌および真菌群集の組成も調査地点間で異なっていた（PERMANOVA、R2 = それぞれ0.807および0.793、ともにp = 0.001）。優占的な微生物門では、アシドバクテリア門がULおよびMTPよりも森林、AM、ATPにおいて豊富であった一方、アクチノバクテリア門はULで最も豊富であった。子嚢菌門はMTPで最も豊富であり、担子菌門は森林で最も豊富であった。マンテル検定により、細菌および真菌群集の組成と、土壌の全炭素量、全窒素量、および溶存有機炭素・窒素との間に有意な関連があることがさらに明らかになった。考察以上の知見を総合すると、自然生態系および茶園システムにおける土壌細菌・真菌群集の変動と、土壌資源条件との関連性に関する知見が得られる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2053305",
+    "title": "Streptomyces from dynamic coastal environments: specialized metabolites, ecological adaptation, and metabolomics-guided natural product discovery",
+    "abstract": "The genus Streptomyces remains one of the most important sources of bioactive natural products. Although terrestrial Streptomyces species have been extensively explored, Streptomyces strains recovered from coastal environments, including tidal flats, estuaries, salterns, mangrove-associated sediments, and coastal wetlands, have been comparatively poorly investigated at compound, physiological, and ecological levels. In this review, dynamic coastal environments are defined mechanistically as habitats where microbial cells experience repeated changes in salinity, hydration, oxygen availability, redox potential, nutrient supply, and biological interactions over tidal, diel, seasonal, and storm-driven scales. At the same time, coastal origin is treated here as an operational discovery descriptor rather than proof of marine adaptation. Therefore, this review distinguishes the isolation source from stronger evidence for coastal adaptation, including NaCl response, osmoprotectant systems, genome content, and condition-dependent metabolite expression. It summarizes specialized metabolites reported from coastal and intertidal Streptomyces, mainly from tidal flats and salterns, assesses the evidence each case provides, evaluates how reported bioactivities can be converted into habitat-relevant ecological hypotheses, and discusses discovery strategies, including OSMAC (one strain-many compounds) cultivation, co-culture, liquid chromatography-tandem mass spectrometry (LC-MS/MS) molecular networking, genome mining, and biosynthetic gene cluster (BGC)-metabolite linking. Integrating ecological metadata with metabolomics, genomics, and mechanism-aware bioassays makes coastal Streptomyces a testable platform for natural product discovery rather than a novelty claim based only on sampling location.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2053305",
+    "date": "2026-12-11",
+    "authors": "Soohyun Um",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2053305",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6555,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2053305"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5f6730a5a29639e73a3e6cecd2f17e9d6af7d1c5633b92586abcdde6b9d2995d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "038d1f563d25a2f79c717bfbf5cc3d0875c470e24375c38f36f804f23570fffd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "動的な沿岸環境由来のストレプトマイセス属菌：特異的代謝物、生態的適応、およびメタボロミクスに基づく天然物探索",
+    "abstract_ja": "ストレプトマイセス属は、依然として生物活性天然物の最も重要な供給源の一つである。陸上のストレプトマイセス属種については広範に研究されてきたが、干潟、河口域、塩田、マングローブ関連堆積物、および沿岸湿地を含む沿岸環境から回収された菌株については、化合物、生理学的、および生態学的なレベルでの研究が比較的不十分である。本総説では、動的な沿岸環境を、微生物細胞が潮汐、日周、季節、および嵐によるスケールにおいて、塩分濃度、水分含有量、酸素供給量、酸化還元電位、栄養供給、および生物学的相互作用の反復的な変化にさらされる生息地として機構的に定義する。同時に、ここでは沿岸起源を、海洋適応の証明ではなく、運用上の発見記述子として扱う。したがって、本総説では、単離源と、NaCl応答、浸透圧保護システム、ゲノム内容、および条件依存的な代謝物発現を含む、沿岸適応に関するより強力な証拠とを区別する。また、主に干潟や塩田から報告された沿岸および潮間帯のストレプトマイセス属由来の特異的な代謝物をまとめ、各事例が提供する証拠を評価し、報告された生物活性を生息地に関連する生態学的仮説へとどのように変換できるかを検討し、OSMAC（one strain-many compounds）培養、共培養、液体クロマトグラフィー-タンデム質量分析（LC-MS/MS）分子ネットワーキング、ゲノムマイニング、および生合成遺伝子クラスター（BGC）-代謝物リンキングを含む発見戦略について論じる。生態学的メタデータをメタボロミクス、ゲノミクス、および機構を考慮したバイオアッセイと統合することで、沿岸のストレプトマイセス属を、単にサンプリング場所に基づく新規性の主張ではなく、天然物発見のための検証可能なプラットフォームとする。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1896233",
+    "title": "Gut microbiome in postmenopausal osteoporosis: a case–control study",
+    "abstract": "ObjectiveThis frequency-matched case–control study aimed to investigate the association between gut microbiota composition and bone mineral density (BMD) in postmenopausal women, to identify microbial features associated with postmenopausal osteoporosis (PMOP) for hypothesis generation.MethodsA total of 206 postmenopausal women were consecutively enrolled and categorized into an osteoporosis group (n = 103) and a normal bone mass control group (n = 103) based on dual-energy X-ray absorptiometry (DXA) measurements of the lumbar spine and hip. Controls were frequency-matched to cases by age (±1 year), BMI (±1 kg/m2), and years since menopause (±1 year) at the group level through consecutive selection windows; no individual case–control pairing was retained. Fecal samples were collected for 16S rRNA gene sequencing to assess alpha and beta diversity and to compare differential microbial abundances. Serum levels of bone metabolic markers were also measured. Statistical analyses included correlation assessments and multivariate logistic regression to evaluate the gut microbiota-BMD relationship.ResultsSignificant reductions in the Shannon and Simpson indices were observed in the osteoporosis group compared to the control group (all p < 0.05). Furthermore, beta diversity analysis indicated a distinct separation in microbial community structure between the two groups (p = 0.002). At the phylum level, the osteoporosis group demonstrated a significantly lower relative abundance of Firmicutes, a higher relative abundance of Bacteroidetes, and a consequently reduced Firmicutes/Bacteroidetes (F/B) ratio (all p < 0.05). At the genus level, the relative abundances of Bifidobacterium and Lactobacillus were significantly decreased, whereas Bacteroides and Clostridium were significantly enriched in the osteoporosis group (all p < 0.05). Correlation analyses showed positive associations between the abundances of Bifidobacterium and Lactobacillus with lumbar spine and hip BMD (r = 0.382–0.456, all p < 0.05). In contrast, the abundances of Bacteroides and Clostridium were negatively correlated with BMD (r = −0.315 to −0.397, all p < 0.05). Multivariate logistic regression identified a low F/B ratio (OR = 3.180, 95%CI: 1.845–5.482) and reduced Bifidobacterium abundance (OR = 2.850, 95%CI: 1.628–4.989) as independent associated factors for PMOP (all p < 0.05).ConclusionSignificant gut microbiota dysbiosis is present in postmenopausal women with osteoporosis, characterized by diminished microbial diversity, reduced beneficial bacterial taxa, and enrichment of potentially detrimental genera.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1896233",
+    "date": "2026-12-11",
+    "authors": "Shujun Ren",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1896233",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6556,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1896233"
+    ],
+    "translation": {
+      "title": {
+        "hash": "98c991bf75e5afdc43619d7bc5de0e808e5ac2cb0854f428712a6a4067d213f5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1e21239c36be91999440e0307f5793996830c33370dc9e453f87e8c41a179385",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "閉経後骨粗鬆症における腸内細菌叢：症例対照研究",
+    "abstract_ja": "目的本周波数マッチング症例対照研究は、閉経後女性における腸内細菌叢組成と骨密度（BMD）の関連を調査し、仮説立案のために閉経後骨粗鬆症（PMOP）に関連する微生物学的特徴を同定することを目的とした。方法閉経後女性計206例を連続的に登録し、腰椎および股関節の二重エネルギーX線吸収法（DXA）測定に基づき、骨粗鬆症群（n = 103）と正常骨量対照群（n = 103）に分類した。対照群は、連続的な選択期間を通じて、群レベルで年齢（±1年）、BMI（±1 kg/m²）、および閉経後経過年数（±1年）により症例と周波数マッチングさせた。個々の症例と対照群のペアリングは保持しなかった。アルファ多様性およびベータ多様性を評価し、微生物の存在量の差を比較するため、16S rRNA遺伝子シーケンシング用の便検体を採取した。また、血清中の骨代謝マーカー濃度を測定した。統計解析には、相関評価および腸内細菌叢とBMDの関係を評価するための多変数ロジスティック回帰分析を用いた。結果対照群と比較して、骨粗鬆症群ではシャノン指数およびシンプソン指数の有意な低下が認められた（すべて p < 0.05）。さらに、ベータ多様性解析により、両群間で微生物群集構造に明確な分離が認められた（p = 0.002）。門レベルでは、骨粗鬆症群においてFirmicutesの相対存在量が有意に低く、Bacteroidetesの相対存在量が高く、その結果、Firmicutes/Bacteroidetes（F/B）比が低下していた（すべて p < 0.05）。属レベルでは、BifidobacteriumおよびLactobacillusの相対存在量が有意に減少していた一方、BacteroidesおよびClostridiumは骨粗鬆症群で有意に増加していた（すべて p < 0.05）。相関解析の結果、BifidobacteriumおよびLactobacillusの存在量と腰椎および股関節のBMDとの間に正の関連が認められた（r = 0.382–0.456, すべて p < 0.05）。対照的に、BacteroidesおよびClostridiumの存在量はBMDと負の相関を示した（r = −0.315 to −0.397, すべて p < 0.05）。多変数ロジスティック回帰分析により、低いF/B比（OR = 3.180, 95%CI: 1.845–5.482）およびBifidobacterium存在量の減少（OR = 2.850, 95%CI: 1.628–4.989）が、PMOPの独立した関連因子として同定された（すべて p < 0.05）。結論骨粗鬆症を伴う閉経後女性では、微生物多様性の低下、有益菌分類群の減少、および潜在的に有害な属の増加を特徴とする、有意な腸内細菌叢のディスバイオーシスが認められる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2019320",
+    "title": "The gastric microbiome in carcinogenesis and clinical translation: microbial driver and passenger plasticity beyond Helicobacter pylori",
+    "abstract": "Helicobacter pylori eradication provides direct clinical evidence that modifying a microbial exposure can reduce gastric cancer risk. Persistent risk following eradication and experimental mechanisms involving other microorganisms raise a complementary question: which microbial activities are causal and actionable at each gastric disease stage? This Review critically integrates gastric ecology, mechanistic studies, biomarker validation, and therapeutic evidence through a context-dependent framework of microbial driver and passenger plasticity. Ecological establishment, pathogenic activity, and clinical utility are evaluated as distinct properties. Gastric studies of Streptococcus anginosus demonstrate experimental premalignant pathology and model-specific tumor promotion; those of Fusobacterium nucleatum support inflammatory, immune, and progression effects but require careful interpretation of Helicobacter-primed models. Porphyromonas gingivalis lipopolysaccharide illustrates pathogenic product exposure without proven persistent gastric colonization. Human fungal enrichment and Dectin-1 signaling remain unconnected mechanistic observations. For biomarkers, reported external validation is distinguished from development performance and from incremental clinical utility beyond established risk factors. For intervention, established H. pylori eradication is prioritized over organism-specific or product-directed approaches that remain experimental. Future progress requires longitudinal strain-resolved sampling, matched-burden comparisons across host states, and trials measuring both target engagement and patient benefit. Driver–passenger plasticity is thus a falsifiable framework, not a proven universal sequence.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2019320",
+    "date": "2026-12-11",
+    "authors": "Xinqiang Wu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2019320",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6557,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2019320"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d5f3fa5a8a767c8c3c21191a8bee5fdf135a51803bcfdf058edbd758e4ae447",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2ff76b735093a12a4932c258861cbb4ee7c13b43fabc5d05e1360afa77770dd4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:45:57.396025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "発がんと臨床応用における胃内マイクロバイオーム：ヘリコバクター・ピロリを超えた微生物のドライバーおよびパッセンジャーとしての可塑性",
+    "abstract_ja": "ヘリコバクター・ピロリの除菌は、微生物曝露の改変が胃がんリスクを低減させ得るという直接的な臨床的根拠を提供する。除菌後の持続的なリスクや、他の微生物が関与する実験的機序は、補完的な問いを提起する。すなわち、胃疾患の各段階において、どの微生物活性が因果的であり、かつ介入可能なのかという点である。本総説では、微生物のドライバーおよびパッセンジャーの可塑性という文脈依存的な枠組みを通じて、胃生態学、機序研究、バイオマーカーの検証、および治療的根拠を批判的に統合する。生態学的定着、病原性活性、および臨床的有用性は、それぞれ独立した特性として評価される。Streptococcus anginosusの胃内研究は、実験的な前がん病変およびモデル特異的な腫瘍促進を示しており、Fusobacterium nucleatumの研究は炎症、免疫、および進行への影響を支持しているが、ヘリコバクター誘導モデルの慎重な解釈が必要である。Porphyromonas gingivalisのリポ多糖は、持続的な胃内定着が証明されていないものの、病原性産物の曝露を例証している。ヒトにおける真菌の濃縮およびDectin-1シグナル伝達は、依然として関連性のない機序的観察結果に留まっている。バイオマーカーに関しては、報告されている外部検証は、開発性能や、確立されたリスク因子を超えた増分的な臨床的有用性とは区別される。介入においては、実験的段階にある生物種特異的アプローチや産物指向型アプローチよりも、確立されたH. pylori除菌が優先される。今後の進展には、縦断的な菌株解像度のサンプリング、宿主状態を横断したマッチドバーデン比較、および標的への関与と患者利益の双方を測定する試験が必要である。したがって、ドライバー・パッセンジャー可塑性は、証明された普遍的な順序ではなく、反証可能な枠組みである。"
   }
 ]
