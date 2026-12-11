@@ -393902,5 +393902,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ニュージーランドの野生動物におけるH5N1高病原性鳥インフルエンザウイルスクレード2.3.4.4bの初検出およびゲノム特性解析",
     "abstract_ja": "高病原性鳥インフルエンザ（HPAI）ウイルスH5N1クレード2.3.4.4bは、世界的に野生生物に対する重大な脅威となっており、南極大陸、亜南極生態系、そして近年ではオーストラリアへと広範囲に拡大している。ニュージーランドには、HPAIの影響に対して極めて脆弱とされる海鳥やその他の在来鳥類の世界的に重要な個体群が生息しているが、最近まで同国ではH5N1 HPAIの発生は確認されていなかった。本報では、ニュージーランド北部島の南部地域において、亜南極スコア（Stercorarius antarcticus lonnbergi）、オーストララシアチュウヒ（Circus approximans）、およびキタオオミズナギドリ（Macronectes halli）から検出された、H5N1 HPAIクレード2.3.4.4bの初の3例の確認事例について報告する。感染は、リアルタイム逆転写PCRおよびウイルス全ゲノムシーケンシングによって確認された。亜南極スコアおよびオーストララシアチュウヒの症例からはほぼ完全なゲノムが回収され、キタオオミズナギドリの症例から回収された部分的なゲノム配列は、H5N1 HPAIクレード2.3.4.4bとしての分類を確定させるのに十分であった。系統解析の結果、ニュージーランドのウイルスはH5N1 HPAIクレード2.3.4.4bウイルスの現代的な南氷洋系統に属し、オーストラリアおよびハード島で最近検出されたウイルスと密接な遺伝的関係にあることが示された。ニュージーランドにおいて、風土性鳥インフルエンザウイルスとの再混合を示すゲノム上の証拠は認められなかった。これらの症例は、ニュージーランドにおけるH5N1 HPAIクレード2.3.4.4bの初の確認例であり、今後のサーベイランス活動に向けた重要なゲノムベースラインを確立するものである。継続的な野生生物モニタリングと迅速なゲノム特性解析は、伝播経路の解明、ニュージーランド固有の野生生物に対するリスク評価、および現在進行中のバイオセキュリティ上の備えと対応活動への情報提供において極めて重要となる。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772722",
+    "title": "QuickClade for rapid cross-domain taxonomic classification of contigs and genome assemblies",
+    "abstract": "Metagenome-assembled genomes (MAGs) group contigs into microbial population genomes, yet binning leaves many assembled contigs outside MAG catalogs. We present QuickClade, a cross-domain taxonomic classifier for individual contigs, genome bins and assemblies that combines oligonucleotide composition, 25-mer sketches and small-subunit rRNA genes while reporting calibrated confidence at each rank. On 390,000 fragments from cellular genomes, viruses, organelles and plasmids, QuickClade reached ~98% mean genus accuracy on bacterial and archaeal fragments [≥]100 kb and retained ~81% after excluding matching reference taxids to simulate novel genomes, compared with ~97% and ~50% for BLAST-based BlobTools2. QuickClade classified 1,000 bacterial assemblies in ~1.7 min versus ~43 min for GTDB-Tk, and its fast mode ran within 8 GiB of memory. Across 296 environmental metagenomes, QuickClade detected 39 fungal and algal families, 36 only on contigs outside MAG catalogs, with protein alignments and an independent Suillus cothurnatus genome supporting unbinned calls. In 202 metagenomes, QuickClade also assigned taxonomy to unbinned methane-oxidation marker contigs and linked four candidate methanobactin loci to Beijerinckiaceae or Methylocystaceae. Classifying individual contigs extends taxonomic recovery beyond MAG catalogs and links genes on unbinned contigs to candidate host lineages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772722",
+    "date": "2026-12-10",
+    "authors": "Bushnell, B., Schulz, F., Villada, J. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772722v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "classification",
+        "fungal",
+        "genome",
+        "metagenom",
+        "metagenome",
+        "metagenomes",
+        "microbial",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "binning",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6624,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772722"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e5a3d3d813537b0a041174dceb00f6cb60bf18f7e311f952250c9b421ed764ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "407d411681b78f7d89b0a4281d698ee03414cca699c8930dc71a3945542a9a23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コンティグおよびゲノムアセンブリの迅速なドメイン横断的分類のためのQuickClade",
+    "abstract_ja": "メタゲノムアセンブルドゲノム（MAG）は、コンティグを微生物集団ゲノムへとグループ化するが、ビンニング処理を行うと、アセンブルされた多くのコンティグがMAGカタログの外に取り残される。本研究では、個々のコンティグ、ゲノムビン、およびアセンブリを対象としたドメイン横断型分類分類器「QuickClade」を提案する。本分類器は、オリゴヌクレオチド組成、25-merスケッチ、および小サブユニットrRNA遺伝子を組み合わせ、各ランクにおける較正済み信頼度を報告する。細胞ゲノム、ウイルス、オルガネラ、およびプラスミド由来の390,000個のフラグメントにおいて、QuickCladeは100 kb以上の細菌および古細菌フラグメントで平均約98%の属精度を達成し、新規ゲノムをシミュレートするために一致する参照分類群を除外した後でも約81%の精度を維持した。これに対し、BLASTベースのBlobTools2ではそれぞれ約97%および約50%であった。QuickCladeは1,000個の細菌アセンブリを約1.7分で分類したのに対し、GTDB-Tkでは約43分を要し、高速モードでは8 GiB未満のメモリで動作した。296個の環境メタゲノムにおいて、QuickCladeは39個の真菌および藻類科を検出し、そのうち36個はMAGカタログ外のコンティグのみで検出された。タンパク質アライメントおよび独立したSuillus cothurnatusゲノムにより、ビンニングされていないコールが裏付けられた。202個のメタゲノムにおいて、QuickCladeはビンニングされていないメタン酸化マーカーコンティグにも分類を割り当て、さらに4つのメタンバクチン候補遺伝子座をBeijerinckiaceaeまたはMethylocystaceaeに関連付けた。個々のコンティグを分類することで、分類学的復元の範囲をMAGカタログ外へと拡大し、ビンニングされていないコンティグ上の遺伝子を候補となる宿主系統へと結びつけることができる。"
+  },
+  {
+    "id": "10.64898/2026.12.07.772090",
+    "title": "Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California",
+    "abstract": "Ambient air in the San Joaquin Valley (SJV), California, frequently exhibits high levels of a range of hazards, including criteria air pollutants, wildfire smoke, dust, and airborne pathogens. Residents who draw outdoor air through evaporative coolers to cool their homes may be at increased risk of exposure to ambient airborne hazards, including the fungal pathogen Coccidioides immitis, which is endemic to the region and causes coccidioidomycosis when inhaled. DNA was extracted from supplemental air filters installed on evaporative cooler intakes (average runtime of 514 hours; SD: 395 hours) and subjected to quantitative PCR (qPCR). Coccidioides DNA was detected on 19 of 21 filters (90.5%). No significant associations were detected between Coccidioides presence on filters or qPCR Ct values and total air volume drawn through the coolers or the mass of six soil-borne metals, though filters without detectable target DNA had among the lowest runtimes and air volumes. Our results show that aerosolized Coccidioides arthroconidia are present at the intake of common household evaporative cooling systems in the SJV. The potential protective benefit of installing filtration at evaporative cooler intakes for reducing household exposure to aerosolized Coccidioides warrants further investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772090",
+    "date": "2026-12-10",
+    "authors": "Radosevich, M. T., Couper, L. I., Heine, K., Solomon, G., Chen, K., Wang, Z.-M., Wagner, J., Kaser, I., Wang, M., Singh, A., Heidarinejad, M., Stephens, B., Taylor, J. W., Remais, J. V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772090v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6625,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.07.772090"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cb0a8588f01be766b70ab268450e59a860f056cc565dd445855cd1a0722ab5e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5cb8b20b71260595a6bf9c0050d1992918e3cdd52fef637a96c69d26874a8520",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カリフォルニア州サンホアキンバレー南部の住宅用気化式冷却機吸気口に設置されたエアフィルターにおけるCoccidioides属菌の検出",
+    "abstract_ja": "カリフォルニア州サンホアキンバレー（SJV）の環境大気には、基準大気汚染物質、山火事の煙、粉塵、空気中の病原体など、多岐にわたる有害物質が高濃度で含まれることが多い。住宅の冷却に気化式冷却機を用いて外気を取り込む居住者は、この地域に固有であり、吸入するとコクシジオイデス症を引き起こす真菌性病原体Coccidioides immitisを含む、環境中の空気中有害物質への曝露リスクが高まる可能性がある。気化式冷却機の吸気口に設置した補助エアフィルター（平均運転時間514時間、標準偏差：395時間）からDNAを抽出し、定量PCR（qPCR）に供した。21枚のフィルターのうち19枚（90.5%）からCoccidioides DNAが検出された。フィルター上のCoccidioidesの存在やqPCRのCt値と、冷却機を通じて取り込まれる総空気量、あるいは6種類の土壌由来金属の質量との間に有意な関連は認められなかったが、標的DNAが検出されなかったフィルターは、運転時間および空気量が最も低い部類に属していた。本研究の結果は、SJVの一般的な家庭用気化式冷却システムの吸気口に、エアロゾル化したCoccidioides arthroconidiaが存在することを示している。家庭用のエアロゾル化Coccidioidesへの曝露を低減させるために、気化式冷却機の吸気口にろ過装置を設置することによる潜在的な保護効果については、さらなる調査が必要である。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772158",
+    "title": "Virome mining of public RNA sequencing data uncovers novel tick-borne virus-host associations",
+    "abstract": "Tick-borne viruses (TBVs) pose a significant threat to human and animal health. Characterizing their host range and geographic distribution is important for understanding their transmission dynamics and assessing the risk of emerging infectious diseases. However, the range of animal species potentially involved in TBV maintenance and transmission remains poorly understood. In this study, we screened 140,909 publicly available RNA sequencing (RNA-seq) data derived from ticks, mites, birds, and mammals. This screening yielded 1,202 genus-level viral detections across 13 genera from eight families that include TBVs. Among these detections, we identified 13 previously unreported genus-level virus-host relationships supported by viral sequences covering >20% of the reference viral genome. In particular, four of these relationships involved the genus Bandavirus. Nearly complete genomes of severe fever with thrombocytopenia syndrome virus were detected in RNA-seq data derived from two heron species (Nycticorax nycticorax and Egretta garzetta) and a bat species (Vespertilio sinensis) sampled in China. Malsoor virus-related sequences were also detected in RNA-seq data derived from a bat species (Eonycteris spelaea) sampled in Singapore. Our findings demonstrate that large-scale reanalysis of publicly available RNA-seq data can reveal previously unreported virus-host relationships and complement conventional surveillance of TBVs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772158",
+    "date": "2026-12-10",
+    "authors": "Tsunoi, T., Kawasaki, J., Arashiro, T., Miyamoto, S., Kondo, T., Ito, J., Suzuki, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772158v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6626,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772158"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1004e21d89929d33664e68bc91812a121ed48d12d9821ec05bd91a7647fb772e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47741ff390859cf8e19810ad2e106bcd767a060e6054c2f8c1ab6f511b8f5154",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "公開RNAシーケンシングデータのバイロームマイニングにより、マダニ媒介性ウイルスと宿主の新たな関連性が明らかになった。",
+    "abstract_ja": "マダニ媒介性ウイルス（TBV）は、ヒトおよび動物の健康に重大な脅威をもたらす。その宿主範囲と地理的分布を明らかにすることは、伝播動態の理解や新興感染症のリスク評価において重要である。しかし、TBVの維持および伝播に関与する可能性のある動物種の範囲については、依然として十分に解明されていない。本研究では、マダニ、ダニ類、鳥類、および哺乳類由来の公開RNAシーケンシング（RNA-seq）データ140,909件をスクリーニングした。このスクリーニングにより、TBVを含む8科13属にわたる1,202件の属レベルのウイルス検出例が得られた。これらの検出例のうち、参照ウイルスゲノムの20%超をカバーするウイルス配列によって裏付けられた、これまで報告されていなかった13件の属レベルのウイルス・宿主関係を同定した。特に、これらの関係のうち4件はBandavirus属に関与していた。中国で採取された2種のサギ類（Nycticorax nycticoraxおよびEgretta garzetta）と1種のコウモリ（Vespertilio sinensis）由来のRNA-seqデータにおいて、重症熱性血小板減少症候群ウイルスのほぼ完全なゲノムが検出された。また、シンガポールで採取された1種のコウモリ（Eonycteris spelaea）由来のRNA-seqデータにおいても、Malsoorウイルス関連配列が検出された。本研究の結果は、公開されているRNA-seqデータの大規模な再解析によって、これまで報告されていなかったウイルス・宿主関係を明らかにでき、TBVの従来のサーベイランスを補完できることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772717",
+    "title": "Early gene expression during poliovirus infection and its dependence on inoculum preparation: A cautionary tale",
+    "abstract": "Variation in host gene expression between cells influences how readily each supports viral infection. We asked which genes respond within minutes of poliovirus exposure and whether these genes are also elevated later. We used single-cell RNA sequencing to profile cells exposed to a conventional poliovirus inoculum with guanidine hydrochloride, which permitted translation of the incoming genome while blocking replication. By 30 min, cells exposed to the inoculum showed a distinct transcriptomic profile compared with mock cells. FOS, JUN, EGR1, and IER2 were strongly induced, with substantial variation among cells. Several lipid metabolism-related transcripts also increased before genome replication. All four immediate-early genes were elevated in an independent 6-h experiment, with the FOS increase evident after matching total captured RNA counts. Some host transcripts varied with cell-associated viral RNA. We observed little coordinated induction of interferon-stimulated genes. The inoculum induced FOS and EGR1 in cells lacking the poliovirus receptor. Uninfected producer-cell lysates induced all four genes. Conventional inoculum elicited a larger FOS response than supernatant collected during nonlytic release. In a separate experiment, FOS knockout reduced infectious yield approximately tenfold, slowed the rise in reporter fluorescence after onset, and altered several virus-induced membrane profiles. Of 32 assessable studies in our survey of 41 enterovirus RNA-sequencing reports, only seven documented both the producer system and the harvested material. None documented a matched producer-cell control. Material accompanying virus can therefore induce a proviral host factor. These findings expose a reporting gap that may hinder interpretation and reproducibility of host gene-expression responses to infection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772717",
+    "date": "2026-12-10",
+    "authors": "Nielsen, J. R., Aponte-Diaz, D., Sotoudegan, M., Kang, T. E., Allman, B. E., Wilke, C. O., Cameron, C. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772717v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6627,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772717"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7156688f639446b7ee711b3d82e682327e2e3f97293639a666c824a2d816964",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0cfc545ba017f8005e12b073d9cf13beca723bfedc07da1d0fbebd573832cffe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:05:26.039958+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポリオウイルス感染初期における遺伝子発現と接種源調製への依存性：教訓的事例",
+    "abstract_ja": "細胞間における宿主遺伝子発現の変動は、各細胞がウイルス感染をどの程度容易に許容するかに影響を与える。我々は、ポリオウイルス曝露後数分以内にどの遺伝子が応答し、それらの遺伝子がその後においても発現上昇を示すかを検討した。単細胞RNAシーケンシングを用いて、グアニジン塩酸塩を含む従来型ポリオウイルス接種液に曝露した細胞のプロファイル解析を行い、複製を阻止しつつ流入ゲノムの翻訳を可能にした。30分後までに、接種液に曝露した細胞は、擬似細胞と比較して明確なトランスクリプトームプロファイルを示した。FOS、JUN、EGR1、およびIER2が強く誘導され、細胞間で顕著な変動が認められた。いくつかの脂質代謝関連転写産物も、ゲノム複製前に増加した。独立した6時間の実験において、これら4つの即時早期遺伝子はすべて発現上昇しており、捕捉された総RNA量を照合した結果、FOSの増加が明らかとなった。一部の宿主転写産物は、細胞関連ウイルスRNAに応じて変動した。インターフェロン刺激遺伝子の協調的な誘導はほとんど認められなかった。接種液は、ポリオウイルス受容体を欠損した細胞においてFOSおよびEGR1を誘導した。未感染の産生細胞ライセートは、これら4つの遺伝子すべてを誘導した。従来型接種液は、非溶菌放出時に回収された上清よりも大きなFOS応答を惹起した。別の実験では、FOSノックアウトにより感染収量が約10分の1に減少し、発症後のレポーター蛍光の上昇が遅延し、ウイルス誘導性の複数の膜プロファイルが変化した。41件のエンテロウイルスRNAシーケンシング報告を対象とした調査において、評価可能な32件の研究のうち、産生系と回収材料の両方を記録していたのはわずか7件であった。一致する産生細胞コントロールを記録した報告はなかった。したがって、ウイルスに随伴する物質がプロウイルス宿主因子を誘導し得る。これらの知見は、感染に対する宿主遺伝子発現応答の解釈および再現性を妨げる可能性のある報告上の空白を浮き彫りにしている。"
   }
 ]
