@@ -391631,5 +391631,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "落葉分解の進行に伴い水生菌類が不安定な溶存有機炭素へ移行する",
     "abstract_ja": "要旨 水生菌類は、流水中における陸生植物遺骸の菌類バイオマスへの分解において中心的な役割を担っている。しかし、落葉由来の不安定な炭素（C）含有量が枯渇した後も代謝活性が持続することから、代替的なC源の存在が問われている。本研究では、植物遺骸に代わる潜在的な供給源として、溶存有機炭素（DOC）に着目した。DOCは従来、遺骸中のC枯渇後のC源となり得ると示唆されてきたが、水生菌類におけるその同化の程度やメカニズムは依然として不明である。本研究では、単細胞ラマン分光法と13C標識不安定なDOC（酢酸）を用い、水生菌類へのDOC同化を評価した。その結果、13C標識DOCを含む水中のハンノキ葉上で生育させた菌類において、Cに富むカロテノイド構造に関連するラマンスペクトルバンドの1154 cm⁻¹および1515 cm⁻¹にシフトが認められ、13C標識DOCの菌類による同化が示された。また、DOC同化はDOC曝露後の最初の数日間に限定されており、7日後にラマンスペクトルプロファイルに初期シフトが生じ、22日後にはカロテノイド構造において68%の13C置換が確認された。以上の知見は、落葉の分解が進むにつれて、遺骸に関連する水生菌類において大規模なDOC同化が起こることを示している。同様の手法を用いることで、異なる葉由来のCおよびDOC源を用いて、これらの動態がどのように変化するかを定量化することが可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1923845",
+    "title": "Effects of dietary supplements on the gut microbiota in postmenopausal women with metabolic/bone disorders: a systematic review and meta-analysis",
+    "abstract": "BackgroundAfter menopause, declining estrogen levels heighten women’s susceptibility to disturbances in glucose and lipid metabolism, bone metabolism. The gut microbiota may help regulate estrogen metabolism and influence the onset and progression of these disorders. Although prior studies suggest that dietary supplements can alleviate some of these symptoms by modulating the gut microbiota, whether such improvements in clinical outcomes are genuinely mediated through this mechanism remains uncertain, and a systematic synthesis of the evidence is lacking.ObjectiveThis systematic review and meta-analysis set out to synthesize randomized evidence on how dietary supplements affect the gut microbiota of women with menopause-related disorders, alongside their effects on glucose and lipid metabolism, bone metabolism, and related outcomes.MethodsWe searched Web of Science, PubMed, Embase, and the Cochrane Library from database inception through February 2026. Eligible studies were randomized controlled trials in perimenopausal or postmenopausal women with menopause-related disorders (PROSPERO CRD420261309596). Each trial had to assess how dietary supplement interventions affect the gut microbiota and clinical outcomes. The primary outcomes were the effects of dietary supplements on the α-diversity and β-diversity of the gut microbiota. Secondary outcomes were their effects on conditions such as glucose and lipid metabolism and bone metabolism. Shared control groups were split in the primary multi-arm analyses. Sensitivity analyses combined intervention arms to obtain one comparison per trial and applied Hartung-Knapp-Sidik-Jonkman (HKSJ) and modified HKSJ (mHKSJ) adjustments to the glycolipid outcomes. Intervention-specific findings were reported as individual study estimates without pooling across supplement classes.ResultsOur search returned 652 articles. In the end, five randomized controlled trials met the criteria, and these were reported in six papers. The women studied were all postmenopausal, and the trials covered two kinds of conditions: abnormal lipid metabolism and abnormal bone metabolism. Microbiota findings showed no consistent between-group changes in diversity or taxonomic composition. The pooled difference in Shannon index from two bone-metabolism trials was not statistically significant [standardized mean difference (SMD) = −0.08; 95% confidence interval (CI), −0.43 to 0.27]. In three trials involving overweight or obese women, the split-control primary analysis suggested reductions in fasting insulin (SMD = −0.46; 95% CI, −0.78 to −0.15), total cholesterol (SMD = −0.34; 95% CI, −0.66 to −0.03), and low-density lipoprotein cholesterol (LDL-C) (SMD = −0.33; 95% CI, −0.65 to −0.02). After intervention arms were combined, fasting insulin, total cholesteroland LDL-C remained statistically significant under the conventional model. Neither HKSJ nor mHKSJ analyses showed statistically significant pooled effects for any of the seven glycolipid outcomes. At the intervention level, favorable findings for insulin-related outcomes and blood lipids were reported in specific individual trials and cannot be generalized to the corresponding supplement classes. Across the two studies on abnormal bone metabolism, the pooled effect on lumbar spine bone mineral density (BMD) was not statistically significant (SMD = 0.11; 95% CI: −0.24 to 0.45).ConclusionCurrent randomized evidence does not show consistent between-group changes in gut-microbiota α-diversity, β-diversity, or taxonomic composition in postmenopausal women with lipid or bone metabolism disorders; no eligible trial enrolled perimenopausal women. In three trials of overweight or obese postmenopausal women, primary split-control pooling suggested lower fasting insulin, total cholesterol, and LDL-C. After intervention arms were combined, fasting insulin and total cholesterol, and LDL-C remained significant only under conventional random-effects inference, but none of the seven glycemic or lipid outcomes was significant under HKSJ or modified HKSJ inference. The pooled lumbar-spine BMD estimate was not statistically significant. Given the few, small, and heterogeneous trials, these findings are exploratory and do not establish supplement-class effects or microbiota mediation. Larger, well-designed trials with prespecified microbiota outcomes, longitudinal sampling, and hormone and metabolite measures are needed to determine whether microbial or hormone-related pathways mediate supplement effects on clinical outcomes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1923845",
+    "date": "2026-12-11",
+    "authors": "Linhua Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1923845",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6550,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1923845"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9cab6c46de403fc87ad92e2610a86e3a4c8027df43ea2c4753d85db1782be934",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f2483f78a20c7a151b303ed4ee6b9642025e156e7e8f76a991a3e86810a777f2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝・骨疾患を有する閉経後女性における食事サプリメントが腸内細菌叢に及ぼす影響：システマティックレビューおよびメタ解析",
+    "abstract_ja": "背景閉経後、エストロゲンレベルの低下により、女性は糖・脂質代謝および骨代謝の障害を起こしやすくなる。腸内細菌叢はエストロゲン代謝の調節に関与し、これらの疾患の発症や進行に影響を与える可能性がある。先行研究では、サプリメントが腸内細菌叢を調節することでこれらの症状の一部を緩和できることが示唆されているが、臨床アウトカムの改善が真にこの機序を介しているのかは依然として不明であり、エビデンスの系統的な統合が不足している。目的本系統的レビューおよびメタ解析では、閉経関連疾患を有する女性の腸内細菌叢にサプリメントが及ぼす影響と、糖・脂質代謝、骨代謝、および関連するアウトカムへの影響に関するランダム化エビデンスを統合することを目的とする。方法データベースの開設時から2026年2月まで、Web of Science、PubMed、Embase、およびCochrane Libraryを検索した。対象研究は、閉経関連疾患を有する周閉経期または閉経後の女性を対象としたランダム化比較試験（PROSPERO CRD420261309596）とした。各試験では、サプリメント介入が腸内細菌叢および臨床アウトカムに及ぼす影響を評価する必要があった。主要アウトカムは、サプリメントが腸内細菌叢のα多様性およびβ多様性に及ぼす影響とした。副次アウトカムは、糖・脂質代謝および骨代謝などの病態への影響とした。主要多群解析では、共通対照群を分割した。感度分析では、介入群を統合して試験ごとに1つの比較を行い、糖脂質アウトカムに対してHartung-Knapp-Sidik-Jonkman（HKSJ）および修正HKSJ（mHKSJ）調整を適用した。介入特有の知見は、サプリメントクラス間でのプールを行わず、個々の研究の推定値として報告した。結果検索により652報の論文が得られた。最終的に5件のランダム化比較試験が基準を満たし、これらは6報の論文で報告された。対象となった女性はすべて閉経後であり、試験は脂質代謝異常と骨代謝異常の2種類の病態を対象としていた。細菌叢の知見では、多様性または分類学的組成において群間で一貫した変化は認められなかった。2件の骨代謝試験におけるシャノン指数のプールされた差は、統計的に有意ではなかった［標準化平均差（SMD）＝−0.08；95%信頼区間（CI）：−0.43～0.27］。過体重または肥満の女性を対象とした3件の試験において、分割対照の主要解析では、空腹時インスリン（SMD＝−0.46；95% CI：−0.78～−0.15）、総コレステロール（SMD＝−0.34；95% CI：−0.66～−0.03）、および低密度リポタンパク質コレステロール（LDL-C）（SMD＝−0.33；95% CI：−0.65～−0.02）の低下が示唆された。介入群を統合した後、空腹時インスリン、総コレステロール、およびLDL-Cは、従来のモデルにおいて統計的に有意であった。HKSJおよびmHKSJのいずれの解析においても、7つの糖脂質アウトカムのいずれにおいても統計的に有意なプール効果は認められなかった。介入レベルでは、特定の個別試験においてインスリン関連アウトカムおよび血中脂質に関する良好な知見が報告されたが、これらを対応するサプリメントクラスに一般化することはできない。骨代謝異常に関する2つの研究において、腰椎骨密度（BMD）へのプールされた効果は統計的に有意ではなかった（SMD＝0.11；95% CI：−0.24～0.45）。結論現在のランダム化エビデンスでは、脂質または骨代謝障害を有する閉経後女性において、腸内細菌叢のα多様性、β多様性、または分類学的組成に群間で一貫した変化は認められておらず、適格な試験に周閉経期の女性が組み入れられていなかった。過体重または肥満の閉経後女性を対象とした3件の試験において、主要な分割対照プール解析では、空腹時インスリン、総コレステロール、およびLDL-Cの低下が示唆された。介入群を統合した後、空腹時インスリン、総コレステロール、およびLDL-Cは従来のランダム効果推論の下でのみ有意であったが、7つの血糖または脂質アウトカムのいずれもHKSJまたは修正HKSJ推論の下では有意ではなかった。腰椎BMDのプール推定値は統計的に有意ではなかった。試験数が少なく、規模が小さく、かつ異質であったため、これらの知見は探索的なものであり、サプリメントクラスの効果や細菌叢を介した作用を立証するものではない。微生物またはホルモン関連の経路がサプリメントの臨床アウトカムへの影響を媒介しているかを判断するには、あらかじめ特定された細菌叢アウトカム、縦断的サンプリング、およびホルモン・代謝物測定を備えた、より大規模で適切に設計された試験が必要である。"
+  },
+  {
+    "id": "10.1186/s13059-026-04382-7",
+    "title": "Skiver: reference-free quality control of metagenomic sequencing datasets using (k, v)-mer sketches",
+    "abstract": "Quality control is essential in numerous bioinformatics pipelines, yet existing approaches often depend on inefficient mapping against reference genomes or potentially uncalibrated quality scores. We present skiver, a reference-free, alignment-free quality-control tool that uses (k, v)-mer sketches. By deriving a consensus from sketched (k, v)-mers, skiver estimates survival and hazard rates that capture the positional distribution of errors. Across simulated and real datasets from multiple sequencing platforms, skiver accurately estimates overall error rates, error-type proportions, and quality-score calibration. An iterative outlier-filtering strategy enables robust performance on complex datasets containing multiple strains, alleles, and repetitive regions.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04382-7",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04382-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "quality control",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6614,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1186/s13059-026-04382-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "43bd2b143e0843f166fc3130a844685e53c774b7beefaf0da498c2c17e7ee77c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ecd4ad6feef97bfa93e638fd5fa80bf3d8086384306120c71126840be343f274",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Skiver: (k, v)-merスケッチを用いたメタゲノムシーケンシングデータセットのリファレンスフリー品質管理",
+    "abstract_ja": "多くのバイオインフォマティクス・パイプラインにおいて品質管理は不可欠であるが、既存の手法は、リファレンスゲノムに対する非効率なマッピングや、較正されていない可能性のある品質スコアに依存することが多い。本研究では、(k, v)-merスケッチを用いる、リファレンスフリーかつアライメントフリーの品質管理ツール「skiver」を提案する。スケッチされた(k, v)-merからコンセンサスを導出することで、skiverはエラーの位置分布を捉えた生存率およびハザード率を推定する。複数のシーケンシングプラットフォームのシミュレーションデータおよび実データセットにおいて、skiverは全体的なエラー率、エラータイプの割合、および品質スコアの較正を正確に推定する。反復的な外れ値フィルタリング戦略により、複数の株、アレル、および反復領域を含む複雑なデータセットにおいても堅牢な性能を実現する。"
+  },
+  {
+    "id": "10.1101/gr.282378.126",
+    "title": "Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist",
+    "abstract": "Cancer arises from an evolutionary process that can be reconstructed from DNA sequencing and modeled by tumor phylogenies. High coverage bulk DNA sequencing (bulk DNA-seq) is widely available, but tumor phylogeny inference requires deconvolution, often resulting in nonuniqueness in the solution space. Single-cell DNA sequencing (scDNA-seq) holds potential to yield higher resolution tumor phylogenies, but the sparsity of emerging low-pass sequencing technologies poses challenges for the study of single-nucleotide variants. Increasing availability of data sequenced with both modalities provides an opportunity to capitalize on the advantages of these technologies. While inference methods exist for bulk DNA-seq and for low-pass scDNA-seq, no joint inference methods currently exist. As a first step, we propose a method named Arborist that prioritizes tumor phylogenies inferred via bulk DNA-seq using low-pass scDNA-seq data. Arborist takes as input a candidate set of trees with corresponding SNV clustering, along with variant and total read count data from scDNA-seq and uses variational inference to approximate a lower bound on the marginal likelihood of each tree in the candidate set. On simulated data matching the characteristics of current scDNA-seq data, Arborist outperforms both bulk and low-pass single-cell reconstruction methods. On a biological dataset, Arborist conclusively resolves the evolutionary relationship between different SNV clusters in a malignant peripheral nerve sheath tumor, which is supported by orthogonal validation via a proxy for copy number. Arborist provides a principled framework for integrating bulk DNA-seq and low-pass scDNA-seq data, improving confidence in tumor phylogeny reconstruction.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282378.126",
+    "date": "2026-12-09",
+    "authors": "Leah Weber",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/09/gr282378126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6613,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1101/gr.282378.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c9f5ee87e6b41fb8943eed29815f2d2a5d075234eeb907b1db6ee4a8dabb7869",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "97141195e1f234daeb0a8d4aedc840e73483df9d81cc6f8bee925c694914afc9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Arboristを用いたシングルセルDNAシーケンシングによるがん系統樹のランキング",
+    "abstract_ja": "がんは、DNAシーケンシングから再構築可能であり、腫瘍系統樹によってモデル化できる進化過程から生じる。高カバレッジのバルクDNAシーケンシング（bulk DNA-seq）は広く利用可能であるが、腫瘍系統樹の推論にはデコンボリューションが必要であり、その結果、解空間において非一意性が生じることが多い。シングルセルDNAシーケンシング（scDNA-seq）は、より高解像度な腫瘍系統樹を得られる可能性を秘めているが、登場しつつある低パスシーケンシング技術の希少性が、単一塩基変異の研究における課題となっている。両手法でシーケンシングされたデータの利用可能性が高まることで、これらの技術の利点を活用する機会が得られる。バルクDNA-seqおよび低パスscDNA-seqの推論手法は存在するが、現在、両者を統合した推論手法は存在しない。第一段階として、我々はバルクDNA-seqで推論された腫瘍系統樹を、低パスscDNA-seqデータを用いて優先的に扱うArboristという手法を提案する。Arboristは、対応するSNVクラスタリングを伴う候補樹集合と、scDNA-seqによる変異および総リードカウントデータを入力として受け取り、変分推論を用いて候補集合内の各樹の周辺尤度の下界を近似する。現在のscDNA-seqデータの特性に合致するシミュレーションデータにおいて、Arboristはバルクおよび低パスの両シングルセル再構築手法を上回る性能を示した。生物学的データセットにおいて、Arboristは悪性末梢神経鞘腫瘍における異なるSNVクラスタ間の進化的関係を決定的に解明し、これはコピー数の代理指標を用いた直交検証によっても裏付けられた。Arboristは、バルクDNA-seqと低パスscDNA-seqデータを統合するための原理に基づいたフレームワークを提供し、腫瘍系統樹の再構築における信頼性を向上させる。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012398",
+    "title": "Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor",
+    "abstract": "by Winny Soerianto, Deepti Shrivastava, Ma Wan, Don A. Delker, Yvonne Zuchowski, Joshua T. Burdick, Hyuck-Jin Nam, Juan Pablo Arroyo, Aylin R. Rodan, Jason A. Watts\n\nOsmotic stress provokes a multigenic transcriptional response. RNA Polymerase II (Pol II) pausing, characterized by the regulated release of Pol II into productive elongation, is a transcriptional mechanism underlying the reaction to stress, yet it is unknown whether Pol II pausing contributes to the regulation of transcription in response to changes in the tonicity of the extracellular environment. In this study, we identified hundreds of tonicity-responsive, pause-dependent genes in human fibroblasts and murine kidney cells. Analysis of these gene promoters revealed enrichment of binding sites for the Myocyte Enhancer Factor 2A (MEF2A), the mammalian homolog of the yeast osmoregulatory factor Smp1. There are four MEF2 family members in mammals (MEF2A-D), and in human skin fibroblasts, we found that MEF2A exhibits tonicity-dependent chromatin binding at over 1,200 genomic locations and is required for full expression of genes such as aldose reductase (AKR1B1) and the myoinositol transporter (SLC5A3) in response to hypertonic stress. Using co-immunoprecipitation, we showed that MEF2A physically interacts with the pause-release factor P-TEFb. In contrast, known tonicity-responsive transcription factors, NFAT5 and PAX8, do not bind P-TEFb, indicating a distinct function for MEF2A in transcription regulation. MEF2A function was further confirmed in water-restricted mice, where MEF2A accumulated in the nucleus of renal collecting-duct cells in response to physiologic osmotic stress. Finally, to ask if MEF2A is necessary to defend against osmotic stress, we depleted dMef2 from the Drosophila melanogaster excretory system and observed increased mortality when flies were put on a high-salt diet. Together, these findings show that MEF2 family members are tonicity-responsive transcription factors that are conserved in animal evolution.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012398",
+    "date": "2026-12-10",
+    "authors": "Jason A. Watts",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6611,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1371/journal.pgen.1012398"
+    ],
+    "translation": {
+      "title": {
+        "hash": "475e9ad94778b7ea358a20e057e1a954edaad08974e8edd1cc33b382c7cb5db0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d594d59a2d5359a76052b007c7fb4976bd1b8c9060c9d3934e5cb896728b4c79",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:38:37.763761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ミチン増強因子2は、保存された高張ストレス応答性転写因子である。",
+    "abstract_ja": "Winny Soerianto, Deepti Shrivastava, Ma Wan, Don A. Delker, Yvonne Zuchowski, Joshua T. Burdick, Hyuck-Jin Nam, Juan Pablo Arroyo, Aylin R. Rodan, Jason A. Watts 著\n\n浸透圧ストレスは、多遺伝子にわたる転写応答を誘発する。RNAポリメラーゼII（Pol II）の一時停止は、生産的な伸長へのPol IIの制御された放出を特徴とし、ストレス反応の基盤となる転写機構であるが、Pol IIの一時停止が細胞外環境の浸透圧変化に応じた転写調節に寄与しているかは不明である。本研究では、ヒト線維芽細胞およびマウス腎細胞において、浸透圧応答性かつ一時停止依存的な数百種類の遺伝子を同定した。これらの遺伝子プロモーターを解析した結果、酵母の浸透圧調節因子Smp1の哺乳類ホモログである筋細胞増強因子2A（MEF2A）の結合部位が濃縮されていることが明らかになった。哺乳類には4種類のMEF2ファミリーメンバー（MEF2A-D）が存在し、ヒト皮膚線維芽細胞において、MEF2Aが1,200箇所以上のゲノム部位で浸透圧依存的なクロマチン結合を示し、高浸透圧ストレスに応答してアルドース還元酵素（AKR1B1）やミオイノシトール輸送体（SLC5A3）などの遺伝子の完全な発現に必要であることを見出した。共免疫沈降法を用いて、MEF2Aが一時停止放出因子P-TEFbと物理的に相互作用することを示した。対照的に、既知の浸透圧応答性転写因子であるNFAT5およびPAX8はP-TEFbと結合せず、このことは転写調節におけるMEF2Aの特異的な機能を示唆している。MEF2Aの機能は、水制限マウスにおいてもさらに確認され、生理的な浸透圧ストレスに応答してMEF2Aが腎集合管細胞の核内に蓄積した。最後に、MEF2Aが浸透圧ストレスへの防御に必要であるかを検証するため、ショウジョウバエ（Drosophila melanogaster）の排泄系からdMef2を除去し、ハエに高塩食を与えた際に死亡率が上昇することを観察した。以上の知見を総合すると、MEF2ファミリーメンバーは動物の進化において保存された浸透圧応答性転写因子であることが示される。"
   }
 ]
