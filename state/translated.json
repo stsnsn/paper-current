@@ -391921,5 +391921,277 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ミチン増強因子2は、保存された高張ストレス応答性転写因子である。",
     "abstract_ja": "Winny Soerianto, Deepti Shrivastava, Ma Wan, Don A. Delker, Yvonne Zuchowski, Joshua T. Burdick, Hyuck-Jin Nam, Juan Pablo Arroyo, Aylin R. Rodan, Jason A. Watts 著\n\n浸透圧ストレスは、多遺伝子にわたる転写応答を誘発する。RNAポリメラーゼII（Pol II）の一時停止は、生産的な伸長へのPol IIの制御された放出を特徴とし、ストレス反応の基盤となる転写機構であるが、Pol IIの一時停止が細胞外環境の浸透圧変化に応じた転写調節に寄与しているかは不明である。本研究では、ヒト線維芽細胞およびマウス腎細胞において、浸透圧応答性かつ一時停止依存的な数百種類の遺伝子を同定した。これらの遺伝子プロモーターを解析した結果、酵母の浸透圧調節因子Smp1の哺乳類ホモログである筋細胞増強因子2A（MEF2A）の結合部位が濃縮されていることが明らかになった。哺乳類には4種類のMEF2ファミリーメンバー（MEF2A-D）が存在し、ヒト皮膚線維芽細胞において、MEF2Aが1,200箇所以上のゲノム部位で浸透圧依存的なクロマチン結合を示し、高浸透圧ストレスに応答してアルドース還元酵素（AKR1B1）やミオイノシトール輸送体（SLC5A3）などの遺伝子の完全な発現に必要であることを見出した。共免疫沈降法を用いて、MEF2Aが一時停止放出因子P-TEFbと物理的に相互作用することを示した。対照的に、既知の浸透圧応答性転写因子であるNFAT5およびPAX8はP-TEFbと結合せず、このことは転写調節におけるMEF2Aの特異的な機能を示唆している。MEF2Aの機能は、水制限マウスにおいてもさらに確認され、生理的な浸透圧ストレスに応答してMEF2Aが腎集合管細胞の核内に蓄積した。最後に、MEF2Aが浸透圧ストレスへの防御に必要であるかを検証するため、ショウジョウバエ（Drosophila melanogaster）の排泄系からdMef2を除去し、ハエに高塩食を与えた際に死亡率が上昇することを観察した。以上の知見を総合すると、MEF2ファミリーメンバーは動物の進化において保存された浸透圧応答性転写因子であることが示される。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2008178",
+    "title": "The microbiome in kidney stone disease: mechanistic insights across gut, urinary, and stone-associated niches",
+    "abstract": "Kidney stone disease (KSD) is a common recurrent disorder whose conventional pathophysiological framework centers on urinary supersaturation, crystal nucleation, growth, aggregation, and retention. Increasing evidence indicates that microbial ecosystems across several anatomical sites may influence this process. These include the gut, urinary tract, kidney tissue, stone-associated biofilms, and the oral cavity. The gut microbiome currently has the most extensive mechanistic support, with proposed pathways involving microbial oxalate degradation, short-chain fatty acid (SCFA) signaling, intestinal transport and barrier regulation, bile-acid and tryptophan metabolism, and immune modulation. In the urinary tract, human studies have identified microbial and functional features associated with KSD, although interpretation remains dependent on sampling strategy, infection status, antibiotic exposure, and rigorous control of low-biomass contamination. Local microbial signals have also been detected in experimental kidney-tissue studies and spatial analyses of calcium-based stones, including biofilm–mineral interfaces; however, these observations do not establish a resident human kidney microbiome or resolve the temporal relationship between microbial colonization and mineralization. Oral and salivary microbiome patterns may offer complementary stratification information, but current evidence does not support direct oral-to-kidney transmission. This narrative review therefore organizes the field around three interacting domains: remote gut-derived metabolic and immune effects, local urinary and stone-associated processes, and shared host or environmental exposures. Microbiome-directed interventions are considered according to their current evidence level, ranging from mechanistically supported experimental approaches to early translational and conceptual strategies, while established metabolic and stone-specific care remains the clinical foundation. The microbiome is best supported at present as a modifier of KSD, with clinical implementation requiring longitudinal human evidence and mechanism-matched trials demonstrating incremental benefit over established management.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008178",
+    "date": "2026-12-11",
+    "authors": "Renli Tian",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2008178",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6551,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008178"
+    ],
+    "translation": {
+      "title": {
+        "hash": "283582c52779e2cdb88fd28bbc7e155c4845f1c2d3c912bf323cd81b821353af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "17f92cd8f5a6d4936b761b9260b1f2f4b3af05165b35af80b8be0c39f3f203f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腎結石症におけるマイクロバイオーム：腸管、尿路、および結石関連ニッチにわたる機序的知見",
+    "abstract_ja": "腎結石症（KSD）は一般的な再発性疾患であり、その従来の病態生理学的枠組みは、尿の過飽和、結晶核形成、成長、凝集、および貯留を中核としている。複数の解剖学的部位における微生物エコシステムがこの過程に影響を及ぼし得るという証拠が増えつつある。これには腸管、尿路、腎組織、結石関連バイオフィルム、および口腔が含まれる。現在、腸管マイクロバイオームが最も広範な機序的根拠を得ており、微生物によるシュウ酸分解、短鎖脂肪酸（SCFA）シグナル伝達、腸管輸送およびバリア調節、胆汁酸およびトリプトファン代謝、ならびに免疫調節が関与する経路が提唱されている。尿路においては、ヒトを対象とした研究によりKSDに関連する微生物学的・機能的特徴が特定されているが、その解釈はサンプリング戦略、感染状態、抗菌薬曝露、および低バイオマス汚染の厳格な管理に依存している。また、実験的な腎組織研究や、バイオフィルム－ミネラル界面を含むカルシウム系結石の空間解析においても、局所的な微生物シグナルが検出されている。しかし、これらの観察結果は、ヒト腎の常在性マイクロバイオームを確立するものではなく、微生物の定着と石灰化の時間的関係を解明するものでもない。口腔および唾液のマイクロバイオームパターンは補完的な層別化情報を提供し得るが、現在のエビデンスでは口腔から腎への直接的な伝播は支持されていない。したがって、本ナラティブレビューでは、相互に作用する3つの領域、すなわち遠隔の腸管由来の代謝・免疫的影響、局所的な尿路および結石関連プロセス、ならびに共通の宿主または環境曝露を中心に本分野を整理する。マイクロバイオームを標的とした介入策は、現在のエビデンスレベルに応じて、機序的に裏付けられた実験的アプローチから、初期のトランスレーショナルおよび概念的な戦略まで検討されるが、確立された代謝および結石特異的なケアが依然として臨床的基盤となる。現時点でマイクロバイオームはKSDの修飾因子として最も支持されており、その臨床実装には、縦断的なヒトエビデンスと、確立された管理法に対する増分的利益を実証する機序整合型試験が必要である。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012395",
+    "title": "Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster",
+    "abstract": "by Sabina Moser Tralamazza, Mikkel Rank Nielsen, Leen Nanchira Abraham, Anna K. Atanasoff-Kardjalieff, Gaetan Glauser, Jens Laurids Sørensen, Lena Studt-Reinhold, Benedito Corrêa, Daniel Croll\n\nBiosynthetic gene clusters (BGCs) are often found in fungal pathogens and encode secondary metabolites that play crucial roles in host and niche adaptation. However, the regulatory dynamics and functions of these BGCs during infection remain largely unknown. To address this gap, we employed interspecies comparative transcriptomics to identify BGCs involved in host-pathogen interactions mediated by the Fusarium graminearum species complex (FGSC). We conducted joint transcriptomic and metabolomic analyses during wheat infection and in vitro experiments with five members of the FGSC to understand gene regulation during host infection. We show that expression regulation was predominantly species-specific, but we also identified a set of shared upregulated genes that were common to all five FGSC species showing enrichment for metabolic functions. We focused on jointly upregulated BGC during infection and identified the NRPS-like gene cluster C37, which is conserved within FGSC and shared with a more distant species complex. The inactivation of the BGC core gene significantly impairs F. graminearum sensu stricto (s.s.) spore production, reduces fungal spread and Fusarium Head Blight symptoms on wheat kernels. Our results highlight that comparative infection transcriptomes reveal conserved metabolic functions mediating the infection process of a plant pathogen.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012395",
+    "date": "2026-12-10",
+    "authors": "Daniel Croll",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012395",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6612,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1371/journal.pgen.1012395"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4c43a463cf4a258502280826e4fe691cf6cec2326c17a99b0e2a822583457d48",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5019d7ad26efc32a47748c92461e0f0c0dc90d78813ba79435f159576e20b3e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Fusarium graminearumによるコムギへの感染は、転写的に保存された非リボソームペプチド合成酵素遺伝子クラスターによって促進される。",
+    "abstract_ja": "Sabina Moser Tralamazza, Mikkel Rank Nielsen, Leen Nanchira Abraham, Anna K. Atanasoff-Kardjalieff, Gaetan Glauser, Jens Laurids Sørensen, Lena Studt-Reinhold, Benedito Corrêa, Daniel Croll 著\n\n生合成遺伝子クラスター（BGC）は真菌病原体によく見られ、宿主およびニッチ適応において重要な役割を果たす二次代謝物をコードしている。しかし、感染過程におけるこれらのBGCの調節動態と機能については、依然として大部分が未解明である。この知見の空白を埋めるため、我々は種間比較トランスクリプトミクスを用いて、Fusarium graminearum種複合体（FGSC）が媒介する宿主・病原体相互作用に関与するBGCを同定した。宿主感染時の遺伝子調節を理解するため、小麦感染時およびFGSCの5種を用いたin vitro実験において、トランスクリプトミクスおよびメタボロミクスの統合解析を実施した。その結果、発現調節は主に種特異的であったが、同時に、代謝機能の濃縮を示し、FGSCの5種すべてに共通して発現上昇している遺伝子群を同定した。我々は感染時に共同で発現上昇するBGCに着目し、FGSC内で保存され、より遠縁の種複合体とも共有されているNRPS様遺伝子クラスターC37を同定した。このBGCコア遺伝子の不活性化は、F. graminearum sensu stricto (s.s.) の胞子形成を著しく阻害し、真菌の拡散および小麦粒におけるフザリウム頭枯病の症状を軽減させる。我々の結果は、比較感染トランスクリプトームが、植物病原体の感染過程を媒介する保存された代謝機能を明らかにすることを強調している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2059599",
+    "title": "Fungal benzophenones and pyranones as guanosine 5′-monophosphate synthetase inhibitors with antibacterial activity against plant pathogenic bacteria",
+    "abstract": "IntroductionGuanosine 5′-monophosphate synthetase (GMPS) is an essential bacterial metabolic enzyme and a potential target for developing new antibacterial agents.MethodsAn in vitro GMPS enzymatic screening platform was established and applied to crude extracts from 88 fungal strains. Extracts showing GMPS inhibitory activity were further evaluated for antibacterial activity against Pseudomonas syringae pv. tomato DC3000. Active strains were selected for bioactivity-guided isolation, and the purified compounds were evaluated for GMPS inhibitory and antibacterial activities. Molecular docking was performed to investigate the potential binding mode of compound 1.ResultsSixteen fungal extracts exhibited significant GMPS inhibitory activity. Aspergillus iizukae C3T3 and Penicillium bilaiae JHWL showed the strongest antibacterial activity against DC3000. Guanine supplementation at 200 μg/mL partially restored bacterial growth inhibited by these extracts. Nine fungal secondary metabolites were isolated, among which compounds 1, 2, and 9 inhibited GMPS, with IC50 values of 125.9, 185.7, and 111.4 μg/mL, respectively. Compound 1 exhibited the broadest antibacterial activity, inhibiting all four tested plant pathogenic bacterial strains. Molecular docking predicted potential interactions between compound 1 and residues surrounding the GMPS binding pocket.DiscussionThis integrated target-based and phenotype-based screening strategy provides a promising approach for discovering natural products targeting GMPS for the development of antibacterial agents.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2059599",
+    "date": "2026-12-11",
+    "authors": "Donglin Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2059599",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6552,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2059599"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bbbeb40c51b4ae6d9c4f602685f62d48b1a20d7143d519758bb3ab4742d2979d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1f4ed51eb43ab57c8bf4b7d36af72b1649c0fa1de5246fec462655cf990eee3a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物病原細菌に対する抗菌活性を有するグアノシン5′-一リン酸合成酵素阻害剤としての真菌由来ベンゾフェノン類およびピランノン類",
+    "abstract_ja": "はじめにグアノシン 5′-一リン酸合成酵素（GMPS）は、細菌にとって必須の代謝酵素であり、新規抗菌薬開発の潜在的な標的である。方法in vitro GMPS酵素スクリーニングプラットフォームを構築し、88株の真菌株由来の粗抽出液に適用した。GMPS阻害活性を示した抽出液について、Pseudomonas syringae pv. tomato DC3000に対する抗菌活性をさらに評価した。活性株をバイオアクティビティ誘導型単離に用い、精製化合物のGMPS阻害活性および抗菌活性を評価した。化合物1の潜在的な結合様式を調べるため、分子ドッキングを行った。結果16種類の真菌抽出液が有意なGMPS阻害活性を示した。Aspergillus iizukae C3T3およびPenicillium bilaiae JHWLが、DC3000に対して最も強い抗菌活性を示した。200 μg/mLのグアニン添加により、これらの抽出液によって抑制された細菌の増殖が部分的に回復した。9種類の真菌二次代謝物が単離され、そのうち化合物1、2、および9がGMPSを阻害し、IC50値はそれぞれ125.9、185.7、および111.4 μg/mLであった。化合物1は最も広範な抗菌活性を示し、試験した4株すべての植物病原細菌株を阻害した。分子ドッキングにより、化合物1とGMPS結合ポケット周辺の残基との潜在的な相互作用が予測された。考察この標的ベースおよび表現型ベースの統合的なスクリーニング戦略は、抗菌薬開発に向けたGMPSを標的とする天然物の発見における有望なアプローチとなる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2008752",
+    "title": "Oral microbial dysbiosis in early childhood caries",
+    "abstract": "ObjectiveEarly childhood caries (ECC) is a prevalent chronic disease with significant impacts on children’s health. The role of the salivary microbiome in ECC pathogenesis remains incompletely understood, particularly at the species level. This study aimed to comprehensively characterize the salivary microbiome of preschool children with ECC using high-resolution sequencing.MethodsSaliva samples were collected from 30 children with ECC (dmft ≥ 4) and 20 healthy controls (dmft = 0). Full-length 16S rRNA gene sequencing was performed to profile the salivary microbiota. Microbial diversity, community composition, differential abundance, keystone taxa, and biomarker potential were analyzed using multiple bioinformatics approaches, including PCoA, LEfSe, and ROC curve analysis.ResultsNo significant differences in diversity were observed between the groups. Leptotrichia wadei, Leptotrichia hofstadii, and Prevotella veroralis were significantly enriched in the ECC group, whereas Actinomyces graevenitzii, and TM7 phylum sp. oral clone FR058 were depleted. Leptotrichia wadei showed positive correlations with caries experience, and moderate to strong diagnostic performance (AUC = 0.84, 95% CI: 0.74–0.95), followed by TM7 phylum sp. oral clone FR058 (AUC = 0.72, 95% CI: 0.56–0.87), and A. graevenitzii (AUC = 0.71, 95% CI: 0.56–0.86). Keystone taxa analysis identified context-dependent taxa with high structural importance. Neutral community modeling indicated that neutral processes play a role in community assembly, rather than predominating.ConclusionECC is associated with significant compositional alterations of the salivary microbiome. Leptotrichia wadei, A. graevenitzii and TM7 phylum sp. oral clone FR058 represent potential candidate markers for ECC screening. These findings advance our understanding of ECC microbial ecology and provide a foundation for microbiome-based diagnostic and preventive strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008752",
+    "date": "2026-12-11",
+    "authors": "Ping Ji",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2008752",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6553,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008752"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e4c433f6ca5586c0ec742d0c3da2e5582c4e7429c8dc43d45f462a54ad6df29f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e344dae38c6c54cd32e70f12360584be003b0c22fe85df68c2d29b4bf8729b27",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:42:43.446022+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "幼児期う蝕における口腔微生物叢の乱れ",
+    "abstract_ja": "目的 幼児期う蝕（ECC）は、子どもの健康に重大な影響を及ぼす頻度の高い慢性疾患である。ECCの病態形成における唾液マイクロバイオームの役割は、特に菌種レベルにおいて十分に解明されていない。本研究では、高解像度シーケンシングを用いて、ECCを有する就学前児童の唾液マイクロバイオームを包括的に特性評価することを目的とした。方法 ECCを有する児童30名（dmft ≥ 4）および健常対照群20名（dmft = 0）から唾液検体を採取した。唾液微生物叢のプロファイル解析のため、全長16S rRNA遺伝子シーケンシングを実施した。微生物多様性、コミュニティ組成、差次的存在量、キーストーン分類群、およびバイオマーカー候補性を、PCoA、LEfSe、およびROC曲線解析を含む複数のバイオインフォマティクス手法を用いて解析した。結果 群間で多様性に有意な差は認められなかった。Leptotrichia wadei、Leptotrichia hofstadii、およびPrevotella veroralisはECC群で有意に濃縮されていた一方、Actinomyces graevenitziiおよびTM7 phylum sp. oral clone FR058は減少していた。Leptotrichia wadeiはう蝕罹患経験と正の相関を示し、中等度から高い診断能（AUC = 0.84, 95% CI: 0.74–0.95）を示した。次いでTM7 phylum sp. oral clone FR058（AUC = 0.72, 95% CI: 0.56–0.87）、A. graevenitzii（AUC = 0.71, 95% CI: 0.56–0.86）の順であった。キーストーン分類群の解析により、構造的に重要なコンテキスト依存性分類群が同定された。ニュートラルコミュニティモデリングの結果、ニュートラルなプロセスはコミュニティ形成において支配的ではなく、一定の役割を果たしていることが示された。結論 ECCは、唾液マイクロバイオームの組成に著しい変化を伴う。Leptotrichia wadei、A. graevenitzii、およびTM7 phylum sp. oral clone FR058は、ECCスクリーニングの潜在的な候補マーカーとなる。これらの知見は、ECCの微生物生態学に関する理解を深めるとともに、マイクロバイオームに基づく診断および予防戦略の基盤となるものである。"
   }
 ]
