@@ -584695,5 +584695,3951 @@
     "related_dois": [
       "10.1111/1462-2920.70519"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1923845",
+    "title": "Effects of dietary supplements on the gut microbiota in postmenopausal women with metabolic/bone disorders: a systematic review and meta-analysis",
+    "abstract": "BackgroundAfter menopause, declining estrogen levels heighten women’s susceptibility to disturbances in glucose and lipid metabolism, bone metabolism. The gut microbiota may help regulate estrogen metabolism and influence the onset and progression of these disorders. Although prior studies suggest that dietary supplements can alleviate some of these symptoms by modulating the gut microbiota, whether such improvements in clinical outcomes are genuinely mediated through this mechanism remains uncertain, and a systematic synthesis of the evidence is lacking.ObjectiveThis systematic review and meta-analysis set out to synthesize randomized evidence on how dietary supplements affect the gut microbiota of women with menopause-related disorders, alongside their effects on glucose and lipid metabolism, bone metabolism, and related outcomes.MethodsWe searched Web of Science, PubMed, Embase, and the Cochrane Library from database inception through February 2026. Eligible studies were randomized controlled trials in perimenopausal or postmenopausal women with menopause-related disorders (PROSPERO CRD420261309596). Each trial had to assess how dietary supplement interventions affect the gut microbiota and clinical outcomes. The primary outcomes were the effects of dietary supplements on the α-diversity and β-diversity of the gut microbiota. Secondary outcomes were their effects on conditions such as glucose and lipid metabolism and bone metabolism. Shared control groups were split in the primary multi-arm analyses. Sensitivity analyses combined intervention arms to obtain one comparison per trial and applied Hartung-Knapp-Sidik-Jonkman (HKSJ) and modified HKSJ (mHKSJ) adjustments to the glycolipid outcomes. Intervention-specific findings were reported as individual study estimates without pooling across supplement classes.ResultsOur search returned 652 articles. In the end, five randomized controlled trials met the criteria, and these were reported in six papers. The women studied were all postmenopausal, and the trials covered two kinds of conditions: abnormal lipid metabolism and abnormal bone metabolism. Microbiota findings showed no consistent between-group changes in diversity or taxonomic composition. The pooled difference in Shannon index from two bone-metabolism trials was not statistically significant [standardized mean difference (SMD) = −0.08; 95% confidence interval (CI), −0.43 to 0.27]. In three trials involving overweight or obese women, the split-control primary analysis suggested reductions in fasting insulin (SMD = −0.46; 95% CI, −0.78 to −0.15), total cholesterol (SMD = −0.34; 95% CI, −0.66 to −0.03), and low-density lipoprotein cholesterol (LDL-C) (SMD = −0.33; 95% CI, −0.65 to −0.02). After intervention arms were combined, fasting insulin, total cholesteroland LDL-C remained statistically significant under the conventional model. Neither HKSJ nor mHKSJ analyses showed statistically significant pooled effects for any of the seven glycolipid outcomes. At the intervention level, favorable findings for insulin-related outcomes and blood lipids were reported in specific individual trials and cannot be generalized to the corresponding supplement classes. Across the two studies on abnormal bone metabolism, the pooled effect on lumbar spine bone mineral density (BMD) was not statistically significant (SMD = 0.11; 95% CI: −0.24 to 0.45).ConclusionCurrent randomized evidence does not show consistent between-group changes in gut-microbiota α-diversity, β-diversity, or taxonomic composition in postmenopausal women with lipid or bone metabolism disorders; no eligible trial enrolled perimenopausal women. In three trials of overweight or obese postmenopausal women, primary split-control pooling suggested lower fasting insulin, total cholesterol, and LDL-C. After intervention arms were combined, fasting insulin and total cholesterol, and LDL-C remained significant only under conventional random-effects inference, but none of the seven glycemic or lipid outcomes was significant under HKSJ or modified HKSJ inference. The pooled lumbar-spine BMD estimate was not statistically significant. Given the few, small, and heterogeneous trials, these findings are exploratory and do not establish supplement-class effects or microbiota mediation. Larger, well-designed trials with prespecified microbiota outcomes, longitudinal sampling, and hormone and metabolite measures are needed to determine whether microbial or hormone-related pathways mediate supplement effects on clinical outcomes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1923845",
+    "date": "2026-12-11",
+    "authors": "Linhua Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1923845",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6550,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1923845"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2008178",
+    "title": "The microbiome in kidney stone disease: mechanistic insights across gut, urinary, and stone-associated niches",
+    "abstract": "Kidney stone disease (KSD) is a common recurrent disorder whose conventional pathophysiological framework centers on urinary supersaturation, crystal nucleation, growth, aggregation, and retention. Increasing evidence indicates that microbial ecosystems across several anatomical sites may influence this process. These include the gut, urinary tract, kidney tissue, stone-associated biofilms, and the oral cavity. The gut microbiome currently has the most extensive mechanistic support, with proposed pathways involving microbial oxalate degradation, short-chain fatty acid (SCFA) signaling, intestinal transport and barrier regulation, bile-acid and tryptophan metabolism, and immune modulation. In the urinary tract, human studies have identified microbial and functional features associated with KSD, although interpretation remains dependent on sampling strategy, infection status, antibiotic exposure, and rigorous control of low-biomass contamination. Local microbial signals have also been detected in experimental kidney-tissue studies and spatial analyses of calcium-based stones, including biofilm–mineral interfaces; however, these observations do not establish a resident human kidney microbiome or resolve the temporal relationship between microbial colonization and mineralization. Oral and salivary microbiome patterns may offer complementary stratification information, but current evidence does not support direct oral-to-kidney transmission. This narrative review therefore organizes the field around three interacting domains: remote gut-derived metabolic and immune effects, local urinary and stone-associated processes, and shared host or environmental exposures. Microbiome-directed interventions are considered according to their current evidence level, ranging from mechanistically supported experimental approaches to early translational and conceptual strategies, while established metabolic and stone-specific care remains the clinical foundation. The microbiome is best supported at present as a modifier of KSD, with clinical implementation requiring longitudinal human evidence and mechanism-matched trials demonstrating incremental benefit over established management.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008178",
+    "date": "2026-12-11",
+    "authors": "Renli Tian",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2008178",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6551,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008178"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2059599",
+    "title": "Fungal benzophenones and pyranones as guanosine 5′-monophosphate synthetase inhibitors with antibacterial activity against plant pathogenic bacteria",
+    "abstract": "IntroductionGuanosine 5′-monophosphate synthetase (GMPS) is an essential bacterial metabolic enzyme and a potential target for developing new antibacterial agents.MethodsAn in vitro GMPS enzymatic screening platform was established and applied to crude extracts from 88 fungal strains. Extracts showing GMPS inhibitory activity were further evaluated for antibacterial activity against Pseudomonas syringae pv. tomato DC3000. Active strains were selected for bioactivity-guided isolation, and the purified compounds were evaluated for GMPS inhibitory and antibacterial activities. Molecular docking was performed to investigate the potential binding mode of compound 1.ResultsSixteen fungal extracts exhibited significant GMPS inhibitory activity. Aspergillus iizukae C3T3 and Penicillium bilaiae JHWL showed the strongest antibacterial activity against DC3000. Guanine supplementation at 200 μg/mL partially restored bacterial growth inhibited by these extracts. Nine fungal secondary metabolites were isolated, among which compounds 1, 2, and 9 inhibited GMPS, with IC50 values of 125.9, 185.7, and 111.4 μg/mL, respectively. Compound 1 exhibited the broadest antibacterial activity, inhibiting all four tested plant pathogenic bacterial strains. Molecular docking predicted potential interactions between compound 1 and residues surrounding the GMPS binding pocket.DiscussionThis integrated target-based and phenotype-based screening strategy provides a promising approach for discovering natural products targeting GMPS for the development of antibacterial agents.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2059599",
+    "date": "2026-12-11",
+    "authors": "Donglin Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2059599",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6552,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2059599"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2008752",
+    "title": "Oral microbial dysbiosis in early childhood caries",
+    "abstract": "ObjectiveEarly childhood caries (ECC) is a prevalent chronic disease with significant impacts on children’s health. The role of the salivary microbiome in ECC pathogenesis remains incompletely understood, particularly at the species level. This study aimed to comprehensively characterize the salivary microbiome of preschool children with ECC using high-resolution sequencing.MethodsSaliva samples were collected from 30 children with ECC (dmft ≥ 4) and 20 healthy controls (dmft = 0). Full-length 16S rRNA gene sequencing was performed to profile the salivary microbiota. Microbial diversity, community composition, differential abundance, keystone taxa, and biomarker potential were analyzed using multiple bioinformatics approaches, including PCoA, LEfSe, and ROC curve analysis.ResultsNo significant differences in diversity were observed between the groups. Leptotrichia wadei, Leptotrichia hofstadii, and Prevotella veroralis were significantly enriched in the ECC group, whereas Actinomyces graevenitzii, and TM7 phylum sp. oral clone FR058 were depleted. Leptotrichia wadei showed positive correlations with caries experience, and moderate to strong diagnostic performance (AUC = 0.84, 95% CI: 0.74–0.95), followed by TM7 phylum sp. oral clone FR058 (AUC = 0.72, 95% CI: 0.56–0.87), and A. graevenitzii (AUC = 0.71, 95% CI: 0.56–0.86). Keystone taxa analysis identified context-dependent taxa with high structural importance. Neutral community modeling indicated that neutral processes play a role in community assembly, rather than predominating.ConclusionECC is associated with significant compositional alterations of the salivary microbiome. Leptotrichia wadei, A. graevenitzii and TM7 phylum sp. oral clone FR058 represent potential candidate markers for ECC screening. These findings advance our understanding of ECC microbial ecology and provide a foundation for microbiome-based diagnostic and preventive strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008752",
+    "date": "2026-12-11",
+    "authors": "Ping Ji",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2008752",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6553,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008752"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034266",
+    "title": "Contrasting bacterial and fungal community patterns across natural ecosystems, uncultivated land and tea plantations",
+    "abstract": "IntroductionVariation in soil resource conditions across natural and managed ecosystems may be associated with differences in belowground microbial communities, yet the relationships between soil properties and bacterial and fungal community patterns across natural habitats and tea plantations remain insufficiently characterized.MethodsHere, we compared soil physicochemical properties and bacterial and fungal communities across five sampled sites with contrasting land uses in southwestern China, including Forest, alpine meadow (AM), uncultivated land (UL), ancient tea plantation (ATP), and managed tea plantation (MTP).ResultsSoil total carbon and nitrogen were significantly higher at Forest than at UL, whereas MTP had higher soil pH(KCl) and available potassium than ATP (p < 0.05). Bacterial richness varied among sites, with significantly higher richness at MTP than at ATP (p < 0.05). Fungal richness was significantly higher at UL, ATP, and MTP than at Forest and AM. Bacterial and fungal community composition also differed among the sampled sites (PERMANOVA, R2 = 0.807 and 0.793, respectively, both p = 0.001). Among the dominant microbial phyla, Acidobacteria was more abundant at Forest, AM, and ATP than at UL and MTP, whereas Actinobacteria was most abundant at UL. Ascomycota was most abundant at MTP, while Basidiomycota was most abundant at Forest. Mantel tests further revealed significant associations between bacterial and fungal community composition and soil total carbon, total nitrogen, and dissolved organic carbon and nitrogen.DiscussionTogether, these findings provide insights into the variation in soil bacterial and fungal communities and their associations with soil resource conditions across natural ecosystems and tea plantation systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034266",
+    "date": "2026-12-11",
+    "authors": "Jianyun Ruan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034266",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6554,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034266"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2053305",
+    "title": "Streptomyces from dynamic coastal environments: specialized metabolites, ecological adaptation, and metabolomics-guided natural product discovery",
+    "abstract": "The genus Streptomyces remains one of the most important sources of bioactive natural products. Although terrestrial Streptomyces species have been extensively explored, Streptomyces strains recovered from coastal environments, including tidal flats, estuaries, salterns, mangrove-associated sediments, and coastal wetlands, have been comparatively poorly investigated at compound, physiological, and ecological levels. In this review, dynamic coastal environments are defined mechanistically as habitats where microbial cells experience repeated changes in salinity, hydration, oxygen availability, redox potential, nutrient supply, and biological interactions over tidal, diel, seasonal, and storm-driven scales. At the same time, coastal origin is treated here as an operational discovery descriptor rather than proof of marine adaptation. Therefore, this review distinguishes the isolation source from stronger evidence for coastal adaptation, including NaCl response, osmoprotectant systems, genome content, and condition-dependent metabolite expression. It summarizes specialized metabolites reported from coastal and intertidal Streptomyces, mainly from tidal flats and salterns, assesses the evidence each case provides, evaluates how reported bioactivities can be converted into habitat-relevant ecological hypotheses, and discusses discovery strategies, including OSMAC (one strain-many compounds) cultivation, co-culture, liquid chromatography-tandem mass spectrometry (LC-MS/MS) molecular networking, genome mining, and biosynthetic gene cluster (BGC)-metabolite linking. Integrating ecological metadata with metabolomics, genomics, and mechanism-aware bioassays makes coastal Streptomyces a testable platform for natural product discovery rather than a novelty claim based only on sampling location.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2053305",
+    "date": "2026-12-11",
+    "authors": "Soohyun Um",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2053305",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6555,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2053305"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1896233",
+    "title": "Gut microbiome in postmenopausal osteoporosis: a case–control study",
+    "abstract": "ObjectiveThis frequency-matched case–control study aimed to investigate the association between gut microbiota composition and bone mineral density (BMD) in postmenopausal women, to identify microbial features associated with postmenopausal osteoporosis (PMOP) for hypothesis generation.MethodsA total of 206 postmenopausal women were consecutively enrolled and categorized into an osteoporosis group (n = 103) and a normal bone mass control group (n = 103) based on dual-energy X-ray absorptiometry (DXA) measurements of the lumbar spine and hip. Controls were frequency-matched to cases by age (±1 year), BMI (±1 kg/m2), and years since menopause (±1 year) at the group level through consecutive selection windows; no individual case–control pairing was retained. Fecal samples were collected for 16S rRNA gene sequencing to assess alpha and beta diversity and to compare differential microbial abundances. Serum levels of bone metabolic markers were also measured. Statistical analyses included correlation assessments and multivariate logistic regression to evaluate the gut microbiota-BMD relationship.ResultsSignificant reductions in the Shannon and Simpson indices were observed in the osteoporosis group compared to the control group (all p < 0.05). Furthermore, beta diversity analysis indicated a distinct separation in microbial community structure between the two groups (p = 0.002). At the phylum level, the osteoporosis group demonstrated a significantly lower relative abundance of Firmicutes, a higher relative abundance of Bacteroidetes, and a consequently reduced Firmicutes/Bacteroidetes (F/B) ratio (all p < 0.05). At the genus level, the relative abundances of Bifidobacterium and Lactobacillus were significantly decreased, whereas Bacteroides and Clostridium were significantly enriched in the osteoporosis group (all p < 0.05). Correlation analyses showed positive associations between the abundances of Bifidobacterium and Lactobacillus with lumbar spine and hip BMD (r = 0.382–0.456, all p < 0.05). In contrast, the abundances of Bacteroides and Clostridium were negatively correlated with BMD (r = −0.315 to −0.397, all p < 0.05). Multivariate logistic regression identified a low F/B ratio (OR = 3.180, 95%CI: 1.845–5.482) and reduced Bifidobacterium abundance (OR = 2.850, 95%CI: 1.628–4.989) as independent associated factors for PMOP (all p < 0.05).ConclusionSignificant gut microbiota dysbiosis is present in postmenopausal women with osteoporosis, characterized by diminished microbial diversity, reduced beneficial bacterial taxa, and enrichment of potentially detrimental genera.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1896233",
+    "date": "2026-12-11",
+    "authors": "Shujun Ren",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1896233",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6556,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1896233"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2019320",
+    "title": "The gastric microbiome in carcinogenesis and clinical translation: microbial driver and passenger plasticity beyond Helicobacter pylori",
+    "abstract": "Helicobacter pylori eradication provides direct clinical evidence that modifying a microbial exposure can reduce gastric cancer risk. Persistent risk following eradication and experimental mechanisms involving other microorganisms raise a complementary question: which microbial activities are causal and actionable at each gastric disease stage? This Review critically integrates gastric ecology, mechanistic studies, biomarker validation, and therapeutic evidence through a context-dependent framework of microbial driver and passenger plasticity. Ecological establishment, pathogenic activity, and clinical utility are evaluated as distinct properties. Gastric studies of Streptococcus anginosus demonstrate experimental premalignant pathology and model-specific tumor promotion; those of Fusobacterium nucleatum support inflammatory, immune, and progression effects but require careful interpretation of Helicobacter-primed models. Porphyromonas gingivalis lipopolysaccharide illustrates pathogenic product exposure without proven persistent gastric colonization. Human fungal enrichment and Dectin-1 signaling remain unconnected mechanistic observations. For biomarkers, reported external validation is distinguished from development performance and from incremental clinical utility beyond established risk factors. For intervention, established H. pylori eradication is prioritized over organism-specific or product-directed approaches that remain experimental. Future progress requires longitudinal strain-resolved sampling, matched-burden comparisons across host states, and trials measuring both target engagement and patient benefit. Driver–passenger plasticity is thus a falsifiable framework, not a proven universal sequence.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2019320",
+    "date": "2026-12-11",
+    "authors": "Xinqiang Wu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2019320",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6557,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2019320"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980929",
+    "title": "Improved pathogen and polymicrobial profile detection by targeted next-generation sequencing among intracerebral hemorrhage patients with pulmonary infection",
+    "abstract": "ObjectivePulmonary infection is a common and serious complication in patients with intracerebral hemorrhage (ICH). This study aimed to investigate the pathogen detection yield of tNGS and describe the microbial landscape across different neurological impairment severities in this cohort.MethodsBetween April 17, 2025, and December 31, 2025, 170 patients with ICH complicated by pulmonary infection were prospectively enrolled from the neurosurgical intensive care units of Qingyang People’s Hospital, Gansu Province, China. A total of 189 respiratory specimens were obtained (19 patients contributed two specimens each, which were collected at separate clinical time points and treated as independent observations). Respiratory specimens were analyzed simultaneously using tNGS and conventional microbiological tests (CMTs). Orthogonal validation with mNGS combined with PCR was performed for discordant specimens between CMTs and tNGS. Comparative analyses were performed to assess pathogen detection rates, inter-method concordance, polymicrobial detection patterns, inflammatory biomarker patterns, and pathogen spectrum differences stratified by Glasgow Coma Scale (GCS) scores.ResultstNGS demonstrated a higher pathogen detection rate than CMTs (99.47% vs. 42.86%, p < 0.001). Concordance analysis showed that 42.33% of samples were positive by both tNGS and CMTs. Of the 30 bacterial samples that were CMT-negative/tNGS-positive, 21 were validated positive by supplementary trace-back assays, corresponding to a 70.00% subset-level confirmation rate. For fungal pathogens, tNGS identified 12 positive cases that were negative by CMTs, yielding a 41.67% subset-level confirmation rate. Polymicrobial detection was identified in 72.49% of specimens by tNGS, markedly exceeding CMTs. No significant differences in inflammatory biomarkers were observed between single and polymicrobial detection. Patients with severe neurological impairment (GCS ≤ 8) exhibited a higher bacterial detection rate than those with mild-to-moderate impairment (GCS ≥ 9) (93.2% vs. 37.0%, p < 0.001). Resistance gene–phenotype concordance was heterogeneous in a limited subset of isolates.ConclusiontNGS markedly improves pathogen detection yield and enables comprehensive characterization of polymicrobial profiles in ICH patients with pulmonary infection, particularly in those with severe neurological deficits. Fungal signals require cautious clinical interpretation given the low subset-level confirmation rate. These findings support the adjunctive role of tNGS in pathogen-guided antimicrobial management for this high-risk neuro-ICU population.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980929",
+    "date": "2026-12-11",
+    "authors": "XiaoWei Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980929",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6558,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980929"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2010958",
+    "title": "Duck-associated Cyathocotyle caecumalis: biology and transmission ecology with perspectives on pathogenicity and future research",
+    "abstract": "Cyathocotyle caecumalis is a cyathocotylid digenean associated with duck cecum enlargement and necrosis syndrome (DCENS), primarily affecting grazing ducks in rice-growing regions of southern China. Since its description in 2011, studies have documented its adult morphology, experimental infectivity, complete life cycle, epidemiology, preliminary genetic differentiation, and field control measures. Experimental work has identified the freshwater snail Parafossarulus striatulus as the first intermediate host, the loach Misgurnus anguillicaudatus as the second intermediate host, and domestic ducks as definitive hosts. Disease occurrence is closely associated with grazing systems and seasonal changes in rice-field environments, reflecting ecological interactions among freshwater snails, fish, agricultural wetlands, and waterfowl. Published records of natural infection and associated disease have so far been largely confined to China, with no confirmed reports from elsewhere in the literature considered here. This review brings together research on the taxonomy, morphology, life cycle, transmission ecology, pathogenicity, diagnosis, and control of C. caecumalis and compares it with the better-studied waterfowl pathogen Cyathocotyle bushiensis. The synthesis emphasizes the ecological basis of duck cyathocotyliasis and identifies priorities for molecular characterization, host-range surveys, quantitative investigation of pathogenesis, surveillance, and sustainable control.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2010958",
+    "date": "2026-12-11",
+    "authors": "Min Zheng",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2010958",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6559,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2010958"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2035230",
+    "title": "Isolation, characterization and in vitro evaluation process of phosphate-solubilizing microorganisms associated with potato-based cropping systems for sustainable phosphorus management",
+    "abstract": "Phosphorus (P) is a vital macronutrient often limiting crop yields because most soil phosphorus is in insoluble forms unavailable to plants. This research focused on isolating, characterizing, and testing native phosphate- solubilising bacteria (PSB) from various agroecological zones to boost phosphorus availability and soil health in the potato rhizosphere. From 390 bacterial isolates, we selected the five most effective strains based on their phosphate solubilization index (PSI) and quantitative solubilization tests. Bacillus subtilis PSB 61 had the highest PSI (4.0), while Bacillus thuringiensis Kufri PSB 17 showed the greatest phosphate solubilization (679.05 ppm). A multi-strain microbial consortium showed a strong synergistic effect, reaching the highest soluble phosphorus level (722.88 ppm), which exceeded the performance of individual isolates. HPLC analysis detected organic acids such as succinic, gluconic, citric, and oxalic acids, with succinic acid being the most abundant (18.50 μg/mL). The consortium also produced the highest diversity and quantities of organic acids. Phosphorus fractionation indicated a significant increase (80%–100%) in labile phosphorus, a 15% decrease in recalcitrant phosphorus, and a 4-fold rise in water-extractable phosphorus, pointing to improved phosphorus bioavailability. Additionally, PSB inoculation enhanced hydrolytic enzyme activities, with the consortium showing the highest levels of cellulase (0.92 U), amylase (0.78 U), phytase (0.80 U), and ACC deaminase (2.39 μmol α- KB mg–1⋅h–1⋅), supporting nutrient cycling and stress resilience. Principal component analysis accounted for 97.5% of the total variation, with the Composite Performance Index ranking the consortium highest (0.46), confirming its superior functional performance. Overall, the findings suggest multi-strain PSB consortia are promising eco-friendly biofertilizers that can increase phosphorus availability, enhance soil fertility, and, in the future, promote sustainable potato cultivation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2035230",
+    "date": "2026-12-11",
+    "authors": "Brajesh Singh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2035230",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6560,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2035230"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2040710",
+    "title": "Microbial adaptation to heavy metal(loid) stress in karst soils: links to biogeochemical cycling and implications for bioremediation",
+    "abstract": "Karst soils are distinctive biogeochemical systems in which carbonate-derived buffering, heterogeneous mineral surfaces, shallow soil profiles, and rapid subsurface connectivity jointly shape metal speciation and microbial exposure. Heavy metal(loid)s can select for metal resistance genes (MRGs), but resistance does not necessarily indicate ecological recovery or successful remediation. This review synthesizes evidence on microbial adaptation to metal stress in karst soils and related metal-contaminated terrestrial systems, focusing on three connected dimensions: resistance mechanisms and their genetic mobility; the coupling of metal transformations with carbon, nitrogen, phosphorus, sulfur, and iron cycling; and the contribution of multi-omics to mechanism-based bioremediation. Microbes respond through regulated uptake and efflux, intracellular sequestration, enzymatic transformation, extracellular polymeric substances, biofilm formation, oxidative-stress management, and community-level resource exchange. These processes may alter metal mobility while simultaneously changing microbial carbon-use breadth, enzyme activity, nutrient turnover, and the stability of soil organic matter. Recent karst studies indicate that bioavailable metal mixtures can be more informative than total concentrations for diagnosing microbial functional vulnerability, while broader soil evidence shows that metal effects on carbon storage are context dependent and may reflect inhibited decomposition rather than improved ecosystem function. Metagenomics and genome-resolved approaches can identify MRGs and biogeochemical pathways; transcriptomics, proteomics, metabolomics, and metal speciation measurements are needed to establish whether these pathways are active and consequential in situ. We propose an integrated framework linking exposure, gene carriage, gene expression, metabolic activity, element fluxes, and ecological outcomes. For karst landscapes, effective remediation should be evaluated not only by metal immobilization or plant uptake, but also by downstream transport risk, nutrient-cycle recovery, resistome co-selection, and the long-term stability of remediation products.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2040710",
+    "date": "2026-12-11",
+    "authors": "Song Guo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040710",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "metagenom",
+        "metagenomics",
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6561,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2040710"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2050923",
+    "title": "Recent advances in epidemiology and molecular detection technologies for common pathogens of gastrointestinal infectious diseases",
+    "abstract": "Gastrointestinal infectious diseases are a major global public health issue. Their prevalence and transmission are influenced by environmental, socioeconomic, and evolutionary factors related to pathogens. In recent years, rapid advancements in molecular biology technologies have led to significant epidemiological research and surveillance breakthroughs. This article presents a narrative review focusing on the epidemiological characteristics of major pathogens that cause gastrointestinal infectious diseases. It also analyzes the current applications of existing molecular biology technologies, as well as the breakthroughs in the rapid diagnosis and detection of trace amounts of pathogens that have been achieved by emerging technologies. Additionally, the article explores the applications and prospects of molecular epidemiology in pathogen tracing, transmission chain tracking, and antimicrobial resistance surveillance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2050923",
+    "date": "2026-12-11",
+    "authors": "Zhanli Wang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2050923",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6562,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2050923"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2033771",
+    "title": "Editorial: Exploring the gut-bone axis: microbial regulatory framework and dynamics in vertebrates",
+    "abstract": "",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2033771",
+    "date": "2026-12-11",
+    "authors": "Tahreem Kanwal",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2033771",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6563,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2033771"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2002282",
+    "title": "Integrative transcriptome and WGCNA identify the PAL/TAL-encoding BsPT gene family and co-expression hub genes associated with Serendipita indica-promoted militarine accumulation in Bletilla striata",
+    "abstract": "Bletilla striata is a medicinal orchid whose dried tubers accumulate militarine, a phenolic glucoside with broad pharmacological activities; however, wild resources are depleted and militarine content remains low. The basidiomycete endophyte Serendipita indica promotes growth and secondary metabolism in many hosts, yet how it reprograms militarine biosynthesis in B. striata is unknown. Here, we established a single-endophyte-host callus co-culture system and profiled time-course (5-, 10-, and 15-days post-inoculation, dpi) transcriptomes together with metabolite measurements. At 10 dpi, S. indica treatment increased militarine content to 1.87 times that of the control. De novo RNA-Seq and weighted gene co-expression network analysis (WGCNA) pinpointed a tan module strongly correlated with militarine, enriched in phenylpropanoid, shikimate and plant-hormone signaling pathways. Characterization of the phenylalanine/tyrosine ammonia-lyase family identified 14 BsPT genes; phylogenetic, structural and phosphorylation-site analyses suggested family diversification and endophyte-associated expression changes. Within the tan module, 10 hub genes (including PAL, TAL, CYP73A, ALDH7A and PP2C) tracked militarine accumulation, and BsPT8 and BsPT11 peaked at 10 dpi under fungal induction. RT-qPCR across all libraries corroborated the RNA-Seq profiles (r = 0.97). The 10-dpi peak coincided with the largest number of DEGs, whereas the 15-dpi decline was accompanied by enrichment of cellular senescence, indicating a phase-dependent host transcriptomic response. To our knowledge, this is the first transcriptomic dissection of a single-endophyte-host interaction linking host phenylpropanoid gene expression to militarine accumulation in a non-model medicinal orchid. Our results nominate BsPT8/11 and tan-module hub genes as candidate genes for future validation and provide a fungal-induction framework together with candidate gene targets for militarine production. Importantly, the findings presented here are correlational in nature; the functional roles of the identified candidate genes (e.g., BsPT8/11 and the tan-module hub genes) in militarine biosynthesis remain to be verified through targeted functional experiments in follow-up studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2002282",
+    "date": "2026-12-11",
+    "authors": "Delin Xu",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2002282",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6564,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2002282"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024933",
+    "title": "Leveraging biological sequence language models for taxonomic classification and regulatory engineering in non-model microbes",
+    "abstract": "Non-model microbes have metabolic and physiological traits that could broaden synthetic biology. However, one of the several factors limiting their use is difficulty in resolving their taxonomy and understanding their genetic parts. Since biological language models (BioLMs) are trained on large nucleotide or protein databases, they generate representations that offer an alternative route to taxonomic and functional analysis. Here, we discuss how recent advances in BioLMs can support two goals: taxonomic classification, which informs reference organism selection, and promoter activity prediction, which is crucial for controlling gene expression. We illustrate these advances through two computational case studies. For type I methanotrophs, classification models built on BioLM-derived representations achieved mean balanced accuracies above 0.95 at the genus level. Unsupervised analyses further separated two closely related species whose average nucleotide identity lies near 95% species boundary. These results suggest that BioLMs could complement phylogenomic analysis when choosing reference species for metabolic modeling and transfer of genetic parts. For regulatory engineering, BioLM embeddings were used to build a promoter activity prediction model for Saccharomyces cerevisiae. The model achieved a squared Pearson correlation (r2) of 0.88, comparable to that of the DREAM Challenge reference model (0.88). This could provide a starting point for transfer learning to Komagataella phaffii, for which promoter activity data is limited. Overall, these examples suggest that BioLM-based representations can facilitate host characterization and regulatory engineering, making it easier to study non-model microbial chassis. Integrating BioLMs with phylogenomic data and experimental validation could advance the engineering of non-model microbes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024933",
+    "date": "2026-12-11",
+    "authors": "Jaeyoung Choi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024933",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "classification",
+        "methanotroph",
+        "methanotrophs",
+        "microbe",
+        "microbes",
+        "microbial",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6565,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024933"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980006",
+    "title": "Construction of a prognostic prediction model for long-term risk stratification in acute coronary syndrome based on clinical phenotypes and gut microbiome",
+    "abstract": "Long-term outcomes vary greatly in Acute Coronary Syndrome (ACS) patients, severely impacting their lifespan and quality of life. Gut microbiota relates to host metabolism and immunity, yet its prognostic value in ACS remains unclear. A cohort comprising 61 healthy controls (HC) and 46 ACS patients (stratified into subgroups by GRACE risk scores) was enrolled and tracked for 5-year follow-up outcomes. Metagenomic sequencing was conducted using their initial fecal sample, and multidimensional analyses were utilised to characterise linked shifts across the “microbiota-pathway-clinical risk” axis. Furthermore, LASSO regression was applied for feature dimensionality reduction, combined with a random forest algorithm to construct a 5-year prognostic model, and the model’s efficacy was evaluated through cross-validation and optimal cutoff value analysis. Compared to healthy controls (HC), ACS patients exhibited a significant reduction in gut microbial alpha diversity (Shannon index, p < 0.001) and distinct beta diversity spatial separation (PERMANOVA, p < 0.001). Taxonomically, the ACS group showed a depletion of SCFA-producing bacteria (e.g., Faecalibacterium prausnitzii) and an enrichment of opportunistic pathogens (e.g., Klebsiella pneumoniae and Escherichia coli). Notably, the relative abundances of these pathogens positively correlated with the GRACE score (p < 0.001). Functionally, pro-inflammatory inferred functional pathways, especially lipopolysaccharide (LPS) biosynthesis and bacterial secretion systems, were significantly upregulated in the high-risk subgroup (p < 0.05). Furthermore, the abundance of pathways positively associated with clinical risk exhibited a positive linear correlation with GRACE scores (R = 0.483, p = 1.19e-03). A mixed prognostic model integrating the clinical Risk Level and core predictive microbial features (e.g., Bifidobacterium longum, Bifidobacterium bifidum and Collinsella masaakensis) achieved an AUC of 0.90 (95% CI: 0.68–1.00) for predicting 5-year adverse events, with a sensitivity of 93.3% and a specificity of 94.4% at the optimal probability cutoff of 47.0%. The structural dysbiosis and functional features of the gut microbiome are closely associated with the clinical severity of ACS. A prognostic model integrating “microbial species characteristics and clinical phenotype” showed high application value in the risk stratification assessment of long-term adverse prognoses for ACS patients.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980006",
+    "date": "2026-12-11",
+    "authors": "Ruirui Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980006",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6566,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980006"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1957343",
+    "title": "Remodeling of the gut microbiota and microbial metabolites under cold-related conditions: adaptation, dysbiosis, and targeted temperature management",
+    "abstract": "Low temperature is an important environmental and clinical factor that can reshape the composition and function of the gut microbiota. Yet the available evidence on cold-related microbial changes remains inconsistent, and it does not point to a single, uniform pattern of remodeling. One reason for this inconsistency is that biologically distinct situations are often discussed together, including adaptive cold exposure, pathological cold stress, and targeted temperature management (TTM), a clinically regulated temperature-control strategy. In this review, we synthesize evidence from thermal physiology, gut microbiota research, host metabolism, and critical care medicine, and use this evidence to develop a context-dependent framework for interpreting cold-associated gut microbiota remodeling. During adaptive cold exposure, microbial changes may support thermogenesis and energy acquisition through short-chain fatty acid and bile acid signaling. By contrast, when cold exposure exceeds the host’s compensatory capacity, pathological cold stress may impair intestinal barrier integrity, reduce microbial diversity, and promote endotoxemia and distant organ risk. TTM differs from environmental cold exposure and accidental hypothermia because target temperature, duration, sedation, anti-shivering measures, and rewarming are clinically regulated. Microbial changes during TTM may therefore reflect the combined effects of temperature modulation, underlying disease, intensive care interventions, and recovery dynamics. From this perspective, cold-related gut microbiota remodeling is best interpreted through functional outcomes rather than isolated taxonomic shifts. Future work should combine standardized cold models, multi-omics approaches, causal validation, and clinical cohorts to inform microbiota-targeted strategies for cold-related disorders and TTM-related care.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1957343",
+    "date": "2026-12-11",
+    "authors": "Ziren Tang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1957343",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6567,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1957343"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1975109",
+    "title": "The skin virome in inflammatory skin diseases: microbiome interactions, host immune responses, and therapeutic perspectives",
+    "abstract": "The skin virome is an integral component of the skin microbiome and comprises bacteriophages, eukaryotic viruses, and endogenous retroviruses (ERVs). Unlike exogenous viruses, ERVs are host-integrated sequences, and their potential roles in mediating host-microbiome interactions and modulating immunity make them an important focus of this review. Growing evidence indicates that the skin virome contributes to skin homeostasis by modulating the skin microbiome and host responses, and disruption of this homeostasis has been associated with various inflammatory skin diseases, including psoriasis, atopic dermatitis (AD), hidradenitis suppurativa (HS), and acne. These observations suggest that the skin virome may play a wider role in the pathogenesis of skin diseases than is currently recognized. However, its specific contributions remain incompletely understood. Bacteriophages may influence disease-associated inflammation by altering bacterial community structure and host–microbe interactions, whereas dysregulated ERV expression may contribute to inflammatory responses through pathways such as cyclic GMP–AMP synthase (cGAS)–stimulator of interferon genes (STING) signaling. Beyond their potential contributions to disease development, phages also represent promising candidates for the treatment of inflammatory skin diseases. However, several challenges must be addressed before phage therapy can be translated into clinical practice, including limited standardization, safety concerns, and a lack of mechanistic validation. In this review, we summarize current evidence on virome alterations in major inflammatory skin diseases and examine the interactions among the skin virome, skin microbiome, and host immune system. We then discuss the potential mechanisms underlying these interactions, with particular attention to phage-mediated regulation of bacterial communities and ERV-associated immune signaling pathways. We further discuss emerging virome-based therapeutic strategies and key research challenges, including viral dark matter, the limited characterization of RNA viruses, insufficient causal evidence, and barriers to clinical translation. Understanding the skin virome–microbiome–host axis may provide new insights into the pathogenesis of inflammatory skin disease and inform the development of microbiome-targeted therapeutic strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1975109",
+    "date": "2026-12-11",
+    "authors": "Wen Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1975109",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "microbe",
+        "microbiome",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6568,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1975109"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025809",
+    "title": "Donor–recipient microbiome compatibility predicts early response to fecal microbiota transplantation in functional constipation",
+    "abstract": "BackgroundFecal microbiota transplantation (FMT) is increasingly explored for functional constipation, yet clinical response varies markedly and cannot be explained by donor characteristics alone. We investigated whether pretreatment recipient ecology and pair-specific donor–recipient microbiome relationships define response and improve prediction before treatment.MethodsWe assembled a derivation cohort of 438 patients treated with FMT from 15 donors and a prospective validation cohort of 76 patients treated by five previously unseen donors. Recipient microbiomes were positioned within a fixed ecological reference space constructed from 2,008 healthy individuals. We quantified recipient ecological state, donor microbiome characteristics, and three pair-specific matching features capturing compositional similarity and ecological complementarity. Nine machine-learning algorithms were evaluated using donor-grouped nested cross-validation, preventing donor overlap between training and held-out folds. Four cumulative feature-block models were then used to quantify the incremental predictive value of clinical, laboratory, individual microbiome, and donor–recipient matching information. The final model was applied to the prospective cohort without refitting or recalibration.ResultsResponders entered treatment with a more diverse microbiome and a community structure closer to the healthy-reference distribution. Donor microbiomes were highly individualized and longitudinally stable, but donor-level ecological features showed limited associations with outcome. At the donor–recipient pair level, response was associated with lower donor–recipient dimension-normalized logratio distance and weighted UniFrac distance, together with a higher candidate donor-novel ASV fraction. Adding recipient and donor microbiome features increased AUROC from 0.684 to 0.779, while incorporating pair-specific matching features further increased AUROC to 0.903. A similar increase was observed prospectively, with AUROC rising from 0.727 to 0.871 after matching features were added. Model performance remained stable after sequential exclusion of individual donors.ConclusionOur findings indicate that early FMT response in functional constipation is associated with the ecological relationship between donor and recipient, in addition to the recipient’s baseline ecological state. Donor–recipient compatibility provided additional predictive information beyond individual characteristics in the studied cohorts; whether model-guided donor selection improves clinical outcomes remains to be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025809",
+    "date": "2026-12-11",
+    "authors": "Hao Zhu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025809",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6569,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025809"
+    ]
+  },
+  {
+    "id": "10.3389/fmars.2026.2065245",
+    "title": "Editorial: Environmental and biotic drivers of algae distribution, algae-bacteria interactions, and algae blooms in marine environments",
+    "abstract": "",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2065245",
+    "date": "2026-12-11",
+    "authors": "Peimin He",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2065245",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6570,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmars.2026.2065245"
+    ]
+  },
+  {
+    "id": "10.1126/science.ael6226",
+    "title": "Simulation theory goes to space",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael6226",
+    "date": "2026-12-10",
+    "authors": "Matthew Kleban",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6571,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.ael6226"
+    ]
+  },
+  {
+    "id": "10.1126/science.aej0110",
+    "title": "Animating Earth",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aej0110",
+    "date": "2026-12-10",
+    "authors": "Nathaniel Comfort",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6572,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aej0110"
+    ]
+  },
+  {
+    "id": "10.1126/science.aed1271",
+    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aed1271",
+    "date": "2026-12-10",
+    "authors": "Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6573,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aed1271"
+    ]
+  },
+  {
+    "id": "10.1126/science.aed2894",
+    "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aed2894",
+    "date": "2026-12-10",
+    "authors": "Yongqi Yu, Ziwei Lin, Aping Guo, Zhuoran Lin, Di Liu, Ruiyuan Zhang, Jinwoo Shin, Lin Shi, Yue Wu, Matthew McCormack, Lei Li, Jen Sheen, Kun-hsiang Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6574,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aed2894"
+    ]
+  },
+  {
+    "id": "10.1126/science.aed6509",
+    "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aed6509",
+    "date": "2026-12-10",
+    "authors": "Lauren Petrullo, David M. Delaney, Stan Boutin, Jeffrey E. Lane, Andrew G. McAdam, Ben Dantzer",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6575,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aed6509"
+    ]
+  },
+  {
+    "id": "10.1126/science.aee1827",
+    "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aee1827",
+    "date": "2026-12-10",
+    "authors": "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6576,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aee1827"
+    ]
+  },
+  {
+    "id": "10.1126/science.aee9865",
+    "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aee9865",
+    "date": "2026-12-10",
+    "authors": "Laura Pereira Furquim, Kelly Brandão, Deepak Kumar Jha, Daniel Cangussu, Jennifer Watling, Sadie Weber, Ximena Villagran, André Strauss, Carlos Augusto da Silva, Valérie F. Schwab, Gerd Gleixner, Ricardo Fernandes, Gilton Mendes dos Santos, Eduardo Neves, Patrick Roberts",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6577,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aee9865"
+    ]
+  },
+  {
+    "id": "10.1126/science.aef3421",
+    "title": "CO2-driven chemical recycling of dynamic polymers",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aef3421",
+    "date": "2026-12-10",
+    "authors": "Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6578,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aef3421"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeh5125",
+    "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeh5125",
+    "date": "2026-12-10",
+    "authors": "Tao Hong and William R. Stauffer",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6579,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeh5125"
+    ]
+  },
+  {
+    "id": "10.1126/science.aei0873",
+    "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aei0873",
+    "date": "2026-12-10",
+    "authors": "Lena Appel, Anuj Kumar, Davide Tamborrini, Tomas C. Pascoa, Kanwal Kayastha, Ulrich Ermler, Tim Kettler, Stefan Bohn, Tristan Reif-Trauttmansdorff, Benjamin D. Engel, Jan M. Schuller, Matthias Boll",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6580,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aei0873"
+    ]
+  },
+  {
+    "id": "10.1126/science.aei8587",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aei8587",
+    "date": "2026-12-10",
+    "authors": "Weiping Li, Jing-Bo Zhou, Zejian Wang, Fereshteh Zandkarimi, Sviatlana N. Samovich, Tal Hirschhorn, Teresa A. Milner, Shouhong Xuan, John R. Christin, Caroline J. Laplaca, Andrew S. Greenberg, John P. Chute, Hanina Hibshoosh, Hülya Bayir, Valerian E. Kagan, Brent R. Stockwell, Michael M. Shen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6581,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aei8587"
+    ]
+  },
+  {
+    "id": "10.1126/science.aej0828",
+    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aej0828",
+    "date": "2026-12-10",
+    "authors": "James T. Okoh, Jacqunae L. Mays, Dasol Han, Emily Brumley, Jin Park, Sudha Janaki-Raman, Edward D. Kantz, Isabella Biscocho, Lingjie He, Ping J. Zhu, Jillian L. Waters, Sean W. Dooling, Hongyi Zhou, Nicolas A. DeBeaubien, Lynnette N. Jackson, Vasiliki Karalis, Santosh Kumar Kuncha, Yuwei Liu, Lucas C. Reineke, Advait Subramanian, Paymaan Jafar-Nejad, Peter Walter, Jeannie Chin, Mauro Costa-Mattioli",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6582,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aej0828"
+    ]
+  },
+  {
+    "id": "10.1126/science.aej9101",
+    "title": "Geometric-phase resonators",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aej9101",
+    "date": "2026-12-10",
+    "authors": "Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva, Dmitry Yasnov, Svetlana Kiriushechkina, Anton Vakulenko, Andrea Alù, Jeffery Allen, Monica Allen, Alexander B. Khanikaev",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6583,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aej9101"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeg1460",
+    "title": "Meta–decision-making in hierarchical planning",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeg1460",
+    "date": "2026-12-10",
+    "authors": "Tianyuan Teng and Peter Dayan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6584,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeg1460"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeg6262",
+    "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeg6262",
+    "date": "2026-12-10",
+    "authors": "Jinhui Fan, Xiaoyan Lu, Chonghe Wang, Yunpeng Ma, Zijian Hong, Yuzhao Qi, Yanzhe Dong, Xiaoyue Zhang, Chuchu Yang, Yongchun Zou, Xu Zheng, Jiemei Yang, Xiaolong Li, Qian Li, Xiang Xu, Si-Young Choi, Jiyan Dai, Wenwu Cao, Dragan Damjanovic, Hui Li",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6585,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeg6262"
+    ]
+  },
+  {
+    "id": "10.1126/science.aea1196",
+    "title": "Ancient evolution of human pathogens",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aea1196",
+    "date": "2026-12-10",
+    "authors": "Charlotte J. Houldcroft and Christina Warinner",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6586,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aea1196"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8539",
+    "title": "In Other Journals",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8539",
+    "date": "2026-12-10",
+    "authors": "Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6587,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8539"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8540",
+    "title": "Without a permission slip",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8540",
+    "date": "2026-12-10",
+    "authors": "Navid B. Saleh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6588,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8540"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen2301",
+    "title": "The X-factor for breaking down carbon rings",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen2301",
+    "date": "2026-12-10",
+    "authors": "John W. Peters and Nishya Mohamed-Raseek",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6589,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen2301"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen2719",
+    "title": "GATOR aid to the rescue",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen2719",
+    "date": "2026-12-10",
+    "authors": "David M. Feliciano",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6590,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen2719"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen3292",
+    "title": "Prostate cancer death by ferroptosis",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen3292",
+    "date": "2026-12-10",
+    "authors": "Sophia Manukian and Scott J. Dixon",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6591,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen3292"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen3852",
+    "title": "How cancer recruits the brain",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen3852",
+    "date": "2026-12-10",
+    "authors": "Frank Winkler",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6592,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen3852"
+    ]
+  },
+  {
+    "id": "10.1126/science.aem8406",
+    "title": "Add Arctic amphibians to conservation plans",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem8406",
+    "date": "2026-12-10",
+    "authors": "Amaël Borzée and Irina V. Maslova",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6593,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aem8406"
+    ]
+  },
+  {
+    "id": "10.1126/science.aek8712",
+    "title": "Closing the HBCU research capacity gap",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aek8712",
+    "date": "2026-12-10",
+    "authors": "M. C. Brown",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6594,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aek8712"
+    ]
+  },
+  {
+    "id": "10.1126/science.aem6771",
+    "title": "Upgrade tiger corridors in India",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem6771",
+    "date": "2026-12-10",
+    "authors": "Sandeep Sharma and Trishna Dutta",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6595,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aem6771"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo7235",
+    "title": "Erratum for the Research Article “Height does not impair the hydraulic system of the tallest tropical Dipterocarp trees”",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo7235",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6596,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo7235"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo7900",
+    "title": "Erratum for the Report “Lacking control increases illusory pattern perception”",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo7900",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6597,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo7900"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8962",
+    "title": "Power struggle",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8962",
+    "date": "2026-12-10",
+    "authors": "Catherine Offord",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6598,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8962"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8976",
+    "title": "Researchers unlock new rules of blood-brain barrier",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8976",
+    "date": "2026-12-10",
+    "authors": "Jennie Erin Smith",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6599,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8976"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8977",
+    "title": "A workhorse of quantum computing gets a long-overdue makeover",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8977",
+    "date": "2026-12-10",
+    "authors": "Zack Savitsky",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6600,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8977"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8978",
+    "title": "HHS proposal would ease ethical oversight of some human studies",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8978",
+    "date": "2026-12-10",
+    "authors": "Sara Reardon",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6601,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8978"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8979",
+    "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8979",
+    "date": "2026-12-10",
+    "authors": "Kai Kupferschmidt",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6602,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8979"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8980",
+    "title": "Sulfur may supercharge horses’ athletic prowess",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8980",
+    "date": "2026-12-10",
+    "authors": "Erik Stokstad",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6603,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8980"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8981",
+    "title": "NIH plans mandate to post papers as preprints",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8981",
+    "date": "2026-12-10",
+    "authors": "Jeffrey Brainard",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6604,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8981"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8982",
+    "title": "Human ancestors butchered an elephant 2.6 million years ago",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8982",
+    "date": "2026-12-10",
+    "authors": "Ann Gibbons",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6605,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8982"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo9273",
+    "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo9273",
+    "date": "2026-12-10",
+    "authors": "Dan Charles",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6606,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo9273"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen6220",
+    "title": "Answering biology’s biggest questions requires mesoscale exploration",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen6220",
+    "date": "2026-12-10",
+    "authors": "Qionghai Dai",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6607,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen6220"
+    ]
+  },
+  {
+    "id": "10.1126/science.aen8879",
+    "title": "The science of social media in court",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen8879",
+    "date": "2026-12-10",
+    "authors": "Jay J. Van Bavel",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6608,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aen8879"
+    ]
+  },
+  {
+    "id": "10.1126/science.aej1866",
+    "title": "Research to improve the psychological well-being of dogs",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aej1866",
+    "date": "2026-12-10",
+    "authors": "Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6609,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aej1866"
+    ]
+  },
+  {
+    "id": "10.1126/science.aeo8538",
+    "title": "In Science Journals",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aeo8538",
+    "date": "2026-12-10",
+    "authors": "Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6610,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1126/science.aeo8538"
+    ]
+  },
+  {
+    "id": "10.1371/journal.pgen.1012398",
+    "title": "Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor",
+    "abstract": "by Winny Soerianto, Deepti Shrivastava, Ma Wan, Don A. Delker, Yvonne Zuchowski, Joshua T. Burdick, Hyuck-Jin Nam, Juan Pablo Arroyo, Aylin R. Rodan, Jason A. Watts\n\nOsmotic stress provokes a multigenic transcriptional response. RNA Polymerase II (Pol II) pausing, characterized by the regulated release of Pol II into productive elongation, is a transcriptional mechanism underlying the reaction to stress, yet it is unknown whether Pol II pausing contributes to the regulation of transcription in response to changes in the tonicity of the extracellular environment. In this study, we identified hundreds of tonicity-responsive, pause-dependent genes in human fibroblasts and murine kidney cells. Analysis of these gene promoters revealed enrichment of binding sites for the Myocyte Enhancer Factor 2A (MEF2A), the mammalian homolog of the yeast osmoregulatory factor Smp1. There are four MEF2 family members in mammals (MEF2A-D), and in human skin fibroblasts, we found that MEF2A exhibits tonicity-dependent chromatin binding at over 1,200 genomic locations and is required for full expression of genes such as aldose reductase (AKR1B1) and the myoinositol transporter (SLC5A3) in response to hypertonic stress. Using co-immunoprecipitation, we showed that MEF2A physically interacts with the pause-release factor P-TEFb. In contrast, known tonicity-responsive transcription factors, NFAT5 and PAX8, do not bind P-TEFb, indicating a distinct function for MEF2A in transcription regulation. MEF2A function was further confirmed in water-restricted mice, where MEF2A accumulated in the nucleus of renal collecting-duct cells in response to physiologic osmotic stress. Finally, to ask if MEF2A is necessary to defend against osmotic stress, we depleted dMef2 from the Drosophila melanogaster excretory system and observed increased mortality when flies were put on a high-salt diet. Together, these findings show that MEF2 family members are tonicity-responsive transcription factors that are conserved in animal evolution.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012398",
+    "date": "2026-12-10",
+    "authors": "Jason A. Watts",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6611,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1371/journal.pgen.1012398"
+    ]
+  },
+  {
+    "id": "10.1371/journal.pgen.1012395",
+    "title": "Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster",
+    "abstract": "by Sabina Moser Tralamazza, Mikkel Rank Nielsen, Leen Nanchira Abraham, Anna K. Atanasoff-Kardjalieff, Gaetan Glauser, Jens Laurids Sørensen, Lena Studt-Reinhold, Benedito Corrêa, Daniel Croll\n\nBiosynthetic gene clusters (BGCs) are often found in fungal pathogens and encode secondary metabolites that play crucial roles in host and niche adaptation. However, the regulatory dynamics and functions of these BGCs during infection remain largely unknown. To address this gap, we employed interspecies comparative transcriptomics to identify BGCs involved in host-pathogen interactions mediated by the Fusarium graminearum species complex (FGSC). We conducted joint transcriptomic and metabolomic analyses during wheat infection and in vitro experiments with five members of the FGSC to understand gene regulation during host infection. We show that expression regulation was predominantly species-specific, but we also identified a set of shared upregulated genes that were common to all five FGSC species showing enrichment for metabolic functions. We focused on jointly upregulated BGC during infection and identified the NRPS-like gene cluster C37, which is conserved within FGSC and shared with a more distant species complex. The inactivation of the BGC core gene significantly impairs F. graminearum sensu stricto (s.s.) spore production, reduces fungal spread and Fusarium Head Blight symptoms on wheat kernels. Our results highlight that comparative infection transcriptomes reveal conserved metabolic functions mediating the infection process of a plant pathogen.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012395",
+    "date": "2026-12-10",
+    "authors": "Daniel Croll",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012395",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6612,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1371/journal.pgen.1012395"
+    ]
+  },
+  {
+    "id": "10.1101/gr.282378.126",
+    "title": "Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist",
+    "abstract": "Cancer arises from an evolutionary process that can be reconstructed from DNA sequencing and modeled by tumor phylogenies. High coverage bulk DNA sequencing (bulk DNA-seq) is widely available, but tumor phylogeny inference requires deconvolution, often resulting in nonuniqueness in the solution space. Single-cell DNA sequencing (scDNA-seq) holds potential to yield higher resolution tumor phylogenies, but the sparsity of emerging low-pass sequencing technologies poses challenges for the study of single-nucleotide variants. Increasing availability of data sequenced with both modalities provides an opportunity to capitalize on the advantages of these technologies. While inference methods exist for bulk DNA-seq and for low-pass scDNA-seq, no joint inference methods currently exist. As a first step, we propose a method named Arborist that prioritizes tumor phylogenies inferred via bulk DNA-seq using low-pass scDNA-seq data. Arborist takes as input a candidate set of trees with corresponding SNV clustering, along with variant and total read count data from scDNA-seq and uses variational inference to approximate a lower bound on the marginal likelihood of each tree in the candidate set. On simulated data matching the characteristics of current scDNA-seq data, Arborist outperforms both bulk and low-pass single-cell reconstruction methods. On a biological dataset, Arborist conclusively resolves the evolutionary relationship between different SNV clusters in a malignant peripheral nerve sheath tumor, which is supported by orthogonal validation via a proxy for copy number. Arborist provides a principled framework for integrating bulk DNA-seq and low-pass scDNA-seq data, improving confidence in tumor phylogeny reconstruction.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282378.126",
+    "date": "2026-12-09",
+    "authors": "Leah Weber",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/09/gr282378126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6613,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1101/gr.282378.126"
+    ]
+  },
+  {
+    "id": "10.1186/s13059-026-04382-7",
+    "title": "Skiver: reference-free quality control of metagenomic sequencing datasets using (k, v)-mer sketches",
+    "abstract": "Quality control is essential in numerous bioinformatics pipelines, yet existing approaches often depend on inefficient mapping against reference genomes or potentially uncalibrated quality scores. We present skiver, a reference-free, alignment-free quality-control tool that uses (k, v)-mer sketches. By deriving a consensus from sketched (k, v)-mers, skiver estimates survival and hazard rates that capture the positional distribution of errors. Across simulated and real datasets from multiple sequencing platforms, skiver accurately estimates overall error rates, error-type proportions, and quality-score calibration. An iterative outlier-filtering strategy enables robust performance on complex datasets containing multiple strains, alleles, and repetitive regions.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04382-7",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04382-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "quality control",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6614,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.1186/s13059-026-04382-7"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772455",
+    "title": "AVN-944 combined with mindeudesivir attenuates human metapneumovirus infection in vitro",
+    "abstract": "Human metapneumovirus (hMPV) remains an important respiratory pathogen with limited virus-specific therapeutic options. We evaluated AVN-944 (AVN), an inhibitor of inosine monophosphate dehydrogenase, combined with the viral RNA-polymerase-directed antiviral mindeudesivir (MIN) in human retinal pigment epithelial (RPE) cells and retinal organoids (hROs). The single agents and the vidofludimus (VID)-MIN combination were included for comparison. AVN-MIN reduced hMPV infection in both models. Bliss excess was larger for AVN-MIN than for VID-MIN. Transfer of supernatants from AVN-MIN-treated RPE cultures was associated with lower hMPV infection in recipient cells. Adding MIN to AVN attenuated interferon-related and inflammatory transcriptional signatures. AVN-MIN was associated with changes in extracellular central-carbon metabolites. These findings support further evaluation of AVN-MIN against hMPV in preclinical and clinical studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772455",
+    "date": "2026-12-10",
+    "authors": "Ravlo, E., Schjolberg, J.-O., Ianevski, A., Lysvand, H., Vaananen, J. T., Ahlnas, T., Nieminen, A. I., Makela, A. M., Bjoras, M., Kainov, D. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772455v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6615,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772455"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772347",
+    "title": "A temporally regulated interaction between YTHDF2 and a viral nuclease reduces Kaposi's sarcoma-associated herpesvirus RNA synthesis",
+    "abstract": "Here, we reveal that the cellular m6A reader protein YTHDF2 functions as a stage-specific antiviral regulator of a human gammaherpesvirus-encoded nuclease. By engineering a degron tag at the endogenous YTHDF2 locus to enable acute protein depletion, we found that YTHDF2 plays a pro-viral role early but an antiviral role at the mid stage of the Kaposi's sarcoma-associated herpesvirus (KSHV) lytic cycle. This antiviral activity was linked to the interaction of YTHDF2 with the KSHV-encoded bifunctional nuclease SOX. We mapped the YTHDF2-SOX interaction interface, showing that an unstructured region within the YTHDF2 amino terminal domain bound residues within the SOX active site, thereby impairing SOX catalytic activity. Notably, this did not restrict SOX-induced mRNA decay but instead reduced KSHV RNA synthesis. YTHDF2 enhanced SOX DNA binding in vitro, suggesting that a DNA-associated, nuclease-restrained SOX-YTHDF2 complex impedes KSHV transcription. These findings extend YTHDF2's antiviral functions beyond m6A-dependent RNA decay to time- and activity-specific restriction of a multifunctional viral nuclease.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772347",
+    "date": "2026-12-10",
+    "authors": "Sarkar, R., Mendez, A., Tokamov, S., Shah, S. B., Glaunsinger, B. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772347v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6616,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772347"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.09.771918",
+    "title": "Host-associated bacteria modulate microalgal resilience across the pollutant chemical space",
+    "abstract": "Chemical pollutants reach every corner of the ocean, but their effects on foundational phytoplankton and their ecological interactions remain largely unknown. We screened 670 contaminants, spanning pesticides, pharmaceuticals, industrial chemicals, personal care products and food additives, against the cosmopolitan diatom Chaetoceros neogracilis, with or without its close-to-nature microbiome. 16% of compounds reduced diatom growth, despite only 1% being classified as algicidal, revealing widespread off-target toxicity. Beyond providing modest but broad protection against chemical pollution, the microbiome reversed effects of 19 compounds from lethal to non-lethal or vice versa. Using bacterial synthetic communities to investigate the underlying mechanisms, we show that Halopseudomonas litoralis and Limnobacter thiooxidans protect the diatom by degrading 4-aminophenol, a prevalent metabolite of acetaminophen (paracetamol). These findings suggest that associated bacteria may act as bioremediation partners, safeguarding algal fitness in a polluted ocean.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771918",
+    "date": "2026-12-10",
+    "authors": "Zwahlen, S. M., Pahl, V., Jacoby, R., Moog, K., Planat, L., Beavis, T., Benito Vaquerizo, S., Zimmermann-Kogadeeva, M., Zimmermann, M., Vincent, F.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771918v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterial",
+        "diatom",
+        "microalgal",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "ocean",
+          "phytoplankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6617,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.771918"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772453",
+    "title": "Thapsigargin induces antiviral responses and limits human metapneumovirus spread from infected to non-infected cells",
+    "abstract": "Human metapneumovirus (hMPV) remains an important respiratory pathogen for which no virus-specific antiviral treatment is approved. We investigated thapsigargin (TG) and TG combined with the RNA-polymerase-directed antiviral mindeudesivir (MIN) in human retinal pigment epithelial (RPE) cell and cardiac organoids (hCOs). At a multiplicity of infection of 0.01, TG restricted hMPV-GFP reporter expression to infected RPE cells at concentrations preserving cell viability. These effects were accompanied by transcriptional, protein and extracellular metabolite changes associated with TG-mediated inflammatory, antiviral and endoplasmic-reticulum stress responses. TG reduced both hMPV-GFP and SARS-CoV-2-mCherry infection in A549-ACE2 cells. In hCOs, TG combined with MIN produced a stronger reduction in hMPV-GFP infection than either compound alone. RNA profiling also showed lower hMPV-associated signals under treatment. These findings support further evaluation of TG as a host-directed partner for virus-directed antivirals against RNA viruses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772453",
+    "date": "2026-12-10",
+    "authors": "Ravlo, E., Saether, R. R., Ianevski, A., Schjolberg, J.-O., Lysvand, H., Rasheed, K., Fjeldstad, S. A., Skjelle, M. A., Wiik, E., Lademo, A. H., Dahle, M. T., Vaananen, J. T., Ahlnas, T., Nieminen, A. I., Makela, A. M., Bjoras, M., Kainov, D. E. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772453v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6618,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772453"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.09.772591",
+    "title": "Synanthropic Flies as an Underexplored Reservoir of Lytic Bacteriophages Targeting Antibiotic-Resistant Bacteria",
+    "abstract": "Hospital-associated flies are recognised carriers of antimicrobial-resistant bacteria, but their associated bacteriophages remain largely unexplored. Here, we reveal extensive bacteriophage diversity associated with 1,819 flies collected in Nigerian hospitals. We recovered 144 phages targeting Gram-negative pathogens, with 138 distinct genomes spanning 13 families, 34 genera and more than 100 putative novel species. Comparative genomics revealed substantial genetic diversity within established viral lineages, while genomic evidence supported a predominantly virulent lifestyle. Phage infectivity was largely structured by bacterial species, yet extended across genetically distinct multidrug-resistant lineages, including internationally disseminated high-risk clones of Escherichia coli, Enterobacter spp., Klebsiella pneumoniae and Pseudomonas aeruginosa. Productive infection was confirmed in 80.7% of phage-host combinations selected for quantitative infectivity assessment. Our findings identify hospital-associated flies as an overlooked reservoir of viable and functionally diverse bacteriophages, linking insect-associated viral ecology with the discovery of antibacterial agents targeting clinically important pathogens and expanding opportunities for addressing antimicrobial resistance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772591",
+    "date": "2026-12-10",
+    "authors": "Martins, W. M. B. S., Rubio, C. O., Lankapalli, A. K., Cook, K., Iannetelli, T., Premchand-Branker, S., Portal, E., Jordao, G., Farley, C., Li, M., Beard, T., Zhou, Y., Farzana, R., Iregbu, K., Oboh, O., Afegbua, S. L., Aliyu, A., Mohammed, Y., Abubakar, J., Nwafia, I., Paul, N., Oduyebo, O., Oginni, K. A., Ibrahim, A., Tanko, Z., Idris, A. M., Achi, C., Walsh, T., Sands, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772591v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6619,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772591"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772242",
+    "title": "Open and stalled structures of a Type IV secretion system reveal a mechanism for effector translocation",
+    "abstract": "Type IV secretion systems (T4SSs) are large macromolecular complexes that mediate virulence and horizontal gene transfer in many bacterial pathogens, yet the structural basis of substrate translocation remains unresolved. Here, we developed a system to activate effector secretion by the Legionella pneumophila T4SS without host internalisation, enabling direct visualisation of the secretion apparatus in its active state. Combining biochemistry, in situ cryo-electron tomography (cryo-ET), subtomogram averaging (STA), and molecular dynamics simulations, we reveal structural rearrangements of the T4SS during active translocation. Activation of the T4SS induces coordinated conformational changes throughout the complex, including a backward tilt of the dome arches, a downward tilt of the outer membrane complex, opening of a 4-nm outer membrane pore, and lateral contraction of the periplasmic ring lumen coupled to displacement of the IcmX central plug. To obtain further insights into the translocation mechanism and structural intermediates, we stalled secretion using a poison-domain-containing effector, revealing a possible tripartite (DotO, DotB, and DotL) ATPase assembly. This structure indicates that the ATPase complex adopts a dynamic three-layered stack arrangement, coordinating substrate recruitment and translocation. Together, our findings define a structural mechanism of T4SS activation and effector delivery, providing a mechanistic framework for a conserved secretion strategy used by several bacterial pathogens.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772242",
+    "date": "2026-12-10",
+    "authors": "Shepherd, D. C., Mudaliyar, M., Johnson, M. D., Nayak, A., Kitao, T., Mondal, J., Ghosal, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772242v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6620,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772242"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772235",
+    "title": "Cryo-electron tomography reveals the molecular anatomy of bacterial conjugative junctions",
+    "abstract": "The rapid spread of antibiotic-resistance genes in bacteria is driven primarily by conjugation, a unidirectional transfer of single-stranded DNA from donor to recipient cells. Despite decades of genetic and biochemical research, the physical framework of the conjugative junction in the DNA transport process has remained elusive. Here we integrated fluorescence imaging, correlative cryo-light microscopy (CLEM) and cryo-electron tomography (cryo-ET) to visualize the architecture of bacterial conjugative junctions in situ at nanometer resolution. Cryo-ET of intact mating pairs revealed tight membrane-membrane junctions and outer membrane fusion events between mating pairs that form a continuous cell-to-cell envelope connection at the conjugation site, suggestive of a direct conduit for DNA transfer across the periplasm. We also identified discrete electron-dense structures, consistent with type IV secretion systems (T4SS), at the conjugative junctions. Sub-tomogram averaging resolved the structure of the active T4SS and its intrinsic structural dynamics during active conjugation. These findings provided the first ultrastructural view of conjugative junctions in their near native state and establish a molecular framework for how T4SS mediate DNA transfer between cells during bacterial conjugation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772235",
+    "date": "2026-12-10",
+    "authors": "Udupa, S., Delgadillo-Guevara, M., Shepherd, D. C., Johnson, M. D., Erhardt, M., Ghosal, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772235v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6621,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772235"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.09.772505",
+    "title": "Metabolic network structure shapes microbial responses to pulsed resources",
+    "abstract": "The timing of resource supply can alter microbial community composition even when communities have access to the same resource pool. How these responses depend on metabolic network structure remains poorly understood. In the present study, we used a consumer resource model of 100 bacteria and 100 metabolites to examine the joint effects of network connectivity and pulsed resource supply on community biomass and diversity as well as the performance of individual bacteria. We varied the number, temporal spacing and nominal total input of resource pulses across three resource regimes. We quantified bacterial persistence, community biomass, Shannon diversity and temporal variability using post-initialization observations. Subsequently, we used Bayesian multilevel models to relate outcomes to network position and metabolic traits. Representative trajectories suggested greater bacterial persistence at higher connectivity and resource input, whereas more frequent pulses generally reduced temporal variability of total biomass. Associations between pulse number and biomass differed among regimes and connectivity levels. Total degree and mean consumption strength were generally associated with greater bacterial biomass and more repeatable post pulse peaks. However, these associations with network position metrics were less consistent across supply regimes. Differences among the surviving subnetworks illustrate how resource timing can filter a community within a fixed metabolic network. These results identify resource timing and metabolic traits as complementary factors in microbial community assembly. They motivate experimental tests of resource-delivery schedules and highlight the need to consider how the recipient microbiota responds to perturbation when designing microbiota-targeted interventions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772505",
+    "date": "2026-12-10",
+    "authors": "Jansma, J., Landi, P., Hui, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772505v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6622,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772505"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.771722",
+    "title": "First detections and genomic characterisation of H5N1 high pathogenicity avian influenza virus clade 2.3.4.4b in New Zealand wildlife",
+    "abstract": "High pathogenicity avian influenza (HPAI) virus H5N1 clade 2.3.4.4b has emerged as a significant threat to wildlife globally and has spread extensively through Antarctica, subantarctic ecosystems, and, more recently, Australia. New Zealand hosts globally important populations of seabirds and other native avifauna considered highly vulnerable to the impacts of HPAI, however, until recently, the country had remained free of H5N1 HPAI. Here, we describe the first three confirmed detections of H5N1 HPAI clade 2.3.4.4b in New Zealand, identified in a subantarctic skua (Stercorarius antarcticus lonnbergi), an Australasian harrier (Circus approximans), and a northern giant petrel (Macronectes halli) from the southern region of the North Island. Infection was confirmed by real-time reverse transcription PCR and viral whole genome sequencing. Near-complete genomes were recovered from the subantarctic skua and Australasian harrier cases, while a partial genome sequence recovered from the northern giant petrel case was sufficient to confirm classification as H5N1 HPAI clade 2.3.4.4b. Phylogenetic analyses placed the New Zealand viruses within the contemporary Southern Ocean lineage of H5N1 HPAI clade 2.3.4.4b viruses, and demonstrated close genetic relationships with recent detections in Australia and Heard Island. There was no genomic evidence of reassortment with endemic avian influenza viruses in New Zealand. These cases represent the first confirmed detections of H5N1 HPAI clade 2.3.4.4b in New Zealand and establish an important genomic baseline for future surveillance activities. Continued wildlife monitoring and rapid genomic characterisation will be critical for understanding transmission pathways, assessing risks to New Zealand's unique native wildlife, and informing ongoing biosecurity preparedness and response efforts.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.771722",
+    "date": "2026-12-10",
+    "authors": "Wilson, A. D., Maday, S. D. M., Bestbier, M., Low, Y. S., Jauregui, R., Gias, E., Powell, R. M., Johnston, H., Little, A. J., Feek, H., Taylor, H. S., Orr, D., Lenting, B., Stanislawek, W. L., Hall, R. J., Steyn, A. W., Chernyavtseva, A., Lee, W. J., Anderson, K., Rose, S., Jolly, M., Geoghegan, J. L., Neave, M. J., Buckle, K., Sokolova, M., McDonald, W., Reed, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771722v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6623,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.771722"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.09.772722",
+    "title": "QuickClade for rapid cross-domain taxonomic classification of contigs and genome assemblies",
+    "abstract": "Metagenome-assembled genomes (MAGs) group contigs into microbial population genomes, yet binning leaves many assembled contigs outside MAG catalogs. We present QuickClade, a cross-domain taxonomic classifier for individual contigs, genome bins and assemblies that combines oligonucleotide composition, 25-mer sketches and small-subunit rRNA genes while reporting calibrated confidence at each rank. On 390,000 fragments from cellular genomes, viruses, organelles and plasmids, QuickClade reached ~98% mean genus accuracy on bacterial and archaeal fragments [≥]100 kb and retained ~81% after excluding matching reference taxids to simulate novel genomes, compared with ~97% and ~50% for BLAST-based BlobTools2. QuickClade classified 1,000 bacterial assemblies in ~1.7 min versus ~43 min for GTDB-Tk, and its fast mode ran within 8 GiB of memory. Across 296 environmental metagenomes, QuickClade detected 39 fungal and algal families, 36 only on contigs outside MAG catalogs, with protein alignments and an independent Suillus cothurnatus genome supporting unbinned calls. In 202 metagenomes, QuickClade also assigned taxonomy to unbinned methane-oxidation marker contigs and linked four candidate methanobactin loci to Beijerinckiaceae or Methylocystaceae. Classifying individual contigs extends taxonomic recovery beyond MAG catalogs and links genes on unbinned contigs to candidate host lineages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772722",
+    "date": "2026-12-10",
+    "authors": "Bushnell, B., Schulz, F., Villada, J. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772722v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "classification",
+        "fungal",
+        "genome",
+        "metagenom",
+        "metagenome",
+        "metagenomes",
+        "microbial",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "binning",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6624,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772722"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.07.772090",
+    "title": "Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California",
+    "abstract": "Ambient air in the San Joaquin Valley (SJV), California, frequently exhibits high levels of a range of hazards, including criteria air pollutants, wildfire smoke, dust, and airborne pathogens. Residents who draw outdoor air through evaporative coolers to cool their homes may be at increased risk of exposure to ambient airborne hazards, including the fungal pathogen Coccidioides immitis, which is endemic to the region and causes coccidioidomycosis when inhaled. DNA was extracted from supplemental air filters installed on evaporative cooler intakes (average runtime of 514 hours; SD: 395 hours) and subjected to quantitative PCR (qPCR). Coccidioides DNA was detected on 19 of 21 filters (90.5%). No significant associations were detected between Coccidioides presence on filters or qPCR Ct values and total air volume drawn through the coolers or the mass of six soil-borne metals, though filters without detectable target DNA had among the lowest runtimes and air volumes. Our results show that aerosolized Coccidioides arthroconidia are present at the intake of common household evaporative cooling systems in the SJV. The potential protective benefit of installing filtration at evaporative cooler intakes for reducing household exposure to aerosolized Coccidioides warrants further investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.07.772090",
+    "date": "2026-12-10",
+    "authors": "Radosevich, M. T., Couper, L. I., Heine, K., Solomon, G., Chen, K., Wang, Z.-M., Wagner, J., Kaser, I., Wang, M., Singh, A., Heidarinejad, M., Stephens, B., Taylor, J. W., Remais, J. V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772090v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6625,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.07.772090"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772158",
+    "title": "Virome mining of public RNA sequencing data uncovers novel tick-borne virus-host associations",
+    "abstract": "Tick-borne viruses (TBVs) pose a significant threat to human and animal health. Characterizing their host range and geographic distribution is important for understanding their transmission dynamics and assessing the risk of emerging infectious diseases. However, the range of animal species potentially involved in TBV maintenance and transmission remains poorly understood. In this study, we screened 140,909 publicly available RNA sequencing (RNA-seq) data derived from ticks, mites, birds, and mammals. This screening yielded 1,202 genus-level viral detections across 13 genera from eight families that include TBVs. Among these detections, we identified 13 previously unreported genus-level virus-host relationships supported by viral sequences covering >20% of the reference viral genome. In particular, four of these relationships involved the genus Bandavirus. Nearly complete genomes of severe fever with thrombocytopenia syndrome virus were detected in RNA-seq data derived from two heron species (Nycticorax nycticorax and Egretta garzetta) and a bat species (Vespertilio sinensis) sampled in China. Malsoor virus-related sequences were also detected in RNA-seq data derived from a bat species (Eonycteris spelaea) sampled in Singapore. Our findings demonstrate that large-scale reanalysis of publicly available RNA-seq data can reveal previously unreported virus-host relationships and complement conventional surveillance of TBVs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772158",
+    "date": "2026-12-10",
+    "authors": "Tsunoi, T., Kawasaki, J., Arashiro, T., Miyamoto, S., Kondo, T., Ito, J., Suzuki, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772158v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6626,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772158"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.09.772717",
+    "title": "Early gene expression during poliovirus infection and its dependence on inoculum preparation: A cautionary tale",
+    "abstract": "Variation in host gene expression between cells influences how readily each supports viral infection. We asked which genes respond within minutes of poliovirus exposure and whether these genes are also elevated later. We used single-cell RNA sequencing to profile cells exposed to a conventional poliovirus inoculum with guanidine hydrochloride, which permitted translation of the incoming genome while blocking replication. By 30 min, cells exposed to the inoculum showed a distinct transcriptomic profile compared with mock cells. FOS, JUN, EGR1, and IER2 were strongly induced, with substantial variation among cells. Several lipid metabolism-related transcripts also increased before genome replication. All four immediate-early genes were elevated in an independent 6-h experiment, with the FOS increase evident after matching total captured RNA counts. Some host transcripts varied with cell-associated viral RNA. We observed little coordinated induction of interferon-stimulated genes. The inoculum induced FOS and EGR1 in cells lacking the poliovirus receptor. Uninfected producer-cell lysates induced all four genes. Conventional inoculum elicited a larger FOS response than supernatant collected during nonlytic release. In a separate experiment, FOS knockout reduced infectious yield approximately tenfold, slowed the rise in reporter fluorescence after onset, and altered several virus-induced membrane profiles. Of 32 assessable studies in our survey of 41 enterovirus RNA-sequencing reports, only seven documented both the producer system and the harvested material. None documented a matched producer-cell control. Material accompanying virus can therefore induce a proviral host factor. These findings expose a reporting gap that may hinder interpretation and reproducibility of host gene-expression responses to infection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772717",
+    "date": "2026-12-10",
+    "authors": "Nielsen, J. R., Aponte-Diaz, D., Sotoudegan, M., Kang, T. E., Allman, B. E., Wilke, C. O., Cameron, C. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772717v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6627,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772717"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.08.772307",
+    "title": "RiGHoR: A Robust Statistical Framework for Detecting Celltype-specific gene expression alteration in Multi-sample Single-cell Studies",
+    "abstract": "Multi-sample single-cell and single-nucleus RNA sequencing (sc/snRNA-seq) extends single-cell transcriptomics from cellular profiling to population-level inference across biological conditions and phenotypes. Cell-level analyses of these data, however, are challenged by donor-level dependence, pseudoreplication, restrictive distributional assumptions, and computational burden. Benchmarking studies have therefore favored pseudobulk strategies, which aggregate cell-level counts within each donor and celltype, preserving biological samples as the units of inference. Yet pseudobulk aggregation does not remove the statistical complexities of sc/snRNA-seq data. Profiles constructed from fewer cells can have lower total counts and greater technical variability, and pseudobulk data can exhibit variable library sizes, group heteroscedasticity, outliers, and gene-specific departures from commonly assumed parametric distributions. These features are not jointly accommodated by standard bulk RNA-seq models routinely applied to pseudobulk data. Here, we introduce RiGHoR, a distribution-agnostic semiparametric framework for cell-type-specific inference in multi-sample sc/snRNA-seq studies. RiGHoR uses rank-based regression with adaptive gene-specific scores to accommodate residual skewness and tail behavior and reduce sensitivity to outliers and group heteroscedasticity all without imposing a prespecified distribution on gene expression. Across extensive simulations varying biological sample size, cells per sample, group proportions, outcome distributions, and heteroscedasticity, RiGHoR maintains well-calibrated type-I error and false discovery rate while achieving consistently strong statistical power relative to cell-level and pseudobulk methods. RiGHoR also performs favorably in multigroup and continuous-exposure settings. Applied to population-level Alzheimer's disease snRNA-seq data, RiGHoR identifies biologically interpretable astrocyte-specific transcriptional signals, including genes not detected by the other approaches considered. RiGHoR is available as an open-source R package at https://github.com/QuireMatics/RiGHoR.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772307",
+    "date": "2026-12-10",
+    "authors": "Chatterjee, S., Meshram, S., Li, M., Arunkumar, G., Fadikar, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772307v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6628,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772307"
+    ]
   }
 ]
