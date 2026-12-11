@@ -392477,5 +392477,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "発がんと臨床応用における胃内マイクロバイオーム：ヘリコバクター・ピロリを超えた微生物のドライバーおよびパッセンジャーとしての可塑性",
     "abstract_ja": "ヘリコバクター・ピロリの除菌は、微生物曝露の改変が胃がんリスクを低減させ得るという直接的な臨床的根拠を提供する。除菌後の持続的なリスクや、他の微生物が関与する実験的機序は、補完的な問いを提起する。すなわち、胃疾患の各段階において、どの微生物活性が因果的であり、かつ介入可能なのかという点である。本総説では、微生物のドライバーおよびパッセンジャーの可塑性という文脈依存的な枠組みを通じて、胃生態学、機序研究、バイオマーカーの検証、および治療的根拠を批判的に統合する。生態学的定着、病原性活性、および臨床的有用性は、それぞれ独立した特性として評価される。Streptococcus anginosusの胃内研究は、実験的な前がん病変およびモデル特異的な腫瘍促進を示しており、Fusobacterium nucleatumの研究は炎症、免疫、および進行への影響を支持しているが、ヘリコバクター誘導モデルの慎重な解釈が必要である。Porphyromonas gingivalisのリポ多糖は、持続的な胃内定着が証明されていないものの、病原性産物の曝露を例証している。ヒトにおける真菌の濃縮およびDectin-1シグナル伝達は、依然として関連性のない機序的観察結果に留まっている。バイオマーカーに関しては、報告されている外部検証は、開発性能や、確立されたリスク因子を超えた増分的な臨床的有用性とは区別される。介入においては、実験的段階にある生物種特異的アプローチや産物指向型アプローチよりも、確立されたH. pylori除菌が優先される。今後の進展には、縦断的な菌株解像度のサンプリング、宿主状態を横断したマッチドバーデン比較、および標的への関与と患者利益の双方を測定する試験が必要である。したがって、ドライバー・パッセンジャー可塑性は、証明された普遍的な順序ではなく、反証可能な枠組みである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1980929",
+    "title": "Improved pathogen and polymicrobial profile detection by targeted next-generation sequencing among intracerebral hemorrhage patients with pulmonary infection",
+    "abstract": "ObjectivePulmonary infection is a common and serious complication in patients with intracerebral hemorrhage (ICH). This study aimed to investigate the pathogen detection yield of tNGS and describe the microbial landscape across different neurological impairment severities in this cohort.MethodsBetween April 17, 2025, and December 31, 2025, 170 patients with ICH complicated by pulmonary infection were prospectively enrolled from the neurosurgical intensive care units of Qingyang People’s Hospital, Gansu Province, China. A total of 189 respiratory specimens were obtained (19 patients contributed two specimens each, which were collected at separate clinical time points and treated as independent observations). Respiratory specimens were analyzed simultaneously using tNGS and conventional microbiological tests (CMTs). Orthogonal validation with mNGS combined with PCR was performed for discordant specimens between CMTs and tNGS. Comparative analyses were performed to assess pathogen detection rates, inter-method concordance, polymicrobial detection patterns, inflammatory biomarker patterns, and pathogen spectrum differences stratified by Glasgow Coma Scale (GCS) scores.ResultstNGS demonstrated a higher pathogen detection rate than CMTs (99.47% vs. 42.86%, p < 0.001). Concordance analysis showed that 42.33% of samples were positive by both tNGS and CMTs. Of the 30 bacterial samples that were CMT-negative/tNGS-positive, 21 were validated positive by supplementary trace-back assays, corresponding to a 70.00% subset-level confirmation rate. For fungal pathogens, tNGS identified 12 positive cases that were negative by CMTs, yielding a 41.67% subset-level confirmation rate. Polymicrobial detection was identified in 72.49% of specimens by tNGS, markedly exceeding CMTs. No significant differences in inflammatory biomarkers were observed between single and polymicrobial detection. Patients with severe neurological impairment (GCS ≤ 8) exhibited a higher bacterial detection rate than those with mild-to-moderate impairment (GCS ≥ 9) (93.2% vs. 37.0%, p < 0.001). Resistance gene–phenotype concordance was heterogeneous in a limited subset of isolates.ConclusiontNGS markedly improves pathogen detection yield and enables comprehensive characterization of polymicrobial profiles in ICH patients with pulmonary infection, particularly in those with severe neurological deficits. Fungal signals require cautious clinical interpretation given the low subset-level confirmation rate. These findings support the adjunctive role of tNGS in pathogen-guided antimicrobial management for this high-risk neuro-ICU population.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1980929",
+    "date": "2026-12-11",
+    "authors": "XiaoWei Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1980929",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6558,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1980929"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bdaba9588f76fa93488ad49ab993127061e4cbbe79fc438d5c7e8ac319eb47f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e8d456c845aed423076e5e9807af23db07854bdf49d6df0636e762fa3bacedb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肺感染症を伴う脳内出血患者における標的型次世代シーケンシングによる病原体および多菌叢プロファイル検出の向上",
+    "abstract_ja": "目的肺感染症は、脳内出血（ICH）患者において一般的かつ重篤な合併症である。本研究では、tNGSによる病原体検出率を調査し、本コホートにおける異なる神経学的障害の重症度別の微生物学的状況を明らかにすることを目的とした。方法2025年4月17日から2025年12月31日の間に、中国甘粛省の青陽人民病院の脳神経外科集中治療室より、肺感染症を合併したICH患者170例を前向きに登録した。計189検体の呼吸器検体を採取した（19例が2検体ずつ提供し、これらは別々の臨床時点で採取され、独立した観察値として扱った）。呼吸器検体は、tNGSおよび従来の微生物学的検査（CMT）を用いて同時に解析した。CMTとtNGSの結果が一致しない検体については、mNGSとPCRを組み合わせた直交検証を行った。病原体検出率、手法間の一致度、多菌種検出パターン、炎症性バイオマーカーパターン、およびグラスゴー・コーマ・スケール（GCS）スコアで層別化した病原体スペクトラムの差異を評価するため、比較解析を実施した。結果tNGSはCMTよりも高い病原体検出率を示した（99.47% vs. 42.86%, p < 0.001）。一致度解析の結果、検体の42.33%がtNGSとCMTの両方で陽性であった。CMT陰性/tNGS陽性であった30検体の細菌検体のうち、21検体が補足的なトレースバックアッセイによって陽性と検証され、サブセットレベルの確定率は70.00%であった。真菌性病原体については、tNGSによりCMTで陰性であった陽性例が12例同定され、サブセットレベルの確定率は41.67%であった。多菌種検出はtNGSにより検体の72.49%で認められ、CMTを大幅に上回った。単一菌種検出と多菌種検出の間で、炎症性バイオマーカーに有意な差は認められなかった。重度の神経学的障害（GCS ≤ 8）を有する患者は、軽度から中等度の障害（GCS ≥ 9）を有する患者よりも細菌検出率が高かった（93.2% vs. 37.0%, p < 0.001）。耐性遺伝子と表現型の一致度は、限られた分離株のサブセットにおいて不均一であった。結論tNGSは、肺感染症を伴うICH患者、特に重度の神経学的欠損を有する患者において、病原体検出率を著しく向上させ、多菌種プロファイルの包括的な特性評価を可能にする。真菌シグナルは、サブセットレベルの確定率が低いため、慎重な臨床的解釈が必要である。これらの知見は、本高リスク神経ICU患者群における病原体ガイド下抗菌薬管理において、tNGSが補助的な役割を果たすことを支持するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2010958",
+    "title": "Duck-associated Cyathocotyle caecumalis: biology and transmission ecology with perspectives on pathogenicity and future research",
+    "abstract": "Cyathocotyle caecumalis is a cyathocotylid digenean associated with duck cecum enlargement and necrosis syndrome (DCENS), primarily affecting grazing ducks in rice-growing regions of southern China. Since its description in 2011, studies have documented its adult morphology, experimental infectivity, complete life cycle, epidemiology, preliminary genetic differentiation, and field control measures. Experimental work has identified the freshwater snail Parafossarulus striatulus as the first intermediate host, the loach Misgurnus anguillicaudatus as the second intermediate host, and domestic ducks as definitive hosts. Disease occurrence is closely associated with grazing systems and seasonal changes in rice-field environments, reflecting ecological interactions among freshwater snails, fish, agricultural wetlands, and waterfowl. Published records of natural infection and associated disease have so far been largely confined to China, with no confirmed reports from elsewhere in the literature considered here. This review brings together research on the taxonomy, morphology, life cycle, transmission ecology, pathogenicity, diagnosis, and control of C. caecumalis and compares it with the better-studied waterfowl pathogen Cyathocotyle bushiensis. The synthesis emphasizes the ecological basis of duck cyathocotyliasis and identifies priorities for molecular characterization, host-range surveys, quantitative investigation of pathogenesis, surveillance, and sustainable control.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2010958",
+    "date": "2026-12-11",
+    "authors": "Min Zheng",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2010958",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6559,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2010958"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ddcd7c129588e4ffb41339e4b3acd8427cec64fcc4d96c143caca9e65313cce2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e0d68be38a475360aebfb854ecc1808ee00f3a98ccf3d5e2e6850c9dc5a702c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カモ類に関連する Cyathocotyle caecumalis：生物学および伝播生態学、病原性に関する展望と今後の研究",
+    "abstract_ja": "Cyathocotyle caecumalisは、アヒル盲腸肥大壊死症候群（DCENS）に関連するシアトコティレ科の二生類であり、主に中国南部の稲作地域における採餌アヒルに影響を及ぼす。2011年の記載以来、本種の成虫形態、実験的感染性、完全な生活環、疫学、予備的な遺伝的分化、および野外防除策に関する研究が報告されてきた。実験的研究により、淡水巻貝のParafossarulus striatulusが第一中間宿主、ドジョウのMisgurnus anguillicaudatusが第二中間宿主、そして家禽アヒルが終宿主であることが特定されている。本疾患の発生は採餌システムや水田環境の季節的変化と密接に関連しており、淡水巻貝、魚類、農業湿地、および水鳥間の生態学的相互作用を反映している。自然感染および関連疾患に関する既報はこれまで主に中国国内に限定されており、本稿で検討する文献において他地域からの確定報告はない。本総説では、C. caecumalisの分類学、形態、生活環、伝播生態、病原性、診断、および防除に関する研究をまとめ、より詳細に研究されている水鳥病原体であるCyathocotyle bushiensisと比較する。本総括では、アヒルシアトコティレ症の生態学的基盤を強調し、分子特性解析、宿主範囲調査、病態形成の定量的調査、サーベイランス、および持続可能な防除における優先事項を明らかにする。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2035230",
+    "title": "Isolation, characterization and in vitro evaluation process of phosphate-solubilizing microorganisms associated with potato-based cropping systems for sustainable phosphorus management",
+    "abstract": "Phosphorus (P) is a vital macronutrient often limiting crop yields because most soil phosphorus is in insoluble forms unavailable to plants. This research focused on isolating, characterizing, and testing native phosphate- solubilising bacteria (PSB) from various agroecological zones to boost phosphorus availability and soil health in the potato rhizosphere. From 390 bacterial isolates, we selected the five most effective strains based on their phosphate solubilization index (PSI) and quantitative solubilization tests. Bacillus subtilis PSB 61 had the highest PSI (4.0), while Bacillus thuringiensis Kufri PSB 17 showed the greatest phosphate solubilization (679.05 ppm). A multi-strain microbial consortium showed a strong synergistic effect, reaching the highest soluble phosphorus level (722.88 ppm), which exceeded the performance of individual isolates. HPLC analysis detected organic acids such as succinic, gluconic, citric, and oxalic acids, with succinic acid being the most abundant (18.50 μg/mL). The consortium also produced the highest diversity and quantities of organic acids. Phosphorus fractionation indicated a significant increase (80%–100%) in labile phosphorus, a 15% decrease in recalcitrant phosphorus, and a 4-fold rise in water-extractable phosphorus, pointing to improved phosphorus bioavailability. Additionally, PSB inoculation enhanced hydrolytic enzyme activities, with the consortium showing the highest levels of cellulase (0.92 U), amylase (0.78 U), phytase (0.80 U), and ACC deaminase (2.39 μmol α- KB mg–1⋅h–1⋅), supporting nutrient cycling and stress resilience. Principal component analysis accounted for 97.5% of the total variation, with the Composite Performance Index ranking the consortium highest (0.46), confirming its superior functional performance. Overall, the findings suggest multi-strain PSB consortia are promising eco-friendly biofertilizers that can increase phosphorus availability, enhance soil fertility, and, in the future, promote sustainable potato cultivation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2035230",
+    "date": "2026-12-11",
+    "authors": "Brajesh Singh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2035230",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6560,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2035230"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7b03595af7aca294587376ec01d12c089bcee80096d8acae5abbb11d4ce4d6dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "159845ca966dcdd74b1c0534dffb54e01cfb69bb473ed48266e718e0e5915e60",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "持続可能なリン管理に向けたジャガイモ栽培体系に関連するリン酸可溶化微生物の単離、特性解析およびin vitro評価プロセス",
+    "abstract_ja": "リン（P）は不可欠な多量栄養素であるが、土壌中のリンの大部分は植物が利用できない不溶性形態であるため、しばしば作物収量の制限要因となる。本研究では、ジャガイモの根圏におけるリンの利用能と土壌健全性を向上させるため、さまざまな農生態学的ゾーンから在来のリン酸可溶化細菌（PSB）を単離・特性評価し、試験を行うことに焦点を当てた。390株の細菌分離株の中から、リン酸可溶化指数（PSI）および定量的可溶化試験に基づき、最も効果的な5株を選定した。Bacillus subtilis PSB 61が最高のPSI（4.0）を示し、Bacillus thuringiensis Kufri PSB 17が最大のリン酸可溶化能（679.05 ppm）を示した。多菌株微生物コンソーシアムは強い相乗効果を示し、個々の分離株の性能を上回る最高レベルの可溶性リン濃度（722.88 ppm）に達した。HPLC分析により、コハク酸、グルコン酸、クエン酸、シュウ酸などの有機酸が検出され、中でもコハク酸が最も多く（18.50 μg/mL）認められた。また、このコンソーシアムは有機酸の多様性と量においても最大値を示した。リン分画の結果、不安定性リンの有意な増加（80%–100%）、難分解性リンの15%減少、および水抽出可能リンの4倍の増加が認められ、リンの生体利用能の向上が示唆された。さらに、PSBの接種により加水分解酵素活性が亢進し、コンソーシアムはセルラーゼ（0.92 U）、アミラーゼ（0.78 U）、フィターゼ（0.80 U）、およびACC脱アミノ酵素（2.39 μmol α- KB mg–1⋅h–1⋅）の最高レベルを示し、養分循環とストレス耐性を裏付けた。主成分分析では全変動の97.5%を説明し、複合性能指数（Composite Performance Index）においてコンソーシアムが最高（0.46）となり、その優れた機能的性能が確認された。総じて、これらの知見は、多菌株PSBコンソーシアムがリンの利用能を高め、土壌肥沃度を向上させ、将来的には持続可能なジャガイモ栽培を促進し得る、有望な環境配慮型バイオ肥料であることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2040710",
+    "title": "Microbial adaptation to heavy metal(loid) stress in karst soils: links to biogeochemical cycling and implications for bioremediation",
+    "abstract": "Karst soils are distinctive biogeochemical systems in which carbonate-derived buffering, heterogeneous mineral surfaces, shallow soil profiles, and rapid subsurface connectivity jointly shape metal speciation and microbial exposure. Heavy metal(loid)s can select for metal resistance genes (MRGs), but resistance does not necessarily indicate ecological recovery or successful remediation. This review synthesizes evidence on microbial adaptation to metal stress in karst soils and related metal-contaminated terrestrial systems, focusing on three connected dimensions: resistance mechanisms and their genetic mobility; the coupling of metal transformations with carbon, nitrogen, phosphorus, sulfur, and iron cycling; and the contribution of multi-omics to mechanism-based bioremediation. Microbes respond through regulated uptake and efflux, intracellular sequestration, enzymatic transformation, extracellular polymeric substances, biofilm formation, oxidative-stress management, and community-level resource exchange. These processes may alter metal mobility while simultaneously changing microbial carbon-use breadth, enzyme activity, nutrient turnover, and the stability of soil organic matter. Recent karst studies indicate that bioavailable metal mixtures can be more informative than total concentrations for diagnosing microbial functional vulnerability, while broader soil evidence shows that metal effects on carbon storage are context dependent and may reflect inhibited decomposition rather than improved ecosystem function. Metagenomics and genome-resolved approaches can identify MRGs and biogeochemical pathways; transcriptomics, proteomics, metabolomics, and metal speciation measurements are needed to establish whether these pathways are active and consequential in situ. We propose an integrated framework linking exposure, gene carriage, gene expression, metabolic activity, element fluxes, and ecological outcomes. For karst landscapes, effective remediation should be evaluated not only by metal immobilization or plant uptake, but also by downstream transport risk, nutrient-cycle recovery, resistome co-selection, and the long-term stability of remediation products.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2040710",
+    "date": "2026-12-11",
+    "authors": "Song Guo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040710",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "metagenom",
+        "metagenomics",
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6561,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2040710"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2419eb256d3164bf5add18ad1e4f422b0667ca20f96d83f1e9853c7c4fa35087",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c8d10f3aaaf54d2420d29b6e848a8a7e3f79fb6e627998257fce796457b9196f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:49:32.074990+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カルスト土壌における重金属（類）ストレスへの微生物の適応：生物地球化学的循環との関連およびバイオレメディエーションへの示唆",
+    "abstract_ja": "カルスト土壌は、炭酸塩由来の緩衝作用、不均質な鉱物表面、浅い土壌断面、および迅速な地下連通性が相まって、金属の化学種分化と微生物の曝露を形作る特徴的な生物地球化学的システムである。重金属（様物質）は金属耐性遺伝子（MRG）を選抜し得るが、耐性が必ずしも生態学的な回復や修復の成功を示すわけではない。本総説では、カルスト土壌および関連する金属汚染陸域システムにおける金属ストレスへの微生物適応に関するエビデンスを、耐性機構とその遺伝的流動性、金属変換と炭素・窒素・リン・硫黄・鉄の循環との連関、および機構ベースのバイオレメディエーションへのマルチオミクスの寄与という、相互に関連する3つの次元に焦点を当てて統合的に提示する。微生物は、調節された取り込みと排出、細胞内隔離、酵素的変換、細胞外高分子物質、バイオフィルム形成、酸化ストレス管理、および群集レベルの資源交換を通じて応答する。これらのプロセスは、金属の移動性を変化させると同時に、微生物の炭素利用幅、酵素活性、栄養塩のターンオーバー、および土壌有機物の安定性を変化させる可能性がある。近年のカルスト研究では、微生物の機能的脆弱性を診断する上で、利用可能な金属混合物が総濃度よりも有用な情報となり得ることが示されている。一方で、より広範な土壌データからは、炭素貯蔵に対する金属の影響は文脈に依存し、生態系機能の向上ではなく分解の阻害を反映している可能性があることが示されている。メタゲノミクスおよびゲノム解像度アプローチにより、MRGや生物地球化学的経路を同定できる。これらの経路がin situで活性を持ち、かつ有意であるかどうかを確立するには、トランスクリプトミクス、プロテオミクス、メタボロミクス、および金属化学種分化の測定が必要である。我々は、曝露、遺伝子担持、遺伝子発現、代謝活性、元素フラックス、および生態学的成果を結びつける統合的な枠組みを提案する。カルスト景観においては、効果的な修復を、金属の固定化や植物による取り込みだけでなく、下流の輸送リスク、栄養塩循環の回復、レジストームの共選択、および修復産物の長期安定性によっても評価すべきである。"
   }
 ]
