@@ -393051,5 +393051,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "臨床表現型と腸内細菌叢に基づく急性冠症候群の長期リスク層別化のための予後予測モデルの構築",
     "abstract_ja": "急性冠症候群（ACS）患者における長期予後は個人差が大きく、寿命や生活の質に深刻な影響を及ぼす。腸内細菌叢は宿主の代謝や免疫に関与しているが、ACSにおける予後的価値は依然として不明である。健常対照群（HC）61例とACS患者46例（GRACEリスクスコアによりサブグループに分類）からなるコホートを登録し、5年間の追跡予後評価を行った。初回便検体を用いてメタゲノムシーケンシングを実施し、多次元解析を用いて「微生物叢－パスウェイ－臨床リスク」軸に沿った関連シフトを特性評価した。さらに、特徴量の次元削減にLASSO回帰を適用し、ランダムフォレストアルゴリズムと組み合わせて5年間の予後モデルを構築し、交差検証および最適カットオフ値解析によりモデルの有効性を評価した。健常対照群（HC）と比較して、ACS患者では腸内微生物のα多様性の有意な減少（Shannon指数、p < 0.001）と、β多様性の顕著な空間的分離（PERMANOVA、p < 0.001）が認められた。分類学的には、ACS群においてSCFA産生菌（例：Faecalibacterium prausnitzii）の減少と、日和見病原体（例：Klebsiella pneumoniaeおよびEscherichia coli）の増加が認められた。特筆すべき点として、これらの病原体の相対存在量はGRACEスコアと正の相関を示した（p < 0.001）。機能的には、高リスクサブグループにおいて、炎症促進性と推測される機能パスウェイ、特にリポ多糖（LPS）生合成および細菌分泌系が有意に亢進していた（p < 0.05）。さらに、臨床リスクと正の関連を示すパスウェイの存在量は、GRACEスコアと正の線形相関を示した（R = 0.483, p = 1.19e-03）。臨床的リスクレベルと主要な予測微生物特徴量（例：Bifidobacterium longum、Bifidobacterium bifidum、Collinsella masaakensis）を統合した混合予後モデルは、5年間の有害事象予測においてAUC 0.90（95% CI: 0.68–1.00）を達成し、最適確率カットオフ値47.0%における感度は93.3%、特異度は94.4%であった。腸内マイクロバイオームの構造的ディスバイオーシスおよび機能的特徴は、ACSの臨床的重症度と密接に関連している。「微生物種の特性と臨床表現型」を統合した予後モデルは、ACS患者における長期的な不良予後のリスク層別評価において高い有用性を示した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1957343",
+    "title": "Remodeling of the gut microbiota and microbial metabolites under cold-related conditions: adaptation, dysbiosis, and targeted temperature management",
+    "abstract": "Low temperature is an important environmental and clinical factor that can reshape the composition and function of the gut microbiota. Yet the available evidence on cold-related microbial changes remains inconsistent, and it does not point to a single, uniform pattern of remodeling. One reason for this inconsistency is that biologically distinct situations are often discussed together, including adaptive cold exposure, pathological cold stress, and targeted temperature management (TTM), a clinically regulated temperature-control strategy. In this review, we synthesize evidence from thermal physiology, gut microbiota research, host metabolism, and critical care medicine, and use this evidence to develop a context-dependent framework for interpreting cold-associated gut microbiota remodeling. During adaptive cold exposure, microbial changes may support thermogenesis and energy acquisition through short-chain fatty acid and bile acid signaling. By contrast, when cold exposure exceeds the host’s compensatory capacity, pathological cold stress may impair intestinal barrier integrity, reduce microbial diversity, and promote endotoxemia and distant organ risk. TTM differs from environmental cold exposure and accidental hypothermia because target temperature, duration, sedation, anti-shivering measures, and rewarming are clinically regulated. Microbial changes during TTM may therefore reflect the combined effects of temperature modulation, underlying disease, intensive care interventions, and recovery dynamics. From this perspective, cold-related gut microbiota remodeling is best interpreted through functional outcomes rather than isolated taxonomic shifts. Future work should combine standardized cold models, multi-omics approaches, causal validation, and clinical cohorts to inform microbiota-targeted strategies for cold-related disorders and TTM-related care.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1957343",
+    "date": "2026-12-11",
+    "authors": "Ziren Tang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1957343",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6567,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1957343"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4ba88c754be8d7ba47390cc3f536d418ff7cfba5ec9636aa2bceb68a2cd9bb24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a78f037815911895d4adefc11634422a0e8ff28eb10552ec99738cc0588b0cd9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "寒冷条件下における腸内細菌叢および微生物代謝物のリモデリング：適応、ディスバイオーシス、および標的温度管理",
+    "abstract_ja": "低温は、腸内細菌叢の組成と機能を変容させ得る重要な環境的・臨床的要因である。しかし、寒冷に関連する微生物学的変化に関する既存のエビデンスは依然として一貫性を欠いており、単一の統一的なリモデリングパターンを示すものではない。こうした一貫性のなさの一因は、適応的な寒冷曝露、病理学的な寒冷ストレス、および臨床的に調節される温度制御戦略である標的温度管理（TTM）など、生物学的に異なる状況がしばしば一括して論じられていることにある。本総説では、熱生理学、腸内細菌叢研究、宿主代謝、および集中治療医学からのエビデンスを統合し、これらの知見を用いて、寒冷に関連する腸内細菌叢のリモデリングを解釈するための文脈依存的な枠組みを構築する。適応的な寒冷曝露下では、微生物学的変化が短鎖脂肪酸および胆汁酸シグナル伝達を介して、熱産生とエネルギー獲得を支える可能性がある。対照的に、寒冷曝露が宿主の代償能を超える場合、病理学的な寒冷ストレスは腸管バリアの完全性を損ない、微生物多様性を低下させ、エンドトキシン血症や遠隔臓器へのリスクを助長することがある。TTMが環境的な寒冷曝露や偶発的な低体温症と異なるのは、標的温度、持続時間、鎮静、抗震戦措置、および再加温が臨床的に調節されている点にある。したがって、TTM中の微生物学的変化は、温度調節、基礎疾患、集中治療介入、および回復動態の複合的な影響を反映している可能性がある。この観点から、寒冷に関連する腸内細菌叢のリモデリングは、単独の分類学的変化ではなく、機能的転帰を通じて解釈するのが最適である。今後の研究では、標準化された寒冷モデル、マルチオミクスアプローチ、因果検証、および臨床コホートを組み合わせ、寒冷関連疾患およびTTM関連ケアのための腸内細菌叢を標的とした戦略に役立てるべきである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1975109",
+    "title": "The skin virome in inflammatory skin diseases: microbiome interactions, host immune responses, and therapeutic perspectives",
+    "abstract": "The skin virome is an integral component of the skin microbiome and comprises bacteriophages, eukaryotic viruses, and endogenous retroviruses (ERVs). Unlike exogenous viruses, ERVs are host-integrated sequences, and their potential roles in mediating host-microbiome interactions and modulating immunity make them an important focus of this review. Growing evidence indicates that the skin virome contributes to skin homeostasis by modulating the skin microbiome and host responses, and disruption of this homeostasis has been associated with various inflammatory skin diseases, including psoriasis, atopic dermatitis (AD), hidradenitis suppurativa (HS), and acne. These observations suggest that the skin virome may play a wider role in the pathogenesis of skin diseases than is currently recognized. However, its specific contributions remain incompletely understood. Bacteriophages may influence disease-associated inflammation by altering bacterial community structure and host–microbe interactions, whereas dysregulated ERV expression may contribute to inflammatory responses through pathways such as cyclic GMP–AMP synthase (cGAS)–stimulator of interferon genes (STING) signaling. Beyond their potential contributions to disease development, phages also represent promising candidates for the treatment of inflammatory skin diseases. However, several challenges must be addressed before phage therapy can be translated into clinical practice, including limited standardization, safety concerns, and a lack of mechanistic validation. In this review, we summarize current evidence on virome alterations in major inflammatory skin diseases and examine the interactions among the skin virome, skin microbiome, and host immune system. We then discuss the potential mechanisms underlying these interactions, with particular attention to phage-mediated regulation of bacterial communities and ERV-associated immune signaling pathways. We further discuss emerging virome-based therapeutic strategies and key research challenges, including viral dark matter, the limited characterization of RNA viruses, insufficient causal evidence, and barriers to clinical translation. Understanding the skin virome–microbiome–host axis may provide new insights into the pathogenesis of inflammatory skin disease and inform the development of microbiome-targeted therapeutic strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1975109",
+    "date": "2026-12-11",
+    "authors": "Wen Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1975109",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "microbe",
+        "microbiome",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6568,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.1975109"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0fdc0f5e14a267f8a2f9302f0f53031901436cdde61ef1f9c582d8f535a7b476",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e868f30f44225b29211fc9004ca6f58b26d62b35a8aca4a5f47bedbf8832ecbb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炎症性皮膚疾患における皮膚ウイルス叢：マイクロバイオーム相互作用、宿主免疫応答、および治療的展望",
+    "abstract_ja": "皮膚バイロームは皮膚マイクロバイオームの不可欠な構成要素であり、バクテリオファージ、真核生物ウイルス、および内因性レトロウイルス（ERV）から構成される。外来性ウイルスとは異なり、ERVは宿主に組み込まれた配列であり、宿主とマイクロバイオームの相互作用の媒介や免疫調節における潜在的な役割から、本総説において重要な焦点となっている。皮膚バイロームが皮膚マイクロバイオームと宿主応答を調節することで皮膚の恒常性に寄与しており、この恒常性の破綻が乾癬、アトピー性皮膚炎（AD）、化膿性汗腺炎（HS）、および痤瘡を含む様々な炎症性皮膚疾患に関連していることを示す証拠が増えつつある。これらの知見は、皮膚バイロームが皮膚疾患の病態形成において、現在認識されているよりも広範な役割を果たしている可能性を示唆している。しかし、その具体的な寄与については依然として十分に解明されていない。バクテリオファージは、細菌群集構造や宿主－微生物間相互作用を変化させることで疾患関連炎症に影響を及ぼす可能性があり、一方で、調節不全に陥ったERVの発現は、環状GMP-AMP合成酵素（cGAS）－インターフェロン遺伝子刺激因子（STING）シグナル伝達などの経路を通じて炎症反応に寄与する可能性がある。疾患発症への潜在的な寄与に加え、ファージは炎症性皮膚疾患の治療における有望な候補でもある。しかし、ファージ療法を臨床現場に導入するには、標準化の不足、安全性への懸念、および機序的検証の欠如など、いくつかの課題に対処する必要がある。本総説では、主要な炎症性皮膚疾患におけるバイロームの変化に関する現在のエビデンスをまとめ、皮膚バイローム、皮膚マイクロバイオーム、および宿主免疫系の相互作用について検討する。次いで、これらの相互作用の根底にある潜在的な機序について、特にファージを介した細菌群集の調節およびERV関連免疫シグナル伝達経路に着目して論じる。さらに、ウイルスダークマター、RNAウイルスの特性解析の不足、不十分な因果的根拠、および臨床応用への障壁など、新たに登場しつつあるバイロームベースの治療戦略と主要な研究課題について論じる。皮膚バイローム－マイクロバイオーム－宿主軸を理解することは、炎症性皮膚疾患の病態形成に関する新たな知見をもたらし、マイクロバイオームを標的とした治療戦略の開発に寄与する可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025809",
+    "title": "Donor–recipient microbiome compatibility predicts early response to fecal microbiota transplantation in functional constipation",
+    "abstract": "BackgroundFecal microbiota transplantation (FMT) is increasingly explored for functional constipation, yet clinical response varies markedly and cannot be explained by donor characteristics alone. We investigated whether pretreatment recipient ecology and pair-specific donor–recipient microbiome relationships define response and improve prediction before treatment.MethodsWe assembled a derivation cohort of 438 patients treated with FMT from 15 donors and a prospective validation cohort of 76 patients treated by five previously unseen donors. Recipient microbiomes were positioned within a fixed ecological reference space constructed from 2,008 healthy individuals. We quantified recipient ecological state, donor microbiome characteristics, and three pair-specific matching features capturing compositional similarity and ecological complementarity. Nine machine-learning algorithms were evaluated using donor-grouped nested cross-validation, preventing donor overlap between training and held-out folds. Four cumulative feature-block models were then used to quantify the incremental predictive value of clinical, laboratory, individual microbiome, and donor–recipient matching information. The final model was applied to the prospective cohort without refitting or recalibration.ResultsResponders entered treatment with a more diverse microbiome and a community structure closer to the healthy-reference distribution. Donor microbiomes were highly individualized and longitudinally stable, but donor-level ecological features showed limited associations with outcome. At the donor–recipient pair level, response was associated with lower donor–recipient dimension-normalized logratio distance and weighted UniFrac distance, together with a higher candidate donor-novel ASV fraction. Adding recipient and donor microbiome features increased AUROC from 0.684 to 0.779, while incorporating pair-specific matching features further increased AUROC to 0.903. A similar increase was observed prospectively, with AUROC rising from 0.727 to 0.871 after matching features were added. Model performance remained stable after sequential exclusion of individual donors.ConclusionOur findings indicate that early FMT response in functional constipation is associated with the ecological relationship between donor and recipient, in addition to the recipient’s baseline ecological state. Donor–recipient compatibility provided additional predictive information beyond individual characteristics in the studied cohorts; whether model-guided donor selection improves clinical outcomes remains to be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025809",
+    "date": "2026-12-11",
+    "authors": "Hao Zhu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025809",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6569,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025809"
+    ],
+    "translation": {
+      "title": {
+        "hash": "654962f44ca1ce36f6203e1ed0e86c874ca16976a720e32e593b613e09d617a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "53ae4ab2b313b979ac7064d004a43b560e013b78562da09309fd792f68c28a4e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ドナー・レシピエント間のマイクロバイオーム適合性は、機能性便秘における糞便微生物移植への初期反応を予測する",
+    "abstract_ja": "背景 便微生物移植（FMT）は、機能性便秘症に対してますます検討されているが、臨床反応には著しいばらつきがあり、ドナーの特性のみでは説明できない。本研究では、治療前のレシピエントの生態学的特性およびペア固有のドナー・レシピエント間マイクロバイオーム関係が、反応を規定し、治療前の予測精度を向上させるかどうかを検証した。方法 15名のドナーからFMT治療を受けた患者438名からなる導出コホートと、これまで未接触であった5名のドナーから治療を受けた患者76名からなる前向き検証コホートを構築した。レシピエントのマイクロバイオームは、2,008名の健常者から構築した固定の生態学的参照空間内に配置した。レシピエントの生態学的状態、ドナーのマイクロバイオーム特性、および組成の類似性と生態学的相補性を捉える3つのペア固有のマッチング特徴量を定量化した。学習群とホールドアウト群の間でドナーの重複を防ぐドナーグループ別入れ子交差検証を用いて、9種類の機械学習アルゴリズムを評価した。その後、4つの累積特徴量ブロックモデルを用いて、臨床情報、検査データ、個々のマイクロバイオーム、およびドナー・レシピエント間のマッチング情報の増分予測価値を定量化した。最終的なモデルは、再適合や再較正を行うことなく前向きコホートに適用した。結果 反応を示した患者は、より多様なマイクロバイオームと、健常者参照分布に近いコミュニティ構造を有して治療を開始した。ドナーのマイクロバイオームは高度に個別化されており、経時的に安定していたが、ドナーレベルの生態学的特徴とアウトカムとの関連は限定的であった。ドナー・レシピエントペアレベルでは、反応はドナー・レシピエント間の次元正規化logratio距離および重み付きUniFrac距離の短さと、候補ドナーにおける新規ASV分率の高さと関連していた。レシピエントおよびドナーのマイクロバイオーム特徴量を追加すると、AUROCは0.684から0.779に上昇し、ペア固有のマッチング特徴量を組み込むことでさらに0.903まで上昇した。前向き解析においても同様の上昇が認められ、マッチング特徴量の追加後にAUROCは0.727から0.871に上昇した。個々のドナーを順次除外した後も、モデルの性能は安定していた。結論 本研究の知見は、機能性便秘症における早期のFMT反応が、レシピエントのベースラインの生態学的状態に加え、ドナーとレシピエント間の生態学的関係に関連していることを示している。検討したコホートにおいて、ドナー・レシピエント間の適合性は、個々の特性を超えた追加的な予測情報を提供した。モデル誘導型のドナー選択が臨床アウトカムを改善するかどうかは、今後検証される必要がある。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772455",
+    "title": "AVN-944 combined with mindeudesivir attenuates human metapneumovirus infection in vitro",
+    "abstract": "Human metapneumovirus (hMPV) remains an important respiratory pathogen with limited virus-specific therapeutic options. We evaluated AVN-944 (AVN), an inhibitor of inosine monophosphate dehydrogenase, combined with the viral RNA-polymerase-directed antiviral mindeudesivir (MIN) in human retinal pigment epithelial (RPE) cells and retinal organoids (hROs). The single agents and the vidofludimus (VID)-MIN combination were included for comparison. AVN-MIN reduced hMPV infection in both models. Bliss excess was larger for AVN-MIN than for VID-MIN. Transfer of supernatants from AVN-MIN-treated RPE cultures was associated with lower hMPV infection in recipient cells. Adding MIN to AVN attenuated interferon-related and inflammatory transcriptional signatures. AVN-MIN was associated with changes in extracellular central-carbon metabolites. These findings support further evaluation of AVN-MIN against hMPV in preclinical and clinical studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772455",
+    "date": "2026-12-10",
+    "authors": "Ravlo, E., Schjolberg, J.-O., Ianevski, A., Lysvand, H., Vaananen, J. T., Ahlnas, T., Nieminen, A. I., Makela, A. M., Bjoras, M., Kainov, D. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772455v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6615,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772455"
+    ],
+    "translation": {
+      "title": {
+        "hash": "41921d5017129f22f22bfbf702aa698dd3747404c978892496f2fcb7baac7434",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "61ff08c1f17e1b0ca3acf04c80e855c7800eb02ac966e19f73c86b050c432e29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T09:56:36.419570+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AVN-944とミンデウデシビルの併用は、in vitroにおいてヒトメタニューモウイルス感染を減弱させる。",
+    "abstract_ja": "ヒトメタニューモウイルス（hMPV）は、ウイルス特異的な治療選択肢が限られている重要な呼吸器病原体である。我々は、イノシン一リン酸脱水素酵素阻害剤であるAVN-944（AVN）と、ウイルスRNAポリメラーゼ指向性抗ウイルス薬ミンデウデシビル（MIN）の併用療法について、ヒト網膜色素上皮（RPE）細胞および網膜オルガノイド（hROs）を用いて評価した。比較のため、単剤およびビドフルディムス（VID）-MIN併用療法を含めた。AVN-MINは、両モデルにおいてhMPV感染を減少させた。Bliss過剰量は、VID-MINよりもAVN-MINで大きかった。AVN-MIN処理したRPE培養液からの上清の移入は、レシピエント細胞におけるhMPV感染の減少と関連していた。AVNにMINを添加すると、インターフェロン関連および炎症性の転写シグネチャーが減弱した。AVN-MINは、細胞外中心炭素代謝物の変化と関連していた。これらの知見は、前臨床および臨床試験におけるhMPVに対するAVN-MINのさらなる評価を支持するものである。"
   }
 ]
