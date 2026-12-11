@@ -393614,5 +393614,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "抗生物質耐性菌を標的とする溶菌性バクテリオファージの未開拓リザーバーとしてのシナノプティックハエ",
     "abstract_ja": "院内感染性ハエは薬剤耐性菌の既知の媒介者であるが、それらに付随するバクテリオファージについてはほとんど解明されていない。本研究では、ナイジェリアの病院で採集された1,819匹のハエに関連する広範なバクテリオファージの多様性を明らかにした。グラム陰性病原体を標的とする144種のファージを回収し、13科34属、100種以上の推定新種にわたる138個の固有のゲノムを同定した。比較ゲノミクスにより、確立されたウイルス系統内に相当な遺伝的多様性が存在することが明らかになった一方、ゲノム学的証拠は、主に強毒な生活様式であることを支持した。ファージの感染性は主に細菌種によって規定されていたが、国際的に拡散しているEscherichia coli、Enterobacter spp.、Klebsiella pneumoniae、およびPseudomonas aeruginosaの高リスククローンを含む、遺伝的に異なる多剤耐性系統にわたっていた。定量的感染性評価のために選定したファージと宿主の組み合わせの80.7%において、生産的な感染が確認された。本研究の知見は、院内感染性ハエが生存可能で機能的に多様なバクテリオファージの見落とされていたリザーバーであることを示しており、昆虫に関連するウイルス生態学を、臨床的に重要な病原体を標的とする抗菌薬の発見へと結びつけ、薬剤耐性への対処に向けた機会を拡大するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772242",
+    "title": "Open and stalled structures of a Type IV secretion system reveal a mechanism for effector translocation",
+    "abstract": "Type IV secretion systems (T4SSs) are large macromolecular complexes that mediate virulence and horizontal gene transfer in many bacterial pathogens, yet the structural basis of substrate translocation remains unresolved. Here, we developed a system to activate effector secretion by the Legionella pneumophila T4SS without host internalisation, enabling direct visualisation of the secretion apparatus in its active state. Combining biochemistry, in situ cryo-electron tomography (cryo-ET), subtomogram averaging (STA), and molecular dynamics simulations, we reveal structural rearrangements of the T4SS during active translocation. Activation of the T4SS induces coordinated conformational changes throughout the complex, including a backward tilt of the dome arches, a downward tilt of the outer membrane complex, opening of a 4-nm outer membrane pore, and lateral contraction of the periplasmic ring lumen coupled to displacement of the IcmX central plug. To obtain further insights into the translocation mechanism and structural intermediates, we stalled secretion using a poison-domain-containing effector, revealing a possible tripartite (DotO, DotB, and DotL) ATPase assembly. This structure indicates that the ATPase complex adopts a dynamic three-layered stack arrangement, coordinating substrate recruitment and translocation. Together, our findings define a structural mechanism of T4SS activation and effector delivery, providing a mechanistic framework for a conserved secretion strategy used by several bacterial pathogens.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772242",
+    "date": "2026-12-10",
+    "authors": "Shepherd, D. C., Mudaliyar, M., Johnson, M. D., Nayak, A., Kitao, T., Mondal, J., Ghosal, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772242v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6620,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772242"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f18faa20c6fb07196be6cdb328d067fecfc13747f3c825ca8d304e42b9c1e1fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c7a99ef0582713598ca6c2c7f3ecf017aed39fdeb5fe65046803b3c9c86740d3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "IV型分泌系の開放型および停滞型構造が示すエフェクター輸送機構",
+    "abstract_ja": "IV型分泌システム（T4SS）は、多くの細菌性病原体において病原性および水平遺伝子伝達を媒介する大規模な高分子複合体であるが、基質輸送の構造的基盤は依然として解明されていない。本研究では、Legionella pneumophila T4SSによるエフェクター分泌を宿主内への取り込みを伴わずに活性化させるシステムを開発し、活性状態にある分泌装置の直接的な可視化を可能にした。生化学、in situクライオ電子トモグラフィー（cryo-ET）、サブトモグラム平均化（STA）、および分子動力学シミュレーションを組み合わせることで、活性輸送過程におけるT4SSの構造的再編成を明らかにした。T4SSの活性化は、ドームアーチの後方への傾斜、外膜複合体の下方への傾斜、4 nmの外膜孔の開口、およびIcmX中央プラグの変位に伴うペリプラズムリング内腔の側方収縮など、複合体全体にわたる協調的な立体構造変化を誘発する。輸送機構および構造中間体に関するさらなる知見を得るため、毒物ドメインを含むエフェクターを用いて分泌を停止させたところ、三成分（DotO、DotB、およびDotL）からなるATPaseアセンブリの可能性が明らかになった。この構造は、ATPase複合体が動的な3層積層配置をとり、基質の動員と輸送を協調させていることを示している。以上の知見を総合すると、T4SSの活性化およびエフェクター送達の構造的機構が定義され、複数の細菌性病原体が用いる保存された分泌戦略の機構的枠組みが提示された。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772235",
+    "title": "Cryo-electron tomography reveals the molecular anatomy of bacterial conjugative junctions",
+    "abstract": "The rapid spread of antibiotic-resistance genes in bacteria is driven primarily by conjugation, a unidirectional transfer of single-stranded DNA from donor to recipient cells. Despite decades of genetic and biochemical research, the physical framework of the conjugative junction in the DNA transport process has remained elusive. Here we integrated fluorescence imaging, correlative cryo-light microscopy (CLEM) and cryo-electron tomography (cryo-ET) to visualize the architecture of bacterial conjugative junctions in situ at nanometer resolution. Cryo-ET of intact mating pairs revealed tight membrane-membrane junctions and outer membrane fusion events between mating pairs that form a continuous cell-to-cell envelope connection at the conjugation site, suggestive of a direct conduit for DNA transfer across the periplasm. We also identified discrete electron-dense structures, consistent with type IV secretion systems (T4SS), at the conjugative junctions. Sub-tomogram averaging resolved the structure of the active T4SS and its intrinsic structural dynamics during active conjugation. These findings provided the first ultrastructural view of conjugative junctions in their near native state and establish a molecular framework for how T4SS mediate DNA transfer between cells during bacterial conjugation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772235",
+    "date": "2026-12-10",
+    "authors": "Udupa, S., Delgadillo-Guevara, M., Shepherd, D. C., Johnson, M. D., Erhardt, M., Ghosal, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772235v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6621,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.772235"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b7aaf1b990f6bf7aadbce8abbc7b902b7887c78fefe4333282c87317479f6686",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9ebbdd3b6ae9ec7863d4e0aa888c63456100462546408008a023e734fbaf32c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クライオ電子トモグラフィーにより解明する細菌接合部の分子解剖学",
+    "abstract_ja": "細菌における抗生物質耐性遺伝子の急速な拡散は、主に接合、すなわちドナー細胞からレシピエント細胞への一本鎖DNAの単方向伝達によって引き起こされる。数十年にわたる遺伝学的および生化学的研究にもかかわらず、DNA輸送過程における接合接合部の物理的構造は依然として解明されていない。本研究では、蛍光イメージング、相関クライオライト顕微鏡法（CLEM）、およびクライオ電子トモグラフィー（cryo-ET）を統合し、細菌の接合接合部の構造をナノメートル分解能でin situで可視化した。完全な接合対のcryo-ETにより、強固な膜-膜接合部と、接合部位において細胞間連続的な包膜接続を形成する接合対間の外膜融合事象が明らかとなり、ペリプラズムを介したDNA伝達の直接的な経路の存在が示唆された。また、接合接合部において、タイプIV分泌システム（T4SS）に合致する離散的な電子密度の高い構造を同定した。サブトモグラム平均化により、活性型T4SSの構造と、能動的接合におけるその固有の構造動態が解明された。これらの知見は、接合接合部のほぼ天然状態における初の超微細構造的視点を提供するとともに、細菌の接合過程においてT4SSがどのように細胞間DNA伝達を媒介するかという分子基盤を確立するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772505",
+    "title": "Metabolic network structure shapes microbial responses to pulsed resources",
+    "abstract": "The timing of resource supply can alter microbial community composition even when communities have access to the same resource pool. How these responses depend on metabolic network structure remains poorly understood. In the present study, we used a consumer resource model of 100 bacteria and 100 metabolites to examine the joint effects of network connectivity and pulsed resource supply on community biomass and diversity as well as the performance of individual bacteria. We varied the number, temporal spacing and nominal total input of resource pulses across three resource regimes. We quantified bacterial persistence, community biomass, Shannon diversity and temporal variability using post-initialization observations. Subsequently, we used Bayesian multilevel models to relate outcomes to network position and metabolic traits. Representative trajectories suggested greater bacterial persistence at higher connectivity and resource input, whereas more frequent pulses generally reduced temporal variability of total biomass. Associations between pulse number and biomass differed among regimes and connectivity levels. Total degree and mean consumption strength were generally associated with greater bacterial biomass and more repeatable post pulse peaks. However, these associations with network position metrics were less consistent across supply regimes. Differences among the surviving subnetworks illustrate how resource timing can filter a community within a fixed metabolic network. These results identify resource timing and metabolic traits as complementary factors in microbial community assembly. They motivate experimental tests of resource-delivery schedules and highlight the need to consider how the recipient microbiota responds to perturbation when designing microbiota-targeted interventions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772505",
+    "date": "2026-12-10",
+    "authors": "Jansma, J., Landi, P., Hui, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772505v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6622,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.09.772505"
+    ],
+    "translation": {
+      "title": {
+        "hash": "55bcb686e1cc4918a1119fc72dfea3fd8f159f6d02d315af45ad038924daa2a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "28310aca506db1cd14f063db7e57dbc25f4947728751a78ebab2735aba9d8851",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝ネットワーク構造がパルス状資源に対する微生物の応答を規定する",
+    "abstract_ja": "資源供給のタイミングは、たとえ微生物群集が同一の資源プールにアクセスできる場合であっても、群集組成を変化させ得る。こうした応答が代謝ネットワーク構造にどのように依存するかについては、依然として十分に解明されていない。本研究では、100種の細菌と100種類の代謝物からなる消費者資源モデルを用い、ネットワーク接続性とパルス状の資源供給が、群集のバイオマスと多様性、および個々の細菌の性能に及ぼす複合的な影響を検討した。3つの資源レジームにおいて、資源パルスの回数、時間的間隔、および名目上の総投入量を変化させた。初期化後の観測データを用いて、細菌の持続性、群集バイオマス、シャノン多様性、および時間的変動性を定量化した。続いて、ベイズ多層モデルを用いて、得られた結果をネットワーク上の位置および代謝形質と関連付けた。代表的な軌跡からは、接続性と資源投入量が多いほど細菌の持続性が高まる一方で、パルスの頻度が高いほど一般に総バイオマスの時間的変動性が低下することが示唆された。パルス回数とバイオマスの関連性は、レジームや接続性レベルによって異なっていた。総次数および平均消費強度は、一般に細菌バイオマスの増大およびパルス後のピークの再現性の向上と関連していた。しかし、ネットワーク位置指標とのこうした関連性は、供給レジーム間で一貫性に欠けていた。生存したサブネットワーク間の差異は、資源供給のタイミングが、固定された代謝ネットワーク内でいかに群集をフィルタリングし得るかを示している。これらの結果は、資源供給のタイミングと代謝形質が、微生物群集形成における相補的な要因であることを明らかにしている。本研究は、資源供給スケジュールの実験的検証を促すとともに、微生物叢を標的とした介入策を設計する際に、受容微生物叢が摂動にどのように応答するかを考慮する必要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.08.771722",
+    "title": "First detections and genomic characterisation of H5N1 high pathogenicity avian influenza virus clade 2.3.4.4b in New Zealand wildlife",
+    "abstract": "High pathogenicity avian influenza (HPAI) virus H5N1 clade 2.3.4.4b has emerged as a significant threat to wildlife globally and has spread extensively through Antarctica, subantarctic ecosystems, and, more recently, Australia. New Zealand hosts globally important populations of seabirds and other native avifauna considered highly vulnerable to the impacts of HPAI, however, until recently, the country had remained free of H5N1 HPAI. Here, we describe the first three confirmed detections of H5N1 HPAI clade 2.3.4.4b in New Zealand, identified in a subantarctic skua (Stercorarius antarcticus lonnbergi), an Australasian harrier (Circus approximans), and a northern giant petrel (Macronectes halli) from the southern region of the North Island. Infection was confirmed by real-time reverse transcription PCR and viral whole genome sequencing. Near-complete genomes were recovered from the subantarctic skua and Australasian harrier cases, while a partial genome sequence recovered from the northern giant petrel case was sufficient to confirm classification as H5N1 HPAI clade 2.3.4.4b. Phylogenetic analyses placed the New Zealand viruses within the contemporary Southern Ocean lineage of H5N1 HPAI clade 2.3.4.4b viruses, and demonstrated close genetic relationships with recent detections in Australia and Heard Island. There was no genomic evidence of reassortment with endemic avian influenza viruses in New Zealand. These cases represent the first confirmed detections of H5N1 HPAI clade 2.3.4.4b in New Zealand and establish an important genomic baseline for future surveillance activities. Continued wildlife monitoring and rapid genomic characterisation will be critical for understanding transmission pathways, assessing risks to New Zealand's unique native wildlife, and informing ongoing biosecurity preparedness and response efforts.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.771722",
+    "date": "2026-12-10",
+    "authors": "Wilson, A. D., Maday, S. D. M., Bestbier, M., Low, Y. S., Jauregui, R., Gias, E., Powell, R. M., Johnston, H., Little, A. J., Feek, H., Taylor, H. S., Orr, D., Lenting, B., Stanislawek, W. L., Hall, R. J., Steyn, A. W., Chernyavtseva, A., Lee, W. J., Anderson, K., Rose, S., Jolly, M., Geoghegan, J. L., Neave, M. J., Buckle, K., Sokolova, M., McDonald, W., Reed, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771722v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6623,
+    "collected_at": "2026-12-11T09:16:49.783465+00:00",
+    "collected_date": "2026-12-11",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-11",
+    "related_dois": [
+      "10.64898/2026.12.08.771722"
+    ],
+    "translation": {
+      "title": {
+        "hash": "974b02c33360d32235ced49c658f05eb2ea69fa09f10c99ca7f5b12f7c3ba3db",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c1b1cafbef28de75f8e40c6105141dc52cacee1bba5913caa67c97f07ff667e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-11T10:02:31.435413+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ニュージーランドの野生動物におけるH5N1高病原性鳥インフルエンザウイルスクレード2.3.4.4bの初検出およびゲノム特性解析",
+    "abstract_ja": "高病原性鳥インフルエンザ（HPAI）ウイルスH5N1クレード2.3.4.4bは、世界的に野生生物に対する重大な脅威となっており、南極大陸、亜南極生態系、そして近年ではオーストラリアへと広範囲に拡大している。ニュージーランドには、HPAIの影響に対して極めて脆弱とされる海鳥やその他の在来鳥類の世界的に重要な個体群が生息しているが、最近まで同国ではH5N1 HPAIの発生は確認されていなかった。本報では、ニュージーランド北部島の南部地域において、亜南極スコア（Stercorarius antarcticus lonnbergi）、オーストララシアチュウヒ（Circus approximans）、およびキタオオミズナギドリ（Macronectes halli）から検出された、H5N1 HPAIクレード2.3.4.4bの初の3例の確認事例について報告する。感染は、リアルタイム逆転写PCRおよびウイルス全ゲノムシーケンシングによって確認された。亜南極スコアおよびオーストララシアチュウヒの症例からはほぼ完全なゲノムが回収され、キタオオミズナギドリの症例から回収された部分的なゲノム配列は、H5N1 HPAIクレード2.3.4.4bとしての分類を確定させるのに十分であった。系統解析の結果、ニュージーランドのウイルスはH5N1 HPAIクレード2.3.4.4bウイルスの現代的な南氷洋系統に属し、オーストラリアおよびハード島で最近検出されたウイルスと密接な遺伝的関係にあることが示された。ニュージーランドにおいて、風土性鳥インフルエンザウイルスとの再混合を示すゲノム上の証拠は認められなかった。これらの症例は、ニュージーランドにおけるH5N1 HPAIクレード2.3.4.4bの初の確認例であり、今後のサーベイランス活動に向けた重要なゲノムベースラインを確立するものである。継続的な野生生物モニタリングと迅速なゲノム特性解析は、伝播経路の解明、ニュージーランド固有の野生生物に対するリスク評価、および現在進行中のバイオセキュリティ上の備えと対応活動への情報提供において極めて重要となる。"
   }
 ]
