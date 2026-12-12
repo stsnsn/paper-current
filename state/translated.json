@@ -398803,5 +398803,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ひずみ形成プローブと野生型ブロッカーによるハイブリダイゼーション選択性の熱力学的限界の解明と克服",
     "abstract_ja": "抄録DNAハイブリダイゼーションは、自然界およびバイオテクノロジーにおける基礎的な分子認識プロセスである。しかし、マッチした二本鎖とミスマッチ二本鎖の間の有限な自由エネルギー差が、特に単一塩基変異を過剰な野生型バックグラウンドから識別する必要があるリキッドバイオプシーにおいて、希少変異の検出を制限している。本報では、ハイブリダイゼーション選択性を解析・改善するための定量的フレームワークを提案する。我々は、検出系のあらゆるパラメータをDNA固有の特性から明確に分離する「検出限界（Limit of Detection）」の式を提示する。この固有の選択性限界を克服するため、プローブ設計におけるコンフォメーションひずみと、野生型ブロッカー介在性枯渇を統合する。極めて重要な点として、本フレームワークは、これら両戦略が実効識別自由エネルギー（$\\Delta \\Delta G_{\\text{eff}}$）に相加的に寄与することを実証しており、これにより、ひずみ誘発ペナルティ（$\\Delta \\Delta G_{\\text{Strain}}$）を初めて含めた個々の熱力学的寄与の実験的な単離および定量的測定が可能となる。この戦略を臨床的に意義のあるEGFR変異に適用すると21倍の性能向上が得られ、我々のプラットフォームでは0.058%までの変異型DNA検出が可能となった。これらの概念は、ハイブリダイゼーション選択性を理解するための一般的な熱力学的基盤を提供するとともに、多様な診断プラットフォームにわたって単一塩基変異の検出を向上させる転用可能な原理を提示するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981584",
+    "title": "Acellular pertussis vaccines in diverse populations: a review of effectiveness, immunogenicity, and safety.",
+    "abstract": "Pertussis remains an important vaccine-preventable respiratory disease, particularly in young infants. Because of their lower reactogenicity, acellular pertussis vaccines have replaced whole-cell vaccines in many countries and are widely used for infant primary immunization, booster vaccination in children, adolescents and adults, and maternal immunization. However, pertussis resurgence, waning immunity, antigen-deficient circulating strains and limited effects on nasopharyngeal colonization have renewed interest in antigen composition, immune mechanisms and clinical protection. This narrative review synthesizes evidence on acellular pertussis vaccines across different populations, focusing on: clinical protection and waning after infant and childhood vaccination; immunogenicity and safety of adolescent and adult boosters; maternal vaccination and its effects on early infant protection and subsequent immune responses; and product-specific evidence on combination vaccination and coadministration. Rather than attempting an exhaustive comparison of all products and studies, this review highlights representative clinical evidence and distinguish clinical outcomes from immunogenicity and safety endpoints. Current data indicate that pertussis toxin-containing acellular vaccines induce clear antibody responses, and multicomponent formulations broaden antigenic coverage. Three-component or higher acellular vaccines have shown efficacy of approximately 84-85% against typical childhood pertussis, but protection after DTaP wanes over time. DTaP and Tdap are generally well tolerated; most adverse events are mild-to-moderate local or transient systemic reactions. Maternal Tdap improves early infant antibodies but may blunt some subsequent infant responses. Future research should define correlates of protection, evaluate antigen variation, and strengthen evidence on mucosal immunity, coadministration, real-world effectiveness and long-term safety.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981584",
+    "date": "2026-10-30",
+    "authors": "Wang Y, Li S, Zou K, Xuan B, Zhao M, Yuan L, Geng X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032174",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13760834",
+    "pmid": "43032174",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5515,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981584"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9dff66e6554b7479892c9d78fae8b646515ea4e9e71d8309233e3cb2aa735bd7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c4b742ed190a421228b3fa71405a3bdb5d45801688ea3c677463b89754315492",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様な集団における無細胞百日咳ワクチン：有効性、免疫原性および安全性に関する総説",
+    "abstract_ja": "百日咳は、特に乳幼児において、ワクチンで予防可能な重要な呼吸器疾患であり続けている。反応原性が低いため、多くの国で無細胞百日咳ワクチンが全細胞ワクチンに取って代わり、乳児の初回免疫接種、小児・青少年・成人の追加接種、および母体免疫付与に広く用いられている。しかし、百日咳の再流行、免疫の減衰、抗原欠損循環株、および鼻咽頭定着への限定的な効果により、抗原組成、免疫機序、および臨床的保護に対する関心が改めて高まっている。本ナラティブレビューでは、異なる集団における無細胞百日咳ワクチンに関するエビデンスを統合し、以下の点に焦点を当てる：乳児および小児期のワクチン接種後の臨床的保護と免疫の減衰、青少年および成人の追加接種における免疫原性と安全性、母体ワクチン接種とそれが乳児期初期の保護およびその後の免疫応答に及ぼす影響、ならびに混合接種および併用投与に関する製品固有のエビデンス。すべての製品や研究を網羅的に比較しようとするのではなく、本レビューでは代表的な臨床エビデンスを強調し、臨床転帰を免疫原性および安全性のエンドポイントと区別する。現在のデータは、百日咳毒素含有無細胞ワクチンが明確な抗体応答を誘導し、多成分製剤が抗原カバー範囲を広げることを示している。3成分以上の無細胞ワクチンは、典型的な小児期の百日咳に対して約84～85%の有効性を示しているが、DTaP接種後の保護効果は時間の経過とともに減衰する。DTaPおよびTdapは一般に忍容性が良好であり、有害事象の多くは軽度から中等度の局所反応または一過性の全身反応である。母体へのTdap接種は乳児期初期の抗体を増加させるが、その後の乳児の反応の一部を減弱させる可能性がある。今後の研究では、保護の相関因子を定義し、抗原変異を評価し、粘膜免疫、併用投与、実臨床における有効性、および長期安全性に関するエビデンスを強化すべきである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1329",
+    "title": "An m7G cap-free, closed-loop mini-mRNA platform enabled by 5′ conjugation and poly(A) tail modification",
+    "abstract": "AbstractCurrent manufacturing of messenger RNA (mRNA) relies on complex enzymatic processes and a 5′ m7G cap for efficient translation, limiting control over site-specific chemical modification. While effective for producing long protein-coding mRNAs, these workflows complicate the rapid, modular production of sequence-defined mRNAs for personalized cancer vaccines. Here, we report a fully chemically synthesized, minimal mRNA (mini-mRNA) architecture (100–150 nucleotides) that achieves robust protein production without a conventional 5′ m7G cap. Using automated solid-phase synthesis, these mini-mRNAs incorporate a modified poly(A) tail and hydrophobic 5′ conjugates that both tune translation output and serve as a purification handle. Notably, these modified transcripts outperform conventional 5′ m7G capped mRNA controls across multiple human cell lines. Atomic force microscopy reveals that the top-performing mini-mRNAs spontaneously self-assemble into defined circular structures with increased cellular persistence, suggesting this structural conformation may drive robust translation output. Furthermore, these mini-mRNAs initiate translation through a distinct, cap-independent mechanism. They bypass the canonical translation factors eIF4E, eIF4G, and the specialized RNA helicase DDX3X, but still require the general RNA helicase eIF4A. Crucially, these mini-mRNAs mitigate innate immune activation, presenting an immunologically inert platform. Together, our findings establish a chemically programmable scaffold that eliminates enzymatic processing, offering a highly scalable strategy for manufacturing of individualized neoantigen libraries in precision cancer immunotherapy.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1329",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1329/9202526?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6736,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1329"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1f21c37a6e34ab9d149dc35cd3a12d7bba7632eca3c316964a0ebb44eb41795f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd0e9b2fee7e4f60f0483e53ae7c39f56d11d821dead8a037ab14c7d65553000",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "5′結合およびポリAテール修飾により実現したm7Gキャップフリー・クローズドループ型ミニmRNAプラットフォーム",
+    "abstract_ja": "要旨 現在のメッセンジャーRNA（mRNA）製造は、効率的な翻訳を実現するために複雑な酵素プロセスと5′ m7Gキャップに依存しており、部位特異的な化学修飾の制御が制限されている。長鎖タンパク質コードmRNAの作製には有効である一方、こうしたワークフローは、個別化がんワクチンのための配列定義型mRNAの迅速かつモジュール式な製造を困難にしている。本報では、従来の5′ m7Gキャップを用いることなく堅牢なタンパク質産生を実現する、完全に化学合成された最小mRNA（mini-mRNA）構造（100～150ヌクレオチド）について報告する。自動固相合成法を用いることで、これらのmini-mRNAは修飾ポリ(A)テールと疎水性5′コンジュゲートを組み込んでおり、これらが翻訳出力の調整と精製用ハンドルとしての機能の両方を担う。特筆すべきは、これらの修飾転写物が、複数のヒト細胞株において従来の5′ m7Gキャップ付きmRNA対照群を上回る性能を示した点である。原子間力顕微鏡観察により、最も性能の高いmini-mRNAは、細胞内での滞留性が向上した定義的な環状構造へと自発的に自己集合することが明らかとなり、この構造的コンフォメーションが堅牢な翻訳出力を駆動している可能性が示唆された。さらに、これらのmini-mRNAは、キャップ非依存的な独自の機構を介して翻訳を開始する。これらは正準的な翻訳因子であるeIF4E、eIF4G、および特異的RNAヘリカーゼDDX3Xをバイパスするが、汎用的なRNAヘリカーゼeIF4Aは依然として必要とする。極めて重要な点として、これらのmini-mRNAは自然免疫の活性化を抑制し、免疫学的に不活性なプラットフォームを提供する。以上の知見を総合すると、本研究は酵素処理を排除した化学的にプログラム可能なスキャフォールドを確立するものであり、精密がん免疫療法における個別化ネオアンチゲンライブラリの製造に向けた、極めて拡張性の高い戦略を提示するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1990693",
+    "title": "Phage cocktail-loaded hydrogel coating prevents the biofilm formation of MDR <i>Acinetobacter baumannii</i> on indwelling medical devices.",
+    "abstract": "IntroductionIndwelling catheters and implantable medical devices are vital in clinical care, but are often complicated by device-associated infections, especially caused by Acinetobacter baumannii. This pathogen readily colonizes device surfaces and forms biofilms, limiting the efficacy of current preventive strategies such as antimicrobial coatings and surface modifications.MethodsTo address this, we developed a sodium alginate and polyvinyl alcohol-based hydrogel loaded with a bacteriophage cocktail against MDR Acinetobacter baumannii. Physicochemical characterisation of the hydrogel was tested, and the gel was coated onto the medical devices, including urinary catheter and Endotracheal tube.Results & discussionThe system exhibited good biostability of the encapsulated phages and its sustained release behaviour, supporting the biomedical potential. The in vitro antibacterial assay demonstrated a clear zone of bacterial inhibition on the tested agar plates, and the antibiofilm assay showed a 4-5 log reduction in bacterial count in the Foley's urinary catheter and a 4-7 log reduction on endotracheal tube surfaces at their respective physiological pH. In summary, the developed SA-PVA bacteriophage cocktail-loaded hydrogel exhibited strong antibacterial and antibiofilm efficacy along with sustained phage release, highlighting its potential as a translational strategy for preventing MDR A. baumannii-associated device-related infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1990693",
+    "date": "2026-10-30",
+    "authors": "Rai NK, Suchithra KV, Mohan Raj JR, Patil P, Mohana Kumar B, Shetty VA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032820",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13766307",
+    "pmid": "43032820",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5516,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1990693"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d2dc31d56b70518f00c1e7062de3bd2379bfee26aef4358a8c4670db81890e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b20983f5c7eb9110bf148b2caebc9e67aafe0019959a877d2d2a1ca50d80ddb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファージカクテルを担持したハイドロゲルコーティングは、留置型医療機器におけるMDR <i>Acinetobacter baumannii</i>のバイオフィルム形成を抑制する。",
+    "abstract_ja": "はじめに留置カテーテルや植込み型医療機器は臨床診療において不可欠であるが、デバイス関連感染症、特にAcinetobacter baumanniiによる感染症がしばしば併発する。この病原体はデバイス表面に容易に定着してバイオフィルムを形成するため、抗菌コーティングや表面修飾といった現行の予防策の有効性が制限される。方法この課題に対処するため、我々はMDR Acinetobacter baumanniiに対するバクテリオファージカクテルを担持させた、アルギン酸ナトリウムおよびポリビニルアルコールベースのハイドロゲルを開発した。ハイドロゲルの物理化学的特性評価を行い、当該ゲルを尿道カテーテルや気管内チューブを含む医療機器にコーティングした。結果および考察本システムは、封入されたファージの良好な生体安定性と持続的な放出挙動を示し、その生物医学的な可能性を裏付けた。in vitro抗菌活性試験では、試験した寒天平板上で明確な細菌抑制帯が認められ、抗バイオフィルム試験では、それぞれの生理的pHにおいて、フォーリー尿道カテーテルで細菌数が4～5 log減少し、気管内チューブ表面で4～7 log減少した。要約すると、開発したSA-PVAバクテリオファージカクテル担持ハイドロゲルは、強力な抗菌および抗バイオフィルム効果とともに持続的なファージ放出を示し、MDR A. baumannii関連のデバイス関連感染症を予防するためのトランスレーショナル戦略としての可能性を浮き彫りにした。"
+  },
+  {
+    "id": "10.1093/nar/gkag1303",
+    "title": "Twist-dependent elastic limits and unwinding of tightly bent DNA",
+    "abstract": "AbstractDNA is under high bending and torsional strain in many biological contexts, yet curvature-dependent elastic limits of DNA have remained controversial for more than two decades. Existing assays can independently control either DNA curvature or twist, but not both simultaneously, leaving the influence of torsional stress on the elastic limits of tightly bent DNA unresolved. Here, we developed a nicked minicircle assay that enables systematic mapping of the elastic limits of DNA in the bend–twist parameter space by generating DNA circles spanning radii of curvature from r ≈ 2.7–5.7 nm in increments of Δr = 0.05 nm and defined helical repeats ranging from h ≈ 10.3–13base pairs per helical turn. Nuclease digestion revealed that DNA circles as small as 54 bp ($r \\approx 3.0\\,\\rm nm$) remain stable without kinking, but only when $h \\lt $ ~10.9 bp/turn, whereas more underwound DNA circles kink irrespective of curvature. Our ligation assay further revealed that tight bending increases the natural helical repeat from 10.45 to >11 bp/turn, consistent with twist–bend coupling. Molecular dynamics simulations and nuclease digestion assays demonstrated that this increase is not caused by structural defects of nicked minicircles. These findings call for a reassessment of existing physical models and the energetics of molecular processes involving tightly bent DNA.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1303",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1303/9202528?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6737,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1303"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b70136cb328bcc953c1d87580e64ffec2ef0255c3b90f14cdafe68b254983cfb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "60b92195dd5a026926366e5c4cac73c2b8283bc61f8a158a249463753f90a094",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:35:04.304348+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ツイスト依存的な弾性限界と強く曲げられたDNAの巻き戻し",
+    "abstract_ja": "要旨：DNAは多くの生物学的文脈において高い曲げおよびねじれひずみを受けるが、DNAの曲率依存的な弾性限界については20年以上にわたり議論が続いてきた。既存のアッセイでは、DNAの曲率またはねじれのいずれか一方のみを独立して制御でき、両者を同時に制御することはできないため、強く曲げられたDNAの弾性限界に対するねじれ応力の影響は未解明のままであった。本研究では、半径 r ≈ 2.7–5.7 nm から Δr = 0.05 nm 刻みで曲率半径を span するDNAサークルを生成し、1ヘリックスターンあたり h ≈ 10.3–13塩基対と定義されたヘリックスリピートを規定することで、曲げ－ねじれパラメータ空間におけるDNAの弾性限界を系統的にマッピング可能なニックドミニサークルアッセイを開発した。ヌクレアーゼ消化により、わずか 54 bp（$r \\approx 3.0\\,\\rm nm$）のDNAサークルであっても、$h \\lt $ ~10.9 bp/turn の条件下でのみキンクを伴わずに安定することが判明したが、よりアンダーワインドされたDNAサークルは曲率に関わらずキンクした。さらに、我々のライゲーションアッセイにより、強い曲げによって天然のヘリックスリピートが 10.45 から >11 bp/turn へと増加することが明らかとなり、これはねじれ－曲げ結合と整合する。分子動力学シミュレーションおよびヌクレアーゼ消化アッセイにより、この増加はニックドミニサークルの構造的欠陥に起因するものではないことが示された。これらの知見は、既存の物理モデルおよび強く曲げられたDNAが関与する分子プロセスのエネルギー論の再評価を求めるものである。"
   }
 ]
