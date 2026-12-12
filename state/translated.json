@@ -397952,5 +397952,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "EATA1を介したATR–ATRIP活性化機構",
     "abstract_ja": "要旨ATR–ATRIPはDNA複製ストレス応答におけるマスターキナーゼ複合体であり、停止した複製フォークを修復することでゲノム安定性を維持する重要な役割を担っている。その完全な活性化にはETAA1などの調節因子が必要であるが、ETAA1がATR–ATRIP活性化を媒介するメカニズムについては依然として不明な点が多い。本研究では、ETAA1がATRキナーゼ活性を強力に刺激し、ATR、ATRIP、および自身自身の広範なリン酸化を促進することを示す。ATPγSおよびChk1存在下におけるETAA1結合型ATR–ATRIP複合体のクライオ電子顕微鏡構造解析により、ETAA1非結合型ATR–ATRIP複合体と同様の2つの非対称状態と、ATRIP介在性相互作用ではなくATR N-HEATリピート間の直接接触によってテールドメインが二量体化する対称状態という、3つの異なる状態が明らかになった。このような全体的なコンフォメーションの相違にもかかわらず、ETAA1はいずれの状態においても触媒中心に重大なコンフォメーション変化を誘発することなく、HEATリピート足場に結合する。構造ガイド型変異導入により、ETAA1とATRの相互作用がATR–ATRIPのリン酸化およびキナーゼ活性化に不可欠であることが示された。重要な点として、リン酸化型ATR–ATRIPはETAA1除去後も活性を維持し、基質Chk1との相互作用が増強される。以上の結果から、ETAA1はATRのリン酸化を促進することでATRを活性化し、それによって基質の動員を高め、キナーゼ活性を維持することが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981105",
+    "title": "Genomic epidemiology of dual carbapenemase-producing <i>Klebsiella pneumoniae</i> and identification of an ST23-KL1 <i>bla</i> <sub>KPC-2</sub>/<i>bla</i> <sub>IMP-4</sub> co-producing isolate in a Chinese tertiary hospital.",
+    "abstract": "The convergence of hypervirulence and multidrug resistance in K. pneumoniae poses a serious and emerging threat to global health. Here, we conducted genomic characterization of 40 dual carbapenemase-producing K. pneumoniae (DC-KP) isolates collected from a Chinese tertiary hospital. Whole-genome sequencing revealed that bla KPC-2/bla NDM-5 was the predominant carbapenemase combination, and most isolates belonged to the ST11 lineage. Low MICs of ATM + AVI and ATM + CZA were observed for 38 of the 40 DC-KP isolates, indicating substantial in vitro activity against most isolates in this cohort. Notably, we identified an ST23-KL1 K. pneumoniae isolate co-harboring bla KPC-2 and bla IMP-4 and carrying multiple hypervirulence-associated determinants. To our knowledge, this is the first report of an ST23-KL1 isolate with this combination of carbapenemase genes. RM/Anti-RM-associated gene counts differed among isolates with different carbapenemase profiles, warranting further investigation. These findings provide genomic insights into the coexistence of carbapenem resistance and hypervirulence-associated traits in K. pneumoniae.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981105",
+    "date": "2026-11-02",
+    "authors": "Li H, Qi S, Ma J, Liu C, Meng H, Li F, Ma X, Wang W, Sun S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041490",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771082",
+    "pmid": "43041490",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5503,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981105"
+    ],
+    "translation": {
+      "title": {
+        "hash": "929ec726c7685866cf6201859f778de5743b086a71ae129482c82371b72e1903",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6220f5a037e1d08cc1d335897b6babe8f953eb68b15f21090065a5ac2dac40e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "デュアルカルバペネマーゼ産生<i>Klebsiella pneumoniae</i>のゲノム疫学および中国の三次病院におけるST23-KL1 <i>bla</i> <sub>KPC-2</sub>/<i>bla</i> <sub>IMP-4</sub>共産生分離株の同定",
+    "abstract_ja": "K. pneumoniaeにおける超強毒性と多剤耐性の共存は、世界的な公衆衛生に対する深刻かつ新たな脅威となっている。本研究では、中国の三次医療機関から採取したカルバペネマーゼ二重産生K. pneumoniae（DC-KP）分離株40株のゲノム特性解析を行った。全ゲノムシーケンシングの結果、bla KPC-2/bla NDM-5が主要なカルバペネマーゼ複合体であり、ほとんどの分離株がST11系統に属することが明らかとなった。40株のDC-KP分離株のうち38株でATM + AVIおよびATM + CZAの低MICが認められ、本コホートのほとんどの分離株に対して顕著なin vitro活性が示された。特筆すべき点として、bla KPC-2とbla IMP-4を共保有し、複数の超強毒性関連決定因子を有するST23-KL1 K. pneumoniae分離株を同定した。我々の知る限り、このようなカルバペネマーゼ遺伝子の組み合わせを持つST23-KL1分離株の報告は本研究が初めてである。RM/Anti-RM関連遺伝子の数は、カルバペネマーゼプロファイルが異なる分離株間で異なっており、さらなる調査が必要である。これらの知見は、K. pneumoniaeにおけるカルバペネム耐性と超強毒性関連形質の共存に関するゲノム上の知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1358",
+    "title": "TRMT5-mediated m¹G37 modification regulates mitochondrial tRNA homeostasis and auditory function",
+    "abstract": "AbstractMitochondrial gene expression depends on the post-transcriptional modifications of mitochondrial tRNAs (mt-tRNAs), yet their contributions to tissue-specific disease remain unclear. Here, we investigated tRNA methyltransferase 5 (TRMT5)-mediated N¹-methylguanosine at position 37 (m¹G37) in mt-tRNA homeostasis and auditory function. We identified four human TRMT5 substrates: mt-tRNALeu(CUN), mt-tRNAAla, mt-tRNAGln and mt-tRNAPro. Compound heterozygous TRMT5 variants (R248Q and K318E) were identified in a patient with nonsyndromic sensorineural hearing loss. Both variants impaired tRNA binding and methyltransferase activity, reducing m¹G37 modification of mitochondrial and cytosolic tRNAs. Patient-derived cells exhibited altered mt-tRNA conformation, reduced stability, abundance and aminoacylation, and differential impairment of mitochondrial protein synthesis. These defects were accompanied by impaired oxidative phosphorylation complex assembly and activity. Individual mt-tRNAs showed distinct responses to hypomodification, revealing substrate-specific requirements for m¹G37 in tRNA maintenance. Compound heterozygous Trmt5 knock-in mice developed progressive hearing loss and cochlear outer hair cell degeneration, accompanied by disrupted cochlear mt-tRNA metabolism and respiratory dysfunction despite species-specific substrate differences. Aberrant mt-tRNALeu(CUN) and mt-tRNAPro metabolism in mutant mice supports their identification as conserved TRMT5 substrates. Our findings establish TRMT5-dependent m¹G37 modification as a critical determinant of mitochondrial tRNA homeostasis and auditory function, linking defective tRNA methylation to tissue-specific mitochondrial disease and selective vulnerability of cochlear sensory hair cells.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1358",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1358/9229743?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6730,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1358"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9a6265bfa9710d3c030997efa7a34209f9b23b0c84be7191d1cd0d9e21ff1076",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "535bd2c288386cf59935957480e6136a70ac6ef4086a69408f1549a751a43ab2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TRMT5介在性m¹G37修飾はミトコンドリアtRNA恒常性と聴覚機能を調節する",
+    "abstract_ja": "要旨ミトコンドリア遺伝子の発現は、ミトコンドリアtRNA（mt-tRNA）の転写後修飾に依存しているが、その組織特異的な疾患への寄与については依然として不明である。本研究では、mt-tRNAの恒常性および聴覚機能におけるtRNAメチルトランスフェラーゼ5（TRMT5）介在性のN¹-メチルグアノシン第37位（m¹G37）について検討した。我々は、ヒトTRMT5基質として、mt-tRNALeu(CUN)、mt-tRNAAla、mt-tRNAGln、およびmt-tRNAProの4種類を同定した。非症候群性感音難聴患者において、複合ヘテロ接合型TRMT5変異体（R248QおよびK318E）が同定された。両変異体ともにtRNA結合およびメチルトランスフェラーゼ活性を低下させ、ミトコンドリアおよび細胞質tRNAのm¹G37修飾を減少させた。患者由来細胞では、mt-tRNAのコンフォメーション変化、安定性・存在量・アミノアシル化の低下、およびミトコンドリアタンパク質合成の差異的な障害が認められた。これらの欠陥には、酸化的リン酸化複合体の構築および活性の低下が伴っていた。個々のmt-tRNAは低修飾に対して異なる応答を示し、tRNA維持におけるm¹G37の基質特異的な要求性が明らかになった。複合ヘテロ接合型Trmt5ノックインマウスでは、種特異的な基質の違いにもかかわらず、蝸牛mt-tRNA代謝の破綻と呼吸機能障害を伴う進行性の難聴および蝸牛外有毛細胞変性が認められた。変異マウスにおける異常なmt-tRNALeu(CUN)およびmt-tRNAPro代謝は、これらが保存されたTRMT5基質であることを裏付けている。本研究の知見は、TRMT5依存的なm¹G37修飾がミトコンドリアtRNAの恒常性および聴覚機能の重要な決定因子であることを立証し、tRNAメチル化の欠陥を組織特異的なミトコンドリア疾患および蝸牛感覚有毛細胞の選択的な脆弱性に結びつけるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1939489",
+    "title": "Nicotinamide mononucleotide reduces metabolic-syndrome-associated lens stiffening and gut microbiota-metabolic-ocular changes in mice.",
+    "abstract": "IntroductionLens stiffening contributes to impaired accommodation and age-related optical dysfunction, but whether metabolic syndrome (MetS) accelerates this biomechanical change in association with microbiota-linked metabolic disturbances remains unclear. This study evaluated whether nicotinamide mononucleotide (NMN) reduces lens stiffening in mice with diet-induced metabolic syndrome and whether changes in gut microbial metabolites, systemic inflammatory markers, and ocular biochemical injury accompany this response.MethodsMale and female C57BL/6J mice were fed a high-fat/high-sucrose regimen and assigned to vehicle, NMN dose, antibiotic-depletion, NMN plus antibiotic-depletion, and fecal microbiota transfer arms. A total of 96 mice were randomized, and 94 mice contributed valid week-16 lens stiffness measurements. The primary endpoint was lens apparent Young's modulus. Secondary endpoints included Homeostatic Model Assessment of Insulin Resistance (HOMA-IR), serum triglyceride, fecal microbiota diversity, fecal short-chain fatty acids, serum lipopolysaccharide (LPS) and trimethylamine N-oxide (TMAO), lens nicotinamide adenine dinucleotide (NAD+), oxidative and glycation-related injury, and molecular fibrosis-associated lens markers.ResultsCompared with controls, metabolic-syndrome mice showed higher HOMA-IR, serum triglyceride, serum LPS, serum TMAO, lens malondialdehyde (MDA), lens advanced glycation end-products (AGEs), and lens apparent Young's modulus, with lower fecal butyrate and lens NAD+. Lens apparent Young's modulus increased from 7.4 ± 1.3 kPa in controls to 17.9 ± 2.1 kPa in metabolic-syndrome mice. NMN reduced lens stiffness to 14.8 ± 2.0 kPa at 150 mg/kg/day and 11.9 ± 2.4 kPa at 300 mg/kg/day. Fecal butyrate increased from 8.1 ± 1.9 μmol/g in metabolic-syndrome mice to 12.0 ± 2.4 μmol/g and 13.7 ± 2.8 μmol/g in the two NMN groups, while lens NAD+ increased from 1.50 ± 0.28 to 1.96 ± 0.31 pmol/mg and 2.34 ± 0.35 pmol/mg, respectively. Antibiotic depletion weakened but did not abolish the high-dose NMN ocular response, and fecal transfer from NMN-treated donors partially shifted microbial metabolite and lens stiffness endpoints toward the direct NMN-treatment profile.DiscussionThese findings support an NMN-associated reduction in metabolic-syndrome-related lens stiffening accompanied by coordinated systemic metabolic, microbial-metabolite, and ocular biochemical changes; the microbiota-related component appeared contributory rather than sufficient to explain the ocular response.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1939489",
+    "date": "2026-11-02",
+    "authors": "Feng Q, Song W, Wei L, Liu Q.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041458",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771116",
+    "pmid": "43041458",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5504,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1939489"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e3068b0031ac3f23d13aefd70e8dd7ddac5cc60d405940058c2f1c4da0505ed2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "53d0e023268bc3eb4d27768c6db43f388cf4fe52d29f10571062e3dbae350d41",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ニコチンアミドモノヌクレオチドは、マウスにおけるメタボリックシンドロームに伴う水晶体硬化および腸内細菌叢・代謝・眼球の変化を軽減する。",
+    "abstract_ja": "はじめに水晶体の剛性亢進は、調節機能の低下や加齢に伴う光学機能障害の一因となるが、メタボリックシンドローム（MetS）が微生物叢に関連する代謝異常と相まって、この生体力学的な変化を加速させるかどうかは依然として不明である。本研究では、食事誘発性メタボリックシンドロームを有するマウスにおいて、ニコチンアミドモノヌクレオチド（NMN）が水晶体の剛性亢進を軽減するか、また、腸内微生物代謝物、全身性炎症マーカー、および眼の生化学的損傷の変化がこの反応に伴うかを検討した。方法雄性および雌性C57BL/6Jマウスに高脂肪・高スクロース食を投与し、溶媒群、NMN投与群、抗生物質除去群、NMN＋抗生物質除去群、および糞便微生物叢移植群に割り付けた。計96匹のマウスを無作為に割り付け、そのうち94匹から第16週時点で有効な水晶体剛性測定値が得られた。主要評価項目は水晶体の見かけのヤング率とした。副次評価項目には、インスリン抵抗性恒常性モデル評価（HOMA-IR）、血清トリグリセリド、糞便微生物叢多様性、糞便短鎖脂肪酸、血清リポ多糖（LPS）およびトリメチルアミンN-オキシド（TMAO）、水晶体ニコチンアミドアデニンジヌクレオチド（NAD+）、酸化および糖化関連損傷、ならびに分子線維化関連水晶体マーカーを含めた。結果対照群と比較して、メタボリックシンドロームマウスでは、HOMA-IR、血清トリグリセリド、血清LPS、血清TMAO、水晶体マロンジアルデヒド（MDA）、水晶体終末糖化産物（AGEs）、および水晶体の見かけのヤング率が高値であり、糞便酪酸および水晶体NAD+は低値であった。水晶体の見かけのヤング率は、対照群の7.4 ± 1.3 kPaからメタボリックシンドロームマウスでは17.9 ± 2.1 kPaに上昇した。NMNは、150 mg/kg/日で水晶体剛性を14.8 ± 2.0 kPaに、300 mg/kg/日で11.9 ± 2.4 kPaに低下させた。糞便酪酸は、メタボリックシンドロームマウスの8.1 ± 1.9 μmol/gから、NMN投与2群ではそれぞれ12.0 ± 2.4 μmol/gおよび13.7 ± 2.8 μmol/gに増加し、一方で水晶体NAD+は1.50 ± 0.28から1.96 ± 0.31 pmol/mgおよび2.34 ± 0.35 pmol/mgにそれぞれ増加した。抗生物質除去は高用量NMNによる眼の反応を減弱させたが、消失させることはなく、NMN投与ドナーからの糞便移植により、微生物代謝物および水晶体剛性の評価項目が部分的にNMN直接投与プロファイルへとシフトした。考察これらの知見は、全身性の代謝、微生物代謝物、および眼の生化学的変化が協調的に伴い、NMNがメタボリックシンドローム関連の水晶体剛性亢進を軽減することを支持するものである。微生物叢関連の成分は、眼の反応を説明するのに十分というよりは、むしろ寄与していると考えられた。"
+  },
+  {
+    "id": "10.1093/nar/gkag1357",
+    "title": "DNA tetrahedron–mediated efficient synthesis and enhanced translation of multitailed mRNA",
+    "abstract": "AbstractThe 3′-terminal poly(A) tail plays a pivotal role in coordinating the stability and cap-dependent translation of therapeutic messenger RNA (mRNA), while its contribution to mRNA topological modification remains largely unexplored. Herein, we developed a novel multitailed mRNA with a unique tetrahedral topology, constructed by hybridizing a framework nucleic acid bearing three poly(A) branches with the site-specifically chemically modified 3′ end of the mRNA via sequence-complementary base pairing. This strategy of ligase-free synthesis and 3′-terminal modifications efficiently produces stabilized multitailed mRNA with an extended half-life of 26 h. Moreover, the multitailed configuration was confirmed to recruit more cytoplasmic poly(A)-binding protein (PABPC), thereby enhancing the efficiency of mRNA cap-dependent translation. Meanwhile, multitailed mRNA demonstrated sustained protein expression in mice for 14 days after a single injection, outperforming linear mRNA, and further elevated in vivo human erythropoietin expression and plasma reticulocyte generation in a protein replacement model. In summary, this multitailed mRNA platform offers a novel solution for expanding the clinical applications of mRNA therapeutics.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1357",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1357/9229742?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6731,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1357"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d679fedc094db2520718318ff037ba95630f800821944dd2b0bc612803ae46dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8156d25f401e4f1f3081cd6c9a4be833c8e2c97f23039a88a49513b81ef62224",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:27:24.803328+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA四面体を介した多尾型mRNAの効率的合成と翻訳促進",
+    "abstract_ja": "要旨 3′末端のポリ(A)テイルは、治療用メッセンジャーRNA（mRNA）の安定性およびキャップ依存性翻訳の調節において極めて重要な役割を果たすが、mRNAのトポロジカル修飾に対するその寄与については未だ十分に解明されていない。本研究では、3本のポリ(A)分岐を有するフレームワーク核酸と、配列相補的な塩基対形成により部位特異的に化学修飾されたmRNAの3′末端とをハイブリッド化することで、独自の四面体トポロジーを有する新規多末端mRNAを開発した。このリガーゼフリー合成および3′末端修飾という戦略により、半減期が26時間に延長した安定化多末端mRNAを効率的に作製することが可能となった。さらに、この多末端構造はより多くの細胞質ポリ(A)結合タンパク質（PABPC）を動員することが確認され、これによりmRNAのキャップ依存性翻訳効率が向上した。一方、多末端mRNAはマウスへの単回投与後14日間にわたって持続的なタンパク質発現を示し、線状mRNAを上回る性能を発揮した。また、タンパク質置換モデルにおいて、in vivoでのヒトエリスロポエチン発現および血漿網赤血球産生をさらに亢進させた。総括すると、この多末端mRNAプラットフォームは、mRNA治療薬の臨床応用を拡大するための新たな解決策を提供するものである。"
   }
 ]
