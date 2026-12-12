@@ -394973,5 +394973,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CAFT: 細胞数ゼロのマイクロバイオームデータ向け構成的対数線形モデル",
     "abstract_ja": "要旨背景差異存在量解析はマイクロバイオーム研究の根幹をなすものであり、宿主と微生物の相互作用に関する貴重な知見を提供する。しかし、マイクロバイオームデータは組成的であり、極めて疎（ゼロカウントが多い）である上、分類群間の実験的バイアスの差異による影響を受ける。標準的な統計手法では、これらの特性が見落とされがちである。多くの手法では、組成性を考慮せずに相対存在量を解析するか、あるいは擬似カウントに依存しており、その結果、偽の関連性が生じたり、偽発見率（FDR）の制御が不十分になったりする可能性がある。方法マイクロバイオームデータの差異存在量解析のための新たなフレームワークとして、Compositional Accelerated Failure Time（CAFT）モデルを提案する。CAFTは、ゼロリードカウントを検出限界以下の打ち切り観測値として扱うことで、この問題に対処する。この手法は本質的に乗法的な技術的バイアスに強く、擬似カウントを不要とし、適切なスコア検定手順を確立することで組成バイアスに対処する。結果広範なシミュレーションにより、CAFTは、技術的バイアスの有無にかかわらず、比較ごとの誤差率制御およびFDR制御をより頑健に提供することで、LOCOM、MaAsLin3、LinDA、ANCOM-BC2（SSフィルター）、およびLDM-clrを含む競合する組成的差異存在量解析手法を上回ることが示された。さらに、CAFTを2つのマイクロバイオームデータセットに適用した。一つは炎症性腸疾患（IBD）データセットで、IBD患者と健常対照群の間で差異存在量のある分類群を同定し、もう一つはモン族移民の腸内マイクロバイオームデータセットで、タイ在住のモン族個人と米国在住の第一世代モン族移民の間で差異存在量のある分類群を同定した。結論組成的差異存在量解析のための強力かつ頑健で効率的な手法であるCAFTを提案する。CAFTは比較ごとの誤差率を効果的に制御し、FDR制御を維持しつつ、統計検定における検出力の向上を実現する。これらの特性により、CAFTは組成的マイクロバイオームデータ解析において有用なツールとなる。利用可能性および実装：RパッケージはGitHub（https://github.com/mli171/CAFT）およびCRANで公開されている。本論文で使用したバージョンはZenodoにアーカイブされている：https://doi.org/10.5281/zenodo.20822554。補足情報補足情報はBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1996747",
+    "title": "Characterization and antagonistic potential of soybean endophytic PGPR against seed-borne pathogens",
+    "abstract": "The efficacy of soybean bacterial endophytes against seed-borne mycoflora affecting seed quality and production was evaluated. A total of 50 bacterial endophytes were isolated from different plant parts of soybean, including stem (14), root (18), root nodules (12), and seeds (6). Morphological characterization revealed considerable variation among the isolates in pigmentation, colony size, margin, elevation, optical properties, and colony appearance. Among the 50 isolates, six endophytic bacterial isolates, namely BES-10, BES-14, BER-12, BER-17, BEN-12, and BESe-3, exhibited significant antagonistic activity against the major seed-borne pathogens Colletotrichum truncatum, Macrophomina phaseolina, and Fusarium oxysporum f. sp. glycines under in vitro conditions. Isolate BES-10 exhibited the highest inhibition of C. truncatum (85.74%), followed by BER-12 (82.96%) and BER-17 (82.22%). Similarly, isolate BES-10 showed the highest antagonistic activity against M. phaseolina (84.07%), followed by BER-12 (80.56%) and BER-17 (79.80%). In the case of F. oxysporum f. sp. glycines, BES-10 recorded the highest percent inhibition (85.37%). Furthermore, the biochemical characterization revealed that except for the endophyte isolate BESe-3, five of the six isolates exhibited cellulolytic activity. However, all six endophyte isolates were positive for pectinase activity, ammonia production, siderophore production, catalase activity, and oxidase activity, although the intensity of these characteristics varied among isolates. BESe-3 produced the highest indole-3-acetic acid (IAA) (18.75 μg/mL), followed by BER-12 (9.42 μg/mL). Except for BES-14, all isolates produced hydrogen cyanide (HCN). Antibiotic sensitivity assays revealed that all six isolates were resistant to streptomycin but sensitive to chloramphenicol. Therefore, based on their superior antagonistic activity and desirable biochemical characteristics, isolates BES-10 and BER-12 were selected for molecular identification. Sequencing of the 16S rRNA gene identified these isolates as Bacillus aerophilus (BES-10) and Bacillus subtilis (BER-12), respectively, and they were registered in the NCBI gene accession bank with accession numbers: OK362353 (Bacillus aerophilus) and OK394049 (Bacillus subtilis). These findings suggest that the identified soybean bacterial endophytes, particularly BES-10 and BER-12, possess promising antagonistic and plant growth-promoting traits and may serve as biological control agents for managing seed-borne fungal pathogens in soybean.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1996747",
+    "date": "2026-12-11",
+    "authors": "Triveni Sodimalla",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1996747",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Bacillus",
+        "bacteria",
+        "bacterial",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6639,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1996747"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f33b22de439e18c865115bf4f0c293aec7deebf149f637972446f0f1fe1897b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5f8b11f3f66ab7dd39b3a6731ba447ca2197ff3a03c09159a7b118a47551aaad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "種子伝染性病原菌に対するダイズ内生PGPRの特性解析と拮抗能",
+    "abstract_ja": "種子の品質および生産に影響を及ぼす種子伝染性菌叢に対するダイズ細菌内生菌の有効性を評価した。ダイズの茎（14）、根（18）、根粒（12）、および種子（6）を含む異なる植物部位から、計50株の細菌内生菌を分離した。形態学的特性解析により、色素沈着、コロニーサイズ、辺縁、隆起、光学特性、およびコロニーの外観において、分離株間に著しい変異が認められた。50株の分離株のうち、BES-10、BES-14、BER-12、BER-17、BEN-12、およびBESe-3の6株の内生細菌分離株は、in vitro条件下において、主要な種子伝染性病原菌であるColletotrichum truncatum、Macrophomina phaseolina、およびFusarium oxysporum f. sp. glycinesに対して有意な拮抗活性を示した。分離株BES-10はC. truncatumに対して最も高い抑制効果（85.74%）を示し、次いでBER-12（82.96%）、BER-17（82.22%）の順であった。同様に、分離株BES-10はM. phaseolinaに対して最も高い拮抗活性（84.07%）を示し、次いでBER-12（80.56%）、BER-17（79.80%）の順であった。F. oxysporum f. sp. glycinesについては、BES-10が最も高い抑制率（85.37%）を記録した。さらに、生化学的特性解析により、内生菌分離株BESe-3を除き、6株中5株がセルロース分解活性を示したことが明らかになった。しかし、6株すべての内生菌分離株が、ペクチナーゼ活性、アンモニア産生、シデロフォア産生、カタラーゼ活性、およびオキシダーゼ活性について陽性であったが、これらの特性の強度は分離株間で異なっていた。BESe-3は最も高いインドール-3-酢酸（IAA）（18.75 μg/mL）を産生し、次いでBER-12（9.42 μg/mL）であった。BES-14を除き、すべての分離株がシアン化水素（HCN）を産生した。抗生物質感受性試験の結果、6株すべてがストレプトマイシンに耐性を示し、クロラムフェニコールに感受性を示した。したがって、優れた拮抗活性と良好な生化学的特性に基づき、分離株BES-10およびBER-12を分子同定に選定した。16S rRNA遺伝子のシーケンシングにより、これらの分離株はそれぞれBacillus aerophilus（BES-10）およびBacillus subtilis（BER-12）と同定され、NCBI遺伝子アクセッションバンクにアクセッション番号OK362353（Bacillus aerophilus）およびOK394049（Bacillus subtilis）として登録された。これらの知見は、同定されたダイズ細菌内生菌、特にBES-10およびBER-12が、有望な拮抗特性および植物成長促進特性を有しており、ダイズの種子伝染性真菌病原菌を管理するための生物学的防除剤となり得ることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2031050",
+    "title": "Epiphytic bacterial diversity and network connectivity track physiological variation in Sargassum fusiforme seedlings",
+    "abstract": "IntroductionSargassum fusiforme seedlings vary substantially in size during cultivation. Algae-associated bacteria may contribute to this variation, but the associations of bacterial communities in the two habitats (epiphytic and endophytic) with host physiology remain unclear.MethodsWe sampled both communities from the same pooled seedlings across a length gradient and examined the relationships between host physiology and bacterial diversity, community assembly, and co-occurrence networks.ResultsHabitat, seedling length, and their interaction explained 25.5%, 19.8%, and 6.9% of the variation in community composition, respectively (permutational multivariate analysis of variance, PERMANOVA; all p = 0.001). Of the 980 operational taxonomic units (OTUs), 917 occurred in both habitats and only four were unique to the endophytic habitat. SourceTracker assigned 48.3% of the endophytic community in short seedlings and 18.1% in long seedlings to epiphytic sources. Assembly in both habitats was predominantly stochastic under the normalized stochasticity ratio (NST) framework, with higher NST values in endophytic communities. All six epiphytic bacterial alpha diversity indices were positively correlated with the physiological status index (PSI; r = 0.391–0.449, p ≤ 0.006), whereas none of the endophytic indices showed a significant correlation. Epiphytic networks in long seedlings had higher connectance and more putative keystone nodes than those in short seedlings; endophytic networks showed the opposite pattern in connectivity. The relative abundance of taxa assigned to nitrogen fixation was approximately 19 times higher in the epiphytic communities of long seedlings. Both habitat-level module models predicted PSI, and endophytic M1 was the only module with significant permutation-based importance.DiscussionThe results indicate contrasting associations with host physiology at the whole-community and module levels. Epiphytic bacteria may be prioritized for initial intervention trials because their diversity is consistently associated with PSI and the algal surface is accessible for inoculation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2031050",
+    "date": "2026-12-11",
+    "authors": "Xiufeng Yan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2031050",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6640,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2031050"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8cf679c943d67cd8a46f96cc249503096eeda484233ef0bed5b3cae3bad8eff4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "93af04240719892b9111b18c56d73133fe4b5c9fc3d32fbfbef8d5718ed34de8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Sargassum fusiforme実生における着生細菌の多様性とネットワーク連結性の生理的変動の追跡",
+    "abstract_ja": "はじめにSargassum fusiformeの実生は、栽培過程でサイズが著しく変動する。藻類関連細菌がこの変動に寄与している可能性があるが、2つの生息環境（着生環境および内生環境）における細菌群集と宿主生理との関連性は依然として不明である。方法同一のプール実生から長さ勾配に沿って両群集をサンプリングし、宿主生理と、細菌多様性、群集アセンブリ、および共起ネットワークとの関係を検討した。結果生息環境、実生の長さ、およびそれらの相互作用は、群集組成の変動のそれぞれ25.5%、19.8%、6.9%を説明した（置換多変数分散分析、PERMANOVA；すべて p = 0.001）。980の操作的分類単位（OTU）のうち、917が両生息環境に認められ、内生環境に固有であったのはわずか4つであった。SourceTrackerは、短実生の内生群集の48.3%、および長実生の18.1%を着生源に割り当てた。両生息環境におけるアセンブリは、正規化確率比（NST）フレームワークの下で主に確率的であり、内生群集においてより高いNST値が認められた。6つの着生細菌アルファ多様性指標はすべて生理状態指数（PSI; r = 0.391–0.449, p ≤ 0.006）と正の相関を示したが、内生指標では有意な相関は認められなかった。長実生の着生ネットワークは、短実生のネットワークよりも接続性が高く、推定キーストーンノードが多かった。一方、内生ネットワークの接続性は逆のパターンを示した。窒素固定に割り当てられた分類群の相対存在量は、長実生の着生群集において約19倍高かった。生息環境レベルのモジュールモデルはいずれもPSIを予測し、内生M1のみが置換に基づく重要度において有意であった。考察本結果は、群集全体レベルおよびモジュールレベルにおいて、宿主生理との対照的な関連性を示している。着生細菌は、その多様性が一貫してPSIと関連しており、また藻類表面が接種可能であるため、初期介入試験において優先的に検討される可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2030089",
+    "title": "Timaviella titicacae sp. nov. (Oculatellaceae, Cyanobacteriota), a new cyanobacterial species from Lake Titicaca in the Peruvian Andes",
+    "abstract": "The cyanobacterial genus Timaviella (Oculatellaceae) currently comprises six species described exclusively from Europe and North America, leaving its diversity and distribution in other regions largely unexplored. Here, we describe Timaviella titicacae sp. nov., an epilithic cyanobacterium isolated from the shoreline of Lake Titicaca in the Peruvian Andes at approximately 3,825 m a.s.l. An integrative approach using morphology, 16S rRNA gene phylogeny, 16S–23S ITS sequence and secondary structure analyses, whole-genome sequencing, phylogenomics, and average nucleotide identity (ANI) supported its recognition as a distinct species within Timaviella. The assembled genome comprised 5.35 Mb across 21 contigs, with 51.8% GC content, 99.1% estimated completeness, and 1.1% contamination. Phylogenomic analyses placed the strain in a clade with T. obliquedivisa, while genomic comparisons supported species-level differentiation. Comparative gene repertoire analysis with T. obliquedivisa, the only other species of the genus with a publicly available genome, identified 2,953 shared gene clusters and distinct accessory gene repertoires in both species. Functional annotation identified genes associated with photoprotection, temperature response, nutrient assimilation, metal homeostasis, and surface-associated growth, including the complete mysABCD biosynthetic gene cluster for mycosporine-like amino acids, carotenoid biosynthesis genes, and genes related to cold response and membrane remodeling. Timaviella titicacae represents the first formally described species of the genus from South America, the Neotropics, and the Southern Hemisphere, substantially expanding its known geographical and ecological range. These findings demonstrate the value of integrating genomic evidence into cyanobacterial taxonomy and provide testable hypotheses regarding genomic traits potentially relevant to persistence in high-altitude tropical freshwater environments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2030089",
+    "date": "2026-12-11",
+    "authors": "Raquel Siccha-Ramirez",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2030089",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "cyanobacteria",
+        "cyanobacterial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6641,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2030089"
+    ],
+    "translation": {
+      "title": {
+        "hash": "72b6cf14fb09b8f1d736705f886914344441831f28cf879db10db712092fab7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b8de531705e63d9442874feb3ed25f2b8216be855bd360c9e4f3b090cfa7747a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ペルー・アンデス山脈ティティカカ湖産のシアノバクテリアの新種 Timaviella titicacae sp. nov. (Oculatellaceae, Cyanobacteriota)",
+    "abstract_ja": "シアノバクテリアのTimaviella属（Oculatellaceae）は、現在ヨーロッパおよび北アメリカのみで記載された6種からなり、その他の地域における多様性と分布はほとんど未解明である。本報では、ペルー・アンデス山脈のチチカカ湖沿岸、標高約3,825 m a.s.l.から分離された岩上性シアノバクテリアであるTimaviella titicacae sp. nov.について報告する。形態学、16S rRNA遺伝子系統解析、16S–23S ITS配列および二次構造解析、全ゲノムシーケンシング、フィロゲノミクス、および平均ヌクレオチド同一性（ANI）を用いた統合的アプローチにより、本種がTimaviella属内の独立した種として認められた。アセンブルされたゲノムは21個のコンティグにわたり5.35 Mbであり、GC含量は51.8%、推定完全性は99.1%、コンタミネーションは1.1%であった。フィロゲノミクス解析により、本株はT. obliquedivisaと同じクレードに分類され、ゲノム比較により種レベルの分化が確認された。ゲノムが公開されている同属唯一の他種であるT. obliquedivisaとの比較遺伝子レパートリー解析では、両種間で2,953個の共通遺伝子クラスターと個別の補助遺伝子レパートリーが同定された。機能アノテーションにより、光保護、温度応答、栄養同化、金属恒常性、および表面関連増殖に関連する遺伝子が同定され、これにはマイコスポリン様アミノ酸の完全なmysABCD生合成遺伝子クラスター、カロテノイド生合成遺伝子、ならびに低温応答および膜リモデリングに関連する遺伝子が含まれていた。Timaviella titicacaeは、南米、新熱帯区、および南半球において正式に記載された同属初の種であり、既知の地理的・生態的分布域を大幅に拡大するものである。これらの知見は、シアノバクテリアの分類学にゲノム証拠を統合することの有用性を示すとともに、高地の熱帯淡水環境における生存に関連し得るゲノム形質に関する検証可能な仮説を提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2020188",
+    "title": "Bis-methyl-gliotoxin as a complementary biomarker to galactomannan for invasive aspergillosis in hematological patients: an exploratory study",
+    "abstract": "BackgroundInvasive aspergillosis (IA) is a life-threatening fungal infection in patients with hematological malignancies and its diagnosis remains challenging. Galactomannan (GM) is the most widely used serological biomarker, but its sensitivity is limited and complementary biomarkers are needed. Bis-methyl-gliotoxin (bmGT), a fungal secondary metabolite, has shown potential as an IA biomarker. We evaluated whether bmGT adds diagnostic information to GM.MethodsThis retrospective single-center study included 140 hematological patients (146 episodes) at risk of IA (2019–2022), classified as IA-negative (n = 102), possible IA (n = 26) or probable IA (n = 18) according to EORTC/MSG criteria applied in routine practice. bmGT was quantified in residual serum by high-performance thin-layer chromatography (HPTLC) and interleukin-8 (IL-8) by ELISA; serum GM, β-D-glucan, Aspergillus PCR and cytomegalovirus IgG were obtained from routine care. The primary analysis used the first available serum sample, with ROC curves and prespecified assay thresholds. The added value of bmGT was assessed with a parallel testing strategy and a logistic regression model, and sensitivity analyses addressed possible IA, repeated episodes, antifungal exposure and the incorporation bias of GM.ResultsbmGT was measured in all episodes, and its positivity during the episode was associated with the diagnostic category (17% in IA-negative, 46% in possible and 39% in probable IA, p = 0.002). In the first sample, no biomarker discriminated probable IA with statistical significance (AUC 0.57 for bmGT and 0.54 for GM). Adding bmGT to GM increased first-sample sensitivity from 11% to 33% by detecting four GM-negative probable IA episodes, whereas specificity decreased from 98% to 88%; with 18 cases, this gain could not be confirmed statistically (McNemar p = 0.125; AUC difference 0.05, 95% CI -0.04 to 0.15). Results were consistent across sensitivity analyses.ConclusionIn this exploratory study, bmGT positivity was associated with the clinical diagnostic category and identified GM-negative cases in the first serum sample. These findings support further evaluation of bmGT as a complement to GM, rather than as a stand-alone test, in larger prospective multicenter studies with standardized serial sampling.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2020188",
+    "date": "2026-12-11",
+    "authors": "Eva M. Galvez",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2020188",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6642,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2020188"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9fc8aff866594eabcbf48453a90888e514dc3fefdd18ecdb6d416517b321b620",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f98ca574347f519d7c04404be5f51ab274f03fa6c248f0466629ee98b90b6609",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:06:58.386591+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "血液疾患患者における侵襲性アスペルギルス症のガラクトマンナンを補完するバイオマーカーとしてのビスメチルグリオトキシン：探索的研究",
+    "abstract_ja": "背景侵襲性アスペルギルス症（IA）は、血液悪性腫瘍患者における生命を脅かす真菌感染症であり、その診断は依然として困難である。ガラクトマンナン（GM）は最も広く用いられている血清学的バイオマーカーであるが、その感度は限定的であり、補完的なバイオマーカーが必要とされている。真菌の二次代謝産物であるビスメチルグリオトキシン（bmGT）は、IAバイオマーカーとしての可能性が示されている。本研究では、bmGTがGMに診断情報を加え得るかを検討した。方法本後方視的単施設研究には、IAのリスクがある血液疾患患者140例（146エピソード、2019–2022年）を組み入れた。患者は、日常診療で適用されているEORTC/MSG基準に基づき、IA陰性（n = 102）、IAの可能性あり（n = 26）、またはIAの可能性が高い（n = 18）に分類された。bmGTは高速薄層クロマトグラフィー（HPTLC）により残存血清中で定量し、インターロイキン-8（IL-8）はELISAにより測定した。血清中のGM、β-D-グルカン、アスペルギルスPCR、およびサイトメガロウイルスIgGは、通常の診療で得られた。主要解析では、入手可能な最初の血清検体を用い、ROC曲線および事前に設定したアッセイ閾値を適用した。bmGTの付加価値は、並列検査戦略とロジスティック回帰モデルを用いて評価し、感度解析ではIAの可能性、反復エピソード、抗真菌薬曝露、およびGMの組み入れバイアスを検討した。結果bmGTはすべてのエピソードで測定され、エピソード中の陽性率は診断カテゴリーと関連していた（IA陰性で17%、IAの可能性ありで46%、IAの可能性が高いで39%、p = 0.002）。最初の検体において、統計的有意性をもってIAの可能性が高い症例を判別できたバイオマーカーは認められなかった（bmGTのAUCは0.57、GMは0.54）。GMにbmGTを追加したところ、GM陰性のIAの可能性が高いエピソード4例を検出でき、初回検体の感度は11%から33%に向上したが、特異度は98%から88%に低下した。18例において、この向上を統計的に確認することはできなかった（McNemar p = 0.125; AUC差 0.05, 95% CI -0.04 to 0.15）。結果は感度解析間で一貫していた。結論本探索的研究において、bmGTの陽性率は臨床診断カテゴリーと関連しており、最初の血清検体においてGM陰性例を同定した。これらの知見は、標準化された経時的サンプリングを用いたより大規模な前向き多施設研究において、bmGTを単独の検査としてではなく、GMを補完するものとしてさらに評価することを支持するものである。"
   }
 ]
