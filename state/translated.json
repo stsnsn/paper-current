@@ -402472,5 +402472,162 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "実患者コホートにおけるゲノムシーケンシングデータと直交遺伝子型解析を用いた薬理ゲノムバイオインフォマティクスツールの比較評価",
     "abstract_ja": "薬理ゲノムバイオインフォマティクスツールは、主にリポジトリの参照資料やデータを用いてベンチマークが行われてきたが、これらは実臨床の患者コホートにおける薬理ゲノムの多様性を反映していない可能性がある。小児心疾患患者197例のゲノムシーケンシングデータを用い、Aldy、Stargazer、およびCyriusによる出力結果を、6つの薬理遺伝子にわたる直交的な標的ジェノタイピング結果と比較した。二倍型の一致率は、AldyおよびStargazerにおいて、CYP2C19、CYP2C9、NUDT15、CYP3A5、およびTPMTで95.9～100%の範囲であった。CYP2D6の二倍型一致率はより低く、Stargazer（55%）、Aldy（72%）、Cyrius（81%）と顕著な差が認められた。表現型の一致率は、すべての遺伝子において二倍型一致率と同等か、あるいはそれを上回っていた。不一致は、直交的比較ツールの範囲外にある希少または未特性化アレルの検出、信頼度の低いCYP2D6アレルコール、およびコピー数やハイブリッドアレルの解像度の差異を反映していた。これらの知見は、本コホートにおいて、複数の薬理遺伝子のアノテーションにAldyを、またCYP2D6特異的な選択肢としてCyriusを検討することを支持するものである。マルチツールまたは直交的にサポートされたコンセンサスアプローチが、複雑なCYP2D6の変異の解明に役立つ可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772588",
+    "title": "A Fetal kidney reference separates tumor-specific from maturation-related expression and copy-number signals in favorable-histology Wilms tumor",
+    "abstract": "Wilms tumor (WT) is the most common childhood cancer of the kidney and arises from disrupted kidney development in utero. Its transcriptome is typically compared to that of a mature kidney, a practice that can make normal differences in maturation appear tumor specific. Whether a fetal kidney (FK) reference can better distinguish developmental signals from clinically relevant tumor alterations is yet to be comprehensively demonstrated. Here we show that using FK as the reference separates normal maturation from tumor-associated expression changes and improves inference of chromosomal alterations from tumor RNA. Across 153 favorable-histology WT samples, approximately 2,000 genes that a mature kidney comparison would attribute to tumor biology instead reflected normal maturation. Tumors retained proliferative and nephron progenitor programs but showed reduced expression of genes involved in stromal, vascular, and epithelial maturation. We developed a computational method, Genome Crawler, which allowed us to infer chromosome 1q gain from tumor RNA in approximately 40% of primary tumors and 94% of metastatic tumors. RNA-derived 1q scores closely tracked DNA copy number measured by whole-genome sequencing (Spearman {rho} = 0.90) and were associated with relapse after adjustment for stage in 271 independent cases. Expression of MDM4 and MCL1 increased with 1q copy number, nominating both as candidate therapeutic targets for functional testing. These findings support developmental referencing as a framework for interpreting tumor transcriptomes and justify prospective evaluation of RNA-derived 1q scores for relapse risk assessment. More generally, the developmental referencing framework paves the way for investigating molecular changes in other childhood disorders of the kidney that reactivate developmental programs such as congenital anomalies of the kidney and urinary tract.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772588",
+    "date": "2026-12-11",
+    "authors": "Karakach, T. K., Barra, J., Forbrigger, Z., Shah, S., Brzezinski, J., Murphy, A. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772588v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6720,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.772588"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd78cc65f25ed215f61abde88bfc90b96c589ce830805db5014e618a31c41c42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:10:21.652617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c2301d2c12ee0d8a18a8d956c620b0d7be144e1116c3104ddec2d56b63dbeed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:10:21.652617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胎児腎のリファレンスにより、組織学的に良好なウィルムス腫瘍における腫瘍特異的な発現と成熟関連の発現およびコピー数シグナルが区別される。",
+    "abstract_ja": "ウィルムス腫瘍（WT）は、小児における最も頻度の高い腎癌であり、胎生期の腎発生の障害に起因する。そのトランスクリプトームは通常、成熟腎のトランスクリプトームと比較されるが、この手法により、成熟過程における正常な差異が腫瘍特異的なものとして現れることがある。胎児腎（FK）をリファレンスとすることで、発生上のシグナルと臨床的に意義のある腫瘍性変化をより明確に区別できるかどうかについては、まだ包括的に実証されていない。本研究では、FKをリファレンスとして用いることで、正常な成熟過程と腫瘍関連の発現変化を分離でき、腫瘍RNAからの染色体変化の推論精度が向上することを示す。良好な組織学的所見を示すWT検体153例において、成熟腎との比較では腫瘍生物学に帰属されるはずの約2,000個の遺伝子が、実際には正常な成熟を反映していた。腫瘍は増殖プログラムおよびネフロン前駆細胞プログラムを保持していたが、間質、血管、および上皮の成熟に関与する遺伝子の発現低下が認められた。我々は計算手法であるGenome Crawlerを開発し、原発性腫瘍の約40％、転移性腫瘍の94％において、腫瘍RNAから第1染色体1q領域の獲得を推論することに成功した。RNA由来の1qスコアは、全ゲノムシーケンシングで測定されたDNAコピー数と密接に一致し（Spearman {rho} = 0.90）、271例の独立した症例において病期調整後の再発と関連していた。MDM4およびMCL1の発現は1qコピー数の増加に伴い上昇しており、両者は機能試験における治療標的候補として示唆される。これらの知見は、腫瘍トランスクリプトームを解釈するための枠組みとして発生的リファレンスを支持するものであり、再発リスク評価におけるRNA由来1qスコアの前向き評価の妥当性を裏付けるものである。より一般的に、発生的リファレンスの枠組みは、先天性腎・尿路異常など、発生プログラムを再活性化させる他の小児腎疾患における分子変化の調査への道を開くものである。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772208",
+    "title": "A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)",
+    "abstract": "Freshwater mussels (order Unionida) are long-lived ecosystem engineers with distinctive reproductive biology, but they are declining worldwide. Their reproductive modes range from separate sexes to hermaphroditism, and many species have doubly uniparental inheritance of mitochondria, a system found only in bivalves that is thought to be linked to sex determination. Here, we present a chromosome-scale genome assembly of the swan mussel, Anodonta cygnea (Linnaeus, 1758), a widespread European species recently listed as Vulnerable by the IUCN. We combined PacBio HiFi sequencing with Dovetail Omni-C data and generated a 2.46 Gb assembly with a scaffold N50 of 123.98 Mb and 95.5% of the sequence placed in 19 chromosome-scale scaffolds. The assembly is highly complete (BUSCO metazoa_odb10: 96.0% complete), and 53.5% of it consists of repetitive elements. Using species-specific RNA-seq data and OrthoDB Metazoa proteins as evidence, we annotated 48,573 genes, of which 21,276 were functionally annotated. We also assembled the complete mitogenome (15,612 bp), which closely matches previously published A. cygnea mitogenomes. Finally, we identified a potentially novel bacterial co-biont (class Mollicutes) whose 16S rRNA gene shares only 85% identity with its closest match in NCBI. As the first chromosome-scale genome of a native European unionid, this resource will support conservation genomics, such as assessments of genetic diversity and genetic load in declining populations, and research on the evolution of hermaphroditism and sex determination in freshwater mussels.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772208",
+    "date": "2026-12-11",
+    "authors": "Lord, A., Giulio, M. R., Conrads, J., Boehne, A., Monteiro, R., Marcussen, T., Struck, T. H., Oomen, R. A., Ciofi, C., Diroma, M. A., Natali, C., Vergata, C., Weber, A. A.-T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772208v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "annotation",
+        "assembly",
+        "bacteria",
+        "bacterial",
+        "genome"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6721,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.08.772208"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c73d3f4e697d056dae402b8f2a62beccf66392624ce401e8eb71f4b7ad932c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:10:21.652617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "04953c639594987dcb2d02d898df53568da6030fb603cf0c25e11abb13fcf7d2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:10:21.652617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハクチョウガイ Anodonta cygnea (Bivalvia: Unionidae) の染色体レベルのゲノムアセンブリおよびアノテーション",
+    "abstract_ja": "淡水産イガイ類（Unionida目）は、特徴的な生殖生物学を有する長寿の生態系エンジニアであるが、世界的に個体数が減少している。その生殖様式は雌雄別から雌雄同体まで多岐にわたり、多くの種がミトコンドリアの二重単親遺伝（二枚貝類にのみ見られるシステムで、性決定に関連していると考えられている）を有する。本稿では、近年IUCNにより危急種（Vulnerable）に指定された欧州に広く分布する種であるハクチョウイガイ（Anodonta cygnea (Linnaeus, 1758)）の染色体スケールゲノムアセンブリを提示する。我々はPacBio HiFiシーケンシングとDovetail Omni-Cデータを組み合わせ、スキャフォールドN50が123.98 Mb、配列の95.5%が19個の染色体スケールスキャフォールドに配置された2.46 Gbのアセンブリを生成した。このアセンブリは極めて完全であり（BUSCO metazoa_odb10: 96.0% complete）、その53.5%が反復配列で構成されている。種特異的なRNA-seqデータとOrthoDB Metazoaタンパク質を根拠として、48,573個の遺伝子をアノテーションし、そのうち21,276個が機能的にアノテーションされた。また、完全なミトゲノム（15,612 bp）もアセンブルし、これは既報のA. cygneaミトゲノムと密接に一致している。最後に、16S rRNA遺伝子がNCBI上の最も近い一致配列と85%の同一性しか持たない、潜在的に新規の細菌共生生物（Mollicutes綱）を同定した。欧州在来のUnionida目の種として初の染色体スケールゲノムである本リソースは、減少傾向にある個体群における遺伝的多様性や遺伝的負荷の評価といった保全ゲノミクス、および淡水産イガイ類における雌雄同体と性決定の進化に関する研究を支援するものである。"
   }
 ]
