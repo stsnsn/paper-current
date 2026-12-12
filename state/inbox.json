@@ -45553,49 +45553,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77608-8",
-    "title": "The 11-hydroxy-jasmonic acid pathway expands jasmonate catabolic repertoire for stress-specific hormone attenuation in Arabidopsis.",
-    "abstract": "The plant hormone jasmonoyl-isoleucine (JA-Ile) reallocates resources from growth towards induced defenses upon microbial or herbivore attacks or other environmental threats. JA-Ile and its precursor jasmonic acid (JA) undergo complex enzymatic turnover that shape hormonal dynamics for optimal signaling. JA-Ile is inactivated through gradual oxidation by CYP94 monooxygenases, followed by 12-OH-JA-Ile deconjugation towards 12-OH-JA. 12-OH-JA was believed to originate also from direct JA hydroxylation by JAO/JOX dioxygenases. Here we investigate the nature and origins of hydroxy-JAs and their derivatives upon stress responses in Arabidopsis. Using a set of analytical methods to explore enzyme assays and multiple pathway-impaired mutants, we show that JAO enzymes produce exclusively 11-OH-JA rather than 12-OH-JA and define a separate branch in JA catabolism. Upon leaf wounding, the CYP94/AH and, to a lesser extent, the JAO pathways direct the respective accumulation of 12- and 11-OH-JAs and their 11/12-glucosylated and 12-sulfated derivatives with isoform-specific occurrences. In contrast, Botrytis infection triggers the exclusive accumulation of 11-OH-JA and 11-Glc-O-JA with complex patterns of HSO4-JA. Finally, treatment of jar1 seedlings with 11-OH-JA does not trigger transcriptional changes, reinforcing the notion that the JAO/11-OH-JA pathway represents a metabolic sink modulating JA-Ile formation. Our findings elucidate the 11-OH-JA biosynthetic pathway and highlight stress-specific hydroxylation signatures.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77608-8",
-    "date": "2026-09-12",
-    "authors": "Heitz T, Marquis V, Zumsteg J, Baksic K, Dannawi D, Ndecky S, Schutz D, Miesch L, Schaeffer P, Adam P.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42869918",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77608-8"
-    ],
-    "collection_order": 1010,
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
@@ -52627,58 +52584,6 @@
       "10.1093/bioadv/vbag304"
     ],
     "collection_order": 1170,
-    "discovery": []
-  },
-  {
-    "id": "10.1093/bioadv/vbag270",
-    "title": "CentroFinder: a multi-feature framework for <i>de novo</i> prediction of fungal regional centromeres.",
-    "abstract": "MotivationCentromeres are essential chromosomal loci, yet their computational identification remains challenging due to rapid sequence evolution, high repeat content, and the absence of conserved defining motifs. This challenge is particularly pronounced in fungi, where centromere architectures vary widely in size, sequence composition, and chromatin organization, limiting the effectiveness of single-feature or motif-based prediction approaches.ResultsWe present CentroFinder, a fungal-specific computational framework for de novo centromere prediction from long-read sequencing-based genome assemblies. CentroFinder integrates multiple genomic and long-read-derived features into a weighted scoring model to identify loci where centromere-associated signals converge. Benchmarking against experimentally mapped centromeres in Cryptococcus deuterogattii, Magnaporthe oryzae, and Neurospora crassa showed that 27 of 28 predicted intervals overlapped the corresponding experimental domains, yielding 96.4% chromosome-level detection sensitivity. Application to 11 additional fungal genomes produced one contiguous predicted centromeric region per chromosome, supporting the transferability of the workflow for chromosome-level centromere prediction.Availability and implementationCentroFinder is freely available as open-source software at https://github.com/RahnamaLab/CentroFinder. The pipeline is designed for high-performance computing environments and leverages features derived from long-read sequencing data.",
-    "journal": "Bioinformatics Advances",
-    "doi": "10.1093/bioadv/vbag270",
-    "date": "2026-09-12",
-    "authors": "Salimi S, Colson S, Renfro M, Ma LJ, Rahnama M.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42904296",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "fungal",
-        "fungi"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assemblies",
-          "evolution",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1093/bioadv/vbag270"
-    ],
-    "collection_order": 1171,
     "discovery": []
   },
   {
@@ -588640,6 +588545,315 @@
     "first_seen": "2026-12-11",
     "related_dois": [
       "10.64898/2026.12.08.772307"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1109/tcbbio.2026.3743566",
+    "title": "Hypergraph-Enhanced Self-Supervised Learning With Module-Aware Structured Masking for Single-Cell Transcriptomic Clustering.",
+    "abstract": "Accurate clustering of single-cell RNA sequencing (scRNA-seq) data is essential for cell type annotation and cellular heterogeneity inference, but existing methods are still limited by local gene co-expression redundancy and pairwise graph modeling, which hinder the capture of cross-module biological semantics and higher-order topological cellular relationships. To address these challenges, we propose a novel method called scHyperMod. It employs a module-aware structured masking strategy that suppresses shortcut learning driven by local co-expression redundancy and encourages the model to learn more discriminative representations from cross-module contexts. Furthermore, hypergraph modeling based on shared nearest neighbors is introduced to enable information propagation across locally connected cells, thus providing a more expressive description of higher-order topology. Extensive evaluations on 12 public benchmark datasets show that scHyperMod achieves leading overall clustering performance across varying data scales, sparsity levels, and cellular heterogeneity. Application to a glioblastoma dataset further demonstrates its ability to recover major cell populations and distinguish malignant cell states, including AC-like, OPC-like, and Cycling, while preserving cell identity-related biological differences in marker gene expression and functional enrichment.",
+    "journal": "IEEE transactions on computational biology and bioinformatics",
+    "doi": "10.1109/tcbbio.2026.3743566",
+    "date": "2026-11-01",
+    "authors": "Cao Y, Du X, Yu Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42873629",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42873629",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5441,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1109/tcbbio.2026.3743566"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.foodchem.2026.151790",
+    "title": "A hierarchical contrastive learning-based framework for enzyme function prediction and its application value in Avena sativa protein research.",
+    "abstract": "Accurate prediction of enzyme functions is of paramount importance for advancing enzyme engineering and facilitating in-depth studies on protein functions. While existing methods have achieved relatively high accuracy in predicting Enzyme Commission (EC) numbers, most models rely on a single-step global prediction approach for the four-level EC classification system, failing to explicitly model the inherent dependencies and biological constraints between hierarchical levels. This critical omission compromises the biological plausibility of inference results. To address this limitation, a novel enzyme function prediction framework named Hi-CLEAN (Hierarchical Contrastive Learning Enabled Enzyme Annotation) is proposed. This framework leverages multi-head classifiers to independently learn hierarchical features of the four-level EC system, while integrating a hierarchical contrastive learning mechanism at each level. This design significantly enhances the model's capability to distinguish functional differences across distinct layers. Comprehensive evaluations on benchmark datasets demonstrate that Hi-CLEAN outperforms current mainstream models in overall prediction performance. Hi-CLEAN shows exceptional generalization, as exemplified by its application to the proteins of oats (Avena sativa). It accurately infers both known and previously unannotated enzyme functions in oat proteins, including those involved in carbohydrate metabolism (e.g., β-glucan degradation), lipid metabolism,(e,g., Lipase), and protein metabolism and modification (e,g., Protease). In conclusion, Hi-CLEAN represents a significant advancement in enzyme function prediction and provides a new direction for future research on enzyme annotation in food crops.",
+    "journal": "Food chemistry",
+    "doi": "10.1016/j.foodchem.2026.151790",
+    "date": "2026-10-29",
+    "authors": "Liu J, Chen X, Huang K, Wang M, Sun Z, Guan X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43044415",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43044415",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5443,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1016/j.foodchem.2026.151790"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/jof12110811",
+    "title": "High-Quality Genome Assembly and Transcriptomic Analysis Reveal Potential Pathways for Psilocybin Biosynthesis in <i>Gymnopilus dilepis</i>.",
+    "abstract": "Psilocybin has demonstrated efficacy in the treatment of mental health conditions, including anxiety and depression. It is evident that G. dilepis possesses the capacity to produce psilocybin. Therefore, conducting in-depth research into this species will contribute to the understanding of the biosynthetic mechanisms of psilocybin and provide a more comprehensive insight into its biosynthesis. We have assembled the G. dilepis genome at the chromosomal level. G. dilepis is characterized by a chromosome number of 13, a genome size of 54.2 Mb, and a total of 15,211 predicted genes and 16,411,190 transposable elements. The evolutionary analysis suggests that G. dilepis can produce psilocybin due to its close relationship with the Psilocybe genus of mushrooms. Furthermore, transcriptomic analysis revealed that the biosynthesis of psilocybin is associated with several amino acid metabolic pathways, particularly those involving cysteine and methionine metabolism, arginine and proline metabolism, and tryptophan metabolism. These pathways may supply the precursor substances required for psilocybin biosynthesis. This study presents a high-quality genome assembly for G. dilepis and reveals a close relationship between amino acid metabolism and psilocybin biosynthesis, providing a theoretical basis for exploring the genetic relationships in G. dilepis and the genes that regulate the biosynthesis of psilocybin.",
+    "journal": "Journal of fungi (Basel, Switzerland)",
+    "doi": "10.3390/jof12110811",
+    "date": "2026-10-28",
+    "authors": "Yao S, Liu Y, Xia W, Xia Y, Yang K, Li H, Xie B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43082848",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13805208",
+    "pmid": "43082848",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5464,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3390/jof12110811"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78732-1",
+    "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography.",
+    "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribution shifts and improved performance relative to state-of-the-art approaches across 18 public datasets. We further validate it in an independent, expert-reviewed real-world oncology cohort of 2864 CTs. The curated dataset, pretrained models, and user-friendly software together provide an accessible, reproducible foundation for large-scale anatomical segmentation and computational anatomy research.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78732-1",
+    "date": "2026-10-28",
+    "authors": "Xu M, Navarro F, Fritsak M, Hamamci IE, Shit S, Wittmann B, Er S, Christ SM, de la Rosa E, Deseoe J, Graf R, Möller H, Sekuboyina A, Peeken JC, Becker SS, Baldini G, Haubold J, Nensa F, Hosch R, Mirajkar N, Khalid S, Zachow S, Weber MA, Langs G, Wasserthal J, Ozdemir MK, Fedorov A, Kikinis R, Tanadini-Lang S, Kirschke JS, Combs SE, Amiranashvili T, Menze B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43098994",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812098",
+    "pmid": "43098994",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5474,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1038/s41467-026-78732-1"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/bs.mie.2026.10.037",
+    "title": "Experimental approaches to histone demethylase biology: Purification, detection, and functional readouts.",
+    "abstract": "Histone lysine methylation is a dynamic chromatin modification that regulates transcription, DNA replication, DNA repair, cell-cycle progression, and genome stability. Methylation reversal is mediated by histone lysine demethylases (KDMs), which comprise flavin-dependent KDM1 enzymes and Fe(II)/α-ketoglutarate-dependent Jumonji C domain-containing enzymes. Because KDM activity is influenced by enzyme integrity, substrate context, cofactor availability, and experimental conditions, characterization requires complementary biochemical, cellular, and genomic approaches. This chapter presents practical strategies for investigating KDM biology, from protein purification and catalytic assessment to locus-specific functional analysis. Protocols are described for the purification of recombinant KDMs using bacterial and baculovirus-insect cell expression systems, with emphasis on preserving enzyme solubility and activity. Approaches for measuring demethylase activity include western blotting, MALDI-TOF, radiolabeled formaldehyde-release assays, ELISA-based methods, and fluorescent or luminescent assays. The relative strengths and limitations of these techniques are considered and discussed. This chapter also outlines chromatin immunoprecipitation and related genomic approaches for examining histone methylation and KDM occupancy at specific loci or genome wide. Finally, dCas9-based epigenome editing is introduced as a strategy for recruiting KDM catalytic domains or full-length enzymes to defined genomic regions, allowing investigators to test whether localized demethylation is sufficient to alter chromatin state, transcription, or other biological phenotypes. Together, these methods provide a framework for connecting KDM enzymatic activity with its cellular and genomic consequences while highlighting the controls and optimization steps required for reliable interpretation.",
+    "journal": "Methods in enzymology",
+    "doi": "10.1016/bs.mie.2026.10.037",
+    "date": "2026-11-06",
+    "authors": "Azadegan C, O'Donnell E, Whetstine JR.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43160846",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43160846",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5486,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1016/bs.mie.2026.10.037"
     ]
   }
 ]

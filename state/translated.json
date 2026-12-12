@@ -58583,65 +58583,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77608-8",
-    "title": "The 11-hydroxy-jasmonic acid pathway expands jasmonate catabolic repertoire for stress-specific hormone attenuation in Arabidopsis.",
-    "abstract": "The plant hormone jasmonoyl-isoleucine (JA-Ile) reallocates resources from growth towards induced defenses upon microbial or herbivore attacks or other environmental threats. JA-Ile and its precursor jasmonic acid (JA) undergo complex enzymatic turnover that shape hormonal dynamics for optimal signaling. JA-Ile is inactivated through gradual oxidation by CYP94 monooxygenases, followed by 12-OH-JA-Ile deconjugation towards 12-OH-JA. 12-OH-JA was believed to originate also from direct JA hydroxylation by JAO/JOX dioxygenases. Here we investigate the nature and origins of hydroxy-JAs and their derivatives upon stress responses in Arabidopsis. Using a set of analytical methods to explore enzyme assays and multiple pathway-impaired mutants, we show that JAO enzymes produce exclusively 11-OH-JA rather than 12-OH-JA and define a separate branch in JA catabolism. Upon leaf wounding, the CYP94/AH and, to a lesser extent, the JAO pathways direct the respective accumulation of 12- and 11-OH-JAs and their 11/12-glucosylated and 12-sulfated derivatives with isoform-specific occurrences. In contrast, Botrytis infection triggers the exclusive accumulation of 11-OH-JA and 11-Glc-O-JA with complex patterns of HSO4-JA. Finally, treatment of jar1 seedlings with 11-OH-JA does not trigger transcriptional changes, reinforcing the notion that the JAO/11-OH-JA pathway represents a metabolic sink modulating JA-Ile formation. Our findings elucidate the 11-OH-JA biosynthetic pathway and highlight stress-specific hydroxylation signatures.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77608-8",
-    "date": "2026-09-12",
-    "authors": "Heitz T, Marquis V, Zumsteg J, Baksic K, Dannawi D, Ndecky S, Schutz D, Miesch L, Schaeffer P, Adam P.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42869918",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77608-8"
-    ],
-    "translation": {
-      "title": {
-        "hash": "a51936c5030031a531e698265a958dd4466721f3f913b56441674c128ee73c08",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:09:36.090877+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "c1d0c5cf0646509c92f1c5960ae87cd8b6f847c65f90330296a254845653932a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:09:36.090877+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "11-ヒドロキシジャスモン酸経路は、シロイヌナズナにおけるストレス特異的なホルモン減弱のためのジャスモン酸異化レパートリーを拡充する。",
-    "abstract_ja": "植物ホルモンであるジャスモノイルイソロイシン（JA-Ile）は、微生物や草食動物による攻撃、あるいはその他の環境的脅威に直面した際、成長に必要な資源を誘導防御へと再配分する。JA-Ileおよびその前駆体であるジャスモン酸（JA）は複雑な酵素的代謝回転を経て、最適なシグナル伝達のためのホルモン動態を形成する。JA-Ileは、CYP94モノオキシゲナーゼによる漸進的な酸化によって不活化され、続いて12-OH-JA-Ileが脱共役して12-OH-JAとなる。12-OH-JAは、JAO/JOXジオキシゲナーゼによる直接的なJA水酸化からも生じると考えられてきた。本研究では、シロイヌナズナにおけるストレス応答時のヒドロキシ-JAおよびその誘導体の性質と起源について調査する。一連の解析手法を用いて酵素アッセイおよび複数の経路欠損変異体を探索した結果、JAO酵素が12-OH-JAではなく11-OH-JAのみを産生することを示し、JA異化作用における独立した分岐を定義した。葉に傷がつくと、CYP94/AH経路、および程度は低いもののJAO経路が、それぞれ12-OH-JAおよび11-OH-JA、ならびにそれらの11/12-グルコシル化誘導体および12-硫酸化誘導体の蓄積を、アイソフォーム特異的な出現パターンで誘導する。対照的に、ボトリティス菌感染は11-OH-JAおよび11-Glc-O-JAの単独蓄積を引き起こし、HSO4-JAの複雑なパターンを示す。最後に、jar1実生に11-OH-JAを処理しても転写変化は誘発されず、JAO/11-OH-JA経路がJA-Ile形成を調節する代謝シンクであるという考えを裏付ける結果となった。本研究の知見は、11-OH-JAの生合成経路を解明し、ストレス特異的な水酸化シグネチャーを明らかにするものである。",
-    "discovery": []
-  },
-  {
     "id": "10.1038/s41586-026-11121-2",
     "title": "5-oxoETE links redox control of epithelial damage detection and resilience.",
     "abstract": "Organisms harness oxidative stress to rapidly attract white blood cells to wound sites and to kill pathogens1-3. To this end, host tissues increase their own oxidative stress resilience and repair capacity via adaptive redox signalling4-6. Here, using live zebrafish and human cells, we identify a metabolic redox signalling mechanism that integrates oxidative immune defence with tissue adaptation. We demonstrate that DHRS7, an orphan short-chain fatty acid dehydrogenase-reductase, generates or consumes the pro-inflammatory lipid 5-oxoETE as a function of cytoplasmic NADP+/NADPH ratio. At wounds, where oxidative stress and NADP+ are high, 5-oxo-eicosatetraenoic acid (5-oxoETE) production by DHRS7 rapidly alerts antimicrobial white blood cells through the G-protein-coupled receptor OXER1. In undamaged tissue, where NADP+ is low, DHRS7 quenches unnecessary inflammation. Notably, we find that 5-oxoETE also supports epithelial redox resilience; OXER1-deficient zebrafish exhibit intestinal apoptosis, barrier disruption and microbial inflammation. Mechanistically, 5-oxoETE induces the expression of NUDIX hydrolases, which protect the cytoplasmic nucleotide pool from oxidation and prevent apoptosis in zebrafish and human intestinal cells. Thus, our data reveal a conserved mode of redox sensing and signalling-beyond classic thiol oxidation-that leverages NADPH metabolism to orchestrate the antimicrobial and pro-resilience functions of oxidative stress.",
@@ -67740,71 +67681,6 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "dbcan-nf: メタゲノムにおける高精度なCAZymeアノテーションのためのNextflowパイプライン。",
     "abstract_ja": "動機炭水化物活性酵素（CAZymes）は、あらゆる生態学的環境において炭水化物分解に不可欠である。しかし、正確でスケーラブル、かつ堅牢で再現性のあるワークフローが不足しているため、全ゲノムショットガン（WGS）メタゲノムにおけるCAZymeアノテーションは容易ではない。我々は以前、ウェブサーバーおよび関連スタンドアロンツールであるrun_dbcanとしてdbCANを公開した。このツールは、アセンブル済みゲノムを入力としてCAZymeアノテーションを行うが、生のWGSリードでは解析を行わない。結果本研究では、メタゲノムにおける自動CAZymeアノテーションのために、run_dbcanをコンポーネントステップとして統合した、正確でスケーラブルなNextflowパイプラインであるdbcan-nfを提案する。dbcan-nfは、個別サンプルアセンブリ（IA）、マルチサンプル共アセンブリ（CA）、アセンブリフリー（AF）、およびサブサンプリング（SS）を含む複数の解析ルートをサポートしており、ショートリードとロングリードの両方に対応している。5つのベンチマークデータセットを用いた結果、dbcan-nf（IAおよびAFルート）は、競合ツールであるCaymanよりもはるかに高い精度（再現率およびF1スコア）を示し、かつより多くのCAZymeファミリーを検出した。異なるルートの中で、dbcan-nf-IAは、特にシーケンシング深度が十分である場合（例：>1.0 Gb）に、最も正確なCAZymeアノテーションを実現した。しかし、リードアセンブリベースの手法であるため、dbcan-nf-IAはCaymanよりも計算コストが高かった。最後に、dbcan-nfはNextflowがサポートする高性能コンピューティング実行を活用し、複数サンプルの並行処理を通じてワークフローレベルのスケーラビリティを実現している。利用可能性および実装https://github.com/bcb-unl/dbcan-nf.",
-    "discovery": []
-  },
-  {
-    "id": "10.1093/bioadv/vbag270",
-    "title": "CentroFinder: a multi-feature framework for <i>de novo</i> prediction of fungal regional centromeres.",
-    "abstract": "MotivationCentromeres are essential chromosomal loci, yet their computational identification remains challenging due to rapid sequence evolution, high repeat content, and the absence of conserved defining motifs. This challenge is particularly pronounced in fungi, where centromere architectures vary widely in size, sequence composition, and chromatin organization, limiting the effectiveness of single-feature or motif-based prediction approaches.ResultsWe present CentroFinder, a fungal-specific computational framework for de novo centromere prediction from long-read sequencing-based genome assemblies. CentroFinder integrates multiple genomic and long-read-derived features into a weighted scoring model to identify loci where centromere-associated signals converge. Benchmarking against experimentally mapped centromeres in Cryptococcus deuterogattii, Magnaporthe oryzae, and Neurospora crassa showed that 27 of 28 predicted intervals overlapped the corresponding experimental domains, yielding 96.4% chromosome-level detection sensitivity. Application to 11 additional fungal genomes produced one contiguous predicted centromeric region per chromosome, supporting the transferability of the workflow for chromosome-level centromere prediction.Availability and implementationCentroFinder is freely available as open-source software at https://github.com/RahnamaLab/CentroFinder. The pipeline is designed for high-performance computing environments and leverages features derived from long-read sequencing data.",
-    "journal": "Bioinformatics Advances",
-    "doi": "10.1093/bioadv/vbag270",
-    "date": "2026-09-12",
-    "authors": "Salimi S, Colson S, Renfro M, Ma LJ, Rahnama M.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42904296",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "fungal",
-        "fungi"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "evolution"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1093/bioadv/vbag270"
-    ],
-    "translation": {
-      "title": {
-        "hash": "e62d02f88058cfcbf9e586677e728a3b68bfc5e633b6ccec4a2723c0e06234bc",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-05T21:10:17.231432+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "50f7c3b0fe12d38f17e1937315669722d33de6a60a3851143a4119e384cbe1fb",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-05T21:10:17.231432+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "CentroFinder：真菌の領域セントロメアの<i>de novo</i>予測のための多機能フレームワーク。",
-    "abstract_ja": "モチーフセントロメアは不可欠な染色体遺伝子座であるが、配列の急速な進化、高い反復率、および保存された定義モチーフの欠如により、その計算科学的な同定は依然として困難な課題となっている。この課題は特に真菌において顕著であり、セントロメア構造がサイズ、配列組成、およびクロマチン構成において大きく多様であるため、単一特徴量やモチーフに基づく予測手法の有効性が制限されている。結果本研究では、ロングリードシーケンシングに基づくゲノムアセンブリからde novoでセントロメアを予測するための、真菌特化型計算フレームワーク「CentroFinder」を提案する。CentroFinderは、複数のゲノムおよびロングリード由来の特徴量を重み付きスコアリングモデルに統合し、セントロメア関連シグナルが収束する遺伝子座を同定する。Cryptococcus deuterogattii、Magnaporthe oryzae、およびNeurospora crassaの実験的にマッピングされたセントロメアを用いたベンチマーク評価により、予測された28区間のうち27区間が対応する実験ドメインと重複し、染色体レベルで96.4%の検出感度が得られた。さらに11種類の真菌ゲノムに適用したところ、染色体あたり1つの連続した予測セントロメア領域が得られ、染色体レベルのセントロメア予測における本ワークフローの転用可能性が裏付けられた。利用可能性および実装CentroFinderは、オープンソースソフトウェアとして https://github.com/RahnamaLab/CentroFinder で無料で公開されている。本パイプラインは高性能計算環境向けに設計されており、ロングリードシーケンシングデータから導出された特徴量を活用している。",
     "discovery": []
   },
   {
