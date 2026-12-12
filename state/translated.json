@@ -396516,5 +396516,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "VADRを用いたジカウイルスの配列および二次構造解析",
     "abstract_ja": "要旨 ジカウイルスは蚊媒介性のフラビウイルスであり、2015年および2016年に米州で大規模な流行を引き起こしたほか、先天性異常や神経疾患との関連が指摘されている。他のフラビウイルスと同様に、本ウイルスは、ライフサイクルにおける必須工程の遂行や宿主の免疫防御の回避を担う、保存された配列およびRNA構造要素に依存している。公開配列データベースやアノテーションツールによってジカウイルスの配列データへの自由なアクセスが可能となっているが、比較可能な構造情報は乏しい。我々は、Viral Annotation DefineR (VADR) ソフトウェアパッケージで利用するため、ジカウイルスの配列および二次構造の計算モデルを構築した。このパッケージは、GenBankへの提出に向けてジカウイルス配列の検証とアノテーションを行い、公表された分類体系に従って各配列を遺伝系統に割り当てる。1,254本のジカウイルス配列からなるテストセットにおいて、97.2%が検証を通過し、比較した配列の99.3%において、本モデルのアノテーションは既存のアノテーションツール（VIGOR4）の結果と一致した。また、R2DTを用いて各配列の構造要素の直線型および環状構造の二次構造図を描画できるようVADRを拡張し、新たに特性解析されたジカウイルスの擬似ノットRNA要素をRfamデータベースに提出した。これらの無料で利用可能なリソースを併せて用いることで、すべてのジカウイルス配列の二次構造情報が得られる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1970842",
+    "title": "The sex-related differences in gut microbiota characteristics and keystone species identification of lipid metabolism in dyslipidemia.",
+    "abstract": "BackgroundDyslipidemia exhibits pronounced sex-related differences, yet the integrated interactions among gut microbiota, host metabolism, and immune responses underlying these sex-related differences remain poorly understood.MethodsWe investigated sex-related alterations in gut microbiota composition, lipid metabolism, and inflammatory responses by integrating the re-analysis of a clinical cohort and mouse model in dyslipidemia, alongside isolation and identification of a keystone probiotic strain.ResultsHigh-fat diet (HFD) induced comparable hepatic steatosis and inflammation in both sexes. However, male mice exhibited earlier body weight gain and impaired intestinal barrier integrity (downregulated ZO-1/Occludin). Metabolomics analysis revealed distinct sex-related bile acid metabolic signatures, with females showing increased levels of several bile acids and enrichment of ascorbate and aldarate metabolism, while males exhibited reduced primary bile acids together with enrichment of bile acid biosynthesis and secretion pathways. Depletion of L. johnsonii observed in both clinical cohort and HFD mice was correlated with keystone taxa (Lactobacillus) and with lipid, inflammation, and bile acid markers. Moreover, the isolated L. johnsonii DM2420 strain exhibited cholesterol-lowering activity and BSH activity, harbored multiple genes associated with stress adaptation, and its supernatant metabolomics indicated bile acid remodeling in vitro.ConclusionCollectively, male mice exhibited greater susceptibility than females to HFD-induced dyslipidemia, which may be associated with the depletion of the candidate keystone taxon L. johnsonii in males and with related bile acid metabolic reprogramming. The isolated strain of L. johnsonii DM2420 exhibited a multifunctional profile that underscores its probiotic potential. Our findings preliminarily suggest a potential association between gut microbiota, bile acids, and immune responses in dyslipidemia and highlight the potential of keystone species-based precision strategies for sex-informed interventions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1970842",
+    "date": "2026-11-04",
+    "authors": "Xu Y, Jin J, An J, Wei Q, Zafir OC, Bo Z, Luan M, Cao L, Li H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054519",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13779484",
+    "pmid": "43054519",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5497,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1970842"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c9a2fe87ed0fbc43cd170ba5937e85fc3b7209ccc2dc2404522838eaa2a7d216",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7a0b130c4aec6fdd7cb18ba5e7e679845f57d89960767e7f99b740e1394dc88d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "脂質異常症における腸内細菌叢の特性の性差と脂質代謝のキーストーン種の同定",
+    "abstract_ja": "背景脂質異常症は顕著な性差を示すが、こうした性差の根底にある腸内細菌叢、宿主代謝、および免疫応答の統合的な相互作用については、依然として十分に解明されていない。方法脂質異常症の臨床コホートおよびマウスモデルの再解析と、キーストーンプロバイオティクス株の単離・同定を統合することで、腸内細菌叢組成、脂質代謝、および炎症応答における性差による変化を検討した。結果高脂肪食（HFD）は、雌雄ともに同程度の肝脂肪変性および炎症を誘発した。しかし、雄マウスでは体重増加がより早期に認められ、腸管バリア機能の低下（ZO-1/Occludinの発現低下）が認められた。メタボロミクス解析により、性差による胆汁酸代謝シグネチャーの相違が明らかになり、雌では複数の胆汁酸レベルの上昇とアスコルビン酸およびアルダル酸代謝の亢進が認められた一方、雄では一次胆汁酸の減少とともに、胆汁酸生合成および分泌経路の亢進が認められた。臨床コホートおよびHFDマウスの両方で観察されたL. johnsoniiの枯渇は、キーストーン分類群（Lactobacillus）ならびに脂質、炎症、および胆汁酸マーカーと相関していた。さらに、単離したL. johnsonii DM2420株は、コレステロール低下活性およびBSH活性を示し、ストレス適応に関連する複数の遺伝子を保持しており、その上清メタボロミクス解析ではin vitroでの胆汁酸リモデリングが示された。結論総じて、雄マウスは雌よりもHFD誘発性脂質異常症への感受性が高く、これは雄における候補キーストーン分類群L. johnsoniiの枯渇および関連する胆汁酸代謝のリプログラミングに関連している可能性がある。単離したL. johnsonii DM2420株は多機能なプロファイルを示し、そのプロバイオティクスとしての潜在能力を裏付ける結果となった。本知見は、脂質異常症における腸内細菌叢、胆汁酸、および免疫応答の潜在的な関連性を予備的に示唆するとともに、性差を考慮した介入におけるキーストーン種に基づく精密戦略の可能性を強調するものである。"
+  },
+  {
+    "id": "10.1093/nargab/lqag150",
+    "title": "pFLEX—a Python library for fast functional evaluation of genetic networks at the biological module-level",
+    "abstract": "AbstractGenetic networks can systematically predict gene function. Precise performance evaluation of such predictions is crucial to judge quality and reproducibility of the data, and guide computational tool development for constructing networks. But unbalanced functional standards often cause hidden evaluation biases. To detect and mitigate such biases, we previously developed the R package FLEX. Here, we present the pFLEX genetic network benchmarking tool as Python library with new and improved functionality. pFLEX improves overall runtime 4.0- to 15.8-fold. It offers additional evaluation metrics that allow for easy comparison of precision-recall performance at the complex or pathway resolution between different genetic networks. We demonstrate the utility of pFLEX for evaluating tissue-specific co-essentiality networks and data normalization strategies of the Cancer Dependency Map. We also demonstrate how pFLEX can visualize cell line-specificity of Perturb-Seq-derived genetic networks. Together, pFLEX enables easy and fast biological function-resolved evaluation of genetic networks in Python.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag150",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag150/9229736?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene",
+        "genetic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene",
+          "genetic",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6658,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nargab/lqag150"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6244056369cfa395715052b6002dc8fbe35f4f463dca93e968f016050db1d1cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ab3d4560bdc425c513f509458a8a3464a5f43e1e6457bb9343934e73d6e69c2c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "pFLEX—生物学的モジュールレベルでの遺伝ネットワークの高速な関数評価を実現するPythonライブラリ",
+    "abstract_ja": "要旨 遺伝ネットワークは、遺伝子機能を系統的に予測することができる。こうした予測の精密な性能評価は、データの品質と再現性を判断し、ネットワーク構築のための計算ツール開発の指針とする上で極めて重要である。しかし、不均衡な機能基準は、しばしば潜在的な評価バイアスを引き起こす。このようなバイアスを検出し軽減するため、我々は以前にRパッケージFLEXを開発した。本稿では、新機能の追加と機能改善を施したPythonライブラリとして、遺伝ネットワークベンチマークツールpFLEXを提案する。pFLEXは、全体的な実行時間を4.0倍から15.8倍に短縮する。また、異なる遺伝ネットワーク間における、複雑な解像度やパスウェイ解像度での適合率・再現率の性能を容易に比較できる追加の評価指標を提供する。我々は、組織特異的な共必須性ネットワークの評価、およびCancer Dependency Mapのデータ正規化戦略におけるpFLEXの有用性を実証する。さらに、pFLEXを用いてPerturb-Seq由来の遺伝ネットワークの細胞株特異性を可視化する方法を示す。総じて、pFLEXはPythonにおいて、遺伝ネットワークの生物学的機能分解評価を容易かつ迅速に行うことを可能にする。"
+  },
+  {
+    "id": "10.1093/nar/gkag1161",
+    "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+    "abstract": "AbstractNatural products, also known as specialized metabolites or secondary metabolites, often confer a competitive advantage to the producing organism through specific and potent biological activities. The biosynthesis of these structurally and functionally diverse molecules can be leveraged for a wide variety of applications in drug discovery, biotechnology, and agriculture through increasingly sustainable and scalable methods. Natural product biosynthesis is frequently governed by sets of genes that are physically clustered, commonly known as biosynthetic gene clusters (BGCs). There is an ever-expanding need to have machine readable data that can be utilized for bioinformatic analysis, genome mining efforts, and to guide synthetic biology efforts. To achieve this end, the Minimum Information about a Biosynthetic Gene Cluster (MIBiG) data standard was developed in 2015, which has set the standard for data deposition for BGCs. With biennial community annotation events, the repository has been expanded and updated to reflect the growing number of identified BGCs linked to secondary metabolites as well as the ever-advancing technology that is bolstering discovery efforts. Here, we describe the extensive community curation efforts to create MIBiG version 5.0, in which 411 scientists joined globally to input 1279 edits, creating 724 new entries, and modifying 555 existing entries, of which a total of 158 new and 149 updated BGC entries were thus far peer-reviewed and validated to be added to the repository. Additionally, substantial improvements were made to the workflow, including a more streamlined submission portal and an additional layer of expert review before release of new and updated entries. MIBiG 5.0 is accessible online at https://mibig.secondarymetabolites.org/.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1161",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1161/9229735?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6656,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1161"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1453232fb6497492a0a796e0de8c3fdaea5fdccb02b5c88e5cf66e2c655c3e7d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8979d4f7fcd79603dead9c9161148e53f2b6243baa104060a50a76ba55a92245",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MIBiG 5.0: グローバルな連携による生合成遺伝子クラスターのキュレーションの推進",
+    "abstract_ja": "要旨 天然物（特化代謝物や二次代謝物とも呼ばれる）は、特異的かつ強力な生物学的活性を通じて、産生生物に競争上の優位性をもたらすことが多い。構造的・機能的に多様なこれらの分子の生合成は、ますます持続可能で拡張性の高い手法を用いることで、創薬、バイオテクノロジー、および農業における幅広い応用に活用できる。天然物の生合成は、物理的にクラスターを形成した遺伝子群（一般に生合成遺伝子クラスター（BGC）として知られる）によって制御されることが多い。バイオインフォマティクス解析やゲノムマイニング、および合成生物学の取り組みに活用できる、機械可読なデータへのニーズは拡大し続けている。この目的を達成するため、2015年に生合成遺伝子クラスターに関する最小情報（MIBiG）データ標準が策定され、BGCのデータ寄託の標準となった。2年ごとに開催されるコミュニティアノテーションイベントを通じて、二次代謝物に関連する同定済みBGCの増加と、発見活動を後押しする技術の絶え間ない進歩を反映し、リポジトリは拡充および更新されてきた。本稿では、MIBiGバージョン5.0の構築に向けた広範なコミュニティキュレーション活動について述べる。本バージョンでは、世界中で411名の科学者が参加し、1,279件の編集を行い、724件の新規エントリを作成し、555件の既存エントリを修正した。このうち、計158件の新規BGCエントリと149件の更新BGCエントリが、これまでに査読および検証を経てリポジトリに追加された。さらに、より合理化された提出ポータルや、新規および更新エントリの公開前に行われる専門家レビューの追加など、ワークフローの大幅な改善が行われた。MIBiG 5.0は、https://mibig.secondarymetabolites.org/ でオンラインで閲覧可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1984673",
+    "title": "Integrated genomic and transcriptomic analysis reveals the biocontrol and plant growth-promoting mechanisms of <i>Burkholderia gladioli</i> PNB20-1 against peanut southern blight.",
+    "abstract": "IntroductionPeanut southern blight, caused by Sclerotium rolfsii, is a devastating soilborne disease that threatens peanut production worldwide. Members of Burkholderia have attracted attention as biocontrol agents owing to their diverse secondary metabolites and plant growth-promoting (PGP) capacity.MethodsWe isolated B. gladioli PNB20-1 from the disease-healthy junction of peanut plants. Its biocontrol and PGP potential was evaluated by dual-culture, greenhouse pot, and biosafety assays, its genome was sequenced on the Oxford Nanopore platform, and host defense responses were profiled by RNA-Seq.ResultsPNB20-1 exhibited in vitro antagonism against S. rolfsii with a 52.7% inhibition rate and reduced sclerotial biomass by 19.3% after 4 weeks of co-culture. The complete genome of PNB20-1 comprised 8,278,972 bp across three circular replicons, encoding 6,923 CDSs and 21 biosynthetic gene clusters (BGCs). Among these, the ornibactin-type siderophore BGC and phosphate solubilization genes were supported by phenotypic assays. Transcriptomic profiling of PNB20-1-inoculated peanut roots identified 1,552 differentially expressed genes, of which 1,057 were upregulated and 495 downregulated. GO and KEGG enrichment analyses pointed to a coordinated defense response encompassing stilbenoid phytoalexin biosynthesis, cutin-, suberin-, and lignin-mediated apoplastic barrier reinforcement, and salicylic acid (SA)-dominated multi-hormonal signaling. Preliminary biosafety evaluation showed that PNB20-1 is non-hemolytic and lacks key virulence determinants of clinically significant Burkholderia species.DiscussionThese findings suggest that B. gladioli PNB20-1 is a promising biocontrol agent and provide insights into the molecular basis of Burkholderia-mediated disease suppression in peanut.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1984673",
+    "date": "2026-11-04",
+    "authors": "Xu J, Liu Y, Liang M, Chen W, Shen Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054173",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778099",
+    "pmid": "43054173",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5498,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1984673"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f4440fd9c6383eb99e043afce8b6b85ff99bb26c6f3919f2f02dafd67722af35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4610592df6512fb1335442efb52206286c57453a99d79d1b7a813afe30731dc0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:15:07.534708+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムおよびトランスクリプトームの統合解析により、<i>Burkholderia gladioli</i> PNB20-1による落花生南方枯死病に対する生物的防除および植物成長促進機構が明らかになった。",
+    "abstract_ja": "はじめにSclerotium rolfsiiによって引き起こされる落花生南部枯死病は、世界中の落花生生産を脅かす壊滅的な土壌伝染性病害である。Burkholderia属菌は、多様な二次代謝産物と植物成長促進（PGP）能を有することから、生物的防除剤として注目を集めている。方法落花生の病害株と健全株の接合部からB. gladioli PNB20-1を単離した。その生物的防除能およびPGP能を、二重培養、温室ポット、およびバイオセーフティアッセイにより評価し、Oxford Nanoporeプラットフォームを用いてゲノム配列を決定し、RNA-Seqにより宿主防御応答をプロファイリングした。結果PNB20-1はS. rolfsiiに対してin vitroで拮抗作用を示し、阻害率は52.7%であり、4週間の共培養後に菌核バイオマスを19.3%減少させた。PNB20-1の全ゲノムは、3つの環状レプリコンにわたる8,278,972 bpからなり、6,923個のCDSおよび21個の生合成遺伝子クラスター（BGC）をコードしていた。これらのうち、オルニバクチン型シデロフォアBGCおよびリン酸可溶化遺伝子が表現型アッセイにより裏付けられた。PNB20-1を接種した落花生根のトランスクリプトームプロファイリングにより、1,552個の発現変動遺伝子が同定され、そのうち1,057個が発現亢進、495個が発現低下していた。GOおよびKEGGエンリッチメント解析により、スティルベノイド・フィトアレキシン生合成、クチン・サブエリン・リグニン介在性のアポプラスト障壁強化、およびサリチル酸（SA）優位の多ホルモンシグナル伝達を含む協調的な防御応答が示唆された。予備的なバイオセーフティ評価により、PNB20-1は非溶血性であり、臨床的に重要なBurkholderia属菌の主要な病原性決定因子を欠いていることが示された。考察これらの知見は、B. gladioli PNB20-1が有望な生物的防除剤であることを示唆するとともに、落花生におけるBurkholderia介在性の病害抑制の分子基盤に関する知見を提供するものである。"
   }
 ]
