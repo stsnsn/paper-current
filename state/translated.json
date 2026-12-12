@@ -397376,5 +397376,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヘリカーゼが生成するssDNAのゲノムワイドマッピングにより、RNAポリメラーゼIII転写遺伝子におけるHrq1活性が明らかになった。",
     "abstract_ja": "抄録DNAヘリカーゼは真核細胞において数多くの役割を担っているが、生体内における作用部位の特定は依然として困難である。本研究では、一本鎖DNA特異的な活性化誘導型シチジンデアミナーゼ（AID）との共役により、ゲノム全域でヘリカーゼ活性をマッピングするシーケンシングベースの戦略について報告し、ほぼヌクレオチド分解能で鎖特異的な変異フットプリントを生成した。我々は、ヒトRECQL4の機能的ホモログであるSaccharomyces cerevisiaeヘリカーゼHrq1について、初のゲノム全域活性マップを作成した。Hrq1依存的な脱アミノ化は、RNAポリメラーゼIII（RNAPIII）転写遺伝子において高度に濃縮されており、そこでは主に転写鋳型鎖上で起こっていた。この局在は、過剰発現させたHrq1-AID融合体と、内因性に発現したHrq1にAIDを動員する誘導性二量体化系の両方を用いて再現可能であり、ヘリカーゼ不活化変異によって著しく減少した。これは活性なDNA巻き戻しの必要性と一致している。Hrq1はほぼすべてのtRNA遺伝子に関連していたが、Hrq1の欠失または過剰発現は、対数増殖期におけるpre-tRNA量やRNAポリメラーゼIIIのリサイクルに影響を与えなかった。同様の手法をPIF1ファミリーヘリカーゼRrm3に適用したところ、高度に転写されるhead-on tRNA遺伝子のサブセットにおいて、既知の濃縮が回復した。以上の知見を総合すると、AID介在性の変異フットプロイティングはヘリカーゼ活性マッピングの手法として確立され、またRecQ4ファミリーヘリカーゼHrq1がRNAPIII転写遺伝子と予期せぬ広範な関連を持つことが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1958902",
+    "title": "Mechanistic roles and therapeutic potential of gut microbiota-neuroimmune crosstalk in the development and progression of Alzheimer's disease.",
+    "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by cognitive decline and distinct neuropathological and biological alterations, including amyloid-β (Aβ) deposition, tau pathology, synaptic dysfunction, and neuronal loss. Increasing evidence suggests that dysregulated neuroimmune responses are closely associated with AD progression and may provide an important interface through which the gut microbiota influences brain homeostasis. Gut microbial dysbiosis and alterations in microbial functional output have been reported in patients with AD and mild cognitive impairment, although current human evidence remains predominantly associative. Experimental and animal studies further suggest that microbial structural components, microbiota-derived metabolites, and long-distance communication signals, including bacterial extracellular vesicles and microbial nucleic acids, may modulate intestinal barrier integrity, peripheral immunity, cerebrovascular interfaces, and central glial responses, thereby potentially influencing Aβ clearance, tau pathology, and synaptic function. Conversely, AD-associated alterations in neuroimmune regulation, autonomic signaling, neuroendocrine function, and mucosal immunity may reshape the intestinal ecological niche and further modify microbial composition and function, supporting a bidirectional gut microbiota-neuroimmune regulatory network. In this review, we integrate these interactions within a stage-oriented conceptual framework encompassing disease susceptibility, pathological initiation, amplification, and chronic progression, while emphasizing that these stages represent overlapping biological processes rather than established clinical categories. We also evaluate microbiota-based interventions, including dietary strategies, prebiotics, probiotics, psychobiotics, postbiotics, fecal microbiota transplantation, next-generation probiotics, engineered microorganisms, and metabolite-targeted approaches, with explicit consideration of their distinct evidence bases, translational limitations, and safety concerns. Overall, gut microbiota-neuroimmune crosstalk provides an integrative framework for understanding systemic contributions to AD pathophysiology, but establishing causal relevance in humans will require longitudinal studies, mechanistic validation, and population-stratified clinical trials.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1958902",
+    "date": "2026-11-03",
+    "authors": "Fang X, Xi O, Yang R, Tang S, Wu J, Dong X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43048367",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13777247",
+    "pmid": "43048367",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5501,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1958902"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3846b733c4696abebe00fc6f2b70a9b1894ee024952069520975d49ac6a989fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "026856217143e5b9531a1913fe3265e03c53be527dcee2767fa6b665b80b0496",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アルツハイマー病の発症・進展における腸内細菌叢と神経免疫系のクロストークの機序的役割と治療的可能性",
+    "abstract_ja": "アルツハイマー病（AD）は、認知機能の低下と、アミロイドβ（Aβ）沈着、タウ病理、シナプス機能障害、および神経細胞喪失を含む特徴的な神経病理学的・生物学的変化を特徴とする進行性の神経変性疾患である。神経免疫応答の調節不全がADの進行と密接に関連しており、腸内細菌叢が脳の恒常性に影響を及ぼす重要なインターフェースとなり得ることを示唆するエビデンスが増えている。ADおよび軽度認知障害の患者において、腸内細菌叢のディスバイオーシスや微生物の機能的出力の変化が報告されているが、ヒトにおける現在のエビデンスは依然として主に関連性を示すものにとどまっている。実験および動物研究ではさらに、微生物の構造成分、腸内細菌叢由来の代謝物、および細菌の細胞外小胞や微生物核酸を含む長距離情報伝達シグナルが、腸管バリアの完全性、末梢免疫、脳血管インターフェース、および中枢性グリア応答を調節し、それによってAβクリアランス、タウ病理、およびシナプス機能に影響を及ぼす可能性があることが示唆されている。逆に、ADに関連する神経免疫調節、自律神経シグナル伝達、神経内分泌機能、および粘膜免疫の変化は、腸管の生態学的ニッチを再構築し、微生物の組成と機能をさらに変化させ、腸内細菌叢と神経免疫調節の双方向ネットワークを支持する可能性がある。本総説では、疾患感受性、病理学的発症、増幅、および慢性進行を包含する段階指向型の概念的枠組みの中でこれらの相互作用を統合し、これらの段階が確立された臨床カテゴリーではなく、重複する生物学的プロセスであることを強調する。また、食事戦略、プレバイオティクス、プロバイオティクス、サイコバイオティクス、ポストバイオティクス、糞便微生物叢移植、次世代プロバイオティクス、遺伝子組換え微生物、および代謝物標的アプローチを含む腸内細菌叢ベースの介入について、それぞれの異なるエビデンス基盤、トランスレーショナルな限界、および安全性上の懸念を明示的に考慮した上で評価する。総じて、腸内細菌叢と神経免疫のクロストークは、ADの病態生理に対する全身的な寄与を理解するための統合的な枠組みを提供するが、ヒトにおける因果関係の立証には、縦断的研究、機序の検証、および集団層別化臨床試験が必要となる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1363",
+    "title": "Insights into the AAV packaging mechanism: CryoEM structure of the AAV2 Rep–capsid packaging complex",
+    "abstract": "AbstractAdeno-associated virus (AAV), the predominant vector for gene therapy of monogenic diseases, contains a single-stranded DNA genome within a 60-subunit icosahedral capsid. Empty capsids assemble in the nucleus, where AAV Rep proteins package the genome, likely through a channel at one of the five-fold symmetry axes. However, the molecular contacts, stoichiometry, and translocation mechanism of Rep–capsid interactions remain unclear. Using single-particle cryo-electron microscopy, we found that Rep proteins assemble within the five-fold capsid pore as pentameric or hexameric rings. Both ring types dock via their post-sensor1 β-hairpin2 motif (pos1βh2), which triggers folding of the capsid HI loop and extension of the pos1βh2 β-sheet. Only hexameric rings appear compatible with DNA translocation, as shown by the structure of the hexameric Rep–capsid complex with single-stranded DNA in the inner channel. Comparison of free and capsid-bound ssDNA complexes show that binding to the capsid induces conformational changes in the hexameric ring, optimizing it for DNA translocation. These findings suggest that Rep–capsid interactions may be conserved across parvoviruses, clarify the mechanism of AAV genome encapsidation, and may guide strategies to improve recombinant AAV packaging efficiency.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1363",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1363/9229747?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6726,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1363"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0e0129d4b12e660d636025f111dafa91b1f9477b3ebf8ee5e561452d9e32e592",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "00a4b1afa394df18ab9740e540a77a6aabb0729d16faba9abbfc072888871574",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AAVパッケージング機構の解明：AAV2 Rep–カプシドパッケージング複合体のクライオ電子顕微鏡構造解析",
+    "abstract_ja": "要旨単遺伝子疾患の遺伝子治療における主要なベクターであるアデノ随伴ウイルス（AAV）は、60サブユニットの正二十面体カプシド内に一本鎖DNAゲノムを内包している。空のカプシドは核内で集合し、そこでAAV Repタンパク質が、おそらく5回対称軸のいずれかにあるチャネルを介してゲノムをパッケージングする。しかし、Rep–カプシド相互作用の分子接触、化学量論、およびトランスロケーション機構は依然として不明である。単粒子クライオ電子顕微鏡法を用いて、Repタンパク質が5回対称カプシド孔内に五量体または六量体のリングとして集合することを見出した。両タイプのリングは、ポストセンサー1βヘアピン2モチーフ（pos1βh2）を介してドッキングし、これがカプシドHIループの折り畳みとpos1βh2βシートの伸長を誘発する。内側チャネルにおける一本鎖DNAとの六量体Rep–カプシド複合体の構造が示すように、六量体リングのみがDNAトランスロケーションと適合すると考えられる。遊離型およびカプシド結合型ssDNA複合体を比較すると、カプシドへの結合が六量体リングの立体構造変化を誘導し、DNAトランスロケーションに最適化することが示された。これらの知見は、Rep–カプシド相互作用がパルボウイルス間で保存されている可能性を示唆し、AAVゲノムのカプシド封入機構を解明するとともに、組換えAAVのパッケージング効率を向上させる戦略の指針となり得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1970397",
+    "title": "Site-specific modulation of gut microbiota and fermentation patterns in lambs fed whole cottonseed.",
+    "abstract": "BackgroundWhole cottonseed (WCS) is widely used in ruminant diets, but its impact on the spatial distribution of gastrointestinal microbiota and fermentation along the digestive tract remains unclear.MethodsTwenty-four male lambs (Mongolian × Small-tailed Han sheep crossbred), aged 3-4 months and weighing ~30 kg, were randomly assigned to three treatment groups: control (CT, no cottonseed), 7.5% cottonseed (WCS7.5), and 15% cottonseed (WCS15). The experiment followed a completely randomized design with a 14-day adaptation period and a 60-day experimental period.ResultsResults showed that average daily gain and final body weights increased linearly with rising WCS inclusion (P ConclusionOverall, WCS supplementation resulted in site-specific alterations in gastrointestinal microbiota and fermentation characteristics, accompanied by changes in nutrient utilization and metabolic indicators. These findings suggest that the effects of WCS depend on both inclusion level and gastrointestinal location, emphasizing the importance of spatial microbial responses when evaluating dietary strategies in lambs.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1970397",
+    "date": "2026-11-03",
+    "authors": "Zheng Y, Harmon DL, Guo T, An J, Song B, Wang Z, Wang W, Qi J, Wang Y, Jia Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047845",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774374",
+    "pmid": "43047845",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5506,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1970397"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2b621f151547b8007d683108e86b9bbcc97d5c947790c7232d17cdfcf7c79e40",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf6ee4ef049cf0752af23cf849c9dbb28afd7110bfdcc5e739f4c821b293707c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "綿実全粒飼料を給与した仔羊における腸内細菌叢および発酵パターンの部位特異的調節",
+    "abstract_ja": "背景全綿実（WCS）は反芻動物の飼料として広く用いられているが、消化管における腸内細菌叢の空間的分布および消化管に沿った発酵に及ぼす影響は依然として不明である。方法生後3～4か月、体重約30kgの雄仔羊24頭（モンゴル種×小尾漢羊交雑種）を、対照群（CT、綿実なし）、7.5%綿実（WCS7.5）、および15%綿実（WCS15）の3つの処置群に無作為に割り付けた。本実験は完全無作為化設計に従い、14日間の順化期間と60日間の実験期間を設けた。結果平均日増体量および最終体重は、WCSの配合量の増加に伴い直線的に増加した（P 結論全体として、WCSの補給は腸内細菌叢および発酵特性に部位特異的な変化をもたらし、それに伴い栄養素利用および代謝指標の変化が認められた。これらの知見は、WCSの効果が配合量と消化管の部位の両方に依存することを示唆しており、仔羊の飼料戦略を評価する際の空間的な微生物応答の重要性を強調するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1368",
+    "title": "Structural features of Alu RNA. Éminences grise behind ADAR-mediated Alu editing",
+    "abstract": "AbstractInverted Alu repeats (IRAlus) are neighbouring, oppositely oriented copies of the most abundant retrotransposon family in the human genome. It is widely assumed that they form long intramolecular RNA duplexes within pre-mRNAs, thereby regulating alternative splicing, circular RNA biogenesis and mRNA translation, while also providing substrates for adenosine deaminases acting on RNA (ADARs). Although aberrant Alu RNA editing has been associated with numerous pathological conditions, the structural basis of site-specific Alu deamination and the functional significance of IRAlu architecture remain poorly understood. Here, using structure-guided mutagenesis of plasmid-based reporters combined with RNA structure mapping, we show that ADAR-mediated editing is not primarily dictated by predicted duplex stability or local sequence context. Instead, efficient editing depends on the ability of Alu RNA to adopt a conserved ancestral structure. Consistent with this model, altering SRP9/14 levels, which stabilise the closed conformation of Alu RNA, and introducing targeted structural perturbations altered the extent of IRAlu editing. Our findings reveal that the internal architecture of Alu RNA shapes the efficiency of ADAR-mediated editing, thereby identifying an additional structural layer that complements the current understanding of IRAlu interactions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1368",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1368/9229746?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6727,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1368"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5ba4e0d992c47baf83b519da2f038285ef4a8569b7261ef0f1ea2a6b3c4d5663",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f422d7cd0a96563cbf361f7acc65b4907aa5db934113e2272d34370373727b42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:22:30.423674+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Alu RNAの構造的特徴。ADAR介在性Alu編集の背後にある顕著な特徴",
+    "abstract_ja": "要旨 逆位Aluリピート（IRAlu）は、ヒトゲノムにおいて最も豊富に存在するレトロトランスポゾンファミリーの、隣接し互いに逆向きに配置されたコピーである。これらがpre-mRNA内で長い分子内RNA二本鎖を形成し、それによって選択的スプライシング、環状RNA生合成、およびmRNA翻訳を調節するとともに、RNAに作用するアデノシンデアミナーゼ（ADAR）の基質を提供していると広く考えられている。異常なAlu RNA編集は数多くの病理学的状態に関連しているが、部位特異的なAlu脱アミノ化の構造的基盤およびIRAlu構造の機能的意義については、依然として十分に解明されていない。本研究では、プラスミドベースのレポーターを用いた構造ガイド型変異導入とRNA構造マッピングを組み合わせることで、ADAR介在性の編集が、主に予測される二本鎖安定性や局所的な配列コンテキストによって決定されるわけではないことを示す。むしろ、効率的な編集は、Alu RNAが保存された祖先構造を採用できる能力に依存している。このモデルと一致して、Alu RNAの閉殻構造を安定化させるSRP9/14レベルを変化させ、標的を絞った構造摂動を導入したところ、IRAlu編集の程度が変化した。我々の知見は、Alu RNAの内部構造がADAR介在性編集の効率を規定していることを明らかにしており、これによりIRAlu相互作用に関する現在の理解を補完する追加的な構造的層が同定された。"
   }
 ]
