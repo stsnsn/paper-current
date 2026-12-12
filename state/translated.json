@@ -394393,5 +394393,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "酵母Starmerella bombicolaにおける比較プロテオミクスと標的スクリーニングによる脂肪酸排出因子SbMFS.11の発見",
     "abstract_ja": "要旨Starmerella bombicolaは、主に多量のソフォロリピドを産生する能力で知られている。この能力は、遊離脂肪酸（FFA）およびその誘導体を含む、他の種類の脂質を生成する高い潜在能力の基盤となっている。我々は以前、S. bombicolaの脂質代謝をFFAの合成および過剰産生へと再編した。S. bombicolaにおけるFFA産生効率をさらに向上させるための経路の一つとして、これらの化合物の細胞外蓄積を増加させることが挙げられ、これにより生産性の向上と回収コストの低減が可能となる。しかし、酵母におけるFFAの輸送に関与するタンパク質については、十分に解明されていない。本研究では、比較プロテオミクス解析および相同性解析に基づき、FFA分泌に関与する可能性のある輸送体候補を選定した。プロテオミクス解析の結果、FFA分泌変異体においては、輸送プロセスに関連するタンパク質に加え、ストレス応答や脂質代謝に関連するタンパク質が過剰に発現していることが明らかになった。プロテオミクスの結果に基づいて推定FFA輸送体を選定し、FFA産生株の遺伝的背景において候補タンパク質を欠損させることで、FFA輸送への寄与を評価した。これにより、SbMFS.11が脂肪酸輸送体として同定され、さらに同タンパク質の過剰発現によってその存在が確認された。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag910",
+    "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework",
+    "abstract": "AbstractMotivationCyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics.ResultsTo address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3’s tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom RMSD metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies.AvailabilityThe source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag910",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag910/9217794?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "amino acid",
+        "framework",
+        "pipeline",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "amino acid",
+          "framework",
+          "pipeline",
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6634,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioinformatics/btag910"
+    ],
+    "translation": {
+      "title": {
+        "hash": "509177a5ce1c514ac9f71f822b39df78fbd1f5f4388f21745b8628eb2de67d58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33f51d3bd3a4527233f584ffe420fe0a18bef565ab72c6063c696c7a92a0bbe6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CyclicBoltz1：AlphaFold 3 Frameworkを用いた非カノニカルアミノ酸を含む環状ペプチドおよび複合体の構造予測・設計モデル",
+    "abstract_ja": "要旨動機環状ペプチドは治療薬として有望な候補である。現代的な機械学習手法の登場以来、ペプチド全般の設計およびモデリングは急速な進展を遂げているが、既存の深層学習モデルでは、ペプチド治療薬においてしばしば不可欠となる非カノニカルアミノ酸（ncAA）を含む環状ペプチド構造を効果的に予測することができない。結果この限界に対処するため、我々はAlphaFold3スタイルのモデルであるBoltz1を、ncAAを含む環状ペプチドへと拡張した。本論文では、AlphaFold3のトークン化スキームに基づくシンプルながら効果的な環状オフセットエンコーディングの拡張を用いて位置オフセットエンコーディングを修正し、修飾残基を持つ環状ペプチドのモデリングを可能にした。ncAAを含む17種類の環状ペプチドを用いたベンチマークにおいて、CyclicBoltz1は平均Cα-RMSD 2.132 Åという最小値を達成し、17例中9例で最良のCα-RMSDを記録したとともに、Cα、バックボーン、および全原子RMSDの各指標において元のBoltz1を大幅に改善した。さらに、タンパク質言語モデルであるProteinMPNNを統合することで、ncAAを組み込むことが可能な環状ペプチドバインダー設計パイプラインを開発した。Evobind2とのベンチマークにおいて、本手法は6つのテストケースのうち4つでより低いリガンドRMSDを達成した。MDM2を標的とした設計の分子動力学シミュレーションにより、生成された環状ペプチドは構造的に安定しており、既知の結合界面と適合することが示唆された。以上の結果を総合すると、CyclicBoltz1は、非カノニカルアミノ酸を含む環状ペプチドの構造予測および構造ガイド設計のための効果的なフレームワークとして確立され、今後の最適化戦略との統合に向けた基盤を提供するものである。利用可能性ソースコードはgithub (https://github.com/xxiexuezhi/CyclicBoltz1) で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2014817",
+    "title": "A light-dark strategy for Ulva ohnoi cultivation in a recirculating system to improve Phaeobacter sp. 4UAC3 maintenance and pathogen control",
+    "abstract": "Aquaculture is a sustainable solution to future food demands but must overcome environmental and health concerns. An Integrated Multi-Trophic Aquaculture (IMTA) system for fish production using the macroalga Ulva ohnoi and the probiotic bacterium Phaeobacter sp. 4UAC3 in recirculating aquaculture systems (RAS) has shown potential to reduce nutrient waste and suppress microbial pathogens. However, maintaining Phaeobacter sp. 4UAC3 stability on U. ohnoi surfaces under light conditions was found to be challenging. To address this, we developed a miniaturised RAS connecting illuminated and dark tanks and conducted two consecutive experiments to test if this configuration could provide suitable conditions for U. ohnoi growth while supporting the long-term persistence of Phaeobacter sp. 4UAC3 as a biological control agent. First, we evaluated the colonization and persistence of Phaeobacter sp. 4UAC3 on U. ohnoi and its distribution across the system, the dynamics of bacterial communities, and the effects of the light–dark configuration on U. ohnoi growth and photosynthetic status. Second, we assessed whether the Phaeobacter sp. 4UAC3 on U. ohnoi maintained under dark conditions could serve as a source for recolonization of a newly established system without additional bacterial inoculation, while evaluating algal recovery after re-exposure to light and the response to a subsequent Vibrio anguillarum challenge. Phaeobacter sp. 4UAC3 colonized and persisted on U. ohnoi, in the water, and on tank walls, reaching higher densities in darkness but also established itself under light conditions. After transferring colonized algae to newly assembled tanks with fresh seawater, the probiotic recolonized all tested surfaces and water. Bacterial community composition on the algal surface was shaped primarily by light, while water communities were influenced by the presence of Ulva. Phaeobacter sp. 4UAC3 inoculation did not significantly alter any community. U. ohnoi tolerated 21 days of darkness without loss of photosystem II integrity and resumed growth upon re-exposure to light. U. ohnoi alone reduced V. anguillarum loads in water, and this effect was substantially enhanced by Phaeobacter sp. 4UAC3 inoculation. These findings establish the light-dark RAS with Ulva–Phaeobacter as a promising strategy for application in next-generation IMTA-RAS.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2014817",
+    "date": "2026-12-11",
+    "authors": "José Pintado",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2014817",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6652,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmars.2026.2014817"
+    ],
+    "translation": {
+      "title": {
+        "hash": "893a0b9e018ba8e7a7c8693625d3c78d4f4e554a3942934adaa12dda44bcbe0b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f7c1220c6f94d83c0d7a1d7ff0de3ea266941e238d18288c95e439d78344b664",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Phaeobacter sp. 4UAC3の維持および病原体制御を向上させるための、再循環システムにおけるUlva ohnoi培養の明暗戦略",
+    "abstract_ja": "水産養殖は将来の食料需要に対する持続可能な解決策であるが、環境および健康上の懸念を克服しなければならない。循環式養殖システム（RAS）において、大型藻類Ulva ohnoiとプロバイオティクス細菌Phaeobacter sp. 4UAC3を用いた魚類生産のための統合型多栄養段階水産養殖（IMTA）システムは、栄養塩の浪費を低減し、微生物病原体を抑制する可能性が示されている。しかし、光条件下でU. ohnoi表面におけるPhaeobacter sp. 4UAC3の安定性を維持することは困難であることが判明した。この課題に対処するため、我々は照明付き水槽と暗水槽を接続した小型化RASを開発し、この構成がU. ohnoiの増殖に適した条件を提供しつつ、生物学的制御剤としてのPhaeobacter sp. 4UAC3の長期持続性を維持できるかを検証するため、2回連続の実験を行った。まず、U. ohnoiにおけるPhaeobacter sp. 4UAC3の定着と持続性、およびシステム全体における分布、細菌群集の動態、ならびに明暗構成がU. ohnoiの増殖と光合成状態に及ぼす影響を評価した。次に、暗条件下で維持されたU. ohnoi上のPhaeobacter sp. 4UAC3が、追加の細菌接種なしに新たに構築されたシステムへの再定着の供給源となり得るかを評価するとともに、再光照射後の藻類の回復およびその後のVibrio anguillarum負荷に対する反応を評価した。Phaeobacter sp. 4UAC3はU. ohnoi、水中、および水槽壁面に定着・持続し、暗所ではより高い密度に達したが、光条件下においても定着した。定着した藻類を淡水で新たに組み立てた水槽に移したところ、プロバイオティクスは試験したすべての表面および水に再定着した。藻類表面における細菌群集組成は主に光によって形成された一方、水中の群集はUlvaの存在に影響を受けた。Phaeobacter sp. 4UAC3の接種は、いずれの群集にも有意な変化をもたらさなかった。U. ohnoiは光化学系IIの完全性を損なうことなく21日間の暗所に耐え、再光照射により増殖を再開した。U. ohnoi単独で水中のV. anguillarum負荷を低減させ、この効果はPhaeobacter sp. 4UAC3の接種によって大幅に増強された。これらの知見は、Ulva–Phaeobacterを用いた明暗式RASが、次世代IMTA-RASへの適用における有望な戦略であることを裏付けるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2047862",
+    "title": "Beyond the MIC: cefiderocol heteroresistance in carbapenem-resistant Acinetobacter baumannii and Pseudomonas aeruginosa",
+    "abstract": "Cefiderocol (CFDC) is active against many carbapenem-resistant Gram-negative pathogens, but conventional minimum inhibitory concentration (MIC) testing may not detect resistant minority subpopulations. This critical narrative review examines cefiderocol heteroresistance (CFDC-HR) in carbapenem-resistant Acinetobacter baumannii (CRAB) and Pseudomonas aeruginosa (CRPA), with emphasis on population analysis profiling (PAP), molecular mechanisms, methodological limitations, and clinical implications. Baseline CFDC-HR was detected in 16/27 (59.3%) isolates in one treated CRAB cohort; a separate collection identified CFDC-HR in 16/92 CRAB (17.4%) and 24/86 CRPA (27.9%) isolates. In 186 selected CRPA isolates, definitions based on the area under the population analysis profile curve (PAP-AUC) identified 28 (15.1%) or 20 (10.8%) heteroresistant isolates under different breakpoint interpretations, whereas a colony-forming unit (CFU)-based criterion identified 19 (10.2%); these measures are not interchangeable. The literature supports distinct evidence domains: whole-isolate resistance, PAP-associated determinants, minority-resolved causal mechanisms, and patient-level validation. In CRAB, New Delhi metallo-β-lactamase (NDM)-mediated hydrolysis and serum/pleural-fluid effects may reduce cefiderocol activity, whereas human urine shows a contrasting, strain-dependent or null effect; these endpoints cannot be equated with PAP-confirmed heteroresistance. Gene amplification can directly generate resistant minorities in selected backgrounds, but an independent prognostic role for CFDC-HR is unvalidated. Reliable iron-depleted susceptibility testing, serial isolates, source control, and pharmacokinetic/pharmacodynamic assessment remain central; standardized prospective studies are needed before PAP can direct therapy.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2047862",
+    "date": "2026-12-11",
+    "authors": "Xianyu You",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2047862",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6637,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2047862"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3c7a95e85eb8eac53e347f2a58de97488c58634584c9d0e38a1004b06b9576a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0d34a786f18fea5e6bf2815bdba55d867b3f922feda404558fb69c00dc1880c8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MICの枠を超えて：カルバペネム耐性Acinetobacter baumanniiおよびPseudomonas aeruginosaにおけるセフィデロコールのヘテロ耐性",
+    "abstract_ja": "セフィデロコール（CFDC）は、多くのカルバペネム耐性グラム陰性菌に対して有効であるが、従来の最小発育阻止濃度（MIC）試験では、耐性を持つ少数サブポピュレーションを検出できない可能性がある。本クリティカル・ナラティブ・レビューでは、カルバペネム耐性アシネトバクター・バウマニ（CRAB）および緑膿菌（CRPA）におけるセフィデロコール不応性（CFDC-HR）について、集団解析プロファイリング（PAP）、分子メカニズム、方法論的限界、および臨床的意義に重点を置いて検討する。治療を施したCRABコホートでは、27検体中16検体（59.3%）でベースラインのCFDC-HRが検出された。別の検体群では、CRAB 92検体中16検体（17.4%）およびCRPA 86検体中24検体（27.9%）でCFDC-HRが同定された。選定されたCRPA 186検体において、集団解析プロファイル曲線下面積（PAP-AUC）に基づく定義では、異なるブレイクポイントの解釈により28検体（15.1%）または20検体（10.8%）の不応性検体が同定された一方、コロニー形成単位（CFU）に基づく基準では19検体（10.2%）が同定された。これらの指標は相互に置き換え可能ではない。文献では、全検体耐性、PAP関連決定因子、少数サブポピュレーションに起因する因果メカニズム、および患者レベルの検証という、それぞれ異なるエビデンス領域が支持されている。CRABにおいては、ニューデリー・メタロβ-ラクタマーゼ（NDM）介在性の加水分解および血清・胸水への影響がセフィデロコールの活性を低下させる可能性がある一方、ヒト尿ではこれとは対照的に、菌株依存的あるいは無効な効果が認められる。これらのエンドポイントを、PAPで確認された不応性と同一視することはできない。遺伝子増幅は、特定の背景において耐性少数サブポピュレーションを直接的に生じさせ得るが、CFDC-HRの独立した予後的役割については検証されていない。信頼性の高い鉄欠乏感受性試験、連続検体、ソースコントロール、および薬物動態学的・薬力学的評価が引き続き中核となる。PAPが治療方針の指針となるためには、標準化された前向き研究が必要である。"
+  },
+  {
+    "id": "10.1101/gr.282259.126",
+    "title": "Constrained diffusion as a paradigm for evolution with DiffEvol",
+    "abstract": "A foundational question in computational biology is how to infer the forces shaping evolution from observed genomic data. Here, we view evolution as a diffusion process constrained by many biological, physical, and environmental factors that affect the viability of organisms over time. We introduce DiffEvol, a framework that models evolution as constrained diffusion over a discrete genotype space. Using only real-world genomic sequence data, DiffEvol estimates complex evolutionary constraints by inverting the diffusion dynamics to recover a constrained subspace representing the viable genotype manifold, as well as its evolution over time. Applied to SARS-CoV-2 viral sequence data from 2020-2023, DiffEvol reconstructs time-varying constraints that recapitulate known viral fitness trends, including a pronounced constraint transition that coincides with the widespread adoption of the SARS-CoV-2 vaccine. These results illustrate how the inferred constraint subspace can reveal changes in evolutionary dynamics from sequence data alone. By linking observed mutations to an evolving fitness landscape, DiffEvol provides a framework for studying evolutionary trajectories with potential applications such as forecasting of emergent pathogenic strains, reconstructing ancestral variants, and investigating the forces shaping pathogen evolution. More generally, this formulation provides a method for linking observed sequence mutations to an evolving fitness landscape. Constrained subspace diffusion offers a mathematical language for evolutionary dynamics in any system where random variation interacts with slowly-changing structural or global constraints and can be applied to more complex evolutionary phenomena such as vaccine resistance, viral escape, and protein evolution.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282259.126",
+    "date": "2026-12-11",
+    "authors": "Daniel Lazarev1",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/10/gr282259126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6653,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1101/gr.282259.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "18653544c6b65b84bc983e383c0e5f1009927b0140407f0ee614f94cd57a5659",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fe3c27c0bbce5b39e97232d472f2ea033dc0754e63c2a61487ca63a647b8e140",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:58:44.712402+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DiffEvolによる進化のパラダイムとしての制約付き拡散",
+    "abstract_ja": "計算生物学における根本的な問いは、観測されたゲノムデータから進化を形作る力をどのように推論するかということである。本稿では、進化を、時間の経過とともに生物の生存能に影響を与える多くの生物学的、物理的、および環境的要因によって制約された拡散過程として捉える。我々は、進化を離散的な遺伝子型空間上の制約付き拡散としてモデル化するフレームワークであるDiffEvolを提案する。実世界のゲノム配列データのみを用いて、DiffEvolは拡散ダイナミクスを逆解析することで複雑な進化制約を推定し、生存可能な遺伝子型多様体を表す制約付き部分空間と、その時間経過に伴う進化を復元する。2020年から2023年のSARS-CoV-2ウイルス配列データに適用したところ、DiffEvolは、SARS-CoV-2ワクチンの広範な普及と一致する顕著な制約遷移を含む、既知のウイルス適応度の傾向を再現する時間変動的な制約を再構築した。これらの結果は、推論された制約付き部分空間が、配列データのみから進化ダイナミクスの変化を明らかにできることを示している。観測された変異を進化する適応度ランドスケープに結びつけることで、DiffEvolは、創発的な病原性株の予測、祖先変異体の再構築、および病原体進化を形作る力の調査といった応用可能性を持つ進化軌跡を研究するためのフレームワークを提供する。より一般的に、この定式化は、観測された配列変異を進化する適応度ランドスケープに結びつける手法を提供する。制約付き部分空間拡散は、ランダムな変異が緩やかに変化する構造的または大域的な制約と相互作用するあらゆる系における進化ダイナミクスのための数学的言語を提供し、ワクチン耐性、ウイルス逃避、およびタンパク質進化といったより複雑な進化現象に適用することが可能である。"
   }
 ]
