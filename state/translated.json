@@ -397664,5 +397664,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Alu RNAの構造的特徴。ADAR介在性Alu編集の背後にある顕著な特徴",
     "abstract_ja": "要旨 逆位Aluリピート（IRAlu）は、ヒトゲノムにおいて最も豊富に存在するレトロトランスポゾンファミリーの、隣接し互いに逆向きに配置されたコピーである。これらがpre-mRNA内で長い分子内RNA二本鎖を形成し、それによって選択的スプライシング、環状RNA生合成、およびmRNA翻訳を調節するとともに、RNAに作用するアデノシンデアミナーゼ（ADAR）の基質を提供していると広く考えられている。異常なAlu RNA編集は数多くの病理学的状態に関連しているが、部位特異的なAlu脱アミノ化の構造的基盤およびIRAlu構造の機能的意義については、依然として十分に解明されていない。本研究では、プラスミドベースのレポーターを用いた構造ガイド型変異導入とRNA構造マッピングを組み合わせることで、ADAR介在性の編集が、主に予測される二本鎖安定性や局所的な配列コンテキストによって決定されるわけではないことを示す。むしろ、効率的な編集は、Alu RNAが保存された祖先構造を採用できる能力に依存している。このモデルと一致して、Alu RNAの閉殻構造を安定化させるSRP9/14レベルを変化させ、標的を絞った構造摂動を導入したところ、IRAlu編集の程度が変化した。我々の知見は、Alu RNAの内部構造がADAR介在性編集の効率を規定していることを明らかにしており、これによりIRAlu相互作用に関する現在の理解を補完する追加的な構造的層が同定された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1995477",
+    "title": "Vegetation type-associated variations in soil enzyme stoichiometry, bacterial composition and functional potential in an arid mining ecosystem of Xinjiang, China.",
+    "abstract": "IntroductionVegetation types are associated with different soil microbial and biochemical characteristics in naturally recovering arid mining areas; however, variations in soil enzyme stoichiometry, bacterial community composition, and functional potential among vegetation types remain inadequately understood. Clarifying these differences is important for understanding vegetation-soil relationships in mining subsidence areas.MethodsWe evaluated five vegetation types influenced soil microbial biomass, extracellular enzyme activities, and key stoichiometric indices. High-throughput sequencing was employed to characterize bacterial community structures and functional traits, thereby elucidating the relationships between soil physicochemical properties and microbial processes.ResultsOur results revealed clear vegetation-dependent differences in microbial biomass and enzyme activities. Microbial biomass carbon was greatest under Caragana microphylla, whereas microbial biomass nitrogen peaked under Anabasis salsa. Carbon-acquiring enzymes, nitrogen-acquiring enzymes, and the phosphorus-mineralizing enzyme generally showed their highest activities under Caroxylon passerinum. These patterns indicated that soil microorganisms across vegetation types were co-limited by carbon and phosphorus. The 10 dominant bacterial phyla collectively accounted for more than 90% of the bacterial community, with Proteobacteria, Gemmatimonadota, Actinobacteria, Acidobacteria, and Chloroflexi among the major groups. Proteobacteria showed relatively high abundance in A. alatavicum, whereas Acidobacteria were relatively more abundant in C. passerinum and A. salsa. Redundancy analysis (RDA) accounted for 55.63% (RDA1) and 25.05% (RDA2) of the variance in community composition, identifying soil organic carbon (SOC) and total nitrogen (TN) as primary environmental drivers. Microbial biomass, phosphorus availability, and soil texture were key determinants of carbon and phosphorus limitation, with biological factors (e.g., Actinobacteria) and physical attributes exerting dominant influences.DiscussionOverall, five vegetation types were associated with distinct patterns of soil enzyme stoichiometry, bacterial diversity, and predicted metabolic functions, providing a comparative basis for vegetation selection and management in naturally recovering arid mining areas.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995477",
+    "date": "2026-11-03",
+    "authors": "Xiao L, Bi Y, Zhang J, Li J, Liu D, Zhang Y, Liu J, Wang D, Bai X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047509",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774299",
+    "pmid": "43047509",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5508,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995477"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1b814820809c308204c27e6f25f483574b31c488197f27193390bb347419c341",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "32a0a9edb7c8a53411624fcd891a5b28159d463b47dbf75477c8fb44d5a9705f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国新疆の乾燥地帯の鉱業生態系における、植生タイプに関連した土壌酵素の化学量論、細菌組成および機能的ポテンシャルの変動",
+    "abstract_ja": "はじめに自然回復過程にある乾燥鉱区において、植生タイプは土壌微生物および生化学的特性の相違と関連しているが、植生タイプ間における土壌酵素の化学量論、細菌群集組成、および機能的ポテンシャルの差異については、依然として十分に解明されていない。これらの差異を明らかにすることは、鉱区の地盤沈下地域における植生と土壌の関係を理解する上で重要である。方法土壌微生物バイオマス、細胞外酵素活性、および主要な化学量論的指標に影響を及ぼす5つの植生タイプを評価した。ハイスループットシーケンシングを用いて細菌群集構造と機能的形質を特性評価し、これにより土壌の物理化学的特性と微生物プロセスの関係を解明した。結果微生物バイオマスおよび酵素活性において、植生に依存した明確な差異が認められた。微生物バイオマスの炭素はCaragana微小門で最大であった一方、微生物バイオマスの窒素はAnabasis salsaで最大であった。炭素固定酵素、窒素固定酵素、およびリン無機化酵素は、一般にCaroxylon passerinumで最大の活性を示した。これらのパターンは、植生タイプを問わず土壌微生物が炭素とリンによって共制限されていることを示していた。主要な10の細菌門が合わせて細菌群集の90%以上を占めており、主なグループとしてProteobacteria、Gemmatimonadota、Actinobacteria、Acidobacteria、およびChloroflexiが挙げられた。ProteobacteriaはA. alatavicumにおいて比較的豊富であった一方、AcidobacteriaはC. passerinumおよびA. salsaにおいて相対的に豊富であった。冗長性解析（RDA）では、群集組成の分散の55.63%（RDA1）および25.05%（RDA2）が説明され、土壌有機炭素（SOC）および全窒素（TN）が主要な環境駆動要因として特定された。微生物バイオマス、リンの利用可能性、および土壌構造が炭素およびリンの制限の主要な決定要因であり、生物学的要因（例：Actinobacteria）および物理的特性が支配的な影響を及ぼしていた。考察全体として、5つの植生タイプは、土壌酵素の化学量論、細菌多様性、および予測される代謝機能において異なるパターンを示しており、自然回復過程にある乾燥鉱区における植生の選定および管理のための比較基盤を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1335",
+    "title": "Structural connectivity between the zinc linchpin motif, the [4Fe-4S] cluster, and the active site orchestrates DNA repair in MUTYH",
+    "abstract": "AbstractThe DNA glycosylase MUTYH protects genomic integrity by excising adenine mispaired with 8-oxoguanine (OG), initiating base excision repair. The [4Fe-4S] cluster DNA binding domain and Zn linchpin motif are hotspots for cancer-associated variants (CAVs), underscoring their critical functions in DNA repair. Here, we present three full-length human MUTYH crystal structures across three catalytic states. These structures reveal a previously unrecognized interplay between the Zn site and the [4Fe-4S] cluster mediated by His85 and a conserved Arg247/Arg307 bridge spanning ∼16 Å. Disruption of this network impairs metal loading, reduces the active enzyme fraction, weakens lesion DNA binding, and diminishes OG:A repair in cells. The Zn site adopts distinct coordination modes across the reaction coordinate, with a water molecule replacing a cysteine ligand in transition state analog complexes and cysteine coordination restored in a product-mimicked state. Functional analyses show that this ligand switching is dispensable for glycosylase chemistry in vitro but disproportionately affects repair in cells. AlphaFold3-Multimer modeling predicts that APE1 interfaces at the Zn linchpin, suggesting a role in coordinating AP site handoff. Together, these findings illustrate how the Zn linchpin enhances [4Fe-4S] cluster domain DNA substrate engagement and provide a rationale for how MUTYH CAVs compromise these functions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1335",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1335/9229745?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6728,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1335"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e11a751f09428afe2b3706c4855e987133358fc686a4f566a9984d4f37683ca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08d47ed79c5cc2d84a69346888aab584e0764a8a8d011e92efe40476cac4af5c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "亜鉛リンチピンモチーフ、[4Fe-4S]クラスター、および活性部位間の構造的連結性がMUTYHにおけるDNA修復を制御する",
+    "abstract_ja": "要旨 DNAグリコシラーゼMUTYHは、アデニンと8-オキソグアニン（OG）のミスマッチを切除して塩基切除修復を開始することにより、ゲノムの完全性を保護する。[4Fe-4S]クラスターDNA結合ドメインとZnリンチピンモチーフはがん関連変異（CAV）のホットスポットであり、DNA修復におけるそれらの極めて重要な機能を裏付けている。本研究では、3つの触媒状態におけるヒトMUTYHの全長結晶構造を3種類提示する。これらの構造から、His85および約16 Åにわたる保存されたArg247/Arg307ブリッジを介した、Zn部位と[4Fe-4S]クラスター間のこれまで認識されていなかった相互作用が明らかになった。このネットワークの破壊は、金属ローディングを阻害し、活性酵素分画を減少させ、損傷DNAへの結合を弱め、細胞内でのOG:A修復を減弱させる。Zn部位は反応座標上で異なる配位様式をとり、遷移状態アナログ複合体では水分子がシステイン配位子に取って代わり、産物模倣状態ではシステイン配位が回復する。機能解析により、この配位子の切り替えはin vitroのグリコシラーゼ化学反応においては不要である一方、細胞内での修復には不釣り合いなほど大きな影響を及ぼすことが示された。AlphaFold3-Multimerモデリングは、APE1がZnリンチピンに結合することを予測しており、AP部位の受け渡しにおける配位上の役割が示唆される。以上の知見を総合すると、Znリンチピンが[4Fe-4S]クラスタードメインのDNA基質への結合をいかに促進するかが明らかになり、MUTYH CAVがこれらの機能をいかに損なうかという根拠が示される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1985450",
+    "title": "Potassium depletion links to microbial richness loss and functional enrichment in <i>Angelica sinensis</i> rhizosphere under agrivoltaic systems.",
+    "abstract": "Background and aimsIn this study, we aimed to investigate the effects of photovoltaic panel shading on rhizosphere microbial communities of plants with distinct light requirements.MethodsCitrus limon, Rhodomyrtus tomentosa, and Angelica sinensis were cultivated outside, between, and beneath photovoltaic panels, followed by amplicon sequencing and analyses of soil physicochemical properties and enzyme activity.ResultsThe A. sinensis rhizosphere showed higher bacterial Chao1 index and lower fungal Chao1 index than those of C. limon and R. tomentosa, with enrichment for Lentilactobacillus. Available potassium (AK) was the strongest environmental factor driving variation in microbial community structure. AK contents were significantly lower in the A. sinensis rhizosphere (62.13 mg kg-1) than in C. limon (284.59 mg kg-1) and R. tomentosa (161.66 mg kg-1) rhizospheres and exhibited significant negative correlations with Lentilactobacillus, Humicola, and Plectosphaerella. Functional prediction revealed reduced chemoheterotrophic functions and increased pathogen-associated functions in the A. sinensis rhizosphere. Fungal functional guild analysis indicated enrichment of endophyte-plant pathogen-associated groups and endomycorrhizal fungi. Responses to shading were stronger for fungal than for bacterial communities and varied among plant species. Photovoltaic shading reduced soil pH, nitrate, and AK contents, while increasing acid phosphatase activity, ammonium nitrogen contents, and soil moisture.ConclusionOur findings highlight the strong associations of plant species and AK depletion with microbial restructuring under photovoltaic conditions, and the indirect linkage of photovoltaic panel positioning to microbial communities via alterations in soil moisture and pH conditions. These findings provide scientific guidance for crop selection and soil management strategies in agrivoltaic systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1985450",
+    "date": "2026-11-02",
+    "authors": "Huang X, Qin L, Lyu Z, Jiang D, Tuo R, Cheng K.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041495",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771225",
+    "pmid": "43041495",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5502,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1985450"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a240eb9bcea577d98fe049708954a89b05343f42f7e78926026e747ba0f314e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4acfb541909c228fce28d0f4a723f300b238b0bf0a114ff968f89ee453d2ea51",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "営農型太陽光発電システム下における<i>Angelica sinensis</i>の根圏では、カリウム枯渇が微生物豊富度の低下および機能的濃縮に関連している。",
+    "abstract_ja": "背景および目的本研究では、光要求性が異なる植物の根圏微生物群集に対する太陽光発電パネルによる遮光の影響を調査することを目的とした。方法Citrus limon、Rhodomyrtus tomentosa、およびAngelica sinensisを、太陽光発電パネルの屋外、パネル間、およびパネル下で栽培し、続いてアンプリコンシーケンシングならびに土壌の物理化学的特性および酵素活性の解析を行った。結果A. sinensisの根圏では、C. limonおよびR. tomentosaと比較して、細菌のChao1指数が高く、真菌のChao1指数が低く、Lentilactobacillusの富集が認められた。利用可能カリウム（AK）は、微生物群集構造の変動を駆動する最も強力な環境要因であった。AK含有量は、A. sinensisの根圏（62.13 mg kg-1）において、C. limon（284.59 mg kg-1）およびR. tomentosa（161.66 mg kg-1）の根圏よりも有意に低く、Lentilactobacillus、Humicola、およびPlectosphaerellaとの間に有意な負の相関を示した。機能予測の結果、A. sinensisの根圏では化学従属栄養機能の低下と、病原体関連機能の亢進が認められた。真菌の機能ギルド解析では、内生菌・植物病原体関連群および内菌根菌の富集が示された。遮光に対する応答は、細菌群集よりも真菌群集において強く、植物種によって異なっていた。太陽光発電による遮光は、土壌pH、硝酸塩、およびAK含有量を低下させた一方で、酸性ホスファターゼ活性、アンモニウム態窒素含有量、および土壌水分を増加させた。結論本研究の知見は、太陽光発電条件下における植物種およびAKの枯渇と微生物構造の再編との強い関連性、ならびに土壌水分およびpH条件の変化を介した太陽光発電パネルの配置と微生物群集との間接的な連関を浮き彫りにするものである。これらの知見は、営農型太陽光発電システムにおける作物選定および土壌管理戦略に科学的な指針を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1342",
+    "title": "Mechanism of ETAA1-mediated ATR–ATRIP activation",
+    "abstract": "AbstractATR–ATRIP is a master kinase complex in DNA replication stress response, and plays crucial roles in repairing stalled replication fork such that maintaining genome stability. Its full activation requires the regulatory factors such as ETAA1, yet the mechanism underlying ETAA1 mediates ATR–ATRIP activation is still limited. Here, we show that ETAA1 robustly stimulates ATR kinase activity and promotes extensive phosphorylation of ATR, ATRIP, and itself. Cryo-EM structure of the ETAA1-bound ATR–ATRIP complex in the presence of ATPγS and Chk1 reveals three distinct states, including two asymmetric states similar to the ETAA1-free ATR–ATRIP complex, and a symmetric state in which the tail domains dimerize through direct contacts between ATR N-HEAT repeats rather than through ATRIP-mediated interactions. Despite this distinct overall conformation, ETAA1 binds the HEAT-repeat scaffold without inducing major conformational changes in the catalytic center in both states. Structure-guided mutagenesis demonstrates that interactions between ETAA1 and ATR are essential for ATR–ATRIP phosphorylation and kinase activation. Importantly, phosphorylated ATR–ATRIP remains active after removal of ETAA1 and displays enhanced interaction with the substrate Chk1. Together, our results reveal that ETAA1 activates ATR by promoting its phosphorylation, thereby enhancing substrate recruitment and sustaining kinase activity.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1342",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1342/9229744?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6729,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1342"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6460811112d4b94533dffb39bce39e2a2c8478b0de64f339b31f043e53bd88ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66ef35b4ba2b0c8dc5b0912dde8135de3abe28ccb834c034cb43de0ddb8fef42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:24:48.949177+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EATA1を介したATR–ATRIP活性化機構",
+    "abstract_ja": "要旨ATR–ATRIPはDNA複製ストレス応答におけるマスターキナーゼ複合体であり、停止した複製フォークを修復することでゲノム安定性を維持する重要な役割を担っている。その完全な活性化にはETAA1などの調節因子が必要であるが、ETAA1がATR–ATRIP活性化を媒介するメカニズムについては依然として不明な点が多い。本研究では、ETAA1がATRキナーゼ活性を強力に刺激し、ATR、ATRIP、および自身自身の広範なリン酸化を促進することを示す。ATPγSおよびChk1存在下におけるETAA1結合型ATR–ATRIP複合体のクライオ電子顕微鏡構造解析により、ETAA1非結合型ATR–ATRIP複合体と同様の2つの非対称状態と、ATRIP介在性相互作用ではなくATR N-HEATリピート間の直接接触によってテールドメインが二量体化する対称状態という、3つの異なる状態が明らかになった。このような全体的なコンフォメーションの相違にもかかわらず、ETAA1はいずれの状態においても触媒中心に重大なコンフォメーション変化を誘発することなく、HEATリピート足場に結合する。構造ガイド型変異導入により、ETAA1とATRの相互作用がATR–ATRIPのリン酸化およびキナーゼ活性化に不可欠であることが示された。重要な点として、リン酸化型ATR–ATRIPはETAA1除去後も活性を維持し、基質Chk1との相互作用が増強される。以上の結果から、ETAA1はATRのリン酸化を促進することでATRを活性化し、それによって基質の動員を高め、キナーゼ活性を維持することが明らかになった。"
   }
 ]
