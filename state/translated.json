@@ -397093,5 +397093,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "eIF4因子または40Sリボソームサブユニットの競合の亢進は、5′リーダーにおけるG/Aヌクレオチド比が高く翻訳効率の低いmRNAにおいて、翻訳開始前複合体の形成を阻害する。",
     "abstract_ja": "要旨リボソーム濃度モデル（RCM）は、リボソームサブユニットの欠乏が翻訳をリプログラミングし、開始率の高いmRNAを優先的に合成させると提唱している。我々は、酵母の再構成開始系を用い、異なる40Sサブユニット濃度において、すべての天然mRNA上の開始前複合体（PIC）の形成を並列的に測定（Rec-Seq）することでRCMを検証した。その結果、[40S]の減少に伴いPIC形成の減少幅が最大となるmRNAは、試験した最低の[40S]/[mRNA]比において効率が最も低く、野生型酵母において低い翻訳効率（TE）を示す傾向があり、RCMと概ね一致することがわかった。mRNAリクルート因子であるeIF4E–eIF4GまたはeIF4Bが存在しない条件下で実施したRec-Seq、およびeIF4Bを欠損したtif3Δ変異体のリボソームプロファイリング解析からも、RCMと整合する結論が得られた。具体的には、因子不在下でPIC形成または翻訳の効率が最も低いmRNAは、因子を除去した際に最も著しい機能低下を示し、酵母において低いTEを示す傾向があった。特筆すべきことに、5′UTRにおけるGヌクレオチドの存在は、in vivoにおけるPIC形成およびTEの低さ、ならびに制限性40Sおよび開始因子に対する感受性の亢進に関連していた。我々は、G残基がプロセス型リボソームスキャンを阻害し、その作用がeIF4因子および高いPICリクルート速度によって緩和される可能性を提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1932212",
+    "title": "Dietary betaine supplementation modulates feed intake via the microbiota-gut-brain axis in finishing pigs fed low-energy diets.",
+    "abstract": "Betaine (BET), a key metabolic intermediate, regulates energy metabolism and influences feed intake, yet its mechanism remains unclear. This study investigated whether BET modulates feed intake in finishing pigs via the microbiota-gut-brain axis under varying dietary net energy (NE) levels. Seventy-two pigs (82.63 ± 4.13 kg) were allotted to six treatments in a 2 × 3 factorial arrangement, including two BET levels (0 or 1,500 mg/kg) and three NE levels (2,555, 2,475, or 2,395 kcal/kg). Results showed that, in pigs fed low-NE diets, dietary BET significantly reduced average weekly feed intake (AWFI) during week 6 (p p > 0.05), whereas no such effect occurred in pigs fed normal- or high-NE diets (p > 0.05). The addition of BET to low-NE diets resulted in elevated serum levels of cholecystokinin (CCK) and peptide YY (PYY), as well as a decrease in orexigenic neuropeptides (AgRP) and an increase in anorexigenic neuropeptides (POMC) within the hypothalamus (p G protein-coupled receptor 41 (GPR41) and GPR43 mRNA expression in pigs on low-NE diets (p p Prevotella and an increase in the populations of NK4A214_group and Methanobrevibacter (p < 0.05). Collectively, these findings support the involvement of the microbiota-gut-brain axis in the feed-intake response to BET under low-NE conditions and provide a mechanistic basis for further evaluating BET as a nutritional strategy to improve feed-energy utilization.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1932212",
+    "date": "2026-11-03",
+    "authors": "Liang C, Fu R, Gu Z, Pu J, Zheng P, Yan H, Wu A, Yu B.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047525",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773909",
+    "pmid": "43047525",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5499,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1932212"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5316fee40a32d15f1a0529020ba1f4b2033252c9f6910d0d14ebb98d6119da21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c5845dfd00362a25aaa7aa396928c86c9e1202b440d0e7ad153cee258a471543",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "低エネルギー飼料を給与した肥育豚において、飼料摂取量は食事性ベタインの補給により微生物叢－腸－脳軸を介して調節される。",
+    "abstract_ja": "主要な代謝中間体であるベタイン（BET）は、エネルギー代謝を調節し、飼料摂取量に影響を与えるが、その機序は依然として不明である。本研究では、飼料正味エネルギー（NE）レベルの変動下において、BETが微生物叢－腸－脳軸を介して肥育豚の飼料摂取量を調節するかどうかを検討した。72頭の豚（82.63 ± 4.13 kg）を、2種類のBETレベル（0または1,500 mg/kg）および3種類のNEレベル（2,555、2,475、または2,395 kcal/kg）を含む2 × 3の要因配置で6つの処置に割り当てた。その結果、低NE飼料を給餌した豚では、飼料由来のBETが第6週の週平均飼料摂取量（AWFI）を有意に減少させたが（p p > 0.05）、正常または高NE飼料を給餌した豚ではそのような影響は認められなかった（p > 0.05）。低NE飼料にBETを添加すると、血清中のコレシストキニン（CCK）およびペプチドYY（PYY）濃度が上昇し、視床下部において食欲増進性ニューロペプチド（AgRP）の減少と食欲抑制性ニューロペプチド（POMC）の増加が認められた（低NE飼料給餌豚におけるp Gタンパク質共役受容体41（GPR41）およびGPR43 mRNA発現（p p Prevotella、およびNK4A214_groupおよびMethanobrevibacterの個体数の増加（p < 0.05）。総じて、これらの知見は、低NE条件下におけるBETに対する飼料摂取量反応への微生物叢－腸－脳軸の関与を支持するものであり、飼料エネルギー利用を改善するための栄養戦略としてBETをさらに評価するための機序的根拠を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1219",
+    "title": "Maintenance of an episomal viral genome through imperfect replication and segregation mechanisms",
+    "abstract": "AbstractKaposi’s sarcoma herpesvirus (KSHV) persists in latently infected cells as a multicopy, extrachromosomal episome. Episome replication is facilitated by the viral protein “latency-associated nuclear antigen” (LANA), which also tethers KSHV terminal repeat (TR) DNA to mitotic chromosomes so that episomes segregate to progeny nuclei. LANA concentrates at episomes, appearing microscopically as “dots.” Using GFP-LANA dots as episome indicators, here we investigate the efficiency of LANA-mediated KSHV replication and segregation. In fixed and live cells, we studied episomes containing eight TR elements or full-length KSHV. We developed an algorithm to extract episome counts from imperfectly resolved GFP-LANA dots and a mathematical model of replication and segregation with a statistical inference framework to infer viral dynamics. We found that nuclear partitioning was nonrandom and that KSHV replication and segregation efficiencies were ∼80%–90%. Simulations of persistence (also applicable to other episomal systems, including viral or extrachromosomal DNAs (ecDNAs)) showed that replication is the primary determinant of episome loss, while segregation influences copy number variance. Our projections preclude lifelong KSHV persistence without mechanisms such as cell-survival benefits to infection or periodic lytic replication. Lastly, we identify the minimal replication efficiency required to sustain growth of KSHV-dependent malignancies, offering insights into potential treatment strategies.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1219",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1219/9229749?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6724,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1219"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3b63ac4690fe01bf01744eba613d0d164ac63a6672f0b181d20313b16a59d594",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a51b9f32eea80baf5dc545e093fe3ac9900a55796f50d4ceca75fd8be9714c13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "不完全な複製・分離機構によるエピソーム型ウイルスゲノムの維持",
+    "abstract_ja": "要旨カポジ肉腫ヘルペスウイルス（KSHV）は、潜伏感染細胞においてマルチコピーの染色体外エピソームとして持続する。エピソームの複製は、ウイルスタンパク質「潜伏関連核抗原」（LANA）によって促進される。LANAはまた、KSHVの末端反復（TR）DNAを分裂期染色体に固定することで、エピソームが子孫核へと分離するようにする。LANAはエピソームに集積し、顕微鏡下では「点」として観察される。本研究では、GFP-LANA点をエピソーム指標として用い、LANA介在性のKSHV複製および分離の効率性を検討した。固定細胞および生細胞において、8つのTRエレメントまたは全長KSHVを含むエピソームを解析した。不完全に分解されたGFP-LANA点からエピソーム数を抽出するアルゴリズムと、ウイルス動態を推定するための統計的推論フレームワークを備えた複製・分離の数理モデルを開発した。その結果、核内分配は非ランダムであり、KSHVの複製および分離効率は約80%～90%であることが明らかになった。持続性のシミュレーション（ウイルスや染色体外DNA（ecDNA）を含む他のエピソーム系にも適用可能）により、複製がエピソーム喪失の主因である一方、分離はコピー数変動に影響を与えることが示された。我々の予測では、感染による細胞生存上の利点や周期的な溶質複製といったメカニズムがなければ、KSHVが生涯にわたって持続することはない。最後に、KSHV依存性悪性腫瘍の増殖を維持するために必要な最小複製効率を特定し、潜在的な治療戦略への知見を提示する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1964320",
+    "title": "Scientific preparedness for the future of mycology: mapping knowledge gaps to guide priority setting and emerging research opportunities.",
+    "abstract": "Mycology has gained strategic importance far beyond its traditional disciplinary boundaries, yet research priorities still rely largely on expert consensus rather than on the accumulated structure of scientific knowledge. Whether national research ecosystems can provide objective evidence to guide future agendas remains insufficiently explored. Using Colombian mycology as a demonstrative case, this Perspective examines how scientometric evidence can support strategic planning rather than merely describe productivity. We reconstructed the national research ecosystem through 3,184 primary publications indexed in PubMed, Scopus, and Web of Science (1962-2026), integrating science mapping, segmented regression, concentration analyses, thematic classification, and inferential modeling to characterize growth, organization, thematic structure, collaboration, and factors associated with citation influence. The ecosystem showed sustained expansion, strong institutional concentration, uneven thematic representation, limited activity in several emerging domains, and increasing international collaboration. Adjusted citation models identified higher citation counts among internationally collaborative studies, selected thematic areas, larger author teams, and English-language publications. These associations reflect citation visibility rather than causal effects or broader scientific or societal importance. The findings identify underrepresented domains and organizational patterns that may inform future priority-setting in Colombia, but such domains should be treated as candidates for further evaluation, not confirmed priorities. Bibliometric underrepresentation alone cannot establish scientific, clinical, environmental, or policy relevance, however, this approach links retrospective mapping with prospective agenda development while preserving the distinction between visibility and priority. Scientific preparedness therefore depends not simply on greater productivity, but on the capacity of research ecosystems to convert knowledge structures into informed action.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1964320",
+    "date": "2026-11-03",
+    "authors": "Lozada-Martinez LM, Barceló-Castellanos EM, Barceló-Martinez E, Visconti-Lopez FJ, Lozada-Martinez ID.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047413",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773895",
+    "pmid": "43047413",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5500,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1964320"
+    ],
+    "translation": {
+      "title": {
+        "hash": "43cccd2fc09af92ab34846dbfb5b864033026b5092e3856ab431f87b43dd8487",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "246dae76871d64b2e0754c41bb338f90c06f7073709ed7fa346a08cf8ebf6204",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "菌類学の未来に向けた科学的な備え：知識の空白をマッピングし、優先事項の設定と新たな研究機会の創出に役立てる。",
+    "abstract_ja": "菌類学は、従来の学問領域の枠を遥かに超えて戦略的重要性を増しているが、研究の優先順位は依然として、蓄積された科学的知見の体系よりも、専門家間のコンセンサスに大きく依存している。国家的な研究エコシステムが、今後のアジェンダを導くための客観的な根拠を提示し得るかについては、十分に検討されていない。本パースペクティブでは、コロンビアの菌類学を実証事例として取り上げ、サイエントメトリクスによるエビデンスが、単なる生産性の記述にとどまらず、いかに戦略的計画を支援し得るかを検証する。我々は、PubMed、Scopus、およびWeb of Scienceに索引付けされた3,184件の一次文献（1962-2026年）を通じて国家的な研究エコシステムを再構成し、サイエンスマッピング、セグメント回帰分析、集中度分析、テーマ分類、および推論モデリングを統合することで、成長、組織化、テーマ構造、共同研究、および引用影響力に関連する要因を特徴づけた。その結果、このエコシステムは持続的な拡大、強い制度的集中、不均一なテーマ別代表性、いくつかの新興領域における活動の限定的な状況、および国際的な共同研究の増加を示した。調整済み引用モデルにより、国際的な共同研究、選定されたテーマ領域、大規模な著者チーム、および英語論文において、より高い引用数が認められた。これらの関連性は、因果関係やより広範な科学的・社会的重要性というよりも、むしろ引用の可視性を反映したものである。本知見は、コロンビアにおける今後の優先順位設定に資し得る、過小評価されている領域や組織的パターンを特定しているが、こうした領域は確定した優先事項ではなく、さらなる評価の候補として扱うべきである。ビブリオメトリクスによる過小評価だけでは、科学的、臨床的、環境的、あるいは政策的な関連性を確立することはできない。しかし、本アプローチは、可視性と優先順位の区別を維持しつつ、回顧的なマッピングと将来的なアジェンダ策定を結びつけるものである。したがって、科学的な準備態勢は、単に生産性の向上に依存するのではなく、研究エコシステムが知識構造を根拠に基づいた行動へと転換させる能力にかかっているのである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1344",
+    "title": "Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes",
+    "abstract": "AbstractDNA helicases perform numerous roles in eukaryotic cells, yet their sites of action in vivo remain difficult to define. Here, we describe a sequencing-based strategy to map helicase activity genome-wide via coupling to the single-stranded DNA-specific activation-induced cytidine deaminase (AID), generating strand-specific mutational footprints with near-nucleotide resolution. We generated the first genome-wide activity map for the Saccharomyces cerevisiae helicase Hrq1, a functional homolog of human RECQL4. Hrq1-dependent deaminations were highly enriched at RNA polymerase III (RNAPIII)-transcribed genes, where they occurred predominantly on the transcriptional template strand. This localization was reproducible using both overexpressed Hrq1-AID fusions and an inducible dimerization system that recruited AID to endogenously expressed Hrq1, and was markedly reduced by helicase-inactivating mutation, consistent with a requirement for active DNA unwinding. Hrq1 associated with nearly all tRNA genes, yet deletion or overexpression of Hrq1 did not alter pre-tRNA abundance or RNA polymerase III recycling during exponential growth. Application of the same approach to the PIF1-family helicase Rrm3 recovered its established enrichment at a subset of highly transcribed, head-on tRNA genes. Together, these findings establish AID-mediated mutational footprinting as an approach for mapping helicase activity and reveal an unexpected, widespread association of the RecQ4-family helicase Hrq1 with RNAPIII-transcribed genes.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1344",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1344/9229748?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6725,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1344"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d1977366ece6568b9d589519d1a598768dc94808a059581af29ed434b5b2668d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5dcaee7301d90fe7660dd4c60a0a292913e21aae4455b7814d76d28085c713ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:19:58.854603+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘリカーゼが生成するssDNAのゲノムワイドマッピングにより、RNAポリメラーゼIII転写遺伝子におけるHrq1活性が明らかになった。",
+    "abstract_ja": "抄録DNAヘリカーゼは真核細胞において数多くの役割を担っているが、生体内における作用部位の特定は依然として困難である。本研究では、一本鎖DNA特異的な活性化誘導型シチジンデアミナーゼ（AID）との共役により、ゲノム全域でヘリカーゼ活性をマッピングするシーケンシングベースの戦略について報告し、ほぼヌクレオチド分解能で鎖特異的な変異フットプリントを生成した。我々は、ヒトRECQL4の機能的ホモログであるSaccharomyces cerevisiaeヘリカーゼHrq1について、初のゲノム全域活性マップを作成した。Hrq1依存的な脱アミノ化は、RNAポリメラーゼIII（RNAPIII）転写遺伝子において高度に濃縮されており、そこでは主に転写鋳型鎖上で起こっていた。この局在は、過剰発現させたHrq1-AID融合体と、内因性に発現したHrq1にAIDを動員する誘導性二量体化系の両方を用いて再現可能であり、ヘリカーゼ不活化変異によって著しく減少した。これは活性なDNA巻き戻しの必要性と一致している。Hrq1はほぼすべてのtRNA遺伝子に関連していたが、Hrq1の欠失または過剰発現は、対数増殖期におけるpre-tRNA量やRNAポリメラーゼIIIのリサイクルに影響を与えなかった。同様の手法をPIF1ファミリーヘリカーゼRrm3に適用したところ、高度に転写されるhead-on tRNA遺伝子のサブセットにおいて、既知の濃縮が回復した。以上の知見を総合すると、AID介在性の変異フットプロイティングはヘリカーゼ活性マッピングの手法として確立され、またRecQ4ファミリーヘリカーゼHrq1がRNAPIII転写遺伝子と予期せぬ広範な関連を持つことが明らかになった。"
   }
 ]
