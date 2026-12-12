@@ -400169,5 +400169,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒストン結合を超えて：ヒストン修飾がヌクレオソームDNAメチル化へとどのように変換されるか",
     "abstract_ja": "要旨ヒストン修飾はDNAメチル化のゲノムパターンとしばしば相関するが、ヌクレオソーム上のDNMT3A1活性にどのような影響を及ぼすかは依然として不明である。本研究では、定常状態速度論、リンカーメチル化のナノポアマッピング、および改変ヌクレオソーム基質を用いたヌクレオソーム競合アッセイを組み合わせた。基質を個別に解析したところ、ヒストン修飾による触媒効率の差はわずかであった。しかし、DNMT3A1とADD-H3K4me0の相互作用を阻害すると、メチル化がヌクレオソーム近傍のリンカー部位から再分配され、kcat/Kmにほとんど変化が見られない場合であっても、ヒストン接触がDNMT3A1のDNAメチル化部位を制御していることが示された。競合においては、H3K4me0およびH3K36me2を含むヌクレオソームがメチル化に強く好まれた一方、H3K27me3およびPRC2は基質選択やリンカーメチル化パターンを変化させなかった。H2AK119ub1はUDR依存的な結合を増強したが、未修飾の競合体と比較してメチル化を増加させることはなく、ヌクレオソーム親和性と触媒選択性が切り離されていることが示された。結合解析の結果、全長DNMT3A1は個々の接触の阻害に対して緩衝される一方で、単離ドメインやC末端切断型コンストラクトは修飾感受性を維持しており、これは多価親和性と整合する。我々は、ヌクレオソーム結合後の触媒作用への差異的なコミットメントが、見かけ上の触媒効率のわずかな変化がいかにして強固な基質選択性を生み出すかを説明し得るモデルを提案する。これらの結果を総合すると、親和性とヒストン依存的な位置決めの相互に関連した役割が浮き彫りになるとともに、DNMT3A1介在性クロマチンメチル化の潜在的な駆動因子として、触媒コミットメントステップの存在が示唆される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1916499",
+    "title": "Preliminary evaluation of the TB-IGRA VIRCLIA® Monotest chemiluminescent interferon-gamma release assay: a comparative agreement study with QuantiFERON-TB Gold Plus.",
+    "abstract": "ObjectivesWe evaluated the qualitative and quantitative agreement of the novel chemiluminescent TB-IGRA VIRCLIA® Monotest with QuantiFERON®-TB Gold Plus (QFT-Plus) for detecting tuberculosis infection.MethodsIn this prospective comparative study, 226 consecutive samples submitted for routine tuberculosis infection testing were analyzed using the TB-IGRA VIRCLIA® Monotest and the QFT-Plus chemiluminescence immunoassay (CLIA). Agreement between the two tests was assessed by calculating the overall agreement, positive and negative percent agreement (PPA/NPA), Cohen's kappa (κ), Deming regression, and Bland-Altman analysis. An exploratory QFT-Plus-derived borderline range (0.20-0.70 IU/mL) was analyzed separately. Additional quantitative analyses were performed after excluding observations at the QFT-Plus upper quantification limit (10 IU/mL).ResultsOverall qualitative agreement was 92.9% (κ = 0.85; 95% confidence interval (CI), 0.79-0.92), with PPA of 90.1% (95% CI, 83.8-94.1) and NPA of 96.8% (95% CI, 91.1-98.9). Agreement was 94.25% for TB1 (κ = 0.885; 95% CI, 0.824-0.945) and 89.82% for TB2 (κ = 0.796; 95% CI, 0.718-0.875). In the borderline range, agreement decreased to 78.05% for TB1 (κ = 0.529; 95% CI, 0.289-0.769) and 69.05% for TB2 (κ = 0.316; 95% CI, 0.067-0.564), compared to 97.84 and 94.57%, respectively, for values outside this range. Deming regression slopes decreased from 3.085 to 0.811 for TB1 and from 3.146 to 0.926 for TB2 after excluding observations at the QFT-Plus upper quantification limit, with substantially narrower Bland-Altman limits of agreement.ConclusionThe TB-IGRA VIRCLIA® Monotest showed a high overall qualitative agreement with QFT-Plus, particularly outside the borderline range. Agreement decreased near the positivity threshold, particularly for TB2, supporting cautious interpretation and potential repeat or confirmatory testing of borderline results. Quantitative comparisons at high interferon-gamma (IFN-γ) concentrations were substantially influenced by the QFT-Plus upper quantification limit.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1916499",
+    "date": "2026-10-29",
+    "authors": "Serrano JM, Aguilera-Franco M, Gutiérrez-Bautista JF, Cobo F, Olivares Duran MJ, Sampedro-Padilla A, Ruiz F, Gutiérrez Fernández J, Navarro-Mari JM, Rodriguez-Granger J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021993",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755273",
+    "pmid": "43021993",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5532,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1916499"
+    ],
+    "translation": {
+      "title": {
+        "hash": "67757fa6b004874e2b4e7952b6563cac3dd181421d6fb1ee408780989bdf0284",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "130b6208037ac57cc85f038fb0943516d584b15ea9136b3843841579c5781830",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TB-IGRA VIRCLIA® Monotest化学発光インターフェロンγ遊離アッセイの予備的評価：QuantiFERON-TB Gold Plusとの比較一致性試験",
+    "abstract_ja": "目的結核感染検出における新規化学発光型TB-IGRA VIRCLIA® MonotestとQuantiFERON®-TB Gold Plus (QFT-Plus)の定性的および定量的な一致度を評価した。方法本前向き比較研究では、定期的な結核感染検査に提出された連続226検体を、TB-IGRA VIRCLIA® MonotestおよびQFT-Plus化学発光免疫測定法（CLIA）を用いて解析した。両検査間の一致度は、全体一致度、陽性および陰性一致率（PPA/NPA）、コーエンのカッパ係数（κ）、デミング回帰、およびブラント・アルトマン解析の算出により評価した。QFT-Plus由来の探索的な境界域（0.20-0.70 IU/mL）については、別途解析を行った。QFT-Plusの上限定量限界（10 IU/mL）の検体を除外した上で、追加の定量解析を実施した。結果全体的な定性的一致度は92.9%（κ = 0.85; 95%信頼区間 (CI), 0.79-0.92）であり、PPAは90.1%（95% CI, 83.8-94.1）、NPAは96.8%（95% CI, 91.1-98.9）であった。一致度は、TB1で94.25%（κ = 0.885; 95% CI, 0.824-0.945）、TB2で89.82%（κ = 0.796; 95% CI, 0.718-0.875）であった。境界域においては、この範囲外の値に対する一致度がそれぞれ97.84%および94.57%であったのに対し、一致度はTB1で78.05%（κ = 0.529; 95% CI, 0.289-0.769）、TB2で69.05%（κ = 0.316; 95% CI, 0.067-0.564）に低下した。QFT-Plusの上限定量限界の検体を除外した後、デミング回帰の傾きは、TB1で3.085から0.811へ、TB2で3.146から0.926へと低下し、ブラント・アルトマン一致限界も大幅に狭まった。結論TB-IGRA VIRCLIA® Monotestは、特に境界域外において、QFT-Plusとの高い全体的な定性的一致度を示した。陽性閾値付近で一致度が低下し、特にTB2においてその傾向が認められたことは、慎重な解釈、および境界域の結果に対する再検査または確定検査の可能性を支持するものである。高インターフェロンγ（IFN-γ）濃度における定量的比較は、QFT-Plusの上限定量限界の影響を強く受けた。"
+  },
+  {
+    "id": "10.1093/nar/gkag1300",
+    "title": "The ω and δ subunits of RNA polymerase control sporulation in Bacillus subtilis",
+    "abstract": "AbstractThe bacterium Bacillus subtilis survives unfavorable conditions by differentiating into spores. Sporulation is driven by spatio-temporal changes in gene expression controlled by RNA polymerase (RNAP) and a cascade of alternative σ factors. Here, we examine the roles of the small, nonessential RNAP subunits ε, δ, and ω. Although single deletions have little effect, loss of δ and ω reduces sporulation by 99%. Transcriptomic analysis reveals downregulation of hundreds of genes, predominantly sporulation-associated, including moderately reduced expression of spo0A—the master regulator of sporulation entry. Furthermore, in vitro analyses show that transcription by alternative factors, σH and σF, is more strongly impaired by loss of δ and ω than transcription by the primary factor σA. Structural, computational, and biochemical approaches then reveal that this difference arises partly due to σA-unique domain 1.1 and the C-terminal domain (CTD) of δ: these domains independently promote association of respective σ factors with RNAP. Consequently, the absence of domain 1.1 from alternative σ factors renders them more reliant on δ CTD. ω likely acts indirectly, modulating overall RNAP flexibility. This contributes to a cascading effect downstream of Spo0A in mutant strain, reshaping the transcriptome, and preventing asymmetric septum formation. Thus, the small RNAP subunits facilitate execution of the sporulation program.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1300",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1300/9201572?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6745,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1300"
+    ],
+    "translation": {
+      "title": {
+        "hash": "26a479c8dabe6e60eda9c1e8449d24c20a7994a2b16c08774ee09fdb39085897",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "553c6008d48402b4f7e490d3be64ff9ba9bd2589506d396f8952c1cf33cc600f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RNAポリメラーゼのωおよびδサブユニットはBacillus subtilisの胞子形成を制御する",
+    "abstract_ja": "要旨 細菌Bacillus subtilisは、胞子へと分化することで不利な条件下でも生存する。胞子形成は、RNAポリメラーゼ（RNAP）および代替σ因子のカスケードによって制御される遺伝子発現の時空間的変化によって駆動される。本研究では、小型の非必須RNAPサブユニットであるε、δ、およびωの役割を検討する。単一の欠失による影響はわずかであるが、δおよびωの欠損は胞子形成を99%減少させる。トランスクリプトーム解析により、主に胞子形成に関連する数百の遺伝子の発現低下が認められ、その中には胞子形成開始のマスターレギュレーターであるspo0Aの発現が中程度に低下していることが含まれる。さらに、in vitro解析により、代替因子σHおよびσFによる転写は、主因子σAによる転写よりも、δおよびωの欠損によってより強く阻害されることが示された。構造的、計算科学的、および生化学的アプローチにより、この差異は部分的にσA固有のドメイン1.1とδのC末端ドメイン（CTD）に起因することが明らかになった。これらのドメインは、それぞれ独立して対応するσ因子とRNAPとの結合を促進する。その結果、代替σ因子にドメイン1.1が存在しないことで、これらの因子はδ CTDへの依存度が高まる。ωはおそらく間接的に作用し、RNAP全体の柔軟性を調節している。これが変異株においてSpo0Aの下流でカスケード効果をもたらし、トランスクリプトームを再構築し、非対称な隔壁形成を阻止する。したがって、小型のRNAPサブユニットは胞子形成プログラムの遂行を促進する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2011614",
+    "title": "S100A4 facilitates influenza A virus replication by interacting with M2 in human alveolar epithelial cells.",
+    "abstract": "Influenza A virus (IAV) replication depends on host cells and is regulated by numerous host factors. Therefore, investigating and understanding the role of these host factors is a significant topic. In this study, we found the IAV replication was attenuated after host factor S100 calcium-binding protein A4 (S100A4) was knocked down with RNAi or knockout with CRISPR/Cas9 gene-editing technology. Conversely, IAV replication was enhanced upon the overexpression in A549 cells. The interaction between S100A4 and the IAV M2 protein was confirmed by co-immunoprecipitation. Meanwhile, confocal microscopy experiment demonstrated that the viral M2 protein co-localized with endogenous S100A4 in IAV-infected A549 cells. Truncation analysis confirmed that amino acids 45-62 of the M2 protein constitute the main interaction region with S100A4. Further study showed that viral entry was reduced after S100A4 deletion. And the polymerase activity was significantly decreased in S100A4-knockout A549 cells compared to that in wild-type A549 cells. The S100A4 overexpression resulted in the downregulation of IFN-β, while the mRNA levels of the interferon-stimulated genes ISG15 and BST2 were also significantly reduced. Therefore, the host factor S100A4 was a positive modulator of IAV replication and was involved in the viral entry, polymerase activity maintenance and innate immune regulation. Collectively, our findings shed new light on the molecular mechanisms governing IAV infection and suggest a previously underexplored avenue for antiviral therapeutic intervention.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2011614",
+    "date": "2026-10-29",
+    "authors": "Wu L, Tao Y, Li J, Yang R, Song J, Shu J, He Y, Feng H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021951",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755223",
+    "pmid": "43021951",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5533,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2011614"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09ef136e3621b7bc5b6d7f5470663528450ace1964d8efa6133ea25a8f99f080",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c907c788e6fc01ee16cb68f7753f92aec7e2a0d7e852849cc6a305913c009813",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "S100A4は、ヒト肺胞上皮細胞のM2と相互作用することで、A型インフルエンザウイルスの複製を促進する。",
+    "abstract_ja": "A型インフルエンザウイルス（IAV）の複製は宿主細胞に依存しており、数多くの宿主因子によって制御されている。したがって、これらの宿主因子の役割を調査し理解することは、重要な研究課題である。本研究では、宿主因子S100カルシウム結合タンパク質A4（S100A4）をRNAiまたはCRISPR/Cas9遺伝子編集技術によるノックアウトで欠損させたところ、IAVの複製が減弱することを見出した。逆に、A549細胞においてS100A4を過剰発現させると、IAVの複製が亢進した。S100A4とIAV M2タンパク質の相互作用は、共免疫沈降法により確認された。一方、共焦点顕微鏡観察により、IAV感染A549細胞において、ウイルスM2タンパク質が内因性S100A4と共局在することが示された。切断解析により、M2タンパク質のアミノ酸45～62がS100A4との主要な相互作用領域であることが確認された。さらなる検討により、S100A4の欠損後にウイルスの侵入が減少することが示された。また、S100A4ノックアウトA549細胞では、野生型A549細胞と比較してポリメラーゼ活性が有意に低下していた。S100A4の過剰発現はIFN-βの発現低下をもたらし、同時にインターフェロン刺激遺伝子であるISG15およびBST2のmRNAレベルも有意に低下した。したがって、宿主因子S100A4はIAV複製の正の調節因子であり、ウイルスの侵入、ポリメラーゼ活性の維持、および自然免疫の調節に関与していた。総じて、本研究の知見はIAV感染を制御する分子機構に新たな知見を与えるとともに、これまで十分に探索されてこなかった抗ウイルス治療介入の道を示唆するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1316",
+    "title": "Pol η-mediated remodelling of RNA:DNA hybrids enables bypass of transcription–replication conflicts during HU-induced replication stress",
+    "abstract": "AbstractTranscription–replication conflicts (TRCs) and R-loops are prominent sources of replication stress and genome instability. They arise by transcription–replication interference and can be exacerbated by deoxyribonucleotide depletion, such as under hydroxyurea (HU) treatment. Here, we characterize a novel, translesion synthesis-independent role of DNA polymerase η (pol η) during HU-induced replication stress in Saccharomyces cerevisiae. Genome-wide analyses reveal that, during HU-challenged S phase, pol η accumulates preferentially at regions that are concurrently transcribed and actively replicating, and its activity becomes toxic in the absence of RNase H enzymes. This replication-associated enrichment is independent of the relative orientation of transcription and replication. pol η-dependent toxicity is prevented by overexpression of Sen1 or RNase H1, which promote RNA:DNA hybrids resolution, and by inhibition of transcriptional elongation with cordycepin. Together, these findings support a model in which the RNA-extension capacity of pol η contributes to the handling or bypass of intermediates generated by TRCs under HU-induced replication stress. In the absence of RNase H activities, the resulting RNA:DNA hybrids persist, leading to sustained activation of the DNA damage checkpoint, persistent stress, and ultimately cell death.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1316",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1316/9201571?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6746,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1316"
+    ],
+    "translation": {
+      "title": {
+        "hash": "98042951f7ba6002b5b0fdd7dab69185504f6d2008484350448e7ab902b6c05b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1e9634365bde3038b8761acb52e30161fd3f393ad792531ec82f88c2bed49bd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:48:03.738901+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Polを介したRNA:DNAハイブリッドのリモデリングにより、HU誘導性複製ストレス時の転写・複製競合の回避が可能となる",
+    "abstract_ja": "要旨転写・複製競合（TRC）およびRループは、複製ストレスとゲノム不安定性の主要な要因である。これらは転写と複製の干渉によって生じ、ヒドロキシ尿素（HU）処理下などのデオキシリボヌクレオチド枯渇によってさらに悪化することがある。本研究では、Saccharomyces cerevisiaeにおけるHU誘導性複製ストレス時に、DNAポリメラーゼη（pol η）が果たす、病変合成に依存しない新たな役割を明らかにする。ゲノムワイド解析により、HU負荷下のS期において、pol ηは転写と活発な複製が同時に進行している領域に優先的に蓄積し、その活性はRNase H酵素の不在下で毒性を示すことが明らかになった。この複製に伴う濃縮は、転写と複製の相対的な方向性に依存しない。pol η依存性の毒性は、RNA:DNAハイブリッドの解消を促進するSen1またはRNase H1の過剰発現、およびコルジセピンによる転写伸長の阻害によって抑制される。これらの知見を総合すると、HU誘導性複製ストレス下において、pol ηのRNA伸長能がTRCによって生成された中間体の処理またはバイパスに寄与するというモデルが支持される。RNase H活性が欠如すると、生成されたRNA:DNAハイブリッドが残存し、DNA損傷チェックポイントの持続的な活性化、持続的なストレス、そして最終的には細胞死に至る。"
   }
 ]
