@@ -394138,5 +394138,260 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "RiGHoR: 多サンプル単一細胞研究における細胞種特異的な遺伝子発現変動を検出するための堅牢な統計的枠組み",
     "abstract_ja": "マルチサンプル単一細胞および単一核RNAシーケンシング（sc/snRNA-seq）は、単一細胞トランスクリプトミクスを、細胞プロファイリングから、生物学的条件や表現型にわたる集団レベルの推論へと拡張するものである。しかし、これらのデータの細胞レベル解析は、ドナーレベルの依存性、擬似複製、制限的な分布仮定、および計算負荷といった課題を抱えている。そのため、ベンチマーク研究では、各ドナーおよび細胞タイプ内で細胞レベルのカウントを集約し、生物学的サンプルを推論の単位として保持する擬似バルク戦略が支持されてきた。とはいえ、擬似バルク集約では、sc/snRNA-seqデータの統計的な複雑性を解消することはできない。より少ない細胞数から構築されたプロファイルは、総カウントが低くなり、技術的変動が大きくなる可能性があり、また擬似バルクデータでは、ライブラリサイズの変動、群間不均一分散、外れ値、および一般的に想定されるパラメトリック分布からの遺伝子特異的な逸脱が見られることがある。これらの特徴は、擬似バルクデータに日常的に適用される標準的なバルクRNA-seqモデルでは同時に考慮されない。本研究では、マルチサンプルsc/snRNA-seq研究における細胞タイプ特異的な推論のための、分布に依存しないセミパラメトリックフレームワークであるRiGHoRを提案する。RiGHoRは、適応型遺伝子特異的スコアを用いたランクベース回帰により、遺伝子発現にあらかじめ指定された分布を課すことなく、残差のスキューや裾の挙動を吸収し、外れ値や群間不均一分散に対する感度を低減させる。生物学的サンプルサイズ、サンプルあたりの細胞数、群の割合、アウトカム分布、および不均一分散を変化させた広範なシミュレーションにおいて、RiGHoRは適切に較正された第一種過誤率と偽発見率を維持しつつ、細胞レベルおよび擬似バルク手法と比較して一貫して高い統計的検出力を達成した。また、RiGHoRは多群および連続曝露設定においても良好な性能を示す。集団レベルのアルツハイマー病snRNA-seqデータに適用したところ、RiGHoRは、検討した他の手法では検出されなかった遺伝子を含む、生物学的に解釈可能なアストロサイト特異的な転写シグナルを同定した。RiGHoRは、オープンソースのRパッケージとして https://github.com/QuireMatics/RiGHoR で公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag927",
+    "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies",
+    "abstract": "AbstractMotivationMulti-subject single-cell RNA-sequencing studies use pseudobulk or cell-wise differential gene expression tests, but the appropriate method choice hinges largely on simulation studies reporting type 1 and 2 errors without mathematical support. We sought to determine the statistically grounded criteria for deciding which methods to use in differential gene expression analysis.ResultsThe unit of comparison label assignment is the core criteria for choosing the appropriate method for differential gene expression tests. We distinguish subject-level label assignment (Scenario 1) from cell-level assignment within subjects (Scenario 2). Our analysis shows that the estimation error scales inversely with the number of subjects when treatment is assigned at the subject level, while studies assigning treatment at cell-level gain precision more quickly as the variance drops with increasing number of cells instead of subjects. Simulations based on three human datasets show that pseudobulk is calibrated in Scenario 1 but conservative in Scenario 2, whereas cell-wise methods are calibrated in Scenario 2 but anti-conservative in Scenario 1. A negative-binomial generalized linear mixed model is calibrated in both scenarios with sufficient subjects but is slower. Perturbation data analyses of two public perturbation datasets show that calibrated cell-wise and mixed-model analyses finds more significant genes than pseudobulk methods.Availability and ImplementationThe reproducibility package is available at github (https://github.com/leehans13/Treatment-Label-Assignment).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag927",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag927/9217795?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6633,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioinformatics/btag927"
+    ],
+    "translation": {
+      "title": {
+        "hash": "027103f6e378fabfde980c1debef98f6d11beee0ecd13d0a770d049d83bc0904",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "abc830202d7a495ef873e59553c3fd16cb86478d0337f260dfa6ee2b03186279",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "条件割り当てにより、シングルセルRNAシーケンシング研究における適切な差分遺伝子発現解析が決定される。",
+    "abstract_ja": "要旨動機多被験者単一細胞RNAシーケンシング研究では、擬似バルク法または細胞レベルの遺伝子発現差検定が用いられるが、適切な手法の選択は、数学的根拠を伴わない第1種および第2種過誤を報告するシミュレーション研究に大きく依存している。本研究では、遺伝子発現差解析においてどの手法を用いるかを決定するための、統計的に根拠のある基準を明らかにすることを目的とした。結果比較ラベル割り当ての単位が、遺伝子発現差検定における適切な手法を選択するための中核的な基準となる。我々は、被験者レベルのラベル割り当て（シナリオ1）と、被験者内での細胞レベルの割り当て（シナリオ2）を区別する。本解析の結果、処置を被験者レベルで割り当てた場合、推定誤差は被験者数に反比例して増大する一方、細胞レベルで処置を割り当てた研究では、被験者数ではなく細胞数の増加に伴い分散が減少するため、精度がより迅速に向上することが示された。3つのヒトデータセットに基づくシミュレーションでは、擬似バルク法はシナリオ1では較正されるがシナリオ2では保守的であり、一方で細胞レベルの手法はシナリオ2では較正されるがシナリオ1では反保守的であることが示された。負の二項一般化線形混合モデルは、十分な被験者数があれば両シナリオで較正されるが、処理速度は遅くなる。2つの公開摂動データセットを用いた摂動データ解析の結果、較正された細胞レベルおよび混合モデルによる解析は、擬似バルク法よりも有意な遺伝子を多く検出することが示された。利用可能性と実装再現パッケージはGitHub (https://github.com/leehans13/Treatment-Label-Assignment) で公開されている。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag064",
+    "title": "CO2 Generated by Formate Hydrogenlyase-1 During Mixed-Acid Fermentation is Required for pH Homeostasis",
+    "abstract": "AbstractFormate is generated by pyruvate formate-lyase (PflB) during mixed-acid fermentation and subsequently formate-inducible formate hydrogenlyase complex, FHL-1, disproportionates formate into CO2 and H2. However, excess formate is translocated along with a proton across the cytoplasmic membrane into the periplasm by pentameric FocA. FocA is also capable of re-importing this formate when the external pH decreases below 6.5, or under formate limitation. Exogenously supplied formate is also imported by FocA. A mutant synthesizing a FocA variant (FocAN209) that efficiently translocates formic acid from the cell shows poor growth due to impaired pH control and low ATP generation. Here, we demonstrate that this mutant is severely limited in intracellular CO2, which thus cannot be converted to bicarbonate for key carboxylation reactions, or to help maintain pH homeostasis. Supplementation of cultures of these cells with bicarbonate forestalls H2 production by FHL-1, but improves growth, indicating that CO2 is the key product of FHL-1. Wild-type cells rapidly generate H2 and CO2, quickly achieving a maximal level that cannot be significantly enhanced by supplying exogenous formate. As long as native FocA is produced, cells maintain a constant and optimal pHi of 6.8 and this is maintained even when exogenous formic acid is imported. FocA-dependent import of formate is driven by the proton gradient and so PflB, FocA and FHL-1 together function to maintain constant intracellular formate levels; however, because pH homeostasis is maintained, this implies that CO2-derived bicarbonate is also needed for pH homeostasis. pH homeostasis in turn ensures optimal ATP levels are maintained.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag064",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag064/9221655?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6632,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/femsmc/xtag064"
+    ],
+    "translation": {
+      "title": {
+        "hash": "db969ba2badd5cc2ac63b1d521d954f6bd05e4e361fcc200e3beb4196f0b9471",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12962606a139dcb4ff20ea58cf5faf62cc9c1734e3466fd9596effe389821639",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "混合酸発酵においてギ酸ヒドロゲナーゼ-1が生成するCO2はpH恒常性に必要である",
+    "abstract_ja": "アブストラクト：ギ酸ギ酸抱合酵素（PflB）は混合酸発酵中に生成され、その後、ギ酸誘導性ギ酸水素分解酵素複合体（FHL-1）がギ酸をCO2とH2に不均化させる。しかし、過剰なギ酸は、五量体FocAによってプロトンと共に細胞質膜を透過してペリプラズムへと輸送される。FocAはまた、外部pHが6.5を下回った場合、あるいはギ酸制限下において、このギ酸を再取り込みすることが可能である。外因的に供給されたギ酸もFocAによって取り込まれる。細胞からギ酸を効率的に輸送するFocA変異体（FocAN209）を合成する変異株は、pH制御の障害とATP産生量の低下により、生育不良を示す。本研究では、この変異株が細胞内CO2の供給を著しく制限されており、その結果、主要なカルボキシル化反応のための重炭酸塩への変換や、pH恒常性の維持への寄与が妨げられていることを実証する。これらの細胞の培養物に重炭酸塩を補充すると、FHL-1によるH2産生は抑制される一方で生育が改善し、CO2がFHL-1の主要産物であることが示された。野生型細胞はH2とCO2を速やかに生成し、外因性ギ酸の供給によって有意に高めることができない最大レベルに速やかに到達する。天然型FocAが産生されている限り、細胞は一定かつ最適なpHi 6.8を維持し、これは外因性ギ酸が取り込まれた場合でも維持される。FocA依存的なギ酸の取り込みはプロトン勾配によって駆動されており、したがってPflB、FocA、およびFHL-1が共同して細胞内ギ酸レベルを一定に維持する機能を果たしている。しかし、pH恒常性が維持されているため、これはpH恒常性のためにCO2由来の重炭酸塩も必要であることを意味する。そして、pH恒常性がひいては最適なATPレベルの維持を確実にする。"
+  },
+  {
+    "id": "10.1093/femsle/fnag147",
+    "title": "A commensal Neisseria subflava isolate from Japan with high similarity to the central mosaic sequence of Neisseria gonorrhoeae penA-237.001",
+    "abstract": "AbstractCeftriaxone-resistant Neisseria gonorrhoeae is a critical public health concern, and mosaic penA alleles are key determinants of reduced susceptibility to extended-spectrum cephalosporins. The mosaic penA-237.001 allele, first identified in the F92 clone in France and later detected among ceftriaxone-resistant isolates in Hanoi, is closely related to penA-60.001, but related penA sequences in commensal Neisseria remain incompletely characterised. We analysed full-length penA sequences from 29 oral commensal Neisseria isolates collected from healthy adults in Tokyo, Japan. Neisseria subflava isolate 164 862 showed the highest similarity to penA-237.001, sharing a 97.5% identical tract across positions 893 to 1749 bp. Recombination analysis using RDP5 identified an overlapping recombination tract spanning alignment positions 896 to 1734 bp, supported by seven of nine methods, with N. subflava 164 862 assigned as the closest minor-parent-like sequence among the 29 commensal isolates examined. Exploratory RDP5-generated UPGMA trees showed that penA-237.001 clustered with gonococcal sequences in the combined flanking-region analysis and with N. subflava sequences in the central-region analysis. These findings support the role of oral commensal Neisseria as reservoirs of mosaic penA segments relevant to ceftriaxone resistance in N. gonorrhoeae.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag147",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag147/9221660?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6629,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/femsle/fnag147"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bfa89a54f0a2aa18e142996a59472309c9350da04bdce0800ed61e8e43eefabb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "301773c2a0c9f46a66c7dc8613d3ea83f2ffb940c78a1a36a80e2789ff16366a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Neisseria gonorrhoeae penA-237.001の中央モザイク配列と類似性の高い、日本産の共生性Neisseria subflava分離株",
+    "abstract_ja": "要旨セフトリアキソン耐性淋菌は公衆衛生上の重大な懸念事項であり、モザイクpenAアレルは広域セファロスポリン系薬剤に対する感受性低下の主要な決定因子である。フランスのF92クローンで初めて同定され、後にハノイのセフトリアキソン耐性分離株から検出されたモザイクpenA-237.001アレルは、penA-60.001と密接に関連しているが、常在性Neisseria属菌における関連penA配列は未だ十分に特性解析されていない。我々は、日本の東京の健常成人から採取した29株の口腔常在性Neisseria属菌分離株の全長penA配列を解析した。Neisseria subflava分離株164 862はpenA-237.001と最も高い類似性を示し、893～1749 bpの領域において97.5%の同一性を示した。RDP5を用いた組換え解析により、アライメント位置896～1734 bpにわたる重複組換え領域が同定され、これは9つの手法のうち7つで支持された。検討した29株の常在性分離株の中で、N. subflava 164 862が最も近縁なマイナーペアレント様配列として同定された。RDP5により生成された探索的UPGMA系統樹では、結合側領域解析においてpenA-237.001が淋菌配列とクラスターを形成し、中心領域解析ではN. subflava配列とクラスターを形成することが示された。これらの知見は、口腔常在性Neisseria属菌が、N. gonorrhoeaeのセフトリアキソン耐性に関連するモザイクpenAセグメントのリザーバーとして機能していることを支持するものである。"
+  },
+  {
+    "id": "10.1093/femsyr/foag066",
+    "title": "Comparative proteomics and targeted screening in the yeast Starmerella bombicola results in the discovery of the fatty acid exporter SbMFS.11",
+    "abstract": "AbstractStarmerella bombicola is mostly known for its ability to produce large amounts of sophorolipids. This ability underpins its strong potential to generate other types of lipids, including free fatty acids (FFAs) and their derivatives. We previously rewired the lipid metabolism of S. bombicola towards FFA synthesis and overproduction. One of the routes that can be followed to further improve the efficiency of FFA production in S. bombicola, is increasing extracellular accumulation of these compounds, which would allow for higher productivity and cheaper recovery. However, the proteins affecting export of FFAs in yeasts are poorly described. In this study, we selected candidate transporters potentially involved in FFA secretion based on a comparative proteomics study, as well as homology analysis. The proteomics analysis revealed that in an FFA-secreting mutant, proteins associated with transport processes are overrepresented, as well as proteins related to stress response and lipid metabolism. Putative FFA transporters were selected, guided by the proteomics results, and the candidate proteins were deleted in the genetic background of the FFA-producing strain to evaluate their contribution to FFA export. This allowed identification of SbMFS.11 as a fatty acid exporter, which was further confirmed through overexpression of this protein.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag066",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag066/9221649?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6631,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/femsyr/foag066"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ff14aa80d634397d2d75fbd166a7877182225ed0536ba9d3e89e28be072d7b07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6b752203213fa781d4912553e796b23bc7f320b99bf9d3a56894b85074101206",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T03:55:04.800663+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酵母Starmerella bombicolaにおける比較プロテオミクスと標的スクリーニングによる脂肪酸排出因子SbMFS.11の発見",
+    "abstract_ja": "要旨Starmerella bombicolaは、主に多量のソフォロリピドを産生する能力で知られている。この能力は、遊離脂肪酸（FFA）およびその誘導体を含む、他の種類の脂質を生成する高い潜在能力の基盤となっている。我々は以前、S. bombicolaの脂質代謝をFFAの合成および過剰産生へと再編した。S. bombicolaにおけるFFA産生効率をさらに向上させるための経路の一つとして、これらの化合物の細胞外蓄積を増加させることが挙げられ、これにより生産性の向上と回収コストの低減が可能となる。しかし、酵母におけるFFAの輸送に関与するタンパク質については、十分に解明されていない。本研究では、比較プロテオミクス解析および相同性解析に基づき、FFA分泌に関与する可能性のある輸送体候補を選定した。プロテオミクス解析の結果、FFA分泌変異体においては、輸送プロセスに関連するタンパク質に加え、ストレス応答や脂質代謝に関連するタンパク質が過剰に発現していることが明らかになった。プロテオミクスの結果に基づいて推定FFA輸送体を選定し、FFA産生株の遺伝的背景において候補タンパク質を欠損させることで、FFA輸送への寄与を評価した。これにより、SbMFS.11が脂肪酸輸送体として同定され、さらに同タンパク質の過剰発現によってその存在が確認された。"
   }
 ]
