@@ -401888,5 +401888,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "FHAドメインキナーゼCds1は、接合菌Magnaporthe oryzaeにおいて複製ストレスを感染関連発生に連関させる。",
     "abstract_ja": "ゲノムサーベイランスが、真菌感染に関連する発生とDNA複製をどのように協調させているかについては、十分に解明されていない。イネいもち病菌 Magnaporthe oryzae において、宿主侵入に不可欠な付着器の発達はDNA複製と連動しており、極性増殖から等方性増殖への転換、単一の有糸分裂、および分生子細胞の死を伴う。複製ストレスはこれらの遷移を阻害し、付着器を形成できない過極性の幼苗を生じさせる。本研究では、FHAドメインキナーゼCds1が複製ストレスを感染関連の発生に結びつけることを示す。リン酸化プロテオミクス解析により、広範なCds1依存性リン酸化が明らかになった。複製ストレス下では、野生型細胞はホスホイノシチド生合成、膜輸送、細胞骨格の構築、およびオートファジーに関連するリン酸化をリモデリングする一方、{Delta} cds1は転写調節へとシフトする。Cds1調節候補タンパク質32種のうち、NIMA関連キナーゼNimAは、持続的な極性増殖に伴うCds1依存性リン酸化を受ける。Cds1が存在しない場合、複製が損なわれているにもかかわらず、幼苗は等方性となる。したがって、Cds1は複製チェックポイントシグナル伝達を細胞極性に連動させており、壊滅的な病原体による感染において、ゲノムサーベイランスがいかにして分生子細胞の多様な運命を制御しているかを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772437",
+    "title": "Teicoplanin demonstrates comparable acute efficacy to vancomycin while better preserving gut microbiota in a murine model of Clostridioides difficile infection",
+    "abstract": "Effective treatment of Clostridioides difficile infection (CDI) requires suppression of the pathogen while preserving the gut microbiota that mediates colonization resistance. We compared teicoplanin (TEI) and vancomycin (VAN) in a murine CDI model and in an ex vivo colonization resistance model. Mice received TEI (40 mg/kg) or VAN (50 mg/kg) once daily for three days; disease severity was assessed by clinical outcomes, histopathology, serum amyloid A (SAA), and C. difficile burden, and gut microbiota by full-length 16S rRNA gene sequencing with PICRUSt2 functional prediction. TEI achieved efficacy comparable to VAN, with similar improvements in intestinal inflammation, systemic inflammation (SAA: TEI ~500 vs untreated CDI ~2,000 g/mL, P < 0.05), histopathological damage (pathology score 5.2 vs 8.2, P < 0.05), and C. difficile suppression. Despite comparable clinical efficacy, TEI-treated mice retained significantly greater microbial richness than VAN-treated mice in both models (observed ASVs ~45 vs ~18 in the ex vivo model, P < 0.001; ~29 vs ~19 during active infection, P < 0.05), and greater phylogenetic diversity in the ex vivo model (Faith's PD ~3.4 vs ~0.7, P < 0.01), whereas evenness-based indices did not favour TEI; Pielou evenness was in fact higher after VAN. Community structure in TEI-treated mice remained closer to that of uninfected controls. In ex vivo assays, cecal contents from TEI-treated mice supported markedly less C. difficile expansion than VAN-treated contents (P < 0.01). Functional prediction suggested better preservation of bile acid and short-chain fatty acid pathways with TEI. These exploratory findings warrant validation in recurrence models.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772437",
+    "date": "2026-12-11",
+    "authors": "Li, M.-J., Tsai, C.-S., Lai, Y.-H., Wang, Y.-C., Lee, C.-T., Hung, Y.-P., Tsai, Y.-S., Ko, W.-C., Tsai, P.-J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772437v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6712,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.08.772437"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c6a1191d6b786f08c02b8304983a803fe901680aef82c4734bd499f706d9c293",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "777367e6de4c2120abfa0dfdc1dadb07c9ac32dda448bb1b6b94ef84e67f325a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "テイコプラニンは、クロストリディオイデス・ディフィシル感染症のマウスモデルにおいて、バンコマイシンと同等の急性有効性を示すとともに、腸内細菌叢をより良好に維持する。",
+    "abstract_ja": "クロストリディオイデス・ディフィシル感染症（CDI）の効果的な治療には、定着耐性を媒介する腸内細菌叢を維持しつつ、病原体を抑制することが不可欠である。我々は、マウスCDIモデルおよびex vivo定着耐性モデルにおいて、テイコプラニン（TEI）とバンコマイシン（VAN）を比較した。マウスにTEI（40 mg/kg）またはVAN（50 mg/kg）を1日1回、3日間投与し、疾患の重症度は臨床転帰、組織病理学的所見、血清アミロイドA（SAA）およびC. difficile負荷量によって評価し、腸内細菌叢はPICRUSt2による機能予測を用いた全長16S rRNA遺伝子シーケンシングにより評価した。TEIはVANと同等の有効性を示し、腸管炎症、全身性炎症（SAA：TEI ～500 vs 未治療CDI ～2,000 g/mL, P < 0.05）、組織病理学的損傷（病理スコア 5.2 vs 8.2, P < 0.05）、およびC. difficile抑制において同様の改善が認められた。臨床的有効性は同等であったものの、両モデルにおいてTEI投与マウスはVAN投与マウスよりも有意に高い微生物多様性を維持しており（ex vivoモデルで観察されたASV数 ～45 vs ～18, P < 0.001；活動性感染時に ～29 vs ～19, P < 0.05）、ex vivoモデルではより高い系統学的多様性を示した（Faith's PD ～3.4 vs ～0.7, P < 0.01）。一方で、均一性に基づく指標ではTEIに有利な結果は得られず、実際にはVAN投与後にPielou均一性がより高い値を示した。TEI投与マウスのコミュニティ構造は、非感染対照群に近い状態を維持していた。ex vivoアッセイにおいて、TEI投与マウスの盲腸内容物は、VAN投与マウスの内容物と比較してC. difficileの増殖が著しく抑制されていた（P < 0.01）。機能予測では、TEIにより胆汁酸および短鎖脂肪酸経路がより良好に維持されることが示唆された。これらの探索的知見は、再発モデルにおける検証を裏付けるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772222",
+    "title": "Salivary Bacterial Signatures of Central Obesity in Adolescents",
+    "abstract": "Background/Objectives: The relationship between the gut microbiome and obesity is well established, with the microbiome influencing both metabolism and inflammation. The oral cavity harbors the second most diverse microbial community in the body and is an accessible, convenient sample; however, the relationship between the oral microbiome and obesity remains understudied, particularly in adolescents. This study aimed to identify salivary microbial taxa associated with central obesity. Methods: Salivary microbial composition was profiled by 16S rRNA sequencing in 141 adolescents and young adults aged 10-21 years in Kuwait. Central obesity was defined by waist circumference (80 cm or more in females, 90 cm or more in males). After a 10% prevalence filter, 214 species-level taxa were modelled by Firth bias-reduced logistic regression adjusted for eleven demographic, clinical, dental and dietary covariates, and each association was decomposed into detection prevalence and abundance among carriers. Results: Sixty-four participants (45.4%) met criteria for central obesity. Six of the 214 taxa were carried forward as associated with central obesity, led by Prevotella oralis (OR 1.77, 95% CI 1.17-2.65), Streptococcus peroris (OR 1.58, 95% CI 1.07-2.32) and Anaeroglobus geminatus (OR 1.55, 95% CI 1.05-2.28). All six were enriched in subjects with obesity; the three leading taxa held under every covariate specification and under an alternative waist threshold, and P. oralis held additionally under compositional normalization. Decomposition localized the difference to detection rather than abundance: four taxa were detected roughly twice as often in participants with central obesity (Fisher p = 0.007-0.030), whereas abundance among carriers did not differ. Community-level diversity did not differ, indicating a signal carried by specific organisms rather than a whole-community shift. Conclusions: This study identified six salivary taxa, led by Prevotella oralis, Streptococcus peroris and Anaeroglobus geminatus, that are associated with central obesity in adolescents and young adults. Because saliva is simple, noninvasive and cost effective to collect, these taxa are candidates for future longitudinal and interventional studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772222",
+    "date": "2026-12-11",
+    "authors": "Marzouq, R., Alotaibi, A. B., Alkhabbaz, Z. B., Almanea, F., Alsabee, S. A. H., Alsabee, D. A. H., Aleid, A. N., Iqbal, R., Malik, M. Z., Rafat, A., Alqaderi, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772222v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6713,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.772222"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d0c06ac737742b2f61bc72666702d1052703656d0e2c689c1bf5b680311dfef5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "491946dd333c28f0e444843690ddb3f9be61a3df57109e48d5aa27f0aaeaa95a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "思春期における中心性肥満の唾液細菌シグネチャー",
+    "abstract_ja": "背景／目的：腸内マイクロバイオームと肥満の関連性は十分に確立されており、マイクロバイオームは代謝と炎症の双方に影響を及ぼす。口腔は体内で2番目に多様な微生物群集を有しており、採取が容易で簡便な検体である。しかし、口腔マイクロバイオームと肥満の関連性については、特に青少年において研究が進んでいない。本研究では、中心性肥満に関連する唾液微生物分類群を同定することを目的とした。方法：クウェートの10～21歳の青少年および若年成人141名を対象に、16S rRNAシーケンシングにより唾液微生物組成を解析した。中心性肥満は、腹囲（女性80 cm以上、男性90 cm以上）によって定義した。10%の有病率フィルタリング後、11項目の人口統計学的、臨床的、歯科的および食事性共変量で調整したFirthバイアス低減ロジスティック回帰モデルを用いて214種レベルの分類群をモデル化し、各関連性を検出有病率と保菌者における存在量に分解した。結果：64名の参加者（45.4%）が中心性肥満の基準を満たした。214分類群のうち6分類群が中心性肥満に関連するものとして抽出され、Prevotella oralis（OR 1.77, 95% CI 1.17-2.65）、Streptococcus peroris（OR 1.58, 95% CI 1.07-2.32）、およびAnaeroglobus geminatus（OR 1.55, 95% CI 1.05-2.28）が上位を占めた。これら6分類群はいずれも肥満被験者で濃縮されており、上位3分類群はすべての共変量仕様および代替的な腹囲閾値において有意であり、P. oralisはさらに組成正規化においても有意であった。分解解析の結果、この差異は存在量ではなく検出率に起因することが示された。4分類群は中心性肥満の参加者において約2倍の頻度で検出された（Fisher p = 0.007-0.030）一方、保菌者における存在量に差は認められなかった。群集レベルの多様性に差は見られず、群集全体のシフトではなく、特定の微生物が担うシグナルであることが示唆された。結論：本研究では、青少年および若年成人の中心性肥満に関連する、Prevotella oralis、Streptococcus peroris、およびAnaeroglobus geminatusを筆頭とする6つの唾液分類群を同定した。唾液は簡便で非侵襲的、かつ費用対効果の高い採取手段であるため、これらの分類群は今後の縦断的研究および介入研究の候補となる。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772480",
+    "title": "A function-dependent mutational atlas of EBV genomic variants associated with disease diversity",
+    "abstract": "Epstein-Barr virus (EBV) infects more than 90% of adults worldwide and is associated with diverse cancers, lymphomas and chronic infections. How viral genome variation relates to these different diseases remains unclear. Here, we show that EBV genomic variants are systematically associated with disease outcome through function-dependent mutational patterns. Analyzing 1140 EBV whole genomes spanning ten diseases and healthy carriers, we found that variation distributes by gene function. Immune evasion genes vary mostly through regulatory sequence, whereas latent-maintenance and structural genes vary through coding changes. A classifier built on 2436 genomic features distinguished disease identity above chance under five-fold cross-validation (macro F1 0.574). Model attribution prioritized 211 representative candidate disease discriminating positions enriched in non-coding regions (31% versus 23%; P = 0.009). These positions mapped to three functional axes (immune evasion, latency signaling and lytic activity), which we use as an interpretative framework. Functional assays showed that selected BCRF1 and LMP-1 variants alter reporter gene expression or signaling, and a BHLF1 variant affects EBV DNA levels in culture supernatant. Together, these results provide a functional atlas of disease-associated EBV variation and candidate mechanisms by which viral sequence variation may contribute to disease heterogeneity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772480",
+    "date": "2026-12-11",
+    "authors": "Wang, J., Ding, X., Huang, L., Liu, X., Wang, J., Yu, M., Xiong, C., Zhang, J., Wang, X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772480v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6714,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.772480"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70977f079bd32ac0c401114695461dce5ee1f1c034b01c094a6c0ed32b10a4e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9ee5fbac934480db80b66bbad2bef0d7d043b1dd26f2dff1e28db8aabb8da968",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "疾患多様性に関連するEBVゲノム変異の機能依存的変異アトラス",
+    "abstract_ja": "エプスタイン・バーウイルス（EBV）は世界中の成人の90%以上に感染しており、多様ながん、リンパ腫、および慢性感染症に関連している。ウイルスゲノムの変異がこれらの異なる疾患とどのように関連しているかは依然として不明である。本研究では、EBVゲノム変異が機能依存的な変異パターンを通じて、疾患転帰と系統的に関連していることを示す。10種類の疾患および健常保菌者にわたる1,140件のEBV全ゲノムを解析した結果、変異が遺伝子機能別に分布していることが判明した。免疫逃避遺伝子は主に調節配列を通じて変異する一方、潜伏維持遺伝子および構造遺伝子はコーディング変化を通じて変異する。2,436個のゲノム特徴量に基づいて構築した分類器は、5分割交差検証において偶然レベルを上回る精度で疾患の識別を行った（マクロF1 0.574）。モデル帰属解析では、非コーディング領域に濃縮された211箇所の代表的な疾患識別候補部位が優先的に抽出された（31%対23%; P = 0.009）。これらの部位は3つの機能軸（免疫逃避、潜伏シグナル伝達、および溶解活性）に対応しており、我々はこれを解釈の枠組みとして用いる。機能アッセイにより、選定したBCRF1およびLMP-1変異がレポーター遺伝子の発現またはシグナル伝達を変化させること、またBHLF1変異が培養上清中のEBV DNAレベルに影響を与えることが示された。これらの結果を総合すると、疾患関連EBV変異の機能アトラスと、ウイルス配列変異が疾患の不均一性に寄与し得る候補メカニズムが提示される。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772163",
+    "title": "Metagenome-assembled genomes reveal taxonomic turnover and functional stability in the Ascophyllum nodosum microbiome",
+    "abstract": "The brown alga Ascophyllum nodosum and its microbiota together form a dynamic functional entity named holobiont. Microbial partners are thought to influence host morphology and development, and to actively support host health through bioactive compounds, yet their functional potential remains poorly understood. Using deep sequencing of 16 seasonal metagenomic samples, we reconstructed 242 metagenome-assembled genomes (MAGs), including 240 bacterial genomes and two fungal genomes, as well as 55 viral sequences. The dominance of bacterial MAGs likely reflects both an ecological reality and methodological limitations in recovering low-abundance eukaryotic genomes. Despite taxonomic shifts, metabolic functions encoded by the microbial partners remained stable across seasons, suggesting holobiont stability relies on functional redundancy rather than taxonomic persistence. This is illustrated by several key metabolic traits. Several bacterial members are capable of cobalamin biosynthesis, probably a key function for the host. Furthermore, the degradation of complex algal polysaccharides appears to be shared by several Bacteroidota, Planctomycetota, and Verrucomicrobiota, which have an enriched repertoire of carbohydrate-active enzymes. Together, these findings identify three key partners for future experimental investigations and strongly support the hypothesis that the algal holobiont likely maintains microbial functions rather than microbial species, extending the concept of microbial gardening towards a functional perspective.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772163",
+    "date": "2026-12-11",
+    "authors": "Rousseau, C., Corre, E., Hamon-Giraud, P., Markov, G. V., Got, J., Blanquart, S., Siegel, A., Sauma Sanchez, T., Orellana, L. H., Estoup, P., Rousvoal, S., Potin, P., Leblanc, C., Dittami, S. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772163v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6715,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.08.772163"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1f9027574b01411b404cd23554f4a28c022ae90a12b8bc9afab1df83e75dda2c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b6771c27429af67509d907e26277132790a04af3ac720f6c7cbd6734ddff38bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:04:34.586868+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メタゲノムアセンブルドゲノムが明かすAscophyllum nodosumマイクロバイオームの分類学的入れ替わりと機能的安定性",
+    "abstract_ja": "褐藻Ascophyllum nodosumとその微生物叢は、合わせてホロビオントと呼ばれる動的な機能的実体を形成している。微生物パートナーは、宿主の形態や発生に影響を及ぼし、生物活性化合物を通じて宿主の健康を積極的に維持していると考えられているが、その機能的ポテンシャルについては依然として十分に解明されていない。16点の季節的メタゲノムサンプルのディープシーケンシングを用いて、細菌ゲノム240件、真菌ゲノム2件を含む242件のメタゲノムアセンブルゲノム（MAG）と、55件のウイルス配列を再構築した。細菌MAGが優位であることは、生態学的な実態と、低存在量の真核生物ゲノムを回収する際の方法論的な限界の両方を反映している可能性が高い。分類学的な変動にもかかわらず、微生物パートナーによってコードされる代謝機能は季節を通じて安定しており、ホロビオントの安定性は分類学的な存続ではなく、機能的な冗長性に依存していることが示唆される。このことは、いくつかの主要な代謝特性によって示されている。複数の細菌種がコバラミンの生合成能を有しており、これはおそらく宿主にとって重要な機能である。さらに、複雑な藻類多糖類の分解は、糖質活性酵素のレパートリーが豊富なBacteroidota、Planctomycetota、およびVerrucomicrobiotaの数種に共通して見られるようである。これらの知見を総合すると、今後の実験的研究に向けた3つの主要なパートナーが特定され、藻類ホロビオントが微生物種ではなく微生物機能を維持している可能性が高いという仮説を強く支持するものであり、微生物ガーデニングの概念を機能的な視点へと拡張するものである。"
   }
 ]
