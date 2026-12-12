@@ -387894,6 +387894,11 @@
         "source": "Europe PMC bioinformatics",
         "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "candidate"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
@@ -387902,17 +387907,17 @@
       "journal article"
     ],
     "id": "10.1093/nar/gkag1318",
-    "title": "ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species.",
+    "title": "ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species",
     "abstract": "Reliable constitutive promoters for non-model bacteria are lacking, resulting in a bottleneck for genetic tool development. Existing computational promoter predictors are trained on model Gammaproteobacteria and degrade on phylogenetically distant or compositionally atypical genomes. Here, we present ProFinder, a computational method that integrates three biologically informed criteria for promoter prediction: a conserved 98-gene constitutive marker panel, an empirically derived intergenic search window, and a 72-motif σ70 motif catalogue built from diverse lineages. From an input bacterial assembly, ProFinder returns a ranked shortlist of putative constitutive promoters. It matches the precision of full-genome classifiers and is more robust to GC extremes. Applied to 56 700 bacterial genomes spanning 149 named phyla, ProFinder returned candidate promoters for 99.998%, delivering a pan-bacterial catalogue of pre-computed constitutive promoter parts to accelerate genetic tool development across the bacterial tree. ProFinder can be accessed at https://services-ab.cs.uni-tuebingen.de/profinder/.",
     "journal": "Nucleic Acids Research",
     "doi": "10.1093/nar/gkag1318",
-    "date": "2026-11-01",
+    "date": "2026-12-08",
     "authors": "Gautam A, Marsh JW.",
     "tags": [
       "微生物ゲノミクス",
       "微生物進化"
     ],
-    "source_url": "https://europepmc.org/article/MED/43152177",
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1318/9201577?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "PMC13845322",
@@ -387954,29 +387959,30 @@
     "collected_at": "2026-12-10T02:58:39.483495+00:00",
     "collected_date": "2026-12-10",
     "sources": [
-      "Europe PMC bioinformatics"
+      "Europe PMC bioinformatics",
+      "https://academic.oup.com/rss/site_5127/3091.xml"
     ],
     "first_seen": "2026-12-10",
     "related_dois": [
       "10.1093/nar/gkag1318"
     ],
     "translation": {
-      "title": {
-        "hash": "c5f17cc863ddef19bc83b79f7e204395e3b049f920e4505a760ec4a43b8758ec",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-10T03:43:31.451585+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "27cc94dac19ef546a1d790d2c6eae39ae914400bb2e01960a3cade8960b7bf86",
         "model": "plamo-3-translate-2b",
         "date": "2026-12-10T03:43:31.451585+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "45aef638f9d0eb1c04a364e7643da99e821db5618166d2c0f0de119c354f0c18",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "非モデル細菌における信頼性の高い構成的プロモーターが不足しており、これが遺伝的ツール開発のボトルネックとなっている。既存の計算論的プロモーター予測手法は、モデルとなるガンマプロテオバクテリアを用いて学習されており、系統的に遠縁な、あるいは組成的に非典型的なゲノムでは性能が低下する。本研究では、プロモーター予測のために生物学的知見に基づく3つの基準――保存された98遺伝子の構成的マーカーパネル、経験的に導出された遺伝子間探索ウィンドウ、および多様な系統から構築された72モチーフからなるσ70モチーフカタログ――を統合した計算手法「ProFinder」を提案する。入力となる細菌アセンブリから、ProFinderは推定構成的プロモーターの順位付きショートリストを返す。本手法は全ゲノム分類器と同等の精度を示し、GCの極端な値に対してもより頑健である。名称が付与された149の門にわたる56 700の細菌ゲノムに適用したところ、ProFinderは99.998%の確率で候補プロモーターを検出し、細菌系統樹全体にわたる遺伝的ツール開発を加速させる、事前計算済みの構成的プロモーター部位の汎細菌カタログを提供した。ProFinderは https://services-ab.cs.uni-tuebingen.de/profinder/ から利用可能である。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ProFinder：非モデル種における遺伝的ツール開発に向けた、細菌系統樹全域にわたる候補構成プロモーターの予測",
-    "abstract_ja": "非モデル細菌における信頼性の高い構成的プロモーターが不足しており、これが遺伝的ツール開発のボトルネックとなっている。既存の計算論的プロモーター予測手法は、モデルとなるガンマプロテオバクテリアを用いて学習されており、系統的に遠縁な、あるいは組成的に非典型的なゲノムでは性能が低下する。本研究では、プロモーター予測のために生物学的知見に基づく3つの基準――保存された98遺伝子の構成的マーカーパネル、経験的に導出された遺伝子間探索ウィンドウ、および多様な系統から構築された72モチーフからなるσ70モチーフカタログ――を統合した計算手法「ProFinder」を提案する。入力となる細菌アセンブリから、ProFinderは推定構成的プロモーターの順位付きショートリストを返す。本手法は全ゲノム分類器と同等の精度を示し、GCの極端な値に対してもより頑健である。名称が付与された149の門にわたる56 700の細菌ゲノムに適用したところ、ProFinderは99.998%の確率で候補プロモーターを検出し、細菌系統樹全体にわたる遺伝的ツール開発を加速させる、事前計算済みの構成的プロモーター部位の汎細菌カタログを提供した。ProFinderは https://services-ab.cs.uni-tuebingen.de/profinder/ から利用可能である。"
+    "title_ja": "ProFinder: 非モデル種における遺伝ツール開発に向けた細菌系統樹全域での候補構成プロモーター予測"
   },
   {
     "id": "10.1016/j.chom.2026.11.006",
@@ -399374,5 +399380,226 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "シアノバクテリアのトランスクリプトームの空間的構成",
     "abstract_ja": "要旨細胞区画化は生化学的プロセスを空間的に組織化し、タンパク質、脂質、およびRNAの細胞内局在を実現する。シアノバクテリアにおいて、光合成タンパク質をコードする個々の転写産物がチラコイド膜に局在することは知られているが、細胞内転写産物局在のトランスクリプトーム全域にわたるマップは存在しない。本研究では、Synechocystis sp. PCC 6803に対してRNA局在シーケンシングを適応させ、単細胞RNA蛍光in situハイブリダイゼーション（FISH）と組み合わせて、細胞質および膜関連の転写産物プールを比較した。その結果、光合成およびリボソームサブユニットをコードするメッセンジャーRNAを含む、機能的に整合した膜濃縮RNA集団を明らかにし、プロテオームを空間的に組織化する上でRNAが機能的な役割を果たしていることを示唆した。16SリボソームRNA FISHにより、チラコイド内表面に沿ってリボソームが豊富な領域が認められ、これにより膜近傍での翻訳が支持された。ピューロマイシンによる翻訳阻害はRNA量を変化させるが、膜局在バイアスの相当部分は維持されており、RNAの局在が翻訳とは独立して起こり得ることが示された。さらに、RRMドメインRNA結合タンパク質Rbp3の標的は、翻訳停止下においても膜濃縮RNAの中で過剰に存在しており、これはRbp3誘導性の翻訳非依存的なRNA局在成分と整合する。以上の知見を総合すると、空間的なRNA局在はタンパク質挿入の上流で作用し、シアノバクテリアにおける膜関連遺伝子発現の組織化に寄与していることが示唆される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1945012",
+    "title": "Probiotic modulation of gut microbiota in preterm infants: a narrative review of clinical evidence, mechanisms, and translational gaps.",
+    "abstract": "Preterm infants are at a heightened risk for gut dysbiosis, a condition characterized by reduced microbial diversity, delayed colonization by beneficial commensals such as Bifidobacterium, and overgrowth of opportunistic pathogens. This disrupted microbial ecosystem is intricately linked to the pathogenesis of life-threatening conditions, including necrotizing enterocolitis (NEC), late-onset sepsis (LOS), and feeding intolerance, and is also implicated in long-term neurodevelopmental and respiratory outcomes. Probiotic supplementation has emerged as a prominent strategy to shift the microbiota toward a more eubiotic-like composition and mitigate these risks. This narrative review synthesizes evidence from a wide range of randomized controlled trials, observational studies, systematic reviews, and meta-analyses to evaluate the clinical efficacy and microbiological impact of probiotics in preterm populations. The evidence indicates that probiotic interventions, particularly specific multi-strain formulations containing well-defined Lactobacillus and Bifidobacterium strains, are associated with significant reductions in the incidence of severe NEC (risk ratio 0.38-0.57) and all-cause mortality (risk ratio 0.69). However, their effect on preventing LOS and reducing colonization by multidrug-resistant organisms is less consistent. Probiotics consistently enhance the intestinal abundance of beneficial bacteria, modulate metabolic profiles, and reduce markers of intestinal inflammation. However, effects are strain-specific and cannot be extrapolated across products; future trials should report full strain identity, dose, viability, and product composition. Emerging evidence also suggests a potential role for probiotics in influencing immune cell development and the gut-brain axis, with implications for neurodevelopment and seizure prevention, though these findings are preliminary. This review also addresses critical challenges, including the considerable heterogeneity in study designs, probiotic strains, and clinical protocols, safety concerns in extremely low-birth-weight infants, and the methodological issues related to product quality and taxonomic identification. We conclude that multi-strain probiotics reduce severe NEC and all-cause mortality, but evidence for LOS is inconsistent and neurodevelopmental benefit remains unproven. Routine universal use is therefore not justified; translation requires product-specific trials and regulatory-grade quality control.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1945012",
+    "date": "2026-10-29",
+    "authors": "Xie D, Yuan H, Zhang D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022580",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13755862",
+    "pmid": "43022580",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiological",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5519,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1945012"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2cc924c0355197bbf5c128eba758694c4a0611753383ddb1a8cea22bb3b99707",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "de627b71c8bfdf9926139529568e75159b828178bd93d37a52654c7ef3a4ba36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "早産児における腸内細菌叢のプロバイオティクスによる調節：臨床的エビデンス、機序、およびトランスレーショナルギャップに関するナラティブレビュー",
+    "abstract_ja": "早産児は、微生物多様性の低下、Bifidobacteriumなどの有益な共生菌の定着遅延、および日和見病原体の過剰増殖を特徴とする腸内細菌叢の乱れ（gut dysbiosis）のリスクが高い。このような微生物エコシステムの乱れは、壊死性腸炎（NEC）、遅発性敗血症（LOS）、および哺乳不耐症を含む生命を脅かす病態の発症機序と密接に関連しており、長期的な神経発達および呼吸器系の転帰にも関与している。プロバイオティクスの補充は、微生物叢をよりユーバイオティックに近い組成へと移行させ、これらのリスクを軽減するための有力な戦略として台頭してきた。本ナラティブレビューでは、広範なランダム化比較試験、観察研究、システマティックレビュー、およびメタ解析から得られたエビデンスを統合し、早産児集団におけるプロバイオティクスの臨床的有効性と微生物学的影響を評価する。エビデンスによれば、プロバイオティクス介入、特に明確に定義されたLactobacillus属およびBifidobacterium属の菌株を含む特定の多菌株製剤は、重症NECの発症率（リスク比 0.38-0.57）および全死因死亡率（リスク比 0.69）の有意な低下と関連している。しかし、LOSの予防および多剤耐性菌の定着抑制に対する効果については、一貫性に欠ける。プロバイオティクスは一貫して有益な細菌の腸内存在量を増加させ、代謝プロファイルを調節し、腸管炎症マーカーを減少させる。ただし、これらの効果は菌株特異的であり、製品間で外挿することはできない。今後の試験では、完全な菌株の同定、投与量、生菌率、および製品組成を報告すべきである。また、免疫細胞の発達や腸脳軸にプロバイオティクスが影響を及ぼす可能性を示唆する新たなエビデンスも得られており、神経発達やてんかん予防への示唆があるが、これらの知見は予備的なものである。本レビューでは、研究デザイン、プロバイオティクス菌株、および臨床プロトコルにおける著しい異質性、極低出生体重児における安全性への懸念、ならびに製品品質および分類学的同定に関連する方法論的問題など、重大な課題についても取り上げる。結論として、多菌株プロバイオティクスは重症NECおよび全死因死亡率を低下させるが、LOSに関するエビデンスは一貫しておらず、神経発達への有益性は未証明である。したがって、一律のルーチン使用は正当化されず、トランスレーショナルリサーチには製品特異的な試験および規制基準レベルの品質管理が必要である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1332",
+    "title": "A cryptic DNA element augments transcriptional efficacy by biasing coactivator-dependent activation in nuclear receptor ERRα",
+    "abstract": "AbstractThe specificity of transcription orchestrated by nuclear receptors (NRs) is ultimately encoded in their DNA binding sites, particularly for orphan NRs. ERRα is a central regulator of energy metabolism, yet how distinct DNA elements dictate its diverse regulatory outputs remains unclear. Here, we identified a previously unrecognized overlapping-repeat response element (OR3) that drives significantly stronger ERRα-dependent transcription than canonical elements. Structural and biophysical analyses revealed that ERRα recognizes OR3 as a symmetric homodimer, stabilized by a unique “sandwiched” inter-domain packing. Rather than enhancing intrinsic DNA- or coactivator-binding affinity, OR3 remodels transcriptional complex architecture. Integrative analysis by CLMS and HDX-MS with an extended PGC1α-L3 fragment showed that OR3 binding allosterically restricts flanking-region dynamics of the PGC1α-L3 motif, thereby stabilizing coactivator engagement. This architecture biases OR3-driven transcription toward coactivator-dependent activation, enhancing transcriptional efficacy through a strengthened coactivator-dependent response. Genomically, OR3 sites bound by ERRα are enriched near genes critical for mitochondrial transport, and perturbing the OR3-specific interface fine-tunes expression of mitochondrial respiratory chain components. These findings establish cryptic DNA elements as potent allosteric regulators of NRs, wherein element sequence specificity is transduced into functional selectivity via complex-assembly dynamics, and provide a structural basis for developing therapeutics targeting element-specific allosteric interfaces of ERRα.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1332",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1332/9202523?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6740,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1332"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4a386c88433a914a09b461990948f909efc93f11f534e88f765a9568604865f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d19c3310380515c28e06d5cd6e5b2248ab0113dc7ba1ecff2f7131a5a918577d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クリプティックDNAエレメントは、核内受容体ERRαにおけるコアクチベーター依存的な活性化にバイアスをかけることで、転写効率を高める。",
+    "abstract_ja": "要旨核内受容体（NR）が司る転写の特異性は、最終的にそのDNA結合部位にコードされており、特にオーファンNRにおいてその傾向が顕著である。ERRαはエネルギー代謝の中心的な調節因子であるが、どのような異なるDNAエレメントがその多様な調節出力を規定しているのかは依然として不明である。本研究では、正準エレメントよりも著しく強力なERRα依存性転写を駆動する、これまで認識されていなかったオーバーラップリピート応答エレメント（OR3）を同定した。構造解析および生物物理学的解析により、ERRαがOR3を対称的なホモ二量体として認識し、それが独自の「サンドイッチ状」ドメイン間パッキングによって安定化されていることが明らかになった。OR3は、本来のDNA結合能や共活性化因子結合親和性を高めるのではなく、転写複合体の構造をリモデリングする。拡張PGC1α-L3フラグメントを用いたCLMSおよびHDX-MSによる統合解析の結果、OR3の結合がPGC1α-L3モチーフの隣接領域のダイナミクスをアロステリックに制限し、それによって共活性化因子の結合を安定化させることが示された。この構造により、OR3駆動型転写は共活性化因子依存的な活性化へと偏向し、共活性化因子依存的な応答の強化を通じて転写効率が向上する。ゲノム解析では、ERRαが結合するOR3部位がミトコンドリア輸送に不可欠な遺伝子の近傍に濃縮されており、OR3特異的インターフェースを撹乱するとミトコンドリア呼吸鎖構成因子の発現が微調整される。これらの知見は、クリプティックDNAエレメントがNRの強力なアロステリック調節因子であることを立証するものであり、エレメント配列の特異性が複合体形成ダイナミクスを介して機能的選択性へと伝達されることを示すとともに、ERRαのエレメント特異的アロステリックインターフェースを標的とした治療薬開発のための構造的基盤を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1924475",
+    "title": "Antiviral mechanism of glycyrrhizic acid against BVDV: suppression of viral replication and immune regulation.",
+    "abstract": "IntroductionBovine viral diarrhea virus (BVDV), a globally prevalent pathogen in cattle, causes severe economic losses through acute diarrhea, immunosuppression, and reproductive failure, with mortality rates reaching 20%-30% in persistently infected herds. This study investigated glycyrrhizic acid (GA), a bioactive triterpenoid glycoside derived from licorice root with known anti-inflammatory and broad-spectrum antiviral properties, as a potential inhibitor of BVDV replication.MethodsUsing in vitro (MDBK cells) and in vivo (BALB/c mice) models, we evaluated the antiviral and immunomodulatory effects of GA. Cells were treated with 10 μM GA, and mice received 20 mg/kg/day GA. Viral replication, cytokine expression, hepatic histopathology, and gut microbiota were assessed.ResultsGA treatment significantly reduced BVDV replication, decreasing 5'UTR and NS5B mRNA expression by >80% (P P DiscussionThese findings establish GA's dual antiviral mechanism-direct suppression of viral RNA synthesis and immunomodulation-positioning this natural compound as a promising therapeutic candidate against BVDV infection in livestock.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1924475",
+    "date": "2026-10-29",
+    "authors": "Fang Y, Yu Y, Yu Z, Wang J, Zhao Z, Guo Y, Zhao Y, Cai D, Yang Y, Zhou P.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021930",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755191",
+    "pmid": "43021930",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5522,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1924475"
+    ],
+    "translation": {
+      "title": {
+        "hash": "06c302549efeab31341c5618f8b8c2cba7fc170300f01c61e61fa2bf46ff5fc2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e09f1eb8dfce5a18131c193e3b15247910c45ce158a5d1051d35939f613e2372",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:40:03.238803+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BVDVに対するグリチルリチン酸の抗ウイルス作用機序：ウイルス複製の抑制と免疫調節",
+    "abstract_ja": "はじめにウシウイルス性下痢ウイルス（BVDV）は、牛において世界的に蔓延している病原体であり、急性下痢、免疫抑制、および繁殖不全を通じて深刻な経済的損失をもたらし、持続感染群では死亡率が20%～30%に達する。本研究では、抗炎症作用および広域抗ウイルス作用が知られている甘草根由来の生物活性トリテルペノイド配糖体であるグリチルリチン酸（GA）を、BVDV複製の潜在的な阻害剤として検討した。方法in vitro（MDBK細胞）およびin vivo（BALB/cマウス）モデルを用いて、GAの抗ウイルス作用および免疫調節作用を評価した。細胞には10 μMのGAを投与し、マウスには20 mg/kg/日のGAを投与した。ウイルス複製、サイトカイン発現、肝組織病理、および腸内細菌叢を評価した。結果GA投与によりBVDVの複製が有意に抑制され、5'UTRおよびNS5B mRNAの発現が80%以上減少した（P P 考察これらの知見は、GAがウイルスRNA合成の直接的な抑制と免疫調節という二重の抗ウイルス機序を有することを立証するものであり、この天然化合物を家畜のBVDV感染に対する有望な治療候補として位置づけるものである。"
   }
 ]
