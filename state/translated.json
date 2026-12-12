@@ -395556,5 +395556,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "西・中部アフリカにおけるOrfウイルスのゲノム解析により、宿主関連の遺伝的変異とサイレントスプレッドの可能性が明らかになった。",
     "abstract_ja": "はじめにOrfウイルス（ORFV）は、家畜および野生の反芻動物に感染する重要な人獣共通感染症病原体であり、動物との密接な接触を通じてヒトに伝播する可能性がある。経済的および公衆衛生上の重要性にもかかわらず、西・中央アフリカにおけるゲノムデータは依然として限られており、異なる動物宿主間におけるORFVのサイレント循環の範囲については十分に解明されていない。本研究では、メタゲノムシーケンシングを用いて、ORFVのゲノム多様性、宿主関連変異、および伝播パターンを調査した。方法ナイジェリア、カメルーン、およびベナンの家畜および節足動物から、痘瘡様病変を有する動物、その他の臨床症状を示す動物、および一見健康な動物を含む計279検体を採取した。ウイルスのメタゲノムシーケンシング後、ORFVが割り当てられたリードが十分に得られた検体について、ゲノムおよび遺伝子の再構築、系統解析、および機能アノテーションを行い、進化的関係と変異パターンを調査した。結果ORFVが割り当てられたリードは47検体（16.8%）で検出され、23検体（8.2%）では100リード以上のORFV割り当てリードが認められ、ダウンストリームのゲノム解析対象として選定された。5つの全ゲノム、6つのB2L遺伝子、および9つのF1L遺伝子の再構築に成功した。ORFVはヤギやヒツジだけでなく、ウシ、ブタ、ハエ、および一見健康な動物からも検出され、従来認識されていたよりも広範に循環していることが示唆された。全ゲノムおよび遺伝子系統樹は、一貫して強い宿主関連のクラスタリングを示した一方で、異なる宿主種で検出されたウイルス間には密接な遺伝的関係が認められ、種間循環および地域的なウイルス拡散の可能性が示唆された。特筆すべき点として、本研究は豚由来ORFVのゲノムレベルでの特性解析の先駆けとなる事例の一つであり、豚宿主におけるORFVの存在を示すゲノム上の証拠を提示した。機能ゲノム解析により、これまで免疫調節、病原性、および宿主・病原体相互作用に関連付けられていた遺伝子において、多数の遺伝的変異が同定された。いくつかの変異は調査したゲノム間で差異を示しており、宿主関連の遺伝的変異をさらに調査するための候補部位となった。考察西・中央アフリカにおける従来の宿主を超えたサイレント循環および検出は、ORFVのサーベイランスに無症状の家畜および環境インターフェースを組み込むべきであることを示唆している。異なる宿主種で検出されたORFV配列間に見られるゲノム多様性と系統的差異は、ゲノムモニタリングを改善し、ワンヘルス（One Health）サーベイランスを支援するための統合的なゲノムサーベイランスの重要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2042570",
+    "title": "Rhizospheric Pseudomonas chlororaphis and its secondary metabolites: biosynthesis, regulatory networks, and translational challenges for soil-borne disease biocontrol",
+    "abstract": "Pseudomonas chlororaphis, a typical rhizosphere plant-growth-promoting bacterium, produces diverse bioactive secondary metabolites that mediate plant–microbe interactions and contribute to the green management of soil-borne plant diseases. This review systematically summarizes the chemical properties and biological functions of major secondary metabolites from rhizospheric P. chlororaphis. We elaborate on their biosynthetic pathways and corresponding gene clusters, and dissect multi-layered regulatory networks dominated by quorum sensing and the Gac/Rsm two-component system. Strategies to improve metabolite yields through genetic engineering and fermentation optimization are also compiled. Current research largely relies on in vitro pure-culture assays, while the biosynthesis and regulatory responses of secondary metabolites under native rhizosphere conditions remain insufficiently characterized. Major translational bottlenecks include unstable rhizosphere colonization, declined metabolite production in field soils, and silent biosynthetic gene clusters that remain underexplored. We discuss challenges limiting the practical application of P. chlororaphis-based biocontrol agents and propose future research directions combining synthetic biology and rhizosphere microbiomics. This review provides theoretical references for further exploration and field translation of secondary metabolites from rhizospheric P. chlororaphis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2042570",
+    "date": "2026-12-11",
+    "authors": "Yi-Huan Ding",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2042570",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacterium",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6647,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2042570"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1f7abd88930d51ee14876da47360df3efb68e96b5f11516d2bbd5300e9baea39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a7bd80b50b36c524af6edae8f7a944a78069f31c0d464cf50ed517a28dc97051",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "根圏のPseudomonas chlororaphisとその二次代謝産物：生合成、制御ネットワーク、および土壌伝染性病害の生物的防除における翻訳的課題",
+    "abstract_ja": "根圏における代表的な植物成長促進細菌であるPseudomonas chlororaphisは、植物と微生物の相互作用を媒介し、土壌伝染性植物病害のグリーン管理に寄与する多様な生物活性二次代謝物を産生する。本総説では、根圏P. chlororaphis由来の主要な二次代謝物の化学的特性と生物学的機能を体系的に概説する。これらの生合成経路と対応する遺伝子クラスターについて詳述し、クオラムセンシングおよびGac/Rsm二成分系が主導する多層的な調節ネットワークを解析する。また、遺伝子工学や発酵最適化による代謝物収量向上のための戦略についてもまとめる。現在の研究は主にin vitroの純粋培養アッセイに依存しており、天然の根圏条件下における二次代謝物の生合成および調節応答については十分に解明されていない。主要なトランスレーショナル・ボトルネックとしては、根圏への定着の不安定性、圃場土壌における代謝物産生の低下、および十分に探索されていないサイレントな生合成遺伝子クラスターが挙げられる。P. chlororaphisベースの生物的防除剤の実用化を制限する課題について論じ、合成生物学と根圏微生物ゲノミクスを組み合わせた今後の研究方向性を提案する。本総説は、根圏P. chlororaphis由来の二次代謝物のさらなる探索とフィールドへの応用に向けた理論的根拠を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2042389",
+    "title": "HGV: compact whole-genome embeddings for bacterial reference screening across taxonomic holdouts",
+    "abstract": "Large bacterial reference collections create a need for compact, reusable whole-genome representations for candidate screening. Here, we present Hyper-compact Genomic Vectorization (HGV), which maps reverse-complement-canonical whole-assembly 6-mer profiles to normalized 64-dimensional vectors using contrastive learning with selective Dashing2-guided regularization. We evaluated 3,154 bacterial assemblies from 240 species clusters in the Genome Taxonomy Database (GTDB), including 2,374 RefSeq/GCF development genomes and 780 held-out GenBank/GCA genomes. HGV achieved area under the receiver operating characteristic curve (AUROC) values of 0.985, 0.995, and 0.991 under species-, genus- and family-holdout evaluation, respectively, although Mash and Dashing2 reached 1.000 on the same internal pair sets. For 391 matched-species external queries, HGV achieved species Recall@1 of 0.985; a three-model ensemble placed a correct-species reference within the top 20 of 2,374 references for every query, reducing the candidate set by 99.16%. At the same 256-byte vector budget, individual HGV models required 2–11 candidates to reach 99% observed matched-species recall, compared with 12–13 for principal component analysis-64 (PCA-64). Among 143 family-eligible unseen-genus queries, family Recall@1 was 0.366, vs. 0.783–0.811 for PCA-64 controls. Therefore, HGV provides a compact representation for matched-species candidate screening before confirmatory average nucleotide identity (ANI) analysis, with performance boundaries that become evident under increasing taxonomic novelty.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2042389",
+    "date": "2026-12-11",
+    "authors": "YangJie Lu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2042389",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "average nucleotide identity",
+        "bacteria",
+        "bacterial",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6648,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2042389"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0c168a2e83cd4fc700bf5389d9ee4315dd1f2d9343566055e2589dcc65b08d96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b2104d67531a30abcc7a7577ddc66222f6ba30a4b4569a5cdd703e355c373b09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HGV：分類学的ホールドアウトにわたる細菌リファレンススクリーニングのためのコンパクトな全ゲノム埋め込み",
+    "abstract_ja": "大規模な細菌リファレンスコレクションの構築に伴い、候補スクリーニングのためのコンパクトで再利用可能な全ゲノム表現の必要性が生じている。本研究では、選択的Dashing2誘導型正則化を用いた対照学習により、逆相補体正準全アセンブリ6-merプロファイルを正規化された64次元ベクトルにマッピングするHyper-compact Genomic Vectorization (HGV) を提案する。Genome Taxonomy Database (GTDB) の240種クラスターから得られた3,154個の細菌アセンブリ（RefSeq/GCF開発ゲノム2,374個およびGenBank/GCAホールドアウトゲノム780個を含む）を評価した。HGVは、種・属・科のホールドアウト評価において、それぞれ0.985、0.995、0.991の受信者動作特性曲線下面積 (AUROC) 値を達成したが、同一の内部ペアセットにおいてMashおよびDashing2は1.000に達した。マッチド種の外部クエリ391件において、HGVは種Recall@1で0.985を達成した。3モデルのアンサンブルでは、すべてのクエリにおいて2,374個のリファレンスのうち上位20位以内に正しい種のリファレンスが配置され、候補セットが99.16%削減された。同一の256バイトのベクトル予算において、個々のHGVモデルが観測されたマッチド種リコール99%に達するまでに必要とした候補数は2～11個であったのに対し、主成分分析-64 (PCA-64) では12～13個であった。科の判定が可能な未見属クエリ143件において、科のRecall@1は0.366であり、PCA-64の対照群では0.783～0.811であった。したがって、HGVは、確定的な平均塩基同一性 (ANI) 解析に先立つマッチド種候補スクリーニングのためのコンパクトな表現を提供し、その性能限界は分類学的新規性の増加に伴い顕著になる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2017567",
+    "title": "Metagenomic and metatranscriptomic insights into alterations in fecal microbial communities and functional profiles in diarrheic juvenile Bactrian camels (Camelus bactrianus)",
+    "abstract": "Juvenile diarrhea is a major health problem in young Bactrian camels, causing mortality and growth retardation and constraining camel production. Although gut microbiota dysbiosis is widely associated with animal diarrhea, the transcriptional activity and functional potential of gut microorganisms in diarrheic juvenile Bactrian camels remain unclear. Here, metagenomic, metatranscriptomic, and 16S rRNA sequencing were integrated with histopathological examination to compare the fecal gut microbiomes of five diarrheic and three healthy 4-month-old Junggar Bactrian camel calves and assess the stability of the rumen microbiota. Histopathology showed moderate mucosal inflammatory infiltration, glandular disorganization, and cryptitis in the colons of diarrheic camels. Diarrhea correlated with subtle gut microbial shifts: the relative abundance of Bacillota was comparable between healthy and diarrheic camels, whereas Actinomycetota tended to increase and Pseudomonadota tended to decrease in diarrheic camels. The relative abundance of Peribacillus was markedly reduced in diarrheic camels, whereas Clostridium and Bacteroides also tended to decrease. In contrast, the potentially pathogenic genera Solibacillus and Campylobacter tended to be enriched in diarrheic camels. LEfSe identified Fusobacteriota, Clostridium_sensu_stricto_1, Streptococcus, and Butyricicoccus pullicaecorum as differentially enriched in diarrheic camels, while Rikenellaceae_RC9_gut_group was enriched in healthy controls. The rumen microbiota remained relatively stable. Metatranscriptomic profiling identified 37,303 differentially expressed unigenes. Upregulated unigenes (8,958) were enriched in bacterial infection, quorum sensing, secretion systems, flagellar assembly, and central carbon metabolism, indicating increased transcriptional activity of microbial functions related to bacterial-host interactions and virulence. Downregulated unigenes (28,345) were enriched in interleukin-17 signaling, Th17 cell differentiation, and NOD-like receptor signaling, reflecting reduced transcriptional representation of microbial genes mapped to immune-associated pathways. Although the overall gene counts of the six major CAZyme classes were unchanged, GH9, GH10, and CBM32 were reduced in diarrheic camels, suggesting reduced microbial potential for plant structural polysaccharide degradation. This study shows that diarrhea in juvenile camels was associated with gut dysbiosis, characterized by increased transcriptional activity of microbial virulence-related pathways and altered microbial functional potential for plant polysaccharide degradation. These findings provide new insights into the intestinal microecological alterations associated with juvenile camel diarrhea and offer a theoretical basis for future studies aimed at developing preventive strategies and probiotic interventions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2017567",
+    "date": "2026-12-11",
+    "authors": "Faqiang Zhan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2017567",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6649,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2017567"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e9c81eb3388a287b6a10d5051d1af270e5cefdb1b8742e6b03d0b18aa9586971",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "665f7a8016a7d11c66517a2bfa2895120d96605e90f24d458f08a07816de20e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "下痢症状を呈する若齢のバクトリアラクダ（Camelus bactrianus）における糞便微生物群集および機能プロファイルの変化に関するメタゲノムおよびメタトランスクリプトーム解析",
+    "abstract_ja": "幼若期の下痢は、若いバクトリアラクダにおける重大な健康問題であり、死亡や成長遅延を引き起こし、ラクダの生産を制約している。腸内微生物叢のディスバイオーシスは動物の下痢と広く関連しているが、下痢を呈する幼若期のバクトリアラクダにおける腸内微生物の転写活性および機能的ポテンシャルは依然として不明である。本研究では、メタゲノム、メタトランスクリプトーム、および16S rRNAシーケンシングを組織病理学的検査と統合し、下痢を呈する4か月齢のジュンガル・バクトリアラクダの仔ラクダ5頭と健康な仔ラクダ3頭の糞便腸内微生物叢を比較し、ルーメン微生物叢の安定性を評価した。組織病理学的検査では、下痢を呈するラクダの結腸において、中等度の粘膜炎症性浸潤、腺の組織崩壊、および陰窩炎が認められた。下痢は微小な腸内微生物のシフトと相関していた。Bacillotaの相対存在量は健康なラクダと下痢を呈するラクダで同程度であったが、Actinomycetotaは下痢を呈するラクダで増加する傾向があり、Pseudomonadotaは減少する傾向があった。Peribacillusの相対存在量は下痢を呈するラクダで著しく減少しており、ClostridiumおよびBacteroidesも同様に減少する傾向があった。対照的に、潜在的に病原性を有する属であるSolibacillusおよびCampylobacterは、下痢を呈するラクダで増加する傾向があった。LEfSeにより、Fusobacteriota、Clostridium_sensu_stricto_1、Streptococcus、およびButyricicoccus pullicaecorumが下痢を呈するラクダで差次的に増加していることが同定された一方、Rikenellaceae_RC9_gut_groupは健康な対照群で増加していた。ルーメン微生物叢は比較的安定していた。メタトランスクリプトームプロファイリングにより、37,303個の差次的に発現したユニジーンが同定された。発現上昇したユニジーン（8,958個）は、細菌感染、クオラムセンシング、分泌系、鞭毛形成、および中心炭素代謝において増加しており、細菌と宿主の相互作用および病原性に関連する微生物機能の転写活性の亢進を示していた。発現低下したユニジーン（28,345個）は、インターロイキン-17シグナル伝達、Th17細胞分化、およびNOD様受容体シグナル伝達において増加しており、免疫関連経路にマッピングされた微生物遺伝子の転写発現の低下を反映していた。主要な6つのCAZymeクラスの総遺伝子数は変化しなかったが、GH9、GH10、およびCBM32は下痢を呈するラクダで減少しており、植物構造多糖類の分解における微生物のポテンシャルが低下していることが示唆された。本研究は、幼若期ラクダの下痢が腸内ディスバイオーシスに関連しており、それが微生物の病原性関連経路の転写活性の亢進と、植物多糖類分解における微生物の機能的ポテンシャルの変化によって特徴づけられることを示した。これらの知見は、幼若期ラクダの下痢に関連する腸管微小生態学的変化に関する新たな知見を提供するとともに、予防戦略やプロバイオティクス介入の開発を目的とした今後の研究の理論的根拠となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2003519",
+    "title": "Unraveling the gut microbiota–metabolite potential mechanisms in liver fibrosis and therapeutic intervention of Jigucao Qugu decoction: a dual-dimensional cross-validation strategy integrating in silico prediction and in vivo experimentation",
+    "abstract": "ObjectiveThis study adopts a dual-dimensional cross-validation strategy integrating in silico prediction and in vivo experimentation to first characterize the gut microbiota–metabolite potential mechanisms underlying liver fibrosis, and then investigate the potential anti-fibrotic mechanisms of Jigucao Qugu Decoction (JQD) via the gut–liver axis.MethodsCCl₄/ethanol-induced rat fibrosis model was used. In prediction, network pharmacology (gutMGene, SEA, SwissTargetPrediction, GeneCards, OMIM, CTD) predicted microbial metabolite targets and disease genes; PPI with CytoHubba algorithms screened core targets, and JASPAR/miRWalk/miRDB built regulatory networks. In experiments, rats received JQD (low/medium/high) or colchicine from week 5 for 4 weeks; liver index, serum biochemistry (ALT, AST, T-BIL, TC, TG, LDL-C, HDL-C), hepatointestinal H&E staining, hepatic Masson’s trichrome staining, hydroxyproline (Hyp) quantification, and 16S rRNA sequencing of cecal microbiota were assessed. Cross-validation intersected predicted and 16S-identified differential microbiota to identify core genus/metabolites. Candidates underwent ADME/toxicity evaluation, molecular docking, and 100-ns MD simulations.ResultsPrediction identified 50 intersecting genes and six core targets (NFE2L2, HMOX1, CXCL8, FOS, TLR4, ICAM1), enriched in ferroptosis, inflammation, and oxidative stress. Experimentally, model rats showed dysbiosis (altered α/β-diversity, reduced Bifidobacterium, p < 0.05); JQD dose-dependently improved liver index, serum markers, and hepatointestinal pathology. Importantly, Masson’s staining and Hyp quantification directly confirmed that JQD significantly reduced hepatic collagen deposition (p < 0.05). Cross-validation confirmed Bifidobacterium as the core genus. Four microbiota-associated candidate metabolites (3-(3-hydroxyphenyl)propionic acid, phenylacetic acid, 1-O-caffeoylglycerol, caffeic acid) satisfied Lipinski’s rules (bioavailability 0.55–0.85), with the first two being AMES-negative and low-toxicity. All showed binding energies < −5 kcal/mol to targets; MD confirmed stability of phenylacetic acid-CXCL8 and caffeic acid–NFE2L2 (ligand RMSD < 0.25 nm).ConclusionBy combining in silico prediction with in vivo experimentation, this study suggests that JQD may exert anti-fibrotic effects in CCl₄/ethanol-induced liver fibrosis in rats. Integrated analyses support a candidate gut–liver axis in which Bifidobacterium depletion and alterations in aromatic/polyphenolic metabolites may be associated with NFE2L2/HMOX1-mediated antioxidant defense and CXCL8/FOS-related inflammation. These findings delineate a “Bifidobacterium–metabolites–oxidative/inflammatory targets” axis as a potential basis for the anti-fibrotic effects of JQD. This integrated computational and experimental strategy helps to mitigate the limitations of single-method approaches and provides corroborative evidence for anti-fibrotic strategies targeting the gut microbiota/gut–liver axis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003519",
+    "date": "2026-12-11",
+    "authors": "Xin Huang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2003519",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6650,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003519"
+    ],
+    "translation": {
+      "title": {
+        "hash": "89d1da042e138078e389039e0712dc9c761d8ebadbeb0435c6cdff948cc2034d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cf878a153a5c44d1d143617f3c81638b55ab9fe940648d0b67bc5ae096f2ec5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:16:28.586150+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肝線維化における腸内細菌叢－代謝物ポテンシャル機構の解明と吉茘草葛枳湯の治療介入：in silico予測とin vivo実験を統合した二次元クロスバリデーション戦略",
+    "abstract_ja": "目的本研究では、in silico予測とin vivo実験を統合した二次元交差検証戦略を採用し、まず肝線維化の根底にある腸内細菌叢－代謝物ポテンシャル機構を特性評価し、次いで腸－肝臓軸を介してJigucao Qugu Decoction (JQD) の潜在的な抗線維化機構を検討する。方法CCl₄/エタノール誘発ラット線維化モデルを用いた。予測においては、ネットワーク薬理学（gutMGene, SEA, SwissTargetPrediction, GeneCards, OMIM, CTD）により微生物代謝物標的および疾患遺伝子を予測し、CytoHubbaアルゴリズムを用いたPPIによりコア標的をスクリーニングし、JASPAR/miRWalk/miRDBにより調節ネットワークを構築した。実験では、ラットに第5週から4週間にわたりJQD（低/中/高用量）またはコルヒチンを投与し、肝指標、血清生化学（ALT, AST, T-BIL, TC, TG, LDL-C, HDL-C）、肝腸管H&E染色、肝Masson三色染色、ヒドロキシプロリン（Hyp）定量、および盲腸微生物叢の16S rRNAシーケンシングを評価した。交差検証により、予測された微生物叢と16Sで同定された差異微生物叢を交差させ、コア属／代謝物を特定した。候補物質については、ADME/毒性評価、分子ドッキング、および100 ns MDシミュレーションを実施した。結果予測により、50個の交差遺伝子と6つのコア標的（NFE2L2, HMOX1, CXCL8, FOS, TLR4, ICAM1）が同定され、これらはフェロトーシス、炎症、および酸化ストレスに富んでいた。実験において、モデルラットではディスバイオーシス（α/β多様性の変化、Bifidobacteriumの減少、p < 0.05）が認められた。JQDは用量依存的に肝指標、血清マーカー、および肝腸管病理を改善した。重要な点として、Masson染色およびHyp定量により、JQDが肝コラーゲン沈着を有意に減少させたことが直接的に確認された（p < 0.05）。交差検証により、Bifidobacteriumがコア属であることが確認された。微生物叢に関連する4つの候補代謝物（3-(3-ヒドロキシフェニル)プロピオン酸、フェニル酢酸、1-O-カフェオイルグリセロール、カフェ酸）はLipinskiの規則（バイオアベイラビリティ 0.55–0.85）を満たし、そのうち最初の2つはAMES陰性かつ低毒性であった。すべて標的に対して結合エネルギー < -5 kcal/molを示し、MDによりフェニル酢酸－CXCL8およびカフェ酸－NFE2L2の安定性が確認された（リガンドRMSD < 0.25 nm）。結論in silico予測とin vivo実験を組み合わせることで、本研究はJQDがラットのCCl₄/エタノール誘発肝線維化において抗線維化効果を発揮する可能性を示唆している。統合解析は、Bifidobacteriumの枯渇および芳香族/ポリフェノール代謝物の変化が、NFE2L2/HMOX1介在性の抗酸化防御およびCXCL8/FOS関連炎症に関連している可能性があるという、候補となる腸－肝臓軸を支持するものである。これらの知見は、「Bifidobacterium－代謝物－酸化/炎症標的」軸を、JQDの抗線維化効果の潜在的な基盤として描き出している。この統合的な計算および実験戦略は、単一手法によるアプローチの限界を軽減し、腸内細菌叢／腸－肝臓軸を標的とした抗線維化戦略の裏付けとなる証拠を提供するものである。"
   }
 ]
