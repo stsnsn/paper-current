@@ -399880,5 +399880,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "トポイソメラーゼIIβ–DNA-PK相互作用によるDNAのトポロジカル制御は、低酸素誘導性遺伝子発現の制御に重要である。",
     "abstract_ja": "要旨低酸素ストレス応答は、細胞周期の進行やエネルギー代謝を含む多様な生物学的経路にわたる遺伝子調節を協調させることで、細胞および個体の生存に不可欠である。本研究では、トポイソメラーゼIIβ（TOP2B）が、DNA依存性プロテインキナーゼ（DNA-PK）依存的に、DNAトポロジーおよび低酸素誘導性遺伝子（HIG）の転写を調節することを示す。細胞、生化学、およびゲノム解析を統合的に実施した結果、HIGの転写制御において、TOP2BとDNA-PKが拮抗しつつも相関した活性を示すことが明らかになった。常酸素条件下では、TOP2BはHIGと結合し、負のDNA超らせん形成およびクロマチンアクセシビリティを抑制することで転写を抑制する。低酸素曝露下では、TOP2BはHIGから解離する一方、DNA-PKおよびHIF1αが動員されてHIGを活性化する。特筆すべきは、TOP2Bの抑制機能にDNA-PKが必須であることであり、DNA-PKノックアウトによりTOP2Bの放出と活性が消失し、多くのHIGの発現が上昇する。機構的には、DNA-PKがTOP2BのT1403部位をリン酸化し、その触媒活性を刺激することでDNAの巻き戻しとアクセシビリティを抑制し、それによってHIGの転写を抑制する。以上の知見を総合すると、TOP2Bの新たな役割が特定されるとともに、DNA-PK依存的なTOP2Bのリン酸化が、TOP2Bの活性を転写状態と協調させ、DNAトポロジーを決定してPol IIの転写を調節するという、これまで認識されていなかった機構であることが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1965730",
+    "title": "Arbuscular mycorrhizal fungal communities in Jiang-flavor baijiu sorghum rhizosphere: environmental correlates and variation among production bases.",
+    "abstract": "Waxy sorghum (Sorghum bicolor var. glutinosum) is the principal raw material for Jiang-flavor baijiu, and its grain characteristics can vary across production environments with contrasting soil and climatic conditions. These environmental differences may also influence rhizosphere microbial communities that contribute to plant nutrient acquisition and crop performance. Among these microorganisms, arbuscular mycorrhizal fungi (AMF) are widespread root symbionts with important roles in nutrient acquisition and soil ecological processes. However, although previous studies of liquor-making sorghum have mainly focused on grain composition and bacterial communities, the spatial variation and environmental associations of rhizosphere AMF across major production areas remain poorly understood. This study investigated rhizosphere AMF communities in three major waxy sorghum production bases in Guizhou, China, using high-throughput 18S rDNA sequencing. Soil properties, grain quality attributes, and climatic data were analyzed via canonical correspondence analysis, LEfSe, and partial least squares path modeling. AMF alpha diversity did not differ significantly among the three production bases, whereas community composition showed clear site-associated differentiation, with Paraglomus representing the predominant classified genus in most samples. CCA indicated that AMF community variation was associated with multivariate edaphic, climatic, and topographic gradients; because several environmental variables were strongly collinear, these relationships were interpreted collectively rather than as independent effects of individual factors. Exploratory PLS-PM further indicated that the largest path associations linked the core AMF community with soil properties and soil properties with grain-quality indicators. Given the observational design with one production base and one weather station sampled per region, these relationships represent site-specific associations rather than evidence of causal environmental or microbial effects or region-wide patterns. Overall, these findings provide a baseline for understanding AMF community variation and soil-microbe-crop relationships at the three sampled Jiang-flavor baijiu sorghum production bases.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1965730",
+    "date": "2026-10-29",
+    "authors": "Xie P, Ren Y, Ye L, Hou S, He Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022071",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13754833",
+    "pmid": "43022071",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18s rdna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5530,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1965730"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e80d0521e17472cf554354d514af58824f4b910812af0ac95e3c6e465520762",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d84f2881a2fb6d812594dd341c938d50373887edd0a0692a12c1b4732ba3a610",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "江風味白酒ソルガム根圏におけるアーバスキュラー菌根菌群集：環境相関と生産拠点間の変異",
+    "abstract_ja": "ワックスソルガム（Sorghum bicolor var. glutinosum）は江風味白酒の主要な原料であり、その穀粒特性は、土壌および気候条件が異なる生産環境によって変動し得る。こうした環境差は、植物の養分獲得や作物の生育成績に寄与する根圏微生物群集にも影響を及ぼす可能性がある。これらの微生物の中でも、アーバスキュラー菌根菌（AMF）は広く分布する根共生菌であり、養分獲得や土壌生態学的プロセスにおいて重要な役割を担っている。しかし、酒類用ソルガムに関するこれまでの研究は主に穀粒組成や細菌群集に焦点を当ててきたが、主要な生産地域における根圏AMFの空間的変動や環境関連性については十分に解明されていない。本研究では、ハイスループット18S rDNAシーケンシングを用いて、中国貴州省の主要なワックスソルガム生産拠点3か所における根圏AMF群集を調査した。土壌特性、穀粒品質属性、および気候データは、正準対応分析、LEfSe、および部分最小二乗経路モデリングを用いて解析した。AMFのα多様性は3つの生産拠点間で有意な差は認められなかった一方、群集組成には明確な地点関連の分化が見られ、ほとんどのサンプルにおいてParaglomusが主要な分類属となっていた。CCAの結果、AMF群集の変動は多変数的な土壌・気候・地形勾配に関連していることが示された。複数の環境変数が強く共線していたため、これらの関係は個々の要因による独立した効果ではなく、全体として解釈された。探索的PLS-PM解析により、最大の経路関連性は、コアAMF群集と土壌特性、および土壌特性と穀粒品質指標との間に認められた。1地域につき1つの生産拠点と1つの気象観測所をサンプリングするという観察設計を踏まえると、これらの関係は地点固有の関連性を示すものであり、因果的な環境・微生物効果や地域全体のパターンを示す証拠ではない。総じて、これらの知見は、サンプリングした3つの江風味白酒用ソルガム生産拠点におけるAMF群集の変動および土壌・微生物・作物間の関係を理解するための基盤となるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1339",
+    "title": "A phosphorylation switch on PrimPol matches its repriming mode to the replication environment",
+    "abstract": "AbstractPrimPol is a primase-polymerase that restarts stalled replication forks by repriming DNA synthesis downstream of obstacles. How cells control when and where repriming occurs is poorly understood. Here, we show that human PrimPol is constitutively phosphorylated at serine 499 (S499) throughout interphase, with ~40% of the protein modified at any one time, and that this modification increases further as cells enter mitosis. We identify CDK1 and CDK9 as S499 kinases and describe an additional mitosis-specific phosphorylation at S504, catalysed by Aurora kinase. Although preventing or mimicking S499 phosphorylation does not compromise genome stability or PrimPol’s catalytic activities, it defines two functionally distinct modes of repriming. Unphosphorylated PrimPol reprimes close to the stalled fork and is favoured when single-stranded DNA (ssDNA) is limited, such as in early S phase or when DNA is compacted. In contrast, S499-phosphorylated PrimPol reprimes within extended ssDNA tracts and predominates through the rest of the cell cycle. These modes differentially influence fork speed and restart, making PrimPol repriming available when extensive damage occurs but restricting it when other repair pathways are optimal, such as in mitosis. These findings establish S499 phosphorylation as a key switch that tunes PrimPol’s repriming mode to the local replication environment.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1339",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1339/9201575?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6743,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1339"
+    ],
+    "translation": {
+      "title": {
+        "hash": "404c9fa94c063d3f118fd36c4fc19bf4797bf9658928e2ce5bb1d3cd429a92b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a8fa685f46c3640692d077d57507710a81bb0c59b08e3ae0fcf2232623ec8f1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PrimPolのリン酸化スイッチは、その再プライミングモードを複製環境に適合させている。",
+    "abstract_ja": "要旨PrimPolは、障害物の下流でDNA合成を再プライミングすることにより、停止した複製フォークを再始動させるプライマーゼ・ポリメラーゼである。細胞がいつ、どこで再プライミングが起こるかを制御する仕組みについては、十分に解明されていない。本研究では、ヒトPrimPolが間期を通じてセリン499（S499）で恒常的にリン酸化されており、いかなる時点においてもタンパク質の約40%が修飾されていること、また、この修飾が細胞の有糸分裂への移行に伴いさらに増加することを示す。我々はCDK1およびCDK9をS499キナーゼとして同定し、Auroraキナーゼが触媒するS504における追加的な有糸分裂特異的リン酸化について記述する。S499のリン酸化を阻害または模倣しても、ゲノム安定性やPrimPolの触媒活性は損なわれないが、これにより機能的に異なる2つの再プライミングモードが規定される。非リン酸化型PrimPolは、停止したフォークの近傍で再プライミングを行い、初期S期やDNAが凝縮している場合など、一本鎖DNA（ssDNA）が限られている状況で優先的に機能する。対照的に、S499リン酸化型PrimPolは、伸長したssDNAトラクト内で再プライミングを行い、細胞周期の残りの期間を通じて優位に機能する。これらのモードはフォーク速度と再始動に異なる影響を及ぼし、広範な損傷が生じた場合にはPrimPolによる再プライミングを可能にし、有糸分裂時など他の修復経路が最適である場合にはそれを制限する。これらの知見は、S499のリン酸化が、局所的な複製環境に応じてPrimPolの再プライミングモードを調整する重要なスイッチであることを立証するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1986273",
+    "title": "Natural fire-derived charcoal resembles high-temperature biochar in regulating soil CO<sub>2</sub> emissions from a subtropical plantation soil.",
+    "abstract": "Char is a carbon (C)-rich pyrogenic material generated either during natural fire events (natural charcoal) or through the thermochemical conversion of plant biomass (engineered biochar). However, whether these two types of char have comparable effects on soil CO2 emissions remains unclear. In this study, we conducted a 30-day incubation experiment to compare the effects of charcoal produced from Pinus massoniana bark during broadcast burning and engineered biochars produced from the same feedstock at 300, 500, and 900 °C (B300, B500, and B900) on soil CO2 emissions, physicochemical properties, and bacterial diversity and composition. The addition of B300 significantly increased soil CO2 emissions (p p 2 emissions, whereas Proteobacteria exhibited a positive association. Random forest analysis identified Proteobacteria and Acidobacteriota as potential predictors of cumulative CO2 emissions, although these relationships require further validation. In contrast, natural fire-derived charcoal caused minimal changes in bacterial community composition. Overall, our findings demonstrate that high-temperature biochars (>500 °C) exhibit similar effects on soil CO2 emissions and bacterial community to natural charcoal in subtropical plantation soils, highlighting their potential as functional analogues of fire-derived charcoal.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1986273",
+    "date": "2026-10-29",
+    "authors": "Liu H, Gao Z, Huang M, Man J, Huang Y, Liu X, Wang Y, Hu Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022005",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755320",
+    "pmid": "43022005",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5531,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1986273"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7eaaa9386bd875c437b6a761a8f7811838f30c7490b854dbf534b4538c2b412e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9afc9c59c818adf1ad6ffcfcd964b365e632b7c354591aaa780e88069c8bdc9a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "天然の火災由来炭は、亜熱帯プランテーション土壌からの土壌CO<sub>2</sub>排出量の調節において、高温バイオ炭に類似している。",
+    "abstract_ja": "チャーは、自然火災（天然炭）または植物バイオマスの熱化学的変換（エンジニアリングバイオ炭）によって生成される、炭素（C）に富む発熱性物質である。しかし、これら2種類のチャーが土壌CO2排出量に同程度の影響を及ぼすかどうかは依然として不明である。本研究では、30日間のインキュベーション実験を行い、一斉焼却によって得られたPinus massonianaの樹皮由来炭と、同一原料から300、500、および900 °Cで製造されたエンジニアリングバイオ炭（B300、B500、およびB900）が、土壌CO2排出量、物理化学的特性、ならびに細菌の多様性と組成に及ぼす影響を比較した。B300の添加は土壌CO2排出量を有意に増加させた（p p 2排出量）一方、プロテオバクテリアは正の関連を示した。ランダムフォレスト解析により、プロテオバクテリアとアシドバクテリウム門が累積CO2排出量の潜在的な予測因子として同定されたが、これらの関係についてはさらなる検証が必要である。対照的に、自然火災由来の炭は、細菌群集組成にほとんど変化をもたらさなかった。総じて、本研究の結果は、高温バイオ炭（>500 °C）が亜熱帯プランテーション土壌において、天然炭と同等の土壌CO2排出量および細菌群集への影響を示すことを実証しており、火災由来炭の機能的類似体としての可能性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1354",
+    "title": "Beyond histone binding: how histone modifications translate into nucleosome DNA methylation",
+    "abstract": "AbstractHistone modifications frequently correlate with genomic patterns of DNA methylation, but how they influence DNMT3A1 activity on nucleosomes remains unclear. We combined steady-state kinetics, nanopore mapping of linker methylation, and nucleosome competition assays using engineered nucleosome substrates. Histone modifications produced only modest differences in catalytic efficiency when substrates were assayed individually. However, disruption of the DNMT3A1 ADD-H3K4me0 interaction redistributed methylation away from nucleosome-proximal linker sites, demonstrating that histone contacts control where DNMT3A1 methylates DNA even when kcat/Km shows little change. In competition, H3K4me0- and H3K36me2-containing nucleosomes were strongly preferred for methylation, whereas H3K27me3 and PRC2 did not alter substrate selection or linker methylation patterns. H2AK119ub1 enhanced UDR-dependent binding but did not increase methylation relative to an unmodified competitor, uncoupling nucleosome affinity from catalytic selection. Binding analyses showed that full-length DNMT3A1 is buffered against disruption of individual contacts, whereas isolated domains and C-terminally truncated constructs remain modification-sensitive, consistent with multivalent avidity. We propose a model wherein differential commitment to catalysis following nucleosome engagement reconciles how modest changes in apparent catalytic efficiency produce robust substrate selectivity. Together, these results highlight interconnected roles of avidity and histone-dependent positioning, while pointing toward a catalytic commitment step as a potential driver of DNMT3A1-mediated chromatin methylation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1354",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1354/9201573?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6744,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1354"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fdbe647b6a7e73aa0e92510f0e7dd716c8ad19deaa025cbf24c0e4c714033755",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2e251b92bba0fac56e13aa42a3a29cf253554ec29477b09ec51e09fdc4941329",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:45:19.683115+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒストン結合を超えて：ヒストン修飾がヌクレオソームDNAメチル化へとどのように変換されるか",
+    "abstract_ja": "要旨ヒストン修飾はDNAメチル化のゲノムパターンとしばしば相関するが、ヌクレオソーム上のDNMT3A1活性にどのような影響を及ぼすかは依然として不明である。本研究では、定常状態速度論、リンカーメチル化のナノポアマッピング、および改変ヌクレオソーム基質を用いたヌクレオソーム競合アッセイを組み合わせた。基質を個別に解析したところ、ヒストン修飾による触媒効率の差はわずかであった。しかし、DNMT3A1とADD-H3K4me0の相互作用を阻害すると、メチル化がヌクレオソーム近傍のリンカー部位から再分配され、kcat/Kmにほとんど変化が見られない場合であっても、ヒストン接触がDNMT3A1のDNAメチル化部位を制御していることが示された。競合においては、H3K4me0およびH3K36me2を含むヌクレオソームがメチル化に強く好まれた一方、H3K27me3およびPRC2は基質選択やリンカーメチル化パターンを変化させなかった。H2AK119ub1はUDR依存的な結合を増強したが、未修飾の競合体と比較してメチル化を増加させることはなく、ヌクレオソーム親和性と触媒選択性が切り離されていることが示された。結合解析の結果、全長DNMT3A1は個々の接触の阻害に対して緩衝される一方で、単離ドメインやC末端切断型コンストラクトは修飾感受性を維持しており、これは多価親和性と整合する。我々は、ヌクレオソーム結合後の触媒作用への差異的なコミットメントが、見かけ上の触媒効率のわずかな変化がいかにして強固な基質選択性を生み出すかを説明し得るモデルを提案する。これらの結果を総合すると、親和性とヒストン依存的な位置決めの相互に関連した役割が浮き彫りになるとともに、DNMT3A1介在性クロマチンメチル化の潜在的な駆動因子として、触媒コミットメントステップの存在が示唆される。"
   }
 ]
