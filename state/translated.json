@@ -400452,5 +400452,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Polを介したRNA:DNAハイブリッドのリモデリングにより、HU誘導性複製ストレス時の転写・複製競合の回避が可能となる",
     "abstract_ja": "要旨転写・複製競合（TRC）およびRループは、複製ストレスとゲノム不安定性の主要な要因である。これらは転写と複製の干渉によって生じ、ヒドロキシ尿素（HU）処理下などのデオキシリボヌクレオチド枯渇によってさらに悪化することがある。本研究では、Saccharomyces cerevisiaeにおけるHU誘導性複製ストレス時に、DNAポリメラーゼη（pol η）が果たす、病変合成に依存しない新たな役割を明らかにする。ゲノムワイド解析により、HU負荷下のS期において、pol ηは転写と活発な複製が同時に進行している領域に優先的に蓄積し、その活性はRNase H酵素の不在下で毒性を示すことが明らかになった。この複製に伴う濃縮は、転写と複製の相対的な方向性に依存しない。pol η依存性の毒性は、RNA:DNAハイブリッドの解消を促進するSen1またはRNase H1の過剰発現、およびコルジセピンによる転写伸長の阻害によって抑制される。これらの知見を総合すると、HU誘導性複製ストレス下において、pol ηのRNA伸長能がTRCによって生成された中間体の処理またはバイパスに寄与するというモデルが支持される。RNase H活性が欠如すると、生成されたRNA:DNAハイブリッドが残存し、DNA損傷チェックポイントの持続的な活性化、持続的なストレス、そして最終的には細胞死に至る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1958119",
+    "title": "Diversified crop rotation reshapes soil nutrients, microbial communities, and functions in sorghum fields.",
+    "abstract": "IntroductionLong-term continuous sorghum cropping degrades soil environments and causes continuous cropping obstacles. This study investigated whether diversified crop rotation can maintain soil health and improve the soil microenvironment for sorghum growth.MethodsUsing continuous sorghum cropping as the control (SSS), three rotation systems were established: sorghum-potato-sorghum (SPS), sorghum-common vetch-sorghum (SVS), and sorghum-green pea shoots-sorghum (SGS). Soil physicochemical properties, microbial community structure and diversity were analyzed using Illumina NovaSeq high-throughput sequencing, and functional traits were predicted using FAPROTAX and FUNGuild. Mantel tests and co-occurrence network analysis were also performed.ResultsAll three rotation treatments improved soil physicochemical properties to varying degrees, with SPS showing the greatest nutrient enhancement. SVS markedly increased bacterial richness and diversity, while SPS significantly enhanced fungal richness and diversity. β-diversity analysis revealed that rotation treatments differed significantly from SSS, with SVS and SGS showing similar bacterial structures and SPS and SVS showing similar fungal structures. Functionally important microbial groups increased in rotation soils, whereas the pathogenic genus Fusarium remained relatively high in SPS. Mantel tests indicated that soil pH, TN, TP, TK, and AK were key factors influencing microbial community structure, with AK showing the strongest correlation. Nitrogen fixation and cellulose degradation were the dominant bacterial functions, while saprotrophic and ectomycorrhizal fungi were enriched in rotation soils. Co-occurrence network analysis showed that the rotation network had higher average degree, network density, modularity, and a larger connected component than the continuous cropping network.DiscussionThese findings indicate that diversified crop rotation effectively elevates soil nutrient levels, reshapes microbial community structure and ecological functions, and supports high-quality and stable sorghum production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1958119",
+    "date": "2026-10-27",
+    "authors": "Chen M, Jiang Y, Shen J, Ren Y, Zhou L, Wang C, Chen G, Shao M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032376",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13762448",
+    "pmid": "43032376",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5541,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1958119"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a6111cce5600f3fdb72c2328db742b04e8e5e36085dfe71b84c0cb806e6df1c1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f58019c065c527ef371f82fbc055752227b718345d55329e75521291e1be5052",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様化した輪作は、ソルガム圃場における土壌養分、微生物群集、および機能を変容させる。",
+    "abstract_ja": "はじめに長期連続ソルガム栽培は土壌環境を悪化させ、連作障害を引き起こす。本研究では、多様化した輪作が土壌の健全性を維持し、ソルガム生育のための土壌微小環境を改善できるかを検討した。方法ソルガムの連続栽培を対照（SSS）とし、ソルガム-ジャガイモ-ソルガム（SPS）、ソルガム-コモンベッチ-ソルガム（SVS）、およびソルガム-グリーンピースシュート-ソルガム（SGS）の3つの輪作体系を構築した。土壌の物理化学的特性、微生物群集構造および多様性をIllumina NovaSeqハイスループットシーケンシングを用いて解析し、機能的形質をFAPROTAXおよびFUNGuildを用いて予測した。また、マンテル検定および共起ネットワーク解析も実施した。結果3つの輪作処理はいずれも土壌の物理化学的特性を異なる程度で改善し、SPSで最大の養分増強が認められた。SVSは細菌の豊富さと多様性を著しく増加させ、SPSは真菌の豊富さと多様性を有意に向上させた。β-多様性解析の結果、輪作処理はSSSと有意に異なり、SVSとSGSは類似した細菌構造を、SPSとSVSは類似した真菌構造を示した。機能的に重要な微生物群は輪作土壌で増加したが、病原性属であるフザリウム属はSPSにおいて比較的高い水準に留まった。マンテル検定により、土壌pH、TN、TP、TK、およびAKが微生物群集構造に影響を与える主要な因子であり、特にAKが最も強い相関を示した。窒素固定とセルロース分解が主要な細菌機能であり、腐生菌および外生菌根菌は輪作土壌で豊富であった。共起ネットワーク解析の結果、輪作ネットワークは連続栽培ネットワークよりも平均次数、ネットワーク密度、モジュール性が高く、連結成分も大きかった。考察これらの知見は、多様化した輪作が土壌養分レベルを効果的に高め、微生物群集構造と生態学的機能を再構築し、高品質で安定したソルガム生産を支えることを示している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1264",
+    "title": "Orchestrated metal ion repositioning defines the dynamic catalytic strategy of the essential DNA repair nuclease APE1",
+    "abstract": "AbstractHuman AP-endonuclease 1 (APE1) is a vital enzyme in the base excision repair pathway that protects genome stability by eliminating ubiquitous abasic DNA lesions. Despite its importance and therapeutic potential, how APE1 achieves high specificity and single-metal-ion catalytic efficiency remains unclear. Here, we present a high-resolution structure of the APE1–DNA substrate complex coordinated with physiological cofactor Mg2+. Integrating this snapshot with ab initio molecular dynamics and metadynamics simulations reveals a novel mechanism in which Mg2+ undergoes orchestrated repositioning to trigger a concerted catalytic reaction, bypassing the formation of an associative pentavalent intermediate. This distinct catalytic strategy, driven by concerted active-site reorganization, enables APE1 to efficiently process damaged DNA using only one metal ion cofactor. A previously unrecognized hydrogen-bonding network couples catalytic water activation to the metal ion repositioning—two events that strikingly occur on opposite sides of the active site. These findings provide a blueprint for how enzymes synchronize distal active site rearrangements with transition state formation. Our combined findings offer a foundation for the design of inhibitors targeting APE1 overexpression in cancer.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1264",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1264/9201570?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6747,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1264"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be29e10c4ddec8fac6f26e579c0432c335479fe647f7522f987a82ba53a77f8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fac62651fe6a5ec49471b3fea6759bac57a7d87f5ea632cd5e83d11f1b1e0ccb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "組織化された金属イオン再配置が、必須のDNA修復ヌクレアーゼAPE1の動的触媒戦略を規定する",
+    "abstract_ja": "要旨ヒトAP-エンドヌクレアーゼ1（APE1）は、遍在する非塩基性DNA損傷を除去することでゲノム安定性を保護する、塩基除去修復経路における重要な酵素である。その重要性と治療上の可能性にもかかわらず、APE1がいかにして高い特異性と単一金属イオン触媒効率を実現しているかは依然として不明である。本報では、生理的補因子Mg2+と配位したAPE1–DNA基質複合体の高分解能構造を提示する。このスナップショットを第一原理分子動力学およびメタダイナミクスシミュレーションと統合することで、Mg2+が協調的な再配置を経て、会合型5価中間体の形成を介さずに協調的な触媒反応を誘発するという新規メカニズムが明らかになった。協調的な活性部位再編成によって駆動されるこの独特な触媒戦略により、APE1は単一の金属イオン補因子のみを用いて損傷DNAを効率的に処理することが可能となる。これまで認識されていなかった水素結合ネットワークが、触媒的な水活性化と金属イオンの再配置を結合させており、これら2つの事象は驚くべきことに活性部位の反対側で起こっている。これらの知見は、酵素が遠位活性部位の再編成と遷移状態形成をいかに同期させるかという設計図を提供する。我々の統合的な知見は、がんにおけるAPE1過剰発現を標的とした阻害剤設計の基盤となるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1294",
+    "title": "Shared interfaces: a recurrent mechanism that may serve to promote or impede NHEJ progression via DNA ligase IV-dependent end synapsis",
+    "abstract": "AbstractRecent studies have revealed a two-stage synaptic mechanism for nonhomologous end-joining pathway (NHEJ); in this model, DNA ligase IV (L4) acts both catalytically to ligate the broken strands and as an essential structural factor that drives progression from long-range synaptic complexes (LRCs) into ligation-capable short-range synaptic complexes (SRCs). Despite its central role in NHEJ, L4’s non-catalytic structural functions and the specific protein interfaces that mediate these interactions remain incompletely understood. Here, we further dissect the non-catalytic roles of L4 and functionally characterize several distinct interfaces observed through cryogenic electron microscopy (cryo-EM) studies to interact with one or more NHEJ factors in different NHEJ complexes (LRCs or SRCs). We identify a critical interface between the first BRCT domain of L4 and an acidic patch within the von Willebrand A domain of Ku80 and demonstrate that this interaction is essential for NHEJ. Remarkably, this Ku80 interface serves as a multifunctional platform that engages distinct partners in a context-dependent manner. For instance, this Ku80 interface interacts with histone H3 upon initial recognition of DNA double-strand breaks, with L4 to promote synapsis and repair, and with RAP1 at telomeric ends, acting as a “gatekeeper” to block L4 docking and prevent toxic NHEJ-mediated chromosome fusions.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1294",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1294/9201569?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6748,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1294"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ed223a9e4f0f00067b5a6253d30306b5b6ca0baab3211f7272209e67c9286d9a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0e3b4c12a677157e480a3017067ad30c92851af122fcc4e7924c57120055fb84",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "共有インターフェース：DNAリガーゼIV依存的な末端対合を介してNHEJの進行を促進または阻害し得る反復的な機構",
+    "abstract_ja": "要旨 近年の研究により、非相同末端結合経路（NHEJ）における2段階のシナプス機構が明らかになっている。このモデルでは、DNAリガーゼIV（L4）が、切断された鎖を連結する触媒作用を担うとともに、長距離シナプス複合体（LRCs）からリガーゼ能を有する短距離シナプス複合体（SRCs）への進行を駆動する必須の構造因子としても機能する。NHEJにおいて中心的な役割を果たすにもかかわらず、L4の非触媒的な構造機能およびこれらの相互作用を媒介する特異的なタンパク質界面については、依然として十分に解明されていない。本研究では、L4の非触媒的役割をさらに解析し、極低温電子顕微鏡（cryo-EM）研究を通じて観察された、異なるNHEJ複合体（LRCsまたはSRCs）において1つ以上のNHEJ因子と相互作用する複数の異なる界面を機能的に特性評価する。我々は、L4の第1BRCTドメインとKu80のvon Willebrand Aドメイン内の酸性パッチとの間に重要な界面を同定し、この相互作用がNHEJに不可欠であることを実証した。特筆すべきことに、このKu80界面は、文脈依存的な様式で異なるパートナーを関与させる多機能プラットフォームとして機能する。例えば、このKu80界面は、DNA二本鎖切断の初期認識時にヒストンH3と相互作用し、L4とはシナプス形成と修復を促進し、テロメア末端ではRAP1と相互作用することで、L4のドッキングを阻止し、毒性のあるNHEJ介在性染色体融合を防ぐ「ゲートキーパー」として機能する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1323",
+    "title": "Regulation of vegetative phase change by a nucleosome remodeling and deacetylase-like epigenetic module",
+    "abstract": "AbstractDNA cytosine methylation and histone modifications are two major epigenetic mechanisms that ensure precise gene regulation in eukaryotes, yet how these pathways are functionally connected at some loci remains poorly understood. Using vegetative phase change in Arabidopsis thaliana as a model, we investigated the epigenetic regulation of MIR156A and MIR156C, two major sources of miR156 that control this developmental transition. We found that the promoters of MIR156A and MIR156C contain cytosine-methylated regions with overlapping enrichment of MBD7, PKL, HDA9, PWR, and MSI4, proteins that together define a putative NuRD-like epigenetic module. Protein interaction assays further showed that these factors physically associate in vivo. Genetic analyses further show that PKL, HDA9, PWR, and MSI4 promote the juvenile-to-adult transition by repressing MIR156 expression. In addition, these factors are required for the normal developmental decrease in H3K27ac and increase in H3K27me3 at MIR156A and MIR156C, linking histone deacetylation to subsequent Polycomb-mediated repression. Although MBD7 binds methylated DNA at these loci, its contribution appears to be partially redundant. Together, our findings support a model in which DNA methylation-associated factors and histone-modifying factors are integrated in the NuRD-like epigenetic module to regulate vegetative phase change timing in plants.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1323",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1323/9201568?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6749,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1323"
+    ],
+    "translation": {
+      "title": {
+        "hash": "83e3efc0d1db6bff93afe51fb985910abdf65c62f2879c60cf77e8f3f47074f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "929ed4fb1421f969f3b986defa5f9d7e75aee4deee1a72eb6dbc0ea7747bf2d5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:51:04.298549+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヌクレオソームリモデリングおよび脱アセチル化酵素様エピジェネティックモジュールによる栄養成長期の変化の制御",
+    "abstract_ja": "要旨DNAのシトシンメチル化とヒストン修飾は、真核生物において精密な遺伝子調節を担う2つの主要なエピジェネティック機構であるが、一部の遺伝子座においてこれらの経路が機能的にどのように連関しているかについては、依然として十分に解明されていない。シロイヌナズナの栄養成長期転換をモデルとして、この発生転換を制御するmiR156の2つの主要な供給源であるMIR156AおよびMIR156Cのエピジェネティック調節について検討した。その結果、MIR156AおよびMIR156Cのプロモーターには、MBD7、PKL、HDA9、PWR、およびMSI4が重複して濃縮されたシトシンメチル化領域が存在することを見出した。これらのタンパク質は共同して、推定されるNuRD様エピジェネティックモジュールを構成している。タンパク質相互作用アッセイにより、これらの因子がin vivoで物理的に会合することがさらに示された。遺伝子解析により、PKL、HDA9、PWR、およびMSI4がMIR156の発現を抑制することで、幼若期から成体への移行を促進することが明らかになった。加えて、これらの因子は、MIR156AおよびMIR156CにおけるH3K27acの正常な発生的減少およびH3K27me3の増加に必要であり、ヒストン脱アセチル化をその後のポリコーム介在性抑制へと結びつけている。MBD7はこれらの遺伝子座でメチル化DNAに結合するが、その寄与は部分的に冗長であると考えられる。以上の知見を総合すると、DNAメチル化関連因子とヒストン修飾因子がNuRD様エピジェネティックモジュールに統合され、植物の栄養成長期転換のタイミングを調節しているというモデルが支持される。"
   }
 ]
