@@ -401604,5 +401604,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アフリカトリパノソーマのテロメア間ゲノムは、抗原変異に不可欠な小型染色体に関する知見をもたらす。",
     "abstract_ja": "病原体の免疫回避は、寄生虫の生存において極めて重要である。多くの病原体、特に抗原変異に特化したものは、ゲノムの大部分を抗原符号化遺伝子に割り当てている。寄生虫であるTrypanosoma bruceiは、広範な抗原レパートリーと多数の抗原発現部位を有するが、これらは広範なゲノム反復配列に近接しているため、単一の寄生虫株において完全に特性解析されたことはなかった。本研究では、アフリカトリパノソーマのテロメアからテロメアに至る完全なゲノムアセンブリを提示する。我々は、22本のメガベース染色体、9本の中間染色体、および60本のミニ染色体を定義し、免疫回避に割り当てられたこれらの小型染色体の内容を明らかにした。さらに、LINE様エレメントであるレトロポゾンingiが、抗原発現部位を含む小型染色体と構造的に関連していることを示す。総じて、これらの結果は、単一のT. brucei寄生虫によって符号化される抗原遺伝子の全スペクトラムを初めて定義するものであり、抗原進化に関する今後の研究にとって極めて重要な基礎的リソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772787",
+    "title": "The Road to Chronicity: Systematic Optimization of a Murine Chronic Pseudomonas aeruginosa Lung Infection Model Using Clinically Adapted Cystic Fibrosis Isolates",
+    "abstract": "Chronic lung infection with Pseudomonas aeruginosa (Pa) is a major cause of morbidity in cystic fibrosis (CF) and other muco-obstructive airway diseases. Murine models of chronic Pa infection based on polymeric matrices-embedded bacteria (beads) vary considerably in bacterial persistence and the associated host response, but the contributions of bacterial strain, embedding matrix, and host genetic background/phenotype have not been systematically compared. We characterized a panel of clinical CF isolates by phenotypic profiling and whole-genome sequencing and used latent class analysis to identify three groups differing in their degree of adaptation to chronic lung infection. Following initial 7-day infection studies to screen for complete clearance or lethality, selected isolates were evaluated in 28-day studies using wild-type C57BL/6J, gut-corrected F508del CF, and {beta}ENaC-transgenic ({beta}ENaC-Tg) mice using two embedding matrices (agar and alginate). We compared 16 model combinations across 25 outcome measures, assessing the duration and severity of disease, the similarity of airway inflammatory profiles to those in human CF, and the separation of infection-associated responses from those of sterile-bead controls. {beta}ENaC-Tg mice infected with the clinically adapted isolate Paer14 in agar beads were the only group in which all mice retained detectable lung bacteria at day 28. Wild-type mice infected with Paer14 in agar beads provided a less expensive alternative. Agar beads generally favored bacterial persistence, whereas bacterial burden was more closely associated with inflammation and lung pathology in alginate-based models. We identify a reduced set of informative experimental endpoints, provide sample-size/statistical power estimates, and discuss practical considerations to guide experimental design. These findings allow unbiased selection across multiple models of chronic Pa infection according to the biological question and intended therapeutic modeling application.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772787",
+    "date": "2026-12-11",
+    "authors": "Franklin, T. B., Gray, T., Meinig, S. L., Zeller, M. J., Huges, I. L., Volmer, A. S., Klava, S. J., Papanikolas, M. J., Bhonge, S., Snyder, Q. K., Ceppe, A. S., Graham, R. L., Baric, R. S., Freeman, R., Schisler, J. C., Livraghi-Butrico, A., Wolfgang, M. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772787v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6708,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772787"
+    ],
+    "translation": {
+      "title": {
+        "hash": "491772a9aa82f8921228f6e32836c9d8b392f60595949718ffe60b108424f306",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18d72efed2988ef8764325b8664c6550cd30aa139a66bb1092145eeb58c7c26f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "慢性化への道：臨床応用型嚢胞性線維症分離株を用いたマウス慢性緑膿菌肺感染症モデルの系統的最適化",
+    "abstract_ja": "Pseudomonas aeruginosa (Pa) による慢性肺感染症は、嚢胞性線維症（CF）およびその他の粘液閉塞性気道疾患における主要な罹患原因である。高分子マトリックスに封入された細菌（ビーズ）を用いた慢性Pa感染のマウスモデルでは、細菌の持続性とそれに伴う宿主応答が著しく異なるが、細菌株、封入マトリックス、および宿主の遺伝的背景／表現型の寄与については系統的な比較が行われていない。本研究では、表現型プロファイリングおよび全ゲノムシーケンシングにより臨床CF分離株パネルを特性評価し、潜在クラス解析を用いて、慢性肺感染症への適応度が異なる3つのグループを同定した。完全な消失または致死性をスクリーニングするための初期7日間の感染試験に続き、選定した分離株について、野生型C57BL/6J、腸管矯正済みF508del CF、および{beta}ENaCトランスジェニック（{beta}ENaC-Tg）マウスを用い、2種類の封入マトリックス（寒天およびアルギン酸）による28日間の試験で評価を行った。16組のモデル組み合わせを25項目のアウトカム指標で比較し、疾患の持続期間と重症度、気道炎症プロファイルのヒトCFにおけるプロファイルとの類似性、および感染関連応答と無菌ビーズ対照群の応答との分離を評価した。臨床的に適応した分離株Paer14を寒天ビーズで感染させた{beta}ENaC-Tgマウスは、28日目においてもすべてのマウスで検出可能な肺内細菌が保持されていた唯一のグループであった。Paer14を寒天ビーズで感染させた野生型マウスは、より低コストな代替手段となった。一般に寒天ビーズでは細菌の持続性が認められた一方、アルギン酸ベースのモデルでは、細菌負荷は炎症および肺病理とより密接に関連していた。本研究では、情報量の多い実験的エンドポイントのセットを絞り込み、サンプルサイズおよび統計的検出力の推定値を提示するとともに、実験設計の指針となる実用的な検討事項について論じる。これらの知見により、生物学的な問いや意図する治療モデリングへの応用に応じて、慢性Pa感染の複数のモデル間で偏りのない選択が可能となる。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772091",
+    "title": "Naturally occurring defective viral genomes of H5N1 avian influenza are highly diverse and encode signatures of host origins",
+    "abstract": "Viral replication requires gene products that can be shared among multiple coinfecting viral genomes. In viral infections, including Influenza A virus (IAV), defective viral genomes (DVGs) emerge as a component of the intrahost diversity and can interfere with viral replication cycles and modulate innate immune responses. However, our knowledge of DVGs is almost exclusively from laboratory infections in a narrow range of viral genotypes and hosts. To study DVGs in natural infections, we analysed 10,704 public Next-Generation Sequencing datasets from the current H5N1 avian influenza panzootic. We discovered deletion-containing DVGs (DelVGs) in 99.85% of samples, with a total of >213,920 unique DelVGs found across the cohort, which accumulated differently according to viral genotype and host taxonomy. Our findings suggest that evolutionary conflict is pervasive, shaping H5N1 infections in a host- and genotype-specific manner, revealing a treasure trove of natural diversity for understanding influenza transmission, pathogenesis, and host origins.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772091",
+    "date": "2026-12-11",
+    "authors": "Green, R., Gangavarapu, P., Andersen, K. G., Diaz-Munoz, S. L., Leeks, A., Routh, A. L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772091v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6709,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.08.772091"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3bd4ce99dd0d9577190456e0ef6e51a6ae471a3657b82403c43355119dfa81e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3884534ea86f799431bb53379a4c21a4a4df8bf5b6841923f24d0edc62bc9b0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "H5N1型鳥インフルエンザの自然発生的な欠陥ウイルスゲノムは極めて多様性に富み、宿主由来のシグネチャーをコードしている。",
+    "abstract_ja": "ウイルスの複製には、複数の共感染ウイルスゲノム間で共有可能な遺伝子産物が必要である。A型インフルエンザウイルス（IAV）を含むウイルス感染症において、欠損型ウイルスゲノム（DVG）は宿主内多様性の構成要素として出現し、ウイルスの複製サイクルを妨げたり、自然免疫応答を調節したりすることがある。しかし、DVGに関する知見は、ほぼ例外なく、限定的な範囲のウイルス遺伝子型および宿主における実験室感染から得られたものである。自然感染におけるDVGを研究するため、我々は現在進行中のH5N1鳥インフルエンザ汎世界的に流行しているアウトブレイクにおける10,704件の公開次世代シーケンシングデータセットを解析した。その結果、サンプルの99.85%に欠失を含むDVG（DelVGs）が存在することが判明し、コホート全体で計213,920種類以上の固有のDelVGが検出された。これらはウイルス遺伝子型および宿主分類に応じて異なる形で蓄積していた。我々の知見は、進化的対立が広範に存在し、宿主および遺伝子型特異的な様式でH5N1感染を形作っていることを示唆しており、インフルエンザの伝播、病態形成、および宿主起源を理解するための自然多様性の宝庫を明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.09.771944",
+    "title": "Macrophage factors that restrict Staphylococcus aureus growth identified through an image-based CRISPR screen.",
+    "abstract": "Staphylococcus aureus is a leading cause of mortality. Although considered an extracellular pathogen, S. aureus establishes an intracellular reservoir in macrophages poorly accessible to antibiotics. Bacterial and host factors regulating this reservoir remain unknown. Two-component signal transduction systems (TCSs) are regulatory networks enabling S. aureus to adapt to the host. Reporter constructs for 15 S. aureus TCSs were engineered to identify systems activated during infection. An arrayed, genome-wide CRISPR-Cas9 screen combining robotics, high-content imaging, and machine learning was developed to simultaneously identify macrophage factors that control intracellular burden and trigger bacterial TCS activation. This screen uncovered established immune effectors and genes not previously associated with host defense. Genetic inactivation of identified host factors in mice increased susceptibility to S. aureus, demonstrating the ability of this strategy to discover new antibacterial factors. These findings define intracellular bacterial stress responses and macrophage factors restricting S. aureus, advancing our understanding of host-pathogen interactions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771944",
+    "date": "2026-12-11",
+    "authors": "Reyes Ruiz, V. M., Barraza, J. P., Valtierra, C. B., Freiberg, J. A., Bauer, J. A., Hasaka, T. P., Hunter, M., Burroughs, O., Miquelon, S. D., Akin, B. E., Stevens, L., Vadakkan, T., Tapia, R., Leasure, C. S., Ma, S., Kneussel, M., Jonker, J. W., Olive, A., Martinez-Barricarte, R., Markle, J. G., Tyska, M., Skaar, E. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771944v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6710,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.771944"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49f6c50bf38913de2bd10afcab1c62fe3877ac20824a0472e93b843297f6cd68",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "35c0d55997eb6da1164ccff9bcfb18e00502aac42d7b47686ce5b037ba826543",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "画像ベースのCRISPRスクリーニングにより同定された黄色ブドウ球菌の増殖を抑制するマクロファージ因子。",
+    "abstract_ja": "黄色ブドウ球菌は主要な死因となっている。細胞外病原体とされるが、S. aureusはマクロファージ内に、抗生物質が到達しにくい細胞内リザーバーを形成する。このリザーバーを調節する細菌因子および宿主因子は依然として不明である。二成分シグナル伝達系（TCS）は、S. aureusが宿主に適応することを可能にする調節ネットワークである。感染時に活性化されるシステムを同定するため、15種類のS. aureus TCSのレポーターコンストラクトを作製した。ロボティクス、ハイコンテンツイメージング、および機械学習を組み合わせたアレイ型ゲノムワイドCRISPR-Cas9スクリーニングを開発し、細胞内負荷を制御し細菌TCSの活性化を誘発するマクロファージ因子を同時に同定した。このスクリーニングにより、既知の免疫エフェクターや、これまで宿主防御に関連付けられていなかった遺伝子が明らかになった。マウスにおいて同定された宿主因子を遺伝的に不活化するとS. aureusへの感受性が亢進し、この戦略が新たな抗菌因子を発見し得ることが示された。これらの知見は、細胞内細菌ストレス応答およびS. aureusを制限するマクロファージ因子を定義するものであり、宿主-病原体相互作用に関する理解を深めるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772632",
+    "title": "The FHA-domain kinase Cds1 couples replication stress to infection-related development in the blast fungus Magnaporthe oryzae",
+    "abstract": "How genome surveillance coordinates fungal infection-related development with DNA replication is poorly understood. In the rice blast fungus Magnaporthe oryzae, appressorium development, essential for host penetration, is coupled to DNA replication and involves a switch from polarised to isotropic growth, a single mitosis and conidial cell death. Replication stress blocks these transitions, producing hyperpolarised germlings that fail to form appressoria. Here we show the FHA-domain kinase Cds1 links replication stress to infection-related development. Phosphoproteomics revealed extensive Cds1-dependent phosphorylation: under replication stress, wild-type cells remodel phosphorylation linked to phosphoinositide biosynthesis, membrane trafficking, cytoskeletal organisation and autophagy, whereas{Delta} cds1 shifts towards transcriptional regulation. Among 32 candidate Cds1-regulated proteins, the NIMA-related kinase NimA undergoes Cds1-dependent phosphorylation associated with sustained polarised growth; without Cds1, germlings become isotropic despite impaired replication. Cds1 thus couples replication checkpoint signalling to cell polarity, revealing how genome surveillance governs divergent conidial cell fates during infection by a devastating pathogen.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772632",
+    "date": "2026-12-11",
+    "authors": "Urra, M., Cruz-Mireles, N., Fagoaga-Izquierdo, A., Guruceaga, X., G.M. Janssen, S., Talbot, N. J., Barrio-Hernandez, I., L.H.Menke, F., Oses-Ruiz, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772632v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6711,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772632"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e085f583c8663785e3a434d9621a0cb8bba23cd18d3ea583f16e4dd6c316302",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38e71b6e78db84495a12cb3ce1c8cfd1dcd3c638f2705c2eec5adfacbadb2f2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:02:01.392883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FHAドメインキナーゼCds1は、接合菌Magnaporthe oryzaeにおいて複製ストレスを感染関連発生に連関させる。",
+    "abstract_ja": "ゲノムサーベイランスが、真菌感染に関連する発生とDNA複製をどのように協調させているかについては、十分に解明されていない。イネいもち病菌 Magnaporthe oryzae において、宿主侵入に不可欠な付着器の発達はDNA複製と連動しており、極性増殖から等方性増殖への転換、単一の有糸分裂、および分生子細胞の死を伴う。複製ストレスはこれらの遷移を阻害し、付着器を形成できない過極性の幼苗を生じさせる。本研究では、FHAドメインキナーゼCds1が複製ストレスを感染関連の発生に結びつけることを示す。リン酸化プロテオミクス解析により、広範なCds1依存性リン酸化が明らかになった。複製ストレス下では、野生型細胞はホスホイノシチド生合成、膜輸送、細胞骨格の構築、およびオートファジーに関連するリン酸化をリモデリングする一方、{Delta} cds1は転写調節へとシフトする。Cds1調節候補タンパク質32種のうち、NIMA関連キナーゼNimAは、持続的な極性増殖に伴うCds1依存性リン酸化を受ける。Cds1が存在しない場合、複製が損なわれているにもかかわらず、幼苗は等方性となる。したがって、Cds1は複製チェックポイントシグナル伝達を細胞極性に連動させており、壊滅的な病原体による感染において、ゲノムサーベイランスがいかにして分生子細胞の多様な運命を制御しているかを明らかにしている。"
   }
 ]
