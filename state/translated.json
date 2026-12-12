@@ -398235,5 +398235,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "DNA四面体を介した多尾型mRNAの効率的合成と翻訳促進",
     "abstract_ja": "要旨 3′末端のポリ(A)テイルは、治療用メッセンジャーRNA（mRNA）の安定性およびキャップ依存性翻訳の調節において極めて重要な役割を果たすが、mRNAのトポロジカル修飾に対するその寄与については未だ十分に解明されていない。本研究では、3本のポリ(A)分岐を有するフレームワーク核酸と、配列相補的な塩基対形成により部位特異的に化学修飾されたmRNAの3′末端とをハイブリッド化することで、独自の四面体トポロジーを有する新規多末端mRNAを開発した。このリガーゼフリー合成および3′末端修飾という戦略により、半減期が26時間に延長した安定化多末端mRNAを効率的に作製することが可能となった。さらに、この多末端構造はより多くの細胞質ポリ(A)結合タンパク質（PABPC）を動員することが確認され、これによりmRNAのキャップ依存性翻訳効率が向上した。一方、多末端mRNAはマウスへの単回投与後14日間にわたって持続的なタンパク質発現を示し、線状mRNAを上回る性能を発揮した。また、タンパク質置換モデルにおいて、in vivoでのヒトエリスロポエチン発現および血漿網赤血球産生をさらに亢進させた。総括すると、この多末端mRNAプラットフォームは、mRNA治療薬の臨床応用を拡大するための新たな解決策を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1891476",
+    "title": "Multi-omics reveals the response and adaptation of <i>Acidithiobacillus ferrooxidans</i> BY-3 under arsenic stress.",
+    "abstract": "Acidithiobacillus ferrooxidans (A. ferrooxidans) exhibits strong arsenic resistance and plays a pivotal role in biometallurgy and sulfur cycling in ecosystems. In this study, integrated transcriptomic, proteomic, and metabolomic analyses were employed to elucidate the molecular response mechanisms of Acidithiobacillus ferrooxidans BY-3 (At. f BY-3) under arsenic stress. The study also evaluated its capacity for heavy metal bioleaching and provided new insights into bioremediation applications. Transcriptomic profiling revealed that the number of differentially expressed genes increased in an arsenic dose-dependent manner. Under arsenic stress, At. f BY-3 displayed global downregulation of genes involved in secondary metabolism and chemotaxis, thereby reducing unnecessary energy expenditure and reallocating metabolic resources toward arsenic resistance. Proteomic analysis identified 337 significantly differentially abundant proteins, which were primarily enriched in c-di-GMP signal transduction, sulfur cycling, redox homeostasis, and transmembrane transport. Metabolomic analysis detected 53 differential metabolites that were mainly associated with ABC transport systems, sulfur metabolism, and stress signaling pathways. Multi-omics integration demonstrated that At. f BY-3 maintained energy homeostasis through coordinated carbon and sulfur metabolism, enhanced arsenic efflux via activation of ABC transporters, and optimized membrane structure and signaling systems for improved stress perception. Sulfur cycling emerged as the central adaptive strategy for arsenic resistance. Furthermore, bioleaching assays confirmed the robust arsenic bioleaching capability of At. f BY-3, which was further enhanced following domestication. Overall, this work clarifies the molecular mechanisms underlying arsenic resistance in A. ferrooxidans, providing a theoretical foundation for optimizing biohydrometallurgy processes and heavy metal bioremediation strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1891476",
+    "date": "2026-11-02",
+    "authors": "Gao Q, Wang W, Xu L, Yang L, Wang J, Xu G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041296",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771057",
+    "pmid": "43041296",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5505,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1891476"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c909a2132417d0f10fcb2c8d523ae23890414f558fbe03f61216aee7717cf235",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cd974b81770b4e93c8f6e55cdb19fabc8cd4e11979c2f4910642e806e8a9098c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクス解析により、ヒ素ストレス下における<i>Acidithiobacillus ferrooxidans</i> BY-3の応答と適応が明らかになった。",
+    "abstract_ja": "Acidithiobacillus ferrooxidans (A. ferrooxidans) は強いヒ素耐性を示し、バイオメタルルジーおよび生態系における硫黄循環において極めて重要な役割を担っている。本研究では、トランスクリプトーム、プロテオーム、およびメタボロームの統合解析を用いて、ヒ素ストレス下における Acidithiobacillus ferrooxidans BY-3 (At. f BY-3) の分子応答機構を解明した。また、重金属のバイオリーチング能を評価し、バイオレメディエーションへの応用に関する新たな知見を得た。トランスクリプトームプロファイリングにより、発現変動遺伝子数がヒ素用量依存的に増加することが明らかになった。ヒ素ストレス下において、At. f BY-3 は二次代謝および走化性に関与する遺伝子の全般的な発現低下を示し、これにより不要なエネルギー消費を抑制し、代謝資源をヒ素耐性へと再配分した。プロテオーム解析では337種類の有意に発現量の異なるタンパク質が同定され、これらは主にc-ジ-GMPシグナル伝達、硫黄循環、酸化還元恒常性、および膜貫通輸送に濃縮されていた。メタボローム解析では、主にABC輸送系、硫黄代謝、およびストレスシグナル伝達経路に関連する53種類の代謝物変動体が検出された。マルチオミクス統合解析により、At. f BY-3 が炭素および硫黄代謝の協調的な制御、ABCトランスポーターの活性化によるヒ素排出の促進、ならびにストレス感知向上のための膜構造およびシグナル伝達系の最適化を通じて、エネルギー恒常性を維持していることが示された。硫黄循環は、ヒ素耐性における中心的な適応戦略として明らかになった。さらに、バイオリーチングアッセイにより、At. f BY-3 の強固なヒ素バイオリーチング能が確認され、これは馴化後にさらに向上した。総じて、本研究は A. ferrooxidans のヒ素耐性の根底にある分子機構を解明し、バイオハイドロメタルルジープロセスおよび重金属バイオレメディエーション戦略を最適化するための理論的基盤を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1319",
+    "title": "Deep learning methods for classifying nucleolar states",
+    "abstract": "AbstractThe nucleolus is the largest membraneless organelle in the nucleus, with its structure and organization emerging from dynamic interactions between proteins and nucleic acids. It is intricately structured around ribosomal RNA synthesis, which serves as the central organizing process that drives nucleolar architecture and functional compartmentalization. Nucleolar architecture is highly sensitive to perturbation, reflecting conditions ranging from cellular stress to aging. Nucleolar perturbations are difficult to quantify at scale and high-throughput analysis of nucleolar features can be challenging. Here, we integrate an RNA-selective dye with deep learning models to create the NCL-MAP toolkit, a facile and unified platform for quantifying nucleolar morphology, classifying stress states, and resolving intermediate remodeling events. Using NCL-MAP, we track the rapid and irreversible nucleolar stress induced by select platinum therapeutics and map the recovery pathway of the reversible transcription inhibitor actinomycin D. We find that drug-induced nucleolar stress onset and recovery progress through distinct morphological states characterized by redistribution of nucleolar proteins. These conserved morphological transitions can be quantified across different cell lines without additional training, demonstrating the broad applicability of NCL-MAP. This approach enables scalable precise characterization of nucleolar responses and provides a broadly accessible tool for studying nucleolar biology and perturbation-induced remodeling of nucleolar RNA and proteins.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1319",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1319/9229741?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6732,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1319"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bcf8211165ec09de8b0ca81c93c1ec0ebcd80240120396dc06b509b14cc786f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3b606e3d3e557fa32a5d43e2c576e8c8843e91db72f1d73d1c24f9e09598913",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "核小体状態を分類するための深層学習手法",
+    "abstract_ja": "要旨核小体は核内で最大の膜のない細胞小器官であり、その構造と組織化はタンパク質と核酸の動的な相互作用から生じる。核小体の構造と機能的な区画化を駆動する中心的な組織化プロセスであるリボソームRNA合成を中心に、複雑な構造を有している。核小体の構造は、細胞ストレスから老化に至るまでのさまざまな条件を反映し、摂動に対して極めて敏感である。核小体の摂動を大規模に定量することは困難であり、核小体の特徴に関するハイスループット解析も容易ではない。本研究では、RNA選択的色素と深層学習モデルを統合し、核小体の形態の定量、ストレス状態の分類、および中間的なリモデリング事象の解明のための簡便かつ統一的なプラットフォームであるNCL-MAPツールキットを開発した。NCL-MAPを用いて、特定の白金製剤によって誘発される迅速かつ不可逆的な核小体ストレスを追跡し、可逆的な転写阻害剤であるアクチノマイシンDの回復経路をマッピングした。その結果、薬剤誘発性の核小体ストレスの発現と回復は、核小体タンパク質の再分布を特徴とする異なる形態学的状態を経て進行することが明らかになった。これらの保存された形態学的遷移は、追加の学習なしに異なる細胞株にわたって定量可能であり、NCL-MAPの広範な適用性が実証された。このアプローチにより、核小体応答のスケーラブルかつ精密な特性解析が可能となり、核小体生物学および核小体RNAとタンパク質の摂動誘発性リモデリングを研究するための、広く利用可能なツールが提供される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1953200",
+    "title": "Promise and pitfalls of acetogenic <i>Clostridium</i> species for hydrogen and carbon dioxide-driven gas fermentation.",
+    "abstract": "Gas fermentation using anaerobic acetogenic bacteria represents a promising carbon capture and utilization strategy for converting C1 gases into valuable bioproducts. Among acetogens, Clostridium species have attracted significant attention due to their ability to produce native C2-C6 acids and alcohols through their versatile metabolism. While industrial applications have primarily focused on CO- and syngas-based fermentation, a large fraction of anthropogenic emissions originates from industrial sectors generating CO2-rich gas streams with limited or negligible CO content. CO2- fermentation, powered by renewable H2, offers a potential route for the valorization of these emissions and the development of carbon-negative bioprocesses. However, research on CO2/H2-driven gas fermentation by Clostridial acetogens remains limited compared with CO- and syngas-based systems, and a comprehensive overview of their potential is still lacking. This mini-review summarizes the current state of research, highlighting the best laboratory-scale performances achieved for native product formation and discussing the key metabolic constraints affecting growth and productivity. Furthermore, it provides a framework for selecting suitable host species and operating conditions tailored to specific target molecules, while exploring recent advances in strain development and process optimization that may support the future scale-up of CO2/H2-driven gas fermentation and its application in sustainable biomanufacturing.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1953200",
+    "date": "2026-11-02",
+    "authors": "Raspone R, Antonicelli G, Pirri FC, Agostino V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042076",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13772034",
+    "pmid": "43042076",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5509,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1953200"
+    ],
+    "translation": {
+      "title": {
+        "hash": "53b9481600eb6892d3864167e2e2e10aef91bab6fdaa487be9b74c4004befa8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7d758e071a5c8af661374a10a56278bc8b46c5f30f898ea6321bf99fdcf15043",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "水素および二酸化炭素駆動型ガス発酵における酢酸生成性<i>Clostridium</i>属菌の可能性と課題",
+    "abstract_ja": "嫌気性酢酸生成菌を用いたガス発酵は、C1ガスを有用なバイオ製品へと変換するための有望な炭素回収・利用戦略である。酢酸生成菌の中でも、クロストリジウム属菌は、その多様な代謝能により天然のC2-C6酸やアルコールを産生できることから、大きな注目を集めている。産業応用では主にCO-および合成ガスベースの発酵が重視されてきたが、人為的排出物の大部分は、CO含有量が限定的または無視できるCO2富化ガス流を生成する産業部門に由来している。再生可能水素を動力源とするCO2発酵は、これらの排出物の価値化およびカーボンネガティブバイオプロセスの開発に向けた有望な経路となり得る。しかし、クロストリジウム属酢酸生成菌によるCO2/H2駆動型ガス発酵に関する研究は、CO-および合成ガスベースのシステムに比べて依然として限られており、その潜在能力に関する包括的な概観もまだ得られていない。本ミニレビューでは、研究の現状をまとめ、天然産物の形成において達成された最良のラボスケールでの性能を明らかにするとともに、増殖と生産性に影響を及ぼす主要な代謝制約について論じる。さらに、特定の標的分子に合わせた適切な宿主種および運転条件を選択するための枠組みを提示するとともに、CO2/H2駆動型ガス発酵の将来的なスケールアップおよび持続可能なバイオ製造への応用を支え得る、菌株開発とプロセス最適化における最近の進展について考察する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1356",
+    "title": "PanTEon: a cross-kingdom framework to guide the design of transposable element classifiers",
+    "abstract": "AbstractTransposable elements (TEs) are major drivers of genome evolution, yet their annotation and classification remain inconsistent and hard to reproduce across species. Fragmented repeats, lineage-specific mutations, and the use of heterogeneous taxonomies across databases and tools make comparative analyses difficult and hamper progress in TE biology. To address this, we developed PanTEon, a cross-kingdom deep learning framework for reproducible TE classification that combines a harmonized database with an open, modular benchmarking platform. The PanTEon Database is an automatically curated, taxonomically broad TE repository spanning animals, plants, and fungi. The PanTEon platform standardizes training, evaluation, and inference across nine machine learning methods, while being extensible to user-defined architectures. We use this framework to benchmark machine learning-based TE classifiers and find that performance varies markedly across TE superfamilies and major eukaryotic lineages (F1 score: 0.31–0.95 across lineages/tools). Ensemble approaches and phylum-specific models improve predictive performance (increasing F1 scores by up to 0.09), but cross-species generalization remains challenging. Together, the PanTEon Database and platform provide a reproducible, scalable, and extensible foundation for TE classification, enabling standardized evaluation of future AI methods and supporting community-driven annotation efforts.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1356",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1356/9229740?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6733,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1356"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4f9f583fe6aaf0bc2296210c01691ffdd4bee06989afa429a587942801c802f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "05d40ec04dd3eda26f2581f1b82692cd6201810cd2c93dc64c0006b9c02eecb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:30:18.855534+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PanTEon: 転移可能な要素分類器の設計を導くクロスキングダム・フレームワーク",
+    "abstract_ja": "要旨トランスポゾン（TE）はゲノム進化の主要な駆動因子であるが、そのアノテーションと分類は依然として一貫性に欠け、種間での再現性に課題がある。断片化したリピート、系統特異的な変異、およびデータベースやツール間での不統一な分類体系の使用が、比較解析を困難にし、TE生物学の進展を妨げている。この課題に対処するため、我々は、調和されたデータベースとオープンでモジュール式のベンチマークプラットフォームを組み合わせた、再現性のあるTE分類のためのクロスキングダム深層学習フレームワーク「PanTEon」を開発した。PanTEonデータベースは、動物、植物、真菌にわたる、自動的にキュレーションされた分類学的に広範なTEリポジトリである。PanTEonプラットフォームは、9種類の機械学習手法にわたって学習、評価、および推論を標準化しており、ユーザー定義のアーキテクチャへの拡張も可能である。我々はこのフレームワークを用いて機械学習ベースのTE分類器をベンチマークした結果、性能がTEスーパーファミリーや主要な真核生物系統間で著しく異なることを見出した（系統・ツール間のF1スコア：0.31–0.95）。アンサンブル手法や門特異的モデルは予測性能を向上させる（F1スコアを最大0.09向上させる）が、種間の汎化は依然として困難な課題である。PanTEonデータベースとプラットフォームは総じて、再現性、拡張性、および拡張性を備えたTE分類の基盤を提供し、将来のAI手法の標準化された評価を可能にするとともに、コミュニティ主導のアノテーション活動を支援する。"
   }
 ]
