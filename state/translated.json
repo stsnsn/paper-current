@@ -400726,5 +400726,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヌクレオソームリモデリングおよび脱アセチル化酵素様エピジェネティックモジュールによる栄養成長期の変化の制御",
     "abstract_ja": "要旨DNAのシトシンメチル化とヒストン修飾は、真核生物において精密な遺伝子調節を担う2つの主要なエピジェネティック機構であるが、一部の遺伝子座においてこれらの経路が機能的にどのように連関しているかについては、依然として十分に解明されていない。シロイヌナズナの栄養成長期転換をモデルとして、この発生転換を制御するmiR156の2つの主要な供給源であるMIR156AおよびMIR156Cのエピジェネティック調節について検討した。その結果、MIR156AおよびMIR156Cのプロモーターには、MBD7、PKL、HDA9、PWR、およびMSI4が重複して濃縮されたシトシンメチル化領域が存在することを見出した。これらのタンパク質は共同して、推定されるNuRD様エピジェネティックモジュールを構成している。タンパク質相互作用アッセイにより、これらの因子がin vivoで物理的に会合することがさらに示された。遺伝子解析により、PKL、HDA9、PWR、およびMSI4がMIR156の発現を抑制することで、幼若期から成体への移行を促進することが明らかになった。加えて、これらの因子は、MIR156AおよびMIR156CにおけるH3K27acの正常な発生的減少およびH3K27me3の増加に必要であり、ヒストン脱アセチル化をその後のポリコーム介在性抑制へと結びつけている。MBD7はこれらの遺伝子座でメチル化DNAに結合するが、その寄与は部分的に冗長であると考えられる。以上の知見を総合すると、DNAメチル化関連因子とヒストン修飾因子がNuRD様エピジェネティックモジュールに統合され、植物の栄養成長期転換のタイミングを調節しているというモデルが支持される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1333",
+    "title": "Post-administration control of therapeutic mRNA",
+    "abstract": "AbstractMessenger RNA (mRNA) therapeutics have emerged as a powerful and clinically validated drug modality; however, they currently lack broadly applicable mechanisms for controlling protein production after administration. Here, we apply a ligand-responsive RNA control strategy that enables post-delivery external regulation of protein expression from therapeutic-format in vitro transcribed (IVT) mRNAs, a capability that remains insufficiently characterized in nonrenewing IVT mRNAs. We compare aptazyme designs and show that ligand-responsive repression can be implemented in therapeutic-format mRNAs with distinct dynamic ranges, dose-response behavior, response kinetics, and selectivity. We further demonstrate that behavior can be tuned by adjusting intrinsic ribozyme cleavage rates, revealing a trade-off between basal cleavage and ligand-dependent activation. To explore the applicability of this technology, we confirmed that aptazyme-mediated control is preserved across distinct human cell lines and coding sequences, while remaining functional upon repeated mRNA dosing. We also show selective repression within co-delivered mixed mRNA populations using orthogonal small molecules. Across these studies, ligand-responsive regulation produced partial rather than complete suppression, and N1-methylpseudouridine incorporation substantially impaired aptazyme activity, identifying nucleoside chemistry as an important remaining challenge. Together, these studies establish key design considerations for ligand-responsive therapeutic mRNAs and represent an important step toward externally programmable mRNA medicines.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1333",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1333/9201567?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6750,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1333"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9cb0ee675e7a740a897d05c55ff14f90ba370afc2c55bb8f98652ef6cd28bfa6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33724d415e25be1f5a3f2156454a47eec816365b48899d7b3c3f08a56d506b07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "治療用mRNAの投与後管理",
+    "abstract_ja": "要旨メッセンジャーRNA（mRNA）治療薬は、強力かつ臨床的に検証された薬物モダリティとして台頭しているが、現時点では投与後のタンパク質産生を制御するための広範に適用可能なメカニズムを欠いている。本研究では、治療用フォーマットのin vitro転写（IVT）mRNAからのタンパク質発現を送達後に外部から制御できるリガンド応答性RNA制御戦略を適用する。この機能は、非再生型IVT mRNAにおいては依然として十分に解明されていない。我々はアプタマーゼの設計を比較し、治療用フォーマットmRNAにおいて、異なるダイナミックレンジ、用量反応挙動、応答速度論、および選択性を備えたリガンド応答性抑制が実現可能であることを示す。さらに、内在性リボザイム切断速度を調整することでこの挙動を制御できることを実証し、基礎切断とリガンド依存性活性化との間のトレードオフを明らかにした。本技術の適用可能性を検討するため、アプタマーゼ介在性制御が異なるヒト細胞株やコーディング配列にわたって維持され、かつ反復的なmRNA投与後も機能し続けることを確認した。また、直交する低分子化合物を用いて、共送達された混合mRNA集団内での選択的抑制を示した。これらの研究を通じて、リガンド応答性制御は完全な抑制ではなく部分的な抑制をもたらし、N1-メチルプソイドウリジンの取り込みがアプタマーゼ活性を著しく損なうことから、ヌクレオシド化学が重要な未解決課題であることが明らかになった。これらの研究を総合すると、リガンド応答性治療用mRNAにおける重要な設計上の考慮事項が確立され、外部的にプログラム可能なmRNA医薬品に向けた重要な一歩となる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1324",
+    "title": "UniOP: universal operon prediction for high-throughput prokaryotic (meta-)genomic data",
+    "abstract": "AbstractThe study of metagenomic and genomic sequences is challenging due to the severe lack of functional annotations. Predicting operons, groups of functionally related genes transcribed as single unit, is critical for bridging this gap. However, existing methods often rely on supervised training, comparative genomics, or external annotations, making them inapplicable to poorly characterized genomes, particularly phylogenetically distant and metagenome-assembled genomes (MAGs). Here, we present UniOP, a fully unsupervised Bayesian framework that infers operon structure directly from intergenic distance distributions within the target genome, requiring no external information or species-specific assumptions. UniOP consistently outperforms state-of-the-art methods on both complete genomes and fragmented MAGs, remaining robust performance across diverse prokaryotes and insensitive to genome fragmentation. Moreover, UniOP completes operon prediction for a typical genome (~5000 genes) in under 2 s. UniOP is thus an accurate, unbiased, and practical tool for operon prediction, well suited for large-scale and annotation-sparse genomic and metagenomic data.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1324",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1324/9201564?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "genomic",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomic",
+        "prediction",
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6751,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1324"
+    ],
+    "translation": {
+      "title": {
+        "hash": "30d802f873f80bebc1020a915b7efb51ac2dd06dd58ea00a7a850ef76486a744",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91ca1e011fdc427905fd29c310c09e381c159b226286370df8eb5f13e57c38f6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "UniOP: ハイスループット原核生物（メタ）ゲノムデータ向けのユニバーサルオペロン予測",
+    "abstract_ja": "要旨メタゲノムおよびゲノム配列の解析は、機能的なアノテーションが著しく不足しているため困難である。単一ユニットとして転写される機能的に関連した遺伝子群であるオペロンを予測することは、このギャップを埋める上で極めて重要である。しかし、既存の手法は多くの場合、教師あり学習、比較ゲノミクス、あるいは外部アノテーションに依存しており、特性解析が不十分なゲノム、特に系統的に遠縁なゲノムやメタゲノムアセンブルドゲノム（MAG）には適用できない。本研究では、標的ゲノム内の遺伝子間距離分布からオペロン構造を直接推定する、完全に教師なしのベイズフレームワークであるUniOPを提案する。本手法は、外部情報や種固有の仮定を一切必要としない。UniOPは、完全なゲノムおよび断片化したMAGの双方において最先端の手法を一貫して上回り、多様な原核生物にわたって頑健な性能を維持し、ゲノム断片化の影響を受けない。さらに、UniOPは典型的なゲノム（約5,000遺伝子）のオペロン予測を2秒未満で完了させる。したがって、UniOPは正確でバイアスのない実用的なオペロン予測ツールであり、大規模かつアノテーションが乏しいゲノムおよびメタゲノムデータに適している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1260",
+    "title": "Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity",
+    "abstract": "AbstractAdenosine deaminases acting on double-stranded RNA (ADARs) convert adenosine to inosine in double-stranded RNAs (dsRNAs). The presence of helical defects such as internal RNA loops or mismatches frequently correlates with site-specific editing. Therapeutic site-directed RNA editing (SDRE) technologies that recruit endogenous ADARs have recently shown great potential, but development has been slowed by incomplete understanding of how ADARs bind dsRNA in different sequence contexts. Here we show that the RNA-induced ADAR2 dimer can form in the presence and absence of large helical defects and demonstrate how an internal RNA loop increases editing specificity. Cryo-electron microscopy (cryo-EM) single-particle analysis of ADAR2 in complex with two structurally distinct dsRNAs revealed a conserved RNA-binding conformation. Biochemical analysis further clarified that the requirements for the N-terminal dsRNA binding domains of ADAR2 are highly substrate-dependent. Finally, we demonstrate that the internal loop in serotonin 2c receptor pre-messenger RNA helps determine editing specificity. Our results suggest a structural basis for editing specificity by ADAR2, in which dsRNA defects can obstruct binding of the ADAR2 dimer, resulting in specific editing at unobstructed sites. We expect that these insights gained into RNA recognition by ADARs will advance a better understanding of ADAR biology and the development of novel and versatile techniques for SDRE.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1260",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1260/9185587?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6752,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1260"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1be82a92ff9faa79cc742edea26657f5c5f409afdcb53ab65afda5dc6d325977",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "00dfd60a76d6c9fae43008ff499d2307d079ee4edfb80e97864f57fca2a7aff9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトADAR2の構造解析から明らかになったdsRNAらせん構造異常が結合・編集特異性に及ぼす影響",
+    "abstract_ja": "要旨 二本鎖RNAに作用するアデノシンデアミナーゼ（ADAR）は、二本鎖RNA（dsRNA）中のアデノシンをイノシンに変換する。内部RNAループやミスマッチなどのヘリックス欠陥の存在は、しばしば部位特異的な編集と相関する。内因性ADARを動員する治療用部位指向性RNA編集（SDRE）技術は、近年大きな可能性を示しているが、異なる配列コンテキストにおいてADARがどのようにdsRNAに結合するのかという理解が不十分であったため、開発が停滞してきた。本研究では、RNA誘導性のADAR2二量体が、大きなヘリックス欠陥の有無にかかわらず形成され得ることを示し、内部RNAループがいかにして編集特異性を高めるかを実証する。構造的に異なる2種類のdsRNAと複合体を形成したADAR2のクライオ電子顕微鏡（cryo-EM）単粒子解析により、保存されたRNA結合コンフォメーションが明らかになった。生化学的解析により、ADAR2のN末端dsRNA結合ドメインの要件が極めて基質依存的であることがさらに明らかになった。最後に、セロトニン2c受容体プレメッセンジャーRNAの内部ループが、編集特異性の決定に寄与していることを実証する。我々の結果は、ADAR2による編集特異性の構造的基盤を示唆しており、そこではdsRNAの欠陥がADAR2二量体の結合を妨げ、その結果、障害のない部位で特異的な編集がもたらされる。ADARによるRNA認識に関するこれらの知見が、ADAR生物学のより深い理解と、SDREのための新規かつ汎用性の高い技術の開発を促進することを期待する。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772750",
+    "title": "Akkermansia genomic phase variation shapes context-dependent host interactions",
+    "abstract": "Akkermansia muciniphila (Amuc) is a prominent human gut commensal associated with several diseases and treatment responses, and a candidate next-generation probiotic for metabolic and immunological health. Yet, its biological effects vary across hosts and are not fully explained by bacterial abundance or strain identity. Here, we broadly charted a landscape of genomic phase variation (gPV) in Amuc and show that gPVs generate extensive reversible heterogeneity within Amuc populations. We identified 43 gPV loci affecting 94 genes, with enrichment in bacterial surface-associated functions, especially proteins with a signature PEP-CTERM sorting motif. Analysis of ~3,000 Amuc-positive human gut metagenomes revealed gPV shaped by both host (e.g. age) and microbial factors (gut microbiome composition, Akkermansia strain). When comparisons were restricted to the same bacterial strain, gPV configurations were more similar within individuals over time than between individuals, while greater fluctuations were observed during early life. Experimental colonization of mice reproducibly selected specific gPV orientations, and human gPV configurations were frequently lost during cultivation, together suggesting that individual gPV loci are subject to distinct selective pressures during host colonization. Finally, we showed that selected phase-variable PEP-CTERM proteins altered the physiology of human intestinal epithelial cells, suggesting roles in modulating host cellular responses. Together, our findings establish gPV as a source of functional heterogeneity beyond strain identity, providing a mechanism through which the same Amuc strains may interact differently within and across hosts. Accounting for this within-strain plasticity may improve the efficacy of Akkermansia-based interventions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772750",
+    "date": "2026-12-11",
+    "authors": "Ksiezarek, M., Ni, M., Fan, Y., Portillo, J. A., Qiao, W., Zhang, M., Mead, E. A., Li, Y., Debebe, A., Picker, M., Marron, T., Faith, J. J., Bressman, S., Saunders-Pullman, R., Peter, I., Zhang, X.-S., Blaser, M. J., Davey, L. E., Valdivia, R. H., Fang, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772750v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6699,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772750"
+    ],
+    "translation": {
+      "title": {
+        "hash": "faf227cd1f734f2409df4c25c6a39d9897132bf7b4d36c06d043776d9cace4bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "44f75858283751197fa081910e33774e39e030206df5e078131579a7bd6964d3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:53:49.181605+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アッカーマンシアのゲノム相変異が文脈依存的な宿主相互作用を規定する",
+    "abstract_ja": "Akkermansia muciniphila (Amuc) は、複数の疾患や治療反応に関連する著名なヒト腸内共生菌であり、代謝および免疫系の健康における次世代プロバイオティクスの候補である。しかし、その生物学的影響は宿主によって異なり、細菌の存在量や菌株の同一性だけでは十分に説明できない。本研究では、Amucにおけるゲノム相変異（gPV）のランドスケープを広範に概説し、gPVがAmuc集団内に広範かつ可逆的な不均一性を生み出すことを示した。我々は、94個の遺伝子に影響を与える43個のgPV遺伝子座を同定し、それらが細菌表面関連機能、特に特徴的なPEP-CTERM選別モチーフを持つタンパク質に濃縮されていることを明らかにした。約3,000件のAmuc陽性ヒト腸内メタゲノムの解析により、gPVが宿主（例：年齢）と微生物因子（腸内マイクロバイオーム組成、Akkermansia菌株）の両方によって形成されることが明らかになった。比較対象を同一の細菌株に限定した場合、gPVの構成は個体間よりも経時的に個体内でより類似しており、一方で生後早期にはより大きな変動が観察された。マウスへの実験的定着により、特定のgPV指向性が再現性をもって選択され、ヒトのgPV構成は培養中に頻繁に消失した。これらを総合すると、個々のgPV遺伝子座が宿主定着時にそれぞれ異なる選択圧を受けることが示唆される。最後に、選択された相可変PEP-CTERMタンパク質がヒト腸上皮細胞の生理機能を変化させることを示し、宿主の細胞応答を調節する役割を担っていることを示唆した。以上の知見を総合すると、gPVは菌株の同一性を超えた機能的不均一性の源であることが立証され、同一のAmuc株が宿主内および宿主間で異なる相互作用を示すメカニズムが提示された。この菌株内可塑性を考慮することで、Akkermansiaベースの介入の有効性が向上する可能性がある。"
   }
 ]
