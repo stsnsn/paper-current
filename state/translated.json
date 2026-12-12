@@ -395920,5 +395920,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "養殖ニジマスにおける共生微生物叢に及ぼす水源の影響：腸内微生物の供給源帰属と群集形成に関する探索的比較",
     "abstract_ja": "ニジマス（Oncorhynchus mykiss）の腸内微生物叢は、飼育水からの微生物入力に絶えずさらされているが、環境から腸管への伝播の程度や宿主介在性選択の強度については、依然として十分に定量化されていない。探索的な野外比較研究において、我々は、同一の飼育条件下で地下水（GW）および地表水（SW）を供給する隣接する2つの池で飼育した三倍体ニジマスを対象に、飼育水、皮膚粘液、および腸管内容物における共生微生物叢の特性評価を行った。各水源が単一の池で代表されていたため、水源の影響を池固有の影響から分離することはできず、ここで報告するパターンは因果的なものではなく随伴的なものである。16S rRNA遺伝子（V3–V4）アンプリコンシーケンシング、FEAST微生物ソーストラッキング、およびヌルモデルに基づくコミュニティアセンブリ解析（βNTI、NST、iCAMP）を用いた結果、地表水は地下水よりも著しく高い微生物多様性（Shannon指数 9.99 ± 0.15; Chao1 3843.75 ± 503.05）を保持しており、皮膚粘液コミュニティも同様のパターンを示した。対照的に、腸管のShannon多様性は、SW飼育魚（1.26 ± 0.61）よりもGW飼育魚（6.54 ± 0.46）で高く、後者の腸管コミュニティは単一の分類群によって強く支配されていた（支配指数 0.611）。GW飼育魚における腸管アンプリコン配列バリアント（ASV）の95%以上は、サンプリングした水源や皮膚粘液源に起因するものとは言えず、SW飼育魚では、地下水関連のプロファイルに類似した個体を含む強い個体間不均一性が認められた。コミュニティアセンブリ解析により、2種類の腸管コミュニティタイプは決定論的に分化している（プールされた腸管データセットにおける均質選択 52.3%）一方で、群内アセンブリは両群ともに生態学的ドリフトによって支配されていた（GW 70.5%、SW 82.0%；他のすべてのプロセスを上回るドリフトに対するブートストラップ p < 0.001）。これらの結果は、環境と腸管の微生物多様性の間に非線形で脱結合した関係があることを示している。すなわち、腸管コミュニティは環境の受動的な反映ではないが、群内アセンブリは個体レベルにおいて大部分が確率的である。また、2つの池は水温、硬度、およびカルシウム濃度においても著しく異なっており、これが観察された分岐に寄与した可能性がある。この単一時点・アンプリコンレベルの研究は、水産養殖の微生物管理において、環境微生物リザーバーと宿主関連のフィルタリングを併せて考慮すべきであることを強調するとともに、因果関係を確立するための反復的な多シーズン研究の必要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1186/s42523-026-00666-2",
+    "title": "Characterization of the ocular surface microbiome and tear proteome in mouse models for standardized microbiome research",
+    "abstract": "Purpose\n                     This study aimed to characterize the murine ocular surface microbiome (OSM) and tear proteome at the group level in order to develop mouse models for standardized microbiome research.\n                  \n                     Methods\n                     For microbiome and proteome analysis 72 eyes each from 24 specific pathogen free (SPF), 24 stable defined moderately diverse mouse microbiota (sDMDMm) and 24 germ free (GF) mice were included in the study. The OSM was sequenced by whole-metagenome shotgun sequencing and the tear proteins were quantified by label-free liquid chromatography tandem mass spectrometry. Microbiome composition and protein abundance of SPF and sDMDMm mice were compared to GF mice.\n                  \n                     Results\n                     An average of 23’313 quality-filtered, microbial and deduplicated reads per sample were generated. The OSM of SPF mice was dominated by Streptococcus specis LYSM12 and was distinct from its fur microbiome. The OSM of sDMDMm mice contained 8 out of the 12 intestinally inoculated bacterial species and was similar to its fur microbiome. Among the 1851 identified tear proteins, Lumican, Creatine Kinase Mitochondrial 2 and Asporin were unique to GF, Complement factor B and Apolipoprotein H to sDMDMm mice, and Mucin 2 to SPF mice. GO terms with higher abundance in the proteome of SPF and sDMDMm compared to GF mice were interspecies interaction, biological regulation, immune system processes and response to stimulus. No differences in the proteome were observed between sDMDMm and SPF mice.\n                  \n                     Conclusions\n                     The proposed workflow successfully characterizes the low-abundant OSM and associated tear proteome at the experimental group level across standardized mouse models, thereby laying the groundwork for systematic microbiome research of the ocular surface.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00666-2",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00666-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6698,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1186/s42523-026-00666-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5fd83c2d5dd411bd7fb366ef3d6d2a2020b1887c2a31f559107f9fd7f46d108e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e33877439493c51469ee53949933e57bbc77458b120dce13f017d7a820754d5e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "標準化されたマイクロバイオーム研究のためのマウスモデルにおける眼表面マイクロバイオームおよび涙液プロテオームの特性解析",
+    "abstract_ja": "目的\n                     本研究は、標準化されたマイクロバイオーム研究のためのマウスモデルを開発することを目的として、群レベルでのマウス眼表面マイクロバイオーム（OSM）および涙液プロテオームの特性解析を行うことを目指した。\n                  \n                     方法\n                     マイクロバイオームおよびプロテオーム解析のため、特定病原体除去（SPF）マウス24匹、安定定義中程度多様性マウス（sDMDMm）24匹、および無菌（GF）マウス24匹から、それぞれ72眼ずつを本研究に組み入れた。OSMは全メタゲノムショットガンシーケンシングにより解析し、涙液タンパク質はラベルフリー液体クロマトグラフィータンデム質量分析法により定量した。SPFおよびsDMDMmマウスのマイクロバイオーム組成およびタンパク質存在量を、GFマウスと比較した。\n                  \n                     結果\n                     サンプルあたり平均23,313件の、品質フィルタリングおよび重複除去済みの微生物リードが生成された。SPFマウスのOSMはStreptococcus species LYSM12が優位であり、被毛マイクロバイオームとは異なっていた。sDMDMmマウスのOSMには、腸管接種した12種の細菌のうち8種が含まれており、被毛マイクロバイオームと同様であった。同定された1,851種類の涙液タンパク質のうち、Lumican、Creatine Kinase Mitochondrial 2、およびAsporinはGFマウスに、Complement factor BおよびApolipoprotein HはsDMDMmマウスに、Mucin 2はSPFマウスにそれぞれ特異的に認められた。GFマウスと比較してSPFおよびsDMDMmマウスのプロテオームで存在量が高かったGOタームは、種間相互作用、生物学的調節、免疫系プロセス、および刺激応答であった。sDMDMmマウスとSPFマウスの間で、プロテオームに差異は認められなかった。\n                  \n                     結論\n                     提案したワークフローは、標準化されたマウスモデルにおいて、実験群レベルで低存在量のOSMおよび関連する涙液プロテオームの特性解析に成功し、これにより眼表面の系統的なマイクロバイオーム研究の基礎を築いた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1093/bioadv/vbag312",
+    "title": "DreamAI2: an imputation tool for data-independent acquisition proteomics data.",
+    "abstract": "BackgroundMissing values are pervasive in high-throughput proteomics data from mass spectrometry-based experiments. They can compromise statistical power and mislead downstream inference, necessitating proper imputation as a key preprocessing step. While previous efforts, such as the 2017 National Cancer Institute-Clinical Proteomic Tumor Analysis Consortium (NCI-CPTAC) DREAM Proteogenomics Challenge, established benchmarks for imputation on isobaric labeling-based data-dependent acquisition (DDA) profiles, the applicability of these strategies to the increasingly popular label-free data-independent acquisition (DIA) experiment data remains unverified. This is a critical gap, given the distinct differences in instrument settings and acquisition modes between the two experiments.MethodsTo address this gap, we systematically benchmarked seven individual algorithms and four ensemble strategies on label-free DIA data, using a unique dataset comprising paired label-free DIA and tandem mass tag (TMT)-DDA global proteomics profiles from 162 melanoma tumors. By leveraging the matched TMT measurements as an independent external reference, we evaluated DIA imputation accuracy under realistic conditions.Results & conclusionBuilding on these benchmarking results, we introduce DreamAI2, a DIA-optimized ensemble imputation integrating complementary strategies to achieve superior performance. This study clarifies the transferability of existing imputation methods and delivers DreamAI2 as an open-source tool (https://github.com/WangLab-MSSM/DreamAI2) alongside a rigorous validation framework for future research.",
+    "journal": "Bioinformatics Advances",
+    "doi": "10.1093/bioadv/vbag312",
+    "date": "2026-11-06",
+    "authors": "Ren J, Petyuk V, Liu T, Wang P, Ma W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054624",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778629",
+    "pmid": "43054624",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "imputation",
+        "proteomic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "imputation",
+          "proteomic",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5487,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioadv/vbag312"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bfb302b6728012f809c588947a5f1b805e21fa2203b6d70f97b79f19910893ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9616af3fa6530082c2b59008de2991872528af717b21c05a119dffe00b74f0e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DreamAI2：データ非依存型のプロテオミクスデータ取得のための補完ツール。",
+    "abstract_ja": "背景質量分析法に基づく実験から得られるハイスループットプロテオミクスデータには、欠損値が広範に存在する。これらは統計的検出力を損ない、後続の推論に誤導を与える可能性があるため、重要な前処理工程として適切な欠損値補完が必要となる。2017年の米国国立がん研究所・臨床プロテオミクス腫瘍解析コンソーシアム（NCI-CPTAC）DREAMプロテオゲノミクス・チャレンジなどの先行研究により、等張標識に基づくデータ依存型取得（DDA）プロファイルを用いた欠損値補完のベンチマークが確立されたが、普及が進むラベルフリー・データ非依存型取得（DIA）実験データに対するこれらの戦略の適用可能性は未検証のままである。両実験では装置設定や取得モードに顕著な差異があるため、これは重大なギャップである。方法このギャップを解消するため、我々は162例のメラノーマ腫瘍から得られた、ラベルフリーDIAとタンデム質量タグ（TMT）-DDAのグローバルプロテオミクスプロファイルのペアからなる独自のデータセットを用い、7つの個別アルゴリズムと4つのアンサンブル戦略をラベルフリーDIAデータで系統的にベンチマークした。マッチングされたTMT測定値を独立した外部参照として活用することで、現実的な条件下におけるDIA欠損値補完の精度を評価した。結果および結論これらのベンチマーク結果に基づき、我々は優れた性能を実現するために相補的な戦略を統合したDIA最適化アンサンブル欠損値補完手法「DreamAI2」を提案する。本研究は、既存の欠損値補完手法の転移可能性を明らかにするとともに、今後の研究に向けた厳格な検証フレームワークとともに、DreamAI2をオープンソースツール（https://github.com/WangLab-MSSM/DreamAI2）として提供する。"
+  },
+  {
+    "id": "10.1186/s40793-026-00996-3",
+    "title": "Vertical stratification drives additive prokaryotic diversity in beech forest floors, while site conditions shape boundary layers",
+    "abstract": "Background\n                     The forest floor is a key interface regulating carbon and nutrient processing and transfer to the mineral soil, yet it is threatened by climate-change-driven reductions in organic layer mass. How its prokaryotic microbiome is structured across the fine-scale vertical gradient from fresh litter to mineral topsoil remains poorly resolved. We characterised prokaryotic communities across seven sequential layers spanning fresh litter, organic layers, and mineral topsoil in three temperate beech forests using 16S rRNA gene amplicon sequencing.\n                  \n                     Results\n                     The forest floor layer was the dominant driver of community assembly, resulting in a strongly vertically stratified prokaryotic microbiome. While ASV level alpha diversity peaked within the fragmented litter layers, the overall high diversity of the forest floor was primarily an additive effect of vertical stratification. Site-specific effects were pronounced in the litter layer and the mineral topsoil, but diminished in the intermediate organic layers, where high local heterogeneity may have masked between-site differences. Redundancy analysis further showed that the environmental drivers of community structure shifted with depth, from litter quality in the upper horizons to mineral-associated properties in the mineral topsoil. At the same time, predicted 16S rRNA gene copy numbers suggest that the humified layers harbour the highest abundance of oligotrophic life strategists in the profile.\n                  \n                     Conclusions\n                     By resolving the fine-scale vertical structure of the forest floor prokaryotic microbiome, our results provide a baseline for assessing how climate-change induced loss of organic layer mass may affect layer-specific communities, particularly the oligotrophic taxa in the humified layers, with potential consequences for the carbon turnover, tree nutrition, and nutrient cycling functions they mediate.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00996-3",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00996-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbiome",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6697,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1186/s40793-026-00996-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae38fae326b7b703a67796c567271142b47c442618058d9ae055efc823edc4b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a3157dd747a293ecdc84afa69bc53b151c773af2df3fa5a6391b32399ebefd53",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "垂直方向の層状構造がブナ林の林床における加成的な原核生物多様性を駆動し、立地条件が境界層を形成する。",
+    "abstract_ja": "背景\n                     林床は、炭素および養分の処理と無機土壌への輸送を制御する重要な界面であるが、気候変動に伴う有機層質量の減少により脅かされている。新鮮な落葉層から無機表土に至る微細スケールの垂直勾配において、原核微生物叢がどのように構成されているかについては、依然として十分に解明されていない。本研究では、3か所の温帯ブナ林において、新鮮な落葉層、有機層、および無機表土にわたる7つの連続的な層の原核微生物群集を、16S rRNA遺伝子アンプリコンシーケンシングを用いて特性評価した。\n                  \n                     結果\n                     林床層が群集形成の支配的な要因となっており、その結果、原核微生物叢は垂直方向に高度に分層していた。ASVレベルのアルファ多様性は断片化した落葉層でピークに達したが、林床全体の高い多様性は、主に垂直分層による相加的な効果によるものであった。地点固有の影響は落葉層と無機表土で顕著であったが、中間の有機層では減弱しており、これは高い局所的不均一性が地点間の差異を覆い隠した可能性がある。冗長性解析により、群集構造の環境的駆動要因は、上層の落葉質から無機表土の無機物関連特性へと、深度に応じて変化することがさらに示された。同時に、予測された16S rRNA遺伝子コピー数は、腐植層においてプロファイル中で貧栄養性の生活戦略生物が最も多く存在することを示唆している。\n                  \n                     結論\n                     林床原核微生物叢の微細スケールの垂直構造を解明することで、本研究の結果は、気候変動による有機層質量の喪失が層固有の群集、特に腐植層の貧栄養性分類群にどのような影響を及ぼし得るかを評価するための基準を提供するものであり、それらが媒介する炭素循環、樹木の栄養供給、および養分循環機能に潜在的な影響を及ぼす可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981808",
+    "title": "Gut microbiota responses to aerobic exercise training are intensity-dependent and associated with individual improvements in V . ⁢ O 2 ⁢ max.",
+    "abstract": "BackgroundExercise intensity is a key determinant of physiological adaptations to training, yet its influence on the gut microbiota remains poorly understood. Furthermore, considerable interindividual variability in aerobic training adaptations exists, but factors associated with this variability are still unclear. We investigated how six weeks of cycling in the moderate, heavy, and severe exercise intensity domains influenced V.⁢O2⁢max and the gut microbiota in healthy adults.MethodsSixty-five healthy young adults were randomized to one of five cycling intervention groups according to exercise intensity domains (MOD: n = 11; HVY1: n = 10; HVY2: n = 13; HIIT: n = 11; SIT: n = 12), or a non-intervention control group (CON: n = 8). For analysis, groups were combined at the domain level into moderate (MOD: n = 11), heavy (HVY; HVY1 + HVY2: n = 23), and severe (SVR; HIIT + SIT: n = 23). All groups except SIT were work matched. Participants performed 3 training sessions weekly for 6 weeks. Stool samples, serum, and a 3-day dietary food log were collected before (PRE) and after (POST) the 6-week intervention.ResultsHVY and SVR exercise significantly increased V.⁢O2⁢max and gut microbiota alpha diversity, whereas changes in the MOD group were not statistically significant. Participants with larger improvements in V.⁢O2⁢max (responders) exhibited distinct gut microbiota profiles differing from those with limited improvements (non-responders), and proxy markers of gut permeability and inflammation further distinguished non-responders. Holdemanella was consistently associated with non-response and was the primary discriminating feature in a decision-tree classification model.ConclusionSix weeks of HVY and SVR intensity cycling was associated with improvements in V.⁢O2⁢max and detectable changes in the gut microbiota under the conditions of this intervention; the dose-response relationship and any physiological threshold remain to be determined. Distinct gut microbiota profiles were associated with the magnitude of improvement in V.⁢O2⁢max across intensity domains, raising the possibility that the gut microbiota contributes to interindividual differences in aerobic training response.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981808",
+    "date": "2026-11-04",
+    "authors": "Sales KM, Schlechte J, Inglis EC, Wang W, Cho NA, Lowry DE, MacInnis MJ, Murias JM, Reimer RA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054902",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780315",
+    "pmid": "43054902",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5491,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981808"
+    ],
+    "translation": {
+      "title": {
+        "hash": "944acf99dcafa56a7e5f0d4f127fb52caf352b69809eb29cfc3259aa959d97e3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bb873b21ad2863ef2fb16ba4242433c5d3b5a60606e2f6455b2b28070416d7b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:09:58.767272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "有酸素運動トレーニングに対する腸内細菌叢の反応は強度依存的であり、V.O2 maxの個人差による向上と関連している。",
+    "abstract_ja": "背景運動強度はトレーニングに対する生理学的適応の主要な決定要因であるが、腸内細菌叢への影響については依然として十分に解明されていない。さらに、有酸素トレーニングへの適応には個人間でかなりのばらつきが存在するが、このばらつきに関連する要因は依然として不明である。本研究では、健常成人を対象に、中強度、高強度、および超強度の運動強度領域における6週間のサイクリングが、最大酸素摂取量（V.⁢O2⁢max）および腸内細菌叢にどのような影響を及ぼすかを検討した。方法健常な若年成人65名を、運動強度領域に応じて5つのサイクリング介入群（MOD: n = 11; HVY1: n = 10; HVY2: n = 13; HIIT: n = 11; SIT: n = 12）、または非介入対照群（CON: n = 8）に無作為に割り付けた。解析にあたっては、各群を領域レベルで統合し、中強度（MOD: n = 11）、高強度（HVY; HVY1 + HVY2: n = 23）、および超強度（SVR; HIIT + SIT: n = 23）とした。SITを除くすべての群はワークマッチとした。参加者は週3回のトレーニングセッションを6週間実施した。6週間の介入前（PRE）および介入後（POST）に、便検体、血清、および3日間の食事記録を収集した。結果HVYおよびSVR運動は、最大酸素摂取量（V.⁢O2⁢max）および腸内細菌叢のアルファ多様性を有意に増加させたが、MOD群における変化は統計的に有意ではなかった。最大酸素摂取量の改善幅が大きかった参加者（レスポンダー）は、改善が限定的であった参加者（ノンレスポンダー）とは異なる特徴的な腸内細菌叢プロファイルを示し、腸管透過性と炎症の代理マーカーによってもノンレスポンダーがさらに区別された。Holdemanellaは一貫して非反応と関連しており、決定木分類モデルにおける主要な識別特徴となった。結論本介入条件下において、6週間のHVYおよびSVR強度のサイクリングは、最大酸素摂取量（V.⁢O2⁢max）の改善および腸内細菌叢の検出可能な変化と関連していた。用量反応関係および生理学的閾値については、今後解明される必要がある。強度領域を問わず、最大酸素摂取量（V.⁢O2⁢max）の改善幅と関連して特徴的な腸内細菌叢プロファイルが認められ、腸内細菌叢が有酸素トレーニング反応の個人差に寄与している可能性が示唆された。"
   }
 ]
