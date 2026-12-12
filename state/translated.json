@@ -395260,5 +395260,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "血液疾患患者における侵襲性アスペルギルス症のガラクトマンナンを補完するバイオマーカーとしてのビスメチルグリオトキシン：探索的研究",
     "abstract_ja": "背景侵襲性アスペルギルス症（IA）は、血液悪性腫瘍患者における生命を脅かす真菌感染症であり、その診断は依然として困難である。ガラクトマンナン（GM）は最も広く用いられている血清学的バイオマーカーであるが、その感度は限定的であり、補完的なバイオマーカーが必要とされている。真菌の二次代謝産物であるビスメチルグリオトキシン（bmGT）は、IAバイオマーカーとしての可能性が示されている。本研究では、bmGTがGMに診断情報を加え得るかを検討した。方法本後方視的単施設研究には、IAのリスクがある血液疾患患者140例（146エピソード、2019–2022年）を組み入れた。患者は、日常診療で適用されているEORTC/MSG基準に基づき、IA陰性（n = 102）、IAの可能性あり（n = 26）、またはIAの可能性が高い（n = 18）に分類された。bmGTは高速薄層クロマトグラフィー（HPTLC）により残存血清中で定量し、インターロイキン-8（IL-8）はELISAにより測定した。血清中のGM、β-D-グルカン、アスペルギルスPCR、およびサイトメガロウイルスIgGは、通常の診療で得られた。主要解析では、入手可能な最初の血清検体を用い、ROC曲線および事前に設定したアッセイ閾値を適用した。bmGTの付加価値は、並列検査戦略とロジスティック回帰モデルを用いて評価し、感度解析ではIAの可能性、反復エピソード、抗真菌薬曝露、およびGMの組み入れバイアスを検討した。結果bmGTはすべてのエピソードで測定され、エピソード中の陽性率は診断カテゴリーと関連していた（IA陰性で17%、IAの可能性ありで46%、IAの可能性が高いで39%、p = 0.002）。最初の検体において、統計的有意性をもってIAの可能性が高い症例を判別できたバイオマーカーは認められなかった（bmGTのAUCは0.57、GMは0.54）。GMにbmGTを追加したところ、GM陰性のIAの可能性が高いエピソード4例を検出でき、初回検体の感度は11%から33%に向上したが、特異度は98%から88%に低下した。18例において、この向上を統計的に確認することはできなかった（McNemar p = 0.125; AUC差 0.05, 95% CI -0.04 to 0.15）。結果は感度解析間で一貫していた。結論本探索的研究において、bmGTの陽性率は臨床診断カテゴリーと関連しており、最初の血清検体においてGM陰性例を同定した。これらの知見は、標準化された経時的サンプリングを用いたより大規模な前向き多施設研究において、bmGTを単独の検査としてではなく、GMを補完するものとしてさらに評価することを支持するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025681",
+    "title": "Senescence annotated gene signature distinguishes active from latent tuberculosis and highlights AIM2-associated B cell immune dysregulation",
+    "abstract": "BackgroundDistinguishing active tuberculosis (ATB) from latent tuberculosis infection (LTBI) is a critical clinical challenge. Mycobacteria induced cellular senescence closely contributes to tuberculosis progression and immune dysfunction. This study aimed to construct a cellular senescence related diagnostic signature via machine learning for ATB and LTBI discrimination, and explore the immune regulatory mechanism of core candidate genes.MethodsSix transcriptomic cohorts were grouped into training and external validation sets. Senescence annotated differentially expressed genes were screened via differential analysis and weighted gene co-expression network analysis (WGCNA). A total of 127 modeling strategies based on 12 machine learning algorithms with varied hyper-parameters were applied to establish the optimal diagnostic signature. SHAP analysis was used to quantify the predictive contribution of each core gene. Clinical qPCR assays were performed to verify the expression patterns of key genes. Single-cell RNA sequencing data validated cell type specific gene distribution, and the scTenifoldKnk algorithm was applied to conduct in silico gene knockout simulation. Flow cytometry characterized the phenotypes of AIM2-expressing B cells in clinical samples.ResultsThe final four-gene signature consisting of AIM2, SCO2, ETV7 and ISG15 yielded a mean AUC of 0.943 across multiple cohorts, achieving excellent efficacy for distinguishing ATB from LTBI. SHAP analysis identified AIM2 as the dominant predictive gene. qPCR confirmed elevated AIM2 expression in ATB patients, and diagnostic performance remained stable after adjustment for age and gender. Single cell analysis further revealed specific enrichment of AIM2 in peripheral B cells, and in silico knockout analysis suggested a potential role for AIM2 in modulating inflammatory responses. Flow cytometry further demonstrated higher AIM2 protein MFI in AIM2+ B cells from ATB patients, which were enriched in age-associated B cells (ABC)-like cells.ConclusionThis study established a robust cellular senescence annotated four-gene signature for accurate ATB and LTBI differentiation. Clinical qPCR evidence validated the upregulated expression of the core biomarker AIM2 in active tuberculosis. This study provides candidate host-derived biomarkers and new mechanistic insights into Mtb-induced cellular senescence underlying TB immunopathogenesis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025681",
+    "date": "2026-12-11",
+    "authors": "Xiaoxing Cheng",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025681",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6643,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025681"
+    ],
+    "translation": {
+      "title": {
+        "hash": "37fa270b824e6bb84b74618e7e4b827436a8c7af1c761c9c4b2030c7d6e558c8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ec450ff3dbd668f92734572941bd61fb677f0e003016619c3d15b1aaa48de6cd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "老化アノテーション済み遺伝子シグネチャーは活動性結核と潜在性結核を判別し、AIM2関連のB細胞免疫調節異常を浮き彫りにする。",
+    "abstract_ja": "背景活動性結核（ATB）と潜在性結核感染症（LTBI）を鑑別することは、臨床上の極めて重要な課題である。マイコバクテリアが誘導する細胞老化は、結核の進行および免疫機能不全に大きく寄与している。本研究では、機械学習を用いてATBとLTBIを判別するための細胞老化関連診断シグネチャーを構築し、コア候補遺伝子の免疫調節機構を探索することを目的とした。方法6つのトランスクリプトームコホートをトレーニングセットと外部検証セットに分類した。老化がアノテーションされた発現変動遺伝子を、発現変動解析および重み付き遺伝子共発現ネットワーク解析（WGCNA）によりスクリーニングした。最適な診断シグネチャーを確立するため、多様なハイパーパラメータを用いた12種類の機械学習アルゴリズムに基づく計127種類のモデリング戦略を適用した。SHAP解析を用いて、各コア遺伝子の予測寄与度を定量化した。主要遺伝子の発現パターンを検証するため、臨床用qPCRアッセイを実施した。シングルセルRNAシーケンシングデータにより細胞種特異的な遺伝子分布を検証し、scTenifoldKnkアルゴリズムを用いてin silico遺伝子ノックアウトシミュレーションを行った。フローサイトメトリーにより、臨床検体におけるAIM2発現B細胞の表現型を解析した。結果AIM2、SCO2、ETV7、およびISG15からなる最終的な4遺伝子シグネチャーは、複数のコホートにおいて平均AUC 0.943を示し、ATBとLTBIを鑑別する上で優れた有効性を示した。SHAP解析により、AIM2が支配的な予測遺伝子として同定された。qPCRによりATB患者におけるAIM2の発現上昇が確認され、診断性能は年齢および性別で調整した後も安定していた。シングルセル解析により、末梢B細胞におけるAIM2の特異的な濃縮がさらに明らかになり、in silicoノックアウト解析では、炎症反応の調節におけるAIM2の潜在的な役割が示唆された。フローサイトメトリーにより、ATB患者由来のAIM2+ B細胞においてAIM2タンパク質のMFIが高いことが示され、これらの細胞は加齢関連B細胞（ABC）様細胞に濃縮されていた。結論本研究は、ATBとLTBIを正確に鑑別するための、堅牢な細胞老化アノテーション付き4遺伝子シグネチャーを確立した。臨床用qPCRによるエビデンスにより、活動性結核におけるコアバイオマーカーAIM2の発現上昇が検証された。本研究は、結核の免疫病態形成の基盤となるMtb誘導性細胞老化に関する、宿主由来の候補バイオマーカーおよび新たな機序的知見を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1993393",
+    "title": "A game of cats and mice, or how bacteriophages mimic the host's epigenome",
+    "abstract": "Epigenetic DNA modification (methylation) in bacteria plays multiple roles including friend-or-foe identification for some antiviral immunity systems such as restriction-modification (RM) or BREX, modulation of expression of certain genes and identification of the old (template) DNA strand for correct repair of base mismatches emerging because of replication errors. It was believed that bacteriophages acquire the host DNA methylation patterns especially mediated by RM-associated DNA methylases thus adapting to overcome RM-mediated infection suppression. At the same time some phages are known to encode their own DNA methylases which apparently protect them from RM and other methylation-directed bacterial immunity systems. We analyzed a collection of 24 bacteriophage genome sequencing datasets, including 15 phages of Escherichia coli and 9 phages of other hosts, obtained with Oxford Nanopore technology. This allowed us to infer the DNA methylation patterns. We show that the majority of virulent phages under study lack host-directed DNA methylation of the sites recognized by RM-associated or orphan DNA methylases. In many cases the host methylation sites were under-represented in bacteriophage genomes, however, the phages encoding their own methylases feature a high level of modification of motifs that may overlap the specificity of the host-encoded methylases. At the same time, studied temperate phages of E. coli and Pseudomonas aeruginosa were found to share the methylation patterns of corresponding hosts.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1993393",
+    "date": "2026-12-11",
+    "authors": "Andrey V. Letarov",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1993393",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6644,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1993393"
+    ],
+    "translation": {
+      "title": {
+        "hash": "247d59318398707e640db0d11573355c96263564ebd1030fa408e60ed369d92a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "395a408b0b7685ad978a381ede68ce14b2d0eb117aaa04855d057d466edba5f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "猫とネズミの駆け引き、あるいはバクテリオファージはいかにして宿主のエピゲノムを模倣するのか",
+    "abstract_ja": "細菌におけるエピジェネティックなDNA修飾（メチル化）は、制限修飾（RM）やBREXといった一部の抗ウイルス免疫システムにおける敵味方識別、特定の遺伝子の発現調節、および複製エラーによって生じた塩基ミスマッチを正しく修復するための古い（鋳型）DNA鎖の同定など、多岐にわたる役割を担っている。バクテリオファージは、特にRM関連DNAメチル化酵素を介した宿主DNAのメチル化パターンを獲得することで、RMによる感染抑制を克服するように適応していると考えられてきた。同時に、一部のファージは独自のDNAメチル化酵素をコードしており、これがRMやその他のメチル化誘導型細菌免疫システムから自らを保護していると考えられている。我々は、Oxford Nanopore技術を用いて取得した、大腸菌由来の15種およびその他の宿主由来の9種を含む計24組のバクテリオファージゲノムシーケンシングデータセットを解析した。これにより、DNAメチル化パターンを推定することが可能となった。解析の結果、調査対象となった病原性ファージの大部分において、RM関連またはオーファンDNAメチル化酵素によって認識される部位の宿主誘導型DNAメチル化が欠如していることが示された。多くの場合、宿主のメチル化部位はバクテリオファージゲノムにおいて低頻度であったが、独自のメチル化酵素をコードするファージは、宿主由来メチル化酵素の特異性と重複する可能性のあるモチーフの高度な修飾を示していた。同時に、調査した大腸菌および緑膿菌の温性ファージは、対応する宿主とメチル化パターンを共有していることが判明した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2008223",
+    "title": "Genetic and functional characterization of the dihydropteroate synthase and dihydrofolate reductase genes in porcine Pneumocystis spp. reveals insights into sulfonamide drug resistance",
+    "abstract": "IntroductionPneumocystis spp. represent a group of opportunistic fungal pathogens potentially capable of colonizing the lungs of all mammals. The human-infecting P. jirovecii causes severe and even lethal pneumonia in immunosuppressed patients. Standard therapy relies primarily on a combination of sulfonamides and trimethoprim, which target the enzymes dihydropteroate synthase (DHPS) and dihydrofolate reductase (DHFR), respectively, in the folic acid biosynthesis pathway. Mutations in the corresponding genes have been linked to prior exposure to these drugs and possibly to treatment failure as well in human infections. In pigs, these drugs are used to treat various bacterial and coccidial infections, resulting in an indirect exposure of P. suis to them. The aim of the study was to explore potential drug resistance-associated mutations in P. suis. DNA was isolated from lungs of Pneumocystis-infected pigs from Austrian farms and wild boars.MethodsPCR products of the P. suis dhps and dhfr genes were sequenced and compared with corresponding sequences from P. jirovecii. The missense mutation was assessed by functional complementation in Escherichia coli and computational modelling of P. suis wild type and mutant DHPS proteins.ResultsTwo distinct P. suis variants, termed variants A and B, were identified among successfully amplified and sequenced samples. In dhfr, neither variant showed relevant mutations. In dhps, a missense mutation at codon 57 (P57S) was detected in 98% and 87.5% of the obtained sequences from variant A and B, respectively, including both homozygous and heterozygous forms. The homologous mutation in P. jirovecii is a common mutation linked to potential sulfonamide resistance. This mutation was absent in all wild boar samples. Computational modelling of wild type and mutant P. suis DHPS proteins in the apo state showed that the mutation does not affect the substrate-binding site but can alter the local conformational dynamics of residues in the sulfonamide-binding region. The heterologous functional complementation assay in E. coli indicated reduced susceptibility to sulfanilamide, sulfamethazine, and sulfadoxine, but not to sulfadiazine or sulfamethoxazole.ConclusionOur results are consistent with a possible association between sulfonamide exposure and the selection of resistance-associated mutations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2008223",
+    "date": "2026-12-11",
+    "authors": "Christiane Weissenbacher-Lang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2008223",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6645,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2008223"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5ae095a4490db4231d0d1203c4a1ab22ec8c2bc27388b20ac04b3a5e92b8fc28",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "00c21526acfec8aa750940062fdd260fbc32594158efefd96bff06858af198ed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブタ肺炎桿菌属におけるジヒドロプテロエート合成酵素およびジヒドロ葉酸還元酵素遺伝子の遺伝的・機能的特性解析から明らかになるスルホンアミド系薬剤耐性の知見",
+    "abstract_ja": "はじめにPneumocystis属菌は、あらゆる哺乳類の肺に定着し得る日和見性真菌病原体の一群である。ヒトに感染するP. jiroveciiは、免疫抑制状態の患者において重篤な、あるいは致死的な肺炎を引き起こす。標準治療は主にスルホンアミド系薬剤とトリメトプリムの併用に基づいており、これらは葉酸生合成経路におけるジヒドロプテロエート合成酵素（DHPS）およびジヒドロ葉酸還元酵素（DHFR）という酵素をそれぞれ標的とする。対応する遺伝子の変異は、ヒト感染症において、これらの薬剤への事前曝露や、場合によっては治療失敗とも関連している。豚では、これらの薬剤がさまざまな細菌性および球菌性感染症の治療に用いられており、その結果、P. suisが間接的にこれらの薬剤に曝露することになる。本研究の目的は、P. suisにおける薬剤耐性に関連する可能性のある変異を探索することであった。オーストリアの農場および野生イノシシのPneumocystis感染豚の肺からDNAを単離した。方法P. suisのdhpsおよびdhfr遺伝子のPCR産物をシーケンシングし、P. jiroveciiの対応する配列と比較した。ミスセンス変異は、大腸菌（Escherichia coli）における機能的相補性、およびP. suisの野生型および変異型DHPSタンパク質の計算モデリングによって評価した。結果正常に増幅・シーケンシングされたサンプルの中から、バリアントAおよびBと呼ばれる2つの異なるP. suisバリアントが同定された。dhfrにおいては、いずれのバリアントにも関連する変異は認められなかった。dhpsにおいては、ホモ接合型およびヘテロ接合型の両方を含め、バリアントAおよびBから得られた配列のそれぞれ98%および87.5%において、コドン57のミスセンス変異（P57S）が検出された。P. jiroveciiにおける相同変異は、潜在的なスルホンアミド耐性に関連する一般的な変異である。この変異は、すべての野生イノシシサンプルにおいて認められなかった。アポ状態の野生型および変異型P. suis DHPSタンパク質の計算モデリングにより、この変異は基質結合部位には影響を及ぼさないが、スルホンアミド結合領域の残基の局所的なコンフォメーション動態を変化させ得ることが示された。大腸菌を用いたヘテロログ機能的相補性アッセイでは、スルファニルアミド、スルファメサジン、およびスルファドキシンに対する感受性の低下が認められたが、スルファジアジンまたはスルファメトキサゾールに対する感受性の低下は認められなかった。結論本結果は、スルホンアミド曝露と耐性関連変異の選択との間に関連がある可能性と整合している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1969966",
+    "title": "Genomic analysis of Orf virus in West and Central Africa reveals host-associated genetic variation and potential for silent spread",
+    "abstract": "IntroductionOrf virus (ORFV) is an important zoonotic pathogen that infects domestic and wild ruminants and can be transmitted to humans through close animal contact. Despite its economic and public health importance, genomic data from West and Central Africa remain limited, and the extent of silent ORFV circulation across different animal hosts is poorly understood. This study investigated the genomic diversity, host-associated variation, and transmission patterns of ORFV using metagenomic sequencing.MethodsA total of 279 samples were collected from livestock and arthropods in Nigeria, Cameroon, and Benin, including animals with pox-like lesions, animals showing other clinical signs, and apparently healthy animals. Following viral metagenomic sequencing, samples with sufficient ORFV-assigned reads underwent genome and gene reconstruction, phylogenetic analysis, and functional annotation to investigate evolutionary relationships and mutation patterns.ResultsORFV-assigned reads were detected in 47 (16.8%) samples, while 23 (8.2%) samples contained ≥100 ORFV-assigned reads and were selected for down-stream genomic analyses. Five whole genomes, six B2L genes, and nine F1L genes were successfully reconstructed. ORFV was detected not only in goats and sheep but also in cattle, pigs, flies, and apparently healthy animals, suggesting wider circulation than previously recognized. Whole-genome and gene phylogenies consistently demonstrated strong host-associated clustering, while also show-ing close genetic relationships between viruses detected in different host species, suggesting potential for cross-species circulation and regional viral spread. Notably, this study reports one of the first genome-resolved characterizations of swine-derived ORFV, providing genomic evidence of ORFV occurrence in a swine host. Functional genomic analysis identified numerous genetic variants in genes previously associated with immune modulation, virulence, and host-pathogen interactions. Several variants showed differences between the study genomes, providing candidate sites for further investigation of host-associated genetic variation.DiscussionThe silent circulation and detection beyond traditional hosts in West and Central Africa suggest that ORFV surveillance should incorporate asymptomatic livestock and environmental interfaces. The observed genomic diversity and phylogenetic differences among ORFV sequences detected in different host species highlight the importance of integrated genomic surveillance to improve genomic monitoring and support One Health surveillance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1969966",
+    "date": "2026-12-11",
+    "authors": "Anise Happi",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1969966",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6646,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1969966"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b3a90d19465e3f67a98cb06cc4fa06a19017f7a2c9525d520dedd86eeff78f89",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6763d5e6c3c5b8c4063efb8db92020bd3a0cb6eedb7e50d15d56a5a71facd144",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:11:55.475448+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "西・中部アフリカにおけるOrfウイルスのゲノム解析により、宿主関連の遺伝的変異とサイレントスプレッドの可能性が明らかになった。",
+    "abstract_ja": "はじめにOrfウイルス（ORFV）は、家畜および野生の反芻動物に感染する重要な人獣共通感染症病原体であり、動物との密接な接触を通じてヒトに伝播する可能性がある。経済的および公衆衛生上の重要性にもかかわらず、西・中央アフリカにおけるゲノムデータは依然として限られており、異なる動物宿主間におけるORFVのサイレント循環の範囲については十分に解明されていない。本研究では、メタゲノムシーケンシングを用いて、ORFVのゲノム多様性、宿主関連変異、および伝播パターンを調査した。方法ナイジェリア、カメルーン、およびベナンの家畜および節足動物から、痘瘡様病変を有する動物、その他の臨床症状を示す動物、および一見健康な動物を含む計279検体を採取した。ウイルスのメタゲノムシーケンシング後、ORFVが割り当てられたリードが十分に得られた検体について、ゲノムおよび遺伝子の再構築、系統解析、および機能アノテーションを行い、進化的関係と変異パターンを調査した。結果ORFVが割り当てられたリードは47検体（16.8%）で検出され、23検体（8.2%）では100リード以上のORFV割り当てリードが認められ、ダウンストリームのゲノム解析対象として選定された。5つの全ゲノム、6つのB2L遺伝子、および9つのF1L遺伝子の再構築に成功した。ORFVはヤギやヒツジだけでなく、ウシ、ブタ、ハエ、および一見健康な動物からも検出され、従来認識されていたよりも広範に循環していることが示唆された。全ゲノムおよび遺伝子系統樹は、一貫して強い宿主関連のクラスタリングを示した一方で、異なる宿主種で検出されたウイルス間には密接な遺伝的関係が認められ、種間循環および地域的なウイルス拡散の可能性が示唆された。特筆すべき点として、本研究は豚由来ORFVのゲノムレベルでの特性解析の先駆けとなる事例の一つであり、豚宿主におけるORFVの存在を示すゲノム上の証拠を提示した。機能ゲノム解析により、これまで免疫調節、病原性、および宿主・病原体相互作用に関連付けられていた遺伝子において、多数の遺伝的変異が同定された。いくつかの変異は調査したゲノム間で差異を示しており、宿主関連の遺伝的変異をさらに調査するための候補部位となった。考察西・中央アフリカにおける従来の宿主を超えたサイレント循環および検出は、ORFVのサーベイランスに無症状の家畜および環境インターフェースを組み込むべきであることを示唆している。異なる宿主種で検出されたORFV配列間に見られるゲノム多様性と系統的差異は、ゲノムモニタリングを改善し、ワンヘルス（One Health）サーベイランスを支援するための統合的なゲノムサーベイランスの重要性を浮き彫りにしている。"
   }
 ]
