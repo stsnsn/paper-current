@@ -402186,5 +402186,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "メタゲノムアセンブルドゲノムが明かすAscophyllum nodosumマイクロバイオームの分類学的入れ替わりと機能的安定性",
     "abstract_ja": "褐藻Ascophyllum nodosumとその微生物叢は、合わせてホロビオントと呼ばれる動的な機能的実体を形成している。微生物パートナーは、宿主の形態や発生に影響を及ぼし、生物活性化合物を通じて宿主の健康を積極的に維持していると考えられているが、その機能的ポテンシャルについては依然として十分に解明されていない。16点の季節的メタゲノムサンプルのディープシーケンシングを用いて、細菌ゲノム240件、真菌ゲノム2件を含む242件のメタゲノムアセンブルゲノム（MAG）と、55件のウイルス配列を再構築した。細菌MAGが優位であることは、生態学的な実態と、低存在量の真核生物ゲノムを回収する際の方法論的な限界の両方を反映している可能性が高い。分類学的な変動にもかかわらず、微生物パートナーによってコードされる代謝機能は季節を通じて安定しており、ホロビオントの安定性は分類学的な存続ではなく、機能的な冗長性に依存していることが示唆される。このことは、いくつかの主要な代謝特性によって示されている。複数の細菌種がコバラミンの生合成能を有しており、これはおそらく宿主にとって重要な機能である。さらに、複雑な藻類多糖類の分解は、糖質活性酵素のレパートリーが豊富なBacteroidota、Planctomycetota、およびVerrucomicrobiotaの数種に共通して見られるようである。これらの知見を総合すると、今後の実験的研究に向けた3つの主要なパートナーが特定され、藻類ホロビオントが微生物種ではなく微生物機能を維持している可能性が高いという仮説を強く支持するものであり、微生物ガーデニングの概念を機能的な視点へと拡張するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772651",
+    "title": "Gene transfer agent production is a conserved feature across the Caulobacterales",
+    "abstract": "Gene transfer agents (GTAs) are bacteriophage-like particles that mediate gene transfer in a bacterial population. Recently, GTA production has been observed in the model oligotrophic -proteobacterium Caulobacter crescentus. Little is known about the conservation of regulation and function of GTA production among the diverse relatives of this well-studied organism, many of which are predicted to encode for GTAs. To investigate this, we identify and overexpress homologs of GTA-activating genes to observe GTA production in related -proteobacteria harboring GTA-encoding loci. With a combination of cell viability assays and time-course microscopy, we find that lysis and lethality of GTA production to producer cells is conserved amongst the Caulobacter genus. We show that while the length of packaged DNA is well conserved, packaging content is biased and varies substantially among species. We found interplay between GTAs and other mobile elements, with GTAs preferentially packaging insertion sequences in multiple species. Using a chromosomal inversion strain, packaging preference can be altered to enrich typically depleted regions of packaging. We also show that GTA-mediated gene transfer only occurs between closely related species, indicating a narrow host range and potential for species specificity of transfer. This work provides evidence for broader conservation of GTA production within a subset of the Caulobacterales, while identifying the diversity of regulatory features and DNA packaging in related species. Further study may expand our understanding of the role GTAs play in the evolution and ecology of microbial communities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772651",
+    "date": "2026-12-11",
+    "authors": "Zahrah, D., Ali, J., Ediale, N., Ruiz, K., Thewedros, N., Barnett, A., Gozzi, K.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772651v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6716,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.772651"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd41d12c3ca85c307950f097fa773f837e4357396047829b6fbfab93627119d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c663aa020aa6a4c999799de6785438c046e9b3ae9dd7a8bd885499897cc694d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝子導入因子の産生は、カウロバクター目において保存された形質である。",
+    "abstract_ja": "遺伝子転移因子（GTA）は、細菌集団内での遺伝子転移を媒介するバクテリオファージ様粒子である。近年、モデル貧栄養性プロテオバクテリアであるCaulobacter crescentusにおいてGTAの産生が観察されている。この十分に研究された生物の多様な近縁種間において、GTA産生の調節と機能の保存性についてはほとんど解明されておらず、その多くはGTAをコードすると予測されている。これを検証するため、我々はGTA活性化遺伝子のホモログを同定・過剰発現させ、GTA遺伝子座を保持する近縁プロテオバクテリアにおけるGTA産生を観察した。細胞生存率アッセイとタイムコース顕微鏡法を組み合わせることで、産生細胞に対するGTA産生の溶解および致死性がCaulobacter属間で保存されていることを見出した。パッケージングされたDNAの長さは良好に保存されている一方で、パッケージング内容は偏りがあり、種間で大きく変動することを示した。また、GTAと他の可動性要素との間に相互作用があることを見出し、複数の種においてGTAが挿入配列を優先的にパッケージングすることを明らかにした。染色体逆位株を用いることで、通常は枯渇しているパッケージング領域を濃縮するようにパッケージングの優先性を変化させることが可能である。さらに、GTA介在性の遺伝子転移は近縁種間でのみ起こることを示し、宿主範囲が狭く、転移に種特異性がある可能性を示唆した。本研究は、Caulobacteralesの一部の亜群においてGTA産生がより広範に保存されているという証拠を提供するとともに、近縁種間における調節機能およびDNAパッケージングの多様性を明らかにした。さらなる研究により、微生物群集の進化と生態においてGTAが果たす役割についての理解が深まる可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.09.772781",
+    "title": "Flex-M enables sample-multiplexed single-cell RNA and ATAC profiling",
+    "abstract": "Single-cell multiome assays enable joint profiling of gene expression and chromatin accessibility, but combining these measurements with sample multiplexing and probe-based RNA detection remains challenging. Here, we introduce Flex-M, a sample-multiplexed RNA and chromatin accessibility profiling method that combines sample-barcoded Tn5 tagmentation with the GEM-X Flex v2 workflow. Across four peripheral blood mononuclear cell donors, donor assignments based on RNA and chromatin accessibility showed 99.73% concordance. Droplets containing two or more nuclei from multiple donors, which are typically discarded as multiplets, were resolved into donor-specific RNA and chromatin accessibility profiles, increasing usable data by approximately 5.5%. Flex-M preserved RNA expression profiles comparable to those of native Flex while achieving a median of 2,823 unique molecular identifiers per cell, exceeding 10x Multiome (2,113) and retaining much of the RNA yield of native Flex (4,291). Although Flex-M recovered fewer fragments per cell than 10x Multiome, approximately 92% of its peaks overlapped those detected by 10x Multiome. Flex-M showed consistently higher fractions of fragments overlapping called peaks and candidate cis-regulatory elements from the Encyclopedia of DNA Elements across multiple comparisons. Furthermore, Flex-M exhibited higher fragment density at promoter- and enhancer-associated regulatory elements relative to genomic backgrounds than 10x Multiome. Cell-type accessibility profiles recovered lineage-associated chromatin signatures and prioritized reference-supported regulatory candidates with recovery comparable to that of 10x Multiome for small candidate sets. Flex-M thus combines robust probe-based RNA profiling, efficient sample multiplexing, and chromatin accessibility measurements enriched for regulatory regions while recovering valuable data from otherwise discarded mixed-donor droplets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.772781",
+    "date": "2026-12-11",
+    "authors": "Jeon, M. C., Park, K., Na, K. J., Kim, Y. T., Kim, J.-I., Choi, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772781v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "chromatin",
+        "method",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6717,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.772781"
+    ],
+    "translation": {
+      "title": {
+        "hash": "27288e9735a710f9032b56d55ec950794434be297349b75857844f8703b19ed4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cce37de9b24ee17b5608f763a463a0d838c3c843459ad833beb3ff64e70c9371",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Flex-Mにより、サンプル多重化シングルセルRNAおよびATACプロファイリングが可能となる。",
+    "abstract_ja": "単一細胞マルチオームアッセイにより、遺伝子発現とクロマチンアクセシビリティの同時プロファイリングが可能となったが、これらの測定をサンプルマルチプレクシングおよびプローブベースのRNA検出と組み合わせることは依然として困難である。本報では、サンプルバーコーディングによるTn5タグメンテーションとGEM-X Flex v2ワークフローを組み合わせた、サンプルマルチプレクシング型RNAおよびクロマチンアクセシビリティプロファイリング法であるFlex-Mを紹介する。4名の末梢血単核球ドナーにおいて、RNAおよびクロマチンアクセシビリティに基づくドナー割り当ての一致率は99.73%であった。通常マルチプレットとして廃棄される、複数のドナー由来の2つ以上の核を含むドロップレットは、ドナー固有のRNAおよびクロマチンアクセシビリティプロファイルに分解され、利用可能なデータが約5.5%増加した。Flex-Mは、ネイティブFlexと同等のRNA発現プロファイルを保持しつつ、細胞あたりのユニーク分子識別子の中央値2,823個を達成し、10x Multiome（2,113個）を上回り、ネイティブFlexのRNA収量（4,291個）の多くを維持した。Flex-Mは10x Multiomeよりも細胞あたりの回収フラグメント数が少なかったが、ピークの約92%が10x Multiomeで検出されたものと重複していた。Flex-Mは、複数回の比較において、Encyclopedia of DNA Elementsのコールピークおよび候補シス調節エレメントと重複するフラグメントの割合が一貫して高かった。さらに、Flex-Mは、ゲノム背景と比較して、プロモーターおよびエンハンサー関連の調節エレメントにおいて10x Multiomeよりも高いフラグメント密度を示した。細胞型アクセシビリティプロファイルは、系統関連のクロマチンシグネチャーを回収し、小規模な候補セットについては10x Multiomeと同等の回収率でリファレンス支持型の調節候補を優先した。したがって、Flex-Mは、堅牢なプローブベースのRNAプロファイリング、効率的なサンプルマルチプレクシング、および調節領域に富むクロマチンアクセシビリティ測定を組み合わせ、本来であれば廃棄される混合ドナードロップレットから価値あるデータを回収する。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772835",
+    "title": "SeqRate infers transcriptional kinetics from total RNA sequencing",
+    "abstract": "Changes in RNA abundance arise from changes in transcriptional initiation, elongation, intron processing and mature RNA half-life, yet most RNA-seq experiments record only their net result. Total RNA-seq also captures unspliced RNA, whose coverage carries kinetic information, but its three observable quantities per gene cannot identify four kinetic changes. Here we present SeqRate, a method that attributes changes in total RNA-seq coverage to these kinetic steps without metabolic labeling or additional assays. SeqRate measures the declining intronic profile (blade), the flat intronic base and the exonic density of each gene, and reconstructs the kinetic changes twice, once assuming unchanged intron processing and once assuming unchanged mature mRNA half-life. The difference between the two reconstructions shows how strongly each conclusion depends on its assumption, and, decomposed across genes in comparisons that cancel technical differences between libraries, it points to the kinetic step that dominates a response at the transcriptome, gene and intron level. Applied to perturbations known to act on different stages of the RNA life cycle, SeqRate assigned each to the expected step: a slow RNA polymerase II mutant to slower elongation, splicing inhibition to longer intron processing and inhibition of nonsense-mediated decay to longer mRNA half-life, and at the gene level its estimates agreed with stability and synthesis measured by metabolic labeling in the same libraries. We then used SeqRate to examine responses whose kinetic basis is less clear. The transcriptional response to MYC was assigned to initiation, ordered by independently measured MYC dependence and reduced by deletion of MYC box II. Across four models of cellular senescence, different inducers were accompanied by different kinetic changes, and shared expression changes did not imply shared mechanisms. After METTL3 inhibition, SeqRate separated a gene-wide increase in mature mRNA half-life, graded with m$^6$A content, from a smaller, local increase in the residence of introns next to methylated exons. SeqRate thus adds a kinetic layer to existing total RNA-seq data, while stating explicitly which conclusions depend on which assumptions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772835",
+    "date": "2026-12-11",
+    "authors": "Konstantelos, I., Stravopodis, D. J., Nikolaou, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772835v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6718,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772835"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a58c1bb8b4c9af9ce9788559686fbd3ae94805b7c168844ada60c4b69dd5ef70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d0b025dec364594d9b1e47a034091862436367c83c51c7e961b8510c2ddb6006",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SeqRateは全RNAシーケンシングから転写速度論を推定する。",
+    "abstract_ja": "RNA量の変化は、転写開始、伸長、イントロンプロセシング、および成熟RNA半減期の変化に起因するが、ほとんどのRNA-seq実験では正味の結果のみが記録される。Total RNA-seqは未スプライシングRNAも捕捉し、そのカバレッジは速度論的情報をもたらすが、遺伝子あたり3つの観測可能な量では4つの速度論的変化を特定することはできない。本研究では、代謝標識や追加のアッセイを用いることなく、Total RNA-seqのカバレッジの変化をこれらの速度論的ステップに帰属させる手法「SeqRate」を提案する。SeqRateは、各遺伝子の低下するイントロンプロファイル（ブレード）、平坦なイントロン塩基、およびエクソン密度を測定し、イントロンプロセシングが不変であると仮定した場合と、成熟mRNA半減期が不変であると仮定した場合の2通りで速度論的変化を再構成する。これら2つの再構成結果の差は、各結論がいかに強くその仮定に依存しているかを示しており、ライブラリ間の技術的差異を相殺する比較において遺伝子ごとに分解すると、トランスクリプトーム、遺伝子、およびイントロンレベルの応答を支配する速度論的ステップを指し示す。RNAライフサイクルの異なる段階に作用することが知られている摂動に適用したところ、SeqRateはそれぞれを期待されるステップに帰属させた。すなわち、緩徐なRNAポリメラーゼII変異体は伸長の遅延に、スプライシング阻害はイントロンプロセシングの延長に、ナンセンス媒介分解の阻害はmRNA半減期の延長にそれぞれ対応し、遺伝子レベルでは、その推定値は同一ライブラリ内で代謝標識により測定された安定性および合成量と一致した。次に、SeqRateを用いて、速度論的基盤がより不明確な応答を検討した。MYCに対する転写応答は開始ステップに帰属され、独立して測定されたMYC依存性によって順序付けられ、MYC box IIの欠失によって減少した。細胞老化の4つのモデルにおいて、異なる誘導因子にはそれぞれ異なる速度論的変化が伴っており、共通の発現変化は共通のメカニズムを意味しなかった。METTL3阻害後、SeqRateは、m$^6$A含有量で段階的に測定される遺伝子ワイドな成熟mRNA半減期の延長と、メチル化エクソン近傍のイントロンの滞留時間のより小さな局所的な延長を分離した。このように、SeqRateは既存のTotal RNA-seqデータに速度論的な層を加えると同時に、どの結論がどの仮定に依存しているかを明示的に示す。"
+  },
+  {
+    "id": "10.64898/2026.12.09.771191",
+    "title": "Comparative Evaluation of Pharmacogenomic Bioinformatic Tools Using Genome Sequencing Data and Orthogonal Genotyping in a Real-World Patient Cohort",
+    "abstract": "Pharmacogenomic bioinformatic tools have predominately been benchmarked using reference materials/data from repositories which may not reflect pharmacogenomic diversity in real-world patient cohorts. Using genome sequencing data from 197 individuals with pediatric cardiac disease, we compared outputs from Aldy, Stargazer and Cyrius with orthogonal targeted genotyping results across six pharmacogenes. Diplotype concordance ranged from 95.9-100% across CYP2C19, CYP2C9, NUDT15, CYP3A5 and TPMT for Aldy and Stargazer. CYP2D6 diplotype concordance was lower and varied considerably: Stargazer (55%), Aldy (72%) and Cyrius (81%). Phenotype concordance was equivalent to or higher than diplotype concordance across all genes. Discordance reflected detection of rare or uncharacterized alleles beyond the scope of the orthogonal comparator, low-confidence CYP2D6 allele calls and differences in copy-number or hybrid-allele resolution. These findings support consideration of Aldy for multi-pharmacogene annotation and Cyrius as a CYP2D6-specific option in this cohort. A multi-tool or orthogonally supported consensus approach may help resolve complex CYP2D6 variation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771191",
+    "date": "2026-12-11",
+    "authors": "Kennedy, A., Zhu, J., Manshaei, R., Scodellaro, S., Kim, R. H., Jobling, R. K., Cohn, I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771191v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "sequencing",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6719,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.09.771191"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3538be5e7f97a119f48085147d53cddfb8242464ddfa961ff86819147f4c4662",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bff175fddc57134afe64cbbc31944995b182eaa15c8eaf1f84c67ca42f90349e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T21:07:30.895166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "実患者コホートにおけるゲノムシーケンシングデータと直交遺伝子型解析を用いた薬理ゲノムバイオインフォマティクスツールの比較評価",
+    "abstract_ja": "薬理ゲノムバイオインフォマティクスツールは、主にリポジトリの参照資料やデータを用いてベンチマークが行われてきたが、これらは実臨床の患者コホートにおける薬理ゲノムの多様性を反映していない可能性がある。小児心疾患患者197例のゲノムシーケンシングデータを用い、Aldy、Stargazer、およびCyriusによる出力結果を、6つの薬理遺伝子にわたる直交的な標的ジェノタイピング結果と比較した。二倍型の一致率は、AldyおよびStargazerにおいて、CYP2C19、CYP2C9、NUDT15、CYP3A5、およびTPMTで95.9～100%の範囲であった。CYP2D6の二倍型一致率はより低く、Stargazer（55%）、Aldy（72%）、Cyrius（81%）と顕著な差が認められた。表現型の一致率は、すべての遺伝子において二倍型一致率と同等か、あるいはそれを上回っていた。不一致は、直交的比較ツールの範囲外にある希少または未特性化アレルの検出、信頼度の低いCYP2D6アレルコール、およびコピー数やハイブリッドアレルの解像度の差異を反映していた。これらの知見は、本コホートにおいて、複数の薬理遺伝子のアノテーションにAldyを、またCYP2D6特異的な選択肢としてCyriusを検討することを支持するものである。マルチツールまたは直交的にサポートされたコンセンサスアプローチが、複雑なCYP2D6の変異の解明に役立つ可能性がある。"
   }
 ]
