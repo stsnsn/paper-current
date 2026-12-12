@@ -590200,5 +590200,1919 @@
     "related_dois": [
       "10.1101/gr.282259.126"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1093/bioadv/vbag312",
+    "title": "DreamAI2: an imputation tool for data-independent acquisition proteomics data.",
+    "abstract": "BackgroundMissing values are pervasive in high-throughput proteomics data from mass spectrometry-based experiments. They can compromise statistical power and mislead downstream inference, necessitating proper imputation as a key preprocessing step. While previous efforts, such as the 2017 National Cancer Institute-Clinical Proteomic Tumor Analysis Consortium (NCI-CPTAC) DREAM Proteogenomics Challenge, established benchmarks for imputation on isobaric labeling-based data-dependent acquisition (DDA) profiles, the applicability of these strategies to the increasingly popular label-free data-independent acquisition (DIA) experiment data remains unverified. This is a critical gap, given the distinct differences in instrument settings and acquisition modes between the two experiments.MethodsTo address this gap, we systematically benchmarked seven individual algorithms and four ensemble strategies on label-free DIA data, using a unique dataset comprising paired label-free DIA and tandem mass tag (TMT)-DDA global proteomics profiles from 162 melanoma tumors. By leveraging the matched TMT measurements as an independent external reference, we evaluated DIA imputation accuracy under realistic conditions.Results & conclusionBuilding on these benchmarking results, we introduce DreamAI2, a DIA-optimized ensemble imputation integrating complementary strategies to achieve superior performance. This study clarifies the transferability of existing imputation methods and delivers DreamAI2 as an open-source tool (https://github.com/WangLab-MSSM/DreamAI2) alongside a rigorous validation framework for future research.",
+    "journal": "Bioinformatics Advances",
+    "doi": "10.1093/bioadv/vbag312",
+    "date": "2026-11-06",
+    "authors": "Ren J, Petyuk V, Liu T, Wang P, Ma W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054624",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778629",
+    "pmid": "43054624",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "imputation",
+        "proteomic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "imputation",
+          "proteomic",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5487,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioadv/vbag312"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981808",
+    "title": "Gut microbiota responses to aerobic exercise training are intensity-dependent and associated with individual improvements in V . ⁢ O 2 ⁢ max.",
+    "abstract": "BackgroundExercise intensity is a key determinant of physiological adaptations to training, yet its influence on the gut microbiota remains poorly understood. Furthermore, considerable interindividual variability in aerobic training adaptations exists, but factors associated with this variability are still unclear. We investigated how six weeks of cycling in the moderate, heavy, and severe exercise intensity domains influenced V.⁢O2⁢max and the gut microbiota in healthy adults.MethodsSixty-five healthy young adults were randomized to one of five cycling intervention groups according to exercise intensity domains (MOD: n = 11; HVY1: n = 10; HVY2: n = 13; HIIT: n = 11; SIT: n = 12), or a non-intervention control group (CON: n = 8). For analysis, groups were combined at the domain level into moderate (MOD: n = 11), heavy (HVY; HVY1 + HVY2: n = 23), and severe (SVR; HIIT + SIT: n = 23). All groups except SIT were work matched. Participants performed 3 training sessions weekly for 6 weeks. Stool samples, serum, and a 3-day dietary food log were collected before (PRE) and after (POST) the 6-week intervention.ResultsHVY and SVR exercise significantly increased V.⁢O2⁢max and gut microbiota alpha diversity, whereas changes in the MOD group were not statistically significant. Participants with larger improvements in V.⁢O2⁢max (responders) exhibited distinct gut microbiota profiles differing from those with limited improvements (non-responders), and proxy markers of gut permeability and inflammation further distinguished non-responders. Holdemanella was consistently associated with non-response and was the primary discriminating feature in a decision-tree classification model.ConclusionSix weeks of HVY and SVR intensity cycling was associated with improvements in V.⁢O2⁢max and detectable changes in the gut microbiota under the conditions of this intervention; the dose-response relationship and any physiological threshold remain to be determined. Distinct gut microbiota profiles were associated with the magnitude of improvement in V.⁢O2⁢max across intensity domains, raising the possibility that the gut microbiota contributes to interindividual differences in aerobic training response.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981808",
+    "date": "2026-11-04",
+    "authors": "Sales KM, Schlechte J, Inglis EC, Wang W, Cho NA, Lowry DE, MacInnis MJ, Murias JM, Reimer RA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054902",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13780315",
+    "pmid": "43054902",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5491,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981808"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1867449",
+    "title": "Direct detection of major carbapenemases from positive blood cultures using the NG-TEST® Blood Culture PREP kit combined with NG-TEST® CARBA 5.",
+    "abstract": "BackgroundRapid detection of Gram-negative carbapenemase-producing organisms (CPOs) in bloodstream infections is crucial to guide timely therapy. We assessed the performance of the NG-TEST® CARBA 5 (NG Biotech) combined with the NG-TEST® Blood Culture PREP (BCP) Kit for direct detection of the five main carbapenemases from positive blood cultures.MethodsA total of 145 clinical Enterobacterales were used to spike blood culture bottles. These included 124 CPOs with targeted carbapenemases (18 NDM-, 10 VIM-, 28 IMP-, 24 KPC-, 31 OXA-48-like, and 13 multiple carbapenemases), 10 CPOs with no targeted carbapenemases, and 11 non-CPOs. Blood cultures were placed in the BACT/ALERT® VIRTUO® system (bioMérieux) until bacterial growth was detected by the system. Bacteria were produced using the NG-TEST® BCP Kit, followed by the NG-TEST® CARBA 5. The results were compared to those from colonies.ResultsThe NG-TEST® BCP Kit reliably extracted bacteria irrespective of the bacterial species. The NG-TEST® CARBA 5 identified 134 of the 138 carbapenemases from bacterial pellets from blood cultures and 136 of the 138 from bacterial colonies, resulting in 97.10% and 98.55% sensitivity, respectively. As expected, KPC-31 and KPC-33 were missed in both cases, but two VIM-producing C. freundii were only detected from colonies. Non-targeted CPOs and non-CPOs gave negative results, confirming 100% specificity.ConclusionOur results show that combining the NG-TEST® BCP Kit with the NG-TEST® CARBA 5 provides a rapid (<25 min), user-friendly, robust, and accurate method for species-independent detection of the five main carbapenemases directly from positive blood cultures, enabling earlier targeted antimicrobial therapy in bloodstream infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1867449",
+    "date": "2026-11-04",
+    "authors": "Oueslati S, Girlich D, Bernabeu S, Orlandi G, Baumy B, Francius L, Moguet C, Volland H, Chalin A, Naas T.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054224",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777983",
+    "pmid": "43054224",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5494,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1867449"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003708",
+    "title": "Successional dynamics and driving factors of soil multitrophic communities along coal mine reclamation chronosequences in Shanxi, China.",
+    "abstract": "IntroductionThe recovery of multi-trophic soil communities is pivotal to ecological restoration of reclaimed coal mining areas, yet their succession and the driving mechanisms of soil multifunctionality (SMF) across regional gradients remain poorly understood.MethodsWe investigated three reclaimed coal mining areas in Shanxi Province, China-Pingshuo (north), Gujiao (central), and Qinshui (south)-using a 25-year chronosequence of Pinus tabuliformis plantations (n = 75). Through high-throughput sequencing and integrated modeling (LASSO regression, Random Forest, PLS-PM), we characterized multi-trophic communities including bacteria, fungi, protists, and metazoans.ResultsFungal and metazoan α-diversity declined from south to north, whereas bacterial communities showed no clear regional pattern. SMF showed pronounced regional variation, increasing with reclamation age in Pingshuo and Gujiao but declining in Qinshui. LASSO regression revealed regional variation in SMF drivers-from fungal community network degree (north) to bacterial network degree (central) to protist richness (south). PLS-PM suggested a parallel pattern from direct vegetation control to multi-trophic community-mediated regulation.DiscussionRegional context shapes the regulatory strategy of SMF, while reclamation age modulates the rate and direction of recovery, jointly governing the trajectory of ecosystem multifunctionality during coal mine reclamation. These findings provide an empirical framework for region-specific adaptive ecological restoration in reclaimed coal mining areas.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003708",
+    "date": "2026-11-03",
+    "authors": "Li H, Qu L, Zhang H, Li J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047663",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774110",
+    "pmid": "43047663",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5495,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003708"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003189",
+    "title": "Live imaging of largemouth bass virus dissemination in zebrafish.",
+    "abstract": "IntroductionUnderstanding how viruses infect and spread within a living host is an attractive yet formidable goal. However, our understanding of these processes relies primarily on in vitro imaging studies conducted in cell culture models.MethodsHere, we developed a zebrafish model of Largemouth bass virus (LMBV) infection, enabling for the first time real-time tracing of iridovirus spread in vivo.ResultsLMBV infected zebrafish exhibited typical histopathological changes and reduced locomotor activity, culminating in 86.7% mortality. In representative live-imaging time-lapse sequences, LMBV (fluorescent puncta) first appeared in the tail-fin region and then propagated to the eye region. Concurrently, reporter-positive neutrophils and macrophages exhibited directed migration toward sites of viral fluorescence following exposure to fluorescently labeled LMBV. Subsequently, macrophages were observed moving toward regions containing fluorescent puncta, with some fluorescent puncta spatially overlapping with macrophage-associated fluorescence. In addition, fluorescent puncta was detected in the embryo region following viral exposure, and the fluorescence signal increased with exposure duration and viral dose.DiscussionOur findings have enabled direct visualization of LMBV's infection route in vivo, offering a real-time perspective on the viral infection process in teleosts.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003189",
+    "date": "2026-11-03",
+    "authors": "Zhang X, Guan L, Zhang Z, Wang L, Yang M, Wei S, Qin Q, Wang S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047545",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774182",
+    "pmid": "43047545",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5496,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003189"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1970842",
+    "title": "The sex-related differences in gut microbiota characteristics and keystone species identification of lipid metabolism in dyslipidemia.",
+    "abstract": "BackgroundDyslipidemia exhibits pronounced sex-related differences, yet the integrated interactions among gut microbiota, host metabolism, and immune responses underlying these sex-related differences remain poorly understood.MethodsWe investigated sex-related alterations in gut microbiota composition, lipid metabolism, and inflammatory responses by integrating the re-analysis of a clinical cohort and mouse model in dyslipidemia, alongside isolation and identification of a keystone probiotic strain.ResultsHigh-fat diet (HFD) induced comparable hepatic steatosis and inflammation in both sexes. However, male mice exhibited earlier body weight gain and impaired intestinal barrier integrity (downregulated ZO-1/Occludin). Metabolomics analysis revealed distinct sex-related bile acid metabolic signatures, with females showing increased levels of several bile acids and enrichment of ascorbate and aldarate metabolism, while males exhibited reduced primary bile acids together with enrichment of bile acid biosynthesis and secretion pathways. Depletion of L. johnsonii observed in both clinical cohort and HFD mice was correlated with keystone taxa (Lactobacillus) and with lipid, inflammation, and bile acid markers. Moreover, the isolated L. johnsonii DM2420 strain exhibited cholesterol-lowering activity and BSH activity, harbored multiple genes associated with stress adaptation, and its supernatant metabolomics indicated bile acid remodeling in vitro.ConclusionCollectively, male mice exhibited greater susceptibility than females to HFD-induced dyslipidemia, which may be associated with the depletion of the candidate keystone taxon L. johnsonii in males and with related bile acid metabolic reprogramming. The isolated strain of L. johnsonii DM2420 exhibited a multifunctional profile that underscores its probiotic potential. Our findings preliminarily suggest a potential association between gut microbiota, bile acids, and immune responses in dyslipidemia and highlight the potential of keystone species-based precision strategies for sex-informed interventions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1970842",
+    "date": "2026-11-04",
+    "authors": "Xu Y, Jin J, An J, Wei Q, Zafir OC, Bo Z, Luan M, Cao L, Li H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054519",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13779484",
+    "pmid": "43054519",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5497,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1970842"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1984673",
+    "title": "Integrated genomic and transcriptomic analysis reveals the biocontrol and plant growth-promoting mechanisms of <i>Burkholderia gladioli</i> PNB20-1 against peanut southern blight.",
+    "abstract": "IntroductionPeanut southern blight, caused by Sclerotium rolfsii, is a devastating soilborne disease that threatens peanut production worldwide. Members of Burkholderia have attracted attention as biocontrol agents owing to their diverse secondary metabolites and plant growth-promoting (PGP) capacity.MethodsWe isolated B. gladioli PNB20-1 from the disease-healthy junction of peanut plants. Its biocontrol and PGP potential was evaluated by dual-culture, greenhouse pot, and biosafety assays, its genome was sequenced on the Oxford Nanopore platform, and host defense responses were profiled by RNA-Seq.ResultsPNB20-1 exhibited in vitro antagonism against S. rolfsii with a 52.7% inhibition rate and reduced sclerotial biomass by 19.3% after 4 weeks of co-culture. The complete genome of PNB20-1 comprised 8,278,972 bp across three circular replicons, encoding 6,923 CDSs and 21 biosynthetic gene clusters (BGCs). Among these, the ornibactin-type siderophore BGC and phosphate solubilization genes were supported by phenotypic assays. Transcriptomic profiling of PNB20-1-inoculated peanut roots identified 1,552 differentially expressed genes, of which 1,057 were upregulated and 495 downregulated. GO and KEGG enrichment analyses pointed to a coordinated defense response encompassing stilbenoid phytoalexin biosynthesis, cutin-, suberin-, and lignin-mediated apoplastic barrier reinforcement, and salicylic acid (SA)-dominated multi-hormonal signaling. Preliminary biosafety evaluation showed that PNB20-1 is non-hemolytic and lacks key virulence determinants of clinically significant Burkholderia species.DiscussionThese findings suggest that B. gladioli PNB20-1 is a promising biocontrol agent and provide insights into the molecular basis of Burkholderia-mediated disease suppression in peanut.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1984673",
+    "date": "2026-11-04",
+    "authors": "Xu J, Liu Y, Liang M, Chen W, Shen Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054173",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778099",
+    "pmid": "43054173",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5498,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1984673"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1932212",
+    "title": "Dietary betaine supplementation modulates feed intake via the microbiota-gut-brain axis in finishing pigs fed low-energy diets.",
+    "abstract": "Betaine (BET), a key metabolic intermediate, regulates energy metabolism and influences feed intake, yet its mechanism remains unclear. This study investigated whether BET modulates feed intake in finishing pigs via the microbiota-gut-brain axis under varying dietary net energy (NE) levels. Seventy-two pigs (82.63 ± 4.13 kg) were allotted to six treatments in a 2 × 3 factorial arrangement, including two BET levels (0 or 1,500 mg/kg) and three NE levels (2,555, 2,475, or 2,395 kcal/kg). Results showed that, in pigs fed low-NE diets, dietary BET significantly reduced average weekly feed intake (AWFI) during week 6 (p p > 0.05), whereas no such effect occurred in pigs fed normal- or high-NE diets (p > 0.05). The addition of BET to low-NE diets resulted in elevated serum levels of cholecystokinin (CCK) and peptide YY (PYY), as well as a decrease in orexigenic neuropeptides (AgRP) and an increase in anorexigenic neuropeptides (POMC) within the hypothalamus (p G protein-coupled receptor 41 (GPR41) and GPR43 mRNA expression in pigs on low-NE diets (p p Prevotella and an increase in the populations of NK4A214_group and Methanobrevibacter (p < 0.05). Collectively, these findings support the involvement of the microbiota-gut-brain axis in the feed-intake response to BET under low-NE conditions and provide a mechanistic basis for further evaluating BET as a nutritional strategy to improve feed-energy utilization.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1932212",
+    "date": "2026-11-03",
+    "authors": "Liang C, Fu R, Gu Z, Pu J, Zheng P, Yan H, Wu A, Yu B.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047525",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773909",
+    "pmid": "43047525",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5499,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1932212"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1964320",
+    "title": "Scientific preparedness for the future of mycology: mapping knowledge gaps to guide priority setting and emerging research opportunities.",
+    "abstract": "Mycology has gained strategic importance far beyond its traditional disciplinary boundaries, yet research priorities still rely largely on expert consensus rather than on the accumulated structure of scientific knowledge. Whether national research ecosystems can provide objective evidence to guide future agendas remains insufficiently explored. Using Colombian mycology as a demonstrative case, this Perspective examines how scientometric evidence can support strategic planning rather than merely describe productivity. We reconstructed the national research ecosystem through 3,184 primary publications indexed in PubMed, Scopus, and Web of Science (1962-2026), integrating science mapping, segmented regression, concentration analyses, thematic classification, and inferential modeling to characterize growth, organization, thematic structure, collaboration, and factors associated with citation influence. The ecosystem showed sustained expansion, strong institutional concentration, uneven thematic representation, limited activity in several emerging domains, and increasing international collaboration. Adjusted citation models identified higher citation counts among internationally collaborative studies, selected thematic areas, larger author teams, and English-language publications. These associations reflect citation visibility rather than causal effects or broader scientific or societal importance. The findings identify underrepresented domains and organizational patterns that may inform future priority-setting in Colombia, but such domains should be treated as candidates for further evaluation, not confirmed priorities. Bibliometric underrepresentation alone cannot establish scientific, clinical, environmental, or policy relevance, however, this approach links retrospective mapping with prospective agenda development while preserving the distinction between visibility and priority. Scientific preparedness therefore depends not simply on greater productivity, but on the capacity of research ecosystems to convert knowledge structures into informed action.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1964320",
+    "date": "2026-11-03",
+    "authors": "Lozada-Martinez LM, Barceló-Castellanos EM, Barceló-Martinez E, Visconti-Lopez FJ, Lozada-Martinez ID.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047413",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773895",
+    "pmid": "43047413",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5500,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1964320"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1958902",
+    "title": "Mechanistic roles and therapeutic potential of gut microbiota-neuroimmune crosstalk in the development and progression of Alzheimer's disease.",
+    "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by cognitive decline and distinct neuropathological and biological alterations, including amyloid-β (Aβ) deposition, tau pathology, synaptic dysfunction, and neuronal loss. Increasing evidence suggests that dysregulated neuroimmune responses are closely associated with AD progression and may provide an important interface through which the gut microbiota influences brain homeostasis. Gut microbial dysbiosis and alterations in microbial functional output have been reported in patients with AD and mild cognitive impairment, although current human evidence remains predominantly associative. Experimental and animal studies further suggest that microbial structural components, microbiota-derived metabolites, and long-distance communication signals, including bacterial extracellular vesicles and microbial nucleic acids, may modulate intestinal barrier integrity, peripheral immunity, cerebrovascular interfaces, and central glial responses, thereby potentially influencing Aβ clearance, tau pathology, and synaptic function. Conversely, AD-associated alterations in neuroimmune regulation, autonomic signaling, neuroendocrine function, and mucosal immunity may reshape the intestinal ecological niche and further modify microbial composition and function, supporting a bidirectional gut microbiota-neuroimmune regulatory network. In this review, we integrate these interactions within a stage-oriented conceptual framework encompassing disease susceptibility, pathological initiation, amplification, and chronic progression, while emphasizing that these stages represent overlapping biological processes rather than established clinical categories. We also evaluate microbiota-based interventions, including dietary strategies, prebiotics, probiotics, psychobiotics, postbiotics, fecal microbiota transplantation, next-generation probiotics, engineered microorganisms, and metabolite-targeted approaches, with explicit consideration of their distinct evidence bases, translational limitations, and safety concerns. Overall, gut microbiota-neuroimmune crosstalk provides an integrative framework for understanding systemic contributions to AD pathophysiology, but establishing causal relevance in humans will require longitudinal studies, mechanistic validation, and population-stratified clinical trials.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1958902",
+    "date": "2026-11-03",
+    "authors": "Fang X, Xi O, Yang R, Tang S, Wu J, Dong X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43048367",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13777247",
+    "pmid": "43048367",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5501,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1958902"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1985450",
+    "title": "Potassium depletion links to microbial richness loss and functional enrichment in <i>Angelica sinensis</i> rhizosphere under agrivoltaic systems.",
+    "abstract": "Background and aimsIn this study, we aimed to investigate the effects of photovoltaic panel shading on rhizosphere microbial communities of plants with distinct light requirements.MethodsCitrus limon, Rhodomyrtus tomentosa, and Angelica sinensis were cultivated outside, between, and beneath photovoltaic panels, followed by amplicon sequencing and analyses of soil physicochemical properties and enzyme activity.ResultsThe A. sinensis rhizosphere showed higher bacterial Chao1 index and lower fungal Chao1 index than those of C. limon and R. tomentosa, with enrichment for Lentilactobacillus. Available potassium (AK) was the strongest environmental factor driving variation in microbial community structure. AK contents were significantly lower in the A. sinensis rhizosphere (62.13 mg kg-1) than in C. limon (284.59 mg kg-1) and R. tomentosa (161.66 mg kg-1) rhizospheres and exhibited significant negative correlations with Lentilactobacillus, Humicola, and Plectosphaerella. Functional prediction revealed reduced chemoheterotrophic functions and increased pathogen-associated functions in the A. sinensis rhizosphere. Fungal functional guild analysis indicated enrichment of endophyte-plant pathogen-associated groups and endomycorrhizal fungi. Responses to shading were stronger for fungal than for bacterial communities and varied among plant species. Photovoltaic shading reduced soil pH, nitrate, and AK contents, while increasing acid phosphatase activity, ammonium nitrogen contents, and soil moisture.ConclusionOur findings highlight the strong associations of plant species and AK depletion with microbial restructuring under photovoltaic conditions, and the indirect linkage of photovoltaic panel positioning to microbial communities via alterations in soil moisture and pH conditions. These findings provide scientific guidance for crop selection and soil management strategies in agrivoltaic systems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1985450",
+    "date": "2026-11-02",
+    "authors": "Huang X, Qin L, Lyu Z, Jiang D, Tuo R, Cheng K.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041495",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771225",
+    "pmid": "43041495",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5502,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1985450"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981105",
+    "title": "Genomic epidemiology of dual carbapenemase-producing <i>Klebsiella pneumoniae</i> and identification of an ST23-KL1 <i>bla</i> <sub>KPC-2</sub>/<i>bla</i> <sub>IMP-4</sub> co-producing isolate in a Chinese tertiary hospital.",
+    "abstract": "The convergence of hypervirulence and multidrug resistance in K. pneumoniae poses a serious and emerging threat to global health. Here, we conducted genomic characterization of 40 dual carbapenemase-producing K. pneumoniae (DC-KP) isolates collected from a Chinese tertiary hospital. Whole-genome sequencing revealed that bla KPC-2/bla NDM-5 was the predominant carbapenemase combination, and most isolates belonged to the ST11 lineage. Low MICs of ATM + AVI and ATM + CZA were observed for 38 of the 40 DC-KP isolates, indicating substantial in vitro activity against most isolates in this cohort. Notably, we identified an ST23-KL1 K. pneumoniae isolate co-harboring bla KPC-2 and bla IMP-4 and carrying multiple hypervirulence-associated determinants. To our knowledge, this is the first report of an ST23-KL1 isolate with this combination of carbapenemase genes. RM/Anti-RM-associated gene counts differed among isolates with different carbapenemase profiles, warranting further investigation. These findings provide genomic insights into the coexistence of carbapenem resistance and hypervirulence-associated traits in K. pneumoniae.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981105",
+    "date": "2026-11-02",
+    "authors": "Li H, Qi S, Ma J, Liu C, Meng H, Li F, Ma X, Wang W, Sun S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041490",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771082",
+    "pmid": "43041490",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5503,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981105"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1939489",
+    "title": "Nicotinamide mononucleotide reduces metabolic-syndrome-associated lens stiffening and gut microbiota-metabolic-ocular changes in mice.",
+    "abstract": "IntroductionLens stiffening contributes to impaired accommodation and age-related optical dysfunction, but whether metabolic syndrome (MetS) accelerates this biomechanical change in association with microbiota-linked metabolic disturbances remains unclear. This study evaluated whether nicotinamide mononucleotide (NMN) reduces lens stiffening in mice with diet-induced metabolic syndrome and whether changes in gut microbial metabolites, systemic inflammatory markers, and ocular biochemical injury accompany this response.MethodsMale and female C57BL/6J mice were fed a high-fat/high-sucrose regimen and assigned to vehicle, NMN dose, antibiotic-depletion, NMN plus antibiotic-depletion, and fecal microbiota transfer arms. A total of 96 mice were randomized, and 94 mice contributed valid week-16 lens stiffness measurements. The primary endpoint was lens apparent Young's modulus. Secondary endpoints included Homeostatic Model Assessment of Insulin Resistance (HOMA-IR), serum triglyceride, fecal microbiota diversity, fecal short-chain fatty acids, serum lipopolysaccharide (LPS) and trimethylamine N-oxide (TMAO), lens nicotinamide adenine dinucleotide (NAD+), oxidative and glycation-related injury, and molecular fibrosis-associated lens markers.ResultsCompared with controls, metabolic-syndrome mice showed higher HOMA-IR, serum triglyceride, serum LPS, serum TMAO, lens malondialdehyde (MDA), lens advanced glycation end-products (AGEs), and lens apparent Young's modulus, with lower fecal butyrate and lens NAD+. Lens apparent Young's modulus increased from 7.4 ± 1.3 kPa in controls to 17.9 ± 2.1 kPa in metabolic-syndrome mice. NMN reduced lens stiffness to 14.8 ± 2.0 kPa at 150 mg/kg/day and 11.9 ± 2.4 kPa at 300 mg/kg/day. Fecal butyrate increased from 8.1 ± 1.9 μmol/g in metabolic-syndrome mice to 12.0 ± 2.4 μmol/g and 13.7 ± 2.8 μmol/g in the two NMN groups, while lens NAD+ increased from 1.50 ± 0.28 to 1.96 ± 0.31 pmol/mg and 2.34 ± 0.35 pmol/mg, respectively. Antibiotic depletion weakened but did not abolish the high-dose NMN ocular response, and fecal transfer from NMN-treated donors partially shifted microbial metabolite and lens stiffness endpoints toward the direct NMN-treatment profile.DiscussionThese findings support an NMN-associated reduction in metabolic-syndrome-related lens stiffening accompanied by coordinated systemic metabolic, microbial-metabolite, and ocular biochemical changes; the microbiota-related component appeared contributory rather than sufficient to explain the ocular response.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1939489",
+    "date": "2026-11-02",
+    "authors": "Feng Q, Song W, Wei L, Liu Q.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041458",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771116",
+    "pmid": "43041458",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5504,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1939489"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1891476",
+    "title": "Multi-omics reveals the response and adaptation of <i>Acidithiobacillus ferrooxidans</i> BY-3 under arsenic stress.",
+    "abstract": "Acidithiobacillus ferrooxidans (A. ferrooxidans) exhibits strong arsenic resistance and plays a pivotal role in biometallurgy and sulfur cycling in ecosystems. In this study, integrated transcriptomic, proteomic, and metabolomic analyses were employed to elucidate the molecular response mechanisms of Acidithiobacillus ferrooxidans BY-3 (At. f BY-3) under arsenic stress. The study also evaluated its capacity for heavy metal bioleaching and provided new insights into bioremediation applications. Transcriptomic profiling revealed that the number of differentially expressed genes increased in an arsenic dose-dependent manner. Under arsenic stress, At. f BY-3 displayed global downregulation of genes involved in secondary metabolism and chemotaxis, thereby reducing unnecessary energy expenditure and reallocating metabolic resources toward arsenic resistance. Proteomic analysis identified 337 significantly differentially abundant proteins, which were primarily enriched in c-di-GMP signal transduction, sulfur cycling, redox homeostasis, and transmembrane transport. Metabolomic analysis detected 53 differential metabolites that were mainly associated with ABC transport systems, sulfur metabolism, and stress signaling pathways. Multi-omics integration demonstrated that At. f BY-3 maintained energy homeostasis through coordinated carbon and sulfur metabolism, enhanced arsenic efflux via activation of ABC transporters, and optimized membrane structure and signaling systems for improved stress perception. Sulfur cycling emerged as the central adaptive strategy for arsenic resistance. Furthermore, bioleaching assays confirmed the robust arsenic bioleaching capability of At. f BY-3, which was further enhanced following domestication. Overall, this work clarifies the molecular mechanisms underlying arsenic resistance in A. ferrooxidans, providing a theoretical foundation for optimizing biohydrometallurgy processes and heavy metal bioremediation strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1891476",
+    "date": "2026-11-02",
+    "authors": "Gao Q, Wang W, Xu L, Yang L, Wang J, Xu G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041296",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771057",
+    "pmid": "43041296",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5505,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1891476"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1970397",
+    "title": "Site-specific modulation of gut microbiota and fermentation patterns in lambs fed whole cottonseed.",
+    "abstract": "BackgroundWhole cottonseed (WCS) is widely used in ruminant diets, but its impact on the spatial distribution of gastrointestinal microbiota and fermentation along the digestive tract remains unclear.MethodsTwenty-four male lambs (Mongolian × Small-tailed Han sheep crossbred), aged 3-4 months and weighing ~30 kg, were randomly assigned to three treatment groups: control (CT, no cottonseed), 7.5% cottonseed (WCS7.5), and 15% cottonseed (WCS15). The experiment followed a completely randomized design with a 14-day adaptation period and a 60-day experimental period.ResultsResults showed that average daily gain and final body weights increased linearly with rising WCS inclusion (P ConclusionOverall, WCS supplementation resulted in site-specific alterations in gastrointestinal microbiota and fermentation characteristics, accompanied by changes in nutrient utilization and metabolic indicators. These findings suggest that the effects of WCS depend on both inclusion level and gastrointestinal location, emphasizing the importance of spatial microbial responses when evaluating dietary strategies in lambs.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1970397",
+    "date": "2026-11-03",
+    "authors": "Zheng Y, Harmon DL, Guo T, An J, Song B, Wang Z, Wang W, Qi J, Wang Y, Jia Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047845",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774374",
+    "pmid": "43047845",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5506,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1970397"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.3389/fmicb.2026.2022716",
+    "title": "Editorial: Salt-stress-relieving and growth-promoting microbial diversity and its interaction mechanism with plant rhizosphere.",
+    "abstract": "",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022716",
+    "date": "2026-11-03",
+    "authors": "Shi Y, Zahir ZA, Wang X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047720",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774310",
+    "pmid": "43047720",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13774310/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5507,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022716"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1995477",
+    "title": "Vegetation type-associated variations in soil enzyme stoichiometry, bacterial composition and functional potential in an arid mining ecosystem of Xinjiang, China.",
+    "abstract": "IntroductionVegetation types are associated with different soil microbial and biochemical characteristics in naturally recovering arid mining areas; however, variations in soil enzyme stoichiometry, bacterial community composition, and functional potential among vegetation types remain inadequately understood. Clarifying these differences is important for understanding vegetation-soil relationships in mining subsidence areas.MethodsWe evaluated five vegetation types influenced soil microbial biomass, extracellular enzyme activities, and key stoichiometric indices. High-throughput sequencing was employed to characterize bacterial community structures and functional traits, thereby elucidating the relationships between soil physicochemical properties and microbial processes.ResultsOur results revealed clear vegetation-dependent differences in microbial biomass and enzyme activities. Microbial biomass carbon was greatest under Caragana microphylla, whereas microbial biomass nitrogen peaked under Anabasis salsa. Carbon-acquiring enzymes, nitrogen-acquiring enzymes, and the phosphorus-mineralizing enzyme generally showed their highest activities under Caroxylon passerinum. These patterns indicated that soil microorganisms across vegetation types were co-limited by carbon and phosphorus. The 10 dominant bacterial phyla collectively accounted for more than 90% of the bacterial community, with Proteobacteria, Gemmatimonadota, Actinobacteria, Acidobacteria, and Chloroflexi among the major groups. Proteobacteria showed relatively high abundance in A. alatavicum, whereas Acidobacteria were relatively more abundant in C. passerinum and A. salsa. Redundancy analysis (RDA) accounted for 55.63% (RDA1) and 25.05% (RDA2) of the variance in community composition, identifying soil organic carbon (SOC) and total nitrogen (TN) as primary environmental drivers. Microbial biomass, phosphorus availability, and soil texture were key determinants of carbon and phosphorus limitation, with biological factors (e.g., Actinobacteria) and physical attributes exerting dominant influences.DiscussionOverall, five vegetation types were associated with distinct patterns of soil enzyme stoichiometry, bacterial diversity, and predicted metabolic functions, providing a comparative basis for vegetation selection and management in naturally recovering arid mining areas.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995477",
+    "date": "2026-11-03",
+    "authors": "Xiao L, Bi Y, Zhang J, Li J, Liu D, Zhang Y, Liu J, Wang D, Bai X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047509",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774299",
+    "pmid": "43047509",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5508,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995477"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1953200",
+    "title": "Promise and pitfalls of acetogenic <i>Clostridium</i> species for hydrogen and carbon dioxide-driven gas fermentation.",
+    "abstract": "Gas fermentation using anaerobic acetogenic bacteria represents a promising carbon capture and utilization strategy for converting C1 gases into valuable bioproducts. Among acetogens, Clostridium species have attracted significant attention due to their ability to produce native C2-C6 acids and alcohols through their versatile metabolism. While industrial applications have primarily focused on CO- and syngas-based fermentation, a large fraction of anthropogenic emissions originates from industrial sectors generating CO2-rich gas streams with limited or negligible CO content. CO2- fermentation, powered by renewable H2, offers a potential route for the valorization of these emissions and the development of carbon-negative bioprocesses. However, research on CO2/H2-driven gas fermentation by Clostridial acetogens remains limited compared with CO- and syngas-based systems, and a comprehensive overview of their potential is still lacking. This mini-review summarizes the current state of research, highlighting the best laboratory-scale performances achieved for native product formation and discussing the key metabolic constraints affecting growth and productivity. Furthermore, it provides a framework for selecting suitable host species and operating conditions tailored to specific target molecules, while exploring recent advances in strain development and process optimization that may support the future scale-up of CO2/H2-driven gas fermentation and its application in sustainable biomanufacturing.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1953200",
+    "date": "2026-11-02",
+    "authors": "Raspone R, Antonicelli G, Pirri FC, Agostino V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042076",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13772034",
+    "pmid": "43042076",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5509,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1953200"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1943935",
+    "title": "Interactions between key bacterial microbiota and soil properties in healthy soils suppress tobacco bacterial wilt.",
+    "abstract": "Infections with Ralstonia solanacearum have caused considerable agricultural and economic losses. Complex interactions among pathogens, the soil microbiome and soil properties determine health status; however, their interactions have not been explored thoroughly. Here, we collected soils from local naturally healthy and diseased tobacco fields, used Illumina amplicon sequencing to analyze the soil microbial community, determined the physicochemical properties of the soils, and explored the disease-suppressive mechanism of the healthy soil. We found that the microbial structure significantly differed and that the microbial network was more complex in healthy soils than in diseased soils. The key indicator species of the microbial community are also different; those of healthy soil included Sphingomonas and Pseudomonas, which are potentially beneficial bacteria. We further isolated culturable bacterial strains from healthy soil and obtained two indicator strains, Pseudomonas sp. strain R3 and Sphingomonas sp. strain S75. With respect to the soil physicochemical properties, hydrolysable nitrogen was closely related to the microbial community, positively correlated with the indicators of healthy soils and negatively correlated with Ralstonia solanacearum. We further investigated the inhibitory effects of healthy soil indicator species and hydrolysable nitrogen on tobacco bacterial wilt in laboratory and pot experiments, and the results revealed that the greenhouse experiment demonstrated that higher nitrate nitrogen availability enhanced the disease suppression provided by the inoculated indicator strains. We demonstrated that healthy soils presented relatively low pathogen abundance and had more beneficial bacterial indicator species. Hydrolysable nitrogen was the soil property most strongly associated with bacterial community composition and pathogen abundance. In greenhouse experiments, increased nitrate nitrogen enhanced the disease-suppressive effects of the beneficial indicator strains. However, the direct effect of hydrolysable nitrogen on microbial interactions requires further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1943935",
+    "date": "2026-11-02",
+    "authors": "Zheng H, Yin J, Yang Y, Yang Y, Wang G, Zhou X, Yan M, Guo S, Li R.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041297",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771047",
+    "pmid": "43041297",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5510,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1943935"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1941596",
+    "title": "Characterization of skin, cloacal, and respiratory-associated microbiota in Mediterranean loggerhead and Green Sea turtle populations.",
+    "abstract": "Animals and their associated microbiota form integrated ecological units that play key roles in host physiology and fitness. Sea turtles provide a valuable model for investigating host-microbiome interactions under both rehabilitation and managed conservation conditions. This study characterized and compared the microbiota of the upper respiratory tract, cloaca, and skin of loggerhead sea turtles undergoing rehabilitation at the Israeli Sea Turtle Rescue Center in Mikhmoret, Israel, and the Stazione Zoologica Anton Dohrn in Naples, Italy, representing populations from the Eastern Mediterranean Sea (EMS) and Western Mediterranean Sea (WMS), respectively. In addition, we characterized the microbiota of respiratory droplets, skin, and cloaca in captive-bred green sea turtles from the EMS. Microbial composition differed significantly among turtle groups (p = 0.001), between turtles and their surrounding water (p = 0.001 for loggerheads; p = 0.01 for green turtles), and across anatomical sites within and between species (p = 0.001). Gammaproteobacteria, Bacteroidia, and Alphaproteobacteria dominated across populations, but community structure varied according to anatomical niche, host species, and rehabilitation location. Cloacal communities exhibited lower compositional variation among samples, whereas skin and respiratory-associated communities displayed greater niche-specific variation, suggesting that external and respiratory interfaces may be more responsive to host and environmental context. This study provides the first direct comparison of microbial communities between loggerhead turtles from the EMS and WMS during their rehabilitation process and offers new insight into the microbiota of a captive-bred green turtle population involved in regional conservation efforts. Overall, the findings indicate clear body-site specificity in sea turtle microbiomes, with distinct microbial profiles across the sampled anatomical sites. Additional differences associated with host species and sex provide further insights into the factors underlying variation in sea turtle-associated microbiota within the sampled turtle groups. These patterns highlight the potential value of site-specific microbial profiles for informing studies of host-associated and environmental conditions in rehabilitation and conservation settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1941596",
+    "date": "2026-11-02",
+    "authors": "Bachmann VM, Hochscheid S, Affuso A, Pace A, Lalzar M, Shemesh E, Levy Y, Kan G, Rybak O, Tchernov D, Morick D, Meron D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042289",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13772764",
+    "pmid": "43042289",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5511,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1941596"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1981584",
+    "title": "Acellular pertussis vaccines in diverse populations: a review of effectiveness, immunogenicity, and safety.",
+    "abstract": "Pertussis remains an important vaccine-preventable respiratory disease, particularly in young infants. Because of their lower reactogenicity, acellular pertussis vaccines have replaced whole-cell vaccines in many countries and are widely used for infant primary immunization, booster vaccination in children, adolescents and adults, and maternal immunization. However, pertussis resurgence, waning immunity, antigen-deficient circulating strains and limited effects on nasopharyngeal colonization have renewed interest in antigen composition, immune mechanisms and clinical protection. This narrative review synthesizes evidence on acellular pertussis vaccines across different populations, focusing on: clinical protection and waning after infant and childhood vaccination; immunogenicity and safety of adolescent and adult boosters; maternal vaccination and its effects on early infant protection and subsequent immune responses; and product-specific evidence on combination vaccination and coadministration. Rather than attempting an exhaustive comparison of all products and studies, this review highlights representative clinical evidence and distinguish clinical outcomes from immunogenicity and safety endpoints. Current data indicate that pertussis toxin-containing acellular vaccines induce clear antibody responses, and multicomponent formulations broaden antigenic coverage. Three-component or higher acellular vaccines have shown efficacy of approximately 84-85% against typical childhood pertussis, but protection after DTaP wanes over time. DTaP and Tdap are generally well tolerated; most adverse events are mild-to-moderate local or transient systemic reactions. Maternal Tdap improves early infant antibodies but may blunt some subsequent infant responses. Future research should define correlates of protection, evaluate antigen variation, and strengthen evidence on mucosal immunity, coadministration, real-world effectiveness and long-term safety.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981584",
+    "date": "2026-10-30",
+    "authors": "Wang Y, Li S, Zou K, Xuan B, Zhao M, Yuan L, Geng X.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032174",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13760834",
+    "pmid": "43032174",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5515,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981584"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1990693",
+    "title": "Phage cocktail-loaded hydrogel coating prevents the biofilm formation of MDR <i>Acinetobacter baumannii</i> on indwelling medical devices.",
+    "abstract": "IntroductionIndwelling catheters and implantable medical devices are vital in clinical care, but are often complicated by device-associated infections, especially caused by Acinetobacter baumannii. This pathogen readily colonizes device surfaces and forms biofilms, limiting the efficacy of current preventive strategies such as antimicrobial coatings and surface modifications.MethodsTo address this, we developed a sodium alginate and polyvinyl alcohol-based hydrogel loaded with a bacteriophage cocktail against MDR Acinetobacter baumannii. Physicochemical characterisation of the hydrogel was tested, and the gel was coated onto the medical devices, including urinary catheter and Endotracheal tube.Results & discussionThe system exhibited good biostability of the encapsulated phages and its sustained release behaviour, supporting the biomedical potential. The in vitro antibacterial assay demonstrated a clear zone of bacterial inhibition on the tested agar plates, and the antibiofilm assay showed a 4-5 log reduction in bacterial count in the Foley's urinary catheter and a 4-7 log reduction on endotracheal tube surfaces at their respective physiological pH. In summary, the developed SA-PVA bacteriophage cocktail-loaded hydrogel exhibited strong antibacterial and antibiofilm efficacy along with sustained phage release, highlighting its potential as a translational strategy for preventing MDR A. baumannii-associated device-related infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1990693",
+    "date": "2026-10-30",
+    "authors": "Rai NK, Suchithra KV, Mohan Raj JR, Patil P, Mohana Kumar B, Shetty VA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032820",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13766307",
+    "pmid": "43032820",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5516,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1990693"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1974213",
+    "title": "The role of <i>Akkermansia muciniphila</i> in human disease: a friend or a foe?",
+    "abstract": "Akkermansia muciniphila (A. muciniphila) was isolated and identified about two decades ago. It has drawn great attention due to its close association with diseases, such as obesity, diabetes, inflammatory bowel disease (IBD), liver steatosis, asthma and cardiovascular diseases. Research on the biological functions of A. muciniphila in human diseases has made it a potential probiotic with several therapeutic properties: it helps maintain gut barrier function, reduce brain atrophy, release inflammatory responses, and improve bone health. Its abundance and activity, however, are shaped by a complex interplay of environmental and host factors, including diet, medication, oxygen, bile acids, and microbial interactions. Here we review the genotypic diversity of A. muciniphila and its involvement in oral, atopic, respiratory, intestinal, metabolic, cardiovascular, rheumatic, skeletal, and neurological diseases, with particular attention to its bioactive components-such as the outer membrane protein Amuc_1100, extracellular vesicles, and the GLP-1-inducing protein P9-and the mechanisms through which they act. We also weigh the evidence that, in certain host contexts or in the presence of specific pathogens, A. muciniphila may aggravate rather than alleviate disease. A clearer, strain-level understanding of these context-dependent effects will be essential if A. muciniphila is to move from a promising commensal to a safe and effective therapy. The isolation, identification of A. muciniphila strains with beneficial effects and the large-scale industrial production challenges the translational applications.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974213",
+    "date": "2026-10-30",
+    "authors": "Huang C, Zhang Y, Xie H, Shi G.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43031890",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13760197",
+    "pmid": "43031890",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5517,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974213"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1945012",
+    "title": "Probiotic modulation of gut microbiota in preterm infants: a narrative review of clinical evidence, mechanisms, and translational gaps.",
+    "abstract": "Preterm infants are at a heightened risk for gut dysbiosis, a condition characterized by reduced microbial diversity, delayed colonization by beneficial commensals such as Bifidobacterium, and overgrowth of opportunistic pathogens. This disrupted microbial ecosystem is intricately linked to the pathogenesis of life-threatening conditions, including necrotizing enterocolitis (NEC), late-onset sepsis (LOS), and feeding intolerance, and is also implicated in long-term neurodevelopmental and respiratory outcomes. Probiotic supplementation has emerged as a prominent strategy to shift the microbiota toward a more eubiotic-like composition and mitigate these risks. This narrative review synthesizes evidence from a wide range of randomized controlled trials, observational studies, systematic reviews, and meta-analyses to evaluate the clinical efficacy and microbiological impact of probiotics in preterm populations. The evidence indicates that probiotic interventions, particularly specific multi-strain formulations containing well-defined Lactobacillus and Bifidobacterium strains, are associated with significant reductions in the incidence of severe NEC (risk ratio 0.38-0.57) and all-cause mortality (risk ratio 0.69). However, their effect on preventing LOS and reducing colonization by multidrug-resistant organisms is less consistent. Probiotics consistently enhance the intestinal abundance of beneficial bacteria, modulate metabolic profiles, and reduce markers of intestinal inflammation. However, effects are strain-specific and cannot be extrapolated across products; future trials should report full strain identity, dose, viability, and product composition. Emerging evidence also suggests a potential role for probiotics in influencing immune cell development and the gut-brain axis, with implications for neurodevelopment and seizure prevention, though these findings are preliminary. This review also addresses critical challenges, including the considerable heterogeneity in study designs, probiotic strains, and clinical protocols, safety concerns in extremely low-birth-weight infants, and the methodological issues related to product quality and taxonomic identification. We conclude that multi-strain probiotics reduce severe NEC and all-cause mortality, but evidence for LOS is inconsistent and neurodevelopmental benefit remains unproven. Routine universal use is therefore not justified; translation requires product-specific trials and regulatory-grade quality control.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1945012",
+    "date": "2026-10-29",
+    "authors": "Xie D, Yuan H, Zhang D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022580",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13755862",
+    "pmid": "43022580",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiological",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5519,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1945012"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1924475",
+    "title": "Antiviral mechanism of glycyrrhizic acid against BVDV: suppression of viral replication and immune regulation.",
+    "abstract": "IntroductionBovine viral diarrhea virus (BVDV), a globally prevalent pathogen in cattle, causes severe economic losses through acute diarrhea, immunosuppression, and reproductive failure, with mortality rates reaching 20%-30% in persistently infected herds. This study investigated glycyrrhizic acid (GA), a bioactive triterpenoid glycoside derived from licorice root with known anti-inflammatory and broad-spectrum antiviral properties, as a potential inhibitor of BVDV replication.MethodsUsing in vitro (MDBK cells) and in vivo (BALB/c mice) models, we evaluated the antiviral and immunomodulatory effects of GA. Cells were treated with 10 μM GA, and mice received 20 mg/kg/day GA. Viral replication, cytokine expression, hepatic histopathology, and gut microbiota were assessed.ResultsGA treatment significantly reduced BVDV replication, decreasing 5'UTR and NS5B mRNA expression by >80% (P P DiscussionThese findings establish GA's dual antiviral mechanism-direct suppression of viral RNA synthesis and immunomodulation-positioning this natural compound as a promising therapeutic candidate against BVDV infection in livestock.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1924475",
+    "date": "2026-10-29",
+    "authors": "Fang Y, Yu Y, Yu Z, Wang J, Zhao Z, Guo Y, Zhao Y, Cai D, Yang Y, Zhou P.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021930",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755191",
+    "pmid": "43021930",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5522,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1924475"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1997337",
+    "title": "Genetic, biochemical, and structural characterization of a novel KLUS subgroup of CTX-M-type extended-spectrum β-lactamases reveals an evolutionarily distinct lineage with unique functional properties.",
+    "abstract": "Extended-spectrum β-lactamases (ESBLs), particularly the CTX-M family, have progressively undermined the clinical utility of β-lactam antibiotics. Herein, we identified and characterized a novel CTX-M subgroup designated KLUS, and investigated its taxonomic position and functional properties. Phylogenetic analysis combined with genetic distance calculations supported KLUS as a distinct lineage, with inter-subgroup distances significantly exceeding intra-subgroup distances and distinct clustering (bootstrap support >95%), consistent with the previously established family-wide CTX-M classification. Recombinant plasmids harboring each of the four bla KLUS alleles were constructed in E. coli BL21 (DE3), with optimal expression achieved using 1.0 mM IPTG at 30 °C for 5 h. Minimum inhibitory concentration (MIC) determinations revealed that KLUS-1 through KLUS-3 conferred high-level resistance to ampicillin and ceftriaxone, moderate resistance to cefotaxime, and minimal resistance to ceftazidime (MIC < 0.125 μg/mL). KLUS-4 exhibited enhanced ceftazidime resistance (MIC = 8 μg/mL) and a reduced inhibitor response at the phenotypic level (a 16-fold reduction of the cefotaxime MIC with clavulanic acid, in contrast to KLUS-1, where clavulanic acid reduced the MIC to <0.015 μg/mL). β-lactamase inhibitors reduced cefotaxime MICs far exceeding 16-fold in KLUS-1 through KLUS-3, consistent with ESBL phenotypes. Steady-state kinetic analyses demonstrated subtype-dependent catalytic efficiencies that were highest for ampicillin and penicillin G in KLUS-2/3/4 and for ceftriaxone in KLUS-1, broadly consistent with MIC results. The substantially lower catalytic efficiency for ceftazidime may explain its reduced resistance phenotype. Structural modeling revealed that KLUS enzymes comprise 11 α-helices and 5 β-sheets, with a conserved catalytic cavity and SDN loop. Twenty-three unique amino acid substitutions distinguish KLUS from CTX-M-2. V77I (pre-protein positions 106) is located proximal to the Ω-loop region, and any functional contribution of this conservative substitution remains speculative. These findings expand the known diversity of CTX-M β-lactamases; the clinical significance of KLUS requires further investigation in clinical isolates.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1997337",
+    "date": "2026-10-30",
+    "authors": "Huang Z, Li J, Liu X, Zeng L, Zheng Z, Yu H, Wang D, Yu K, Chen J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43031947",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13759820",
+    "pmid": "43031947",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5523,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1997337"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003316",
+    "title": "Prebiotic, probiotic, and chlorophyllin interventions differentially attenuate melphalan-induced intestinal injury and modulate gut metabolite profiles.",
+    "abstract": "IntroductionMelphalan treatment can cause substantial gastrointestinal toxicity, yet the relationship between chemotherapy-induced epithelial injury, intestinal barrier dysfunction, and alterations in the gut metabolic environment remains incompletely understood. Here, we investigated whether nutritionally and mechanistically distinct interventions could attenuate melphalan-induced intestinal injury and associated metabolic perturbations.MethodsC57BL/6 mice were allocated to vehicle control, melphalan alone, melphalan plus fructo-oligosaccharides (FOS), melphalan plus a commercial probiotic preparation containing Lacticaseibacillus paracasei Shirota, or melphalan plus chlorophyllin (n =  per group). Interventions were administered orally for 3 days before and 3 days after a single oral dose of melphalan (10 mg/kg). Intestinal toxicity was characterized through physiological outcomes, circulating markers of epithelial injury and barrier dysfunction, intestinal protein expression, and targeted LC-MS/MS profiling of short-chain fatty acids, bile acids, and indole-derived metabolites.ResultsMelphalan induced body-weight loss and shortening of the small intestine, accompanied by reduced plasma citrulline and increased circulating lipopolysaccharide and occludin, consistent with enterocyte loss and impaired intestinal barrier integrity. These alterations coincided with broad reductions across multiple metabolite classes, indicating substantial disruption of the intestinal metabolic environment. FOS, the commercial probiotic preparation, and chlorophyllin attenuated body-weight loss and restored small-intestinal length and plasma-marker levels toward vehicle-control values. FOS and the probiotic preparation significantly increased selected SCFAs and bile acids, whereas the probiotic preparation and chlorophyllin significantly increased selected tryptophan-derived metabolites. Chlorophyllin also significantly increased taurocholate relative to melphalan alone.DiscussionThese findings support further investigation of gut-directed nutritional interventions as strategies to mitigate chemotherapy-associated intestinal injury, with the exploratory metabolite findings requiring confirmation in larger studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003316",
+    "date": "2026-10-29",
+    "authors": "Redhu AK, Puia S, Chavan N, Ali R, Das A, Kodolikar K, Das G, Kadam S, Pal K, Gota V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022611",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755934",
+    "pmid": "43022611",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5524,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003316"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1942804",
+    "title": "<i>Poria cocos</i> polysaccharide enhances the persistence and anti-colitic efficacy of three-strain probiotic preparation in DSS-induced colitis in mice.",
+    "abstract": "IntroductionProbiotic supplementation is limited within the gut. This study aimed to screen potential prebiotic candidates that promotes the gastrointestinal persistence of probiotics from plant polysaccharides, and evaluate its potentiation on probiotics in inflammatory bowel disease (IBD) treatment.MethodsThe effects of natural polysaccharides on the intestinal survival of Golden Bifid (GB, a three-strain probiotic preparation including Bifidobacterium longum, Lactobacillus bulgaricus, and Streptococcus thermophilus) were investigated through in vitro proliferation assay, stress resistance analysis, and fecal abundance determination in mice. The anti-colitic effect of GB and prebiotic candidate in IBD were evaluated in dextran sulfate sodium (DSS) -induced colitis in wild-type mice and antibiotic-treated (ABX) mice.ResultsPoria cocos polysaccharide (PcP) significantly promoted the proliferation of B. longum, L. bulgaricus, and S. thermophilus, and improved their tolerance to gastric and intestinal juice, and bile salts. After co-administration with PcP, their abundance in feces was increased, and their decline in fecal abundance after withdrawal was delayed. Importantly, the combined use of PcP significantly enhanced the anti-colitic effect of GB on colitis. Furthermore, in ABX mice, PcP alone failed to alleviate colitis, but still enhanced the anti-colitic effect of GB.DiscussionPcP promotes the intestinal persistence of probiotics, thereby enhancing their intestinal protective effects. This study provides a novel application for improving the anti-colitic efficacy of probiotics by combination with PcP.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1942804",
+    "date": "2026-10-29",
+    "authors": "Li T, Wang Y, Wang C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43023081",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13757770",
+    "pmid": "43023081",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5529,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1942804"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1965730",
+    "title": "Arbuscular mycorrhizal fungal communities in Jiang-flavor baijiu sorghum rhizosphere: environmental correlates and variation among production bases.",
+    "abstract": "Waxy sorghum (Sorghum bicolor var. glutinosum) is the principal raw material for Jiang-flavor baijiu, and its grain characteristics can vary across production environments with contrasting soil and climatic conditions. These environmental differences may also influence rhizosphere microbial communities that contribute to plant nutrient acquisition and crop performance. Among these microorganisms, arbuscular mycorrhizal fungi (AMF) are widespread root symbionts with important roles in nutrient acquisition and soil ecological processes. However, although previous studies of liquor-making sorghum have mainly focused on grain composition and bacterial communities, the spatial variation and environmental associations of rhizosphere AMF across major production areas remain poorly understood. This study investigated rhizosphere AMF communities in three major waxy sorghum production bases in Guizhou, China, using high-throughput 18S rDNA sequencing. Soil properties, grain quality attributes, and climatic data were analyzed via canonical correspondence analysis, LEfSe, and partial least squares path modeling. AMF alpha diversity did not differ significantly among the three production bases, whereas community composition showed clear site-associated differentiation, with Paraglomus representing the predominant classified genus in most samples. CCA indicated that AMF community variation was associated with multivariate edaphic, climatic, and topographic gradients; because several environmental variables were strongly collinear, these relationships were interpreted collectively rather than as independent effects of individual factors. Exploratory PLS-PM further indicated that the largest path associations linked the core AMF community with soil properties and soil properties with grain-quality indicators. Given the observational design with one production base and one weather station sampled per region, these relationships represent site-specific associations rather than evidence of causal environmental or microbial effects or region-wide patterns. Overall, these findings provide a baseline for understanding AMF community variation and soil-microbe-crop relationships at the three sampled Jiang-flavor baijiu sorghum production bases.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1965730",
+    "date": "2026-10-29",
+    "authors": "Xie P, Ren Y, Ye L, Hou S, He Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022071",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13754833",
+    "pmid": "43022071",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18s rdna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5530,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1965730"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1986273",
+    "title": "Natural fire-derived charcoal resembles high-temperature biochar in regulating soil CO<sub>2</sub> emissions from a subtropical plantation soil.",
+    "abstract": "Char is a carbon (C)-rich pyrogenic material generated either during natural fire events (natural charcoal) or through the thermochemical conversion of plant biomass (engineered biochar). However, whether these two types of char have comparable effects on soil CO2 emissions remains unclear. In this study, we conducted a 30-day incubation experiment to compare the effects of charcoal produced from Pinus massoniana bark during broadcast burning and engineered biochars produced from the same feedstock at 300, 500, and 900 °C (B300, B500, and B900) on soil CO2 emissions, physicochemical properties, and bacterial diversity and composition. The addition of B300 significantly increased soil CO2 emissions (p p 2 emissions, whereas Proteobacteria exhibited a positive association. Random forest analysis identified Proteobacteria and Acidobacteriota as potential predictors of cumulative CO2 emissions, although these relationships require further validation. In contrast, natural fire-derived charcoal caused minimal changes in bacterial community composition. Overall, our findings demonstrate that high-temperature biochars (>500 °C) exhibit similar effects on soil CO2 emissions and bacterial community to natural charcoal in subtropical plantation soils, highlighting their potential as functional analogues of fire-derived charcoal.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1986273",
+    "date": "2026-10-29",
+    "authors": "Liu H, Gao Z, Huang M, Man J, Huang Y, Liu X, Wang Y, Hu Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022005",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755320",
+    "pmid": "43022005",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5531,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1986273"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1916499",
+    "title": "Preliminary evaluation of the TB-IGRA VIRCLIA® Monotest chemiluminescent interferon-gamma release assay: a comparative agreement study with QuantiFERON-TB Gold Plus.",
+    "abstract": "ObjectivesWe evaluated the qualitative and quantitative agreement of the novel chemiluminescent TB-IGRA VIRCLIA® Monotest with QuantiFERON®-TB Gold Plus (QFT-Plus) for detecting tuberculosis infection.MethodsIn this prospective comparative study, 226 consecutive samples submitted for routine tuberculosis infection testing were analyzed using the TB-IGRA VIRCLIA® Monotest and the QFT-Plus chemiluminescence immunoassay (CLIA). Agreement between the two tests was assessed by calculating the overall agreement, positive and negative percent agreement (PPA/NPA), Cohen's kappa (κ), Deming regression, and Bland-Altman analysis. An exploratory QFT-Plus-derived borderline range (0.20-0.70 IU/mL) was analyzed separately. Additional quantitative analyses were performed after excluding observations at the QFT-Plus upper quantification limit (10 IU/mL).ResultsOverall qualitative agreement was 92.9% (κ = 0.85; 95% confidence interval (CI), 0.79-0.92), with PPA of 90.1% (95% CI, 83.8-94.1) and NPA of 96.8% (95% CI, 91.1-98.9). Agreement was 94.25% for TB1 (κ = 0.885; 95% CI, 0.824-0.945) and 89.82% for TB2 (κ = 0.796; 95% CI, 0.718-0.875). In the borderline range, agreement decreased to 78.05% for TB1 (κ = 0.529; 95% CI, 0.289-0.769) and 69.05% for TB2 (κ = 0.316; 95% CI, 0.067-0.564), compared to 97.84 and 94.57%, respectively, for values outside this range. Deming regression slopes decreased from 3.085 to 0.811 for TB1 and from 3.146 to 0.926 for TB2 after excluding observations at the QFT-Plus upper quantification limit, with substantially narrower Bland-Altman limits of agreement.ConclusionThe TB-IGRA VIRCLIA® Monotest showed a high overall qualitative agreement with QFT-Plus, particularly outside the borderline range. Agreement decreased near the positivity threshold, particularly for TB2, supporting cautious interpretation and potential repeat or confirmatory testing of borderline results. Quantitative comparisons at high interferon-gamma (IFN-γ) concentrations were substantially influenced by the QFT-Plus upper quantification limit.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1916499",
+    "date": "2026-10-29",
+    "authors": "Serrano JM, Aguilera-Franco M, Gutiérrez-Bautista JF, Cobo F, Olivares Duran MJ, Sampedro-Padilla A, Ruiz F, Gutiérrez Fernández J, Navarro-Mari JM, Rodriguez-Granger J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021993",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755273",
+    "pmid": "43021993",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5532,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1916499"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2011614",
+    "title": "S100A4 facilitates influenza A virus replication by interacting with M2 in human alveolar epithelial cells.",
+    "abstract": "Influenza A virus (IAV) replication depends on host cells and is regulated by numerous host factors. Therefore, investigating and understanding the role of these host factors is a significant topic. In this study, we found the IAV replication was attenuated after host factor S100 calcium-binding protein A4 (S100A4) was knocked down with RNAi or knockout with CRISPR/Cas9 gene-editing technology. Conversely, IAV replication was enhanced upon the overexpression in A549 cells. The interaction between S100A4 and the IAV M2 protein was confirmed by co-immunoprecipitation. Meanwhile, confocal microscopy experiment demonstrated that the viral M2 protein co-localized with endogenous S100A4 in IAV-infected A549 cells. Truncation analysis confirmed that amino acids 45-62 of the M2 protein constitute the main interaction region with S100A4. Further study showed that viral entry was reduced after S100A4 deletion. And the polymerase activity was significantly decreased in S100A4-knockout A549 cells compared to that in wild-type A549 cells. The S100A4 overexpression resulted in the downregulation of IFN-β, while the mRNA levels of the interferon-stimulated genes ISG15 and BST2 were also significantly reduced. Therefore, the host factor S100A4 was a positive modulator of IAV replication and was involved in the viral entry, polymerase activity maintenance and innate immune regulation. Collectively, our findings shed new light on the molecular mechanisms governing IAV infection and suggest a previously underexplored avenue for antiviral therapeutic intervention.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2011614",
+    "date": "2026-10-29",
+    "authors": "Wu L, Tao Y, Li J, Yang R, Song J, Shu J, He Y, Feng H.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43021951",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755223",
+    "pmid": "43021951",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5533,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2011614"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1958119",
+    "title": "Diversified crop rotation reshapes soil nutrients, microbial communities, and functions in sorghum fields.",
+    "abstract": "IntroductionLong-term continuous sorghum cropping degrades soil environments and causes continuous cropping obstacles. This study investigated whether diversified crop rotation can maintain soil health and improve the soil microenvironment for sorghum growth.MethodsUsing continuous sorghum cropping as the control (SSS), three rotation systems were established: sorghum-potato-sorghum (SPS), sorghum-common vetch-sorghum (SVS), and sorghum-green pea shoots-sorghum (SGS). Soil physicochemical properties, microbial community structure and diversity were analyzed using Illumina NovaSeq high-throughput sequencing, and functional traits were predicted using FAPROTAX and FUNGuild. Mantel tests and co-occurrence network analysis were also performed.ResultsAll three rotation treatments improved soil physicochemical properties to varying degrees, with SPS showing the greatest nutrient enhancement. SVS markedly increased bacterial richness and diversity, while SPS significantly enhanced fungal richness and diversity. β-diversity analysis revealed that rotation treatments differed significantly from SSS, with SVS and SGS showing similar bacterial structures and SPS and SVS showing similar fungal structures. Functionally important microbial groups increased in rotation soils, whereas the pathogenic genus Fusarium remained relatively high in SPS. Mantel tests indicated that soil pH, TN, TP, TK, and AK were key factors influencing microbial community structure, with AK showing the strongest correlation. Nitrogen fixation and cellulose degradation were the dominant bacterial functions, while saprotrophic and ectomycorrhizal fungi were enriched in rotation soils. Co-occurrence network analysis showed that the rotation network had higher average degree, network density, modularity, and a larger connected component than the continuous cropping network.DiscussionThese findings indicate that diversified crop rotation effectively elevates soil nutrient levels, reshapes microbial community structure and ecological functions, and supports high-quality and stable sorghum production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1958119",
+    "date": "2026-10-27",
+    "authors": "Chen M, Jiang Y, Shen J, Ren Y, Zhou L, Wang C, Chen G, Shao M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43032376",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13762448",
+    "pmid": "43032376",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5541,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1958119"
+    ]
   }
 ]
