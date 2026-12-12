@@ -398521,5 +398521,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "PanTEon: 転移可能な要素分類器の設計を導くクロスキングダム・フレームワーク",
     "abstract_ja": "要旨トランスポゾン（TE）はゲノム進化の主要な駆動因子であるが、そのアノテーションと分類は依然として一貫性に欠け、種間での再現性に課題がある。断片化したリピート、系統特異的な変異、およびデータベースやツール間での不統一な分類体系の使用が、比較解析を困難にし、TE生物学の進展を妨げている。この課題に対処するため、我々は、調和されたデータベースとオープンでモジュール式のベンチマークプラットフォームを組み合わせた、再現性のあるTE分類のためのクロスキングダム深層学習フレームワーク「PanTEon」を開発した。PanTEonデータベースは、動物、植物、真菌にわたる、自動的にキュレーションされた分類学的に広範なTEリポジトリである。PanTEonプラットフォームは、9種類の機械学習手法にわたって学習、評価、および推論を標準化しており、ユーザー定義のアーキテクチャへの拡張も可能である。我々はこのフレームワークを用いて機械学習ベースのTE分類器をベンチマークした結果、性能がTEスーパーファミリーや主要な真核生物系統間で著しく異なることを見出した（系統・ツール間のF1スコア：0.31–0.95）。アンサンブル手法や門特異的モデルは予測性能を向上させる（F1スコアを最大0.09向上させる）が、種間の汎化は依然として困難な課題である。PanTEonデータベースとプラットフォームは総じて、再現性、拡張性、および拡張性を備えたTE分類の基盤を提供し、将来のAI手法の標準化された評価を可能にするとともに、コミュニティ主導のアノテーション活動を支援する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1943935",
+    "title": "Interactions between key bacterial microbiota and soil properties in healthy soils suppress tobacco bacterial wilt.",
+    "abstract": "Infections with Ralstonia solanacearum have caused considerable agricultural and economic losses. Complex interactions among pathogens, the soil microbiome and soil properties determine health status; however, their interactions have not been explored thoroughly. Here, we collected soils from local naturally healthy and diseased tobacco fields, used Illumina amplicon sequencing to analyze the soil microbial community, determined the physicochemical properties of the soils, and explored the disease-suppressive mechanism of the healthy soil. We found that the microbial structure significantly differed and that the microbial network was more complex in healthy soils than in diseased soils. The key indicator species of the microbial community are also different; those of healthy soil included Sphingomonas and Pseudomonas, which are potentially beneficial bacteria. We further isolated culturable bacterial strains from healthy soil and obtained two indicator strains, Pseudomonas sp. strain R3 and Sphingomonas sp. strain S75. With respect to the soil physicochemical properties, hydrolysable nitrogen was closely related to the microbial community, positively correlated with the indicators of healthy soils and negatively correlated with Ralstonia solanacearum. We further investigated the inhibitory effects of healthy soil indicator species and hydrolysable nitrogen on tobacco bacterial wilt in laboratory and pot experiments, and the results revealed that the greenhouse experiment demonstrated that higher nitrate nitrogen availability enhanced the disease suppression provided by the inoculated indicator strains. We demonstrated that healthy soils presented relatively low pathogen abundance and had more beneficial bacterial indicator species. Hydrolysable nitrogen was the soil property most strongly associated with bacterial community composition and pathogen abundance. In greenhouse experiments, increased nitrate nitrogen enhanced the disease-suppressive effects of the beneficial indicator strains. However, the direct effect of hydrolysable nitrogen on microbial interactions requires further investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1943935",
+    "date": "2026-11-02",
+    "authors": "Zheng H, Yin J, Yang Y, Yang Y, Wang G, Zhou X, Yan M, Guo S, Li R.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43041297",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13771047",
+    "pmid": "43041297",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5510,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1943935"
+    ],
+    "translation": {
+      "title": {
+        "hash": "57862d31a8fbd83d8d08615761a80df15c13eacd1c095998028d38df3593bd13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "aa8e8eedfb0b0029db88e7d777b00d9395cf4abb2489bf266ff14026b324b9cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "健全な土壌における主要な細菌叢と土壌特性の相互作用は、タバコの細菌性萎凋病を抑制する。",
+    "abstract_ja": "Ralstonia solanacearumの感染は、多大な農業的・経済的損失をもたらしてきた。病原体、土壌微生物叢、および土壌特性間の複雑な相互作用が健全性を決定づけるが、それらの相互作用については十分に解明されていない。本研究では、地域の自然状態の健全土壌および病害土壌から土壌を採取し、Illuminaアンプリコンシーケンシングを用いて土壌微生物群集を解析し、土壌の物理化学的特性を決定し、健全土壌の病害抑制機構を探索した。その結果、微生物構造が著しく異なり、健全土壌の微生物ネットワークは病害土壌よりも複雑であることが判明した。微生物群集の主要な指標種も異なっており、健全土壌の指標種には、潜在的に有益な細菌であるSphingomonas属やPseudomonas属が含まれていた。さらに、健全土壌から培養可能な細菌株を単離し、Pseudomonas sp. strain R3およびSphingomonas sp. strain S75の2つの指標株を得た。土壌の物理化学的特性に関しては、加水分解性窒素が微生物群集と密接に関連しており、健全土壌の指標種と正の相関を、Ralstonia solanacearumと負の相関を示した。さらに、室内およびポット実験において、健全土壌の指標種および加水分解性窒素がタバコ細菌萎凋病に及ぼす抑制効果を調査したところ、温室実験により、硝酸態窒素の利用可能性が高いほど、接種した指標株による病害抑制効果が増強されることが明らかになった。健全土壌では病原体の存在量が比較的少なく、有益な細菌指標種がより多く存在することが示された。加水分解性窒素は、細菌群集組成および病原体存在量と最も強く関連する土壌特性であった。温室実験では、硝酸態窒素の増加が有益な指標株の病害抑制効果を増強した。しかし、加水分解性窒素が微生物相互作用に及ぼす直接的な影響については、さらなる調査が必要である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1362",
+    "title": "Conservation of extended sequence and structure in the branchpoint-to-3′ splice site region upstream of neural microexons",
+    "abstract": "AbstractMicroexons are short exons that are highly conserved in vertebrates and are essential for neurodevelopment. Their small size poses a challenge for regulatory protein binding and exon-definition splice site recognition, which typically relies on standard length exons. Here, we determine the sequence and RNA structural features of neural microexons in humans and in the chick developmental model organism. We demonstrate that a subset of neural microexons undergoes dynamic, stage-specific regulation during chick embryonic brain development that correlates with expression of known microexon regulators, SRRM4 and NOVA1. Using experimental RNA structure-probing on a subset of neural microexons, we show that shared RNA secondary structures between orthologous human and chicken microexon precursor mRNAs primarily occur in regions of high sequence conservation. We find that both human and chicken neural microexons have extended functional distance between the branchpoint and the 3′ splice site. Structurally, branchpoint-to-splice site regions are unusually accessible and relatively unpaired compared to other exon classes. Perturbation of the flexible structure in the branchpoint-to-3′ splice site region in select microexons impairs inclusion. Our data suggest that microexon splicing relies on structural accessibility of the branchpoint-to-splice site region, which may influence accessibility for splicing regulators like SRRM4 to bind.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1362",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1362/9229739?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6734,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1362"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7d1116386f045faf63a32905735ca61d390d5865673a7a57890f4c40a79e9791",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e2002f54b6a50785e3538659b760679ee445cfc7221b1f9fecd1db3afa2d4eb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "神経微小エクソン上流の分岐点～3′スプライス部位領域における伸長配列および構造の保存",
+    "abstract_ja": "要旨マイクロエクソンは、脊椎動物において高度に保存されており、神経発達に不可欠な短鎖エクソンである。そのサイズの小ささは、通常、標準長のエクソンに依存する調節タンパク質の結合や、エクソン定義型スプライス部位認識において課題となる。本研究では、ヒトおよびニワトリ発生モデル生物における神経マイクロエクソンの配列およびRNA構造的特徴を明らかにする。我々は、神経マイクロエクソンの一部が、ニワトリ胚の脳発生過程において動的かつ段階特異的な調節を受け、それが既知のマイクロエクソン調節因子であるSRRM4およびNOVA1の発現と相関することを実証する。神経マイクロエクソンの一部を用いた実験的なRNA構造プロービングにより、ヒトとニワトリのオルソログであるマイクロエクソン前駆体mRNA間で共有されるRNA二次構造が、主に配列保存性の高い領域に存在することを示す。また、ヒトおよびニワトリの神経マイクロエクソンの双方において、分岐点から3′スプライス部位までの機能的距離が延長していることを見出した。構造的には、分岐点からスプライス部位までの領域は、他のエクソンクラスと比較して異例なほどアクセスしやすく、相対的に非対合状態にある。特定のマイクロエクソンにおいて、分岐点から3′スプライス部位領域の柔軟な構造を攪乱すると、取り込みが阻害される。我々のデータは、マイクロエクソンのスプライシングが分岐点からスプライス部位領域の構造的アクセシビリティに依存しており、それがSRRM4のようなスプライシング調節因子の結合アクセシビリティに影響を及ぼしている可能性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1941596",
+    "title": "Characterization of skin, cloacal, and respiratory-associated microbiota in Mediterranean loggerhead and Green Sea turtle populations.",
+    "abstract": "Animals and their associated microbiota form integrated ecological units that play key roles in host physiology and fitness. Sea turtles provide a valuable model for investigating host-microbiome interactions under both rehabilitation and managed conservation conditions. This study characterized and compared the microbiota of the upper respiratory tract, cloaca, and skin of loggerhead sea turtles undergoing rehabilitation at the Israeli Sea Turtle Rescue Center in Mikhmoret, Israel, and the Stazione Zoologica Anton Dohrn in Naples, Italy, representing populations from the Eastern Mediterranean Sea (EMS) and Western Mediterranean Sea (WMS), respectively. In addition, we characterized the microbiota of respiratory droplets, skin, and cloaca in captive-bred green sea turtles from the EMS. Microbial composition differed significantly among turtle groups (p = 0.001), between turtles and their surrounding water (p = 0.001 for loggerheads; p = 0.01 for green turtles), and across anatomical sites within and between species (p = 0.001). Gammaproteobacteria, Bacteroidia, and Alphaproteobacteria dominated across populations, but community structure varied according to anatomical niche, host species, and rehabilitation location. Cloacal communities exhibited lower compositional variation among samples, whereas skin and respiratory-associated communities displayed greater niche-specific variation, suggesting that external and respiratory interfaces may be more responsive to host and environmental context. This study provides the first direct comparison of microbial communities between loggerhead turtles from the EMS and WMS during their rehabilitation process and offers new insight into the microbiota of a captive-bred green turtle population involved in regional conservation efforts. Overall, the findings indicate clear body-site specificity in sea turtle microbiomes, with distinct microbial profiles across the sampled anatomical sites. Additional differences associated with host species and sex provide further insights into the factors underlying variation in sea turtle-associated microbiota within the sampled turtle groups. These patterns highlight the potential value of site-specific microbial profiles for informing studies of host-associated and environmental conditions in rehabilitation and conservation settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1941596",
+    "date": "2026-11-02",
+    "authors": "Bachmann VM, Hochscheid S, Affuso A, Pace A, Lalzar M, Shemesh E, Levy Y, Kan G, Rybak O, Tchernov D, Morick D, Meron D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042289",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13772764",
+    "pmid": "43042289",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5511,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1941596"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e517b857b38a5a6fe7394d5a2ca14ddffa5e1cbbef5a38599a53ef14afa386a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "96c5adff47b2b4f961e85e21b3736c3c2841134b1b0216134d863b2a81835628",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地中海アカウミガメおよびアオウミガメ個体群における皮膚、総排泄腔、および呼吸器関連微生物叢の特性解析",
+    "abstract_ja": "動物とそれに関連する微生物叢は、宿主の生理機能や適応度において重要な役割を果たす統合的な生態学的ユニットを形成している。ウミガメは、リハビリテーションおよび管理保全の両条件下における宿主と微生物叢の相互作用を調査するための貴重なモデルとなる。本研究では、イスラエルのミフモレトにあるイスラエルウミガメ救助センターおよびイタリアのナポリにあるアントン・ドールン動物学ステーションにおいて、それぞれ東地中海（EMS）および西地中海（WMS）の個体群を対象に、リハビリテーション中のアカウミガメの上気道、総排泄腔、および皮膚の微生物叢を特性評価し、比較した。さらに、EMSの飼育下繁殖個体であるアオウミガメの呼吸器飛沫、皮膚、および総排泄腔の微生物叢を特性評価した。微生物組成は、ウミガメのグループ間（p = 0.001）、ウミガメと周囲の水との間（アカウミガメでp = 0.001、アオウミガメでp = 0.01）、および種内・種間の解剖学的部位間で有意に異なっていた（p = 0.001）。個体群全体ではガンマプロテオバクテリア、バクテロイデス、およびアルファプロテオバクテリアが優占していたが、群集構造は解剖学的ニッチ、宿主種、およびリハビリテーション実施場所によって異なっていた。総排泄腔の群集はサンプル間の組成変動が小さかった一方、皮膚および呼吸器関連の群集ではニッチ特異的な変動がより大きく、外部界面および呼吸器界面が宿主や環境のコンテキストに対してより敏感である可能性が示唆された。本研究は、リハビリテーション過程にあるEMSおよびWMSのアカウミガメ間における微生物群集の初の直接的な比較を行い、地域の保全活動に従事する飼育下繁殖のアオウミガメ個体群の微生物叢に関する新たな知見を提供するものである。全体として、本研究の結果は、ウミガメの微生物叢に明確な部位特異性があり、サンプリングした解剖学的部位ごとに異なる微生物プロファイルが存在することを示している。宿主種や性別に関連するさらなる差異は、サンプリングしたウミガメグループ内におけるウミガメ関連微生物叢の変動の根底にある要因について、さらなる知見を与える。これらのパターンは、リハビリテーションおよび保全環境における宿主関連条件や環境条件の研究に役立てる上で、部位特異的な微生物プロファイルが持つ潜在的な価値を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1359",
+    "title": "Unravelling and overcoming the thermodynamic limits of hybridization selectivity by strain-forming probes and wild-type blocker",
+    "abstract": "AbstractDNA hybridization is a fundamental molecular recognition process in nature and biotechnology. However, the finite free energy difference between matched and mismatched duplexes limits the detection of rare variants, particularly in liquid biopsies where single-nucleotide variants must be resolved against excess wild-type background. Here, we present a quantitative framework to analyze and improve the hybridization selectivity. We provide an expression for the Limit of Detection, which nicely separates all parameters of the detection system from the intrinsic DNA properties. To overcome this intrinsic selectivity limit, we integrate conformational strain within the probe design with wild-type blocker-mediated depletion. Crucially, our framework demonstrates that both strategies contribute additively to the effective discrimination free energy ($\\Delta \\Delta G_{\\text{eff}}$), enabling experimental isolation and quantitative measurement of individual thermodynamic contributions, including, for the first time, the strain-induced penalty ($\\Delta \\Delta G_{\\text{Strain}}$ ). Applying this strategy to a clinically relevant EGFR mutation yields a 21-fold performance gain, which in our platform enabled mutant DNA detection down to 0.058%. These concepts provide a general thermodynamic basis for understanding hybridization selectivity and offer transferable principles to enhance single-nucleotide variant detection across diverse diagnostic platforms.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1359",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1359/9229738?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6735,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1359"
+    ],
+    "translation": {
+      "title": {
+        "hash": "812fee7b9720a2a630b7a795f7749e195491057f6b750f5793b3265b4e2c9c78",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "344879cfb8dcb52b84bc9029a8d2587512b2663fe81bbd073e169434b04e5152",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:32:34.680558+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ひずみ形成プローブと野生型ブロッカーによるハイブリダイゼーション選択性の熱力学的限界の解明と克服",
+    "abstract_ja": "抄録DNAハイブリダイゼーションは、自然界およびバイオテクノロジーにおける基礎的な分子認識プロセスである。しかし、マッチした二本鎖とミスマッチ二本鎖の間の有限な自由エネルギー差が、特に単一塩基変異を過剰な野生型バックグラウンドから識別する必要があるリキッドバイオプシーにおいて、希少変異の検出を制限している。本報では、ハイブリダイゼーション選択性を解析・改善するための定量的フレームワークを提案する。我々は、検出系のあらゆるパラメータをDNA固有の特性から明確に分離する「検出限界（Limit of Detection）」の式を提示する。この固有の選択性限界を克服するため、プローブ設計におけるコンフォメーションひずみと、野生型ブロッカー介在性枯渇を統合する。極めて重要な点として、本フレームワークは、これら両戦略が実効識別自由エネルギー（$\\Delta \\Delta G_{\\text{eff}}$）に相加的に寄与することを実証しており、これにより、ひずみ誘発ペナルティ（$\\Delta \\Delta G_{\\text{Strain}}$）を初めて含めた個々の熱力学的寄与の実験的な単離および定量的測定が可能となる。この戦略を臨床的に意義のあるEGFR変異に適用すると21倍の性能向上が得られ、我々のプラットフォームでは0.058%までの変異型DNA検出が可能となった。これらの概念は、ハイブリダイゼーション選択性を理解するための一般的な熱力学的基盤を提供するとともに、多様な診断プラットフォームにわたって単一塩基変異の検出を向上させる転用可能な原理を提示するものである。"
   }
 ]
