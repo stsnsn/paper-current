@@ -399601,5 +399601,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "BVDVに対するグリチルリチン酸の抗ウイルス作用機序：ウイルス複製の抑制と免疫調節",
     "abstract_ja": "はじめにウシウイルス性下痢ウイルス（BVDV）は、牛において世界的に蔓延している病原体であり、急性下痢、免疫抑制、および繁殖不全を通じて深刻な経済的損失をもたらし、持続感染群では死亡率が20%～30%に達する。本研究では、抗炎症作用および広域抗ウイルス作用が知られている甘草根由来の生物活性トリテルペノイド配糖体であるグリチルリチン酸（GA）を、BVDV複製の潜在的な阻害剤として検討した。方法in vitro（MDBK細胞）およびin vivo（BALB/cマウス）モデルを用いて、GAの抗ウイルス作用および免疫調節作用を評価した。細胞には10 μMのGAを投与し、マウスには20 mg/kg/日のGAを投与した。ウイルス複製、サイトカイン発現、肝組織病理、および腸内細菌叢を評価した。結果GA投与によりBVDVの複製が有意に抑制され、5'UTRおよびNS5B mRNAの発現が80%以上減少した（P P 考察これらの知見は、GAがウイルスRNA合成の直接的な抑制と免疫調節という二重の抗ウイルス機序を有することを立証するものであり、この天然化合物を家畜のBVDV感染に対する有望な治療候補として位置づけるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003316",
+    "title": "Prebiotic, probiotic, and chlorophyllin interventions differentially attenuate melphalan-induced intestinal injury and modulate gut metabolite profiles.",
+    "abstract": "IntroductionMelphalan treatment can cause substantial gastrointestinal toxicity, yet the relationship between chemotherapy-induced epithelial injury, intestinal barrier dysfunction, and alterations in the gut metabolic environment remains incompletely understood. Here, we investigated whether nutritionally and mechanistically distinct interventions could attenuate melphalan-induced intestinal injury and associated metabolic perturbations.MethodsC57BL/6 mice were allocated to vehicle control, melphalan alone, melphalan plus fructo-oligosaccharides (FOS), melphalan plus a commercial probiotic preparation containing Lacticaseibacillus paracasei Shirota, or melphalan plus chlorophyllin (n =  per group). Interventions were administered orally for 3 days before and 3 days after a single oral dose of melphalan (10 mg/kg). Intestinal toxicity was characterized through physiological outcomes, circulating markers of epithelial injury and barrier dysfunction, intestinal protein expression, and targeted LC-MS/MS profiling of short-chain fatty acids, bile acids, and indole-derived metabolites.ResultsMelphalan induced body-weight loss and shortening of the small intestine, accompanied by reduced plasma citrulline and increased circulating lipopolysaccharide and occludin, consistent with enterocyte loss and impaired intestinal barrier integrity. These alterations coincided with broad reductions across multiple metabolite classes, indicating substantial disruption of the intestinal metabolic environment. FOS, the commercial probiotic preparation, and chlorophyllin attenuated body-weight loss and restored small-intestinal length and plasma-marker levels toward vehicle-control values. FOS and the probiotic preparation significantly increased selected SCFAs and bile acids, whereas the probiotic preparation and chlorophyllin significantly increased selected tryptophan-derived metabolites. Chlorophyllin also significantly increased taurocholate relative to melphalan alone.DiscussionThese findings support further investigation of gut-directed nutritional interventions as strategies to mitigate chemotherapy-associated intestinal injury, with the exploratory metabolite findings requiring confirmation in larger studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003316",
+    "date": "2026-10-29",
+    "authors": "Redhu AK, Puia S, Chavan N, Ali R, Das A, Kodolikar K, Das G, Kadam S, Pal K, Gota V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43022611",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13755934",
+    "pmid": "43022611",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5524,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003316"
+    ],
+    "translation": {
+      "title": {
+        "hash": "78a3315841ee03d85f6870f41d19d13891a12ab0ab27ad5ca9c5b08f345cec82",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "05d0c7c363908b703fbf51033a5aac76ed40c6ff38487bf4a061e2b5e4e1a4c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プレバイオティクス、プロバイオティクス、およびクロロフィリンの投与は、メルファラン誘発性の腸管損傷をそれぞれ異なる程度で軽減し、腸管代謝物プロファイルを調節する。",
+    "abstract_ja": "はじめにメルファラン投与は著しい消化管毒性を引き起こす可能性があるが、化学療法誘発性の上皮損傷、腸管バリア機能障害、および腸管代謝環境の変化の関連性については、いまだ十分に解明されていない。本研究では、栄養学的および機序的に異なる介入策が、メルファラン誘発性の腸管損傷およびそれに伴う代謝攪乱を軽減し得るかを検討した。方法C57BL/6マウスを、溶媒対照群、メルファラン単独投与群、メルファランとフラクトオリゴ糖（FOS）併用群、メルファランとLacticaseibacillus paracasei Shirotaを含む市販プロバイオティクス製剤併用群、またはメルファランとクロロフィリン併用群に割り付けた（各群n = ）。介入策は、メルファラン（10 mg/kg）の単回経口投与前3日間および投与後3日間にわたり、経口投与した。腸管毒性は、生理学的指標、上皮損傷およびバリア機能障害の循環マーカー、腸管タンパク質発現、ならびに短鎖脂肪酸、胆汁酸、およびインドール由来代謝物の標的LC-MS/MSプロファイリングによって評価した。結果メルファランは体重減少および小腸の短縮を誘発し、それに伴い血漿中シトルリンの減少、ならびに循環リポ多糖およびオクルディンの増加が認められた。これは、腸細胞の喪失および腸管バリア完全性の低下と一致していた。これらの変化は、複数の代謝物クラスにわたる広範な減少と時期を同じくしており、腸管代謝環境の著しい攪乱が示唆された。FOS、市販プロバイオティクス製剤、およびクロロフィリンは、体重減少を軽減し、小腸長および血漿マーカー値を溶媒対照値へと回復させた。FOSおよびプロバイオティクス製剤は、特定の短鎖脂肪酸および胆汁酸を有意に増加させた一方、プロバイオティクス製剤およびクロロフィリンは、特定のトリプトファン由来代謝物を有意に増加させた。また、クロロフィリンはメルファラン単独投与と比較して、タウロコール酸を有意に増加させた。考察これらの知見は、化学療法に伴う腸管損傷を軽減するための戦略として、腸管指向性の栄養介入のさらなる検討を支持するものであり、探索的な代謝物に関する知見については、より大規模な研究による確認が必要である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1340",
+    "title": "Live-cell imaging of cytosolic localization and fate of diverse RNA species",
+    "abstract": "AbstractUnderstanding intracellular trafficking of both therapeutic and native RNAs remains challenging due to limited imaging technologies that preserve RNA structure and function. Here, we introduce Endosomal escape Triggered Nucleic Acid (ETNA) imaging—a versatile method for visualizing fluorophore-labeled RNAs delivered by transfection as a discrete bolus into the cytosol. ETNA enables imaging across a broad range of RNA sizes, including small inhibitory RNAs (siRNAs), transfer RNA (tRNA) fragments, and messenger RNAs (mRNAs), uncovering dynamic features of intracellular RNA trafficking. We show that cytosolic siRNAs progressively accumulate intraluminal of multivesicular bodies (MVBs). Additionally, time-resolved imaging of both sense and antisense siRNA strands reveal distinct dynamics in their localization to AGO2+ compartments, which are spatially separated from MVBs. Furthermore, Förster resonance energy transfer (FRET)-microscopy reveals that MVB-enriched siRNAs are no longer double-stranded. By leveraging ETNA’s multiplexing capability, we simultaneously track co-delivered mRNAs and siRNAs to reveal distinct cytosolic diffusion patterns and RNA-induced silencing complex (RISC) engagement dynamics. Finally, we show that tRNA-derived RNA fragments also accumulate in MVBs; however, their subcellular localization is influenced by a single pseudouridine substitution. These findings establish ETNA as a powerful platform for studying intracellular sorting of diverse RNA species and correlate molecular RNA modifications with cell biological properties.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1340",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1340/9201578?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6741,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1340"
+    ],
+    "translation": {
+      "title": {
+        "hash": "703a6b58682ea914cc4fd33616302d3314411b145a20077cded9cf280e46abba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "24b4e0ae5e09b1473b16675fdb5267bb514b903b35b8380fd6e604666b367593",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様なRNA種の細胞質内局在と運命に関する生細胞イメージング",
+    "abstract_ja": "要旨RNAの構造と機能を保持するイメージング技術が限られているため、治療用および天然型RNA双方の細胞内輸送の解明は依然として困難な課題である。本研究では、トランスフェクションによって離散的なボルスとして細胞質へ送達される蛍光色素標識RNAを可視化する汎用性の高い手法である、エンドソーム脱出誘発核酸（ETNA）イメージング法を提案する。ETNAは、小型の抑制性RNA（siRNA）、転移RNA（tRNA）断片、およびメッセンジャーRNA（mRNA）を含む幅広いサイズのRNAのイメージングを可能にし、細胞内RNA輸送の動的な特徴を明らかにする。我々は、細胞質のsiRNAが多胞体（MVB）の内腔内に漸次的に蓄積することを示す。さらに、センスおよびアンチセンスsiRNA鎖の時間分解イメージングにより、MVBとは空間的に分離されたAGO2+コンパートメントへの局在における明確な動態が明らかになる。加えて、フェルスター共鳴エネルギー移動（FRET）顕微鏡法により、MVBに濃縮されたsiRNAはもはや二本鎖ではないことが示される。ETNAのマルチプレクシング機能を活用することで、共送達されたmRNAとsiRNAを同時に追跡し、細胞質における異なる拡散パターンおよびRNA誘導サイレンシング複合体（RISC）の関与動態を明らかにする。最後に、tRNA由来のRNA断片もMVBに蓄積することを示すが、その細胞内局在は単一のシュードウリジン置換の影響を受ける。これらの知見は、ETNAを多様なRNA種の細胞内選別を研究するための強力なプラットフォームとして確立するものであり、分子RNA修飾と細胞生物学的特性との相関を示すものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1942804",
+    "title": "<i>Poria cocos</i> polysaccharide enhances the persistence and anti-colitic efficacy of three-strain probiotic preparation in DSS-induced colitis in mice.",
+    "abstract": "IntroductionProbiotic supplementation is limited within the gut. This study aimed to screen potential prebiotic candidates that promotes the gastrointestinal persistence of probiotics from plant polysaccharides, and evaluate its potentiation on probiotics in inflammatory bowel disease (IBD) treatment.MethodsThe effects of natural polysaccharides on the intestinal survival of Golden Bifid (GB, a three-strain probiotic preparation including Bifidobacterium longum, Lactobacillus bulgaricus, and Streptococcus thermophilus) were investigated through in vitro proliferation assay, stress resistance analysis, and fecal abundance determination in mice. The anti-colitic effect of GB and prebiotic candidate in IBD were evaluated in dextran sulfate sodium (DSS) -induced colitis in wild-type mice and antibiotic-treated (ABX) mice.ResultsPoria cocos polysaccharide (PcP) significantly promoted the proliferation of B. longum, L. bulgaricus, and S. thermophilus, and improved their tolerance to gastric and intestinal juice, and bile salts. After co-administration with PcP, their abundance in feces was increased, and their decline in fecal abundance after withdrawal was delayed. Importantly, the combined use of PcP significantly enhanced the anti-colitic effect of GB on colitis. Furthermore, in ABX mice, PcP alone failed to alleviate colitis, but still enhanced the anti-colitic effect of GB.DiscussionPcP promotes the intestinal persistence of probiotics, thereby enhancing their intestinal protective effects. This study provides a novel application for improving the anti-colitic efficacy of probiotics by combination with PcP.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1942804",
+    "date": "2026-10-29",
+    "authors": "Li T, Wang Y, Wang C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43023081",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13757770",
+    "pmid": "43023081",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5529,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1942804"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ee334acff3808b100b2efcf087e6708c142be05f62805b80ca5e641bb77f588a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a9e0e9657e806aec63d99120799c65f78ecf57bb400d5529052c2ded88de2de7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Poria cocos</i>多糖類は、マウスのDSS誘発性大腸炎における3株プロバイオティクス製剤の持続性および抗結腸炎効果を高める。",
+    "abstract_ja": "はじめにプロバイオティクスの補給は腸内において限定的である。本研究では、植物由来多糖類由来のプロバイオティクスの消化管内持続性を促進する潜在的なプレバイオティクス候補をスクリーニングし、炎症性腸疾患（IBD）治療におけるプロバイオティクスへの増強効果を評価することを目的とした。方法天然多糖類がGolden Bifid（GB：Bifidobacterium longum、Lactobacillus bulgaricus、およびStreptococcus thermophilusを含む3菌株のプロバイオティクス製剤）の腸管内生存に及ぼす影響を、in vitro増殖アッセイ、ストレス耐性解析、およびマウスにおける糞便中存在量測定により検討した。IBDにおけるGBおよびプレバイオティクス候補の抗大腸炎効果を、野生型マウスおよび抗生物質投与（ABX）マウスのデキストラン硫酸ナトリウム（DSS）誘発性大腸炎において評価した。結果Poria cocos多糖類（PcP）は、B. longum、L. bulgaricus、およびS. thermophilusの増殖を有意に促進し、胃液、腸液、および胆汁酸塩に対する耐性を向上させた。PcPの併用投与後、糞便中存在量が増加し、投与中止後の糞便中存在量の減少が遅延した。重要な点として、PcPの併用は大腸炎に対するGBの抗大腸炎効果を有意に増強した。さらに、ABXマウスにおいて、PcP単独では大腸炎の緩和効果は認められなかったが、GBの抗大腸炎効果は依然として増強された。考察PcPはプロバイオティクスの腸管内持続性を促進し、それによって腸管保護効果を高める。本研究は、PcPとの併用によるプロバイオティクスの抗大腸炎有効性向上のための新たな応用法を提示するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1330",
+    "title": "DNA topological regulation by topoisomerase IIβ–DNA-PK interaction is important for controlled hypoxia-inducible gene expression",
+    "abstract": "AbstractHypoxic stress responses are essential for cellular and organismal survival by coordinating gene regulation across diverse biological pathways, including cell cycle progression and energy metabolism. Here, we show that topoisomerase IIβ (TOP2B) regulates DNA topology and transcription of hypoxia-inducible genes (HIGs) in a DNA-dependent protein kinase (DNA-PK)-dependent manner. Integrated cellular, biochemical, and genomic analyses reveal antagonistic yet correlated activities of TOP2B and DNA-PK in controlling HIG transcription. Under normoxic conditions, TOP2B associates with HIGs and represses transcription by suppressing negative DNA supercoiling formation and chromatin accessibility. Under hypoxic exposure, TOP2B dissociates from HIGs, while DNA-PK and HIF1α are recruited to activate HIGs. Notably, DNA-PK is required for the repressive function of TOP2B: DNA-PK knockout abrogates TOP2B release and activity and elevates the expression of a number of HIGs. Mechanistically, DNA-PK phosphorylates TOP2B at T1403, stimulating its catalytic activity to restrain DNA unwinding and accessibility, thereby suppressing HIG transcription. Collectively, these findings identify a novel role for TOP2B and establish DNA-PK-dependent phosphorylation of TOP2B as a previously unrecognized mechanism that coordinates TOP2B activity with transcriptional states and determines DNA topology to regulate Pol II transcription.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1330",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1330/9201576?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6742,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1330"
+    ],
+    "translation": {
+      "title": {
+        "hash": "767437c31a06656a1a924113f38eee62a825966b70c058c0fc625f9f924b71ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "44558d3c3b961f98524ceccfbaaec0db7af3229735a174231e66c2025fb075af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:42:31.849204+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トポイソメラーゼIIβ–DNA-PK相互作用によるDNAのトポロジカル制御は、低酸素誘導性遺伝子発現の制御に重要である。",
+    "abstract_ja": "要旨低酸素ストレス応答は、細胞周期の進行やエネルギー代謝を含む多様な生物学的経路にわたる遺伝子調節を協調させることで、細胞および個体の生存に不可欠である。本研究では、トポイソメラーゼIIβ（TOP2B）が、DNA依存性プロテインキナーゼ（DNA-PK）依存的に、DNAトポロジーおよび低酸素誘導性遺伝子（HIG）の転写を調節することを示す。細胞、生化学、およびゲノム解析を統合的に実施した結果、HIGの転写制御において、TOP2BとDNA-PKが拮抗しつつも相関した活性を示すことが明らかになった。常酸素条件下では、TOP2BはHIGと結合し、負のDNA超らせん形成およびクロマチンアクセシビリティを抑制することで転写を抑制する。低酸素曝露下では、TOP2BはHIGから解離する一方、DNA-PKおよびHIF1αが動員されてHIGを活性化する。特筆すべきは、TOP2Bの抑制機能にDNA-PKが必須であることであり、DNA-PKノックアウトによりTOP2Bの放出と活性が消失し、多くのHIGの発現が上昇する。機構的には、DNA-PKがTOP2BのT1403部位をリン酸化し、その触媒活性を刺激することでDNAの巻き戻しとアクセシビリティを抑制し、それによってHIGの転写を抑制する。以上の知見を総合すると、TOP2Bの新たな役割が特定されるとともに、DNA-PK依存的なTOP2Bのリン酸化が、TOP2Bの活性を転写状態と協調させ、DNAトポロジーを決定してPol IIの転写を調節するという、これまで認識されていなかった機構であることが明らかになった。"
   }
 ]
