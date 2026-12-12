@@ -395851,5 +395851,74 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "肝線維化における腸内細菌叢－代謝物ポテンシャル機構の解明と吉茘草葛枳湯の治療介入：in silico予測とin vivo実験を統合した二次元クロスバリデーション戦略",
     "abstract_ja": "目的本研究では、in silico予測とin vivo実験を統合した二次元交差検証戦略を採用し、まず肝線維化の根底にある腸内細菌叢－代謝物ポテンシャル機構を特性評価し、次いで腸－肝臓軸を介してJigucao Qugu Decoction (JQD) の潜在的な抗線維化機構を検討する。方法CCl₄/エタノール誘発ラット線維化モデルを用いた。予測においては、ネットワーク薬理学（gutMGene, SEA, SwissTargetPrediction, GeneCards, OMIM, CTD）により微生物代謝物標的および疾患遺伝子を予測し、CytoHubbaアルゴリズムを用いたPPIによりコア標的をスクリーニングし、JASPAR/miRWalk/miRDBにより調節ネットワークを構築した。実験では、ラットに第5週から4週間にわたりJQD（低/中/高用量）またはコルヒチンを投与し、肝指標、血清生化学（ALT, AST, T-BIL, TC, TG, LDL-C, HDL-C）、肝腸管H&E染色、肝Masson三色染色、ヒドロキシプロリン（Hyp）定量、および盲腸微生物叢の16S rRNAシーケンシングを評価した。交差検証により、予測された微生物叢と16Sで同定された差異微生物叢を交差させ、コア属／代謝物を特定した。候補物質については、ADME/毒性評価、分子ドッキング、および100 ns MDシミュレーションを実施した。結果予測により、50個の交差遺伝子と6つのコア標的（NFE2L2, HMOX1, CXCL8, FOS, TLR4, ICAM1）が同定され、これらはフェロトーシス、炎症、および酸化ストレスに富んでいた。実験において、モデルラットではディスバイオーシス（α/β多様性の変化、Bifidobacteriumの減少、p < 0.05）が認められた。JQDは用量依存的に肝指標、血清マーカー、および肝腸管病理を改善した。重要な点として、Masson染色およびHyp定量により、JQDが肝コラーゲン沈着を有意に減少させたことが直接的に確認された（p < 0.05）。交差検証により、Bifidobacteriumがコア属であることが確認された。微生物叢に関連する4つの候補代謝物（3-(3-ヒドロキシフェニル)プロピオン酸、フェニル酢酸、1-O-カフェオイルグリセロール、カフェ酸）はLipinskiの規則（バイオアベイラビリティ 0.55–0.85）を満たし、そのうち最初の2つはAMES陰性かつ低毒性であった。すべて標的に対して結合エネルギー < -5 kcal/molを示し、MDによりフェニル酢酸－CXCL8およびカフェ酸－NFE2L2の安定性が確認された（リガンドRMSD < 0.25 nm）。結論in silico予測とin vivo実験を組み合わせることで、本研究はJQDがラットのCCl₄/エタノール誘発肝線維化において抗線維化効果を発揮する可能性を示唆している。統合解析は、Bifidobacteriumの枯渇および芳香族/ポリフェノール代謝物の変化が、NFE2L2/HMOX1介在性の抗酸化防御およびCXCL8/FOS関連炎症に関連している可能性があるという、候補となる腸－肝臓軸を支持するものである。これらの知見は、「Bifidobacterium－代謝物－酸化/炎症標的」軸を、JQDの抗線維化効果の潜在的な基盤として描き出している。この統合的な計算および実験戦略は、単一手法によるアプローチの限界を軽減し、腸内細菌叢／腸－肝臓軸を標的とした抗線維化戦略の裏付けとなる証拠を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2020373",
+    "title": "Effects of water source on symbiotic microbiota in farmed rainbow trout: an exploratory comparison of gut microbial source attribution and community assembly",
+    "abstract": "The intestinal microbiota of rainbow trout (Oncorhynchus mykiss) is continuously exposed to microbial inputs from rearing water, yet the extent of environment-to-intestine transmission and the strength of host-mediated selection remain poorly quantified. In an exploratory field comparison, we characterized symbiotic microbiota in rearing water, skin mucus and intestinal contents of triploid rainbow trout cultured in two adjacent ponds supplied with groundwater (GW) versus surface water (SW) under otherwise identical husbandry. Because each water source was represented by a single pond, water-source effects cannot be separated from pond-specific effects, and the patterns reported here are associative rather than causal. Using 16S rRNA gene (V3–V4) amplicon sequencing, FEAST microbial source tracking and null-model-based community-assembly analyses (βNTI, NST and iCAMP), we found that surface water harboured markedly higher microbial diversity (Shannon index 9.99 ± 0.15; Chao1 3843.75 ± 503.05) than groundwater, and skin-mucus communities followed the same pattern. In contrast, intestinal Shannon diversity was higher in GW-reared fish (6.54 ± 0.46) than in SW-reared fish (1.26 ± 0.61), whose gut communities were highly dominated by a single taxon (dominance index 0.611). More than 95% of intestinal amplicon sequence variants (ASVs) in GW fish could not be attributed to the sampled water or skin-mucus sources, and SW fish showed strong inter-individual heterogeneity, including individuals resembling the groundwater-associated profile. Community-assembly analysis showed that the two gut-community types are deterministically differentiated (homogeneous selection 52.3% in the pooled intestinal dataset), whereas within-group assembly was dominated by ecological drift in both groups (70.5% GW, 82.0% SW; bootstrap p < 0.001 for drift exceeding all other processes). These results point to a non-linear, decoupled relationship between environmental and intestinal microbial diversity: gut communities are not passive reflections of the environment, yet within-group assembly is largely stochastic at the individual level. The two ponds also differed markedly in water temperature, hardness and calcium concentration, which may have contributed to the observed divergence. This single-time-point, amplicon-level study highlights that environmental microbial reservoirs and host-associated filtering should be considered jointly in aquaculture microbial management, while underscoring the need for replicated, multi-season studies to establish causality.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2020373",
+    "date": "2026-12-11",
+    "authors": "Pengxiang Zuo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2020373",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6651,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2020373"
+    ],
+    "translation": {
+      "title": {
+        "hash": "385e6057d246f663eebd441b743a487c747683bb82b79a2f0f32acbe2bb27321",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:21:33.408384+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "32b446fc7622d4b68c225b37eae02255cf0110ccae893ec46d315d1e329c19d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:21:33.408384+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "養殖ニジマスにおける共生微生物叢に及ぼす水源の影響：腸内微生物の供給源帰属と群集形成に関する探索的比較",
+    "abstract_ja": "ニジマス（Oncorhynchus mykiss）の腸内微生物叢は、飼育水からの微生物入力に絶えずさらされているが、環境から腸管への伝播の程度や宿主介在性選択の強度については、依然として十分に定量化されていない。探索的な野外比較研究において、我々は、同一の飼育条件下で地下水（GW）および地表水（SW）を供給する隣接する2つの池で飼育した三倍体ニジマスを対象に、飼育水、皮膚粘液、および腸管内容物における共生微生物叢の特性評価を行った。各水源が単一の池で代表されていたため、水源の影響を池固有の影響から分離することはできず、ここで報告するパターンは因果的なものではなく随伴的なものである。16S rRNA遺伝子（V3–V4）アンプリコンシーケンシング、FEAST微生物ソーストラッキング、およびヌルモデルに基づくコミュニティアセンブリ解析（βNTI、NST、iCAMP）を用いた結果、地表水は地下水よりも著しく高い微生物多様性（Shannon指数 9.99 ± 0.15; Chao1 3843.75 ± 503.05）を保持しており、皮膚粘液コミュニティも同様のパターンを示した。対照的に、腸管のShannon多様性は、SW飼育魚（1.26 ± 0.61）よりもGW飼育魚（6.54 ± 0.46）で高く、後者の腸管コミュニティは単一の分類群によって強く支配されていた（支配指数 0.611）。GW飼育魚における腸管アンプリコン配列バリアント（ASV）の95%以上は、サンプリングした水源や皮膚粘液源に起因するものとは言えず、SW飼育魚では、地下水関連のプロファイルに類似した個体を含む強い個体間不均一性が認められた。コミュニティアセンブリ解析により、2種類の腸管コミュニティタイプは決定論的に分化している（プールされた腸管データセットにおける均質選択 52.3%）一方で、群内アセンブリは両群ともに生態学的ドリフトによって支配されていた（GW 70.5%、SW 82.0%；他のすべてのプロセスを上回るドリフトに対するブートストラップ p < 0.001）。これらの結果は、環境と腸管の微生物多様性の間に非線形で脱結合した関係があることを示している。すなわち、腸管コミュニティは環境の受動的な反映ではないが、群内アセンブリは個体レベルにおいて大部分が確率的である。また、2つの池は水温、硬度、およびカルシウム濃度においても著しく異なっており、これが観察された分岐に寄与した可能性がある。この単一時点・アンプリコンレベルの研究は、水産養殖の微生物管理において、環境微生物リザーバーと宿主関連のフィルタリングを併せて考慮すべきであることを強調するとともに、因果関係を確立するための反復的な多シーズン研究の必要性を浮き彫りにしている。"
   }
 ]
