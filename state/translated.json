@@ -394678,5 +394678,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "DiffEvolによる進化のパラダイムとしての制約付き拡散",
     "abstract_ja": "計算生物学における根本的な問いは、観測されたゲノムデータから進化を形作る力をどのように推論するかということである。本稿では、進化を、時間の経過とともに生物の生存能に影響を与える多くの生物学的、物理的、および環境的要因によって制約された拡散過程として捉える。我々は、進化を離散的な遺伝子型空間上の制約付き拡散としてモデル化するフレームワークであるDiffEvolを提案する。実世界のゲノム配列データのみを用いて、DiffEvolは拡散ダイナミクスを逆解析することで複雑な進化制約を推定し、生存可能な遺伝子型多様体を表す制約付き部分空間と、その時間経過に伴う進化を復元する。2020年から2023年のSARS-CoV-2ウイルス配列データに適用したところ、DiffEvolは、SARS-CoV-2ワクチンの広範な普及と一致する顕著な制約遷移を含む、既知のウイルス適応度の傾向を再現する時間変動的な制約を再構築した。これらの結果は、推論された制約付き部分空間が、配列データのみから進化ダイナミクスの変化を明らかにできることを示している。観測された変異を進化する適応度ランドスケープに結びつけることで、DiffEvolは、創発的な病原性株の予測、祖先変異体の再構築、および病原体進化を形作る力の調査といった応用可能性を持つ進化軌跡を研究するためのフレームワークを提供する。より一般的に、この定式化は、観測された配列変異を進化する適応度ランドスケープに結びつける手法を提供する。制約付き部分空間拡散は、ランダムな変異が緩やかに変化する構造的または大域的な制約と相互作用するあらゆる系における進化ダイナミクスのための数学的言語を提供し、ワクチン耐性、ウイルス逃避、およびタンパク質進化といったより複雑な進化現象に適用することが可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag935",
+    "title": "RPcontact: improving RNA-protein contact prediction using language models",
+    "abstract": "AbstractMotivationExperimentally resolved RNA-protein complex structures remain scarce, limiting contact-level interpretation of RNA-protein recognition. Existing biomolecular language models have been incorporated into RNA-protein contact and complex modeling. These models often rely on predicted monomer structures or other structural inputs. Given uncertain accuracy associated with RNA structure and complex-structure prediction, it is highly desirable to improve the accuracy of nucleotide-amino acid contact prediction based on sequence only.ResultsWe present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules. RPcontact combines ERNIE-RNA and ESM-2 representations with attention-based contact inference, without using multiple sequence alignments (MSA), structural templates, or predicted monomer/complex structures. Trained on ribosome-associated complexes, RPcontact generalizes to non-ribosomal dimeric complexes and multimeric RNA-protein interfaces. On TS_hard, a primary benchmark filtered by sequence similarity and complex-level structural redundancy (USalign TM-score < 0.45), RPcontact achieved a Global auROC of 0.78 and a Global auPR of 0.0098, outperforming MSA- and template-assisted AlphaFold 3 and RoseTTAFoldNA for global contact ranking. Other RNA and protein language models were also examined for replacement of ERNIE-RNA or ESM-2. Combining the best replacements (RESM-650M and ESMC-6B, respectively) showed a slight further improvement over the ERNIE-RNA and ESM-2 combination. However, overall precision remained low across all methods, highlighting the challenge of the protein-RNA contact prediction.Availability and implementationCode (v1.1) is available at https://github.com/JulseJiang/RPcontact and archived with test data at https://doi.org/10.5281/zenodo.24282893.Supplementary InformationSupplementary data are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag935",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6635,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioinformatics/btag935"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae1807f757c452a04205548d916f6a666f86d4eafa05b2cc6e713f7efdfce976",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3bd3f8fa71f5def55446633438291bbb5c6950d447bc26b6294048e39e28525",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RPcontact: 言語モデルを用いたRNA-タンパク質接触予測の改善",
+    "abstract_ja": "要旨動機実験的に解析されたRNA-タンパク質複合体構造は依然として少なく、RNA-タンパク質認識の接触レベルにおける解釈を制限している。既存の生体分子言語モデルは、RNA-タンパク質の接触および複合体モデリングに組み込まれてきた。これらのモデルは、予測されたモノマー構造やその他の構造入力に依存することが多い。RNA構造および複合体構造の予測に伴う精度の不確実性を考慮すると、配列のみに基づくヌクレオチド-アミノ酸接触予測の精度向上が強く求められている。結果RNA分子とタンパク質分子間のヌクレオチド-アミノ酸接触を予測するための、言語モデルベースの配列フレームワークであるRPcontactを提案する。RPcontactは、多重配列アライメント（MSA）、構造テンプレート、または予測されたモノマー/複合体構造を用いることなく、ERNIE-RNAおよびESM-2の表現とアテンションベースの接触推論を組み合わせている。リボソーム関連複合体を用いて学習させたRPcontactは、非リボソーム性二量体複合体や多量体RNA-タンパク質界面にも汎化する。配列類似性と複合体レベルの構造冗長性（USalign TM-score < 0.45）でフィルタリングされた主要なベンチマークであるTS_hardにおいて、RPcontactはグローバルauROC 0.78、グローバルauPR 0.0098を達成し、グローバルな接触ランキングにおいてMSAおよびテンプレート支援型のAlphaFold 3およびRoseTTAFoldNAを上回った。ERNIE-RNAまたはESM-2の代替として、他のRNAおよびタンパク質言語モデルについても検討した。最適な代替モデル（それぞれRESM-650MおよびESMC-6B）を組み合わせた場合、ERNIE-RNAとESM-2の組み合わせよりもわずかにさらなる改善が見られた。しかし、全体としての精度はすべての手法において低いままであり、タンパク質-RNA接触予測の課題が浮き彫りとなった。利用可能性と実装コード（v1.1）は https://github.com/JulseJiang/RPcontact で入手可能であり、テストデータと共に https://doi.org/10.5281/zenodo.24282893 にアーカイブされている。補足情報補足データはオンラインで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1972347",
+    "title": "Diversity analysis of gut microbial community structure in four waterbird species under captive breeding conditions",
+    "abstract": "Gut bacterial and fungal communities play critical roles in host metabolism and immune homeostasis, but the factors driving their differentiation across multiple captive waterbird species remain unclear. To elucidate the drivers of underlying gut microbial community differentiation in captive waterbirds, we characterized bacterial and fungal communities of four captive-reared waterbird species great cormorant (Phalacrocorax carbo), black swan (Cygnus atratus), tundra swan (Cygnus columbianus), and ruddy shelduck (Tadorna ferruginea) from Shandong Beihai Wetland Park using 16S rRNA gene and ITS amplicon sequencing. Host species identity was the predominant factor shaping community assembly, as both bacterial and fungal assemblages showed host-specific differentiation. Alpha diversity varied with dietary habits and gut microenvironment: the piscivorous great cormorant had the highest richness and complexity, while the herbivorous ruddy shelduck possessed the lowest diversity yet the strongest community stability, and tundra swans exhibited remarkable intraspecific heterogeneity. Beta diversity confirmed that inter-group variation greatly exceeded intra-group variation. Bacterial communities were more sensitive to host identity and displayed stronger differentiation than fungal communities. Consistent with the phylosymbiosis hypothesis, phylogenetically related swans shared similar microbiota, whereas cormorants and shelducks formed distinct species-specific clusters. Phylum-level composition was relatively conserved, dominated by Firmicutes and Proteobacteria for bacteria, and Ascomycota and Basidiomycota for fungi. Nevertheless, host filtering induced pronounced divergence at the genus level. Our findings demonstrate that host phylogeny and diet jointly govern gut microbiota assembly in captive waterbirds, with useful implications for captive husbandry, gut health surveillance, and conservation management of waterbirds in wetland parks.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1972347",
+    "date": "2026-12-11",
+    "authors": "Shuai Shang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1972347",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6638,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1972347"
+    ],
+    "translation": {
+      "title": {
+        "hash": "951dfd805d550189563890c7da0dba5b2105ec0898c6196e8c650a01f772b809",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fbf5739ca66bfac6563b5fb0d6b15ff50886c0ba25124c911b1b2fbf5ad2bf4e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "飼育下における水鳥4種の腸内細菌叢構造の多様性解析",
+    "abstract_ja": "腸内細菌および真菌群集は、宿主の代謝と免疫恒常性において極めて重要な役割を果たすが、飼育下の複数の水鳥種におけるこれらの分化を駆動する要因は依然として不明である。飼育下の水鳥における根底にある腸内微生物群集分化の駆動要因を解明するため、山東北海湿地公園で飼育されている4種の水鳥（オオウ Phalacrocorax carbo、コクチョウ Cygnus atratus、コハクチョウ Cygnus columbianus、アカハシガモ Tadorna ferruginea）の細菌および真菌群集を、16S rRNA遺伝子およびITSアンプリコンシーケンシングを用いて特性解析した。細菌および真菌の両群集において宿主特異的な分化が認められたことから、宿主種の同一性が群集形成を規定する支配的な要因であった。アルファ多様性は食性および腸内微小環境によって異なり、魚食性のオオウは最大の豊富さと複雑性を示した一方、草食性のアカハシガモは多様性が最も低いにもかかわらず群集安定性が最も高く、コハクチョウは顕著な種内不均一性を示した。ベータ多様性からは、群間変動が群内変動を大幅に上回っていることが確認された。細菌群集は真菌群集よりも宿主の同一性に敏感であり、より強い分化を示した。系統共生仮説と一致して、系統的に近縁なハクチョウ類は類似した微生物叢を共有していたが、ウ類とカモ類は種特異的な異なるクラスターを形成していた。門レベルの組成は比較的保存されており、細菌ではフィルミクテス門とプロテオバクテリア門が、真菌では子嚢菌門と担子菌門が支配的であった。それにもかかわらず、宿主フィルタリングによって属レベルで顕著な分岐が誘導された。本研究の結果は、飼育下の水鳥において宿主の系統と食性が共同して腸内微生物叢の形成を制御していることを示しており、飼育管理、腸管健康監視、および湿地公園における水鳥の保全管理に有用な示唆を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78732-1",
+    "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography.",
+    "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribution shifts and improved performance relative to state-of-the-art approaches across 18 public datasets. We further validate it in an independent, expert-reviewed real-world oncology cohort of 2864 CTs. The curated dataset, pretrained models, and user-friendly software together provide an accessible, reproducible foundation for large-scale anatomical segmentation and computational anatomy research.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78732-1",
+    "date": "2026-10-28",
+    "authors": "Xu M, Navarro F, Fritsak M, Hamamci IE, Shit S, Wittmann B, Er S, Christ SM, de la Rosa E, Deseoe J, Graf R, Möller H, Sekuboyina A, Peeken JC, Becker SS, Baldini G, Haubold J, Nensa F, Hosch R, Mirajkar N, Khalid S, Zachow S, Weber MA, Langs G, Wasserthal J, Ozdemir MK, Fedorov A, Kikinis R, Tanadini-Lang S, Kirschke JS, Combs SE, Amiranashvili T, Menze B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43098994",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812098",
+    "pmid": "43098994",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5474,
+    "collected_at": "2026-12-12T03:21:56.281328+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1038/s41467-026-78732-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac36688a3769b00c8182dfdd23383b80ff72360780cb29e803721072c93ad3b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "beed10d5e0ebb1649c17f6ce7a76ff120f74aa354063440fb99d5fc11c98d3d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CADS：コンピュータ断層撮影における全身解剖学的構造のための包括的な解剖学的データセットおよびセグメンテーション。",
+    "abstract_ja": "体積計算機断層撮影（CT）セグメンテーションは定量的な画像解析を可能にするが、AIベースの手法の多くは依然として臓器特化型であり、モデルが断片化し、ラベル定義に一貫性がなく、学習・評価プロトコルも不均一である。本研究では、スケーラブルかつ汎化可能な全身CTセグメンテーションのための統一的なデータ・モデルフレームワークであるCADSを提案する。我々は、100以上の画像診断センターから得られた不均一なコホートを調和させるSNOMED-CT参照の解剖学的ラベル空間を構築し、22,022件のCTボリュームにわたる167の構造の完全なアノテーションを実現したことで、既存のリソースを遥かに上回る解剖学的カバレッジとスケールを顕著に拡大した。アノテーションが疎なCTにおけるラベルを補完するため、自己学習と、ニューラル暗黙関数に基づく形状情報を考慮した品質管理を組み合わせ、高品質な擬似ラベルを精選した。このリソースで学習させたCADSは、分布シフトに対しても頑健な全身セグメンテーションを示し、18の公開データセットにおいて最先端の手法と比較して性能が向上した。さらに、専門家によるレビューを受けた独立した実世界の腫瘍学コホート（2,864件のCT）を用いて検証を行った。精選されたデータセット、事前学習済みモデル、およびユーザーフレンドリーなソフトウェアを併せて提供することで、大規模な解剖学的セグメンテーションおよび計算解剖学研究のための、アクセス可能で再現性のある基盤を構築する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag933",
+    "title": "CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells",
+    "abstract": "AbstractBackgroundDifferential abundance analysis is fundamental to microbiome research and provides valuable insights into host-microbe interactions. However, microbiome data are compositional, highly sparse (with many zero counts), and influenced by differential experimental biases across taxa. Standard statistical methods often overlook these features. Many approaches analyze relative abundances without accounting for compositionality or rely on pseudocounts, potentially leading to spurious associations and inadequate false discovery rate (FDR) control.MethodsWe introduce a novel framework for differential abundance analysis of microbiome data: the Compositional Accelerated Failure Time (CAFT) model. CAFT addresses zero read counts by treating them as censored observations that are below a detection limit. This approach is inherently resistant to multiplicative technical bias, eliminates the need for pseudocounts, and addresses compositional bias through the establishment of appropriate score test procedures.ResultsExtensive simulations show that CAFT outperforms competing compositional differential abundance methods, including LOCOM, MaAsLin3, LinDA, ANCOM-BC2 (SS filter), and LDM-clr by offering more robust per-comparison error rate control and FDR control with or without technical bias. Additionally, we applied CAFT to two microbiome datasets: an inflammatory bowel disease (IBD) dataset to identify differentially abundant taxa between IBD and healthy controls, and a Hmong immigrant gut microbiome dataset to identify differentially abundant taxa between Hmong individuals in Thailand and first-generation Hmong immigrants in the United States.ConclusionWe present CAFT, a powerful, robust, and efficient approach for compositional differential abundance analysis. CAFT effectively controls per-comparison error rate and maintains FDR control, while demonstrating enhanced power in statistical testing. These capabilities render CAFT a useful tool for compositional microbiome data analysis.Availability and implementation: The R package is available on GitHub at https://github.com/mli171/CAFT and CRAN. The version used for this paper has been archived on Zenodo: https://doi.org/10.5281/zenodo.20822554.Supplementary informationSupplementary information is available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag933",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag933/9217411?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6636,
+    "collected_at": "2026-12-12T03:32:43.463074+00:00",
+    "collected_date": "2026-12-12",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/bioinformatics/btag933"
+    ],
+    "translation": {
+      "title": {
+        "hash": "68e383b8654d3219a2813bfc026be15d3de4e011b72dd41307676594a86beeda",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "55382e45f2a812ef1aefc2a57481df88c72391c87bad34ebf060fd0c1a0476f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T04:02:56.659015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CAFT: 細胞数ゼロのマイクロバイオームデータ向け構成的対数線形モデル",
+    "abstract_ja": "要旨背景差異存在量解析はマイクロバイオーム研究の根幹をなすものであり、宿主と微生物の相互作用に関する貴重な知見を提供する。しかし、マイクロバイオームデータは組成的であり、極めて疎（ゼロカウントが多い）である上、分類群間の実験的バイアスの差異による影響を受ける。標準的な統計手法では、これらの特性が見落とされがちである。多くの手法では、組成性を考慮せずに相対存在量を解析するか、あるいは擬似カウントに依存しており、その結果、偽の関連性が生じたり、偽発見率（FDR）の制御が不十分になったりする可能性がある。方法マイクロバイオームデータの差異存在量解析のための新たなフレームワークとして、Compositional Accelerated Failure Time（CAFT）モデルを提案する。CAFTは、ゼロリードカウントを検出限界以下の打ち切り観測値として扱うことで、この問題に対処する。この手法は本質的に乗法的な技術的バイアスに強く、擬似カウントを不要とし、適切なスコア検定手順を確立することで組成バイアスに対処する。結果広範なシミュレーションにより、CAFTは、技術的バイアスの有無にかかわらず、比較ごとの誤差率制御およびFDR制御をより頑健に提供することで、LOCOM、MaAsLin3、LinDA、ANCOM-BC2（SSフィルター）、およびLDM-clrを含む競合する組成的差異存在量解析手法を上回ることが示された。さらに、CAFTを2つのマイクロバイオームデータセットに適用した。一つは炎症性腸疾患（IBD）データセットで、IBD患者と健常対照群の間で差異存在量のある分類群を同定し、もう一つはモン族移民の腸内マイクロバイオームデータセットで、タイ在住のモン族個人と米国在住の第一世代モン族移民の間で差異存在量のある分類群を同定した。結論組成的差異存在量解析のための強力かつ頑健で効率的な手法であるCAFTを提案する。CAFTは比較ごとの誤差率を効果的に制御し、FDR制御を維持しつつ、統計検定における検出力の向上を実現する。これらの特性により、CAFTは組成的マイクロバイオームデータ解析において有用なツールとなる。利用可能性および実装：RパッケージはGitHub（https://github.com/mli171/CAFT）およびCRANで公開されている。本論文で使用したバージョンはZenodoにアーカイブされている：https://doi.org/10.5281/zenodo.20822554。補足情報補足情報はBioinformatics onlineで入手可能である。"
   }
 ]
