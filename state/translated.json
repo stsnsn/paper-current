@@ -396805,5 +396805,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノムおよびトランスクリプトームの統合解析により、<i>Burkholderia gladioli</i> PNB20-1による落花生南方枯死病に対する生物的防除および植物成長促進機構が明らかになった。",
     "abstract_ja": "はじめにSclerotium rolfsiiによって引き起こされる落花生南部枯死病は、世界中の落花生生産を脅かす壊滅的な土壌伝染性病害である。Burkholderia属菌は、多様な二次代謝産物と植物成長促進（PGP）能を有することから、生物的防除剤として注目を集めている。方法落花生の病害株と健全株の接合部からB. gladioli PNB20-1を単離した。その生物的防除能およびPGP能を、二重培養、温室ポット、およびバイオセーフティアッセイにより評価し、Oxford Nanoporeプラットフォームを用いてゲノム配列を決定し、RNA-Seqにより宿主防御応答をプロファイリングした。結果PNB20-1はS. rolfsiiに対してin vitroで拮抗作用を示し、阻害率は52.7%であり、4週間の共培養後に菌核バイオマスを19.3%減少させた。PNB20-1の全ゲノムは、3つの環状レプリコンにわたる8,278,972 bpからなり、6,923個のCDSおよび21個の生合成遺伝子クラスター（BGC）をコードしていた。これらのうち、オルニバクチン型シデロフォアBGCおよびリン酸可溶化遺伝子が表現型アッセイにより裏付けられた。PNB20-1を接種した落花生根のトランスクリプトームプロファイリングにより、1,552個の発現変動遺伝子が同定され、そのうち1,057個が発現亢進、495個が発現低下していた。GOおよびKEGGエンリッチメント解析により、スティルベノイド・フィトアレキシン生合成、クチン・サブエリン・リグニン介在性のアポプラスト障壁強化、およびサリチル酸（SA）優位の多ホルモンシグナル伝達を含む協調的な防御応答が示唆された。予備的なバイオセーフティ評価により、PNB20-1は非溶血性であり、臨床的に重要なBurkholderia属菌の主要な病原性決定因子を欠いていることが示された。考察これらの知見は、B. gladioli PNB20-1が有望な生物的防除剤であることを示唆するとともに、落花生におけるBurkholderia介在性の病害抑制の分子基盤に関する知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003708",
+    "title": "Successional dynamics and driving factors of soil multitrophic communities along coal mine reclamation chronosequences in Shanxi, China.",
+    "abstract": "IntroductionThe recovery of multi-trophic soil communities is pivotal to ecological restoration of reclaimed coal mining areas, yet their succession and the driving mechanisms of soil multifunctionality (SMF) across regional gradients remain poorly understood.MethodsWe investigated three reclaimed coal mining areas in Shanxi Province, China-Pingshuo (north), Gujiao (central), and Qinshui (south)-using a 25-year chronosequence of Pinus tabuliformis plantations (n = 75). Through high-throughput sequencing and integrated modeling (LASSO regression, Random Forest, PLS-PM), we characterized multi-trophic communities including bacteria, fungi, protists, and metazoans.ResultsFungal and metazoan α-diversity declined from south to north, whereas bacterial communities showed no clear regional pattern. SMF showed pronounced regional variation, increasing with reclamation age in Pingshuo and Gujiao but declining in Qinshui. LASSO regression revealed regional variation in SMF drivers-from fungal community network degree (north) to bacterial network degree (central) to protist richness (south). PLS-PM suggested a parallel pattern from direct vegetation control to multi-trophic community-mediated regulation.DiscussionRegional context shapes the regulatory strategy of SMF, while reclamation age modulates the rate and direction of recovery, jointly governing the trajectory of ecosystem multifunctionality during coal mine reclamation. These findings provide an empirical framework for region-specific adaptive ecological restoration in reclaimed coal mining areas.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003708",
+    "date": "2026-11-03",
+    "authors": "Li H, Qu L, Zhang H, Li J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047663",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774110",
+    "pmid": "43047663",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5495,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003708"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5837b2249ac4a4b1c4439bc9386258661464b1907ed95ae3f1ba6f6233650ecb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fc738e58bbacdae0470fd7aa7bcf276bd776f9c8181485867b09f32bb208b156",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国山西省における炭鉱復旧年代系列に沿った土壌多栄養生物群集の遷移動態と駆動要因",
+    "abstract_ja": "はじめに多栄養生物群集の回復は、炭鉱跡地の生態学的復元において極めて重要であるが、その遷移や、地域勾配にわたる土壌多機能性（SMF）の駆動メカニズムについては、依然として十分に解明されていない。方法中国山西省の3つの炭鉱跡地（北：平朔、中：古交、南：沁水）を対象に、Pinus tabuliformis植林地（n = 75）の25年間にわたる年代系列を用いて調査を行った。ハイスループットシーケンシングと統合モデリング（LASSO回帰、ランダムフォレスト、PLS-PM）により、細菌、真菌、原生生物、および後生動物を含む多栄養生物群集の特性を明らかにした。結果真菌および後生動物のα多様性は南から北にかけて減少した一方、細菌群集には明確な地域的パターンは認められなかった。SMFには顕著な地域差が見られ、平朔と古交では復元年数とともに増加したが、沁水では減少した。LASSO回帰により、SMFの駆動要因に地域差があることが明らかになった。具体的には、真菌群集ネットワークの次数（北）から細菌ネットワークの次数（中）、そして原生生物の豊富さ（南）へと至る関係が認められた。PLS-PM解析では、直接的な植生管理から多栄養生物群集を介した調節に至る並行的なパターンが示唆された。考察地域的な文脈がSMFの調節戦略を規定し、復元年数が回復の速度と方向を調節することで、炭鉱跡地の復元過程における生態系多機能性の推移を共同的に制御している。これらの知見は、炭鉱跡地における地域固有の適応的生態学的復元のための実証的枠組みを提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1355",
+    "title": "DNA replication and recovery from replication stress are regulated by PARG catalytic activity and PARG–PCNA condensate formation",
+    "abstract": "AbstractPoly(ADP-ribosyl)ation (PARylation) is a post-translational protein modification implicated in all processes that take place on DNA: DNA replication, transcription, and DNA damage response. PARylation is dynamically regulated by the PAR-degrading enzyme PARG and perturbation of PARylation dynamics through PARG depletion or inhibition impairs replication fork speed and fork restart after replication stress. PARG strongly associates with the replication scaffolding protein proliferating cell nuclear antigen (PCNA) through a PCNA-interacting protein motif (PIP-box) within its disordered regulatory region. Here we show that PARG–PCNA interaction triggers condensate formation of PARG and PCNA in vitro. Individually, full length PARG and PCNA do not form condensates in vitro. When combined, they form highly dynamic condensates, which exhibit liquid-like properties as revealed by fluorescence recovery after photobleaching experiments. The PIP-box motif in PARG drives PARG–PCNA condensate formation, while the adjacent charged patch upstream of this motif regulates condensate size. DNA fibre assays show that both PARG–PCNA condensation and PARG catalytic activity promote replication fork progression, and that PARG catalytic activity is additionally required for recovery from prolonged hydroxyurea-induced replication stress. PAR accumulation increases condensate size in vitro and replication foci in cells. This study represents the first characterization of molecular features that could drive clustering within replication factories through interactions between PCNA and PCNA-interacting proteins such as PARG.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1355",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1355/9229751?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6722,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1355"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fc8b825319a50b9694a2d52c4825f28165627d76fd75a0f6e49a6c60b87698e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c16c1049991ebcd1df3c6aa84e9fde69f0f5db77e9c3ef0565ca43a9cd683d3c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA複製と複製ストレスからの回復は、PARGの触媒活性とPARG–PCNA凝縮体の形成によって制御されている。",
+    "abstract_ja": "要旨ポリ(ADP-リボシル)化（PARylation）は、DNA複製、転写、およびDNA損傷応答といったDNA上で起こるあらゆるプロセスに関与する翻訳後タンパク質修飾である。PARylationはPAR分解酵素PARGによって動的に調節されており、PARGの枯渇や阻害によってPARylationの動態が乱されると、複製フォークの速度や、複製ストレス後のフォーク再始動が損なわれる。PARGは、その無秩序な調節領域内にあるPCNA相互作用タンパク質モチーフ（PIP-box）を介して、複製足場タンパク質である増殖細胞核抗原（PCNA）と強く結合する。本研究では、PARG–PCNA相互作用がin vitroにおいてPARGとPCNAの凝縮体形成を誘発することを示す。全長のPARGとPCNAを単独で用いた場合、in vitroで凝縮体は形成されない。これらを組み合わせると非常に動的な凝縮体が形成され、光退色実験後の蛍光回復によって示されるように、液体のような特性を示す。PARGのPIP-boxモチーフがPARG–PCNA凝縮体の形成を駆動し、同モチーフの上流にある隣接する荷電パッチが凝縮体のサイズを調節する。DNAファイバーアッセイにより、PARG–PCNA凝縮とPARGの触媒活性の両方が複製フォークの進行を促進すること、および、持続的なヒドロキシ尿素誘発性複製ストレスからの回復にはさらにPARGの触媒活性が必要であることが示された。PARの蓄積は、in vitroで凝縮体のサイズを増大させ、細胞内で複製フォーカスを増加させる。本研究は、PCNAとPARGなどのPCNA相互作用タンパク質との相互作用を通じて、複製工場内でのクラスター形成を駆動し得る分子的特徴を初めて特性評価したものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.2003189",
+    "title": "Live imaging of largemouth bass virus dissemination in zebrafish.",
+    "abstract": "IntroductionUnderstanding how viruses infect and spread within a living host is an attractive yet formidable goal. However, our understanding of these processes relies primarily on in vitro imaging studies conducted in cell culture models.MethodsHere, we developed a zebrafish model of Largemouth bass virus (LMBV) infection, enabling for the first time real-time tracing of iridovirus spread in vivo.ResultsLMBV infected zebrafish exhibited typical histopathological changes and reduced locomotor activity, culminating in 86.7% mortality. In representative live-imaging time-lapse sequences, LMBV (fluorescent puncta) first appeared in the tail-fin region and then propagated to the eye region. Concurrently, reporter-positive neutrophils and macrophages exhibited directed migration toward sites of viral fluorescence following exposure to fluorescently labeled LMBV. Subsequently, macrophages were observed moving toward regions containing fluorescent puncta, with some fluorescent puncta spatially overlapping with macrophage-associated fluorescence. In addition, fluorescent puncta was detected in the embryo region following viral exposure, and the fluorescence signal increased with exposure duration and viral dose.DiscussionOur findings have enabled direct visualization of LMBV's infection route in vivo, offering a real-time perspective on the viral infection process in teleosts.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003189",
+    "date": "2026-11-03",
+    "authors": "Zhang X, Guan L, Zhang Z, Wang L, Yang M, Wei S, Qin Q, Wang S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047545",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774182",
+    "pmid": "43047545",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5496,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003189"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4499a84db972c085caf9f5e0fe46640a76598534ce86a4da8b36c53b5b4afa02",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c4f7529c8c82d69dddd4f4758751156cff709906ef23f6bcc4b498bdc9d700d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゼブラフィッシュにおけるオオクチバスウイルスの拡散のライブイメージング",
+    "abstract_ja": "はじめにウイルスが生体宿主内でどのように感染し拡散するのかを理解することは、魅力的であると同時に極めて困難な目標である。しかし、これらのプロセスに関する我々の理解は、主に細胞培養モデルを用いたin vitroイメージング研究に依存している。方法本研究では、ラージマウスバスウイルス（LMBV）感染のゼブラフィッシュモデルを開発し、in vivoにおけるイリドウイルスの拡散のリアルタイム追跡を初めて可能にした。結果LMBVに感染したゼブラフィッシュでは、典型的な組織病理学的変化と運動活性の低下が認められ、最終的に86.7%の死亡率に至った。代表的なライブイメージングタイムラプスシーケンスにおいて、LMBV（蛍光点）はまず尾鰭領域に出現し、その後眼領域へと広がった。同時に、レポーター陽性の好中球およびマクロファージは、蛍光標識されたLMBVへの曝露後、ウイルス蛍光部位に向かって指向性を持って遊走した。その後、マクロファージが蛍光点を含む領域に向かって移動する様子が観察され、一部の蛍光点はマクロファージ関連の蛍光と空間的に重複していた。さらに、ウイルス曝露後の胚領域においても蛍光点が検出され、蛍光シグナルは曝露時間およびウイルス量の増加に伴い増大した。考察本研究の知見により、in vivoにおけるLMBVの感染経路の直接的な可視化が可能となり、真骨魚類におけるウイルス感染プロセスをリアルタイムで捉える視点が得られた。"
+  },
+  {
+    "id": "10.1093/nar/gkag1305",
+    "title": "Increased competition for eIF4 factors or 40S ribosomal subunits disfavors translation preinitiation complex assembly on poorly translated mRNAs with high G/A nucleotide ratios in 5′ leaders",
+    "abstract": "AbstractThe ribosome concentration model (RCM) posits that deprivation of ribosomal subunits reprograms translation to favor mRNAs with high initiation rates. We tested the RCM using the yeast reconstituted initiation system by measuring preinitiation complex (PIC) assembly on all native mRNAs in parallel (Rec-Seq) at different 40S subunit concentrations. We found broad agreement with the RCM, as mRNAs showing the largest decreases in PIC assembly on reducing [40S] tend to be the least efficient at the lowest [40S]/[mRNA] ratio tested and to display low translational efficiencies (TEs) in wild-type yeast. Conclusions in line with the RCM also emerged from Rec-Seq conducted in the absence of mRNA-recruitment factors eIF4E–eIF4G or eIF4B, and by ribosome profiling analysis of a tif3Δ mutant lacking eIF4B, wherein mRNAs least efficient in PIC assembly or translation in the absence of factor tend to show the greatest impairment when factor is withdrawn and to exhibit low TEs in yeast. Remarkably, occurrence of G nucleotides in 5′UTRs is associated with low PIC assembly and TE in vivo and with heightened sensitivity to limiting 40S and initiation factors. We propose that G residues impede processive ribosomal scanning in a manner mitigated by eIF4 factors and high rates of PIC recruitment.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1305",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1305/9229750?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "nucleotide",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6723,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1305"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7c9bf29ae8452fe00f5d9be616be805d8c0d1d8ee52a4115abba00c8c032f254",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6ef63aeb48415f80647de6ba619033a2eeac1a8de68c9c0b7890ea99ed800717",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:17:38.502807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "eIF4因子または40Sリボソームサブユニットの競合の亢進は、5′リーダーにおけるG/Aヌクレオチド比が高く翻訳効率の低いmRNAにおいて、翻訳開始前複合体の形成を阻害する。",
+    "abstract_ja": "要旨リボソーム濃度モデル（RCM）は、リボソームサブユニットの欠乏が翻訳をリプログラミングし、開始率の高いmRNAを優先的に合成させると提唱している。我々は、酵母の再構成開始系を用い、異なる40Sサブユニット濃度において、すべての天然mRNA上の開始前複合体（PIC）の形成を並列的に測定（Rec-Seq）することでRCMを検証した。その結果、[40S]の減少に伴いPIC形成の減少幅が最大となるmRNAは、試験した最低の[40S]/[mRNA]比において効率が最も低く、野生型酵母において低い翻訳効率（TE）を示す傾向があり、RCMと概ね一致することがわかった。mRNAリクルート因子であるeIF4E–eIF4GまたはeIF4Bが存在しない条件下で実施したRec-Seq、およびeIF4Bを欠損したtif3Δ変異体のリボソームプロファイリング解析からも、RCMと整合する結論が得られた。具体的には、因子不在下でPIC形成または翻訳の効率が最も低いmRNAは、因子を除去した際に最も著しい機能低下を示し、酵母において低いTEを示す傾向があった。特筆すべきことに、5′UTRにおけるGヌクレオチドの存在は、in vivoにおけるPIC形成およびTEの低さ、ならびに制限性40Sおよび開始因子に対する感受性の亢進に関連していた。我々は、G残基がプロセス型リボソームスキャンを阻害し、その作用がeIF4因子および高いPICリクルート速度によって緩和される可能性を提案する。"
   }
 ]
