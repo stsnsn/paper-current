@@ -399082,5 +399082,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ツイスト依存的な弾性限界と強く曲げられたDNAの巻き戻し",
     "abstract_ja": "要旨：DNAは多くの生物学的文脈において高い曲げおよびねじれひずみを受けるが、DNAの曲率依存的な弾性限界については20年以上にわたり議論が続いてきた。既存のアッセイでは、DNAの曲率またはねじれのいずれか一方のみを独立して制御でき、両者を同時に制御することはできないため、強く曲げられたDNAの弾性限界に対するねじれ応力の影響は未解明のままであった。本研究では、半径 r ≈ 2.7–5.7 nm から Δr = 0.05 nm 刻みで曲率半径を span するDNAサークルを生成し、1ヘリックスターンあたり h ≈ 10.3–13塩基対と定義されたヘリックスリピートを規定することで、曲げ－ねじれパラメータ空間におけるDNAの弾性限界を系統的にマッピング可能なニックドミニサークルアッセイを開発した。ヌクレアーゼ消化により、わずか 54 bp（$r \\approx 3.0\\,\\rm nm$）のDNAサークルであっても、$h \\lt $ ~10.9 bp/turn の条件下でのみキンクを伴わずに安定することが判明したが、よりアンダーワインドされたDNAサークルは曲率に関わらずキンクした。さらに、我々のライゲーションアッセイにより、強い曲げによって天然のヘリックスリピートが 10.45 から >11 bp/turn へと増加することが明らかとなり、これはねじれ－曲げ結合と整合する。分子動力学シミュレーションおよびヌクレアーゼ消化アッセイにより、この増加はニックドミニサークルの構造的欠陥に起因するものではないことが示された。これらの知見は、既存の物理モデルおよび強く曲げられたDNAが関与する分子プロセスのエネルギー論の再評価を求めるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1974213",
+    "title": "The role of <i>Akkermansia muciniphila</i> in human disease: a friend or a foe?",
+    "abstract": "Akkermansia muciniphila (A. muciniphila) was isolated and identified about two decades ago. It has drawn great attention due to its close association with diseases, such as obesity, diabetes, inflammatory bowel disease (IBD), liver steatosis, asthma and cardiovascular diseases. Research on the biological functions of A. muciniphila in human diseases has made it a potential probiotic with several therapeutic properties: it helps maintain gut barrier function, reduce brain atrophy, release inflammatory responses, and improve bone health. Its abundance and activity, however, are shaped by a complex interplay of environmental and host factors, including diet, medication, oxygen, bile acids, and microbial interactions. Here we review the genotypic diversity of A. muciniphila and its involvement in oral, atopic, respiratory, intestinal, metabolic, cardiovascular, rheumatic, skeletal, and neurological diseases, with particular attention to its bioactive components-such as the outer membrane protein Amuc_1100, extracellular vesicles, and the GLP-1-inducing protein P9-and the mechanisms through which they act. We also weigh the evidence that, in certain host contexts or in the presence of specific pathogens, A. muciniphila may aggravate rather than alleviate disease. A clearer, strain-level understanding of these context-dependent effects will be essential if A. muciniphila is to move from a promising commensal to a safe and effective therapy. The isolation, identification of A. muciniphila strains with beneficial effects and the large-scale industrial production challenges the translational applications.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974213",
+    "date": "2026-10-30",
+    "authors": "Huang C, Zhang Y, Xie H, Shi G.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43031890",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13760197",
+    "pmid": "43031890",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5517,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974213"
+    ],
+    "translation": {
+      "title": {
+        "hash": "346f1388cfcc847f1eea8363be357209c8ba50b1d6dea2cc89cb46d48f97a319",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc40a0158016b797b8b55085497f898a0cdcda7e448b7fd0e76a7e802394b0f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト疾患における<i>Akkermansia muciniphila</i>の役割：味方か敵か？",
+    "abstract_ja": "Akkermansia muciniphila (A. muciniphila) は約20年前に単離・同定された。本菌は、肥満、糖尿病、炎症性腸疾患（IBD）、肝脂肪変性、喘息、および心血管疾患などの疾患と密接に関連していることから、大きな注目を集めている。ヒト疾患におけるA. muciniphilaの生物学的機能に関する研究により、本菌はいくつかの治療特性を有する潜在的なプロバイオティクスであることが明らかとなった。すなわち、腸管バリア機能の維持、脳萎縮の軽減、炎症反応の抑制、および骨の健康維持に寄与する。しかし、その存在量と活性は、食事、薬剤、酸素、胆汁酸、および微生物間相互作用を含む、環境因子と宿主因子の複雑な相互作用によって規定される。本稿では、A. muciniphilaの遺伝子型多様性と、口腔、アトピー性、呼吸器、腸管、代謝、心血管、リウマチ、骨格、および神経疾患への関与について概説し、特に外膜タンパク質Amuc_1100、細胞外小胞、およびGLP-1誘導タンパク質P9などの生物活性成分と、それらが作用する機序に着目する。また、特定の宿主環境下や特定の病原体の存在下において、A. muciniphilaが疾患を緩和するのではなくむしろ増悪させる可能性があるという証拠についても検討する。A. muciniphilaが有望な共生菌から安全で効果的な治療法へと発展するためには、こうした環境依存的な影響について、菌株レベルでのより明確な理解が不可欠である。A. muciniphilaの単離、有益な効果を持つ菌株の同定、および大規模な工業生産が、トランスレーショナルな応用における課題となっている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1331",
+    "title": "Bacillus competence pili can bind single- and double-stranded DNA and mediate uptake",
+    "abstract": "AbstractNatural competence describes the ability of diverse bacterial species to take up DNA from the environment for integration into the chromosome, allowing the acquisition of novel genetic information. Uptake in many species operates via a dynamic pilus structure that pulls DNA through the cell wall into the periplasm by retraction, followed by transport of one of the two DNA strands into the cytosol via active membrane transport. How double-stranded DNA with a bending contour of hundreds of base pairs can fit through a narrow pore accommodating a pilus has been a puzzling question. We show that purified major and minor pilins from two Bacillus species, B. subtilis and Geobacillus thermodenitrificans, show binding to single- as well as to double-stranded DNA (dsDNA) with similar affinities. Consistent with uptake, single-stranded DNA (ssDNA) accumulates and moves within the periplasm before transport through the cell membrane, with similar dynamics as dsDNA. Thus, Bacillus competence pili are ssDNA as well as dsDNA uptake machines. Binding of pili to ssDNA regions within environmental DNA could increase the efficiency of competent bacteria to pull extended DNA strands through the cell wall. Uptake of environmental ssDNA may also provide a beneficial source of nutrition for bacteria during stationary growth.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1331",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1331/9202525?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6738,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1331"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fd5cdaa93b893be4b6d7798112807d9e35957fc16bb96fe095a1d9c4dc7dae88",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a7e80e276fbef6adb4fe73b797e7d12f46783cf18334161bac6ca6d1b03070e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バチルスのコンピテンス線毛は、一本鎖および二本鎖DNAに結合し、取り込みを媒介することができる。",
+    "abstract_ja": "要旨 自然コンピテンスとは、多様な細菌種が環境からDNAを取り込んで染色体に組み込むことで、新たな遺伝情報を獲得できる能力を指す。多くの種における取り込みは、動的な線毛構造を介して行われ、線毛が収縮することでDNAを細胞壁からペリプラズムへと引き込み、続いて2本のDNA鎖のうち一方を能動的な膜輸送によってサイトゾルへと輸送する。数百塩基対の屈曲輪郭を持つ二本鎖DNAが、線毛を収容する狭い孔をどのように通過できるのかは、長年の謎であった。本研究では、2種のBacillus属細菌（B. subtilisおよびGeobacillus thermodenitrificans）から精製した主要および副次線毛が、一本鎖DNAおよび二本鎖DNA（dsDNA）の双方に対して同様の親和性で結合することを示す。この取り込み機構と一致して、一本鎖DNA（ssDNA）は細胞膜を通過して輸送される前に、dsDNAと同様の動態でペリプラズム内に蓄積・移動する。したがって、Bacillus属のコンピテント線毛は、ssDNAおよびdsDNA双方の取り込み装置として機能する。環境DNA内のssDNA領域への線毛の結合は、コンピテント細菌が伸長したDNA鎖を細胞壁から引き抜く効率を高める可能性がある。また、環境ssDNAの取り込みは、定常成長期における細菌にとって有益な栄養源となり得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1997337",
+    "title": "Genetic, biochemical, and structural characterization of a novel KLUS subgroup of CTX-M-type extended-spectrum β-lactamases reveals an evolutionarily distinct lineage with unique functional properties.",
+    "abstract": "Extended-spectrum β-lactamases (ESBLs), particularly the CTX-M family, have progressively undermined the clinical utility of β-lactam antibiotics. Herein, we identified and characterized a novel CTX-M subgroup designated KLUS, and investigated its taxonomic position and functional properties. Phylogenetic analysis combined with genetic distance calculations supported KLUS as a distinct lineage, with inter-subgroup distances significantly exceeding intra-subgroup distances and distinct clustering (bootstrap support >95%), consistent with the previously established family-wide CTX-M classification. Recombinant plasmids harboring each of the four bla KLUS alleles were constructed in E. coli BL21 (DE3), with optimal expression achieved using 1.0 mM IPTG at 30 °C for 5 h. Minimum inhibitory concentration (MIC) determinations revealed that KLUS-1 through KLUS-3 conferred high-level resistance to ampicillin and ceftriaxone, moderate resistance to cefotaxime, and minimal resistance to ceftazidime (MIC < 0.125 μg/mL). KLUS-4 exhibited enhanced ceftazidime resistance (MIC = 8 μg/mL) and a reduced inhibitor response at the phenotypic level (a 16-fold reduction of the cefotaxime MIC with clavulanic acid, in contrast to KLUS-1, where clavulanic acid reduced the MIC to <0.015 μg/mL). β-lactamase inhibitors reduced cefotaxime MICs far exceeding 16-fold in KLUS-1 through KLUS-3, consistent with ESBL phenotypes. Steady-state kinetic analyses demonstrated subtype-dependent catalytic efficiencies that were highest for ampicillin and penicillin G in KLUS-2/3/4 and for ceftriaxone in KLUS-1, broadly consistent with MIC results. The substantially lower catalytic efficiency for ceftazidime may explain its reduced resistance phenotype. Structural modeling revealed that KLUS enzymes comprise 11 α-helices and 5 β-sheets, with a conserved catalytic cavity and SDN loop. Twenty-three unique amino acid substitutions distinguish KLUS from CTX-M-2. V77I (pre-protein positions 106) is located proximal to the Ω-loop region, and any functional contribution of this conservative substitution remains speculative. These findings expand the known diversity of CTX-M β-lactamases; the clinical significance of KLUS requires further investigation in clinical isolates.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1997337",
+    "date": "2026-10-30",
+    "authors": "Huang Z, Li J, Liu X, Zeng L, Zheng Z, Yu H, Wang D, Yu K, Chen J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43031947",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13759820",
+    "pmid": "43031947",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5523,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1997337"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0d6533b82167605919414f45b9a3b485dccb3ee08005347f897e9fb689154884",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38c8aea2549da4720b5333530ec2aa4f48bd116704aa35f42830ef50319e25a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CTX-M型広域β-ラクタマーゼの新規KLUSサブグループの遺伝学的、生化学的、および構造的特性解析により、独自の機能的特性を有する進化的に異なる系統が明らかになった。",
+    "abstract_ja": "拡張スペクトルβ-ラクタマーゼ（ESBLs）、特にCTX-Mファミリーは、β-ラクタム系抗菌薬の臨床的有用性を次第に損なってきた。本研究では、KLUSと命名した新規CTX-Mサブグループを同定・特性評価し、その分類学的位置および機能的特性を検討した。系統解析と遺伝的距離の算出を組み合わせた結果、KLUSは独立した系統であることが支持され、サブグループ間距離がサブグループ内距離を有意に上回り、明確なクラスター形成（ブートストラップ支持率 >95%）が認められた。これは、以前に確立されたファミリー全体のCTX-M分類と一致している。4つのbla KLUSアレルをそれぞれ保有する組換えプラスミドをE. coli BL21 (DE3)で構築し、1.0 mM IPTGを用いて30 °Cで5 h処理することで最適な発現を得た。最小発育阻止濃度（MIC）の測定により、KLUS-1からKLUS-3はアンピシリンおよびセフトリアキソンに対して高レベルの耐性を、セフォタキシムに対して中程度の耐性を、セフタジジムに対して最小限の耐性（MIC < 0.125 μg/mL）を付与することが明らかになった。KLUS-4はセフタジジム耐性の増強（MIC = 8 μg/mL）と、表現型レベルでの阻害反応の減弱（クラブラン酸によるセフォタキシムMICの16倍の低下。対してKLUS-1では、クラブラン酸によるMICの低下は<0.015 μg/mLであった）を示した。β-ラクタマーゼ阻害剤は、KLUS-1からKLUS-3においてセフォタキシムのMICを16倍を大幅に上回る程度に低下させ、これはESBLの表現型と一致していた。定常状態速度論的解析により、サブタイプ依存的な触媒効率が認められ、KLUS-2/3/4ではアンピシリンおよびペニシリンGに対して、KLUS-1ではセフトリアキソンに対して最も高く、これはMICの結果と概ね一致していた。セフタジジムに対する触媒効率が著しく低いことが、耐性表現型の低下を説明している可能性がある。構造モデリングにより、KLUS酵素は11本のαヘリックスと5枚のβシートから構成され、保存された触媒キャビティとSDNループを有することが明らかになった。23箇所の固有のアミノ酸置換が、KLUSをCTX-M-2から区別している。V77I（タンパク質前駆体の106番目の位置）はΩループ領域の近位に位置しており、この保存的置換による機能的な寄与については依然として推測の域を出ない。これらの知見は、CTX-M β-ラクタマーゼの既知の多様性を拡張するものであり、KLUSの臨床的意義については、臨床分離株を用いたさらなる検討が必要である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1311",
+    "title": "Spatial organization of a cyanobacterial transcriptome",
+    "abstract": "AbstractCellular compartmentalization spatially organizes biochemical processes and achieves subcellular positioning of proteins, lipids, and RNAs. Although it is known that individual transcripts encoding photosynthetic proteins localize to the thylakoid membrane in cyanobacteria, a transcriptome-wide map of subcellular transcript localization is lacking. In this study, we adapted RNA localization sequencing for Synechocystis sp. PCC 6803 and combined it with single-cell RNA fluorescence in situ hybridization (FISH) to compare cytosolic and membrane-associated transcript pools. We uncovered functionally coherent membrane-enriched RNA populations, including messenger RNAs encoding photosynthetic and ribosomal subunits, suggesting a functional role for RNAs in spatially organizing the proteome. 16S ribosomal RNA FISH places ribosome-rich zones along the inner thylakoid surface, thereby supporting membrane-proximal translation. Inhibiting translation with puromycin remodels RNA abundance but leaves a substantial fraction of membrane localization biases intact, indicating that RNA positioning can occur independently of translation. Moreover, targets of the RRM-domain RNA-binding protein Rbp3 are over-represented among membrane-enriched RNAs, even under translation arrest, consistent with an Rbp3-guided, translation-independent component of RNA localization. Together, these findings suggest that spatial RNA positioning acts upstream of protein insertion to help organize membrane-associated gene expression in cyanobacteria.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1311",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1311/9202524?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s ribosomal",
+        "cyanobacteria",
+        "cyanobacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6739,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nar/gkag1311"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d2c4377b2acc46a98cf0648d201ee658f5c76f8a88dec2165081c570e4f2fd74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a24f1af6545abd0cb4311df6eb5410286eb8aecd5b0acf3efbff05e309146e24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:37:23.388251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シアノバクテリアのトランスクリプトームの空間的構成",
+    "abstract_ja": "要旨細胞区画化は生化学的プロセスを空間的に組織化し、タンパク質、脂質、およびRNAの細胞内局在を実現する。シアノバクテリアにおいて、光合成タンパク質をコードする個々の転写産物がチラコイド膜に局在することは知られているが、細胞内転写産物局在のトランスクリプトーム全域にわたるマップは存在しない。本研究では、Synechocystis sp. PCC 6803に対してRNA局在シーケンシングを適応させ、単細胞RNA蛍光in situハイブリダイゼーション（FISH）と組み合わせて、細胞質および膜関連の転写産物プールを比較した。その結果、光合成およびリボソームサブユニットをコードするメッセンジャーRNAを含む、機能的に整合した膜濃縮RNA集団を明らかにし、プロテオームを空間的に組織化する上でRNAが機能的な役割を果たしていることを示唆した。16SリボソームRNA FISHにより、チラコイド内表面に沿ってリボソームが豊富な領域が認められ、これにより膜近傍での翻訳が支持された。ピューロマイシンによる翻訳阻害はRNA量を変化させるが、膜局在バイアスの相当部分は維持されており、RNAの局在が翻訳とは独立して起こり得ることが示された。さらに、RRMドメインRNA結合タンパク質Rbp3の標的は、翻訳停止下においても膜濃縮RNAの中で過剰に存在しており、これはRbp3誘導性の翻訳非依存的なRNA局在成分と整合する。以上の知見を総合すると、空間的なRNA局在はタンパク質挿入の上流で作用し、シアノバクテリアにおける膜関連遺伝子発現の組織化に寄与していることが示唆される。"
   }
 ]
