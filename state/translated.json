@@ -396215,5 +396215,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "有酸素運動トレーニングに対する腸内細菌叢の反応は強度依存的であり、V.O2 maxの個人差による向上と関連している。",
     "abstract_ja": "背景運動強度はトレーニングに対する生理学的適応の主要な決定要因であるが、腸内細菌叢への影響については依然として十分に解明されていない。さらに、有酸素トレーニングへの適応には個人間でかなりのばらつきが存在するが、このばらつきに関連する要因は依然として不明である。本研究では、健常成人を対象に、中強度、高強度、および超強度の運動強度領域における6週間のサイクリングが、最大酸素摂取量（V.⁢O2⁢max）および腸内細菌叢にどのような影響を及ぼすかを検討した。方法健常な若年成人65名を、運動強度領域に応じて5つのサイクリング介入群（MOD: n = 11; HVY1: n = 10; HVY2: n = 13; HIIT: n = 11; SIT: n = 12）、または非介入対照群（CON: n = 8）に無作為に割り付けた。解析にあたっては、各群を領域レベルで統合し、中強度（MOD: n = 11）、高強度（HVY; HVY1 + HVY2: n = 23）、および超強度（SVR; HIIT + SIT: n = 23）とした。SITを除くすべての群はワークマッチとした。参加者は週3回のトレーニングセッションを6週間実施した。6週間の介入前（PRE）および介入後（POST）に、便検体、血清、および3日間の食事記録を収集した。結果HVYおよびSVR運動は、最大酸素摂取量（V.⁢O2⁢max）および腸内細菌叢のアルファ多様性を有意に増加させたが、MOD群における変化は統計的に有意ではなかった。最大酸素摂取量の改善幅が大きかった参加者（レスポンダー）は、改善が限定的であった参加者（ノンレスポンダー）とは異なる特徴的な腸内細菌叢プロファイルを示し、腸管透過性と炎症の代理マーカーによってもノンレスポンダーがさらに区別された。Holdemanellaは一貫して非反応と関連しており、決定木分類モデルにおける主要な識別特徴となった。結論本介入条件下において、6週間のHVYおよびSVR強度のサイクリングは、最大酸素摂取量（V.⁢O2⁢max）の改善および腸内細菌叢の検出可能な変化と関連していた。用量反応関係および生理学的閾値については、今後解明される必要がある。強度領域を問わず、最大酸素摂取量（V.⁢O2⁢max）の改善幅と関連して特徴的な腸内細菌叢プロファイルが認められ、腸内細菌叢が有酸素トレーニング反応の個人差に寄与している可能性が示唆された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1867449",
+    "title": "Direct detection of major carbapenemases from positive blood cultures using the NG-TEST® Blood Culture PREP kit combined with NG-TEST® CARBA 5.",
+    "abstract": "BackgroundRapid detection of Gram-negative carbapenemase-producing organisms (CPOs) in bloodstream infections is crucial to guide timely therapy. We assessed the performance of the NG-TEST® CARBA 5 (NG Biotech) combined with the NG-TEST® Blood Culture PREP (BCP) Kit for direct detection of the five main carbapenemases from positive blood cultures.MethodsA total of 145 clinical Enterobacterales were used to spike blood culture bottles. These included 124 CPOs with targeted carbapenemases (18 NDM-, 10 VIM-, 28 IMP-, 24 KPC-, 31 OXA-48-like, and 13 multiple carbapenemases), 10 CPOs with no targeted carbapenemases, and 11 non-CPOs. Blood cultures were placed in the BACT/ALERT® VIRTUO® system (bioMérieux) until bacterial growth was detected by the system. Bacteria were produced using the NG-TEST® BCP Kit, followed by the NG-TEST® CARBA 5. The results were compared to those from colonies.ResultsThe NG-TEST® BCP Kit reliably extracted bacteria irrespective of the bacterial species. The NG-TEST® CARBA 5 identified 134 of the 138 carbapenemases from bacterial pellets from blood cultures and 136 of the 138 from bacterial colonies, resulting in 97.10% and 98.55% sensitivity, respectively. As expected, KPC-31 and KPC-33 were missed in both cases, but two VIM-producing C. freundii were only detected from colonies. Non-targeted CPOs and non-CPOs gave negative results, confirming 100% specificity.ConclusionOur results show that combining the NG-TEST® BCP Kit with the NG-TEST® CARBA 5 provides a rapid (<25 min), user-friendly, robust, and accurate method for species-independent detection of the five main carbapenemases directly from positive blood cultures, enabling earlier targeted antimicrobial therapy in bloodstream infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1867449",
+    "date": "2026-11-04",
+    "authors": "Oueslati S, Girlich D, Bernabeu S, Orlandi G, Baumy B, Francius L, Moguet C, Volland H, Chalin A, Naas T.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43054224",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13777983",
+    "pmid": "43054224",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5494,
+    "collected_at": "2026-12-12T19:38:00.993792+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.3389/fmicb.2026.1867449"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bcaa056083272e125a9640e458acc73065a0bbcdafd9a3e4135c092e933254ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b80109f792530115148e59b8c72e966a1fc11d7543457a0af229da0024bc713c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NG-TEST® Blood Culture PREPキットとNG-TEST® CARBA 5を併用した、陽性血液培養物からの主要カルバペネマーの直接検出。",
+    "abstract_ja": "背景血流感染症におけるグラム陰性カルバペネマーゼ産生菌（CPO）の迅速検出は、適時な治療指針を策定する上で極めて重要である。本研究では、陽性血液培養物から主要な5種類のカルバペネマーゼを直接検出するため、NG-TEST® CARBA 5（NG Biotech）とNG-TEST® Blood Culture PREP（BCP）キットを組み合わせた性能を評価した。方法計145株の臨床用腸内細菌目細菌を用いて血液培養ボトルにスパイクを行った。これらには、標的カルバペネマーゼを有するCPO 124株（NDM- 18株、VIM- 10株、IMP- 28株、KPC- 24株、OXA-48様 31株、複数カルバペネマーゼ 13株）、標的カルバペネマーゼを有さないCPO 10株、および非CPO 11株が含まれていた。血液培養物は、システムによって細菌増殖が検出されるまでBACT/ALERT® VIRTUO®システム（bioMérieux）に保持した。細菌の産生にはNG-TEST® BCPキットを用い、続いてNG-TEST® CARBA 5を使用した。得られた結果をコロニーの結果と比較した。結果NG-TEST® BCPキットは、細菌種に関わらず確実に細菌を抽出した。NG-TEST® CARBA 5は、血液培養物の細菌ペレットから138種類のカルバペネマーゼのうち134種類を、細菌コロニーから138種類のうち136種類を同定し、感度はそれぞれ97.10%および98.55%であった。予想通り、いずれの場合もKPC-31およびKPC-33は検出されなかったが、VIM産生C. freundii 2株はコロニーからのみ検出された。非標的CPOおよび非CPOでは陰性の結果が得られ、特異度100%が確認された。結論本研究の結果は、NG-TEST® BCPキットとNG-TEST® CARBA 5を組み合わせることで、陽性血液培養物から直接、主要な5種類のカルバペネマーゼを菌種に依存せず迅速（25分未満）かつ簡便で堅牢かつ正確に検出する手法が提供され、血流感染症におけるより早期の標的抗菌薬治療が可能になることを示している。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag286",
+    "title": "Mercury methylation genes are widespread and diverse across marine hydrothermal vents",
+    "abstract": "AbstractHydrothermal vents (HV) are exceptional environments, where the interaction between magma, seawater, and geological substrates generates extreme physicochemical conditions and sustain unique microbial communities. HV are characterised by elevated concentrations of dissolved metals, including the highly toxic mercury (Hg). The methylated form of Hg (MeHg) is of particular concern due to its ability to bioaccumulate and biomagnify in food webs. However, the potential for MeHg formation in HV remains poorly understood. Since the formation of MeHg from inorganic Hg is mediated by microorganisms carrying the hgcAB gene cluster, we performed a global survey of those genes in 1,114 metagenomes from 28 marine HV systems worldwide. The prevalence of this gene was assessed across different HV types, geological settings and associated habitats, including seawater, plume, vent fluid, chimney, biofilms, and sediments. We detected hgcA genes in 18 HV systems spanning the Pacific, Atlantic, Arctic, and Indian Oceans. Carbonate systems hosted in serpentinite vents exhibited the highest normalised abundance of hgcA+ microorganisms. Independently of the HV type, hgcA+ microorganisms were mostly found in chimney, biofilm, and sediment, while they were less abundant in vent fluids and not detected in plume or background seawater. hgcA abundance was significantly correlated to site pH, although potential confounding by other physicochemical variables cannot be excluded. Members of phyla Desulfobacterota, Myxococcota and Bacillota were the most abundant hgcA-carriers. These findings reveal the presence of hgcAB-carrying microorganisms in hydrothermal vent associated environments across the global ocean, expanding the known distribution of microbial genetic potential for Hg methylation under a wide range of environmental conditions.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag286",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag286/9230024?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean",
+          "seawater"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6654,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/ismeco/ycag286"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2423311510a2c6fc902a391da92171313ddcfb30e3855b9563d44b7bb2213c6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99bda0aefacd457d7f6e234c3af650b1558bd902263db2ef514a0480c7999b45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "水銀メチル化遺伝子は海洋熱水噴出孔に広く分布し、多様である。",
+    "abstract_ja": "要旨 熱水噴出孔（HV）は、マグマ、海水、および地質基盤の相互作用によって極めて過酷な物理化学的条件が生成され、独自の微生物群集が維持される特異な環境である。HVは、極めて毒性の高い水銀（Hg）を含む溶解金属の高濃度化を特徴とする。Hgのメチル化体（MeHg）は、食物網において生物蓄積および生物濃縮を行う能力を持つため、特に懸念されている。しかし、HVにおけるMeHg形成の可能性については十分に解明されていない。無機HgからのMeHg形成は、hgcAB遺伝子クラスターを保持する微生物によって媒介されるため、我々は世界中の28の海洋HV系から得られた1,114個のメタゲノムを対象に、これらの遺伝子の網羅的な調査を実施した。この遺伝子の存在頻度を、異なるHVタイプ、地質学的環境、および海水、プルーム、噴出孔流体、チムニー、バイオフィルム、堆積物を含む関連生息域にわたって評価した。その結果、太平洋、大西洋、北極海、およびインド洋にわたる18のHV系においてhgcA遺伝子を検出した。蛇紋岩質噴出孔に存在する炭酸塩系では、正規化後のhgcA+微生物の存在量が最も高い値を示した。HVタイプに関わらず、hgcA+微生物は主にチムニー、バイオフィルム、および堆積物で認められた一方、噴出孔流体では存在量が少なく、プルームや背景海水では検出されなかった。hgcAの存在量はサイトのpHと有意な相関を示したが、他の物理化学的変数による交絡の可能性は排除できない。Desulfobacterota門、Myxococcota門、およびBacillota門の微生物が、最も豊富なhgcAキャリアであった。これらの知見は、全球の海洋における熱水噴出孔関連環境にhgcAB保持微生物が存在することを明らかにし、広範な環境条件下におけるHgメチル化の微生物遺伝的ポテンシャルの既知の分布範囲を拡大するものである。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag032",
+    "title": "Functional dietary adaptation of the salmon holobiont occurs without restructuring the gut microbiome",
+    "abstract": "AbstractGut microbiome studies commonly infer host–microbe interactions from microbial community composition, yet the degree to which taxonomic stability reflects functional stability remains largely unknown. Resolving how microbial function responds to environmental change requires approaches that simultaneously capture host and microbiome activity. Here, we applied a hologenomic framework integrating host and microbial genomics, transcriptomics and metabolomics to investigate the response of Atlantic salmon to diets in which fishmeal was partially replaced with blue mussel meal. Blue mussel meal supported normal growth and health, with only minor effects on gut microbial community composition and no detectable associations between host genetic variation and growth-related traits were observed. In contrast, holo-omic analyses revealed parallel functional responses across the holobiont. Host intestinal transcriptomes showed extensive regulation of lipid, amino acid and taurine metabolism. Despite largely unchanged microbial taxonomic composition, microbial gene expression responded to diet with differential activity in pathways linked to amino acid metabolism, carbohydrate utilization and lipid metabolism. Integration of host and microbial datasets identified parallel gene expression responses that were not apparent from metagenomic composition alone. These findings demonstrate that functional shifts of the gut microbiome can occur without detectable taxonomic restructuring. By revealing parallel host–microbiome responses that would be overlooked by analyses based solely on host data or only microbial composition, functional hologenomics provides a more complete framework for understanding how vertebrate holobionts adapt to dietary change.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag032",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag032/9229911?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6655,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/ismehm/aazag032"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3ba7f611993beb35c584ac799138c101a615f9be70abe0fa21ea01154dccc127",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8eddb19a247538d9a5efc7de7c14eba93fadc96170f644bc209855663f5fcfa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "サケのホロビオントにおける機能的な食性適応は、腸内細菌叢の再構築を伴わずに起こる。",
+    "abstract_ja": "要旨 腸内微生物叢の研究では、一般に微生物群集組成から宿主－微生物間の相互作用を推定するが、分類学的安定性が機能的安定性をどの程度反映しているかについては、依然として大部分が不明である。微生物機能が環境変化にどのように応答するかを明らかにするには、宿主と微生物叢の活性を同時に捉えるアプローチが必要である。本研究では、宿主および微生物のゲノミクス、トランスクリプトミクス、およびメタボロミクスを統合したホロゲノミクス・フレームワークを適用し、魚粉の一部をブルームール貝粉末に置換した飼料に対する大西洋サケの応答を調査した。ブルームール貝粉末は正常な成長と健康を維持し、腸内微生物群集組成への影響はわずかであり、宿主の遺伝的変異と成長関連形質との間に検出可能な関連性は認められなかった。対照的に、ホロオミクス解析により、ホロビオント全体で並行した機能的応答が明らかになった。宿主の腸管トランスクリプトームでは、脂質、アミノ酸、およびタウリン代謝の広範な調節が認められた。微生物の分類学的組成はほぼ不変であったにもかかわらず、微生物の遺伝子発現は飼料に応答し、アミノ酸代謝、炭水化物利用、および脂質代謝に関連する経路において異なる活性を示した。宿主と微生物のデータセットを統合することで、メタゲノム組成のみからは明らかにならなかった並行した遺伝子発現応答が同定された。これらの知見は、宿主データのみ、あるいは微生物組成のみに基づく解析では見落とされがちな、腸内微生物叢の機能的シフトが起こり得ることを示している。宿主データのみ、あるいは微生物組成のみに基づく解析では見落とされるであろう並行した宿主－微生物叢応答を明らかにすることで、機能的ホロゲノミクスは、脊椎動物のホロビオントが食餌変化にどのように適応するかを理解するための、より包括的な枠組みを提供する。"
+  },
+  {
+    "id": "10.1093/nargab/lqag148",
+    "title": "Zika virus sequence and secondary structure analysis using VADR",
+    "abstract": "AbstractZika virus is a mosquito-borne flavivirus that caused a major epidemic in the Americas in 2015 and 2016 and is associated with congenital birth defects and neurological disease. Like other flaviviruses, it depends on conserved sequence and RNA structural elements that carry out essential steps in its life cycle and in evading host immune defenses. Public sequence databases and annotation tools give free access to Zika sequence data, but comparable structural information is sparse. We built a computational model of Zika sequence and secondary structure for use with the Viral Annotation DefineR (VADR) software package, which validates and annotates Zika sequences for GenBank submission and assigns each sequence to a genetic lineage following a published classification scheme. On a test set of 1254 Zika sequences, 97.2% passed validation, and the model’s annotations agreed with those of an existing annotation tool (VIGOR4) for 99.3% of the sequences compared. We also extended VADR to draw secondary structure diagrams of each sequence’s structural elements in its linear and circular conformations using R2DT, and we submitted a newly characterized Zika pseudoknotted RNA element to the Rfam database. Together these freely available resources provide secondary structure information for every Zika sequence.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag148",
+    "date": "2026-12-12",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag148/9229737?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "classification",
+        "gene",
+        "genetic",
+        "sequence",
+        "software",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6657,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.1093/nargab/lqag148"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3618e8899c69e07e2c718db44c34814e1e4130c07eaa89bad53754004874a536",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d14f8c82c395409fed1fcfe760ba0ecdb6c29114db91bc9d175fe3974089462b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:12:37.872162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "VADRを用いたジカウイルスの配列および二次構造解析",
+    "abstract_ja": "要旨 ジカウイルスは蚊媒介性のフラビウイルスであり、2015年および2016年に米州で大規模な流行を引き起こしたほか、先天性異常や神経疾患との関連が指摘されている。他のフラビウイルスと同様に、本ウイルスは、ライフサイクルにおける必須工程の遂行や宿主の免疫防御の回避を担う、保存された配列およびRNA構造要素に依存している。公開配列データベースやアノテーションツールによってジカウイルスの配列データへの自由なアクセスが可能となっているが、比較可能な構造情報は乏しい。我々は、Viral Annotation DefineR (VADR) ソフトウェアパッケージで利用するため、ジカウイルスの配列および二次構造の計算モデルを構築した。このパッケージは、GenBankへの提出に向けてジカウイルス配列の検証とアノテーションを行い、公表された分類体系に従って各配列を遺伝系統に割り当てる。1,254本のジカウイルス配列からなるテストセットにおいて、97.2%が検証を通過し、比較した配列の99.3%において、本モデルのアノテーションは既存のアノテーションツール（VIGOR4）の結果と一致した。また、R2DTを用いて各配列の構造要素の直線型および環状構造の二次構造図を描画できるようVADRを拡張し、新たに特性解析されたジカウイルスの擬似ノットRNA要素をRfamデータベースに提出した。これらの無料で利用可能なリソースを併せて用いることで、すべてのジカウイルス配列の二次構造情報が得られる。"
   }
 ]
