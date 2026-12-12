@@ -401304,5 +401304,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "スタッピア属における硫黄酸化と不完全脱窒：培養、比較ゲノミクス、および環境メタゲノミクスからの知見",
     "abstract_ja": "Stappia属は多様な自然環境および人工環境に分布しているが、その代謝多様性や生物地球化学的循環への寄与の可能性については十分に解明されていない。本研究では、培養、生理学的特性解析、および比較ゲノミクスを統合し、本属における硫黄酸化および脱窒について調査した。マリアナ海溝の深海堆積物から単離され、Stappia sulfuroxidans sp. nov.として提唱された菌株ICDLI1TA098?は、これまでメタゲノムデータからのみ知られていた種レベルの系統における、初の培養株である。この分離株は従属栄養増殖を示し、チオ硫酸塩および硫化物を硫酸塩へと酸化し、硝酸塩を亜酸化窒素（N?O）へと還元した。また、0.1～40 MPaの静水圧範囲で増殖し、大気圧下で最適な増殖を示した。比較ゲノム解析の結果、Stappia属に属する全18ゲノムがsqrおよび／またはSox系の構成要素をコードする遺伝子を保持していることが明らかになり、硫黄酸化能が本属の保存された代謝特性であることが示唆された。脱窒能が予測された12ゲノムのうち9つは亜酸化窒素還元酵素遺伝子（nosZ）を欠いており、不完全な脱窒に対する広範な潜在能力があることが示唆された。公開データセットのメタゲノム解析により、Stappia属が多様な生息環境に分布していることが判明し、マリアナ海溝地域（水深約4,000 mの深海から9,000 mを超えるハダル深度まで）における広範な垂直分布に加え、活性汚泥、廃水、バイオフィルム、および植物圏生物群集において比較的高い存在量が認められた。これらの知見を総合すると、Stappia属の代謝多様性に関する理解が深まり、本属が自然環境および人工生態系における硫黄変換およびN?O生成の潜在的な寄与因子であることが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772911",
+    "title": "A functional UFMylation system is required for the co-translational quality control and stability of the dengue virus NS1 protein",
+    "abstract": "Dengue virus (DENV) genome translation is carried out in endoplasmic reticulum (ER)-associated ribosomes, imposing a severe burden that results in translocon translational stalling. To maintain ER proteostasis upon ribosomal arrest, eukaryotic cells rely on the ER-associated ribosome quality control pathway, a surveillance mechanism governed by the conjugation of ubiquitin-fold modifier 1 (UFM1) to the 60S ribosomal protein L26 (RPL26). UFMylation was recently identified as a proviral factor for Orthoflaviviruses; however, specific viral substrates and mechanistic details during DENV infection remain unclear. Here, we demonstrate that DENV infection in human hepatoma HepG2 cells induces RPL26 di-UFMylation at late stages of the replication cycle (72 hpi). Confocal microscopy and in situ proximity ligation assays revealed cytoplasmic and perinuclear interaction between RPL26 and the ER-translocated viral non-structural NS1 protein, but not with cytosolic NS3. siRNA-mediated knockdown of RLP26, UFL1 and UFSP-2 significantly reduced intracellular NS1 levels, NS1 secretion, and infectious viral progeny in different mammalian cell lines (HepG2, Huh-7 and BHK-21) without altering viral RNA replication or cytosolic NS3 and NS5 levels. Furthermore, recombinant NS1 expression in Huh-7 cells confirmed that NS1 expression alone suffices to trigger cellular UFMylation, and that UFL1 knockdown affects NS1 stability. Finally, infected cells knocked down for UFL1 and treated with bortezomib or bafilomycin A1 showed that UFMylation obstruction diverts NS1 and RPL26 from proteasomal turnover toward lysosomal, but not proteasomal, clearance. Our findings indicate that a dynamic RPL26 UFMylation system protects DENV NS1 from autophagic degradation via ER-phagy and is necessary for a successful viral replication cycle.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772911",
+    "date": "2026-12-11",
+    "authors": "Rodreguez-Leon, F., Pacheco, C. A., Tinajero, S., Morales-Rios, E., Cruz, R., Ludert, J. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772911v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "quality control",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6704,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772911"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a4eecf19a838e223491921684b2ab0ba423f2db4d7183ae1c70c37821b20716d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "15eacdc0602de19a8dbb8ce09e9ef4cee883e6a67b8a0e86a3c90f43dd61908a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "デングウイルスNS1タンパク質の共翻訳的品質管理および安定性には、機能的なUFMylation系が必要である。",
+    "abstract_ja": "デングウイルス（DENV）のゲノム翻訳は小胞体（ER）関連リボソームで行われ、深刻な負荷をもたらすことでトランスロコンの翻訳停滞を引き起こす。リボソーム停止時にERのタンパク質恒常性を維持するため、真核細胞はER関連リボソーム品質管理経路に依存しており、これはユビキチンフォールド修飾因子1（UFM1）の60Sリボソームタンパク質L26（RPL26）への結合によって制御される監視機構である。UFM化は最近、オルソフラビウイルスのプロウイルス因子として同定されたが、DENV感染時の特異的なウイルス基質や機序の詳細は依然として不明である。本研究では、ヒト肝癌HepG2細胞へのDENV感染が、複製サイクルの後期（72 hpi）においてRPL26の二重UFM化を誘導することを実証する。共焦点顕微鏡観察およびin situ近接リガンド結合アッセイにより、RPL26とERへトランスロケーションしたウイルス非構造タンパク質NS1との間に細胞質および核周囲での相互作用が認められたが、細胞質のNS3との間には認められなかった。siRNAによるRLP26、UFL1およびUFSP-2のノックダウンは、ウイルスRNA複製や細胞質のNS3およびNS5レベルを変化させることなく、異なる哺乳類細胞株（HepG2、Huh-7およびBHK-21）において細胞内NS1レベル、NS1分泌、および感染性ウイルス子孫を有意に減少させた。さらに、Huh-7細胞における組換えNS1発現により、NS1発現のみで細胞内UFM化が誘発されること、およびUFL1ノックダウンがNS1の安定性に影響を与えることが確認された。最後に、UFL1をノックダウンし、ボルテゾミブまたはバフィロマイシンA1で処理した感染細胞では、UFM化の阻害によりNS1およびRPL26がプロテアソームによるターンオーバーからリソソームによる（プロテアソームではない）クリアランスへと転換されることが示された。我々の知見は、動的なRPL26 UFM化システムがERファジーを介してDENV NS1をオートファジーによる分解から保護し、ウイルス複製サイクルの成功に必要であることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772427",
+    "title": "A giant virus from the open sea encodes an extensive metabolic repertoire",
+    "abstract": "Large, DNA-containing viruses in the phylum Nucleocytoviricota encode broad suites of proteins involved in cellular metabolism. Here we describe Florenciella sp. virus SA1 (FloV-SA1), a virus isolate that further expands the metabolic repertoire documented in a single virus strain. FloV-SA1, isolated from the central North Pacific Ocean, exhibits a broad host range, infecting multiple orders of mixotrophic unicellular algae in the class Dictyochophyceae. Phylogenetic analysis places FloV-SA1 as only the third cultivated member of the family Schizomimiviridae (order Imitervirales, phylum Nucleocytoviricota). The FloV-SA1 nucleocapsid is approximately 365 nm in diameter with an envelope that extends its profile to over 400 nm. The 1.38 Mbp genome of FloV-SA1 encodes 1,465 predicted genes. The virion size and genome length of FloV-SA1 make it one of the largest known phytoplankton-infecting viruses. FloV-SA1 encodes most of the enzymes in the glycolysis/gluconeogenesis pathways and the tricarboxylic acid (TCA) cycle, and an unprecedented number of enzymes involved in carbohydrate metabolism (n = 42), particularly the synthesis of nucleotide-activated saccharides. It also encodes a near-complete pathway for the synthesis of phosphatidylethanolamine (PE), a major phospholipid in biological membranes. We hypothesize that the PE and nucleotide sugars are used in the formation of the unusual envelope of the FloV-SA1 virion, which may aid in virion uptake, perhaps by mimicking the membranes of the host's bacterial prey. The many FloV-SA1 genes related to carbon metabolism and biosynthesis may promote a degree of autonomy during viral replication that facilitates the broad host range of this virus.",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772427",
+    "date": "2026-12-11",
+    "authors": "Schvarcz, C. R., Byl, P., Li, Q., Gajigan, A. P., Rii, Y. M., Baudoux, A.-C., Allen, K. A., Church, M. J., Edwards, K. F., Steward, G. F.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772427v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "ocean",
+          "phytoplankton"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6705,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.08.772427"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fac49a0c31525b7376d62cdd598ddbb601a4926b9cac57c6cf80c5247bce1b47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5f133496140910b7e268bcb7ef57a8ee59cf1b690446a0ebb7e4789096f30ee6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "外洋由来の巨大ウイルスは広範な代謝レパートリーをコードしている",
+    "abstract_ja": "ヌクレオサイトウイルス門に属する大型のDNA含有ウイルスは、細胞代謝に関与する広範なタンパク質群をコードしている。本稿では、単一のウイルス株で確認されている代謝レパートリーをさらに拡張するウイルス分離株、Florenciella sp. virus SA1（FloV-SA1）について報告する。北太平洋中央部から分離されたFloV-SA1は広範な宿主適合性を示し、ディクチオフォイセア綱に属する混合栄養性単細胞藻類の複数の目に感染する。系統解析により、FloV-SA1はSchizomimiviridae科（イミターウイルス目、ヌクレオサイトウイルス門）において培養されたわずか3番目のメンバーであることが示された。FloV-SA1のヌクレオカプシドの直径は約365 nmであり、エンベロープによってその外形は400 nm以上に及んでいる。FloV-SA1の1.38 Mbpのゲノムには、1,465個の予測遺伝子がコードされている。ビリオンのサイズとゲノム長から、FloV-SA1は既知の植物プランクトン感染ウイルスの中で最大級のものの一つである。FloV-SA1は、解糖系／糖新生経路およびトリカルボン酸（TCA）サイクルの酵素の大部分をコードしており、さらに炭水化物代謝（n = 42）、特にヌクレオチド活性化糖の合成に関与する前例のない数の酵素をコードしている。また、生体膜の主要なリン脂質であるホスファチジルエタノールアミン（PE）の合成に関する、ほぼ完全な経路をコードしている。我々は、PEおよびヌクレオチド糖がFloV-SA1ビリオンの特異なエンベロープの形成に利用されており、それがおそらく宿主の細菌性餌生物の膜を模倣することで、ビリオンの取り込みを助けているのではないかと仮説を立てている。炭素代謝および生合成に関連する多数のFloV-SA1遺伝子が、ウイルス複製時のある程度の自律性を促進し、このウイルスの広範な宿主適合性を容易にしている可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772878",
+    "title": "The small RNA GssA and its encoded microprotein GssP constitute a regulatory module controlling biofilm formation in Pseudomonas aeruginosa",
+    "abstract": "Small regulatory RNAs (sRNAs) are central regulators of bacterial adaptation, yet the prevalence and significance of dual-function sRNAs combining base-pairing and protein-coding activities remain poorly understood. Here, we show that the Pseudomonas aeruginosa sRNA GssA is a dual-function sRNA encoding GssP, a 34-amino-acid microprotein. GssP production is controlled by multiple regulatory inputs, including the second messenger c-di-GMP, which stimulates translation and accounts for elevated expression in biofilm-grown cells. Moreover, interaction of the GssA 5' untranslated region with the target ptxR mRNA relieves translational inhibition and promotes GssP synthesis, revealing an unexpected interplay between target recognition and microprotein production. We further show that GssP expression increases in the absence of the RNA chaperone Hfq, uncovering a previously unrecognized role for Hfq as a translational repressor of protein-coding sRNAs. Genetic uncoupling of base-pairing and coding activities demonstrated that GssP negatively regulates GssA accumulation, establishing a feedback loop between the microprotein and its encoding transcript. Finally, GssA and GssP act cooperatively to promote biofilm formation. Together, these findings establish GssA-GssP as an integrated regulatory module with mechanistically coupled RNA- and protein-mediated activities, expanding our understanding of how dual-function sRNAs coordinate bacterial adaptation to biofilms.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772878",
+    "date": "2026-12-11",
+    "authors": "Brignoli, T., Mastrangelo, E., Bertoni, G., Ferrara, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772878v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6706,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772878"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cd421aa3fe5e684c82521364899c66e737c91b965f636253573845c1fb8720b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f1a6f6916a7d093b41d29ab7d717e851f86435de57f21ee1ee861f68596aa8f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "低分子RNA GssAとそのコードマイクロタンパク質GssPは、Pseudomonas aeruginosaにおけるバイオフィルム形成を制御する調節モジュールを構成する。",
+    "abstract_ja": "小型調節RNA（sRNA）は細菌の適応における中心的な調節因子であるが、塩基対形成活性とタンパク質コード活性を併せ持つ二重機能sRNAの存在頻度や意義については、依然として十分に解明されていない。本研究では、Pseudomonas aeruginosaのsRNA GssAが、34アミノ酸のマイクロタンパク質であるGssPをコードする二重機能sRNAであることを示す。GssPの産生は、翻訳を刺激し、バイオフィルム培養細胞における発現上昇の原因となるセカンドメッセンジャーc-ジ-GMPを含む、複数の調節入力によって制御されている。さらに、GssAの5'非翻訳領域と標的ptxR mRNAとの相互作用は、翻訳抑制を解除してGssP合成を促進することから、標的認識とマイクロタンパク質産生の間に予期せぬ相互作用があることが明らかになった。さらに、RNAシャペロンHfqが存在しない条件下でGssPの発現が増加することを示し、タンパク質コードsRNAの翻訳抑制因子としてのHfqの、これまで認識されていなかった役割を明らかにした。塩基対形成活性とコード活性の遺伝的分離により、GssPがGssAの蓄積を負に制御することが実証され、マイクロタンパク質とそのコード転写産物との間にフィードバックループが確立された。最後に、GssAとGssPは協調的に作用してバイオフィルム形成を促進する。以上の知見により、GssA-GssPは、機構的に結合したRNAおよびタンパク質介在性活性を持つ統合的な調節モジュールであることが立証され、二重機能sRNAが細菌のバイオフィルム適応をどのように協調させるかについての理解が深まった。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773167",
+    "title": "A telomere-to-telomere genome of the African Trypanosome provides insight into the small chromosomes critical for antigenic variation",
+    "abstract": "Pathogen immune evasion is critical to parasite survival. Many pathogens, particularly those which specialize in antigenic variation, dedicate a large portion of their genome to antigen-encoding genes. The parasite, Trypanosoma brucei, has an extensive repertoire of antigens and numerous antigen expression sites, but these have never been fully characterized in a single parasite strain due to their proximity to extensive genomic repeats. Here, we present a complete, telomere-to-telomere genome assembly of the African Trypanosome. We define the 22 megabase chromosomes, 9 intermediate chromosomes, and 60 minichromosomes, revealing the contents of these small chromosomes dedicated to immune evasion. Further, we show that the retroposon ingi, a LINE-like element, is structurally associated with the small chromosomes which contain antigen expression sites. Overall, these results define, for the first time, the full spectrum of antigen genes encoded by a single T. brucei parasite and provide a crucial foundational resource for future studies of antigen evolution.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773167",
+    "date": "2026-12-11",
+    "authors": "Smith, J. E., Mugnier, M. R., Serre, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773167v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6707,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.11.773167"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5e9c048467dfc28608e2d6683dcfb781ca0c0a480a8848d58a67ebbb0d5a3aef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3ec0988acb17e80862828912a1f61ab2f6796fe5e7e6ebbc3066d1de8f0abe98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:59:18.732300+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アフリカトリパノソーマのテロメア間ゲノムは、抗原変異に不可欠な小型染色体に関する知見をもたらす。",
+    "abstract_ja": "病原体の免疫回避は、寄生虫の生存において極めて重要である。多くの病原体、特に抗原変異に特化したものは、ゲノムの大部分を抗原符号化遺伝子に割り当てている。寄生虫であるTrypanosoma bruceiは、広範な抗原レパートリーと多数の抗原発現部位を有するが、これらは広範なゲノム反復配列に近接しているため、単一の寄生虫株において完全に特性解析されたことはなかった。本研究では、アフリカトリパノソーマのテロメアからテロメアに至る完全なゲノムアセンブリを提示する。我々は、22本のメガベース染色体、9本の中間染色体、および60本のミニ染色体を定義し、免疫回避に割り当てられたこれらの小型染色体の内容を明らかにした。さらに、LINE様エレメントであるレトロポゾンingiが、抗原発現部位を含む小型染色体と構造的に関連していることを示す。総じて、これらの結果は、単一のT. brucei寄生虫によって符号化される抗原遺伝子の全スペクトラムを初めて定義するものであり、抗原進化に関する今後の研究にとって極めて重要な基礎的リソースとなる。"
   }
 ]
