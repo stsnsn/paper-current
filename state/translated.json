@@ -401015,5 +401015,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アッカーマンシアのゲノム相変異が文脈依存的な宿主相互作用を規定する",
     "abstract_ja": "Akkermansia muciniphila (Amuc) は、複数の疾患や治療反応に関連する著名なヒト腸内共生菌であり、代謝および免疫系の健康における次世代プロバイオティクスの候補である。しかし、その生物学的影響は宿主によって異なり、細菌の存在量や菌株の同一性だけでは十分に説明できない。本研究では、Amucにおけるゲノム相変異（gPV）のランドスケープを広範に概説し、gPVがAmuc集団内に広範かつ可逆的な不均一性を生み出すことを示した。我々は、94個の遺伝子に影響を与える43個のgPV遺伝子座を同定し、それらが細菌表面関連機能、特に特徴的なPEP-CTERM選別モチーフを持つタンパク質に濃縮されていることを明らかにした。約3,000件のAmuc陽性ヒト腸内メタゲノムの解析により、gPVが宿主（例：年齢）と微生物因子（腸内マイクロバイオーム組成、Akkermansia菌株）の両方によって形成されることが明らかになった。比較対象を同一の細菌株に限定した場合、gPVの構成は個体間よりも経時的に個体内でより類似しており、一方で生後早期にはより大きな変動が観察された。マウスへの実験的定着により、特定のgPV指向性が再現性をもって選択され、ヒトのgPV構成は培養中に頻繁に消失した。これらを総合すると、個々のgPV遺伝子座が宿主定着時にそれぞれ異なる選択圧を受けることが示唆される。最後に、選択された相可変PEP-CTERMタンパク質がヒト腸上皮細胞の生理機能を変化させることを示し、宿主の細胞応答を調節する役割を担っていることを示唆した。以上の知見を総合すると、gPVは菌株の同一性を超えた機能的不均一性の源であることが立証され、同一のAmuc株が宿主内および宿主間で異なる相互作用を示すメカニズムが提示された。この菌株内可塑性を考慮することで、Akkermansiaベースの介入の有効性が向上する可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773204",
+    "title": "Programmed Peroxisome Remodeling Controls the Timing of Explosive Trap Morphogenesis",
+    "abstract": "Rapid morphogenetic transitions require cells to establish a specialized physiological state before undergoing dramatic changes in shape. Constricting ring (CR) cells of nematode-trapping fungi provide an extreme example: they inflate within 0.1-1 s but require prolonged maturation before acquiring full predatory competence. Here, using Drechslerella dactyloides, we identify programmed peroxisome remodeling as a developmental mechanism that controls the timing of explosive trap morphogenesis. Reactive oxygen species (ROS) are required during CR development, and depletion of ROS disrupts ring formation, delays maturation, and reduces inflation efficiency. Transcriptomic analyses reveal coordinated activation of peroxisome biogenesis, fission, and ROS-associated pathways during CR maturation. Live-cell imaging further reveals a stereotyped peroxisome remodeling program in developing CR cells, characterized by de novo biogenesis, transient enlargement into giant peroxisomes, PEX11-dependent fission into punctate organelles, and loss of detectable RFP-PTS1 signal. Disrupting peroxisome fission elevates ROS levels, accelerates CR maturation, promotes premature acquisition of trapping competence, and enhances early inflation capacity. These findings establish peroxisome remodeling as a developmental checkpoint that sets the physiological state required for explosive morphogenesis. More broadly, our study reveals how programmed organelle dynamics can control developmental timing by coupling metabolic state to rapid cellular transformation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773204",
+    "date": "2026-12-11",
+    "authors": "Liu, C., Kang, J., Zhang, L., Deng, Y., Zou, Z., Fan, Y., Xiang, M., Fan, J., Wang, S., Liu, X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773204v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6700,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.11.773204"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b0fe214ec43440092046f4bbdf1cf3bada2cd2b3b9d932b261ffdbd3e1057580",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "40cff42844acb085890e26baf36ed3ec3702566b11ef7a780ce5845108a6844e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プログラムされたペルオキシソームリモデリングが爆発的トラップ形態形成のタイミングを制御する",
+    "abstract_ja": "急速な形態形成遷移には、細胞が劇的な形状変化を起こす前に特殊な生理状態を確立することが必要である。線虫捕獲菌の収縮リング（CR）細胞はその極端な例であり、0.1～1秒で膨張するが、完全な捕食能を獲得するには長期間の成熟を要する。本研究では、Drechslerella dactyloidesを用いて、爆発的なトラップ形態形成のタイミングを制御する発生機構として、プログラムされたペルオキシソームリモデリングを同定した。CRの発生過程には活性酸素種（ROS）が必要であり、ROSの枯渇はリング形成を阻害し、成熟を遅延させ、膨張効率を低下させる。トランスクリプトーム解析により、CRの成熟過程において、ペルオキシソーム生合成、分裂、およびROS関連経路が協調的に活性化されることが明らかになった。生細胞イメージングにより、発生途上のCR細胞において定型化されたペルオキシソームリモデリングプログラムが存在することがさらに明らかとなった。このプログラムは、de novo生合成、巨大ペルオキシソームへの一過性の肥大化、点状オルガネラへのPEX11依存的な分裂、および検出可能なRFP-PTS1シグナルの消失を特徴とする。ペルオキシソーム分裂を阻害するとROSレベルが上昇し、CRの成熟が加速し、トラップ能の早期獲得が促進され、初期の膨張能が向上する。これらの知見は、ペルオキシソームリモデリングが、爆発的な形態形成に必要な生理状態を設定する発生チェックポイントであることを立証するものである。より広範には、本研究は、プログラムされたオルガネラ動態が、代謝状態を急速な細胞変換に連動させることで、発生タイミングを制御し得ることを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772848",
+    "title": "Virus-induced ADP-ribosylation activates a conserved immune NADase",
+    "abstract": "SIRim domains are NADase immune effectors found across all domains of life, but the mechanisms that activate most SIRim-containing systems remain unclear. Here, we systematically surveyed SIRim-containing antiphage systems and identified NETI (NADase Effector Triggered by Infection-derived ADP-ribosylation), a conserved Macro-SIRim protein found in bacteria and eukaryotes. We demonstrate that bacterial NETI protects against phage infection by sensing virus-induced ADP-ribosylation, which triggers allosteric activation of the SIRim NADase and cellular NAD+ depletion. Cryo-EM structures of three NETI conformational states reveal a tetramer-wide allosteric mechanism coupling ADP-ribose sensing by the macrodomain to activation of the SIRim NADase. Phylogenetic analyses show that the Macro-SIRim architecture originated in bacteria and was subsequently horizontally transferred as a complete protein to eukaryotes. We further show that expression of eukaryotic NETI in Dictyostelium discoideum confers ADP-ribose-dependent NADase activity, establishing conservation of this biochemical function across domains of life. Given the central role of ADP-ribosylation in eukaryotic immunity and pathogenesis, our findings suggest that infection-induced ADP-ribosylation may constitute an infection-associated molecular pattern sensed across domains of life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772848",
+    "date": "2026-12-11",
+    "authors": "CONTE, V., Vaysset, H., Rouillon, C., Herrero del Valle, A., Cury, J., Soufari, H., Bernheim, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772848v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6701,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772848"
+    ],
+    "translation": {
+      "title": {
+        "hash": "80067f7c1383b82e53531de68f716c7bb5e4e443a66814b8e48dd1f5d4bdb520",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "46228d770af7402a7b428e57d80ac0586cbb9a401154202a646fd0b5f3e078af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルス誘導性ADPリボシル化は保存された免疫性NADaseを活性化する",
+    "abstract_ja": "SIRimドメインは、生命のあらゆるドメインに見られるNADase免疫エフェクターであるが、ほとんどのSIRim含有システムを活性化するメカニズムは依然として不明である。本研究では、SIRim含有抗ファージシステムを系統的に調査し、細菌および真核生物に見られる保存されたMacro-SIRimタンパク質であるNETI（NADase Effector Triggered by Infection-derived ADP-ribosylation）を同定した。我々は、細菌のNETIがウイルス誘導性ADP-リボシル化を感知することで、SIRim NADaseのアロステリック活性化と細胞内NAD+枯渇を誘発し、ファージ感染から保護することを実証した。3つのNETIコンフォメーション状態のクライオ電子顕微鏡構造解析により、マクロドメインによるADP-リボース感知とSIRim NADaseの活性化を連動させる四量体ワイドなアロステリック機構が明らかになった。系統解析により、Macro-SIRimの構造は細菌に由来し、その後完全なタンパク質として真核生物へ水平伝播したことが示された。さらに、Dictyostelium discoideumにおける真核生物NETIの発現がADP-リボース依存性NADase活性を付与することを示し、生命のドメイン間でこの生化学的機能が保存されていることを明らかにした。真核生物の免疫および病態形成におけるADP-リボシル化の中心的な役割を考慮すると、我々の知見は、感染誘導性ADP-リボシル化が、生命のドメイン間で感知される感染関連分子パターンを構成している可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772828",
+    "title": "Coumarin-based antimicrobial candidates: Structural diversification and integrated in silico, in vitro and in vivo evaluation",
+    "abstract": "Non-healing wound infections are frequently sustained by such microorganisms as Staphylococcus aureus, Pseudomonas aeruginosa, and Candida albicans. In this study, a structurally diverse library of synthesized and commercially available coumarin-based and organophosphorus compounds and non-coumarin comparators was evaluated for antimicrobial activity against these clinically relevant pathogens. The tested panel included allyl-substituted coumarins, alkyl esters of coumarin-3-carboxylic acid, phosphine oxide derivatives, coumarin phosphonates, and selected non-coumarin comparators, with menthol used as a reference natural compound. Several coumarin-based compounds produced greater reductions in microbial metabolic activity than menthol, with compound II.20 (parent coumarin) being the most effective against S. aureus, while compound I.6 (allyl-substituted coumarin) displayed the most pronounced activity against P. aeruginosa and C. albicans. The organophosphorus derivatives generally showed moderate or limited antimicrobial effects under the tested conditions, potentially reflecting differences in polarity and membrane partitioning. Some compounds increased the TTC-based metabolic signal; for the examined compound-strain combination, this increase was not accompanied by an increase in viable cell counts. The two most promising compounds, I.6 and II.20 (parent coumarin), were subsequently evaluated against preformed biofilms. Both reduced biofilm metabolic activity, outperforming menthol in selected species-concentration combinations, although their effects were weaker than those observed against planktonic cells. Live/dead fluorescence microscopy complemented the metabolic assessment. Preliminary safety assessment showed no cytotoxicity according to the applied L929 fibroblast viability criterion at 1 mg/mL and high larval survival in the in vivo Galleria mellonella model over the observation period. In silico ADME profiling indicated generally drug-like physicochemical properties for the coumarin derivatives, while exploratory molecular docking yielded more favorable scores for I.6 than for II.20 or menthol in selected bacterial quorum-sensing receptor models, prioritizing LasR and PqsR for subsequent mechanistic studies in P. aeruginosa. Overall, the results identify I.6 and II.20 as promising lead structures for further development of antibiofilm agents targeting wound-associated bacterial and fungal pathogens.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772828",
+    "date": "2026-12-11",
+    "authors": "Szwaczko, K., Wiater, A., Dudek, B., Brozyna, M., Szafranski, K., Paduch, R., Junka, A. F.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772828v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6702,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772828"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1c67b1eccc32d9b9cf3708df5b4469813b3b2f78565358745282c965d19236f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bff41a28b637806e2a7d693d2304690fe5b68458c85b8fc415dfc6778b29b5c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クマリン系抗菌薬候補化合物：構造的多様化とin silico、in vitroおよびin vivoの統合的評価",
+    "abstract_ja": "非治癒性創傷感染症は、黄色ブドウ球菌（Staphylococcus aureus）、緑膿菌（Pseudomonas aeruginosa）、およびカンジダ・アルビカンス（Candida albicans）などの微生物によって頻繁に引き起こされる。本研究では、合成および市販されているクマリン系および有機リン系化合物、ならびに非クマリン系比較化合物からなる構造的に多様なライブラリを用い、これら臨床的に重要な病原体に対する抗菌活性を評価した。試験パネルには、アリル置換クマリン類、クマリン-3-カルボン酸のアルキルエステル、ホスフィンオキシド誘導体、クマリンホスホネート、および選定した非クマリン系比較化合物が含まれ、基準天然化合物としてメントールを用いた。いくつかのクマリン系化合物はメントールよりも高い微生物代謝活性の低下を示し、化合物II.20（親クマリン）が黄色ブドウ球菌に対して最も有効であった一方、化合物I.6（アリル置換クマリン）は緑膿菌およびカンジダ・アルビカンスに対して最も顕著な活性を示した。有機リン誘導体は、試験条件下において一般に中程度または限定的な抗菌効果を示し、これは極性や膜透過性の差異を反映している可能性がある。一部の化合物はTTCベースの代謝シグナルを増加させたが、検討した化合物・菌株の組み合わせにおいて、この増加に生菌数の増加は伴わなかった。最も有望な2つの化合物であるI.6およびII.20（親クマリン）は、その後、既形成バイオフィルムに対して評価された。両化合物ともバイオフィルムの代謝活性を低下させ、選定した菌種・濃度の組み合わせにおいてメントールを上回る性能を示したが、その効果はプランクトン細胞で観察された効果よりも弱かった。生細胞/死細胞蛍光顕微鏡法により、代謝評価を補完した。予備的な安全性評価では、適用したL929線維芽細胞生存基準において1 mg/mLで細胞毒性は認められず、in vivoのGalleria mellonellaモデルにおける観察期間を通じて高い幼虫生存率が認められた。in silico ADMEプロファイリングでは、クマリン誘導体は概ね薬物様の物理化学的特性を示すことが示された一方、探索的分子ドッキングでは、選定した細菌クオラムセンシング受容体モデルにおいて、I.6がII.20やメントールよりも良好なスコアを示し、緑膿菌における後続の機序研究ではLasRおよびPqsRが優先された。総じて、本結果は、創傷関連の細菌性および真菌性病原体を標的とした抗バイオフィルム剤のさらなる開発に向けた有望なリード構造として、I.6およびII.20を特定するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772865",
+    "title": "Sulfur oxidation and incomplete denitrification in the genus Stappia: insights from cultivation, comparative genomics, and environmental metagenomics",
+    "abstract": "The genus Stappia occurs in diverse natural and engineered environments, yet its metabolic diversity and potential contributions to biogeochemical cycling remain poorly understood. Here, we integrated cultivation, physiological characterization, and comparative genomics, to investigate sulfur oxidation and denitrification within this genus. Strain ICDLI1TA098?, isolated from deep-sea sediment of the Mariana Trench and proposed as Stappia sulfuroxidans sp. nov., represents the first cultured member of a species-level lineage previously known only from metagenomic data. The isolate exhibited heterotrophic growth, oxidized thiosulfate and sulfide to sulfate, and reduced nitrate to nitrous oxide (N?O). It also grew at hydrostatic pressures ranging from 0.1 to 40 MPa, with optimal growth at atmospheric pressure. Comparative genomic analysis revealed that all 18 Stappia-affiliated genomes harbored sqr and/or genes encoding components of the Sox system, suggesting that sulfur-oxidation potential is a conserved metabolic feature of the genus. Of the 12 genomes with predicted denitrification potential, nine, lacked the nitrous oxide reductase gene (nosZ), suggesting widespread potential for incomplete denitrification. Metagenomic analysis of public datasets revealed the occurrence of Stappia across diverse habitats, including a widespread vertical distribution within the Mariana Trench region (spanning bathypelagic depths of ~4,000 m to hadal depths of >9,000 m), with relatively high abundances in activated sludge, wastewater, biofilms, and phycosphere communities. Together, these findings expand our understanding of the metabolic diversity of Stappia and identify this genus as a potential contributor to sulfur transformations and N?O production in natural and engineered ecosystems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772865",
+    "date": "2026-12-11",
+    "authors": "ahmad, T., ishaq, S. E., Wang, Z., Tang, Q., Jiang, X., Wang, Y., Yu, T., Xiao, X., Wang, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772865v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6703,
+    "collected_at": "2026-12-12T19:48:30.761637+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-12",
+    "related_dois": [
+      "10.64898/2026.12.10.772865"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7acbc1ad4fac009879b5affa93d7a83f468a9c83784ecd7a1ecb91674d5341eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2e44918a0f920755e4dace9aef3b6daf1fb7798d686cb0c26bc0574af817198d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-12T20:56:25.407379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スタッピア属における硫黄酸化と不完全脱窒：培養、比較ゲノミクス、および環境メタゲノミクスからの知見",
+    "abstract_ja": "Stappia属は多様な自然環境および人工環境に分布しているが、その代謝多様性や生物地球化学的循環への寄与の可能性については十分に解明されていない。本研究では、培養、生理学的特性解析、および比較ゲノミクスを統合し、本属における硫黄酸化および脱窒について調査した。マリアナ海溝の深海堆積物から単離され、Stappia sulfuroxidans sp. nov.として提唱された菌株ICDLI1TA098?は、これまでメタゲノムデータからのみ知られていた種レベルの系統における、初の培養株である。この分離株は従属栄養増殖を示し、チオ硫酸塩および硫化物を硫酸塩へと酸化し、硝酸塩を亜酸化窒素（N?O）へと還元した。また、0.1～40 MPaの静水圧範囲で増殖し、大気圧下で最適な増殖を示した。比較ゲノム解析の結果、Stappia属に属する全18ゲノムがsqrおよび／またはSox系の構成要素をコードする遺伝子を保持していることが明らかになり、硫黄酸化能が本属の保存された代謝特性であることが示唆された。脱窒能が予測された12ゲノムのうち9つは亜酸化窒素還元酵素遺伝子（nosZ）を欠いており、不完全な脱窒に対する広範な潜在能力があることが示唆された。公開データセットのメタゲノム解析により、Stappia属が多様な生息環境に分布していることが判明し、マリアナ海溝地域（水深約4,000 mの深海から9,000 mを超えるハダル深度まで）における広範な垂直分布に加え、活性汚泥、廃水、バイオフィルム、および植物圏生物群集において比較的高い存在量が認められた。これらの知見を総合すると、Stappia属の代謝多様性に関する理解が深まり、本属が自然環境および人工生態系における硫黄変換およびN?O生成の潜在的な寄与因子であることが明らかになった。"
   }
 ]
