@@ -597154,5 +597154,117 @@
     "related_dois": [
       "10.1093/nar/gkag1260"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1906293",
+    "title": "A community-level view of <i>Wolbachia</i> DNA positivity across mosquito assemblages in eastern China.",
+    "abstract": "Wolbachia is a widespread mosquito-associated endosymbiont with important implications for vector biology and microbial ecology. However, field studies often examine Wolbachia within individual mosquito species, which can obscure how host community structure shapes the microbial signal observed at a sampling site. Here, we analyzed Wolbachia DNA positivity in a taxonomically curated collection of 2,434 mosquitoes from Huai'an, Lu'an, and Xuzhou in eastern China. The dataset comprised nine mosquito taxa and was used to link site-level mosquito community composition with taxon-resolved Wolbachia screening. Wolbachia DNA was detected in 419 mosquitoes, giving an overall positivity rate of 17.2%. Positivity was highly uneven across both taxa and sites. Five taxa, Culex pipiens, Anopheles sinensis, Culex tritaeniorhynchus, Armigeres subalbatus, and Aedes albopictus, accounted for 98.6% of all specimens, but most Wolbachia-positive mosquitoes were concentrated in Cx. pipiens, Ar. subalbatus, and Ae. albopictus. By contrast, An. sinensis and Cx. tritaeniorhynchus were rarely positive. Site-level positivity ranged from 11.3% in Huai'an to 60.8% in Lu'an and 90.0% in Xuzhou. These differences reflected strong variation in local mosquito assemblages, including the dominance of Ar. subalbatus in Xuzhou, rather than a simple geographic gradient. Taxa sampled across multiple sites also showed taxon-specific locality-associated heterogeneity, especially Ae. albopictus and Ar. subalbatus. Our results demonstrate that Wolbachia surveillance in natural mosquito systems requires community-resolved analysis, because site-level positivity can be driven by host composition. This host-assemblage perspective provides a scalable framework for interpreting mosquito-associated endosymbionts across ecological settings and for prioritizing taxa for downstream strain-level and functional studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1906293",
+    "date": "2026-10-20",
+    "authors": "Yang P, Ni W, He F, Yan Q, Ni Z, Peng X, Gao T, Lv M, Yang S, Zhang R, Liang L, Hu W, Kang YJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43115729",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818606",
+    "pmid": "43115729",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5589,
+    "collected_at": "2026-12-13T08:34:50.504067+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.3389/fmicb.2026.1906293"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78879-x",
+    "title": "Agentic AI needs a science of interaction.",
+    "abstract": "",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78879-x",
+    "date": "2026-11-06",
+    "authors": "De Domenico M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43099020",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812033",
+    "pmid": "43099020",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5599,
+    "collected_at": "2026-12-13T08:34:50.504067+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.1038/s41467-026-78879-x"
+    ]
   }
 ]
