@@ -22843,5 +22843,303 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "プログラムされたペルオキシソームリモデリングが爆発的トラップ形態形成のタイミングを制御する",
     "abstract_ja": "急速な形態形成遷移には、細胞が劇的な形状変化を起こす前に特殊な生理状態を確立することが必要である。線虫捕獲菌の収縮リング（CR）細胞はその極端な例であり、0.1～1秒で膨張するが、完全な捕食能を獲得するには長期間の成熟を要する。本研究では、Drechslerella dactyloidesを用いて、爆発的なトラップ形態形成のタイミングを制御する発生機構として、プログラムされたペルオキシソームリモデリングを同定した。CRの発生過程には活性酸素種（ROS）が必要であり、ROSの枯渇はリング形成を阻害し、成熟を遅延させ、膨張効率を低下させる。トランスクリプトーム解析により、CRの成熟過程において、ペルオキシソーム生合成、分裂、およびROS関連経路が協調的に活性化されることが明らかになった。生細胞イメージングにより、発生途上のCR細胞において定型化されたペルオキシソームリモデリングプログラムが存在することがさらに明らかとなった。このプログラムは、de novo生合成、巨大ペルオキシソームへの一過性の肥大化、点状オルガネラへのPEX11依存的な分裂、および検出可能なRFP-PTS1シグナルの消失を特徴とする。ペルオキシソーム分裂を阻害するとROSレベルが上昇し、CRの成熟が加速し、トラップ能の早期獲得が促進され、初期の膨張能が向上する。これらの知見は、ペルオキシソームリモデリングが、爆発的な形態形成に必要な生理状態を設定する発生チェックポイントであることを立証するものである。より広範には、本研究は、プログラムされたオルガネラ動態が、代謝状態を急速な細胞変換に連動させることで、発生タイミングを制御し得ることを明らかにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3389/fmicb.2026.1906293",
+    "title": "A community-level view of <i>Wolbachia</i> DNA positivity across mosquito assemblages in eastern China.",
+    "abstract": "Wolbachia is a widespread mosquito-associated endosymbiont with important implications for vector biology and microbial ecology. However, field studies often examine Wolbachia within individual mosquito species, which can obscure how host community structure shapes the microbial signal observed at a sampling site. Here, we analyzed Wolbachia DNA positivity in a taxonomically curated collection of 2,434 mosquitoes from Huai'an, Lu'an, and Xuzhou in eastern China. The dataset comprised nine mosquito taxa and was used to link site-level mosquito community composition with taxon-resolved Wolbachia screening. Wolbachia DNA was detected in 419 mosquitoes, giving an overall positivity rate of 17.2%. Positivity was highly uneven across both taxa and sites. Five taxa, Culex pipiens, Anopheles sinensis, Culex tritaeniorhynchus, Armigeres subalbatus, and Aedes albopictus, accounted for 98.6% of all specimens, but most Wolbachia-positive mosquitoes were concentrated in Cx. pipiens, Ar. subalbatus, and Ae. albopictus. By contrast, An. sinensis and Cx. tritaeniorhynchus were rarely positive. Site-level positivity ranged from 11.3% in Huai'an to 60.8% in Lu'an and 90.0% in Xuzhou. These differences reflected strong variation in local mosquito assemblages, including the dominance of Ar. subalbatus in Xuzhou, rather than a simple geographic gradient. Taxa sampled across multiple sites also showed taxon-specific locality-associated heterogeneity, especially Ae. albopictus and Ar. subalbatus. Our results demonstrate that Wolbachia surveillance in natural mosquito systems requires community-resolved analysis, because site-level positivity can be driven by host composition. This host-assemblage perspective provides a scalable framework for interpreting mosquito-associated endosymbionts across ecological settings and for prioritizing taxa for downstream strain-level and functional studies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1906293",
+    "date": "2026-10-20",
+    "authors": "Yang P, Ni W, He F, Yan Q, Ni Z, Peng X, Gao T, Lv M, Yang S, Zhang R, Liang L, Hu W, Kang YJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43115729",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13818606",
+    "pmid": "43115729",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5589,
+    "collected_at": "2026-12-13T08:34:50.504067+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.3389/fmicb.2026.1906293"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b9fbc30ed113b44f5dcc03bff3e976ffd1a0df64afa8cf254aae8b5b03910579",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "340665214fa5c04c04656c3248dafd9a18b3e1bce3b20b6955550ca260aaf43a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国東部の蚊の群集における<i>Wolbachia</i> DNA陽性性のコミュニティレベルの解析",
+    "abstract_ja": "Wolbachiaは、媒介生物生物学および微生物生態学において重要な意義を持つ、広く分布する蚊関連の内共生体である。しかし、野外調査では個々の蚊の種単位でWolbachiaが検討されることが多く、宿主群集構造がサンプリング地点で観察される微生物シグナルをどのように形作っているかが不明瞭になる場合がある。本研究では、中国東部の淮安、廬安、徐州から収集した、分類学的にキュレーションされた2,434匹の蚊のコレクションを対象に、Wolbachia DNAの陽性率を解析した。本データセットは9つの蚊の分類群で構成されており、地点レベルの蚊の群集組成と、分類群レベルでのWolbachiaスクリーニングを関連付けるために用いられた。419匹の蚊からWolbachia DNAが検出され、全体の陽性率は17.2%であった。陽性率は分類群および地点間で非常にばらつきがあった。Culex pipiens、Anopheles sinensis、Culex tritaeniorhynchus、Armigeres subalbatus、およびAedes albopictusの5つの分類群が全検体の98.6%を占めていたが、Wolbachia陽性の蚊の大部分はCx. pipiens、Ar. subalbatus、およびAe. albopictusに集中していた。対照的に、An. sinensisおよびCx. tritaeniorhynchusが陽性となることは稀であった。地点レベルの陽性率は、淮安の11.3%から、廬安の60.8%、徐州の90.0%まで幅があった。これらの差異は、単純な地理的勾配ではなく、徐州におけるAr. subalbatusの優占など、地域の蚊の集合体における強い変動を反映していた。複数の地点でサンプリングされた分類群においても、特にAe. albopictusとAr. subalbatusにおいて、分類群固有の局所性に関連した不均一性が認められた。本研究の結果は、地点レベルの陽性率が宿主組成によって左右され得るため、自然の蚊のシステムにおけるWolbachiaサーベイランスには群集レベルでの解析が必要であることを示している。この宿主集合体という視点は、生態学的環境を横断して蚊関連の内共生体を解釈し、後続の系統レベルおよび機能研究に向けて分類群の優先順位を決定するための、拡張可能な枠組みを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.09.771494",
+    "title": "Evidence-weighted taxonomic classification of ancient metagenomes with TackleBox: Fillet",
+    "abstract": "Ancient environmental DNA (aeDNA) preserves molecular fossils of entire past ecosystems, yet its reads are among the hardest in genomics to classify: ultrashort, deaminated at their termini, often matching multiple relatives equally well, and queried against incomplete reference databases. Fast k-mer classifiers yield abundant false species assignments, whereas strict alignment workflows are slow and overly conservative; our own Map-filter>BLASTn>MEGAN approach classified only 13.4% of unique reads across four simulated libraries (~4.6 M read pairs). Here, we present TackleBox: Fillet (pronounced \"fill-eh\"), an open-source, end-to-end taxonomic classification pipeline with an interactive MEGAN-like browser. Fillet preprocesses then screens reads with KrakenUniq, builds kingdom-aware batch databases, aligns full reads with LAST using a damage-aware substitution matrix, and classifies them via RELIC-LCA (Read Evidence-weighted Likelihoods for Inferred Classification), which weighs candidate alignments continuously and assigns each read at the deepest supported rank. Across fourteen simulated ancient metagenomes with read-level ground truth, Fillet classified 85.8% of unique reads (67.6% to genus or better) while placing only 0.19% of calls on a wrong branch. On six pooled simulated Yukon libraries, Fillet recovered more correct lineages than any tested comparator (TAS-FN 0.85 vs. 0.08-0.63 for BLASTn>MEGAN, Kraken 2, MALT, and aMeta) while matching the wrong-branch rate of the strictest workflow (0.03% vs. 0.04% for BLASTn>MEGAN) without needing to reduce taxonomic scope. On four like-for-like calibration libraries, Fillet classified 89.6% of unique reads versus 76.7% for megablast>MEGAN, with wrong-branch assignments of 0.025% versus 0.270%. Among non-bacterial reads, Fillet recovered the correct genus or better for 49.0% of unique input versus 25.4% for megablast>MEGAN. Fillet's seven-library batch required ~72 CPU-hours per library, compared with up to 1,603 CPU-hours for BLASTn. Every called taxon carries an evidence tier (T1-T6) integrating damage, coverage, posterior support, read count, blank controls, and ecological plausibility. Across 1,242 taxon calls, only seven were false positives (four species-rank, three genus-rank), all restricted to sister genera within the correct family and occurring exclusively in the five non-calibration libraries (7 of 548 taxa vs. 0 of 694 in the nine calibration libraries).",
+    "journal": "",
+    "doi": "10.64898/2026.12.09.771494",
+    "date": "2026-12-12",
+    "authors": "Murchie, T. J., Natola, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771494v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "classification",
+        "metagenom",
+        "metagenome",
+        "metagenomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6754,
+    "collected_at": "2026-12-13T08:45:26.957843+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.64898/2026.12.09.771494"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b969f897d7d695384ed34ac1d654169c9df98f7d3c2192f00df5db2b8e3d1fb8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "752f0f3a3e85eb6120c8f121266f7d0c4b67d47eaeb0941e0040bc4205934246",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TackleBoxを用いた古代メタゲノムのエビデンス重み付け分類：Fillet",
+    "abstract_ja": "古代環境DNA（aeDNA）は、過去の生態系全体の分子化石を保存しているが、そのリードはゲノミクスにおいて分類が最も困難なものの一つである。すなわち、超短鎖であり、末端が脱アミノ化され、しばしば複数の近縁種と同程度に一致し、かつ不完全なリファレンスデータベースを用いてクエリされる。高速k-mer分類器は偽種の割り当てを多用する一方、厳格なアライメントワークフローは処理が遅く、過度に保守的である。我々独自のMap-filter>BLASTn>MEGANアプローチでは、4つのシミュレーションライブラリ（約460万組のリードペア）において、ユニークリードのわずか13.4%しか分類できなかった。ここで我々は、インタラクティブなMEGAN風ブラウザを備えたオープンソースのエンドツーエンド分類パイプラインであるTackleBox: Fillet（読み：「フィル・エ」）を提案する。Filletは、リードを前処理してKrakenUniqでスクリーニングし、界を考慮したバッチデータベースを構築し、損傷を考慮した置換行列を用いてフルリードをLASTでアライメントし、候補アライメントを継続的に重み付けして各リードを最も深い支持ランクに割り当てるRELIC-LCA（Read Evidence-weighted Likelihoods for Inferred Classification）によって分類を行う。リードレベルのグラウンドトゥルースを備えた14のシミュレーション古代メタゲノムにおいて、Filletはユニークリードの85.8%（67.6%が属レベル以上）を分類し、誤った分岐に割り当てられたコールはわずか0.19%であった。6つのプールされたシミュレーションYukonライブラリにおいて、Filletはテストしたどの比較手法よりも多くの正しい系統を回収し（TAS-FN 0.85 vs. 0.08-0.63 for BLASTn>MEGAN, Kraken 2, MALT, and aMeta）、分類範囲を縮小することなく、最も厳格なワークフローの誤った分岐率（0.03% vs. 0.04% for BLASTn>MEGAN）と同等の結果を得た。4つの同一条件のキャリブレーションライブラリにおいて、Filletはユニークリードの89.6%を分類したのに対し、megablast>MEGANでは76.7%であり、誤った分岐への割り当て率は0.025%対0.270%であった。非細菌由来のリードにおいて、Filletはユニーク入力の49.0%で正しい属レベル以上を回収したのに対し、megablast>MEGANでは25.4%であった。Filletの7ライブラリバッチ処理では、1ライブラリあたり約72 CPU時間を要したが、BLASTnでは最大1,603 CPU時間を要した。コールされた各タクソンには、損傷、カバレッジ、事後支持、リード数、ブランクコントロール、および生態学的妥当性を統合したエビデンスティア（T1-T6）が付与されている。1,242件のタクソンコールのうち、偽陽性はわずか7件（種ランク4件、属ランク3件）であり、すべて正しい科内の姉妹属に限定され、かつ5つの非キャリブレーションライブラリにのみ出現していた（9つのキャリブレーションライブラリでは694タクソン中0件に対し、548タクソン中7件）。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772932",
+    "title": "The genome of the reef-building coral Pocillopora tuahiniensis from Mo'orea, French Polynesia",
+    "abstract": "Reef-building corals form the structural foundation of biodiverse marine ecosystems, yet many species exhibit cryptic diversity that complicates conservation and research efforts. Among these, the recently described species of Pocillopora found across the South Pacific Pocillopora tuahiniensis, currently lacks a high-quality reference genome. Here, we present the de novo assembly and annotation of both the nuclear and mitochondrial genomes of P. tuahiniensis from Mo'orea, French Polynesia. The mitogenome was assembled as a 15,614 bp sequence encoding 12 protein-coding genes, three tRNAs, and two rRNAs. The assembled nuclear genome is 356 Mb across 1,584 contigs, with a contig N50 of 568.7 kb and 39.0% repeat content. The structural annotation identified 27,081 protein-coding genes, with 77.2% receiving functional annotation. Additionally, 127 rRNAs and 2,179 tRNAs were identified in the genome. Benchmarking Universal Single-Copy Orthologs (BUSCO) evaluation demonstrated ~97.2% completeness (91.1% single, 5.1% duplicated, 1.0% fragmented, 2.7% missing). This high-continuity P. tuahiniensis nuclear genome is a valuable resource that will facilitate research into cryptic species complexes and lineage-specific adaptations within the ubiquitous Indo-Pacific genus Pocillopora.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772932",
+    "date": "2026-12-12",
+    "authors": "Ashey, J., White, S. J., Roberts, S., Putnam, H. M.",
+    "tags": [
+      "海洋微生物",
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772932v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6753,
+    "collected_at": "2026-12-13T08:45:26.957843+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.64898/2026.12.10.772932"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cab68930f2a06ec2c8f4c5e066f72a448391f7cee2bb500b54fc6a6c2a70dce0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "be7a0c7339f78dda240795e84eda92d3054e214c06c7170fb61f14864fd19d29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "フランス領ポリネシア、モオレア島産の造礁サンゴ Pocillopora tuahiniensis のゲノム",
+    "abstract_ja": "造礁サンゴは生物多様性に富んだ海洋生態系の構造的基盤を形成しているが、多くの種が隠蔽的多様性を示しており、それが保全や研究活動を困難にしている。こうした種の中でも、南太平洋全域で発見された最近記載されたPocillopora属の一種Pocillopora tuahiniensisには、現在、高品質なリファレンスゲノムが存在しない。本報では、フランス領ポリネシアのモオレア島産P. tuahiniensisの核ゲノムおよびミトコンドリアゲノムの両方について、de novoアセンブリとアノテーション結果を報告する。ミトゲノムは、12個のタンパク質コード遺伝子、3個のtRNA、および2個のrRNAをコードする15,614 bpの配列としてアセンブルされた。アセンブルされた核ゲノムは1,584個のコンティグにわたり356 Mbであり、コンティグN50は568.7 kb、反復率は39.0%であった。構造アノテーションにより27,081個のタンパク質コード遺伝子が同定され、そのうち77.2%に機能アノテーションが付与された。さらに、ゲノム内では127個のrRNAと2,179個のtRNAが同定された。Benchmarking Universal Single-Copy Orthologs (BUSCO) 評価により、約97.2%の網羅性（単一コピー91.1%、重複5.1%、断片化1.0%、欠損2.7%）が示された。この高連続性を有するP. tuahiniensisの核ゲノムは、遍在するインド太平洋産のPocillopora属における隠蔽種複合体や系統特異的な適応に関する研究を促進する貴重なリソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773238",
+    "title": "KINGS-OWL: a browser-native suite for RNA-seq analysis and biological interpretation enabled by the lightweight sequence-mapping algorithm CHUMA",
+    "abstract": "Next-generation sequencing (NGS) data can generate biologically important discoveries, but their analysis remains inaccessible to many researchers because most tools are implemented as command-line applications. Although browser applications have improved accessibility, practical browser-native NGS analysis has been limited by computational requirements of existing mapping algorithms. Here, we developed the Character-level Hash-Utilizing Mapping Algorithm (CHUMA), a lightweight sequence-mapping algorithm based on flat hash-table indexing and k-mer offset voting. CHUMA was implemented as CHO-MVC for short-read mapping and variant calling and as CHOMP for homolog identification. Using WebAssembly, we further developed MCHO-OWL for RNA-seq mapping and GOATER-OWL for functional term enrichment analysis, and integrated them with the previously developed DEAR-OWL (for differential gene expression analysis) and MEAM-OWL (for motif enrichment analysis) applications into KINGS-OWL, a browser-native suite for NGS analysis. MCHO-OWL completed RNA sequencing (RNA-seq) analyses of both Arabidopsis and pearl millet datasets within practical execution times in a standard web browser. Differential expression analyses derived from CHO-MVC showed greater concordance with STAR than those derived from kallisto in the tested Arabidopsis dataset. Combining MCHO-OWL, DEAR-OWL, MEAM-OWL, and GOATER-OWL successfully reproduced previously reported biologically meaningful findings, including correlations between specific promoter motif abundance and gene expression levels, as well as enrichment of biologically relevant Gene Ontology (GO) terms. These results demonstrate that browser-native applications can support practical RNA-seq analysis from read mapping to biological interpretation. KINGS-OWL provides an accessible framework for NGS analysis, while CHUMA offers a lightweight mapping strategy that can facilitate additional browser-native bioinformatics applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773238",
+    "date": "2026-12-12",
+    "authors": "Tsugama, D., Kambara, K., Ardie, S. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773238v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "algorithm",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "algorithm",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6755,
+    "collected_at": "2026-12-13T08:45:26.957843+00:00",
+    "collected_date": "2026-12-13",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-13",
+    "related_dois": [
+      "10.64898/2026.12.11.773238"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ad280ffc3e919aca32563373f416ada4ff797c1d542c4cc4095b7cfe4f7f9b63",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9388ac00f1584fd0ca792f470855fccdcad2989cc7c71b4050c976d91f0b780b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-13T09:07:19.982026+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KINGS-OWL: 軽量な配列マッピングアルゴリズムCHUMAを活用した、RNA-seq解析および生物学的解釈のためのブラウザネイティブスイート",
+    "abstract_ja": "次世代シーケンシング（NGS）データは生物学的に重要な発見をもたらす可能性があるが、ほとんどのツールがコマンドラインアプリケーションとして実装されているため、その解析は多くの研究者にとって依然として利用しにくい状況にある。ブラウザアプリケーションによってアクセシビリティは向上したものの、実用的なブラウザネイティブのNGS解析は、既存のマッピングアルゴリズムの計算要件によって制限されてきた。本研究では、フラットハッシュテーブル索引付けとk-merオフセット投票に基づく軽量な配列マッピングアルゴリズムであるCharacter-level Hash-Utilizing Mapping Algorithm（CHUMA）を開発した。CHUMAは、ショートリードのマッピングおよびバリアントコール用にCHO-MVCとして、ホモログ同定用にCHOMPとして実装した。さらにWebAssemblyを用いて、RNA-seqマッピング用のMCHO-OWLと機能タームエンリッチメント解析用のGOATER-OWLを開発し、これらを以前に開発したDEAR-OWL（発現変動解析用）およびMEAM-OWL（モチーフエンリッチメント解析用）アプリケーションと統合して、NGS解析用のブラウザネイティブスイートであるKINGS-OWLを構築した。MCHO-OWLは、標準的なウェブブラウザ内で実用的な実行時間内に、シロイヌナズナとパールミレットの両データセットのRNAシーケンシング（RNA-seq）解析を完了させた。CHO-MVCから得られた発現変動解析は、テストしたシロイヌナズナデータセットにおいて、kallistoから得られたものよりもSTARとの一致度が高かった。MCHO-OWL、DEAR-OWL、MEAM-OWL、およびGOATER-OWLを組み合わせることで、特定のプロモーターモチーフの存在量と遺伝子発現レベルとの相関や、生物学的に関連のあるGene Ontology（GO）タームのエンリッチメントなど、既報の生物学的に意義のある知見を再現することに成功した。これらの結果は、ブラウザネイティブアプリケーションが、リードマッピングから生物学的解釈に至るまでの実用的なRNA-seq解析をサポートできることを示している。KINGS-OWLはNGS解析のためのアクセシブルなフレームワークを提供し、一方でCHUMAは、さらなるブラウザネイティブのバイオインフォマティクスアプリケーションを促進できる軽量なマッピング戦略を提供する。"
   }
 ];
