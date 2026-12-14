@@ -43715,68 +43715,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1928083",
-    "title": "A 20% nitrogen reduction threshold optimizes soil carbon stability and microbial functional resilience under long-term straw return in a rice-wheat rotation.",
-    "abstract": "Reducing synthetic nitrogen (N) fertilizer while maintaining soil fertility and crop productivity is a major challenge for sustainable rice production. Straw return has been widely adopted to enhance soil organic carbon (SOC) sequestration; however, the mechanisms by which reduced N input interacts with straw return to regulate SOC stabilization remain poorly understood. Here we evaluated graded N reduction (0, 20, and 30%) under continuous straw return in a nine-year rice-wheat double-cropping experiment in central China. Soil carbon pools, aggregate stability, organic carbon functional groups, and microbial community structure and function were assessed using carbon fractionation, wet-sieving, FTIR spectroscopy, and metagenomic analyses. We found that 20% N reduction (80%NR) maintained grain yield comparable to conventional N fertilization while significantly increasing readily oxidizable organic carbon (ROOC, +18-26%), water-soluble organic carbon (WSOC, +12-21%), microbial biomass carbon (MBC, +15-24%), and carbon management index (CMI, +42-58% relative to NR). Moderate N reduction also enhanced macroaggregate-associated SOC and the relative abundance of aliphatic and aromatic carbon functional groups. Metagenomic analyses revealed that 80%NR enriched Firmicutes (+26%), Actinobacteria (+50%), and Nitrospira, reduced methanogenic archaea, and triggered a metabolic shift from CO oxidation (coxL/cutL, -15 to -22%) toward reductive carbon fixation via the Wood-Ljungdahl pathway (hdrA2, +6 to +19%). In contrast, 30% N reduction (70%NR) undermined subsurface aggregate stability and eroded microbial functional diversity, identifying 20% N reduction as an optimal threshold within the tested gradients. These findings provide a mechanistic basis for optimizing nitrogen management in sustainable rice production systems.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1928083",
-    "date": "2026-09-14",
-    "authors": "Si G, Jiang H, Peng C, Xu D, Zhao S.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852396",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "archaea",
-        "metagenomic",
-        "methanogenic",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1928083"
-    ],
-    "translation": {
-      "title": {
-        "hash": "278e15576782e68d8d90a84834224bf552677637fd54e7bf1881800aa2715c5c",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T14:16:15.449267+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "82c5455737b36eef5caf835a0739ba21a69461225c81fcc66296d65a9f4ed2f0",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T14:16:15.449267+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "稲・小麦輪作における長期のわら還元下では、窒素削減量20%という閾値が、土壌炭素の安定性と微生物機能の回復力を最適化する。",
-    "abstract_ja": "土壌肥沃度と作物生産性を維持しつつ、合成窒素（N）肥料を削減することは、持続可能な稲作における大きな課題である。土壌有機炭素（SOC）の固定を促進するためにわら還元が広く採用されてきたが、削減されたN投入量がわら還元と相互作用してSOC安定化を調節するメカニズムについては、依然として十分に解明されていない。本研究では、中国中部における9年間の米・小麦二毛作試験において、連続的なわら還元下での段階的N削減（0、20、および30%）を評価した。土壌炭素プール、団粒安定性、有機炭素官能基、および微生物群集構造と機能を、炭素分画法、湿式篩分け法、FTIR分光法、およびメタゲノム解析を用いて評価した。その結果、20%のN削減（80%NR）により、慣行的なN施肥と同等の穀物収量が維持される一方で、易酸化性有機炭素（ROOC, +18-26%）、水溶性有機炭素（WSOC, +12-21%）、微生物バイオマス炭素（MBC, +15-24%）、および炭素管理指数（CMI, NR比で+42-58%）が有意に増加することが明らかになった。また、中程度のN削減は、マクロ団粒に関連するSOCおよび脂肪族・芳香族炭素官能基の相対存在量を増加させた。メタゲノム解析により、80%NRはフィルミクテス門（+26%）、放線菌門（+50%）、およびニトロスピラ属を富化させ、メタン生成古細菌を減少させるとともに、CO酸化（coxL/cutL, -15～-22%）からウッド・ルンダール経路を介した還元的炭素固定への代謝シフト（hdrA2, +6～+19%）を誘発したことが明らかになった。対照的に、30%のN削減（70%NR）は地下団粒の安定性を損ない、微生物の機能的多様性を低下させたことから、試験した勾配範囲において20%のN削減が最適な閾値であることが示された。これらの知見は、持続可能な稲作システムにおける窒素管理を最適化するための機序的根拠を提供するものである。",
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag990",
     "title": "Chemically stabilized long antisense oligonucleotides perturb RNA exosome function.",
     "abstract": "The interaction with intracellular proteins shapes the pharmacology and toxicity of RNA drugs like gapmers and siRNAs. Here, we identify the RNA exosome as a modification-sensitive interaction partner of long, chemically stabilized, single-stranded RNA drugs. Using proximity biotinylation proteomics, we observe preferential binding of the catalytic exosome subunits DIS3 and EXOSC10 to oligonucleotides stabilized by 2'-ribose modifications and phosphorothioate linkages. RNA drug binding correlates with exosome impairment as measured by dose-dependent stabilization of promoter upstream transcripts and accumulation of ribosomal RNA processing intermediates leading to reduced cell viability. Consistent with structural requirements for substrate threading through the exosome channel, oligonucleotides longer than 24 nucleotides can impair exosome function. Systematic variation of ribose and backbone chemistry reveals that exosome inhibition is highly sensitive to the spatial arrangement of chemical modifications and can be mitigated by incorporation of bulky 2'-MOE residues or alternative internucleoside linkages like mesyl phosphoramidate. In contrast to the clinically established RNA drug modalities, class-specific liabilities of emerging ADAR-recruiting oligonucleotides remain poorly understood. Importantly, we demonstrate that ADAR-recruiting oligonucleotides can be designed that preserve editing activity while minimizing exosome interference. These findings illuminate critical variables that must be considered in the safer design of next-generation RNA base editing therapeutics.",
@@ -55793,65 +55731,6 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "可動性遺伝因子は、プラスミドの融合・欠失ライフサイクルを駆動し、進化と薬剤耐性を形作る。",
     "abstract_ja": "プラスミドは細菌の適応における主要な駆動因子であるが、その多様性を生み出すメカニズムについては依然として十分に解明されていない。本研究では、可動性遺伝要素（MGE）が融合・欠失ライフサイクルを制御し、黄色ブドウ球菌においてプラスミドを繰り返しリモデリングすることを明らかにする。大規模なゲノム解析により、マルチレプリコンプラスミドが広く分布し、トランスポザーゼが著しく濃縮されていることが示された。実験的アッセイを用いて、相同組換えまたは転移による稀なMGE介在性の融合事象が、異なるプラスミドを単一のマルチレプリコン要素へと結合させ、遺伝子内容と転移能を拡大させることを実証した。抗生物質圧はこれらの融合プラスミドを選択的に濃縮し、ストレス下にある細菌集団を救済する一方、ファージ捕食を含む相反する選択圧は、必須機能とファージ伝播性を保持する欠失誘導体を有利にする。この循環的なプロセスにより、保存されたバックボーンと多様なアクセサリーモジュールを持つ動的なプラスミドレパートリーが生成される。我々は、MGE駆動型の融合・欠失サイクルがプラスミド進化の一般的原理であり、細菌病原体における多剤耐性プラスミドの急速な出現と持続性を説明していると提唱する。",
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-76657-3",
-    "title": "Antagonistic roles of histone H3 lysine methyltransferases dictate tumor immune surveillance.",
-    "abstract": "SETD2 is a critical tumor suppressor in lung cancer that catalyzes histone H3 lysine 36 (H3K36) trimethylation. Oncogenic histone H3 alleles, including H3K36M, causally drive cancer formation by dominantly inhibiting SETD2 and other H3K36 methyltransferases. Here we show that expression of the H3K36M oncogene paradoxically suppresses tumor growth in KRAS-driven lung cancer by promoting transcription of repetitive elements and accumulation of cytoplasmic dsRNA, activating antiviral-like immune clearance. Unexpectedly, all attendant effects of H3K36M expression require SETD2 activity despite widespread loss of H3K36 trimethylation. Reducing H3K36 dimethylation through genetic or pharmacologic attenuation of NSD2 phenocopies H3K36M expression, revealing NSD2 as the relevant target through which H3K36M triggers immune activation. Mechanistically, H3K36M expression or NSD2 attenuation reveals a SETD2-dependent mechanism that limits EZH2-mediated repression of repetitive elements, enabling dsRNA accumulation and immune activation. These findings establish opposing roles for NSD2- and SETD2-dependent H3K36 methylation in lung tumor immunity and reveal an NSD2-SETD2-EZH2 axis that can be targeted to modulate viral mimicry and immune surveillance in cancer.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-76657-3",
-    "date": "2026-09-14",
-    "authors": "Gladstein AC, Charles Solomon AM, Poltorack CD, Venkatesh S, Adler KM, Robertson MR, Stransky S, Irizarry-Negron VM, Ruiz DA, Tao D, Freeburg NF, Sidoli S, Asangani IA, Shaffer SM, Feldser DM.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42875424",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "viral"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-76657-3"
-    ],
-    "translation": {
-      "title": {
-        "hash": "7408edb1944468c9455b32be04c10c0fc9fc8f4aa7831fc0a1b1840b21c99730",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:09:36.090877+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "7d9c6f4d8835bbaa4358d9f73352bcb683285f1215a017cda83cc6717b4c00df",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T13:09:36.090877+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ヒストンH3リシンメチルトランスフェラーゼの拮抗的役割が腫瘍免疫監視を規定する。",
-    "abstract_ja": "SETD2は、ヒストンH3リシン36（H3K36）トリメチル化を触媒する肺癌における重要な腫瘍抑制因子である。H3K36Mを含む発がん性ヒストンH3アレルは、SETD2および他のH3K36メチルトランスフェラーゼを優位に阻害することで、因果的に癌形成を促進する。本研究では、H3K36Mオンコジーンの発現が、反復配列の転写促進と細胞質dsRNAの蓄積を介して抗ウイルス様免疫クリアランスを活性化し、KRAS駆動性肺癌において逆説的に腫瘍増殖を抑制することを示す。予想外なことに、H3K36トリメチル化の広範な喪失にもかかわらず、H3K36M発現に伴うすべての効果にはSETD2活性が必要である。遺伝的または薬理学的なNSD2の減弱によりH3K36ジメチル化を減少させると、H3K36M発現がフェノコピーされ、H3K36Mが免疫活性化を誘発する関連標的としてNSD2が明らかになる。機序的には、H3K36M発現またはNSD2減弱により、EZH2介在性の反復配列抑制を制限し、dsRNA蓄積と免疫活性化を可能にするSETD2依存的な機構が明らかとなる。これらの知見は、肺腫瘍免疫におけるNSD2依存的およびSETD2依存的なH3K36メチル化の相反する役割を確立するとともに、癌におけるウイルス模倣および免疫監視を調節するために標的となり得るNSD2-SETD2-EZH2軸を明らかにする。",
     "discovery": []
   },
   {

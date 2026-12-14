@@ -34166,55 +34166,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1928083",
-    "title": "A 20% nitrogen reduction threshold optimizes soil carbon stability and microbial functional resilience under long-term straw return in a rice-wheat rotation.",
-    "abstract": "Reducing synthetic nitrogen (N) fertilizer while maintaining soil fertility and crop productivity is a major challenge for sustainable rice production. Straw return has been widely adopted to enhance soil organic carbon (SOC) sequestration; however, the mechanisms by which reduced N input interacts with straw return to regulate SOC stabilization remain poorly understood. Here we evaluated graded N reduction (0, 20, and 30%) under continuous straw return in a nine-year rice-wheat double-cropping experiment in central China. Soil carbon pools, aggregate stability, organic carbon functional groups, and microbial community structure and function were assessed using carbon fractionation, wet-sieving, FTIR spectroscopy, and metagenomic analyses. We found that 20% N reduction (80%NR) maintained grain yield comparable to conventional N fertilization while significantly increasing readily oxidizable organic carbon (ROOC, +18-26%), water-soluble organic carbon (WSOC, +12-21%), microbial biomass carbon (MBC, +15-24%), and carbon management index (CMI, +42-58% relative to NR). Moderate N reduction also enhanced macroaggregate-associated SOC and the relative abundance of aliphatic and aromatic carbon functional groups. Metagenomic analyses revealed that 80%NR enriched Firmicutes (+26%), Actinobacteria (+50%), and Nitrospira, reduced methanogenic archaea, and triggered a metabolic shift from CO oxidation (coxL/cutL, -15 to -22%) toward reductive carbon fixation via the Wood-Ljungdahl pathway (hdrA2, +6 to +19%). In contrast, 30% N reduction (70%NR) undermined subsurface aggregate stability and eroded microbial functional diversity, identifying 20% N reduction as an optimal threshold within the tested gradients. These findings provide a mechanistic basis for optimizing nitrogen management in sustainable rice production systems.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1928083",
-    "date": "2026-09-14",
-    "authors": "Si G, Jiang H, Peng C, Xu D, Zhao S.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852396",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "archaea",
-        "metagenom",
-        "metagenomic",
-        "methanogen",
-        "methanogenic",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1928083"
-    ],
-    "collection_order": 751,
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag990",
     "title": "Chemically stabilized long antisense oligonucleotides perturb RNA exosome function.",
     "abstract": "The interaction with intracellular proteins shapes the pharmacology and toxicity of RNA drugs like gapmers and siRNAs. Here, we identify the RNA exosome as a modification-sensitive interaction partner of long, chemically stabilized, single-stranded RNA drugs. Using proximity biotinylation proteomics, we observe preferential binding of the catalytic exosome subunits DIS3 and EXOSC10 to oligonucleotides stabilized by 2'-ribose modifications and phosphorothioate linkages. RNA drug binding correlates with exosome impairment as measured by dose-dependent stabilization of promoter upstream transcripts and accumulation of ribosomal RNA processing intermediates leading to reduced cell viability. Consistent with structural requirements for substrate threading through the exosome channel, oligonucleotides longer than 24 nucleotides can impair exosome function. Systematic variation of ribose and backbone chemistry reveals that exosome inhibition is highly sensitive to the spatial arrangement of chemical modifications and can be mitigated by incorporation of bulky 2'-MOE residues or alternative internucleoside linkages like mesyl phosphoramidate. In contrast to the clinically established RNA drug modalities, class-specific liabilities of emerging ADAR-recruiting oligonucleotides remain poorly understood. Importantly, we demonstrate that ADAR-recruiting oligonucleotides can be designed that preserve editing activity while minimizing exosome interference. These findings illuminate critical variables that must be considered in the safer design of next-generation RNA base editing therapeutics.",
@@ -43471,49 +43422,6 @@
       "10.1038/s41467-026-77678-8"
     ],
     "collection_order": 959,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-76657-3",
-    "title": "Antagonistic roles of histone H3 lysine methyltransferases dictate tumor immune surveillance.",
-    "abstract": "SETD2 is a critical tumor suppressor in lung cancer that catalyzes histone H3 lysine 36 (H3K36) trimethylation. Oncogenic histone H3 alleles, including H3K36M, causally drive cancer formation by dominantly inhibiting SETD2 and other H3K36 methyltransferases. Here we show that expression of the H3K36M oncogene paradoxically suppresses tumor growth in KRAS-driven lung cancer by promoting transcription of repetitive elements and accumulation of cytoplasmic dsRNA, activating antiviral-like immune clearance. Unexpectedly, all attendant effects of H3K36M expression require SETD2 activity despite widespread loss of H3K36 trimethylation. Reducing H3K36 dimethylation through genetic or pharmacologic attenuation of NSD2 phenocopies H3K36M expression, revealing NSD2 as the relevant target through which H3K36M triggers immune activation. Mechanistically, H3K36M expression or NSD2 attenuation reveals a SETD2-dependent mechanism that limits EZH2-mediated repression of repetitive elements, enabling dsRNA accumulation and immune activation. These findings establish opposing roles for NSD2- and SETD2-dependent H3K36 methylation in lung tumor immunity and reveal an NSD2-SETD2-EZH2 axis that can be targeted to modulate viral mimicry and immune surveillance in cancer.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-76657-3",
-    "date": "2026-09-14",
-    "authors": "Gladstein AC, Charles Solomon AM, Poltorack CD, Venkatesh S, Adler KM, Robertson MR, Stransky S, Irizarry-Negron VM, Ruiz DA, Tao D, Freeburg NF, Sidoli S, Asangani IA, Shaffer SM, Feldser DM.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42875424",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-76657-3"
-    ],
-    "collection_order": 960,
     "discovery": []
   },
   {
@@ -597437,6 +597345,372 @@
     "first_seen": "2026-12-13",
     "related_dois": [
       "10.64898/2026.12.11.773238"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 8",
+        "query": "(JOURNAL:\"Microbial Biotechnology\" OR JOURNAL:\"Extremophiles\" OR JOURNAL:\"Genome Biology and Evolution\" OR JOURNAL:\"Molecular Biology and Evolution\" OR JOURNAL:\"Molecular Ecology\" OR JOURNAL:\"Molecular Ecology Resources\" OR JOURNAL:\"Molecular Phylogenetics and Evolution\" OR JOURNAL:\"Bioinformatics Advances\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bioadv/vbag331",
+    "title": "Benchmarking high-dimensional mediation methods in epigenome-wide studies.",
+    "abstract": "MotivationHigh-dimensional mediation analysis is increasingly used in omics studies to investigate molecular mediators of exposure-outcome relationships. In epigenome-wide studies, the number of CpG sites often greatly exceeds the sample size, while strong correlations among sites challenge reliable mediator selection and effect estimation. We systematically benchmarked four high-dimensional mediation methods-HIMA, HIMA2, HDMA, and a strategy combining high-dimensional mediation testing with stepwise regression (HDMTS)-under simulation settings varying signal strength, correlation structure, and the mediator-to-sample ratio (p/N).ResultsHIMA and HDMA consistently provided stringent false discovery proportion (FDP) control, whereas HIMA2 generally controlled FDP, with some inflation observed when the p/N ratio was high and mediator errors were independent. HDMTS showed greater sensitivity but exhibited reduced FDP control, particularly when mediator-outcome associations were weak and residual correlations among mediators were strong. Application to epigenome-wide DNA methylation data further demonstrated differences in mediator selection across methods and identified biologically plausible candidate mediators. Overall, our results highlight important trade-offs among false discovery control, sensitivity, and estimation accuracy and provide practical guidance for selecting high-dimensional mediation methods in epigenome-wide studies.Availability and implementationThe HDMTS code is available at https://github.com/WanYuLin/HDMTS, and the simulation code is available at https://github.com/WanYuLin/HDMTS/tree/main/Simulations.",
+    "journal": "Bioinformatics Advances",
+    "doi": "10.1093/bioadv/vbag331",
+    "date": "2026-10-30",
+    "authors": "Lin WY.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43036625",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13770479",
+    "pmid": "43036625",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "epigenome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5603,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 8"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioadv/vbag331"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 8",
+        "query": "(JOURNAL:\"Microbial Biotechnology\" OR JOURNAL:\"Extremophiles\" OR JOURNAL:\"Genome Biology and Evolution\" OR JOURNAL:\"Molecular Biology and Evolution\" OR JOURNAL:\"Molecular Ecology\" OR JOURNAL:\"Molecular Ecology Resources\" OR JOURNAL:\"Molecular Phylogenetics and Evolution\" OR JOURNAL:\"Bioinformatics Advances\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bioadv/vbag324",
+    "title": "BRAID: batch-effect reconciliation and anomaly-aware imputation for data.",
+    "abstract": "MotivationHigh-throughput biomedical data often contain missing values, which, if mismanaged, can distort downstream analysis. While various imputation methods exist, few account for systematic bias from batch effects. Moreover, many batch effect correction algorithms require complete data, making imputation a prerequisite. This sequence inadvertently creates confounding issues, as batch effects can hinder imputation performance. Despite this, standard imputation evaluation practices rarely consider imputation-batch interactions.ResultsTo address this, we propose BRAID (Batch-effect Reconciliation and Anomaly-aware Imputation for Data), an evaluation framework that systematically assesses imputation techniques under assumed batch-free and batch-affected conditions, using ComBat as the primary correction algorithm and limma to assess generalization. Via controlled batch and missing value simulations applied to diverse real-world datasets, we find that many popular imputation methods exhibit non-negligible performance degradation or instability when batch effects are present, and that by incrementing batch effect intensities, some degrade with greater sensitivity than others. A case study involving K-nearest neighbors applied to samples further highlights how parameter choice can induce batch bias, underscoring the need for batch-conscious imputation. BRAID equips researchers with an evaluation framework to assess and compare imputation methods under controlled or simulated conditions of interest, informing reliability and reproducibility.Availability and implementationBRAID is available at https://github.com/HarvardHui/BRAID.",
+    "journal": "Bioinformatics Advances",
+    "doi": "10.1093/bioadv/vbag324",
+    "date": "2026-10-27",
+    "authors": "Hui HWH, Goh WWB.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042302",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13773024",
+    "pmid": "43042302",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "framework",
+        "gene",
+        "imputation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "algorithm",
+          "framework",
+          "gene",
+          "imputation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5604,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 8"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioadv/vbag324"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag663",
+    "title": "MulTADrug-GPT: a sample-efficient generative framework for multitarget drug design via reinforcement and preference learning.",
+    "abstract": "Rational design of multitarget drugs remains a central challenge in computational drug discovery due to the combinatorial complexity of chemical search space and the high cost of evaluating candidates across multiple biological objectives. While existing generative methods have shown promise in multitarget tasks, they frequently require a large number of evaluations to achieve quality results, limiting their feasibility under realistic computational constraints. We present multitarget activity-guided drug design via chemical GPT (MulTADrug-GPT), a generative framework that designs multitarget drug candidates while minimizing the number of costly oracle evaluations. The framework integrates chemical language modeling with reinforcement learning and preference-based optimization, specifically through nested optimization loops, Pareto-based ranking, and direct preference optimization, to efficiently reuse previously evaluated molecules and reduce dependence on exhaustive sampling. In a dual-target task for MEK1 and CDK6, MulTADrug-GPT substantially outperformed established baselines in predicted hit discovery, novel scaffold generation, and predicted activity profiles. To further evaluate algorithmic scalability to high-dimensional objective spaces, we applied the framework to a challenging five-kinase computational benchmark (CDK1, PLK1, AURKB, CDC7, and WEE1) derived from cancer gene dependency data, where MulTADrug-GPT yielded 4063 unique multikinase predicted hits and 1349 novel scaffolds. Molecular docking and retrosynthetic analysis further supported the structural plausibility and synthetic accessibility of the generated compounds. These results establish MulTADrug-GPT as a practical foundation for multitarget drug discovery under realistic computational constraints.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag663",
+    "date": "2026-11-01",
+    "authors": "Bae B, Bae H, Nam D, Yeon S, Nam H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43146943",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13842643",
+    "pmid": "43146943",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5605,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bib/bbag663"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag667",
+    "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery.",
+    "abstract": "Deep learning models for Hi-C matrix enhancement are typically evaluated with contact-map similarity metrics such as the Pearson correlation coefficient (PCC) and structural similarity index (SSIM). Whether these metrics reflect the recovery of biologically meaningful chromatin structure has not been systematically tested. Here we benchmark eight representative models, DeepHiC, DFHiC, HiCARN1, HiCARN2, HiCNN2, HiCPlus, iEnhance, and SRHiC, across eight similarity metrics spanning pixel to whole-map scales, hierarchical three-dimensional (3D) genome features [A/B compartments, topologically associating domains (TADs), and chromatin loops], three cell lines (GM12878, K562, and CH12-LX), and nine sequencing depths (30M to 540M reads), with five subsampling replicates per condition. Similarity metrics ranked the models inconsistently. Most metrics compressed the models into narrow ranges, while SSIM and directionality index correlation separated them widely, and one model reached a PCC above 0.87 while producing TAD directionality essentially uncorrelated with the reference. 3D genomic feature recovery followed a scale-dependent pattern. A/B compartments were recovered above the unenhanced baseline by most models; TAD-scale recovery diverged across models and hierarchical levels. Loop detection separated models most sharply, with F1 from near zero to nearly 0.5. In particular, at the loop scale, most models increased the number of CTCF dual-supported loops, but also expanded single-supported and unsupported loop calls. Beyond the trained depth, the unenhanced baseline surpassed every model in loop F1 at 300M reads and above. Model sizes and computational costs showed no clear relationship with biological recovery. These findings reveal a substantial discordance between contact-map similarity and 3D genome feature recovery.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag667",
+    "date": "2026-11-01",
+    "authors": "Mo HL, Ha Y, Rhee JK.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43142658",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13840179",
+    "pmid": "43142658",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5606,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bib/bbag667"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\" OR JOURNAL:\"PLOS ONE\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/pnasnexus/pgag383",
+    "title": "Metastable dimeric intermediate drives native-like spidroin fibrillogenesis, while dehydration promotes cross-β transition.",
+    "abstract": "The exceptional mechanical properties of spider dragline silk originate from hierarchical spidroin self-assembly, yet mimicking this process to generate native-like structures remains challenging. Here, we report a metastable dimeric intermediate as an essential molecular factor for fibrillogenesis. Small-angle X-ray scattering and atomic force microscopy revealed a compact core surrounded by extended random coil regions. We propose that the core is stabilized by solvent-excluded \"dry interfaces\": a subset of the polyalanine blocks is held by side-chain packing rather than by main-chain hydrogen bonding; the majority remain exposed in the surrounding coil regions. Upon lowering the denaturant concentration, these exposed polyalanine segments pair with their counterparts at a fibril end, forming intermolecular β-sheets that act as linkers and drive the stepwise end-to-end polymerization of the dimeric particles. In solution, the resulting fibrils exhibit an ordered β-structure in which the polypeptide chains run parallel to the fibril axis, in contrast to amyloid-like cross-β, in which the strands lie perpendicular to it; this matches key features of native silk nanofibril architecture. However, X-ray diffraction analysis demonstrates that these native-like nanofibrils undergo an effectively irreversible transition toward amyloid-like cross-β structures upon drying. Native-like fibrils are thus achievable by self-assembly, but structural control is lost during the final dehydration step. Accordingly, we propose a general principle for decoupling self-assembly from dehydration: native-like nanofibrils are formed first, then dried under conditions that restrict molecular-chain mobility-for example, mechanical constraint or immobilization on a surface-which we expect to suppress thermodynamic relaxation into cross-β structures.",
+    "journal": "PNAS Nexus",
+    "doi": "10.1093/pnasnexus/pgag383",
+    "date": "2026-11-10",
+    "authors": "Kajimoto H, Yonezawa K, Chan KS, Hayashi K, Okamoto Y, Aiba R, Nakatani Y, Kimura K, Bessho M, Yamazaki Y, Toma-Fukai S, Uchihashi T, Sato TK, Kamikubo H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047867",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774884",
+    "pmid": "43047867",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5607,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/pnasnexus/pgag383"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\" OR JOURNAL:\"PLOS ONE\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/pnasnexus/pgag382",
+    "title": "Computational design and functional validation of peptide modulators for AMPAR and NMDAR.",
+    "abstract": "Ionotropic glutamate receptors AMPAR and NMDAR are central to synaptic transmission and key targets in neurological disease therapy. Here, we developed a de novo design pipeline combining a generative neural network, AlphaFold2 structural predictions, and molecular dynamics to create short, high-affinity, receptor-selective peptide modulators. The algorithm targets receptor hotspots, optimizing for minimal contact distance and high structural confidence, and avoids mode collapse through position-specific scoring matrix integration. In silico evaluation of top candidates exhibited strong binding affinity, low RMSD fluctuations, and stable hydrogen bonding. Selectivity tests confirmed minimal cross-binding between AMPAR- and NMDAR-specific peptides. Top candidates were synthesized and evaluated in in vitro experiments. In rat cortical and hippocampal cultures, peptides induced robust, concentration-dependent intracellular Ca2+ influx, abolished by extracellular calcium removal or selective antagonists (CNQX, MK-801), thus confirming the positive modulatory action of designed peptides. Cross-inhibition assays demonstrated strict receptor specificity. Although calcium responses were lower than those elicited by conventional ligands (α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid and N-methyl-D-aspartate), functional modulation was confirmed. This integrated computational-experimental framework enables efficient development of receptor-specific peptide modulators and offers a promising strategy for therapeutic discovery.",
+    "journal": "PNAS Nexus",
+    "doi": "10.1093/pnasnexus/pgag382",
+    "date": "2026-11-05",
+    "authors": "Rustamov KR, Nebesnaya KS, Maiorov SA, Gaidin SG, Kosenkov AM, Turdikulova S, Baev AY.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047945",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774865",
+    "pmid": "43047945",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "pipeline",
+          "prediction"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5608,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/pnasnexus/pgag382"
     ]
   }
 ]
