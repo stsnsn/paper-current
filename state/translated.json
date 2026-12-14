@@ -405350,5 +405350,154 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "単一標本ロングリードゲノミクスが明かす、クマムシ類における多様なゲノム進化パターン",
     "abstract_ja": "一般にウォーターベアとして知られるクマムシは、長期の乾燥や凍結を含む過酷な環境条件に耐えうる能力で名高い微小な脱皮動物である。クマムシの極限環境耐性の機構的基盤を解明することは、ヘルスケアおよびバイオテクノロジーの進展に寄与することが期待される。これまで、クマムシのゲノム資源は依然として乏しく、門全体の多様性を反映していない。これは主に、クマムシが小型で1個体あたり約1,500個の細胞しか持たないため、ゲノム解析に十分な量のDNAおよびRNAを得るには数千個体を収集する必要があったことによる。したがって、現在利用可能なゲノムは、容易に培養可能な少数の種に由来しており、多様性は限定的である。本研究では、主要な陸生系統を代表する13種のクマムシの個体から、新規の超低インプットプロトコルであるPicogram Input Multimodal Sequencingを用いて、ロングリードのゲノムおよびトランスクリプトームデータを生成した。これらのデータを用いて、既存のゲノムと同等またはそれ以上の品質のゲノムアセンブリを構築した。同一個体由来のトランスクリプトームデータに基づき、各種において13,000～26,000個の遺伝子を予測した。これらの高品質なゲノムにより、クマムシの多様性にわたるゲノム生物学の初の探索が可能となった。ゲノムの高い連続性により、本門におけるシンテニーの保存性を調査することができた。タンパク質符号化遺伝子構造の解析により、エキニシス類において顕著かつ祖先的なゲノム全域のイントロン喪失が認められ、遺伝子の約40%がイントロンを欠いていた。我々は、極限環境耐性に関連する遺伝子の対照的な分布とコピー数進化を同定した。特筆すべきは、系統解析により、本門全体で細菌カタラーゼの3つの独立した水平獲得が支持されたことである。また、クマムシの内共生生物である可能性が高い新規のリケッチア目細菌と、寄生性のミクロスポリジウムの完全なゲノムを回収した。以上の結果は、本来シーケンシングが困難なメイオファウナに対する単一個体ゲノミクスの可能性を浮き彫りにするとともに、クマムシ門全体におけるゲノム構造の深い差異と、独立して進化したタンパク質レパートリーを明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772949",
+    "title": "Seasonal shifts in bacterioplankton composition and ecological strategies in the upper Yellow River",
+    "abstract": "Seasonal hydrological variability strongly shapes riverine bacterioplankton, yet how it regulates community assembly, ecological strategies, and cross-trophic interactions in sediment-laden rivers remains poorly understood. Here, we conducted monthly sampling over one year at the Lanzhou reach of the upper Yellow River, integrating 16S rRNA gene amplicon sequencing, metaviromics, null-model community assembly (iCAMP), cross-trophic co-occurrence networks, machine learning, and partial least squares path modeling. Bacterioplankton composition and ecological strategies exhibited pronounced seasonal succession. During cold, low-flow winter conditions, -diversity and community niche breadth declined significantly, whereas habitat specialists and Flavobacteriaceae became enriched. Homogeneous selection dominated community assembly year-round and peaked in winter (87.5%), whereas the relative contribution of ecological drift increased to 27.2% during high-discharge, high-sediment summer flows. Cross-trophic network structures also varied seasonally: positive DNA virus-bacterioplankton associations peaked in autumn (70.1%), while Flavobacteriaceae and Comamonadaceae consistently acted as network hubs across seasons. Integrated multi-model analyses identified water quality, nutrients, and hydrological regimes as the primary drivers of bacterioplankton dynamics, with path modeling indicating that cross-trophic associations indirectly link environmental variation to community assembly and ecological-group differentiation. Together, these findings demonstrate how seasonal water-sediment regimes and multi-trophic interactions jointly structure riverine microbiomes, underscoring the need to incorporate hydrological seasonality into ecological monitoring of turbid rivers.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772949",
+    "date": "2026-12-12",
+    "authors": "Sun, J., Liu, P., Zhu, J., Song, Q., Kong, Y., Zhang, W., Liu, K., Geng, M., Wen, R., He, Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772949v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacterioplankton",
+        "microbiome",
+        "microbiomes",
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "bacterioplankton",
+          "river"
+        ],
+        "genomics": [
+          "DNA",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6786,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.10.772949"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dff905927f2995c8def9f029394a63887528c0834928197fb553353adbc03e44",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:35:09.970596+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a8106f697cb7da7c878dc1c3f74c7457a6c97b060ed39215093aae41f0f718ca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:35:09.970596+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "黄河上流における細菌プランクトン組成と生態戦略の季節的変動",
+    "abstract_ja": "季節的な水文変動は河川の細菌プランクトンに強い影響を及ぼすが、それが土砂負荷河川における群集形成、生態戦略、および異栄養間相互作用をどのように調節しているかについては、依然として十分に解明されていない。本研究では、黄河上流の蘭州区間において1年間にわたる月次サンプリングを実施し、16S rRNA遺伝子アンプリコンシーケンシング、メタウイルスオミクス、ヌルモデル群集形成（iCAMP）、異栄養間共起ネットワーク、機械学習、および部分最小二乗経路モデリングを統合的に適用した。細菌プランクトンの組成と生態戦略は、顕著な季節的遷移を示した。流量の少ない寒冷な冬季条件下では、多様性と群集ニッチ幅が著しく低下した一方、生息環境特化種およびフラボバクテリア科が増加した。群集形成は年間を通じて同質選択が支配的であり、冬季にピーク（87.5%）に達したが、流量が多く土砂負荷の高い夏季の流れでは、生態的ドリフトの相対的寄与が27.2%まで増加した。異栄養間ネットワーク構造も季節的に変動し、DNAウイルスと細菌プランクトンの正の関連は秋季にピーク（70.1%）に達した一方、フラボバクテリア科とコマモナス科は季節を問わず一貫してネットワークハブとして機能した。統合的なマルチモデル解析により、水質、栄養塩、および水文レジームが細菌プランクトン動態の主要な駆動要因であることが特定され、パスモデリングからは、異栄養間の関連性が環境変動を群集形成および生態群の分化に間接的に結びつけていることが示された。これらの知見を総合すると、季節的な水・土砂レジームと異栄養間相互作用が共同して河川マイクロバイオームを構造化していることが示され、濁流河川の生態モニタリングに水文的な季節性を組み込む必要性が強調される。"
+  },
+  {
+    "id": "10.64898/2026.12.08.772259",
+    "title": "Catl-GLM: A Constraint-Aware Transfer Learning Framework for Compositional Data under Generalized Linear Models with Applications to Microbiome Studies",
+    "abstract": "Background Recent microbiome studies increasingly focus on disease subtypes, rare diseases, and under-represented populations, where limited sample sizes hinder reliable prediction and inference. Growing public microbiome datasets provide opportunities to borrow information, but sub-stantial between-study heterogeneity requires methods that can leverage informative external data while avoiding negative transfer. Methods We developed Catl-GLM, a constraint-aware transfer learning framework under generalized linear models for compositional data. Catl-GLM incorporates a zero-sum constraint for compositional covariates, adaptively borrows information from relevant external datasets, and accounts for between-study heterogeneity. A data-driven source detection procedure identifies transferable datasets and mitigates negative transfer. Confidence intervals are constructed to support statistical inference. Results Simulations demonstrated improved estimation, inference, and prediction compared with competing methods, while source detection effectively mitigated negative transfer from het-erogeneous or invalid sources. Applications to the American Gut Project and Environmental Determinants of Diabetes in the Young (TEDDY) Study showed improved BMI prediction in an underrepresented Asian population and improved prediction of glutamic acid decar-boxylase autoantibody (GADA) onset, respectively. Conclusions Catl-GLM provides an interpretable framework for prediction and inference in compositional microbiome studies by integrating information across heterogeneous datasets while respecting structural constraints. An R package, CatlGLM, implementing the proposed methods is available at https://github.com/peiyao2017/Catl-GLM",
+    "journal": "",
+    "doi": "10.64898/2026.12.08.772259",
+    "date": "2026-12-12",
+    "authors": "Wang, P., Zhao, Y., Chen, W., Kim, Y., Schmidt, A. M., Li, H., Hu, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772259v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "method",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6787,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.08.772259"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9725cff3c52577fd05c7d7173eb55f2e37520b92e812ec28076d2985f8329112",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:35:09.970596+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6f827d8a27a646184ee80ab01c686e6a9fc84e4daa36bf04744625f1026c69a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:35:09.970596+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Catl-GLM: 一般化線形モデルを用いた構成的データ向けの制約認識型転移学習フレームワークとマイクロバイオーム研究への応用",
+    "abstract_ja": "背景 近年のマイクロバイオーム研究では、疾患サブタイプ、希少疾患、および代表性の低い集団に焦点が当てられることが増えているが、サンプルサイズの制限が信頼性の高い予測や推論の妨げとなっている。拡充し続ける公開マイクロバイオームデータセットは情報の活用機会を提供しているが、研究間の著しい異質性があるため、負の転移を回避しつつ有益な外部データを活用できる手法が求められている。手法 本研究では、組成データを対象とした一般化線形モデルに基づく制約認識型転移学習フレームワークであるCatl-GLMを開発した。Catl-GLMは、組成共変量に対するゼロ和制約を組み込み、関連する外部データセットから適応的に情報を取り入れ、研究間の異質性を考慮する。データ駆動型のソース検出手順により、転移可能なデータセットを特定し、負の転移を軽減する。統計的推論を支援するため、信頼区間を構築する。結果 シミュレーションにより、競合手法と比較して推定、推論、および予測の性能が向上したことが示された。また、ソース検出によって、異質なソースや無効なソースからの負の転移が効果的に軽減された。American Gut ProjectおよびEnvironmental Determinants of Diabetes in the Young (TEDDY) Studyへの適用では、それぞれ代表性の低いアジア人集団におけるBMI予測の向上と、グルタミン酸脱炭酸酵素自己抗体（GADA）発症の予測精度の向上が確認された。結論 Catl-GLMは、構造的制約を遵守しつつ異質なデータセット間の情報を統合することで、組成マイクロバイオーム研究における予測および推論のための解釈可能なフレームワークを提供する。提案手法を実装したRパッケージCatlGLMは、https://github.com/peiyao2017/Catl-GLM で利用可能である。"
   }
 ]
