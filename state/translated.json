@@ -405038,5 +405038,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "乾燥化に対する草地土壌微生物群集の応答を追跡するマルチオミクスデータセット",
     "abstract_ja": "土壌水分量は地下の微生物機能を強く決定づける要因であるが、土壌乾燥速度が微生物群集の活性に及ぼす影響が観察されることは稀である。本研究では、自然存在量のCO2または13CO2下で生育させた植物由来の根圏投入物を含む地中海性草原土壌マイクロコスムを、2種類の異なる速度で6週間または12週間にわたって乾燥させ、その後3か月間低土壌水分状態で維持した室内培養によるマルチオミクスデータを提示する。このデータセットには、時系列全体にわたるメタゲノム、メタトランスクリプトーム、バイローム、メタボローム、リピドーム、およびメタプロテオームが含まれている。これらの統合データプロダクトは、乾燥に対する土壌微生物群集の応答を支える分子制御の広範な知見を提供するものであり、土壌におけるこの極めて重要な移行期をより深く理解しようとする研究者にとって貴重なリソースとなり得る。"
+  },
+  {
+    "id": "10.64898/2026.12.10.773082",
+    "title": "PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data",
+    "abstract": "Horizontal gene transfer is an important evolutionary mechanism for bacteria to acquire new traits, including antimicrobial resistance and virulence factors. Plasmids are the primary vehicles of such transfer, yet our ability to study plasmid-host linkages in complex microbial communities remains limited. Current methods including conjugation assays, reporter-based methods, MGE-FISH, and PCR-based methods are restricted to known plasmid sequences and culturable isolates. Hi-C proximity ligation sequencing enables study of novel plasmid-host pairs through physical linkage of spatially related DNA fragments. However, no computational tool currently exists to extract both qualitative and quantitative information on plasmid-host linkages from Hi-C datasets. Here we present PlasTracker, a statistical framework developed to quantitatively determine the copy number of plasmids within bacterial hosts based on metagenomic Hi-C data. PlasTracker models Hi-C contact counts as a function of contig length, number of restriction sites, and sequence abundance using a negative binomial distribution. With this statistical model, we calculate the confidence of plasmid-host assignments and the copy number of each plasmid-host linkage. We have tested PlasTracker with simulated Hi-C datasets to assign plasmid-host linkages, demonstrating improved performance over threshold-based methods. Using simulated short-read shotgun sequencing data, PlasTracker calculates the copy number of 75% of plasmid-host pairs within a 2-fold range of the simulated copy number. PlasTracker presents an opportunity to realize the full power of metagenomic Hi-C data to gain a comprehensive understanding of plasmids and their dynamics in complex microbial communities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.773082",
+    "date": "2026-12-14",
+    "authors": "Chou, J. C.-C., Wolf, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773082v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "framework",
+        "inference",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6789,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.10.773082"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3d2b89cad307fe7f7a6df290937b26fe9d2550a6985a5888e063dd5324919335",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b44aceb7e81ae95a3cacce86e85527b1fcd415cc700862d4960129ef41320fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PlasTracker: メタゲノムHi-Cデータからのプラスミド・宿主連鎖およびコピー数推定のための統計的フレームワーク",
+    "abstract_ja": "水平遺伝子伝達は、抗菌薬耐性や病原性因子を含む新たな形質を細菌が獲得するための重要な進化機構である。プラスミドはこのような伝達の主要な媒介体であるが、複雑な微生物群集におけるプラスミド－宿主間の連鎖を研究する能力は依然として限られている。接合アッセイ、レポーターベースの手法、MGE-FISH、およびPCRベースの手法を含む現行の手法は、既知のプラスミド配列および培養可能な分離株に限定されている。Hi-C近接ライゲーションシーケンシングは、空間的に近接したDNA断片を物理的に連結させることで、新規のプラスミド－宿主ペアの研究を可能にする。しかし、Hi-Cデータセットからプラスミド－宿主間の連鎖に関する定性的および定量的な情報の双方を抽出できる計算ツールは、現在のところ存在しない。本報では、メタゲノムHi-Cデータに基づき、細菌宿主内におけるプラスミドのコピー数を定量的に決定するために開発された統計的フレームワークであるPlasTrackerを提案する。PlasTrackerは、負の二項分布を用いて、Hi-C接触数をコンティグ長、制限部位数、および配列存在量の関数としてモデル化する。この統計モデルを用いて、プラスミド－宿主の割り当ての信頼度および各プラスミド－宿主連鎖のコピー数を算出する。シミュレーションによるHi-Cデータセットを用いてPlasTrackerによるプラスミド－宿主連鎖の割り当てを検証したところ、閾値ベースの手法よりも性能が向上することが示された。シミュレーションによるショートリード・ショットガンシーケンシングデータを用いた場合、PlasTrackerはシミュレーション上のコピー数の2倍の範囲内にあるプラスミド－宿主ペアの75%のコピー数を算出する。PlasTrackerは、メタゲノムHi-Cデータの潜在能力を最大限に活用し、複雑な微生物群集におけるプラスミドとその動態を包括的に理解する機会を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773215",
+    "title": "Phylogenetic, biochemical, and functional evidence for the ancestral origin and widespread distribution of caprolactam biodegradation in the environment",
+    "abstract": "Caprolactam is an abundant anthropogenic pollutant from nylon 6 manufacturing that is reported to be readily biodegradable. Yet, despite its recent, and ongoing introduction into the biosphere little is known about the extent and natural capability for caprolactam degradation. Recently, Paenarthrobacter sp. CAP02 was isolated from a landfill in Madison, WI and found to use caprolactam as a sole carbon and nitrogen source. Proteomics showed that the apparent caprolactam catabolic pathway was the same as in Pseudomonas jessenii strain GO3, the only literature-reported pathway, despite the evolutionary divergence of the two bacteria. In vitro enzyme assays validated the activities of the first two enzymes in the pathway--a caprolactamase (CapAB) and a 6-aminohexanoic acid aminotransferase (6AT)--and confirmed the activity of CapAB with caprolactam was strongly simulated by bicarbonate. 1H and 13C nuclear magnetic resonance showed that CapAB hydrolyzed additional substrates including the natural metabolite N-methylhydantoin, providing insights into the ancestral origin of reaction. Using a filtering bioinformatic approach for caprolactamase gene annotation, we identified over 1,000 bicistronic putative caprolactamase genes in 860 microorganisms from 3 kingdoms, revealing a phylogenetically broad distribution in nature. Phylogenetic analysis of CapAB and related protein sequences revealed an early divergence between caprolactamase clades, indicating diverse functional origins of different caprolactamases. These findings may explain the microbial biodegradability of this anthropogenic pollutant and deliver an improved understanding of caprolactam biodegradation from metabolic, enzymatic, and evolutionary perspectives.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773215",
+    "date": "2026-12-13",
+    "authors": "Rivera-Kohr, D. A., Vo, P., Tanner, L., Rodriguez-Ramos, D., Tonelli, M., Sabat, G., Thalpur, N., Nielsen-Fox, H. C., Fox, B. G., Majumder, E. L.- W.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773215v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6785,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.11.773215"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bed8f45b5d0a3c31b5137e9180ca7d298e60f4ef99b6e8e5248d409eb248635e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a1cb34b2444ef08ac7ca61f0448f2e48d5dbb673e87d8d20313feb510ef03aa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境中におけるカプロラクタム生分解の祖先的起源と広範な分布に関する系統学的、生化学的、および機能的証拠",
+    "abstract_ja": "カプロラクタムは、ナイロン6製造に由来する豊富な人為的汚染物質であり、容易に生分解されることが報告されている。しかし、近年および現在進行形で生物圏に導入されているにもかかわらず、カプロラクタムの分解の程度や自然的能力についてはほとんど解明されていない。最近、ウィスコンシン州マディソンの埋立地からPaenarthrobacter sp. CAP02が単離され、本菌がカプロラクタムを唯一の炭素源および窒素源として利用していることが判明した。プロテオミクス解析により、これら2種の細菌の間には進化的な分岐があるものの、見かけ上のカプロラクタム異化経路は、文献で報告されている唯一の経路であるPseudomonas jessenii株GO3のものと同一であることが示された。in vitro酵素アッセイにより、当該経路における最初の2つの酵素――カプロラクタマーゼ（CapAB）および6-アミノヘキサン酸アミノ基転移酵素（6AT）――の活性が検証され、カプロラクタムに対するCapABの活性が重炭酸塩によって強く模倣されることが確認された。1Hおよび13C核磁気共鳴分析により、CapABが天然代謝物であるN-メチルヒダントインを含む追加の基質を加水分解することが示され、反応の祖先的な起源に関する知見が得られた。カプロラクタマーゼ遺伝子アノテーションにフィルタリングバイオインフォマティクス手法を用いた結果、3界にわたる860種の微生物から1,000個以上のバイシストロン型推定カプロラクタマーゼ遺伝子を同定し、自然界における系統学的に広範な分布を明らかにした。CapABおよび関連タンパク質配列の系統解析により、カプロラクタマーゼクレード間の早期分岐が明らかになり、異なるカプロラクタマーゼの多様な機能的起源が示された。これらの知見は、本人為的汚染物質の微生物による生分解性を説明し、代謝的、酵素的、および進化的な観点からカプロラクタムの生分解に関する理解を深める可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.10.773055",
+    "title": "Structural characterization of the serotype-converting, temperate Shigella phage SfV",
+    "abstract": "Bacteriophage SfV is a temperate, serotype-converting phage of Shigella flexneri with a mosaic genome containing structural genes homologous to different bacteriophage morphologies. Using cryo-electron microscopy and protein modeling, the architecture of the mature SfV virion was characterized. High-resolution reconstructions and atomic models were obtained for the capsid (3.05 [A]), neck (3.07 [A]), helical tail (3.05 [A]), baseplate (3.06 [A]), and short tail fibers (3.26 [A]). The T = 7 capsid is composed of the major capsid protein gp5, which adopts the conserved HK97-like fold and exhibits distinct inter-subunit interactions between and within pentameric versus hexameric capsomers. Mass spectrometry analysis and the unresolved N-terminal region of major capsid protein gp5 suggests possible proteolytic processing during capsid maturation. The neck consists of the dodecameric portal and head-tail adaptor complexes followed by the hexameric head-closure, tail-completion, and collar proteins, with the collar extending toward and contacting the proximal tail sheath. The contractile tail is composed of tail tube and sheath proteins arranged helically, terminating with a Mu-like baseplate composed of the tail tube initiator, baseplate hub, and tail spike, surrounded by six peripheral wedges. Twelve short tail fibers extend from the baseplate: two are associated with each baseplate wedge subunit 3 in upward and downward orientations. Together, these findings reveal the structural organization of SfV and provide insight into the architecture of temperate bacteriophages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.773055",
+    "date": "2026-12-13",
+    "authors": "Kerns, H. R., Subramanian, S., Doore, S. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteriophage",
+        "bacteriophages",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6788,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.10.773055"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d11862bbb706e4b42667b912b5b6b1dd57a9e8c50a5df694e903c0440b5a326b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9259e4c00453ee8cc38911aced8331e1b095103442da9d15b3f5186b4ca22371",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "血清型転換性温帯性赤痢菌ファージSfVの構造特性解析",
+    "abstract_ja": "バクテリオファージSfVは、Shigella flexneriの温性で血清型転換能を有するファージであり、異なるバクテリオファージ形態に相同な構造遺伝子を含むモザイクゲノムを有している。クライオ電子顕微鏡法およびタンパク質モデリングを用いて、成熟SfVビリオンの構造を解析した。カプシド（3.05 [Å]）、ネック（3.07 [Å]）、らせん状尾部（3.05 [Å]）、ベースプレート（3.06 [Å]）、および短尾繊維（3.26 [Å]）について、高分解能再構築および原子モデルを得た。T = 7のカプシドは、保存されたHK97様フォールドをとり、五量体および六量体カプソマー間および内部で明確なサブユニット間相互作用を示す主要カプシドタンパク質gp5で構成されている。質量分析解析および主要カプシドタンパク質gp5の未分解のN末端領域は、カプシド成熟過程におけるタンパク質分解処理の可能性を示唆している。ネックは、十二量体のポータルおよびヘッド・テールアダプター複合体に続き、六量体のヘッド閉鎖、尾部完成、およびカラータンパク質で構成されており、カラーは近位尾部鞘に向かって伸長し、これに接触している。収縮性尾部は、らせん状に配置された尾管および鞘タンパク質で構成され、末端は尾管イニシエーター、ベースプレートハブ、および尾部スパイクからなるMu様ベースプレートで終わり、その周囲を6つの周辺ウェッジが囲んでいる。ベースプレートからは12本の短尾繊維が伸長しており、それぞれ2本がベースプレートウェッジサブユニット3に上向きおよび下向きに関連している。以上の知見を総合すると、SfVの構造的組織化が明らかになり、温性バクテリオファージの構造に関する知見が得られる。"
+  },
+  {
+    "id": "10.64898/2026.12.12.773528",
+    "title": "Single-specimen long-read genomics uncovers diverse patterns of genome evolution across tardigrades",
+    "abstract": "Tardigrades, commonly known as water bears, are microscopic ecdysozoan animals famous for their ability to withstand extreme environmental conditions, including long-term desiccation and freezing. Understanding the mechanistic basis of tardigrade extremotolerance promises to impact advances in healthcare and biotechnology. To date, genomic resources for tardigrades remain scarce, and do not represent the diversity of the phylum. This is largely because tardigrades are small, with around 1,500 cells per specimen, meaning genomic analysis has required amassing many thousands of individuals to yield sufficient DNA and RNA. The currently available genomes are thus derived from a few species, representing limited diversity, that can be readily cultured. Here, we employed a new ultra-low-input protocol, Picogram Input Multimodal Sequencing, to generate long-read genomic and transcriptomic data from individual specimens of 13 tardigrade species that represent the major terrestrial lineages. We used these data to generate genome assemblies that are of equivalent or higher quality to existing genomes. Using the transcriptomic data from the same specimens, we predict from 13,000 to 26,000 genes in each species. These high-quality genomes permit a first exploration of genome biology across tardigrade diversity. The high contiguity of the genomes allowed us to explore the conservation of synteny in the phylum. Our analysis of protein-coding gene structure revealed a remarkable, ancestral genome-wide loss of introns in echiniscids, where ~40% of genes were intronless. We identified contrasting distributions and copy-number evolution of genes associated with extremotolerance. Notably, phylogenetic analysis supported three independent horizontal acquisitions of bacterial catalases throughout the phylum. We also recovered complete genomes of novel Rickettsiales bacteria, which are likely tardigrade endosymbionts, along with a parasitic microsporidian. Together, our results highlight the potential of single-individual genomics for otherwise difficult-to-sequence meiofauna, and reveal deep differences in genome architecture and independently evolved protein repertoire across Tardigrada.",
+    "journal": "",
+    "doi": "10.64898/2026.12.12.773528",
+    "date": "2026-12-13",
+    "authors": "Morek, W., Stevens, L., Khalaf, A., Michalczyk, L., Blaxter, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773528v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6790,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.12.773528"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb22abe501f350a20edaba4759dcb0407d84e2352eaac0870f873fd8fbe75746",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "deb7404235f32c6a9ab887750e1d952bc31fb37d4610dbf32ba979ce132a6c98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:32:00.400501+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一標本ロングリードゲノミクスが明かす、クマムシ類における多様なゲノム進化パターン",
+    "abstract_ja": "一般にウォーターベアとして知られるクマムシは、長期の乾燥や凍結を含む過酷な環境条件に耐えうる能力で名高い微小な脱皮動物である。クマムシの極限環境耐性の機構的基盤を解明することは、ヘルスケアおよびバイオテクノロジーの進展に寄与することが期待される。これまで、クマムシのゲノム資源は依然として乏しく、門全体の多様性を反映していない。これは主に、クマムシが小型で1個体あたり約1,500個の細胞しか持たないため、ゲノム解析に十分な量のDNAおよびRNAを得るには数千個体を収集する必要があったことによる。したがって、現在利用可能なゲノムは、容易に培養可能な少数の種に由来しており、多様性は限定的である。本研究では、主要な陸生系統を代表する13種のクマムシの個体から、新規の超低インプットプロトコルであるPicogram Input Multimodal Sequencingを用いて、ロングリードのゲノムおよびトランスクリプトームデータを生成した。これらのデータを用いて、既存のゲノムと同等またはそれ以上の品質のゲノムアセンブリを構築した。同一個体由来のトランスクリプトームデータに基づき、各種において13,000～26,000個の遺伝子を予測した。これらの高品質なゲノムにより、クマムシの多様性にわたるゲノム生物学の初の探索が可能となった。ゲノムの高い連続性により、本門におけるシンテニーの保存性を調査することができた。タンパク質符号化遺伝子構造の解析により、エキニシス類において顕著かつ祖先的なゲノム全域のイントロン喪失が認められ、遺伝子の約40%がイントロンを欠いていた。我々は、極限環境耐性に関連する遺伝子の対照的な分布とコピー数進化を同定した。特筆すべきは、系統解析により、本門全体で細菌カタラーゼの3つの独立した水平獲得が支持されたことである。また、クマムシの内共生生物である可能性が高い新規のリケッチア目細菌と、寄生性のミクロスポリジウムの完全なゲノムを回収した。以上の結果は、本来シーケンシングが困難なメイオファウナに対する単一個体ゲノミクスの可能性を浮き彫りにするとともに、クマムシ門全体におけるゲノム構造の深い差異と、独立して進化したタンパク質レパートリーを明らかにするものである。"
   }
 ]
