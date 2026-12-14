@@ -403428,5 +403428,272 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "植物成長促進細菌Bacillus aryabhattai W2によるバミューダグラスの耐塩性向上の基盤となるマルチスケール機構",
     "abstract_ja": "土壌の塩類濃度は作物生産における主要な制約要因であり、微生物接種剤は植物の耐塩性を向上させる持続可能な戦略となり得る。しかし、その統合的な生理学的、分子生物学的、および微生物叢レベルのメカニズムについては、依然として十分に解明されていない。本研究では、生理学的測定、根圏メタゲノミクス、およびトランスクリプトミクスを統合し、Bacillus aryabhattai W2がバミューダグラス（Cynodon dactylon (L.) Pers.）の耐塩性をどのように向上させるかを検討した。塩ストレス下において、W2は根組織にNa+を有意に保持し、根から葉へのK+輸送を促進し、葉のNa+/K+恒常性を維持した。メタゲノム解析の結果、W2の接種によりホスホトランスフェラーゼ系遺伝子（ptsG, gatA, celC, celA, および malT）の存在量が増加し、炭水化物取り込みに対する微生物の潜在能力が向上したことが示唆された。また、フィターゼ遺伝子appA、チアミン関連遺伝子TH2、および二次代謝遺伝子rifAおよびasm15の相対存在量も増加した。相関解析により、Candidatus Eisenbacteriae属細菌、Rhodospirillaceae属細菌、およびDeltaproteobacteria属細菌が、窒素代謝、アンサマイシン生合成、およびチアミン代謝に関与する遺伝子と正の相関を示し、機能的に協調的な根圏微生物叢であることが示唆された。トランスクリプトプロファイリングの結果、塩類濃度条件下でW2を接種した植物は、スクロース合成酵素（SUS）遺伝子の発現を著しく抑制する一方で、トレハロースホスファターゼ（TPP1）遺伝子の発現を維持しており、浸透圧調節のためにスクロースおよびトレハロースの保持へと移行する可能性が示唆された。同時に、W2は塩類誘発性のNIA1および1つのNRT2.3遺伝子の発現上昇を抑制し、転写レベルでの窒素同化の減弱の可能性が示唆された。総じて、本研究の結果は、W2が協調的な生理学的調節、根圏微生物叢の機能的潜在能力の向上、および植物における炭素・窒素代謝の転写リプログラミングを通じて耐塩性を高めることを示している。これらの知見は、W2が持続可能な芝草管理および塩類・アルカリ性土地の微生物支援による生態学的復元のための有望なバイオ接種剤であり、塩類の影響を受けた土壌の利用を拡大するための微生物叢ベースの戦略となり得ることを強調するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag923",
+    "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs",
+    "abstract": "AbstractMotivationSparse autoencoders (SAEs) are a mechanistic interpretability technique that has been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation.ResultsWe show that TopK SAEs can reveal biologically meaningful latent features, but high feature–concept correlation does not guarantee control over generation. In a systematic benchmark performing steering toward six heavy J genes using three antibody language models, the latents most predictive of a gene steered generation toward it no more often than randomly chosen baseline latents. Latents selected instead by the amino acids their decoder vectors favour in the model’s output did steer all three models toward the target J gene more often than baseline latents. These findings advance the mechanistic interpretability of domain-specific protein language models and suggest that, while SAE latents suffice for mapping latent features to concepts, steering generation is better served by selecting latents for their effect on the output than for their correlation with a concept.Availability and implementationThe code is available at https://github.com/oxpig/plm-sae; an archived snapshot with datasets, SAE checkpoints, result tables and steered libraries is on Zenodo (https://doi.org/10.5281/zenodo.23769036).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag923",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6761,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioinformatics/btag923"
+    ],
+    "translation": {
+      "title": {
+        "hash": "53d168ac9f140c6bbcc5cd7e2312795b266c5b4424befe6691e08d221f1c6e1d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ce25aa246b01ca1460a2bc30487f8f1d5147fcae201b5069c6366b45d4158c0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SAEを用いた抗体言語モデルの機構的解釈可能性",
+    "abstract_ja": "要旨動機スパースオートエンコーダ（SAE）は、大規模なタンパク質言語モデルにおける学習済み概念の知見を得るために用いられてきた、メカニズム的な解釈可能性技術である。本研究では、TopKおよびOrdered SAEを用いて自己回帰型抗体言語モデルを調査し、その生成をステアリングする。結果TopK SAEが生物学的に意味のある潜在特徴を明らかにできることを示すが、特徴量と概念の相関が高いからといって、必ずしも生成を制御できるとは限らない。3つの抗体言語モデルを用いて6つの重J遺伝子へのステアリングを行う体系的なベンチマークにおいて、ある遺伝子を最もよく予測する潜在特徴は、ランダムに選択したベースラインの潜在特徴と同等か、それ以下の頻度でしか、その遺伝子への生成をステアリングしなかった。代わりに、モデルの出力においてデコーダベクトルが好むアミノ酸によって選択された潜在特徴は、ベースラインの潜在特徴よりも高い頻度で3つのモデルすべてを標的J遺伝子へとステアリングさせた。これらの知見は、ドメイン特化型タンパク質言語モデルのメカニズム的な解釈可能性を進展させるものであり、SAEの潜在特徴は潜在特徴を概念にマッピングするには十分である一方、生成のステアリングにおいては、概念との相関よりも出力への影響に基づいて潜在特徴を選択する方が効果的であることを示唆している。利用可能性と実装コードは https://github.com/oxpig/plm-sae で公開されている。また、データセット、SAEチェックポイント、結果テーブル、およびステアリング済みライブラリを含むアーカイブ済みスナップショットがZenodo (https://doi.org/10.5281/zenodo.23769036) で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2001645",
+    "title": "Lessons from the AFLA-maize modeling lineage for food safety prediction",
+    "abstract": "AFLA-maize was developed in 2013 as a mechanistic, weather-driven model to simulate Aspergillus flavus infection and aflatoxin B1 contamination in maize. Over the subsequent decade, its biological framework was reused in research involving alternative host crops, climate-change impacts, hybrid and data-driven modeling, seasonal aflatoxin risk forecasting, and supply-chain risk assessment. In this Hypothesis and Theory article, we present the AFLA-maize lineage as a case study of how mechanistic models are transferred, adapted, or reformulated across evolving biological, environmental, and modeling contexts. This pattern of reuse shows that AFLA-maize was not transferred as a single, immutable unit. Instead, subsequent applications selectively retained, adapted, simplified, or reorganized specific elements of the original process-based formulation. This distinction is critical because each adaptation carries distinct implications for biological interpretation and model validation. Three lessons emerge from this lineage: scalability does not require implementation of the entire model; biological traceability is essential for preserving the mechanistic meaning of transferred information; and validation evidence must align directly with the specific model, component, or risk information being reused. Evidence from this lineage demonstrates that the long-term value of a mechanistic model lies not only in direct prediction, but also in generating risk information that remains biologically interpretable as predictive systems evolve.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2001645",
+    "date": "2026-12-14",
+    "authors": "Paola Battilani",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2001645",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6765,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2001645"
+    ],
+    "translation": {
+      "title": {
+        "hash": "05a71e163989671a5a0d57c07201854536648035b5a2bc2ac9e0c59454b0fabe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "83f271f07718be15148b584cf7fac1525ead67a40ce7202e55a3ec9841aef737",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食品安全性予測に向けたAFLA-トウモロコシモデリング系統からの知見",
+    "abstract_ja": "AFLA-maizeは、トウモロコシにおけるAspergillus flavusの感染およびアフラトキシンB1汚染をシミュレートするための、機構的かつ気象駆動型のモデルとして2013年に開発された。その後10年間にわたり、その生物学的枠組みは、代替宿主作物、気候変動の影響、ハイブリッドおよびデータ駆動型モデリング、季節的なアフラトキシンリスク予測、およびサプライチェーンのリスク評価に関する研究に再利用されてきた。本仮説・理論論文では、機構的モデルが進化し続ける生物学的、環境的、およびモデリングの文脈において、どのように転移、適応、あるいは再定式化されるかを示すケーススタディとして、AFLA-maizeの系譜を提示する。この再利用のパターンは、AFLA-maizeが単一の不変の単位として転移したわけではないことを示している。むしろ、その後の適用において、元のプロセスベースの定式化の特定の要素が選択的に保持、適応、簡略化、あるいは再構成されたのである。この区別は極めて重要である。なぜなら、それぞれの適応が、生物学的解釈およびモデル検証に対して異なる影響を及ぼすからである。この系譜から3つの教訓が導き出される。すなわち、スケーラビリティのためにモデル全体を実装する必要はなく、転移した情報の機構的な意味を保持するためには生物学的トレーサビリティが不可欠であり、そして検証エビデンスは、再利用される特定のモデル、コンポーネント、またはリスク情報と直接的に整合していなければならないということである。この系譜から得られたエビデンスは、機構的モデルの長期的価値が、単なる直接的な予測だけでなく、予測システムが進化しても生物学的に解釈可能なリスク情報を生成することにあることを実証している。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag331",
+    "title": "Environmental microbial extracts for longitudinal studies of gut microbiome assembly and maintenance",
+    "abstract": "AbstractAnimals harbor diverse gut microorganisms that influence host health and fitness. Synthetic microbial communities have been instrumental in enabling reductionist studies of host-microbiome interactions, but some questions require microbial communities with more natural-like complexity while preserving experimental tractability, in vivo monitoring, and quantitative analysis. Here, we describe a method optimized for longitudinal studies of host-microbiome-environment interactions in the nematode Caenorhabditis elegans. In this approach, complex microbial extracts (CMEs) are generated from environmental samples and applied to worm culture plates, providing a diverse yet experimentally convenient microbial environment. We show that CME composition remains stable during cold storage, enabling longitudinal experiments while minimizing confounding environmental drift over time. As a proof of principle, we apply this method to examine age-dependent changes in the worm gut microbiome, providing support for previous reports of age-dependent increase in the abundance of gut Enterobacteriaceae and demonstrating its dissociation from environmental abundance. CMEs provide a practical framework that complements experiments using monocultures or synthetic communities, enabling longitudinal studies of host–microbiome interactions under conditions that better approximate natural microbial complexity.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag331",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag331/9238262?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6756,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/ismeco/ycag331"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ccb3173f2b5cef81c44d873e42d829b58cdb70d361fec7246a2870cda678e2c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b69fba1400ddfb1dac29a96c3c1dacd5e8a63e5231096372ae4eb07e34a9ba3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内マイクロバイオームの構築と維持に関する縦断的研究のための環境微生物抽出物",
+    "abstract_ja": "要旨動物は、宿主の健康や適応度に影響を与える多様な腸内微生物を保有している。合成微生物コミュニティは、宿主とマイクロバイオームの相互作用に関する還元主義的な研究を可能にする上で重要な役割を果たしてきたが、実験の扱いやすさ、in vivoモニタリング、および定量分析を維持しつつ、より自然に近い複雑性を備えた微生物コミュニティを必要とする問いも存在する。本報では、線虫Caenorhabditis elegansにおける宿主・マイクロバイオーム・環境相互作用の縦断的研究に最適化した手法について述べる。このアプローチでは、環境サンプルから複雑な微生物抽出物（CMEs）を調製して線虫の培養プレートに適用することで、多様でありながら実験的に簡便な微生物環境を提供する。我々は、CMEの組成が低温保存中も安定しており、経時的な環境ドリフトによる交絡を最小限に抑えつつ、縦断的実験が可能であることを示す。原理実証として、本手法を用いて線虫の腸内マイクロバイオームの加齢に伴う変化を検討し、腸内Enterobacteriaceae属の存在量の加齢に伴う増加に関する先行報告を裏付けるとともに、それが環境中の存在量とは乖離していることを示す。CMEsは、単培養や合成コミュニティを用いた実験を補完する実用的な枠組みを提供し、自然な微生物の複雑性をより適切に近似した条件下で、宿主とマイクロバイオームの相互作用に関する縦断的研究を可能にする。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag023",
+    "title": "Strain-level host specificity meets genomic flexibility in a bioluminescent symbiosis",
+    "abstract": "ABSTRACTHost-microbe symbioses are often highly specific between partners, though the scale at which that specificity operates is rarely resolved below the species level. The Siphamia-Photobacterium symbiosis is an ideal model for investigating intraspecific strain-level specificity in host-microbe partnerships due to its high host-symbiont fidelity coupled with substantial strain-level diversity within and between individual hosts. Using long-read genome sequencing and functional assays, we characterize the strain-level diversity of symbionts isolated from the light organs of two siphonfish hosts, Siphamia cephalotes and Siphamia roseigaster, that co-occur in Sydney Harbour. Both hosts exclusively associate with Photobacterium mandapamensis in their light organs, yet symbionts formed distinct host-specific clades despite being collected from hosts in close geographic proximity, demonstrating strong strain-level specificity driven by host filtering, microhabitat-driven adaptation, or conspecific host seeding. Symbiont populations also exhibited extensive strain-level diversity, including a dramatic expansion of mobile genetic elements (452-470 IS/genome), among the highest reported for any Gammaproteobacteria, that coincided with shifts in bioluminescence and salinity tolerance. The operon responsible for light production (lux-rib) varied between strains isolated from different hosts, but this variation did not fully predict luminescence output, suggesting that additional genomic or other regulatory factors may contribute to bioluminescence. This variation included isolating the first host-derived P. mandapamensis isolate that was non-luminescent under laboratory conditions despite an intact lux-rib operon. These results indicate that host specificity in this symbiosis operates below the species level, and that strict partner fidelity and substantial strain-level genomic and phenotypic variation can coexist within an environmentally acquired symbiosis.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag023",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag023/9238240?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6757,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/ismehm/aazag023"
+    ],
+    "translation": {
+      "title": {
+        "hash": "603b30e845026b5e0bb9ffbebcf7363107c6d0bdd53321fc4cc7ac32951122a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb1d679a41d1553bc13404d7923b251122ecde54c4cc9ea4edf6b4efd5ea1e6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:14:01.364648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "発光共生における菌株レベルの宿主特異性とゲノムの柔軟性の両立",
+    "abstract_ja": "要旨 宿主と微生物の共生関係は、パートナー間で非常に特異性が高いことが多いが、その特異性が機能するスケールが種レベル未満で解明されることは稀である。Siphamia属とPhotobacterium属の共生関係は、宿主と共生菌の高い忠実性に加え、個々の宿主内および宿主間での顕著な菌株レベルの多様性を併せ持つため、宿主・微生物パートナーシップにおける種内菌株レベルの特異性を調査する上で理想的なモデルとなる。ロングリードゲノムシーケンシングと機能アッセイを用いて、シドニー港に共存する2種のシフォンフィッシュ宿主、Siphamia cephalotesおよびSiphamia roseigasterの発光器官から単離した共生菌の菌株レベルの多様性を特性評価した。両宿主ともに、発光器官においてPhotobacterium mandapamensisとのみ共生するが、地理的に近接した宿主から採取されたにもかかわらず、共生菌は宿主特異的な明確なクレードを形成しており、これは宿主フィルタリング、微小生息環境による適応、あるいは同種宿主によるシード供給によってもたらされる強い菌株レベルの特異性を示している。共生菌集団は広範な菌株レベルの多様性も示しており、その中には、生物発光および塩分耐性の変化と一致する、Gammaproteobacteria属で報告された中でも最高水準の可動性遺伝要素（452-470 IS/ゲノム）の劇的な拡大が含まれていた。発光を担うオペロン（lux-rib）は異なる宿主から単離された菌株間で異なっていたが、この変異は発光出力を完全には予測できず、生物発光にさらなるゲノム的またはその他の調節因子が寄与している可能性が示唆された。この変異には、lux-ribオペロンが完全な状態で維持されているにもかかわらず、実験室条件下で非発光性を示した初の宿主由来P. mandapamensis分離株の単離が含まれていた。これらの結果は、本共生関係における宿主特異性が種レベル未満で機能していること、および、環境的に獲得された共生関係において、厳格なパートナー忠実性と顕著な菌株レベルのゲノム的・表現型的変異が共存し得ることを示している。"
   }
 ]
