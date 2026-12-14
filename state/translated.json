@@ -396056,7 +396056,7 @@
   {
     "id": "10.1093/ismeco/ycag286",
     "title": "Mercury methylation genes are widespread and diverse across marine hydrothermal vents",
-    "abstract": "AbstractHydrothermal vents (HV) are exceptional environments, where the interaction between magma, seawater, and geological substrates generates extreme physicochemical conditions and sustain unique microbial communities. HV are characterised by elevated concentrations of dissolved metals, including the highly toxic mercury (Hg). The methylated form of Hg (MeHg) is of particular concern due to its ability to bioaccumulate and biomagnify in food webs. However, the potential for MeHg formation in HV remains poorly understood. Since the formation of MeHg from inorganic Hg is mediated by microorganisms carrying the hgcAB gene cluster, we performed a global survey of those genes in 1,114 metagenomes from 28 marine HV systems worldwide. The prevalence of this gene was assessed across different HV types, geological settings and associated habitats, including seawater, plume, vent fluid, chimney, biofilms, and sediments. We detected hgcA genes in 18 HV systems spanning the Pacific, Atlantic, Arctic, and Indian Oceans. Carbonate systems hosted in serpentinite vents exhibited the highest normalised abundance of hgcA+ microorganisms. Independently of the HV type, hgcA+ microorganisms were mostly found in chimney, biofilm, and sediment, while they were less abundant in vent fluids and not detected in plume or background seawater. hgcA abundance was significantly correlated to site pH, although potential confounding by other physicochemical variables cannot be excluded. Members of phyla Desulfobacterota, Myxococcota and Bacillota were the most abundant hgcA-carriers. These findings reveal the presence of hgcAB-carrying microorganisms in hydrothermal vent associated environments across the global ocean, expanding the known distribution of microbial genetic potential for Hg methylation under a wide range of environmental conditions.",
+    "abstract": "AbstractHydrothermal vents (HVs) are exceptional environments, where the interaction between magma, seawater, and geological substrates generates extreme physicochemical conditions and sustain unique microbial communities. HVs are characterized by elevated concentrations of dissolved metals, including the highly toxic mercury (Hg). The methylated form of Hg (MeHg) is of particular concern due to its ability to bioaccumulate and biomagnify in food webs. However, the potential for MeHg formation in HVs remains poorly understood. Since the formation of MeHg from inorganic Hg is mediated by microorganisms carrying the hgcAB gene cluster, we performed a global survey of those genes in 1114 metagenomes from 28 marine HV systems worldwide. The prevalence of this gene was assessed across different HV types, geological settings, and associated habitats, including seawater, plume, vent fluid, chimney, biofilms, and sediments. We detected hgcA genes in 18 HV systems spanning the Pacific, Atlantic, Arctic, and Indian Oceans. Carbonate systems hosted in serpentinite vents exhibited the highest normalized abundance of hgcA+ microorganisms. Independently of the HV type, hgcA+ microorganisms were mostly found in chimney, biofilm, and sediment, while they were less abundant in vent fluids and not detected in plume or background seawater. hgcA abundance was significantly correlated to site pH, although potential confounding by other physicochemical variables cannot be excluded. Members of phyla Desulfobacterota, Myxococcota, and Bacillota were the most abundant hgcA-carriers. These findings reveal the presence of hgcAB-carrying microorganisms in HV associated environments across the global ocean, expanding the known distribution of microbial genetic potential for Hg methylation under a wide range of environmental conditions.",
     "journal": "ISME Communications",
     "doi": "10.1093/ismeco/ycag286",
     "date": "2026-12-12",
@@ -396065,7 +396065,7 @@
       "微生物ゲノミクス",
       "海洋微生物"
     ],
-    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag286/9230024?rss=1",
+    "source_url": "https://academic.oup.com/ismecommun/article/doi/10.1093/ismeco/ycag286/9230024?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -396101,12 +396101,18 @@
         "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_6596/4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 6654,
     "collected_at": "2026-12-12T19:48:30.761637+00:00",
     "collected_date": "2026-12-13",
     "sources": [
+      "https://academic.oup.com/rss/site_6596/4180.xml",
       "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
     ],
     "first_seen": "2026-12-12",
@@ -396121,15 +396127,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "99bda0aefacd457d7f6e234c3af650b1558bd902263db2ef514a0480c7999b45",
+        "hash": "71c9e5bcf50a7110c57972ab5642fa9bfe26e73b6419e7482a0703b9d64b8ef7",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-12T20:12:37.872162+00:00",
+        "date": "2026-12-14T16:16:54.117193+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "水銀メチル化遺伝子は海洋熱水噴出孔に広く分布し、多様である。",
-    "abstract_ja": "要旨 熱水噴出孔（HV）は、マグマ、海水、および地質基盤の相互作用によって極めて過酷な物理化学的条件が生成され、独自の微生物群集が維持される特異な環境である。HVは、極めて毒性の高い水銀（Hg）を含む溶解金属の高濃度化を特徴とする。Hgのメチル化体（MeHg）は、食物網において生物蓄積および生物濃縮を行う能力を持つため、特に懸念されている。しかし、HVにおけるMeHg形成の可能性については十分に解明されていない。無機HgからのMeHg形成は、hgcAB遺伝子クラスターを保持する微生物によって媒介されるため、我々は世界中の28の海洋HV系から得られた1,114個のメタゲノムを対象に、これらの遺伝子の網羅的な調査を実施した。この遺伝子の存在頻度を、異なるHVタイプ、地質学的環境、および海水、プルーム、噴出孔流体、チムニー、バイオフィルム、堆積物を含む関連生息域にわたって評価した。その結果、太平洋、大西洋、北極海、およびインド洋にわたる18のHV系においてhgcA遺伝子を検出した。蛇紋岩質噴出孔に存在する炭酸塩系では、正規化後のhgcA+微生物の存在量が最も高い値を示した。HVタイプに関わらず、hgcA+微生物は主にチムニー、バイオフィルム、および堆積物で認められた一方、噴出孔流体では存在量が少なく、プルームや背景海水では検出されなかった。hgcAの存在量はサイトのpHと有意な相関を示したが、他の物理化学的変数による交絡の可能性は排除できない。Desulfobacterota門、Myxococcota門、およびBacillota門の微生物が、最も豊富なhgcAキャリアであった。これらの知見は、全球の海洋における熱水噴出孔関連環境にhgcAB保持微生物が存在することを明らかにし、広範な環境条件下におけるHgメチル化の微生物遺伝的ポテンシャルの既知の分布範囲を拡大するものである。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "要旨熱水噴出孔（HV）は、マグマ、海水、および地質基盤の相互作用によって極めて過酷な物理化学的条件が生成され、独自の微生物群集が維持される特異な環境である。HVは、極めて毒性の高い水銀（Hg）を含む溶解金属の高濃度化を特徴とする。Hgのメチル化形態（MeHg）は、食物網において生物蓄積および生物濃縮される能力を持つため、特に懸念されている。しかし、HVにおけるMeHg形成の可能性については十分に解明されていない。無機HgからのMeHg形成は、hgcAB遺伝子クラスターを保持する微生物によって媒介されるため、我々は世界中の28の海洋HV系から得られた1,114個のメタゲノムを対象に、これらの遺伝子の網羅的な調査を行った。この遺伝子の存在頻度を、異なるHVタイプ、地質学的環境、および海水、プルーム、噴出孔流体、チムニー、バイオフィルム、堆積物を含む関連生息域にわたって評価した。その結果、太平洋、大西洋、北極海、およびインド洋にわたる18のHV系においてhgcA遺伝子を検出した。蛇紋岩質噴出孔に存在する炭酸塩系において、hgcA+微生物の正規化存在量が最も高い値を示した。HVタイプに関わらず、hgcA+微生物は主にチムニー、バイオフィルム、および堆積物で認められた一方、噴出孔流体では存在量が少なく、プルームや背景海水では検出されなかった。hgcAの存在量はサイトのpHと有意な相関を示したが、他の物理化学的変数による交絡の可能性は排除できない。Desulfobacterota門、Myxococcota門、およびBacillota門の微生物が、最も豊富なhgcAキャリアであった。これらの知見は、全球の海洋におけるHV関連環境にhgcAB保持微生物が存在することを明らかにし、広範な環境条件下におけるHgメチル化の微生物遺伝的ポテンシャルの既知の分布範囲を拡大するものである。"
   },
   {
     "id": "10.1093/ismehm/aazag032",
@@ -403695,5 +403701,207 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "発光共生における菌株レベルの宿主特異性とゲノムの柔軟性の両立",
     "abstract_ja": "要旨 宿主と微生物の共生関係は、パートナー間で非常に特異性が高いことが多いが、その特異性が機能するスケールが種レベル未満で解明されることは稀である。Siphamia属とPhotobacterium属の共生関係は、宿主と共生菌の高い忠実性に加え、個々の宿主内および宿主間での顕著な菌株レベルの多様性を併せ持つため、宿主・微生物パートナーシップにおける種内菌株レベルの特異性を調査する上で理想的なモデルとなる。ロングリードゲノムシーケンシングと機能アッセイを用いて、シドニー港に共存する2種のシフォンフィッシュ宿主、Siphamia cephalotesおよびSiphamia roseigasterの発光器官から単離した共生菌の菌株レベルの多様性を特性評価した。両宿主ともに、発光器官においてPhotobacterium mandapamensisとのみ共生するが、地理的に近接した宿主から採取されたにもかかわらず、共生菌は宿主特異的な明確なクレードを形成しており、これは宿主フィルタリング、微小生息環境による適応、あるいは同種宿主によるシード供給によってもたらされる強い菌株レベルの特異性を示している。共生菌集団は広範な菌株レベルの多様性も示しており、その中には、生物発光および塩分耐性の変化と一致する、Gammaproteobacteria属で報告された中でも最高水準の可動性遺伝要素（452-470 IS/ゲノム）の劇的な拡大が含まれていた。発光を担うオペロン（lux-rib）は異なる宿主から単離された菌株間で異なっていたが、この変異は発光出力を完全には予測できず、生物発光にさらなるゲノム的またはその他の調節因子が寄与している可能性が示唆された。この変異には、lux-ribオペロンが完全な状態で維持されているにもかかわらず、実験室条件下で非発光性を示した初の宿主由来P. mandapamensis分離株の単離が含まれていた。これらの結果は、本共生関係における宿主特異性が種レベル未満で機能していること、および、環境的に獲得された共生関係において、厳格なパートナー忠実性と顕著な菌株レベルのゲノム的・表現型的変異が共存し得ることを示している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag932",
+    "title": "Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling",
+    "abstract": "AbstractMotivationtRNA-derived small RNAs (tsRNAs) play critical regulatory roles in complex human diseases, yet accurate prediction of tsRNA-disease associations is challenging, as it demands joint modeling of tsRNA sequence semantics and heterogeneous association patterns in sparse networks while avoiding the uninformative easy negative collapse caused by conventional negative sampling.ResultsWe present GCNHNDA, a dual-graph collaborative learning framework that couples tsRNA sequence semantics with spectral-domain hard negative sampling to reliably uncover potential tsRNA-disease associations. GCNHNDA pioneers the introduction of a pre-trained RNA language model (RNA-FM) to build a frozen tsRNA semantic graph, applies degree-sensitive graph decoupling to the disease-tsRNA interaction graph, and synthesizes hard negatives in the spectral domain via singular value decomposition. Across five-fold cross-validation and de novo experiments, GCNHNDA consistently outperforms existing methods in predicting known associations and generalizing to unseen diseases. Case studies on breast cancer and diabetic retinopathy further show that literature evidence supports several top-ranked predictions.Availability and implementationCode is available on GitHub (https://github.com/lanbiolab/GCNHNDA), and the dataset is included in the same repository. GCNHNDA is implemented in Python with PyTorch.Supplementary informationNo supplementary data are available.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag932",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag932/9221688?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6762,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioinformatics/btag932"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d8a4bbdb5f41675b51c2ace56a90937bd95b39eb173e19158175b1b10f6c62df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d60380adc0d404443e2b4a24f75aec4176643f7ecc9730283d87dc61fb03e9b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RNA-FM埋め込み表現とハードネガティブサンプリングによるtsRNA-疾患関連の予測",
+    "abstract_ja": "要旨動機tRNA由来小分子RNA（tsRNA）は、複雑なヒト疾患において極めて重要な調節的役割を担っているが、tsRNA配列のセマンティクスと疎なネットワークにおける不均一な関連パターンの統合的なモデリングが求められる一方で、従来のネガティブサンプリングによる情報量の少ない安易なネガティブ崩壊を回避する必要があるため、tsRNAと疾患の関連性を正確に予測することは困難である。結果我々は、tsRNA配列のセマンティクスとスペクトル領域のハードネガティブサンプリングを組み合わせたデュアルグラフ協調学習フレームワーク「GCNHNDA」を提案し、潜在的なtsRNA-疾患関連性を確実に解明する。GCNHNDAは、事前学習済みRNA言語モデル（RNA-FM）を導入して凍結されたtsRNAセマンティクスグラフを構築し、疾患-tsRNA相互作用グラフに次数敏感なグラフデカップリングを適用し、さらに特異値分解を用いてスペクトル領域にハードネガティブを合成するという先駆的な手法を採用している。5分割交差検証およびde novo実験において、GCNHNDAは既知の関連性の予測および未知疾患への汎化において、既存手法を一貫して上回る性能を示した。乳がんおよび糖尿病網膜症に関するケーススタディにより、文献上の根拠が複数の上位予測を支持していることがさらに示された。利用可能性と実装コードはGitHub（https://github.com/lanbiolab/GCNHNDA）で公開されており、データセットも同リポジトリに含まれている。GCNHNDAはPythonとPyTorchを用いて実装されている。補足情報補足データはない。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973544",
+    "title": "Apparent total tract digestibility of dietary fiber, colonic morphology, and colonic microbial composition and functional potential in Xinjiang Black pigs and Large White pigs",
+    "abstract": "Xinjiang Black (XJH) pig is a Chinese locally developed breed considered tolerant of high-fiber diets in production practice. However, its dietary fiber utilization and associated gut microbial characteristics remain poorly understood. In this study, six finishing XJH barrows (210 ± 10 days of age) and six finishing Large White (LW) barrows (180 ± 10 days of age) were fed the same basal diet. The initial body weights of XJH and LW pigs were 75.33 ± 0.41 and 101.79 ± 1.50 kg, respectively. Apparent total tract digestibility (ATTD) was assessed in six XJH pigs and five LW pigs, with one LW pig excluded due to fecal sample contamination. Colonic morphology was examined, and microbial composition and functional potential were analyzed using 16S rRNA gene sequencing and metagenomic sequencing, respectively. The results showed that XJH had higher ATTD of hemicellulose, total dietary fiber, and soluble dietary fiber and higher colonic goblet cell density than LW (p < 0.05). 16S rRNA analysis revealed separation in β-diversity (ANOSIM: R = 0.6778, p = 0.006), which may reflect differences in both community location and within-group dispersion (PERMDISP: p = 0.044). PC1 scores were significantly associated with the ATTD of crude protein, total dietary fiber, and soluble dietary fiber (n = 11). Seven genus-level taxa were significantly enriched in XJH, including Turicibacter, Romboutsia, and Marvinbryantia (adjusted p < 0.05). Quantitative metagenomic analysis identified 214 species significantly enriched in XJH (FDR-adjusted p < 0.05), of which the 10 most abundant species were selected for subsequent exploratory functional analyses; nine of these 10 species belonged to the genus Arthrobacter. CAZyme analysis identified genes associated with cellulose, hemicellulose, and pectin utilization among the 10 selected species. KEGG analysis identified higher relative abundances of genes associated with cellulose-derived carbohydrate metabolism, including β-glu, GCK, and GPI, as well as seven genes associated with downstream short-chain fatty acid (SCFA) metabolism (FDR, q < 0.05). Overall, under the conditions of this study and when fed the same basal diet, XJH exhibited higher dietary fiber ATTD, greater colonic goblet cell density, and differences in microbial composition and predicted carbohydrate-metabolic potential compared with LW.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973544",
+    "date": "2026-12-14",
+    "authors": "Guang Pu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973544",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6766,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973544"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4f67103e70b480a87e076d85899b4b4fe0a0e423949cc5166dcefdfbfe10b705",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d8e7313d85fd55df472a23df20b01e44525778e2c5779feb749de20cbb3c3bd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新疆黒豚および大型白豚における食物繊維の見かけ上の総消化率、結腸形態、結腸微生物組成および機能的ポテンシャル",
+    "abstract_ja": "新疆黒豚（XJH）は、生産現場において高繊維飼料への耐性を有するとされる中国の国産品種である。しかし、その飼料繊維の利用効率および関連する腸内微生物特性については、十分に解明されていない。本研究では、肥育期のXJH種豚6頭（210 ± 10 日齢）および大型白豚（LW）種豚6頭（180 ± 10 日齢）に、同一の基礎飼料を給与した。XJHおよびLW豚の初期体重は、それぞれ75.33 ± 0.41および101.79 ± 1.50 kgであった。XJH豚6頭およびLW豚5頭を対象に見かけの総消化管消化率（ATTD）を評価したが、糞便サンプルの汚染によりLW豚1頭を除外した。結腸形態を観察し、微生物組成および機能的ポテンシャルを、それぞれ16S rRNA遺伝子シーケンシングおよびメタゲノムシーケンシングを用いて解析した。その結果、XJHはLWと比較して、ヘミセルロース、総飼料繊維、および可溶性飼料繊維のATTDが高く、結腸杯細胞密度も高いことが示された（p < 0.05）。16S rRNA解析では、β多様性に分離が認められ（ANOSIM: R = 0.6778, p = 0.006）、これは群集の分布場所および群内分散の両方の差異を反映している可能性がある（PERMDISP: p = 0.044）。PC1スコアは、粗タンパク質、総飼料繊維、および可溶性飼料繊維のATTDと有意に関連していた（n = 11）。XJHでは、Turicibacter、Romboutsia、およびMarvinbryantiaを含む7つの属レベルの分類群が有意に濃縮されていた（調整後p < 0.05）。定量的メタゲノム解析により、XJHで有意に濃縮された214種が同定され（FDR調整後p < 0.05）、そのうち最も豊富に存在する10種を後続の探索的機能解析の対象として選定した。これら10種のうち9種はArthrobacter属に属していた。CAZyme解析では、選定した10種において、セルロース、ヘミセルロース、およびペクチンの利用に関連する遺伝子が同定された。KEGG解析では、β-glu、GCK、およびGPIを含むセルロース由来の糖質代謝に関連する遺伝子の相対存在量が高く、また下流の短鎖脂肪酸（SCFA）代謝に関連する7つの遺伝子が同定された（FDR, q < 0.05）。総じて、本研究の条件下で同一の基礎飼料を給与した場合、XJHはLWと比較して、飼料繊維のATTDが高く、結腸杯細胞密度が高く、微生物組成および予測される糖質代謝能に差異が認められた。"
+  },
+  {
+    "id": "10.1093/femsml/uqag045",
+    "title": "PNPase as a regulator linking RNA metabolism and cellular energetics in Campylobacter jejuni",
+    "abstract": "AbstractPolynucleotide phosphorylase (PNPase) is a highly conserved exoribonuclease that plays an important role in RNA metabolism in both bacteria and eukaryotes. In Campylobacter jejuni, the leading cause of bacterial gastroenteritis worldwide, inactivation of pnp results in a wide range of consequences, including impaired cell motility and loss of virulence. Here, we demonstrate that the loss of PNPase also compromises early biofilm formation in this pathogen. Moreover, through an integrated transcriptomic, metabolomic, and phenotypic analysis, we identified a novel regulatory role of PNPase. Transcriptomic profiling of the Δpnp mutant revealed significant changes in the expression of 370 genes, with energy metabolism, bacterial motility and cellular catabolism representing the three most highly enriched functional clusters. NMR-based metabolomic analysis revealed a global metabolic remodelling in C. jejuni in the absence of PNPase and allowed us to identify several metabolites with altered abundance between the wild-type and Δpnp strains in both the endometabolome and exometabolome. Consistent with the repression of energy-related genes, the Δpnp mutant showed reduced intracellular ATP levels, suggesting a lower overall capacity for energy generation in the absence of PNPase. In turn, in vitro biochemical assays showed that ATP inhibits both the phosphorolytic and polymerisation activities of C. jejuni PNPase. Together, these results support a potential regulatory relationship between PNPase activity and cellular energy status, linking RNA metabolism to cellular metabolism and bioenergetics.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag045",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag045/9238235?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6759,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/femsml/uqag045"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4fb160a043700d0f9b3bb6339d3adb39f2e14e8adac690f47972809e210f7718",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cfd5c57ee61df63edc49575a90e9de11bc2d570c254a84e43279577b83bdbdde",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:16:54.117193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Campylobacter jejuniにおけるRNA代謝と細胞エネルギー論を結びつける調節因子としてのPNPase",
+    "abstract_ja": "要旨ポリヌクレオチドホスホリラーゼ（PNPase）は、細菌および真核生物の双方においてRNA代謝に重要な役割を果たす、高度に保存されたエキソリボヌクレアーゼである。世界的に細菌性胃腸炎の主要な原因となっているCampylobacter jejuniにおいて、pnpの不活化は、細胞運動能の低下や病原性の喪失を含む広範な影響をもたらす。本研究では、PNPaseの喪失がこの病原体における初期バイオフィルム形成も阻害することを実証する。さらに、トランスクリプトーム、メタボローム、および表現型の統合解析を通じて、PNPaseの新たな調節的役割を同定した。Δpnp変異体のトランスクリプトームプロファイリングにより、370個の遺伝子の発現に有意な変化が認められ、エネルギー代謝、細菌運動能、および細胞異化が、特に濃縮された3つの機能クラスターであることが明らかになった。NMRに基づくメタボローム解析により、PNPase不在下におけるC. jejuniの全体的な代謝リモデリングが明らかとなり、エンドメタボロームおよびエキソメタボロームの双方において、野生型株とΔpnp株の間で存在量に変化が見られる複数の代謝物を同定することができた。エネルギー関連遺伝子の抑制と一致して、Δpnp変異体では細胞内ATPレベルの低下が認められ、PNPase不在下ではエネルギー産生能力が全体的に低下していることが示唆された。一方、in vitro生化学的アッセイにより、ATPがC. jejuni PNPaseのリン酸分解活性と重合活性の両方を阻害することが示された。以上の結果を総合すると、PNPase活性と細胞エネルギー状態との間に潜在的な調節関係が存在し、RNA代謝が細胞代謝および生体エネルギー代謝に結びついていることが支持される。"
   }
 ]
