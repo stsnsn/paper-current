@@ -404185,5 +404185,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "合成バクテリオファージのプログラミング：応用拡大に向けたゲノム工学",
     "abstract_ja": "バクテリオファージゲノム工学は、特定の目的のためにファージに組み込まれた遺伝情報を改変することで、さまざまな分野におけるファージの利用を拡大してきた。こうした進展は、編集効率の向上、編集範囲の拡大、およびファージの生物学的特性への対応に重点を置いてきた。異種組換え酵素を用いた組換え工学、CRISPR-Casに基づく逆選択、およびゲノムアセンブリとリブートにより、組換え頻度の低さ、組換えファージスクリーニングの負担、および複数部位の編集の困難さといった制約が緩和された。さらに、ファージのゲノムサイズ、ライフサイクル、ゲノム区画化、および宿主依存性に基づいた代替標的や異なる編集戦略の活用により、多様なファージを対象としたゲノム工学が可能となった。これらの蓄積された技術を基盤として、宿主範囲の切り替え、効果的な細菌制御、病原体検出、および生物学的封じ込めなど、さまざまな目的のためにファージが改変されてきた。本総説では、主要なファージゲノム工学技術の開発とその応用についてまとめ、改変ファージの機能的性能に関連する課題を論じ、ファージ工学の今後の方向性を明らかにする。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2032588",
+    "title": "Gut microbiota dysbiosis in polyendocrine metabolic ovarian syndrome: mechanisms linking glucose and lipid metabolism dysregulation and therapeutic perspectives",
+    "abstract": "Alterations in gut microbiota-mediated glucose and lipid metabolism may contribute to insulin resistance (IR) and dyslipidemia in polyendocrine metabolic ovarian syndrome (PMOS). This review focuses on short-chain fatty acid (SCFA) production, bile acid transformation, and choline metabolism, examining their links to host glucose and lipid dysregulation. Short-chain fatty acids influence intestinal barrier function, gut hormone secretion, and hepatic lipid metabolism, while microbial bile acid transformations affect metabolic signaling through host receptors. Choline metabolism and its downstream products provide an additional connection to altered lipid metabolism. These pathways closely interact with the inflammatory and endocrine processes underlying PMOS. Additionally, this review examines microbiota-directed interventions, dietary strategies, metabolite supplementation, and selected phytocompounds in relation to microbial metabolic function and host outcomes. Integrating these findings highlights the importance of coupling a defined microbial function or metabolite with a responsive host pathway. This framework can guide the clinical evaluation of microbiota-directed strategies and help explain inter-individual variation in treatment responses among women with PMOS.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2032588",
+    "date": "2026-12-14",
+    "authors": "Shuo Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2032588",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6771,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2032588"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e5343d485a02c2b0307f8eac599669fe0f71cdd956466084bab74218563c51e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7f5c94d76b46d18669d98f718e4f1b04f1ec776eadcd1f4aa55591cc7bcc0d8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多内分泌代謝性卵巣症候群における腸内細菌叢の乱れ：糖・脂質代謝異常を結びつける機序と治療展望",
+    "abstract_ja": "腸内細菌叢を介したグルコースおよび脂質代謝の変化は、多内分泌代謝性卵巣症候群（PMOS）におけるインスリン抵抗性（IR）および脂質異常症の一因となり得る。本総説では、短鎖脂肪酸（SCFA）の産生、胆汁酸変換、およびコリン代謝に焦点を当て、これらと宿主のグルコースおよび脂質調節不全との関連を検討する。短鎖脂肪酸は腸管バリア機能、腸管ホルモン分泌、および肝脂質代謝に影響を及ぼす一方、微生物による胆汁酸変換は宿主受容体を介した代謝シグナル伝達に影響を与える。コリン代謝とその下流産物は、脂質代謝の変化とのさらなる関連性を示す。これらの経路は、PMOSの基盤となる炎症性および内分泌的プロセスと密接に相互作用している。さらに、本総説では、微生物叢を標的とした介入、食事戦略、代謝物補充、および特定のフィト化合物について、微生物の代謝機能および宿主の転帰との関連から検討する。これらの知見を統合することで、特定の微生物機能または代謝物を、応答性を有する宿主経路と結びつけることの重要性が浮き彫りになる。この枠組みは、微生物叢を標的とした戦略の臨床評価の指針となり、PMOS女性における治療反応の個人差を説明する一助となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029833",
+    "title": "Seasonal succession outweighs vertical and spatial variation in eukaryotic plankton communities under weak stratification in the Three Gorges Reservoir",
+    "abstract": "IntroductionEukaryotic plankton are important components of freshwater food webs and biogeochemical processes, but their responses to weak and intermittent water-column stratification in regulated reservoirs remain poorly understood.MethodsHere, we examined seasonal and vertical variation in eukaryotic plankton communities in the Three Gorges Reservoir (TGR), including the mainstem and Xiangxi river, using 18S rRNA gene amplicon sequencing combined with water-column stability assessment, beta-diversity partitioning, community assembly models, and co-occurrence network analysis.ResultsThe results show that despite transient vertical gradients in water temperature (Wt) and dissolved oxygen (DO), weak and intermittent stratification was insufficient to sustain persistent depth-dependent differentiation of eukaryotic plankton communities. Instead, community composition exhibited pronounced seasonal succession, with seasonal differences exceeding persistent vertical and spatial differentiation. Beta-diversity partitioning further revealed that seasonal beta diversity was dominated by taxonomic replacement rather than richness differences, indicating recurrent reorganization of community membership across seasons. Seasonal changes in community composition were closely associated with coordinated variation in physicochemical conditions, particularly Wt, DO, and nutrient availability. Community assembly reflected a seasonally varying balance between deterministic selection and stochastic processes, suggesting that environmental filtering interacted with hydrological connectivity and dispersal processes to regulate community succession. Co-occurrence networks showed corresponding shifts in topology, indicating that patterns of taxon association were reorganized across seasons rather than remaining constant.DiscussionOverall, weak and intermittent physical stratification in the TGR was not accompanied by persistent biological stratification. The observed community dynamics were instead characterized by strong seasonal turnover, dominated by taxonomic replacement and accompanied by shifts in assembly processes and association networks.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029833",
+    "date": "2026-12-14",
+    "authors": "Xiaojuan Chen",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029833",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18S rRNA",
+        "18s rrna"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "plankton",
+          "river"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6772,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029833"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ad06559103fd5c35c4d7d091215464d21861332d63608ea59036ed4a0dd4ed96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bb1f4aac4b3f6e638812e8f250620e9807d34e0e4a0117f3843352268227007d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "三峡ダム貯水池における弱い成層条件下では、真核プランクトン群集の季節的遷移が垂直的・空間的変動を上回る。",
+    "abstract_ja": "はじめに真核プランクトンは、淡水食物網および生物地球化学的プロセスの重要な構成要素であるが、調節された貯水池における弱く間欠的な水柱層化に対する応答については、依然として十分に解明されていない。方法本研究では、三峡貯水池（TGR）（本流および湘西河を含む）における真核プランクトン群集の季節的および垂直的な変動を、18S rRNA遺伝子アンプリコンシーケンシングと、水柱安定性評価、β多様性分割、群集アセンブリモデル、および共起ネットワーク解析を組み合わせて検討した。結果水温（Wt）および溶存酸素（DO）に一過性の垂直勾配が見られるものの、弱く間欠的な層化では、真核プランクトン群集の持続的な水深依存的分化を維持するには不十分であった。むしろ、群集組成には顕著な季節的遷移が認められ、季節的な差異は持続的な垂直的・空間的分化を上回っていた。β多様性分割の解析により、季節的なβ多様性は富度の差よりも分類学的置換によって支配されており、季節をまたいで群集構成員が繰り返し再編成されることが示された。群集組成の季節的変化は、物理化学的条件、特にWt、DO、および栄養塩の利用可能性における協調的な変動と密接に関連していた。群集アセンブリは、決定論的な選択と確率的プロセスとの間の季節的に変動するバランスを反映しており、環境フィルタリングが水文的な連結性と分散プロセスと相互作用して群集遷移を調節していることが示唆された。共起ネットワークにはそれに対応するトポロジーの変化が見られ、分類群の結合パターンは一定ではなく、季節をまたいで再編成されることが示された。考察総じて、TGRにおける弱く間欠的な物理的層化には、持続的な生物学的層化は伴っていなかった。観察された群集動態は、むしろ分類学的置換が支配的であり、アセンブリプロセスや結合ネットワークの変化を伴う強い季節的ターンオーバーによって特徴づけられていた。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029701",
+    "title": "A distance-based principal component approach for causal mediation analysis of high-dimensional zero-inflated microbiome data",
+    "abstract": "Causal mediation analysis is designed to quantify the intermediate effect of mediators on the causal pathway from treatment to outcome. Modeling and analyzing the human microbiome allows us to evaluate the microbial community and its impact on human health. The composition of the microbiome can be measured using 16S rRNA or metagenomic technology, which generates sequencing data that are typically skewed and heavy-tailed, with an excess of zeros. When dealing with multiple microbial taxa as mediators, which may be causally dependent, the number of possible path-specific effects increases exponentially with the number of mediators. One existing approach tackles this challenge by incorporating principal component analysis (PCA) to transform the mediators into principal components (PCs). However, the traditional use of PCs does not account for zero-inflated and overdispersed mediators. To address this limitation, we propose a distance-based high-dimensional mediation analysis method that utilizes the L2-norm distance of microbiome data in the mediation setting. The distance is built from a mixture model of the OTU counts, needs no phylogenetic tree, and accommodates excess zeros and overdispersion; the principal components of the symmetrized distance matrix do not depend on the order of the OTUs and are modeled jointly. We defined the natural effects for a binary outcome by g-computation and assessed bias, coverage and type I error in simulations. In four of five settings, the proposed method's bias was smaller than that of comparable methods. A variant of the proposed method (DPCM+; log transformation, standardization) had the smallest bias in four settings. Furthermore, we applied these methods to analyze a real microbiome sequencing study investigating the effect of breastfeeding on the allergy status of infants in the DIABIMMUNE cohort.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029701",
+    "date": "2026-12-14",
+    "authors": "Wei Xu",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029701",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6773,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029701"
+    ],
+    "translation": {
+      "title": {
+        "hash": "769036ee3a696f5eb9e80e70e2cda9a41154073e282131d1ec75190ba4fbcc3b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "69a376e03a72b1e6a5c833b8ea76c07c095f1e8b9eb7934cdee9108686500069",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高次元ゼロインフレート・マイクロバイオームデータの因果媒介分析に向けた距離ベース主成分法",
+    "abstract_ja": "因果媒介分析は、治療からアウトカムに至る因果経路における媒介因子の中間効果を定量化することを目的としている。ヒトマイクロバイオームのモデリングと解析により、微生物群集とそのヒト健康への影響を評価することが可能となる。マイクロバイオームの組成は、16S rRNAまたはメタゲノム技術を用いて測定できるが、これにより得られるシーケンシングデータは通常、偏りがあり裾が重い（heavy-tailed）傾向にあり、ゼロが過剰に存在する。因果的に依存し得る複数の微生物分類群を媒介因子として扱う場合、起こり得るパス特異的な効果の数は、媒介因子の数に応じて指数関数的に増加する。既存の手法の一つは、主成分分析（PCA）を組み込んで媒介因子を主成分（PC）に変換することで、この課題に対処している。しかし、従来のPCの利用では、ゼロインフレーションや過分散が生じた媒介因子を考慮できていない。この限界を克服するため、我々は媒介分析の設定においてマイクロバイオームデータのL2ノルム距離を利用する、距離ベースの高次元媒介分析手法を提案する。この距離はOTUカウントの混合モデルから構築され、系統樹を必要とせず、ゼロの過剰や過分散にも対応できる。対称化距離行列の主成分はOTUの順序に依存せず、共同でモデル化される。我々はg計算によって二値アウトカムに対する自然効果を定義し、シミュレーションにおいてバイアス、カバレッジ、および第一種過誤を評価した。5つの設定のうち4つにおいて、提案手法のバイアスは同等の手法よりも小さかった。提案手法の変種（DPCM+；対数変換、標準化）は、4つの設定において最小のバイアスを示した。さらに、これらの手法を適用して、DIABIMMUNEコホートにおける乳児のアレルギー状態に対する母乳育児の影響を調査した実際のマイクロバイオームシーケンシング研究を解析した。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2014311",
+    "title": "Application of fecal microbiota transplantation in chronic diabetic skin lesions: mechanisms, clinical evidence, and translational prospects based on the gut-skin axis",
+    "abstract": "Diabetic chronic wound, exemplified by diabetic foot ulcers (DFUs), are associated with high disability and mortality rates. Conventional local interventions often yield unsatisfactory long-term outcomes, highlighting an urgent need to explore novel therapeutic strategies targeting systemic pathologies. Based on the gut–skin axis, this article systematically describes the pathological cascade through which diabetes-associated gut dysbiosis progressively aggravates the cutaneous wound microenvironment via disruption of the intestinal barrier, metabolic endotoxemia, and systemic low-grade inflammation. We summarize the molecular mechanisms, preclinical animal studies, and clinical research progress concerning the ability of fecal microbiota transplantation (FMT) to promote diabetic wound healing, and analyze the major barriers to clinical translation and future directions. Current evidence suggests that FMT may facilitate healing through multiple complementary mechanisms. These include restoration of intestinal microbial homeostasis; modulation of short-chain fatty acid-, bile acid-, and tryptophan- aryl hydrocarbon receptor (AhR)-dependent metabolic pathways; immune reprogramming through rebalancing Th17/Treg responses and promoting macrophage phenotype switching; regulation of the IL-17A/mTOR/HIF-1α metabolic–immune–vascular crosstalk network; and indirect remodeling of the local skin microbiota. Preclinical animal models have systematically validated its therapeutic efficacy and underlying mechanisms. Clinical studies have demonstrated that FMT can improve insulin resistance and peripheral neuropathy in patients with type 2 diabetes; however, direct clinical evidence for its efficacy in chronic diabetic cutaneous wounds remains lacking. Insufficient standardization of donor-screening criteria, substantial heterogeneity in microbial engraftment, and limited long-term safety data currently represent the principal barriers to translation. FMT is an innovative systemic adjunctive therapy for diabetes-associated chronic skin lesions based on modulation of the gut–skin axis and holds considerable promise for further research and clinical translation. Nevertheless, its routine clinical application requires validation in high-quality, multicenter, randomized controlled trials addressing its efficacy, safety, and biomarkers predictive of treatment response.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2014311",
+    "date": "2026-12-14",
+    "authors": "Jianping Shi",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2014311",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6774,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2014311"
+    ],
+    "translation": {
+      "title": {
+        "hash": "faf25f35babc4be958cc0786efc851ffecdb5fe770ce594d07c212c55b061e92",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12a72302988120054b008ace0f08500146f8e71931a055d9345e253e7b6a3a22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:23:14.137286+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "慢性糖尿病性皮膚病変における糞便微生物移植の応用：腸皮軸に基づく機序・臨床的エビデンス・トランスレーショナル展望",
+    "abstract_ja": "糖尿病性足潰瘍（DFU）に代表される糖尿病性慢性創傷は、高い障害率および死亡率を伴う。従来の局所的介入では長期的な転帰が不十分なことが多くあり、全身性病態を標的とした新たな治療戦略の探索が急務となっている。本稿では、腸管－皮膚軸に基づき、糖尿病に伴う腸内細菌叢の乱れが、腸管バリアの破綻、代謝性エンドトキシン血症、および全身性の低グレード炎症を介して、皮膚創傷微小環境を漸進的に悪化させる病理学的カスケードを体系的に記述する。便微生物移植（FMT）による糖尿病性創傷治癒促進能に関する分子メカニズム、前臨床動物試験、および臨床研究の進展を総括し、臨床応用への主要な障壁と今後の方向性を分析する。現在のエビデンスは、FMTが複数の相補的なメカニズムを通じて治癒を促進する可能性を示唆している。これらには、腸管微生物恒常性の回復、短鎖脂肪酸・胆汁酸・トリプトファンアリール炭化水素受容体（AhR）依存性代謝経路の調節、Th17/Treg応答の再バランスおよびマクロファージ表現型スイッチングの促進による免疫リプログラミング、IL-17A/mTOR/HIF-1α代謝－免疫－血管クロストークネットワークの調節、および局所皮膚微生物叢の間接的なリモデリングが含まれる。前臨床動物モデルにより、その治療効果と基礎となるメカニズムが体系的に検証されてきた。臨床研究では、FMTが2型糖尿病患者のインスリン抵抗性および末梢神経障害を改善できることが示されているが、慢性糖尿病性皮膚創傷における有効性に関する直接的な臨床エビデンスは依然として不足している。ドナースクリーニング基準の標準化不足、微生物生着における著しい不均一性、および長期的な安全性データの不足が、現在の臨床応用への主要な障壁となっている。FMTは、腸管－皮膚軸の調節に基づく糖尿病に伴う慢性皮膚病変に対する革新的な全身性補助療法であり、さらなる研究および臨床応用において大きな可能性を秘めている。しかしながら、その日常的な臨床応用には、有効性、安全性、および治療反応を予測するバイオマーカーを検証した、質の高い多施設共同ランダム化比較試験による検証が必要である。"
   }
 ]
