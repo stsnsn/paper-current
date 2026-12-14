@@ -404750,5 +404750,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬用植物のサザンブライト：病原体生物学、宿主防御、薬効および統合的管理",
     "abstract_ja": "Agroathelia rolfsiiおよびその近縁種によって引き起こされるサザンブライトは、宿主範囲が広い破壊的な土壌伝染性病害である。薬用植物においては、根、根茎、塊茎、および偽球茎が感染部位と収穫器官の両方として機能することが多いため、病害の進行は収量、組織の健全性、および品質に関わる成分の蓄積に影響を及ぼし得る。本総説では、宿主範囲、病害サイクル、病原体の生物学、感染過程、および病原性因子に関する知見を、薬用宿主における構造的、化学的、および免疫防御機構とともに統合的に提示する。特に、シュウ酸、細胞壁分解酵素（CWDEs）およびエフェクター、ならびに活性酸素種（ROS）、植物ホルモンシグナル伝達、および特化代謝のリプログラミングに着目する。また、防御関連の代謝変化と薬効品質との関連性に特段の重点を置く。個々の代謝物の一時的な増加を、持続的な品質向上と同一視すべきではない。持続的な品質向上には、器官の健全性、薬典マーカー化合物、全体的な特化メタボローム、および安全性の評価が必要である。さらに、栽培的、化学的、生物学的、および新たな防除手法について、病害防除効率、品質への影響、および生態学的安全性の観点から評価を行う。病害、防御、代謝、および品質を統合することで、本総説は、薬用植物におけるサザンブライトのより精密な管理に向けた主要な知見の空白と、段階別の機会を明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773223",
+    "title": "First Isolation and Characterisation of Bacteriophages Infecting Finegoldia magna",
+    "abstract": "Finegoldia magna is a Gram-positive obligate anaerobe frequently found in chronic wounds, but its bacteriophages remain unexplored. F. magna was cultured from 11/14 diabetes-related foot ulcer swabs. Long-read sequencing produced complete circular genomes for all 11 isolates and revealed at least one prophage-associated region in every genome. Although direct and enrichment-based isolation phage approaches detected no plaque-forming phages, mitomycin C induction enabled isolation of three temperate phages, which were named Ranni, Malenia and Miquella. The phages differed in morphology, genome sequence and inferred DNA-packaging strategy, and none had a close complete-genome match in current databases. Ranni showed the broadest activity, inhibiting growth of 8 of 12 F. magna strains, whereas Malenia and Miquella had limited effects. Despite its limited lytic activity, Miquella established lysogeny in a non-isolation host. Eight predicted endolysins from prophages of F. magna and related Gram-positive anaerobic cocci were screened using filtered lysates prepared from engineered Escherichia coli expression strains. LysRanni, the predicted endolysin encoded by Ranni, was prioritised because the corresponding lysate inhibited most F. magna strains. Notably, the strain from which Ranni was induced, was not inhibited by Ranni phage but showed sustained growth inhibition following exposure to LysRanni-containing lysate. These findings uncover diverse phage-host interactions in F. magna and identify LysRanni as a candidate endolysin for purification and biochemical characterisation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773223",
+    "date": "2026-12-14",
+    "authors": "Hao, N., Fitridge, R., Vreugde, S., Shearwin, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773223v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6781,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.11.773223"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6676d6eaea2fca3314600d6b410213da5a70be94f6ddd9196d8570984c7d7dc6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0aefbecccdab9fb86da1fb28c93cdea4b7b41f552e5a4a86aa78d5767d3d66a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Finegoldia magnaに感染するバクテリオファージの初の分離および特性解析",
+    "abstract_ja": "Finegoldia magnaは、慢性創傷において頻繁に認められるグラム陽性偏性嫌気性菌であるが、そのバクテリオファージについては未解明のままである。F. magnaは、糖尿病関連足潰瘍のスワブ検体14例中11例から培養された。ロングリードシーケンシングにより、11株すべての分離株について完全な環状ゲノムが得られ、各ゲノムに少なくとも1つのプロファージ関連領域が存在することが明らかになった。直接的および濃縮法に基づく単離ファージアプローチではプラーク形成ファージは検出されなかったが、マイトマイシンC誘導により3種の温性ファージを単離することができ、これらはRanni、Malenia、およびMiquellaと命名された。これらのファージは形態、ゲノム配列、および推定されるDNAパッケージング戦略において異なっており、現行のデータベースにおいて完全に一致するものは認められなかった。Ranniは最も広範な活性を示し、F. magna 12株中8株の増殖を抑制した一方、MaleniaおよびMiquellaの効果は限定的であった。限定的な溶菌活性にもかかわらず、Miquellaは非単離宿主において溶菌誘導を確立した。F. magnaおよび近縁のグラム陽性嫌気性球菌のプロファージから予測された8種類のエンドリシンを、遺伝子改変大腸菌発現株から調製したろ過ライセートを用いてスクリーニングした。Ranniによってコードされる予測エンドリシンであるLysRanniは、対応するライセートがほとんどのF. magna株を抑制したため、優先的に検討された。特筆すべきは、Ranniが誘導された株がRanniファージによる抑制を受けなかった一方で、LysRanni含有ライセートへの曝露後には持続的な増殖抑制を示したことである。これらの知見は、F. magnaにおける多様なファージ-宿主相互作用を明らかにするとともに、LysRanniを精製および生化学的特性解析のためのエンドリシン候補として同定するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.10.773039",
+    "title": "A small-molecule cccDNA modulator suppresses HBV transcription in a class I histone deacetylase-dependent manner",
+    "abstract": "Chronic hepatitis B virus (HBV) infection affects approximately 240 million individuals worldwide and remains a leading cause of infectious disease mortality. The development of curative therapies is hindered by the persistence of covalently closed circular DNA (cccDNA), which sustains viral gene expression in infected hepatocytes. The discovery of ccc_R08, an orally available small molecule reported to reduce established cccDNA, represents a promising advancement but the molecular basis of its antiviral effects remains poorly understood. To investigate this, we combined thermal proteomic profiling in HBV-infected primary hepatocytes with functional genetic screening. Of the host proteins exhibiting altered thermal solubility upon compound exposure, histone deacetylase 3 (HDAC3) emerged as a candidate of interest following arrayed CRISPR knockout screening of 50 prioritized host factors. Interestingly, across multiple HBV model systems, ccc_R08 consistently reduced viral antigen production without corresponding reductions in HBV DNA levels. Further investigation in an inducible HBV replication model revealed that ccc_R08 suppressed total 3.5-kb viral transcripts from an established pool of cccDNA without depleting the viral episome. While pharmacological inhibition of HDAC3 partially attenuated the antiviral response, genetic silencing revealed a broader dependence on class I HDACs, with simultaneous depletion of multiple family members rescuing ccc_R08's effect. Circular chromosome conformation capture sequencing (4C-seq) further demonstrated extensive remodeling of HBV-host chromatin contacts upon drug treatment, including reduced associations with transcriptionally active genomic regions. Together, these findings demonstrate that ccc_R08 acts predominantly through a transcriptional mechanism and establish a functional link between class I HDACs and small-molecule-mediated repression of the HBV episome, opening new avenues for the therapeutic targeting of cccDNA.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.773039",
+    "date": "2026-12-14",
+    "authors": "Jiang, A., Sohail, M., Beusch, C. M., Marcoe, G. J., Dangas, G., Moschogianni, E., Cuba, J. N., Levenson, K. C., Zou, C., Zhou, Y., Aguzzi, A., de Jong, Y. P., Gordon, D. E., Majumder, K., Michailidis, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773039v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6782,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.10.773039"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea2a4951b20ecf412355afb4c3c94addac3dbd90b976dec2f0389e7e5cc270e6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "07cf70bb2b3f48e218d93e95f615c262d9105f88aa20c299bf0b545eb5100831",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "低分子cccDNA調節因子は、クラスIヒストン脱アセチル化酵素依存的にHBV転写を抑制する。",
+    "abstract_ja": "慢性B型肝炎ウイルス（HBV）感染症は、世界中で約2億4,000万人に影響を及ぼしており、依然として感染症による死亡の主要な原因となっている。根治的治療法の開発は、感染した肝細胞においてウイルス遺伝子の発現を維持する共有結合型閉環状DNA（cccDNA）の持続によって妨げられている。確立されたcccDNAを減少させることが報告されている経口投与可能な低分子化合物ccc_R08の発見は有望な進展であるが、その抗ウイルス効果の分子基盤については依然として十分に解明されていない。この点を検討するため、我々はHBV感染初代肝細胞における熱プロテオームプロファイリングと機能的遺伝子スクリーニングを組み合わせた。化合物曝露により熱溶解性の変化を示した宿主タンパク質のうち、優先的に選定した50種類の宿主因子に対してアレイ型CRISPRノックアウトスクリーニングを行った結果、ヒストン脱アセチル化酵素3（HDAC3）が注目すべき候補として浮上した。興味深いことに、複数のHBVモデル系において、ccc_R08はHBV DNAレベルの相応な減少を伴うことなく、一貫してウイルス抗原産生を減少させた。誘導性HBV複製モデルを用いたさらなる検討により、ccc_R08はウイルスエピソームを枯渇させることなく、確立されたcccDNAプールから総計3.5 kbのウイルス転写産物を抑制することが明らかになった。HDAC3の薬理学的阻害により抗ウイルス応答が部分的に減弱した一方で、遺伝子サイレンシングによりクラスI HDACへのより広範な依存性が認められ、複数のファミリーメンバーを同時に枯渇させるとccc_R08の効果が回復した。環状染色体コンフォメーションキャプチャシーケンシング（4C-seq）により、薬剤処理に伴いHBVと宿主のクロマチン接触が広範にリモデリングされ、転写活性の高いゲノム領域との結合が減少したことがさらに示された。これらの知見を総合すると、ccc_R08は主に転写機構を介して作用することが示され、クラスI HDACと低分子媒介によるHBVエピソームの抑制との間の機能的関連性が確立され、cccDNAの治療標的化に向けた新たな道が開かれた。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773177",
+    "title": "Cross-technology agreement contrasts with limited cross-cohort generalization in pancreatic cancer microbiome studies",
+    "abstract": "Pancreatic cancer has a poor prognosis and no validated screening biomarker. Salivary and fecal microbiome signatures have been proposed as non-invasive alternatives, but reported associations vary across studies, and taxon- and sample-level cross-technology concordance remains unquantified in pancreatic cancer. We reprocessed public 16S and shotgun metagenomic datasets comparing pancreatic cancer patients with non-cancer controls across eleven studies, assessing cross-cohort generalization, cross-technology replication, and same-sample concordance. Here, we show that cross-cohort classification generalizes better for feces than saliva in both technologies, including within patients sampled at both sites; that Faecalibacterium depletion (all eight fecal cohort-technology datasets) and Streptococcus/Veillonella enrichment (seven of eight) are directionally consistent; and that 16S and shotgun profiles of the same specimen agree strongly. From an identical training set, crossing a sequencing technology cost about a third as much classification performance as crossing a cohort, so cohort-level validation matters more than the choice of technology.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773177",
+    "date": "2026-12-14",
+    "authors": "Podsiadło, K., Kaczmarczyk, M., Cembrowska-Lech, D., Skonieczna-Zydecka, K., Marlicz, W., Łoniewski, I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773177v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6783,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.11.773177"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0fff2c7c5918d2581d68996de5ebf0507b043972a9653011e125bcc167d84df5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e62fc8783b9283de9e7132ce49f971c983b4ab1ecca0932651c1c2c7da99d112",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "膵癌マイクロバイオーム研究における技術間の合意は、コホート間の汎化能の低さと対照的である。",
+    "abstract_ja": "膵癌は予後不良であり、検証済みのスクリーニングバイオマーカーが存在しない。非侵襲的な代替手段として唾液および便のマイクロバイオームシグネチャーが提案されてきたが、報告されている関連性は研究によって異なり、膵癌における分類群および検体レベルの技術間一致度は依然として定量化されていない。我々は、11件の研究にわたる膵癌患者と非癌対照群を比較した公開16Sおよびショットガンメタゲノムデータセットを再処理し、コホート間汎化、技術間再現、および同一検体間の一致度を評価した。本研究では、両技術において、同一施設で採取された患者内も含め、コホート間分類が唾液よりも便においてより良好に汎化すること、Faecalibacteriumの減少（8つの便コホート技術データセットすべて）およびStreptococcus/Veillonellaの濃縮（8つ中7つ）が方向性において一致していること、そして同一検体の16Sおよびショットガンプロファイルが強く一致することを示す。同一の訓練セットを用いた場合、シーケンシング技術を交差させて分類性能を得るコストは、コホートを交差させて得るコストの約3分の1であり、したがって技術の選択よりもコホートレベルの検証の方が重要である。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772063",
+    "title": "A multi-omics dataset tracking the response of grassland soil microbial communities to dry-down",
+    "abstract": "Soil water content is a strong determinant of belowground microbial function; however, the influence of soil drying rate on microbial community activity is rarely observed. Here, we present multi-omics data from a laboratory incubation in which Mediterranean grassland soil microcosms containing rhizosphere inputs from plants grown under natural-abundance CO2 or 13CO2 were dried at two different rates, over the course of either 6 or 12 weeks, and then maintained at a low soil moisture for 3 months. This dataset includes metagenomes, metatranscriptomes, viromes, metabolomes, lipidomes, and metaproteomes throughout the timeseries. These integrated data products provide an extensive view of the molecular controls underpinning soil microbial community response to drying and can serve as a valuable resource to researchers seeking to better understand this critical transitional period in soils.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772063",
+    "date": "2026-12-14",
+    "authors": "Chuckran, P. F., Gounder, N., Estera-Molina, K., Huntemann, M., Riley, R., Varghese, N., Webb, C., Roux, S., Reddy, T. B. K., Daum, C., LaButti, K., Kyrpides, N. C., Glavina del Rio, T., Eloe-Fadrosh, E. A., Bloodsworth, K. J., Chu, R. K., Eder, E., Fulcher, J. M., Hutchinson Bunch, C., Lalli, P. M., Paurus, V., Tate, K., Allen, G. M., Sokol, N., Trubl, G., Firestone, M. K., Pett-Ridge, J., Blazewicz, S. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772063v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "metatranscriptom",
+        "metatranscriptomes",
+        "microbial",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6784,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.64898/2026.12.10.772063"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f07abd3842c54e624a626e6170723aa1211fb8fa5f514f3f7b36015af2446d89",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "145dce83e57d98f57b1836b2b5b0badc61862fac407ce0afda972c1fd45d6860",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:29:11.366761+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乾燥化に対する草地土壌微生物群集の応答を追跡するマルチオミクスデータセット",
+    "abstract_ja": "土壌水分量は地下の微生物機能を強く決定づける要因であるが、土壌乾燥速度が微生物群集の活性に及ぼす影響が観察されることは稀である。本研究では、自然存在量のCO2または13CO2下で生育させた植物由来の根圏投入物を含む地中海性草原土壌マイクロコスムを、2種類の異なる速度で6週間または12週間にわたって乾燥させ、その後3か月間低土壌水分状態で維持した室内培養によるマルチオミクスデータを提示する。このデータセットには、時系列全体にわたるメタゲノム、メタトランスクリプトーム、バイローム、メタボローム、リピドーム、およびメタプロテオームが含まれている。これらの統合データプロダクトは、乾燥に対する土壌微生物群集の応答を支える分子制御の広範な知見を提供するものであり、土壌におけるこの極めて重要な移行期をより深く理解しようとする研究者にとって貴重なリソースとなり得る。"
   }
 ]
