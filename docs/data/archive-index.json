@@ -7997,6 +7997,38 @@
         "pmid:43158134"
       ],
       "sha256": "acc2297dde09e18d713fc44fca1038a9af0485a090166084d8f62b19478c6383"
+    },
+    {
+      "id": "2026-W51",
+      "date": "2026-12-14",
+      "year": 2026,
+      "month": 12,
+      "path": "data/issues/2026-W51.json",
+      "count": 6,
+      "week_ends_at": "2026-12-21T00:00:00+09:00",
+      "updated_at": "2026-12-14T10:32:50.426006+09:00",
+      "archive_available_at": "2026-12-21T00:00:00+09:00",
+      "doi_keys": [
+        "10.1093/bib/bbag663",
+        "10.1093/bib/bbag667",
+        "10.1093/bioadv/vbag324",
+        "10.1093/bioadv/vbag331",
+        "10.1093/pnasnexus/pgag382",
+        "10.1093/pnasnexus/pgag383",
+        "pmc:PMC13770479",
+        "pmc:PMC13773024",
+        "pmc:PMC13774865",
+        "pmc:PMC13774884",
+        "pmc:PMC13840179",
+        "pmc:PMC13842643",
+        "pmid:43036625",
+        "pmid:43042302",
+        "pmid:43047867",
+        "pmid:43047945",
+        "pmid:43142658",
+        "pmid:43146943"
+      ],
+      "sha256": "5c06d3623c11f546735ca59f40e54e436320fa0aa2e985619369301ff1d22501"
     }
   ]
 }
