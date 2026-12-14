@@ -395962,7 +395962,7 @@
   {
     "id": "10.1186/s40793-026-00996-3",
     "title": "Vertical stratification drives additive prokaryotic diversity in beech forest floors, while site conditions shape boundary layers",
-    "abstract": "Background\n                     The forest floor is a key interface regulating carbon and nutrient processing and transfer to the mineral soil, yet it is threatened by climate-change-driven reductions in organic layer mass. How its prokaryotic microbiome is structured across the fine-scale vertical gradient from fresh litter to mineral topsoil remains poorly resolved. We characterised prokaryotic communities across seven sequential layers spanning fresh litter, organic layers, and mineral topsoil in three temperate beech forests using 16S rRNA gene amplicon sequencing.\n                  \n                     Results\n                     The forest floor layer was the dominant driver of community assembly, resulting in a strongly vertically stratified prokaryotic microbiome. While ASV level alpha diversity peaked within the fragmented litter layers, the overall high diversity of the forest floor was primarily an additive effect of vertical stratification. Site-specific effects were pronounced in the litter layer and the mineral topsoil, but diminished in the intermediate organic layers, where high local heterogeneity may have masked between-site differences. Redundancy analysis further showed that the environmental drivers of community structure shifted with depth, from litter quality in the upper horizons to mineral-associated properties in the mineral topsoil. At the same time, predicted 16S rRNA gene copy numbers suggest that the humified layers harbour the highest abundance of oligotrophic life strategists in the profile.\n                  \n                     Conclusions\n                     By resolving the fine-scale vertical structure of the forest floor prokaryotic microbiome, our results provide a baseline for assessing how climate-change induced loss of organic layer mass may affect layer-specific communities, particularly the oligotrophic taxa in the humified layers, with potential consequences for the carbon turnover, tree nutrition, and nutrient cycling functions they mediate.",
+    "abstract": "Background\n                The forest floor is a key interface regulating carbon and nutrient processing and transfer to the mineral soil, yet it is threatened by climate-change-driven reductions in organic layer mass. How its prokaryotic microbiome is structured across the fine-scale vertical gradient from fresh litter to mineral topsoil remains poorly resolved. We characterised prokaryotic communities across seven sequential layers spanning fresh litter, organic layers, and mineral topsoil in three temperate beech forests using 16S rRNA gene amplicon sequencing.\n              \n                Results\n                The forest floor layer was the dominant driver of community assembly, resulting in a strongly vertically stratified prokaryotic microbiome. While ASV level alpha diversity peaked within the fragmented litter layers, the overall high diversity of the forest floor was primarily an additive effect of vertical stratification. Site-specific effects were pronounced in the litter layer and the mineral topsoil, but diminished in the intermediate organic layers, where high local heterogeneity may have masked between-site differences. Redundancy analysis further showed that the environmental drivers of community structure shifted with depth, from litter quality in the upper horizons to mineral-associated properties in the mineral topsoil. At the same time, predicted 16S rRNA gene copy numbers suggest that the humified layers harbour the highest abundance of oligotrophic life strategists in the profile.\n              \n                Conclusions\n                By resolving the fine-scale vertical structure of the forest floor prokaryotic microbiome, our results provide a baseline for assessing how climate-change induced loss of organic layer mass may affect layer-specific communities, particularly the oligotrophic taxa in the humified layers, with potential consequences for the carbon turnover, tree nutrition, and nutrient cycling functions they mediate.",
     "journal": "Environmental Microbiome",
     "doi": "10.1186/s40793-026-00996-3",
     "date": "2026-12-12",
@@ -396018,15 +396018,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "a3157dd747a293ecdc84afa69bc53b151c773af2df3fa5a6391b32399ebefd53",
+        "hash": "f182596542c5ba973c3db827acfac640508ec79111abe00a072ee31802d7f3ad",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-12T20:09:58.767272+00:00",
+        "date": "2026-12-14T01:25:48.572648+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "垂直方向の層状構造がブナ林の林床における加成的な原核生物多様性を駆動し、立地条件が境界層を形成する。",
-    "abstract_ja": "背景\n                     林床は、炭素および養分の処理と無機土壌への輸送を制御する重要な界面であるが、気候変動に伴う有機層質量の減少により脅かされている。新鮮な落葉層から無機表土に至る微細スケールの垂直勾配において、原核微生物叢がどのように構成されているかについては、依然として十分に解明されていない。本研究では、3か所の温帯ブナ林において、新鮮な落葉層、有機層、および無機表土にわたる7つの連続的な層の原核微生物群集を、16S rRNA遺伝子アンプリコンシーケンシングを用いて特性評価した。\n                  \n                     結果\n                     林床層が群集形成の支配的な要因となっており、その結果、原核微生物叢は垂直方向に高度に分層していた。ASVレベルのアルファ多様性は断片化した落葉層でピークに達したが、林床全体の高い多様性は、主に垂直分層による相加的な効果によるものであった。地点固有の影響は落葉層と無機表土で顕著であったが、中間の有機層では減弱しており、これは高い局所的不均一性が地点間の差異を覆い隠した可能性がある。冗長性解析により、群集構造の環境的駆動要因は、上層の落葉質から無機表土の無機物関連特性へと、深度に応じて変化することがさらに示された。同時に、予測された16S rRNA遺伝子コピー数は、腐植層においてプロファイル中で貧栄養性の生活戦略生物が最も多く存在することを示唆している。\n                  \n                     結論\n                     林床原核微生物叢の微細スケールの垂直構造を解明することで、本研究の結果は、気候変動による有機層質量の喪失が層固有の群集、特に腐植層の貧栄養性分類群にどのような影響を及ぼし得るかを評価するための基準を提供するものであり、それらが媒介する炭素循環、樹木の栄養供給、および養分循環機能に潜在的な影響を及ぼす可能性がある。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "背景\n                林床は、炭素および養分の処理と無機土壌への輸送を調節する重要な界面であるが、気候変動に伴う有機層質量の減少により脅威にさらされている。新鮮落葉層から無機表土に至る微細スケールの垂直勾配において、原核生物マイクロバイオームがどのように構成されているかは、依然として十分に解明されていない。本研究では、3か所の温帯ブナ林において、新鮮落葉層、有機層、および無機表土にわたる7つの連続的な層の原核生物群集を、16S rRNA遺伝子アンプリコンシーケンシングを用いて特性評価した。\n              \n                結果\n                林床層が群集形成の支配的な要因となっており、その結果、原核生物マイクロバイオームは垂直方向に高度に分層していた。ASVレベルのアルファ多様性は断片化した落葉層でピークに達したが、林床全体の高い多様性は、主に垂直分層による相加的な効果によるものであった。地点固有の影響は落葉層と無機表土で顕著であったが、中間の有機層では減弱しており、これは高い局所的不均一性が地点間の差異を覆い隠した可能性を示唆している。冗長性解析により、群集構造の環境的駆動要因は、上部地層の落葉質から、無機表土の無機物関連特性へと、深度に応じて移行することがさらに示された。同時に、予測された16S rRNA遺伝子コピー数は、腐植層においてプロファイル中で貧栄養性の生活戦略生物が最も多く存在することを示唆している。\n              \n                結論\n                林床原核生物マイクロバイオームの微細スケールの垂直構造を解明したことで、本研究の結果は、気候変動による有機層質量の喪失が層固有の群集、特に腐植層の貧栄養性分類群にどのような影響を及ぼし得るかを評価するための基準を提供するものであり、それらが媒介する炭素循環、樹木の栄養供給、および養分循環機能に潜在的な影響を及ぼす可能性がある。"
   },
   {
     "discovery": [
@@ -402806,5 +402806,235 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KINGS-OWL: 軽量な配列マッピングアルゴリズムCHUMAを活用した、RNA-seq解析および生物学的解釈のためのブラウザネイティブスイート",
     "abstract_ja": "次世代シーケンシング（NGS）データは生物学的に重要な発見をもたらす可能性があるが、ほとんどのツールがコマンドラインアプリケーションとして実装されているため、その解析は多くの研究者にとって依然として利用しにくい状況にある。ブラウザアプリケーションによってアクセシビリティは向上したものの、実用的なブラウザネイティブのNGS解析は、既存のマッピングアルゴリズムの計算要件によって制限されてきた。本研究では、フラットハッシュテーブル索引付けとk-merオフセット投票に基づく軽量な配列マッピングアルゴリズムであるCharacter-level Hash-Utilizing Mapping Algorithm（CHUMA）を開発した。CHUMAは、ショートリードのマッピングおよびバリアントコール用にCHO-MVCとして、ホモログ同定用にCHOMPとして実装した。さらにWebAssemblyを用いて、RNA-seqマッピング用のMCHO-OWLと機能タームエンリッチメント解析用のGOATER-OWLを開発し、これらを以前に開発したDEAR-OWL（発現変動解析用）およびMEAM-OWL（モチーフエンリッチメント解析用）アプリケーションと統合して、NGS解析用のブラウザネイティブスイートであるKINGS-OWLを構築した。MCHO-OWLは、標準的なウェブブラウザ内で実用的な実行時間内に、シロイヌナズナとパールミレットの両データセットのRNAシーケンシング（RNA-seq）解析を完了させた。CHO-MVCから得られた発現変動解析は、テストしたシロイヌナズナデータセットにおいて、kallistoから得られたものよりもSTARとの一致度が高かった。MCHO-OWL、DEAR-OWL、MEAM-OWL、およびGOATER-OWLを組み合わせることで、特定のプロモーターモチーフの存在量と遺伝子発現レベルとの相関や、生物学的に関連のあるGene Ontology（GO）タームのエンリッチメントなど、既報の生物学的に意義のある知見を再現することに成功した。これらの結果は、ブラウザネイティブアプリケーションが、リードマッピングから生物学的解釈に至るまでの実用的なRNA-seq解析をサポートできることを示している。KINGS-OWLはNGS解析のためのアクセシブルなフレームワークを提供し、一方でCHUMAは、さらなるブラウザネイティブのバイオインフォマティクスアプリケーションを促進できる軽量なマッピング戦略を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 8",
+        "query": "(JOURNAL:\"Microbial Biotechnology\" OR JOURNAL:\"Extremophiles\" OR JOURNAL:\"Genome Biology and Evolution\" OR JOURNAL:\"Molecular Biology and Evolution\" OR JOURNAL:\"Molecular Ecology\" OR JOURNAL:\"Molecular Ecology Resources\" OR JOURNAL:\"Molecular Phylogenetics and Evolution\" OR JOURNAL:\"Bioinformatics Advances\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bioadv/vbag331",
+    "title": "Benchmarking high-dimensional mediation methods in epigenome-wide studies.",
+    "abstract": "MotivationHigh-dimensional mediation analysis is increasingly used in omics studies to investigate molecular mediators of exposure-outcome relationships. In epigenome-wide studies, the number of CpG sites often greatly exceeds the sample size, while strong correlations among sites challenge reliable mediator selection and effect estimation. We systematically benchmarked four high-dimensional mediation methods-HIMA, HIMA2, HDMA, and a strategy combining high-dimensional mediation testing with stepwise regression (HDMTS)-under simulation settings varying signal strength, correlation structure, and the mediator-to-sample ratio (p/N).ResultsHIMA and HDMA consistently provided stringent false discovery proportion (FDP) control, whereas HIMA2 generally controlled FDP, with some inflation observed when the p/N ratio was high and mediator errors were independent. HDMTS showed greater sensitivity but exhibited reduced FDP control, particularly when mediator-outcome associations were weak and residual correlations among mediators were strong. Application to epigenome-wide DNA methylation data further demonstrated differences in mediator selection across methods and identified biologically plausible candidate mediators. Overall, our results highlight important trade-offs among false discovery control, sensitivity, and estimation accuracy and provide practical guidance for selecting high-dimensional mediation methods in epigenome-wide studies.Availability and implementationThe HDMTS code is available at https://github.com/WanYuLin/HDMTS, and the simulation code is available at https://github.com/WanYuLin/HDMTS/tree/main/Simulations.",
+    "journal": "Bioinformatics Advances",
+    "doi": "10.1093/bioadv/vbag331",
+    "date": "2026-10-30",
+    "authors": "Lin WY.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43036625",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13770479",
+    "pmid": "43036625",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "epigenome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5603,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 8"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioadv/vbag331"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5d5712fa6f071e5f2761dd42fcd4f2b9125cd1687151f82a07f000d2d0c05745",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0fe108e815f764802496c95949297abd6fad3343ab61e016bdc2bfd7e6e9a8a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エピゲノムワイド研究における高次元媒介手法のベンチマーク評価",
+    "abstract_ja": "動機高次元媒介分析は、曝露－アウトカム関係の分子媒介因子を調査するため、オミクス研究においてますます活用されている。エピゲノムワイド研究では、CpG部位の数がサンプルサイズを大幅に上回ることが多く、部位間の強い相関が信頼性の高い媒介因子の選択や効果推定の妨げとなる。本研究では、シグナル強度、相関構造、および媒介因子対サンプル比（p/N）を変化させたシミュレーション設定において、4つの高次元媒介分析手法――HIMA、HIMA2、HDMA、および高次元媒介分析検定とステップワイズ回帰を組み合わせた戦略（HDMTS）――を系統的に比較評価した。結果HIMAおよびHDMAは一貫して厳格な偽発見率（FDP）制御を実現した一方、HIMA2は概ねFDPを制御したが、p/N比が高く媒介因子の誤差が独立している場合には一部でFDPの上昇が観察された。HDMTSはより高い感度を示したが、特に媒介因子－アウトカム間の関連性が弱く、媒介因子間の残差相関が強い場合に、FDP制御が低下した。エピゲノムワイドなDNAメチル化データへの適用により、手法間における媒介因子選択の相違がさらに明らかになり、生物学的に妥当な候補媒介因子が同定された。総じて、本研究の結果は、偽発見率制御、感度、および推定精度の間の重要なトレードオフを浮き彫りにしており、エピゲノムワイド研究における高次元媒介分析手法の選択に向けた実用的な指針を提供するものである。利用可能性と実装HDMTSのコードは https://github.com/WanYuLin/HDMTS で、シミュレーションコードは https://github.com/WanYuLin/HDMTS/tree/main/Simulations で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag663",
+    "title": "MulTADrug-GPT: a sample-efficient generative framework for multitarget drug design via reinforcement and preference learning.",
+    "abstract": "Rational design of multitarget drugs remains a central challenge in computational drug discovery due to the combinatorial complexity of chemical search space and the high cost of evaluating candidates across multiple biological objectives. While existing generative methods have shown promise in multitarget tasks, they frequently require a large number of evaluations to achieve quality results, limiting their feasibility under realistic computational constraints. We present multitarget activity-guided drug design via chemical GPT (MulTADrug-GPT), a generative framework that designs multitarget drug candidates while minimizing the number of costly oracle evaluations. The framework integrates chemical language modeling with reinforcement learning and preference-based optimization, specifically through nested optimization loops, Pareto-based ranking, and direct preference optimization, to efficiently reuse previously evaluated molecules and reduce dependence on exhaustive sampling. In a dual-target task for MEK1 and CDK6, MulTADrug-GPT substantially outperformed established baselines in predicted hit discovery, novel scaffold generation, and predicted activity profiles. To further evaluate algorithmic scalability to high-dimensional objective spaces, we applied the framework to a challenging five-kinase computational benchmark (CDK1, PLK1, AURKB, CDC7, and WEE1) derived from cancer gene dependency data, where MulTADrug-GPT yielded 4063 unique multikinase predicted hits and 1349 novel scaffolds. Molecular docking and retrosynthetic analysis further supported the structural plausibility and synthetic accessibility of the generated compounds. These results establish MulTADrug-GPT as a practical foundation for multitarget drug discovery under realistic computational constraints.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag663",
+    "date": "2026-11-01",
+    "authors": "Bae B, Bae H, Nam D, Yeon S, Nam H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43146943",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13842643",
+    "pmid": "43146943",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5605,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bib/bbag663"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f28ea2f0fd145ecba9d5c7973487317a51b4b9ccd07758ed7a9b7855e26b7c14",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "908e36612320930257fa6f79525cc8660a6b36813906784faf980276fb528a8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MulTADrug-GPT: 強化学習と選好学習によるマルチターゲット創薬のためのサンプル効率の高い生成フレームワーク",
+    "abstract_ja": "化学探索空間の組合せ論的複雑性と、複数の生物学的目的にわたる候補評価の高コストにより、多標的薬の合理的設計は、計算創薬における中心的な課題であり続けている。既存の生成手法は多標的タスクにおいて有望な成果を示しているものの、質の高い結果を得るために多数の評価を必要とすることが多く、現実的な計算制約下での実用性が制限されている。本研究では、コストの高いオラクル評価の回数を最小限に抑えつつ多標的薬候補を設計する生成フレームワーク、chemical GPTによる多標的活性誘導型創薬（MulTADrug-GPT）を提案する。本フレームワークは、化学言語モデリングと強化学習および選好ベース最適化を、具体的には入れ子型最適化ループ、パレートベースのランキング、および直接的な選好最適化を通じて統合し、既評価分子を効率的に再利用することで、網羅的サンプリングへの依存を軽減する。MEK1およびCDK6のデュアルターゲットタスクにおいて、MulTADrug-GPTは、予測ヒットの発見、新規スキャフォールドの生成、および予測活性プロファイルの点で、既存のベースラインを大幅に上回る性能を示した。高次元の目的空間に対するアルゴリズムのスケーラビリティをさらに評価するため、がん遺伝子依存性データから導出された困難な5キナーゼ計算ベンチマーク（CDK1、PLK1、AURKB、CDC7、およびWEE1）に本フレームワークを適用したところ、MulTADrug-GPTは4,063件のユニークな多キナーゼ予測ヒットと1,349件の新規スキャフォールドを得た。分子ドッキングおよび逆合成解析により、生成された化合物の構造的妥当性と合成容易性がさらに裏付けられた。これらの結果は、現実的な計算制約下における多標的創薬の実用的な基盤としてMulTADrug-GPTを確立するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\" OR JOURNAL:\"PLOS ONE\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/pnasnexus/pgag383",
+    "title": "Metastable dimeric intermediate drives native-like spidroin fibrillogenesis, while dehydration promotes cross-β transition.",
+    "abstract": "The exceptional mechanical properties of spider dragline silk originate from hierarchical spidroin self-assembly, yet mimicking this process to generate native-like structures remains challenging. Here, we report a metastable dimeric intermediate as an essential molecular factor for fibrillogenesis. Small-angle X-ray scattering and atomic force microscopy revealed a compact core surrounded by extended random coil regions. We propose that the core is stabilized by solvent-excluded \"dry interfaces\": a subset of the polyalanine blocks is held by side-chain packing rather than by main-chain hydrogen bonding; the majority remain exposed in the surrounding coil regions. Upon lowering the denaturant concentration, these exposed polyalanine segments pair with their counterparts at a fibril end, forming intermolecular β-sheets that act as linkers and drive the stepwise end-to-end polymerization of the dimeric particles. In solution, the resulting fibrils exhibit an ordered β-structure in which the polypeptide chains run parallel to the fibril axis, in contrast to amyloid-like cross-β, in which the strands lie perpendicular to it; this matches key features of native silk nanofibril architecture. However, X-ray diffraction analysis demonstrates that these native-like nanofibrils undergo an effectively irreversible transition toward amyloid-like cross-β structures upon drying. Native-like fibrils are thus achievable by self-assembly, but structural control is lost during the final dehydration step. Accordingly, we propose a general principle for decoupling self-assembly from dehydration: native-like nanofibrils are formed first, then dried under conditions that restrict molecular-chain mobility-for example, mechanical constraint or immobilization on a surface-which we expect to suppress thermodynamic relaxation into cross-β structures.",
+    "journal": "PNAS Nexus",
+    "doi": "10.1093/pnasnexus/pgag383",
+    "date": "2026-11-10",
+    "authors": "Kajimoto H, Yonezawa K, Chan KS, Hayashi K, Okamoto Y, Aiba R, Nakatani Y, Kimura K, Bessho M, Yamazaki Y, Toma-Fukai S, Uchihashi T, Sato TK, Kamikubo H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43047867",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13774884",
+    "pmid": "43047867",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5607,
+    "collected_at": "2026-12-14T00:52:53.463151+00:00",
+    "collected_date": "2026-12-14",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/pnasnexus/pgag383"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4c70dcf1d61f804b2e7ec0ed6ca0a0890ff914895bdbe4fc2800cd621bb35af4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9c38650024123b971737fd5b5b0a0397d8b2d1a71f56a4517bf5be83b4aded7e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T01:25:48.572648+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "準安定二量体中間体は天然型様のスピロイン線維形成を誘導し、脱水はクロスβ転移を促進する。",
+    "abstract_ja": "クモのドラッグラインシルクの卓越した機械的特性は、階層的なスピロイン自己組織化に由来するが、このプロセスを模倣して天然物様構造を生成することは依然として困難である。本報では、フィブリル形成に不可欠な分子因子として、準安定な二量体中間体を報告する。小角X線散乱および原子間力顕微鏡観察により、拡張したランダムコイル領域に囲まれたコンパクトなコアが明らかになった。我々は、このコアが溶媒排除された「ドライ界面」によって安定化されていることを提案する。すなわち、ポリアラニンブロックの一部は主鎖の水素結合ではなく側鎖パッキングによって保持されており、大部分は周囲のコイル領域で露出したままである。変性剤濃度を低下させると、これらの露出したポリアラニンセグメントがフィブリル末端で対応するセグメントと対になり、リンカーとして機能する分子間βシートを形成して、二量体粒子の段階的なエンドツーエンド重合を促進する。溶液中では、得られたフィブリルは、ポリペプチド鎖がフィブリル軸に平行に走る秩序あるβ構造を示す。これは、鎖が軸に対して垂直に配置されるアミロイド様クロスβ構造とは対照的であり、天然シルクナノフィブリル構造の主要な特徴と一致する。しかし、X線回折解析により、これらの天然物様ナノフィブリルは、乾燥時に実質的に不可逆的なアミロイド様クロスβ構造への遷移を起こすことが示された。したがって、天然物様フィブリルは自己組織化によって実現可能であるが、最終脱水ステップにおいて構造制御が失われる。そこで、我々は自己組織化と脱水を切り離すための一般原理を提案する。すなわち、まず天然物様ナノフィブリルを形成し、次いで分子鎖の可動性を制限する条件（例えば、機械的拘束や表面への固定化）下で乾燥させることで、クロスβ構造への熱力学的緩和を抑制できると考えられる。"
   }
 ]
