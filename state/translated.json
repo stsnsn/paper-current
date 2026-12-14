@@ -403903,5 +403903,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Campylobacter jejuniにおけるRNA代謝と細胞エネルギー論を結びつける調節因子としてのPNPase",
     "abstract_ja": "要旨ポリヌクレオチドホスホリラーゼ（PNPase）は、細菌および真核生物の双方においてRNA代謝に重要な役割を果たす、高度に保存されたエキソリボヌクレアーゼである。世界的に細菌性胃腸炎の主要な原因となっているCampylobacter jejuniにおいて、pnpの不活化は、細胞運動能の低下や病原性の喪失を含む広範な影響をもたらす。本研究では、PNPaseの喪失がこの病原体における初期バイオフィルム形成も阻害することを実証する。さらに、トランスクリプトーム、メタボローム、および表現型の統合解析を通じて、PNPaseの新たな調節的役割を同定した。Δpnp変異体のトランスクリプトームプロファイリングにより、370個の遺伝子の発現に有意な変化が認められ、エネルギー代謝、細菌運動能、および細胞異化が、特に濃縮された3つの機能クラスターであることが明らかになった。NMRに基づくメタボローム解析により、PNPase不在下におけるC. jejuniの全体的な代謝リモデリングが明らかとなり、エンドメタボロームおよびエキソメタボロームの双方において、野生型株とΔpnp株の間で存在量に変化が見られる複数の代謝物を同定することができた。エネルギー関連遺伝子の抑制と一致して、Δpnp変異体では細胞内ATPレベルの低下が認められ、PNPase不在下ではエネルギー産生能力が全体的に低下していることが示唆された。一方、in vitro生化学的アッセイにより、ATPがC. jejuni PNPaseのリン酸分解活性と重合活性の両方を阻害することが示された。以上の結果を総合すると、PNPase活性と細胞エネルギー状態との間に潜在的な調節関係が存在し、RNA代謝が細胞代謝および生体エネルギー代謝に結びついていることが支持される。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag920",
+    "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants",
+    "abstract": "AbstractMotivationDeep neural networks have proven effective in classifying tumour types using next-generation sequencing data. However, developing transferable models that work across heterogeneous operating environments remains challenging due to differences in cohort compositions and data generation protocols, privacy concerns, and limited computational capabilities.ResultsWe introduce muat, a transformer-based software for tumour classification and representation learning from somatic variants in whole-genome (WGS) and whole-exome (WES) sequencing data, packaging the previously published MuAt and MuAt2 architectures for portable, reproducible deployment via Bioconda and Docker. On the open-access PCAWG whole-genome cohort, muat classifies 17 tumour types with 86.4% top-1 accuracy (macro-F1 0.83, macro-recall 0.84). Training converges to the same checkpoint across repeats within a fixed environment, and inference reaches the same classification decisions and performance metrics across operating system, install method, and device within a fixed instruction-set architecture; reproducibility does not extend across instruction-set architectures (ARM64 vs. x86_64) or, at the level of raw prediction logits, across SIMD (Single Instruction, Multiple Data) width within the same architecture. muat’s learned representation predicts homologous recombination deficiency (HRD) status without HRD supervision, forms tumour-type clusters with quality far exceeding chance, and yields a stable, individual tumour signature robust to mutation subsampling.Availability and implementationmuat is available through conda (www.anaconda.org/bioconda/muat) and GitHub (https://github.com/primasanjaya/muat), under the Apache 2.0 License. Source code is archived on Zenodo (Sanjaya, 2026) (https://doi.org/10.5281/zenodo.22704605). Preprocessed data and reproducibility checkpoints are archived on Zenodo (Sanjaya and Pitkänen, 2026) (https://doi.org/10.5281/zenodo.21873079).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag920",
+    "date": "2026-12-11",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag920/9221687?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6763,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioinformatics/btag920"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5c9b5827aa04ae98615c1eba7c80bcbf4f309273068d75b5f6abe66b9588727",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5f86652dea22ae02d0ae940f90b1e58f3b095f8b5b45bab390f4b17866e16639",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "muat: 体細胞変異からの腫瘍分類および表現学習のためのポータブルなトランスフォーマーベースの手法",
+    "abstract_ja": "要旨動機深層ニューラルネットワークは、次世代シーケンシングデータを用いた腫瘍型の分類において有効であることが実証されている。しかし、コホート構成やデータ生成プロトコルの違い、プライバシー上の懸念、および計算能力の限界により、異種の運用環境にわたって動作する転移可能なモデルの開発は依然として困難な課題である。結果我々は、全ゲノム（WGS）および全エクソーム（WES）シーケンシングデータにおける体細胞変異からの腫瘍分類および表現学習のためのTransformerベースのソフトウェア「muat」を提案する。本ソフトウェアは、既報のMuAtおよびMuAt2アーキテクチャをパッケージ化し、BiocondaおよびDockerを介してポータブルかつ再現可能なデプロイを可能にした。オープンアクセスのPCAWG全ゲノムコホートにおいて、muatは17種類の腫瘍型を86.4%のtop-1正解率（macro-F1 0.83, macro-recall 0.84）で分類した。学習は固定環境内での繰り返し試行において同一のチェックポイントに収束し、推論は固定された命令セットアーキテクチャ内において、オペレーティングシステム、インストール方法、およびデバイスを問わず同一の分類判定および性能指標を達成した。ただし、再現性は命令セットアーキテクチャ間（ARM64 vs. x86_64）や、同一アーキテクチャ内での生の予測ロジットレベルにおけるSIMD（Single Instruction, Multiple Data）幅には及ばなかった。muatの学習済み表現は、HRDの教師信号なしに相同組換え欠損（HRD）ステータスを予測し、偶然レベルを遥かに上回る品質で腫瘍型クラスターを形成し、変異サブサンプリングに対しても頑健な安定した個別の腫瘍シグネチャーを導出した。利用可能性と実装muatは、Apache 2.0ライセンスの下で、conda (www.anaconda.org/bioconda/muat) およびGitHub (https://github.com/primasanjaya/muat) を通じて利用可能である。ソースコードはZenodo (Sanjaya, 2026) (https://doi.org/10.5281/zenodo.22704605) にアーカイブされている。前処理済みデータおよび再現性チェックポイントはZenodo (Sanjaya and Pitkänen, 2026) (https://doi.org/10.5281/zenodo.21873079) にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988909",
+    "title": "Nanopore sequencing workflows shape gut microbiome profiling: full-length 16S versus shotgun metagenomics in a breast cancer cohort",
+    "abstract": "Breast cancer is the most frequently diagnosed malignancy in women worldwide, and growing evidence suggests that the gut microbiome influences carcinogenesis, tumor progression, and treatment response. However, the extent to which different microbiome profiling workflows yield concordant taxonomic profiles on a shared sequencing platform remains unclear. Here, we compared two end-to-end workflows, full-length 16S rRNA gene amplicon sequencing and shotgun metagenomics, using the same extracted stool DNA and Oxford Nanopore Technologies (ONT) R10.4.1 Kit14 chemistry. We profiled 39 stool samples from 18 women with breast cancer treated at Dubai Hospital using both assays and retained a quality-controlled subset of 14 matched 16S/WGS sample pairs for direct within-sample comparisons of taxonomic concordance, alpha- and beta-diversity, abundance shifts, and assay-specific detection. Concordance between approaches decreased with taxonomic rank, from phylum to species. Under comparable sequencing-instrument allocation, WGS profiles accumulated more genus- and species-level assignments and produced higher apparent richness, whereas evenness-weighted diversity indices were broadly comparable between assays, consistent with a greater contribution of low-abundance taxonomic assignments to the observed richness differences. Nevertheless, taxonomic profiles showed significant method-dependent shifts and substantial presence/absence discrepancies at genus and species levels. Thus, under the tested experimental and analytical conditions, the two workflows yielded non-interchangeable inferred taxonomic profiles, despite sharing the same sequencing platform. Because several experimental and analytical components differed between workflows, their individual contributions to the observed discrepancies could not be isolated. These results support aligning the choice of profiling workflow with the intended taxonomic resolution and study objective, especially where biomarker discovery and reproducibility are critical.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988909",
+    "date": "2026-12-14",
+    "authors": "Olivier Croce",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988909",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbiome",
+        "sequencing",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6768,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988909"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2abe8d1bb85a36ba7411dbdf997a28103d810d5edbf8cf89e433c37a08a5a87d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "aea55c02a6b821d851ec3830beee3fbad8bf46344225b7fd39ed4a64a2ffce17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ナノポアシーケンシングワークフローが腸内マイクロバイオームプロファイリングを規定する：乳がんコホートにおける全長16S法とショットガンメタゲノム解析の比較",
+    "abstract_ja": "乳がんは世界中の女性において最も頻繁に診断される悪性腫瘍であり、腸内マイクロバイオームが発がん、腫瘍の進行、および治療反応性に影響を及ぼすことを示唆するエビデンスが蓄積されつつある。しかし、共通のシーケンシングプラットフォームにおいて、異なるマイクロバイオームプロファイリングワークフローがどの程度一致した分類学的プロファイルを得られるかは依然として不明である。本研究では、同一の抽出便DNAおよびOxford Nanopore Technologies (ONT) R10.4.1 Kit14ケミストリーを用い、全長16S rRNA遺伝子アンプリコンシーケンシングとショットガンメタゲノミクスという2つのエンドツーエンドのワークフローを比較した。ドバイ病院で治療を受けた乳がん患者女性18名から採取した39検体の便サンプルを両アッセイでプロファイリングし、分類学的一致度、α多様性およびβ多様性、存在量のシフト、およびアッセイ固有の検出について、サンプル内での直接比較を行うため、品質管理を施した14組の対応した16S/WGSサンプルペアのサブセットを保持した。アプローチ間の一致度は、分類学的ランク（門から種まで）の上昇に伴い低下した。同等のシーケンシング装置配分条件下では、WGSプロファイルの方が属および種レベルの割り当てをより多く蓄積し、見かけ上の豊富度も高くなった一方、等分散重み付き多様性指数はアッセイ間で概ね同等であり、これは観測された豊富度の差に、存在量の少ない分類学的割り当てがより大きく寄与していることと一致していた。それにもかかわらず、分類学的プロファイルには手法依存的な有意なシフトが認められ、属および種レベルにおいて顕著な有無の不一致が認められた。したがって、検証した実験および解析条件下では、同一のシーケンシングプラットフォームを共有していたにもかかわらず、2つのワークフローは相互に置換不可能な推定分類学的プロファイルを導出した。いくつかの実験および解析コンポーネントがワークフロー間で異なっていたため、観測された不一致に対する個々の寄与を特定することはできなかった。これらの結果は、特にバイオマーカーの発見と再現性が極めて重要となる場合において、プロファイリングワークフローの選択を意図した分類学的解像度および研究目的に合わせることを支持するものである。"
+  },
+  {
+    "id": "10.1038/s41564-026-02532-y",
+    "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain",
+    "abstract": "Blood levels of two gut microbiome-derived metabolites alter with ageing and neurodegeneration. They induce substantial molecular changes in the mouse brain, with effects on RNA splicing and chromatin accessibility.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02532-y",
+    "date": "2026-12-14",
+    "authors": "Ami S. Bhatt",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02532-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6780,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1038/s41564-026-02532-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "418239d97ef7b3c3f16262021e8392a2f960a9c024ef8df47844134187a5fc2f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9c21ae5840e3d2ecacf6dc7d0d232ca5106b73238138356ca8219d84a2199b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "加齢に伴う腸内細菌代謝産物は、マウス脳におけるRNAスプライシングとクロマチンアクセシビリティを変化させる",
+    "abstract_ja": "腸内マイクロバイオーム由来の2つの代謝物の血中濃度は、加齢および神経変性に伴い変動する。これらはマウスの脳に著しい分子変化を誘発し、RNAスプライシングやクロマチンアクセシビリティに影響を及ぼす。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2049513",
+    "title": "Programming synthetic bacteriophages: genome engineering for expanding applications",
+    "abstract": "Bacteriophage genome engineering has expanded the use of phages across various fields by modifying the genetic information programmed into phages for specific purposes. These advances have focused on improving editing efficiency, broadening the scope of editing, and addressing the biological characteristics of phages. Recombineering using heterologous recombinases, CRISPR-Cas-based counter-selection, and genome assembly and rebooting have alleviated the limitations of low recombination frequencies, the burden of recombinant phage screening, and the difficulties of editing multiple sites. In addition, the use of alternative targets or different editing strategies based on phage genome size, life cycle, genome compartmentalization, and host dependence has enabled genome engineering across diverse phages. Building on these accumulated technologies, phages have been engineered for various purposes, including host range switching, effective bacterial control, pathogen detection, and biological containment. This review summarizes the development of major phage genome engineering technologies and their applications, discusses challenges associated with the functional performance of engineered phages, and highlights future directions for phage engineering.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2049513",
+    "date": "2026-12-14",
+    "authors": "Sang Jun Lee",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2049513",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6770,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2049513"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ce7e742e858372c2a0280d3ddc06f674b1fbe9ecab0995ba27011f388642b20f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "37b9b013a67624d9faf55714e1793d797f564eb459e4e942d94b36921bb8736f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:20:18.132153+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "合成バクテリオファージのプログラミング：応用拡大に向けたゲノム工学",
+    "abstract_ja": "バクテリオファージゲノム工学は、特定の目的のためにファージに組み込まれた遺伝情報を改変することで、さまざまな分野におけるファージの利用を拡大してきた。こうした進展は、編集効率の向上、編集範囲の拡大、およびファージの生物学的特性への対応に重点を置いてきた。異種組換え酵素を用いた組換え工学、CRISPR-Casに基づく逆選択、およびゲノムアセンブリとリブートにより、組換え頻度の低さ、組換えファージスクリーニングの負担、および複数部位の編集の困難さといった制約が緩和された。さらに、ファージのゲノムサイズ、ライフサイクル、ゲノム区画化、および宿主依存性に基づいた代替標的や異なる編集戦略の活用により、多様なファージを対象としたゲノム工学が可能となった。これらの蓄積された技術を基盤として、宿主範囲の切り替え、効果的な細菌制御、病原体検出、および生物学的封じ込めなど、さまざまな目的のためにファージが改変されてきた。本総説では、主要なファージゲノム工学技術の開発とその応用についてまとめ、改変ファージの機能的性能に関連する課題を論じ、ファージ工学の今後の方向性を明らかにする。"
   }
 ]
