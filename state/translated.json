@@ -403152,5 +403152,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AMPARおよびNMDARに対するペプチド調節因子の計算科学的設計と機能検証",
     "abstract_ja": "イオノトロピックグルタミン酸受容体であるAMPARおよびNMDARは、シナプス伝達の中核をなし、神経疾患治療における重要な標的である。本研究では、生成ニューラルネットワーク、AlphaFold2による構造予測、および分子動力学を組み合わせたde novo設計パイプラインを開発し、短鎖で高親和性かつ受容体選択的なペプチド調節薬を創出した。本アルゴリズムは受容体ホットスポットを標的とし、最小の接触距離と高い構造的信頼性を最適化するとともに、位置特異的なスコアリング行列の統合によりモード崩壊を回避する。上位候補のin silico評価では、強い結合親和性、低いRMSD変動、および安定した水素結合が認められた。選択性試験により、AMPAR特異的ペプチドとNMDAR特異的ペプチド間の交差結合が最小限であることが確認された。上位候補を合成し、in vitro実験で評価した。ラット皮質および海馬培養細胞において、これらのペプチドは強固な濃度依存性の細胞内Ca2+流入を誘導し、細胞外カルシウム除去または選択的拮抗薬（CNQX、MK-801）によって消失したことから、設計したペプチドの正の調節作用が確認された。交差阻害アッセイにより、厳格な受容体特異性が実証された。カルシウム応答は従来のリガンド（α-アミノ-3-ヒドロキシ-5-メチル-4-イソキサゾールプロピオン酸およびN-メチル-D-アスパラギン酸）によって誘発されたものよりも低かったものの、機能的な調節が確認された。この統合的な計算・実験フレームワークは、受容体特異的ペプチド調節薬の効率的な開発を可能にし、治療創薬に向けた有望な戦略を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag934",
+    "title": "Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction",
+    "abstract": "AbstractMotivationPredicting drug response in cultured cancer cells, quantified as the half-maximal inhibitory concentration (IC50), is a fundamental challenge in precision oncology. Deep models are increasingly pretrained on large response datasets, and recent evaluations question whether they beat simple baselines at all. Whether a pretraining stage that observes response labels inflates reported performance, and whether the usual checks against memorization would detect it, has not been measured.ResultsUsing MoSQ (Modality-Slot Q-Former) with Drug Response-Aware (DR-A) supervised contrastive pretraining over IC50 strata as a case study on 173,942 GDSC drug–cell-line pairs, we audited how pretraining label exposure and simple baselines shape reported performance. DR-A pretraining gains depended on label exposure: when pretraining observed the test cell-lines’ binned labels, R2 rose by 0.048, more than the range from a per-drug mean to the best model we tested (0.042); a size-matched contrast attributes 0.034 of it mainly to exposure. Standard memorization checks passed under exposure and failed without it (drug-centered R2 0.223 vs 0.051; transcriptomic advantage +0.057 vs −0.005). Simple baselines set the bar: per-drug ridge and RNA nearest neighbors outperformed every deep model, as did training-free kriging once part of a cell-line’s panel is screened. Without pretraining, MoSQ was competitive with other deep architectures and gradient boosting on identical features (all within 0.009 R2) and outperformed faithful tCNNS, DeepCDR and DrugCell pipelines by 0.023–0.076 R2, mostly through shared foundation-model features. MoSQ thus offers a competitive modular backbone, provided pretraining is blind to evaluated labels.Availability and ImplementationSource code and all predictions are available at github.com/Riandanis/MoSQ. IC50 data are from the GDSC database (https://www.cancerrxgene.org/)",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag934",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag934/9238157?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6760,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/bioinformatics/btag934"
+    ],
+    "translation": {
+      "title": {
+        "hash": "128412f15dfad2fe29b6fe4aa20e515f598766e51652559b370057b608ee3cb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fe5f517b05013b2069fdcc9c06bcfb20899900f0447c251db0f9d9a41edab25c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞株非盲検薬物反応予測における事前学習ラベル曝露の監査と簡易ベースライン",
+    "abstract_ja": "要旨培養がん細胞における薬物応答の予測（半最大阻害濃度（IC50）として定量化）は、精密腫瘍学における根本的な課題である。深層モデルは大規模な応答データセットを用いて事前学習されることが増えており、近年の評価では、それらが単純なベースラインを凌駕しているのかさえ疑問視されている。応答ラベルを観測する事前学習段階が報告される性能を水増ししているのか、また通常の記憶防止チェックでそれが検出できるのかについては、まだ検証されていない。結果173,942組のGDSC薬物–細胞株ペアをケーススタディとし、IC50層におけるDrug Response-Aware (DR-A) を用いた教師あり対照事前学習とMoSQ (Modality-Slot Q-Former) を使用して、事前学習におけるラベル曝露と単純なベースラインが報告される性能にどのような影響を与えるかを検証した。DR-Aによる事前学習の向上効果はラベル曝露に依存していた。事前学習でテスト細胞株のビン分けされたラベルを観測した場合、R2は0.048上昇し、これは薬物ごとの平均値から検証した最良のモデルまでの範囲（0.042）を上回る値であった。サイズを一致させた対照実験では、この上昇分の0.034が主に曝露に起因することが示された。標準的な記憶防止チェックは、曝露条件下ではパスしたが、曝露条件下では失敗した（薬物中心のR2は0.051に対し0.223、トランスクリプトームの優位性は−0.005に対し+0.057）。単純なベースラインが基準となった。薬物ごとのリッジ法およびRNA最近傍法はすべての深層モデルを上回り、細胞株パネルの一部がスクリーニングされた後のトレーニングフリー・クリギングも同様であった。事前学習を行わない場合、MoSQは同一の特徴量を用いた他の深層アーキテクチャや勾配ブースティングと同等であり（すべてR2差0.009以内）、忠実なtCNNS、DeepCDR、およびDrugCellパイプラインを0.023–0.076 R2上回った。これは主に基盤モデルの特徴量の共有によるものである。したがって、事前学習が評価ラベルに依存しない限り、MoSQは競争力のあるモジュール式バックボーンを提供する。利用可能性と実装ソースコードおよびすべての予測結果は github.com/Riandanis/MoSQ で公開されている。IC50データはGDSCデータベース (https://www.cancerrxgene.org/) から取得した。"
+  },
+  {
+    "id": "10.1093/femsyr/foag068",
+    "title": "Connecting pathways: Energy and redox interplay in methylotrophic yeasts",
+    "abstract": "AbstractMethylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. Methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to CO2. Although this pathway has been studied extensively, the organization of energy metabolism during methylotrophic growth remains incompletely understood. In particular, the contribution of reducing equivalents, ATP generation, and metabolic crosstalk with central carbon metabolism is more complex than suggested by simplified pathway models. Here, we discuss the electron and ATP sources in methylotrophic yeasts growing on methanol, glucose, and glycerol, with emphasis on the interplay of formaldehyde dissimilation, glycolysis, the tricarboxylic acid cycle, and the respiratory chain. We highlight that regulatory principles derived from Saccharomyces cerevisiae cannot be directly generalized to methylotrophic yeasts, and that regulatory networks themselves may differ substantially among methylotrophic species, reflecting species-specific differences in redox balancing and carbon flux regulation. This review shows how these unresolved metabolic features constrain rational strain engineering and it underlines the need for a more integrated understanding of methylotrophic energy metabolism to guide future metabolic engineering and methanol-based bioprocesses.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag068",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag068/9238225?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6758,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.1093/femsyr/foag068"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e3a0ca9122ff7e42c309e3cce9ccd3bc2f606b4ee6f83172ef17040a7f05af1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f07ecab8b3e5abb287baf702f9ff3c41b79185e3e623b1aa9105f87b907a0ead",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "つながる経路：メチル栄養酵母におけるエネルギーと酸化還元の相互作用",
+    "abstract_ja": "要旨 メチル栄養酵母は、メタノールを炭素源およびエネルギー源として利用できるという点で、出芽酵母の中でも特異な存在であり、持続可能なバイオテクノロジーにおける有望な宿主となる。これらの生物におけるメタノール代謝は、メタノールのペルオキシソーム酸化によるホルムアルデヒドへの変換に始まり、次いでキシロース一リン酸回路を介した同化、およびCO2への異化へと進む。この経路については広範に研究されてきたが、メチル栄養増殖におけるエネルギー代謝の構造は依然として十分に解明されていない。特に、還元当量の寄与、ATP生成、および中心炭素代謝との代謝的相互作用は、簡略化された経路モデルが示唆するものよりも複雑である。本稿では、メタノール、グルコース、およびグリセロールで増殖するメチル栄養酵母における電子源およびATP源について、特にホルムアルデヒド異化、解糖系、トリカルボン酸回路、および呼吸鎖の相互作用に着目して論じる。我々は、Saccharomyces cerevisiaeに由来する調節原理をメチル栄養酵母に直接一般化することはできず、調節ネットワーク自体が、酸化還元バランスや炭素フラックス調節における種固有の差異を反映して、メチル栄養酵母の種間で大きく異なる可能性があることを強調する。本総説は、これらの未解明な代謝特性が合理的な株工学をいかに制約しているかを示し、将来の代謝工学およびメタノールベースのバイオプロセスを導くために、メチル栄養酵母のエネルギー代謝に関するより統合的な理解が必要であることを強調する。"
+  },
+  {
+    "id": "10.3389/fmars.2026.1974896",
+    "title": "Growing Thraustochytrium kinnei (an omega-3 PUFA producing marine thraustochytrid) on lignocellulose hydrolysates from wood biomass",
+    "abstract": "There is an increasing demand for marine oils, especially the long-chain polyunsaturated fatty acids (LC-PUFAs). Many marine microorganisms, both hetero- and photo-trophic, produce LC-PUFAs including docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA). Among the heterotrophic microorganisms, species from the Thraustochytriaceae family have shown that they can produce biomass with high total fatty acids rich in DHA and EPA. Heterotrophs require nitrogen, carbon, and other nutrients for growth. For future consideration, these nutrients should be cheap and sustainable. In this study Thraustochytrium kinnei was grown on substrates made from birch and spruce lignocellulose hydrolysates. Furthermore, the four solvents ethyl acetate, 2-methyltetrahydrofuran (MeTHF), cymene, and cyclopentyl methyl ether (CPME) were compared to hexane and chloroform as more sustainable alternatives for lipid extraction. The results show that to grow T. kinnei on lignocellulose hydrolysates a detoxification step is necessary. Treatment with activated charcoal proved efficient at removing inhibiting compounds. Cells cultivated on hydrolysate treated with activated charcoal even resulted in higher dry cell weight (DCW) and lipid yield (1.30 g/L and 0.14 g/L, respectively) compared to cells grown on glucose alone (0.84 g/L and 0.08 g/L, respectively). Additionally, this study found that this strain of T. kinnei could not grow on hydrolysate where xylose is the main carbon source. It is concluded that both birch and spruce hydrolysates can be good alternatives as a carbon source for thraustochytrids. Additionally, the comparison of alternative solvents for lipid extraction showed that ethyl acetate, MeTHF, and CPME resulted in higher lipid yields compared to hexane.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.1974896",
+    "date": "2026-12-14",
+    "authors": "Hjörleifur Einarsson",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1974896",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6779,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmars.2026.1974896"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2fcd503aa429a994f88c2209352d79ef1ef819b050ff711ad45d954b0fc69369",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3eafa580791d22940617adfb523afbdad5a16b3def2ca9374f6282ad760c943f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "木材バイオマス由来のリグノセルロース加水分解物を用いたGrowing Thraustochytrium kinnei（オメガ3系PUFA産生海洋トラウストキトリド）の培養",
+    "abstract_ja": "海洋性油脂、特に長鎖多価不飽和脂肪酸（LC-PUFAs）の需要が高まっている。従属栄養性および光栄養性の多くの海洋微生物が、ドコサヘキサエン酸（DHA）やエイコサペンタエン酸（EPA）を含むLC-PUFAsを産生する。従属栄養性微生物の中でも、Thraustochytriaceae科の種は、DHAおよびEPAを豊富に含む総脂肪酸含有量の高いバイオマスを産生できることが示されている。従属栄養生物は、増殖に窒素、炭素、およびその他の栄養素を必要とする。今後の検討事項として、これらの栄養素は安価で持続可能である必要がある。本研究では、Thraustochytrium kinneiを白樺およびトウヒのリグノセルロース加水分解物から作製した基質上で培養した。さらに、脂質抽出のより持続可能な代替手段として、4種類の溶媒（酢酸エチル、2-メチルテトラヒドロフラン（MeTHF）、シメン、シクロペンチルメチルエーテル（CPME））を、ヘキサンおよびクロロホルムと比較した。その結果、リグノセルロース加水分解物上でT. kinneiを培養するには、脱毒工程が必要であることが示された。活性炭処理は、阻害化合物の除去に有効であることが証明された。活性炭処理を施した加水分解物で培養した細胞は、グルコースのみで培養した細胞（それぞれ0.84 g/Lおよび0.08 g/L）と比較して、より高い乾物細胞重量（DCW）および脂質収量（それぞれ1.30 g/Lおよび0.14 g/L）を示した。加えて、本研究により、このT. kinnei株はキシロースが主要な炭素源である加水分解物では生育できないことが判明した。以上のことから、白樺およびトウヒの加水分解物はいずれも、トラウストキトリド類の炭素源として優れた代替手段となり得ると結論付けられる。さらに、脂質抽出のための代替溶媒の比較により、酢酸エチル、MeTHF、およびCPMEは、ヘキサンと比較してより高い脂質収量をもたらすことが示された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2027299",
+    "title": "Multiscale mechanisms underlying salt tolerance enhancement in bermudagrass by the plant growth-promoting bacterium Bacillus aryabhattai W2",
+    "abstract": "Soil salinity is a major constraint on crop production, and microbial inoculants offer a sustainable strategy to improve plant salt tolerance; however, their integrated physiological, molecular and microbiome-level mechanisms remain incompletely understood. Here, we investigated how Bacillus aryabhattai W2 enhances salt tolerance in bermudagrass (Cynodon dactylon (L.) Pers.) by integrating physiological measurements, rhizosphere metagenomics and transcriptomics. Under salt stress, W2 significantly retained Na+ in root tissues, promoted K+ transport from roots to leaves, and maintained leaf Na+/K+ homeostasis. Metagenomic analysis revealed that W2 inoculation increased the abundance of phosphotransferase system genes (ptsG, gatA, celC, celA, and malT), suggesting an enhanced microbial potential for carbohydrate uptake, while also increasing the relative abundances of the phytase gene appA, the thiamine-related gene TH2, and the secondary metabolism genes rifA and asm15. Correlation analysis showed that Candidatus Eisenbacteriae bacterium, Rhodospirillaceae bacterium and Deltaproteobacteria bacterium were positively associated with genes involved in nitrogen metabolism, ansamycin biosynthesis and thiamine metabolism, suggesting a functionally cooperative rhizosphere microbiome. Transcript profiling showed that W2-inoculated plants under salinity markedly suppressed the expression of sucrose synthase (SUS) genes while maintaining the expression of trehalose phosphatase (TPP1), suggesting a potential shift toward sucrose and trehalose retention for osmotic adjustment. Simultaneously, W2 moderated the salt-induced upregulation of NIA1 and one NRT2.3 gene, suggesting a possible attenuation of nitrogen assimilation at the transcriptional level. Collectively, our results indicate that W2 enhances salt tolerance through coordinated physiological regulation, enhanced functional potential of the rhizosphere microbiome, and transcriptional reprogramming of carbon–nitrogen metabolism in the plant. These findings highlight W2 as a promising bioinoculant for sustainable turfgrass management and microbe-assisted ecological restoration of saline–alkali lands, offering a microbiome-based strategy to expand the utilization of salt-affected soils.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2027299",
+    "date": "2026-12-14",
+    "authors": "Jingjing Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2027299",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacterium",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbe",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6764,
+    "collected_at": "2026-12-14T15:48:49.957571+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-14",
+    "related_dois": [
+      "10.3389/fmicb.2026.2027299"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6d5f02f1336fd2e88d9efd9f0de784da5a38f096fb8f095f709882e7781733eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b1861ca9f5b7b484bec5ad32d9c3e20a14d79cbf1e7eba23d3b5b73594394ccd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-14T16:10:35.671111+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物成長促進細菌Bacillus aryabhattai W2によるバミューダグラスの耐塩性向上の基盤となるマルチスケール機構",
+    "abstract_ja": "土壌の塩類濃度は作物生産における主要な制約要因であり、微生物接種剤は植物の耐塩性を向上させる持続可能な戦略となり得る。しかし、その統合的な生理学的、分子生物学的、および微生物叢レベルのメカニズムについては、依然として十分に解明されていない。本研究では、生理学的測定、根圏メタゲノミクス、およびトランスクリプトミクスを統合し、Bacillus aryabhattai W2がバミューダグラス（Cynodon dactylon (L.) Pers.）の耐塩性をどのように向上させるかを検討した。塩ストレス下において、W2は根組織にNa+を有意に保持し、根から葉へのK+輸送を促進し、葉のNa+/K+恒常性を維持した。メタゲノム解析の結果、W2の接種によりホスホトランスフェラーゼ系遺伝子（ptsG, gatA, celC, celA, および malT）の存在量が増加し、炭水化物取り込みに対する微生物の潜在能力が向上したことが示唆された。また、フィターゼ遺伝子appA、チアミン関連遺伝子TH2、および二次代謝遺伝子rifAおよびasm15の相対存在量も増加した。相関解析により、Candidatus Eisenbacteriae属細菌、Rhodospirillaceae属細菌、およびDeltaproteobacteria属細菌が、窒素代謝、アンサマイシン生合成、およびチアミン代謝に関与する遺伝子と正の相関を示し、機能的に協調的な根圏微生物叢であることが示唆された。トランスクリプトプロファイリングの結果、塩類濃度条件下でW2を接種した植物は、スクロース合成酵素（SUS）遺伝子の発現を著しく抑制する一方で、トレハロースホスファターゼ（TPP1）遺伝子の発現を維持しており、浸透圧調節のためにスクロースおよびトレハロースの保持へと移行する可能性が示唆された。同時に、W2は塩類誘発性のNIA1および1つのNRT2.3遺伝子の発現上昇を抑制し、転写レベルでの窒素同化の減弱の可能性が示唆された。総じて、本研究の結果は、W2が協調的な生理学的調節、根圏微生物叢の機能的潜在能力の向上、および植物における炭素・窒素代謝の転写リプログラミングを通じて耐塩性を高めることを示している。これらの知見は、W2が持続可能な芝草管理および塩類・アルカリ性土地の微生物支援による生態学的復元のための有望なバイオ接種剤であり、塩類の影響を受けた土壌の利用を拡大するための微生物叢ベースの戦略となり得ることを強調するものである。"
   }
 ]
