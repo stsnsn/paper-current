@@ -407252,5 +407252,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチスケール機械学習を用いた臨床転帰およびエピトープ特異的免疫認識に関連するHIV-1配列変異のマッピング",
     "abstract_ja": "はじめにHIV-1の高い遺伝的多様性は、免疫逃避や疾患の進行を可能にするが、ウイルス変異株と臨床転帰を結びつける包括的なゲノムワイド解析は不足している。方法ウイルス配列の変異は、HIV-1ゲノム全体にわたる1～200アミノ酸のスライディングウィンドウを用いてエンコードした。5種類の機械学習アルゴリズムにより、CD4+ T細胞数、CD8+ T細胞数、およびウイルス量について、あらかじめ定義されたグループを分類した。グローバルSHAP解析により、配列ウィンドウのXGBoost予測への寄与度を順位付けし、影響度の高い変異株を既知のエピトープにマッピングした。IFN-γ ELISpotアッセイを用いて、選定した11種類のペプチドに対するT細胞応答を測定し、参照ペプチドVQNAQGQMVおよびその変異株に対する交差反応性を評価した。結果受信者動作特性（ROC）曲線下面積の交差検証による最大値は、CD4+ T細胞数で0.979、CD8+ T細胞数で0.938、ウイルス量で0.937であった。グローバルSHAP重要度が最も高いウィンドウは、ウイルス量ではPolおよびTatに、CD4+ T細胞数ではTatおよびRevに、CD8+ T細胞数ではGag、Nef、およびVifに位置していた。多くの影響度の高い変異株は、既知の細胞傷害性Tリンパ球（CTL）エピトープにマッピングされた。交差反応性アッセイにおいて、変異ペプチドは一般に参照ペプチドよりも低いIFN-γ応答を惹起した。考察HIV-1の配列特徴は、あらかじめ定義された免疫学的およびウイルス学的グループを区別し、最上位のゲノム領域は転帰によって異なっていた。既知のCTLエピトープとの重複およびペプチド特異的なIFN-γ応答の差異は、これらの関連性の生物学的意義を調べるために、ウイルスゲノムデータと宿主免疫データを統合した今後の研究の基礎となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1940628",
+    "title": "Oral administration of Lactoplantibacillus plantarum Hw266 alleviates complete freund adjuvant-induced rheumatoid arthritis",
+    "abstract": "IntroductionRheumatoid arthritis (RA) is a systemic autoimmune disorder that has been increasingly associated with gut microbiota dysbiosis and disturbances in immune homeostasis. This study aimed to investigate RA-associated gut microbial alterations and evaluate the effects of the food-derived strain Lactoplantibacillus plantarum Hw266 in experimental arthritis.MethodsGut metagenomic datasets from Chinese and American cohorts comprising patients with RA and healthy controls were analyzed to characterize disease-associated microbial alterations. Subsequently, the effects of oral L. plantarum Hw266 supplementation were evaluated in a complete freund’s adjuvant (CFA)-induced rat model of arthritis. Arthritis-related outcomes, gut microbiota composition, fecal and serum metabolomic profiles, colonic immune-related protein expression, and synovial tissue transcriptomes were investigated using an integrated multi-omics approach.ResultsHuman metagenomic analysis revealed a significant reduction in the relative abundance of Lactobacillaceae in the Chinese RA cohort, whereas genus-level analyses showed heterogeneous abundance patterns within this family. In the animal model, L. plantarum Hw266 supplementation alleviated body weight loss, reduced arthritis scores, and decreased serum TNF-α levels. The intervention was also associated with changes in gut microbial community composition, including increased relative abundance of selected taxa associated with short-chain fatty acid production. Metabolomic analysis revealed alterations in several metabolites related to bile acid metabolism and unsaturated fatty acid biosynthesis, including deoxycholic acid and docosapentaenoic acid. Furthermore, synovial transcriptomic analysis identified changes in the expression of genes associated with PI3K–Akt signaling, including Akt1, Fgf9, Fgf16, Itga2, and Tnn.DiscussionThese findings suggest the promise of exogenous probiotic supplementation in restoring intestinal homeostasis and alleviating the progression of RA.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1940628",
+    "date": "2026-12-15",
+    "authors": "Maozhen Han",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1940628",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6805,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1940628"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c4318e165f27e34a08c17a07cafb9e70074a140a7bc7ba73ba047ee4aaf64ffc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "57bb00185f561f7d00a375eb6ad20818843eda2e0411c36fc0c1247d6c955c98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Lactoplantibacillus plantarum Hw266の経口投与は、完全フロイントアジュバント誘発性関節リウマチを軽減する。",
+    "abstract_ja": "はじめに関節リウマチ（RA）は、腸内細菌叢のディスバイオーシスや免疫恒常性の乱れとの関連がますます指摘されている全身性自己免疫疾患である。本研究では、RAに関連する腸内細菌叢の変化を調査し、実験的関節炎における食品由来菌株Lactoplantibacillus plantarum Hw266の効果を評価することを目的とした。方法RA患者および健常対照者からなる中国および米国のコホートから得られた腸内メタゲノムデータセットを解析し、疾患に関連する微生物叢の変化を特性評価した。続いて、完全フロイントアジュバント（CFA）誘導性ラット関節炎モデルにおいて、L. plantarum Hw266の経口補充による効果を評価した。関節炎関連の転帰、腸内細菌叢組成、糞便および血清メタボロームプロファイル、結腸の免疫関連タンパク質発現、および滑膜組織トランスクリプトームを、統合的なマルチオミクスアプローチを用いて調査した。結果ヒトメタゲノム解析により、中国のRAコホートにおいてLactobacillaceae属の相対存在量の有意な減少が認められた一方、属レベルの解析では同科内で不均一な存在量パターンが示された。動物モデルにおいて、L. plantarum Hw266の補充は体重減少を緩和し、関節炎スコアを低下させ、血清TNF-αレベルを減少させた。また、この介入は、短鎖脂肪酸産生に関連する特定の分類群の相対存在量の増加を含む、腸内細菌叢組成の変化と関連していた。メタボローム解析では、デオキシコール酸やドコサペンタエン酸を含む、胆汁酸代謝および不飽和脂肪酸生合成に関連する複数の代謝物の変化が認められた。さらに、滑膜トランスクリプトーム解析により、Akt1、Fgf9、Fgf16、Itga2、およびTnnを含むPI3K–Aktシグナル伝達に関連する遺伝子の発現変化が同定された。考察これらの知見は、腸管恒常性の回復およびRAの進行緩和における外因性プロバイオティクス補充の有望性を示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2012748",
+    "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests",
+    "abstract": "IntroductionElevational patterns in nutrient cycling gene abundance and their associations with microbial communities and resource limitation can inform assessments of how nutrient cycling in semiarid montane forests responds to climate change.MethodsWe sampled Betula platyphylla forest soils at low (1,225 ± 50 m), middle (1,375 ± 50 m), and high (1,525 ± 50 m) elevations in Han Mountain National Nature Reserve, Inner Mongolia. We combined metagenomic sequencing, ecoenzymatic stoichiometry, and multivariate analyses to compare carbon (C), nitrogen (N), and phosphorus (P) cycling gene abundances across elevations and examine their associations with microbial community composition and indicators of resource limitation.ResultsSoil pH and soil water content (SWC) decreased with elevation, whereas total soil P (TP) increased. Soil variables explained more variation in bacterial than fungal community composition (adjusted R2 = 0.41 vs. 0.19). With increasing elevation, vector angle (VA) decreased (54.28° to 47.96°) and vector length (VL) increased (0.26 to 0.39), consistent with weaker relative microbial P limitation and stronger relative C limitation. At mid-elevation, microbial C use efficiency (CUE) was highest (0.50), N use efficiency (NUE) was lowest (0.11), and most nutrient-cycling genes were least abundant. The C-cycling gene tktA increased in abundance with elevation. The N-cycling gene nrfA and P-cycling gene ugpC were most abundant at low and high elevations, respectively. In Mantel tests, CUE, VA, and NUE each correlated with genes from every cycle, whereas microbial biomass P (MBP) correlated primarily with P-cycling genes. Only bacterial community composition showed significant negative direct associations with gene abundance across all three path models (Benjamini–Hochberg [BH]-adjusted P < 0.001). Its standardized total effects for C (−0.89), N (−0.83), and P (−0.94) were largest in magnitude. Significant co-occurrence network associations increased in number with elevation. Associations of Verrucomicrobiota and Acidobacteriota with functional genes were predominantly negative. At high elevation, all significant Pseudomonadota–gene associations were positive (BH-adjusted P < 0.05).DiscussionHigher TP coincided with weaker relative microbial P limitation at higher elevations. The three gene groups showed distinct elevational patterns, and all were associated with bacterial community composition. Microbial community composition and resource demand can inform assessments of nutrient cycling under climate change.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2012748",
+    "date": "2026-12-15",
+    "authors": "Yongjie Yue",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2012748",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6806,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.2012748"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c0522e4a9273ad1a661ad6599c5e65aab53085670e51d4d46f9c6fd0067ac073",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d20a90d9b567aea9e79db44825ee9dc26683c713e2f3b7c3a29d1c36af493452",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "山地のカバノキ（Betula platyphylla）林における炭素・窒素・リン循環に関わる土壌微生物形質および機能遺伝子の標高差",
+    "abstract_ja": "はじめに栄養循環遺伝子の存在量における標高パターンと、微生物群集および資源制限との関連性は、半乾燥山地林における栄養循環が気候変動にどのように応答するかを評価する上で有用な知見となり得る。方法内モンゴル自治区の漢山国家自然保護区において、低標高（1,225 ± 50 m）、中標高（1,375 ± 50 m）、および高標高（1,525 ± 50 m）のBetula platyphylla林土壌をサンプリングした。メタゲノムシーケンシング、生態酵素化学的化学量論、および多変数解析を組み合わせて、標高ごとの炭素（C）、窒素（N）、およびリン（P）循環遺伝子の存在量を比較し、微生物群集組成および資源制限指標との関連性を検討した。結果土壌pHおよび土壌水分量（SWC）は標高とともに低下したが、土壌総リン（TP）は増加した。土壌変数は、真菌群集組成よりも細菌群集組成の変動をより多く説明した（調整後R2 = 0.41 vs. 0.19）。標高の上昇に伴い、ベクトル角（VA）は減少し（54.28° → 47.96°）、ベクトル長（VL）は増加した（0.26 → 0.39）。これは相対的な微生物P制限の弱化と、相対的なC制限の強化と一致していた。中標高では、微生物C利用効率（CUE）が最大（0.50）、N利用効率（NUE）が最小（0.11）であり、ほとんどの栄養循環遺伝子の存在量が最も低かった。C循環遺伝子tktAは、標高とともに存在量が増加した。N循環遺伝子nrfAおよびP循環遺伝子ugpCは、それぞれ低標高および高標高で最も存在量が多かった。マンテル検定において、CUE、VA、およびNUEはそれぞれすべての循環の遺伝子と相関したが、微生物バイオマスP（MBP）は主にP循環遺伝子と相関した。3つのパスモデルすべてにおいて、細菌群集組成のみが遺伝子存在量と有意な負の直接関連を示した（Benjamini–Hochberg [BH]調整後P < 0.001）。C（−0.89）、N（−0.83）、およびP（−0.94）の標準化総効果の大きさが最も大きかった。有意な共起ネットワークの関連性は、標高とともに増加した。VerrucomicrobiotaおよびAcidobacteriotaと機能性遺伝子との関連性は、主に負であった。高標高では、Pseudomonadotaの有意な遺伝子関連性はすべて正であった（BH調整後P < 0.05）。考察高いTPは、高標高における相対的な微生物P制限の弱化と一致していた。3つの遺伝子群はそれぞれ異なる標高パターンを示し、すべてが細菌群集組成と関連していた。微生物群集組成および資源需要は、気候変動下における栄養循環の評価に有用な知見となり得る。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2038439",
+    "title": "Histidine negatively regulates the production of pyochelin partly through the function of CzcR in Pseudomonas protegens CHA0",
+    "abstract": "Pseudomonas protegens and other fluorescent pseudomonads produce a number of secondary metabolites that contribute to the suppression of phytopathogens in the rhizosphere. The production of these biocontrol factors, except for the siderophore pyochelin, is positively regulated by the Gac/Rsm signal transduction pathway. A previous study revealed the role of amino acids in the biocontrol trait of P. protegens Cab57 toward Pythium damping off and root rot in cucumber, and showed that among the amino acids tested, histidine attenuated the efficacy of biocontrol. In the present study, an RNA-Seq analysis revealed that histidine down-regulated the expression of the pyoluteorin gene cluster (c28440-c28580) and pyochelin gene cluster (c35300-c35370) in strain CHA0. Exogenous histidine reduced the production levels of these biocontrol factors. The promoter activity of pchD was characterized in detail and was found to be down-regulated in response to histidine. Histidine also down-regulated the gene expression of czcR2 and its homolog czcR5, both of which encode transcriptional regulators. Contrary to expectations based on the RNA-Seq profiles, the czcR2R5 double mutant showed elevated pyochelin production and increased pchD promoter activity. Exogenous histidine still reduced pyochelin production in the mutant background, but no longer repressed pchD promoter activity. In the gacA mutant, both parameters were reduced in response to exogenous histidine. Therefore, histidine appears to regulate pyochelin production partly through the function of CzcR and independently of the function of GacA.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2038439",
+    "date": "2026-12-15",
+    "authors": "Tomohiro Morohoshi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2038439",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6807,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.2038439"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93f9b0775e1a8705613c40e46e23129da2ce0d6f2dccc40479cb9aea21fdb031",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "36cc1867524ec86a5e374e2aa50d9398c543cbe75c5bf01e9f91a85c3767b521",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒスチジンは、Pseudomonas protegens CHA0におけるCzzcRの機能を介して、パイオチェリンの産生を負に制御する。",
+    "abstract_ja": "Pseudomonas protegensおよびその他の蛍光性シュードモナス属菌は、根圏における植物病原菌の抑制に寄与する多くの二次代謝産物を産生する。シデロフォアであるピオチェリンを除くこれらの生物制御因子の産生は、Gac/Rsmシグナル伝達経路によって正に調節されている。先行研究では、キュウリのピシウム菌による減衰病および根腐れに対するP. protegens Cab57の生物制御形質におけるアミノ酸の役割が明らかになり、試験したアミノ酸の中でヒスチジンが生物制御の有効性を減弱させることが示された。本研究では、RNA-Seq解析により、菌株CHA0においてヒスチジンがピオルテオリン遺伝子クラスター（c28440-c28580）およびピオチェリン遺伝子クラスター（c35300-c35370）の発現を低下させることが明らかになった。外因性ヒスチジンは、これらの生物制御因子の産生レベルを低下させた。pchDのプロモーター活性を詳細に解析したところ、ヒスチジンに応答して低下していることが判明した。また、ヒスチジンは、ともに転写調節因子をコードするczcR2およびそのホモログczcR5の遺伝子発現を低下させた。RNA-Seqプロファイルに基づく予想に反し、czcR2R5二重変異体ではピオチェリンの産生が亢進し、pchDのプロモーター活性が上昇していた。外因性ヒスチジンは、変異体背景においても依然としてピオチェリンの産生を低下させたが、pchDのプロモーター活性を抑制することはなくなった。gacA変異体では、外因性ヒスチジンに応答して両パラメータが低下した。したがって、ヒスチジンはCzzcRの機能を介して部分的に、かつGacAの機能とは独立してピオチェリンの産生を調節していると考えられる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006220",
+    "title": "Comparative genomics of kimchi-derived Weissella cibaria strain D30 reveals genomic features associated with carbohydrate metabolism",
+    "abstract": "Weissella cibaria is a lactic acid bacterium commonly associated with fermented vegetables; carbohydrate utilization is an important determinant of its metabolic activity. To explore genomic features related to its carbohydrate metabolism, we characterized the complete genome of W. cibaria strain D30 from kimchi through comparative genomic analyses. Genome-wide comparisons with 393 Weissella and 600 Leuconostoc genomes, together with a pangenome analysis of 114 W. cibaria genomes, revealed substantial genomic diversity within the target species. The W. cibaria pangenome comprised 5,828 gene families, of which 69% belonged to the accessory genome, supporting an open pangenome structure. D30 had distinct genomic features related to carbohydrates, such as a glycoside hydrolase family 70 (GH70) glucansucrase locus and a Wzy-dependent polysaccharide biosynthesis cluster, which were consistent with its previously reported extracellular polysaccharide-producing phenotype. Comparative analysis of carbohydrate-active enzyme (CAZyme) gene clusters revealed clear genus-specific variation between Weissella and Leuconostoc. Sequence similarity network and structural analyses of lactate dehydrogenases (LDHs) identified three distinct LDH groups (K00016, K03777, and K03778), with a conserved two-copy K00016 pattern observed in the majority of W. cibaria genomes but not in the analyzed Leuconostoc genomes. Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway analysis and CAZyme profiling revealed that D30 possesses a comparatively rich genomic repertoire related to carbohydrate processing, glycan modification, and lactate metabolism. These findings reveal multiple carbohydrate metabolism-associated genomic features of D30 and provide insight into the metabolic potential of W. cibaria in carbohydrate-rich food fermentation environments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006220",
+    "date": "2026-12-15",
+    "authors": "Jaeyoung Choi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006220",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6808,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006220"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a39861e827ee9ef9b6244093deea23f7caf91276fecf02f65a1a74ac373b293",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "861ca46d47a2700d6bcb64da6b2a10efca25ea887442cfafa310e77df5195407",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:33:17.592275+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キムチ由来Weissella cibaria株D30の比較ゲノミクスから明らかになった糖代謝に関連するゲノム特性",
+    "abstract_ja": "Weissella cibariaは、発酵野菜に一般的に関連する乳酸菌であり、炭水化物利用がその代謝活性の重要な決定要因となっている。本菌の炭水化物代謝に関連するゲノム特性を探索するため、比較ゲノム解析を通じて、キムチ由来のW. cibaria株D30の全ゲノムを特性解析した。393株のWeissellaおよび600株のLeuconostocのゲノムとのゲノムワイドな比較、ならびに114株のW. cibariaゲノムのパンゲノム解析により、対象種内に相当なゲノム多様性が存在することが明らかとなった。W. cibariaのパンゲノムは5,828の遺伝子ファミリーから構成され、そのうち69%が補助ゲノムに属しており、オープンなパンゲノム構造を支持していた。D30は、グリコシド加水分解酵素ファミリー70（GH70）のグルカンスクラーゼ遺伝子座やWzy依存性多糖類生合成クラスターなど、炭水化物に関連する明確なゲノム特性を有しており、これらは既報の細胞外多糖類産生表現型と一致していた。炭水化物活性酵素（CAZyme）遺伝子クラスターの比較解析により、WeissellaとLeuconostocの間で明確な属特異的な変異が認められた。乳酸脱水素酵素（LDH）の配列類似性ネットワーク解析および構造解析により、3つの異なるLDHグループ（K00016、K03777、およびK03778）が同定され、保存された2コピーのK00016パターンが大多数のW. cibariaゲノムで観察されたが、解析したLeuconostocゲノムでは認められなかった。Kyoto Encyclopedia of Genes and Genomes（KEGG）のパスウェイ解析およびCAZymeプロファイリングにより、D30が炭水化物処理、糖鎖修飾、および乳酸代謝に関連する比較的豊富なゲノムレパートリーを有していることが明らかになった。これらの知見は、D30における炭水化物代謝に関連する複数のゲノム特性を明らかにするとともに、炭水化物を豊富に含む食品発酵環境におけるW. cibariaの代謝ポテンシャルに関する知見を提供するものである。"
   }
 ]
