@@ -408420,5 +408420,314 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "構造モデリングにより明らかになった、高度に分岐したdsRNAウイルス間におけるカプシドモジュールの交換。",
     "abstract_ja": "カプシド構造はウイルス圏において最も保存性の高い特徴の一つであるが、ウイルス粒子を構成するタンパク質の配列は急速に分岐しており、多くのビリオン構成成分が未同定のままである。本研究では、AlphaFold3による構造予測と構造類似性検索を組み合わせることで、二本鎖RNAウイルス目であるReoviralesおよびGhabriviralesにわたるビリオンの構成を解明した。Reoviralesにおいて、海洋藻類ウイルスMicromonas pusilla reovirus (MpRV) の外殻カプシドタンパク質VP5は、検出可能な配列類似性がないにもかかわらず、いかなるセドレオウイルスのカプシドタンパク質とも異なる、ビルナウイルスVP2のフォールドを採用している。MpRVの電子顕微鏡観察により、約97 nmの3層構造粒子が形成され、ビルナウイルスに似た環状のカプソマーを放出して75 nmのコアを、さらに処理を施すことで45 nmのサブコアを形成することが裏付けられた。構造に基づく系統解析により、MpRVのポリメラーゼとサブコアはReoviralesに分類され、一方で外殻はビルナウイルスとグループ化された。この不一致は、遠縁の系統間でカプシドモジュールが古くから転移したことに整合する。両目の既知の全属に対して同様の手法を適用した結果、ヒト病原体であるコロラドダニ熱ウイルスのほぼ完全な構造マップを含む、従来未特性化であった26種類のタンパク質に機能を割り当てた。したがって、カプシドモジュールは著しく分岐したウイルス系統間で移動し、配列比較では検出できないモザイク状のビリオン構造を形成している可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773465",
+    "title": "An endogenous viral capsid-derived gene in the nervous systems of coleoid cephalopods",
+    "abstract": "Cephalopods like octopus and squid are eccentric marine mollusks that showcase numerous unique properties and behaviors. Here we discover and characterize another cephalopod novelty: a highly conserved family of endogenous viral elements (EVEs) derived from ancestral parvoviral capture events. These elements are homologous to the capsid (cap) protein of adeno-associated viruses (AAVs) and are strongly selected for at the amino acid level to have full coding sequences homologous to the VP1 or VP2 isoforms of the AAV cap protein. These EVEs, which we call cephAAVs, are enriched in nervous tissue, especially in a region considered to be the cephalopod homolog of the vertebrate hippocampus. The protein products of these EVEs are predicted to be compatible with formation of AAV nucleocapsid-like structures. We speculate that cephAAVs might form capsid-like structures carrying nucleic acid cargo, as with the captured retroviral capsid elements Arc (vertebrates) and dArc (arthropods), two independently repurposed retrotransposons that form virus-like capsids that carry mRNA cargo between cells.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773465",
+    "date": "2026-12-14",
+    "authors": "Varma, A., Bozhanova, N. G., Morris, J. F., Looger, L. L.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773465v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6829,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773465"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8c92caa689a90407a32d3e92cee5b122dbfe8ce09ba29e172cd3da0bf1dc35a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e12c6f37de963e3f6c4ef3588e29f9a65965c8ef076b22906c6008cd0c149056",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "群頭類の神経系における内因性ウイルスカプシド由来遺伝子",
+    "abstract_ja": "タコやイカなどの頭足類は、数多くの特異な特性と行動を示す特異な海洋軟体動物である。本研究では、頭足類におけるもう一つの新奇な特徴、すなわち祖先的なパルボウイルス捕獲事象に由来する、高度に保存された内在性ウイルス要素（EVEs）ファミリーを発見し、その特性を明らかにした。これらの要素はアデノ随伴ウイルス（AAVs）のカプシド（cap）タンパク質と相同であり、AAVカプシドタンパク質のVP1またはVP2アイソフォームと相同な完全なコーディング配列を持つよう、アミノ酸レベルで強く選択されている。我々がcephAAVsと呼ぶこれらのEVEsは、神経組織、特に脊椎動物の海馬の頭足類相同体とされる領域に豊富に存在する。これらのEVEsのタンパク質産物は、AAV核カプシド様構造の形成に適合すると予測される。我々は、cephAAVsが、細胞間でmRNA貨物を運ぶウイルス様カプシドを形成する、独立して転用された2つのレトロトランスポゾンである捕獲レトロウイルスカプシド要素Arc（脊椎動物）およびdArc（節足動物）と同様に、核酸貨物を搭載したカプシド様構造を形成するのではないかと推測している。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773318",
+    "title": "Nuclear genome assembly and comparative genomics of Tetraedron caudatum (Hydrodictyaceae, Chlorophyceae)",
+    "abstract": "etraedron caudatum (Sphaeropleales, Chlorophyceae) is a unicellular freshwater green alga of the Hydrodictyaceae, a family encompassing diverse cellular and coenobial morphologies. We present the first draft nuclear genome assembly of T. caudatum SAG 23.81, generated using Oxford Nanopore and Illumina sequencing. The 154,078,621 bp assembly comprises 89 contigs, with a contig N50 of 3.08 Mb. This genome provides a reference for comparative genomic, phylogenetic, and evolutionary studies of Hydrodictyaceae.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773318",
+    "date": "2026-12-14",
+    "authors": "Xiao, Y., Liu, Q., Liu, M., Le, Z., Chen, X., Wang, S., Melkonian, M., Wang, H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773318v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "genomic"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6830,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773318"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c5827fd978b5dd61f329190965019aeea72150713604081dde83faed413a361f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef5d16f84066819d552a47d5c33b564a501a2dcc3acf90dbd47f9ad40b28e569",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Tetraedron caudatum（ヒドロディクティ科，緑藻綱）の核ゲノムアセンブリと比較ゲノミクス",
+    "abstract_ja": "etraedron caudatum（Sphaeropleales, Chlorophyceae）は、多様な細胞形態および共生形態を包含する科であるHydrodictyaceaeに属する単細胞性淡水緑藻である。本稿では、Oxford NanoporeおよびIlluminaシーケンシングを用いて得られたT. caudatum SAG 23.81の初の核ゲノムアセンブリドラフトを提示する。154,078,621 bpのアセンブリは89個のコンティグから構成され、コンティグN50は3.08 Mbである。本ゲノムは、Hydrodictyaceaeの比較ゲノム学的、系統学的、および進化学的研究のリファレンスとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772972",
+    "title": "Paleogenomic evidence of bacterial pathogen infections in Mexico following European Colonization",
+    "abstract": "European colonization altered the American disease landscape, yet genomic traits of introduced pathogens remain poorly characterized. We analyzed the genomes and metagenomes of 95 individuals from colonial-period epidemic and non-epidemic contexts from Mexico City, uncovering a suite of bacterial infections and an ancestry-biased pathogen distribution. Pathogens with the genetic potential to cause systemic infections, including S. enterica, S. pneumoniae and S. pyogenes, concentrated among one African and non-admixed Indigenous individuals, whereas periodontal ''Red Complex'' bacteria were ubiquitous across ancestries. We identify new introductions for S. pneumoniae, T. denticola, and P. gingivalis and reveal typhoidal/non-typhoidal S. enterica co-circulation. Our findings suggest that colonization created social structures that disproportionately affected the health of Indigenous peoples, offering a historical framework for understanding the emergence of health disparities in colonized societies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772972",
+    "date": "2026-12-14",
+    "authors": "Carrillo-Olivas, L., Perez-Alvarado, I. D., Roca-Rada, X., Jimenez-Sotelo, M., Bustamante-Lira, M. E., Bravo-Lopez, M., Villa-Islas, V., Castillo, A., Garfias-Morales, E., Wesp, J. K., Nicolas-Ortega, W., Flores-Varela, M. A., Solis, C., Rodriguez-Ceja, M., Gomez-Valdes, J., Moreno-Cabrera, M., Meraz-Moreno, A., Sandoval-Velasco, M., Marquez-Morfin, L., Blanco-Melo, D., Huerta-Sanchez, E., Jay, F., Avila Arcos, M. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772972v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6831,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.10.772972"
+    ],
+    "translation": {
+      "title": {
+        "hash": "efeb0fd614bbb063e9fdbe345677ef147008e169ab99814901be1b4b5e136b9d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a869ec1d774e7dd609a7bea42238fcc63cf5f09bca89ac930b14cddb1c265c16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "欧州植民地化後のメキシコにおける細菌性病原体感染の古ゲノム学的証拠",
+    "abstract_ja": "欧州による植民地化はアメリカ大陸の疾病状況を変容させたが、導入された病原体のゲノム特性については依然として十分に解明されていない。我々は、メキシコシティの植民地時代における流行期および非流行期の背景を持つ95名のゲノムおよびメタゲノムを解析し、一連の細菌感染症と、祖先系統に偏った病原体分布を明らかにした。S. enterica、S. pneumoniae、S. pyogenesを含む全身性感染症を引き起こす遺伝的ポテンシャルを持つ病原体は、アフリカ系1名と非混血の先住民1名に集中していた一方、歯周「レッド・コンプレックス」細菌は祖先系統を問わず遍在していた。我々は、S. pneumoniae、T. denticola、およびP. gingivalisの新たな導入種を同定し、腸チフス菌と非チフス菌型S. entericaの共流行を明らかにした。これらの知見は、植民地化が先住民の健康に不釣り合いな影響を及ぼす社会構造を生み出したことを示唆しており、植民地化された社会における健康格差の発生を理解するための歴史的枠組みを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773262",
+    "title": "Chromosome-level genome assembly and new official gene set for themilkweed bug Oncopeltus fasciatus, an eco-evo-devo research model",
+    "abstract": "The milkweed bug Oncopeltus fasciatus is a well-established research model for phytophagous true bugs (Hemiptera: Heteroptera), and more generally for hemimetabolous insects. Recent progress in tool development and resources supports functional investigations ranging from developmental genetics and molecular evolution to ecophysiological trade-offs. Yet, its genome and official gene set (OGS) have thus far been represented by a fragmented, draft-quality assembly. Here, we present a new chromosome-scale genome assembly ihOncFasc1.1, based on long read and Hi-C gDNA data, and accompanying gene set OGSv2.0, through rigorous integration of filtered automatic gene annotation and manual curation. We recover the expected seven autosomes and identify the X and Y sex chromosomes. All nine chromosomes include a hemipteran-specific telomere repeat variant, with potentially telomere-to-telomere assembly for six of these. Long-read sequencing also supports the assembly of previously undocumented tandem paralogues, likely capturing recent gene births. Gene curation confirms high levels of contiguity and synteny, including for large, multi-exonic loci as well as histone and hsp70 clusters. We also recover the complete mitochondrial genome and gene set, including confirmation of the mitochondrial translation code in this species. Altogether, we present a high-quality new genomic resource, supported by a dedicated genome browser hosted at the i5k Workspace@NAL, to foster ongoing research on this key insect species. We also discuss insights arising for tuning EGAPx annotations to hemipteran-specific genome features as well as both benefits and challenges of long read sequencing data, particularly for rapidly-evolving, tandemly clustered gene families.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773262",
+    "date": "2026-12-14",
+    "authors": "Cunningham, C. B., Poelchau, M. F., Fein, I. V., Panda, N., Cooksey, A. M., Chipman, A. D., McKinney, E. C., Stancliffe, R. J., Reding, K., Pick, L., Sim, S. B., Geib, S. M., Corpuz, R. L., Kauwe, A. N., Moore, A. J., Simmons, A. M., Childers, A. K., Panfilio, K. A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773262v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "assembly",
+        "gene",
+        "genome",
+        "genomic",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6832,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773262"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ca87459b71a1b98a82eb9937e8bcbcf0f0b6427407e4f4e138d1ea7fe5ed969a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "26142e0a3f236db63e4cfacf5d430f8a66fadf0a2032c4684a9ec7175a65d406",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:45:52.670283+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生態進化発生研究モデルであるトウワタカメムシ Oncopeltus fasciatus の染色体レベルのゲノムアセンブリと新たな公式遺伝子セット",
+    "abstract_ja": "トウワタカメムシ（Oncopeltus fasciatus）は、植食性のカメムシ類（半翅目：Heteroptera）、ひいては半代謝性昆虫全般における確立された研究モデルである。近年のツール開発とリソースの進展により、発生遺伝学や分子進化から生態生理学的なトレードオフに至るまで、機能的な研究が可能となっている。しかしながら、そのゲノムおよび公式遺伝子セット（OGS）は、これまで断片的なドラフト品質のアセンブリによって提供されてきた。本研究では、ロングリードおよびHi-C gDNAデータに基づき、フィルタリング済みの自動遺伝子アノテーションと手動キュレーションを厳密に統合することで、新たな染色体スケールのゲノムアセンブリihOncFasc1.1と、それに伴う遺伝子セットOGSv2.0を提示する。解析の結果、想定通りの7本の常染色体を回収し、XおよびY性染色体を同定した。全9本の染色体には半翅類特有のテロメア反復変異が含まれており、そのうち6本ではテロメア間アセンブリが起きている可能性がある。ロングリードシーケンシングにより、これまで報告されていなかったタンデムパラログのアセンブリも裏付けられ、これらは最近の遺伝子誕生を捉えたものである可能性が高い。遺伝子キュレーションにより、大規模なマルチエクソン遺伝子座やヒストンおよびhsp70クラスターを含む、高いレベルの隣接性とシンテニーが確認された。また、完全なミトコンドリアゲノムおよび遺伝子セットを回収し、本種におけるミトコンドリア翻訳コードの存在を確認した。総じて、本研究では、この重要な昆虫種に関する継続的な研究を促進するため、i5k Workspace@NALでホストされる専用のゲノムブラウザを備えた高品質な新規ゲノムリソースを提示する。さらに、EGAPxアノテーションを半翅類特有のゲノム特徴に合わせて調整することで得られる知見や、ロングリードシーケンシングデータの利点と課題（特に急速に進化するタンデムクラスター遺伝子ファミリーにおいて）についても考察する。"
   }
 ]
