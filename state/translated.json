@@ -407535,5 +407535,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "キムチ由来Weissella cibaria株D30の比較ゲノミクスから明らかになった糖代謝に関連するゲノム特性",
     "abstract_ja": "Weissella cibariaは、発酵野菜に一般的に関連する乳酸菌であり、炭水化物利用がその代謝活性の重要な決定要因となっている。本菌の炭水化物代謝に関連するゲノム特性を探索するため、比較ゲノム解析を通じて、キムチ由来のW. cibaria株D30の全ゲノムを特性解析した。393株のWeissellaおよび600株のLeuconostocのゲノムとのゲノムワイドな比較、ならびに114株のW. cibariaゲノムのパンゲノム解析により、対象種内に相当なゲノム多様性が存在することが明らかとなった。W. cibariaのパンゲノムは5,828の遺伝子ファミリーから構成され、そのうち69%が補助ゲノムに属しており、オープンなパンゲノム構造を支持していた。D30は、グリコシド加水分解酵素ファミリー70（GH70）のグルカンスクラーゼ遺伝子座やWzy依存性多糖類生合成クラスターなど、炭水化物に関連する明確なゲノム特性を有しており、これらは既報の細胞外多糖類産生表現型と一致していた。炭水化物活性酵素（CAZyme）遺伝子クラスターの比較解析により、WeissellaとLeuconostocの間で明確な属特異的な変異が認められた。乳酸脱水素酵素（LDH）の配列類似性ネットワーク解析および構造解析により、3つの異なるLDHグループ（K00016、K03777、およびK03778）が同定され、保存された2コピーのK00016パターンが大多数のW. cibariaゲノムで観察されたが、解析したLeuconostocゲノムでは認められなかった。Kyoto Encyclopedia of Genes and Genomes（KEGG）のパスウェイ解析およびCAZymeプロファイリングにより、D30が炭水化物処理、糖鎖修飾、および乳酸代謝に関連する比較的豊富なゲノムレパートリーを有していることが明らかになった。これらの知見は、D30における炭水化物代謝に関連する複数のゲノム特性を明らかにするとともに、炭水化物を豊富に含む食品発酵環境におけるW. cibariaの代謝ポテンシャルに関する知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773648",
+    "title": "Recalibrating expectations for GWAS and genomic prediction of heat tolerance in corals",
+    "abstract": "Recurrent marine heatwaves have driven severe declines in coral populations, sparking interest in the genetic basis of heat-adaptive traits. Yet, the discovery of causal variants and genomic prediction of heat tolerance remain limited by scarce large-scale genotype-phenotype datasets. Here, we combine genome-wide association studies (GWAS) of heat tolerance phenotypes measured through ex situ controlled assays and in situ observations during a natural marine heatwave, with genotype-environment associations (GEAs) with reef thermal histories, across {approx}1,000 Acropora cf. spathulata colonies from four western Pacific populations. Despite large sample sizes for a non-model organism, we detect few significant GWAS signals, indicating an absence of large-effect variants and a polygenic basis of heat tolerance. Yet, several intragenic variants show concordant associations with heat tolerance traits and reef thermal histories, representing promising candidates for functional validation. Across populations, heat-adaptation signals are largely non-parallel, suggesting limited marker transferability. The polygenic architectures and large effective population sizes (Ne) limit genomic prediction accuracy, although prioritising GEA candidates improves bleaching prediction in the wild. In broadcast spawners with large populations, sample sizes of tens to hundreds of thousands and functional variant prioritisation will thus be necessary to realise the promise of genomic prediction for coral conservation and restoration.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773648",
+    "date": "2026-12-15",
+    "authors": "Denis, H., Lecellier, G., Naugle, M. S., Bertola, L. V., Kemper, K. E., Bay, L. K., Boussion, M., Chateau, O., Guillaume, A. S., Majorel, C., Mocellin, V. J. L., Sue, O., Riginos, C., Berteaux-Lecellier, V., Howells, E. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773648v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6828,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.13.773648"
+    ],
+    "translation": {
+      "title": {
+        "hash": "817b40f21d0285409ce61ff9c6dbc39dfcd50ddb833d287ab89c006e2f846405",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b838177faef05177aa1dc449c8eccd08b28e3e0e6e169e8a6bcc8f48d4cffd6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "サンゴの耐熱性に関するGWASおよびゲノム予測の期待の再設定",
+    "abstract_ja": "繰り返される海洋熱波はサンゴ個体群の深刻な減少を招いており、熱適応形質の遺伝的基盤への関心が高まっている。しかし、因果関係のある変異体の同定や耐熱性のゲノム予測は、大規模な遺伝子型－表現型データセットの不足により依然として限定的である。本研究では、自然発生的な海洋熱波におけるex situ制御アッセイおよびin situ観察を通じて測定した耐熱性表現型のゲノムワイド関連解析（GWAS）と、サンゴ礁の熱履歴との遺伝子型－環境関連解析（GEA）を、西太平洋の4つの個体群に属する{約}1,000個のAcropora cf. spathulataコロニーを対象に組み合わせた。非モデル生物でありながらサンプルサイズが大きいにもかかわらず、有意なGWASシグナルはほとんど検出されず、これは大効果変異体の不在と、耐熱性の多遺伝子的基盤を示唆している。一方で、いくつかの遺伝子内変異体は耐熱性形質およびサンゴ礁の熱履歴と一致した関連を示しており、機能的検証に向けた有望な候補となっている。個体群間では、熱適応シグナルは概ね非平行であり、マーカーの転移性が限定的であることが示唆される。多遺伝子的構造と大きな有効個体群サイズ（Ne）がゲノム予測の精度を制限しているが、GEA候補を優先させることで野生下における白化予測の精度が向上する。したがって、大規模な個体群を持つ一斉産卵型のサンゴにおいては、サンゴの保全および復元に向けたゲノム予測の可能性を実現するために、数万から数十万規模のサンプルサイズと機能的変異体の優先順位付けが必要となる。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773762",
+    "title": "Contrasting drought responses of rhizospheric and endophytic bacterial communities reveal distinct ecological assembly patterns in date palm",
+    "abstract": "Drought can restructure plant-associated microbiomes, but its effects on bacterial community organization across soil and internal root habitats remain poorly understood in date palm (Phoenix dactylifera L.). Root-associated soil (SA) and root endophytic (RA) bacterial communities were examined under control and drought conditions using 16S rRNA gene amplicon sequencing, phylogenetic analyses, and ecological null models. Although alpha diversity did not differ significantly between treatments, drought-associated changes in community composition differed between compartments. In SA, significant changes in bacterial composition and amplicon sequence variants (ASV) membership were detected, accompanied by increased community heterogeneity. However, in RA, significant changes were detected in ASV membership but not in abundance-weighted community composition. Differential-abundance analysis identified 34 FDR-significant taxonomic associations in SA, of which only Thermodesulfobacteriota and Desulfuromonadia passed sensitivity analysis, and the low-abundance ASVs contributed substantially to SA community differentiation. Drought significantly weakened phylogenetic clustering in SA, although all pairwise comparisons remained consistent with homogeneous selection. In contrast, RA communities exhibited more heterogeneous inferred assembly processes. Taxonomy-based functional prediction identified nine significantly altered categories in SA, including increased representation of sulfur-associated functions and chemoheterotrophy and reduced representation of organic-polymer degradation functions; however, no significant changes in predicted functional composition were detected in RA. These findings reveal distinct drought-associated patterns of bacterial community restructuring and ecological assembly across the date palm soil-root interface, despite the absence of significant changes in alpha diversity. These insights may guide future screening of drought-associated bacteria as potential biofertilizer candidates for sustainable date palm cultivation under water-limited conditions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773762",
+    "date": "2026-12-14",
+    "authors": "Yaish, M. W., Aljabri, A. M., Asif, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773762v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6817,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.13.773762"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dcb6476ca6305d21bd807751697287a2a730dca89a01d369884ac93a4946edcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1d49803210b0d83520ea630fb4c7b1c121012176bbf85bfd1d2b4d0b50e60c81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "根圏細菌群集と内生細菌群集の対照的な干ばつ応答は、ナツメヤシにおける明確な生態学的群集形成パターンを明らかにする。",
+    "abstract_ja": "干ばつは植物関連マイクロバイオームを再構築し得るが、ナツメヤシ（Phoenix dactylifera L.）における土壌および根内部の生息環境にわたる細菌群集構成への影響については、依然として十分に解明されていない。対照条件および干ばつ条件下において、16S rRNA遺伝子アンプリコンシーケンシング、系統解析、および生態学的ヌルモデルを用いて、根関連土壌（SA）および根内生細菌（RA）群集を調査した。アルファ多様性は処理間で有意な差は認められなかったが、群集組成における干ばつ関連の変化はコンパートメント間で異なっていた。SAでは、細菌組成およびアンプリコン配列バリアント（ASV）の所属に有意な変化が検出され、それに伴い群集の不均一性が増大していた。一方、RAでは、ASVの所属に有意な変化が認められたが、存在量加重による群集組成には有意な変化は見られなかった。差次存在量解析により、SAにおいて34のFDR有意な分類学的関連が同定され、そのうち感度解析を通過したのはThermodesulfobacteriotaとDesulfuromonadiaのみであり、低存在量のASVがSA群集の分化に大きく寄与していた。干ばつはSAにおける系統的クラスタリングを有意に弱めたが、すべてのペアワイズ比較は均質選択と整合していた。対照的に、RA群集ではより不均一な推定アセンブリプロセスが認められた。分類学的機能予測により、SAでは硫黄関連機能や化学的従属栄養性の代表性の増加、および有機ポリマー分解機能の代表性の減少を含む、有意に変化した9つのカテゴリーが同定されたが、RAでは予測機能組成に有意な変化は検出されなかった。これらの知見は、アルファ多様性に有意な変化が認められないにもかかわらず、ナツメヤシの土壌－根界面における細菌群集の再構築および生態学的アセンブリに、干ばつに関連した明確なパターンが存在することを明らかにしている。これらの知見は、水制限条件下での持続可能なナツメヤシ栽培に向けた、干ばつ関連細菌の潜在的な生物肥料候補の今後のスクリーニングの指針となり得る。"
+  },
+  {
+    "id": "10.64898/2026.12.12.773516",
+    "title": "Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae",
+    "abstract": "Bacteria have evolved hundreds of defenses to protect themselves from viruses (phages), yet the factors regulating defense system expression in native contexts remain largely unknown. In the human pathogen Vibrio cholerae, many defenses reside in the sedentary chromosomal integron (SCI), which is traditionally viewed as a transcriptionally silent gene reservoir whose cassettes are expressed only when positioned near the active cassette promoter, despite cassette order being highly stable across pandemic isolates. Here, we show that V. cholerae employs quorum sensing to activate SCI expression at high cell density, conferring enhanced phage defense without cassette shuffling. Transcriptomic profiling and transcription start site mapping reveal widespread density-dependent upregulation driven by numerous internal SCI promoters. This density-dependent activation extends to contemporary clinical isolates, and leveraging low-cell-density host strains improves phage detection from patient stool samples. Together, our findings reveal how V. cholerae dynamically harnesses its native SCI defense repertoire to counter phages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.12.773516",
+    "date": "2026-12-14",
+    "authors": "Kibby, E., Seed, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773516v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "phage",
+        "phages",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6818,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.12.773516"
+    ],
+    "translation": {
+      "title": {
+        "hash": "611313d32555302ecf77dca5a1654f725d02857e3ea7328a2c5377567dc92439",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "557f0d7c3c7c25630c8b7ba909c83015c30356f9f792d7a9b7cb7464ce71e66b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "静止状態の染色体インテグロンの密度依存的活性化がコレラ菌のファージ防御を駆動する",
+    "abstract_ja": "細菌はウイルス（ファージ）から身を守るために数百もの防御機構を進化させてきたが、天然環境において防御システムの発現を制御する因子の大部分は依然として不明である。ヒト病原体であるコレラ菌（Vibrio cholerae）では、多くの防御機構が定在性染色体インテグロン（SCI）に存在している。SCIは従来、転写的に不活性な遺伝子リザーバーと見なされており、パンデミック分離株間でカセットの順序が極めて安定しているにもかかわらず、そのカセットは活性型カセットプロモーターの近傍に位置したときにのみ発現する。本研究では、V. choleraeがクオラムセンシングを利用して高細胞密度下でSCIの発現を活性化し、カセットのシャッフルを伴わずにファージ防御能の向上を実現していることを示す。トランスクリプトームプロファイリングおよび転写開始部位マッピングにより、多数の内部SCIプロモーターによって駆動される広範な密度依存的発現上昇が明らかになった。この密度依存的な活性化は現代の臨床分離株にも及んでおり、低細胞密度の宿主株を活用することで、患者の便検体からのファージ検出能が向上する。以上の知見を総合すると、V. choleraeが天然のSCI防御レパートリーを動的に活用してファージに対抗していることが明らかになる。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773750",
+    "title": "The contact-dependent growth inhibition locus cdiBAI contributes to UPEC survival during prolonged ampicillin exposure in a bladder epithelial infection model",
+    "abstract": "Uropathogenic Escherichia coli (UPEC) can persist within bladder epithelial cells despite antibiotic treatment, providing a potential source of recurrent urinary tract infections. Contact-dependent growth inhibition (CDI) promotes antibiotic persistence in bacterial cultures, but its contribution to UPEC survival under antibiotic pressure in the epithelial environment remains unclear. Here, we show that CDI contributes to intracellular UPEC recovery after prolonged ampicillin exposure in a T24 bladder epithelial infection model. Deletion of the CDI locus in UPEC 536 reduced intracellular bacterial recovery by approximately 27% across three independent experiments, and plasmid-based complementation restored recovery. This phenotype occurred in strains with comparable planktonic growth kinetics and identical ampicillin susceptibility, without evidence of stable resistance among recovered bacteria. Fluorescence imaging confirmed renewed reporter expression after ampicillin withdrawal, and longitudinal monitoring of both WT and {Delta}CDI revealed heterogeneous kinetics of regrowth. Differences in bacterial transcript levels were most pronounced immediately after antibiotic withdrawal: wild-type-infected monolayers contained higher 16S rRNA-normalized murA, ftsZ, rpoD, and lon transcript levels than mutant-infected monolayers. These differences largely disappeared by 4 h, while cdiA transcript abundance in wild type declined during recovery. CDI status was also associated with differences in extracellular IL-8 accumulation during a compartment-and phase-dependent epithelial response. These findings extend the role of CDI from culture-based antibiotic persistence to UPEC survival under prolonged antibiotic pressure in an epithelial infection model, providing a basis for investigating bacterial interaction systems in host-associated reservoirs relevant to recurrent urinary tract infections.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773750",
+    "date": "2026-12-14",
+    "authors": "Obrebski, M., Czarnecki, J., Kiełkiewicz, R., Piwowarski, J. P., Rownicki, M. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773750v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6819,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.13.773750"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2f2d17c5bcf816484102d1b179ff43949cb436433e4206613dc39ce414af2e70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c03eda78e675167c847e5fb8b02757a3ae65720d62f2f16b9e9304c1bef5620a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:36:50.453270+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "膀胱上皮感染症モデルにおいて、接触依存性増殖抑制遺伝子座cdiBAIは、アンピシリンの長期曝露下でのUPECの生存に寄与する。",
+    "abstract_ja": "尿路病原性大腸菌（UPEC）は、抗菌薬治療にもかかわらず膀胱上皮細胞内で生存し続けることができ、再発性尿路感染症の潜在的な原因となり得る。接触依存性増殖抑制（CDI）は細菌培養における抗菌薬の持続性を促進するが、上皮環境における抗菌薬負荷下でのUPEC生存への寄与については依然として不明である。本研究では、T24膀胱上皮感染モデルにおいて、長期のアンピシリン曝露後の細胞内UPEC回復にCDIが寄与することを示す。UPEC 536のCDI遺伝子座を欠損させると、3回の独立した実験において細胞内細菌の回復が約27%減少し、プラスミドベースの相補により回復が回復した。この表現型は、プランクトン増殖動態が同等でアンピシリン感受性が同一の株で認められ、回復した細菌に安定した耐性の証拠は見られなかった。蛍光イメージングにより、アンピシリン投与中止後にレポーター発現が再開したことが確認され、WTおよび{Delta}CDIの両方を経時的にモニタリングした結果、再増殖の動態に不均一性が認められた。細菌転写産物レベルの差異は、抗菌薬投与中止直後に最も顕著であり、野生型感染単層では、変異型感染単層よりも16S rRNA正規化のmurA、ftsZ、rpoD、およびlonの転写産物レベルが高かった。これらの差異は4時間までにほぼ消失したが、野生型におけるcdiA転写産物量は回復過程で減少した。また、CDIの状態は、コンパートメントおよび相依存的な上皮応答における細胞外IL-8蓄積の差異とも関連していた。これらの知見は、CDIの役割を培養ベースの抗菌薬持続性から、上皮感染モデルにおける長期の抗菌薬負荷下でのUPEC生存へと拡張するものであり、再発性尿路感染症に関連する宿主関連リザーバーにおける細菌相互作用系の研究の基礎となるものである。"
   }
 ]
