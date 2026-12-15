@@ -407832,5 +407832,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "膀胱上皮感染症モデルにおいて、接触依存性増殖抑制遺伝子座cdiBAIは、アンピシリンの長期曝露下でのUPECの生存に寄与する。",
     "abstract_ja": "尿路病原性大腸菌（UPEC）は、抗菌薬治療にもかかわらず膀胱上皮細胞内で生存し続けることができ、再発性尿路感染症の潜在的な原因となり得る。接触依存性増殖抑制（CDI）は細菌培養における抗菌薬の持続性を促進するが、上皮環境における抗菌薬負荷下でのUPEC生存への寄与については依然として不明である。本研究では、T24膀胱上皮感染モデルにおいて、長期のアンピシリン曝露後の細胞内UPEC回復にCDIが寄与することを示す。UPEC 536のCDI遺伝子座を欠損させると、3回の独立した実験において細胞内細菌の回復が約27%減少し、プラスミドベースの相補により回復が回復した。この表現型は、プランクトン増殖動態が同等でアンピシリン感受性が同一の株で認められ、回復した細菌に安定した耐性の証拠は見られなかった。蛍光イメージングにより、アンピシリン投与中止後にレポーター発現が再開したことが確認され、WTおよび{Delta}CDIの両方を経時的にモニタリングした結果、再増殖の動態に不均一性が認められた。細菌転写産物レベルの差異は、抗菌薬投与中止直後に最も顕著であり、野生型感染単層では、変異型感染単層よりも16S rRNA正規化のmurA、ftsZ、rpoD、およびlonの転写産物レベルが高かった。これらの差異は4時間までにほぼ消失したが、野生型におけるcdiA転写産物量は回復過程で減少した。また、CDIの状態は、コンパートメントおよび相依存的な上皮応答における細胞外IL-8蓄積の差異とも関連していた。これらの知見は、CDIの役割を培養ベースの抗菌薬持続性から、上皮感染モデルにおける長期の抗菌薬負荷下でのUPEC生存へと拡張するものであり、再発性尿路感染症に関連する宿主関連リザーバーにおける細菌相互作用系の研究の基礎となるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773345",
+    "title": "HRF-4467, A Highly Potent and Broadly Active Second-Generation HIV-1 Maturation Inhibitor",
+    "abstract": "HIV-1 assembly is driven by the viral Gag precursor protein. Concomitant with particle release from the infected cell, the viral protease cleaves Gag at a number of sites, leading to virion maturation. HIV-1 maturation inhibitors (MIs) block virus infectivity by binding a central channel within a six-helix bundle in the immature Gag lattice to prevent the cleavage of the capsid-spacer peptide 1 (CA-SP1) Gag processing intermediate to mature CA. Proof-of-concept for clinical efficacy of MIs was established with the first-in-class maturation inhibitor bevirimat (BVM). However, amino acid polymorphisms in SP1 reduced the susceptibility of HIV-1 to BVM both in vitro and in clinical trial participants. Efforts have thus been focused on developing second-generation MIs that are active against a broad range of HIV-1 isolates including those containing SP1 polymorphisms. Several hundred BVM analogs were synthesized by modifying BVM at three positions: carbon (C)-3, C-19, and C-28, leading to the discovery of HRF-4467. Here we report the antiviral activity of HRF-4467 in biochemical CA-SP1 processing assays, single-cycle and multi-round HIV-1 infectivity assays using the prototypic subtype B strain NL4-3, mutant forms containing CA-SP1 region mutations, and a multi-subtype panel of HIV-1 isolates. As a basis for comparison, we also included BVM and two previously reported second-generation MIs, GSK-2838232 and BMS-955176 (also known as GSK-3532795) in the analysis. HRF-4467 demonstrated highly potent antiviral activity against a broad range of HIV-1 isolates with activity markedly superior to that of BVM. To gain insights into the structural correlates of MI activity, magic-angle-spinning solid-state NMR spectroscopy analysis was conducted to define the structural consequences of HRF-4467 binding to the CA-SP1 six-helix bundle. Taken together, our efforts advance the development of a candidate MI and provide mechanistic insights into the determinants of MI antiviral potency and resistance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773345",
+    "date": "2026-12-14",
+    "authors": "Ablan, S. D., Kumar, K., Urano, E., Kaplan, J. A., Kuruppu, N., Norris, A., Nitz, T. J., Martin, D. E., Reddy, R. K., Kurishetty, V. V. S., Kolla, J. N., Reddy, B. P., Reddy, S. K. K., Reddy, B. K., Kripadanam, D., Reddy, P. A., Zadorozhnyi, R., Quinn, C. M., Lackman-Smith, C., Peng, J., Raney, C., Schader, S. M., Porter, T. N., Gronenborn, A. M., Pornillos, O., Ganser-Pornillos, B., Polenova, T., Wild, C. T., Freed, E. O.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773345v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6820,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773345"
+    ],
+    "translation": {
+      "title": {
+        "hash": "80683aaefe521bf5d7e33bf72f61a4a377c61c2bc0dbb96a562318a37dce7509",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f62f7ad3b4c52520c0aa102851a7e5389eaba13018a838f1e8e379d63fb660ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HRF-4467、高力価かつ広範な活性を有する第2世代HIV-1成熟阻害剤",
+    "abstract_ja": "HIV-1のアセンブリは、ウイルスのGag前駆体タンパク質によって駆動される。感染細胞からの粒子放出と同時に、ウイルスプロテアーゼが複数の部位でGagを切断し、ビリオンの成熟へと導く。HIV-1成熟阻害剤（MI）は、未成熟なGag格子内の6ヘリックス束にある中心チャネルに結合することで、カプシドスペーサーペプチド1（CA-SP1）Gagプロセシング中間体から成熟型CAへの切断を阻止し、ウイルスの感染性を阻害する。MIの臨床的有効性に関する概念実証は、ファーストインクラスの成熟阻害剤であるベビリマット（BVM）によって確立された。しかし、SP1のアミノ酸多型により、in vitroおよび臨床試験参加者の双方において、HIV-1のBVMに対する感受性が低下した。そのため、SP1多型を含むものを含む広範なHIV-1分離株に対して活性を有する第2世代MIの開発に注力してきた。BVMの炭素（C）-3、C-19、およびC-28の3箇所を修飾することで数百種類のBVMアナログを合成し、その結果、HRF-4467が発見された。本報では、生化学的CA-SP1プロセシングアッセイ、プロトタイプサブタイプB株NL4-3を用いたシングルサイクルおよびマルチラウンドHIV-1感染性アッセイ、CA-SP1領域変異を含む変異体、および多サブタイプHIV-1分離株パネルを用いたHRF-4467の抗ウイルス活性について報告する。比較の基礎として、BVMおよび既報の第2世代MIであるGSK-2838232およびBMS-955176（GSK-3532795としても知られる）も解析に含めた。HRF-4467は、広範なHIV-1分離株に対して極めて強力な抗ウイルス活性を示し、その活性はBVMよりも著しく優れていた。MI活性の構造的相関に関する知見を得るため、HRF-4467のCA-SP1 6ヘリックス束への結合による構造的影響を明らかにする目的で、マジックアングル回転固体NMR分光法による解析を実施した。以上の結果を総合すると、本研究は候補MIの開発を前進させるとともに、MIの抗ウイルス能および耐性の決定因子に関する機序的な知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773283",
+    "title": "Genomic, structural, and evolutionary characterization of a novel victorivirus associated with Colletotrichum graminicola",
+    "abstract": "A survey of mycoviral infection in the maize anthracnose pathogen Colletotrichum graminicola identified a previously undescribed victorivirus in three isolates from Brazil, which we designated Colletotrichum graminicola victorivirus 1 (CgVv1). The three virus variants shared 96.3-97.0% genome-wide nucleotide identity, whereas the predicted RNA-dependent RNA polymerase (RdRp) showed at most 57.85% amino acid identity to reference sequences, supporting species-level distinctness. Maximum-likelihood phylogenetic analysis placed CgVv1 in the genus Victorivirus of the family Pseudototiviridae, although substitution saturation limited interpretation of deeper relationships. AlphaFold2 models predicted a coat protein (CP) fold structurally similar to that of Leishmania RNA virus 1 (TM-score = 0.85), supporting a candidate T=2 capsid architecture. The RdRp displayed the conserved polymerase fold and catalytic GDD motif. Analysis of the overlapping AUGA region associated with translational termination-reinitiation identified hairpins as minimum-free-energy structures, whereas pseudoknot-constrained folding showed no thermodynamic advantage under the models tested. Both coding regions showed low dN/dS ratios, consistent with purifying selection. Although CgVv1 codon usage correlated with that of its host, low tRNA adaptation and codon-pair bias, together with comparative analyses across fungal hosts, suggested that shared GC composition rather than host-specific translational adaptation may explain this similarity. To our knowledge, CgVv1 is the first mycovirus identified in C. graminicola; these findings expand the known diversity of victoriviruses associated with Colletotrichum and provide hypotheses for future functional studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773283",
+    "date": "2026-12-14",
+    "authors": "Jacquat, A. G., Lopez-Sese, A. I., Gutierrez-Sanchez, S., Sukno, S. A., Debat, H., Garcia-Pedrajas, M. D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773283v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6821,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773283"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49ac90b428c58f39902b0be52b2135123a0235f700d0144da99ac8dab31e86d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4f8bdc918bc4f08d75b6f53940d4ef257e4158a6e131786d6eb1b6de2254ae71",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Colletotrichum graminicolaに関連する新規ビクトリウイルスのゲノム・構造・進化学的特性解析",
+    "abstract_ja": "トウモロコシ炭疽病菌 Colletotrichum graminicola におけるマイコウイルス感染の調査により、ブラジル産の3つの分離株から、これまで記載されていなかったビクトリウイルスが同定され、これを Colletotrichum graminicola victorivirus 1 (CgVv1) と命名した。これら3つのウイルス変異株はゲノム全域で96.3～97.0%のヌクレオチド同一性を示した一方、予測されたRNA依存性RNAポリメラーゼ（RdRp）は参照配列に対して最大57.85%のアミノ酸同一性しか示さず、種レベルでの独自性が裏付けられた。最尤系統解析の結果、CgVv1は Pseudototiviridae 科の Victorivirus 属に分類されたが、置換飽和によりより深い系統関係の解釈には限界があった。AlphaFold2 モデルでは、Leishmania RNA virus 1 と構造的に類似した外被タンパク質（CP）フォールドが予測され（TM-score = 0.85）、T=2 カプシド構造の候補が支持された。RdRp は、保存されたポリメラーゼフォールドと触媒的GDDモチーフを示した。翻訳終結・再開始に関連する重複AUGA領域の解析では、ヘアピンが最小自由エネルギー構造として同定されたが、擬似ノット制約フォールディングは、検証したモデルにおいて熱力学的な優位性を示さなかった。両コーディング領域ともに低いdN/dS比を示し、これは純化選択と整合的であった。CgVv1のコドン利用は宿主のものと相関していたが、tRNA適応およびコドンペアバイアスの低さ、ならびに真菌宿主間の比較解析から、宿主特異的な翻訳適応ではなく、共通のGC組成がこの類似性を説明している可能性が示唆された。我々の知る限り、CgVv1は C. graminicola において同定された初のマイコウイルスであり、これらの知見は Colletotrichum に関連するビクトリウイルスの既知の多様性を拡大し、今後の機能研究に向けた仮説を提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.10.772970",
+    "title": "Intestinal lymphocytes are a reservoir of replicating hepadnavirus in persistent overt and occult infections in woodchuck model of hepatitis B",
+    "abstract": "Hepatitis B virus and woodchuck hepatitis virus (WHV) infect hepatocytes and the immune system. Lymphotropic viruses may reside in the gut-associated lymphatic tissue (GALT) where their replication can be augmented by immune activation. Our aims were to recognize whether WHV infection engages GALT, if replicating virus persists there during overt chronic hepatitis (CH) and occult persistent infection, and if replication in intestinal lymphocytes can be altered by mitogenic stimulation. To investigate, small intestines and intestine intraepithelial (IELs), lamina propria (LPLs) and Peyer patch lymphocytes from woodchucks with CH (n=13), seropositive occult infection (SOI; n=18) and primary seronegative infection (POI; n=4) were assessed for WHV and its replication. WHV derived from IELs infected healthy woodchucks. Mitogenic stimulation of IELs augmented WHV transcription, but sporadically in LPLs, implying that replication was triggered. Hepadnavirus replication in a microenvironment subjected to local immune activation suggests that GALT, which is a major part of the body immune system, serves as a reservoir where virus persists and infection can be reactivated. This might contribute to local inflammatory and prooncogenic alterations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.772970",
+    "date": "2026-12-14",
+    "authors": "Mulrooney-Cousins, P. M., Churchill, N. D., Michalak, T. I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772970v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6822,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.10.772970"
+    ],
+    "translation": {
+      "title": {
+        "hash": "367dd34b4586113cc0b35fea79a47d0a7a340601470ac7580b160c29b7a0d598",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "567262d832050b0cdd401a0095ea6e3aca97e270a7a4469e86c22f7f9a43c5b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸管リンパ球は、B型肝炎ウッドチャックモデルにおける持続性顕在性および潜在性感染における複製型ヘパドナウイルスのリザーバーである。",
+    "abstract_ja": "B型肝炎ウイルスおよびウッドチャック肝炎ウイルス（WHV）は、肝細胞および免疫系に感染する。リンパ球指向性ウイルスは腸管関連リンパ組織（GALT）に潜伏することがあり、そこでは免疫活性化によって複製が促進され得る。本研究の目的は、WHV感染がGALTを動員するか、顕在性慢性肝炎（CH）および潜在性持続感染において複製ウイルスがそこに持続するか、また腸管リンパ球における複製がミトゲン刺激によって変化し得るかを明らかにすることであった。これを検証するため、CH（n=13）、血清陽性潜在感染（SOI; n=18）、および原発性血清陰性感染（POI; n=4）のウッドチャックを用い、小腸ならびに腸管上皮内（IELs）、固有層（LPLs）、およびパイエルパッチリンパ球におけるWHVとその複製を評価した。IELs由来のWHVは、健常なウッドチャックに感染した。IELsへのミトゲン刺激はWHVの転写を増強したが、LPLsでは散発的であり、これは複製が誘発されたことを示唆している。局所的な免疫活性化を受けた微小環境におけるヘパドナウイルスの複製は、生体免疫系の主要な構成要素であるGALTが、ウイルスが持続し感染が再活性化し得るリザーバーとして機能することを示唆している。これは、局所的な炎症性および発がん性の変化に寄与する可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773364",
+    "title": "Blue light inhibits methanogenesis and the growth of methylotrophic archaea",
+    "abstract": "Visible light affects organisms across the tree of life, but the mechanisms by which it inhibits the growth of methanogenic archaea remain unclear. Here, we used the model methanogenic archaeon Methanosarcina acetivorans to investigate how visible light affects growth and the production of methane and carbon dioxide during methylotrophic methanogenesis. Visible light altered growth dynamics and gas production rates, with blue light exerting the strongest inhibitory effect. Blue light exposure significantly slowed growth and reduced gas production rates, while final biomass and gas yields remained largely unchanged. Prior exposure to near-infrared light partially mitigated blue-light inhibition, suggesting interactions between photo-acclimation and stress-response pathways. Transcriptomic analyses showed that visible light, particularly blue light, affected the expression of genes associated with oxidative and redox stress responses, cofactor F420-dependent enzymes, one-carbon metabolism, and DNA repair. These findings provide new insights into light-dependent regulation of methanogenesis and energy metabolism of non-photosynthetic archaea.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773364",
+    "date": "2026-12-14",
+    "authors": "Ovando-Ovando, C. I., Martinez-Rugerio, M. I., Gomez-Campo, K. J., Santiago-Martinez, M. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773364v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeon",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6823,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773364"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d89eeb0d80368c1220297ebc5357070892ca8ef505fa35ebcee732a90e398e68",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "03aee4107a88e83b979c1052b5c1a0485fd1d3741a13ff97f2c389c55ba51fc8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:39:51.733577+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "青色光はメタン生成およびメチル栄養性古細菌の増殖を抑制する",
+    "abstract_ja": "可視光は生命の樹のあらゆる生物に影響を及ぼすが、メタン生成古細菌の増殖を抑制するメカニズムは依然として不明である。本研究では、モデルメタン生成古細菌Methanosarcina acetivoransを用いて、メチル栄養型メタン生成における可視光が増殖ならびにメタンおよび二酸化炭素の産生にどのように影響するかを調査した。可視光は増殖動態とガス産生速度を変化させ、青色光が最も強い抑制効果を示した。青色光への曝露は増殖を著しく遅らせ、ガス産生速度を低下させたが、最終的なバイオマスおよびガス収量はほとんど変化しなかった。近赤外光への事前曝露は青色光による抑制を部分的に軽減し、光順化とストレス応答経路の相互作用が示唆された。トランスクリプトーム解析により、可視光、特に青色光が、酸化的およびレドックスストレス応答、補因子F420依存性酵素、一炭素代謝、およびDNA修復に関連する遺伝子の発現に影響を与えることが示された。これらの知見は、非光合成古細菌のメタン生成およびエネルギー代謝の光依存的調節に関する新たな知見を提供するものである。"
   }
 ]
