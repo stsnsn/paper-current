@@ -406075,5 +406075,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "菜種粕を原料とした飼料は、乳牛のパフォーマンスや窒素分配を維持しつつ、ルーメン微生物叢を変化させることで、従来の大豆含有飼料に代わることができる。",
     "abstract_ja": "背景\n                     大豆生産に関連する環境的および倫理的な懸念から、乳牛の飼料から大豆粕（SBM）を除去することへの関心が高まっている。そこで、さまざまな粗タンパク質（CP）レベルを含む菜種粕（RSM）ベースの飼料と、SBMを含む従来飼料を給与した乳牛を対象に、牛のパフォーマンス、窒素利用効率（NUE）、窒素（N）排泄量、およびルーメン微生物叢を検討した。また、高効率（HE）牛と低効率（LE）牛（残飼料摂取量（RFI）に基づき定義し、それぞれRFIが低い牛と高い牛とする）のルーメン微生物叢を比較した。\n                  \n                     結果\n                     140、155、または170 g CP/kg DM（それぞれR140、R155、R170：大豆を含まないRSMベース）および4つ目の従来飼料（C155：155 g CP/kg DM、RSMとSBMの両方を含む）を、乳牛に250日間にわたって給与した。RSM飼料群の中では、乾物摂取量（DMI）、乳量、タンパク質および脂肪収量はR170で最大であったが、NUEはR140で最大であった。同一のCPレベルにおいて、C155給与群はR155給与群よりも乳量およびDMIが高かった。飼料の消化性に影響はなかったが、総尿中N排泄量はR140で最も低かった（P = 0.008）。揮発性脂肪酸濃度に反映されるルーメン発酵にはほとんど影響が見られなかったが、飼料中のCPレベルに伴いルーメン内アンモニア-N濃度が上昇した。飼料中のCPレベルおよびタンパク質源はルーメン微生物叢に影響を与え、R140ではRuminococcusおよびPaenibacillusが、R155ではPhascolarctobacteriumおよびParaprovetellaが、R170ではPrevotellaおよびMethanosphaeraが、そしてC155ではBifidobacteriumおよびSadaliphilusが増加した。機能的には、R140飼料はアミノ酸（AA）生合成に関連する遺伝子を、R155はピルビン酸代謝に関連する遺伝子を、R170はペントースとグルクロン酸の相互変換を増加させ、一方でC155はATP結合カセット輸送系に関与する遺伝子をサポートした。高効率牛では、Prevotella、Ruminococcus、Aeromonas、およびOscillibacterの存在量が多く、ピルビン酸、炭水化物、およびAA代謝に関連する遺伝子も増加していた。一方、LE牛ではMethanosphaeraおよびメタン代謝に関連する遺伝子の存在量が多かった。\n                  \n                     結論\n                     SBMを含む飼料と比較して総飼料CP含有量は高くなるものの、RSMベースの飼料でも乳牛のパフォーマンスを維持することが可能である。ルーメン発酵パラメータにほとんど変化は見られなかったが、ルーメン微生物組成および機能は飼料組成の影響を受け、低CP飼料はエネルギー産生およびAA代謝・生合成に関連する遺伝子を促進した。また、HE牛とLE牛ではルーメン微生物叢に明確な差異が認められ、これが効率の差に寄与した可能性がある。\n                     \nビデオ抄録"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag678",
+    "title": "scLongTree: an accurate computational tool to infer the longitudinal tree for single-cell DNA sequencing data.",
+    "abstract": "Longitudinal single-cell DNA sequencing (scDNA-seq) refers to single-cell data sequenced at different time points providing more knowledge of the order of mutations than scDNA-seq taken at only one time point. The technique can facilitate the inference of subclonal trees that depict the evolution of cancer cells and facilitate understanding of how cancer grows, with implications for prognosis and treatment. There is currently a scarcity of tools that can infer subclonal trees based on longitudinal scDNA-seq, and existing tools are limited in accuracy and scale. We therefore introduce scLongTree, a computational tool that can accurately infer a subclonal tree based on longitudinal scDNA-seq. ScLongTree is scalable to hundreds of mutations, and outperforms state-of-the-art tools such as LACE, SCITE, SiCloneFit, RobustClone, and SiFit on a comprehensive simulated dataset. Tests on a real dataset, SA501, showed that scLongTree is more robust to different numbers of mutations being used. Tests on a large AML dataset AML107, which has 4617 cells, and an MPN-to-AML dataset, which has 5070 cells, show that scLongTree is scalable to thousands of cells.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag678",
+    "date": "2026-11-01",
+    "authors": "Khan R, Bhattarai P, Zhang L, Maizie Zhou X, Mallory X.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43133801",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13833719",
+    "pmid": "43133801",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "sequencing",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5621,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag678"
+    ],
+    "translation": {
+      "title": {
+        "hash": "28fc343031370f4a04de3219d22ae27c46fbd84d70a673738969595ea63a7e23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "54446ccace63a00857d3bfd08ae23537d39a698532d1171d585ab8ce50eec782",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scLongTree: シングルセルDNAシーケンシングデータの縦断的系統樹を推定するための高精度な計算ツール。",
+    "abstract_ja": "縦断的単一細胞DNAシーケンシング（scDNA-seq）とは、異なる時点においてシーケンシングされた単一細胞データのことであり、単一時点のみで実施されたscDNA-seqよりも、変異の順序に関するより多くの知見を提供する。この手法は、がん細胞の進化を記述するサブクローナルツリーの推論を容易にし、がんの増殖メカニズムの理解を促進することで、予後や治療に示唆を与える。現在、縦断的scDNA-seqに基づいてサブクローナルツリーを推論できるツールは不足しており、既存のツールは精度とスケールの面で限界がある。そこで我々は、縦断的scDNA-seqに基づいてサブクローナルツリーを正確に推論できる計算ツール「scLongTree」を提案する。scLongTreeは数百個の変異までスケール可能であり、包括的なシミュレーションデータセットにおいて、LACE、SCITE、SiCloneFit、RobustClone、SiFitといった最先端のツールを上回る性能を示す。実データセットであるSA501を用いた検証では、scLongTreeは使用する変異数の変動に対してより頑健であることが示された。4,617個の細胞を含む大規模なAMLデータセットAML107、および5,070個の細胞を含むMPN-to-AMLデータセットを用いた検証では、scLongTreeが数千個の細胞までスケール可能であることが示された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022182",
+    "title": "Comparative genomics of Hoylesella timonensis provide insights into genomic plasticity, functional divergence, and adaptation to human niches",
+    "abstract": "Hoylesella timonensis has gained increasing attention owing to its associations with several human health-related conditions, including bacterial vaginosis, HIV-1 susceptibility, endometrial cancer and other diseases. The higher abundance of H. timonensis was believed to be associated with the replacement of health-associated Lactobacillus species during BV, and be responsible for the mucin-degrading sialidase activity in vaginal microbiome. However, these associations were primarily inferred from abundance differences based on 16S rRNA gene sequencing, leaving its genomic landscape largely unexplored. Here, a large-scale comparative genomic analysis of H. timonensis was performed using four high-quality metagenome-assembled genomes (MAGs) reconstructed in this study and 211 publicly available genomes. These MAGs were constructed from urine metagenome samples collected from four patients with bladder cancer, including two men and two women. Phylogenomic analysis revealed a relatively continuous genomic distribution without clearly separated major clades, whereas genomes from different human niches exhibited distinct distribution patterns. Vaginal- and gut-associated genomes were predominantly enriched toward opposite ends of the unrooted phylogenomic tree, respectively. Functional analyses revealed that the profiles of COG categories and CAZyme classes were relatively conserved across niches, whereas ARGs and CRISPR-Cas systems exhibited greater niche-associated variation. No homologs of known virulence factors were detected, suggesting that H. timonensis does not appear to be a classical pathogen. Instead, interactions between H. timonensis and its host might be mediated primarily through metabolic activities and microbial community interactions rather than conventional virulence mechanisms. Overall, this study provided a comprehensive genomic framework for understanding the genomic plasticity, ecological differentiation, and functional potential of H. timonensis across diverse human-associated niches.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022182",
+    "date": "2026-12-15",
+    "authors": "Kuo Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022182",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6797,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022182"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cd1950af13df0c2884a7530be0e7281755d6e1c185def3c93283489b0c6b6144",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0fee8e68e8436f1ede7e0f5e02eba63c8d56f25314cb7e979c21ea9a9db1255d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Hoylesella timonensisの比較ゲノミクスは、ゲノム可塑性、機能的分化、およびヒトニッチへの適応に関する知見をもたらす。",
+    "abstract_ja": "Hoylesella timonensisは、細菌性腟症、HIV-1感受性、子宮内膜癌、およびその他の疾患を含む、ヒトの健康関連疾患の数々との関連性から、ますます注目を集めている。H. timonensisの存在量の多さは、腟細菌性腟症（BV）における健康関連のラクトバチルス属菌の置換に関連しており、腟内マイクロバイオームにおけるムチン分解性シアリダーゼ活性の要因であると考えられてきた。しかし、これらの関連性は主に16S rRNA遺伝子シーケンシングに基づく存在量の差から推定されており、そのゲノムランドスケープの大部分は未解明のままであった。本研究では、本研究で再構築した4つの高品質なメタゲノムアセンブルゲノム（MAGs）と、公開されている211のゲノムを用いて、H. timonensisの大規模な比較ゲノム解析を行った。これらのMAGsは、男性2名、女性2名を含む膀胱癌患者4名から採取した尿メタゲノムサンプルから構築された。系統ゲノム解析の結果、明確に分かれた主要なクレードのない、比較的連続的なゲノム分布が認められた一方で、異なるヒトニッチ由来のゲノムでは明確な分布パターンが示された。腟関連および腸関連のゲノムは、それぞれルート化されていない系統ゲノム樹の反対端に向かって主に濃縮されていた。機能解析の結果、COGカテゴリーおよびCAZymeクラスのプロファイルはニッチ間で比較的保存されていたが、ARGsおよびCRISPR-Casシステムはニッチに関連したより大きな変異を示した。既知の病原因子のホモログは検出されず、H. timonensisは古典的な病原体ではないと考えられる。むしろ、H. timonensisとその宿主との相互作用は、従来の病原性メカニズムではなく、主に代謝活性や微生物群集間の相互作用を介して媒介されている可能性がある。総じて、本研究は、多様なヒト関連ニッチにおけるH. timonensisのゲノム可塑性、生態学的分化、および機能的ポテンシャルを理解するための包括的なゲノムフレームワークを提供した。"
+  },
+  {
+    "id": "10.1186/s40168-026-02591-7",
+    "title": "Polar marine microbial communities as reservoirs of polyester degrading enzymes",
+    "abstract": "Background\n                     Polyethylene terephthalate (PET) is one of the most widely used plastics and a major contributor to marine pollution. While the diversity of PET hydrolases (PETases), which degrade PET into mono(2-hydroxyethyl) terephthalate (MHET), terephthalate (TPA), and ethylene glycol, has been documented in temperate and tropical waters, their potential presence in polar oceans remains unascertained.\n                  \n                     Results\n                     Here, we systematically screened polar and non-polar marine metagenomes using hidden Markov models (HMM) generated using experimentally validated PETases. We identified >680 putative PETase-like sequences, with Antarctic and Arctic candidates enriched in high-fidelity motifs associated with PETase-like activity. Phylogenetic and structural analyses defined a high-confidence PETase-like clade comprising both Type I and Type II enzymes, differing in thermostability-related features and PET-binding motifs. Experimental assays confirmed polyesterase activity in 5/9 candidates from this clade, including polar-derived variants active at 14–25 °C. Downstream enzymes for PET consumption were also widespread, detecting 209 putative MHET hydrolases and 442 TPA-catabolyzing enzymes. Further, we reconstructed 112 metagenome-assembled genomes (MAGs) carrying at least one enzyme of the PET degradation pathway, 89 of them carrying a PETase-like gene. Notably, 15 MAGs encoded multiple PETase-like enzymes, nine of them from polar datasets, and one polar MAG harbored a complete PETase-MHETase-TPA pathway, suggesting the genomic potential for a fully integrated degradation potential in cold-adapted taxa.\n                  \n                     Conclusions\n                     Together, these results demonstrate that polar oceans act as previously overlooked reservoirs of taxonomically and functionally diverse plastic-degrading enzymes. The enrichment of PETase-like enzymes and downstream pathways in polar microbial communities expands the global biogeography of plastic biodegradation and highlights cold-active enzymes as promising candidates for developing low-temperature plastic bioremediation strategies.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02591-7",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02591-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6813,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1186/s40168-026-02591-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3c8cd1a1697546b7e50132d5053ec2a63f6f7a85d9b116f021025601c7c1aa79",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "370c13240f0c029c8a773bdbc6e2d9ca53b4fdc5a62143a9819852a7022785af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポリエステル分解酵素のリザーバーとしての極地海洋微生物群集",
+    "abstract_ja": "背景\n                     ポリエチレンテレフタレート（PET）は、最も広く利用されているプラスチックの一つであり、海洋汚染の主要な要因となっている。PETをモノ(2-ヒドロキシエチル)テレフタレート（MHET）、テレフタレート（TPA）、およびエチレングリコールへと分解するPETヒドロラーゼ（PETase）の多様性は、温帯および熱帯海域において報告されているが、極地海洋における存在の可能性については依然として不明である。\n                  \n                     結果\n                     本研究では、実験的に検証済みのPETaseを用いて生成した隠れマルコフモデル（HMM）を用い、極地および非極地の海洋メタゲノムを系統的にスクリーニングした。その結果、680を超えるPETase様候補配列を同定し、南極および北極の候補配列にはPETase様活性に関連する高忠実度モチーフが豊富に含まれていることが明らかとなった。系統解析および構造解析により、タイプIおよびタイプII酵素の両方を含む高信頼度のPETase様クレードが定義され、これらは熱安定性関連の特徴とPET結合モチーフにおいて相違が認められた。実験的アッセイにより、このクレードの候補のうち9つ中5つでポリエステラーゼ活性が確認され、その中に14～25 °Cで活性を示す極地由来の変異体が含まれていた。PET消費のための下流酵素も広く分布しており、209種類の推定MHETヒドロラーゼと442種類のTPA異化酵素が検出された。さらに、PET分解経路の酵素を少なくとも1つ持つメタゲノムアセンブルドゲノム（MAG）を112件再構築し、そのうち89件にPETase様遺伝子が含まれていた。特筆すべきは、15件のMAGが複数のPETase様酵素をコードしており、そのうち9件は極地のデータセット由来であったこと、また1件の極地MAGが完全なPETase-MHETase-TPA経路を保持していたことから、寒冷適応分類群において完全に統合された分解能を持つゲノムポテンシャルが存在することが示唆された。\n                  \n                     結論\n                     以上の結果を総合すると、極地海洋は、分類学的および機能的に多様なプラスチック分解酵素の、これまで見落とされていたリザーバーとして機能していることが示された。極地微生物群集におけるPETase様酵素および下流経路の豊富さは、プラスチック生分解の世界的な生物地理学的分布を拡大させるものであり、低温活性酵素を低温プラスチックバイオレメディエーション戦略開発の有望な候補として浮き彫りにしている。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/nargab/lqag158",
+    "title": "Splicing-factor activity predicts context-dependent intron retention across human tissues",
+    "abstract": "AbstractIntron retention (IR) is a pervasive form of alternative splicing whose dynamic, context-specific regulation can not be explained by intronic sequence features alone. Testing whether IR is under specific trans-regulatory control at scale has been limited by quantification: existing methods require aligned reads, restricting their application across large compendia. We present IRshape, an IR quantifier that models the positional coverage decomposition on per-base coverage and splice-junction counts alone, without the need for read-level access. Benchmarked against IRFinder-S on matched short- and long-read data from multiple cell lines, IRshape achieves equivalent accuracy and higher precision. Applying IRshape, we find that splicing-factor knockdown produces changes in IR that are overwhelmingly intron-specific rather than global, and that introns responding to a given factor are enriched for that factor’s own binding site. Across 100 donors in each of five GTEx tissues, we inferred the activity of 189 splicing factors and identified the introns under their control. We found that the interaction between factors and their target introns were highly tissue-specific and in many cases already known as crucial to that tissues cassette exon splicing program. IR is therefore under factor-specific trans control whose targets are determined by the factor and its cellular context together, and can now be measured throughout the summarized sequencing archive.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag158",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag158/9242069?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6792,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/nargab/lqag158"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93271e09ac8c79769253cd7c526ab4d01ecdaf55da2f69636112035a9b12e4aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc4781241a3ef79cbcd3e9608e15b4bb7d3af735499f451f413f769c5abf1aa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:20:10.678379+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スプライシング因子活性は、ヒト組織におけるコンテキスト依存的なイントロン保持を予測する",
+    "abstract_ja": "要旨イントロン保持（IR）は広範に見られる選択的スプライシングの一形態であり、その動的かつコンテキスト特異的な調節は、イントロン配列の特徴だけでは説明できない。IRが大規模なスケールで特定のトランス調節制御下にあるかを検証することは、定量化によって制限されてきた。既存の手法はアライメント済みリードを必要とするため、大規模なコンピデンダへの適用が制限されている。本研究では、リードレベルのアクセスを必要とせず、塩基あたりのカバレッジとスプライス接合数のみに基づいて位置的カバレッジ分解をモデル化するIR定量化ツール「IRshape」を提案する。複数の細胞株から得られたマッチング済みの短鎖および長鎖リードデータを用いてIRFinder-Sとベンチマークした結果、IRshapeは同等の精度とより高い精密度を達成した。IRshapeを適用したところ、スプライシング因子のノックダウンによって生じるIRの変化は、グローバルというよりは圧倒的にイントロン特異的であり、特定の因子に応答するイントロンは、その因子自身の結合部位が濃縮されることが明らかになった。5つのGTEx組織それぞれにおける100個のドナーを対象に、189個のスプライシング因子の活性を推定し、それらの制御下にあるイントロンを同定した。因子とその標的イントロンとの相互作用は極めて組織特異的であり、多くの場合、当該組織のカセットエキソンスプライシングプログラムにおいて不可欠であることが既に知られていた。したがって、IRは因子特異的なトランス制御下にあり、その標的は因子とその細胞内コンテキストの組み合わせによって決定され、要約されたシーケンシングアーカイブ全体を通じて測定することが可能となった。"
   }
 ]
