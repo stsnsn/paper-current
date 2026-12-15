@@ -406680,5 +406680,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノム安定性が腸内マイクロバイオームにおける在来性および非在来性大腸菌の運命を決定づける",
     "abstract_ja": "本研究において、著者らは10か月間にわたりマウスの糞便から回収した3,100株以上の大腸菌ゲノムを特性解析した。その結果、腸内在来株は非在来株よりも定着性に優れ、より安定したゲノムを維持することが示された。このことは、在来株の方がより優れた生体内治療薬を作製できることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1985638",
+    "title": "Sequential bioprocess optimization modulates red-colored metabolite production and bioactivity in Talaromyces amestolkiae TA10P5-3",
+    "abstract": "Microbial colorants are promising alternatives to synthetic colorants, but their application requires efficient production, chemical characterization, stability assessment, and safety evaluation. Building on a previous screening of Amazonian freshwater fungi, this study investigated cultivation conditions associated with the color-associated spectrophotometric response of Talaromyces amestolkiae TA10P5–3 and evaluated the preliminary functional properties of its pigmented fungal extract. Sequential experimental designs identified 100 g/L sucrose, 26.7 g/L yeast extract, an initial pH of 7.8, 31.8 °C, and 18 days of cultivation as the selected conditions. Experimental confirmation yielded a mean color-associated spectrophotometric response of 5.21 ± 0.01 AU500, representing a 71.4% increase relative to the highest response in the initial fractional factorial design. This increase reflects the measured optical response rather than directly quantified pigment production. The fermented broth retained red coloration after exposure to temperatures up to 121 °C, whereas pH and NaCl affected its optical properties. The ethyl acetate extract exhibited antimicrobial activity against the tested microorganisms, 90.22% DPPH• radical-scavenging activity, an EC₅₀ of 2.33 mg/mL, and a FRAP value of 101.80 μmol TE/g. Exploratory UV absorption analysis yielded a spectrophotometric SPF estimate of 33.9 and a critical wavelength of 377 nm. The extract was incorporated into cosmetic emulsions, although changes in color and odor occurred under selected stress conditions. These findings support further investigation of T. amestolkiae TA10P5–3 as a potential source of pigmented metabolites, while highlighting the need for chemical characterization, process validation, and toxicological assessment before practical applications can be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1985638",
+    "date": "2026-12-15",
+    "authors": "Patrícia Melchionna Albuquerque",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1985638",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial",
+        "microorganism",
+        "microorganisms",
+        "yeast"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6799,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1985638"
+    ],
+    "translation": {
+      "title": {
+        "hash": "929e7fbe620cf42617fbe1f2e31d448f834b87519c4f4e01df64937f8176747c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c50ea3ade076e0d38c2639f2c720dbdb6fc1f00a1dbb6f2944d23a7f79e6822",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "逐次的バイオプロセス最適化によるTalaromyces amestolkiae TA10P5-3における赤色代謝物産生および生物活性の調節",
+    "abstract_ja": "微生物由来の着色剤は合成着色剤に代わる有望な選択肢であるが、その応用には効率的な生産、化学的特性評価、安定性評価、および安全性評価が必要である。アマゾンの淡水菌類を対象とした先行スクリーニングに基づき、本研究ではTalaromyces amestolkiae TA10P5–3の色調関連分光光度応答に関連する培養条件を検討し、その色素含有菌類抽出物の予備的な機能的特性を評価した。逐次的な実験設計により、100 g/Lのスクロース、26.7 g/Lの酵母抽出液、初期pH 7.8、31.8 °C、および18日間の培養が選定条件として特定された。実験的な確認の結果、平均色調関連分光光度応答は5.21 ± 0.01 AU500となり、初期分数階設計における最高応答値と比較して71.4%の増加が認められた。この増加は、直接定量された色素産生ではなく、測定された光学応答を反映したものである。発酵液は最大121 °Cの温度に曝露した後も赤色を呈したが、pHおよびNaClはその光学特性に影響を及ぼした。酢酸エチル抽出物は、試験した微生物に対して抗菌活性を示し、DPPH•ラジカル消去活性は90.22%、EC₅₀は2.33 mg/mL、FRAP値は101.80 μmol TE/gであった。探索的な紫外吸収分析により、分光光度法によるSPF推定値は33.9、臨界波長は377 nmであった。本抽出物は化粧品用エマルションに配合されたが、選定したストレス条件下では色調および臭気に変化が生じた。これらの知見は、T. amestolkiae TA10P5–3が色素含有代謝物の潜在的な供給源となり得ることを支持する一方で、実用化に至る前に化学的特性評価、プロセスバリデーション、および毒性学的評価が必要であることを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03308-2",
+    "title": "Deciphering the gene-centric spatial dynamics across tissue and time with GeneSPOT.",
+    "abstract": "Spatial omics technologies provide unprecedented opportunities to investigate how molecular programs are organized within tissues. However, existing analytical frameworks primarily focus on identifying cellular states and characterizing differentially expressed molecular features across these states. The relational spatial organization of molecular features and its dynamics across biological contexts therefore remain largely unexplored. Here we present Gene SPatial Optimal Transport (GeneSPOT), a gene-centric computational framework for characterizing the spatial relationships among genes and quantifying their reorganization across biological conditions. Although gene-centric in design, GeneSPOT generalizes to other molecular features. Across diverse applications, GeneSPOT resolved tissue structures, integrated paired and unpaired spatial multi-omics data, unveiled the spatial convergence of gene programs during embryonic development and identified aging-associated spatial reorganization among genes whose expression did not change significantly with age. GeneSPOT thus complements conventional cell-centric analysis, providing a framework for deciphering how spatial relationships among molecular features are reorganized across biological conditions and over time.",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03308-2",
+    "date": "2026-11-09",
+    "authors": "Zou Q, Wang Z, Li S, Lin S, Han C, Cui Y, Li S, Wang L, Zhang D, Zhang W, Qian BZ, Gao R, Yuan Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43003955",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43003955",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5626,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03308-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c05fa866abdca5691db422c8be7a2a4f28223619cc94fb39907a67b551acbe5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c4b328cdf518025d520e2947d4d418281371a4c830b68c7cf8113b2dcbb46ba9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GeneSPOTを用いた組織および時間軸にわたる遺伝子中心の空間動態の解明",
+    "abstract_ja": "空間オミクス技術は、分子プログラムが組織内でどのように構成されているかを解明するための、かつてない機会を提供している。しかし、既存の解析フレームワークは主に、細胞状態の同定や、それらの状態間における発現変動する分子特徴の特性解析に焦点を当てている。そのため、生物学的コンテキストにおける分子特徴の関係的な空間的構成とその動態については、依然としてほとんど解明されていない。本研究では、遺伝子間の空間的関係を特性解析し、生物学的条件下での再編成を定量化するための遺伝子中心の計算フレームワークであるGene SPatial Optimal Transport（GeneSPOT）を提案する。GeneSPOTは遺伝子中心に設計されているが、他の分子特徴にも一般化可能である。多様な応用例において、GeneSPOTは組織構造を解析し、対および非対の空間マルチオミクスデータを統合し、胚発生過程における遺伝子プログラムの空間的収束を明らかにするとともに、加齢に伴い発現が有意に変化しなかった遺伝子間の加齢関連の空間的再編成を同定した。したがって、GeneSPOTは従来の細胞中心の解析を補完し、生物学的条件や時間経過に伴って分子特徴間の空間的関係がどのように再編成されるかを解明するためのフレームワークを提供する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1182",
+    "title": "EMERGE: an interactive online database of quantitative morphological dynamics during Caenorhabditis elegans embryonic development with resolved cell lineage",
+    "abstract": "AbstractDuring development, spatiotemporal dynamics of cell morphology and gene expression are intricately linked to cell fate specification and physiological function. However, systematically integrating quantitative cell morphology features with gene expression levels at single-cell resolution across an organismal body remains a significant challenge. Here, we present EMERGE (cEll Morphology and gene Expression for embRyoGEnesis; https://emergedb.com), a comprehensive interactive online database dedicated to Caenorhabditis elegans embryogenesis. On top of time-lapse cell morphologies from 37 embryos, EMERGE provides a quantitative, cell-resolved resource consisting of 12 three-dimensional (3D) cell morphology features, single-cell RNA sequencing data covering 20,222 genes, etc. The database offers spatial information spanning  550-cell-stage embryos, including cell morphology, volume, surface area, contact network, lineage, and fate, with gene expression levels superimposed on each cell. Through a user-friendly web interface, users can navigate and visualize 3D cell morphology with projected gene expression across development, searched either by cell name or through a guided lineage tree. They can also explore the cell-cell contacts of a target cell, which can be coupled with cellular expression of signaling molecules to deduce signaling events between neighboring cells. EMERGE is anticipated to serve as a superior paradigm facilitating systems-level investigations into underlying genetic and mechanical controls.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1182",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1182/9242071?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "database",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6791,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/nar/gkag1182"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49ac7072faab972e55fc8cc0cb3159928b47405e251c068e5af347e2f118f173",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dc27eb4e524e14ed9f784a7113c3b49c6c5c8cf6067794d3354064ea3b307923",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EMERGE：細胞系譜が解明されたCaenorhabditis elegans胚発生過程における定量的形態動態のインタラクティブなオンラインデータベース",
+    "abstract_ja": "要旨 発生過程において、細胞形態と遺伝子発現の時空間的ダイナミクスは、細胞運命の決定および生理学的機能と密接に関連している。しかし、個体体全体にわたって、単一細胞解像度で定量的な細胞形態特徴と遺伝子発現レベルを系統的に統合することは、依然として大きな課題である。本研究では、Caenorhabditis elegansの胚発生に特化した包括的なインタラクティブ・オンラインデータベースであるEMERGE（cEll Morphology and gene Expression for embRyoGEnesis; https://emergedb.com）を提案する。EMERGEは、37個の胚のタイムラプス細胞形態に加え、12種類の三次元（3D）細胞形態特徴、20,222個の遺伝子を網羅する単一細胞RNAシーケンシングデータなどからなる、定量的な細胞解像度のリソースを提供する。本データベースは、細胞形態、体積、表面積、接触ネットワーク、系統、および運命を含む550細胞ステージにわたる胚の空間情報を提供し、各細胞には遺伝子発現レベルが重ね合わせられている。ユーザーフレンドリーなウェブインターフェースを通じて、ユーザーは細胞名またはガイド付き系統樹による検索により、発生過程における投影された遺伝子発現を伴う3D細胞形態を探索・可視化することができる。また、標的細胞の細胞間接触を探索することも可能であり、これをシグナル伝達分子の細胞内発現と組み合わせることで、隣接細胞間のシグナル伝達事象を推論することができる。EMERGEは、根底にある遺伝的および機械的制御に関するシステムレベルの研究を促進する優れたパラダイムとなることが期待される。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1962520",
+    "title": "Whole genome sequencing and pangenomic analysis of Ralstonia solanacearum phylotype II strains from Ecuador associated with Moko disease",
+    "abstract": "Plantain (Musa AAB) cultivation is fundamental to food security and the economy of Ecuador, supporting thousands of small-scale farmers. However, this crop faces severe phytosanitary threats, with Moko disease caused by Ralstonia solanacearum phylotype II (RS-II) representing one of the most destructive bacterial diseases in the region. This soil-borne pathogen colonizes the xylem, inducing vascular collapse, wilting, and fruit rot, ultimately compromising the entire plant. First reported in Ecuador in 2014, Moko has rapidly spread across more than fifteen provinces, destroying thousands of hectares. Despite its relevance, genomic characterization of Ecuadorian RS-II strains remains limited. In this study, we performed whole-genome sequencing using Oxford Nanopore Technologies (MinION) to assemble complete genomes of four RS-II strains isolated from symptomatic plantain in El Oro and Los Ríos. The assemblies revealed a chromosome of ~3.5 Mb and a megaplasmid of ~1.5 Mb, confirming the identity of the circulating phylotype II. Pangenomic analysis, including South American datasets, defined the core genome and its functional repertoire, revealing an open pangenome with a well-conserved core. Phylogenomic reconstruction showed that Ecuadorian strains form a monophyletic clade with high genomic similarity. Genomic characterization identified the Type III Secretion System (T3SS) and its effectors as key virulence determinants, with a wholeness score approaching 1.0 across all isolates. Additionally, the presence of NorR and denitrification genes suggests a complete nitric oxide (NO)-sensing system that may regulate T3SS activation during infection. These findings establish a foundational genomic baseline for understanding RS-II pathogenicity and diversity in Ecuador, providing a valuable resource for future epidemiological surveillance and the design of sustainable management strategies against Moko disease in plantain agroecosystems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1962520",
+    "date": "2026-12-15",
+    "authors": "Freddy Magdama",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1962520",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "pangenomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6800,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1962520"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4e3a84cee8ccf1a53421a133d9c64e49de2a6fe3783b378f7a73114fc73d32ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8f1c53a548b6b4cd0f517ba2f2f92f0cfab2ac90b598ab457e31f832970d4ace",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:26:34.180380+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "モコ病に関連するエクアドル産Ralstonia solanacearumフィロタイプII株の全ゲノム解析およびパンゲノミック解析",
+    "abstract_ja": "オオバコ（Musa AAB）の栽培は、エクアドルの食料安全保障と経済の基盤であり、数千人の小規模農家を支えている。しかし、この作物は深刻な植物衛生上の脅威にさらされており、Ralstonia solanacearum phylotype II（RS-II）によるモコ病は、同地域において最も破壊的な細菌性病害の一つとなっている。この土壌伝染性病原体は木部に定着し、維管束の崩壊、萎凋、および果実の腐敗を誘発し、最終的に植物全体に被害を及ぼす。2014年にエクアドルで初めて報告されたモコ病は、15以上の州に急速に拡大し、数千ヘクタールの農地を壊滅させた。その重要性にもかかわらず、エクアドルのRS-II株のゲノム特性解析は依然として限られている。本研究では、Oxford Nanopore Technologies（MinION）を用いて全ゲノムシーケンシングを行い、エル・オロおよびロス・リオスの発病したオオバコから分離した4株のRS-II株の完全なゲノムをアセンブルした。アセンブルの結果、約3.5 Mbの染色体と約1.5 Mbのメガプラスミドが明らかになり、循環しているphylotype IIの同一性が確認された。南米のデータセットを含むパンゲノム解析により、コアゲノムとその機能レパートリーが定義され、保存性の高いコアを持つオープンなパンゲノムであることが明らかになった。系統ゲノム再構築により、エクアドル株はゲノム類似性の高い単系統群を形成することが示された。ゲノム特性解析では、Type III分泌システム（T3SS）とそのエフェクターが主要な病原性決定因子として同定され、すべての分離株において完全性スコアが1.0に近かった。さらに、NorRおよび脱窒遺伝子の存在は、感染時にT3SSの活性化を調節する可能性のある完全な一酸化窒素（NO）感知系の存在を示唆している。これらの知見は、エクアドルにおけるRS-IIの病原性と多様性を理解するための基礎的なゲノム基盤を確立するものであり、今後の疫学サーベイランスや、オオバコの農業生態系におけるモコ病に対する持続可能な管理戦略の策定に向けた貴重なリソースとなる。"
   }
 ]
