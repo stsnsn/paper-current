@@ -599500,5 +599500,783 @@
     "related_dois": [
       "10.64898/2026.12.12.773528"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag506",
+    "title": "GIFE-HGT: a genome-wide identifier for eukaryote horizontal gene transfer.",
+    "abstract": "Horizontal gene transfer (HGT) is increasingly recognized as a pivotal driver of eukaryotic genome evolution, yet its genome-wide detection remains challenging due to the vast size and complexity of eukaryotic genomes. Current methods for identifying HGT regions (HGTs) in eukaryotes are limited in protein-coding regions only. Here, we present GIFE-HGT, a systematic method for the genome-wide identification of HGTs in eukaryotes. Unlike existing approaches, our method detects not only HGTs in protein-coding regions but also HGTs in non-coding regions, enabling a more comprehensive analysis of HGT events. We categorized reference species into three taxonomy-aware groups: self-group (SG), closely related group (CRG), and distantly related group (DRG), which allows GIFE-HGT to identify HGTs occurred to the common ancestor of all species in SG. By systematic configuring the three groups, GIFE-HGT can identify both ancient and recent HGTs. Additionally, GIFE-HGT incorporates an optional sequence composition-based screening module to accelerate HGT detection without sacrificing precision, significantly reducing computational overhead. Rigorous validation using both simulated and real datasets demonstrates that GIFE-HGT achieves high accuracy while maintaining computational efficiency, making it a robust tool for large-scale HGT analysis in eukaryotes. GIFE-HGT is freely available at https://github.com/SJTU-CGM/GIFE-HGT.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag506",
+    "date": "2026-11-01",
+    "authors": "Li K, Yan F, Duan Z, Wei C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43179286",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13863230",
+    "pmid": "43179286",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5617,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag506"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag660",
+    "title": "Beyond benchmark accuracy: machine-learning turnover-number predictors require system-level validation.",
+    "abstract": "Enzyme turnover numbers (kcat) are essential for kinetic models and enzyme-constrained genome-scale metabolic model (ecGEMs), but measured values are sparse and therefore increasingly estimated using machine learning (ML). Although ML predictors are commonly evaluated by global regression metrics, their practical utility depends on how errors propagate through downstream models. We benchmarked six current kcat predictors on a curated BRENDA-derived dataset and five on EnzyExtract, and quantified sequence-level similarity between each benchmark and the available training sets. We then used the predicted kcat values to parameterize ecGEMs of Saccharomyces cerevisiae and evaluated growth predictions across 19 conditions. We find that benchmark accuracy is moderate on the BRENDA-derived dataset and drops sharply to at most $R^{2} \\le{0.20}$ on EnzyExtract. Exact training-sequence matches likewise declined strongly, although sequence overlap alone did not explain the different magnitudes of performance loss. Benchmark ranking also failed to predict downstream performance: none of the tool-specific ecGEMs consistently reproduced the observed variation in growth. In glucose minimal medium, the weakest benchmark performer produced the most accurate growth prediction, whereas higher-ranked predictors showed larger deviations. We traced this mismatch to localized errors at high-leverage constraints, where underpredicted mitochondrial ADP/ATP carrier turnover restricted adenine nucleotide exchange and imposed an apparent limitation on cytosolic ATP supply. Relaxing the carrier constraint shifted predicted growth toward the experimental reference. Thus, ML-derived kcat values can alter both quantitative predictions and the phenotype inferred by a mechanistic model supporting application-driven validation in the downstream systems they are intended to inform.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag660",
+    "date": "2026-11-01",
+    "authors": "Rimón Martínez MJ, Lottermoser J, Bouillon ATC, Vranken W, Zehetner L, Zanghellini J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145686",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841585",
+    "pmid": "43145686",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5620,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag660"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag678",
+    "title": "scLongTree: an accurate computational tool to infer the longitudinal tree for single-cell DNA sequencing data.",
+    "abstract": "Longitudinal single-cell DNA sequencing (scDNA-seq) refers to single-cell data sequenced at different time points providing more knowledge of the order of mutations than scDNA-seq taken at only one time point. The technique can facilitate the inference of subclonal trees that depict the evolution of cancer cells and facilitate understanding of how cancer grows, with implications for prognosis and treatment. There is currently a scarcity of tools that can infer subclonal trees based on longitudinal scDNA-seq, and existing tools are limited in accuracy and scale. We therefore introduce scLongTree, a computational tool that can accurately infer a subclonal tree based on longitudinal scDNA-seq. ScLongTree is scalable to hundreds of mutations, and outperforms state-of-the-art tools such as LACE, SCITE, SiCloneFit, RobustClone, and SiFit on a comprehensive simulated dataset. Tests on a real dataset, SA501, showed that scLongTree is more robust to different numbers of mutations being used. Tests on a large AML dataset AML107, which has 4617 cells, and an MPN-to-AML dataset, which has 5070 cells, show that scLongTree is scalable to thousands of cells.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag678",
+    "date": "2026-11-01",
+    "authors": "Khan R, Bhattarai P, Zhang L, Maizie Zhou X, Mallory X.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43133801",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13833719",
+    "pmid": "43133801",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "sequencing",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5621,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag678"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03335-z",
+    "title": "Looking back on the adolescence of GFP research.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03335-z",
+    "date": "2026-11-09",
+    "authors": "Miyawaki A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43003954",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43003954",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5625,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03335-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03308-2",
+    "title": "Deciphering the gene-centric spatial dynamics across tissue and time with GeneSPOT.",
+    "abstract": "Spatial omics technologies provide unprecedented opportunities to investigate how molecular programs are organized within tissues. However, existing analytical frameworks primarily focus on identifying cellular states and characterizing differentially expressed molecular features across these states. The relational spatial organization of molecular features and its dynamics across biological contexts therefore remain largely unexplored. Here we present Gene SPatial Optimal Transport (GeneSPOT), a gene-centric computational framework for characterizing the spatial relationships among genes and quantifying their reorganization across biological conditions. Although gene-centric in design, GeneSPOT generalizes to other molecular features. Across diverse applications, GeneSPOT resolved tissue structures, integrated paired and unpaired spatial multi-omics data, unveiled the spatial convergence of gene programs during embryonic development and identified aging-associated spatial reorganization among genes whose expression did not change significantly with age. GeneSPOT thus complements conventional cell-centric analysis, providing a framework for deciphering how spatial relationships among molecular features are reorganized across biological conditions and over time.",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03308-2",
+    "date": "2026-11-09",
+    "authors": "Zou Q, Wang Z, Li S, Lin S, Han C, Cui Y, Li S, Wang L, Zhang D, Zhang W, Qian BZ, Gao R, Yuan Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43003955",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43003955",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5626,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03308-2"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03288-3",
+    "title": "Unlocking spatial diversity of circular RNAs with abcFISH.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03288-3",
+    "date": "2026-11-05",
+    "authors": "Chan SN, Pek JW.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42988872",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42988872",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5627,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03288-3"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03280-x",
+    "title": "Reconstructing a predatory bird's aerial pursuit behavior in the wild.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03280-x",
+    "date": "2026-11-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42977836",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42977836",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5629,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03280-x"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03297-2",
+    "title": "More is more: why cell number matters in microscopy.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03297-2",
+    "date": "2026-11-04",
+    "authors": "Pfannenstill V, Ko JKL, Fritzsche M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42982890",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42982890",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5630,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03297-2"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1038/s41592-026-03338-w",
+    "title": "Making AI approachable, one byte at a time.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03338-w",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42988902",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42988902",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5631,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03338-w"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03275-8",
+    "title": "Continuous mass measurement of single proteins.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03275-8",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42963410",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42963410",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5632,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03275-8"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03266-9",
+    "title": "Integrating sex as a biological variable into one's science.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03266-9",
+    "date": "2026-11-01",
+    "authors": "Marx V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42875596",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42875596",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5633,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03266-9"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03242-3",
+    "title": "Flexible discovery of disease-associated tissue structures.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03242-3",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42839110",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42839110",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5634,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03242-3"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03271-y",
+    "title": "Foundation models unlock robust phenotypic representations from Cell Painting images.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03271-y",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42963412",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42963412",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5635,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03271-y"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03273-w",
+    "title": "Tracing causal cascades underlying biological state changes.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03273-w",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42918852",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42918852",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5636,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41592-026-03273-w"
+    ]
   }
 ]
