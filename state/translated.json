@@ -408119,5 +408119,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "青色光はメタン生成およびメチル栄養性古細菌の増殖を抑制する",
     "abstract_ja": "可視光は生命の樹のあらゆる生物に影響を及ぼすが、メタン生成古細菌の増殖を抑制するメカニズムは依然として不明である。本研究では、モデルメタン生成古細菌Methanosarcina acetivoransを用いて、メチル栄養型メタン生成における可視光が増殖ならびにメタンおよび二酸化炭素の産生にどのように影響するかを調査した。可視光は増殖動態とガス産生速度を変化させ、青色光が最も強い抑制効果を示した。青色光への曝露は増殖を著しく遅らせ、ガス産生速度を低下させたが、最終的なバイオマスおよびガス収量はほとんど変化しなかった。近赤外光への事前曝露は青色光による抑制を部分的に軽減し、光順化とストレス応答経路の相互作用が示唆された。トランスクリプトーム解析により、可視光、特に青色光が、酸化的およびレドックスストレス応答、補因子F420依存性酵素、一炭素代謝、およびDNA修復に関連する遺伝子の発現に影響を与えることが示された。これらの知見は、非光合成古細菌のメタン生成およびエネルギー代謝の光依存的調節に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773775",
+    "title": "Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts",
+    "abstract": "Read-based resistome profiling quantifies antimicrobial resistance genes (ARGs) without identifying the organisms that carry them. We assembled metagenome-assembled genomes using 436 longitudinal stool samples from 84 adults undergoing autologous or allogeneic hematopoietic cell transplantation (HCT) at two centers, built a genome database for each patient, and profiled every sample against that patients own database, assigning each ARG to a microbial host genome. Taxonomic -diversity fell after transplant and recovered after day 60, while ARG -diversity declined only transiently; taxonomic and resistome composition shifted away from baseline, no longer differing significantly by day 90 and day 60 respectively. Patients accumulating more new gene-order pairings (\"high-acquirers\") were disproportionately allogeneic recipients with longer antibiotic exposure and carried fewer taxa but a more diverse resistome relative to \"low-acquirers\". Determinants enriched after intravenous vancomycin or anaerobically active {beta}-lactam exposure were predominantly intrinsic enterococcal genes whose coverage tracked host genome coverage and expansion, together with liaR and liaS substitutions in Enterococcus faecium associated with daptomycin non-susceptibility. All nine liaR/liaS substitution carriers were treated at one center and eight shared a single E. faecium lineage at [≥] 99.71% average nucleotide identity. The exception to host-linked expansion was msr(D), spread across 11 Streptococcus species and co-detected with mef(A) in the same host at near-equimolar coverage, consistent with a mobile MEGA-type element. Among determinants recoverable by genome-resolved binning, post-transplant resistome changes principally reflected expansion of resistant lineages rather than movement of genes between hosts.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773775",
+    "date": "2026-12-14",
+    "authors": "Lim, P., Zhao, L., Sorgen, A. A., Ajulo, S., Hill, L., Bush, A., Chao, N. J., Fodor, A., Aung, A. D., Andermann, T. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773775v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "binning",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6824,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.13.773775"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7b59bc4020bb9265cb9d25d6607686734bdb5d3b522513dc703e7ba68eee87e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "11bfebcbc4ecf18bfe3e6c0647d91d4640189ac8b131bbc42966ad118201f877",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム解像度のメタゲノミクスにより、造血細胞移植後の腸管レジストームの拡大が、限られた細菌宿主に起因することが明らかになった。",
+    "abstract_ja": "リードベースのレジストームプロファイリングは、薬剤耐性遺伝子（ARG）を定量化するものであり、当該遺伝子を保有する微生物を同定するものではない。我々は、2つの施設で自家または同種造血細胞移植（HCT）を受けた成人84例から得られた436件の経時的便検体を用いてメタゲノムアセンブルゲノムを構築し、各患者のゲノムデータベースを構築した上で、全検体を当該患者自身のデータベースに照らしてプロファイリングし、各ARGを微生物宿主ゲノムに割り当てた。分類学的多様性は移植後に低下し、60日目以降に回復したが、ARG多様性の低下は一過性に留まった。分類学的およびレジストームの組成はベースラインから乖離したが、90日目および60日目時点では、それぞれ有意な差は認められなくなった。新たな遺伝子順序ペアをより多く蓄積した患者（「高獲得者」）は、抗生物質曝露期間が長く、同種移植レシピエントである割合が不釣り合いに高く、保有する分類群数は少ないものの、「低獲得者」に比べてより多様なレジストームを有していた。静脈内バンコマイシン投与または嫌気的活性を持つ{β}-ラクタム系薬剤への曝露後に濃縮された決定因子は、主に内在性エンテロコッカス属遺伝子であり、そのカバー率は宿主ゲノムのカバー率および拡大状況を追跡していた。また、ダプトマイシン不感受性に関連するEnterococcus faeciumのliaRおよびliaS置換も認められた。9例すべてのliaR/liaS置換キャリアは1つの施設で治療を受けており、そのうち8例は平均ヌクレオチド同一性[≥] 99.71%で単一のE. faecium系統を共有していた。宿主関連の拡大の例外はmsr(D)であり、これは11種のStreptococcus属菌に広がっており、同一宿主内でmef(A)と共検出され、ほぼ等モル濃度のカバー率を示した。これは可動性のMEGA型エレメントと整合する。ゲノム解像度のビンニングで回収可能な決定因子において、移植後のレジストームの変化は、主に宿主間の遺伝子移動ではなく、耐性系統の拡大を反映していた。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773470",
+    "title": "Prophage 3-encoded small DagJ protein protects Pseudomonas putida against Illiduovirus jumbo phages",
+    "abstract": "Bacteria live under constant threat of infection by their viral pathogens - bacteriophages. This has led to the evolution of various phage defense systems that protect bacteria. Even though the identification and characterization of phage defense systems has accelerated rapidly in recent years, their diversity remains far from fully explored. Prophages and other mobile genetic elements are hotspots for anti-phage systems, contributing to the survival of the host bacterium during phage predation. One such example is prophage 3 of Pseudomonas putida PaW85 that protects the host against Illiduovirus jumbo phages via an unknown mechanism. Here, we identified a prophage 3-encoded small gene, PP_5516, as the sole immunity factor against jumbo phages, and thus we named it DagJ (defense against jumbo phages). Data indicate that DagJ blocks the phage infection cycle at the early stages by inhibiting transcription of the jumbo phage genes. Transcriptome analysis also shows that Illiduovirus jumbo phage infection induces largely similar gene expression reprogramming in both wild-type and dagJ deletion strains, indicating a similar initial host takeover by the phage. We also observe that jumbo phage infection induces cell elongation in both strains, suggesting a block in cell division. However, while the infected dagJ-deficient strain subsequently lyses, the wild-type Pseudomonas putida overcomes infection and resumes division and growth. This indicates that DagJ provides direct protection to the bacterium against Illiduovirus jumbo phages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773470",
+    "date": "2026-12-14",
+    "authors": "Rosendahl, S., Ainelo, A., Brauer, A., Lipu, A., Tamman, H., Horak, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773470v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacteriophage",
+        "bacteriophages",
+        "bacterium",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6825,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773470"
+    ],
+    "translation": {
+      "title": {
+        "hash": "03843cb1b57cc8e2517e4b34198e0c4840195bf8abad854ae1d5f25aaec4d93a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "31ce4c349b0ff84ad608718347a01581d730b0c987355bc6f544f8bd63f4fea0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プロファージ3がコードする小型DagJタンパク質は、Pseudomonas putidaをIlliduovirus jumboファージから保護する。",
+    "abstract_ja": "細菌は、ウイルス性病原体であるバクテリオファージによる感染の絶え間ない脅威にさらされている。これにより、細菌を保護するさまざまなファージ防御システムが進化してきた。近年、ファージ防御システムの同定と特性解析は急速に進展しているが、その多様性は依然として十分に解明されていない。プロファージやその他の可動性遺伝要素は抗ファージシステムのホットスポットであり、ファージによる捕食下における宿主細菌の生存に寄与している。その一例が、未知のメカニズムを介してIlliduovirus jumboファージから宿主を保護するPseudomonas putida PaW85のプロファージ3である。本研究において、我々はプロファージ3によってコードされる小遺伝子PP_5516をjumboファージに対する唯一の免疫因子として同定し、これをDagJ（defense against jumbo phages）と命名した。データによれば、DagJはjumboファージ遺伝子の転写を抑制することで、初期段階においてファージ感染サイクルを遮断する。トランスクリプトーム解析からも、Illiduovirus jumboファージ感染が野生型およびdagJ欠損株の双方において概ね同様の遺伝子発現リプログラミングを誘導することが示されており、これはファージによる初期の宿主乗っ取りが類似していることを示している。また、jumboファージ感染が両株において細胞伸長を誘導することが観察され、細胞分裂の遮断が示唆された。しかし、感染したdagJ欠損株はその後溶菌するのに対し、野生型Pseudomonas putidaは感染を克服し、分裂と増殖を再開する。このことは、DagJがIlliduovirus jumboファージに対して細菌に直接的な保護機能を提供していることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.10.773006",
+    "title": "Elucidation of a Novel Bat Hamaparvovirus in North America",
+    "abstract": "Bats provide both the reservoir and vector of transmission for thousands of novel RNA and DNA viruses including many that have pandemic potential in humans. Parvoviruses in humans cause mild flu-like symptoms with respiratory disease often in children. Often they are overlooked as causes of 'common cold' but this group is an ongoing emerging human pathogen. During routine RNAseq of Eptesicus fuscus immune tissues (i.e., thymus, bone marrow, and blood), we recovered a novel Hamaparvovirus collected from Dawes County, Nebraska. We reconstructed a complete genome which we have named tentatively Eptesicus fuscus chaphamaparvovirus-1 (EfuChap-1), with a length of 3,689 bp, with G+C 37.6%, and the genome contains three protein coding genes which are a hypothetical protein, capsid (VP1), and nonstructural protein 1 (NS1). EfuChap-1 is Baltimore class II ssDNA (+) virus that has active transcription within the thymus, bone marrow, and blood. Further isolation and infection studies are needed to provide tropism, host range, and clinical symptoms in bats and other mammals. The prevalence and emergence of Hamaparvovirinae in bats, including evidence of active transcription within their tissues, warrants further study of this viral group.",
+    "journal": "",
+    "doi": "10.64898/2026.12.10.773006",
+    "date": "2026-12-14",
+    "authors": "Buchan, A., Bradley, R. D., Thompson, C. W., Cove, M. V., Speer, K., White, R. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773006v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6826,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.10.773006"
+    ],
+    "translation": {
+      "title": {
+        "hash": "769b5e8236f528f5d6917091b022bcf0b9ef2cd6ac7b23bad29305d3325de8e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "af4b979503da1992044dabaf09c112cb6b07c665a0e7fd55fec6758c6a9e1504",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "北米における新規コウモリハマップロウイルスの解明",
+    "abstract_ja": "コウモリは、ヒトにおいてパンデミックを引き起こす可能性のある多くのウイルスを含む、数千種類もの新規RNAおよびDNAウイルスのリザーバーおよび媒介生物の両方として機能している。ヒトにおけるパルボウイルスは、多くの場合小児において、呼吸器疾患を伴う軽度のインフルエンザ様症状を引き起こす。これらはしばしば「風邪」の原因として見過ごされがちであるが、このグループは現在も出現しつつあるヒト病原体である。Eptesicus fuscusの免疫組織（すなわち胸腺、骨髄、および血液）のルーチンRNAseq解析において、ネブラスカ州ドーズ郡で採取された新規ハマパルボウイルスを回収した。我々はその全ゲノムを再構築し、暫定的にEptesicus fuscus chaphamaparvovirus-1 (EfuChap-1) と命名した。このゲノムの長さは3,689 bp、G+C比は37.6%であり、仮説上のタンパク質、カプシド (VP1)、および非構造タンパク質1 (NS1) の3つのタンパク質コード遺伝子を含んでいる。EfuChap-1はボルチモア分類II型ssDNA (+) ウイルスであり、胸腺、骨髄、および血液内で活発な転写が行われている。コウモリおよびその他の哺乳類における指向性、宿主範囲、および臨床症状を明らかにするためには、さらなる分離および感染研究が必要である。組織内での活発な転写の証拠を含む、コウモリにおけるハマパルボウイルス亜科の蔓延と出現は、本ウイルス群のさらなる研究を正当化するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.11.773263",
+    "title": "Capsid module exchange between deeply divergent dsRNA viruses revealed by structural modelling.",
+    "abstract": "Capsid architecture is among the most conserved features of the virosphere, yet the proteins that build viral particles diverge so rapidly in sequence that many virion components remain unidentified. Here we resolve virion organizations across the double-stranded RNA virus orders Reovirales and Ghabrivirales by combining AlphaFold3 structure prediction with structural similarity searching. In Reovirales, the marine algal virus Micromonas pusilla reovirus (MpRV) outer capsid protein VP5 adopts the fold of birnavirus VP2 rather than that of any sedoreovirus capsid protein, despite no detectable sequence similarity. Electron microscopy of MpRV supports a three-layered particle of approximately 97 nm that sheds ring-shaped capsomers resembling those of birnaviruses to yield a 75 nm core and, on further treatment, a 45 nm subcore. Structure-based phylogenies place the MpRV polymerase and subcore within Reovirales while its outer capsid groups with birnaviruses, an incongruence consistent with ancient transfer of a capsid module between distant lineages. Applying the same approach across all recognized genera of both orders, we assign functions to 26 previously uncharacterized proteins, including a near-complete structural map of the human pathogen Colorado tick fever virus. Capsid modules may therefore have moved between deeply divergent viral lineages, producing mosaic virion architectures that sequence comparison cannot detect.",
+    "journal": "",
+    "doi": "10.64898/2026.12.11.773263",
+    "date": "2026-12-14",
+    "authors": "Jaafar, F. M., de Castro, E., Moi, D., Tauriello, G., Thomas, P. D., Matthijnssens, J., Attoui, H., Le Mercier, p.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773263v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "phylogen"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6827,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.64898/2026.12.11.773263"
+    ],
+    "translation": {
+      "title": {
+        "hash": "019d74ac568fd54870c21e68946061c0fa8394693f48e4012dfa0b54edc199dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "072cd8658961ba9ff75d258bc013ece1b557adc7246787066ac4cfacc787cf8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:42:55.531307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造モデリングにより明らかになった、高度に分岐したdsRNAウイルス間におけるカプシドモジュールの交換。",
+    "abstract_ja": "カプシド構造はウイルス圏において最も保存性の高い特徴の一つであるが、ウイルス粒子を構成するタンパク質の配列は急速に分岐しており、多くのビリオン構成成分が未同定のままである。本研究では、AlphaFold3による構造予測と構造類似性検索を組み合わせることで、二本鎖RNAウイルス目であるReoviralesおよびGhabriviralesにわたるビリオンの構成を解明した。Reoviralesにおいて、海洋藻類ウイルスMicromonas pusilla reovirus (MpRV) の外殻カプシドタンパク質VP5は、検出可能な配列類似性がないにもかかわらず、いかなるセドレオウイルスのカプシドタンパク質とも異なる、ビルナウイルスVP2のフォールドを採用している。MpRVの電子顕微鏡観察により、約97 nmの3層構造粒子が形成され、ビルナウイルスに似た環状のカプソマーを放出して75 nmのコアを、さらに処理を施すことで45 nmのサブコアを形成することが裏付けられた。構造に基づく系統解析により、MpRVのポリメラーゼとサブコアはReoviralesに分類され、一方で外殻はビルナウイルスとグループ化された。この不一致は、遠縁の系統間でカプシドモジュールが古くから転移したことに整合する。両目の既知の全属に対して同様の手法を適用した結果、ヒト病原体であるコロラドダニ熱ウイルスのほぼ完全な構造マップを含む、従来未特性化であった26種類のタンパク質に機能を割り当てた。したがって、カプシドモジュールは著しく分岐したウイルス系統間で移動し、配列比較では検出できないモザイク状のビリオン構造を形成している可能性がある。"
   }
 ]
