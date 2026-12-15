@@ -405796,5 +405796,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "NRF2の活性化はITBG1およびITBG4を選択的に発現上昇させ、ヘリコバクター・ピロリの付着を促進する。",
     "abstract_ja": "はじめに胃癌は、その高い罹患率および死亡率により、依然として重大な公衆衛生上の負担となっている悪性腫瘍である。ヘリコバクター・ピロリ（H. pylori）は胃癌形成の主要なリスク因子であり、胃上皮細胞への高親和性接着を通じて発癌性の進行を促進する。抗酸化転写因子である核因子エリスロイド2関連因子2（NRF2）は、H. pylori感染の初期段階で活性化される。しかし、NRF2が、H. pyloriの病原形成における極めて重要な初期段階である細菌接着を制御するために、宿主細胞表面分子を調節しているか否かは依然として不明である。方法本研究では、共焦点顕微鏡法、生細胞イメージング、免疫蛍光法、およびレンチウイルスshRNAによるノックダウンを用いて、NRF2がH. pyloriの接着に関連してインテグリン発現を調節するかどうかを検討した。結果試験した菌株のうち、cagA欠損型H. pylori GZ7変異株は超接着能を保持しており、この超接着表現型は検討した菌株においてcagAに起因するものではないことが示された。安定したNRF2ノックダウン細胞株を樹立し、NRF2のサイレンシングにより、感染後6時間および3日目におけるGZ7の接着が有意に抑制された。さらに、このサイレンシングはインテグリンサブユニットであるITBG1およびITBG4を選択的にダウンレギュレートしたが、ITBG7およびITGαVには影響を及ぼさなかった。考察本研究の結果は、NRF2がITBG1およびITBG4の発現上昇を維持することで、強固なH. pylori接着を支えていることを示唆している。本研究は、H. pyloriの接着に関連するNRF2-ITBG1/ITBG4軸の候補を報告するものであり、これはH. pyloriの付着を制限するための宿主指向性標的となる可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag660",
+    "title": "Beyond benchmark accuracy: machine-learning turnover-number predictors require system-level validation.",
+    "abstract": "Enzyme turnover numbers (kcat) are essential for kinetic models and enzyme-constrained genome-scale metabolic model (ecGEMs), but measured values are sparse and therefore increasingly estimated using machine learning (ML). Although ML predictors are commonly evaluated by global regression metrics, their practical utility depends on how errors propagate through downstream models. We benchmarked six current kcat predictors on a curated BRENDA-derived dataset and five on EnzyExtract, and quantified sequence-level similarity between each benchmark and the available training sets. We then used the predicted kcat values to parameterize ecGEMs of Saccharomyces cerevisiae and evaluated growth predictions across 19 conditions. We find that benchmark accuracy is moderate on the BRENDA-derived dataset and drops sharply to at most $R^{2} \\le{0.20}$ on EnzyExtract. Exact training-sequence matches likewise declined strongly, although sequence overlap alone did not explain the different magnitudes of performance loss. Benchmark ranking also failed to predict downstream performance: none of the tool-specific ecGEMs consistently reproduced the observed variation in growth. In glucose minimal medium, the weakest benchmark performer produced the most accurate growth prediction, whereas higher-ranked predictors showed larger deviations. We traced this mismatch to localized errors at high-leverage constraints, where underpredicted mitochondrial ADP/ATP carrier turnover restricted adenine nucleotide exchange and imposed an apparent limitation on cytosolic ATP supply. Relaxing the carrier constraint shifted predicted growth toward the experimental reference. Thus, ML-derived kcat values can alter both quantitative predictions and the phenotype inferred by a mechanistic model supporting application-driven validation in the downstream systems they are intended to inform.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag660",
+    "date": "2026-11-01",
+    "authors": "Rimón Martínez MJ, Lottermoser J, Bouillon ATC, Vranken W, Zehetner L, Zanghellini J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145686",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841585",
+    "pmid": "43145686",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5620,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag660"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c7376ecd9c19e158f0cb39399b89d8167abbc130c948a0e5453830ee63080e6f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0170c410699f761a162d0e324b8eb90b94b0833127e661adf17b1038d96db44",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ベンチマーク精度の域を超えて：機械学習による離職者数予測モデルには、システムレベルの検証が必要である。",
+    "abstract_ja": "酵素ターンオーバー数（kcat）は、速度論モデルや酵素制約型ゲノムスケール代謝モデル（ecGEMs）において不可欠であるが、実測値が乏しいため、機械学習（ML）を用いて推定されるケースが増えている。ML予測器は一般的に大域的回帰指標によって評価されるが、その実用的な有用性は、誤差が下流モデルにどのように伝播するかに依存する。本研究では、厳選されたBRENDA由来のデータセットを用いて現行のkcat予測器6種を、EnzyExtractを用いて5種をベンチマークし、各ベンチマークと利用可能な訓練セットとの配列レベルの類似性を定量化した。次いで、予測されたkcat値を用いてSaccharomyces cerevisiaeのecGEMsをパラメータ化し、19の条件下で増殖予測を評価した。その結果、ベンチマークの精度はBRENDA由来のデータセットでは中程度である一方、EnzyExtractでは急激に低下し、最大で $R^{2} \\le{0.20}$ となることがわかった。厳密な訓練配列の一致も同様に著しく低下したが、配列の重複だけでは、性能低下の程度の違いを説明できなかった。また、ベンチマークの順位付けも下流の性能を予測できず、ツール固有のecGEMsのいずれも、観測された増殖のばらつきを一貫して再現できなかった。グルコース最小培地においては、最も性能の低いベンチマークが最も正確な増殖予測を示したが、上位の予測器ほど偏差が大きかった。この不一致の原因は、レバレッジの高い制約における局所的な誤差にあることが判明した。具体的には、過小予測されたミトコンドリアADP/ATPキャリアのターンオーバーがアデニンヌクレオチド交換を制限し、細胞質ATP供給に見かけ上の制限を課していた。このキャリア制約を緩和すると、予測される増殖は実験参照値へとシフトした。したがって、ML由来のkcat値は、定量的な予測だけでなく、その情報が提供されることを意図した下流システムにおけるアプリケーション駆動型の検証を支える機構モデルによって推論される表現型をも変化させ得る。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1991529",
+    "title": "Scale-up of polyhydroxybutyrate production from pipeline natural gas in a pressurized 1-kL bioreactor: effects of initial ammonium concentration and its practical modulation",
+    "abstract": "Biological conversion of methane into polyhydroxybutyrate (PHB) represents a sustainable alternative to petroleum-based plastics. However, scaling up this gas fermentation process is severely challenged by poor gas–liquid mass transfer of sparingly soluble methane and oxygen. In this study, we scaled up the cultivation of the Type II methanotroph Methylocystis sp. MJC1 240-fold in working volume, from 2.5 L in a laboratory bioreactor to 600 L in a pressurized 1-kL bioreactor. Utilizing pipeline natural gas (PNG) containing gaseous sulfur impurities as a low-cost carbon substrate had no detectable adverse effect on cell growth; instead, pressurized operation up to 3 bar promoted biomass accumulation. However, the high-pressure operation increased metabolic CO2 dissolution, prompting continuous automated ammonia feeding for pH control, which delayed the nitrogen limitation required for PHB synthesis. To mitigate this engineering bottleneck, the initial ammonium concentration was reduced to 0.5 g/L, which represented half of the baseline formulation. This modulation effectively accelerated the transition to nitrogen depletion, yielding 32.8 g/L biomass and 51.0 wt% PHB within 56 h. The volumetric PHB productivity was 0.298 g/L/h over the entire cultivation and 0.467 g/L/h during the PHB production phase, compared with 0.184 and 0.435 g/L/h, respectively, in the laboratory-scale cultivation. Furthermore, the molecular weight of the accumulated biopolymer remained stable throughout the 1-kL cultivation, and the recovered material exhibited mechanical properties comparable to those of commercial counterparts. This study advances the commercial viability of methane-to-bioplastic conversion routes by demonstrating a successful scale-up under pressurized conditions with a real gas feedstock containing impurities.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1991529",
+    "date": "2026-12-15",
+    "authors": "Jeong-Geol Na",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1991529",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanotroph"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6796,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1991529"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8083552444ce7d51fde73cdc2d1484174be2591bc7b811cc358e3409c22c2937",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e038145d2f0149f5e4890456bcbdf62e7ce6b51d130d0dff04ac69d0cbe84166",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "加圧式1-kLバイオリアクターにおけるパイプライン天然ガスからのポリヒドロキシ酪酸生産のスケールアップ：初期アンモニウム濃度の影響とその実用的調整",
+    "abstract_ja": "メタンからポリヒドロキシ酪酸（PHB）への生物学的変換は、石油系プラスチックに代わる持続可能な代替手段となる。しかし、このガス発酵プロセスのスケールアップは、難溶性のメタンおよび酸素の気液間物質移動効率の低さという深刻な課題に直面している。本研究では、タイプIIメタン酸化細菌であるMethylocystis sp. MJC1の培養を、ラボ用バイオリアクターの2.5 Lから、加圧式1-kLバイオリアクターの600 Lへと、作動体積ベースで240倍にスケールアップした。ガス状硫黄不純物を含むパイプライン天然ガス（PNG）を低コストの炭素基質として利用しても、細胞増殖に検出可能な悪影響は認められず、むしろ最大3 barの加圧運転がバイオマス蓄積を促進した。しかし、高圧運転により代謝に伴うCO2溶出が増加したため、pH制御のためにアンモニアの連続自動供給が必要となり、PHB合成に必要な窒素制限が遅延した。この工学的ボトルネックを緩和するため、初期アンモニウム濃度をベースライン配合量の半分である0.5 g/Lまで低減した。この調整により窒素枯渇への移行が効果的に加速され、56 h以内に32.8 g/Lのバイオマスと51.0 wt%のPHBが得られた。体積ベースのPHB生産性は、全培養期間を通じて0.298 g/L/h、PHB生産段階では0.467 g/L/hであり、ラボスケールの培養における0.184および0.435 g/L/hと比較して高かった。さらに、蓄積されたバイオポリマーの分子量は1-kL培養期間を通じて安定しており、回収物は市販品と同等の機械的特性を示した。本研究は、不純物を含む天然ガス原料を用いた加圧条件下でのスケールアップに成功したことを実証することで、メタンからバイオプラスチックへの変換経路の商業的実現可能性を前進させるものである。"
+  },
+  {
+    "id": "10.1101/gr.282124.126",
+    "title": "Leveraging cis- and trans-variants to improve protein expression level prediction for proteome-wide association studies",
+    "abstract": "Because genetic effects are often mediated through proteins, proteomic data can provide insights into disease etiology; however, most studies lack such data. We develop TransCisPredict to perform proteome-wide association studies (PWAS) at biobank scale. TransCisPredict reduces computational burden through linkage-disequilibrium block selection, which makes it feasible to incorporate both cis- and trans-variants when predicting protein expression. To account for differences in protein regulatory architecture, four prediction methods are used for weight estimation, namely, BayesR, Elastic Net, LASSO, and SuSiE. Fivefold cross-validation (CV) selects the optimal method for each protein. Weights are estimated in White British UK Biobank study subjects (N = 42,644) with proteomic and genotype array data. Of 2920 available protein expression levels, 2339 are predicted with a CV-R2 > 0.05 using cis- and trans-variants (mean CV-R2 for all proteins 0.108) and compared with the 466 proteins predicted when restricted to cis-variants (mean CV-R2 for all proteins 0.040). A PWAS is performed for 2339 predicted protein expression levels and type 2 diabetes (T2D) using White British UK Biobank study subjects without proteomic data (N = 364,132), followed by two-sample Mendelian randomization (MR) using MR-PRESSO to remove outliers potentially displaying horizontal pleiotropy. For prediction with cis- and trans-variants, 40 proteins are associated with T2D and supported by MR; for the 466 cis-only predicted proteins, three proteins are associated with T2D and supported by MR. Incorporating both cis- and trans-variation using TransCisPredict increases the number of genetically predictable proteins compared with that of cis-only variants, thereby increasing the power of PWAS.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282124.126",
+    "date": "2026-12-14",
+    "authors": "Rui Dong15",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/11/gr282124126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein",
+        "proteome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein",
+          "proteome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6816,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1101/gr.282124.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5eff0a433eb8317addb18a5c3fd7d38420efba5dcb5ec48d97d4f4b2890b3934",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "758d0f7a29721d1952d3b43f9b215b6fcbc17126a8b3a2fa04237ca03ea55fe9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シス・トランス変異体を活用したプロテオームワイド関連解析におけるタンパク質発現量予測の向上",
+    "abstract_ja": "遺伝的影響はしばしばタンパク質を介して伝達されるため、プロテオームデータは疾患の病因に関する知見を提供し得るが、ほとんどの研究ではそのようなデータが不足している。我々は、バイオバンク規模でプロテオームワイド関連解析（PWAS）を行うためのTransCisPredictを開発した。TransCisPredictは、連鎖不平衡ブロック選択によって計算負荷を軽減しており、これによりタンパク質発現の予測においてシス型およびトランス型変異体の双方を組み込むことが可能となる。タンパク質の調節アーキテクチャの差異を考慮するため、重み推定にはBayesR、Elastic Net、LASSO、SuSiEの4つの予測手法を用いた。5分割交差検証（CV）により、各タンパク質に最適な手法を選択した。重みは、プロテオームおよびジェノタイプアレイデータを有するWhite British UK Biobank研究被験者（N = 42,644）を用いて推定した。利用可能な2,920個のタンパク質発現レベルのうち、シス型およびトランス型変異体を用いてCV-R2 > 0.05と予測されたのは2,339個であり（全タンパク質の平均CV-R2は0.108）、これをシス型変異体に限定して予測された466個のタンパク質（全タンパク質の平均CV-R2は0.040）と比較した。プロテオームデータのないWhite British UK Biobank研究被験者（N = 364,132）を用いて、予測された2,339個のタンパク質発現レベルおよび2型糖尿病（T2D）についてPWASを実施し、続いてMR-PRESSOを用いた2サンプルメンデルランダム化（MR）を行い、水平多面発現を示す可能性のある外れ値を除去した。シス型およびトランス型変異体を用いた予測では、40個のタンパク質がT2Dに関連し、MRによって支持された。シス型のみで予測された466個のタンパク質のうち、3個がT2Dに関連し、MRによって支持された。TransCisPredictを用いてシス型およびトランス型変異体の双方を組み込むことで、シス型のみの変異体と比較して遺伝的に予測可能なタンパク質数が増加し、これによりPWASの検出力が向上する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02580-w",
+    "title": "Rapeseed meal-based diets can replace conventional soya-containing diets, whilst maintaining dairy cow performance, nitrogen partitioning and altering the rumen microbiome",
+    "abstract": "Background\n                     There is increasing interest in removing soybean meal (SBM) from dairy cow diets due to environmental and ethical concerns related to soybean production. Consequently, cow performance, nitrogen-use-efficiency (NUE), nitrogen (N) excretion and the rumen microbiome were examined in cows offered rapeseed-meal (RSM)-based diets containing a range of crude-protein (CP) levels, and a conventional diet containing SBM. The study also compared the rumen microbiome of high-efficiency (HE) and low-efficiency (LE) cows (defined according to residual feed intake (RFI), HE and LE cows having low and high RFI, respectively.\n                  \n                     Results\n                     Diets containing 140, 155 or 170 g CP/kg DM (R140, R155 and R170, respectively: RSM-based with no soya) and a fourth conventional diet (C155: 155 g CP/kg DM, containing both RSM and SBM) were offered to dairy cows over 250 days. Within RSM diets, dry matter intake (DMI), milk yield, protein and fat yields were greatest with R170, but NUE was greatest with R140. At the same CP level, cows on C155 had greater milk yield and DMI than those on R155. Diet digestibility was unaffected, but total urine N output was lowest (P = 0.008) with R140. Rumen fermentation, as reflected in volatile fatty acid concentrations, was largely unaffected, but ruminal ammonia-N concentrations increased with dietary CP levels. Dietary CP level and protein source influenced the rumen microbiome: Ruminococcus and Paenibacillus were enriched with R140, Phascolarctobacterium and Paraprovetella with R155, Prevotella and Methanosphaera with R170, and Bifidobacterium and Sadaliphilus with C155. Functionally, R140 diet enriched genes associated with amino acid (AA) biosynthesis, R155 enhanced genes related to pyruvate metabolism, and R170 increased pentose and glucuronate interconversion, whilst C155 supported genes involved in ATP-binding cassette transport systems. High-efficiency cows had a greater abundance of Prevotella, Ruminococcus, Aeromonas and Oscillibacter, along with genes associated with pyruvate, carbohydrate and AA metabolism, whilst LE cows had a greater abundance of Methanosphaera and genes linked to methane metabolism.\n                  \n                     Conclusions\n                     Dairy cow performance can be maintained with RSM-based diets, albeit with a higher total diet CP content compared to a diet containing SBM. Despite few changes in rumen fermentation parameters, rumen microbial composition and function were impacted by diet composition, with lower CP diets promoting genes associated with energy production and AA metabolism and biosynthesis. HE and LE cows also had distinct rumen microbiomes, which may have contributed to the differences in efficiency.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02580-w",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02580-w",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6812,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1186/s40168-026-02580-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a708416b0e6f38fc7d5a79ef34c4a2b4cf89c5ee4144d85fbb9d9e8a5a1341de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e46a4bf7c3e6ccc7e080fc82c7e83e8dc9a0c577132732294b51d6637b1cde6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:16:30.023997+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "菜種粕を原料とした飼料は、乳牛のパフォーマンスや窒素分配を維持しつつ、ルーメン微生物叢を変化させることで、従来の大豆含有飼料に代わることができる。",
+    "abstract_ja": "背景\n                     大豆生産に関連する環境的および倫理的な懸念から、乳牛の飼料から大豆粕（SBM）を除去することへの関心が高まっている。そこで、さまざまな粗タンパク質（CP）レベルを含む菜種粕（RSM）ベースの飼料と、SBMを含む従来飼料を給与した乳牛を対象に、牛のパフォーマンス、窒素利用効率（NUE）、窒素（N）排泄量、およびルーメン微生物叢を検討した。また、高効率（HE）牛と低効率（LE）牛（残飼料摂取量（RFI）に基づき定義し、それぞれRFIが低い牛と高い牛とする）のルーメン微生物叢を比較した。\n                  \n                     結果\n                     140、155、または170 g CP/kg DM（それぞれR140、R155、R170：大豆を含まないRSMベース）および4つ目の従来飼料（C155：155 g CP/kg DM、RSMとSBMの両方を含む）を、乳牛に250日間にわたって給与した。RSM飼料群の中では、乾物摂取量（DMI）、乳量、タンパク質および脂肪収量はR170で最大であったが、NUEはR140で最大であった。同一のCPレベルにおいて、C155給与群はR155給与群よりも乳量およびDMIが高かった。飼料の消化性に影響はなかったが、総尿中N排泄量はR140で最も低かった（P = 0.008）。揮発性脂肪酸濃度に反映されるルーメン発酵にはほとんど影響が見られなかったが、飼料中のCPレベルに伴いルーメン内アンモニア-N濃度が上昇した。飼料中のCPレベルおよびタンパク質源はルーメン微生物叢に影響を与え、R140ではRuminococcusおよびPaenibacillusが、R155ではPhascolarctobacteriumおよびParaprovetellaが、R170ではPrevotellaおよびMethanosphaeraが、そしてC155ではBifidobacteriumおよびSadaliphilusが増加した。機能的には、R140飼料はアミノ酸（AA）生合成に関連する遺伝子を、R155はピルビン酸代謝に関連する遺伝子を、R170はペントースとグルクロン酸の相互変換を増加させ、一方でC155はATP結合カセット輸送系に関与する遺伝子をサポートした。高効率牛では、Prevotella、Ruminococcus、Aeromonas、およびOscillibacterの存在量が多く、ピルビン酸、炭水化物、およびAA代謝に関連する遺伝子も増加していた。一方、LE牛ではMethanosphaeraおよびメタン代謝に関連する遺伝子の存在量が多かった。\n                  \n                     結論\n                     SBMを含む飼料と比較して総飼料CP含有量は高くなるものの、RSMベースの飼料でも乳牛のパフォーマンスを維持することが可能である。ルーメン発酵パラメータにほとんど変化は見られなかったが、ルーメン微生物組成および機能は飼料組成の影響を受け、低CP飼料はエネルギー産生およびAA代謝・生合成に関連する遺伝子を促進した。また、HE牛とLE牛ではルーメン微生物叢に明確な差異が認められ、これが効率の差に寄与した可能性がある。\n                     \nビデオ抄録"
   }
 ]
