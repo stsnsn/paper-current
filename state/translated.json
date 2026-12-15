@@ -405499,5 +405499,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Catl-GLM: 一般化線形モデルを用いた構成的データ向けの制約認識型転移学習フレームワークとマイクロバイオーム研究への応用",
     "abstract_ja": "背景 近年のマイクロバイオーム研究では、疾患サブタイプ、希少疾患、および代表性の低い集団に焦点が当てられることが増えているが、サンプルサイズの制限が信頼性の高い予測や推論の妨げとなっている。拡充し続ける公開マイクロバイオームデータセットは情報の活用機会を提供しているが、研究間の著しい異質性があるため、負の転移を回避しつつ有益な外部データを活用できる手法が求められている。手法 本研究では、組成データを対象とした一般化線形モデルに基づく制約認識型転移学習フレームワークであるCatl-GLMを開発した。Catl-GLMは、組成共変量に対するゼロ和制約を組み込み、関連する外部データセットから適応的に情報を取り入れ、研究間の異質性を考慮する。データ駆動型のソース検出手順により、転移可能なデータセットを特定し、負の転移を軽減する。統計的推論を支援するため、信頼区間を構築する。結果 シミュレーションにより、競合手法と比較して推定、推論、および予測の性能が向上したことが示された。また、ソース検出によって、異質なソースや無効なソースからの負の転移が効果的に軽減された。American Gut ProjectおよびEnvironmental Determinants of Diabetes in the Young (TEDDY) Studyへの適用では、それぞれ代表性の低いアジア人集団におけるBMI予測の向上と、グルタミン酸脱炭酸酵素自己抗体（GADA）発症の予測精度の向上が確認された。結論 Catl-GLMは、構造的制約を遵守しつつ異質なデータセット間の情報を統合することで、組成マイクロバイオーム研究における予測および推論のための解釈可能なフレームワークを提供する。提案手法を実装したRパッケージCatlGLMは、https://github.com/peiyao2017/Catl-GLM で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 9",
+        "query": "(JOURNAL:\"Briefings in Bioinformatics\" OR JOURNAL:\"Briefings in Functional Genomics\" OR JOURNAL:\"BMC Genomics\" OR JOURNAL:\"BMC Bioinformatics\" OR JOURNAL:\"GigaScience\" OR JOURNAL:\"Database\" OR JOURNAL:\"DNA Research\" OR JOURNAL:\"PLOS Computational Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag506",
+    "title": "GIFE-HGT: a genome-wide identifier for eukaryote horizontal gene transfer.",
+    "abstract": "Horizontal gene transfer (HGT) is increasingly recognized as a pivotal driver of eukaryotic genome evolution, yet its genome-wide detection remains challenging due to the vast size and complexity of eukaryotic genomes. Current methods for identifying HGT regions (HGTs) in eukaryotes are limited in protein-coding regions only. Here, we present GIFE-HGT, a systematic method for the genome-wide identification of HGTs in eukaryotes. Unlike existing approaches, our method detects not only HGTs in protein-coding regions but also HGTs in non-coding regions, enabling a more comprehensive analysis of HGT events. We categorized reference species into three taxonomy-aware groups: self-group (SG), closely related group (CRG), and distantly related group (DRG), which allows GIFE-HGT to identify HGTs occurred to the common ancestor of all species in SG. By systematic configuring the three groups, GIFE-HGT can identify both ancient and recent HGTs. Additionally, GIFE-HGT incorporates an optional sequence composition-based screening module to accelerate HGT detection without sacrificing precision, significantly reducing computational overhead. Rigorous validation using both simulated and real datasets demonstrates that GIFE-HGT achieves high accuracy while maintaining computational efficiency, making it a robust tool for large-scale HGT analysis in eukaryotes. GIFE-HGT is freely available at https://github.com/SJTU-CGM/GIFE-HGT.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag506",
+    "date": "2026-11-01",
+    "authors": "Li K, Yan F, Duan Z, Wei C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43179286",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13863230",
+    "pmid": "43179286",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5617,
+    "collected_at": "2026-12-15T12:40:14.811442+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "Europe PMC journals 9"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/bib/bbag506"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a05c6f99808bbae9096b850b7dfcb88eba6376ea1fe963fc84d25865c711cae8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "75d728b677cf43e32e5149ce0ea768ddca357ae29d7366d3e32699b40f58ee7a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GIFE-HGT：真核生物の水平遺伝子伝達におけるゲノムワイド識別子。",
+    "abstract_ja": "水平遺伝子転移（HGT）は、真核生物ゲノム進化の重要な駆動要因としてますます認識されているが、真核生物ゲノムの膨大な規模と複雑さゆえに、ゲノム全域での検出は依然として困難である。真核生物におけるHGT領域（HGT）を同定する現在の手法は、タンパク質コード領域のみに限定されている。本研究では、真核生物におけるHGTをゲノム全域で同定するための体系的な手法であるGIFE-HGTを提案する。既存の手法とは異なり、本手法はタンパク質コード領域だけでなく非コード領域のHGTも検出し、より包括的なHGT事象の解析を可能にする。我々は、参照種を分類学を考慮した3つのグループ（自己グループ（SG）、近縁グループ（CRG）、遠縁グループ（DRG））に分類し、これによりGIFE-HGTはSGに含まれる全種の共通祖先に生じたHGTを同定できる。これら3つのグループを体系的に構成することで、GIFE-HGTは古代のHGTと最近のHGTの両方を同定できる。さらに、GIFE-HGTにはオプションの配列組成に基づくスクリーニングモジュールが組み込まれており、精度を損なうことなくHGT検出を高速化し、計算負荷を大幅に軽減する。シミュレーションデータセットと実データセットの両方を用いた厳格な検証により、GIFE-HGTが計算効率を維持しつつ高い精度を達成することが実証され、真核生物における大規模なHGT解析のための堅牢なツールであることが示された。GIFE-HGTは https://github.com/SJTU-CGM/GIFE-HGT で無料で利用可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70475",
+    "title": "Identifying Reactive Components of Bacterioplankton and Organic Matter Reveals Unique Links Along Aquatic Networks",
+    "abstract": "Microbial and dissolved organic matter (DOM) assemblages show complex spatial co‐variation along aquatic networks. Even non‐functional correlations can reveal shared origins and hydrological co‐dependence. By isolating spatially reactive components across a boreal watershed, we identify ecologically meaningful, seasonally varying microbe–DOM relationships that illuminate functional interactions and watershed‐scale biogeochemical linkages.\n\nABSTRACT\nAquatic heterotrophic bacteria and dissolved organic matter (DOM) develop complex, bidirectional interactions within hydrological networks. These interactions are often masked by passive components in both assemblages, and despite advances in high‐resolution characterisation techniques, disentangling active from passive components remains a major challenge. We developed a framework using flow‐weighted water age to model bacterial and DOM movement along a large hydrological network encompassing soils, streams, rivers, reservoirs and lakes across 2 years and seasons. We identified spatial patterns of reactive bacterial and DOM moieties that consistently increase, decline or show local peaks in relative abundance with water age. Approximately 7.5% and 44% of bacterial and DOM assemblages, respectively, were reactive within the watershed. Correlations between reactive members of both assemblages allowed us to discern potential biogeochemical linkages. We observed relationships indicative of DOM influence on bacteria and bacterial impact on the DOM pool, including selective DOM consumption, bacterial DOM transformation and accumulation of microbially derived DOM. Many of these interactions have been hypothesised and some tested experimentally, but seldom observed in natural ecosystems. This study offers new insights into the dynamic co‐assembly of microbes and DOM, providing a framework for future research on processes governing these interactions at the watershed scale.\n\nMicrobial and dissolved organic matter (DOM) assemblages show complex spatial co-variation along aquatic networks. Even non-functional correlations can reveal shared origins and hydrological co-dependence. By isolating spatially reactive components across a boreal watershed, we identify ecologically meaningful, seasonally varying microbe–DOM relationships that illuminate functional interactions and watershed-scale biogeochemical linkages.\n\nABSTRACT\nAquatic heterotrophic bacteria and dissolved organic matter (DOM) develop complex, bidirectional interactions within hydrological networks. These interactions are often masked by passive components in both assemblages, and despite advances in high-resolution characterisation techniques, disentangling active from passive components remains a major challenge. We developed a framework using flow-weighted water age to model bacterial and DOM movement along a large hydrological network encompassing soils, streams, rivers, reservoirs and lakes across 2 years and seasons. We identified spatial patterns of reactive bacterial and DOM moieties that consistently increase, decline or show local peaks in relative abundance with water age. Approximately 7.5% and 44% of bacterial and DOM assemblages, respectively, were reactive within the watershed. Correlations between reactive members of both assemblages allowed us to discern potential biogeochemical linkages. We observed relationships indicative of DOM influence on bacteria and bacterial impact on the DOM pool, including selective DOM consumption, bacterial DOM transformation and accumulation of microbially derived DOM. Many of these interactions have been hypothesised and some tested experimentally, but seldom observed in natural ecosystems. This study offers new insights into the dynamic co-assembly of microbes and DOM, providing a framework for future research on processes governing these interactions at the watershed scale.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70475",
+    "date": "2026-12-14",
+    "authors": "Masumi Stadler, \nFrançois Guillemette, \nTrista J. Vick‐Majors, \nPaul A. del Giorgio",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70475?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterioplankton",
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "bacterioplankton",
+          "lake",
+          "river"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6815,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1111/1462-2920.70475"
+    ],
+    "translation": {
+      "title": {
+        "hash": "97d1a46afefaf8cd1b53b32c1e15dc8e1083f8ddb4fe6df45b1a5b56d89253e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "440c4397fe023ef170fb0e937488891b5ac804d80d9154d43a156658419aef2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌プランクトンと有機物の反応性成分の同定から明らかになる水圏ネットワーク上の特異な連関",
+    "abstract_ja": "微生物および溶存有機物（DOM）群集は、水圏ネットワークに沿って複雑な空間的共変動を示す。非機能的な相関関係であっても、共通の起源や水文的な共依存性を明らかにし得る。北方水系全域にわたって空間的に反応性の高い成分を単離することで、生態学的に意義があり、季節的に変動する微生物－DOM関係を特定し、機能的相互作用および水系スケールの生物地球化学的連関を解明した。\n\n要旨\n水圏の従属栄養細菌と溶存有機物（DOM）は、水文ネットワーク内で複雑な双方向相互作用を展開する。これらの相互作用は、両群集において受動的成分によって覆い隠されることが多く、高解像度特性評価技術が進歩した現在においても、能動的成分と受動的成分を分離することは依然として大きな課題である。我々は、流量加重水齢を用いて、土壌、渓流、河川、貯水池、湖沼を含む大規模な水文ネットワークにおける細菌およびDOMの移動を2年間および2つの季節にわたってモデル化するフレームワークを開発した。その結果、水齢に伴い相対存在量が一貫して増加、減少、あるいは局所的なピークを示す、反応性の高い細菌およびDOM部位の空間的パターンを特定した。水系内において、細菌群集の約7.5％、DOM群集の約44％が反応性を示した。両群集の反応性メンバー間の相関関係により、潜在的な生物地球化学的連関を判別することが可能となった。我々は、選択的なDOM消費、細菌によるDOM変換、および微生物由来DOMの蓄積を含む、DOMが細菌に及ぼす影響および細菌がDOMプールに及ぼす影響を示す関係を観察した。これらの相互作用の多くは仮説として立てられ、一部は実験的に検証されているが、自然生態系で観察されることは稀である。本研究は、微生物とDOMの動的な共集合に関する新たな知見を提供し、水系スケールにおけるこれらの相互作用を制御するプロセスに関する今後の研究のためのフレームワークを提示するものである。\n\n微生物および溶存有機物（DOM）群集は、水圏ネットワークに沿って複雑な空間的共変動を示す。非機能的な相関関係であっても、共通の起源や水文的な共依存性を明らかにし得る。北方水系全域にわたって空間的に反応性の高い成分を単離することで、生態学的に意義があり、季節的に変動する微生物－DOM関係を特定し、機能的相互作用および水系スケールの生物地球化学的連関を解明した。\n\n要旨\n水圏の従属栄養細菌と溶存有機物（DOM）は、水文ネットワーク内で複雑な双方向相互作用を展開する。これらの相互作用は、両群集において受動的成分によって覆い隠されることが多く、高解像度特性評価技術が進歩した現在においても、能動的成分と受動的成分を分離することは依然として大きな課題である。我々は、流量加重水齢を用いて、土壌、渓流、河川、貯水池、湖沼を含む大規模な水文ネットワークにおける細菌およびDOMの移動を2年間および2つの季節にわたってモデル化するフレームワークを開発した。その結果、水齢に伴い相対存在量が一貫して増加、減少、あるいは局所的なピークを示す、反応性の高い細菌およびDOM部位の空間的パターンを特定した。水系内において、細菌群集の約7.5％、DOM群集の約44％が反応性を示した。両群集の反応性メンバー間の相関関係により、潜在的な生物地球化学的連関を判別することが可能となった。我々は、選択的なDOM消費、細菌によるDOM変換、および微生物由来DOMの蓄積を含む、DOMが細菌に及ぼす影響および細菌がDOMプールに及ぼす影響を示す関係を観察した。これらの相互作用の多くは仮説として立てられ、一部は実験的に検証されているが、自然生態系で観察されることは稀である。本研究は、微生物とDOMの動的な共集合に関する新たな知見を提供し、水系スケールにおけるこれらの相互作用を制御するプロセスに関する今後の研究のためのフレームワークを提示するものである。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2021137",
+    "title": "Tintinnids as potential bioindicators of Pamanji coastal waters: influence of environmental variables on their summer swarm event",
+    "abstract": "Estuaries are ecotonal systems with complex physicochemical and biological processes. Microzooplankton tintinnids constitute an important pelagic community in estuarine ecosystems, playing a crucial role in trophic dynamics and nutrient regeneration, and act as bio-indicators. During our baseline observations on zooplankton ecology and dynamics in the Pamanji coastal waters, Andhra Pradesh, along the southeast coast of India, a dense swarming of Tintinnopsis species was observed and samples were collected from five sampling stations covering the Pamanji coastal waters and Swarnamukhi River estuary during July 2025, considering both high-and low-tide conditions. In the present study, a total of 11 tintinnid species belonging to three genera were identified. Tintinnopsis tentaculata was the most predominant species recorded during the study period. Tintinnid density was higher at station BC (413, 834 ± 88, 081 Nos. m-³) and lower at OS (4, 214.6 ± 1, 557 Nos. m-³) during high tide sampling. In contrast, during low tide, the highest density was recorded at SR1 (671, 391 ± 92, 398 Nos. m-³), while the lowest density was observed at SR2 (195, 833 ± 18, 478 Nos. m-³). T. tentaculata dominated among the tintinnid community, accounting for 68.95% of the total abundance at high tide and 89.58% at low tide. The hydrological parameters such as temperature, total nitrogen, silicate, iron, nitrate, manganese, phosphate, and microbial food availability were potential trigger factors of tintinnid abundance. The present finding highlights the potential utility of Tintinnid swarm communities as bio-indicator of environmental variability, offering a promising approach for coastal monitoring.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2021137",
+    "date": "2026-12-15",
+    "authors": "Balaji Ramakrishnan",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2021137",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "estuarine",
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6809,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmars.2026.2021137"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f40e0106d3c516ceb0edebac6e52c848593ba2e78848fb705a77e55050e2b018",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "045fc0e44de8d0080ea6a67b61fabcd717176e3a6f6261b8b87d09e24c5209c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パマンジ沿岸海域の潜在的バイオインジケーターとしてのティンティナ類：夏季の群泳現象に及ぼす環境変数の影響",
+    "abstract_ja": "河口域は、複雑な物理化学的・生物学的プロセスを伴うエコトナル系である。微小動物プランクトンであるティンティナ類は、河口域生態系において重要な外洋性群集を構成しており、栄養動態や栄養塩の再生において極めて重要な役割を果たすとともに、生物指標としても機能する。インド南東海岸沿いのアンドラ・プラデーシュ州パマンジ沿岸海域における動物プランクトンの生態および動態に関する基礎観測において、Tintinnopsis属の種が高密度に群泳していることが観察され、2025年7月に、満潮時および干潮時の双方の条件下で、パマンジ沿岸海域およびスワルナムキ川河口域をカバーする5つのサンプリング定点から試料を採取した。本研究では、3属に属する計11種のティンティナ類を同定した。調査期間中に記録された種の中で最も優占していたのはTintinnopsis tentaculataであった。満潮時のサンプリングでは、ティンティナ類の密度は定点BC（413, 834 ± 88, 081 Nos. m-³）で高く、OS（4, 214.6 ± 1, 557 Nos. m-³）で低かった。対照的に、干潮時にはSR1（671, 391 ± 92, 398 Nos. m-³）で最高密度が記録され、SR2（195, 833 ± 18, 478 Nos. m-³）で最低密度が観察された。T. tentaculataはティンティナ類群集の中で優占しており、満潮時には総個体数の68.95%、干潮時には89.58%を占めていた。水温、全窒素、ケイ酸塩、鉄、硝酸塩、マンガン、リン酸塩、および微生物餌資源の利用可能性といった水文パラメータが、ティンティナ類の個体数増加の潜在的な誘因因子であった。本知見は、環境変動の生物指標としてのティンティナ類群集の潜在的な有用性を浮き彫りにするものであり、沿岸モニタリングにおける有望なアプローチを提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1967656",
+    "title": "NRF2 activation selectively upregulates ITGB1 and ITGB4 to facilitate Helicobacter pylori adhesion",
+    "abstract": "IntroductionGastric cancer is an aggressive malignancy that remains a major public health burden owing to its high morbidity and mortality. Helicobacter pylori (H. pylori) is a key risk factor for gastric carcinogenesis, promoting oncogenic progression through high-affinity adhesion to gastric epithelial cells. The antioxidant transcription factor nuclear factor erythroid 2-related factor 2 (NRF2) is activated early during H. pylori infection. However, whether NRF2 regulates host cell surface molecules to control bacterial adhesion, the critical initial step of H. pylori pathogenesis, remains unclear.MethodsHere, we investigated whether NRF2 modulates integrin expression in association with H. pylori adhesion using confocal microscopy, live-cell imaging, immunofluorescence and lentiviral shRNA-mediated knockdown.ResultsAmong the tested strains, the cagA-deficient H. pylori GZ7 mutant retained hyper-adhesive capacity, indicating that this hyper-adhesive phenotype was not attributable to cagA in the strains examined. Stable NRF2-knockdown cell lines were established, and NRF2 silencing significantly reduced GZ7 adhesion at 6 h and 3 d post-infection. Moreover, this silencing selectively downregulated integrin subunits ITGB1 and ITGB4, whereas ITGB7 and ITGαV were unaffected.DiscussionOur results suggest that NRF2 supports robust H. pylori adhesion by sustaining ITGB1 and ITGB4 upregulation. This work describes a candidate NRF2-ITGB1/ITGB4 axis linked to H. pylori adhesion, which may represent a host-directed target for limiting H. pylori attachment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1967656",
+    "date": "2026-12-15",
+    "authors": "Jianjiang Zhou",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1967656",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6795,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1967656"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea61a838e88f61e9a1703ce382bbb4e74fafaadb8bca99a5a4f0b83f93d21c51",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d48c2d9c7ff365e90a7afa5e4586fa12ec8f1abbb371b4e145283a53d4588043",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:12:42.357617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NRF2の活性化はITBG1およびITBG4を選択的に発現上昇させ、ヘリコバクター・ピロリの付着を促進する。",
+    "abstract_ja": "はじめに胃癌は、その高い罹患率および死亡率により、依然として重大な公衆衛生上の負担となっている悪性腫瘍である。ヘリコバクター・ピロリ（H. pylori）は胃癌形成の主要なリスク因子であり、胃上皮細胞への高親和性接着を通じて発癌性の進行を促進する。抗酸化転写因子である核因子エリスロイド2関連因子2（NRF2）は、H. pylori感染の初期段階で活性化される。しかし、NRF2が、H. pyloriの病原形成における極めて重要な初期段階である細菌接着を制御するために、宿主細胞表面分子を調節しているか否かは依然として不明である。方法本研究では、共焦点顕微鏡法、生細胞イメージング、免疫蛍光法、およびレンチウイルスshRNAによるノックダウンを用いて、NRF2がH. pyloriの接着に関連してインテグリン発現を調節するかどうかを検討した。結果試験した菌株のうち、cagA欠損型H. pylori GZ7変異株は超接着能を保持しており、この超接着表現型は検討した菌株においてcagAに起因するものではないことが示された。安定したNRF2ノックダウン細胞株を樹立し、NRF2のサイレンシングにより、感染後6時間および3日目におけるGZ7の接着が有意に抑制された。さらに、このサイレンシングはインテグリンサブユニットであるITBG1およびITBG4を選択的にダウンレギュレートしたが、ITBG7およびITGαVには影響を及ぼさなかった。考察本研究の結果は、NRF2がITBG1およびITBG4の発現上昇を維持することで、強固なH. pylori接着を支えていることを示唆している。本研究は、H. pyloriの接着に関連するNRF2-ITBG1/ITBG4軸の候補を報告するものであり、これはH. pyloriの付着を制限するための宿主指向性標的となる可能性がある。"
   }
 ]
