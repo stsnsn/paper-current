@@ -406387,5 +406387,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "スプライシング因子活性は、ヒト組織におけるコンテキスト依存的なイントロン保持を予測する",
     "abstract_ja": "要旨イントロン保持（IR）は広範に見られる選択的スプライシングの一形態であり、その動的かつコンテキスト特異的な調節は、イントロン配列の特徴だけでは説明できない。IRが大規模なスケールで特定のトランス調節制御下にあるかを検証することは、定量化によって制限されてきた。既存の手法はアライメント済みリードを必要とするため、大規模なコンピデンダへの適用が制限されている。本研究では、リードレベルのアクセスを必要とせず、塩基あたりのカバレッジとスプライス接合数のみに基づいて位置的カバレッジ分解をモデル化するIR定量化ツール「IRshape」を提案する。複数の細胞株から得られたマッチング済みの短鎖および長鎖リードデータを用いてIRFinder-Sとベンチマークした結果、IRshapeは同等の精度とより高い精密度を達成した。IRshapeを適用したところ、スプライシング因子のノックダウンによって生じるIRの変化は、グローバルというよりは圧倒的にイントロン特異的であり、特定の因子に応答するイントロンは、その因子自身の結合部位が濃縮されることが明らかになった。5つのGTEx組織それぞれにおける100個のドナーを対象に、189個のスプライシング因子の活性を推定し、それらの制御下にあるイントロンを同定した。因子とその標的イントロンとの相互作用は極めて組織特異的であり、多くの場合、当該組織のカセットエキソンスプライシングプログラムにおいて不可欠であることが既に知られていた。したがって、IRは因子特異的なトランス制御下にあり、その標的は因子とその細胞内コンテキストの組み合わせによって決定され、要約されたシーケンシングアーカイブ全体を通じて測定することが可能となった。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1992397",
+    "title": "Molecular identification of Opisthorchis viverrini and other fishborne zoonotic trematodes in freshwater fish from Southern Philippines",
+    "abstract": "IntroductionFishborne zoonotic trematodes (FBZT) pose significant public health risks in parts of the Philippines where consuming raw or undercooked freshwater fish is tradition. Although previous studies have documented infections in humans and freshwater snail hosts, species-specific data on infections in freshwater fish hosts remain limited. This study identified FBZT species infecting locally consumed freshwater fishes in New Corella, Davao del Norte, Philippines.MethodsPurposive fish sampling was performed in six rivers and four man-made fishponds. Metacercariae were isolated from fish tissues using artificial digestion and morphologically described under light microscopy. Representative pooled metacercariae were identified using ITS1 and/or ITS2 sequencing, while a subset of infected fish morphologically identified as Barbodes tumba underwent COI barcoding to validate their taxonomic identity.ResultsAmong the 130 freshwater fish specimens examined, 44.6% (58/130) were positive for metacercariae. Infections were exclusively detected in wild riverine fishes, with no infections detected in fishpond samples. A total of 3,979 metacercariae were recovered, with infection intensity among infected fish ranging from 0.6 to 84.0 Mc/g (9.5 ± 12.2 Mc/g; mean ± SD). Morphological examination identified three distinct metacercarial forms, namely Opisthorchis-like, Haplorchis-like, and Procerovum-like. Molecular analysis of representative metacercarial isolates using ITS1 and/or ITS2 sequencing confirmed the presence of Opisthorchis viverrini, Haplorchis taichui, and Procerovum sp., respectively. Furthermore, COI DNA barcoding of representative Barbodes tumba specimens harboring Opisthorchis-like metacercariae supported their morphological identification as B. tumba.DiscussionThis study provides the first combined morphological and molecular evidence of O. viverrini in commonly consumed freshwater fish in the Philippines, highlighting a potentially underrecognized public health threat given its carcinogenic potential. In conjunction with previous reports, the present findings contribute to the molecular characterization of H. taichui across its life cycle stages in Southern Mindanao, strengthening evidence of local transmission. These findings underscore the need for integrated One Health surveillance of FBZT. Further investigations should focus on identifying the snail intermediate host and recovering adult flukes from definitive hosts of O. viverrini to elucidate its local life cycle, confirm transmission dynamics, and inform targeted public health interventions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1992397",
+    "date": "2026-12-15",
+    "authors": "Aleyla E. De Cadiz",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1992397",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "freshwater",
+          "river"
+        ],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6798,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.3389/fmicb.2026.1992397"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7dcf321f864e11419ddab6ef871b9f99e5ff0fe4f92b1f17d2098858716a809",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f154b37391a7bdebcd32e00bea576edd431c1d2f468d13550837f8cecebe094f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "フィリピン南部の淡水魚におけるOpisthorchis viverriniおよびその他の魚類媒介性人獣共通感染症トレポネーマの分子同定",
+    "abstract_ja": "はじめに魚類媒介性人獣共通感染症原虫（FBZT）は、淡水魚の生食や加熱不十分な状態での摂取が伝統となっているフィリピンの一部地域において、重大な公衆衛生上のリスクとなっている。これまでの研究で、ヒトおよび淡水巻貝宿主における感染例が報告されているが、淡水魚宿主における感染に関する種特異的なデータは依然として限られている。本研究では、フィリピン・ダバオ・デル・ノルテ州ニュー・コレラにおいて、現地で食用とされる淡水魚に感染しているFBZT種を同定した。方法6つの河川および4つの人工養魚池において、目的的な魚類サンプリングを実施した。人工消化法を用いて魚類組織からメタセルカリアを単離し、光学顕微鏡下で形態学的に記載した。代表的なプール化したメタセルカリアをITS1および/またはITS2シーケンシングを用いて同定し、感染魚のサブセットのうち形態学的にBarbodes tumbaと同定されたものに対しては、分類学的同一性を検証するためCOIバーコーディングを行った。結果調査した130個体の淡水魚検体のうち、44.6%（58/130）がメタセルカリア陽性であった。感染は野生の河川魚においてのみ検出され、養魚池のサンプルからは感染は認められなかった。計3,979個のメタセルカリアが回収され、感染魚における感染強度は0.6～84.0 Mc/g（9.5 ± 12.2 Mc/g; 平均 ± SD）の範囲であった。形態学的検討により、Opisthorchis様、Haplorchis様、およびProcerovum様という3つの異なるメタセルカリア形態が同定された。代表的なメタセルカリア分離株を用いたITS1および/またはITS2シーケンシングによる分子解析の結果、それぞれOpisthorchis viverrini、Haplorchis taichui、およびProcerovum sp.の存在が確認された。さらに、Opisthorchis様メタセルカリアを保有する代表的なBarbodes tumba検体に対してCOI DNAバーコーディングを行ったところ、形態学的にB. tumbaと同定された。考察本研究は、フィリピンで一般的に食用とされる淡水魚におけるO. viverriniの、形態学的および分子生物学的な複合的証拠を初めて提示したものであり、その発がん性の可能性を考慮すると、潜在的に過小評価されている公衆衛生上の脅威を浮き彫りにしている。先行報告と併せて、本知見は南ミンダナオにおけるH. taichuiのライフサイクル各段階にわたる分子特性解析に寄与し、地域内での伝播の証拠を補強するものである。これらの知見は、FBZTに対する統合的なワンヘルス（One Health）サーベイランスの必要性を強調するものである。今後の調査では、巻貝の中間宿主の同定、およびO. viverriniの確定宿主からの成虫吸虫の回収に重点を置き、地域におけるライフサイクルの解明、伝播動態の確認、および標的を絞った公衆衛生上の介入への情報提供を行うべきである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02562-y",
+    "title": "Comprehensive cross-domain taxonomic classification of microbiotas using Partitioned Amplification Multiplexed Amplicon Sequencing (PAMA-seq)",
+    "abstract": "Background\n                     Microbial communities comprise diverse bacteria, archaea, and eukaryotes that play essential roles in ecosystem function and host health. Comprehensive analysis of these communities requires accurate, quantitative, and cross-domain profiling. However, current sequencing methods—metagenome shotgun sequencing (MGS) and ribosomal RNA (rRNA) amplicon sequencing—are limited in this regard. MGS offers broad functional insights but is constrained by high cost, computational burden, and reliance on incomplete reference databases. In contrast, rRNA amplicon sequencing is more cost-effective and taxonomically targeted but typically profiles either prokaryotes or eukaryotes independently, lacking simultaneous cross-domain resolution and quantitative accuracy.\n                  \n                     Results\n                     We developed Partitioned Amplification Multiplexed Amplicon Sequencing (PAMA-seq), a droplet-based digital PCR technique that enables simultaneous, quantitative profiling of both 16S and 18S rRNA genes. PAMA-seq partitions microbial DNA into nanoliter droplets, each containing a single template molecule, allowing independent, saturation-level amplification of prokaryotic and eukaryotic targets. This approach eliminates primer competition and amplification bias, resulting in uniform efficiency and accurate quantification. We validated PAMA-seq using a synthetic microbial community, a colorectal cancer patient stool sample, and a coastal seawater sample. The method produced stable, cross-domain taxonomic profiles at sequencing depths as low as 104 reads—one to two orders of magnitude lower than comparable MGS approaches—while significantly reducing variability between replicates. Application to distinct aquatic environments demonstrated PAMA-seq’s ability to characterize complex community shifts, identifying river-enriched (e.g., Diatomea) and ocean-enriched (e.g., Arthropoda and Proteobacteria) genera.\n                  \n                     Conclusions\n                     PAMA-seq offers an efficient, scalable, and cost-effective solution for comprehensive microbial community profiling across domains. Its ability to generate accurate, quantitative taxonomic data from both prokaryotic and eukaryotic organisms within a single assay at low sequencing depth makes it a powerful tool for microbial ecology, clinical diagnostics, and environmental monitoring.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02562-y",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02562-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18s rrna",
+        "archaea",
+        "bacteria",
+        "classification",
+        "diatom",
+        "metagenom",
+        "metagenome",
+        "microbial",
+        "microbiota",
+        "prokaryote",
+        "prokaryotic",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "ocean",
+          "river",
+          "seawater"
+        ],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6814,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1186/s40168-026-02562-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "33b4d464402376fdba615ab4f65aa2734c012c7a71b08034067557a5e908c0b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c35bcb40dd4db5ff0280f0ff4628baeb29f1fb3042057d673b33cea6bd435bd5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "分割増幅多重アンプリコンシーケンシング（PAMA-seq）を用いた微生物叢の包括的なドメイン横断的分類",
+    "abstract_ja": "背景\n                     微生物群集は、生態系機能や宿主の健康において不可欠な役割を担う多様な細菌、古細菌、および真核生物で構成されている。これらの群集を包括的に解析するには、正確かつ定量的で、ドメイン横断的なプロファイリングが必要である。しかし、現行のシーケンシング手法であるメタゲノム・ショットガンシーケンシング（MGS）およびリボソームRNA（rRNA）アンプリコンシーケンシングは、この点において限界がある。MGSは広範な機能的知見を得られるものの、高コスト、計算負荷、および不完全なリファレンスデータベースへの依存という制約がある。対照的に、rRNAアンプリコンシーケンシングはより費用対効果が高く、分類学的に標的を絞った手法であるが、通常は原核生物または真核生物のいずれかを独立してプロファイリングするものであり、同時的なドメイン横断的解像度と定量的精度に欠ける。\n                  \n                     結果\n                     我々は、16Sおよび18S rRNA遺伝子の両方を同時に定量的にプロファイリングすることを可能にするドロップレットベースのデジタルPCR技術、Partitioned Amplification Multiplexed Amplicon Sequencing（PAMA-seq）を開発した。PAMA-seqは、微生物DNAをナノリットルサイズのドロップレットに分割し、各ドロップレットに単一のテンプレート分子を含有させることで、原核生物および真核生物の標的を独立して飽和レベルで増幅させる。このアプローチにより、プライマー競合や増幅バイアスが排除され、均一な効率性と正確な定量化が実現する。我々は、合成微生物群集、大腸がん患者の便検体、および沿岸海域の海水試料を用いてPAMA-seqの検証を行った。本手法は、104リードという低いシーケンシング深度（同等のMGS手法よりも1〜2桁低い）で安定したドメイン横断的な分類学的プロファイルを生成し、同時にレプリケート間のばらつきを有意に低減した。異なる水圏環境への適用により、複雑な群集変動を特性評価するPAMA-seqの能力が実証され、河川富集型（例：Diatomea）および海洋富集型（例：ArthropodaおよびProteobacteria）の属が同定された。\n                  \n                     結論\n                     PAMA-seqは、ドメイン横断的な包括的微生物群集プロファイリングのための、効率的で拡張性があり、かつ費用対効果の高いソリューションを提供する。単一のアッセイにおいて、低いシーケンシング深度で原核生物および真核生物の両方から正確かつ定量的な分類学的データを生成できる能力により、微生物生態学、臨床診断、および環境モニタリングにおける強力なツールとなる。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/nargab/lqag152",
+    "title": "gVenn: an R package for proportional Venn diagrams of genomic regions and gene set overlaps",
+    "abstract": "AbstractVenn diagrams are widely used to visualize overlaps between genomic regions, yet existing tools either lack integration with standard Bioconductor data structures or produce nonproportional diagrams that misrepresent set relationships. We present gVenn, an R/Bioconductor package that efficiently computes and visualizes overlaps between genomic regions and gene sets as publication-quality proportional Venn diagrams. gVenn operates directly on GRanges objects, offers two overlap conventions, merging connected intervals or partitioning the sequence at every set boundary, implements an intuitive binary coding system for identifying overlap patterns, and enables straightforward extraction of specific overlap groups for downstream analyses. For comparisons of four or more sets, gVenn provides integrated UpSet plot functionality. gVenn is available as an open-source R package through Bioconductor under the MIT license and as a web server for interactive, code-free use.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag152",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag152/9242062?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6793,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1093/nargab/lqag152"
+    ],
+    "translation": {
+      "title": {
+        "hash": "17b6ce1215b237b4e546737ff4604ce2bc3d2b7d47f5eb49b45ae25a883bf388",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f33391ed7614501dafd2cc9f1639e35ac415fd2bd5a26ea4a2d6f267b69de3c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "gVenn: ゲノム領域および遺伝子セットのオーバーラップの比例ベン図作成用Rパッケージ",
+    "abstract_ja": "要旨ベン図はゲノム領域間のオーバーラップを可視化するために広く用いられているが、既存のツールは標準的なBioconductorデータ構造との連携を欠いているか、あるいは集合間の関係を誤って表現する非比例型の図を生成する。本稿では、ゲノム領域と遺伝子集合間のオーバーラップを、論文掲載品質の比例型ベン図として効率的に計算・可視化するR/Bioconductorパッケージ「gVenn」を提案する。gVennはGRangesオブジェクトを直接操作し、連結した区間を統合するか、あるいは各集合境界で配列を分割するという2つのオーバーラップ規約を提供し、オーバーラップパターンを識別するための直感的なバイナリ符号化システムを実装しているほか、後続解析のために特定のオーバーラップグループを容易に抽出することが可能である。4つ以上の集合を比較する場合、gVennは統合されたUpSetプロット機能を提供する。gVennは、MITライセンスの下でBioconductorを通じてオープンソースのRパッケージとして提供されているほか、コード不要でインタラクティブに利用できるウェブサーバーとしても提供されている。"
+  },
+  {
+    "id": "10.1038/s41467-026-80031-8",
+    "title": "Genomic stability shapes fate of native and non-native E. coli in the gut microbiome",
+    "abstract": "Here, the authors characterize more than 3,100 Escherichia coli genomes recovered from mouse feces over ten months, showing that a gut-native strain colonizes better and keeps a more stable genome than a non-native strain, suggesting native strains make better live therapeutics.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80031-8",
+    "date": "2026-12-15",
+    "authors": "Amir Zarrinpar",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80031-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6811,
+    "collected_at": "2026-12-15T12:50:47.613918+00:00",
+    "collected_date": "2026-12-15",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-15",
+    "related_dois": [
+      "10.1038/s41467-026-80031-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "90ff8db2112096acdaf909161a21a3509e21ab295245b0a82eb86d3197b0ed05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "42e78b2c20133de009b53ea68f6642eb761ff07dbcca45bc420b92cd0208bc0a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-15T13:23:19.207193+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム安定性が腸内マイクロバイオームにおける在来性および非在来性大腸菌の運命を決定づける",
+    "abstract_ja": "本研究において、著者らは10か月間にわたりマウスの糞便から回収した3,100株以上の大腸菌ゲノムを特性解析した。その結果、腸内在来株は非在来株よりも定着性に優れ、より安定したゲノムを維持することが示された。このことは、在来株の方がより優れた生体内治療薬を作製できることを示唆している。"
   }
 ]
