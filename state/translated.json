@@ -417533,5 +417533,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Siglec-Eの発現亢進は、M1からM2へのマクロファージ極性化および慢性ブルセラ感染症に関連している。",
     "abstract_ja": "背景ブルセラ症は、マクロファージの極性化異常を通じて慢性化を引き起こす。マクロファージに発現するシアル酸結合性免疫グロブリン様レクチン（Siglecs）は、マクロファージの極性化と免疫恒常性を調節する。シアル酸（SA）-Siglec軸は病原体の免疫逃避を媒介するが、ブルセラ感染におけるその役割は十分に解明されていない。我々は以前、慢性ブルセラ症患者の循環単球および骨髄由来抑制細胞においてSiglec-9の発現亢進を観察したが、ブルセラ感染時のマクロファージにおけるマウスオルソログSiglec-Eの発現および機能については未解明のままである。本研究は、慢性ブルセラ感染におけるM2マクロファージの極性化および免疫抑制におけるSiglec-Eの役割を明らかにすることを目的とした。方法急性および慢性ブルセラ感染のマウスモデルを作製し、感染組織におけるM1/M2マクロファージの割合、Siglec-Eの発現、およびサイトカインプロファイルを評価した。並行して、in vitroでRAW264.7マクロファージにBrucella melitensisを感染させ、M1/M2関連遺伝子発現、サイトカイン分泌、および表面マーカーの動態を解析した。マクロファージの極性化および細胞内細菌クリアランスにおける役割を定義するため、siRNAを用いてSiglec-Eをサイレンシングし、下流のシグナル伝達をウェスタンブロッティングにより評価した。結果ブルセラ感染により宿主のシアル酸レベルが上昇し、脾臓および肝臓のマクロファージにおけるSiglec-Eの発現が亢進し、慢性期に最高レベルが観察された。in vitroにおいて、Siglec-Eの発現は感染誘導性のM1からM2への遷移を反映していた。Siglec-EのノックダウンはM1表現型を回復させ、炎症性サイトカインの産生を維持し、細胞内ブルセラクリアランスを増強した。機序的には、ノックダウンにより感染誘導性のSHP2リン酸化が消失し、Siglec-E欠損マクロファージではPI3K/AKT/mTORのリン酸化が亢進したままであり、これはM2優位のマクロファージにおいてSiglec-EがPI3K/AKT/mTORシグナル伝達の減弱に関連していることを示唆している。結論本研究の知見は、ブルセラ感染時のRAW264.7マクロファージにおいて、Siglec-EがM2マクロファージの極性化および免疫抑制の重要な調節因子であることを特定し、慢性ブルセラ症の治療戦略としてSiglec-Eを標的とすることがさらなる検討に値することを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1952441",
+    "title": "Akkermansia muciniphila in the gut–exercise axis: human evidence, mechanistic plausibility, and translational challenges",
+    "abstract": "Exercise can alter the intestinal environment and gut microbiota, but the contribution of individual microorganisms to training adaptation remains uncertain. This narrative review examines Akkermansia muciniphila in the gut–exercise axis by separating human exercise studies, non-exercise supplementation trials, animal experiments, and cellular mechanisms. Human studies report heterogeneous associations between exercise and fecal Akkermansia abundance, with interpretation limited by dietary confounding, differences in training exposure, and genus-level or compositional measurements. Human supplementation trials provide formulation- and population-dependent metabolic findings, and one older-adult trial reported improvements in selected knee-extensor strength measures without additional exercise. These findings do not establish enhanced training adaptation, athletic endurance, or post-exercise recovery. Preclinical research identifies plausible barrier and metabolic mechanisms involving Amuc_1100, extracellular vesicles, metabolic cross-feeding, and the P9–ICAM-2–GLP-1 pathway. Evidence concerning skeletal muscle, neurobehavioral outcomes, and bone repair is predominantly derived from non-exercise models and should not be interpreted as demonstration of exercise-mediated effects. Moreover, intestinal injury studies indicate that the effects of live A. muciniphila can depend on epithelial integrity, mucus availability, and experimental context. We therefore distinguish study design from relevance to exercise, summarize findings at the individual-study level, and compare intervention formats without assuming functional equivalence. Future trials require a defined product, an explicit exercise prescription, a prespecified functional endpoint, appropriate microbial quantification, and formulation-specific safety monitoring. A. muciniphila is best regarded as a candidate modulator of exercise-relevant physiology whose exercise-specific efficacy in humans remains to be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1952441",
+    "date": "2026-12-16",
+    "authors": "Hui Xie",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1952441",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6896,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1952441"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d49a1d54ee8f41d8acf1a385049f6fc416bb90f53537e9e6d245110a387ac189",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2db0bd1a61ff83b56baf784ec3df5608eb1a8306e3a91044eb16f15dc7f2a9d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸管－運動軸におけるAkkermansia muciniphila：ヒトにおけるエビデンス、機序的妥当性、およびトランスレーショナルな課題",
+    "abstract_ja": "運動は腸内環境や腸内細菌叢を変化させ得るが、個々の微生物がトレーニング適応に及ぼす寄与については依然として不確実である。本ナラティブレビューでは、ヒトを対象とした運動研究、非運動時のサプリメント投与試験、動物実験、および細胞レベルのメカニズムを切り分け、腸管－運動軸におけるAkkermansia muciniphilaの役割を検討する。ヒトを対象とした研究では、運動と糞便中Akkermansia量との間に不均一な関連性が報告されているが、その解釈は食事による交絡、トレーニング曝露量の差異、および属レベルまたは組成レベルの測定値によって制限されている。ヒトを対象としたサプリメント投与試験からは、製剤および集団に依存した代謝上の知見が得られており、ある高齢者を対象とした試験では、追加の運動を行わずに特定の膝伸展筋力指標の改善が報告された。これらの知見は、トレーニング適応の向上、運動持久力、あるいは運動後の回復を立証するものではない。前臨床研究では、Amuc_1100、細胞外小胞、代謝クロスフィーディング、およびP9–ICAM-2–GLP-1経路が関与する妥当なバリア機構および代謝メカニズムが特定されている。骨格筋、神経行動学的アウトカム、および骨修復に関するエビデンスは主に非運動モデルから得られたものであり、運動介在性効果の実証として解釈されるべきではない。さらに、腸管損傷研究では、生菌のA. muciniphilaの効果が、上皮の完全性、粘液の利用可能性、および実験条件に依存し得ることが示されている。したがって、我々は研究デザインと運動との関連性を区別し、個々の研究レベルでの知見を要約し、機能的同等性を前提とせずに介入形式を比較する。今後の試験には、明確に定義された製品、明示的な運動処方、あらかじめ設定された機能的エンドポイント、適切な微生物定量、および製剤固有の安全性モニタリングが必要である。A. muciniphilaは、ヒトにおける運動特異的な有効性がいまだ確立されていない、運動関連生理学の調節候補物質として捉えるのが妥当である。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag373",
+    "title": "Comprehensive identification of bacterial and archaeal habitat associations using IndicPiper",
+    "abstract": "AbstractTaxa that are prevalent and abundant in a particular habitat more so than other habitats can be considered indicators of that habitat. In addition to providing basic natural history information, indicator taxa can be used to verify metadata assignments in large public databases, identify potential contamination, and assess contributions of different source populations to a sink population. Despite these potential applications, a comprehensive database of microbial indicator taxa for major habitats of interest does not yet exist. Here we present IndicPiper, a database and methodology that uses the Sandpiper database combined with indicator taxa analysis to identify the habitat associations of bacterial and archaeal genera. IndicPiper includes a clearly defined methodology and set of functions such that any user with a list of habitats of interest could run the functions and generate their own database. IndicPiper uses the Genome Taxonomy Database (GTDB) for taxonomy, and the provided database or custom databases can be used to analyze any prokaryotic sample-by-taxa abundance table, including those from shotgun metagenomic and 16S rRNA marker gene sequencing. After presenting the methodology and results, we then present three applications of IndicPiper on actual modern and ancient DNA sequencing datasets. We used IndicPiper to assess the contribution of different source habitats to Lake Tjörnin sediments in Iceland over the past 2000 years, to paired indoor and outdoor dust samples from homes across the U.S, and to freshwater samples across the Willamette River watershed in Oregon, USA.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag373",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag373/9244529?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "database",
+        "gene",
+        "metagenom",
+        "metagenomic",
+        "method",
+        "microbial",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "lake",
+          "river"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6882,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag373"
+    ],
+    "translation": {
+      "title": {
+        "hash": "981a8cb5458127a328e567d79733e3755c241807f442075b3ae39fd0223054fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2245583557b795e54b54b109d7a593b370e2d010c46a9c234ba99977c53bba1e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "IndicPiperを用いた細菌および古細菌の生息環境関連性の網羅的同定",
+    "abstract_ja": "要旨 特定の生息地において、他の生息地よりも広く、かつ豊富に存在する分類群は、その生息地の指標となり得る。指標分類群は、基礎的な自然史情報を提供するのみならず、大規模な公開データベースにおけるメタデータの割り当ての検証、潜在的な汚染の特定、およびシンク集団に対する異なる供給源集団の寄与度の評価に活用できる。こうした潜在的な応用可能性があるにもかかわらず、主要な関心対象の生息地に関する微生物指標分類群の包括的なデータベースはまだ存在しない。本稿では、Sandpiperデータベースと指標分類群解析を組み合わせて、細菌および古細菌属の生息地との関連性を特定するデータベースおよび手法であるIndicPiperを提案する。IndicPiperには明確に定義された手法と一連の関数が備わっており、関心のある生息地のリストを持つユーザーであれば誰でも、これらの関数を実行して独自のデータベースを構築することが可能である。IndicPiperは分類体系としてGenome Taxonomy Database (GTDB) を使用しており、提供されるデータベースまたはカスタムデータベースを用いて、ショットガンメタゲノム解析や16S rRNAマーカー遺伝子シーケンシングによるものを含む、あらゆる原核生物のサンプル別分類群存在量表を解析できる。手法と結果を提示した後、実際の現代および古代のDNAシーケンシングデータセットに対するIndicPiperの3つの応用例を示す。我々は、過去2000年間にわたるアイスランドのティョルニン湖堆積物、米国全土の家庭から採取した屋内・屋外のペアダストサンプル、および米国オレゴン州ウィラメット川流域の淡水サンプルに対する、異なる供給源生息地の寄与度を評価するためにIndicPiperを用いた。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag314",
+    "title": "Natural marine microbial populations harbour extensive hidden gene microdiversity organized into sequence families and ecologically structured",
+    "abstract": "AbstractNatural microbial populations harbour extensive nucleotide and gene-content microdiversity that underpins their eco-evolutionary dynamics. However, this microdiversity is only partially captured by metagenome-assembled genomes (MAGs), particularly in highly heterogeneous environmental populations. Here, we applied population-linked environmental genomics (PopLEG), a genome-anchored approach that uses physical linkage within long environmental sequences to recover diversity associated with MAG-represented populations but absent from individual genomic reconstructions. Across diverse bacterial and archaeal populations from marine water-column communities, PopLEG recovered substantially more population-linked genes from unassembled long reads than from short-read assemblies. The catalogues comprised “close homologues” (≥95% nucleotide identity to MAG genes), “divergent homologues” (<95% identity with detectable matches), and environmentally flexible genes without detectable MAG counterparts. Flexible genes showed higher relative representation of predicted transport-associated functions than either homologue category. Most flexible proteins belonged to sequence-similarity families, with the strongest clustering of closely related variants occurring between 90% and 95% amino acid identity. Despite having similarly streamlined genomes, Pelagibacter and Prochlorococcus displayed contrasting organizations of population-level diversity. Pelagibacter showed broader sequence divergence, stronger context-associated variation in transporter repertoires, and predominantly depth-associated differentiation in recruitment profiles of flexible-gene homologues. Prochlorococcus yielded a particularly large flexible-gene catalogue from deep chlorophyll maximum waters, showed more consistent transporter composition across environments, and exhibited stronger regional structure in both nucleotide variation across the reference genome and recruitment profiles of flexible-gene homologues. PopLEG therefore extends the analysis of environmental microdiversity beyond individual MAGs, revealing extensive, structured gene diversity within marine microbial populations.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag314",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag314/9244641?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "watchlist_keyword",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pelagibacter"
+      ],
+      "context": {
+        "marine": [
+          "Pelagibacter"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6873,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag314"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7858511eb5a695a2285f817c39658239c42f10eb54bbb4b9f35fb07674ddf70a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5b790634a5afcaabe645cd511a13f4dc2fec2fd793ff51eb64988952f232af8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自然界の海洋微生物群集には、配列ファミリーに編成され、生態学的に構造化された広範な隠れた遺伝子マイクロダイバーシティが存在している。",
+    "abstract_ja": "要旨 自然界の微生物集団は、生態進化動態の基盤となる広範なヌクレオチドおよび遺伝子内容の微小多様性を有している。しかし、この微小多様性は、特に極めて不均質な環境集団においては、メタゲノムアセンブルゲノム（MAG）では部分的にしか捉えられない。本研究では、長い環境配列内の物理的リンケージを利用して、MAGで表現される集団に関連しながらも個々のゲノム再構築では欠落している多様性を復元する、ゲノムアンカー型アプローチである集団連動型環境ゲノミクス（PopLEG）を適用した。海洋水柱群集由来の多様な細菌および古細菌集団において、PopLEGはショートリードアセンブリよりも、未アセンブルのロングリードから大幅に多くの集団連動型遺伝子を復元した。カタログは、「近縁ホモログ」（MAG遺伝子とのヌクレオチド同一性が95%以上）、「分岐ホモログ」（検出可能な一致との同一性が95%未満）、および検出可能なMAG対応遺伝子を持たない環境適応型遺伝子で構成されていた。適応型遺伝子は、いずれのホモログカテゴリーよりも、予測される輸送関連機能の相対的表現率が高かった。適応型タンパク質の多くは配列類似性ファミリーに属しており、近縁バリアントの最も強いクラスタリングはアミノ酸同一性90%から95%の間で認められた。同様に効率化されたゲノムを有するにもかかわらず、PelagibacterとProchlorococcusでは、集団レベルの多様性の組織化に対照的な特徴が見られた。Pelagibacterは、より広範な配列分岐、トランスポーターレパートリーにおけるより強いコンテキスト関連変異、および適応型遺伝子ホモログのリクルートプロファイルにおける主に深度依存的な分化を示した。Prochlorococcusは、深層クロロフィル極大水域から特に大規模な適応型遺伝子カタログを得ており、環境間でより一貫したトランスポーター組成を示し、参照ゲノム全体のヌクレオチド変異および適応型遺伝子ホモログのリクルートプロファイルの両方において、より強い地域構造を示した。したがって、PopLEGは環境微小多様性の解析を個々のMAGの枠を超えて拡張し、海洋微生物集団内における広範かつ構造化された遺伝子多様性を明らかにするものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2006156",
+    "title": "Biotransformation of human lactoferrin by healthy adult donor microbiota enhances epithelial barrier function in a Caco-2/THP-1 co-culture model",
+    "abstract": "Lactoferrin is a multifunctional iron-binding glycoprotein that supports intestinal barrier function, immune regulation, and a favorable gut microbial environment, but the contribution of gut microbial biotransformation to its gastrointestinal activity remains poorly understood. Here, we investigated whether effera®, a precision fermentation-derived human lactoferrin, supports intestinal barrier function. effera® underwent simulated upper gastrointestinal digestion followed by ex vivo colonic fermentation using the validated Systemic Intestinal Fermentation Research (SIFR)® technology pipeline, which employs bioreactors inoculated with fecal microbiota from healthy adult donors. Microbial activity was evaluated by measuring short-chain fatty acid (SCFA) production and microbiota composition, and cell-free post-colonic fermentation-derived products were evaluated in a Caco-2/THP-1 epithelial-immune co-culture model under basal and lipopolysaccharide-challenged conditions. Effera® increased total SCFA production by up to 22.2% (1,000 mg/day: 41.8 vs. 34.2 mM) and bacterial cell density by up to 24.9% (1,000 mg/day) relative to the no-substrate control (NSC) in a dose-dependent manner, demonstrating enhanced microbial metabolic activity, with corresponding dose-dependent increases in Bacillota_A (+5.6% at 100 mg/day to +18.4% at 1,000 mg/day) and Bacteroidota (+17.0% at 300 mg/day to +50.7% at 1,000 mg/day) relative to NSC. effera®‘s post-colonic fermentation-derived products significantly increased TEER under basal conditions (+7.8% at 100 mg/day to +30.0% at 1,000 mg/day vs. NSC). Under LPS challenge, TEER was higher than in the LPS-challenged NSC at every dose tested (50–1,000 mg/day; +43.1% to +75.6%), with higher zonula occludens-1 (+44.2% to +95.6% across doses) and occludin (+54.2% to +94.7% from 300 mg/day) mRNA expression and lower secretion of CXCL-10 (16–20% across the full dose range) and IL-8 (16–23%) relative to NSC. Together, these findings demonstrate that microbial biotransformation is associated with the biological activity of effera®, linking increased microbial metabolism with improved epithelial barrier integrity and modulation of inflammatory signaling under the conditions tested, and provide a mechanistic insight relevant to the use of human lactoferrin in adult gut-health applications, guiding future adult clinical studies and infant-relevant investigations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2006156",
+    "date": "2026-12-16",
+    "authors": "Anthony Clark",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2006156",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6897,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2006156"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb75b9092c0e00e38bbdd73694642c0194e773db34fa47a1c0a8479d61e58d0b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "762acf1d2358b46bc08777151de3d63b8ab9f07aa471aa1b9e37f19bdc7c449f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:49:36.706752+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "健常成人ドナー微生物叢によるヒトラクトフェリンの生体変換は、Caco-2/THP-1共培養モデルにおいて上皮バリア機能を亢進させる",
+    "abstract_ja": "ラクトフェリンは、腸管バリア機能、免疫調節、および良好な腸内細菌環境をサポートする多機能な鉄結合性糖タンパク質であるが、その消化管活性に対する腸内細菌の生体内変換の寄与については十分に解明されていない。本研究では、精密発酵由来のヒトラクトフェリンであるeffera®が、腸管バリア機能をサポートするかどうかを検討した。effera®に対し、模擬上部消化管消化を行い、続いて、健康な成人ドナー由来の糞便微生物叢を接種したバイオリアクターを用いる検証済みのSystemic Intestinal Fermentation Research (SIFR)®技術パイプラインを用いて、ex vivo結腸発酵を行った。微生物活性は、短鎖脂肪酸（SCFA）産生量および微生物叢組成の測定により評価し、細胞外の結腸発酵後由来産物については、基礎条件およびリポ多糖負荷条件下でのCaco-2/THP-1上皮免疫共培養モデルを用いて評価した。effera®は、基質非投与対照（NSC）と比較して、総SCFA産生量を最大22.2%（1,000 mg/日：41.8 vs. 34.2 mM）、細菌細胞密度を最大24.9%（1,000 mg/日）用量依存的に増加させ、微生物代謝活性の亢進を示した。これに伴い、NSCと比較してBacillota_A（100 mg/日で+5.6%、1,000 mg/日で+18.4%）およびBacteroidota（300 mg/日で+17.0%、1,000 mg/日で+50.7%）の用量依存的な増加が認められた。effera®の結腸発酵後由来産物は、基礎条件下でTEERを有意に上昇させた（NSCと比較して、100 mg/日で+7.8%、1,000 mg/日で+30.0%）。LPS負荷条件下では、試験したすべての用量（50–1,000 mg/日：+43.1%～+75.6%）において、TEERはLPS負荷NSCよりも高く、NSCと比較してzonula occludens-1（全用量で+44.2%～+95.6%）およびoccludin（300 mg/日から+54.2%～+94.7%）のmRNA発現が高く、CXCL-10（全用量範囲で16–20%）およびIL-8（16–23%）の分泌が低かった。以上の知見を総合すると、微生物の生体内変換がeffera®の生物学的活性に関連しており、試験した条件下において微生物代謝の亢進が上皮バリアの完全性の向上および炎症性シグナル伝達の調節に結びついていることが示される。また、これは成人の腸管健康への応用におけるヒトラクトフェリンの使用に関連する機序的な知見を提供するものであり、今後の成人臨床試験および乳児に関連する研究の指針となる。"
   }
 ]
