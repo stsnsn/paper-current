@@ -416940,5 +416940,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アンサンブル2027",
     "abstract_ja": "要旨Ensemblプロジェクト（www.ensembl.org）は、多種多様な生物種にわたる解析を容易にするため、ゲノムアノテーション、可視化、およびツールの開発を通じてゲノム研究を支えている。2026年、本プロジェクトは新たなウェブプラットフォームへの完全移行と、従来個別に運用されていたコンポーネントサイトの統合という重要な節目を迎えた。更新されたコアデータモデルに基づく新たなEnsemblインフラストラクチャは、最新技術を用いて再設計されており、生成され続ける膨大な量の新規ゲノムデータに対応して拡張可能な設計となっている。この1年間で、新サイトで表示されるゲノム数は2,919から8,185（真核生物5,652、原核生物2,533）へと増加し、2026年末までには24,796の微生物ゲノムの移行により、この数は33,317に達する見込みである。現在、Ensemblは旧サイトと新サイトの機能の同等化と、ユーザーの移行支援に注力しているが、新たな機能の開発も積極的に進められている。例えば、比較ゲノミクスへのサポートを強化するため、ペアワイズゲノムアライメントの文脈で構造変異の解析を可能にする新たな配列ビューが開発された。ユーザーからのフィードバックは、Ensemblの機能がユーザーのニーズを十分に満たすものとなるよう、その開発を方向付ける上で不可欠であり、今後も引き続き重要となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022089",
+    "title": "A single-plasmid triple-pigment whole-cell biosensor for three-channel colorimetric screening of Pb(II), Hg(II), and Cd(II) in a single cultivation",
+    "abstract": "This work presents an engineered single-plasmid, triple-pigment whole-cell biosensor for three-channel colorimetric screening of Pb(II), Hg(II), and Cd(II) in a single cultivation. To enable chromogenic readout of coexisting metals from a single cultivation, a Pb(II)-responsive PbrR module driving indigo biosynthesis (blue), an Hg(II)-responsive MerR module driving deoxyviolacein (DV) biosynthesis (purple), and a Cd(II)-responsive CadR module driving indigoidine biosynthesis (blue) were integrated into Escherichia coli TOP10. A unified 10-h induction protocol at 30 °C was optimized to synchronize the color development of the highest-threshold pigment, indigoidine, without sacrificing the lower-threshold responses. Dose–response assays demonstrated significant instrumental responses from 3.9 μM Pb(II), 7.81 nM Hg(II), and 9.38 μM Cd(II), with naked-eye discrimination thresholds of 0.488 μM (Pb), 15.6 nM (Hg) and 18.75 μM (Cd) in cuvettes; the colorimetric card provided a graded reference for Cd(II) from 4.69 μM upward. The Hg(II) channel peaked at 250 nM, then declined due to host cytotoxicity. Selectivity assays showed that each channel mainly recognized its cognate metal; the DV and indigoidine channels exhibited measurable crosstalk, plausibly attributable to promoter read-through and metalloregulator cross-recognition, yet the distinct colors still permitted metal identification under single-metal exposure. Co-exposure experiments performed in a surface-water matrix showed that, in most cases, the pigment reporter system, read in three separated fractions, allowed qualitative visual discrimination of the three metals after a single cultivation, and indicated the potential of the sensor for environmental water screening, but also revealed that the current system cannot quantify the three metals when they co-exist; where the indigo channel is masked, only the elevated levels of the other two metals can be inferred.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022089",
+    "date": "2026-12-16",
+    "authors": "Chang-ye Hui",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022089",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6892,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022089"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e39e4289096bb7fb794e3f01d478bbf29392d8f072f85c0896e9f51130850197",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66e59f73148ddb4e77d0eb37a882e3bf73a29c37aa68e7c5460a2dc937d6f6fe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一培養でPb(II)、Hg(II)、Cd(II)を3チャンネルで比色スクリーニングする単一プラスミド三色全細胞バイオセンサー",
+    "abstract_ja": "本研究では、単一培養においてPb(II)、Hg(II)、およびCd(II)の3チャネル色度スクリーニングを可能にする、エンジニアリングされた単一プラスミド・三色性全細胞バイオセンサーを提案する。単一培養から共存金属の発色読み出しを可能にするため、インディゴ生合成を駆動するPb(II)応答性PbrRモジュール（青色）、デオキシビオラセイン（DV）生合成を駆動するHg(II)応答性MerRモジュール（紫色）、およびインディゴイジン生合成を駆動するCd(II)応答性CadRモジュールをEscherichia coli TOP10に組み込んだ。30 °Cにおける統一的な10時間誘導プロトコルを最適化し、低閾値応答を損なうことなく、最高閾値色素であるインディゴイジンの色発現を同期させた。用量反応アッセイにより、3.9 μMのPb(II)、7.81 nMのHg(II)、および9.38 μMのCd(II)に対して有意な機器応答が認められ、キュベットにおける裸眼識別閾値は0.488 μM（Pb）、15.6 nM（Hg）、および18.75 μM（Cd）であった。色度カードは、4.69 μM以上のCd(II)に対して段階的な基準を提供した。Hg(II)チャネルは250 nMでピークに達し、その後、宿主の細胞毒性により低下した。選択性アッセイでは、各チャネルが主にその共役金属を認識することが示された。DVおよびインディゴイジンチャネルでは測定可能なクロストークが認められ、これはプロモーターの読み出しおよびメタロレギュレーターの相互認識に起因すると考えられるが、単一金属曝露下においても異なる色によって金属の同定が可能であった。表面水マトリックス中で実施した共曝露実験では、ほとんどの場合、3つの分離画分で読み出される色素レポーターシステムにより、単一培養後に3つの金属の定性的な視覚的識別が可能であり、環境水スクリーニングにおける本センサーの可能性が示された。一方で、現行のシステムでは3つの金属が共存する場合に定量化できないことも明らかになった。インディゴチャネルがマスクされている場合、他の2つの金属の上昇レベルのみを推定することができる。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag366",
+    "title": "Corals select and structure distinct and diverse fungal communities across tissues and skeletons",
+    "abstract": "AbstractCorals harbour one of the world’s most diverse holobiont systems, with symbiotic partners spanning all kingdoms that contribute to essential functions. Yet, research has disproportionately focused on Symbiodiniaceae and bacterial communities, leaving the diversity, assembly, and compartmentalisation of coral-associated fungi largely unexplored. Here, we characterised the fungal communities associated with the tissues and skeletons of three scleractinian coral species: Diploastrea heliopora, Pachyseris speciosa, and Pocillopora acuta, and compared them with those in the surrounding seawater and sediments. All coral individuals hosted remarkably diverse fungal assemblages, many lacking even order-level assignments. This diversity was lower than that of seawater and sediment and markedly distinct in compositions, with most coral-associated fungi not attributable to either environment, suggesting a host-filtering effect. Neutral models and differential abundance analyses reveal the enrichment of several yeast genera, including Meyerozyma, Cystobasidium, and Saccharomyces, within coral holobionts, particularly in coral tissues. Given their reported antimicrobial activities, these genera may contribute to microbial community regulation and holobiont defence. In contrast, fungal taxa previously reported as pathogens in other systems were selectively depleted in coral-associated communities. Fungal communities demonstrated distinct compartmentalisation, where ~87% of coral-associated taxa were unique to either tissue or skeleton. Overall, fungal assembly across both compartments was dominated by homogeneous selection, producing phylogenetically similar communities across individuals despite high variability and a small core mycobiome. Collectively, our findings establish fungi as integral components of the coral holobiont, underscoring the necessity of routinely incorporating the mycobiome in coral holobiont research and reef management strategies.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag366",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag366/9244568?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "yeast"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "assembly",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6880,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag366"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d77d28fa8b1163c5867767be265f337272ff5b93f84911846377f37e5814555a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f2b9c36829515be0acd8e62f4a412219a94d217419d6fc4c79c8d77933884259",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "サンゴは組織や骨格にわたって、個別かつ多様な菌類群集を選択・構築する。",
+    "abstract_ja": "要旨 サンゴは世界で最も多様なホロビオント系の一つを有しており、あらゆる界にわたる共生パートナーが不可欠な機能を担っている。しかし、研究の焦点はシンビオディニア科や細菌群集に偏っており、サンゴ共生菌の多様性、構成、および区画化についてはほとんど解明されていない。本研究では、3種の硬骨サンゴ（Diploastrea heliopora、Pachyseris speciosa、Pocillopora acuta）の組織および骨格に関連する真菌群集を特性評価し、それらを周囲の海水および堆積物中の群集と比較した。すべてのサンゴ個体において極めて多様な真菌群集が認められ、その多くは目レベルの分類さえなされていなかった。この多様性は海水や堆積物中の多様性よりも低く、組成においても顕著な差異があり、サンゴ共生菌の大部分はいずれの環境にも帰属せず、宿主フィルタリング効果が示唆された。中性モデルおよび差次的存在量解析により、サンゴのホロビオント、特にサンゴ組織内において、Meyerozyma、Cystobasidium、Saccharomycesを含む複数の酵母属が濃縮されていることが明らかになった。これらの属は抗菌活性が報告されており、微生物群集の調節やホロビオントの防御に寄与している可能性がある。対照的に、他の系で病原体として報告されていた真菌分類群は、サンゴ共生群集において選択的に減少していた。真菌群集には明確な区画化が認められ、サンゴ共生分類群の約87%が組織または骨格のいずれか一方にのみ特異的に存在していた。全体として、両区画にわたる真菌構成は均質的な選択に支配されており、高い変動性と少数のコアマイコバイオームにもかかわらず、個体間で系統的に類似した群集が形成されていた。総じて、本研究の知見は真菌がサンゴホロビオントの不可欠な構成要素であることを立証するものであり、サンゴホロビオントの研究および礁管理戦略において、マイコバイオームを日常的に組み込むことの必要性を強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1369",
+    "title": "Excision of the disease-causing C9ORF72 repeat expansion with fully chemically protected Cas12a CRISPR RNAs.",
+    "abstract": "CRISPR-Cas systems offer great potential for therapeutic correction of genetic mutations. However, persistent expression of CRISPR (clustered regularly interspaced short palindromic repeats) components delivered via viral vectors can trigger immune responses and elevate off-target risks. While transient, non-viral delivery methods, such as lipid nanoparticles, provide a safer alternative, their clinical utility is hindered by limited stability of the CRISPR RNA (crRNA) component and effective extrahepatic delivery, particularly to the brain. Chemical modification of crRNA can enhance both metabolic stability and delivery options. Here, we demonstrate that the Cas12a crRNA tolerates 2'-fluoro modifications and phosphorothioate linkage chemistry, thereby protecting all positions while maintaining robust editing. When applied to targeted removal of the GGGGCC repeat expansion that causes C9ORF72-mediated frontotemporal dementia and amyotrophic lateral sclerosis, fully chemically protected crRNA matched the performance of unmodified crRNA at repeat excision and reduction of toxic RNA foci. Our in vitro findings establish highly functional, chemically stabilized crRNA designs to help advance therapeutic gene editing using the CRISPR-Cas12a system.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1369",
+    "date": "2026-11-01",
+    "authors": "Barber HM, Sasu EK, Eddington SB, Pater AA, Dhakal A, Bosmeny MS, Chilamkurthy R, Azzouzi FE, Garavís M, González C, Gagnon KT, Damha MJ.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43190383",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13870695",
+    "pmid": "43190383",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 5878,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/nar/gkag1369"
+    ],
+    "translation": {
+      "title": {
+        "hash": "29053625f1cb1db913a0f4cfe03ded6370d5f48ac743af1ddd3500e91375317c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1f048ca0a5adf835f00c11127f68c0141a4f5825ff18fe305ba2a594505aa095",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "完全に化学的に保護されたCas12a CRISPR RNAを用いた、疾患の原因となるC9ORF72リピート伸長領域の切除。",
+    "abstract_ja": "CRISPR-Casシステムは、遺伝子変異の治療的矯正において大きな可能性を秘めている。しかし、ウイルスベクターを介して送達されるCRISPR（clustered regularly interspaced short palindromic repeats）構成要素の持続的な発現は、免疫応答を誘発し、オフターゲットリスクを高める可能性がある。脂質ナノ粒子などの一過性の非ウイルス性送達法はより安全な代替手段となるが、その臨床的有用性は、CRISPR RNA（crRNA）構成要素の安定性の限界や、特に脳への効果的な肝外送達によって妨げられている。crRNAの化学修飾は、代謝安定性と送達オプションの双方を向上させることができる。本研究では、Cas12a crRNAが2'-フルオロ修飾およびホスホロチオエート結合化学に耐性を示し、これにより強固な編集能を維持しつつすべての部位を保護できることを実証する。C9ORF72介在性前頭側頭型認知症および筋萎縮性側索硬化症の原因となるGGGGCCリピート伸長の標的除去に適用したところ、完全に化学的に保護されたcrRNAは、リピート切除および毒性RNAフォーカスの減少において、未修飾のcrRNAと同等の性能を示した。我々のin vitroでの知見は、CRISPR-Cas12aシステムを用いた治療的遺伝子編集の進展に寄与する、高度に機能的で化学的に安定化されたcrRNA設計を確立するものである。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag318",
+    "title": "Cyanobacterial siderophore cyanochelin B serves as public good for heterotrophic community members",
+    "abstract": "AbstractCyanobacteria are key prokaryotic primary producers in diverse ecosystems, yet the role of cyanobacterial siderophores for microbiome-level iron acquisition remains unexplored. We hypothesise that cyanobacteria, due to their high access to ATP and reductive equivalent supplied from photosynthesis, may face little constraints on siderophore biosynthesis and show non-specific sharing of siderophores among heterotrophic community members. To test our hypothesis, we focused on the recently discovered siderophore cyanochelin B (CychB) and its ability to provide iron to multiple bacterial classes. We first examined Pseudomonas aeruginosa PAO1 and Pseudomonas natural isolates and found that they can efficiently utilize CychB under iron-limiting conditions while downregulating their endogenous siderophore production. Moreover, transcriptomics identified a siderophore internalization cluster that is upregulated in P. aeruginosa and also occurs in multiple Pseudomonas natural isolates. We then combined metagenomics with culturing approaches to characterize the heterotrophic bacterial community co-recruited with the CychB-producing cyanobacterium Phormidesmis in microbial mats. Several of the detected co-habitants were lacking endogenous siderophore machineries. Among them, we isolated the gram-negative diazotrophic bacterium Methyloversatilis sp. S146, which indeed could use and benefit from CychB and possesses an iron processing cluster overexpressed in response to CychB feeding. Our results support the hypothesis that CychB may serve as a public good, supporting a specific subset of co-habiting heterotrophic bacteria during iron starvation. Our findings emphasize the role of cyanobacteria as key drivers of nutrient flows within microbial soil crust ecosystems, supporting microbial life in nutrient-limited environments.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag318",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag318/9257460?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "cyanobacteria",
+        "cyanobacterial",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6871,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag318"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fcb2e38679d8ddeeb47dbfc1f6041e5d09db5c78aa02a112b03653214d98bf7d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "485342bb4850cb5b9d736f8c18983078734891c49b4fbb2687fd49314858823d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:42:47.548517+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シアノバクテリアのシデロフォアであるシアノケリンBは、従属栄養性群集の構成員にとっての公共財として機能する。",
+    "abstract_ja": "要旨シアノバクテリアは多様な生態系における主要な原核生物一次生産者であるが、マイクロバイオームレベルでの鉄獲得におけるシアノバクテリアのシデロフォアの役割については未解明のままである。我々は、シアノバクテリアが光合成によって供給されるATPおよび還元当量を容易に利用できるため、シデロフォアの生合成に対する制約が少なく、従属栄養群集の構成員間でシデロフォアを非特異的に共有している可能性があるという仮説を立てた。この仮説を検証するため、我々は最近発見されたシデロフォアであるシアノシェリンB（CychB）と、複数の細菌綱に鉄を供給するその能力に着目した。まず、Pseudomonas aeruginosa PAO1およびPseudomonasの自然分離株を検討し、鉄制限条件下において内因性シデロフォアの産生を抑制しつつ、CychBを効率的に利用できることを見出した。さらに、トランスクリプトミクスにより、P. aeruginosaで発現が亢進し、複数のPseudomonas自然分離株にも認められるシデロフォア内部化クラスターを同定した。次に、メタゲノミクスと培養手法を組み合わせて、微生物マット内でCychB産生シアノバクテリアであるPhormidesmisと共に共リクルートされた従属栄養細菌群集の特性解析を行った。検出された共棲生物のいくつかは、内因性シデロフォア機構を欠いていた。その中で、グラム陰性のジアゾ栄養細菌であるMethyloversatilis sp. S146を単離した。この細菌は実際にCychBを利用しその恩恵を受けており、CychBの供給に応答して過剰発現する鉄処理クラスターを有していた。我々の結果は、CychBが公共財として機能し、鉄飢餓状態にある特定の従属栄養細菌サブセットを支える可能性があるという仮説を支持するものである。本知見は、微生物土壌クラスト生態系における栄養流の主要な駆動因子としてのシアノバクテリアの役割を強調するものであり、栄養制限環境における微生物生命を支えている。"
   }
 ]
