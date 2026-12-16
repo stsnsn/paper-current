@@ -417240,5 +417240,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "シアノバクテリアのシデロフォアであるシアノケリンBは、従属栄養性群集の構成員にとっての公共財として機能する。",
     "abstract_ja": "要旨シアノバクテリアは多様な生態系における主要な原核生物一次生産者であるが、マイクロバイオームレベルでの鉄獲得におけるシアノバクテリアのシデロフォアの役割については未解明のままである。我々は、シアノバクテリアが光合成によって供給されるATPおよび還元当量を容易に利用できるため、シデロフォアの生合成に対する制約が少なく、従属栄養群集の構成員間でシデロフォアを非特異的に共有している可能性があるという仮説を立てた。この仮説を検証するため、我々は最近発見されたシデロフォアであるシアノシェリンB（CychB）と、複数の細菌綱に鉄を供給するその能力に着目した。まず、Pseudomonas aeruginosa PAO1およびPseudomonasの自然分離株を検討し、鉄制限条件下において内因性シデロフォアの産生を抑制しつつ、CychBを効率的に利用できることを見出した。さらに、トランスクリプトミクスにより、P. aeruginosaで発現が亢進し、複数のPseudomonas自然分離株にも認められるシデロフォア内部化クラスターを同定した。次に、メタゲノミクスと培養手法を組み合わせて、微生物マット内でCychB産生シアノバクテリアであるPhormidesmisと共に共リクルートされた従属栄養細菌群集の特性解析を行った。検出された共棲生物のいくつかは、内因性シデロフォア機構を欠いていた。その中で、グラム陰性のジアゾ栄養細菌であるMethyloversatilis sp. S146を単離した。この細菌は実際にCychBを利用しその恩恵を受けており、CychBの供給に応答して過剰発現する鉄処理クラスターを有していた。我々の結果は、CychBが公共財として機能し、鉄飢餓状態にある特定の従属栄養細菌サブセットを支える可能性があるという仮説を支持するものである。本知見は、微生物土壌クラスト生態系における栄養流の主要な駆動因子としてのシアノバクテリアの役割を強調するものであり、栄養制限環境における微生物生命を支えている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1990533",
+    "title": "Varietal differences in phenolic composition, starch digestibility, and in vitro gut microbial fermentation of Hassawi and other pigmented rice varieties",
+    "abstract": "IntroductionDiets rich in fibre provide health benefits, partly through modulation of gut microbial composition and the production of metabolites during fibre fermentation. Wholegrain rice varieties differ in starch digestibility and bioactive composition, which may influence their interactions with the gut microbiota. This study aimed to compare the nutritional and functional properties of wholegrain rice (WGR), Hassawi rice (HR), and black rice (BR), with particular emphasis on their effects on gut microbiota and microbial metabolites.MethodsThe three rice varieties were evaluated for starch digestibility, carbohydrate composition, total phenolic content (TPC), and antioxidant activity. Their effects on faecal microbiota composition and microbial metabolite production were investigated using an in vitro mixed batch-culture fermentation model.ResultsRapidly digestible starch was the predominant starch fraction in all samples. However, HR contained significantly less rapidly digestible starch and more slowly digestible starch than WGR and BR, whereas BR had the lowest resistant starch content. Following digestion, the three rice digesta showed broadly similar carbohydrate compositions. BR exhibited the highest TPC and antioxidant activity, both of which decreased following cooking. During fermentation, phylogenetic diversity tended to decrease over time, while it remained comparatively stable with WGR. Rice-specific changes in microbial composition were observed, with WGR showing the most distinctive genus-level profile, including enrichment of Bacteroides and Parabacteroides relative to the negative control. Exploratory analysis of genus–metabolite relationships suggested the most extensive nominal reorganisation with HR, particularly involving acetate and branched-chain fatty acids, whereas BR showed comparatively fewer differential associations. After 24 h of fermentation, WGR produced the highest total short-chain fatty acid (SCFA) concentrations, exceeding the positive control and representing the only rice treatment significantly higher than the negative control (p < 0.02), with acetate accounting for most of the increase.DiscussionThe three rice varieties exhibited distinct functional profiles. WGR demonstrated the strongest SCFA production response, HR had the highest slowly digestible starch content and the most extensive nominal reorganisation of genus–metabolite associations, while BR showed the greatest phenolic and antioxidant richness. These findings suggest that the effects of rice on colonic fermentation cannot be predicted from total phenolic content or bulk carbohydrate composition alone. Further controlled human studies are needed to establish the physiological relevance of these rice-specific responses.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1990533",
+    "date": "2026-12-16",
+    "authors": "Adele Costabile",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1990533",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6893,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1990533"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d3aa8071c7f03e072a00d75552126fe4fa7becb8ad30924eeba3f871bdbf45c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b129a39db1a5c9a51081c5efcce22019b6729adcf86324d39a1cf612645fab7b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハッサウィおよびその他の色素米品種におけるフェノール組成、デンプン消化性、およびin vitro腸内微生物発酵の品種間差異",
+    "abstract_ja": "はじめに食物繊維を豊富に含む食品は、腸内細菌叢の組成調節や食物繊維発酵時の代謝物産生などを通じて、健康上の利点をもたらす。全粒米品種はデンプンの消化性および生物活性組成が異なり、それが腸内細菌叢との相互作用に影響を及ぼす可能性がある。本研究では、全粒米（WGR）、ハッサウィ米（HR）、および黒米（BR）の栄養学的・機能的特性を比較し、特に腸内細菌叢および微生物代謝物への影響に着目した。方法3種類の米品種について、デンプン消化性、炭水化物組成、総フェノール含有量（TPC）、および抗酸化活性を評価した。糞便微生物叢の組成および微生物代謝物産生への影響については、in vitro混合バッチ培養発酵モデルを用いて検討した。結果すべてのサンプルにおいて、速消化性デンプンが主要なデンプン画分であった。しかし、HRはWGRおよびBRに比べて速消化性デンプンが有意に少なく、緩徐消化性デンプンが多かった一方、BRは難消化性デンプン含有量が最も低かった。消化後、3種類の米消化物は概ね同様の炭水化物組成を示した。BRは最も高いTPCおよび抗酸化活性を示したが、いずれも調理後に減少した。発酵中、系統的多様性は時間の経過とともに減少する傾向にあったが、WGRと比較して比較的安定していた。微生物組成には米種特有の変化が認められ、WGRは陰性対照と比較してBacteroides属およびParabacteroides属の増加を含む、最も特徴的な属レベルのプロファイルを示した。属－代謝物関係の探索的解析では、HRにおいて最も広範な名目上の再編成が認められ、特に酢酸および分岐鎖脂肪酸が関与していた一方、BRでは相対的に差異のある関連性が少なかった。24時間の発酵後、WGRは陽性対照を上回る最高の総短鎖脂肪酸（SCFA）濃度を示し、陰性対照よりも有意に高い唯一の米処理群となった（p < 0.02）。この増加の大部分は酢酸によるものであった。考察3種類の米品種はそれぞれ異なる機能的プロファイルを示した。WGRは最強のSCFA産生反応を示し、HRは最高の緩徐消化性デンプン含有量と最も広範な属－代謝物関連性の名目上の再編成を示した一方、BRは最大のフェノールおよび抗酸化物質の豊富さを示した。これらの知見は、結腸発酵に対する米の影響が、総フェノール含有量やバルク炭水化物組成のみから予測することはできないことを示唆している。これらの米種特有の反応の生理学的意義を確立するためには、さらなる対照ヒト試験が必要である。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag362",
+    "title": "Disentangling the functional complexity of the olive microbiome",
+    "abstract": "AbstractTable olives are a traditional fermented food whose nutritional properties and dominant lactic acid bacteria (LAB) have been widely investigated. In contrast, the diversity and functional characteristics of microbial communities across regional production systems remain largely unexplored. Therefore, we selected traditionally produced ready-to-eat olives from Greece, Italy and Spain and investigated their microbiome by analyzing amplicon libraries, shotgun metagenomes and metabolic interactions at isolate level. A high microbial abundance, up to 107 gene copy numbers per g of olives, and diversity (5683 bacterial ASVs, including 627 LAB ASVs, and 991 fungal ASVs) were observed in olive samples. All communities consisted of region-specific diverse LAB as well as non-LAB and yeasts. Functional analyses suggested that LAB were likely adapted to complex carbon utilization, whereas non-LAB bacteria carried biosynthetic genes for bioactive compounds, including B-complex vitamins. Our results indicated vitamin-dependent interactions between LAB and non-LAB. These findings suggest that the edible olive microbiome reflects community-level fermentation processes and exhibits origin- and cultivar-associated microbial signatures. The observed vitamin biosynthesis potential of non-LAB taxa highlights the broader functional diversity present within olive fermentation ecosystems. Together, these results support a more holistic view of fermentation microbiomes that extends beyond dominant LAB and may inform future strategies for managing microbial communities to enhance the nutritional and functional properties of fermented foods.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag362",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag362/9244567?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6881,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag362"
+    ],
+    "translation": {
+      "title": {
+        "hash": "61bd39f3171a10eb245b2bbb77c60fc30c882406e9819f4ebf0bdb9cbd724bc8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "305e36118a9b574731a1bd7c42c40b9c5bdde050fa240416bb779eea86344e8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オリーブ微生物叢の機能的複雑性の解明",
+    "abstract_ja": "要旨 オリーブは伝統的な発酵食品であり、その栄養特性および優占乳酸菌（LAB）については広く研究されてきた。対照的に、地域ごとの生産システムにおける微生物群集の多様性と機能的特性については、依然としてほとんど解明されていない。そこで我々は、ギリシャ、イタリア、スペインで伝統的に生産されている即食用オリーブを選定し、アンプリコンライブラリ、ショットガンメタゲノム解析、および分離株レベルの代謝相互作用の解析を通じて、そのマイクロバイオームを調査した。オリーブ試料からは、1gあたり最大10⁷個に及ぶ高い微生物存在量と、多様性（細菌ASV 5,683種［うちLAB ASV 627種、真菌ASV 991種］）が認められた。すべての群集は、地域固有の多様なLABに加え、非LAB菌および酵母で構成されていた。機能解析の結果、LABは複雑な炭素利用に適応している可能性が高い一方、非LAB菌はビタミンB群を含む生理活性化合物の生合成遺伝子を保持していることが示唆された。我々の結果は、LABと非LAB菌との間にビタミン依存的な相互作用が存在することを示した。これらの知見は、食用オリーブのマイクロバイオームが群集レベルの発酵プロセスを反映しており、産地や栽培品種に関連した微生物シグネチャーを示すことを示唆している。非LAB分類群に認められたビタミン生合成能は、オリーブの発酵生態系内に存在するより広範な機能的多様性を浮き彫りにしている。総じて、これらの結果は、優占LABにとどまらない発酵マイクロバイオームのより包括的な視点を支持するものであり、発酵食品の栄養的・機能的特性を向上させるための微生物群集管理における今後の戦略に資するものである。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag317",
+    "title": "Living together apart - evolutionary asynchrony of three lichen cohabitants revealed by landscape metagenomics",
+    "abstract": "AbstractSymbiosis promotes ecological success, yet the genomic mechanisms that sustain symbiotic partnerships across heterogeneous landscapes remain poorly understood. We investigated the holobiont of the lichen Umbilicaria pustulata, which has a broad geographic range across multiple climate zones in Europe. Moving beyond host-centric approaches, we concurrently analysed three eukaryotic cohabitants within this symbiosis: the mycobiont U. pustulata (Ascomycota, Lecanoromycetes), the photobiont Trebouxia spp. (Chlorophyta, Trebouxiophyceae), and the consistently associated black fungus Melanina gundecimermaniae (Ascomycota, Eurotiomycetes). Contrary to the expectations of vertical transmission in this predominantly asexual lichen, we revealed different selection signatures among the three cohabitants. First, they exhibited both synchronized and asynchronous genotype-environment associations, fitting expectations of the Geographic Mosaic Theory of Coevolution. Second, the mycobiont and photobiont showed decoupled genetic structures, with genotypes showing distinct environmental preferences. Third, the mycobiont and photobiont did not share many codiversifying SNPs, while the mycobiont shared many with the black fungus. The black fungus also mirrors the mycobiont’s genetic structure and harbours genes (e.g., L-arabinitol 4-dehydrogenase) to assimilate mycobiont- or photobiont-specific metabolites (e.g., arabitol), potentially indicating coevolution and a role in the symbiosis. Lastly, climate variability (not only means and extremes) accounted for unique genetic variance in all three cohabitants and should not be overlooked in the face of intensifying climate fluctuations. By directly comparing selection signatures among three distantly-related but closely-associated eukaryotes, our findings align with the Hologenome Theory of Evolution and provide insights into coevolution in complex symbioses.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag317",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag317/9257459?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6872,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag317"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae0002f6c26171f6d9e6b1b832c27125210d233a627e9c715719317f643c2ade",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "65c562e88ab8905a524ff1aa45d6a46548fa4cba707e218c16460afcfec9480f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "離れて暮らす共生 ― 景観メタゲノミクスが解き明かす3種の地衣類共生者の進化的非同期性",
+    "abstract_ja": "要旨共生は生態学的な成功を促進するが、多様な環境景観にわたって共生関係を維持するゲノム機構については、依然として十分に解明されていない。本研究では、欧州の複数の気候帯にわたる広範な地理的分布を持つ地衣類 Umbilicaria pustulata のホロビオントについて調査した。宿主中心のアプローチを超え、本共生関係における3種の真核生物共生体、すなわち菌共生体 U. pustulata（子嚢菌門、レカノミケス綱）、光共生体 Trebouxia spp.（緑藻植物門、トレボウキシオ藻綱）、および一貫して随伴する黒菌 Melanina gundecimermaniae（子嚢菌門、エウロティミケス綱）を同時に解析した。主に無性生殖を行うこの地衣類において垂直伝播が期待されるのとは対照的に、これら3種の共生体間で異なる選択シグネチャーを明らかにした。第一に、これらは同期的および非同期的な遺伝子型－環境間の関連性の両方を示しており、共進化の地理的モザイク理論の予測と一致していた。第二に、菌共生体と光共生体は脱結合した遺伝構造を示し、遺伝子型はそれぞれ異なる環境選好性を示した。第三に、菌共生体と光共生体は共多様化するSNPを多く共有しなかったが、菌共生体は黒菌と多くのSNPを共有していた。また、黒菌は菌共生体の遺伝構造を反映しており、菌共生体または光共生体固有の代謝物（例：アラビトール）を同化するための遺伝子（例：L-アラビニトール-4-デヒドロゲナーゼ）を保有しており、これは共進化および共生における役割を示唆している可能性がある。最後に、気候の変動性（平均値だけでなく極端値を含む）が、これら3種の共生体すべてにおいて固有の遺伝的変異の要因となっており、激化する気候変動に直面する中で軽視すべきではない。遠縁ながら密接に関連する3種の真核生物間で選択シグネチャーを直接比較した結果、本知見は進化のホロゲノム理論と整合しており、複雑な共生関係における共進化への洞察を与えるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1996008",
+    "title": "Siglec-E upregulation is associated with M1-to-M2 macrophage polarization and chronic Brucella infection",
+    "abstract": "BackgroundBrucellosis establishes chronicity through macrophage polarization imbalance. Sialic acid-binding immunoglobulin-like lectins (Siglecs) expressed on macrophages regulate macrophage polarization and immune homeostasis. Although the sialic acid (SA)-Siglec axis mediates pathogen immune evasion, its role in Brucella infection remains poorly defined. We previously observed elevated Siglec-9 expression on circulating monocytes and myeloid-derived suppressor cells of patients with chronic brucellosis; however, the expression and function of its murine ortholog Siglec-E on macrophages during Brucella infection remain unexplored. This study aimed to characterize the role of Siglec-E in M2 macrophage polarization and immunosuppression during chronic Brucella infection.MethodsA murine model of acute and chronic Brucella infection was established to evaluate M1/M2 macrophage proportions, Siglec-E expression, and cytokine profiles in infected tissues. In parallel, RAW264.7 macrophages were infected with Brucella melitensis in vitro to profile M1/M2-associated gene expression, cytokine secretion, and surface-marker dynamics. Siglec-E was silenced by siRNA to define its role in macrophage polarization and intracellular bacterial clearance, and downstream signaling was assessed by Western blotting.ResultsBrucella infection increased host sialic acid levels and upregulated Siglec-E expression on splenic and hepatic macrophages, with the highest levels observed in the chronic phase. In vitro, Siglec-E expression mirrored the infection-induced M1-to-M2 transition. Siglec-E knockdown restored the M1 phenotype, sustained pro-inflammatory cytokine production, and enhanced intracellular Brucella clearance. Mechanistically, knockdown abrogated infection-induced SHP2 phosphorylation, and PI3K/AKT/mTOR phosphorylation remained elevated in Siglec-E-deficient macrophages, suggesting that Siglec-E is associated with dampened PI3K/AKT/mTOR signaling in M2-dominant macrophages.ConclusionOur findings identify Siglec-E as a critical regulator of M2 macrophage polarization and immunosuppression in RAW264.7 macrophages during Brucella infection and suggest that targeting Siglec-E warrants further investigation as a therapeutic strategy for chronic brucellosis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1996008",
+    "date": "2026-12-16",
+    "authors": "Yuejie Zhu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1996008",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6895,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1996008"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d83245f2a2872d1f3a8b749353223d65e08fd93a5722d7483a4d4cc49578092b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "faf4b6a12765a9e9021b15c318a90ec4a0bcb25b0a8ebd966985f691de453565",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:46:03.526069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Siglec-Eの発現亢進は、M1からM2へのマクロファージ極性化および慢性ブルセラ感染症に関連している。",
+    "abstract_ja": "背景ブルセラ症は、マクロファージの極性化異常を通じて慢性化を引き起こす。マクロファージに発現するシアル酸結合性免疫グロブリン様レクチン（Siglecs）は、マクロファージの極性化と免疫恒常性を調節する。シアル酸（SA）-Siglec軸は病原体の免疫逃避を媒介するが、ブルセラ感染におけるその役割は十分に解明されていない。我々は以前、慢性ブルセラ症患者の循環単球および骨髄由来抑制細胞においてSiglec-9の発現亢進を観察したが、ブルセラ感染時のマクロファージにおけるマウスオルソログSiglec-Eの発現および機能については未解明のままである。本研究は、慢性ブルセラ感染におけるM2マクロファージの極性化および免疫抑制におけるSiglec-Eの役割を明らかにすることを目的とした。方法急性および慢性ブルセラ感染のマウスモデルを作製し、感染組織におけるM1/M2マクロファージの割合、Siglec-Eの発現、およびサイトカインプロファイルを評価した。並行して、in vitroでRAW264.7マクロファージにBrucella melitensisを感染させ、M1/M2関連遺伝子発現、サイトカイン分泌、および表面マーカーの動態を解析した。マクロファージの極性化および細胞内細菌クリアランスにおける役割を定義するため、siRNAを用いてSiglec-Eをサイレンシングし、下流のシグナル伝達をウェスタンブロッティングにより評価した。結果ブルセラ感染により宿主のシアル酸レベルが上昇し、脾臓および肝臓のマクロファージにおけるSiglec-Eの発現が亢進し、慢性期に最高レベルが観察された。in vitroにおいて、Siglec-Eの発現は感染誘導性のM1からM2への遷移を反映していた。Siglec-EのノックダウンはM1表現型を回復させ、炎症性サイトカインの産生を維持し、細胞内ブルセラクリアランスを増強した。機序的には、ノックダウンにより感染誘導性のSHP2リン酸化が消失し、Siglec-E欠損マクロファージではPI3K/AKT/mTORのリン酸化が亢進したままであり、これはM2優位のマクロファージにおいてSiglec-EがPI3K/AKT/mTORシグナル伝達の減弱に関連していることを示唆している。結論本研究の知見は、ブルセラ感染時のRAW264.7マクロファージにおいて、Siglec-EがM2マクロファージの極性化および免疫抑制の重要な調節因子であることを特定し、慢性ブルセラ症の治療戦略としてSiglec-Eを標的とすることがさらなる検討に値することを示唆している。"
   }
 ]
