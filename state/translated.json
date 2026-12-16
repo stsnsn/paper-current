@@ -417825,5 +417825,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "健常成人ドナー微生物叢によるヒトラクトフェリンの生体変換は、Caco-2/THP-1共培養モデルにおいて上皮バリア機能を亢進させる",
     "abstract_ja": "ラクトフェリンは、腸管バリア機能、免疫調節、および良好な腸内細菌環境をサポートする多機能な鉄結合性糖タンパク質であるが、その消化管活性に対する腸内細菌の生体内変換の寄与については十分に解明されていない。本研究では、精密発酵由来のヒトラクトフェリンであるeffera®が、腸管バリア機能をサポートするかどうかを検討した。effera®に対し、模擬上部消化管消化を行い、続いて、健康な成人ドナー由来の糞便微生物叢を接種したバイオリアクターを用いる検証済みのSystemic Intestinal Fermentation Research (SIFR)®技術パイプラインを用いて、ex vivo結腸発酵を行った。微生物活性は、短鎖脂肪酸（SCFA）産生量および微生物叢組成の測定により評価し、細胞外の結腸発酵後由来産物については、基礎条件およびリポ多糖負荷条件下でのCaco-2/THP-1上皮免疫共培養モデルを用いて評価した。effera®は、基質非投与対照（NSC）と比較して、総SCFA産生量を最大22.2%（1,000 mg/日：41.8 vs. 34.2 mM）、細菌細胞密度を最大24.9%（1,000 mg/日）用量依存的に増加させ、微生物代謝活性の亢進を示した。これに伴い、NSCと比較してBacillota_A（100 mg/日で+5.6%、1,000 mg/日で+18.4%）およびBacteroidota（300 mg/日で+17.0%、1,000 mg/日で+50.7%）の用量依存的な増加が認められた。effera®の結腸発酵後由来産物は、基礎条件下でTEERを有意に上昇させた（NSCと比較して、100 mg/日で+7.8%、1,000 mg/日で+30.0%）。LPS負荷条件下では、試験したすべての用量（50–1,000 mg/日：+43.1%～+75.6%）において、TEERはLPS負荷NSCよりも高く、NSCと比較してzonula occludens-1（全用量で+44.2%～+95.6%）およびoccludin（300 mg/日から+54.2%～+94.7%）のmRNA発現が高く、CXCL-10（全用量範囲で16–20%）およびIL-8（16–23%）の分泌が低かった。以上の知見を総合すると、微生物の生体内変換がeffera®の生物学的活性に関連しており、試験した条件下において微生物代謝の亢進が上皮バリアの完全性の向上および炎症性シグナル伝達の調節に結びついていることが示される。また、これは成人の腸管健康への応用におけるヒトラクトフェリンの使用に関連する機序的な知見を提供するものであり、今後の成人臨床試験および乳児に関連する研究の指針となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2040248",
+    "title": "Campylobacter jejuni EnvC enhances AmiA activity and impacts morphology and pathogenesis attributes",
+    "abstract": "Campylobacter jejuni is a major cause of bacterial gastroenteritis worldwide. Its characteristic helical morphology is maintained by the bacterial peptidoglycan (PG) layer. C. jejuni PG hydrolases (Pgp1-6 and AmiA) cleaving PG peptides are involved in the PG remodeling required for helical shape generation and morphological alterations. Loss of these hydrolases along with the corresponding changes in morphology of the mutants affects C. jejuni pathogenesis and survival attributes. A genome search for M23 peptidases involved in C. jejuni PG remodeling identified Pgp3-6 as well as an M23 peptidase with a degenerate active site with similarity to the Escherichia coli amidase activator EnvC (CJJ81176_1291). Although amidase activators have been well studied in E. coli, they have yet to be identified in C. jejuni and their role in C. jejuni physiology determined. Biochemical assays with purified proteins demonstrated that CJJ81176_1291 enhances the activity of C. jejuni AmiA and was renamed EnvC. Deletion of C. jejuni envC resulted in a population of elongated cells with altered cell curvature in comparison to wild type. The deletion of amidase activators in E. coli produces chains of cells with visible septa dividing them. Septa were visualized in only a subset of C. jejuni ∆envC filaments using both a membrane dye FM1-43FX and the nucleic acid dye SYTO-9. This could indicate that C. jejuni envC contributes to septum formation itself, although the exact role of the C. jejuni AmiA-EnvC activator complex in cell division needs to be further explored. Loss of C. jejuni envC resulted in an increase in antibiotic sensitivity indirectly suggesting a defect in outer membrane permeability. The ∆envC mutant also showed decreased motility, cell surface hydrophobicity and autoagglutination, and increased biofilm formation, all of which are factors affecting the success of C. jejuni as a pathogen. Therefore, C. jejuni envC influences both cell division and pathogenic attributes, advancing our understanding of fundamental processes that contribute to the success of C. jejuni as a pathogen. Given the association between amidase activators and pathogenicity in other bacteria, EnvC may represent a candidate for further investigation as a therapeutic target.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2040248",
+    "date": "2026-12-16",
+    "authors": "Emilisa Frirdich",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040248",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6898,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2040248"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cf899c0f4fa4ba805bbf66af31939082c85f88ba4f84f4740e62af856834c4d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d4c3765218e9a70d6a09fb4abc17dd37b31e0ac7f6d8800c126404addc9b1406",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Campylobacter jejuni EnvCはAmiA活性を増強し、形態および病原性特性に影響を及ぼす。",
+    "abstract_ja": "Campylobacter jejuniは、世界的に細菌性胃腸炎の主要な原因菌である。その特徴的な螺旋状形態は、細菌ペプチドグリカン（PG）層によって維持されている。C. jejuniのPG加水分解酵素（Pgp1-6およびAmiA）は、PGペプチドを切断することで、螺旋形状の形成や形態変化に必要なPGリモデリングに関与している。これらの加水分解酵素の欠損と、それに伴う変異株の形態変化は、C. jejuniの病原性および生存特性に影響を及ぼす。C. jejuniのPGリモデリングに関与するM23ペプチダーゼのゲノム探索により、Pgp3-6に加え、Escherichia coliのアミダーゼ活性化因子EnvC（CJJ81176_1291）と類似した退化型活性部位を持つM23ペプチダーゼが同定された。アミダーゼ活性化因子はE. coliにおいて十分に研究されてきたが、C. jejuniにおいては未だ同定されておらず、その生理学的役割も解明されていない。精製タンパク質を用いた生化学的アッセイにより、CJJ81176_1291がC. jejuni AmiAの活性を増強することが示され、EnvCと改称された。C. jejuni envCの欠損により、野生型と比較して細胞曲率が変化した伸長細胞集団が得られた。E. coliにおいてアミダーゼ活性化因子を欠損させると、細胞を隔てる可視的な隔壁を持つ細胞鎖が形成される。膜色素FM1-43FXおよび核酸色素SYTO-9の両方を用いたところ、C. jejuni ∆envCフィラメントの一部においてのみ隔壁が可視化された。これは、C. jejuni envC自体が隔壁形成に寄与していることを示唆している可能性があるが、細胞分裂におけるC. jejuni AmiA-EnvC活性化複合体の正確な役割については、さらなる検討が必要である。C. jejuni envCの欠損は抗生物質感受性の亢進をもたらし、外膜透過性の欠陥を間接的に示唆した。∆envC変異株はまた、運動性、細胞表面の疎水性および自己凝集の低下、ならびにバイオフィルム形成の亢進を示し、これらはいずれも病原体としてのC. jejuniの成否に影響を与える要因である。したがって、C. jejuni envCは細胞分裂と病原性の両方に影響を及ぼしており、病原体としてのC. jejuniの成否に寄与する根本的なプロセスの理解を深めるものである。他の細菌においてアミダーゼ活性化因子と病原性との関連が認められていることから、EnvCは治療標的としてさらなる調査を行うべき候補となり得る。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag371",
+    "title": "Haloarchaeal communities in hypersaline brines from the deep subsurface encode the genomic potential for chemolithoautotrophy",
+    "abstract": "AbstractCarbon capture and storage technologies have increasingly gained attention as part of a global energy transition towards net zero carbon dioxide emissions. Carbon capture and storage aims to store vast quantities of carbon dioxide in the terrestrial and marine subsurface. This technology targets saline aquifers among other formations, with the salinity of some aquifers being hypersaline. However, little is known about the microbial impacts of halophilic communities on the success of permanent carbon dioxide storage. Hence, expanding our knowledge on community composition, functional potential, and the ecology of the hypersaline subsurface is a crucial step towards understanding how these systems will respond to large-scale carbon dioxide injections. In this study, we analysed metagenome sequencing data from four hypersaline brines sampled approximately one kilometre below the Earth’s surface, one of which was contaminated with crude oil. Alongside the metagenomic analysis, 15 brines in total have been analysed for their geochemistry and community structure. We found the deep subsurface brine microbiome to be largely inhabited by haloarchaea and nanohaloarchaea with low abundances of bacteria. Furthermore, we revealed the genomic potential for carbon fixation in the community as a whole and a deep dive into the gene structures of the 4-hydroxybutyrate cycles unveiled gene neighbourhoods resembling a 3-hydroxypropionate/4-hydroxybutyrate-like metabolism. We describe the microbial ecology in this understudied environment and identify genomic indications of microbial resilience to ecosystem perturbations expected during carbon capture and storage operations.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag371",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag371/9244528?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6883,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag371"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c3f7dee719fecb6d451d8c024816a95030b37708ea0ead576754e928afab66e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "016294184c3a49aba207a75bcbbe6971c7e25228bfa6713ec884e5e606fa733e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "深層地下の超塩濃度塩水におけるハロアーキア群集は、化学合成独立栄養のゲノムポテンシャルを有している。",
+    "abstract_ja": "要旨 二酸化炭素排出量実質ゼロに向けた世界的なエネルギー転換の一環として、二酸化炭素回収・貯留技術がますます注目を集めている。二酸化炭素回収・貯留は、膨大な量の二酸化炭素を陸上および海洋の地下に貯留することを目的としている。この技術は、塩水帯水層をはじめとする地層を対象としており、一部の帯水層では超塩水状態となっている。しかし、好塩性微生物群集が恒久的な二酸化炭素貯留の成否に及ぼす微生物学的影響については、ほとんど解明されていない。したがって、超塩水地下の群集組成、機能的ポテンシャル、および生態に関する知見を深めることは、これらの系が大規模な二酸化炭素注入にどのように応答するかを理解する上で極めて重要なステップとなる。本研究では、地表から約1キロメートルの深さで採取された4つの超塩水塩水試料（うち1つは原油で汚染されていた）のメタゲノムシーケンシングデータを解析した。メタゲノム解析と併せて、計15本の塩水試料について地球化学的特性および群集構造の解析を行った。その結果、深部地下の塩水微生物叢は主にハロアーキアおよびナノハロアーキアによって構成されており、細菌の存在量は少ないことが明らかになった。さらに、群集全体としての炭素固定に関するゲノムポテンシャルを明らかにするとともに、4-ヒドロキシ酪酸サイクルの遺伝子構造を詳細に解析した結果、3-ヒドロキシプロピオン酸/4-ヒドロキシ酪酸様代謝に類似した遺伝子近傍領域が明らかになった。本稿では、十分に研究されていないこの環境における微生物生態について記述し、二酸化炭素回収・貯留操業中に想定される生態系攪乱に対する微生物のレジリエンスを示すゲノム上の指標を特定する。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag313",
+    "title": "Chemically mediated microalgae-bacteria interactions: Bioactive metabolites, ecological functions, and opportunities for natural product discovery",
+    "abstract": "AbstractMicroalgae and associated bacteria contribute to aquatic primary productivity, biogeochemical cycling, and carbon dynamics through interactions mediated by nutrient exchange and diverse bioactive metabolites. Studies using microbial isolates, defined cocultures, metabolite-addition experiments, and microalgae-associated communities have revealed diverse chemical interactions. In this review, we synthesize current knowledge of metabolites produced by microalgae and associated bacteria, focusing on their chemical diversity and roles in signaling and regulatory processes, nutrient acquisition, metabolic exchange, growth modulation, and antagonism. We distinguish experimentally reported activities from ecological functions demonstrated under natural conditions and discuss emerging experimental and analytical approaches for investigating metabolite production, spatial distribution, and biological activity at environmentally relevant scales. Finally, we identify key challenges in establishing the ecological significance of chemically mediated interactions within natural phycospheres and highlight opportunities for ecology-informed antimicrobial natural product discovery.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag313",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag313/9244526?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microalgae",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6874,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag313"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f77cc1ffb87a263953fb2177c7546db91c3ae340272b0b3afa660d018eaeab06",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a463ac82ff40c4e70458133a299a3350daecd33409e0cabad6b2f9210ef21c1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "化学的に媒介される微細藻類－細菌間相互作用：生物活性代謝物、生態学的機能、および天然物探索の可能性",
+    "abstract_ja": "要旨 微細藻類および関連細菌は、栄養交換や多様な生物活性代謝物を介した相互作用を通じて、水圏の一次生産性、生物地球化学的循環、および炭素動態に寄与している。微生物分離株、定義された共培養、代謝物添加実験、および微細藻類関連群集を用いた研究により、多様な化学的相互作用が明らかになっている。本総説では、微細藻類および関連細菌が産生する代謝物に関する現在の知見をまとめ、特にその化学的多様性と、シグナル伝達・調節過程、栄養獲得、代謝交換、増殖調節、および拮抗作用における役割に焦点を当てる。我々は、実験的に報告された活性と、自然条件下で実証された生態学的機能を区別し、環境的に重要なスケールにおける代謝物の産生、空間分布、および生物学的活性を調査するための、新たな実験的・分析的アプローチについて論じる。最後に、天然の藻類圏における化学的に媒介された相互作用の生態学的意義を立証する上での主要な課題を特定し、生態学的知見に基づいた抗菌天然物探索の機会を強調する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2021108",
+    "title": "Analysis of gut microbiota diversity and compositional characteristics in obese and non-obese pregnant women and their neonates",
+    "abstract": "Maternal obesity has important effects on offspring health; however, its relationship with mother–infant gut microbiota correspondence remains unclear. In this study, pregnant women were divided into an obese group (OB) and a non-obese group (NOB). Clinical indicators and pre-delivery fecal samples were collected from the pregnant women, and physiological indicators and first-pass meconium samples were collected from their neonates (OB-C and NOB-C). Using 16S rRNA sequencing combined with co-occurrence network analysis, maternal and infant microecological characteristics were analyzed at the group level. Maternal serum 25(OH)D, Fe, Zn, Cu, and Ca levels did not differ significantly between the OB and NOB groups (all P > 0.05). In the maternal microbiota, the Chao and Observed species indices were significantly higher in the OB group (P < 0.05), with enrichment of Gemmiger qucibialis; the NOB group was enriched with Bacteroides and Bifidobacterium adolescentis, and LEfSe analysis further identified Alistipes communis and Prevotella copri. No significant between-group differences were observed in neonatal birth weight, birth length, or Apgar scores. Birth weight and length were strongly positively correlated in both OB-C and NOB-C groups, with no significant difference between groups. In OB-C neonates, α-diversity indices were significantly lower (P < 0.05), with marked enrichment of potential opportunistic taxa such as Burkholderia latens; in the NOB-C group, the relative abundance of the phylum Proteobacteria was elevated, but beneficial bacteria such as Lactobacillus johnsonii were significantly enriched. In addition, the network structure of pregnant women in the OB group was loose, while the neonatal network in the OB-C group exhibited fewer connections in this descriptive network and fewer core nodes. In summary, this study identified compositional and network-level alterations in the maternal gut microbiota and group-level differences in both the maternal and neonatal microbiota. These group-level patterns may be relevant to the early establishment of the microecology.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2021108",
+    "date": "2026-12-16",
+    "authors": "Mingli Huang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2021108",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6899,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2021108"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d80589012e75e80e86b0d67a8e21484ec8fdab123f988eef4910307454b1855e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "25cb28fd3f0a227cd61473865839e388379b90834729fe799e42820aede52eb7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:53:11.848273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "肥満および非肥満の妊婦とその新生児における腸内細菌叢の多様性と組成特性の解析",
+    "abstract_ja": "母体の肥満は仔の健康に重要な影響を及ぼすが、母子間の腸内細菌叢の対応関係については依然として不明である。本研究では、妊婦を肥満群（OB）と非肥満群（NOB）に分けた。妊婦から臨床指標および分娩前便検体を、新生児（OB-CおよびNOB-C）から生理学的指標および初回通過胎便検体をそれぞれ採取した。16S rRNAシーケンシングと共起ネットワーク解析を併用し、群レベルで母体および乳児の微小生態学的特性を解析した。母体血清中の25(OH)D、Fe、Zn、Cu、およびCa濃度は、OB群とNOB群の間で有意な差は認められなかった（すべてP > 0.05）。母体微生物叢では、ChaoおよびObserved種指数がOB群で有意に高く（P < 0.05）、Gemmeiger qucibialisが濃縮されていた。NOB群ではBacteroidesおよびBifidobacterium adolescentisが濃縮されており、さらにLEfSe解析によりAlistipes communisおよびPrevotella copriが同定された。新生児の出生体重、出生体長、およびアプガースコアにおいて、群間の有意な差は認められなかった。出生体重および体長は、OB-C群とNOB-C群の両方で強い正の相関を示し、群間の有意な差は認められなかった。OB-C新生児では、α多様性指数が有意に低く（P < 0.05）、Burkholderia latensなどの潜在的な日和見分類群が顕著に濃縮されていた。NOB-C群では、Proteobacteria門の相対存在量が上昇していたが、Lactobacillus johnsoniiなどの有益菌が有意に濃縮されていた。さらに、OB群の妊婦のネットワーク構造は緩やかであったのに対し、OB-C群の新生児ネットワークでは、この記述ネットワークにおける接続数およびコアノード数が少なかった。要約すると、本研究では母体腸内細菌叢における組成的およびネットワークレベルの変化と、母体および新生児の微生物叢における群レベルの差異が同定された。これらの群レベルのパターンは、微小生態学の初期形成に関連している可能性がある。"
   }
 ]
