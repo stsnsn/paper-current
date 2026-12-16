@@ -420726,5 +420726,313 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "網羅的プロテアーゼ特異性プロファイリング",
     "abstract_ja": "プロテアーゼ酵素は、医学、産業、および研究ツールとして極めて重要である。そのタンパク質分解切断特異性に関する詳細な知見が切実に求められているにもかかわらず、多くのプロテアーゼは十分に特性解析されていない。本研究では、理論上の多様性が208配列に及ぶオクタマーペプチドライブラリを用い、単一の実験でプロテアーゼ切断特異性を包括的にプロファイリングする手法を提案する。in vitroセレクションと、ハイスループットシーケンシング、質量分析、および自動モチーフマイニングの強力な組み合わせにより、約10¹²個のペプチド混合物のスクリーニングが可能となった。我々は、膨大な切断データをユーザーフレンドリーな特異性情報へと容易に統合できる、無償で利用可能なソフトウェアを開発した。本手法を、研究が困難な広範特異性（ADAM17およびストレプトパイン）、あるいは制御として狭域特異性（factor Xa）を有する3種類の異なるプロテアーゼに適用した。得られた特異性マップからは、既知の典型的な切断部位を裏付けるモチーフが明らかになっただけでなく、さらに踏み込んで拡張されたスペクトル選好性が示され、広範特異性プロテアーゼの機能に関する知見が得られた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.29.755341",
+    "doi": "10.64898/2026.09.29.755341",
+    "title": "How do the molecular determinants of antiviral resistance shape the dynamic of phytoplankton-virus interaction?",
+    "abstract": "Phytoplankton sustain all marine ecosystems and are key components of the carbon cycle being responsible for ~50% of the global primary production. A major hypothesis to explain their coexistence with highly efficient lytic viruses is antiviral resistance. Although intracellular and extracellular mechanisms have been shown to underly such resistance and while its determinism is commonly associated to a genomic polymorphism or a (random or virus induced) phenotypic plasticity, comparisons of the impact of those molecular determinants on phytoplankton-virus population dynamic are genuinely lacking. We combined 12 epidemiological models with an unprecedented set of parameter estimates derived from experimental studies of the ubiquitous species Ostreococcus tauri and its prasinoviruses to provide such comprehensive predictions. We show that 'bet-hedging' strategies corresponding to random phenotypic switches between susceptible and resistant cells provide the strongest barrier to virus emergence. When such resistance is associated to intracellular mechanisms the virus' R0 is at least halved because of the strong 'dilution effect' produced by the 'dead-end' hosts. In addition, once the virus has spread, both random and virus-induced phenotypic plasticity strongly stabilize the otherwise 'boom and bust' phytoplankton-virus dynamics, which is highly consistent with the experimental dynamics observed for such interactions.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.29.755341"
+    ],
+    "date": "2026-10-31",
+    "authors": "Rousseau, R. J. Y.; Caceres, C.; Piganeau, G.; Gourbiere, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.29.755341v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "phytoplankton"
+        ],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5918,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "09fe3eaf594090614f39973eb2f7fcf5669f4ff0521176702517ef6735014dfe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47b71ae55f101bae118960e77de59975947c955cbcc46f3018f0d4e1895f7b74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗ウイルス耐性の分子決定因子は、植物プランクトンとウイルスの相互作用の動態をどのように規定するのだろうか。",
+    "abstract_ja": "植物プランクトンはあらゆる海洋生態系を支えており、地球規模の一次生産量の約50%を担う炭素循環の主要な構成要素である。極めて効率的な溶菌性ウイルスとの共存を説明する主要な仮説は、抗ウイルス耐性である。このような耐性の基盤として細胞内および細胞外の機構が示されており、その決定要因は一般にゲノム多型や（ランダムまたはウイルス誘導性の）表現型可塑性と関連付けられているが、これらの分子決定要因が植物プランクトンとウイルスの個体群動態に及ぼす影響の比較は、実質的に行われていない。我々は、12種類の疫学モデルと、遍在種であるOstreococcus tauriおよびそのプラシノウイルスの実験研究から得られた前例のないパラメータ推定値を組み合わせることで、このような包括的な予測を行った。その結果、感受性細胞と耐性細胞間のランダムな表現型スイッチに対応する「ヘッジ」戦略が、ウイルスの出現に対する最強の障壁となることを示した。このような耐性が細胞内機構に関連している場合、「デッドエンド」宿主によって生じる強力な「希釈効果」により、ウイルスのR0は少なくとも半減する。さらに、一度ウイルスが拡散すると、ランダムおよびウイルス誘導性の表現型可塑性の双方が、本来であれば「ブーム・アンド・バスト」となる植物プランクトンとウイルスの動態を強力に安定化させ、これはこうした相互作用において観察される実験的な動態と極めて整合的である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.07.720061",
+    "doi": "10.64898/2026.05.07.720061",
+    "title": "StabCell: Stability selection for clustering and marker detection in single-cell RNA sequencing",
+    "abstract": "Conventional pipelines for differential expression analysis in single-cell RNA sequencing (scRNA-seq) data first cluster individual cells and then test for differentially expressed genes between the resulting clusters. Using the same data for clustering and testing, however, poses a selective inference problem and can result in overconfidence in differences that may not reflect true biological variation. We introduce StabCell, a stability selection framework which integrates clustering and detection of differentially expressed marker genes. By repeatedly performing clustering and differential expression analysis on complementary pairs of random subsamples, StabCell assesses clustering and marker stability, yielding a stable clustering, cell-specific stability scores, and sets of stable marker genes. In simulations, we demonstrate that StabCell generally maintains empirical per-family error rate (PFER) below prespecified thresholds, selecting fewer false positive marker genes than the conventional approach, especially in cases with low signal-to-noise ratio and low sequencing depth. Simultaneously, StabCell provides competitive marker detection performance compared to alternative approaches. An application to a cell differentiation dataset from induced pluripotent stem cells (IPSCs) to cardiomyocytes illustrates that StabCell can reduce overclustering and prioritize biologically meaningful marker genes, improving the robustness and interpretability of scRNA-seq analyses.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.07.720061"
+    ],
+    "date": "2026-10-31",
+    "authors": "Lück, N.; Rossi, A.; Staerk, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.07.720061v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "clustering",
+        "framework",
+        "gene",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "clustering",
+          "framework",
+          "gene",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5920,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "ffb787d72dd2587262302f125b19574be925107c1e4777bd180606100a431f23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a19864278e9836a0d258505b490aa24bd7364fc074c785c146ff25e8607f060",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "StabCell: シングルセルRNAシーケンシングにおけるクラスタリングとマーカー検出のための安定性選抜",
+    "abstract_ja": "シングルセルRNAシーケンシング（scRNA-seq）データにおける発現変動解析の従来のパイプラインでは、まず個々の細胞をクラスタリングし、次いで得られたクラスタ間で発現変動遺伝子を検定する。しかし、同一のデータを用いてクラスタリングと検定を行うと、選択的推論の問題が生じ、真の生物学的変動を反映していない可能性のある差異に対して過信を招く恐れがある。本研究では、クラスタリングと発現変動マーカー遺伝子の検出を統合した安定性選択フレームワーク「StabCell」を提案する。StabCellは、相補的なランダムサブサンプルペアに対してクラスタリングと発現変動解析を繰り返し行うことで、クラスタリングの安定性とマーカーの安定性を評価し、安定したクラスタリング、細胞特異的な安定性スコア、および安定したマーカー遺伝子セットを算出する。シミュレーションにより、StabCellが一般に経験的ファミリー当たりエラー率（PFER）を予め設定した閾値以下に維持し、特に信号対雑音比やシーケンシング深度が低い場合において、従来の手法よりも偽陽性マーカー遺伝子の選択が少ないことを示す。同時に、StabCellは代替手法と比較して優れたマーカー検出性能を発揮する。人工多能性幹細胞（IPSCs）から心筋細胞への細胞分化データセットへの適用により、StabCellが過剰クラスタリングを抑制し、生物学的に意義のあるマーカー遺伝子を優先させることで、scRNA-seq解析の頑健性と解釈可能性を向上させることが実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.01.30.635689",
+    "doi": "10.1101/2025.01.30.635689",
+    "title": "AnchoRNA: Full virus genome alignments through conserved anchor regions",
+    "abstract": "Background: Multiple sequence alignment of full viral genomes can be challenging due to factors such as long sequences, large insertions/deletions (spanning several 100 nucleotides), large number of sequences, sequence divergence, and high computational complexity in particular when computing alignments based on RNA secondary structures. Standard alignment methods often face these issues, in particular when processing highly variable sequences or when specific phylogenetic analysis is required on selected subsequences. Results: We present an algorithm to determine high quality anchors that define partitions of sequences and guide the alignment of viral genomes to respect well conserved, and therefore functionally significant, regions. This new approach is implemented in the Python-based command line tool AnchoRNA, which is designed to identify conserved regions, or anchors, within coding sequences. By default, anchors are searched in translated coding sequences accounting for high mutation rates in viral genomes. AnchoRNA enhances the accuracy and efficiency of full-genome alignment by focusing on these crucial conserved regions. AnchoRNA anchors are compared with those produced by three other anchor-finding tools, and anchor-guided alignments are evaluated using three alignment programs. Utilizing a dataset of 55 representative Pestivirus genomes, AnchoRNA identified 55 anchors that are used for guiding the alignment process. The incorporation of these anchors led to improvements across tested alignment tools, highlighting the effectiveness of AnchoRNA in enhancing alignment quality, especially in viral genomes. Conclusions: We demonstrate that AnchoRNA effectively improves the alignment of complete viral genomes by identifying conserved anchor regions that guide multiple sequence alignments.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.01.30.635689"
+    ],
+    "date": "2026-10-31",
+    "authors": "Eulenfeld, T.; Triebel, S.; Stadler, P. F.; Marz, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.01.30.635689v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "alignment",
+        "genome",
+        "sequence",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5921,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "928c7ff3991d21bf140b922b8fb338bb1ba85f1b5bb752d109b76b7fabd228ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "15a1f88e1c5d413a18e5e4eb6958d24f41a6c238e5479e31e2400dae7db85209",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AnchoRNA: 保存されたアンカー領域によるウイルスゲノムの完全アライメント",
+    "abstract_ja": "背景：ウイルス全ゲノムの多重配列アライメントは、長い配列、大規模な挿入・欠失（数百ヌクレオチドに及ぶ）、膨大な配列数、配列の分岐、および高い計算コストといった要因により、特にRNA二次構造に基づくアライメントを計算する場合に困難を伴うことがある。標準的なアライメント手法は、特に高度に可変な配列を処理する場合や、特定の部分配列に対して特異的な系統解析が必要な場合に、これらの課題に直面することが多い。結果：本研究では、配列の分割を定義し、保存性が高く、したがって機能的に重要な領域を尊重するようにウイルスゲノムのアライメントを導く、高品質なアンカーを決定するためのアルゴリズムを提案する。この新しいアプローチは、コーディング配列内の保存領域（アンカー）を同定するように設計されたPythonベースのコマンドラインツールAnchoRNAに実装されている。デフォルトでは、ウイルスゲノムにおける高い変異率を考慮して、翻訳済みコーディング配列内でアンカーが探索される。AnchoRNAは、これらの極めて重要な保存領域に焦点を当てることで、全ゲノムアライメントの精度と効率を向上させる。AnchoRNAのアンカーを他の3つのアンカー探索ツールによって生成されたものと比較し、アンカー誘導型アライメントを3つのアライメントプログラムを用いて評価した。55種類の代表的なペスチウイルスゲノムのデータセットを用い、AnchoRNAはアライメントプロセスの指針として用いられる55個のアンカーを同定した。これらのアンカーを組み込んだことで、テストしたすべてのアライメントツールにおいて改善が見られ、特にウイルスゲノムにおけるアライメント品質の向上におけるAnchoRNAの有効性が示された。結論：本研究では、多重配列アライメントを導く保存アンカー領域を同定することにより、AnchoRNAがウイルス全ゲノムのアライメントを効果的に改善することを実証した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.05.756766",
+    "doi": "10.64898/2026.10.05.756766",
+    "title": "Convergent recognition of tobamovirus movement proteins by phylogenetically distinct NLR immune receptors",
+    "abstract": "The tobamovirus Tomato brown rugose fruit virus (ToBRFV) has rapidly emerged as a major threat to tomato production worldwide, overcoming the widely deployed Tm-22-mediated resistance and challenging current strategies for tobamovirus disease control. The tomato coiled-coil nucleotide-binding leucine-rich repeat (CC-NLR) immune receptor HREZ confers resistance to ToBRFV. However, the activation mechanism underlying HREZ recognition of ToBRFV remains unclear. Here, we show that HREZ is activated by the movement protein (MP) of ToBRFV and induces hypersensitive cell death. Upon activation, HREZ assembles into a higher-order oligomeric complex, with AlphaFold 3 modelling supporting a pentameric resistosome model. Phylogenetic analysis places HREZ in a CC-NLR lineage distinct from the canonical tobamovirus resistance receptor Tm-22, consistent with convergent evolution of tobamovirus MP recognition. Comparative analysis of eight MPs from the family Virgaviridae reveals that HREZ and Tm-22 have distinct recognition spectra. Four distinct tobamovirus MPs that activate HREZ also promote its assembly into a higher-order oligomeric complex. Together, these findings show how phylogenetically distinct CC-NLRs can converge on the same viral target while retaining distinct recognition breadth and provide a foundation for developing resistance strategies against current and emerging tobamoviruses.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.05.756766"
+    ],
+    "date": "2026-10-31",
+    "authors": "Sugihara, Y.; Hak, H.; Laksanavilat, N.; Azcue, J. M.; Spiegelman, Z.; Madhuprakash, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.05.756766v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5922,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7ff5fe3644aa8c58cb53eb83abea67aa087285415a1d03edf2ab4341f84b562b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b66a34722e60850ffa754b2bf5bcc48d67c3aed33de86fa293e66e8015305826",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:23:44.189184+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統的に異なるNLR免疫受容体によるトバモウイルス運動タンパク質の収束的認識",
+    "abstract_ja": "トバモウイルスであるトマト褐色粗粒果ウイルス（ToBRFV）は、世界中でトマト生産に対する重大な脅威として急速に台頭しており、広く導入されているTm-22介在性抵抗性を克服し、トバモウイルス病防除の現行戦略に課題を突きつけている。トマトのコイル状ヌクレオチド結合ロイシンリッチリピート（CC-NLR）免疫受容体HREZは、ToBRFVに対する抵抗性を付与する。しかし、HREZによるToBRFV認識の根底にある活性化機構は依然として不明である。本研究では、HREZがToBRFVの移動タンパク質（MP）によって活性化され、過敏性細胞死を誘導することを示す。活性化に伴い、HREZは高次オリゴマー複合体へと集合し、AlphaFold 3によるモデリングでは五量体レジストソームモデルが支持されている。系統解析により、HREZは正準なトバモウイルス抵抗性受容体Tm-22とは異なるCC-NLR系統に位置しており、これはトバモウイルスMP認識の収斂進化と一致している。Virgaviridae科の8種類のMPを比較解析した結果、HREZとTm-22は異なる認識スペクトルを有することが明らかになった。HREZを活性化する4種類の異なるトバモウイルスMPもまた、HREZの高次オリゴマー複合体への集合を促進する。以上の知見は、系統的に異なるCC-NLRが、異なる認識幅を保持したまま同一のウイルス標的に収束し得ることを示しており、現在および新興のトバモウイルスに対する抵抗性戦略を開発するための基盤となる。"
   }
 ]
