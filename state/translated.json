@@ -421034,5 +421034,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "系統的に異なるNLR免疫受容体によるトバモウイルス運動タンパク質の収束的認識",
     "abstract_ja": "トバモウイルスであるトマト褐色粗粒果ウイルス（ToBRFV）は、世界中でトマト生産に対する重大な脅威として急速に台頭しており、広く導入されているTm-22介在性抵抗性を克服し、トバモウイルス病防除の現行戦略に課題を突きつけている。トマトのコイル状ヌクレオチド結合ロイシンリッチリピート（CC-NLR）免疫受容体HREZは、ToBRFVに対する抵抗性を付与する。しかし、HREZによるToBRFV認識の根底にある活性化機構は依然として不明である。本研究では、HREZがToBRFVの移動タンパク質（MP）によって活性化され、過敏性細胞死を誘導することを示す。活性化に伴い、HREZは高次オリゴマー複合体へと集合し、AlphaFold 3によるモデリングでは五量体レジストソームモデルが支持されている。系統解析により、HREZは正準なトバモウイルス抵抗性受容体Tm-22とは異なるCC-NLR系統に位置しており、これはトバモウイルスMP認識の収斂進化と一致している。Virgaviridae科の8種類のMPを比較解析した結果、HREZとTm-22は異なる認識スペクトルを有することが明らかになった。HREZを活性化する4種類の異なるトバモウイルスMPもまた、HREZの高次オリゴマー複合体への集合を促進する。以上の知見は、系統的に異なるCC-NLRが、異なる認識幅を保持したまま同一のウイルス標的に収束し得ることを示しており、現在および新興のトバモウイルスに対する抵抗性戦略を開発するための基盤となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.30.762849",
+    "doi": "10.64898/2026.10.30.762849",
+    "title": "An expanded toolbox for genetic access to molecularly defined cortical intratelencephalic neuron subtypes",
+    "abstract": "Among the multiple cortical glutamatergic neuron classes, intratelencephalic (IT) neurons represent the largest class and project within the cortex and striatum. IT neurons have been amplified and diversified throughout mammalian evolution and are thought to underlie increasingly complex mammalian cognition. However, despite their diversity and significance in cortical processes, few existing tools connect the molecular signatures to the projection patterns of distinct IT subtypes, limiting our ability to understand their organization and function at a subtype resolution. Here, we illustrate six novel gene knock-in mouse lines based on IT-specific markers, labeling subpopulations with unique cortico-cortical and corticostriatal projection patterns. These include two broad subpopulations with upper-layer (Cux1-Flp) versus lower-layer (Kcnh5-CreER) expression biases, two narrow upper-layer subpopulations with contrasting callosal (Wfs1-Flp) and local (Igfn1-Flp) projection patterns, and two narrow lower-layer subpopulations with contrasting bilateral (Deptor-CreER) versus ipsilateral-predominant (Ptprm-CreER) corticostriatal projection patterns. Upper-layer Wfs1+ and lower-layer Ptprm+ IT neurons also project to perirhinal/ectorhinal cortex with densities that vary across cortical areas. Finally, we use in vivo calcium imaging in mice performing a reach-withdraw-drink task to demonstrate subtype-specific temporal dynamics in upper-layer Wfs1+ versus lower-layer Deptor+ neurons. Our work expands the toolbox of transgenic mice to access molecularly defined IT neuron subpopulations.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.30.762849"
+    ],
+    "date": "2026-10-31",
+    "authors": "Russ, J. B.; Zhang, J. S.; Xu, X. H.; Zhong, W.; Liang, T.; Qiu, Z.; Kaushalya, S.; Zhang, Y.; Ke-Lind, P.; Huang, Z. J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.762849v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5923,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "2d9a317d94713ff123cfac2582d0fa335d9fa94512b262baebf0f59c979d2e49",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1d5b6aea583f5ec284715038dd34cb5ddb08308f337a10432ee0ffd6375faa4c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "分子レベルで定義された皮質腹側脳神経細胞サブタイプへの遺伝的アクセスのための拡張ツールボックス",
+    "abstract_ja": "複数の皮質グルタミン酸作動性ニューロンクラスの中で、終脳内（IT）ニューロンは最大のクラスを占め、皮質および線条体内に投射している。ITニューロンは哺乳類の進化過程を通じて増幅・多様化しており、ますます複雑化する哺乳類の認知機能の基盤となっていると考えられている。しかし、皮質プロセスにおける多様性と重要性にもかかわらず、分子シグネチャーを個別のITサブタイプの投射パターンに結びつける既存のツールは少なく、サブタイプレベルでの組織化や機能の理解が制限されている。本研究では、IT特異的マーカーに基づく6種類の新規遺伝子ノックインマウス系統を提示し、固有の皮質間および皮質線条体投射パターンを持つサブポピュレーションを標識した。これらには、上層（Cux1-Flp）対下層（Kcnh5-CreER）の発現バイアスを持つ2つの広範なサブポピュレーション、対照的な脳梁（Wfs1-Flp）対局所（Igfn1-Flp）投射パターンを持つ2つの狭い上層サブポピュレーション、および対照的な両側性（Deptor-CreER）対同側優位（Ptprm-CreER）皮質線条体投射パターンを持つ2つの狭い下層サブポピュレーションが含まれる。上層Wfs1+および下層Ptprm+ ITニューロンは、皮質領域によって密度が異なる周縁皮質／外後皮質にも投射している。最後に、リーチ・ウィズドロー・ドリンク課題を遂行するマウスを用いたin vivoカルシウムイメージングにより、上層Wfs1+対下層Deptor+ニューロンにおけるサブタイプ特異的な時間的動態を実証した。本研究は、分子レベルで定義されたITニューロンサブポピュレーションにアクセスするためのトランスジェニックマウスのツールボックスを拡充するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.22.753331",
+    "doi": "10.64898/2026.09.22.753331",
+    "title": "Comparative analysis of protease-inhibitor gene family counts under different counting units and genome annotations",
+    "abstract": "Background: Gene family sizes are often compared across species using the protein sets released with genome assemblies. However, counts of domain-positive protein entries can differ from counts of genes when an annotation contains several entries per gene, and genomes are annotated by different pipelines. In this study, we measured how these two factors change the counts of protease-inhibitor domain families. Results: Seven protease-inhibitor families were counted in eight animal genomes. Collapsing protein entries to genes reduced the counts in 36 of 48 species-family combinations, by up to 4.6-fold (Kunitz/BPTI in Aedes aegypti, 23 entries in 5 genes), and reversed the order of two species in 9 of 196 pairwise comparisons. In 218 of 223 gene-family records with several positive entries, all entries shared CDS coordinates with the representative entry. Two annotations of the same leech (Hirudinaria manillensis) assembly differed in a family-specific way. In the published annotation, 38 of 50 Antistasin-positive genes and both Hirudin-positive genes had no same-strand gene model in a second annotation, whereas most Kunitz/BPTI, Serpin, TIL and Thyroglobulin genes had one-to-one partners. A search of the eight assemblies without gene models detected all 338 annotated Kunitz/BPTI-positive genes when the queries included proteins of the same species. Queries from other species recovered only 31-83% of these genes, and Kunitz-like candidate regions outside the annotations were most numerous in the tick Ixodes scapularis. For the mosquito and the tick, the second public annotations shared nearly all gene-model coordinates with RefSeq and were therefore excluded from the comparison of annotation sources. Conclusions: These results indicate that gene family counts depend on the counting unit and on the annotation source. Comparisons across species should count each gene once and state how domain positivity was assigned to genes. In addition, the source and version of each annotation should be reported, the annotations should be checked against the genome assembly, and the overlap of gene models should be examined before two annotations are compared.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.22.753331"
+    ],
+    "date": "2026-10-30",
+    "authors": "Zhao, F.; Zhao, J.; Zhao, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.22.753331v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5890,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "8cd94338a9ba1bbaa1225db87c901678b202dc6b045c2255ad2e6a37bcb247bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "71f78b1f50eb1bd4c5b95dbbf1ced5f34bc73dc5d5b1a391330c96548c0a82de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異なる計数単位およびゲノムアノテーション下におけるプロテアーゼ阻害因子遺伝子ファミリー数の比較解析",
+    "abstract_ja": "背景：遺伝子ファミリーのサイズは、ゲノムアセンブリと共に公開されたタンパク質セットを用いて、種間で比較されることが多い。しかし、1つのアノテーションに1遺伝子あたり複数のエントリが含まれる場合や、ゲノムが異なるパイプラインでアノテーションされている場合、ドメイン陽性タンパク質エントリのカウント数は遺伝子のカウント数と異なることがある。本研究では、これら2つの要因がプロテアーゼ阻害因子ドメインファミリーのカウント数をどのように変化させるかを測定した。結果：8つの動物ゲノムにおいて、7つのプロテアーゼ阻害因子ファミリーがカウントされた。タンパク質エントリを遺伝子に集約したところ、48種-ファミリーの組み合わせのうち36組でカウント数が最大4.6倍減少し（ネッタイシマカのKunitz/BPTI、5遺伝子に23エントリ）、196組のペアワイズ比較のうち9組で2種間の順序が逆転した。複数の陽性エントリを持つ223件の遺伝子-ファミリーレコードのうち218件では、すべてのエントリが代表エントリとCDS座標を共有していた。同一のヒル（Hirudinaria manillensis）アセンブリに対する2つのアノテーションは、ファミリー特異的な相違を示した。公開アノテーションでは、50個のAntistasin陽性遺伝子のうち38個、およびHirudin陽性遺伝子の両方が、2つ目のアノテーションでは同一鎖遺伝子モデルを持たなかったのに対し、ほとんどのKunitz/BPTI、Serpin、TIL、およびThyroglobulin遺伝子は1対1のパートナーを持っていた。遺伝子モデルのない8つのアセンブリを探索したところ、クエリに同一種のタンパク質を含めた場合、アノテーション済みのKunitz/BPTI陽性遺伝子338個すべてが検出された。他種からのクエリで検出されたのはこれらの遺伝子の31～83%に過ぎず、アノテーション外のKunitz様候補領域は、マダニ（Ixodes scapularis）において最も多かった。蚊とマダニの場合、2つ目の公開アノテーションはRefSeqとほぼすべての遺伝子モデル座標を共有していたため、アノテーションソースの比較からは除外した。結論：これらの結果は、遺伝子ファミリーのカウント数がカウント単位およびアノテーションソースに依存することを示している。種間比較を行う際は、各遺伝子を1回ずつカウントし、ドメイン陽性性がどのように遺伝子に割り当てられたかを明記すべきである。さらに、各アノテーションのソースとバージョンを報告し、アノテーションをゲノムアセンブリと照合し、2つのアノテーションを比較する前に遺伝子モデルの重複を確認すべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.26.714232",
+    "doi": "10.64898/2026.03.26.714232",
+    "title": "High-resolution temporal profiling reveals synchronized dynamics of the mouse gut microbiome",
+    "abstract": "Background The gut microbiome undergoes diurnal oscillations entrained by host circadian rhythms and feeding behavior, and disruption of these oscillations has been linked to metabolic dysfunction. However, the temporal organization of microbial activity within these oscillatory cycles remains poorly understood, largely because conventional sampling approaches lack the temporal resolution needed to resolve rapid microbial dynamics. Results To address this gap, we developed a fully automated fecal collection system that enables continuous sampling from individual mice at minute- to hour-scale resolution without manual intervention. Using this platform, we collected fecal samples at hourly intervals over 14 consecutive days from individually housed mice. To reconstruct genome- and function-level trajectories from these data, we developed a cost-effective method (GORIN) that combines full-length 16S rRNA gene amplicon sequencing with long-read metagenomic references. Applying a newly developed phase-analytic method (NPPD) to determine the instantaneous phase of each genome and functional gene, we found that the gut microbiota is organized into two phase-coherent groups corresponding to the light and dark phases of the host circadian cycle. These two groups differed in gene content, suggesting distinct carbohydrate utilization strategies, with the light-phase community enriched in mucosal glycan-degrading enzymes, whereas the dark-phase community was enriched in carbon storage metabolism and motility-related functions. Within each phase, microbial taxa and functional genes displayed reproducible temporal succession across individual mice. Perturbations, including cage transfer and antibiotic treatment transiently disrupted phase synchronization, as measured by the phase order parameter, followed by gradual recovery of phase coherence. Conclusions These findings reveal reproducible phase-synchronized temporal organization in the mouse gut microbiome, with community-level phase relationships that can be quantified and tracked over time and following perturbation. The automated sampling platform, genome-resolved profiling framework, and phase-analytic metrics introduced here provide a scalable strategy for characterizing community-level temporal dynamics in host-associated microbial ecosystems, with potential applications for understanding how disruption of microbial temporal organization contributes to dysbiosis.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.26.714232"
+    ],
+    "date": "2026-10-30",
+    "authors": "Kurokawa, R.; Maskawa, R.; Arakawa, M.; Masuoka, H.; Takayasu, H.; Yoshikawa, Y.; Raihan, T.; Shindo, C.; Kaida, K.; Takagi, M.; Tanokura, M.; De Vlaminck, I.; Takayasu, L.; Takayasu, M.; Suda, W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.26.714232v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "gene",
+        "genome",
+        "metagenom",
+        "metagenomic",
+        "method",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5891,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "572c504b20c06cf4f962fd34af25bdadca3e4e1f865b1d7a458ae3bf7a305deb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "da3bda3c832f19382e9d90908ee487d64c93570aa9c4d033cfe428c4c2c7535f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高解像度時系列プロファイリングにより明らかになったマウス腸内細菌叢の同期的な動態",
+    "abstract_ja": "背景 腸内マイクロバイオームは、宿主の概日リズムや摂食行動に連動して日周振動を示しており、この振動の乱れは代謝機能障害との関連が指摘されている。しかし、こうした振動サイクルにおける微生物活性の時間的組織化については、従来のサンプリング手法では急速な微生物動態を解明するために必要な時間分解能が不足しているため、十分に解明されていない。結果 このギャップを埋めるため、我々は手動介入なしに、個体マウスから分単位から時間単位の分解能で連続的なサンプリングを可能にする完全自動化された糞便採取システムを開発した。このプラットフォームを用いて、個別に飼育されたマウスから14日間連続で1時間間隔の糞便サンプルを採取した。これらのデータからゲノムおよび機能レベルの軌跡を再構成するため、全長16S rRNA遺伝子アンプリコンシーケンシングとロングリードメタゲノムリファレンスを組み合わせた費用対効果の高い手法（GORIN）を開発した。新たに開発した位相解析法（NPPD）を適用して各ゲノムおよび機能遺伝子の瞬時位相を決定したところ、腸内微生物叢は宿主の概日サイクルの明期と暗期に対応する2つの位相整合的なグループに組織化されていることが判明した。これら2つのグループは遺伝子内容が異なり、異なる炭水化物利用戦略を有していることが示唆された。すなわち、明期コミュニティでは粘膜糖鎖分解酵素が豊富であったのに対し、暗期コミュニティでは炭素貯蔵代謝および運動関連機能が豊富であった。各位相内において、微生物分類群および機能遺伝子は、個体マウス間で再現性のある時間的遷移を示した。ケージの移送や抗生物質投与を含む摂動は、位相順序パラメータで測定される位相同期を一時的に乱したが、その後、位相の整合性は徐々に回復した。結論 これらの知見は、マウス腸内マイクロバイオームにおいて再現性のある位相同期的な時間的組織化が存在することを明らかにしており、コミュニティレベルの位相関係は、定量化が可能であるとともに、経時的および摂動後においても追跡できる。ここで導入した自動サンプリングプラットフォーム、ゲノム分解能プロファイリングフレームワーク、および位相解析指標は、宿主関連微生物エコシステムにおけるコミュニティレベルの時間的動態を特性評価するためのスケーラブルな戦略を提供するものであり、微生物の時間的組織化の乱れがディスバイオーシスにどのように寄与するかを理解する上で応用できる可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.15.759101",
+    "doi": "10.64898/2026.10.15.759101",
+    "title": "A Blast Fungus Effector Targets a Tubby-like F-box Protein to Suppress Plant Immunity",
+    "abstract": "The blast fungus Magnaporthe oryzae is one of the most destructive pathogens of rice, secreting effector proteins that reprogram host cells to enable infection. Identifying plant targets of these fungal effectors is central to understanding how blast disease is established, but the targets and mechanisms of most effectors remain unknown. Here, we show that a Zinc finger (ZiF)-family effector, Tie1, targets the rice Tubby-like protein (TLP) family, which are membrane-associated plant immunity regulators whose exact functions have not been defined. Tie1 binds a range of rice TLPs and specifically engages with the Tubby-like domain of OsTLP7. Co-expression in planta with Tie1 re-localises this domain from the plasma membrane to the cytoplasm and nucleus, a shift also observed by disrupting the OsTLP7 phosphatidylinositol 4,5-bisphosphate (PIP2)-binding site in the absence of the effector. By combining AlphaFold3 structural predictions with allelic variation, we define a putative Tie1/OsTLP7 interface distal to the PIP2-binding site. Furthermore, Tie1 induces transcriptional activation activity of the OsTLP7 Tubby-like domain, and Tie1 overexpression in stable Arabidopsis lines leads to upregulation of genes that repress jasmonic acid (JA) signalling. Taken together, our results indicate that Tie1 inhibits PIP2 binding by OsTLP7 to drive its re-localisation to the nucleus and thereby modulating transcription to suppress JA-mediated plant immunity.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.15.759101"
+    ],
+    "date": "2026-10-30",
+    "authors": "Saado, I.; Bennett, J. W.; Huang, L.; Chia, K.-S.; Talbot, N. J.; Banfield, M. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759101v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5892,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c9d8e965a7a1a8756e1f2039b6651c0a194127d6b10c650c48ebe4b359d4c682",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e3072f7f2baf3db69096eb5caf51c171e16e3dcdadc83a72bce371c826e21a5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:26:29.745151+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブラスト菌エフェクターが肥満体型様F-boxタンパク質を標的として植物の免疫を抑制する",
+    "abstract_ja": "いもち病菌 Magnaporthe oryzae はイネにとって最も破壊的な病原体の一つであり、宿主細胞をリプログラミングして感染を可能にするエフェクタータンパク質を分泌する。これらの真菌エフェクターの植物標的を同定することは、いもち病がどのように成立するかを理解する上で極めて重要であるが、ほとんどのエフェクターの標的および機構は依然として不明である。本研究では、Zinc finger (ZiF) ファミリーのエフェクターである Tie1 が、正確な機能が定義されていない膜結合型植物免疫調節因子であるイネの Tubby-like タンパク質 (TLP) ファミリーを標的とすることを示す。Tie1 は広範なイネ TLP に結合し、特に OsTLP7 の Tubby-like ドメインに結合する。植物体において Tie1 と共発現させると、このドメインが細胞膜から細胞質および核へと再局在し、このシフトはエフェクター不在下で OsTLP7 のホスファチジルイノシトール 4,5-ビスリン酸 (PIP2) 結合部位を破壊した場合にも観察された。AlphaFold3 による構造予測とアレル変異を組み合わせることで、PIP2 結合部位より遠位にある推定的な Tie1/OsTLP7 界面を定義した。さらに、Tie1 は OsTLP7 の Tubby-like ドメインの転写活性化活性を誘導し、安定なシロイヌナズナ系統において Tie1 を過剰発現させると、ジャスモン酸 (JA) シグナル伝達を抑制する遺伝子の発現上昇が認められた。以上の結果を総合すると、Tie1 は OsTLP7 による PIP2 結合を阻害して核への再局在を促し、それによって転写を調節することで JA 介在性の植物免疫を抑制することが示唆される。"
   }
 ]
