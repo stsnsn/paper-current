@@ -411478,5 +411478,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "代謝ストレスによりキャップ非メチル化RNAの広範な蓄積が明らかになる",
     "abstract_ja": "RNAポリメラーゼII転写産物は、mRNAの機能に重要な保存的修飾であるN7-メチルグアノシン（mG）によってキャップ形成される。従来は構成的であると考えられてきたが、我々は、酵母および哺乳類細胞の双方において、SAM制限条件やその他のストレス条件（生物種を問わず頻繁に遭遇し得る）に応答して、相当数のmRNAがキャップメチル化を欠くことを実証する、質量分析法に基づく手法を開発した。2つのトランスクリプトーム全域的なアプローチを開発した結果、特定の転写産物においてメチル化が濃縮されていることを見出し、ヒストンH3K36me3とキャップメチル化との間に予期せぬ関連性があることを明らかにした。これら両方の標識は、ストレス応答性MAPKシグナル伝達経路に優先的に関連していた。特筆すべきことに、キャップ未メチル化mRNAは正準的なmRNAの特徴を示す。すなわち、ポリアデニル化され、細胞質へ輸送され、翻訳される。強制的なキャップメチル化はSAM制限下での細胞増殖を抑制し、未メチル化mRNAがストレス時に適応上の優位性をもたらすことを示唆している。これらの知見は、mRNAキャップメチル化が代謝ストレスに応答する修飾であり、これまで十分に認識されてこなかった遺伝子発現制御の一層であることを立証するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.12.773571",
+    "title": "Identification of a CD36-family protein required for the CmpL4 mycomembrane assembly pathway in Corynebacterium glutamicum",
+    "abstract": "The Mycobacteriales order includes pathogens like Mycobacterium tuberculosis and the model organisms Mycobacterium smegmatis (Msmeg) and Corynebacterium glutamicum (Cglu). These bacteria surround themselves with a second membrane made of mycolic acids. Assembly of this mycomembrane requires transport of trehalose mycolates from the cytoplasmic membrane where they are produced to the cell surface. The MmpL3 transporter is essential for this process in mycobacteria whereas the related transporters CmpL1 and CmpL4 play partially redundant roles in mycolate transport in Cglu. PgfA (MSMEG_0317) was recently identified as an MmpL3 interacting protein that plays an essential role in mycolate transport in mycobacteria. It contains a CD36-family lipid-binding domain and is encoded in a conserved locus along with several genes implicated in mycomembrane assembly. PgfA is the only identifiable CD36-family protein encoded by mycobacteria. Notably, the corresponding gene in the analogous Cglu locus encodes LmcA (Cgp_3164), a CD36-family protein previously shown to be required for lipoglycan biogenesis. It has remained unclear whether LmcA functions in mycolate transport like the related mycobacterial PgfA protein. Here, we report the results of a genetic screen that identified a second CD36-like protein encoded by Cglu that partners with CmpL4 to promote mycolate transport. Our results indicate that there has been a functional diversification of CD36-family proteins in corynebacteria with LmcA specializing in lipoglycan biogenesis and the newly identified CmpS4 (Cgp_0575) protein playing a conserved role in mycomembrane biogenesis analogous to PgfA.",
+    "journal": "",
+    "doi": "10.64898/2026.12.12.773571",
+    "date": "2026-12-15",
+    "authors": "Evans-Oguz, W. S., Vosshall Lee, O., Beroual, W., de Bakker, V., Bernhardt, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773571v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "bacteria",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6866,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.12.773571"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0645e7f84abe6c9c265a31c409e9ea1706dc4e899a495d0c43b5c4a5dc141c66",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9237bebca616be53873f33b1b0c0e3c3352aa1ca9bb97032ea142c190b7182c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Corynebacterium glutamicumにおけるCmpL4マイコメムブレン複合体形成経路に必要なCD36ファミリータンパク質の同定",
+    "abstract_ja": "マイコバクテリア目には、結核菌（Mycobacterium tuberculosis）などの病原体や、モデル生物であるスメグマ菌（Mycobacterium smegmatis: Msmeg）およびグルタミカム菌（Corynebacterium glutamicum: Cglu）が含まれる。これらの細菌は、ミコ酸からなる第2の膜で自らを包んでいる。このマイコメムブレンの構築には、ミコメムブレンが産生される細胞質膜から細胞表面へのトレハロースミコレエートの輸送が必要である。マイコバクテリアにおいてこの過程にはMmpL3トランスポーターが不可欠である一方、Cgluでは関連トランスポーターであるCmpL1およびCmpL4がミコレエート輸送において部分的に冗長的な役割を果たしている。PgfA（MSMEG_0317）は最近、マイコバクテリアのミコレエート輸送において不可欠な役割を担うMmpL3相互作用タンパク質として同定された。本タンパク質はCD36ファミリーの脂質結合ドメインを含み、マイコメムブレン構築に関与する複数の遺伝子とともに保存された遺伝子座にコードされている。PgfAは、マイコバクテリアによってコードされる唯一の同定可能なCD36ファミリータンパク質である。特筆すべきは、類似したCglu遺伝子座にある対応する遺伝子が、脂質糖鎖生合成に必要であることが以前に示されているCD36ファミリータンパク質LmcA（Cgp_3164）をコードしている点である。LmcAが、関連するマイコバクテリアのPgfAタンパク質と同様にミコレエート輸送に機能するかどうかは不明なままであった。本報では、Cgluによってコードされ、CmpL4と協調してミコレエート輸送を促進する第2のCD36様タンパク質を同定した遺伝子スクリーニングの結果を報告する。我々の結果は、コリネバクテリアにおいてCD36ファミリータンパク質の機能的な多様化が起こっており、LmcAが脂質糖鎖生合成に特化し、新たに同定されたCmpS4（Cgp_0575）タンパク質がPgfAと同様にマイコメムブレン生合成において保存された役割を果たしていることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.08.05.668750",
+    "doi": "10.1101/2025.08.05.668750",
+    "title": "AlphaGenome Enhances Personal Gene Expression Prediction but Retains Key Limitations",
+    "abstract": "Recent years have seen rapid growth in sequence-to-function (S2F) models that predict diverse molecular readouts from DNA sequence alone. However, these models have faced criticism for their limited accuracy in predicting individual-level gene expression. AlphaGenome, a state-of-the-art S2F model, excels across a range of sequence-based prediction tasks, but its utility for personal expression prediction remains incompletely assessed. Here, we evaluate AlphaGenome's ability to predict tissue-specific, personal gene expression and find that it significantly outperforms its predecessor, Enformer. Across 1,000 genes and 11,471 eligible gene-tissue pairs, AlphaGenome significantly outperforms Enformer for 3,103 pairs, whereas Enformer significantly outperforms AlphaGenome for 828 pairs, yielding a win ratio of 3.75. This imbalance is supported by a global permutation test (P = 2.0e-4), with a median correlation difference of 0.046. Nevertheless, pretrained AlphaGenome substantially underperforms Elastic Net and Random Forest trained on individual-level data. These findings demonstrate that AlphaGenome better captures individual-specific gene expression variation than Enformer, while highlighting substantial room for improvement in sequence-based prediction of personal gene expression.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.08.05.668750"
+    ],
+    "date": "2026-10-29",
+    "authors": "Kashyap, S.; Ramakrishnan, A.; Shen, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.08.05.668750v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5868,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "608088c3df5d0632ecccacc38cf2f6932fdf47d6d24074cfd5ee4b97a5cb5c78",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "233253616c8ebe5663859f850110a36bd146f66e2aa797462452716b24e96cd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AlphaGenomeは個人の遺伝子発現予測を向上させるが、主要な限界は依然として残る",
+    "abstract_ja": "近年、DNA配列のみから多様な分子リードアウトを予測するシーケンス・トゥ・ファンクション（S2F）モデルが急速に発展している。しかし、これらのモデルは、個体レベルの遺伝子発現予測における精度の低さが指摘されてきた。最先端のS2FモデルであるAlphaGenomeは、配列ベースの多様な予測タスクにおいて優れた性能を示すが、個体レベルの遺伝子発現予測における有用性については十分に評価されていない。本研究では、組織特異的かつ個体レベルの遺伝子発現を予測するAlphaGenomeの能力を評価し、先行モデルであるEnformerを大幅に上回ることを示した。1,000個の遺伝子と11,471組の対象遺伝子・組織ペアにおいて、AlphaGenomeは3,103組でEnformerを有意に上回り、一方でEnformerは828組でAlphaGenomeを有意に上回り、勝率は3.75となった。この不均衡はグローバル置換検定（P = 2.0e-4）によって裏付けられており、相関差の中央値は0.046であった。それにもかかわらず、事前学習済みのAlphaGenomeは、個体レベルのデータで学習させたElastic NetおよびRandom Forestを大幅に下回る性能となった。これらの知見は、AlphaGenomeがEnformerよりも個体特異的な遺伝子発現の変動をより適切に捉えられることを示すと同時に、個体レベルの遺伝子発現の配列ベース予測における大幅な改善の余地があることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.12.773539",
+    "title": "The conserved transmembrane protein HigX rewires aerobic respiration pathways in Caulobacter crescentus",
+    "abstract": "Transcription factors in bacteria are usually cytoplasmic proteins. However, a subset of them are associated with the inner membrane, through transmembrane helices or other membrane association domains. The significance of this spatial restriction is unclear, but may serve to transmit biophysical information regarding membrane status to gene regulation networks. Here we use quantitative proteomics to investigate the function of a conserved transmembrane regulator, HigX, and show that it is involved in control of cell envelope maintenance and energy metabolism. Deletion or overexpression of HigX modulated the expression of hundreds of proteins, while cross-referencing the proteomics data with HigX genome-wide binding profiles obtained from ChIP-Seq showed that many of these proteins were transcribed from genes with HigX-bound promoters. Among these we observed differential abundance of many outer membrane proteins and electron transport chain components. Our data support a model where HigX regulates production of respiratory and other membrane proteins in an oxygen-independent manner, allowing the cell to modulate membrane protein content and energy metabolism in response to membrane status and/or cell shape. These findings clarify the role of this family of transcription regulators and suggest a novel mechanism for how surveillance of cell membrane status may be integrated into central metabolism.",
+    "journal": "",
+    "doi": "10.64898/2026.12.12.773539",
+    "date": "2026-12-15",
+    "authors": "Hansen, N. V., Thorud, I., Nielsen, S., Nawrocki, A., Larsen, M. R., Kirkpatrick, C. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773539v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6867,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.12.773539"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a8e4a79b182457e4a52b919cad6e1d2d9f78a6e1451e87eba70953d27ce2b86",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "89b951b73f688ea504efb5405a58d51603dd397e973577a757716b88e8643cb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "保存された膜貫通タンパク質HigXは、Caulobacter crescentusの好気呼吸経路をリワイヤーする。",
+    "abstract_ja": "細菌における転写因子は、通常、細胞質タンパク質である。しかし、その一部は、膜貫通ヘリックスやその他の膜結合ドメインを介して内膜に結合している。この空間的制約の意義は明らかではないが、膜状態に関する生物物理学的情報を遺伝子調節ネットワークに伝達する役割を果たしている可能性がある。本研究では、定量プロテオミクスを用いて保存された膜貫通調節因子HigXの機能を解析し、それが細胞外被の維持およびエネルギー代謝の制御に関与していることを示した。HigXの欠失または過剰発現は数百種類のタンパク質の発現を調節し、プロテオミクスデータをChIP-Seqから得られたHigXのゲノムワイド結合プロファイルと照合したところ、これらのタンパク質の多くがHigX結合型プロモーターを持つ遺伝子から転写されていたことが明らかになった。これらのうち、多くの外膜タンパク質および電子伝達系構成成分において存在量の差が認められた。我々のデータは、HigXが酸素非依存的に呼吸タンパク質やその他の膜タンパク質の産生を調節し、それによって細胞が膜状態および／または細胞形状に応じて膜タンパク質量とエネルギー代謝を調節できるというモデルを支持するものである。これらの知見は、この転写調節因子ファミリーの役割を明らかにするとともに、細胞膜状態の監視が中枢代謝にどのように組み込まれているかという新たなメカニズムを示唆するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.12.758580",
+    "doi": "10.64898/2026.10.12.758580",
+    "title": "A high-resolution protein-RNA binding atlas for structure-aware interaction prediction and post-transcriptional regulatory modeling",
+    "abstract": "RNA-binding proteins (RBPs) control post-transcriptional gene expression by regulating RNA processing, localization, stability, and translation. However, our understanding of RNA regulation remains limited by the resolution, scale, and uniformity of available RBP binding maps. Here we introduce eclair CLIP (ecCLIP), a high-throughput CLIP-seq platform that combines endogenous protein tagging for uniform affinity capture with ligation-free library preparation to generate high-resolution RNA-protein binding profiles. We applied ecCLIP to 67 endogenously tagged RBPs in HEK293T cells, generating a high-quality transcriptome-scale atlas that recovered known binding preferences and captured post-transcriptional regulons linked to RNA half-life. To test the utility of the atlas, we incorporated ecCLIP into Borzuki, a Borzoi-derived sequence-to-function model trained on complementary RNA degradation, expression, CLIP, and Perturb-seq data. Inclusion of ecCLIP data improved RNA half-life prediction and assessment of 3' UTR variant effects on RNA stability, demonstrating that our atlas helps capture RNA dynamics. To directly model the cis-regulatory grammar underlying these RBP-RNA interactions, we developed Pythia, a structure-aware neural network architecture that incorporates context-free grammar-inspired fixed convolutions to explicitly encode RNA base-pairing features. Pythia predicted RBP binding from sequence and structural context and decomposed predictions into sequence- and structure-dependent components. We tested this decomposition for five RBPs using massively parallel reporter CLIP (MPRC) binding assays in cells, using synthetic RNA libraries containing mutations designed to preserve or disrupt predicted RNA structures across nominated binding sites. We used the same MPRC strategy to confirm allele-specific binding effects for variants prioritized by Pythia. Together, ecCLIP and Pythia provide a resource for structure-aware decoding of RNA-protein interaction grammar and interpretation of post-transcriptional regulatory variation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.12.758580"
+    ],
+    "date": "2026-10-29",
+    "authors": "Karimzadeh, M.; Fish, L.; Karner, H.; Linder, J.; Emadi, A.; Hernandez-Corchado, A.; Smaili, F. Z.; Stewart, E. M.; Kelley, D. R.; Wang, B.; Najafabadi, H. S.; Leonetti, M.; Goodarzi, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.12.758580v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5869,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "6f70d0e80d20827a455c7d0ef1c6d1a216230bbe6e54d373787e06c2196b39b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c7b601f3c7f6e9d071ed34bb05d819caa743aebe9101d3d418769523a5c17951",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:40:26.048771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造認識型相互作用予測および転写後調節モデリングのための高解像度タンパク質-RNA結合アトラス",
+    "abstract_ja": "RNA結合タンパク質（RBP）は、RNAのプロセシング、局在、安定性、および翻訳を調節することで、転写後遺伝子発現を制御している。しかし、RNA調節に関する我々の理解は、利用可能なRBP結合マップの解像度、スケール、および均一性によって依然として制限されている。本研究では、均一なアフィニティ捕捉のための内因性タンパク質タグ付けと、リガンドフリーのライブラリ調製を組み合わせて高解像度のRNA-タンパク質結合プロファイルを生成する、ハイスループットCLIP-seqプラットフォームであるeclair CLIP（ecCLIP）を提案する。我々は、HEK293T細胞において内因性タグ付けされた67種類のRBPにecCLIPを適用し、既知の結合選好性を復元し、RNA半減期に関連する転写後調節遺伝子群を捕捉する、高品質なトランスクリプトームスケールのアトラスを構築した。このアトラスの有用性を検証するため、相補的なRNA分解、発現、CLIP、およびPerturb-seqデータで学習させたBorzoi由来の配列-機能モデルであるBorzukiにecCLIPを組み込んだ。ecCLIPデータを組み込んだことで、RNA半減期の予測および3' UTR変異がRNA安定性に及ぼす影響の評価が向上し、本アトラスがRNAダイナミクスの捕捉に有用であることが示された。これらのRBP-RNA相互作用の根底にあるシス調節文法を直接モデル化するため、我々は、RNAの塩基対形成特徴を明示的にエンコードする、文脈自由文法に着想を得た固定畳み込みを組み込んだ構造認識型ニューラルネットワークアーキテクチャであるPythiaを開発した。Pythiaは、配列および構造的コンテキストからRBP結合を予測し、予測結果を配列依存成分と構造依存成分に分解した。我々は、指定された結合部位において予測されたRNA構造を保存または破壊するように設計された変異を含む合成RNAライブラリを用い、細胞内での大規模並列レポーターCLIP（MPRC）結合アッセイにより、5種類のRBPに対してこの分解を検証した。また、同一のMPRC戦略を用いて、Pythiaによって優先された変異のアレル特異的な結合効果を確認した。総じて、ecCLIPとPythiaは、RNA-タンパク質相互作用文法の構造認識型デコーディングおよび転写後調節変動の解釈のためのリソースを提供する。"
   }
 ]
