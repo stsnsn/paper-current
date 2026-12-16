@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T08:26:59.924628+00:00",
-  "count": 5843,
+  "generated_at": "2026-12-16T19:42:10.633171+00:00",
+  "count": 5932,
   "years": [
     {
       "year": "2026",
-      "count": 5843,
-      "path": "data/explorer/2026-2a3f23c6d16a.json",
-      "bytes": 29628785
+      "count": 5932,
+      "path": "data/explorer/2026-2ad82980e4e0.json",
+      "bytes": 30081616
     }
   ],
   "journals": [
