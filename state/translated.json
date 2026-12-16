@@ -415270,5 +415270,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "オルカ盆地ハロクラインにおける2 M塩化物中のANME-2aによる嫌気的メタン酸化",
     "abstract_ja": "通常、古細菌と細菌のコンソーシアムによって媒介される嫌気的メタン酸化は、地球規模のメタン循環における重要なプロセスであるが、その上限塩分濃度についてはほとんど解明されていない。我々は、無酸素かつ高塩分のオルカ盆地において、メタゲノミクス、メタトランスクリプトミクス、蛍光in situハイブリダイゼーション、およびサブメートル分解能の地球化学的測定を用いて、微生物によるメタン循環の特性解析を行った。塩水域では、好塩性メチル栄養性メタン生成菌であるMethanohalophilusの転写活性が検出され、これはオルカ盆地のメタンの生物学的供給源と整合していた。粒子が豊富なハロクライン（~2 M Cl-; 深度~2235メートル）では、新規のANME-2a種による高いmcrA転写が、メタンの嫌気的酸化と一致する{delta}13C-CH4の正のシフトと同時に認められた。ANME-2aはまた、浸透圧調整物質であるN({epsilon})-アセチル-{beta}-L-リシンの生合成遺伝子を転写しており、高塩分条件への適応を裏付けていた。同深度では、サルキナ様古細菌のコンソーシアム（おそらくANME-2a）が、ビブリオ様細菌および糸状細菌と共に観察された。好塩性のDesulfobulbales属（SURF-16科。既報のANMEパートナーであるSeep-DBBを含む）のメンバーも、同深度で活性を示していた。好気的・無酸素界面およびその上方では、好気的メタン酸化は、未培養のMethylococcales属細菌3属によって媒介されていると考えられる。本研究の結果は、ANME-2aの既知の上限塩分範囲を~2 M Cl-まで拡張し、オルカ盆地の塩水と上層の海水との間のメタン生物ろ過における主要な微生物因子を明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.16.739000",
+    "doi": "10.64898/2026.07.16.739000",
+    "title": "From wings to tails: a general framework for inferring dispersal potential from morphology",
+    "abstract": "Dispersal shapes gene flow, range dynamics, and extinction risk, yet direct measures of dispersal are unavailable for most taxa. Here, we test whether the aspect ratio of propulsive surfaces, an established proxy in birds, provides a general morphological basis for inferring dispersal potential. Using sharks as a model taxa, we find caudal fin aspect ratio was positively associated with swimming speed and geographic range size. Applying this proxy across 452 species, we find no evidence of a latitudinal gradient in dispersal potential, in contrast to dispersal patterns reported for birds, due to the lack of a direct effect of environmental temperature on the geographic distribution of caudal fin aspect ratio. Higher dispersal potential was associated with pelagic habitats, larger body size and greater oxygen uptake capacity. Because aspect ratios can be measured from museum specimens and illustrations, this approach could enable comparisons of dispersal potential across air- and water-dwelling vertebrates.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.16.739000"
+    ],
+    "date": "2026-10-24",
+    "authors": "Aitchison, R. M.; VanderWright, W. J.; Matsushiba, J. H.; Dulvy, N. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.16.739000v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5755,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "60909e2ae1afe89c0b5662213baa7b0412d0fe85e701230523cfb349cd7a3ec3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4aa061a8d31ca18aeb4572259a0e1ffee28c25b985cef165eeb22a29cec1be85",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "翼から尾まで：形態から分散能を推定するための一般的枠組み",
+    "abstract_ja": "分散は遺伝子流動、分布動態、および絶滅リスクを左右するが、ほとんどの分類群において分散の直接的な指標は得られていない。本研究では、鳥類において確立された代用指標である推進面のアスペクト比が、分散能を推定するための一般的な形態学的根拠となり得るかを検証する。サメをモデル分類群として用いたところ、尾鰭のアスペクト比が遊泳速度および地理的分布域の大きさと正の相関を示すことが明らかになった。この代用指標を452種に適用した結果、尾鰭アスペクト比の地理的分布に対する環境温度の直接的な影響が認められなかったため、鳥類で報告されている分散パターンとは対照的に、分散能に緯度勾配が存在する証拠は見出されなかった。分散能が高いことは、外洋性の生息環境、より大きな体サイズ、およびより高い酸素取り込み能と関連していた。アスペクト比は博物館標本や図版から測定可能であるため、この手法を用いれば、空中および水中に生息する脊椎動物間での分散能の比較が可能になると考えられる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.05.756883",
+    "doi": "10.64898/2026.10.05.756883",
+    "title": "Joining Two Perspectives of the Proteome with the Trypsin+HTA Protease Workflow",
+    "abstract": "Proteolysis can be completed in a single-step, rapid (5-30 minutes) reaction using hyperthermoacidic archaeal (HTA) proteases. Protocol simplicity and stability of HTA proteases in ambient storage conditions removes many logistical barriers to widespread deployment of proteomic analysis. HTA protease cleavage selectivity is complex but quantitatively reproducible and generates peptides that negligibly overlap with trypsin. Tryptic and HTA protease peptides emphasize different proteins and provide complementary coverage of amino acid sequence and post-translational modification (PTM) sites. Digestion of a sample's separate aliquot with HTA protease is a minor addition to trypsin-based workflows, but LC-MS analysis of both sets of peptides is not practical for large cohorts. This manuscript evaluates the identifications and reproducibility of LC-MS analysis of tryptic and HTA protease peptide mixtures. Adding HTA protease peptides to 20% increased total protein identifications by 24% on average in neat plasma and identified 216 additional biologically interesting modifications compared to conventional trypsin-only bottom-up proteomic analysis. This approach is reproducible and does not increase sample preparation or analysis time. Peptides from each protease present independent opportunities to quantify overlapping proteins and a quantification model was developed in which, for each protein, the most complete protease data is selected for primary quantitation and data from the second protease is used to infer missing values. This cross-protease inference is more accurate than minimum, mean, or nearest neighbor imputations. Finally, biomarkers discovered through HTA protease peptides are amenable to rapid HTA protease only proteomic workflows thus streamlining translation from discovery to fieldable applications.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.05.756883"
+    ],
+    "date": "2026-10-24",
+    "authors": "Alba, M.; Bharadwaj, A.; Becker, L.; Canfield, E. J.; Katz, J. E.; Van Eyk, J. E.; Kreimer, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.05.756883v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "proteome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "proteome",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5756,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "65a16c680d1d360e6c60a2d1f677e89eae072f3f518ad0af108935def388d480",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c94b4cc64368649f04cd3d078495a0db022b3165c23799a0c0cd11e98d5aaea3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トリプシン+HTAプロテアーゼワークフローによるプロテオームの2つの視点の融合",
+    "abstract_ja": "タンパク質分解は、超好熱性古細菌（HTA）プロテアーゼを用いることで、単一ステップの迅速な（5～30分）反応で完了させることができる。プロトコルの簡便さと、常温保存条件下におけるHTAプロテアーゼの安定性により、プロテオーム解析の広範な導入に向けた多くの物流上の障壁が解消される。HTAプロテアーゼの切断選択性は複雑ながらも定量的に再現可能であり、トリプシンと重複が無視できる程度のペプチドを生成する。トリプシン由来およびHTAプロテアーゼ由来のペプチドは、それぞれ異なるタンパク質を強調し、アミノ酸配列および翻訳後修飾（PTM）部位を相補的に網羅する。試料の個別の分取液をHTAプロテアーゼで消化することは、トリプシンベースのワークフローへのわずかな追加で済むが、両方のペプチドセットをLC-MSで解析することは、大規模なコホートにおいては実用的ではない。本論文では、トリプシン由来およびHTAプロテアーゼ由来のペプチド混合物のLC-MS解析における同定能と再現性を評価する。HTAプロテアーゼペプチドを20%添加することで、純血漿における総タンパク質同定数は平均24%増加し、従来のトリプシン単独のボトムアップ・プロテオーム解析と比較して、生物学的に興味深い修飾がさらに216種類同定された。この手法は再現性があり、試料調製や解析時間を増加させない。各プロテアーゼ由来のペプチドは、重複するタンパク質を定量化するための独立した機会を提供し、各タンパク質について最も完全なプロテアーゼデータを選択して一次定量を行い、2番目のプロテアーゼのデータを用いて欠損値を推定する定量モデルが開発された。このクロスプロテアーゼ推論は、最小値、平均値、または最近傍補完よりも精度が高い。最後に、HTAプロテアーゼペプチドを通じて発見されたバイオマーカーは、迅速なHTAプロテアーゼ単独のプロテオームワークフローに適しており、これにより発見から実用化までのプロセスが効率化される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.10.743984",
+    "doi": "10.64898/2026.08.10.743984",
+    "title": "Fundamentals on the Kinetic and Thermodynamic Analysis of Oligonucleotide DNA Hybridization by Surface Plasmon Resonance: A Guide for HIF1α Antisense Design.",
+    "abstract": "Antisense oligonucleotides (ASO) are nucleotide polymers that hybridize to sense strands and have been successful in treating a variety of diseases. A wide range of strategies have been investigated to optimize and develop ASO for clinical studies. A key objective for this study was to provide an overview of the range of detailed data that can be obtained and provide an updated method review on how to design surface plasmon resonance (SPR) kinetic experiments for DNA oligonucleotide hybridization studies that can also be applied to other ASO including peptide nucleic acids (PNA). We describe many lessons learned from published literature and provide a state-of-the-art strategy and methods for generating not only kinetic but also thermodynamic characterizations of oligonucleotide hybridization. In this study we have performed an SPR kinetic and thermodynamic analysis for the hybridization of HIF1 antisense DNA strands to its immobilized Intron2-Exon3 splice site sense DNA strand to provide insight, in general, on the optimal length and insight into optimal design of DNA ASOs. We provide a process on how to design experiments to: 1.) obtain oligonucleotide-length dependent kinetics, 2.) analyze reactions to obtain association and dissociation rate kinetics (ka, kd), assess if hybridization follows a 2-state model and to obtain kinetic dissociation constants (Kd), 3.) perform temperature-dependent hybridization kinetics to obtain thermodynamic values ({Delta}H{degrees}, {Delta}S{degrees} and {Delta}G{degrees}) that can give insight into the molecular interactions driving hybridization, 4.) compare experimental thermodynamic values to values derived from nearest-neighbor prediction models to identify atypical reactions and importantly 5.) enable calculations to predict oligomer hybridization affinity at the physiological 37 {degrees}C temperature to assess if the design of the oligomer will have the required cellular activity for a therapeutic effect. The strategy and results presented throughout the paper are compared to previous SPR reports and suggestions made to optimize kinetic studies.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.10.743984"
+    ],
+    "date": "2026-10-24",
+    "authors": "Cornwell, S.; Podlaski, F.; Wong, K.; McKittrick, B.; Kim, J.-H.; Windsor, W. T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.10.743984v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "method",
+        "molecular interaction",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5757,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "72e8f473a282994dae9719e7f1b4fa1700b89f6678f79243dc5e47b7a51a6afb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7e4a95fc5413ea4f27698afdb6a25003f0fb4c04b6db3055528d546312d87fb1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "表面プラズモン共鳴法によるオリゴヌクレオチドDNAハイブリダイゼーションの速度論的・熱力学的解析の基礎：HIF1αアンチセンス設計の指針",
+    "abstract_ja": "アンチセンスオリゴヌクレオチド（ASO）は、センス鎖とハイブリダイズするヌクレオチドポリマーであり、さまざまな疾患の治療において成果を上げている。臨床研究に向けてASOを最適化・開発するため、幅広い戦略が検討されてきた。本研究の主要な目的は、入手可能な詳細なデータの範囲を概説するとともに、ペプチド核酸（PNA）を含む他のASOにも適用可能な、DNAオリゴヌクレオチドハイブリダイゼーション研究のための表面プラズモン共鳴（SPR）速度論実験の設計方法に関する最新の手法レビューを提供することであった。本稿では、既報文献から得られた多くの知見を記述し、オリゴヌクレオチドハイブリダイゼーションの速度論的特性評価のみならず、熱力学的特性評価も導き出すための最先端の戦略と手法を提示する。本研究では、HIF1アンチセンスDNA鎖と、その固定化されたIntron2-Exon3スプライス部位センスDNA鎖とのハイブリダイゼーションについて、SPR速度論的および熱力学的解析を行い、DNA ASOの最適長に関する全般的な知見および最適設計に関する洞察を得た。我々は、以下の目的を達成するための実験設計プロセスを提示する：1.) オリゴヌクレオチド長に依存する速度論の取得、2.) 反応を解析して会合速度および解離速度の速度論（ka, kd）を求め、ハイブリダイゼーションが2状態モデルに従うかを評価し、速度論的解離定数（Kd）を得ること、3.) 温度依存的なハイブリダイゼーション速度論を行い、ハイブリダイゼーションを駆動する分子間相互作用の知見となり得る熱力学的値（{Δ}H{degrees}、{Δ}S{degrees}、および{Δ}G{degrees}）を得ること、4.) 実験的な熱力学的値を最近接予測モデルから導出された値と比較し、非典型的な反応を特定すること、そして重要な点として、5.) 生理的温度である37 {degrees}Cにおけるオリゴマーのハイブリダイゼーション親和性を予測する計算を可能にし、オリゴマーの設計が治療効果に必要な細胞活性を有するかを評価すること。本論文全体で提示する戦略と結果を、先行するSPR報告および速度論的研究を最適化するための提案と比較する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.26.747234",
+    "doi": "10.64898/2026.08.26.747234",
+    "title": "Pruning the Search, Not the Signal: Adaptive-Banding Needleman-Wunsch Sequence Alignment via Protein Language Model Confidence",
+    "abstract": "Dynamic programming (DP) yields exact quadratic-time (O(NM)) pairwise sequence alignments. Static banding heuristics (O(NW)) fail catastrophically on low-identity (98.9% of exact unconstrained alignment scores and core-block SP accuracy across static banding failure modes (Twilight Zone, Asymmetric Indels, Extreme Aspect Ratios) while eliminating 55.3%-78.8% of active DP cells. On large protein sequence matrices (N, M >= 3,700), AB-NW eliminates 87.6%-91.7% of cells, achieving speedups of 9.79x-13.30x (pure DP) and 1.73x-2.94x (end-to-end), reaching up to 18.12x on unbiased controls (p < 0.05 to p < 10^-15), making AB-NW practical for large-scale, high-throughput sequence alignment pipelines.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.26.747234"
+    ],
+    "date": "2026-10-24",
+    "authors": "Shoaib, M.; Ali, W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.26.747234v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5760,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "4a45f21e001ef54e49f7bbfefd3eeeb87c629cef93d018b4cdbb0126fe5af094",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "173792a6e7273c824f67c5f93b9de1d985c6aca36d66b214fef5b2265059301c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:20:32.728206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シグナルではなく探索の剪定：タンパク質言語モデルの信頼度に基づく適応的バンディング型Needleman-Wunsch配列アライメント",
+    "abstract_ja": "動的計画法（DP）は、厳密な2次時間（O(NM)）のペアワイズ配列アライメントを実現する。静的バンディング・ヒューリスティック（O(NW)）は、静的バンディングの失敗モード（Twilight Zone、非対称インデル、極端なアスペクト比）において、同一性の低い配列（厳密な非制約アライメントスコアおよびコアブロックSP精度の98.9%）で致命的に機能せず、同時にアクティブDPセルの55.3%～78.8%を排除する。大規模なタンパク質配列行列（N, M >= 3,700）において、AB-NWはセルの87.6%～91.7%を排除し、9.79倍～13.30倍（純粋なDP）および1.73倍～2.94倍（エンドツーエンド）の高速化を達成する。さらに、不偏対照群（p < 0.05 ～ p < 10^-15）では最大18.12倍に達し、AB-NWは大規模かつハイスループットな配列アライメントパイプラインにおいて実用的である。"
   }
 ]
