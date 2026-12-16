@@ -414091,5 +414091,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "前腫瘍病変におけるエピジェネティック・リプログラミングと細胞可塑性の定量化により、脱分化が前がん期の主要な特徴であることが明らかになった。",
     "abstract_ja": "エピジェネティック・リプログラミングと可塑性は、発がん性転換のリスクを高めるがんの2つの特徴であるが、これらの特性を定量化することは依然として根本的な課題である。本研究では、シングルセルRNA-seqデータから細胞可塑性とエピジェネティック・リプログラミングを定量化するための、PLASTICと呼ばれる汎用的な汎組織計算フレームワークを開発し、検証した。PLASTICを用いることで、ワディントン様ランドスケープを構築し、高がんリスク状態を同定することが可能となる。汎前がん性可塑性組織という設定に適用したところ、PLASTICは、前がん細胞のエピジェネティック・リプログラミングのレベルが細胞可塑性およびがんリスクとどのように相関するか、また、高がんリスク状態が、胎児細胞の対応する状態と比較しても脱分化の亢進によって特徴づけられることを明らかにした。さらに、PLASTICは喫煙者の正常肺細胞における化生の出現を予測し、高がんリスクシグネチャーを同定した。このシグネチャーについては、独立したデータを用いて検証を行った。要約すると、PLASTICはあらゆる組織型において単一細胞の細胞可塑性と脱分化の定量化に寄与し、がんリスクの予測および予防のための新たな戦略を切り拓くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2023.02.06.527297",
+    "doi": "10.1101/2023.02.06.527297",
+    "title": "The remarkable complexity of the brain microbiome in health and disease",
+    "abstract": "Microbes in human brain and their potential contribution to neurodegenerative conditions such as Alzheimer's disease (AD) have long been debated. We recently developed a new method (the electronic tree of life, eToL) based on small subunit ribosomal RNA (rRNA) probes, further confirmed by large subunit rRNA analysis, to comprehensively address the spectrum of microorganisms in control and AD brain. We report a remarkable diversity of brain microbes in control brain. The most abundant are fungi, bacteria, and chloroplastida, and we report detailed identification of representative microbial species. The pattern is substantially conserved across different bilateran species from Drosophila to human. In terms of diversity, the human brain microbiome appears to be a subset (~20%) of the gut microbiome. Adenovirus type C was the major virus found in human brain; other viruses were not well represented. However, the spectrum of brain microbes differed between individuals as well as between brain regions examined from single individuals (amygdala, cingulate cortex, hippocampus, hypothalamus); of these four regions, the highest microbial burden was in cingulate cortex. There was evidence of spreading of pathogens between brain regions in single individuals. Some microbes are over-represented in AD brain according to two measures: (i) absolute number of microbes normalized to endogenous human transcripts, and (ii) the number of brain specimens showing overabundance versus control. Species over-represented in AD brain according to both measures notably include bacteria (Streptococcus, Staphylococcus/Bacillus, Sphingomonas/Ralstonia) and fungi (Acrocalymma/Altenaria/Aureobasidium of the Aspergillus group; Komagataella of the Candida group, Cortinarius of the Schizophyllum group, and Tausonia of the Cryptococcus group), that are all related to known human pathogens. In addition, an uncharacterized chloroplastida (algae-related) species was more abundant in AD brain samples. Although these findings point to diverse microbial species, indicative of multiple causation, similar absolute levels of bacteria and fungi in AD brain samples could suggest synergy between pathogens. However, it is important to stress that not all AD samples were positive for these microbes, but this could be because the affected brain region(s) was not examined. These findings support the contention that infection, perhaps associated with declining immunity with age, may contribute to AD development.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2023.02.06.527297"
+    ],
+    "date": "2026-10-27",
+    "authors": "Hu, Z.; McKenzie, C.-A.; Smith, C.; Haas, J. G.; Lathe, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2023.02.06.527297v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Bacillus",
+        "Candida",
+        "RNA",
+        "bacteria",
+        "fungi",
+        "method",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5816,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7a1bb35588c5a244a56b6c6883889c9e2b2d44833b0932a331e934fa2d560a71",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6340c7b9f6cd1675f1f966a15117764b6af8991edd2214c7bb160c13a4b67533",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "健康時および疾患時における脳マイクロバイオームの驚異的な複雑性",
+    "abstract_ja": "ヒト脳における微生物と、アルツハイマー病（AD）などの神経変性疾患への潜在的な寄与については、長らく議論されてきた。我々は最近、小サブユニットリボソームRNA（rRNA）プローブに基づき、大サブユニットrRNA解析によってさらに裏付けられた新たな手法（電子生命の樹、eToL）を開発し、対照群およびAD脳における微生物の全容を網羅的に解析した。その結果、対照群の脳において脳微生物の著しい多様性が認められた。最も豊富に存在するのは真菌、細菌、および葉緑体生物であり、代表的な微生物種の詳細な同定についても報告する。このパターンは、ショウジョウバエからヒトに至るまで、異なる左右相称動物種間において実質的に保存されている。多様性の観点から見ると、ヒト脳マイクロバイオームは腸内マイクロバイオームのサブセット（約20%）であると考えられる。ヒト脳で検出された主要なウイルスはアデノウイルスC型であり、その他のウイルスは十分に検出されなかった。しかし、脳微生物のスペクトラムは、個体間だけでなく、同一個体から採取した脳領域（扁桃体、帯状皮質、海馬、視床下部）間でも異なっていた。これら4つの領域のうち、最も微生物負荷が高かったのは帯状皮質であった。同一個体内において、脳領域間で病原体が拡散している証拠が認められた。2つの指標、すなわち(i) ヒト内因性転写産物で正規化した微生物の絶対数、および(ii) 対照群と比較して過剰に存在する脳検体数に基づき、AD脳において過剰に存在する微生物がある。両指標においてAD脳で過剰に存在する種には、特に細菌（Streptococcus、Staphylococcus/Bacillus、Sphingomonas/Ralstonia）および真菌（Aspergillus群のAcrocalymma/Altenaria/Aureobasidium、Candida群のKomagataella、Schizophyllum群のCortinarius、Cryptococcus群のTausonia）が含まれ、これらはいずれも既知のヒト病原体に関連している。加えて、未同定の葉緑体生物（藻類関連）種がAD脳検体においてより豊富に認められた。これらの知見は、複数の原因を示唆する多様な微生物種が存在することを示しているが、AD脳検体における細菌と真菌の絶対レベルが同程度であることは、病原体間の相乗効果を示唆している可能性がある。ただし、すべてのAD検体がこれらの微生物に対して陽性であったわけではなく、これは影響を受けた脳領域が検査対象とならなかったためである可能性があることを強調しておく必要がある。これらの知見は、おそらく加齢に伴う免疫機能の低下に関連した感染が、ADの発症に寄与している可能性があるという主張を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.07.751851",
+    "doi": "10.64898/2026.10.07.751851",
+    "title": "Kcs1-dependent inositol pyrophosphates promote DNA double-strand break repair via Pho80-Pho85 in budding yeast",
+    "abstract": "The cleavage of membrane-bound phosphoinositides produces inositol polyphosphates (IPs) and pyrophosphates (PP-IPs), small water-soluble signaling molecules that are highly conserved in eukaryotes and play a critical role in cell metabolism. Loss of the inositol pyrophosphate kinase (PP-IPk) Kcs1 and its mammalian ortholog IP6K1 was previously shown to cause hypersensitivity to genotoxic stress and reduced homologous recombination (HR) repair. To identify the mechanism linking PP-IPs to DNA double-strand break (DSB) repair, we combined quantitative proteomics with biochemical, genetic, and cell-cycle analyses in budding yeast. We found that loss of Kcs1, but not the PP-IPk Vip1, caused increased sensitivity to the radiomimetic drug zeocin. kcs1{Delta} cells displayed persistent Rad53 signaling and elevated {gamma}-H2A levels, remaining arrested in G1/S during treatment and accumulating in G2/M for hours after damage removal. Unexpectedly, Kcs1-dependent PP-IPs promoted DSB repair independently of the core HR machinery and of cell-cycle stage. Quantitative proteomics revealed increased levels of PHO pathway proteins in zeocin treated kcs{Delta} cells, and deletion of the CDK inhibitor PHO81 substantially rescued zeocin hypersensitivity, indicating that constitutive inhibition of the Pho80-Pho85 cyclin-dependent kinase underlies the DNA repair defect caused by Kcs1 loss. This function of Pho80-Pho85 was mechanistically distinct from its canonical role in phosphate homeostasis, and partially independent of its connections to Ku80 regulation. Together, our findings identify Kcs1-dependent PP-IP signaling as a new upstream input controlling Pho80-Pho85 activity during the DNA damage response, establishing an HR-independent axis for genome maintenance and linking PP-IP metabolism to the DNA damage response in eukaryotic cells.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.07.751851"
+    ],
+    "date": "2026-10-27",
+    "authors": "Panessa, G. M.; Sforsin, P. P.; Wagner, M. M.; Monteiro, G.; Smolka, M. B.; Cussiol, J. R. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.07.751851v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5817,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "69d46b7c482d770d8e7e478b491d6678d2a6e6913377cb049e0fd8e4d17a8fe9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bbea191b069cc87038802dc2c207a81fd30ca01f00d59fbbeb1f6652c5723d87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "出芽酵母において、Kcs1依存性イノシトールピロリン酸はPho80-Pho85を介してDNA二本鎖切断修復を促進する。",
+    "abstract_ja": "膜結合型ホスホイノシチドの開裂により、イノシトール多リン酸（IPs）およびピロリン酸（PP-IPs）が生成される。これらは真核生物において高度に保存された小型の水溶性シグナル伝達分子であり、細胞代謝において極めて重要な役割を担っている。イノシトールピロリン酸キナーゼ（PP-IPk）Kcs1およびその哺乳類オルソログIP6K1の欠損は、遺伝毒性ストレスに対する過敏性および相同組換え（HR）修復の低下を引き起こすことが以前に示されている。PP-IPsとDNA二本鎖切断（DSB）修復を結びつけるメカニズムを解明するため、我々は定量プロテオミクスを、出芽酵母における生化学的、遺伝学的、および細胞周期解析と組み合わせた。その結果、PP-IPk Vip1ではなくKcs1の欠損が、放射性模倣薬ゼオシンに対する感受性の亢進を引き起こすことが判明した。kcs1{Delta}細胞では、持続的なRad53シグナル伝達と{gamma}-H2Aレベルの上昇が認められ、処理中はG1/S期に停止したままであり、損傷除去後も数時間にわたってG2/M期に蓄積した。予想外なことに、Kcs1依存性PP-IPsは、中核となるHR機構や細胞周期段階とは独立してDSB修復を促進した。定量プロテオミクスにより、ゼオシン処理を施したkcs{Delta}細胞においてPHO経路タンパク質のレベルが上昇していることが明らかになり、またCDK阻害剤PHO81の欠損がゼオシンに対する過敏性を著しく回復させたことから、Pho80-Pho85サイクリン依存性キナーゼの恒常的な阻害が、Kcs1欠損によるDNA修復不全の基盤となっていることが示された。このPho80-Pho85の機能は、リン酸恒常性における正準的な役割とは機構的に異なり、Ku80調節との関連からも部分的に独立していた。以上の知見を総合すると、Kcs1依存性PP-IPシグナル伝達は、DNA損傷応答においてPho80-Pho85活性を制御する新たな上流入力として同定され、ゲノム維持のためのHR非依存的な軸を確立するとともに、真核細胞におけるPP-IP代謝をDNA損傷応答に結びつけるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.23.727380",
+    "doi": "10.64898/2026.05.23.727380",
+    "title": "Curated neurodegeneration axis signals are sensitive to cell composition and analytic choices: an adversarial re-analysis of a transcriptomic scoring pipeline",
+    "abstract": "Background: Curated gene-set (\"axis\") scores are widely used to summarise disease biology in postmortem brain transcriptomes. In bulk tissue such scores can also change with cell-type composition, with broad transcriptome shifts in diseased tissue, or with analysis choices made after the results were seen. We tested these explanations on our own published pipeline, NeuroFate, whose preprint reported an Alzheimer's disease (AD) \"neuronal vulnerability\" axis and a Parkinson's disease (PD) \"divergent\" synuclein-mitochondrial axis. Results: A code audit found that the AD discovery axis averaged Sst, Pvalb and Lamp5 interneuron cell-type proportions together with its gene-expression features; that 90 endpoint x axis tests were run before the endpoints were locked; that axes were defined from the cohorts later cited as discovery evidence; and that the PD-divergent label came from an axis-specific rule defined after the result. Their contribution to the AD association could not be quantified because the donor-level data were not archived. In GSE7621 (16 PD, 9 controls) the synuclein-mitochondrial association reproduced (exact p = 0.0011) but depended on the scoring method (exact p from 0.001 to 0.057; with per-gene standardisation no axis reached Benjamini-Hochberg significance), lay at the 2.4th percentile of 10,000 expression-matched random probe sets (two-sided p = 0.06), and was attenuated by 76% (95% interval 26% to >100%) after adjustment for a dopaminergic-marker expression proxy (PD coefficient -1.13 to -0.27 SD). A small laser-captured cohort (GSE20141; 10 PD, 8 controls) was inconclusive: no axis reached p < 0.05, and the synuclein-mitochondrial effect had the same sign. In 1,000 simulated cohorts, a naive test called a purely composition-driven gene set significant in 82% of cohorts, whereas the proposed battery classified it as composition-independent in 5% while recovering a planted within-cell effect in 98% (moderate effect) and 50% (weak effect) of cohorts. Conclusions: The original axis associations do not establish composition-independent disease programs; their interpretation is sensitive to feature construction, scoring and adjustment for cell composition. Curated axis scores in bulk brain tissue should be reported with competitive null distributions, composition adjustment, exact small-sample inference, and endpoints and scoring fixed before analysis. We provide code for these checks.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.23.727380"
+    ],
+    "date": "2026-10-26",
+    "authors": "Ghosh, N.; Sinha, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.23.727380v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "pipeline",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5780,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "31fd3668f577a5d4d9ebe196dfc966b6b3278ff2de741a76490b6e16a1a25f74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6466afad3c410a667945a0f281498a1f922335a17e413f2dd2cab3ee7f72d885",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キュレートされた神経変性軸シグナルは細胞組成や解析手法の影響を受けやすい：トランスクリプトームスコアリングパイプラインの敵対的再解析",
+    "abstract_ja": "背景：キュレートされた遺伝子セット（「軸」）スコアは、死後脳トランスクリプトームにおける疾患生物学を要約するために広く用いられている。バルク組織においても、こうしたスコアは細胞種組成（疾患組織における広範なトランスクリプトームのシフト）や、結果判明後の解析上の選択によって変動し得る。我々は、独自に公開したパイプラインであるNeuroFateを用いて、これらの説明を検証した。同パイプラインのプレプリントでは、アルツハイマー病（AD）の「神経細胞脆弱性」軸と、パーキンソン病（PD）の「ダイバージェント」シヌクレイン・ミトコンドリア軸が報告されていた。結果：コード監査の結果、ADの探索軸は、遺伝子発現特性とともに、Sst、Pvalb、Lamp5介在ニューロンの細胞種比率を平均化したものであること、エンドポイントが固定される前に90件のエンドポイント×軸テストが実施されていたこと、軸は後に探索の根拠として引用されたコホートから定義されたこと、そしてPDダイバージェントというラベルは結果判明後に定義された軸固有のルールに由来することが判明した。ドナーレベルのデータがアーカイブされていなかったため、ADとの関連への寄与を定量化することはできなかった。GSE7621（PD 16例、対照群 9例）では、シヌクレイン・ミトコンドリアの関連が再現されたが（厳密なp = 0.0011）、スコアリング手法に依存しており（厳密なpは0.001から0.057の範囲）、遺伝子ごとの標準化を行ってもベンジャミニ・ホッホバーグ有意性に達した軸はなく、発現マッチング済みの10,000個のランダムプローブセットの2.4パーセンタイルに位置し（両側p = 0.06）、ドーパミン作動性マーカーの発現プロキシで調整した後は76%減弱した（95%区間 26%～>100%）（PD係数 -1.13～-0.27 SD）。レーザーキャプチャによる小規模なコホート（GSE20141；PD 10例、対照群 8例）では決定的な結果は得られず、p < 0.05に達した軸はなく、シヌクレイン・ミトコンドリアの効果も同様の符号を示した。1,000個のシミュレーションコホートにおいて、純粋に組成駆動型の遺伝子セットと呼ばれるナイーブなテストは82%のコホートで有意であったが、提案されたバッテリーでは5%のコホートで組成非依存的と分類され、一方で98%（中程度の効果）および50%（弱い効果）のコホートで細胞内植込み効果が検出された。結論：元の軸の関連は、組成非依存的な疾患プログラムを確立するものではなく、その解釈は特徴量の構築、スコアリング、および細胞組成の調整に敏感である。バルク脳組織におけるキュレートされた軸スコアは、競合的ヌル分布、組成調整、厳密な小標本推論を用い、解析前にエンドポイントとスコアリングを固定して報告されるべきである。我々は、これらのチェック用のコードを提供している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.28.714542",
+    "doi": "10.64898/2026.03.28.714542",
+    "title": "scTGCL: A Transformer-Based Graph Contrastive Learning Approach for Efficiently Clustering Single-Cell RNA-seq Data",
+    "abstract": "Motivation: Single-cell RNA sequencing (scRNA-seq) enables characterization of cellular heterogeneity at unprecedented resolution. However, accurate clustering of scRNA-seq data remains challenging due to high dimensionality, dropout-induced sparsity, and technical noise. Existing contrastive learning methods usually create augmented views by perturbing gene expression values, so the uncertainty in cell-cell relationships caused by dropout events is not properly modeled. Results: We propose scTGCL, a novel Transformer-based graph contrastive learning framework that learns robust and discriminative cell representations directly from gene expression data. scTGCL employs multi-head self-attention to adaptively construct weighted cell-cell graphs and a Transformer encoder to generate cell embeddings from them, capturing diverse biological relationships. For contrastive augmentation, we apply feature-level gene masking together with attention masking that randomly drops edges of the learned attention matrices, enabling the model to withstand dropout events and technical noise. A symmetric contrastive loss maximizes agreement between original and augmented representations, while joint optimization with reconstruction and imputation losses preserves biological interpretability. Extensive experiments on twenty real and simulated scRNA-seq datasets demonstrate that scTGCL achieves the highest average performance among nine state-of-the-art baseline methods in clustering accuracy, normalized mutual information, and adjusted Rand index, while also achieving superior imputation performance and substantially lower runtime on large-scale datasets. Furthermore, biological analysis confirms that the learned clusters align with known cell types and yield biologically interpretable pathway enrichment, validating the utility of scTGCL for downstream cell annotation and marker gene discovery. Availability and Implementation: The source code and test data are freely available at GitHub (https://github.com/ShoaibAbdullahKhan/scTGCL)",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.28.714542"
+    ],
+    "date": "2026-10-26",
+    "authors": "Khan, M. S. A.; Kabir, M. H.; Faisal, M. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.28.714542v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "clustering",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5781,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a22f24d1895751ee1ad1ca08eb0aaf8f60f78a1e171ebdf450888bd655b76a99",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8912ba9a8bd4dafd076c56b871c63d44e6f92f0a812f10d5c1d9913f7c6c5100",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:07:56.680180+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scTGCL: 単一細胞RNA-seqデータを効率的にクラスタリングするためのTransformerベースのグラフ対照学習手法",
+    "abstract_ja": "動機：シングルセルRNAシーケンシング（scRNA-seq）により、細胞不均一性を前例のない解像度で特性評価することが可能となった。しかし、高次元性、ドロップアウトに起因するスパース性、および技術的ノイズのため、scRNA-seqデータの正確なクラスタリングは依然として困難な課題である。既存の対照学習手法は通常、遺伝子発現値に摂動を加えることで拡張ビューを作成するため、ドロップアウト事象によって生じる細胞間関係の不確実性が適切にモデル化されない。結果：本研究では、遺伝子発現データから直接、頑健かつ識別能の高い細胞表現を学習する、Transformerベースの新規グラフ対照学習フレームワークscTGCLを提案する。scTGCLは、マルチヘッド自己注意機構を用いて重み付き細胞間グラフを適応的に構築し、Transformerエンコーダを用いてそこから細胞埋め込みを生成することで、多様な生物学的関係を捉える。対照拡張においては、特徴量レベルの遺伝子マスキングと、学習済みアテンション行列のエッジをランダムに除去するアテンションマスキングを併用し、モデルがドロップアウト事象や技術的ノイズに耐えられるようにした。対称的な対照損失により元の表現と拡張表現の一致度を最大化し、再構成損失および補完損失との共同最適化によって生物学的な解釈可能性を維持する。20の実データおよびシミュレーションによるscRNA-seqデータセットを用いた広範な実験により、scTGCLがクラスタリング精度、正規化相互情報量、および調整済みRand指数において9つの最先端ベースライン手法の中で最高の平均性能を達成するとともに、大規模なデータセットにおいて優れた補完性能と大幅に短い実行時間を実現したことが示された。さらに、生物学的解析により、学習されたクラスタが既知の細胞型と一致し、生物学的に解釈可能なパスウェイエンリッチメントが得られることが確認され、ダウンストリームの細胞アノテーションおよびマーカー遺伝子探索におけるscTGCLの有用性が検証された。利用可能性と実装：ソースコードおよびテストデータは、GitHub (https://github.com/ShoaibAbdullahKhan/scTGCL) にて無料で公開されている。"
   }
 ]
