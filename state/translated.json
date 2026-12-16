@@ -418111,5 +418111,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "肥満および非肥満の妊婦とその新生児における腸内細菌叢の多様性と組成特性の解析",
     "abstract_ja": "母体の肥満は仔の健康に重要な影響を及ぼすが、母子間の腸内細菌叢の対応関係については依然として不明である。本研究では、妊婦を肥満群（OB）と非肥満群（NOB）に分けた。妊婦から臨床指標および分娩前便検体を、新生児（OB-CおよびNOB-C）から生理学的指標および初回通過胎便検体をそれぞれ採取した。16S rRNAシーケンシングと共起ネットワーク解析を併用し、群レベルで母体および乳児の微小生態学的特性を解析した。母体血清中の25(OH)D、Fe、Zn、Cu、およびCa濃度は、OB群とNOB群の間で有意な差は認められなかった（すべてP > 0.05）。母体微生物叢では、ChaoおよびObserved種指数がOB群で有意に高く（P < 0.05）、Gemmeiger qucibialisが濃縮されていた。NOB群ではBacteroidesおよびBifidobacterium adolescentisが濃縮されており、さらにLEfSe解析によりAlistipes communisおよびPrevotella copriが同定された。新生児の出生体重、出生体長、およびアプガースコアにおいて、群間の有意な差は認められなかった。出生体重および体長は、OB-C群とNOB-C群の両方で強い正の相関を示し、群間の有意な差は認められなかった。OB-C新生児では、α多様性指数が有意に低く（P < 0.05）、Burkholderia latensなどの潜在的な日和見分類群が顕著に濃縮されていた。NOB-C群では、Proteobacteria門の相対存在量が上昇していたが、Lactobacillus johnsoniiなどの有益菌が有意に濃縮されていた。さらに、OB群の妊婦のネットワーク構造は緩やかであったのに対し、OB-C群の新生児ネットワークでは、この記述ネットワークにおける接続数およびコアノード数が少なかった。要約すると、本研究では母体腸内細菌叢における組成的およびネットワークレベルの変化と、母体および新生児の微生物叢における群レベルの差異が同定された。これらの群レベルのパターンは、微小生態学の初期形成に関連している可能性がある。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag367",
+    "title": "The blue dragon nudibranch (Glaucus atlanticus) shifts to less venomous prey in the Mediterranean, with no evidence of defensive microbial symbionts",
+    "abstract": "AbstractGlaucus atlanticus (“blue dragon”), is an aeolid nudibranch that acquires chemical defense through sequestration of nematocysts from its primary prey, the highly venomous Physalia physalis (“Portuguese man-of-war”). In August 2025 hundreds of G. atlanticus individuals appeared near Alicante (Spain), prompting temporary beach closures due to concerns about potential envenomation. This unusual occurrence, in a region where P. physalis is typically absent, raises questions about the trophic ecology and defensive strategies of this species under novel environmental conditions.Here, we used COI metabarcoding of gut to characterize the diet of G. atlanticus and combined it with 16S rRNA gene sequencing of cerata, gut, mucus, and central dorsal epidermis to assess potential microbial transfer from alternative prey that could contribute to the synthesis of defensive compounds, given that the role of microbes in chemical defense of aeolid nudibranchs was not assessed previously.We detected a trophic shift toward alternative cnidarian prey, including Pelagia noctiluca and Porpita porpita, which are not considered highly hazardous. Microbiome comparisons with P. porpita, as well as comparison of core microbiomes across different body parts of G. atlanticus, revealed no evidence of prey-derived transfer of mutualistic bacteria. Instead, G. atlanticus harbored distinct microbial communities dominated by environmentally widespread taxa, including potential opportunistic pathogens, with no indication of symbionts associated with defensive functions.Altogether, these findings indicate that, despite trophic flexibility, G. atlanticus may have limited capacity to maintain its defensive mechanisms in the absence of its primary prey.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag367",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag367/9244527?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6884,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag367"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d9b3bd3f5a398101420b7f2416cbc371ac26eb53977add2251ed18e4363ded0e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0a8a0c595eba312735542309f83103b29c53e6619e1244d3e3112ed24bfa1c2b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アオドラゴンウミウシ（Glaucus atlanticus）は地中海において毒性の低い獲物へと移行するが、防御的な微生物共生体の存在を示す証拠は認められない。",
+    "abstract_ja": "要旨Glaucus atlanticus（「ブルードラゴン」）は、主要な餌生物である猛毒のPhysalia physalis（「ポルトガルマンオ」）から刺胞を隔離することで化学的防御機構を獲得するエオリドウミウシの一種である。2025年8月、スペインのアリカンテ近海に数百個体のG. atlanticusが出現し、中毒への懸念から一時的にビーチが閉鎖された。通常P. physalisが生息しないこの地域でこのような異例の現象が発生したことは、新たな環境条件下における本種の栄養生態および防御戦略に疑問を投げかけるものである。本研究では、腸管のCOIメタバーコーディングを用いてG. atlanticusの食性を特性評価し、これに頭頂部、腸管、粘液、および中央背側表皮の16S rRNA遺伝子シーケンシングを組み合わせることで、エオリドウミウシの化学的防御における微生物の役割がこれまで評価されていなかったことを踏まえ、防御化合物の合成に寄与し得る代替餌生物からの微生物移行の可能性を評価した。その結果、Pelagia noctilucaやPorpita porpitaなど、一般的に危険性が高いとはみなされない代替的な刺胞動物へと栄養段階のシフトが認められた。P. porpitaとのマイクロバイオーム比較、およびG. atlanticusの異なる身体部位間におけるコアマイクロバイオームの比較では、餌生物由来の相利共生細菌の移行を示す証拠は認められなかった。むしろ、G. atlanticusは、潜在的な日和見病原体を含む環境的に広範に分布する分類群が優占する独自の微生物群集を保持しており、防御機能に関連する共生菌の存在は見られなかった。総じて、これらの知見は、栄養段階の柔軟性はあるものの、G. atlanticusは主要な餌生物が不在の状態では、防御機構を維持する能力が限られている可能性を示唆している。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag308",
+    "title": "Coupling Anaerobic Carbon Monoxide Oxidation with Uranium (VI) Reduction in Groundwater",
+    "abstract": "ABSTRACTAnaerobic carbon monoxide (CO) oxidation plays a critical role in regulating the fate of this hazardous gas. Both CO and uranium are ubiquitously co-existing in groundwater. However, it remains elusive whether and which microorganisms can reduce hexavalent uranium [“U(VI)”, e.g., uranyl] coupling with anaerobic CO oxidation. Hereby, we report that anaerobic CO oxidation to CO2 couples with reduction of toxic uranium (VI) [U(VI)] to UO2 precipitates. Through 170-day cultivation, isotope labeling tests, quantitative reverse transcription polymerase chain reaction in conjunction with metagenomic analyses, this study revealed two potential metabolic pathways for microbial CO oxidation and U(VI) reduction. Pinisolibacter sp. may independently mediate this process. Additionally, Acetobacterium malicum might ferment CO to acetate, which could serve as a heterotrophic electron donor for Pinisolibacter sp. to reduce toxic U(VI), potentially establishing a cross-feeding partnership. Pure culture experiments with phylogenetically related strains provided experimental support for these proposed metabolic pathways. This study demonstrates that U(VI) serves as an electron sink for anaerobic CO oxidation in subsurface environments, revealing an overlooked process for microbially mediated CO attenuation. The findings provide new insights into anaerobic CO oxidation in uranium biogeochemical cycling from groundwater.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag308",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag308/9244525?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6875,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag308"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a0b5b841e4068ca926f0fc4d7593da18267af3ea280d8fd5b354b4ffabc82c94",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d78c4c8a9a3d4c1581c0b7e8163a7f30e833df16b4c9dc25c54284529636198b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地下水中における嫌気的一酸化炭素酸化と六価ウラン還元の共役",
+    "abstract_ja": "要旨嫌気性一酸化炭素（CO）酸化は、この有害ガスの運命調節において極めて重要な役割を果たしている。COとウランはともに、地下水中に遍在的に共存している。しかし、嫌気性CO酸化と結合した六価ウラン［「U(VI)」、例えばウラニル］を還元できる微生物が存在するのか、またそれはどのような微生物であるのかは、依然として不明である。本研究では、嫌気性CO酸化によるCO2生成が、毒性ウラン（VI）［U(VI)］の還元によるUO2沈殿物の生成と共役することを報告する。170日間の培養、同位体標識試験、およびメタゲノム解析を併用した定量的逆転写ポリメラーゼ連鎖反応により、本研究では微生物によるCO酸化とU(VI)還元に関する2つの潜在的な代謝経路を明らかにした。Pinisolibacter sp.は、この過程を独立して媒介する可能性がある。さらに、Acetobacterium malicumはCOを酢酸へと発酵させる可能性があり、これがPinisolibacter sp.にとって毒性U(VI)を還元するための従属栄養的な電子供与体として機能し、潜在的にクロスフィーディング・パートナーシップを形成し得る。系統的に近縁な菌株を用いた純粋培養実験により、これらの提案された代謝経路を実験的に裏付けた。本研究は、地下環境においてU(VI)が嫌気性CO酸化の電子シンクとして機能することを実証し、微生物媒介によるCO低減という、これまで見落とされていたプロセスを明らかにした。これらの知見は、地下水からのウラン生物地球化学的循環における嫌気性CO酸化に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773914",
+    "title": "PDAC-EcoMap: plastid-associated variation and model sensitivity in survival inference for tumor bacteria in a public pancreatic cancer cohort",
+    "abstract": "Intratumoral bacteria have been proposed as prognostic markers in pancreatic ductal adenocarcinoma (PDAC), but tumor tissue carries little microbial biomass, and several prominent tumor-microbiome findings have not held up under reanalysis. In the public 16S rRNA gene dataset of Riquelme et al. (PRJNA542615), four of 121 filtered amplicon sequence variants (ASVs), assigned to Saccharopolyspora, Collinsella, Corynebacterium and Staphylococcus, passed two nomination screens. Chloroplast-assigned reads tracked survival group: all 21 MD Anderson long-term survivors carried them, against 8 of 21 short-term survivors (Fishers exact p = 1.6 x 10-5), and the pattern held within collection eras and at Johns Hopkins (13 of 15 against 2 of 9). With chloroplast fraction entered on a log scale, a form adopted after a linear form had been fitted, and with collection date, no candidates centered log-ratio term remained nominally significant in Cox models (Saccharopolyspora hazard ratio 0.847, 95% CI 0.704 to 1.020, p = 0.080; others p = 0.29 to 0.38). Saccharopolyspora remains unresolved: its estimate depended on how chloroplast content and the taxon were coded, and an exploratory penalized logistic model of survival group kept a nominal association (p = 0.017). In 44 spatial transcriptomics sections from 13 patients, only one candidate-section pair could be tested. We organize this evidence with PDAC-EcoMap, an accounting framework that records which of seven evidence streams could be assessed; in this cohort its scores restate the nomination evidence and summarize coverage rather than add independent support. Independent support for any candidate remains largely unassessed.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773914",
+    "date": "2026-12-16",
+    "authors": "Lagad, R., Modha, N., Goswami, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773914v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6907,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773914"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7352b083e0475951960255336874a5105c7654e9fe39b7cc858f1fdbced89b2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f59cafe25b494690e544902479cc38d7a8558423948a1cd5391775669868c09e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PDAC-EcoMap：公開膵癌コホートにおける腫瘍細菌の生存推論におけるプラスチド関連変動とモデル感度",
+    "abstract_ja": "膵管腺癌（PDAC）における予後マーカーとして口腔内細菌が提唱されてきたが、腫瘍組織は微生物バイオマスをほとんど保持しておらず、いくつかの顕著な腫瘍マイクロバイオームの知見は再解析に耐えなかった。Riquelmeらによる公開16S rRNA遺伝子データセット（PRJNA542615）において、Saccharopolyspora、Collinella、Corynebacterium、およびStaphylococcusに割り当てられたフィルタリング済みアンプリコン配列バリアント（ASV）121例のうち、4例が2つの候補判定スクリーニングを通過した。葉緑体に割り当てられたリードは生存群を追跡しており、長期生存者21例全員（MD Anderson長期生存者21例中）がこれを保持していたのに対し、短期生存者では21例中8例であった（Fishersの正確確率 p = 1.6 x 10-5）。また、このパターンは収集時期内およびジョンズ・ホプキンス大学においても認められた（15例中13例に対し、9例中2例）。葉緑体分画を対数スケールで入力し、線形形式の後に採用された形式を適合させ、さらに収集日を加味した結果、対数比項を中心とする候補はいずれもCoxモデルにおいて名目上有意ではなかった（Saccharopolysporaのハザード比 0.847、95% CI 0.704～1.020、p = 0.080；その他 p = 0.29～0.38）。Saccharopolysporaについては依然として未解明である。その推定値は葉緑体含有量と分類群のコーディング方法に依存しており、生存群の探索的ペナルティ付きロジスティックモデルでは名目上の関連性が維持された（p = 0.017）。13例の患者から得られた44の空間トランスクリプトミクスセクションのうち、検証可能であった候補セクションのペアは1組のみであった。我々は、7つのエビデンスストリームのうちどれを評価できるかを記録する会計フレームワークであるPDAC-EcoMapを用いて、これらのエビデンスを整理している。本コホートにおけるスコアは、独立した支持を加えるのではなく、候補のエビデンスを再提示し、カバレッジを要約するものである。いかなる候補についても、独立した支持は依然として大部分が未評価のままである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2021.08.26.457839",
+    "doi": "10.1101/2021.08.26.457839",
+    "title": "Redesigning the Eterna100 RNA design benchmark for the Vienna 2 folding engine",
+    "abstract": "The rational design of RNA is becoming important for rapidly developing technologies in medicine and biochemistry, spurring development of numerous RNA secondary structure design algorithms and benchmarks to evaluate their performance. However, the problem of RNA design is dependent upon the inverse problem of RNA structure prediction through \"folding engines\" that predict structure from sequence. We hypothesized that differences in RNA folding engines could impact design algorithms, and recruited an online community of RNA design experts to modify the widely used RNA secondary structure design benchmark Eterna100 to address target unsolvability when changing the folding engine used (ViennaRNA 1 updated to 2). We tested this new Eterna100-V2 benchmark with six RNA design algorithms, and found that the performance of RNA design algorithms changed depending on which folding engine was used in training or evaluation. We further explored algorithms reported to have solved the original Eterna100 and found that incorrect folding engine settings were used in their prior evaluation. As a result, currently, both the original Eterna100-V1 and the modernized Eterna100-V2 benchmark remain unsolved with their intended folding engine settings. This work demonstrates that the design difficulty of RNA structures is intrinsically linked to thermodynamic models and suggests that future RNA design algorithms that can adapt to updated thermodynamic models may result in improved performance. Eterna100-V1 and Eterna100-V2 benchmarks and example solutions are freely available at https://github.com/eternagame/eterna100-benchmarking.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2021.08.26.457839"
+    ],
+    "date": "2026-11-03",
+    "authors": "Koodli, R. V.; Rudolfs, B.; Romano, J.; Wayment-Steele, H. K.; Dunlap, W. A.; Eterna Structure Designers,  ; Das, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2021.08.26.457839v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "benchmark"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "benchmark"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5966,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a030176f3264fc99a917870b379cc962ff0d0ee0b474c2533ccdae913b2c6574",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd643ee1c11abb84542da223e975d8eb8939dae9d7b1928df74a0cd295d1b9aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:56:28.736404+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Vienna 2フォールディングエンジン向けEterna100 RNA設計ベンチマークの再設計",
+    "abstract_ja": "医学および生化学分野において急速に発展する技術にとって、RNAの合理的設計の重要性が高まっており、これに伴い、数多くのRNA二次構造設計アルゴリズムや、その性能を評価するためのベンチマークが開発されている。しかし、RNA設計の問題は、配列から構造を予測する「フォールディングエンジン」によるRNA構造予測という逆問題に依存している。我々は、RNAフォールディングエンジンの違いが設計アルゴリズムに影響を及ぼし得るという仮説を立て、広く利用されているRNA二次構造設計ベンチマークであるEterna100を、使用するフォールディングエンジンを変更した際のターゲットの未解決性に対処するため（ViennaRNA 1を2に更新）、RNA設計の専門家によるオンラインコミュニティを募って修正を行った。この新しいEterna100-V2ベンチマークを6つのRNA設計アルゴリズムで検証したところ、学習または評価に使用したフォールディングエンジンによって、RNA設計アルゴリズムの性能が変化することが判明した。さらに、元のEterna100を解いたと報告されているアルゴリズムを調査したところ、それらの先行評価において不適切なフォールディングエンジン設定が使用されていたことが分かった。その結果、現在、元のEterna100-V1および近代化されたEterna100-V2ベンチマークのいずれも、意図したフォールディングエンジン設定において未解決のままである。本研究は、RNA構造の設計難易度が熱力学モデルと本質的に結びついていることを実証しており、更新された熱力学モデルに適応可能な将来のRNA設計アルゴリズムが、性能向上をもたらす可能性を示唆している。Eterna100-V1およびEterna100-V2のベンチマークと解答例は、https://github.com/eternagame/eterna100-benchmarking で無料で公開されている。"
   }
 ]
