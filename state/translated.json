@@ -414383,5 +414383,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "scTGCL: 単一細胞RNA-seqデータを効率的にクラスタリングするためのTransformerベースのグラフ対照学習手法",
     "abstract_ja": "動機：シングルセルRNAシーケンシング（scRNA-seq）により、細胞不均一性を前例のない解像度で特性評価することが可能となった。しかし、高次元性、ドロップアウトに起因するスパース性、および技術的ノイズのため、scRNA-seqデータの正確なクラスタリングは依然として困難な課題である。既存の対照学習手法は通常、遺伝子発現値に摂動を加えることで拡張ビューを作成するため、ドロップアウト事象によって生じる細胞間関係の不確実性が適切にモデル化されない。結果：本研究では、遺伝子発現データから直接、頑健かつ識別能の高い細胞表現を学習する、Transformerベースの新規グラフ対照学習フレームワークscTGCLを提案する。scTGCLは、マルチヘッド自己注意機構を用いて重み付き細胞間グラフを適応的に構築し、Transformerエンコーダを用いてそこから細胞埋め込みを生成することで、多様な生物学的関係を捉える。対照拡張においては、特徴量レベルの遺伝子マスキングと、学習済みアテンション行列のエッジをランダムに除去するアテンションマスキングを併用し、モデルがドロップアウト事象や技術的ノイズに耐えられるようにした。対称的な対照損失により元の表現と拡張表現の一致度を最大化し、再構成損失および補完損失との共同最適化によって生物学的な解釈可能性を維持する。20の実データおよびシミュレーションによるscRNA-seqデータセットを用いた広範な実験により、scTGCLがクラスタリング精度、正規化相互情報量、および調整済みRand指数において9つの最先端ベースライン手法の中で最高の平均性能を達成するとともに、大規模なデータセットにおいて優れた補完性能と大幅に短い実行時間を実現したことが示された。さらに、生物学的解析により、学習されたクラスタが既知の細胞型と一致し、生物学的に解釈可能なパスウェイエンリッチメントが得られることが確認され、ダウンストリームの細胞アノテーションおよびマーカー遺伝子探索におけるscTGCLの有用性が検証された。利用可能性と実装：ソースコードおよびテストデータは、GitHub (https://github.com/ShoaibAbdullahKhan/scTGCL) にて無料で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.07.730742",
+    "doi": "10.64898/2026.06.07.730742",
+    "title": "Phylogenetic coherence in microbiome composition across environmental gradients",
+    "abstract": "Global surveys of microbial communities across biomes have shown that environmental variables such as depth and pH are strong determinants of community composition. However, we do not understand how the traits of individual taxa, and their evolutionary conservation, conspire to give rise to these patterns. Exploiting large-scale surveys of top soil and marine microbiomes, we use canonical correlation analysis (CCA) to concurrently infer directions of environmental variation and the associated compositional changes. We find that the primary canonical direction, capturing the dominant environmental gradient, exhibits a strong phylogenetic signal: individual species' responses to environmental shifts along this direction are similar among taxa with shared evolutionary history. In contrast, secondary canonical directions show weak or no phylogenetic structure. Together, these results suggest a two-scale view of microbial community assembly. Deeply evolutionarily conserved traits govern community reorganization along the main environmental driver of community composition. Additional environmentally driven changes in community composition then reflect traits that are more evolutionarily labile.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.07.730742"
+    ],
+    "date": "2026-10-26",
+    "authors": "Chakraverti-Wuerthwein, M. S.; Domenig, A.; Kuehn, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.07.730742v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5782,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a143a995ddd83ead42c99cc9ff0a7cbcdc583d265c0ad449d22e3c948b0ada09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "97d92e55ed146db071bce774312c3a19d1c66f92c6c8a29f043c2d8345a9f90a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境勾配におけるマイクロバイオーム組成の系統学的一貫性",
+    "abstract_ja": "バイオーム全域にわたる微生物群集の全球的な調査により、深度やpHといった環境変数が群集組成の強力な決定要因であることが示されている。しかし、個々の分類群の形質とその進化的保存性が、どのように相まってこうしたパターンを生み出すのかは解明されていない。表土および海洋微生物バイオームの大規模調査を活用し、正準相関分析（CCA）を用いて、環境変動の方向とそれに伴う組成変化を同時に推定した。その結果、支配的な環境勾配を捉える一次正準方向は、強い系統学的シグナルを示すことが明らかになった。すなわち、この方向に沿った環境変動に対する個々の種の応答は、進化史を共有する分類群間で類似している。対照的に、二次正準方向では、系統学的構造が弱いか、あるいは全く認められない。これらの結果を総合すると、微生物群集形成に関する2スケールの視点が示唆される。進化的に高度に保存された形質が、群集組成の主要な環境駆動要因に沿った群集の再編成を支配している。そして、群集組成における追加的な環境駆動型の変化は、より進化的に不安定な形質を反映している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.06.716771",
+    "doi": "10.64898/2026.04.06.716771",
+    "title": "DiffDriver Detects Context-Associated Selection of Cancer Driver Genes",
+    "abstract": "Positive selection of somatic mutations is a driving force for cancer progression. Growing evidence shows that the emergence of a driver mutation in a tumor sample depends on individual-specific contexts, for example environmental exposures or the germline genetic background. Mutations in a driver gene could potentially bring different growth advantages in different contexts, resulting in differential selection of genes in varying contexts. Identifying which contexts modulate selection strength provides critical insights into the selection forces driving tumorigenesis. However, due to the sparsity of somatic mutations and heterogeneous background mutational process across positions and individuals, identification of differential selection has limited power with current statistical tools and is prone to false positives. To address this, we developed a powerful statistical method, DiffDriver, that identifies associations between contexts and selection strength of a driver gene across individuals. DiffDriver accounted for variations of mutation rates across bases and individuals, while taking advantage of functional information of sequences to improve power. In simulations, DiffDriver reduced false positives and boosted power compared to current methods. Multiple individual-level factors created significant heterogeneity in the strength of selection acting on driver genes: 24.3% of driver genes showed differential selection in at least one of the clinical traits studied, and 8.2% of genes had differential selection in different tumor immune subtypes. These results provide insights into the context-associated forces driving cancer evolution.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "10.1158/0008-5472.can-26-1527",
+    "related_dois": [
+      "10.1158/0008-5472.can-26-1527",
+      "10.64898/2026.04.06.716771"
+    ],
+    "date": "2026-10-26",
+    "authors": "Zhou, J.; Zhang, Q.; Song, L.; He, X.; Zhao, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716771v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5783,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "2757bd951adade17c720897b80288698cdc6feef1afc7430d69924abd7b67ec8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac0312c1ef8621306707ee219125efbe1bb9e60bb59d4420d7ae84a54365d1a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DiffDriverはがんドライバー遺伝子のコンテキスト関連選択を検出する",
+    "abstract_ja": "体細胞変異の正の選択は、がん進行の原動力となる。腫瘍検体におけるドライバー変異の出現は、環境曝露や生殖細胞系列の遺伝的背景など、個体固有の文脈に依存することが、蓄積されつつある証拠から示されている。ドライバー遺伝子の変異は、文脈によって異なる増殖上の優位性をもたらす可能性があり、その結果、文脈に応じて遺伝子の選択に差異が生じる。どのような文脈が選択強度を調節しているかを特定することは、腫瘍形成を駆動する選択力に関する極めて重要な知見をもたらす。しかし、体細胞変異の希少性や、部位および個体間における背景変異プロセスの不均一性により、現行の統計的手法では選択の差異を特定する検出力が限定的であり、偽陽性が生じやすい。この課題に対処するため、我々は、文脈と個体間におけるドライバー遺伝子の選択強度との関連性を特定する強力な統計的手法「DiffDriver」を開発した。DiffDriverは、塩基間および個体間における変異率の変動を考慮しつつ、配列の機能情報を活用することで検出力を向上させた。シミュレーションにおいて、DiffDriverは現行の手法と比較して偽陽性を減少させ、検出力を向上させた。複数の個体レベルの因子が、ドライバー遺伝子に作用する選択強度に顕著な不均一性をもたらした。ドライバー遺伝子の24.3%が調査した臨床形質の少なくとも1つにおいて選択の差異を示し、8.2%の遺伝子が異なる腫瘍免疫サブタイプにおいて選択の差異を示した。これらの結果は、がんの進化を駆動する文脈関連の力に関する知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.31.748319",
+    "doi": "10.64898/2026.08.31.748319",
+    "title": "BROOQS: Quartet-based Resolution of Level-1 Hybridization Cycles without Tests of Symmetry",
+    "abstract": "Modern phylogenomic analyses often seek to reconstruct both vertical and reticulate evolutionary histories. While the prevalence of non-vertical evolution is increasingly appreciated, inferring networks remains conceptually challenging and computationally demanding. Following the success of quartet-based methods for species tree inference despite gene tree discordance, several quartet-based network inference methods have been developed. Most of these quartet-based methods boil down to detecting asymmetry in minor quartet frequencies, often using statistical tests to control for noise. However, these approaches have not yet been amenable to dynamic programming algorithms used in species tree inference for search, nor have they allowed efficient calculation of statistics across all quartets without listing all quartets. Instead, existing methods either enumerate all quartets, losing some scalability, or subsample them, losing information. For search, an effective recently developed strategy for level-1 networks is to first build a multifurcating tree called a tree-of-blobs and then resolve each polytomy into a cycle. This two-step approach makes the problem easier both conceptually and computationally. However, resolving blobs still requires either subsampling quartets or sacrificing scalability. We introduce BROOQS, a quartet-based method for resolving trees of blobs into a level-1 phylogenetic network. BROOQS efficiently aggregates information from all quartets around a blob in quadratic time and builds a pairwise similarity matrix that we prove encodes the cyclic ordering around the blob without relying on individual quartet symmetry tests. To recover the order from the matrix, we use two approaches. BROOQS-PQtree uses an existing combinatorial method, which allows us to prove statistical consistency under the network multi-species coalescent (NMSC) model for blobs of size 5 to 15. BROOQS-Spectral uses a spectral algorithm, which we conjecture (but have not proved) is consistent in similar conditions based on our simulations, and shows better robustness to noise than BROOQS-PQtree. Across simulated and empirical datasets, BROOQS-Spectral consistently improves accuracy and scalability compared to existing methods and extends to thousands of taxa.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.31.748319"
+    ],
+    "date": "2026-10-26",
+    "authors": "Arasti, S.; Mirarab, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.31.748319v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "phylogenetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5784,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "30c5c198c8126efb42449f59f9c11e20dd792d7174c217d7150af047f2a1dc6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2315dbf03b9944bbba3f00678d56ad0dd579d835ba4e557172740ed02851ae47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BROOQS: 対称性の検証を伴わないクォーテットに基づくレベル1ハイブリダイゼーションサイクルの解決",
+    "abstract_ja": "現代の系統ゲノム解析では、垂直的および網状的な進化史の双方を再構築することがしばしば試みられている。非垂直的な進化の普遍性がますます認識されつつある一方で、ネットワークの推論は概念的に困難であり、計算負荷も高い。遺伝子系統樹の不一致があるにもかかわらず種系統樹の推論においてクォーテットベースの手法が成功を収めたことを受け、いくつかのクォーテットベースのネットワーク推論手法が開発されてきた。これらのクォーテットベース手法の多くは、主にマイナーなクォーテット頻度の非対称性を検出することに集約されており、多くの場合、ノイズを制御するために統計的検定を用いている。しかし、これらのアプローチは、種系統樹の推論における探索に用いられる動的計画法アルゴリズムに対応しておらず、また、すべてのクォーテットを列挙することなく全クォーテットにわたる統計量を効率的に算出することもできなかった。その代わりに、既存の手法は、すべてのクォーテットを列挙してスケーラビリティを一部損なうか、あるいはサブサンプリングを行って情報を失うかのいずれかであった。探索において、レベル1ネットワーク向けに最近開発された効果的な戦略は、まずtree-of-blobsと呼ばれる多分岐系統樹を構築し、次に各ポリトミーをサイクルへと解消することである。この2段階のアプローチにより、概念的にも計算的にも問題が簡素化される。しかし、ブロブの解消には、依然としてクォーテットのサブサンプリングを行うか、あるいはスケーラビリティを犠牲にする必要がある。本稿では、ブロブの系統樹をレベル1の系統ネットワークへと解消するためのクォーテットベース手法であるBROOQSを提案する。BROOQSは、ブロブ周辺のすべてのクォーテットからの情報を二次時間で効率的に集約し、個々のクォーテットの対称性検定に依存することなく、ブロブ周辺の循環的な順序を符号化していることを証明したペアワイズ類似度行列を構築する。行列から順序を復元するために、我々は2つのアプローチを用いる。BROOQS-PQtreeは既存の組合せ論的手法を用いており、これによりサイズ5から15のブロブについて、ネットワーク多種融合（NMSC）モデルの下で統計的整合性を証明できる。BROOQS-Spectralはスペクトルアルゴリズムを用いており、我々のシミュレーションに基づくと、同様の条件下で整合的であると推測される（ただし証明はされていない）。また、BROOQS-PQtreeよりもノイズに対する頑健性が高い。シミュレーションデータセットおよび実証データセットの双方において、BROOQS-Spectralは既存の手法と比較して一貫して精度とスケーラビリティを向上させ、数千の分類群まで拡張可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.23.720348",
+    "doi": "10.64898/2026.04.23.720348",
+    "title": "Generative augmentation recovers prognostic disease signatures from underpowered transcriptomic datasets",
+    "abstract": "Identifying reliable gene-expression signatures from small transcriptomic datasets remains challenging. We present GeneLift, a framework that augments underpowered datasets using Gaussian mixture modelling in an analytically invertible latent space, retains genes reproducibly recovered across augmentations, and dates each against the literature using EvidenceClock, a Bayesian PubMed co-occurrence score, as antecedent, subsequent or unreported. Across 52 microarray and RNA-seq datasets spanning breast cancer, ovarian cancer, diabetes, sepsis and tuberculosis, GeneLift recovered candidate genes missed by standard differential expression analysis in all five diseases, including 326 in breast cancer and 976 in ovarian cancer. These candidates carried disease-specific literature support, including genes reported up to 18 years later such as the survival-associated ARL4D, and stratified overall survival in independent cohorts: TCGA-BRCA and METABRIC (log-rank P=6e-21 and 1e-42) and TCGA high-grade serous ovarian cancer (P=1e-37). In benchmarking, Gaussian mixture modelling outperformed more computationally intensive transformer-based generative adversarial networks. Together, GeneLift and EvidenceClock provide an efficient, reproducible framework for recovering prognostically informative signatures from underpowered transcriptomic studies.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.23.720348"
+    ],
+    "date": "2026-10-26",
+    "authors": "Sethi, T.; Anand, A.; Pratiti, M.; Ali, S. Y.; Kamra, S.; Verma, S.; Singh, S.; Bajaj, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.23.720348v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5785,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a36f4f7782006846b6dece5cd7027ed39f125c1540a877da125b8073b071d766",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b2f95662a1db7605e6f89f0c031c56728cdf8bd719f48e2e23ecae2b283b746",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:11:48.533690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生成的拡張は、検出力不足のトランスクリプトームデータセットから予後指標となる疾患シグネチャーを復元する。",
+    "abstract_ja": "小規模なトランスクリプトームデータセットから信頼性の高い遺伝子発現シグネチャーを同定することは、依然として困難な課題である。本研究では、解析的に可逆な潜在空間におけるガウス混合モデリングを用いてデータセットの検出力不足を補完し、拡張処理を通じて再現性をもって回収された遺伝子を保持し、さらにベイズ的PubMed共起スコアであるEvidenceClockを先行・後続・未報告の指標として用いて各データセットを文献と照らし合わせるフレームワーク「GeneLift」を提案する。乳がん、卵巣がん、糖尿病、敗血症、および結核にわたる52件のマイクロアレイおよびRNA-seqデータセットにおいて、GeneLiftは、乳がんで326個、卵巣がんで976個を含む、これら5疾患すべてにおいて標準的な発現変動解析では見逃された候補遺伝子を回収した。これらの候補遺伝子は、生存率に関連するARL4Dのように最大18年後に報告された遺伝子や、独立したコホートであるTCGA-BRCAおよびMETABRIC（log-rank P=6e-21および1e-42）、ならびにTCGA高グレード漿液性卵巣がん（P=1e-37）における層別全生存期間など、疾患特異的な文献的裏付けを有していた。ベンチマーク評価において、ガウス混合モデリングは、より計算負荷の高いTransformerベースの敵対的生成ネットワークを凌駕する性能を示した。総じて、GeneLiftとEvidenceClockは、検出力不足のトランスクリプトーム研究から予後的に有益なシグネチャーを回収するための、効率的かつ再現性の高いフレームワークを提供する。"
   }
 ]
