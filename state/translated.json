@@ -418404,5 +418404,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Vienna 2フォールディングエンジン向けEterna100 RNA設計ベンチマークの再設計",
     "abstract_ja": "医学および生化学分野において急速に発展する技術にとって、RNAの合理的設計の重要性が高まっており、これに伴い、数多くのRNA二次構造設計アルゴリズムや、その性能を評価するためのベンチマークが開発されている。しかし、RNA設計の問題は、配列から構造を予測する「フォールディングエンジン」によるRNA構造予測という逆問題に依存している。我々は、RNAフォールディングエンジンの違いが設計アルゴリズムに影響を及ぼし得るという仮説を立て、広く利用されているRNA二次構造設計ベンチマークであるEterna100を、使用するフォールディングエンジンを変更した際のターゲットの未解決性に対処するため（ViennaRNA 1を2に更新）、RNA設計の専門家によるオンラインコミュニティを募って修正を行った。この新しいEterna100-V2ベンチマークを6つのRNA設計アルゴリズムで検証したところ、学習または評価に使用したフォールディングエンジンによって、RNA設計アルゴリズムの性能が変化することが判明した。さらに、元のEterna100を解いたと報告されているアルゴリズムを調査したところ、それらの先行評価において不適切なフォールディングエンジン設定が使用されていたことが分かった。その結果、現在、元のEterna100-V1および近代化されたEterna100-V2ベンチマークのいずれも、意図したフォールディングエンジン設定において未解決のままである。本研究は、RNA構造の設計難易度が熱力学モデルと本質的に結びついていることを実証しており、更新された熱力学モデルに適応可能な将来のRNA設計アルゴリズムが、性能向上をもたらす可能性を示唆している。Eterna100-V1およびEterna100-V2のベンチマークと解答例は、https://github.com/eternagame/eterna100-benchmarking で無料で公開されている。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773856",
+    "title": "The oral microbiome maps distinct functional and structural dimensions of vascular health",
+    "abstract": "The oral microbiome has been linked to cardiovascular disease, but how its associations vary across vascular function and structure is unclear. Here we show, in a cross-sectional analysis of oral metagenomes and 34 vascular phenotypes in 8,772 participants of the Human Phenotype Project, that these associations are phenotype-specific. We identified 468 strain, 187,914 gene-family and 759 pathway associations. Strain associations centred on femoral-ankle pulse wave velocity and diastolic blood pressure, whereas gene-family and pathway associations centred on pulse rate. Left-right effect estimates were more concordant for pulse wave velocity ({rho}=0.91-0.95) than for carotid intima-media thickness ({rho}=0.24-0.61), and haemodynamic associations persisted from supine rest to standing. After adjustment for oral-health status, 67-76% of associations remained significant. Genus-level comparison with NHANES supported selected associations with systolic blood pressure and pulse rate. These results map oral microbial candidates for longitudinal and experimental follow-up.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773856",
+    "date": "2026-12-16",
+    "authors": "Xue, H., Chen, S., Godneva, A., Su, J., Song, S., Li, H., Li, Y., Liang, K., Zhuang, X., Fan, X., Segal, E., Razzak, I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773856v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6908,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773856"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5e3eb3550e374ef1fab0a98f25adffdb04c6d09dcd47221bea7fef44897a23d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6da020ba9aed46aae382ad749af4bc76c97676faf28d675fc0df1371741789ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口腔マイクロバイオームは、血管健康の明確な機能的・構造的側面をマッピングする",
+    "abstract_ja": "口腔マイクロバイオームは心血管疾患との関連が指摘されているが、その関連性が血管機能や構造によってどのように異なるかは明らかではない。本研究では、Human Phenotype Projectの参加者8,772名を対象に、口腔メタゲノムと34種類の血管表現型の横断的解析を行い、これらの関連性が表現型特異的であることを示した。具体的には、菌株関連468件、遺伝子ファミリー関連187,914件、パスウェイ関連759件を同定した。菌株関連は大腿-足関節脈波速度および拡張期血圧を中心に、遺伝子ファミリーおよびパスウェイ関連は脈拍数を中心に認められた。左右差の推定値は、頸動脈内膜中膜厚（{rho}=0.24-0.61）よりも脈波速度（{rho}=0.91-0.95）においてより一致しており、血行動態の関連性は仰臥位安静時から立位時まで持続した。口腔健康状態で調整した後でも、関連性の67～76%が有意であった。NHANESとの属レベルの比較により、収縮期血圧および脈拍数との特定の関連性が裏付けられた。これらの結果は、縦断的および実験的な追跡調査における口腔微生物候補のマッピングに寄与するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.04.716423",
+    "doi": "10.64898/2026.04.04.716423",
+    "title": "Integrated metabolomics and proteomics from voxelated cortical hemispheres of adult rhesus monkeys",
+    "abstract": "The spatial organization of molecular networks across cortex likely contributes to differences in local circuit vulnerability in aging and Alzheimer's disease; yet many existing molecular datasets sacrifice spatial structure, sampling only a handful of regions per brain. Here, we present a framework for generating spatially registered, paired metabolomic and proteomic maps across an entire cortical hemisphere of an adult rhesus monkey, at millimeter resolution. One hemisphere each from two animals was harvested under controlled conditions, approximately flattened, and hand dissected at different sampling resolutions (roughly 2.5 and 4 mm/side) into tissue voxels. Each voxel was split after homogenization and extraction to provide matched aliquots for targeted metabolomics and deep untargeted proteomics. To handle these high dimensional data, we developed PChclust, a principal component guided feature clustering algorithm. For cross omic integration, we developed a spatially regularized sparse canonical correlation analysis (sr-sCCA), which incorporates spatial neighborhood structure via graph Laplacian smoothing. We recover meaningful biology: Molecular similarity between neighboring voxels decayed with distance in both modalities, confirming that voxelation captures spatially organized biological variance. The sr-sCCA identified joint proteome-metabolome components with coherent cortical gradients that were conserved across animals. Pathway enrichment analysis recovered brain relevant ontologies and reconstructed complete metabolic circuits from single voxels.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.04.716423"
+    ],
+    "date": "2026-11-03",
+    "authors": "Wu, Q.; Brigande, A. M.; Lutz, M. W.; Shi, P.; Disney, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.04.716423v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "metabolomic",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "metabolomic",
+          "proteomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5968,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "1f3d03f416fc91daa11b903f85be4ab961da7cc0f82fc6fa94597723b7f5d0d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b1dd2d671ada6fdf87af5e3950df23616e2b2c48cd1152dab93b365b218acfa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "成体アカゲザルのボクセル化皮質半球における統合的メタボロミクスおよびプロテオミクス",
+    "abstract_ja": "皮質全体における分子ネットワークの空間的構成は、加齢やアルツハイマー病における局所回路の脆弱性の差異に寄与していると考えられるが、既存の分子データセットの多くは空間構造を犠牲にしており、脳1個あたりわずか数領域しかサンプリングしていない。本研究では、成体アカゲザルの皮質半球全体にわたり、ミリメートル解像度で空間的にレジストレーションされたペアのメタボロームおよびプロテオームマップを生成するフレームワークを提案する。2頭の動物からそれぞれ半球を制御条件下で採取し、概ね平坦化した上で、異なるサンプリング解像度（片側約2.5および4 mm）で組織ボクセルへと手作業で分割した。各ボクセルは均質化および抽出後に分割され、標的メタボロミクスおよび深層非標的プロテオミクスのための対応するアリコートが提供された。これらの高次元データを扱うため、主成分誘導型特徴量クラスタリングアルゴリズムであるPChclustを開発した。クロスオミクス統合のため、グラフラプラシアン平滑化によって空間的な近傍構造を組み込んだ空間正則化スパース正準相関解析（sr-sCCA）を開発した。これにより、有意義な生物学的知見が得られた。すなわち、隣接するボクセル間の分子類似性は両モダリティにおいて距離とともに減衰し、ボクセル化が空間的に組織化された生物学的分散を捉えていることが確認された。sr-sCCAは、動物間で保存されており、一貫した皮質勾配を持つプロテオーム・メタボロームの共通構成要素を同定した。パスウェイエンリッチメント解析により、脳に関連するオントロジーが抽出され、単一ボクセルから完全な代謝回路が再構築された。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773898",
+    "title": "Host-directed CFTR therapy remodels epithelial host responses and control of persistent bacterial infection",
+    "abstract": "Cystic fibrosis (CF) is caused by mutations in the CF transmembrane conductance regulator (CFTR) gene, leading to impaired epithelial ion transport and severe lung disease. Chronic and recurrent bacterial infection, particularly by Pseudomonas aeruginosa (Pa), remains the leading cause of respiratory failure in people with CF. Highly effective modulator therapies (HEMTs), including elexacaftor/tezacaftor/ivacaftor (ETI), restore deficient CFTR protein activity, improve lung function, and reduce airway pathogen burden and inflammation. However, the reciprocal host-microbe-drug interactions that shape epithelial response and pathogen reduction remain poorly understood. To address this, we developed a primary human airway epithelial co-culture model that sustains persistent apical Pa infection for 72 h while preserving epithelial integrity and enabling ETI intervention after bacterial colonization is established. In this system, ETI selectively reduced Pa burden in CF cultures, with no comparable reduction in non-CF epithelia. Conditioned basolateral media experiments further showed that infection and ETI remodel epithelial secretions in a genotype-dependent manner that alters Pa growth. Transcriptomic and proteomic profiling revealed that persistent infection was the dominant driver of epithelial remodeling, while ETI induced more selective, context-dependent changes in metabolic, repair, host-defense, and secretory programs. Together, these findings support a model in which CFTR modulator rescue reshapes the infected CF epithelial niche, reducing permissiveness for persistent Pa without fully normalizing infection-associated epithelial dysfunction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773898",
+    "date": "2026-12-16",
+    "authors": "Chaubal, A., Greenwald, M. A., Dang, H., Cholon, D., Nitzkowski, P., O'Neal, W. K., Wolfgang, M. C., Gentzsch, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773898v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6909,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773898"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7ed5acb96e18e84db69b002601d582841ca2fdb0688a786ab62d1cebdeb1317d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "35953d56516b5848cfa20232563929f6cc146b1e824bc622477fe88e7d994cb4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主指向性CFTR療法は上皮性宿主応答をリモデリングし、持続的な細菌感染を制御する",
+    "abstract_ja": "嚢胞性線維症（CF）は、CF膜貫通コンダクタンス調節因子（CFTR）遺伝子の変異によって引き起こされ、上皮イオン輸送の障害と重篤な肺疾患をもたらす。慢性かつ再発性の細菌感染症、特に緑膿菌（Pa）による感染症は、依然としてCF患者における呼吸不全の主要な原因となっている。エレクサカフトール/テザカフトール/イバカフトール（ETI）を含む極めて有効な調節薬療法（HEMTs）は、低下したCFTRタンパク質活性を回復させ、肺機能を改善し、気道の病原体負荷と炎症を軽減する。しかし、上皮応答と病原体減少を規定する宿主・微生物・薬剤間の相互作用については、依然として十分に解明されていない。この課題に対処するため、我々は、上皮の完全性を維持しつつ、72時間にわたって頂端部のPa感染を持続させ、細菌定着後のETI介入を可能にするヒト一次気道上皮共培養モデルを開発した。この系において、ETIはCF培養物においてPa負荷を選択的に減少させたが、非CF上皮では同等の減少は認められなかった。条件付き基底外側培地実験により、感染とETIが遺伝子型依存的に上皮分泌をリモデリングし、それがPaの増殖を変化させることがさらに示された。トランスクリプトームおよびプロテオームプロファイリングにより、持続的な感染が上皮リモデリングの支配的な駆動因子である一方、ETIは代謝、修復、宿主防御、および分泌プログラムにおいて、より選択的かつ文脈依存的な変化を誘導することが明らかになった。これらの知見を総合すると、CFTR調節薬によるレスキューが感染したCF上皮ニッチを再形成し、感染に伴う上皮機能不全を完全に正常化させることなく、持続的なPaに対する許容性を低下させるというモデルが支持される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.11.749989",
+    "doi": "10.64898/2026.09.11.749989",
+    "title": "Environment-Aware DNA Language Model for Stress-Responsive Genomic Prioritization in Maize",
+    "abstract": "Abiotic stresses such as heat and drought severely reduce the productivity of major crops including maize, with adverse implications for agricultural sustainability. Despite progress in characterizing stress resilience, identifying genomic regions associated with stress response remains challenging due to complex genotype-by-environment interactions. Genomic Foundation Models (GFMs), inspired by advances in Large Language Models (LLMs), leverage large-scale self-supervised pre-training on DNA sequences to capture regulatory patterns; however, their adaptation to plant stress-response analysis remains underexplored. In this work, we propose an environment-aware DNA-LLM framework that incorporates stress-specific prompt tokens into AgroNT, a transformer-based plant GFM, using parameter-efficient fine-tuning (PEFT). The model learns stress-conditioned genomic representations that exhibit distinct structures across environmental contexts. We further formulate a prioritization method that uses stress-induced shifts in these representations relative to the control condition together with stress-token-associated transformer attention patterns to identify putative stress-responsive genomic regions. The framework was evaluated on the Genomes-to-Fields (G2F) dataset, comprising over 4,000 maize hybrids grown across 38 locations over 8 years, using grain yield under heat, drought, and combined heat-drought stress. Flowering traits were used to assess generalizability of the stress-conditioned representations across phenotypes. The prioritized regions were assessed using spatiotemporal differential gene-expression profiles, stress-associated quantitative trait loci, and transcription-factor characterization. Regulatory motif analysis further revealed stress-associated motifs enriched within the prioritized sequences as well as model-emphasized high-attention regions. Functional annotation of genes proximal to prioritized regions highlighted roles in transcriptional regulation, signaling, and metabolic pathways relevant to abiotic stress adaptation. Collectively, these findings demonstrate the potential of stress-conditioned transformer-based sequence modeling for environment-aware genome-to-phenome analysis in crop improvement.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.11.749989"
+    ],
+    "date": "2026-11-03",
+    "authors": "Pal, D.; Odell, A.; Singh, A.; Thompson, A. M.; Ross, A.; Thessen, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.11.749989v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5969,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "45de0363888e3657b529551f8e5ec977358a6a51c5da42a554e6c7b157d7ab93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "01c1a4b572a9bb54c0030f09d1ece27f16c0f90c5acf80ba65f8dd98b9ba38f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:59:32.928007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トウモロコシにおけるストレス応答性ゲノム優先順位付けのための環境認識型DNA言語モデル",
+    "abstract_ja": "高温や干ばつなどの非生物的ストレスは、トウモロコシを含む主要作物の生産性を著しく低下させ、農業の持続可能性に悪影響を及ぼす。ストレス耐性の特性解析は進展しているものの、複雑な遺伝子型と環境の相互作用により、ストレス応答に関連するゲノム領域の同定は依然として困難な課題である。大規模言語モデル（LLM）の進展に着想を得たゲノム基盤モデル（GFM）は、DNA配列に対する大規模な自己教師あり事前学習を活用して調節パターンを捉えるが、植物のストレス応答解析への適用については十分に検討されていない。本研究では、パラメータ効率の高いファインチューニング（PEFT）を用い、Transformerベースの植物GFMであるAgroNTにストレス特異的なプロンプトトークンを組み込んだ、環境認識型DNA-LLMフレームワークを提案する。本モデルは、環境コンテキストに応じて異なる構造を示すストレス条件付きゲノム表現を学習する。さらに、対照条件に対するこれらの表現のストレス誘発性のシフトと、ストレストークンに関連するTransformerのアテンションパターンを組み合わせて、推定されるストレス応答性ゲノム領域を同定する優先順位付け手法を策定した。本フレームワークを、8年間にわたり38地点で栽培された4,000株以上のトウモロコシ交雑種からなるGenomes-to-Fields（G2F）データセットを用いて評価し、高温、干ばつ、および高温・干ばつ複合ストレス下での粒収量を解析した。開花形質を用いて、ストレス条件付き表現の表現型間における汎化性能を評価した。優先順位付けされた領域については、時空間的な差異遺伝子発現プロファイル、ストレス関連量的形質遺伝子座、および転写因子の特性解析を用いて評価した。調節モチーフ解析により、優先順位付けされた配列内およびモデルで強調された高アテンション領域において、ストレス関連モチーフが豊富に存在することが明らかになった。優先順位付けされた領域に近接する遺伝子の機能アノテーションにより、非生物的ストレス適応に関連する転写調節、シグナル伝達、および代謝経路における役割が浮き彫りとなった。総じて、これらの知見は、作物改良における環境認識型ゲノム-フェノーム解析に向けた、ストレス条件付きTransformerベースの配列モデリングの可能性を示すものである。"
   }
 ]
