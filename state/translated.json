@@ -414970,5 +414970,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "LDLR非コードランドスケープのマルチモーダルな機能的特性解析",
     "abstract_ja": "低密度リポタンパク質受容体（LDLR）遺伝子の発現レベルは、血中低密度リポタンパク質濃度およびそれに伴う動脈硬化性心血管疾患のリスクを決定づける重要な因子である。LDLRの転写調節におけるステロール応答エレメントの重要性は十分に確立されているが、その他の潜在的なシス調節エレメント（CRE）の機能的寄与については依然として十分に解明されていない。本研究では、LDLR遺伝子座の非コード領域を系統的に解析するため、多様なハイスループット機能ゲノミクスツールを開発・適用した。これには、飽和型CRISPRヌクレアーゼ、CRISPR活性化、およびCRISPR阻害スクリーニングに加え、大規模並列レポーターアッセイが含まれる。各手法において、コントロール配列の頑健な識別が認められたほか、これまでLDLR発現に影響を及ぼすことが認識されていなかった領域において有意な効果が観察された。各手法によって同定されたCREは、互いに重複しつつも明確に区別されており、またCRE活性を有すると予測される領域とも明確に異なっていた。総じて、本研究の知見はLDLR遺伝子座の機能的ランドスケープを明らかにするとともに、CRE同定における異なる機能ゲノミクスアプローチの相補的な性質を浮き彫りにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.23.761358",
+    "doi": "10.64898/2026.10.23.761358",
+    "title": "Decoding the Physical Mechanisms of Protein-Small Molecule Association by Multiscale Kinetic Monte-Carlo Simulations",
+    "abstract": "Protein-small molecule association involves multiple recognition stages governed by distinct physical interactions, yet resolving their kinetic contributions remains computationally challenging. Here, we develop a multiscale Monte Carlo framework that combines an atomistic, conformationally flexible ligand with a coarse-grained protein binding pocket and an atomistic steric envelope. Association is decomposed into three stages: molecular encounter, pocket entry, and productive binding. We evaluate the framework using ten protein-ligand complexes representing nine distinct targets, with experimentally derived association rates spanning nearly four orders of magnitude. Simulated pocket-entry rates exhibit the strongest correspondence with experimental kinetics (Pearson r = 0.617; Spearman {rho} = 0.758), whereas productive-binding rates show closer agreement in absolute magnitude. Systematic perturbations of electrostatic interactions, hydrophobic attraction, hydrogen bonding, and ligand torsional flexibility reveal stage-dependent sensitivities. Initial encounter is comparatively insensitive to these perturbations, while hydrophobic attraction and conformational flexibility influence pocket entry. Productive binding exhibits additional sensitivity to local interactions, with excessive hydrogen-bond strengthening potentially hindering native-pose formation. Probability-derived kinetic-stage barriers and normalized mechanism descriptors further reveal heterogeneous recognition behavior across protein targets. Together, this framework provides a computationally efficient and interpretable approach for investigating protein-ligand association pathways and their physical determinants across diverse molecular systems.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.23.761358"
+    ],
+    "date": "2026-10-25",
+    "authors": "Su, Z.; Wu, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.23.761358v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "protein",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5778,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7f7f9a1a8f7797fe2297fd727fd547c8cf0ea77d76d716dd190a42420f876783",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e4cd6ed33a64362169ae02c0349196563123990461b002fcf14a8131c792b5ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチスケール速度論的モンテカルロシミュレーションによるタンパク質－低分子結合の物理的機構の解明",
+    "abstract_ja": "タンパク質と低分子の会合は、それぞれ異なる物理的相互作用によって制御される複数の認識段階を伴うが、それらの速度論的寄与を解明することは依然として計算科学的に困難である。本研究では、原子レベルのコンフォメーション柔軟性を有するリガンドと、粗視化タンパク質結合ポケットおよび原子レベルの立体包絡構造を組み合わせたマルチスケール・モンテカルロ・フレームワークを開発した。会合は、分子遭遇、ポケット進入、および生産的結合の3つの段階に分解される。我々は、9種類の異なる標的を代表する10種類のタンパク質-リガンド複合体を用いて本フレームワークを評価した。ここでの実験的に導出された会合速度は、4桁近い範囲にわたっている。シミュレーションによるポケット進入速度は実験的な速度論と最も強い相関を示し（Pearson r = 0.617; Spearman {rho} = 0.758）、一方で生産的結合速度は絶対値においてより密接な一致を示した。静電相互作用、疎水性引力、水素結合、およびリガンドのねじれ柔軟性に対する系統的な摂動により、段階依存的な感度が明らかになった。初期遭遇はこれらの摂動に対して比較的鈍感である一方、疎水性引力とコンフォメーション柔軟性はポケット進入に影響を及ぼす。生産的結合は局所的な相互作用に対してさらなる感度を示し、過剰な水素結合の強化が天然構造の形成を妨げる可能性がある。確率的に導出された速度論的段階障壁および正規化機構記述子により、タンパク質標的間で不均一な認識挙動がさらに明らかになった。総じて、本フレームワークは、多様な分子系におけるタンパク質-リガンド会合経路とその物理的決定因子を調査するための、計算効率が高く解釈可能な手法を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.09.10.675274",
+    "doi": "10.1101/2025.09.10.675274",
+    "title": "Phase diagrams for biophysical fitness landscape design",
+    "abstract": "Viral populations often evolve toward the top of fitness landscapes by mutating their surface proteins to escape host antibodies and/or to bind more tightly to host cell receptors. As they climb fitness landscapes, newly mutated strains can spread across host populations, causing new waves of infection and death. As a pandemic preparedness strategy, we recently introduced computational protocols collectively called fitness landscape design (FLD) [Mohanty and Shakhnovich, Proc. Natl. Acad. Sci. (2026)], which consist of using antibody sequences and concentrations as tunable control parameters to proactively restructure the shape of a viral surface protein's biophysical fitness landscape for optimal suppression of dangerous escape mutants. Until now, previous evidence for the feasibility of FLD has been numerical and simulated. Here, we derive an explicit analytical theory for the FLD phase diagram in the case of viral surface protein evolution in the presence of a neutralizing antibody, providing tight bounds on the designability frontiers describing the extent to which fitnesses of different protein sequences can be tuned independently of each other. We then leverage a recently published experimental dataset of binding affinities between over 62,000 antibody variants and each of three influenza surface glycoproteins to construct experimental FLD phase diagrams, which show close agreement with theory. These results support the feasibility of engineering quantitatively programmable fitness landscapes for laboratory protein evolution experiments.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "10.1103/3np2-7pc4",
+    "related_dois": [
+      "10.1101/2025.09.10.675274",
+      "10.1103/3np2-7pc4"
+    ],
+    "date": "2026-10-25",
+    "authors": "Mohanty, V.; Shakhnovich, E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.10.675274v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5779,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "412698ac162b9b30bfffd8e0c2fd7ef7e14ad37c35817cd669b0776c2eb777e6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "220ba87cc2cacb3769a1016e9e3fa8161540edc47393241459e1d10d0d4ef8af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生物物理学的適応景観設計のための相図",
+    "abstract_ja": "ウイルス集団は、宿主の抗体から逃れるため、あるいは宿主細胞の受容体により強固に結合するために、表面タンパク質を変異させることで、適応度ランドスケープの上位へと進化することが多い。適応度ランドスケープを上昇するにつれ、新たに変異した株が宿主集団全体に拡散し、新たな感染と死亡の波を引き起こすことがある。パンデミックへの備えとしての戦略として、我々は最近、「適応度ランドスケープ設計（fitness landscape design: FLD）」[Mohanty and Shakhnovich, Proc. Natl. Acad. Sci. (2026)] と総称される計算プロトコルを導入した。これは、抗体の配列と濃度を調整可能な制御パラメータとして用い、危険な逃避変異体を最適に抑制できるよう、ウイルス表面タンパク質の生物物理学的適応度ランドスケープの形状を能動的に再構成するものである。これまで、FLDの実現可能性に関する先行知見は、数値的およびシミュレーションによるものであった。本研究では、中和抗体存在下におけるウイルス表面タンパク質の進化の場合について、FLD相図の明示的な解析理論を導出し、異なるタンパク質配列の適応度が互いに独立してどの程度調整可能であるかを記述する設計可能性フロンティアの厳密な境界を提示する。次いで、62,000種類以上の抗体変異体と3種類のインフルエンザ表面糖タンパク質それぞれの結合親和性に関する最近公開された実験データセットを活用し、実験によるFLD相図を構築したところ、理論と密接に一致することが示された。これらの結果は、研究室でのタンパク質進化実験において、定量的にプログラム可能な適応度ランドスケープを設計することの実現可能性を裏付けるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.19.726271",
+    "doi": "10.64898/2026.05.19.726271",
+    "title": "A Plasmodium falciparum Pangenome Resource to Drive Structural Variant Discovery and to assist Malaria Control",
+    "abstract": "Plasmodium falciparum, the deadliest causative agent of malaria, harbours extensive structural variation that underlies key biological processes including drug resistance and diagnostic evasion. Here, we present PfPan, a P. falciparum pangenome constructed from 13 geographically diverse high-quality reference genomes using Minigraph-Cactus, adding 4.77 Mb of sequence beyond the 3D7 linear reference. We identify over 5,000 structural variants (SVs) across the reference genomes and demonstrate improved genotyping using the vg toolkit compared to linear reference-based approaches, with comparable performance for small variant discovery. Benchmarking against assembly-derived truth sets confirms pangenome superiority for structural variant detection, particularly at complex and hypervariable loci. Applying PfPan to 878 globally sampled P. falciparum whole-genome sequences, we characterise biologically and clinically relevant SVs, including the complex drug resistance-linked gch1 locus, and explore deletions upstream of the coding sequence for the diagnostic target HRP2. PfPan provides a foundational resource for mitigating reference bias in P. falciparum genomic surveillance and establishes a framework for improved detection of variants associated with drug resistance and malaria control in monoclonal P. falciparum samples that have not undergone selective whole-genome amplification.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.19.726271"
+    ],
+    "date": "2026-10-24",
+    "authors": "Billows, N.; Thorpe, J.; Campino, S.; Clark, T. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.19.726271v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "pangenome",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5752,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "f0c320143c1e824ac5d140ca7df80732f8bca42a3a06d5d045e8c469fee4951d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1469a4e2c6d1f70131cb78e35d1af6fe733fe236b041a614369cbedf96918e42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造変異の発見を促進し、マラリア対策を支援するPlasmodium falciparumパンゲノムリソース",
+    "abstract_ja": "マラリアの最も致死的な原因病原体であるPlasmodium falciparumは、薬剤耐性や診断回避を含む主要な生物学的プロセスの基盤となる広範な構造変異を有している。本研究では、Minigraph-Cactusを用いて地理的に多様な13種類の高品質なリファレンスゲノムから構築し、3D7リニアリファレンスに4.77 Mbの配列を追加したP. falciparumパンゲノムであるPfPanを提示する。リファレンスゲノム全体にわたって5,000を超える構造変異（SV）を同定し、リニアリファレンスに基づく手法と比較してvgツールキットを用いることでジェノタイピングが向上すること、ならびに小規模な変異の検出において同等の性能が得られることを実証した。アセンブリ由来のトゥルースセットを用いたベンチマークにより、特に複雑かつ超可変な遺伝子座において、構造変異検出におけるパンゲノムの優位性が確認された。世界的にサンプリングされた878件のP. falciparum全ゲノム配列にPfPanを適用し、複雑な薬剤耐性関連のgch1遺伝子座を含む、生物学的および臨床的に意義のあるSVを特性評価するとともに、診断標的であるHRP2のコーディング配列上流における欠失を探索した。PfPanは、P. falciparumのゲノムサーベイランスにおけるリファレンスバイアスを軽減するための基盤となるリソースを提供し、選択的全ゲノム増幅が行われていないモノクローナルP. falciparumサンプルにおいて、薬剤耐性およびマラリア対策に関連する変異の検出を向上させるためのフレームワークを確立するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.09.704686",
+    "doi": "10.64898/2026.02.09.704686",
+    "title": "Anaerobic methane oxidation by ANME-2a at 2 M chloride in the Orca Basin halocline",
+    "abstract": "Anaerobic methane oxidation, typically mediated by consortia of archaea and bacteria, is a key process in the global methane cycle, but little is known about its upper salinity limits. We characterized the microbial methane cycle in the anoxic, hypersaline Orca Basin using metagenomics, metatranscriptomics, fluorescence in situ hybridization, and geochemical measurements at sub-meter resolution. In the brine, we detected transcriptional activity of the halophilic methylotrophic methanogen Methanohalophilus, consistent with a biological source for Orca Basin methane. In the particle-rich halocline (~2 M Cl-; ~2235 meters depth), high mcrA transcription by a novel ANME-2a species was co-located with a positive shift in {delta}13C-CH4 consistent with anaerobic oxidation of methane. ANME-2a also transcribed genes for biosynthesis of the osmolyte N({epsilon})-acetyl-{beta}-L-lysine, supporting adaptation to hypersaline conditions. At the same depth, consortia of sarcina-like archaea, likely ANME-2a, were observed in association with vibrioid and filamentous bacteria. Members of a halotolerant Desulfobulbales genus (family SURF-16, which includes the previously identified ANME partner Seep-DBB) were active at the same depth. At and above the oxic-anoxic interface, aerobic methane oxidation appears to be mediated by three genera of uncultivated Methylococcales bacteria. Our results extend the known upper salinity range of ANME-2a to ~2 M Cl- and reveal the key microbial players in the methane bio-filter between the Orca Basin brine and overlying seawater.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.09.704686"
+    ],
+    "date": "2026-10-24",
+    "authors": "Adepoju, L. A.; Paris, E. R.; McKaig, J. M.; Salcedo, R. S. R.; Martinez, A.; Buessecker, S.; Skoog, E. J.; Elbon, C. E.; Desmarais, M.; Sephus, C. D.; Pozarycki, C. I.; Hegelein, V.; Quartini, E. S.; Schartup, A. T.; Doran, P. T.; Carr, C. E.; Ingall, E. D.; Bartlett, D. H.; Murali, R.; Raven, M. R.; Schmidt, B. E.; Bowman, J. S.; Dekas, A. E.; Glass, J. B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.09.704686v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "methanogen",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5753,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "bc6d8b0f2d1e50cdc342e8c0d70c7445243cecbe4f1309d4ba6c4fb223cbf2b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02e0719cee87e4a3f1a7296071a8ea84201b2ab1330f52219bfdcef6e5c4b752",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:17:33.085756+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オルカ盆地ハロクラインにおける2 M塩化物中のANME-2aによる嫌気的メタン酸化",
+    "abstract_ja": "通常、古細菌と細菌のコンソーシアムによって媒介される嫌気的メタン酸化は、地球規模のメタン循環における重要なプロセスであるが、その上限塩分濃度についてはほとんど解明されていない。我々は、無酸素かつ高塩分のオルカ盆地において、メタゲノミクス、メタトランスクリプトミクス、蛍光in situハイブリダイゼーション、およびサブメートル分解能の地球化学的測定を用いて、微生物によるメタン循環の特性解析を行った。塩水域では、好塩性メチル栄養性メタン生成菌であるMethanohalophilusの転写活性が検出され、これはオルカ盆地のメタンの生物学的供給源と整合していた。粒子が豊富なハロクライン（~2 M Cl-; 深度~2235メートル）では、新規のANME-2a種による高いmcrA転写が、メタンの嫌気的酸化と一致する{delta}13C-CH4の正のシフトと同時に認められた。ANME-2aはまた、浸透圧調整物質であるN({epsilon})-アセチル-{beta}-L-リシンの生合成遺伝子を転写しており、高塩分条件への適応を裏付けていた。同深度では、サルキナ様古細菌のコンソーシアム（おそらくANME-2a）が、ビブリオ様細菌および糸状細菌と共に観察された。好塩性のDesulfobulbales属（SURF-16科。既報のANMEパートナーであるSeep-DBBを含む）のメンバーも、同深度で活性を示していた。好気的・無酸素界面およびその上方では、好気的メタン酸化は、未培養のMethylococcales属細菌3属によって媒介されていると考えられる。本研究の結果は、ANME-2aの既知の上限塩分範囲を~2 M Cl-まで拡張し、オルカ盆地の塩水と上層の海水との間のメタン生物ろ過における主要な微生物因子を明らかにした。"
   }
 ]
