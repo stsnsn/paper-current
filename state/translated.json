@@ -410613,5 +410613,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノム機能予測、遺伝子アノテーション、および配列設計のためのマルチスピーシーズ基盤モデル",
     "abstract_ja": "比較ゲノミクスおよび合成生物学では、種をまたいでDNA配列を解釈、アノテーション、および設計できるモデルが必要とされているが、ゲノムモデルにおいてこれらの機能を統合できたのは、十分に特性解析された少数の生物に限られていた。本研究では、系統的に多様な種にわたる機能予測、遺伝子アノテーション、および制御可能な配列生成のための共通バックボーンを提供する、ロングコンテキスト・クロスキングダム基盤モデルであるNucleotide Transformer v3 (NTv3) を提案する。NTv3は、最大1Mbの配列を用いた128,000以上のゲノムで事前学習され、さらに15種の動物および植物ゲノムにわたる16,262の機能トラックで事後学習されている。NTv3は、対応するヒトアッセイにおいてAlphaGenomeと同等の性能を示し、哺乳類、鳥類、魚類、植物、真菌、および原生生物にわたる19種において、機能トラック予測に関して評価済みの公開モデルと同等またはそれを上回る性能を示した。アブレーション実験により、ゲノムの事前学習と、ヒトおよびマウスから15種への機能教師信号の拡張の両方が、トラック予測を向上させることが示された。これらの学習済み機能表現を活用することで、NTv3は哺乳類、植物、および昆虫において主要なab initio遺伝子予測モデルを凌駕し、偽の遺伝子モデルの減少、長鎖遺伝子の回収精度の向上、および断片化の低減を実現した。最後に、同一の表現を離散拡散法に用いることで、特定の活性レベルを持つ調節DNA配列を設計することが可能である。我々はこれを植物およびショウジョウバエのプロモーターおよびエンハンサーで実証し、生成されたショウジョウバエエンハンサーの活性とプロモーター選択性を実験的に検証した。総じて、NTv3は動物界および植物界にわたるゲノム解釈、遺伝子アノテーション、および調節配列設計を統合するものであり、農業、生物多様性研究、およびバイオテクノロジーに直接的な意義を持つ。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773579",
+    "title": "High precision and frequency dietary intake and microbiome data from hematopoietic cell transplantation patients",
+    "abstract": "Diet is a well-appreciated source of variance in human gut microbiome compositions, yet quantification of diet-microbiome associations is limited in part by a lack of longitudinal, high-resolution datasets with precisely recorded meal information. Here, we provide dietary records and longitudinal microbiome samples from inpatients undergoing hematopoietic cell transplantation under close supervision. The data comprise 9,419 meals, representing 40,702 consumption events of 622 food items by 173 patients, together with 1,009 stool samples sequenced with 16S rRNA gene sequencing, 320 of which were also sequenced with shotgun metagenomics. We categorized eaten foods by two schemes: What We Eat in America and the Food and Nutrient Database for Dietary Studies, the latter of which imputes macro- and micronutrient content for each food item. We provide tables of microbiome samples including diversity metrics, relative abundance, metabolic pathway analysis, and inferred in situ replication rates, as well as patient metadata including medication exposures. Finally, we provide examples of how these data may be analyzed, enabling investigators to study diet and diet-drug interactions with microbial compositions in highly dynamic microbiomes of HCT patients.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773579",
+    "date": "2026-12-15",
+    "authors": "Jogia, W., Dai, A., Baichoo, M., Waters, N. R., Perales, M.-A., Adintori, P. A., Jenq, R. R., van den Brink, M. R. M., Peled, J. U., Schluter, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773579v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6860,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773579"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f599200b57bb58497ad8e587b49359b5d5d1bb6fcda2c003664b633428f0e5ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "29e4fb3e3fe98f6f7833e0f8c47fe59d21bc697414ca56d706a07ae7e6d874a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "造血細胞移植患者における高精度かつ高頻度な食事摂取量およびマイクロバイオームデータ",
+    "abstract_ja": "食事はヒト腸内細菌叢組成の変動要因として高く評価されているが、食事と腸内細菌叢の関連性の定量化は、食事情報が精密に記録された縦断的かつ高解像度なデータセットの不足により、一部制限されている。本研究では、厳重な管理下で造血細胞移植を受ける入院患者の食事記録および縦断的な腸内細菌叢サンプルを提供する。データは9,419食分で構成されており、173名の患者による622品目の食品の40,702回の摂取イベントに加え、16S rRNA遺伝子シーケンシングで解析された1,009検体の便サンプルを含んでおり、そのうち320検体はショットガンメタゲノミクスでも解析された。摂取食品は、「What We Eat in America」および「Food and Nutrient Database for Dietary Studies」という2つの体系で分類した。後者では、各食品項目の多量栄養素および微量栄養素の含有量が推定されている。多様性指標、相対存在量、代謝経路解析、および推定in situ複製率を含む腸内細菌叢サンプルの表に加え、薬剤曝露を含む患者メタデータを提供する。最後に、これらのデータをどのように解析できるかの例を提示し、研究者がHCT患者の極めて動的な腸内細菌叢における微生物組成を用いて、食事および食事・薬物相互作用を研究できるようにする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.08.730896",
+    "doi": "10.64898/2026.06.08.730896",
+    "title": "HOMED enables hierarchical and multimodal optimization of DNA methylation deconvolution across tissues",
+    "abstract": "Cellular heterogeneity is a major confounder in bulk DNA methylation data for epigenome-wide association studies. Existing reference-based DNAm deconvolution methods often ignore hierarchies among related cell types and may generalize poorly across datasets due to limited variability in reference profiles. We developed HOMED (Hierarchically Optimized Methylation Deconvolution), a framework that integrates cell-lineage hierarchies, single-cell RNA sequencing-guided deconvolution, and paired bulk RNA-seq/DNAm data for CpG signature optimization. Across simulated and real peripheral blood mononuclear cell, lung, and placental datasets, HOMED consistently yielded the highest PCCs and lowest RMSEs, outperforming existing scRNA-seq-guided DNAm deconvolution methods, improving accuracy, resolution, and cross-tissue generalizability.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.08.730896"
+    ],
+    "date": "2026-10-29",
+    "authors": "Liu, Y.; Chen, Y.; Du, Y.; Garmire, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.08.730896v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "RNA",
+        "framework",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5858,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "ef20894d61796b540505a20e20fbacc5b451477df1fa627f5d484fb17f091ad8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4767911b1f32c72f0c2a277e3e390510eb2a3e345941916467d91fa70bc6d507",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HOMEDは、組織間におけるDNAメチル化デコンボリューションの階層的かつマルチモーダルな最適化を可能にする。",
+    "abstract_ja": "細胞不均一性は、エピゲノムワイド関連解析におけるバルクDNAメチル化データの主要な交絡因子である。既存のリファレンスベースのDNAmデコンボリューション手法は、関連する細胞種間の階層構造を無視することが多く、またリファレンスプロファイルの変動性が限られているため、データセット間での汎化性能が低い場合がある。我々は、細胞系譜の階層構造、シングルセルRNAシーケンシング誘導型デコンボリューション、およびCpGシグネチャー最適化のためのペアワイズバルクRNA-seq/DNAmデータを統合するフレームワークであるHOMED（Hierarchically Optimized Methylation Deconvolution）を開発した。シミュレーションおよび実際の末梢血単核球、肺、および胎盤のデータセットにおいて、HOMEDは一貫して最高のPCCと最低のRMSEを達成し、既存のscRNA-seq誘導型DNAmデコンボリューション手法を凌駕して、精度、解像度、および組織間汎化性能を向上させた。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773942",
+    "title": "Competition between two ancestral enzymes sets tRNA T-loop modification chemistry and tunes translation",
+    "abstract": "Transfer RNAs (tRNAs) that decode mRNA during protein synthesis are the most densely modified RNAs in the cell. Within this complex modification landscape lies an evolutionary dichotomy: the highly conserved uridine at position 54 is methylated to m5U in bacteria while pseudouridylated to {psi} in archaea. Humans represent a convergence point, having inherited enzymes from both ancestral lineages. However, the consequences of this dual inheritance and the functions of these modifications are largely unexplored. To address this, we depleted TRMT2A, the enzyme that installs m5U54, and profiled tRNAs using Nanopore, quantitative pseudouridine-sensitive tRNA sequencing, and mass spectrometry. We discovered that TRMT2A and the pseudouridine synthase PUS10 compete to modify the same uridine, setting m5U54 and {psi}54 occupancies that are tRNA-specific rather than ubiquitous as long assumed. The competition shapes the proteome in a codon-specific manner: codons decoded by m5U54-modified tRNAs are translated more efficiently than those decoded by {psi}54-modified tRNAs. This suggests the balance of the two enzymes may provide a tunable determinant of tRNA modification state across cell types. We find that PUS10-dependent {psi}55 represses m1A58 in human cells, inverting the T-loop modification circuit defined in yeast. Together, our findings establish competition for distinct modifications at a single position as a novel epitranscriptomic mechanism of gene regulation and reveal that RNA modifications and their crosstalk circuits are neither static nor universal across domains of life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773942",
+    "date": "2026-12-15",
+    "authors": "Robalin, N., Montes, M., Chowdhury, U., Wang, E., Elias, J., Janga, S., Martinez, N. M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773942v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6861,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773942"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f609a3d7d17381a7119de364b7ab27af43727b446d1d2e30d6c7352fd53174c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1426d4cbd275958216a165137545b19382873883a76df77a496214d7782f955c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2つの祖先酵素間の競合がtRNA Tループ修飾化学を規定し、翻訳を調節する",
+    "abstract_ja": "タンパク質合成においてmRNAを解読する転移RNA（tRNA）は、細胞内で最も高密度に修飾されたRNAである。この複雑な修飾ランドスケープの中には、進化上の二分法が存在する。すなわち、高度に保存された54位のウリジンは、細菌ではm5Uへとメチル化される一方、古細菌では{psi}へと擬ウリジル化される。ヒトは祖先系統の双方から酵素を受け継いでおり、収束点となっている。しかし、この二重継承がもたらす結果や、これらの修飾の機能については、ほとんど解明されていない。この課題に取り組むため、我々はm5U54を付加する酵素であるTRMT2Aを枯渇させ、Nanopore、定量的擬ウリジン感受性tRNAシーケンシング、および質量分析を用いてtRNAのプロファイル解析を行った。その結果、TRMT2Aと擬ウリジン合成酵素PUS10が同一のウリジンの修飾をめぐって競合し、m5U54および{psi}54の占有状態が、従来想定されていたような普遍的なものではなく、tRNA特異的なものであることを突き止めた。この競合は、コドン特異的な様式でプロテオームを形作る。すなわち、m5U54修飾tRNAによって解読されるコドンは、{psi}54修飾tRNAによって解読されるコドンよりも効率的に翻訳される。このことは、これら2つの酵素のバランスが、細胞種を問わずtRNA修飾状態の調整可能な決定因子となり得ることを示唆している。さらに、PUS10依存的な{psi}55がヒト細胞においてm1A58を抑制し、酵母で定義されたTループ修飾回路を逆転させることを見出した。以上の知見を総合すると、単一部位における異なる修飾をめぐる競合が、遺伝子調節の新たなエピトランスクリプトーム機構であることが立証され、RNA修飾とそのクロストーク回路が、生命のあらゆるドメインにおいて静的でも普遍的でもないことが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.25.754511",
+    "doi": "10.64898/2026.09.25.754511",
+    "title": "DSSNA: Automated Nucleic Acid Structure Analysis in Molecular Dynamics",
+    "abstract": "This work presents DSSNA (Define Spatial Structure of Nucleic Acids) v2026, a free and open-source standalone GROMACS module for the automated analysis of nucleic acid structures from atomic coordinates that reproduces the core functionality of X3DNA and DSSR while extending it to the analysis of molecular dynamics (MD) trajectories. The algorithm identifies and classifies canonical and non-canonical base pairs, hydrogen-bond networks, stacking interactions, helices, and other elements of nucleic acid secondary and tertiary structure, using neighbor-search algorithms for efficient analysis of large trajectory datasets and a modular output system that lets users select the structural metrics required for a particular analysis. Application to a 1 s MD trajectory of a GUAA tetraloop mutant of the sarcin--ricin domain of Escherichia coli 23S ribosomal RNA (PDB: 1MSY) showed that persistent canonical base pairs form the structural core that maintains the secondary-structure profile, whereas most non-canonical base pairs and stacking interactions are transient. These results demonstrate that DSSNA enables the characterization of both static nucleic acid structures and the temporal evolution of structural interactions in MD simulations.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.25.754511"
+    ],
+    "date": "2026-10-29",
+    "authors": "Gorelov, S.; Konevega, A.; Shvetsov, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.25.754511v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5860,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "1fbadbbc72ff6cd910f6494fc456f2cf0da6fba1c8d37e1e79c33cc8f15ab535",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "35c59d98218cdf88387d723b0094c943897e7741bcbe652f4c5801461f78b89f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:30:57.368661+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DSSNA: 分子動力学法による核酸構造解析の自動化",
+    "abstract_ja": "本研究では、原子座標から核酸構造を自動解析するためのフリーかつオープンソースのスタンドアロン型GROMACSモジュールであるDSSNA (Define Spatial Structure of Nucleic Acids) v2026を提案する。本モジュールは、X3DNAおよびDSSRの中核機能を再現しつつ、それを分子動力学（MD）トラジェクトリの解析へと拡張したものである。本アルゴリズムは、近傍探索アルゴリズムを用いて大規模なトラジェクトリデータセットを効率的に解析し、ユーザーが特定の解析に必要な構造指標を選択できるモジュール式出力システムを備えることで、核酸の二次および三次構造における正準および非正準塩基対、水素結合ネットワーク、スタッキング相互作用、ヘリックス、およびその他の要素を同定・分類する。大腸菌23SリボソームRNAのサルシン-リシンドメインのGUAAテトラループ変異体（PDB: 1MSY）の1秒MDトラジェクトリに適用した結果、持続的な正準塩基対が二次構造プロファイルを維持する構造コアを形成する一方で、ほとんどの非正準塩基対およびスタッキング相互作用は一過性であることが示された。これらの結果は、DSSNAが静的な核酸構造と、MDシミュレーションにおける構造相互作用の時間的進化の双方の特性評価を可能にすることを示している。"
   }
 ]
