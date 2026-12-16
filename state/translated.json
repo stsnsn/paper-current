@@ -420432,5 +420432,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "研究者が構築・検証した公開空間トランスクリプトミクス・アトラスは、研究間の網羅性が転移性と再現性を促進することを示している。",
     "abstract_ja": "公開空間トランスクリプトミクスデータは、研究ごとに、また研究室ごとに異なる形式で寄託されており、それらを全体として索引付けまたは検証したリソースはまだ存在しない。本稿では、SpatialDataAgentがGene Expression Omnibus (GEO) から構築したアトラスであるSpatialDataAgent-DBを提示する。これは、言語モデルエージェントが作業を行い、すべての出力を鵜呑みにせず検証するというワークフローである。全298,179件のGEOシリーズを網羅するアッセイインデックスにより2,411件の空間シリーズが特定され、これにより公開空間データに明示的な分母が設けられた。各シリーズにおいて、エージェントはデータを直接編集する代わりに変換コードを記述し、凍結されたルールベースのスコアラーがソースファイルから公開されたすべての値を再計算する。ホールドアウトテストにおいて、スコアラーは1,231件の破損コピーをすべて除外した。また、以前のHESRTリリースに含まれる4,386件のH&E登録Visiumサンプルを含む、すべての公開サンプルを目視でレビューした。SpatialDataAgent-DBには、12のプラットフォームと42種からなる12,163件のサンプルが単一の形式で収録されており、それぞれに来歴と欠陥フラグが付与されている。画像ペア付きサンプル8,211件は、次の画像ペア付きリソースの5.9倍に相当し、全サンプルの少なくとも71%が既存の5つのカタログに存在しない。バッチ補正を行わない場合、シーケンシングベースのサンプルはプラットフォームよりも臓器ごとに多くグループ化される。プラットフォームのバランスを調整した場合、ヒトの擬似バルクプロファイルの分散の32%を臓器が、13%をプラットフォーム（マウス：47%および18%）が説明する。次に、このアトラスを2つのアプリケーションで使用した。本アトラスで学習させた画像-発現モデルは未知の研究にも転移し、その精度は学習データとともに、また固定されたパッチ数において、テスト範囲にわたる学習研究数とともに着実に向上した（H&Eの場合、学習パッチが2倍になるごとにピアソンのrは0.0056増加し、最大524,288まで増加）。事前にロックされていた13件の予測のうち11件が確認された。同一研究からのパッチを追加するよりも、研究を追加する方が効果的であった。これは、各研究が画像にフィンガープリントを残すためである。同一インデックスに対する意図ベースの検索により、70件のシングルセル認知症研究が抽出され、ホールドアウト研究における疾患シグネチャーの再現率は、研究数とともに着実に上昇した（方向一致率は28件のホールドアウト研究で平均化され、1件の研究で63%、16件の研究で77%であった）。両方のアプリケーションにおいて、パフォーマンスは独立した研究数とともに向上し続けたが、これは完全かつ検証済みのアトラスが提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.11.724381",
+    "doi": "10.64898/2026.05.11.724381",
+    "title": "Single-nucleus profiling reveals age-associated remodeling opposed by parity in the postmenopausal human ovary",
+    "abstract": "The postmenopausal ovary is commonly viewed as a largely quiescent organ, yet its cellular biology remains incompletely characterized. We generated a single-nucleus atlas of the aging postmenopausal human ovary comprising 439,011 nuclei across 64 ovarian samples from 28 donors. We resolved 37 cell states, revealing extensive stromal, vascular, and immune heterogeneity. We developed an interactive data explorer to facilitate interrogation of cell annotations and gene expression across the atlas. Aging was associated with expansion of stress-associated stromal states, vascular and immune depletion, and a shift toward steroidogenic and androgen-responsive programs. Several major age-associated compositional shifts were supported in an external GTEx ovary bulk RNA-seq cohort, validating relevance. Parity (1-3 versus 0 live births) was associated with transcriptional and compositional patterns broadly opposing age-associated remodeling. Our findings establish the postmenopausal ovary as an actively remodeled aging tissue and link obstetric history to molecular and cellular signatures detectable later in life.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.11.724381"
+    ],
+    "date": "2026-11-01",
+    "authors": "Byrne, J.; Martin, N.; Watson, M. A.; Soygur, B.; Devrukhkar, P. R.; Tran, T.; Shanes, E.; Pavone, M. G.; Duncan, F.; Schilling, B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.11.724381v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5935,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c2e48c50d44e8e39b5d8312fb8c72fa4845cba5925fafeb7238fabb3d6da9204",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4d39e585e5c71390c67083502896e9d6971c463794a13a7051461d5a300082b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一核プロファイリングにより、閉経後ヒト卵巣において加齢に伴うリモデリングが偶数性に拮抗することが明らかになった。",
+    "abstract_ja": "閉経後の卵巣は一般にほぼ静止状態にある臓器と見なされているが、その細胞生物学的特性はいまだ十分に解明されていない。我々は、28名のドナーから得られた64例の卵巣サンプルに含まれる439,011個の核からなる、加齢に伴う閉経後ヒト卵巣の単一核アトラスを構築した。37種類の細胞状態を解析し、間質、血管、および免疫系における広範な不均一性を明らかにした。また、アトラス全体にわたる細胞アノテーションおよび遺伝子発現の解析を容易にするため、インタラクティブなデータエクスプローラーを開発した。加齢は、ストレス関連間質状態の拡大、血管および免疫系の枯渇、ならびにステロイド合成系およびアンドロゲン応答性プログラムへの移行と関連していた。加齢に伴ういくつかの主要な組成変化は、外部のGTEx卵巣バルクRNA-seqコホートにおいても支持され、その関連性が検証された。パリティ（生存出生児数1〜3例対0例）は、加齢に伴うリモデリングと概ね相反する転写および組成パターンと関連していた。本研究の知見は、閉経後卵巣が能動的にリモデリングされる加齢組織であることを立証し、産科歴と、後年に検出される分子および細胞シグネチャーとを結びつけるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/059881",
+    "doi": "10.1101/059881",
+    "title": "BlastPhyMe: A toolkit for rapid generation and analysis of protein-coding sequence datasets",
+    "abstract": "SUMMARY: We present BlastPhyMe (BLAST, Phylogenies, and Molecular Evolution) a new application to facilitate the fast and easy generation and analysis of protein-coding sequence datasets. The application uses a portable database framework to manage and organize sequences along with a graphical user interface (GUI) that makes the application extremely easy to use. BlastPhyMe utilizes several existing services and applications in a unique way that save researchers considerable time when building and analyzing protein-coding datasets. The application consists of two modules that can be used separately or together. The first module enables the assembly of coding sequence datasets. BLAST searches can be used to obtain all related sequences of interest from NCBI. Full GenBank records are saved within the database and coding sequences are automatically extracted. A feature of particular note is that sequences can be sorted based on NCBI taxonomic hierarchy before export for visualization using existing tools, such as fast. The application provides GUIs for automatic alignment of sequences with the popular tools MUSCLE and PRANK, as well as for reconstructing phylogenetic trees using PhyML. The second module incorporates selection analyses using codon-based likelihood methods. The alignments and phylogenetic trees generated with the dataset module, or those generated elsewhere, can be used to run the models implemented in the codeml PAML package. A GUI allows easy selection of models and parameters. Importantly, replicate analyses with different parameter starting values can be automatically performed in order to ensure selection of the best-fitting model. Multiple analyses can be run simultaneously based on the number of processor cores available, while additional analyses will be run iteratively until completed. Results are saved within the database and can be exported to publication-ready Excel tables, which further automatically compute the appropriate likelihood ratio test between models in order to determine statistical significance. Future updates will add additional options for phylogenetic reconstruction (eg, MrBayes) and selection analyses (eg, HYPHY). BlastPhyMe saves researches of all bioinformatics experience levels considerable time by automating the numerous tasks required for the generation and analysis of protein-coding sequence datasets using a straightforward graphical interface. AVAILABILITY: Installation package and source code available from: https://github.com/ryankschott/BlastPhyMe",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/059881"
+    ],
+    "date": "2026-11-01",
+    "authors": "Gow, D.; Ballesteros, A.; Chang, B. S.; Schott, R. K.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/059881v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "protein",
+        "sequence",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5936,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "3b20329bdd34d7601f44f3da01be5fd5fc8cfa3fd9f0bafd2cf6cbff48a6e044",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3762656ccb0db32f6e038052a5322ac31d195831a0c9248e801e9812adf8d6a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BlastPhyMe: タンパク質コード配列データセットの迅速な生成と解析のためのツールキット",
+    "abstract_ja": "概要：本論文では、タンパク質コード配列データセットの迅速かつ容易な生成および解析を促進する新しいアプリケーション「BlastPhyMe (BLAST, Phylogenies, and Molecular Evolution)」を提案する。本アプリケーションは、ポータブルなデータベースフレームワークを用いて配列の管理と整理を行い、グラフィカルユーザーインターフェース（GUI）を備えることで、極めて高い操作性を実現している。BlastPhyMeは、既存の複数のサービスやアプリケーションを独自の手法で活用しており、研究者がタンパク質コードデータセットを構築・解析する際の時間を大幅に短縮できる。本アプリケーションは、個別に、あるいは組み合わせて使用可能な2つのモジュールで構成されている。第1モジュールでは、コード配列データセットのアセンブリが可能である。BLAST検索を用いることで、NCBIから関心のあるすべての関連配列を取得できる。GenBankの全レコードがデータベース内に保存され、コード配列が自動的に抽出される。特筆すべき機能として、fastなどの既存ツールを用いた可視化のためにエクスポートする前に、NCBIの分類階層に基づいて配列をソートすることが可能である。本アプリケーションは、普及しているツールであるMUSCLEおよびPRANKを用いた配列の自動アライメントや、PhyMLを用いた系統樹の再構築のためのGUIを提供している。第2モジュールでは、コドンベースの尤度法を用いた選択解析を組み込んでいる。データセットモジュールで生成されたアライメントや系統樹、あるいは他の環境で生成されたそれらを用いて、codeml PAMLパッケージに実装されたモデルを実行できる。GUIにより、モデルやパラメータの容易な選択が可能である。重要な点として、最適な適合モデルを確実に選択するため、異なるパラメータ初期値を用いた再現解析を自動的に実行できる。利用可能なプロセッサコア数に基づいて複数の解析を同時に実行でき、追加の解析は完了するまで反復的に実行される。結果はデータベース内に保存され、出版可能なExcelテーブルとしてエクスポートできる。このテーブルでは、統計的有意性を判定するために、モデル間の適切な尤度比検定がさらに自動的に計算される。今後のアップデートでは、系統樹再構築（例：MrBayes）および選択解析（例：HYPHY）のための追加オプションが導入される予定である。BlastPhyMeは、シンプルなグラフィカルインターフェースを用いてタンパク質コード配列データセットの生成および解析に必要な数多くのタスクを自動化することで、あらゆるレベルのバイオインフォマティクス経験を持つ研究者の時間を大幅に短縮する。入手先：インストールパッケージおよびソースコードは以下から入手可能：https://github.com/ryankschott/BlastPhyMe"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.09.704676",
+    "doi": "10.64898/2026.02.09.704676",
+    "title": "BRIDGE: Biological Antimicrobial Resistance Inference via Domain-Knowledge Graph Embeddings",
+    "abstract": "Antimicrobial resistance (AMR) is a growing global health crisis, responsible for an estimated 1.27 million deaths in 2019 alone. Traditional approaches to identifying antibiotic resistance genes (ARGs) are often labour-intensive and limited in their ability to detect novel resistance mechanisms. In this study, we propose BRIDGE, a knowledge graph-based framework, to improve AMR gene prediction by integrating gene neighbourhood information and protein-protein interaction (PPI) networks. Focusing on Klebsiella pneumoniae and Escherichia coli, we con- struct a comprehensive and biologically grounded knowl- edge graph using curated data from CARD, STRING, and DrugBank. We apply knowledge graph embedding models which are fed into neural networks to infer novel AMR links, achieving classification accuracy of up to 97%. Our results demonstrate that incorporating biologically meaningful re- lationships, such as gene neighbourhood information and PPIs, enhances the predictive accuracy and interpretability of AMR link predictions. This work contributes to the de- velopment of scalable and data-integrated approaches for advancing antimicrobial resistance surveillance and drug discovery. BRIDGE implementation and data are available at https://github.com/GraphML-lab/BRIDGE.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.09.704676"
+    ],
+    "date": "2026-11-01",
+    "authors": "Iyer, A.; Kazeem, Y.; Rajabi, E.; Kafaie, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.09.704676v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "framework",
+        "gene",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5937,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "99c6949ed50d2350854b3f635870901070c6e85c77056d924a0051ffffeb755a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39a6c0053b90828cecbc449ac8a813d23b59066414781c8b959159f485f18297",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BRIDGE: ドメイン知識グラフ埋め込みによる生物学的薬剤耐性の推論",
+    "abstract_ja": "薬剤耐性（AMR）は世界的に深刻化する保健危機であり、2019年だけでも推定127万人の死亡原因となった。抗生物質耐性遺伝子（ARG）を同定するための従来の手法は、多くの場合多大な労力を要し、新規耐性メカニズムの検出能力にも限界がある。本研究では、遺伝子近傍情報とタンパク質間相互作用（PPI）ネットワークを統合することでAMR遺伝子予測を向上させる、ナレッジグラフベースのフレームワーク「BRIDGE」を提案する。肺炎桿菌（Klebsiella pneumoniae）および大腸菌（Escherichia coli）に着目し、CARD、STRING、およびDrugBankからキュレートしたデータを用いて、包括的かつ生物学的根拠に基づいたナレッジグラフを構築した。ナレッジグラフ埋め込みモデルをニューラルネットワークに入力して新規AMRリンクを推論し、最大97%の分類精度を達成した。本研究の結果は、遺伝子近傍情報やPPIといった生物学的に意味のある関係性を組み込むことで、AMRリンク予測の予測精度と解釈可能性が向上することを示している。本研究は、薬剤耐性サーベイランスおよび創薬を推進するための、スケーラブルでデータ統合型のアプローチの開発に寄与するものである。BRIDGEの実装およびデータは、https://github.com/GraphML-lab/BRIDGE で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.11.06.622033",
+    "doi": "10.1101/2024.11.06.622033",
+    "title": "Comprehensive protease specificity profiling",
+    "abstract": "Protease enzymes are of great importance in medicine, industry, and as research tools. Despite the crucial need for detailed knowledge of their proteolytic cleavage specificity, many proteases are poorly characterized. We present a method for comprehensive profiling of protease cleavage specificity in a single experiment using an octamer peptide library with a theoretical diversity of 208 sequences. The powerful combination of in vitro selection with high-throughput sequencing, mass spectrometry, and automated motif mining enabled the screening of mixtures of around 1012 peptides. We developed freely available software that easily integrates the massive amounts of cleavage data into user-friendly specificity information. We applied this method to three different proteases that had either hard-to-study broad specificity (ADAM17 and streptopain) or narrow specificity (factor Xa) as a control. The resulting specificity maps revealed motifs that corroborate canonical known cleavage sites, yet step further into extended spectrum preferences and yield insights into the function of broad specificity proteases.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.11.06.622033"
+    ],
+    "date": "2026-10-31",
+    "authors": "Zhu, B.; Lane, M. D.; Baller, J. A.; Jagtap, P. D.; Griffin, T. J.; Seelig, B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.11.06.622033v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5917,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a0aba4e5d1c7995fdd337c351523d490ed5a5510b6891f249be97ac2b1f0c5a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4fd75620a987939398e8aa5190b32acc9753eb85f4d1f6286b69261c01a469d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:20:57.813452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "網羅的プロテアーゼ特異性プロファイリング",
+    "abstract_ja": "プロテアーゼ酵素は、医学、産業、および研究ツールとして極めて重要である。そのタンパク質分解切断特異性に関する詳細な知見が切実に求められているにもかかわらず、多くのプロテアーゼは十分に特性解析されていない。本研究では、理論上の多様性が208配列に及ぶオクタマーペプチドライブラリを用い、単一の実験でプロテアーゼ切断特異性を包括的にプロファイリングする手法を提案する。in vitroセレクションと、ハイスループットシーケンシング、質量分析、および自動モチーフマイニングの強力な組み合わせにより、約10¹²個のペプチド混合物のスクリーニングが可能となった。我々は、膨大な切断データをユーザーフレンドリーな特異性情報へと容易に統合できる、無償で利用可能なソフトウェアを開発した。本手法を、研究が困難な広範特異性（ADAM17およびストレプトパイン）、あるいは制御として狭域特異性（factor Xa）を有する3種類の異なるプロテアーゼに適用した。得られた特異性マップからは、既知の典型的な切断部位を裏付けるモチーフが明らかになっただけでなく、さらに踏み込んで拡張されたスペクトル選好性が示され、広範特異性プロテアーゼの機能に関する知見が得られた。"
   }
 ]
