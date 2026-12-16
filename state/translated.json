@@ -415555,5 +415555,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "シグナルではなく探索の剪定：タンパク質言語モデルの信頼度に基づく適応的バンディング型Needleman-Wunsch配列アライメント",
     "abstract_ja": "動的計画法（DP）は、厳密な2次時間（O(NM)）のペアワイズ配列アライメントを実現する。静的バンディング・ヒューリスティック（O(NW)）は、静的バンディングの失敗モード（Twilight Zone、非対称インデル、極端なアスペクト比）において、同一性の低い配列（厳密な非制約アライメントスコアおよびコアブロックSP精度の98.9%）で致命的に機能せず、同時にアクティブDPセルの55.3%～78.8%を排除する。大規模なタンパク質配列行列（N, M >= 3,700）において、AB-NWはセルの87.6%～91.7%を排除し、9.79倍～13.30倍（純粋なDP）および1.73倍～2.94倍（エンドツーエンド）の高速化を達成する。さらに、不偏対照群（p < 0.05 ～ p < 10^-15）では最大18.12倍に達し、AB-NWは大規模かつハイスループットな配列アライメントパイプラインにおいて実用的である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.14.725289",
+    "doi": "10.64898/2026.05.14.725289",
+    "title": "Obligate multicellularity circumvents population genetic barriers to collective-level adaptation",
+    "abstract": "'Complex' multicellularity has evolved in five eukaryotic lineages, all of which develop clonally and are obligately multicellular (i.e., lack a reproductive unicellular phase). Clonal development is well-established as a critical factor promoting multicellular adaptation by limiting within-group conflict, but little is known about the evolutionary consequences of obligate multicellularity itself. Here, we show that obligate multicellularity alleviates an establishment barrier to collective-level adaptation. We engineered a single strain of snowflake yeast ( Saccharomyces cerevisiae ) capable of exhibiting obligately multicellular, facultatively multicellular, or obligately unicellular life cycles, and evolved them under selection for larger group size. All five obligately multicellular populations rapidly evolved larger groups, primarily through whole genome duplication. Facultative populations were far more constrained, with tetraploidy evolving in only 2/10 populations, despite this trait being strongly beneficial across the full life cycle. Mathematical modeling suggests that group formation and opposing selection across life cycle phases interact, increasing the chance that mutations beneficial across the full life cycle are lost before they establish. These results suggest that clonality and obligate multicellularity jointly create the conditions for complex multicellularity to evolve, one by suppressing within-group conflict, the other by removing population genetic barriers to collective-level adaptation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.14.725289"
+    ],
+    "date": "2026-10-24",
+    "authors": "Peterson, A.; Libby, E.; Burnetti, A. J.; Campbell, J.; Ratcliff, W.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.14.725289v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5761,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "b2d968676b3a9ef2a5b2522235bdb0c3ddcd5f1a52b5c443b2689b7c1ec8a232",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f9003d9def46e4145fc8c5413943e72977813219c1c027764024704f840eb21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "必須の多細胞性は、集団レベルの適応における集団遺伝学的障壁を回避する。",
+    "abstract_ja": "「複雑な」多細胞性は5つの真核生物系統で進化しており、これらはいずれもクローン的に発達し、絶対的多細胞性（すなわち、生殖を担う単細胞期を欠く）を示す。クローン的発達は、集団内対立を制限することで多細胞適応を促進する重要な要因として十分に確立されているが、絶対的多細胞性自体の進化上の帰結についてはほとんど解明されていない。本研究では、絶対的多細胞性が集団レベルの適応における定着障壁を緩和することを示す。我々は、絶対的多細胞性、条件的多細胞性、または絶対的単細胞性のライフサイクルを示し得る雪片酵母（Saccharomyces cerevisiae）の単一株を作出し、より大きな集団サイズへの選択下で進化させた。5つの絶対的多細胞性集団はいずれも、主に全ゲノム重複を通じて急速に大きな集団へと進化した。条件的集団ははるかに制約されており、この形質がライフサイクル全体を通じて強く有利であるにもかかわらず、四倍体化が進化したのは10集団中わずか2集団にとどまった。数理モデリングによれば、集団形成とライフサイクル各相における相反する選択が相互に作用し、ライフサイクル全体を通じて有利な変異が定着する前に消失する可能性が高まることが示唆される。これらの結果は、クローン性と絶対的多細胞性が相まって、複雑な多細胞性が進化するための条件を作り出していることを示唆している。一方は集団内対立を抑制し、もう一方は集団レベルの適応に対する集団遺伝学的障壁を取り除くことで寄与している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.10.720506",
+    "doi": "10.64898/2026.05.10.720506",
+    "title": "BRIDGE prioritizes human and mouse gene correspondences using functional and disease evidence",
+    "abstract": "Selecting mouse genes to model human disease requires evidence that a perturbation represents the biological function of interest. Orthology provides an evolutionary reference, but does not by itself resolve disease-related functional differences between species. We present BRIDGE, a framework that combines species-labelled disease associations and functional annotations through graph representations, optimal transport and rank fusion to prioritize human-mouse gene correspondences. The rankings include non-orthologous candidates and distinguish alternative effectors, distributed signalling modules and multiple human genes linked to one mouse counterpart. BRIDGE achieved 61.8-66.7% Recall@5 across three functional-correspondence benchmarks. In 25 curated drug-translation cases, 15 parsed mouse targets ranked first; a separate phenotype-informed screen retained 54 of 533 candidates in the final processed dataset. These results organize gene selection around the function a disease experiment must interrogate and nominate hypotheses for individual or combined perturbations. Because the benchmarks partly reuse annotation evidence, retrieval does not establish phenotypic or pharmacological equivalence. BRIDGE provides a basis for reviewing mouse genes before disease-model construction or drug screening, and for investigating how disease-associated functions are distributed across mammalian genes. These applications require disease-specific experimental validation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.10.720506"
+    ],
+    "date": "2026-10-24",
+    "authors": "Yan, J.; Cao, Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.10.720506v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5762,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "bfc10f29fca16751b8917c8355c88b85701ee7eb8a6067afa5e5a82e0bdc2faf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e630598962af3c30830a9d151389aef210f30c6b6d02e4bafa65c9ac2fee1c52",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BRIDGEは、機能的根拠および疾患エビデンスを用いて、ヒトとマウスの遺伝子対応関係を優先的に解析する。",
+    "abstract_ja": "ヒト疾患のモデル化に向けたマウス遺伝子の選定には、摂動が目的とする生物学的機能を表しているという根拠が必要である。オーソロジーは進化的な参照基準を提供するが、それだけでは種間における疾患関連の機能的差異を解明することはできない。本稿では、種ラベル付きの疾患関連付けと機能的アノテーションを、グラフ表現、最適輸送、およびランク融合を通じて組み合わせ、ヒトとマウスの遺伝子対応関係の優先順位付けを行うフレームワーク「BRIDGE」を提案する。このランキングには非オーソログ候補が含まれ、代替エフェクター、分散型シグナル伝達モジュール、および単一のマウス対応遺伝子に紐づく複数のヒト遺伝子を区別する。BRIDGEは、3つの機能的対応関係ベンチマークにおいて61.8～66.7%のRecall@5を達成した。キュレートされた25件の薬物翻訳事例では、解析済みのマウス標的のうち15件が1位となり、別途実施した表現型情報に基づくスクリーニングでは、最終処理済みデータセットにおいて533件の候補のうち54件が保持された。これらの結果は、疾患実験で検証すべき機能を中心に遺伝子選定を体系化し、個別または複合的な摂動に対する仮説を提示するものである。ベンチマークではアノテーションの根拠が部分的に再利用されているため、検索によって表現型的または薬理学的な等価性が確立されるわけではない。BRIDGEは、疾患モデルの構築や薬物スクリーニングに先立つマウス遺伝子の検討、および疾患関連機能が哺乳類遺伝子全体にどのように分布しているかを調査するための基盤を提供する。これらの応用には、疾患特異的な実験的検証が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.05.26.656144",
+    "doi": "10.1101/2025.05.26.656144",
+    "title": "Widespread and Abundant CRISPR-Cas Systems in the Deep Ocean",
+    "abstract": "CRISPR-Cas systems have revolutionized modern biology. Most CRISPR-Cas systems used for biotechnological applications derive from cultivated bacteria, but evidence suggests that environmental microbiomes harbor an untapped diversity of these systems. Understanding of which environmental and biological factors drive the prevalence of CRISPR-Cas systems remains limited. A search for CRISPR-Cas systems was conducted among 176 globally-distributed marine metagenomes from the Malaspina expedition, including free-living and particle-attached microbiomes with emphasis on the deep ocean. CRISPR-Cas systems were more abundant in the deep ocean than in the surface and among free-living compared to particle-attached communities, reflecting the higher abundance of archaea and their viruses in these habitats. We identified 1,146 CRISPR-cas loci, some displaying unique architectures. A total of 48 Cas9 proteins were identified, many of which are potentially novel. These discoveries expand the diversity of CRISPR-Cas and point at the deep-sea as a reservoir for future bioprospecting efforts of these resources.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.05.26.656144"
+    ],
+    "date": "2026-10-24",
+    "authors": "Sanchez, P.; Ferri-Peradalta, M.; Garcia, E. M. L.; Ruiz, R.; Ruvira, B. E.; Gasol, J. M.; Vaque, D.; Gojobori, T.; Agusti, S. R.; Duarte, C. M.; Mojica, F. J.; Ceron, J.; Coutinho, F. H.; Acinas, S. G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.26.656144v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "microbiome",
+        "microbiomes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5764,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "68189c5137ffc3a3f009f3cbf3c887caef3e8b6a9e75452fc266b16f1d50ebff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1d292e722ab3310ed1c45710ba9ba1adc3028f73dda45dac4747e73191aaf51d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "深海における広範かつ豊富なCRISPR-Casシステム",
+    "abstract_ja": "CRISPR-Casシステムは、現代生物学に革命をもたらした。バイオテクノロジー応用に用いられるCRISPR-Casシステムの多くは培養細菌に由来するが、環境微生物叢にはこれらのシステムの未開拓の多様性が存在することが示唆されている。どのような環境的・生物学的要因がCRISPR-Casシステムの存在頻度を決定づけているのかについての理解は、依然として限られている。本研究では、マラスピーナ遠征隊が収集した世界的に分布する176の海洋メタゲノムを対象に、深海に重点を置いた自由生活性および粒子付着性微生物叢におけるCRISPR-Casシステムの探索を行った。CRISPR-Casシステムは、表層よりも深海で、また粒子付着性群集よりも自由生活性群集においてより豊富に存在しており、これはこれらの生息域における古細菌およびそのウイルスの存在量が高いことを反映している。我々は1,146個のCRISPR-Cas遺伝子座を同定し、その一部は独自の構造を示していた。計48種類のCas9タンパク質が同定され、その多くは新規である可能性がある。これらの発見はCRISPR-Casの多様性を拡大させるとともに、深海がこれらの資源を対象とした将来のバイオプロスペクティング活動のリザーバーとなり得ることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.04.26.591291",
+    "doi": "10.1101/2024.04.26.591291",
+    "title": "Alignment-free sequence composition based features can distinguish paralogous proteins",
+    "abstract": "Paralogous proteins have a common ancestor but have diverged in functionality. Homology- and similarity-based methods often fail to distinguish paralogous proteins, due to a nuanced sequence-function relationship that remains largely intractable. Going beyond these methods, we extract various sequence composition based feature representations from proteins and use the same to train classifiers for distinguishing paralog pairs. We consider 20 paralog pair datasets and train a linear support vector machine (SVM) classifier for each dataset to distinguish among them. Amino acid composition (AAC) and 2-ordered amino acid composition (2-OAAC) features achieve high predictive performance across these datasets, despite the low sample size and potential label noise. Furthermore, we utilise the marginal contribution feature importance (MCI) to identify specific amino acids driving classification. We show that retaining only the top-$k$ MCI-ranked amino acids preserves nearly all predictive power while acting as a regularizer. Structural mapping of these top-ranked features in families such as globins, tubulins, and histones reveals that they frequently localise to critical functional and oligomerisation interfaces. Ultimately, our interpretable machine learning framework successfully bridges sequence composition and protein activity, providing a scalable computational method for identifying potential functional determinants that can guide future wet-lab site-directed mutagenesis experiments to study protein function.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.04.26.591291"
+    ],
+    "date": "2026-10-24",
+    "authors": "Machingal, P.; Busi, R.; Hemachandra, N.; Balaji, P. V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.04.26.591291v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "protein",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5767,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "895bf61b7603b53c180c8bf0e0ed98c77925d3a9dbeb215303d65328e4c2a530",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0dc51072548f2399e911cbc44a652b3cc5072d5f5bc33598cf10f2794f0fbb1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:23:39.212058+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アライメントフリーの配列組成に基づく特徴量は、パラログタンパク質を識別できる。",
+    "abstract_ja": "パラログタンパク質は共通の祖先を持つが、機能面では分岐している。相同性および類似性に基づく手法では、依然として大部分が解析困難な微妙な配列・機能関係が存在するため、パラログタンパク質を区別できないことが多い。こうした手法の枠を超え、我々はタンパク質から様々な配列組成に基づく特徴表現を抽出し、それらを用いてパラログペアを識別する分類器を学習させる。20組のパラログペアデータセットを検討し、各データセットに対して線形サポートベクターマシン（SVM）分類器を学習させることで、それらの識別を行う。アミノ酸組成（AAC）および2-順序アミノ酸組成（2-OAAC）の特徴量は、サンプルサイズが小さくラベルノイズが存在する可能性があるにもかかわらず、これらのデータセットにおいて高い予測性能を示す。さらに、限界寄与特徴量重要度（MCI）を利用して、分類を駆動する特定のアミノ酸を同定する。MCI順位上位$k$個のアミノ酸のみを保持することで、正則化として機能しつつ、ほぼすべての予測能力が維持されることを示す。グロビン、チューブリン、ヒストンなどのファミリーにおけるこれら上位特徴量の構造マッピングにより、それらがしばしば重要な機能界面やオリゴマー化界面に局在することが明らかになる。最終的に、我々の解釈可能な機械学習フレームワークは、配列組成とタンパク質活性の橋渡しに成功し、将来のウェットラボにおける部位特異的変異導入実験をタンパク質機能の研究へと導く、潜在的な機能的決定因子を同定するためのスケーラブルな計算手法を提供する。"
   }
 ]
