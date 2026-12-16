@@ -412630,5 +412630,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Neopep: 非正準ペプチド構造予測のための機械学習による力場エネルギーを用いた強化学習",
     "abstract_ja": "ペプチド治療薬は、低分子化合物と大型タンパク質の中間に位置する極めて重要な領域にあり、実際に承認されているペプチド医薬品の多くは、物理化学的特性を向上させるために非カノニカルアミノ酸（NCAA）やその他の非ペプチド化学構造を組み込んでいる（Yaseen Khan et al. (2026)）。既知のNCAAの化学空間は数千種類に及ぶが、現在の最先端の配列から構造への予測モデルではこれらを十分に扱えていない。これは、学習データの主要なソースであるProtein Data Bank（PDB）に登録された残基のうち、NCAAに該当するものが0.02%未満であるためである（Berman et al. (2003)）。我々の核心的なアイデアは、生成的構造予測と、機械学習による力場（MLFF）由来のエネルギーを用いた強化学習（RL）を結合させることで、このデータボトルネックを克服できるという点にある。我々は、NCAA含有ペプチドの構造予測のための配列条件付き拡散モデルであるNeopepを提案する。本モデルは、まずPDB構造を用いて構造事前分布を構築し、その後RLによってファインチューニングを行う。NCAA含有ペプチド配列に対し、モデルは凍結されたMLFFによってスコア付けされた構造を提案し、このエネルギー信号がモデルに直接逆伝播されることで、予測のエネルギーが段階的に低下していく。MLFFは、化学空間の大部分において量子レベルに近い精度を示しており、計算コストを大幅に抑えつつDFTレベルの精度に接近している（Kabylda et al. (2025)）。このため、カノニカルな20種類のアミノ酸でパラメータ化され、任意の化学構造に一般化できない古典的な経験的力場よりも、格段に高い精度を実現している。Neopepは189種類のNCAAからなる固定セットで学習されているが、基盤となるアーキテクチャは原子レベルの粒度で動作し、原理的にはあらゆる化学構造に一般化可能である。我々は、本モデルが、ファインチューニングを行わない他の最先端の構造予測モデルと比較して、正解構造に対する平均RMSD値がより低いNCAA含有ペプチドの構造を生成できることを示す。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.31.729144",
+    "doi": "10.64898/2026.05.31.729144",
+    "title": "An evolutionary strategy for highly efficient secretion of multidomain Staphylococcal protein A: N- to C-terminal stability gradient",
+    "abstract": "Surface factors of Staphylococcus aureus have become therapeutic targets, including staphylococcal protein A (SpA), a key contributor to virulence. SpA displays five nearly identical helical ({approx}60 aa) antibody-binding domains on the bacterial surface with high affinity (Kd {approx}0.4-4 nM). Folding free energies have been determined for only domains E and B. Here we used intrinsic fluorescence detected urea denaturation to measure the folding thermodynamics of each domain in isolation and in the native multidomain context (SpA-N, the N-terminal half of the mature protein). Domains D, A, B, and C have identical stabilities in isolation and in SpA-N, confirming independent folding; E domain is stabilized ({approx}1 kcal/mol by its multidomain context. To determine role of the conserved linker between domains D through C we used fluorescence-detected urea denaturation of 1-5 B-domain repeat constructs. Analysis of these data using a nearest-neighbor matrix model demonstrated unambiguously that adjacent domains are thermodynamically uncoupled. We also find a steep N- to Cterminal gradient of increasing domain stability (0.97 {+/-}0.05 to 5.69 {+/-}0.28 kcal/mol), which has not been reported for any repeat protein. We propose this gradient facilitates efficient co-translational secretion of SpA through the SecYEG translocon: the least stable E domain enters the channel first, lowering the energetic barrier to translocation of this highly abundant surface protein.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.31.729144"
+    ],
+    "date": "2026-10-28",
+    "authors": "Hagarman, A.; Franch, W. R.; Mpouli, A.; Donald, B. R.; Oas, T. G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.31.729144v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5833,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "2b9f39fb7787eac37c601a551ebcc0e1f5de0543148ee6f153ea2c9ea982acc7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f85b5b0c93d56e0fa2b495ca6a59ba0b4e7d06df9a7eb6ef386f95e473ba1b91",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多ドメイン性ブドウ球菌タンパク質Aの高効率分泌に向けた進化戦略：N末端からC末端への安定性勾配",
+    "abstract_ja": "黄色ブドウ球菌の表面因子は、病原性の主要な要因であるブドウ球菌タンパク質A（SpA）を含め、治療標的となってきた。SpAは、細菌表面に、高い親和性（Kd {approx}0.4-4 nM）でほぼ同一の5つのらせん状（{approx}60 aa）抗体結合ドメインを有する。フォールディング自由エネルギーが決定されているのは、ドメインEおよびBのみである。本研究では、固有蛍光検出尿素変性法を用いて、各ドメインのフォールディング熱力学を、単独状態および天然のマルチドメインコンテキスト（SpA-N、成熟タンパク質のN末端側半分）において測定した。ドメインD、A、B、およびCは、単独状態およびSpA-Nにおいて同一の安定性を示し、独立したフォールディングが確認された。Eドメインは、マルチドメインコンテキストによって安定化（{approx}1 kcal/mol）されている。ドメインDからC間の保存されたリンカーの役割を明らかにするため、1-5個のBドメインリピート構築体の蛍光検出尿素変性法を用いた。最近接行列モデルを用いてこれらのデータを解析した結果、隣接するドメインが熱力学的に非共役であることが明確に示された。また、ドメイン安定性がN末端からC末端に向かって急激に増加する勾配（0.97 {+/-}0.05～5.69 {+/-}0.28 kcal/mol）が認められ、これはいかなるリピートタンパク質においても報告されていない。我々は、この勾配がSecYEGトランスロコンを介したSpAの効率的な共翻訳的分泌を促進することを提案する。すなわち、最も安定性の低いEドメインが最初にチャネルに進入し、この極めて豊富な表面タンパク質のトランスロケーションにおけるエネルギー障壁を低下させる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.06.19.660549",
+    "doi": "10.1101/2025.06.19.660549",
+    "title": "Loci under balancing selection facilitate the emergence of pseudo-overdominance and recombination suppression",
+    "abstract": "Loci under strong balancing selection, such as sex-determining, mating-type, and self-incompatibility loci, are frequently flanked by regions of suppressed recombination. The reasons why recombination suppression evolves around these loci remain poorly understood. Here, we propose that one reason may be that loci under balancing selection facilitate the emergence of pseudo-overdominance, a phenomenon under which linked partially recessive deleterious mutations in repulsion mimic overdominance. Pseudo-overdominance arises under certain conditions when linkage disequilibrium gradually builds up between recessive deleterious mutations, often due to strong genetic linkage and genetic drift, forming complementary haplotypes. Homozygous and recombinant offspring are then selected against because they carry homozygous recessive deleterious mutations. Using individual-based simulations, we demonstrate here that the presence of loci under balancing selection (overdominant) eases the establishment of pseudo-overdominance by facilitating the maintenance of partially recessive deleterious mutations and linkage disequilibrium in their flanking regions. This occurs particularly in regions with low recombination rates and a high load of partially recessive deleterious mutations, which can be found in specific genomic regions in natural populations. We additionally show that selfing, while generally hindering pseudo-overdominance establishment, can in contrast facilitate its establishment around a permanently heterozygous locus, likely because recessive deleterious mutations are protected from being purged near such a locus and selfing increases genetic drift. Once established, we further showed that pseudo-overdominance can in turn favor the evolution of recombination suppression around permanently heterozygous loci, preventing the creation of unfit homozygous recombinant offspring. These results suggest new avenues for understanding the evolution of loci under balancing selection, sex chromosomes, mating-type chromosomes in selfing fungi, supergenes, and shed new light on the mechanisms driving genome evolution.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.06.19.660549"
+    ],
+    "date": "2026-10-28",
+    "authors": "Guyot, L.; Giraud, T.; Jay, P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.19.660549v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5834,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "b3a68c93ac7dbd4e816a8556fe584feed9149f9c33bdb4cb8c2180b99c401ac4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6a1e01fb5a8c0d36d26b23c50617c7795f2fe06c9cdaeda7cbc66e9e6a028789",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "平衡選択下の遺伝子座は、擬似優性の出現と組換え抑制を促進する。",
+    "abstract_ja": "性決定、配偶型、自己不和合性遺伝子座など、強い平衡選択を受ける遺伝子座の周囲には、組換え抑制領域がしばしば存在する。これらの遺伝子座周辺で組換え抑制が進化する理由については、十分に解明されていない。本研究では、平衡選択を受ける遺伝子座が、反発における連鎖した部分劣性有害変異が優性を模倣する現象である擬似優性の出現を促進することが、その理由の一つである可能性を提案する。擬似優性は、多くの場合、強い遺伝的連鎖と遺伝的浮動により、劣性有害変異間に連鎖不平衡が徐々に蓄積し、相補的なハプロタイプが形成されることで、特定の条件下で生じる。その後、ホモ接合体および組換え体の子孫は、ホモ接合性の劣性有害変異を保持しているため、選択圧を受けることになる。本研究では、個体ベースのシミュレーションを用いて、平衡選択を受ける遺伝子座（優性）の存在が、隣接する領域における部分劣性有害変異と連鎖不平衡の維持を促進することで、擬似優性の確立を容易にすることを示す。これは特に、組換え率が低く部分劣性有害変異の負荷が高い領域で起こり、自然集団の特定のゲノム領域に見られる。さらに、自己交配は一般に擬似優性の確立を妨げるが、対照的に、恒久的にヘテロ接合である遺伝子座の周囲ではその確立を促進し得ることを示す。これは、劣性有害変異がそのような遺伝子座の近傍で除去されるのから保護され、自己交配が遺伝的浮動を増大させるためと考えられる。一度確立されると、擬似優性はさらに、恒久的にヘテロ接合である遺伝子座の周囲で組換え抑制の進化を促進し、適応不全なホモ接合体組換え体の生成を防ぐことができることを示す。これらの結果は、平衡選択を受ける遺伝子座、性染色体、自己交配菌における配偶型染色体、スーパージーンの進化を理解するための新たな道筋を示唆し、ゲノム進化を駆動するメカニズムに新たな光を当てるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.16.712109",
+    "doi": "10.64898/2026.03.16.712109",
+    "title": "Integrating Green Revolution Rht-1 Alleles in Diverse Wheat Landraces Using CRISPR/Cas9, Cytosine Base Editing and Prime Editing",
+    "abstract": "The genetic diversity preserved in wheat landraces provides an important resource for broadening the genetic basis of modern wheat breeding, but its utilisation is constrained by the limited availability of effective genome-editing technologies for diverse genetic backgrounds. Here, we developed an integrated genome-engineering framework to modify Rht-1, a major regulator of plant height, in genetically diverse bread wheat landraces from the A.E. Watkins Collection. We combined CRISPR/Cas9-mediated deletion, cytosine base editing and prime editing to create defined Rht-1 variants in landraces representing five underutilised ancestral groups (AG1, AG3, AG4, AG6 and AG7). CRISPR/Cas9 editing generated targeted deletions of the conserved DELLA motif while retaining the downstream GRAS domain in-frame, yielding altered Rht-1 variants with potential utility for functional analysis and breeding. We further developed a wheat-adapted TaCBE6b-intron system and used cytosine base editing to engineer premature-stop variants in Rht-D1. Utilising prime editing with an adapted ePPEplus system enabled precise G-to-T conversion at the Rht-D1 locus, generating the nucleotide substitution characteristic of the Green Revolution semi-dwarf Rht-D1b allele. Prime-editing activity varied substantially among Watkins genotypes, with editing detected in WATDE0394, WATDE0549, WATDE0639 and WATDE0706. At the individual-plant level, amplicon sequencing confirmed D-genome editing, with edited Rht-D1 haplotypes reaching 100% of NGS reads in an individual WATDE0394 plant, and exceeding 50% in several plants from WATDE0394, WATDE0549 and WATDE0706. The engineered Rht-D1 variants were associated with reduced plant height; notably, a WATDE0394 plant carrying a 100% edited D-genome haplotype reached 69 cm compared with approximately 131 cm for the control. All T1 progeny of this plant were homozygous for the prime edit, as assessed by KASP markers. Reducing plant height in these genetically diverse landraces addresses their tall architecture and associated lodging susceptibility, a practical constraint on their direct use in breeding populations. Together, these results demonstrate that complementary genome-editing technologies can generate defined Rht-1 variation in genetically diverse wheat landraces while introducing agronomically relevant plant-height variation. The resulting founder lines provide valuable resources for functional analysis of DELLA-mediated growth regulation and a foundation for precision pre-breeding, composite cross populations, and the development of resilient wheat.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.16.712109"
+    ],
+    "date": "2026-10-28",
+    "authors": "SMEDLEY, M. A.; Awal, R.; Nekrasov, V.; Kaniganti, S.; Forner, M.; Alabdullah, A. K.; Griffiths, S.; Hayta, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.16.712109v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5837,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "26a800c5c64f943a70e5c9623f285649d5e6d5b40f8a959b6a44615f445089b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e1110550e91a3fa412657ecb7972ad93de312f5e94e4002380829fd92a1ed59d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CRISPR/Cas9、シトシン塩基編集およびプライム編集を用いた多様な小麦固定系統へのGreen Revolution Rht-1アレルの導入",
+    "abstract_ja": "小麦の在来品種に保存された遺伝的多様性は、現代の小麦育種における遺伝的基盤を広げるための重要な資源となるが、その活用は、多様な遺伝的背景に対して有効なゲノム編集技術が限定的にしか利用できないという制約を受けている。本研究では、A.E. Watkinsコレクションの遺伝的に多様なパン小麦在来品種において、植物身長の主要な調節因子であるRht-1を改変するための統合的なゲノム工学フレームワークを開発した。CRISPR/Cas9介在性の欠失、シトシン塩基編集、およびプライム編集を組み合わせることで、十分に活用されていない5つの祖先群（AG1、AG3、AG4、AG6、AG7）を代表する在来品種において、定義されたRht-1変異体を創出した。CRISPR/Cas9編集により、下流のGRASドメインをフレーム内に保持したまま、保存されたDELLAモチーフの標的欠失を実現し、機能解析や育種に有用となり得る改変Rht-1変異体を得た。さらに、小麦に適応させたTaCBE6bイントロンシステムを開発し、シトシン塩基編集を用いてRht-D1に早期停止変異体を作製した。適応させたePPEplusシステムを用いたプライム編集により、Rht-D1遺伝子座における精密なG-to-T変換が可能となり、緑の革命期の半矮性Rht-D1bアレルに特徴的なヌクレオチド置換が生成された。プライム編集活性はWatkinsの遺伝子型間で著しく異なり、WATDE0394、WATDE0549、WATDE0639、およびWATDE0706において編集が検出された。個体レベルでは、アンプリコンシーケンシングによりDゲノム編集が確認され、編集されたRht-D1ハプロタイプは個体のWATDE0394においてNGSリードの100%に達し、WATDE0394、WATDE0549、およびWATDE0706の複数の個体では50%を超えた。工学的に作製されたRht-D1変異体は植物身長の短縮と関連していた。特に、100%編集されたDゲノムハプロタイプを持つWATDE0394個体は69 cmに達したのに対し、対照群では約131 cmであった。KASPマーカーによる評価の結果、この個体のすべてのT1子孫はプライム編集に対してホモ接合であった。これらの遺伝的に多様な在来品種において植物身長を短縮させることは、それらの高性草姿とそれに伴う倒伏感受性という、育種集団への直接的な利用における実用的な制約を解消するものである。以上の結果を総合すると、相補的なゲノム編集技術を用いることで、遺伝的に多様な小麦在来品種において定義されたRht-1変異を創出しつつ、農学的に意義のある植物身長の変異を導入できることが実証された。得られたファウンダー系統は、DELLA介在性の成長調節の機能解析のための貴重な資源となるとともに、精密な事前育種、複合交雑集団、および強靭な小麦の開発の基盤となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.28.762425",
+    "doi": "10.64898/2026.10.28.762425",
+    "title": "Reduced-Rank Generalised Dissimilarity Modelling (RRGDM): Model-Based Ordination of Dissimilarity Data",
+    "abstract": "(1) Dissimilarity indices offer an effective way to represent multivariate variability in community composition and to quantify beta diversity and its drivers. However, models that regress dissimilarities against environmental predictors face the challenge of linking site-level predictors to a pairwise response. (2) This mismatch is typically circumvented by regressing dissimilarities against distances in predictor values. But this approach does not reflect how environmental variables act on individual samples, complicates the inclusion of standard modelling features such as random effects, and conflates environmental effects on average composition with effects on compositional dispersion. (3) We propose Reduced-Rank Generalised Dissimilarity Modelling (RRGDM), a framework for model-based ordination that resolves the pair-to-site mismatch by reframing dissimilarity modelling as an ordination problem. RRGDM represents dissimilarities as the outcome of sample positions in a shared, low-dimensional latent space that captures community composition. These positions are in turn modelled as a linear function of predictors and error terms, with an associated dispersion sub-model. (4) Through a simulation study and two empirical examples, we show that RRGDM recovers known environmental effects and represents them as ecologically interpretable outputs. RRGDM enables inference on the relative importance of environmental gradients driving beta diversity and disentangles effects on composition versus dispersion. Although motivated by beta diversity, the approach is applicable to other pairwise dissimilarity data.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.28.762425"
+    ],
+    "date": "2026-10-28",
+    "authors": "Hernandez-Carrasco, D.; Koerich, G.; Lai, H. R.; Woolley, S. N. C.; Tonkin, J. D.; Hui, F. K. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762425v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5838,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "fd41540a7575e3de6082b840556ddca2df998909368f969387d7f64c1b3e4d9e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fe78a1345f48e05c693a09b51588f7d33f925d622c389ecf97be94d1ebcce347",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:52:51.985646+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "低ランク一般化非類似度モデリング（RRGDM）：非類似度データのモデルベース順序付け",
+    "abstract_ja": "(1) 非類似度指標は、群集組成における多変数の変動を表現し、ベータ多様性とその駆動要因を定量化するための有効な手法である。しかし、環境予測変数を用いて非類似度を回帰させるモデルは、地点レベルの予測変数をペアワイズ応答に結びつけるという課題に直面する。(2) この不整合は通常、予測変数の値における距離を用いて非類似度を回帰させることで回避される。しかし、このアプローチでは環境変数が個々のサンプルにどのように作用するかが反映されず、ランダム効果などの標準的なモデリング特徴量の組み込みが複雑になるほか、平均組成に対する環境効果と組成分散に対する効果が混同されてしまう。(3) 本研究では、非類似度モデリングを順序付け問題として再定式化することで「ペアから地点への不整合」を解消する、モデルベースの順序付けのためのフレームワークであるReduced-Rank Generalised Dissimilarity Modelling (RRGDM) を提案する。RRGDMは、非類似度を、群集組成を捉える共有の低次元潜在空間におけるサンプル位置の結果として表現する。これらの位置は、さらに予測変数と誤差項の線形関数としてモデル化され、それに対応する分散サブモデルが付随する。(4) シミュレーション研究と2つの実証例を通じて、RRGDMが既知の環境効果を復元し、それらを生態学的に解釈可能な出力として表現することを示す。RRGDMは、ベータ多様性を駆動する環境勾配の相対的な重要性に関する推論を可能にし、組成と分散に対する効果を分離する。本手法はベータ多様性を動機としているが、他のペアワイズ非類似度データにも適用可能である。"
   }
 ]
