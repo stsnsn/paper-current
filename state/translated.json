@@ -410026,5 +410026,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ガチョウの腸内コア微生物Barnsiella viscericolaは、尿酸恒常性および潜在的なプロバイオティクス効果に関連している。",
     "abstract_ja": "要旨ガチョウの雛は経済的に重要な家禽であるが、痛風や高尿酸血症を発症しやすい。腸内細菌叢は、宿主の栄養、代謝、および免疫に多大な影響を及ぼす。本研究では、中国の4つのガチョウ品種（霍岩、石頭、揚州、四川白）において高タンパク質飼料誘発性高尿酸血症モデルを作製し、盲腸微生物叢のメタゲノム解析を行った。その結果、4品種にわたって同定されたコア優占腸内細菌であるBarnesiella viscericola（B. viscericola）を同定し、石頭ガチョウにおいてその機能的検証を行った。石頭ガチョウの雛に生きたB. viscericolaを経口投与したところ、キサンチンオキシダーゼ（XOD）活性および発現の抑制、ならびに腸管GLUT9発現の低下により、血清尿酸値が有意に低下し、尿酸の産生および再吸収が抑制された。通常条件下において、B. viscericolaは体重増加を促進し、肺および脾臓の指標を上昇させ、盲腸タイトジャンクションタンパク質ZO-1の発現を増強したが、肝腎毒性は認められなかった。これらの知見は、腸内細菌叢を標的としたガチョウ雛の痛風予防に関する新たな視点を提供するとともに、高尿酸血症の緩和における共通コア微生物の機能的寄与と、潜在的なプロバイオティクス効果を明らかにするものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2018381",
+    "title": "Comparative analysis of gut microbiota composition in Tibetan horses and donkeys",
+    "abstract": "IntroductionHigh-altitude environments impose severe challenges on animal survival and metabolic regulation, and the gut microbiota plays a central role in host adaptation under such stress. This study investigated the structural and functional characteristics of gut microbiota in Tibetan equids.MethodsDigestive contents were collected from the stomach, small intestine, cecum, and rectum of 10 Tibetan horses and 10 Tibetan donkeys and analyzed using 16S rRNA high-throughput sequencing. A comparative analysis of rectal microbiota was also performed among horses, donkeys, domestic yaks, antelopes, and sheep from the Tibetan Plateau.ResultsThe results revealed significant differences in microbial richness and diversity among digestive tract segments (P < 0.05). The gastrointestinal microbiota of Tibetan horses and donkeys exhibited distinct compositional patterns. Taxa such as Lactobacillus, Bacteroides, and Prevotellaceae were enriched in the hindgut, showing a distribution pattern that differed from that of ruminants. PICRUSt2-based functional prediction indicated that genes involved in amino acid and carbohydrate transport and metabolism were highly abundant, and predicted carbohydrate metabolism-related gene abundances were higher than those in domestic yaks, Tibetan antelopes, and Tibetan sheep.ConclusionThese findings suggest that the gut microbiomes of Tibetan equids exhibit distinct compositional and predicted functional profiles that may support intestinal stability and host metabolism, and potentially contribute to their health and physiological regulation in plateau environments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2018381",
+    "date": "2026-12-16",
+    "authors": "Shuqin Liu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2018381",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6846,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2018381"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b545e35131f8702ec94c6d01b02fb8509ef370b4dedf705ea5c9ec3c99b89235",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0fdaf72597ea0c923a3a5120d21927c7e3139d669d2a43ebb393ed24cc2da66d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "チベット馬とロバにおける腸内細菌叢組成の比較解析",
+    "abstract_ja": "はじめに高地環境は動物の生存と代謝調節に厳しい課題を課しており、このようなストレス下での宿主適応において腸内細菌叢が中心的な役割を果たす。本研究では、チベット馬科動物における腸内細菌叢の構造的・機能的特性を調査した。方法チベット馬10頭およびチベットロバ10頭の胃、小腸、盲腸、直腸から消化管内容物を採取し、16S rRNAハイスループットシーケンシングを用いて解析した。また、チベット高原の馬、ロバ、家畜ヤク、アンテロープ、ヒツジを対象に、直腸微生物叢の比較解析も実施した。結果消化管の各部位間で、微生物の豊富さと多様性に有意な差が認められた（P < 0.05）。チベット馬とチベットロバの消化管微生物叢は、異なる組成パターンを示した。Lactobacillus、Bacteroides、Prevotellaceaeなどの分類群は後腸に豊富に存在し、反芻動物とは異なる分布パターンを示した。PICRUSt2に基づく機能予測では、アミノ酸および炭水化物の輸送・代謝に関与する遺伝子が豊富に存在することが示され、予測された炭水化物代謝関連遺伝子の存在量は、家畜ヤク、チベットアンテロープ、チベットヒツジよりも高かった。結論これらの知見は、チベット馬科動物の腸内マイクロバイオームが、腸管の安定性と宿主代謝を支え、高原環境における健康と生理調節に寄与する可能性のある、異なる組成および予測機能プロファイルを有することを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1983469",
+    "title": "Effects of dietary Moringa oleifera stem and leaf meal on the performance, egg quality, lipid metabolism, antioxidant capacity, and gut microbiota of laying hens in the late laying period",
+    "abstract": "IntroductionThe inadequate availability of feed resources, coupled with a decline in the physiological functions of late-laying hens, significantly hinders the advancement of the layer industry. Moringa oleifera stem and leaf meal (MSL) possesses antioxidant, anti-inflammatory, and antimicrobial properties, and is an presents innovative alternative feed resource. Consequently, this study assessed how the incorporation of MSL into the diet affects the laying performance, egg quality, lipid metabolism, antioxidant capacity, liver gene expression, and cecal microbiota of late-laying hens.MethodsNinety-six healthy Jingfen No. 3 laying hens, aged 66 weeks, were randomly divided into 2 groups, each comprising 6 replicates of 8 hens, for a 42-day feeding experiment: basal diet (CON) or diet supplemented with 5% MSL (MSL).ResultsThe MSL diet maintained productive performance and increased yolk color, yolk weight, yolk ratio, and eggshell thickness (p < 0.05). Serum and hepatic glutathione peroxidase and hepatic glutathione levels increased, and serum malondialdehyde levels decreased in MSL-treated laying hens (p < 0.05). Serum low-density lipoprotein cholesterol, liver triglycerides, and total cholesterol contents decreased, and serum high-density lipoprotein cholesterol, hepatic lipase, and total esterase levels increased (p < 0.05). Furthermore, liver transcriptome analysis showed that MSL modulated hepatic gene expression (135 downregulated and 112 upregulated genes were identified; Significant enrichment was observed in pathways including cholesterol metabolism, fat digestion and absorption, alongside PPAR signaling; downregulation of FABP4, PCK1, APOC3, ANGPTL4, and ACACB, and upregulation of LPL). 16S rRNA gene sequencing indicated that dietary MSL significantly increased the shannon index and pielou_J indices, altered the cecal microbial community structure, increased the relative abundance of Massilistercora timonensis and Faecalimonas umbilicata, and reduced the relative abundance of Desulfovibrio fairfieldensis (p < 0.05).ConclusionIn conclusion, MSL can enhance egg quality, lipid metabolism, and antioxidant capacity, and modulated the gut microbiota composition of late-laying hens, indicating that MSL could be a promising potential novel feed resource. This study provides scientific evidence for the use of MSL in egg production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1983469",
+    "date": "2026-12-16",
+    "authors": "Yuting Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1983469",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "gene",
+        "microbial",
+        "microbiota",
+        "resource",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6847,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1983469"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a42e4e202eb17aab2f1271e62ef124c652d1865daa40bd4d2cb96c6a467d843e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "835b37535e0be5f875ac7e6c63f07cbb8b2522833ffc47aa1f50db1a2286c7c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "産卵後期の採卵鶏の成績、卵質、脂質代謝、抗酸化能および腸内細菌叢に及ぼすモリンガ・オレイフェラ茎葉粉末の影響",
+    "abstract_ja": "はじめに飼料資源の不足に加え、晩産鶏の生理機能の低下が、採卵産業の発展を著しく阻害している。モリンガ・オレイフェラ茎葉粉末（MSL）は抗酸化作用、抗炎症作用、および抗菌作用を有しており、革新的な代替飼料資源となる。そこで本研究では、飼料へのMSLの配合が、晩産鶏の産卵成績、卵質、脂質代謝、抗酸化能、肝遺伝子発現、および盲腸微生物叢に及ぼす影響を評価した。方法66週齢の健康な京汾3号採卵鶏96羽を無作為に2群に分け、各群8羽×6反復の42日間の給餌試験を実施した：基礎飼料（CON）または5% MSL添加飼料（MSL）。結果MSL飼料は生産性能を維持し、卵黄色、卵黄重量、卵黄率、および卵殻厚を増加させた（p < 0.05）。MSL投与群の採卵鶏では、血清および肝グルタチオンペルオキシダーゼならびに肝グルタチオン濃度が上昇し、血清マロンジアルデヒド濃度は低下した（p < 0.05）。血清低密度リポタンパク質コレステロール、肝トリグリセリド、および総コレステロール含有量は減少し、血清高密度リポタンパク質コレステロール、肝リパーゼ、および総エステラーゼ濃度は上昇した（p < 0.05）。さらに、肝トランスクリプトーム解析により、MSLが肝遺伝子発現を調節したことが示された（135個の発現抑制遺伝子と112個の発現亢進遺伝子が同定された。コレステロール代謝、脂肪消化・吸収、およびPPARシグナル伝達を含む経路において有意な濃縮が認められ、FABP4、PCK1、APOC3、ANGPTL4、およびACACBの発現抑制と、LPLの発現亢進が認められた）。16S rRNA遺伝子シーケンシングにより、飼料由来のMSLがシャノン指数およびpielou_J指数を有意に上昇させ、盲腸微生物群集構造を変化させ、Massilistercora timonensisおよびFaecalimonas umbilicataの相対存在量を増加させ、Desulfovibrio fairfieldensisの相対存在量を減少させたことが示された（p < 0.05）。結論結論として、MSLは卵質、脂質代謝、および抗酸化能を向上させることができ、晩産鶏の腸内微生物叢組成を調節した。このことは、MSLが有望な新規飼料資源となり得ることを示している。本研究は、卵生産におけるMSLの利用に関する科学的根拠を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2045576",
+    "title": "SidF is required for extracellular siderophore biosynthesis and iron-limitation-induced antagonism in Trichoderma atroviride",
+    "abstract": "Siderophores are key mediators of iron acquisition in fungi and contribute to environmental adaptation, including antagonistic interactions. Here, we demonstrate that the acyltransferase-encoding gene sidF, residing in the sidD–sidF–sidI non-ribosomal peptide synthetase (NRPS) cluster, directs siderophore biosynthesis in Trichoderma atroviride. Bioassays with Aspergillus fumigatus siderophore transporter mutants and mass spectrometric analyses identified the secreted siderophore of T. atroviride as coprogen B and the intracellular one as ferricrocin. T. atroviride ΔsidF mutants lacked the extracellular siderophore coprogen B and showed a reduced intracellular siderophore pool, whereas ferricrocin itself was still produced. The biosynthetic cluster also contains a siderophore-iron transporter gene whose closest A. fumigatus homolog is the cluster-encoded transporter MirD. Genome analyses further revealed that a second, intron-poor copy of the high-affinity iron permease gene of the reductive iron assimilation (RIA) pathway is present in all twelve Trichoderma species examined. In T. atroviride, this copy, ftrA2, is strongly induced under iron limitation, unlike its intron-containing paralog. Chemical inhibition of RIA by bathophenanthroline disulfonate (BPS) abolished growth of the ΔsidF mutants but not of the wild type, indicating that siderophore-mediated iron uptake and RIA can compensate for each other. Beyond iron acquisition, the mutants showed stressor-specific changes in stress tolerance. Osmotic and membrane stress tolerance were unaltered, while tolerance to cell wall stress was increased, mainly under iron sufficiency. In addition, SidF was required for the iron-limitation-induced antagonism against Botrytis cinerea. Under iron limitation, agar conditioned by the T. atroviride wild type suppressed B. cinerea completely, whereas agar conditioned by ΔsidF mutants did not, and suppression was restored in the complemented strain. Iron supplementation relieved the complete suppression but left a SidF-dependent difference, consistent with a role of secreted coprogen B in competition for iron. These findings position SidF as a key determinant linking siderophore biosynthesis, iron homeostasis, and fungal antagonism in T. atroviride.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2045576",
+    "date": "2026-12-16",
+    "authors": "Susanne Zeilinger",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2045576",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6848,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2045576"
+    ],
+    "translation": {
+      "title": {
+        "hash": "99586a397201b1a6b021cf44454d0bceb56877d08a64a8941f0bc817940b37cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "938f34a0128a55421b5b8d3828cdcff0be0e7380bfeb45be9af6be62e4141247",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SidFは、Trichoderma atrovirideにおける細胞外シデロフォア生合成および鉄制限誘導性拮抗作用に必須である。",
+    "abstract_ja": "シデロフォアは真菌における鉄獲得の重要な媒介因子であり、拮抗的相互作用を含む環境適応に寄与している。本研究では、sidD–sidF–sidI非リボソームペプチド合成酵素（NRPS）クラスターに位置するアシルトランスフェラーゼ符号化遺伝子sidFが、Trichoderma atrovirideにおけるシデロフォア生合成を制御することを明らかにした。Aspergillus fumigatusのシデロフォア輸送体変異体を用いたバイオアッセイおよび質量分析により、T. atrovirideの分泌型シデロフォアはコプロゲンB、細胞内型はフェリクロシンと同定された。T. atroviride ΔsidF変異体は、細胞外シデロフォアであるコプロゲンBを欠き、細胞内シデロフォアプールの減少を示したが、フェリクロシン自体は依然として産生されていた。この生合成クラスターにはシデロフォア-鉄輸送体遺伝子も含まれており、その最も近縁なA. fumigatusホモログはクラスター符号化輸送体MirDである。ゲノム解析により、還元的鉄同化（RIA）経路の高親和性鉄透過酵素遺伝子の、イントロンの少ない第2のコピーが、検討した12種すべてのTrichoderma属菌に存在することが明らかになった。T. atrovirideにおいて、このコピーftrA2は、イントロンを含むパラログとは異なり、鉄制限下で強く誘導される。バソフェナントロリンジスルフィネート（BPS）によるRIAの化学的阻害は、ΔsidF変異体の増殖を消失させたが、野生型では消失させず、シデロフォア介在性の鉄取り込みとRIAが互いに補完し合えることを示した。鉄獲得以外にも、変異体はストレッサー特異的なストレス耐性の変化を示した。浸透圧および膜ストレス耐性は変化しなかったが、主に鉄充足条件下で細胞壁ストレス耐性が亢進した。さらに、SidFはBotrytis cinereaに対する鉄制限誘導性の拮抗作用に必要であった。鉄制限下において、T. atroviride野生型で調製した寒天培地はB. cinereaを完全に抑制したが、ΔsidF変異体で調製した寒天培地では抑制されず、補完株では抑制が回復した。鉄の補充により完全な抑制は解除されたが、SidF依存的な差異が残り、これは鉄競合における分泌型コプロゲンBの役割と一致している。これらの知見は、T. atrovirideにおけるシデロフォア生合成、鉄恒常性、および真菌の拮抗作用を結びつける重要な決定因子としてSidFを位置づけるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1977344",
+    "title": "Effect and mechanism of Taraxacum kok-saghyz polysaccharides in modulating microbiota balance via the “gut-mammary” axis to alleviate subclinical mastitis in dairy cows",
+    "abstract": "IntroductionSubclinical mastitis is an important health problem in dairy cows, and emerging evidence suggests that intestinal microbiota may contribute to mammary inflammatory responses. Plant-derived polysaccharides have shown potential anti-inflammatory and microbiota-modulating properties. This study investigated the effects of Taraxacum kok-saghyz polysaccharides (TKP) on milk somatic cell count (SCC), systemic inflammatory markers, and fecal and milk microbiota in dairy cows with subclinical mastitis.MethodsEighteen lactating dairy cows were allocated to healthy control, untreated subclinical mastitis, and TKP-treated subclinical mastitis groups, with six cows per group. Animals were allocated according to farm operational conditions. The TKP group received oral TKP at 500 mg/kg body weight daily for 14 days. Milk SCC was measured in all three groups on days 0, 7, and 14. Blood biochemical and inflammatory markers were assessed, and fecal and milk microbiota were characterized using 16S rRNA gene sequencing. Exploratory network pharmacology analysis was also performed.ResultsMean SCC in the TKP group decreased from 636.78 ± 28.47 × 103 cells/mL at baseline to 228.61 ± 24.82 × 103 cells/mL on day 14, whereas SCC remained relatively stable in the untreated mastitis group. Compared with untreated mastitis cows, TKP-treated cows showed lower serum IL-6, IL-1β, TNF-α, and MPO concentrations, together with lower white blood cell, monocyte, and granulocyte counts. The measured plasma biochemical parameters remained within the reported reference intervals. Microbiota analysis showed lower relative abundance of Desulfovibrio and higher relative abundance of Limosilactobacillus in fecal and milk samples from TKP-treated cows compared with untreated mastitis cows.DiscussionOral TKP administration was associated with reduced milk SCC and systemic inflammatory markers, accompanied by differences in fecal and milk microbial communities. These findings suggest that TKP warrants further investigation as a potential intervention for bovine subclinical mastitis. Larger, randomized, and longer-term studies are needed to confirm its efficacy and safety and to clarify the possible involvement of gut–mammary interactions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1977344",
+    "date": "2026-12-15",
+    "authors": "Lin Xu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1977344",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6850,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1977344"
+    ],
+    "translation": {
+      "title": {
+        "hash": "508eb77814bc3abe7e75223a0bf47f141ce8064764250498d593c00096181113",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a1bec852a6db7c6901a84e80db743d7540dcb21ec8c56a090493c614ef751603",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:23:34.461759+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乳牛の不顕性乳腺炎を軽減するための「腸－乳房」軸を介した微生物叢バランス調節におけるTaraxacum kok-saghyz多糖類の効果と機序",
+    "abstract_ja": "はじめに亜臨床性乳腺炎は乳牛における重要な健康問題であり、腸内細菌叢が乳腺の炎症反応に関与している可能性を示唆するエビデンスが得られつつある。植物由来の多糖類は、抗炎症作用および細菌叢調節作用を有する可能性が示されている。本研究では、亜臨床性乳腺炎を有する乳牛を対象に、Taraxacum kok-saghyz多糖類（TKP）が乳汁体細胞数（SCC）、全身性炎症マーカー、および糞便・乳汁細菌叢に及ぼす影響を検討した。方法泌乳期の乳牛18頭を、健常対照群、未治療の亜臨床性乳腺炎群、およびTKP投与亜臨床性乳腺炎群に振り分けた（各群6頭）。動物の割り当ては農場の運用条件に基づいて行った。TKP群には、体重1kgあたり500mgのTKPを14日間経口投与した。3群すべてにおいて、0日目、7日目、および14日目に乳汁SCCを測定した。血液生化学的指標および炎症マーカーを評価し、16S rRNA遺伝子シーケンシングを用いて糞便および乳汁細菌叢の特性解析を行った。また、探索的ネットワーク薬理学解析も実施した。結果TKP群の平均SCCは、ベースライン時の636.78 ± 28.47 × 103 cells/mLから14日目には228.61 ± 24.82 × 103 cells/mLへと減少したが、未治療の乳腺炎群ではSCCは比較的安定していた。未治療の乳腺炎牛と比較して、TKP投与牛では血清中のIL-6、IL-1β、TNF-α、およびMPO濃度が低下し、白血球、単球、および顆粒球数も減少していた。測定した血漿生化学的パラメータは、報告されている基準範囲内であった。細菌叢解析の結果、未治療の乳腺炎牛と比較して、TKP投与牛の糞便および乳汁サンプルでは、Desulfovibrioの相対存在量が低く、Limosilactobacillusの相対存在量が高いことが示された。考察経口TKP投与は、乳汁SCCおよび全身性炎症マーカーの減少に関連しており、糞便および乳汁の微生物群集にも差異が認められた。これらの知見は、牛の亜臨床性乳腺炎に対する潜在的な介入策として、TKPがさらなる検討に値することを示唆している。その有効性と安全性を確認し、腸管－乳腺相互作用の関与の可能性を明らかにするためには、より大規模でランダム化され、かつ長期的な研究が必要である。"
   }
 ]
