@@ -409746,5 +409746,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "スターシップトランスポゾンは、真菌の水平遺伝子伝達の天然のベクターである。",
     "abstract_ja": "本研究では、真菌における水平遺伝子伝達の能動的な媒介因子としてのStarshipトランスポゾンの役割を実験的に実証した。また、ゲノムスクリーニングにより、糸状子嚢菌の自然集団においてStarshipを介した遺伝子伝達が広く行われている証拠が得られた。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2014933",
+    "title": "Polymorphisms in SARS-CoV-2 entry pathway genes and COVID-19 severity: analysis of ACE1, ACE2, and TMPRSS2 polymorphisms in a Slovenian cohort",
+    "abstract": "IntroductionCOVID-19 severity varies substantially among individuals and is not fully explained by established risk factors such as age, sex, obesity and comorbidities. Host genetic variations in genes involved in the SARS-CoV-2 entry pathway and renin-angiotensin-aldosterone system (RAAS) regulation may contribute to these differences. We selected functional polymorphisms in ACE1, ACE2 and TMPRSS2 and their associations with COVID-19 severity and outcomes in Slovenian patients.MethodsWe included 240 adults with confirmed COVID-19 (172 hospitalized, 68 non-hospitalized). Six SNPs in ACE1 (rs1800764, rs4343), ACE2 (rs2285666, rs1978124) and TMPRSS2 (rs12329760, rs456298) were genotyped using KASP technology. Associations were evaluated using logistic regression, Fisher’s exact test, and non-parametric tests for continuous outcomes; ACE2 analyses were stratified by sex. Among hospitalized patients, duration of hospitalization, oxygen supplementation and ICU admission were additionally evaluated.ResultsTMPRSS2 rs12329760 showed the strongest association with disease severity. TC heterozygotes had lower odds of severe disease than CC homozygotes in unadjusted (OR = 0.495, 95% CI = 0.285–0.863; p = 0.013) and adjusted analyses (OR = 0.346, 95% CI = 0.149–0.805; p = 0.014), whereas TT homozygotes showed no association (p = 0.913). ACE1 rs4343 was associated with severity in the whole group (AA vs. GG; OR = 2.667; 95% CI = 1.155–6.163; p = 0.022) and in hospitalized patients (dominant model: OR = 2.419; 95% CI = 1.008–5.805; pdom = 0.048; AA vs. GG: Fisher’s exact p = 0.0033). Additionally, ACE1 rs1800764 was associated with severity (OR = 4.61; 95% CI = 1.193–17.809; p = 0.027). These associations were not significant in the complete-case samples, either unadjusted or adjusted. ACE2 polymorphisms were not associated with severity in either sex. Nominal associations with duration of hospitalization (ACE2 rs2285666, females; p = 0.027; pdom = 0.009) and oxygen supplementation (ACE1 rs4343; p = 0.028; pdom = 0.014) did not persist after adjustment.ConclusionTMPRSS2 rs12329760 was associated with COVID-19 severity, with the association driven by TC heterozygotes, remaining nominally significant after adjustment for risk factors and sensitivity analyses. Associations ACE1 and ACE2 were not significant in complete-case analyses, with or without adjustment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2014933",
+    "date": "2026-12-16",
+    "authors": "Vita Dolžan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2014933",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6845,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2014933"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1b55818f65eb325cd7e73a6f6d8bebe5aae24aa677d916bcc0c7080f3a3acc69",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9438a890ccc80bf042cb943a94218270fab087e05b4dbd8673d3c9935a98662b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SARS-CoV-2侵入経路遺伝子の多型とCOVID-19重症度：スロベニア人コホートにおけるACE1、ACE2、およびTMPRSS2多型の解析",
+    "abstract_ja": "はじめにCOVID-19の重症度は個人間で大きく異なり、年齢、性別、肥満、併存疾患といった確立されたリスク因子だけでは十分に説明できない。SARS-CoV-2の侵入経路およびレニン・アンジオテンシン・アルドステロン系（RAAS）調節に関与する遺伝子の宿主遺伝的変異が、これらの差異に寄与している可能性がある。本研究では、スロベニア人患者を対象に、ACE1、ACE2、およびTMPRSS2の機能的多型と、COVID-19の重症度および転帰との関連を検討した。方法COVID-19確定診断を受けた成人240例（入院172例、非入院68例）を対象とした。ACE1（rs1800764, rs4343）、ACE2（rs2285666, rs1978124）、およびTMPRSS2（rs12329760, rs456298）の6つのSNPについて、KASP技術を用いてジェノタイピングを行った。関連の評価には、ロジスティック回帰分析、フィッシャーの正確確率検定、および連続型転帰に対する非パラメトリック検定を用い、ACE2の解析では性別で層別化した。入院患者においては、さらに入院期間、酸素投与、およびICU入室についても評価した。結果TMPRSS2 rs12329760は、疾患重症度と最も強い関連を示した。TCヘテロ接合体は、未調整解析（OR = 0.495, 95% CI = 0.285–0.863; p = 0.013）および調整解析（OR = 0.346, 95% CI = 0.149–0.805; p = 0.014）のいずれにおいても、CCホモ接合体よりも重症となるオッズが低く、一方でTTホモ接合体では関連が認められなかった（p = 0.913）。ACE1 rs4343は、全群（AA vs. GG; OR = 2.667; 95% CI = 1.155–6.163; p = 0.022）および入院患者（優性モデル: OR = 2.419; 95% CI = 1.008–5.805; pdom = 0.048; AA vs. GG: フィッシャーの正確確率検定 p = 0.0033）において重症度と関連していた。さらに、ACE1 rs1800764も重症度と関連していた（OR = 4.61; 95% CI = 1.193–17.809; p = 0.027）。これらの関連は、未調整および調整後のいずれの完全症例サンプルにおいても有意ではなかった。ACE2多型は、男女ともに重症度との関連が認められなかった。入院期間（ACE2 rs2285666、女性; p = 0.027; pdom = 0.009）および酸素投与（ACE1 rs4343; p = 0.028; pdom = 0.014）との名目上の関連は、調整後も認められなかった。結論TMPRSS2 rs12329760はCOVID-19の重症度と関連しており、この関連はTCヘテロ接合体によって駆動され、リスク因子の調整および感度分析後も名目上の有意性が維持された。ACE1およびACE2の関連は、調整の有無にかかわらず、完全症例解析において有意ではなかった。"
+  },
+  {
+    "id": "10.1038/s41564-026-02577-z",
+    "title": "Celebrating 10 years of Tara Oceans with a new view of marine plankton",
+    "abstract": "From 1 to 4 September 2026, microbial ecologists, oceanographers, evolutionary biologists and computer scientists gathered in Heidelberg, Germany to celebrate the first 10 years of scientific achievements made possible by the Tara Oceans expeditions. The 134 participants shared their most recent breakthroughs that strengthen our ability to understand and model marine microbial dynamics at a planetary scale.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02577-z",
+    "date": "2026-12-15",
+    "authors": "Chris Bowler",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02577-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean",
+          "plankton"
+        ],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6851,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1038/s41564-026-02577-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4170b84bd251c54739a7e72b646806b13c7644252d0527bb6e3742992768aa9c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5deda2ddbbff9a83d0fd9d9b662813b2305b0c0435de3e02aa84fc3dc3578b08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "海洋プランクトンの新たな知見とともに、Tara Oceansの10周年を祝う",
+    "abstract_ja": "2026年9月1日から4日にかけて、微生物生態学者、海洋学者、進化生物学者、およびコンピュータ科学者らがドイツのハイデルベルクに集まり、タラ・オーシャンズ遠征によって実現した科学的成果の最初の10周年を祝った。134名の参加者は、地球規模で海洋微生物の動態を理解しモデル化する能力を強化する、最新の画期的な成果を共有した。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012399",
+    "title": "Collateral consequences of oxidative stress responses result in mitomycin C sensitivity",
+    "abstract": "by Kubra Yigit, Anna Chapman, Peter Chien\n\nBacterial survival depends on carefully balanced antioxidant defenses against reactive oxygen species. Caulobacter crescentus employs the transcription factor OxyR to activate hydrogen peroxide detoxification genes, a seemingly straightforward protective strategy. Here, we reveal an unexpected consequence of environmental or genetic activation of peroxide resistance via OxyR resulting in vulnerability to reductively activated antibiotics. An activated OxyR allele protects against peroxide stress due to upregulation of the catalase-peroxidase KatG but simultaneous induction of the AhpCF reductase sensitizes cells to the reductively activated genotoxin mitomycin C. Using purified components, we identify AhpF, the FAD-containing reductase subunit, as the enzyme that reduces MMC, and show that overexpression of ahpF alone is sufficient to sensitize cells to the drug. We show that this collateral vulnerability can be induced by brief exposure to oxidative stress and potentially extends to bacteria beyond Caulobacter. Our findings illuminate a hidden cost of antioxidant signaling as robust defense against oxidative stress paradoxically creates exploitable vulnerabilities to chemotherapeutic prodrugs.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012399",
+    "date": "2026-12-15",
+    "authors": "Peter Chien",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012399",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6856,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1371/journal.pgen.1012399"
+    ],
+    "translation": {
+      "title": {
+        "hash": "df664b06425e06926c4b1b6ffe9930d6fe314414bd2bce8604d4586c99642b07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22f3fbd2b1a3333ab831777a8ca50d862492def500a625c9fe380a0d8a16aa82",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酸化ストレス応答の副次的影響により、マイトマイシンC感受性が生じる。",
+    "abstract_ja": "Kubra Yigit, Anna Chapman, Peter Chien 著\n\n細菌の生存は、活性酸素種に対する精緻にバランスの取れた抗酸化防御機構に依存している。Bacterium crescentusは、転写因子OxyRを用いて過酸化水素解毒遺伝子を活性化しており、これは一見単純な防御戦略である。本研究では、OxyRを介した過酸化物耐性の環境的または遺伝的な活性化が、還元的に活性化された抗生物質に対する脆弱性をもたらすという予期せぬ結果を明らかにする。活性化されたOxyRアレルは、カタラーゼ・ペルオキシダーゼKatGの発現亢進により過酸化物ストレスから保護するが、同時にAhpCF還元酵素が誘導されることで、細胞は還元的に活性化されたゲノトキシンであるミトマイシンCに対して感受性となる。精製成分を用いて、我々はFAD含有還元酵素サブユニットであるAhpFをMMCを還元する酵素として同定し、ahpFの単独過剰発現だけで細胞を当該薬剤に対して感受性化させるのに十分であることを示す。また、この付随的な脆弱性は酸化ストレスへの短時間の曝露によって誘導され得ること、そしてそれがBacterium crescentus以外の細菌にも及ぶ可能性があることを示す。我々の知見は、酸化ストレスに対する強固な防御機構としての抗酸化シグナル伝達が孕む隠れた代償、すなわち、化学療法用プロドラッグに対する悪用可能な脆弱性を逆説的に生み出すという点を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag315",
+    "title": "The core gut microbe Barnesiella viscericola in geese is associated with uric acid homeostasis and potential probiotic benefits",
+    "abstract": "AbstractGoslings are economically important poultry, yet they are susceptible to gout and hyperuricemia. The gut microbiota profoundly affects host nutrition, metabolism, and immunity. Here, we established a high-protein diet-induced hyperuricemia model in four goose breeds (Huoyan, Shitou, Yangzhou, and Sichuan White) of China and performed metagenomic analysis of their cecal microbiota. We identified a core predominant gut microbe, Barnesiella viscericola (B. viscericola), identified across four breeds, functionally validated in Shitou geese. Oral administration of live B. viscericola to Shitou goslings significantly reduced serum uric acid by inhibiting xanthine oxidase (XOD) activity and expression and downregulating intestinal GLUT9 expression, thus suppressing uric acid production and reabsorption. Under normal conditions, B. viscericola promoted weight gain, increased lung and spleen indices, enhanced cecal tight junction protein ZO-1 expression, and exhibited no hepatorenal toxicity. These findings offer a novel perspective for preventing gosling gout by targeting the gut microbiota and reveal the functional contribution of a shared core microbe to hyperuricemia alleviation and potential probiotic benefits.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag315",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag315/9244427?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6833,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismejo/wrag315"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e4fbeef050da0b0ef00d980a5ffbceceae7a2d8f186565af0aa43acc4619387b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "56154e3abe51e148b7e89dbcd7227dbe4355cbf64c95a32a04784f017679d9bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:20:01.325015+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ガチョウの腸内コア微生物Barnsiella viscericolaは、尿酸恒常性および潜在的なプロバイオティクス効果に関連している。",
+    "abstract_ja": "要旨ガチョウの雛は経済的に重要な家禽であるが、痛風や高尿酸血症を発症しやすい。腸内細菌叢は、宿主の栄養、代謝、および免疫に多大な影響を及ぼす。本研究では、中国の4つのガチョウ品種（霍岩、石頭、揚州、四川白）において高タンパク質飼料誘発性高尿酸血症モデルを作製し、盲腸微生物叢のメタゲノム解析を行った。その結果、4品種にわたって同定されたコア優占腸内細菌であるBarnesiella viscericola（B. viscericola）を同定し、石頭ガチョウにおいてその機能的検証を行った。石頭ガチョウの雛に生きたB. viscericolaを経口投与したところ、キサンチンオキシダーゼ（XOD）活性および発現の抑制、ならびに腸管GLUT9発現の低下により、血清尿酸値が有意に低下し、尿酸の産生および再吸収が抑制された。通常条件下において、B. viscericolaは体重増加を促進し、肺および脾臓の指標を上昇させ、盲腸タイトジャンクションタンパク質ZO-1の発現を増強したが、肝腎毒性は認められなかった。これらの知見は、腸内細菌叢を標的としたガチョウ雛の痛風予防に関する新たな視点を提供するとともに、高尿酸血症の緩和における共通コア微生物の機能的寄与と、潜在的なプロバイオティクス効果を明らかにするものである。"
   }
 ]
