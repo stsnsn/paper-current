@@ -410310,5 +410310,308 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "乳牛の不顕性乳腺炎を軽減するための「腸－乳房」軸を介した微生物叢バランス調節におけるTaraxacum kok-saghyz多糖類の効果と機序",
     "abstract_ja": "はじめに亜臨床性乳腺炎は乳牛における重要な健康問題であり、腸内細菌叢が乳腺の炎症反応に関与している可能性を示唆するエビデンスが得られつつある。植物由来の多糖類は、抗炎症作用および細菌叢調節作用を有する可能性が示されている。本研究では、亜臨床性乳腺炎を有する乳牛を対象に、Taraxacum kok-saghyz多糖類（TKP）が乳汁体細胞数（SCC）、全身性炎症マーカー、および糞便・乳汁細菌叢に及ぼす影響を検討した。方法泌乳期の乳牛18頭を、健常対照群、未治療の亜臨床性乳腺炎群、およびTKP投与亜臨床性乳腺炎群に振り分けた（各群6頭）。動物の割り当ては農場の運用条件に基づいて行った。TKP群には、体重1kgあたり500mgのTKPを14日間経口投与した。3群すべてにおいて、0日目、7日目、および14日目に乳汁SCCを測定した。血液生化学的指標および炎症マーカーを評価し、16S rRNA遺伝子シーケンシングを用いて糞便および乳汁細菌叢の特性解析を行った。また、探索的ネットワーク薬理学解析も実施した。結果TKP群の平均SCCは、ベースライン時の636.78 ± 28.47 × 103 cells/mLから14日目には228.61 ± 24.82 × 103 cells/mLへと減少したが、未治療の乳腺炎群ではSCCは比較的安定していた。未治療の乳腺炎牛と比較して、TKP投与牛では血清中のIL-6、IL-1β、TNF-α、およびMPO濃度が低下し、白血球、単球、および顆粒球数も減少していた。測定した血漿生化学的パラメータは、報告されている基準範囲内であった。細菌叢解析の結果、未治療の乳腺炎牛と比較して、TKP投与牛の糞便および乳汁サンプルでは、Desulfovibrioの相対存在量が低く、Limosilactobacillusの相対存在量が高いことが示された。考察経口TKP投与は、乳汁SCCおよび全身性炎症マーカーの減少に関連しており、糞便および乳汁の微生物群集にも差異が認められた。これらの知見は、牛の亜臨床性乳腺炎に対する潜在的な介入策として、TKPがさらなる検討に値することを示唆している。その有効性と安全性を確認し、腸管－乳腺相互作用の関与の可能性を明らかにするためには、より大規模でランダム化され、かつ長期的な研究が必要である。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773840",
+    "title": "SgnC, a PATAN domain-containing response regulator, links polarity maintenance to Frz-dependent reversal control to regulate motility in Myxococcus xanthus",
+    "abstract": "Type IVa pilus (T4aP)-dependent motility and gliding in the rod-shaped cells of Myxococcus xanthus are coordinated by the polarity module that establishes leading/lagging cell polarity, thereby facilitating unidirectional motility, and the Frz chemosensory system, which triggers polarity inversions, and, thus, cellular reversals. How these systems are integrated is incompletely understood. The small GTPase MglA is the key regulator of motility and stimulates assembly of T4aP and Agl/Glt gliding complexes at the leading pole by interaction with downstream effectors. Here, we identify the PATAN domain-containing response regulator SgnC as a regulator of both motility systems. Lack of SgnC caused Frz-dependent hyper-reversals, whereas overexpression caused hypo-reversals. Proximity labelling and bacterial two-hybrid analyses placed SgnC in the MglA/SgmX/FrzS/SopA protein-protein interaction network for T4aP formation and identified a direct interaction with SgmX. SgnC localized to the leading pole in a SgmX-dependent manner. In turn, SgnC promoted polar localization of MglA and SgmX, consistent with interconnected MglA/SgmX/SgnC positive feedbacks at the leading pole. In addition, SgnC reduced the leading pole localization of phosphorylated FrzZ (FrzZ~P), a Frz system output response regulator. Our findings support a model whereby SgnC acts at the interface between the polarity module and the Frz system and stabilizes leading/lagging polarity via two distinct mechanisms, i.e. stimulating MglA leading pole localization and inhibiting FrzZ~P leading pole localization. We propose that this activity reduces the sensitivity of the polarity module to low, noisy Frz signaling, thereby stabilizing leading/lagging polarity and preventing inappropriate reversals.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773840",
+    "date": "2026-12-15",
+    "authors": "Ertekin, O., Glatter, T., Schaumann, D., Herfurth, M., Perez-Burgos, M., Sogaard-Andersen, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773840v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6858,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773840"
+    ],
+    "translation": {
+      "title": {
+        "hash": "863e5ce3bbaba4f87a41b4e39e0f16c07872fd13fb1e0e5b847985833d6d86e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "267b1075d6181edc20530acd569ffed73902c5304ec3d7aebab167762242c9fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PATANドメイン含有応答調節因子SgnCは、極性維持とFrz依存的な逆転制御を結びつけることで、Myxococcus xanthusの運動性を調節する。",
+    "abstract_ja": "Myxococcus xanthusの桿状細胞におけるType IVa pilus (T4aP)依存性の運動および滑走は、先行/後行細胞極性を規定することで一方向の運動を促進する極性モジュールと、極性反転、ひいては細胞反転を誘発するFrz化学感覚系によって協調的に制御されている。これらの系がどのように統合されているかについては、十分に解明されていない。低分子量GTPaseであるMglAは運動の主要な調節因子であり、下流のエフェクターとの相互作用を介して、先行極におけるT4aPおよびAgl/Glt滑走複合体の形成を促進する。本研究において、我々はPATANドメイン含有応答調節因子SgnCが、これら両方の運動系の調節因子であることを同定した。SgnCの欠損はFrz依存性の過反転を引き起こした一方、過剰発現は低反転を引き起こした。近接標識法および細菌ツーハイブリッド解析により、SgnCがT4aP形成におけるMglA/SgmX/FrzS/SopAタンパク質間相互作用ネットワークに組み込まれていることが明らかになり、SgmXとの直接的な相互作用が同定された。SgnCはSgmX依存的に先行極に局在した。さらに、SgnCはMglAおよびSgmXの極性局在を促進し、これは先行極におけるMglA/SgmX/SgnC間の相互に関連した正のフィードバックと一致していた。加えて、SgnCはFrz系出力応答調節因子であるリン酸化FrzZ (FrzZ~P) の先行極局在を減少させた。我々の知見は、SgnCが極性モジュールとFrz系の界面に作用し、MglAの先行極局在の促進とFrzZ~Pの先行極局在の抑制という2つの異なるメカニズムを介して、先行/後行極性を安定化させるというモデルを支持するものである。我々は、この活性が低強度でノイズの多いFrzシグナル伝達に対する極性モジュールの感度を低下させ、それによって先行/後行極性を安定化させ、不適切な反転を防止することを提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.06.02.657486",
+    "doi": "10.1101/2025.06.02.657486",
+    "title": "Meiotic null MSH2 and SGS1 alleles in S. cerevisiae x S. uvarum hybrids result in near-haploid offspring with mixed parental chromosomal inheritance",
+    "abstract": "In the natural world, genetic isolation between closely related species is often maintained by direct F1 hybrid sterility or hybrid breakdown in subsequent generations. This phenomenon is also observed in microorganisms within species of the Saccharomyces clade, including the model organism Saccharomyces cerevisiae. Members of Saccharomyces intermate and historical hybridization events have left genomic footprints, but these hybrids are themselves sterile and produce very few viable offspring. Previous work suggests a main cause of F1 hybrid sterility is the action of mismatch repair machinery. The sequence divergence between two parent Saccharomyces species--from ~10% to ~20%--is recognized by the cell as an aberrant attempt to recombine nonhomologous chromosomes during meiosis I, leading to massive nondisjunction and aneuploidy. Deletion of mismatch repair machinery improves fertility in hybrids of S. cerevisiae and its sister species S. paradoxus but leads to increased mutation accumulation during normal mitotic growth. To overcome this drawback, conditional alleles that specifically repress expression of mismatch repair machinery during meiosis have been applied in S. cerevisiae x S. paradoxus hybrids with success. Here, we describe the application of the meiotic null system to a different hybrid: S. cerevisiae x S. uvarum. The system does not increase hybrid fertility likely due to increased sequence divergence and chromosomal translocations, but mass spore recovery and flow cytometry enable the recovery of near-haploid offspring which inherit an assortment of parental chromosomes. These populations of mixed hybrid genomes can be leveraged in phenotypic studies to further understand the effects of hybrid genomes on organismal fitness.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.06.02.657486"
+    ],
+    "date": "2026-10-29",
+    "authors": "Wang, T. K.; Dunham, M. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.02.657486v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5856,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "5d0293f4588637c66ccaaec4a6bc03c64c71fbde667118565d187dba62c6efb3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "84656dcd40330c284dcd486bc30ff54bffa2ca37e7e66ba5bb0a423434c5d48b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "S. cerevisiae × S. uvarum 交雑系統における減数分裂期のヌルMSH2およびSGS1アレルは、親由来の染色体遺伝が混在した、ほぼ半数体の子孫をもたらす。",
+    "abstract_ja": "自然界において、近縁種間の遺伝的隔離は、直接的なF1ハイブリッドの不稔性、あるいは次世代におけるハイブリッドの崩壊によって維持されることが多い。この現象は、モデル生物であるSaccharomyces cerevisiaeを含む、Saccharomyces系統群の種内の微生物においても観察される。Saccharomyces属の種間交雑および歴史的な交雑事象はゲノム上の痕跡を残しているが、これらのハイブリッド自体は不稔であり、生存可能な子孫を極めてわずかにしか生み出さない。先行研究では、F1ハイブリッドの不稔性の主因として、ミスマッチ修復機構の作用が示唆されている。2つの親Saccharomyces種間の配列分岐（約10%～20%）は、減数分裂第一期における非相同染色体の組換えを試みる異常な試みとして細胞に認識され、大規模な不分離と異数性を引き起こす。ミスマッチ修復機構の欠損は、S. cerevisiaeとその姉妹種であるS. paradoxusのハイブリッドにおいて生殖能を向上させるが、正常な有糸分裂増殖過程における突然変異の蓄積を増加させる。この欠点を克服するため、減数分裂時にミスマッチ修復機構の発現を特異的に抑制する条件付きアレルが、S. cerevisiae × S. paradoxusハイブリッドに適用され、成功を収めている。本報では、減数分裂ヌルシステムを別のハイブリッドであるS. cerevisiae × S. uvarumに適用した事例について報告する。本システムは、おそらく配列分岐の増加と染色体転座によりハイブリッドの生殖能を向上させるものではないが、大量の胞子回収とフローサイトメトリーにより、親由来の多様な染色体セットを継承する、ほぼ半数体の子孫を回収することが可能となる。このような混合ハイブリッドゲノム集団は、ハイブリッドゲノムが個体の適応度に及ぼす影響をさらに解明するための表現型研究に活用できる。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773930",
+    "title": "Genomic Epidemiology of Klebsiella pneumoniae Species Complex from Neonatal Bloodstream Infection in Ghana and Nigeria",
+    "abstract": "Neonatal sepsis remains a major cause of morbidity and mortality particularly in low- and middle-income countries. Klebsiella species are leading causes, yet genomic epidemiological data from West Africa remain limited, constraining efforts to inform maternal vaccine development. Blood and cerebrospinal fluid Klebsiella isolates recovered from neonates during routine microbiological investigation between 1st September 2024 and 28th February 2026 at 14 sentinel hospitals across Nigeria (n=9) and Ghana (n=5) underwent whole-genome sequencing with species identification, multilocus sequence typing using Kleborate and phylogenetic analysis performed to assess population structure and clustering. Of 123 isolates, K. pneumoniae predominated (105/123, 85.4%) followed by K. quasipneumoniae (14/123, 11.4%). The remaining isolates comprised K. aerogenes (n=1), K. variicola (n=1) and K. quasivariicola (n=2). Among 120 Klebsiella pneumoniae species complex genomes that passed quality control, 46 sequence types (STs) were identified. ST36 was most frequent (n=17), followed by ST39 and ST530 (n=8 each). Nine STs were shared between countries including global clones, ST147, ST307, ST17, ST15. Resistant determinants were frequent including those associated with gentamicin (aac(3)-IIa, aac(3)-Iid, armA, rmtB) (86/120, 71.7%), amikacin (aph(3')-VI, aac(6')-Ib-cr, armA, rmtB) (72/120, 60.0%), extended-spectrum beta-lactamases (blaCTX-M-15, blaSHV-12) (109/120, 90.8%), and carbapenemases (blaNDM-5, blaNDM-1, blaOXA-232, blaOXA-181) (10/120, 8.3%). Twelve genomic clusters spanning 11 STs comprised 49 isolates (40.8%) from seven sites. Neonatal bloodstream-associated Klebsiella species in Nigeria and Ghana showed substantial genomic diversity, predominantly comprising sentinel-specific lineages. Genomic clustering suggests localized transmission or persistence of related strains, supporting strengthened infection prevention and environmental surveillance to investigate potential transmission pathways.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773930",
+    "date": "2026-12-15",
+    "authors": "Balogun, F. J., Tabi, B. K. A., Adeniyi, A., Akinyinka, A. F., Akande, E. T., Martins, F. T., Owusu-Nyantakyi, C., Amuasi, G. R., Oclu, A. A. G., Bortey, A., Kampo, A. Y., Badmus, S., Yusuf, A. A., Mabari, M. R., Suleiman, F. G., Shettima, S., Udoh, U. A., Monjol, B., Joseph, V., Olanipekun, B. A., Tangkat, T., Oluwabunmi, M. S., Fadeyi, A., Raheem, R. A., Enweani-Nwokelo, I. B., Nwankwo, F. A., Nkpeh, U. S., Ezeagwuna, D. A., Enweani, U. N., Adebiyi, I., Fayemiwo, S. A., Jeremiah, I. A., Ibadin, E., Adebudo, S., Eriamiatoe, R., Alex-Wele, M. A., Oluwole, T. O., Elikwu, C. J., Okunbor, H. N.,",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773930v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6859,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773930"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fdc037ff087671cda4b4258f6716c30e96f49a0d21e22ba9cd88cb8d2f8029c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4e50b93183ea7cd7dc865bee159173217a70c608aba0b21b9c7f99e77da6577a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ガーナおよびナイジェリアにおける新生児血流感染症由来の肺炎桿菌種複合体のゲノム疫学",
+    "abstract_ja": "新生児敗血症は、特に低・中所得国において、依然として罹患および死亡の主要な原因となっている。クレブシエラ属菌がその主因であるが、西アフリカにおけるゲノム疫学データは依然として限られており、母体ワクチンの開発に資する取り組みの妨げとなっている。2024年9月1日から2026年2月28日にかけて、ナイジェリア（n=9）およびガーナ（n=5）の14か所のサーベイランス病院で実施された定期微生物学的検査において、新生児から回収された血液および脳脊髄液中のクレブシエラ属分離株（n=9）に対し、全ゲノムシーケンシングによる菌種同定、Kleborateを用いたマルチローカス配列タイピング、および集団構造とクラスタリングを評価するための系統解析を行った。123株の分離株のうち、K. pneumoniaeが最多（105/123, 85.4%）であり、次いでK. quasipneumoniae（14/123, 11.4%）であった。残りの分離株は、K. aerogenes（n=1）、K. variicola（n=1）、およびK. quasivariicola（n=2）であった。品質管理を通過した120株のKlebsiella pneumoniae種複合体ゲノムのうち、46種類の配列型（ST）が同定された。ST36が最も多く（n=17）、次いでST39およびST530（各n=8）であった。9つのSTは、グローバルクローンであるST147、ST307、ST17、ST15を含む、国間で共通して認められた。耐性決定因子は、ゲンタマイシン関連（aac(3)-IIa, aac(3)-Iid, armA, rmtB）（86/120, 71.7%）、アミカシン関連（aph(3')-VI, aac(6')-Ib-cr, armA, rmtB）（72/120, 60.0%）、広域β-ラクタマーゼ（blaCTX-M-15, blaSHV-12）（109/120, 90.8%）、およびカルバペネム系（blaNDM-5, blaNDM-1, blaOXA-232, blaOXA-181）（10/120, 8.3%）などが多く認められた。11種類のSTにわたる12のゲノムクラスターは、7か所の施設から得られた49株（40.8%）で構成されていた。ナイジェリアおよびガーナにおける新生児血流関連クレブシエラ属菌は顕著なゲノム多様性を示し、主にサーベイランス施設固有の系統で構成されていた。ゲノムクラスタリングは、近縁株の局所的な伝播または持続を示唆しており、潜在的な伝播経路を調査するための感染予防策の強化および環境サーベイランスの実施を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2025.12.22.695963",
+    "doi": "10.64898/2025.12.22.695963",
+    "title": "A multispecies foundation model for genome function prediction, gene annotation and sequence design",
+    "abstract": "Comparative genomics and synthetic biology require models that can interpret, annotate, and design DNA sequences across species, yet genomic models have not combined these capabilities beyond a few well-characterized organisms. Here we introduce Nucleotide Transformer v3 (NTv3), a long-context cross-kingdom foundation model that provides a common backbone for functional prediction, gene annotation and controllable sequence generation across phylogenetically diverse species. NTv3 is pre-trained on more than 128,000 genomes using sequences up to 1Mb and post-trained on 16,262 functional tracks across 15 animal and plant genomes. NTv3 performs comparably to AlphaGenome on matched human assays and matches or exceeds evaluated published models for functional-track prediction across 19 species spanning mammals, birds, fish, plants, fungi and protists. Ablation experiments show that both genome pre-training and expanding functional supervision from human and mouse to 15 species improve track prediction. Leveraging these learned functional representations, NTv3 outperforms leading ab initio gene predictors across mammals, plants and insects, with fewer spurious gene models and improved recovery and reduced fragmentation of long genes. Finally, the same representations can be used with discrete diffusion to design regulatory DNA sequences with specific activity levels. We demonstrate this in plant and fly promoters and enhancers, and experimentally validate the activity and promoter selectivity of the generated fly enhancers. Together, NTv3 unifies genome interpretation, gene annotation and regulatory sequence design across the animal and plant kingdoms, with direct relevance to agriculture, biodiversity research and biotechnology.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2025.12.22.695963"
+    ],
+    "date": "2026-10-29",
+    "authors": "Boshar, S.; Evans, B.; Tang, Z.; Adel, Y.; Bornachot, Y.; Sidbon, S.; Lorbeer, F. K.; Picard, A.; Rajesh, C.; Seitz, E.; Emms, D.; Mendoza-Revilla, J.; Hernandez, A.; Al-Ani, F.; Karch, T.; Schiff, Y.; Lopez, M.; Laterre, A.; Beguir, K.; Koo, P.; Kuleshov, V.; Stark, A.; de Almeida, B. P.; Pierrot, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "functional prediction",
+        "fungi",
+        "gene",
+        "genome",
+        "nucleotide",
+        "phylogenetic",
+        "prediction",
+        "protist",
+        "protists",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5857,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "1f4f47d96e8bb1b880afb71a4e3396234c758c513361610b224e808f49ce6cbc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "54b2feebe9fe42294478a07eafb9fce9831c5b21f801bfd62d47f05cd2f52e6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:27:21.553062+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム機能予測、遺伝子アノテーション、および配列設計のためのマルチスピーシーズ基盤モデル",
+    "abstract_ja": "比較ゲノミクスおよび合成生物学では、種をまたいでDNA配列を解釈、アノテーション、および設計できるモデルが必要とされているが、ゲノムモデルにおいてこれらの機能を統合できたのは、十分に特性解析された少数の生物に限られていた。本研究では、系統的に多様な種にわたる機能予測、遺伝子アノテーション、および制御可能な配列生成のための共通バックボーンを提供する、ロングコンテキスト・クロスキングダム基盤モデルであるNucleotide Transformer v3 (NTv3) を提案する。NTv3は、最大1Mbの配列を用いた128,000以上のゲノムで事前学習され、さらに15種の動物および植物ゲノムにわたる16,262の機能トラックで事後学習されている。NTv3は、対応するヒトアッセイにおいてAlphaGenomeと同等の性能を示し、哺乳類、鳥類、魚類、植物、真菌、および原生生物にわたる19種において、機能トラック予測に関して評価済みの公開モデルと同等またはそれを上回る性能を示した。アブレーション実験により、ゲノムの事前学習と、ヒトおよびマウスから15種への機能教師信号の拡張の両方が、トラック予測を向上させることが示された。これらの学習済み機能表現を活用することで、NTv3は哺乳類、植物、および昆虫において主要なab initio遺伝子予測モデルを凌駕し、偽の遺伝子モデルの減少、長鎖遺伝子の回収精度の向上、および断片化の低減を実現した。最後に、同一の表現を離散拡散法に用いることで、特定の活性レベルを持つ調節DNA配列を設計することが可能である。我々はこれを植物およびショウジョウバエのプロモーターおよびエンハンサーで実証し、生成されたショウジョウバエエンハンサーの活性とプロモーター選択性を実験的に検証した。総じて、NTv3は動物界および植物界にわたるゲノム解釈、遺伝子アノテーション、および調節配列設計を統合するものであり、農業、生物多様性研究、およびバイオテクノロジーに直接的な意義を持つ。"
   }
 ]
