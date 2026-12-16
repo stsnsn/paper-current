@@ -409453,5 +409453,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "DecoDiPhy: 系統距離混合のデコンボリューション",
     "abstract_ja": "複数の生物の混合集団のシーケンシングは、メタゲノミクスを含む多くの応用分野で実施されているが、その組成の特性解析には2つの課題がある。すなわち、構成成分が進化的に近縁であることと、個々のショートリードから得られるシグナルが限られていることである。本研究では、混合集団からリファレンスゲノムまでの距離を用いてサンプルを系統樹の複数の枝に配置し、それらに関連付けられた存在量を付与することで、これらの課題に同時に対処するフレームワークである系統距離デコンボリューション（PDD）を提案する。我々は、DecoDiPhyに実装された厳密なアルゴリズムとヒューリスティックなアルゴリズムの両方を開発した。メタゲノム解析において、DecoDiPhyはリードごとの過剰分散した配置を少数の系統学的特徴へと集約し、これにより解釈可能性を向上させるとともに、後続の表現型の識別および存在量差解析を強化する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2021228",
+    "title": "Phosphodiesterase BpdE promotes oxidative and acidic stress resistance in Brucella via L-arginine metabolism",
+    "abstract": "Brucella spp. is facultative intracellular pathogens that must endure severe environmental stresses to establish persistent infections. Phosphodiesterases (PDEs) modulate intracellular c-di-GMP levels and thereby contribute to the bacterial environmental stress response. Although the broad capacity of Brucella to evade host bactericidal mechanisms is recognized, the intrinsic regulatory circuits driving stress resistance remain unclear. Here, we demonstrate that the BpdE phosphodiesterase modulates the stress response and alters intracellular arginine levels in Brucella abortus. Expression of bpdE was altered under multiple stress conditions. Consistently, bpdE deletion (ΔbpdE) reduced bacterial survival under both oxidative and acidic stress in vitro. Untargeted metabolomics revealed significant alterations in the biosynthesis of amino acids pathway in ΔbpdE strain, including changes in the L-arginine pathway. In vitro assays demonstrated reduced intracellular L-arginine levels in ΔbpdE, which was associated with elevated expression and enzymatic activity of the arginase RocF. Finally, exogenous supplementation with L-arginine significantly improved the survival of ΔbpdE mutant under oxidative and acidic stress. Further in vivo evaluation demonstrated that bpdE attenuates infection-induced splenomegaly in mice. Together, these findings enhance our understanding of how PDEs regulate bacterial metabolism and provide novel insights into the stress resistance strategies of Brucella.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2021228",
+    "date": "2026-12-16",
+    "authors": "Aihua Wang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2021228",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6844,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2021228"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3ce815d44e7869acfe906a559cfb2506f78d3d9c9585a43ce902f9d93d4677fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7d03f78603f95a445e4f48bda14f882f368c6d6ebaf240f609c976fff0614a36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ホスホジエステラーゼBpdEはL-アルギニン代謝を介してブルセラ属菌の酸化ストレスおよび酸ストレス耐性を促進する。",
+    "abstract_ja": "Brucella属菌は通性細胞内病原体であり、持続的な感染を確立するには過酷な環境ストレスに耐える必要がある。ホスホジエステラーゼ（PDE）は細胞内c-d-GMP濃度を調節し、それによって細菌の環境ストレス応答に寄与する。Brucella属菌が宿主の殺菌機構を回避する広範な能力を有することは認められているが、ストレス耐性を駆動する内在的な調節回路は依然として不明である。本研究では、BpdEホスホジエステラーゼがBrucella abortusにおいてストレス応答を調節し、細胞内アルギニン濃度を変化させることを示す。bpdEの発現は、複数のストレス条件下で変化した。一貫して、bpdE欠損（ΔbpdE）は、in vitroにおいて酸化ストレスおよび酸性ストレスの双方で細菌の生存率を低下させた。非標的メタボロミクスにより、ΔbpdE株ではL-アルギニン経路の変化を含む、アミノ酸生合成経路の有意な変化が明らかになった。in vitroアッセイでは、ΔbpdEにおいて細胞内L-アルギニン濃度の低下が認められ、これはアルギナーゼRocFの発現および酵素活性の亢進に関連していた。最後に、L-アルギニンの外因性補充により、酸化ストレスおよび酸性ストレス下におけるΔbpdE変異体の生存率が有意に向上した。さらなるin vivo評価により、bpdEがマウスにおける感染誘発性脾腫を軽減することが示された。以上の知見を総合すると、PDEが細菌の代謝をどのように調節しているかについての理解が深まり、Brucella属菌のストレス耐性戦略に関する新たな知見が得られる。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag372",
+    "title": "Host developmental stage shapes microbiome succession during trans-regional transplantation of Pyropia haitanensis",
+    "abstract": "AbstractTrans-regional relocation of marine organisms exposes hosts to novel microbial pools and environmental conditions, yet how host developmental stage modulates post-relocation microbiome restructuring remains poorly understood. Pyropia haitanensis, a cultivated red macroalga routinely transplanted across regions at contrasting developmental stages, provides an ideal system to address this question. Here, we investigated epiphytic bacterial succession under two transplantation modes-seedling transplantation and thalli transplantation, using 16S rRNA gene sequencing combined with co-occurrence network analysis, null-model inference, and microbial source tracking. The two transplantation modes produced distinct succession trajectories. Seedling transplantation, involving geographic relocation and development from conchosporangia to thalli, was associated with an intermediate community state: transplanted thalli showed higher diversity and more complex networks than native thalli, while remaining compositionally closer to the conchosporangia-associated community. In contrast, thalli transplantation was followed by a transient disruption-recovery pattern, with diversity and network complexity decreasing at 7 days and partially recovering by day 21. Stochastic processes, particularly ecological drift and homogeneous dispersal, were predominant among the assembly processes detected under both transplantation modes. Microbial source tracking indicated that conchosporangia-associated microbes contributed 24.03% to transplanted thalli and 10.75% to native thalli, whereas pre-transplant microbiota still accounted for over 56% of the community after 21 days of thalli transplantation. Genera including Sulfitobacter and Maribacter persisted throughout thalli transplantation. These findings characterize distinct microbiome succession trajectories associated with seedling transplantation and thalli transplantation in P. haitanensis. By showing how source-associated microbiota persist differently under these two cultivation modes, this study provides a basis for stage-aware microbiome monitoring during seaweed transplantation and for future research linking microbiome dynamics with cultivation outcomes.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag372",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag372/9244436?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6834,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag372"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d9cfd36612109d98dbbe4613b9ccffde9045bd4bae2f47a6d157a2bcf5a1b6f0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b6dbdbf9b6448ac4a8048607f037acc29e788f3c8bcdac1290f192f587771181",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主の発生段階がPyropia haitanensisの地域間移植における微生物叢の遷移を規定する",
+    "abstract_ja": "要旨 海洋生物の広域的な移殖は、宿主を新たな微生物プールや環境条件にさらすが、宿主の発生段階が移殖後の微生物叢の再構成をどのように調節するのかについては、依然として十分に解明されていない。異なる発生段階にある地域間で日常的に移植されている培養紅藻 Pyropia haitanensis は、この問いに取り組むための理想的な系である。本研究では、16S rRNA遺伝子シーケンシングに、共起ネットワーク解析、ヌルモデル推論、および微生物源追跡を組み合わせて用い、2つの移植様式――実生移植と葉状体移植――における着生細菌の遷移を調査した。これら2つの移植様式は、それぞれ異なる遷移軌跡を示した。地理的な移殖を伴い、コンコスポランジアから葉状体へと発達する実生移植では、中間的な群集状態が認められた。すなわち、移植された葉状体は在来の葉状体よりも多様性が高くネットワークが複雑であった一方で、組成面ではコンコスポランジア関連群集に近い状態を維持していた。対照的に、葉状体移植後には一過性の攪乱・回復パターンが見られ、多様性とネットワークの複雑性は7日目に減少し、21日目までに部分的に回復した。両移植様式で検出されたアセンブリ過程においては、特に生態学的ドリフトや均質分散といった確率的プロセスが支配的であった。微生物源追跡の結果、コンコスポランジア関連微生物は移植葉状体の24.03%、在来葉状体の10.75%を占めていたが、葉状体移植から21日後においても、移植前の微生物叢が依然として群集の56%以上を占めていた。Sulfitobacter属やMaribacter属を含む属は、葉状体移植を通じて存続した。これらの知見は、P. haitanensis における実生移植と葉状体移植に関連する、異なる微生物叢遷移軌跡を特徴づけるものである。これら2つの培養様式の下で、源関連微生物叢がどのように異なる形で存続するかを示すことで、本研究は、海藻移植における発生段階を考慮した微生物叢モニタリングの基礎となるとともに、微生物叢の動態と培養結果を結びつける今後の研究への基盤を提供するものである。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag034",
+    "title": "Phylogenetic signatures and genetic determinants of gut microbiome species transmissibility",
+    "abstract": "AbstractPerson-to-person transmission is a critical factor that shapes the composition of the human gut microbiome. While pathogen transmission is well-studied, the ecological drivers facilitating the spread of commensal species within complex social networks remain less characterized. Here, by leveraging detailed social networks and strain-level metagenomic data, we quantified the transmissibility of 882 microbial species across intimate intra-household contacts and broader village-wide social ties. We show that gut microbiome transmissibility is a variable but strongly phylogenetically conserved ecological trait, with signal strength peaking at the family level. We identify genetic strategies for transmission depending on the social context and evaluate the impact of antibiotic resistance genes and virulence factors on transmissibility. Our results establish transmissibility as a measurable phenotype with distinct genomic signatures. By disentangling the ecological dynamics of household versus community spread, we highlight that transmissibility is a stable phylogenetically structured trait associated with specific functional adaptations.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag034",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag034/9244374?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6835,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismehm/aazag034"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5fce066b83bb65f7fc05f191bc55327a6ce0e9dcebca8bdea40d69fc66eef62a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "69d27c8c9fbe32cc9ab1b7e80a19427f259d8b0754200d84efcdeb2d0bb4a49f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌叢種の伝播性における系統学的シグネチャーと遺伝的決定因子",
+    "abstract_ja": "要旨ヒトからヒトへの伝播は、ヒト腸内マイクロバイオームの組成を決定づける重要な要因である。病原体の伝播については十分に研究されているが、複雑な社会ネットワーク内で共生種の拡散を促進する生態学的駆動要因については、依然として十分に解明されていない。本研究では、詳細な社会ネットワークと菌株レベルのメタゲノムデータを活用し、家庭内の親密な接触および村落全体にわたるより広範な社会的結びつきにおける882種の微生物の伝播性を定量化した。その結果、腸内マイクロバイオームの伝播性は、変動しつつも系統学的に強く保存された生態学的形質であり、シグナル強度は家族レベルでピークに達することが示された。また、社会的文脈に応じた伝播のための遺伝的戦略を特定し、抗生物質耐性遺伝子や病原性因子が伝播性に及ぼす影響を評価した。本研究の結果は、伝播性が明確なゲノムシグネチャーを持つ測定可能な表現型であることを立証するものである。家庭内拡散と地域社会拡散の生態学的動態を解き明かすことで、伝播性が特定の機能的適応に関連した、系統的に構造化された安定した形質であることを明らかにした。"
+  },
+  {
+    "id": "10.1038/s41559-026-03253-5",
+    "title": "Starship transposons are natural vectors of fungal horizontal gene transfer",
+    "abstract": "This study experimentally demonstrates the role of Starship transposons as active mediators of horizontal gene transfer in fungi, with genomic screens showing evidence of widespread Starship-mediated gene transfer in natural populations of filamentous ascomycete fungi.",
+    "journal": "Nature Ecology & Evolution",
+    "doi": "10.1038/s41559-026-03253-5",
+    "date": "2026-12-15",
+    "authors": "Aaron A. Vogan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41559-026-03253-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/natecolevol.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6852,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.nature.com/natecolevol.rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1038/s41559-026-03253-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d5e86708d8c8fbdb2f24aca32618c6243242e1f6a8e56bc6420bb4970a2ef67e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "38448b83f6c05b10ffc2eeb3d2873f26a926f2bc6ca986f794e72012f99629f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:17:16.279091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スターシップトランスポゾンは、真菌の水平遺伝子伝達の天然のベクターである。",
+    "abstract_ja": "本研究では、真菌における水平遺伝子伝達の能動的な媒介因子としてのStarshipトランスポゾンの役割を実験的に実証した。また、ゲノムスクリーニングにより、糸状子嚢菌の自然集団においてStarshipを介した遺伝子伝達が広く行われている証拠が得られた。"
   }
 ]
