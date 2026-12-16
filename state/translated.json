@@ -413806,5 +413806,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ウィノウ・タックス：ショットガンメタゲノムにおける低カバレッジ生物の感度が高く精密な分類学的プロファイリング",
     "abstract_ja": "生物種のショットガンメタゲノムの正確な種レベルプロファイリングは、配列カバレッジが疎な場合に困難となる。リードごとのk-mer分類器はこのような条件下でも感度を維持できるが、保存領域や共有ゲノム領域由来のショートリードは、近縁なリファレンスとの間で偽陽性判定を生じさせる可能性がある。より保守的なマーカー遺伝子およびゲノム包含アプローチは、一般に種レベルの特異性は高いが、ゲノムサンプリングが疎になるにつれて感度が低下することがある。本稿では、感度の高い候補の指名とゲノムレベルの確定を分離する2段階の分類学的プロファイリングパイプラインであるwinnow-taxを提案する。候補種はsylph、Kraken2、およびブランチレスキュー手順を用いて指名され、その後、リードはサンプル固有のリファレンスセットへと競合的にリクルートされる。種の存在は、リードサポート、観測されたゲノム幅、および観測された幅を測定平均深度で期待される幅と比較するLander-Watermanベースの幅比を用いて評価される。ヒトDNA背景を持つ82個のゲノムからなる制御された合成コミュニティにおいて、winnow-taxはゲノムカバレッジの低下に伴い、Kraken2/Bracken、sylph、およびMetaPhlAn 4よりも優れた精度と感度のバランスを維持し、その優位性は低カバレッジ検出境界付近に集中していた。CAMI III Toy Longitudinal Human Gutベンチマークにおいて、winnow-taxはsylphよりも高い感度（0.803対0.672）と、低い精度（0.923対0.970）、およびわずかではあるが有意に高いF1スコア（0.858対0.793）を示した。培養/PCRリファレンス検査を伴う臨床腸管便コホートにおいて、winnow-taxはSalmonellaで最高の性能を達成し、培養陽性サンプル43例中33例を検出し、偽陽性判定は2例であった（F1 0.846対sylphの0.811）。以上の結果は、シーケンシング深度から期待される範囲にゲノムエビデンスが広く分布している場合にのみ、リードレベルの分類を採用するというプロファイリング戦略の優位性を裏付けるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.26.761949",
+    "doi": "10.64898/2026.10.26.761949",
+    "title": "Evaluation design shapes estimates of cross-donor generalization in single-cell classification of cell-type",
+    "abstract": "Motivation: Single-cell cell-type classifiers are often evaluated using random cell-level splits, although cells from the same donor are not independent. We asked how evaluation design affects estimates of cross-donor generalization. Results: Across PBMC and lung datasets, random cell-level splitting consistently yielded higher macro F1 than donor-held-out evaluation across multiple expression representations. This gap persisted after batch covariate adjustment and donor-level mixed-effects modeling. In contrast, evaluation gaps were generally minimal in highly separable, trivially easy kidney, pancreas, and blood classification settings and in a randomized-label setting with no meaningful predictive signal. These results show that evaluation bias depends on the underlying classification difficulty and that donor-held-out evaluation is necessary when claims concern generalization to unseen individuals. Availability and Implementation: Code and analyses are available on GitHub at https://github.com/danielchen05/scRNA-cross-donor-generalization/. Processed data are archived at Zenodo at https://doi.org/10.5281/zenodo.19717558. Contact: ajbattle@jhu.edu",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.26.761949"
+    ],
+    "date": "2026-10-27",
+    "authors": "Chen, X.; Li, J.; Battle, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761949v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5805,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "50b89d9b038dcf5a36fcfe55b4b395cd2d1cd745f3b0d7377108d79bd7b0486e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb6b8c41c0e3464b09ea288cde2573e5d24ad2dc57055f3612227dbbade2871f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "評価設計が細胞種の単一細胞分類におけるドナー間汎化性能の推定値に与える影響",
+    "abstract_ja": "動機：単一細胞の細胞型分類器は、同一ドナー由来の細胞が独立していないにもかかわらず、ランダムな細胞レベルの分割を用いて評価されることが多い。我々は、評価設計がドナー間汎化の推定値にどのような影響を与えるかを検討した。結果：PBMCおよび肺のデータセットにおいて、複数の発現表現にわたるランダムな細胞レベルの分割は、ドナーホールドアウト評価よりも一貫して高いマクロF1値を示した。この差は、バッチ共変量調整およびドナーレベルの混合効果モデリング後も持続した。対照的に、分離可能性が高く極めて単純な腎・膵・血液の分類設定や、有意な予測シグナルのないランダムラベル設定では、評価上の差は概して最小限であった。これらの結果は、評価バイアスが根底にある分類の難易度に依存すること、および、未知の個体への汎化に関する主張を行う場合にはドナーホールドアウト評価が必要であることを示している。利用可能性と実装：コードおよび解析結果はGitHub（https://github.com/danielchen05/scRNA-cross-donor-generalization/）で公開されている。処理済みデータはZenodo（https://doi.org/10.5281/zenodo.19717558）にアーカイブされている。連絡先：ajbattle@jhu.edu"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.28.755010",
+    "doi": "10.64898/2026.09.28.755010",
+    "title": "FlyAnatoView: Visualization of Drosophila Single-cell RNA-seq Datasets on Anatomographs",
+    "abstract": "Single-cell RNA sequencing (scRNA-seq) is a powerful approach for characterizing gene expression at single-cell resolution and identifying distinct cell populations within complex tissues. However, tissue dissociation disrupts the spatial relationships among cells, making it difficult to determine their original anatomical locations and interpret gene expression patterns in the context of tissue organization. To address this limitation, we developed FlyAnatoView (https://www.flyrnai.org/tools/rna_seq_base/web/svg_files/), a resource that projects scRNA-seq data onto anatomical diagrams of Drosophila melanogaster. By integrating gene expression data with anatomical representations, FlyAnatoView helps restore spatial context and enables users to explore expression patterns across tissues, organs, and cell types. This resource provides an intuitive way to connect transcriptomic profiles with anatomical structures, facilitating the interpretation and exploration of scRNA-seq datasets.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "10.1093/g3journal/jkag309",
+    "related_dois": [
+      "10.1093/g3journal/jkag309",
+      "10.64898/2026.09.28.755010"
+    ],
+    "date": "2026-10-27",
+    "authors": "Hu, Y.; Kalina, J.; Veal, A.; Ewen-Campen, B.; Porter, T.; Song, J.; Luo, Y.; Huang, K.; Goutte-Gattat, D.; Brown, N. H.; Papatheodorou, I.; Perrimon, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.28.755010v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "resource",
+        "tool",
+        "visualization"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5807,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "d18e33b7b9ae78384c87174b002827d94814674d65dd71572ed6eb1746d86f1f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7fcc72cc3fe7c1d14d52d242bd78fc6dc60baa3eb5b23da7f5ab037103cdbb10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FlyAnatoView: Anatomographsにおけるショウジョウバエ単一細胞RNA-seqデータセットの可視化",
+    "abstract_ja": "シングルセルRNAシーケンシング（scRNA-seq）は、単一細胞レベルでの遺伝子発現の特性解析や、複雑な組織内における異なる細胞集団の同定を行うための強力な手法である。しかし、組織の解離によって細胞間の空間的関係が損なわれるため、元の解剖学的位置を特定したり、組織構造の文脈で遺伝子発現パターンを解釈したりすることが困難となる。この限界を克服するため、我々はFlyAnatoView（https://www.flyrnai.org/tools/rna_seq_base/web/svg_files/）を開発した。これは、scRNA-seqデータをショウジョウバエ（Drosophila melanogaster）の解剖学的図上に投影するリソースである。遺伝子発現データと解剖学的表現を統合することで、FlyAnatoViewは空間的コンテキストの復元を支援し、ユーザーが組織、器官、および細胞種にわたる発現パターンを探索することを可能にする。本リソースは、トランスクリプトームプロファイルと解剖学的構造を直感的に結びつける手段を提供し、scRNA-seqデータセットの解釈と探索を促進する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.22.720062",
+    "doi": "10.64898/2026.04.22.720062",
+    "title": "Integrating Metabolic Networks into Hybrid Bioprocess Models",
+    "abstract": "The optimization and control of bioprocesses require robust in silico models that can accurately capture the complex and dynamic behavior of living cells. While hybrid models that combine machine learning with mechanistic equations have emerged as a powerful tools, they often require relatively large datasets and might yield inconsistent predictions that violate the stoichiometry of metabolism. In this study, we introduce FBA-Hyb, a multi-scale hybrid modeling framework that tightly integrates genome-scale metabolic networks via flux balance analysis (FBA) into its architecture. In our FBA-Hyb framework, artificial neural networks predict key FBA inputs (substrate uptake rates and FBA objectives) while a surrogate FBA module translates them into the metabolic fluxes that govern the bioprocess. A key novelty is that the FBA optimization step is replaced by a surrogate generated with symbolic regression, which encapsulates the FBA model into a compact analytical expression. This allows easy backpropagation through the integration of the neural controlled differential equation based FBA-Hyb bioprocess model. We validated FBA-Hyb against a standard hybrid model (Std-Hyb) using two Escherichia coli fed-batch case studies. In the first study, FBA-Hyb achieved a 42% average improvement in predictive accuracy (R2) during a leave-one-process-out cross validation. Crucially, FBA-Hyb maintains strict stoichiometric feasibility even during extrapolation. Meanwhile, an alternative approach based on standard architectures leads to stoichiometrically inconsistent solutions in 22% of the cases analyzed. In the second case study, we demonstrate how FBA-Hyb effectively simulates unmeasured chemical species and discovers a metabolic shift in sulfate-limited regimes during bioprocessing. By providing a modular, biologically consistent, and computationally efficient architecture, FBA-Hyb offers a robust foundation for the next generation of bioprocess models and sustainable process optimization.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.22.720062"
+    ],
+    "date": "2026-10-27",
+    "authors": "Gotsmy, M.; Guillen-Gosalbez, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.22.720062v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "framework",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5809,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c51b3369ad45f022247f265cf3653b409efa4306a63844232a9755cb979b93f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9bc4b17f3e610b15f4ff3b4a4952a71de1f670b423d4786ef4cd2127736e7779",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハイブリッドバイオプロセスモデルへの代謝ネットワークの統合",
+    "abstract_ja": "バイオプロセスの最適化と制御には、生細胞の複雑かつ動的な挙動を正確に捉えられる堅牢なin silicoモデルが必要である。機械学習と機構方程式を組み合わせたハイブリッドモデルが強力なツールとして台頭しているが、これらは比較的大規模なデータセットを必要とすることが多く、代謝の化学量論に反する不整合な予測をもたらす可能性がある。本研究では、フラックスバランス解析（FBA）を介してゲノムスケールの代謝ネットワークをアーキテクチャに緊密に統合したマルチスケール・ハイブリッドモデリングフレームワークであるFBA-Hybを提案する。我々のFBA-Hybフレームワークでは、人工ニューラルネットワークが主要なFBA入力（基質取り込み速度およびFBA目的関数）を予測し、サロゲートFBAモジュールがそれらをバイオプロセスを制御する代謝フラックスへと変換する。重要な新規性は、FBAの最適化ステップが記号回帰によって生成されたサロゲートに置き換えられ、これによりFBAモデルがコンパクトな解析式に集約されている点にある。これにより、ニューラル制御微分方程式に基づくFBA-Hybバイオプロセスモデルの統合を通じて、容易な誤差逆伝播が可能となる。我々は、2つの大腸菌（Escherichia coli）流加培養ケーススタディを用いて、標準的なハイブリッドモデル（Std-Hyb）に対するFBA-Hybの検証を行った。第1の研究では、leave-one-process-out交差検証において、FBA-Hybは予測精度（R2）で平均42%の向上を達成した。極めて重要な点として、FBA-Hybは外挿時においても厳格な化学量論的妥当性を維持する。一方、標準的なアーキテクチャに基づく代替手法では、解析したケースの22%において化学量論的に不整合な解が得られた。第2のケーススタディでは、FBA-Hybが未測定の化学種をいかに効果的にシミュレートし、バイオプロセス中の硫酸塩制限領域における代謝シフトをいかに検出するかを示す。モジュール式で生物学的に整合性が高く、かつ計算効率に優れたアーキテクチャを提供することで、FBA-Hybは次世代のバイオプロセスモデルおよび持続可能なプロセス最適化のための堅牢な基盤となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.25.761640",
+    "doi": "10.64898/2026.10.25.761640",
+    "title": "Quantifying epigenetic reprogramming and cellular plasticity in preneoplastic lesions reveals dedifferentiation as a key precancer hallmark",
+    "abstract": "Epigenetic reprogramming and plasticity are two cancer hallmarks that increase the risk of carcinogenic transformation, yet quantifying these properties remains a fundamental challenge. Here we develop and validate a general pan-tissue computational framework called PLASTIC for quantifying cellular plasticity and epigenetic reprogramming from single-cell RNA-seq data. PLASTIC allows construction of Waddington-like landscapes allowing identification of high cancer risk states. When applied to a pan-preneoplastic tissue setting, PLASTIC reveals how the level of epigenetic reprogramming of precancerous cells correlates with cellular plasticity and cancer-risk, and that the high cancer risk state is characterized by increased dedifferentiation, even when compared to its fetal cell counterpart. Furthermore, PLASTIC predicts the emergence of metaplasia in normal lung cells from smokers, identifying a high cancer risk signature that we validate in independent data. In summary, PLASTIC can help quantify cellular plasticity and dedifferentiation of single cells in any tissue-type, opening up new strategies for cancer risk prediction and prevention.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.25.761640"
+    ],
+    "date": "2026-10-27",
+    "authors": "Teschendorff, A.; Tham, J. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.25.761640v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5810,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "465e96d896cfbbd8542fb352ad5d06b5969475d5b1a6a6ed754622d20db80d4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ebec0d718777d337bb49ff114f6c2bbda86e5f1ccac1a837badf18e44b55182b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:05:12.889640+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "前腫瘍病変におけるエピジェネティック・リプログラミングと細胞可塑性の定量化により、脱分化が前がん期の主要な特徴であることが明らかになった。",
+    "abstract_ja": "エピジェネティック・リプログラミングと可塑性は、発がん性転換のリスクを高めるがんの2つの特徴であるが、これらの特性を定量化することは依然として根本的な課題である。本研究では、シングルセルRNA-seqデータから細胞可塑性とエピジェネティック・リプログラミングを定量化するための、PLASTICと呼ばれる汎用的な汎組織計算フレームワークを開発し、検証した。PLASTICを用いることで、ワディントン様ランドスケープを構築し、高がんリスク状態を同定することが可能となる。汎前がん性可塑性組織という設定に適用したところ、PLASTICは、前がん細胞のエピジェネティック・リプログラミングのレベルが細胞可塑性およびがんリスクとどのように相関するか、また、高がんリスク状態が、胎児細胞の対応する状態と比較しても脱分化の亢進によって特徴づけられることを明らかにした。さらに、PLASTICは喫煙者の正常肺細胞における化生の出現を予測し、高がんリスクシグネチャーを同定した。このシグネチャーについては、独立したデータを用いて検証を行った。要約すると、PLASTICはあらゆる組織型において単一細胞の細胞可塑性と脱分化の定量化に寄与し、がんリスクの予測および予防のための新たな戦略を切り拓くものである。"
   }
 ]
