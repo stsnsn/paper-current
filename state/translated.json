@@ -416092,5 +416092,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "q2-fungal-traitsを用いた真菌マイクロバイオームデータからの生態学的推論",
     "abstract_ja": "要旨真菌は微生物群集の主要な構成員であるが、マイクロバイオーム調査では、マイコバイオームデータの生態学的に有意義な解釈に必要となる形質ベースの情報が不足していることが多い。マイクロバイオーム研究における真菌の形質ベースのフェノタイピングの有用性を実証するため、ヒト、農業、および環境システムにわたる4つのケーススタディにおいて、N=3,221のサンプルを再解析した。ヒトのがんおよびブドウ園のデータセットでは、形質ベースの解析により、空気中の胞子散布を介して導入されたと考えられる肉眼的な子実体を形成する真菌が検出された。これは、腫瘍生検やブドウの果実のシーケンシングデータの解釈を混乱させ得る一過性真菌が広く寄与していることを示している。サワードウ発酵では、従来認識されていた酵母とともに糸状菌が非常に豊富に存在し、それぞれ異なる生態的ニッチを占めていた。森林土壌では、生息地の攪乱の増加が、植物病原菌の出現率および存在量の増加、ならびに外生菌根菌および地衣類菌の顕著な減少と関連していた。これらの変化に伴い、都市土壌では大型胞子を持つ分類群への移行が見られ、これはストレス耐性の向上と一致していた。マイクロバイオーム研究における真菌フェノタイピングのより広範な導入を促進するため、我々は、マーカー遺伝子またはショットガンメタゲノムシーケンシング調査から得られた真菌分類学と、生態学的および機能的形質データを自動的に統合するためのQIIME2プラグイン「q2-fungal-traits」を提案する。本プラグインは、階層的な分類学的マッチングを通じて生活様式に関連する形質と胞子サイズの推定値を割り当て、標準的なマイクロバイオームワークフローに直接統合される。我々のケーススタディは、形質ベースの生態学をマイコバイオータデータセットと統合することで、新たな知見や検証可能な仮説を導き出し、群集構成員の機能的（非）関連性を推論できることを示している。本研究は、マイクロバイオーム研究における記述的な群集プロファイリングと機能生態学の間の隔たりを埋めることに寄与するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2036260",
+    "title": "Supraglacial geomorphology influences the rate and pattern of succession along a High-Arctic glacial foreland",
+    "abstract": "Primary succession following glacial retreat drives soil development and ecosystem assembly across deglaciated forelands. While chronosequence approaches have provided important insights into these processes, the role of supraglacial derived debris that is deposited on glacial forefields remains unexplored. Many glaciers in the High Arctic contain numerous medial moraines that deliver linear deposits of supraglacial debris onto newly exposed glacial forefields as the glacier recedes. These strips of debris deposits are flanked by intermediary sediment strips that are not covered by supraglacial debris deposits. Here, we exploit this natural spatial structure to test how debris deposition influences microbial succession and sediment biogeochemistry. We compared parallel foreland strips affected by debris deposits and intermediary sediments across a well-constrained chronosequence on a High Arctic glacial foreland. During early succession (~0–20 years since exposure; 0–215 m from the glacier), debris deposits significantly altered microbial community structure and reduced diversity, alongside shifts in sediment biogeochemistry (including δ15N and pH), indicating delayed or altered successional development. In contrast, at later stages (~34–83 years; 315–850 m from the glacier), microbial and biogeochemical properties converged for debris-affected and non-affected areas, suggesting that initial geomorphological constraints weaken over time. Overall, our results show that supraglacial geomorphology affects both the rate and trajectory of early succession, but that its influence diminishes as ecosystems mature. This underscores the importance of geomorphological heterogeneity in estimates of ecosystem development time across rapidly deglaciating High-Arctic landscapes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2036260",
+    "date": "2026-12-16",
+    "authors": "Steven K. Schmidt",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2036260",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6889,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2036260"
+    ],
+    "translation": {
+      "title": {
+        "hash": "18e0534f6eb679c3a441dd389d1bbb7875c7f5f54332402b7441a2d9f97cf1d2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "660828c875090d87f733de465c2105b45669c1ff157656a2b1725312facc69f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "氷河上地形は、高北極氷河前縁における遷移の速度とパターンに影響を及ぼす。",
+    "abstract_ja": "氷河後退に伴う一次遷移は、脱氷期の前地において土壌の発達と生態系の形成を促進する。年代系列に基づく手法はこれらのプロセスに関する重要な知見をもたらしてきたが、氷河前地に堆積する氷上由来の堆積物の役割については未解明のままである。高北極域の多くの氷河には多数の中央モレーンが存在し、氷河の後退に伴い、氷上由来の堆積物の線状堆積物を新たに露出した氷河前地へと供給している。これらの堆積帯の両側には、氷上堆積物に覆われていない中間堆積帯が位置している。本研究では、この自然な空間構造を利用し、堆積物堆積が微生物遷移および堆積物の生物地球化学にどのような影響を及ぼすかを検証した。高北極域の氷河前地において、年代系列が十分に制約された区域を対象に、堆積物堆積と中間堆積物の影響を受けた並行な前地帯を比較した。初期遷移期（露出後約0～20年、氷河から0～215m）においては、堆積物堆積が微生物群集構造を著しく変化させ、多様性を低下させるとともに、堆積物の生物地球化学的特性（δ15NおよびpHを含む）にも変化が見られ、遷移の発達が遅延または変容したことが示された。対照的に、後期段階（約34～83年、氷河から315～850m）では、堆積物影響域と非影響域で微生物および生物地球化学的特性が収斂しており、初期の地形的制約が時間の経過とともに弱まることが示唆された。総じて、本研究の結果は、氷上地形が初期遷移の速度と軌跡の両方に影響を与える一方で、生態系が成熟するにつれてその影響が減弱することを示している。このことは、急速に脱氷が進む高北極域の景観において、生態系発達時間の推定における地形的不均質性の重要性を強調するものである。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag370",
+    "title": "Far-red light photosynthesis contributes to the ecology of an inland sabkha ecosystem",
+    "abstract": "AbstractPhotosynthetic life in deserts is commonly constrained by extremes of aridity, temperature, and solar radiation. Cyanobacteria thrive in such environments by taking shelter under the surface, such as in biocrusts, where they can provide significant contributions to local primary production. How these photosynthetic crusts thrive despite shading is not always straightforward. Here, we focus on the understudied site of Sabkha Oum Dba (Morocco), a desert salt pan, where we highlight the importance of far-red light (700-800 nm) driven photosynthesis for the microbial ecology of this extreme, hypersaline habitat. We demonstrate that cyanobacteria in the lower layers of the crusts produce chlorophylls d and f, pigments associated with the light acclimation strategy known as far-red light photoacclimation (FaRLiP). Two FaRLiP-competent cyanobacterial cultures were isolated, and their associated genomes were assigned to underrepresented genera in the Nodosilineales, the earliest-diverging cyanobacterial order to have FaRLiP. One genus was present in sequence datasets from saline, microbe-shaped microhabitats around the globe. A representative isolate was used to establish sand model experiments in the laboratory, replicating the sabkha environment. Light and oxygen microsensor measurements on these biocrusts revealed spectral changes associated with FaRLiP and demonstrate that far-red light drives oxygenic photosynthesis in the lower crust layers, contributing to around 10% of their total primary productivity. Our findings highlight that far-red light can extend cyanobacterial primary production deeper into the crust, thereby helping to form sediment-stabilizing mats and contributing fixed carbon to resource-limited microbial communities in hypersaline desert ecosystems.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag370",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag370/9244571?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "microbe",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6877,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag370"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e8d5efd4d4fc4445ca42883bf9d73b8e4959030c3450bc86697beeeeda083f17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9178c75dc7695c413bcd2d539ec6e27dc4d68f65100b48d07972069071ba7eba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遠赤色光合成は内陸サバハ生態系の生態に寄与する",
+    "abstract_ja": "要旨 砂漠における光合成生物は、一般に極度の乾燥、温度、および太陽放射という制約を受けている。シアノバクテリアは、生物地殻のように地表下に身を隠すことでこうした環境で繁栄し、局所的な一次生産に大きく寄与することができる。こうした光合成地殻が、遮蔽があるにもかかわらずいかにして繁栄しているのかは、必ずしも明白ではない。本研究では、十分に研究されてこなかった砂漠塩湖であるサブハ・ウム・ドバ（モロッコ）に着目し、この極限的な超塩環境における微生物生態学において、遠赤色光（700-800 nm）駆動型光合成が重要であることを明らかにする。我々は、地殻の下層に生息するシアノバクテリアが、遠赤色光光順化（FaRLiP）として知られる光順化戦略に関連する色素であるクロロフィルdおよびfを産生することを実証した。FaRLiP能を有する2種類のシアノバクテリア培養株を単離し、それらの関連ゲノムを、FaRLiPを持つ最古の分岐シアノバクテリア目であるノドシリネ目（Nodosilineales）の代表性の低い属に割り当てた。そのうち1属は、世界各地の塩類微小生息環境から得られた配列データセットに存在していた。代表的な分離株を用いて研究室で砂模型実験を行い、サブハ環境を再現した。これらの生物地殻における光と酸素の微小センサー測定により、FaRLiPに関連するスペクトル変化が明らかになり、遠赤色光が地殻下層における酸素発生型光合成を駆動し、総一次生産性の約10%に寄与していることが示された。本研究の知見は、遠赤色光がシアノバクテリアの一次生産を地殻のより深部まで拡大させ、それによって堆積物を安定化させるマットの形成を助け、超塩砂漠生態系における資源制限下の微生物群集に固定炭素を供給し得ることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1186/s40168-026-02619-y",
+    "title": "Phylogenetic signatures of defense-induced rhizosphere microbiome assembly in the Brassicaceae family",
+    "abstract": "Background\n                     Plants have evolved in continuous association with both beneficial and detrimental microorganisms, leading us to hypothesize that plant evolutionary history and defense signaling jointly influence rhizosphere microbiome assembly. We tested this hypothesis by investigating how foliar treatment with the defense-related phytohormones methyl jasmonate (MeJA), an elicitor of jasmonic acid (JA) signaling, and salicylic acid (SA) affect rhizosphere microbiome composition across 22 wild and cultivated Brassicaceae species. In a greenhouse experiment, plants were grown in natural soil and their shoots were treated with MeJA or SA to stimulate the corresponding defense pathways; mock-treated plants served as controls. Rhizosphere bacterial and fungal communities were subsequently characterized by amplicon sequencing.\n                  \n                     Results\n                     We detected treatment-dependent phylogenetic signals in rhizosphere microbial community composition, with SA-treated plants showing phylogenetic signals in nearly twice as many bacterial taxonomic groups as MeJA-treated plants (14 versus 8). Several taxonomic groups within the phylum Proteobacteria showed phylogenetic signals only under SA treatment, whereas the Bacteroidota lineage leading to the genus Niastella exhibited a phylogenetic signal across all conditions. Additionally, MeJA and SA treatments altered distinct sets of rhizosphere taxa, showing that the microbiome responses depend on the applied defense-related phytohormone. Phylogenetic signals also differed between bacterial and fungal communities, suggesting that stimulation of JA- and SA-related plant defense pathways differentially influence associations between plant phylogeny and microbiome composition across microbial kingdoms.\n                  \n                     Conclusions\n                     These findings show that the effects of defense-related phytohormones and rhizosphere microbiome composition depend on plant evolutionary history. They advance our understanding of microbiome assembly and provide a foundation for future efforts to exploit evolutionary conserved microbiome responses to enhance plant resilience in agriculture.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02619-y",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02619-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms",
+        "phylogenetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6902,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1186/s40168-026-02619-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b32b66bae97bc15591010a03f44ac02e6578821876668a9522787819b1f353a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4bf1978d8f1278a257478b8628caabbfa148c7a597589461c4d313ff258e560c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アブラナ科における防御誘導性根圏微生物叢形成の系統学的シグネチャー",
+    "abstract_ja": "背景\n                     植物は有益および有害な微生物の双方と絶えず共生しながら進化してきたため、植物の進化史と防御シグナル伝達が共同して根圏微生物叢の構成に影響を与えるという仮説を立てた。本研究では、ジャスモン酸（JA）シグナル伝達の誘導因子である防御関連植物ホルモンのメチルジャスモン酸（MeJA）およびサリチル酸（SA）による葉面処理が、野生および栽培のアブラナ科22種の根圏微生物叢組成にどのような影響を及ぼすかを検討することで、この仮説を検証した。温室実験では、天然土壌で植物を栽培し、対応する防御経路を刺激するためにそのシュートにMeJAまたはSAを処理し、擬似処理を施した植物を対照とした。その後、アンプリコンシーケンシングを用いて根圏の細菌および真菌群集の特性解析を行った。\n                  \n                     結果\n                     根圏微生物群集組成において、処理依存的な系統発生的シグナルが検出され、SA処理を施した植物では、MeJA処理を施した植物と比較して、ほぼ2倍の細菌分類群（14群対8群）で系統発生的シグナルが認められた。プロテオバクテリア門内のいくつかの分類群ではSA処理下でのみ系統発生的シグナルが認められた一方、Niastella属に至るバクテロイデス門の系統では、すべての条件下で系統発生的シグナルが認められた。さらに、MeJAおよびSA処理によって根圏の分類群の異なるセットに変化が生じ、微生物叢の応答が投与された防御関連植物ホルモンに依存することが示された。また、細菌群集と真菌群集の間でも系統発生的シグナルに差異が認められ、JAおよびSA関連の植物防御経路の刺激が、微生物界全体にわたって植物の系統発生と微生物叢組成の関連性に異なる影響を及ぼすことが示唆された。\n                  \n                     結論\n                     これらの知見は、防御関連植物ホルモンおよび根圏微生物叢組成の影響が植物の進化史に依存することを示している。本研究は、微生物叢の構成に関する理解を深めるとともに、農業における植物のレジリエンスを高めるために、進化的に保存された微生物叢応答を活用する今後の取り組みの基盤となるものである。"
+  },
+  {
+    "id": "10.1038/s41586-026-11440-4",
+    "title": "Conformational ensemble prediction for multidomain proteins and complexes",
+    "abstract": "IDPFold2 accurately predicts conformational ensembles for folded domains, intrinsically disordered regions and multidomain proteins.",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11440-4",
+    "date": "2026-12-16",
+    "authors": "Hai-Feng Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41586-026-11440-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nature.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6900,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.nature.com/nature.rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1038/s41586-026-11440-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "72bcb1910bb19967524680cfd371cce5e12c2b6e57c53c709e6c8b1aec2dd6a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "79309eb21ea186defacb81f74f9c6ae6d4abda5af29de1fa7232f3abba489caa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:33:19.951273+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチドメインタンパク質および複合体のコンフォメーションアンサンブル予測",
+    "abstract_ja": "IDPFold2は、フォールドドメイン、天然変性領域、およびマルチドメインタンパク質のコンフォメーションアンサンブルを正確に予測する。"
   }
 ]
