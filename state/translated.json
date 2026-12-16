@@ -419867,5 +419867,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "有翼脊椎動物における消化管通過時間の迅速性と腸内細菌叢の収束への示唆：メタ解析の結果",
     "abstract_ja": "飛翔する鳥類やコウモリは、飛行を支えるために消化管（GIT）を単純化し、腸管質量を低くしている。先行研究では、他の脊椎動物と比較して鳥類のGIT通過時間が短縮していることが示されていたが、コウモリのGIT通過時間について包括的に定量化された例はこれまでなかった。本研究では、脊椎動物全般にわたる既報の消化管通過時間のメタ解析を行い、飛行性脊椎動物と非飛行性脊椎動物を比較するとともに、体重および食性の影響を考慮した。我々は、飛翔する鳥類と同様に、コウモリも非飛行性脊椎動物に比べて消化管通過時間が有意に速いという仮説を立てた。これは、おそらく飛行への適応によるものと考えられる。本研究はこの仮説を支持するものであり、飛行性群と非飛行性群の間で通過時間に有意な差が認められ、コウモリは非飛行性脊椎動物よりも通過時間が短いことが明らかになった。系統比較解析を用いた結果、多様な分類群において飛行と食性がGIT通過時間に強い影響を及ぼす一方で、体重の役割はより限定的であることが示された。コウモリにおける通過時間の短縮は、腸内容物の急速な入れ替わりを促進し、それが独自のGIT微生物組成に寄与している可能性が高い。哺乳類の中で特異なことに、コウモリのGIT微生物叢はPseudomonadota属細菌が優占しており、このパターンは飛翔する鳥類でも観察されている。我々は、この収斂が、本研究で飛行性分類群について定量化した迅速なGIT通過時間に起因するのではないかと仮説を立てている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.04.756538",
+    "doi": "10.64898/2026.10.04.756538",
+    "title": "CHORUS: A proteome-scale atlas of membrane protein interaction interfaces predicted from sequence",
+    "abstract": "Membrane protein interactions underpin essential cellular processes, yet the residues mediating these interactions remain difficult to identify at scale due to the paucity of experimentally resolved protein complexes within hydrophobic bilayers. Here, we present CHORUS, a sequence-only framework for predicting interaction interfaces in membrane proteins without requiring structural coordinates, multiple sequence alignments, or known interacting partners. By synthesizing complementary latent representations from three protein language models, CHORUS outperforms 18 established sequence- and structure-based methods by a chain-macro average precision value of 0.643 versus 0.613 for ScanNet-MSA on an independent, homology-restricted test set of 4,655 protein chain contexts, with a particularly pronounced advantage within the membrane-embedded interior (0.746 versus 0.645). Using six mammalian mitochondrial respiratory supercomplexes with >100 independent chains, we show that CHORUS-identified intersubunit interaction interfaces accurately delineate the boundaries between buried protein-protein contact surfaces and surrounding lipid-facing regions in complex molecular systems (0.945-0.984). We subsequently applied CHORUS at proteome scale to chart a global landscape of membrane-protein interaction interfaces for 80,619 expert-reviewed membrane protein entries, 70,247 unique sequences, 4,918 species, and 33.7 million residues across the tree of life. The resulting open-access CHORUS Atlas (https://chorus.atlas.sunnylab.org) provides predicted residue interactions across the membrane proteome. Together, CHORUS establishes a sequence-based foundation for systematic investigation of membrane protein assembly and function, potentially facilitating interactome-scale knowledge discovery and allosteric therapeutic design.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.04.756538"
+    ],
+    "date": "2026-11-02",
+    "authors": "Zhao, J.; Huang, S.; Sun, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.04.756538v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5963,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "8d35059291c6960fc6544b1196ec507f339dce800d455faaf0bc693f9ce89104",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0d6a4aeb1675867048cfc561631398ef635f4a2b388266c8007cabd2fb94b08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CHORUS: 配列から予測された膜タンパク質相互作用界面のプロテオーム規模アトラス",
+    "abstract_ja": "膜タンパク質間の相互作用は不可欠な細胞プロセスの基盤となっているが、疎水性二重層内に実験的に解明されたタンパク質複合体が少ないため、これらの相互作用を媒介する残基を大規模に同定することは依然として困難である。本研究では、構造座標や多重配列アライメント、あるいは既知の相互作用パートナーを必要とせず、膜タンパク質の相互作用界面を予測する配列のみに基づくフレームワーク「CHORUS」を提案する。3つのタンパク質言語モデルから相補的な潜在表現を合成することで、CHORUSは、独立かつ相同性制限付きの4,655個のタンパク質鎖コンテキストからなるテストセットにおいて、構造ベースの確立された18の手法を、チェーン・マクロ平均適合率で0.643対0.613と上回り、特に膜埋込内部において顕著な優位性（0.746対0.645）を示した。100本以上の独立した鎖を持つ6つの哺乳類ミトコンドリア呼吸超複合体を用いて、CHORUSが同定したサブユニット間相互作用界面が、複雑な分子系における埋没したタンパク質間接触面と周囲の脂質面領域との境界を正確に画定することを示した（0.945-0.984）。続いて、プロテオームスケールでCHORUSを適用し、生命の樹にわたる専門家レビュー済みの膜タンパク質エントリー80,619件、固有配列70,247件、種4,918種、および残基3,370万個について、膜タンパク質相互作用界面のグローバルなランドスケープをマッピングした。その結果得られたオープンアクセスのCHORUS Atlas（https://chorus.atlas.sunnylab.org）は、膜プロテオーム全体にわたる予測残基相互作用を提供する。総じて、CHORUSは膜タンパク質の集合と機能の系統的な調査のための配列ベースの基盤を確立し、相互作用体スケールの知見の発見やアロステリック治療薬の設計を促進する可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.06.736881",
+    "doi": "10.64898/2026.07.06.736881",
+    "title": "Kinetics and Evolution-guided Design of High Fidelity CRISPR-Cas Endonucleases",
+    "abstract": "Finding high-fidelity CRISPR-Cas variants is critical for both the precision of in vitro DNA detection and the safety of in vivo gene-editing therapeutics. However, the large size of the Cas enzymes and the distinct selection criteria between its natural evolution and clinical practice lead to extensive experimental trials and limited success rate for de novo design, directed evolution and protein language model (PLM)-based filtering. Here, we present a physics-driven, PLM-assisted approach that utilizes atomistic molecular dynamics simulations and automated path searching to efficiently obtain the atom-level kinetic insights, including the transition state structures, for the conformational changes of R-loop formation that dictate the off-target DNA recognition and cleavage by Cas. We show that these kinetic insights can pinpoint the fidelity-diminishing protein residues during the early stage of target recognition. Integrated with PLM-filtering of the mutants on these sites, this approach identified high-fidelity SpyCas9 and FnCas12a variants (4.49-fold and 6.69-fold increase respectively from wild-type), surpassing previously reported counterparts at minimal cost of only a few wet-lab validations (cellular genome-editing and ribonucleoprotein cleavage assays respectively).",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.06.736881"
+    ],
+    "date": "2026-11-02",
+    "authors": "Liu, H.; Zhou, Z.; Yuan, L.; Pang, B.; Xi, K.; Li, X.; Ma, W.; Ti, R.; Liu, J.; Chen, N.; Xu, Y.; Yang, J.; Yu, Y.; Yang, Y.; Ren, R.; Warshel, A.; Lei, Y.; Zhu, L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.06.736881v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5964,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c68a4658d1cd92eaec83e7e039817eab689dc7c445dab4d5de99ef078079b420",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "89a807d242144188662bef32e7e757944c57551b2d724cf0a58e473e1605c2f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "速度論と進化に基づく高忠実度CRISPR-Casエンドヌクレアーゼの設計",
+    "abstract_ja": "高忠実度なCRISPR-Casバリアントの探索は、in vitro DNA検出の精度とin vivo遺伝子編集治療薬の安全性の双方にとって極めて重要である。しかし、Cas酵素のサイズが大きく、また自然進化と臨床現場との間で選択基準が異なるため、de novo設計、指向性進化、およびタンパク質言語モデル（PLM）に基づくフィルタリングにおいては、広範な実験的試行を要する一方で成功率は限定的である。本研究では、原子レベルの分子動力学シミュレーションと自動パス探索を活用し、CasによるオフターゲットDNA認識および切断を決定づけるRループ形成のコンフォメーション変化について、遷移状態構造を含む原子レベルの速度論的知見を効率的に得る、物理ベースのPLM支援型アプローチを提案する。我々は、これらの速度論的知見により、標的認識の初期段階において忠実度を低下させるタンパク質残基を特定できることを示す。これらの部位における変異体のPLMフィルタリングと統合することで、本アプローチは高忠実度なSpyCas9およびFnCas12aバリアント（野生型比でそれぞれ4.49倍および6.69倍の向上）を同定し、わずか数回のウェットラボ検証（それぞれ細胞ゲノム編集およびリボ核タンパク質切断アッセイ）という最小限のコストで、既報のバリアントを凌駕した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.02.709032",
+    "doi": "10.64898/2026.03.02.709032",
+    "title": "Modulation of lipid metabolism by thapsigarin inhibits hepatitis C virus infection by multiple mechanisms",
+    "abstract": "Thapsigargin (Tg), an inducer of endoplasmic reticulum stress and the unfolded protein response (UPR), has broad-spectrum antiviral activity, although the underlying mechanisms remain unclear. Here, we characterized its antiviral mechanism(s) using hepatitis C virus (HCV) as a model. Pre-treatment with Tg partially inhibited HCV RNA replication, but more strongly reduced extracellular viral titer and RNA, suggesting a block to later stages of infection. Its antiviral effects against HCV infection are likely UPR-independent, since treatment with tunicamycin, which activates the UPR by a different mechanism, did not exert the same antiviral effect. Given the importance of lipid droplets (LDs) and lipid metabolism in mediating HCV assembly and egress, we examined Tg-mediated effects on lipid homeostasis. Tg treatment upregulated the expression of lipid synthesis genes, including FASN and DGAT1/2, and led to the accumulation of enlarged LDs. Tg also induced expression of CIDE-C, a mediator of LD fusion. Silencing CIDEC expression impaired Tg-induced LD enlargement and rescued viral RNA replication, but not extracellular titer, from Tg inhibition, demonstrating that Tg-mediated LD remodeling contributes to replication defects without significantly affecting assembly or egress. Intracellular viral titers were unchanged in Tg-treated cells, indicating intact virion assembly but a defect in secretion. Consistently, Tg treatment reduced both apolipoprotein B and E secretion, but not that of Gaussia luciferase, suggesting that specific disruption of the very low-density lipoprotein secretion pathway by Tg could impair efficient HCV egress. Together, our findings reveal that modulation of lipid homeostasis by Tg inhibits HCV RNA replication and egress by distinct mechanisms. This work has antiviral implications for other viruses that rely on lipid metabolism during infection.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.02.709032"
+    ],
+    "date": "2026-11-02",
+    "authors": "Tooley, T. H.; McMurray, A. J.; Pellizzari-Delano, I. E.; Stegeman, S. K.; Gee, K.; Colpitts, C. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.02.709032v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5965,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "f44cea00d3961e89bc35100cfe889a839cc1e7cf2cc41dd23f4d4b6137706fa0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "41ccdf43315a15b2660d8d92237da389916b0109e77870cd82e0aab46c146b41",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タプシガリンによる脂質代謝調節は、複数の機序によりC型肝炎ウイルス感染を抑制する。",
+    "abstract_ja": "小胞体ストレスおよび未フォールディングタンパク質応答（UPR）の誘導因子であるタプシガルギン（Tg）は、広範な抗ウイルス活性を有するが、その根底にある機序は依然として不明である。本研究では、C型肝炎ウイルス（HCV）をモデルとして、その抗ウイルス機序を解明した。Tgによる前処理はHCV RNA複製を部分的に抑制したが、細胞外ウイルス力価およびRNAをより強く減少させたことから、感染の後期段階を遮断することが示唆された。異なる機序でUPRを活性化するツニカマイシンによる処理では同様の抗ウイルス効果が認めらなかったことから、HCV感染に対するTgの抗ウイルス効果はUPR非依存的である可能性が高い。HCVの集合および排出の媒介において脂質滴（LD）および脂質代謝が重要であることから、我々はTgによる脂質恒常性への影響を検討した。Tg処理は、FASNおよびDGAT1/2を含む脂質合成遺伝子の発現を亢進させ、肥大化したLDの蓄積をもたらした。また、TgはLD融合の媒介因子であるCIDE-Cの発現を誘導した。CIDE-Cの発現を抑制したところ、Tg誘導性のLD肥大が阻害され、Tg阻害によるウイルスRNA複製は回復したが、細胞外力価は回復しなかった。この結果は、Tg介在性のLDリモデリングが、集合や排出に有意な影響を及ぼすことなく、複製異常に寄与していることを示している。Tg処理細胞における細胞内ウイルス力価に変化は認められず、ビリオンの集合は維持されていたが、分泌に障害が生じていることが示された。同様に、Tg処理はアポリポタンパク質BおよびEの分泌を減少させたが、ガウシアルシフェラーゼの分泌は減少させなかった。このことから、Tgによる極低密度リポタンパク質分泌経路の特異的な阻害が、HCVの効率的な排出を妨げる可能性が示唆される。以上の知見を総合すると、Tgによる脂質恒常性の調節が、異なる機序によってHCV RNA複製および排出を抑制することが明らかになった。本研究は、感染時に脂質代謝に依存する他のウイルスに対しても、抗ウイルス的な意義を持つものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.30.763081",
+    "doi": "10.64898/2026.10.30.763081",
+    "title": "Single-cell perturbation prediction near experimental reproducibility with GENESIS",
+    "abstract": "Single-cell perturbation atlases now measure cellular responses across millions of cells, but the number of possible combinations of biological contexts, perturbations, doses and other experimental variables make exhaustive measurements infeasible. Here, we present GENESIS (Generative ENErgy-based Single-cell Intervention Simulator), a generative framework that predicts single-cell response distributions directly from the covariates defining an experimental condition. GENESIS uses a lightweight neural network trained with the energy score, a strictly proper scoring rule for distributions. We introduce an experiment-calibrated evaluation framework in which prediction error is interpreted relative to the reproducibility of repeated measurements of the same condition. Across the Tahoe-100M small-molecule atlas and a large PBMC cytokine atlas, GENESIS significantly outperforms existing generative models and statistical baselines and approaches experimental reproducibility on independently repeated conditions. Importantly, GENESIS remains accurate when trained on only a fraction of the available experimental conditions or cells, and generated profiles recover experimentally observed context-dependent transcriptional programs. At comparable training-cell budgets, GENESIS achieves more accurate predictions when measurements span more experimental conditions rather than profiling fewer conditions more deeply. Together, these findings suggest a complementary strategy for perturbation studies: broader, lower-depth measurements can expand experimental coverage, while GENESIS augments sparsely sampled populations and predicts responses in unmeasured conditions.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.30.763081"
+    ],
+    "date": "2026-11-01",
+    "authors": "Conci, R.; D'Ascenzo, D.; Cultrera di Montesano, S.; Raghavan, S.; Winter, P. S.; Van Allen, E. M.; Crawford, L.; Lotter, W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763081v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5929,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7be1eecea48cb1eee37909564e0ef254980f8650d82d361744ea6e2138c794b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c8b3d993e0addf1e8669b4bd4be2032f199364407e410ba84c01ec5a1b43ae55",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:14:47.602046+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GENESISによる実験再現性に近い単一細胞摂動予測",
+    "abstract_ja": "単一細胞摂動アトラスは現在、数百万個の細胞にわたる細胞応答を測定しているが、生物学的コンテキスト、摂動、用量、およびその他の実験変数の取り得る組み合わせが膨大であるため、網羅的な測定は現実的ではない。本研究では、実験条件を定義する共変量から単一細胞応答分布を直接予測する生成的フレームワーク「GENESIS（Generative ENErgy-based Single-cell Intervention Simulator）」を提案する。GENESISは、分布に対する厳密に適切なスコアリング規則であるエネルギースコアを用いて学習させた軽量なニューラルネットワークを採用している。また、予測誤差を同一条件下での反復測定の再現性に照らして解釈する、実験で較正された評価フレームワークを導入する。Tahoe-100M低分子アトラスおよび大規模なPBMCサイトカインアトラスにおいて、GENESISは既存の生成モデルや統計的ベースラインを大幅に上回り、独立して反復された条件下でも実験的な再現性に近づいた。重要な点として、GENESISは利用可能な実験条件や細胞のごく一部のみで学習させても精度を維持し、生成されたプロファイルは実験的に観察されたコンテキスト依存的な転写プログラムを復元する。同等の学習細胞予算において、GENESISは、少数の条件をより深くプロファイリングするよりも、より多くの実験条件にわたって測定を行うことで、より正確な予測を実現する。以上の知見は、摂動研究における相補的な戦略を示唆している。すなわち、より広範で深度の低い測定によって実験のカバー範囲を拡大できる一方で、GENESISは疎にサンプリングされた集団を補完し、未測定条件における応答を予測するのである。"
   }
 ]
