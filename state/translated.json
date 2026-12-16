@@ -418693,5 +418693,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "トウモロコシにおけるストレス応答性ゲノム優先順位付けのための環境認識型DNA言語モデル",
     "abstract_ja": "高温や干ばつなどの非生物的ストレスは、トウモロコシを含む主要作物の生産性を著しく低下させ、農業の持続可能性に悪影響を及ぼす。ストレス耐性の特性解析は進展しているものの、複雑な遺伝子型と環境の相互作用により、ストレス応答に関連するゲノム領域の同定は依然として困難な課題である。大規模言語モデル（LLM）の進展に着想を得たゲノム基盤モデル（GFM）は、DNA配列に対する大規模な自己教師あり事前学習を活用して調節パターンを捉えるが、植物のストレス応答解析への適用については十分に検討されていない。本研究では、パラメータ効率の高いファインチューニング（PEFT）を用い、Transformerベースの植物GFMであるAgroNTにストレス特異的なプロンプトトークンを組み込んだ、環境認識型DNA-LLMフレームワークを提案する。本モデルは、環境コンテキストに応じて異なる構造を示すストレス条件付きゲノム表現を学習する。さらに、対照条件に対するこれらの表現のストレス誘発性のシフトと、ストレストークンに関連するTransformerのアテンションパターンを組み合わせて、推定されるストレス応答性ゲノム領域を同定する優先順位付け手法を策定した。本フレームワークを、8年間にわたり38地点で栽培された4,000株以上のトウモロコシ交雑種からなるGenomes-to-Fields（G2F）データセットを用いて評価し、高温、干ばつ、および高温・干ばつ複合ストレス下での粒収量を解析した。開花形質を用いて、ストレス条件付き表現の表現型間における汎化性能を評価した。優先順位付けされた領域については、時空間的な差異遺伝子発現プロファイル、ストレス関連量的形質遺伝子座、および転写因子の特性解析を用いて評価した。調節モチーフ解析により、優先順位付けされた配列内およびモデルで強調された高アテンション領域において、ストレス関連モチーフが豊富に存在することが明らかになった。優先順位付けされた領域に近接する遺伝子の機能アノテーションにより、非生物的ストレス適応に関連する転写調節、シグナル伝達、および代謝経路における役割が浮き彫りとなった。総じて、これらの知見は、作物改良における環境認識型ゲノム-フェノーム解析に向けた、ストレス条件付きTransformerベースの配列モデリングの可能性を示すものである。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773873",
+    "title": "Gut Microbiome Dynamics in Wistar and Sprague Dawley Rats Under High-Fat High Sucrose Diet in an osteoarthritis model",
+    "abstract": "The gut microbiota contributes to host metabolism and inflammation, but differences between rat strains during high-fat, high-sucrose (HFHS) feeding remain poorly understood. We compared gut microbiota composition and predicted functional profiles in Wistar Han and Sprague-Dawley rats from a previously characterized osteoarthritis (OA) experiment. Male Wistar Han (n = 8) and Sprague-Dawley (n = 8) rats received an HFHS diet for 24 weeks and underwent groove or sham surgery at week 12. Fecal samples collected at baseline and weeks 12 and 24 were analyzed by 16S rRNA sequencing. Two baseline samples from Wistar rats were excluded due to insufficient DNA quality. Associations with surgical procedure, lipopolysaccharide (LPS), and zonulin were assessed using diversity analyses and MaAsLin2. Relationships with joint and other host parameters were examined using correlation analyses, and functional potential was inferred using PICRUSt2. The strains differed in microbial diversity and composition at baseline, with Wistar rats showing more pronounced compositional changes. A decline in Prevotella abundance was accompanied by an increase in Clostridium cluster XIVa abundance at week 12. At week 24, Wistar rats maintained elevated cluster XIVa abundance and showed enrichment of predicted pentose phosphate and biosynthesis-related pathways. No significant associations with surgical procedure, LPS, or zonulin were detected. Correlations with joint and other host parameters did not remain significant after correction for multiple testing. These findings highlight strain-associated differences in gut microbiota composition and predicted functional potential over the course of HFHS feeding in an experimental OA setting, while their relationship with joint degeneration remains unconfirmed.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773873",
+    "date": "2026-12-16",
+    "authors": "Forero Rodriguez, L. J., Warmink, K., Zhang, S., Weinans, H., Eklund, K., Lourdes Rios, J., Barreto, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773873v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6910,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773873"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4278a4577747a070604875696173726d33f4a6a74a49b20d711dfe9d5e764893",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fd78e1d24f48d52fae1bb7fee7dacd74cf3058f516228dba045bcc06e4689dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "変形性関節症モデルにおける高脂肪・高スクロース食摂取下のWistarラットおよびSprague Dawleyラットの腸内細菌叢動態",
+    "abstract_ja": "腸内細菌叢は宿主の代謝や炎症に関与しているが、高脂肪・高スクロース（HFHS）給餌におけるラット系統間の差異については十分に解明されていない。本研究では、既報の変形性関節症（OA）実験におけるWistar HanおよびSprague-Dawleyラットを対象に、腸内細菌叢の組成および予測機能プロファイルを比較した。雄のWistar Han（n = 8）およびSprague-Dawley（n = 8）ラットに24週間にわたりHFHS食を投与し、12週目に溝状手術または偽手術を実施した。ベースラインならびに12週目および24週目に採取した糞便試料を16S rRNAシーケンシングにより解析した。Wistarラットのベースライン試料2検体は、DNA品質が不十分であったため除外した。外科的処置、リポ多糖（LPS）、およびゾヌリンとの関連性を、多様性解析およびMaAsLin2を用いて評価した。関節およびその他の宿主パラメータとの関連性を相関解析により検討し、機能的ポテンシャルをPICRUSt2を用いて推定した。ベースライン時点で系統間で微生物の多様性と組成に差異が認められ、Wistarラットにおいてより顕著な組成変化が認められた。12週目には、Prevotellaの存在量の減少に伴い、Clostridium cluster XIVaの存在量が増加した。24週目においても、Wistarラットはcluster XIVaの存在量が高い状態を維持し、予測されるペントースリン酸および生合成関連経路の濃縮が認められた。外科的処置、LPS、またはゾヌリンとの有意な関連性は認められなかった。関節およびその他の宿主パラメータとの相関は、多重検定による補正後も有意ではなかった。これらの知見は、実験的なOA設定におけるHFHS給餌過程において、腸内細菌叢の組成および予測機能的ポテンシャルに系統間の差異があることを浮き彫りにしているが、関節変性との関連性については未確認のままである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.13.758929",
+    "doi": "10.64898/2026.10.13.758929",
+    "title": "Multi-level mosaicism shapes the evolution of small eukaryotic DNA viruses",
+    "abstract": "Eukaryote-infecting small dsDNA viruses, including those referred to as virophages, polintons, and their relatives, are major constituents of ecosystems across the globe as both agents of mortality and as integrated elements that shape host genome evolution. As the ubiquity of these viruses has become apparent, there have been efforts to organize their diversity into major lineages in order to better understand their biogeography, ecological impact, and evolution. Virophages, polintons, and polinton-like viruses were recently placed in the sub-phylum Polisuviricotina, though efforts to resolve relationships within this sub-phylum have been complicated by the vast diversity of these viruses and the existence of horizontal gene transfer between their genomes. To address these complications, we have used a gene profile occurrence based method of phylogenetic tree construction to aid in comparative genomic analysis of Polisuviricotina. We find that mosaicism is common within Polisuviricotina, in particular, reassociation of replication modules and morphogenic modules occurs throughout major Polisuviricotina groups. In addition to mosaic exchanges of full replication modules, we also observe extensive domain swapping within some replicases, indicating that mosaic recombination occurs on both the genome and subgenic level in these viruses. Analysis of individual replication modules suggests that they may be capable of some level of autonomous mobility, partially decoupling their evolution from the morphogenic module. This model helps explain the high levels of mosaicism in these viruses and has implications for the mechanisms through which small dsDNA viruses evolve.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.13.758929"
+    ],
+    "date": "2026-11-03",
+    "authors": "Barth, Z. K.; Ha, A. D.; Aylward, F.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.13.758929v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5972,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c054ca665fcd57189321d7f86101c0de002cca6e43fdd2b11040fe6a318172af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "85db203b0e5b9861779f1def7d82acc40074ce1454e7fd5eec7bdc6cd519f2e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多階層モザイク構造が小型真核DNAウイルスの進化を形作る",
+    "abstract_ja": "ウイルスファージ、ポリントン、およびその近縁種と呼ばれるウイルスを含む、真核生物に感染する小型dsDNAウイルスは、致死因子として、また宿主ゲノムの進化を形作る統合的要素として、世界中の生態系の主要な構成要素となっている。これらのウイルスの遍在性が明らかになるにつれ、その生物地理学、生態学的影響、および進化をより深く理解するため、その多様性を主要な系統群へと整理する取り組みが行われてきた。ウイルスファージ、ポリントン、およびポリントン様ウイルスは最近、サブ門Polisuviricotinaに分類されたが、このサブ門内の系統関係を解明する取り組みは、これらのウイルスの膨大な多様性と、ゲノム間の水平遺伝子転移の存在によって困難を極めてきた。こうした課題に対処するため、我々はPolisuviricotinaの比較ゲノム解析を支援するべく、遺伝子プロファイルの出現に基づく系統樹構築法を用いた。その結果、Polisuviricotina内ではモザイク化が一般的であり、特に主要なPolisuviricotinaグループ全体において、複製モジュールと形態形成モジュールの再結合が生じることが明らかになった。完全な複製モジュールのモザイク交換に加え、一部の複製酵素において広範なドメイン交換も観察され、これらのウイルスではゲノムレベルとサブゲノムレベルの両方でモザイク組換えが起こっていることが示された。個々の複製モジュールの解析からは、それらがある程度の自律的な可動性を有している可能性が示唆されており、これによりその進化が形態形成モジュールから部分的に切り離されていることが示された。このモデルは、これらのウイルスに見られる高いレベルのモザイク化を説明する一助となり、小型dsDNAウイルスが進化するメカニズムに重要な示唆を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.773518",
+    "title": "Temperature Shapes a Dominant Coral-Algal Symbiosis across the Eastern Tropical Pacific",
+    "abstract": "Aim: Assess how temperature and turbidity structure Pocillopora-Symbiodiniaceae associations and coral-symbiont functioning across the Eastern Tropical Pacific (ETP). Location: Panama (Las Perlas, Coiba), Colombia (Malpelo, Utria, Gorgona, Cupica), Ecuador (Galapagos), Costa Rica (Cocos), France (Clipperton). Taxon: Cauliflower coral (Pocillopora), dinoflagellates (Symbiodiniaceae). Methods: We identified coral lineages using the mitochondrial open reading frame (mtORF) and characterised symbiont communities using high-throughput internal transcribed spacer 2 (ITS2) across ten ETP localities. Protein biomass, tissue chlorophyll-a concentration and symbiont cell density were measured as proxies for coral-symbiont functioning. Influence of sea surface temperature (SST) and turbidity proxies [chlorophyll-a and coloured dissolved organic matter (CDOM)] on symbiont community structure and coral physiology was tested using distance-based redundancy analyses and linear mixed-effects models, respectively. Results: Three Pocillopora mtORF haplotypes were found: 1 (n = 282), 3a (n = 84), and 3b (n = 5), grouped as Types 1 and 3. Type 1 was widespread across the ETP; Type 3 occurred mainly at continental localities. Durusdinium glynnii generally dominated corals on warmer continental reefs, while Cladocopium latusorum (in Type 1) and C. pacificum (in Type 3) dominated corals on oceanic reefs. SST significantly shaped symbiont structure in Type 1, whereas CDOM did not. In Type 3 corals, no environmental variables showed significant effect on symbiont community structure. Protein, chlorophyll-a and symbiont density declined at warmer localities in both types, with steeper declines in Type 3. CDOM showed no detectable effect on symbiont structure or physiology, potentially reflecting variability not captured by monthly means. Main conclusions: Temperature is an important driver of Pocillopora-Symbiodiniaceae symbioses across the ETP, with coral lineage-specific responses. Stronger temperature-linked physiological responses in Type 3 and lower diversity of algal symbiont ITS2 type profiles suggest greater symbiont specialization and narrower environmental range. These lineage-specific sensitivities to temperature may help predict Pocillopora resilience under climate change.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773518",
+    "date": "2026-12-16",
+    "authors": "Zimmermann, L., Bejarano, S., Connelly, M. T., Connolly, S., Marangoni, L. F. d. B., Keith, I., Alvarado, J. J., Fernandez-Garcia, C., Duprey, N. N., Foreman, A. D., Millan-Marquez, A. M., Velasco-Montoya, D. A., Zapata, F. A., Leray, M.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773518v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "dinoflagellate"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6911,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.15.773518"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2ea9e4b643b96011154290fe481f8923ed70dc3af7c602848691cf2317a557b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "43ad603613782c88ba4c14b1be6916669727619995df06167334c101b77356e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "温度が東熱帯太平洋におけるサンゴ・藻類の優占的共生関係を規定する",
+    "abstract_ja": "目的：東熱帯太平洋（ETP）全域におけるPocillopora-Symbiodiniaceae共生関係およびサンゴ・共生生物機能の構造を、水温と濁度の観点から評価すること。場所：パナマ（ラス・ペルラス、コイバ）、コロンビア（マルペロ、ウトリア、ゴルゴナ、クピカ）、エクアドル（ガラパゴス）、コスタリカ（ココス）、フランス（クリッパートン）。分類群：カリフラワーサンゴ（Pocillopora）、渦鞭毛藻（Symbiodiniaceae）。方法：ミトコンドリアオープンリーディングフレーム（mtORF）を用いてサンゴ系統を同定し、ETPの10地点においてハイスループット内部転写スペーサー2（ITS2）を用いて共生生物群集を特性評価した。サンゴ・共生生物機能の指標として、タンパク質バイオマス、組織クロロフィル-a濃度、および共生生物細胞密度を測定した。海面水温（SST）および濁度の指標［クロロフィル-aおよび有色溶存有機物（CDOM）］が、共生生物群集構造およびサンゴ生理に及ぼす影響を、それぞれ距離ベース冗長性解析および線形混合効果モデルを用いて検証した。結果：PocilloporaのmtORFハプロタイプとして、1 (n = 282)、3a (n = 84)、3b (n = 5) の3種類が検出され、タイプ1およびタイプ3に分類された。タイプ1はETP全域に広く分布し、タイプ3は主に大陸域の地点に認められた。温暖な大陸域の礁では一般にDurusdinium glynniiがサンゴを優占していた一方、外洋域の礁ではCladocopium latusorum（タイプ1）およびC. pacificum（タイプ3）がサンゴを優占していた。SSTはタイプ1の共生生物構造に有意な影響を及ぼしたが、CDOMは影響を及ぼさなかった。タイプ3のサンゴでは、環境変数が共生生物群集構造に有意な影響を及ぼすことは見られなかった。タンパク質、クロロフィル-a、および共生生物密度は、両タイプともに温暖な地点で減少し、タイプ3ではより急激な減少が認められた。CDOMは共生生物構造や生理機能に検出可能な影響を及ぼさず、これは月次平均値では捉えきれない変動を反映している可能性がある。主な結論：水温はETP全域におけるPocillopora-Symbiodiniaceae共生関係の重要な駆動要因であり、サンゴ系統ごとに特異的な応答を示す。タイプ3におけるより強い水温連動性の生理的応答と、藻類共生生物のITS2タイププロファイルの多様性の低さは、共生生物の特化がより進んでおり、環境範囲がより狭いことを示唆している。これらの系統特異的な水温感受性は、気候変動下におけるPocilloporaの回復力を予測する上で有用である可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.22.719398",
+    "doi": "10.64898/2026.04.22.719398",
+    "title": "Regulatory plasticity of the rdar biofilm morphotype in clinical uropathogenic Escherichia coli and its modulation by ciprofloxacin",
+    "abstract": "Background: Red, dry and rough (rdar) biofilm formation in Escherichia coli is characterized by the coordinated production of extracellular cellulose and amyloid curli fimbriae. Although rdar biofilm formation has been extensively characterized in laboratory strains, its clinical relevance and implications for antimicrobial treatment remain poorly understood. Methods: We screened 146 consecutive E. coli isolates from patients with urinary tract infections in Lahore, Pakistan (2017-2019) for Congo red morphotypes at 28 degrees C and 37 degrees C. Antimicrobial susceptibility was determined by disc diffusion and compared between morphotypes using the Fisher exact test. Fourteen isolates were whole-genome sequenced, the csgD-csgBA intergenic region was aligned, and csgD expression was quantified by qRT-PCR. The effect of 10 micrograms/mL ciprofloxacin on rdar morphotype expression, matrix ultrastructure and biofilm formation was examined in ciprofloxacin-resistant isolates (MIC at least 128 micrograms/mL). Results: Rdar-like colony morphotypes were expressed by 36.3% (53/146) of isolates at 28 degrees C and 29.5% (43/146) at 37 degrees C. Nucleotide polymorphisms in the csgD-csgBA intergenic region clustered within annotated OmpR, IHF and CsgD binding regions and were associated with, but did not individually predict, the mode of rdar morphotype expression. Isolates carrying the rdar morphotype were distributed across diverse E. coli phylogroups and sequence types. Resistance to aztreonam, cefuroxime and cephradine was more frequent among smooth and white isolates, whereas resistance to nitrofurantoin was more frequent among isolates rdar-positive at 28 degrees C (45.2% versus 20.2%, p = 0.0097); fluoroquinolone resistance did not differ between morphotypes. Subinhibitory ciprofloxacin (10 micrograms/mL) suppressed rdar biofilm formation, disrupted extracellular matrix architecture and abolished surface colonization on glass, in ciprofloxacin-resistant isolates. Conclusions: Our findings establish the rdar morphotype as a clinically relevant biofilm phenotype in uropathogenic E. coli and show that subinhibitory ciprofloxacin suppresses rdar biofilm formation in ciprofloxacin-resistant isolates. These results underscore the importance of considering antibiotic-mediated modulation of biofilm behavior when interpreting treatment responses and designing strategies to combat persistent urinary tract infections.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.22.719398"
+    ],
+    "date": "2026-11-02",
+    "authors": "Mushtaq, F.; Ali, I.; Sarfaraz, H.; Younas, R.; Bala, A.; Uhlin, B. E.; Romling, U.; Ahmad, I.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.22.719398v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5938,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "aa6fab633af2288e0ef69516ca5e3283f9d9f508aa9806a1c34b4010f6c1bc57",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13ffbe42cc56ada0bc357a6ebe81521e5c39e5acc9cdec81f930bcc87a29aeb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:02:29.876922+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床的尿路病原性大腸菌におけるRdarバイオフィルム形態型の調節可塑性とシプロフロキサシンによるその調節",
+    "abstract_ja": "背景：大腸菌（Escherichia coli）における赤色、乾燥かつ粗造な（rdar）バイオフィルム形成は、細胞外セルロースとアミロイド性カーリ菌糸の協調的な産生を特徴とする。rdarバイオフィルム形成は実験室株において広範に特性解析されてきたが、その臨床的意義および抗菌薬治療への影響については依然として十分に解明されていない。方法：パキスタン・ラホールの尿路感染症患者由来の連続した大腸菌分離株146株を対象に、28℃および37℃でコンゴレッド形態型のスクリーニングを行った。抗菌薬感受性はディスク拡散法により判定し、フィッシャーの正確確率検定を用いて形態型間で比較した。14株の分離株について全ゲノム配列解析を行い、csgD-csgBA遺伝子間領域のアライメントを実施し、qRT-PCRによりcsgDの発現量を定量した。シプロフロキサシン耐性分離株（MIC 128 μg/mL以上）において、10 μg/mLのシプロフロキサシンがrdar形態型の発現、マトリックス超微細構造、およびバイオフィルム形成に及ぼす影響を検討した。結果：rdar様コロニー形態型は、28℃で36.3%（53/146株）、37℃で29.5%（43/146株）の分離株で発現していた。csgD-csgBA遺伝子間領域のヌクレオチド多型は、アノテーション済みのOmpR、IHF、およびCsgD結合領域内にクラスターを形成しており、rdar形態型の発現様式と関連していたが、個別に予測することはできなかった。rdar形態型を有する分離株は、多様な大腸菌フィログルプおよび配列型にわたって分布していた。アズトレオナム、セフルオキシム、およびセフラジンへの耐性は平滑型および白色型分離株でより高頻度に認められた一方、ニトロフラントインへの耐性は28℃でrdar陽性の分離株でより高頻度に認められた（45.2%対20.2%、p = 0.0097）。フルオロキノロン系薬剤への耐性は形態型間で差が認められなかった。亜阻害用量のシプロフロキサシン（10 μg/mL）は、シプロフロキサシン耐性分離株においてrdarバイオフィルム形成を抑制し、細胞外マトリックス構造を破壊し、ガラス上での表面定着を消失させた。結論：本研究の知見は、尿路病原性大腸菌においてrdar形態型が臨床的に意義のあるバイオフィルム表現型であることを立証し、亜阻害用量のシプロフロキサシンがシプロフロキサシン耐性分離株においてrdarバイオフィルム形成を抑制することを示した。これらの結果は、治療反応の解釈および持続性尿路感染症に対抗するための戦略設計において、抗菌薬によるバイオフィルム挙動の調節を考慮することの重要性を強調するものである。"
   }
 ]
