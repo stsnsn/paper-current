@@ -410903,5 +410903,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "DSSNA: 分子動力学法による核酸構造解析の自動化",
     "abstract_ja": "本研究では、原子座標から核酸構造を自動解析するためのフリーかつオープンソースのスタンドアロン型GROMACSモジュールであるDSSNA (Define Spatial Structure of Nucleic Acids) v2026を提案する。本モジュールは、X3DNAおよびDSSRの中核機能を再現しつつ、それを分子動力学（MD）トラジェクトリの解析へと拡張したものである。本アルゴリズムは、近傍探索アルゴリズムを用いて大規模なトラジェクトリデータセットを効率的に解析し、ユーザーが特定の解析に必要な構造指標を選択できるモジュール式出力システムを備えることで、核酸の二次および三次構造における正準および非正準塩基対、水素結合ネットワーク、スタッキング相互作用、ヘリックス、およびその他の要素を同定・分類する。大腸菌23SリボソームRNAのサルシン-リシンドメインのGUAAテトラループ変異体（PDB: 1MSY）の1秒MDトラジェクトリに適用した結果、持続的な正準塩基対が二次構造プロファイルを維持する構造コアを形成する一方で、ほとんどの非正準塩基対およびスタッキング相互作用は一過性であることが示された。これらの結果は、DSSNAが静的な核酸構造と、MDシミュレーションにおける構造相互作用の時間的進化の双方の特性評価を可能にすることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773793",
+    "title": "An immune GTPase remodels viral membrane compartments to halt infection",
+    "abstract": "Bacterial immune systems are emerging as models to investigate mechanisms of immunity across domains of life. Here, we directly visualize how a bacterial GTPase-based immune system remodels a viral membrane compartment to halt infection. We demonstrate that the antiphage system Eleos composed of TRAFAC GTPases protects against group 1 jumbo phages by targeting the early phage infection (EPI) vesicle, where early viral transcription takes place. Eleos proteins remodel liposomes in vitro , inducing extensive membrane deformation and multilamellar structures. Using in situ cryo-electron tomography (cryo-ET), we capture Eleos-mediated structural collapse of the EPI vesicle within infected bacterial cells, associated with the arrest of viral transcription and replication. Extending our investigation from Eleos to other TRAFAC GTPases across domains of life, we identify recurring molecular properties for immunity and show that human GIMAP5 restricts SARS-CoV-2 infection and localizes to late endosomal/lysosomal compartments. Together, these findings establish membrane remodeling as a mechanism of bacterial antiviral immunity and highlight the potential of bacterial systems to reveal molecular activities relevant to immunity across domains of life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773793",
+    "date": "2026-12-15",
+    "authors": "Herrero del Valle, A., Prelli Bozzo, C., Soufari, H., Bezault, A., Gunduz, B., Fernandez, I., Vaysset, H., Haudiquet, M., Kerwien, A., Bensaad, R., Johnson, A., Liu, M., Lavenir, R., Colcombet-Cazenave, B., Bondy-Denomy, J., Cury, J., Schwartz, O., Briegel, A., Bernheim, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773793v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6862,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773793"
+    ],
+    "translation": {
+      "title": {
+        "hash": "565113c89b6544dba501745fc8e86dce9be5b2f77df5b2134674bc04a1442d2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "be127f9483b1ec3a4f8356deb2856be6ff56b3838fbbeec762c36683d2020b2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "免疫性GTPaseがウイルス膜区画をリモデリングして感染を阻止する",
+    "abstract_ja": "細菌の免疫系は、生命のあらゆる領域における免疫機構を研究するためのモデルとして台頭しつつある。本研究では、細菌のGTPaseベースの免疫系が、感染を阻止するためにウイルス膜区画をどのようにリモデリングするかを直接的に可視化した。我々は、TRAFAC GTPaseで構成される抗ファージシステムEleosが、初期ウイルス転写が行われる初期ファージ感染（EPI）小胞を標的とすることで、グループ1ジャンボファージから保護することを実証した。Eleosタンパク質はin vitroでリポソームをリモデリングし、広範な膜変形と多層構造を誘導する。in situクライオ電子トモグラフィー（cryo-ET）を用いて、感染した細菌細胞内におけるEleos介在性のEPI小胞の構造崩壊を捕捉し、これがウイルスの転写および複製の停止に関連していることを示した。Eleosから生命のあらゆる領域にわたる他のTRAFAC GTPaseへと研究範囲を広げ、免疫における共通の分子特性を同定するとともに、ヒトGIMAP5がSARS-CoV-2感染を制限し、後期エンドソーム／リソソーム区画に局在することを示した。これらの知見を総合すると、膜リモデリングが細菌の抗ウイルス免疫機構であることが確立され、生命のあらゆる領域において免疫に関連する分子活性を明らかにする細菌システムの可能性が浮き彫りとなった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.26.762062",
+    "doi": "10.64898/2026.10.26.762062",
+    "title": "Building synthetic cell-cell synapses using engineered scaffold protein condensates",
+    "abstract": "Synaptic assemblies that form at cell-cell junctions are often organized by multivalent scaffold proteins with condensate forming properties. An emerging hypothesis is that these scaffolds provide a thresholding mechanism whereby small increases in the density of cell-cell recognition receptors can trigger all-or-none assembly selectively at the correct partner cell interface. We test this hypothesis by engineering synthetic scaffolded synapses. Coarse-grained simulations suggest that properly-tuned scaffold interactions can yield a sharp condensation threshold. Guided by these simulations, we designed modular scaffold proteins consisting of PDZ domains and intrinsically disordered regions (IDRs) of different molecular grammars. Within a specific region of parameter space, controlled by valency, receptor binding affinity and IDR-driven condensation, the synthetic scaffold proteins exhibit switch-like condensation behaviors, where co-condensates of receptor and scaffold selectively form only at interfaces with the proper partner cell. Notably, orthogonal receptor-scaffold pairs enable a single receiver cell to form multiple distinct interfaces, each associated with a different partner cell. We demonstrate that these synthetic synapse assemblies can recruit different client proteins to enhance intercellular signaling, orient cell division, or sculpt complex synaptic morphologies. Our results illustrate how the ultrasensitive condensation properties of modular scaffold proteins can be harnessed to create novel and highly specific cell-cell interfaces.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.26.762062"
+    ],
+    "date": "2026-10-29",
+    "authors": "Shin, N. Y.; Mitra, G.; Grodsky, A. M.; Ruff, K. M.; Chauhan, G.; Pappu, R. V.; Lim, W. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.762062v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5864,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "77bfd9528f6a518f67e5a1bb0eae1dd19db8067b0907533fdb2d3d7275b727b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c729ba9b6ef61d02897791e64697df5eb7a8d879d88ffb779e61323562663626",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "工学的に作製した足場タンパク質凝縮体を用いた合成細胞間シナプスの構築",
+    "abstract_ja": "細胞間接合部に形成されるシナプス集合体は、しばしば凝縮形成能を有する多価スキャフォールドタンパク質によって構成されている。近年提唱されている仮説によれば、これらのスキャフォールドが閾値制御機構として機能し、細胞間認識受容体の密度のわずかな増加によって、適切なパートナー細胞界面において選択的に「全か無か」の集合が誘発されるという。我々は、合成スキャフォールド型シナプスを設計することで、この仮説を検証した。粗視化シミュレーションの結果、適切に調整されたスキャフォールド相互作用が鋭い凝縮閾値をもたらし得ることが示唆された。これらのシミュレーションに基づき、異なる分子文法を持つPDZドメインと天然変性領域（IDR）からなるモジュール式スキャフォールドタンパク質を設計した。価数、受容体結合親和性、およびIDR駆動型凝縮によって制御されるパラメータ空間の特定領域において、合成スキャフォールドタンパク質はスイッチ様の凝縮挙動を示し、受容体とスキャフォールドの共凝縮体が適切なパートナー細胞との界面においてのみ選択的に形成される。特筆すべきは、直交する受容体-スキャフォールドペアにより、単一の受容細胞が複数の異なる界面を形成でき、それぞれが異なるパートナー細胞に関連付けられる点である。我々は、これらの合成シナプス集合体が異なるクライアントタンパク質を動員することで、細胞間シグナル伝達の増強、細胞分裂の方向付け、あるいは複雑なシナプス形態の構築が可能であることを実証した。本結果は、モジュール式スキャフォールドタンパク質の超高感度な凝縮特性をどのように活用すれば、新規かつ極めて特異的な細胞間界面を創出できるかを示すものである。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773753",
+    "title": "Discovery of a cryptic species of Pantoae adapted to rice",
+    "abstract": "Abstract Pantoea ananatis is a versatile bacterium of importance in agriculture, industry and medicine. The population is distributed into two clades: a minor clade, primarily associated with rice, and a major clade, term as generalist, with members isolated from diverse hosts/habitats. The members are also reported as predominant vertically transmitted core rice seed endophytes with plant growth promotion and protection functions. Hence, it is important to study the minor or specialist clade in further detail. Using high-throughput culturomics and genomics, we report an additional 27 genome sequences of P. ananatis from rice seeds. Further population-based genomic phylogeny and taxonomy, with additional P. ananatis genome sequences currently available in NCBI GenBank, show that the rice-associated or specialist clade also forms a major, distinct clade within the population, comprising 80 strains, including P. ananatis strains reported as vertically transmitted rice seed core endophytes. Genome sequences of all 80 strains from the specialist lineage lack the HiVir locus, further reiterating their endophytic status in contrast to the generalist major clade. Genome-based taxonomic investigation of all 80 members of the specialist clade, without exception revealed that ANI and dDDH values are borderline with the type strain of P. ananatis, indicating its potential species status. More importantly, the TYGS server classified ten strains as belonging to a new species. Further pangenome analysis using PPLB26-80 as the reference strain, with type strains of P. ananatis and two other closely related species, revealed 833 unique genes in the reference strain, further establishing distinct species status. Further, a biochemical investigation using BIOLOG revealed a distinct profile for PPLB26-80 compared to the type strain of P. ananatis. Hence, based on population-level genomic phylogeny, borderline ANI/dDDH, relatively smaller genome size, and biochemical profile, we propose P. khushii sp. nov. to the constituent members of the specialist lineage, with type strain being PPLB26-80 (= MTCC14101T = NCPPB 4838T = ICMP 26361T) and NS303 (= MTCC 13957 =ICMP 26091 = NCPPB 4839) being another representative strain of the species. Typing is a cornerstone of pathogen management. Our previous work on Xanthomonas sontii, together with our current findings on P. khushii, highlights the critical importance of high-resolution typing even for key commensals of a host microbiome.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773753",
+    "date": "2026-12-15",
+    "authors": "Sharma, A., Dutta, A., Shourya, S., Patil, P. B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773753v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6863,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773753"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f07ac35f56723c2173c2024c00a86b1ada7f0d374205640a6249db7ae2c4a9dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "479ef73860c0d67efe334b2797d319d56518050923214acd79f521659903e3f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "イネに適応したPantoae属の隠蔽種の発見",
+    "abstract_ja": "要旨 Pantoea ananatisは、農業、工業、および医学において重要な汎用性の高い細菌である。本菌群は2つのクレードに分布しており、主にイネに関連するマイナークレードと、多様な宿主・生息地から分離されるメンバーを含むジェネラリストと呼ばれるメジャークレードである。また、本菌群のメンバーは、植物の成長促進および保護機能を持つ、垂直伝播型の主要なイネ種子内生菌としても報告されている。したがって、マイナークレードまたはスペシャリストクレードをさらに詳細に研究することが重要である。ハイスループットなカルチャロミクスおよびゲノミクスを用いて、イネ種子由来のP. ananatisのゲノム配列をさらに27件報告する。NCBI GenBankで現在利用可能な追加のP. ananatisゲノム配列を用いた、集団ベースのさらなるゲノム系統解析および分類学的検討により、イネ関連またはスペシャリストクレードが、垂直伝播型のイネ種子内生菌として報告されているP. ananatis株を含む80株からなる、集団内の主要かつ独立したクレードを形成していることが示された。スペシャリスト系統の全80株のゲノム配列にはHiVir遺伝子座が欠如しており、ジェネラリストのメジャークレードとは対照的に、その内生菌としての性質が改めて裏付けられた。スペシャリストクレードの全80メンバーを対象とした例外のないゲノムベースの分類学的調査により、ANIおよびdDDH値がP. ananatisのタイプ株と境界域にあることが明らかになり、本菌が潜在的な種である可能性が示された。さらに重要なことに、TYGSサーバーは10株を新種として分類した。P. ananatisのタイプ株および他の近縁2種をリファレンス株として用いたPPLB26-80によるさらなるパンゲノム解析では、リファレンス株に833個の固有遺伝子が認められ、独立した種としての地位がさらに確立された。さらに、BIOLOGを用いた生化学的調査により、PPLB26-80はP. ananatisのタイプ株と比較して異なるプロファイルを示すことが明らかになった。したがって、集団レベルのゲノム系統解析、境界域のANI/dDDH、比較的小さなゲノムサイズ、および生化学的プロファイルに基づき、我々はスペシャリスト系統の構成メンバーとしてP. khushii sp. nov.を提案する。タイプ株はPPLB26-80（= MTCC14101T = NCPPB 4838T = ICMP 26361T）とし、NS303（= MTCC 13957 =ICMP 26091 = NCPPB 4839）を本種のもう一つの代表株とする。タイピングは病原体管理の根幹である。Xanthomonas sontiiに関する我々の先行研究と、P. khushiiに関する今回の知見は、宿主マイクロバイオームの主要な共生菌においてさえ、高解像度タイピングが極めて重要であることを強調している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.09.724037",
+    "doi": "10.64898/2026.05.09.724037",
+    "title": "Multi-omics uncover interactions in the vaginal microbiome and a type II secretion/Tad pilus system in Gardnerella species",
+    "abstract": "Background: The vaginal microbiome is a key determinant of women's health, with Lactobacillus-dominant communities protecting against bacterial vaginosis (BV) and related adverse outcomes. Dysbiosis involves a decline in lactobacilli and overgrowth of anaerobes, with Gardnerella species central to initiating polymicrobial aggregates. However, the genetic determinants of community assembly, biofilm formation, and interspecies interactions remain poorly understood. This study investigated the genomic and functional basis of these traits using an integrated multi-omics approach. Results: Long-read whole-genome sequencing of clinical Gardnerella isolates yielded closed genomes and revealed a pangenomic split correlating with high- versus low-biofilm phenotypes, linked to clade-specific genomic islands and allelic variants. Functional gene modules within these regions distinguished G. vaginalis from G. piotii, contributing to nutrient acquisition, cell wall metabolism, and colonization. Integrated 16S rRNA gene sequencing, and proteomics of all pairwise dual-species co-cultures of five key vaginal bacteria showed that G. vaginalis and L. iners acted as dominant ecological drivers, outcompeting neighbors and triggering asymmetric proteomic remodeling. Differential expression of a gene within a putative operon encoding a conserved type II secretion/Tad pilus system, revealed by integrating the pangenome with the proteome, implicated this system in interspecies interactions. AI-based structural predictions of the complex suggested isoform-specific differences in protein folding between G. vaginalis and G. piotii. In parallel, metagenomic analysis of 93 women showed the operon was more abundant in BV samples than in healthy controls, linking it to dysbiosis. Integrated metabolomics further identified a methyl-{beta}-carboline compound elevated in Prevotella bivia-containing co-cultures that selectively inhibited G. vaginalis and P. bivia while sparing L. crispatus. Several dipeptides influenced growth and biofilm formation of vaginal microbes, and methyl-{beta}-carboline and sphingosine additionally inhibited multidrug-resistant pathogens, suggesting new strategies for managing polymicrobial infections. Conclusions: This work links Gardnerella genomic features to virulence-associated phenotypes and demonstrates how interspecies interactions shape community dynamics and antimicrobial metabolite production. The findings support a model in which biofilm capacity is genetically encoded within an accessory genome, deployed through tailored proteomic responses, and modulated by an interaction-specific metabolic landscape, providing a foundation for identifying bioactive molecules and developing diagnostics and targeted therapeutics to restore and maintain vaginal health.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.09.724037"
+    ],
+    "date": "2026-10-29",
+    "authors": "Romero Garcia, F.; Dovhalyuk, V.; Kuilboer, S. L.; van Dijk, K. J.; Liu, Y.; Forsstrom, C.; Gharibi, H.; Mannaa, A. M.; Vegvari, A.; Karlsson, A.; Karlsson, R.; Hydbring, P.; Hugerth, L. W.; Lesser, C.; Engstrand, L.; Saei, A. A.; Globisch, D.; Du, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.09.724037v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "pangenom",
+          "pangenome",
+          "pangenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5865,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "ebdd338d0a6572269557e99af10273b12bba3b914f61ffe871397218a958c3f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1b844b1de33aa43390a7d3060c156d5d7f41819902dbb71c7aac57a386d464a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:33:40.068522+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクスによるガードネラ属における腟内マイクロバイオームの相互作用およびII型分泌/Tadピルス系の解明",
+    "abstract_ja": "背景：腟内マイクロバイオームは女性の健康を左右する重要な決定要因であり、ラクトバチルス属が優占する菌群集は、細菌性腟症（BV）および関連する有害転帰に対する防御機能を果たす。ディスバイオーシスでは、ラクトバチルス属の減少と嫌気性菌の過剰増殖が認められ、ガードネレラ属が多菌種凝集体の形成を主導する。しかし、菌群集の形成、バイオフィルム形成、および種間相互作用の遺伝的決定要因については、依然として十分に解明されていない。本研究では、統合的なマルチオミクスアプローチを用いて、これらの形質のゲノム的・機能的基盤を調査した。結果：臨床検体のガードネレラ分離株を用いたロングリード全ゲノムシーケンシングにより、閉環ゲノムが得られ、バイオフィルム表現型の高低と相関するパンゲノム分割が明らかになった。これは、クレード特異的なゲノムアイランドおよびアレル変異に関連していた。これらの領域内の機能的遺伝子モジュールにより、G. vaginalisとG. piotiiが区別され、栄養獲得、細胞壁代謝、および定着に寄与していることが示された。統合的な16S rRNA遺伝子シーケンシング、および5種の主要な腟内細菌のすべてのペアワイズ二種共培養のプロテオミクス解析により、G. vaginalisとL. inersが優占的な生態学的駆動因子として機能し、近傍菌を競争で排除して非対称なプロテオームリモデリングを誘発することが示された。パンゲノムとプロテオームを統合して明らかにした、保存型II型分泌/Tadピルス系をコードする推定オペロン内の遺伝子の発現差は、この系が種間相互作用に関与していることを示唆した。この複合体のAIベースの構造予測により、G. vaginalisとG. piotiiの間でタンパク質フォールディングにアイソフォーム特異的な差異があることが示唆された。並行して、女性93例を対象としたメタゲノム解析により、BV検体では健常対照群よりもオペロンが豊富に存在することが示され、これがディスバイオーシスに関連していることが明らかになった。統合的なメタボロミクス解析では、Prevotella biviaを含む共培養において上昇し、G. vaginalisとP. biviaを選択的に抑制する一方でL. crispatusは温存するメチル-{β}-カルボリン化合物が同定された。いくつかのジペプチドが腟内微生物の増殖およびバイオフィルム形成に影響を与え、さらにメチル-{β}-カルボリンとスフィンゴシンが多剤耐性病原体を阻害したことから、多菌種感染症管理のための新たな戦略が示唆された。結論：本研究は、ガードネレラのゲノム特性を病原性関連表現型に結びつけ、種間相互作用がいかにして菌群集の動態および抗菌代謝物産生を形成するかを明らかにした。これらの知見は、バイオフィルム形成能が補助ゲノム内に遺伝的にコードされ、最適化されたプロテオーム応答を通じて展開され、さらに相互作用特異的な代謝ランドスケープによって調節されるというモデルを支持するものであり、バイオ活性分子の同定、および腟内健康の回復・維持のための診断法や標的治療薬の開発に向けた基盤となるものである。"
   }
 ]
