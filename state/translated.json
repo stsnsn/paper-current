@@ -413503,5 +413503,308 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Bombyx moriの潜伏ウイルスへの事前曝露は、カイコ（B. mori）におけるその後のBmNPV感染を変化させる。",
     "abstract_ja": "Bombyx mori潜在ウイルス（BmLV）は、カイコ由来の細胞株で頻繁に検出される持続性RNAウイルスであり、B. mori核多角ウイルス（BmNPV）と相互作用することが報告されている。しかし、過去のBmLV曝露がカイコ幼虫におけるその後のBmNPV感染を変化させるかどうかは不明である。本研究では、BmLV曝露歴が培養細胞および5齢B. mori幼虫におけるその後のBmNPV感染にどのように影響するかを検討した。持続性BmLV感染は、培養細胞におけるBmNPV介在性レポータータンパク質発現およびBmNPVゲノム量を増加させたが、BmLVとBmNPVへの同時曝露を含む短期間のBmLV曝露では、これらの効果は再現されなかった。対照的に、BmNPVチャレンジ前の24時間のBmLV事前曝露は、f38およびn22カイコ幼虫におけるBmNPV介在性レポータータンパク質発現およびBmNPVゲノム量を増加させた。BmLV曝露後、複数の幼虫組織でBmLV抗原体RNAが検出され、事前曝露期間中にBmLVが複製されたことが示された。特筆すべきことに、その後のBmNPV感染後、BmLV事前曝露幼虫では脂肪体におけるDicer-2、R2D2、および刺激性インターフェロン遺伝子（STING）の誘導が低下した。これらの知見は、事前のBmLV曝露がその後のBmNPV感染を増強し、宿主抗ウイルス遺伝子の誘導減弱に関連していることを示している。本研究は、逐次的なウイルス感染が宿主-ウイルス相互作用をどのように形成するかについての理解を広げるものであり、BmLV曝露歴がバキュロウイルスベースの組換えタンパク質発現に影響を及ぼす可能性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.20.746112",
+    "doi": "10.64898/2026.08.20.746112",
+    "title": "MultiFlow: coupled flow matching for predicting single-cell multiomic perturbation responses in unseen cellular contexts",
+    "abstract": "Predicting cellular responses to perturbation requires resolving coordinated changes across molecular layers, yet most single-cell perturbation models focus on transcriptional responses alone. Here we present MultiFlow, a coupled flow-matching framework that unifies generation and perturbation prediction of paired gene expression and chromatin accessibility. Through bidirectional information exchange between RNA and ATAC generative flows, MultiFlow learns how their joint distribution depends on cellular context and perturbation identity. Across multiomic generation benchmarks, MultiFlow accurately reproduced paired RNA-ATAC states and their population distributions. In multiome perturbation benchmarks, MultiFlow achieved the strongest overall performance in predicting both gene-expression and chromatin-accessibility perturbation responses, outperforming modality-specific perturbation-prediction methods in cell types whose perturbed states were withheld from training. Joint multiomic modeling further preserved perturbation-induced coordination between modalities, including concordant peak-gene effects and cross-modal cellular neighborhood structure. These results establish MultiFlow as a unified generative framework for modeling paired molecular states and predicting their coordinated perturbation responses across cellular contexts. Code and tutorial of MultiFlow are available at https://github.com/liuq-lab/MultiFlow.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.20.746112"
+    ],
+    "date": "2026-10-28",
+    "authors": "Wang, H.; Zhang, C.; Zhang, M.; Nie, X.; Liu, Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.20.746112v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework",
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5855,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "d300186cf9d37828a43811426b94f0d530e4c3ef3c5d2778d84de915ecf924c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1cb194543b1cd7112405e539744dbaebdf4608b48d200b6d8882755d60e96540",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MultiFlow: 未知の細胞コンテキストにおける単一細胞マルチオミクス摂動応答予測のための結合型フローマッチング",
+    "abstract_ja": "摂動に対する細胞応答を予測するには、分子層を横断した協調的な変化を解明する必要があるが、ほとんどの単一細胞摂動モデルは転写応答のみに焦点を当てている。本研究では、ペアとなる遺伝子発現とクロマチンアクセシビリティの生成および摂動予測を統合した、結合型フローマッチングフレームワークであるMultiFlowを提案する。RNAとATACの生成フロー間の双方向的な情報交換を通じて、MultiFlowは両者の共同分布が細胞コンテキストや摂動の種類にどのように依存するかを学習する。マルチオミクス生成ベンチマークにおいて、MultiFlowはペアとなるRNA-ATAC状態とその集団分布を正確に再現した。マルチオミクス摂動ベンチマークでは、MultiFlowは遺伝子発現とクロマチンアクセシビリティの両方の摂動応答予測において最高の総合性能を達成し、摂動状態を学習に用いなかった細胞種においても、モダリティ固有の摂動予測手法を上回った。統合的なマルチオミクスモデリングにより、一致したピーク遺伝子効果やモダリティ横断的な細胞近傍構造など、モダリティ間の摂動誘導性の協調関係がさらに保持された。これらの結果は、MultiFlowがペアとなる分子状態をモデル化し、細胞コンテキストを横断してその協調的な摂動応答を予測するための統一的な生成フレームワークであることを実証するものである。MultiFlowのコードおよびチュートリアルは、https://github.com/liuq-lab/MultiFlow で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.12.731834",
+    "doi": "10.64898/2026.06.12.731834",
+    "title": "Microbial profiling of Drosophila in French Guiana reveals candidate microbial taxa associated with native and invasive host.",
+    "abstract": "Invasive alien species (IAS) represent a major threat to biodiversity, human health, and economy. Yet the role of host-associated microbiomes in invasion processes remains poorly understood in natural systems. Here, we investigated the bacterial and fungal microbiomes of IAS and native Drosophila species collected along an anthropization gradient in French Guiana. Analyses of Drosophila communities revealed that IAS establishment is limited outside coastal habitats. Using bacterial 16S rRNA and fungal ITS metabarcoding of pooled individuals, we assessed microbial diversity, composition, and structure across host species, host category (invasive vs. native), and locality. Bacterial communities associated with IAS harboured reduced alpha diversity and distinct community structure compared to native Drosophila species, and host phylogenetic relatedness and locality also contributed to bacteriome variation. In contrast, fungal communities were mainly structured by locality and host species. We further identified core and exclusive taxa, compared bacteriome composition between native and IAS hosts using global reference datasets, and integrated information from the microbiome literature. This approach led to the identification of 45 bacterial and fungal candidate taxa potentially associated with host adaptation or competitiveness across coastal and rainforest environments. Overall, our results highlight microbiome variation as a potential component of invasion dynamics in Neotropical Drosophila.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.12.731834"
+    ],
+    "date": "2026-10-27",
+    "authors": "Laffargue, T. T.; Pollet, N.; Brousseau, L.; Miller, W. J.; Hua-Van, A.; Chouteau, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.12.731834v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5795,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a43e72f19d213c55865ee1e4de25f2d514507827f92763def172a413fd65796a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f56bdf0d045ad864ebe9b15c00a5c36782e91228951d8333107e5a03e9e8ae66",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "フランス領ギアナにおけるショウジョウバエの微生物プロファイリングにより、在来宿主および侵入宿主に関連する微生物分類群の候補が明らかになった。",
+    "abstract_ja": "侵略的外来種（IAS）は、生物多様性、人の健康、および経済にとって重大な脅威となっている。しかし、自然系における侵入過程における宿主関連マイクロバイオームの役割については、依然として十分に解明されていない。本研究では、フランス領ギアナの人間化勾配に沿って採集したIASおよび在来のショウジョウバエ種の細菌および真菌マイクロバイオームを調査した。ショウジョウバエ群集の解析により、IASの定着は沿岸域の生息地以外では限定的であることが明らかになった。プールした個体の細菌16S rRNAおよび真菌ITSメタバーコーディングを用いて、宿主種、宿主カテゴリー（侵略的 vs. 在来）、および地域にわたる微生物の多様性、組成、および構造を評価した。IASに関連する細菌群集は、在来のショウジョウバエ種と比較してアルファ多様性が低下しており、特徴的な群集構造を示していた。また、宿主の系統的近縁性と地域もバクテリオームの変動に寄与していた。対照的に、真菌群集は主に地域と宿主種によって構造化されていた。さらに、コア分類群および排他的分類群を同定し、グローバル参照データセットを用いて在来宿主とIAS宿主間のバクテリオーム組成を比較し、マイクロバイオームに関する文献情報を統合した。このアプローチにより、沿岸域および熱帯雨林環境における宿主の適応性または競争力に関連している可能性のある、45種類の細菌および真菌の候補分類群が同定された。総じて、本研究の結果は、新熱帯区のショウジョウバエにおける侵入動態の潜在的な構成要素として、マイクロバイオームの変動を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.17.712455",
+    "doi": "10.64898/2026.03.17.712455",
+    "title": "HERCULES: a deep-learning framework for RNA-binding region localization and mutation-effect prediction",
+    "abstract": "RNA-binding proteins regulate essential steps of RNA metabolism, yet identifying RNA-interacting regions and prioritizing sequence variants that alter binding remain challenging from protein sequence alone. Here we present catRAPID signature 2.0 HERCULES (Hybrid framEwoRk for RNA-binding domain loCalization and mUtation anaLysis using physicochemical and languagE modelS), an approach combining a fine-tuned ProteinBERT model with residue-level physicochemical descriptors to predict global RNA-binding propensity, localize interaction sites and estimate the impact of amino acid substitutions. The language model captures domain-scale sequence context, whereas the physicochemical module provides sensitivity to local residue changes. On an independent benchmark, HERCULES discriminates RBPs from non-RBPs with an AUROC of 0.86. At residue resolution, it enriches high-scoring positions within annotated interaction regions across canonical, non-canonical and putative domain classes, while maintaining strong performance on an independent InterPro benchmark. Protein microarray experiments using disease-associated repeat RNAs (CGG, CAG and interrupted CAACAG repeats) independently support multiple non-catalogued candidate RBPs prioritized by HERCULES. Using curated UniProt variants associated with impaired RNA binding, HERCULES also prioritizes deleterious substitutions from predicted changes in binding propensity. By integrating protein-level classification, residue localization, variant-effect prediction and experimental validation, HERCULES provides an interpretable framework for prioritizing RNA-binding proteins, interaction regions and mutation-sensitive sites. HERCULES is freely available at https://tools.tartaglialab.com/hercules and as an open-source Python package at https://github.com/tartaglialabIIT/hercules.git.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.17.712455"
+    ],
+    "date": "2026-10-27",
+    "authors": "Fiorentino, J.; Monti, M.; Armaos, A.; Vrachnos, D. M.; Di Rienzo, L.; Venturi, V.; Botta Orfila, M. T.; Marti Puig, E.; Tartaglia, G. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.17.712455v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "amino acid",
+        "framework",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "amino acid",
+          "framework",
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5800,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "b125a6fb2ef37cac85e21e4375f473a90a2b0d26becefda3dbffbff8d3fb1639",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7cba8402e953b0b87ced5e6c417c5182e24b069c4af2816df9beb342e129ac5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HERCULES: RNA結合領域の局在化と変異影響予測のための深層学習フレームワーク",
+    "abstract_ja": "RNA結合タンパク質はRNA代謝の必須段階を制御しているが、タンパク質配列のみからRNA相互作用領域を同定し、結合を変化させる配列変異の優先順位付けを行うことは依然として困難である。本研究では、ファインチューニング済みのProteinBERTモデルと残基レベルの物理化学的記述子を組み合わせ、大域的なRNA結合親和性の予測、相互作用部位の局在化、およびアミノ酸置換の影響推定を行う手法「catRAPID signature 2.0 HERCULES（Physicochemical and Language Modelを用いたRNA結合ドメイン局在化および変異解析のためのハイブリッドモデル）」を提案する。言語モデルはドメインスケールの配列コンテキストを捉え、物理化学モジュールは局所的な残基変化に対する感度を提供する。独立したベンチマークにおいて、HERCULESはAUROC 0.86でRBPと非RBPを識別した。残基分解能においては、カノニカル、非カノニカル、および推定ドメインクラスにわたるアノテーション済み相互作用領域内の高スコア位置を濃縮しつつ、独立したInterProベンチマークにおいても高い性能を維持した。疾患関連反復RNA（CGG、CAG、および中断型CAACAG反復配列）を用いたタンパク質マイクロアレイ実験により、HERCULESが優先順位付けした複数の未カタログ化候補RBPが独立して裏付けられた。また、RNA結合能の低下に関連するキュレート済みUniProtバリアントを用いることで、HERCULESは結合親和性の予測変化から有害な置換を優先的に同定する。タンパク質レベルの分類、残基局在化、変異効果予測、および実験的検証を統合することで、HERCULESはRNA結合タンパク質、相互作用領域、および変異感受性部位の優先順位付けのための解釈可能なフレームワークを提供する。HERCULESは、https://tools.tartaglialab.com/hercules で無料で利用可能であり、また https://github.com/tartaglialabIIT/hercules.git でオープンソースのPythonパッケージとして提供されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.02.756312",
+    "doi": "10.64898/2026.10.02.756312",
+    "title": "Winnow-tax: sensitive and precise taxonomic profiling of low-coverage organisms in shotgun metagenomes",
+    "abstract": "Accurate species-level profiling of shotgun metagenomes becomes difficult when an organism is represented by only sparse sequence coverage. Per-read k-mer classifiers can retain sensitivity under these conditions, but short reads from conserved or shared genomic regions can generate false-positive calls among closely related references. More conservative marker-gene and genome-containment approaches generally provide stronger species-level specificity but may lose sensitivity as genomic sampling becomes sparse. We present winnow-tax, a two-stage taxonomic profiling pipeline that separates sensitive candidate nomination from genome-level confirmation. Candidate species are nominated using sylph, Kraken2, and a branch-rescue procedure, then reads are competitively recruited to a sample-specific reference set. Species presence is evaluated using read support, observed genome breadth, and a Lander-Waterman-based breadth ratio that compares observed breadth with the breadth expected at the measured mean depth. In a controlled synthetic community of 82 genomes with human DNA background, winnow-tax maintained a stronger precision-sensitivity balance than Kraken2/Bracken, sylph, and MetaPhlAn 4 as genome coverage decreased, with its advantage concentrated near the low-coverage detection boundary. In the CAMI III Toy Longitudinal Human Gut benchmark, winnow-tax had higher sensitivity than sylph (0.803 versus 0.672), lower precision (0.923 versus 0.970), and a modestly but significantly higher F1 score (0.858 versus 0.793). In a clinical enteric stool cohort with culture/PCR reference testing, winnow-tax achieved the best performance for Salmonella, detecting 33 of 43 culture-positive samples with two false-positive calls (F1 0.846 versus 0.811 for sylph). Together, these results support the advantage of a profiling strategy in which read-level classifications are accepted only when their genomic evidence is distributed as broadly as expected given the sequencing depth.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.02.756312"
+    ],
+    "date": "2026-10-27",
+    "authors": "Sun, S.; Fodor, A. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.02.756312v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "metagenom",
+        "metagenomes",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5804,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7578e14d514464a9087bb724d6634c1e67676f4295ba286386920b883ad23189",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b9cfbf65f598ce8e85d341e19ad77c9b755d8eb43b98539c68b47fea2590369",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:02:05.938452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウィノウ・タックス：ショットガンメタゲノムにおける低カバレッジ生物の感度が高く精密な分類学的プロファイリング",
+    "abstract_ja": "生物種のショットガンメタゲノムの正確な種レベルプロファイリングは、配列カバレッジが疎な場合に困難となる。リードごとのk-mer分類器はこのような条件下でも感度を維持できるが、保存領域や共有ゲノム領域由来のショートリードは、近縁なリファレンスとの間で偽陽性判定を生じさせる可能性がある。より保守的なマーカー遺伝子およびゲノム包含アプローチは、一般に種レベルの特異性は高いが、ゲノムサンプリングが疎になるにつれて感度が低下することがある。本稿では、感度の高い候補の指名とゲノムレベルの確定を分離する2段階の分類学的プロファイリングパイプラインであるwinnow-taxを提案する。候補種はsylph、Kraken2、およびブランチレスキュー手順を用いて指名され、その後、リードはサンプル固有のリファレンスセットへと競合的にリクルートされる。種の存在は、リードサポート、観測されたゲノム幅、および観測された幅を測定平均深度で期待される幅と比較するLander-Watermanベースの幅比を用いて評価される。ヒトDNA背景を持つ82個のゲノムからなる制御された合成コミュニティにおいて、winnow-taxはゲノムカバレッジの低下に伴い、Kraken2/Bracken、sylph、およびMetaPhlAn 4よりも優れた精度と感度のバランスを維持し、その優位性は低カバレッジ検出境界付近に集中していた。CAMI III Toy Longitudinal Human Gutベンチマークにおいて、winnow-taxはsylphよりも高い感度（0.803対0.672）と、低い精度（0.923対0.970）、およびわずかではあるが有意に高いF1スコア（0.858対0.793）を示した。培養/PCRリファレンス検査を伴う臨床腸管便コホートにおいて、winnow-taxはSalmonellaで最高の性能を達成し、培養陽性サンプル43例中33例を検出し、偽陽性判定は2例であった（F1 0.846対sylphの0.811）。以上の結果は、シーケンシング深度から期待される範囲にゲノムエビデンスが広く分布している場合にのみ、リードレベルの分類を採用するというプロファイリング戦略の優位性を裏付けるものである。"
   }
 ]
