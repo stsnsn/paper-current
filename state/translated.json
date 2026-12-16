@@ -411755,5 +411755,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "構造認識型相互作用予測および転写後調節モデリングのための高解像度タンパク質-RNA結合アトラス",
     "abstract_ja": "RNA結合タンパク質（RBP）は、RNAのプロセシング、局在、安定性、および翻訳を調節することで、転写後遺伝子発現を制御している。しかし、RNA調節に関する我々の理解は、利用可能なRBP結合マップの解像度、スケール、および均一性によって依然として制限されている。本研究では、均一なアフィニティ捕捉のための内因性タンパク質タグ付けと、リガンドフリーのライブラリ調製を組み合わせて高解像度のRNA-タンパク質結合プロファイルを生成する、ハイスループットCLIP-seqプラットフォームであるeclair CLIP（ecCLIP）を提案する。我々は、HEK293T細胞において内因性タグ付けされた67種類のRBPにecCLIPを適用し、既知の結合選好性を復元し、RNA半減期に関連する転写後調節遺伝子群を捕捉する、高品質なトランスクリプトームスケールのアトラスを構築した。このアトラスの有用性を検証するため、相補的なRNA分解、発現、CLIP、およびPerturb-seqデータで学習させたBorzoi由来の配列-機能モデルであるBorzukiにecCLIPを組み込んだ。ecCLIPデータを組み込んだことで、RNA半減期の予測および3' UTR変異がRNA安定性に及ぼす影響の評価が向上し、本アトラスがRNAダイナミクスの捕捉に有用であることが示された。これらのRBP-RNA相互作用の根底にあるシス調節文法を直接モデル化するため、我々は、RNAの塩基対形成特徴を明示的にエンコードする、文脈自由文法に着想を得た固定畳み込みを組み込んだ構造認識型ニューラルネットワークアーキテクチャであるPythiaを開発した。Pythiaは、配列および構造的コンテキストからRBP結合を予測し、予測結果を配列依存成分と構造依存成分に分解した。我々は、指定された結合部位において予測されたRNA構造を保存または破壊するように設計された変異を含む合成RNAライブラリを用い、細胞内での大規模並列レポーターCLIP（MPRC）結合アッセイにより、5種類のRBPに対してこの分解を検証した。また、同一のMPRC戦略を用いて、Pythiaによって優先された変異のアレル特異的な結合効果を確認した。総じて、ecCLIPとPythiaは、RNA-タンパク質相互作用文法の構造認識型デコーディングおよび転写後調節変動の解釈のためのリソースを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773593",
+    "title": "Complete single-cell multiomics spanning the microbial tree of life",
+    "abstract": "Most microbial communities resist cultivation, leaving their genomes and transcriptomes largely inaccessible. Here we develop two capsule-based single-cell methods for uncultivated microbes: capsule whole-genome sequencing (meta-Cap-WGS), which recovers highly complete genomes, and a capsule genome-transcriptome co-assay (meta-Cap-GTC), which recovers transcriptomes and genomes from the same cell. Together they support de novo single-cell genome assembly, strain-level structural variant discovery, and resolve expression states across cells. Applying these methods to environmental samples we recovered 4,421 microbial genomes representing 678 putative new species, 1,091 viral genomes, and 3,153 paired genomes and transcriptomes. Within cells, we resolve variation that bulk sequencing obscures including phage infection, CRISPR arrays recording viral exposure, a novel defense-associated reverse transcriptase (DRT2) locus architecture, integrase-mediated structural variants, and plasmids shared among community members. These data provide some of the first complete views of organisms within microbial communities and demonstrate the power of directly observing single microbial genomes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773593",
+    "date": "2026-12-15",
+    "authors": "Sgrizzi, S. R., Li, D., Frates, E., Zumelzu-Castillo, N., Jessen, G., Marlow, J., Henriksen, J., Ryon, K. A., Tierney, B. T., Srivatsan, S. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "method",
+        "microbe",
+        "microbes",
+        "microbial",
+        "phage",
+        "sequencing",
+        "transcriptome",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6868,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.13.773593"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3d25b8e23bc9cae2e16e56a3e3df0ed9fb0536fe1e42c32207fe7a9541f6af84",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b4a813271789b895eb16e9f1cf0c2c812b96222e9b59f02891bf5c4687d4b2bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物の生命系統樹を網羅する完全単一細胞マルチオミクス",
+    "abstract_ja": "ほとんどの微生物群集は培養に抵抗性を示すため、そのゲノムやトランスクリプトームへのアクセスは困難である。本研究では、未培養微生物を対象とした2つのカプセルベースの単一細胞手法を開発した。一つは、高度に完全なゲノムを回収するカプセル全ゲノムシーケンシング（meta-Cap-WGS）であり、もう一つは、同一細胞からトランスクリプトームとゲノムの両方を回収するカプセルゲノム・トランスクリプトーム共アッセイ（meta-Cap-GTC）である。これらを組み合わせることで、de novoの単一細胞ゲノムアセンブリや菌株レベルの構造変異の発見が可能となり、細胞間における発現状態の解明も実現する。これらの手法を環境試料に適用した結果、推定新種678種を表す4,421個の微生物ゲノム、1,091個のウイルスゲノム、および3,153組のゲノム・トランスクリプトームを回収した。細胞内においては、バルクシーケンシングでは不明瞭となる変異、すなわちファージ感染、ウイルス曝露を記録したCRISPRアレイ、新規の防御関連逆転写酵素（DRT2）遺伝子座構造、インテグラーゼ介在性構造変異、および群集メンバー間で共有されるプラスミドなどを解明した。これらのデータは、微生物群集内の生物に関する最初期の完全な全体像を提供するものであり、単一の微生物ゲノムを直接観察することの有用性を実証するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.28.762523",
+    "doi": "10.64898/2026.10.28.762523",
+    "title": "Gene context shapes spatial organization and transcriptional heterogeneity of extrachromosomal DNA in cancer cells",
+    "abstract": "Extrachromosomal DNA (ecDNA) promotes tumor adaptability by making oncogenic driver genes variably abundant, spatially mobile, and heterogeneously expressed. Transcriptional hyperactivation and spatial mobility of ecDNA-amplified genes is associated with aberrant regulatory states that could create targetable vulnerabilities in ecDNA-driven cancers. However, how gene context shapes their nuclear positioning and aberrant transcription remains unclear. To explore spatio-transcriptional behavior across ecDNA-amplified genes, we developed FLAGx, a multimodal imaging method that quantitatively resolves transcriptional activity and nuclear position of individual ecDNA genes in situ. Surprisingly, we find that gene context affects subnuclear distribution and transcriptional deregulation of ecDNA. Further, ecDNA clustering, cell cycle regulation, and drug responses depend on gene context, while transcriptional shutdown in mitosis persists across ecDNA species, arguing against pervasive mitotic transcription as a common feature. These findings show that driver gene context shapes ecDNA behavior and establish FLAGx as a useful approach to separate gene-specific from shared ecDNA features.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.28.762523"
+    ],
+    "date": "2026-10-29",
+    "authors": "Frank, L.; Marinopoulou, G.; Medema, R. H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762523v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5875,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "2e6d62e4669309c88d4354f258c18e290478fd76152fde31157cabd7cefc18e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ba54992a36d848296a79d5503648e46c8469788a6045d13c4d282b781e228ce0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝子コンテキストががん細胞における染色体外DNAの空間的配置と転写不均一性を規定する",
+    "abstract_ja": "染色体外DNA（ecDNA）は、発がん性ドライバー遺伝子の存在量を変動させ、空間的な可動性を持たせ、不均一に発現させることで、腫瘍の適応能を促進する。ecDNAによって増幅された遺伝子の転写亢進および空間的可動性は、異常な調節状態に関連しており、これがecDNA駆動型がんにおいて標的可能な脆弱性を生み出す可能性がある。しかし、遺伝子コンテキストがそれらの核内配置や異常な転写をどのように規定するのかは依然として不明である。ecDNA増幅遺伝子にわたる空間的・転写的挙動を探索するため、我々は、個々のecDNA遺伝子の転写活性と核内位置をin situで定量的に解析するマルチモーダルイメージング手法「FLAGx」を開発した。驚くべきことに、遺伝子コンテキストがecDNAの亜核分布および転写調節異常に影響を与えることが明らかになった。さらに、ecDNAのクラスタリング、細胞周期調節、および薬剤応答は遺伝子コンテキストに依存する一方で、有糸分裂における転写停止はecDNA種を問わず持続しており、広範な有糸分裂転写が共通の特徴であるという説を否定する結果となった。これらの知見は、ドライバー遺伝子のコンテキストがecDNAの挙動を規定することを示しており、遺伝子特異的な特徴と共通のecDNA特徴を分離するための有用なアプローチとしてFLAGxを確立するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773789",
+    "title": "New genomic insights into the emerging yeast pathogen Diutina rugosa: phylogenomics and antifungal resistance determinants",
+    "abstract": "Among non-albicans yeast species of medical relevance, Diutina rugosa and Diutina catenulate are recognized as emerging human pathogens within the genus Diutina. D. rugosa is the most studied, responsible for fungemia outbreaks in hospital settings. Here, we present a chromosome-level genome assembly of the type strain CBS 613T with thoroughly curated annotation, providing an updated reference resource. A phylogenomic analysis confirms the monophyly of the Diutina genus within the Debaryomycetaceae. The mating-type locus is incomplete and variable across all Diutina species, suggesting impaired sexuality. The transposable element repertoire of D. rugosa consists only of retrotransposons. Among the 332 predicted secreted proteins, 83 (25%) carry a GPI anchor, 19 of which (23%) have a documented role in adhesion and virulence in Candida albicans. A comparative survey of antifungal resistance and virulence genes reveals copy-number amplification of multidrug efflux transporters and iron acquisition genes in D. rugosa.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773789",
+    "date": "2026-12-15",
+    "authors": "BIGEY, F., BOISRAME, A., WESSNER, M., CRUAUD, C., AURY, J.-M., NEUVEGLISE, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773789v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "annotation",
+        "assembly",
+        "genome",
+        "resource",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6869,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773789"
+    ],
+    "translation": {
+      "title": {
+        "hash": "161f231faf11779efd7a8c844758256a266c1a62085a9914cc1117cea3f4030b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "012f658607071bb112ac22c12772d68b24971965deb79c3c39fcabb0fd81be37",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新興酵母病原体Diutina rugosaに関する新たなゲノム知見：系統ゲノミクスと抗真菌耐性決定因子",
+    "abstract_ja": "医学的に重要な非アルビカンス酵母種のうち、Diutina rugosaおよびDiutina catenulateは、Diutina属における新興ヒト病原体として認識されている。D. rugosaは最も研究が進んでおり、病院環境における真菌血症のアウトブレイクの原因となっている。本報では、徹底的にキュレーションされたアノテーションを伴うタイプ株CBS 613Tの染色体レベルのゲノムアセンブリを提示し、更新されたリファレンスリソースを提供する。系統ゲノム解析により、Debaryomycetaceae科におけるDiutina属の単系統性が確認された。交配型遺伝子座はすべてのDiutina種において不完全かつ可変であり、生殖能の障害が示唆される。D. rugosaの転移因子レパートリーは、レトロトランスポゾンのみで構成されている。予測された332種類の分泌タンパク質のうち、83種類（25%）がGPIアンカーを有し、そのうち19種類（23%）はCandida albicansにおける接着および病原性への関与が報告されている。抗真菌耐性遺伝子および病原性遺伝子の比較調査により、D. rugosaにおいて多剤排出トランスポーターおよび鉄獲得遺伝子のコピー数増幅が認められた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.20.760417",
+    "doi": "10.64898/2026.10.20.760417",
+    "title": "Integrated Transcriptomic and Structural Prioritization of Sulforaphane Targets in Neurodegeneration: A Multi-Dataset In Silico Study",
+    "abstract": "Sulforaphane (SFN), a natural isothiocyanate from cruciferous vegetables, exerts neuroprotective effects through mechanisms extending beyond canonical Nrf2/ARE activation. Here, we developed a multi-dataset computational framework integrating transcriptomic analysis, multi-criteria target prioritization, and structural docking evaluation. R- and S-SFN were docked against 693 prioritized targets using AutoDock Vina, followed by cross-validation, brain expression profiling, and molecular dynamics simulations. Four genes (IGSF9, KCNQ5, KCTD12, and NFIX) were dysregulated across all four datasets. Among 693 targets, 88 showed favorable predicted docking scores (deltaG less than or equal to -4.0 kcal/mol), with 65 (73.9%) exhibiting expression in at least one GTEx brain region. Independent cross-validation showed significant enrichment of prioritized targets in an SFN-responsive Alzheimer disease transcriptomic dataset (OR = 1.44, 95% CI: 1.08-1.89, p = 0.0104). Complementary disease gene set enrichment confirmed that 33% of strong hits (29/88) overlap established neurodegeneration gene sets across AD, PD, and ALS - including ACHE, target of FDA-approved anti-AD drugs - with highly significant enrichment across all three disease categories (OR range: 67-127, all p less than 0.001). R-SFN showed a modest but statistically detectable preference over S-SFN across the 88 strong hits (Wilcoxon p = 0.0081; paired t-test p = 0.0047). TMEM45A, GRIK2, and FABP3 emerged as putative neurodegeneration-relevant targets. Molecular dynamics simulations supported the structural stability of R-SFN poses for TMEM45A, GRIK2, and FABP3, while MM-GBSA estimated favorable binding energies for GRIK2 (deltaG_bind = -19.78 kcal/mol) and FABP3 (deltaG_bind = -14.49 kcal/mol). These findings generate testable hypotheses regarding previously underexplored molecular targets that may contribute to the neuroprotective actions of SFN.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.20.760417"
+    ],
+    "date": "2026-10-28",
+    "authors": "Ugur, S.; Onal-Suzek, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760417v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5776,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "5c274f6ba6cc18cc8a8bc4f7bf2cc113741cebb6d26aaf8ea766a740839312d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "840884e6a49a233dee75e7f0e36132f025968cb3f8a41b595f20e38ebb698f84",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:43:33.233398+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "神経変性疾患におけるスルフォラファン標的の統合的トランスクリプトーム・構造的優先順位付け：マルチデータセットin silico研究",
+    "abstract_ja": "アブラナ科野菜由来の天然イソチオシアネートであるスルフォラファン（SFN）は、古典的なNrf2/ARE活性化にとどまらない機序を介して神経保護効果を発揮する。本研究では、トランスクリプトーム解析、多基準ターゲット優先順位付け、および構造ドッキング評価を統合したマルチデータセット計算フレームワークを開発した。R-およびS-SFNをAutoDock Vinaを用いて優先順位付けされた693個のターゲットにドッキングさせ、続いてクロスバリデーション、脳発現プロファイリング、および分子動力学シミュレーションを実施した。4つの遺伝子（IGSF9、KCNQ5、KCTD12、およびNFIX）が、4つのデータセットすべてにおいて発現調節不全を示した。693個のターゲットのうち、88個が良好な予測ドッキングスコア（deltaG ≤ -4.0 kcal/mol）を示し、そのうち65個（73.9%）が少なくとも1つのGTEx脳領域で発現していた。独立したクロスバリデーションにより、SFN応答性アルツハイマー病トランスクリプトームデータセットにおいて、優先順位付けされたターゲットの有意な濃縮が認められた（OR = 1.44, 95% CI: 1.08-1.89, p = 0.0104）。相補的な疾患遺伝子セットの濃縮により、強力なヒットの33%（29/88）が、FDA承認の抗AD薬の標的であるACHEを含む、AD、PD、およびALSにわたる既定の神経変性遺伝子セットと重複し、3つの疾患カテゴリーすべてにおいて極めて有意な濃縮が認められた（OR範囲: 67-127, すべて p < 0.001）。R-SFNは、88個の強力なヒットにおいて、S-SFNに対してわずかではあるが統計的に検出可能な選好性を示した（Wilcoxon p = 0.0081; 対応のあるt検定 p = 0.0047）。TMEM45A、GRIK2、およびFABP3が、神経変性に関連する推定ターゲットとして浮上した。分子動力学シミュレーションは、TMEM45A、GRIK2、およびFABP3に対するR-SFNポーズの構造的安定性を支持し、一方でMM-GBSAは、GRIK2（deltaG_bind = -19.78 kcal/mol）およびFABP3（deltaG_bind = -14.49 kcal/mol）に対して良好な結合エネルギーを推定した。これらの知見は、SFNの神経保護作用に寄与し得る、これまで十分に探索されてこなかった分子ターゲットに関する検証可能な仮説を提示するものである。"
   }
 ]
