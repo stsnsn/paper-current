@@ -411205,5 +411205,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチオミクスによるガードネラ属における腟内マイクロバイオームの相互作用およびII型分泌/Tadピルス系の解明",
     "abstract_ja": "背景：腟内マイクロバイオームは女性の健康を左右する重要な決定要因であり、ラクトバチルス属が優占する菌群集は、細菌性腟症（BV）および関連する有害転帰に対する防御機能を果たす。ディスバイオーシスでは、ラクトバチルス属の減少と嫌気性菌の過剰増殖が認められ、ガードネレラ属が多菌種凝集体の形成を主導する。しかし、菌群集の形成、バイオフィルム形成、および種間相互作用の遺伝的決定要因については、依然として十分に解明されていない。本研究では、統合的なマルチオミクスアプローチを用いて、これらの形質のゲノム的・機能的基盤を調査した。結果：臨床検体のガードネレラ分離株を用いたロングリード全ゲノムシーケンシングにより、閉環ゲノムが得られ、バイオフィルム表現型の高低と相関するパンゲノム分割が明らかになった。これは、クレード特異的なゲノムアイランドおよびアレル変異に関連していた。これらの領域内の機能的遺伝子モジュールにより、G. vaginalisとG. piotiiが区別され、栄養獲得、細胞壁代謝、および定着に寄与していることが示された。統合的な16S rRNA遺伝子シーケンシング、および5種の主要な腟内細菌のすべてのペアワイズ二種共培養のプロテオミクス解析により、G. vaginalisとL. inersが優占的な生態学的駆動因子として機能し、近傍菌を競争で排除して非対称なプロテオームリモデリングを誘発することが示された。パンゲノムとプロテオームを統合して明らかにした、保存型II型分泌/Tadピルス系をコードする推定オペロン内の遺伝子の発現差は、この系が種間相互作用に関与していることを示唆した。この複合体のAIベースの構造予測により、G. vaginalisとG. piotiiの間でタンパク質フォールディングにアイソフォーム特異的な差異があることが示唆された。並行して、女性93例を対象としたメタゲノム解析により、BV検体では健常対照群よりもオペロンが豊富に存在することが示され、これがディスバイオーシスに関連していることが明らかになった。統合的なメタボロミクス解析では、Prevotella biviaを含む共培養において上昇し、G. vaginalisとP. biviaを選択的に抑制する一方でL. crispatusは温存するメチル-{β}-カルボリン化合物が同定された。いくつかのジペプチドが腟内微生物の増殖およびバイオフィルム形成に影響を与え、さらにメチル-{β}-カルボリンとスフィンゴシンが多剤耐性病原体を阻害したことから、多菌種感染症管理のための新たな戦略が示唆された。結論：本研究は、ガードネレラのゲノム特性を病原性関連表現型に結びつけ、種間相互作用がいかにして菌群集の動態および抗菌代謝物産生を形成するかを明らかにした。これらの知見は、バイオフィルム形成能が補助ゲノム内に遺伝的にコードされ、最適化されたプロテオーム応答を通じて展開され、さらに相互作用特異的な代謝ランドスケープによって調節されるというモデルを支持するものであり、バイオ活性分子の同定、および腟内健康の回復・維持のための診断法や標的治療薬の開発に向けた基盤となるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.14.773863",
+    "title": "Tyrosine transport links cellular iron economy to ferrosome biogenesis in Clostridioides difficile",
+    "abstract": "Iron is essential for bacterial metabolism, yet how nutrient availability shapes cellular iron homeostasis and iron-storage organelle biogenesis remains poorly understood. Here, we identified two adjacent ABC transporters associated with ferrosomes in Clostridioides difficile and established their tyrosine specificity through genetic and targeted metabolomic analyses. Comparative genomic analysis revealed an enrichment of tyrosine transport systems among ferrosome-encoding species. Proteomic and protease-accessibility analyses supported transporter association with ferrosomes and defined their membrane topology. Loss of tyrosine transport enhanced resistance to iron deprivation, a phenotype rescued by iron but not other metals. Tyrosine transporter inactivation increased FezAB abundance and promoted ferrosome formation, while reducing total and labile intracellular iron and the abundance of multiple iron-dependent proteins, consistent with metabolic remodeling that may reduce cellular iron demand. The enhanced resistance to iron deprivation was not attributable to loss of hpdBCA, which encodes the iron-dependent pathway for tyrosine-derived p-cresol production. Genetic interaction analysis further demonstrated that ferrosomes contribute in part to the enhanced resistance to iron deprivation. Finally, loss of tyrosine transport attenuated C. difficile in a murine infection model. Together, these findings uncover a previously unrecognized link between tyrosine metabolism, cellular iron economy, and ferrosome biogenesis, linking nutrient transport to bacterial adaptation and infection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.773863",
+    "date": "2026-12-15",
+    "authors": "Wu, D., Liu, Y., Yoon, M., Ferrara, K. M., Duan, Z., Pi, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773863v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6864,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.14.773863"
+    ],
+    "translation": {
+      "title": {
+        "hash": "47d2edda316941ae3898c4599e6ab9741df34c4631840f42f9b01dbd75adc118",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f73e69023e34d314f670450943174a643e841a615fe39b16f66aa00bd9bb8561",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "チロシン輸送は、Clostridioides difficileにおける細胞内鉄代謝とフェロソーム生合成を結びつけている。",
+    "abstract_ja": "鉄は細菌の代謝に不可欠であるが、栄養素の利用可能性が細胞内鉄恒常性や鉄貯蔵オルガネラの生合成をどのように規定するのかについては、依然として十分に解明されていない。本研究では、Clostridioides difficileのフェロソームに関連する2つの隣接したABCトランスポーターを同定し、遺伝学的解析および標的メタボローム解析を通じてそれらのチロシン特異性を明らかにした。比較ゲノム解析により、フェロソームをコードする種においてチロシン輸送系の濃縮が認められた。プロテオーム解析およびプロテアーゼアクセス性解析により、トランスポーターのフェロソームへの結合が裏付けられ、その膜トポロジーが定義された。チロシン輸送の喪失は鉄欠乏に対する耐性を増強し、この表現型は鉄によって回復したが、他の金属では回復しなかった。チロシントランスポーターの不活性化はFezABの存在量を増加させ、フェロソーム形成を促進した一方で、細胞内の総鉄量および不安定鉄、ならびに複数の鉄依存性タンパク質の存在量を減少させた。これは、細胞内の鉄需要を減少させる可能性のある代謝リモデリングと一致している。鉄欠乏に対する耐性の増強は、チロシン由来p-クレゾール産生の鉄依存性経路をコードするhpdBCAの喪失によるものではなかった。遺伝的相互作用解析により、フェロソームが鉄欠乏に対する耐性増強に部分的に寄与していることがさらに示された。最後に、チロシン輸送の喪失はマウス感染モデルにおいてC. difficileを減弱させた。以上の知見を総合すると、チロシン代謝、細胞内鉄経済、およびフェロソーム生合成の間に、これまで認識されていなかった関連性が明らかになり、栄養素輸送が細菌の適応および感染に結びついていることが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.10.08.681298",
+    "doi": "10.1101/2025.10.08.681298",
+    "title": "P. aeruginosa disrupts ARP-2/3 mediated apical F-actin organization to induce intestinal deformation in C. elegans",
+    "abstract": "Apico-basal polarity is essential for maintaining cytoskeletal organization and regulating transport and secretory functions in the intestinal epithelium. The opportunistic pathogen Pseudomonas aeruginosa exploits the interactions between cell polarity and cytoskeletal networks to promote infection. However, most mechanistic insights into these processes have come from in-vitro epithelial monolayers, which do not fully capture the complexity of multicellular tissues. Here, we show that heat-labile factor/s secreted by P. aeruginosa disrupt apical polarity in Caenorhabditis elegans enterocytes through a PI3K-AKT-dependent mechanism. This disruption is accompanied by apical enrichment of PI(3,4,5)P3, fragmentation of ARP-2/3 organization, localized disruption of apical F-actin, release of F-actin-rich vesicles into the intestinal lumen, and pronounced deformation of the apical surface. Perturbing CDC-42-ARP-2/3-dependent actin assembly, PI3K-AKT signalling, or the endotube regulators, IFB-2 and IFO-1 suppressed intestinal deformation and significantly extend host survival following P. aeruginosa exposure. Notably, these changes occured without detectable loss of epithelial tissue integrity. Together, our findings identify epithelial polarity disruption as a mechanism through which extracellular P. aeruginosa remodels the host cytoskeleton and alters tissue mechanics during infection.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.10.08.681298"
+    ],
+    "date": "2026-10-29",
+    "authors": "Divyashree, A.; Sinha, T.; Padmanabhan, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.10.08.681298v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5866,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "bf09311c2af0d23ffb26dc1f39b93b118e0fe806d3dc0988b68990fa5630300d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "63413b497f433f30ae3815bba604d99fe78667ec6a9d08d06152d903cce0d6b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "P. aeruginosaはARP-2/3を介した頂端部F-アクチンの組織化を阻害し、C. elegansにおいて腸管変形を誘発する。",
+    "abstract_ja": "アピコ基底極性は、腸上皮における細胞骨格の組織化の維持、および輸送・分泌機能の調節に不可欠である。日和見病原体であるPseudomonas aeruginosaは、細胞極性と細胞骨格ネットワークの相互作用を利用して感染を促進する。しかし、これらのプロセスに関する機構的な知見の大部分はin vitroの上皮単層から得られたものであり、多細胞組織の複雑性を十分に捉えきれていない。本研究では、P. aeruginosaが分泌する熱不安定因子が、PI3K-AKT依存的な機構を介してCaenorhabditis elegansの腸細胞における頂端極性を破綻させることを示す。この破綻に伴い、頂端部におけるPI(3,4,5)P3の濃縮、ARP-2/3組織化の断片化、頂端部F-アクチンの局所的な破綻、腸管腔内へのF-アクチン富集小胞の放出、および頂端表面の顕著な変形が認められる。CDC-42-ARP-2/3依存的なアクチン集合、PI3K-AKTシグナル伝達、あるいはエンドチューブ調節因子であるIFB-2およびIFO-1を撹乱すると、腸管の変形が抑制され、P. aeruginosa曝露後の宿主の生存期間が有意に延長した。特筆すべきは、これらの変化が上皮組織の完全性の検出可能な喪失を伴わずに生じた点である。以上の知見を総合すると、上皮極性の破綻は、細胞外のP. aeruginosaが感染時に宿主の細胞骨格をリモデリングし、組織力学を変化させる機構であることが明らかとなった。"
+  },
+  {
+    "id": "10.64898/2026.12.13.773200",
+    "title": "Integrating metabolic engineering and computational modelling of carbon partitioning at the PGAM-PirC valve and PHB sink for increased succinate excretion in Synechocystis sp. PCC 6803",
+    "abstract": "Background: Cyanobacteria are promising hosts for light-driven production of organic acids from CO2, which are excreted under nitrogen starvation. However, most of the carbon is channeled into storage compounds rather than into excreted products in Synechocystis sp. PCC 6803. We aimed to combine carbon sink blocking with metabolic engineering of the phosphoglycerate mutase PGAM, a key enzyme in carbon flux regulation, to direct carbon flux into excretion of valuable metabolites, such as succinate. Methods: We combined metabolic engineering of 7 day nitrogen-starved Synechocystis cells with data-integrative modelling. Therefore, the levels of the carbon sinks glycogen and polyhydroxybutyrate (PHB) and the concentration of excreted metabolites were quantified in carbon sink-altered mutants as well as metabolically engineered PGAM strains. The resulting data were used to constrain a genome-scale metabolic model of Synechocystis and predict internal fluxes and excretion rates in each strain. Results: Blocking the PHB sink by deleting the last two biosynthetic enzymes ({Delta}phaEC) triggered overflow metabolism under nitrogen starvation, with higher predicted flux through the PGAM valve. A mutant lacking the first two PHB biosynthetic enzymes ({Delta}phaAB) showed WT like behavior, suggesting feedback regulation. Moreover, compared to the WT, more carbon was directed toward membrane fatty acid synthesis in {Delta}phaEC and in the mutant lacking PirC ({Delta}pirC), a PGAM inhibitor. This suggests that membrane fatty acid synthesis could serve as another carbon sink. Combining PHB blockage with PGAM overexpression enabled overcoming inhibition by PirC, opening the regulatory valve that controls carbon flow into lower glycolysis. Genome-scale metabolic model simulations indicated that higher excretion of the engineered strains did not require greater energy supply. Instead, it was compatible with a redistribution of intracellular carbon, which requires a higher flux through PGAM. The highest succinate excretion in nitrogen down-shift was achieved by combining overexpression of a C terminus-deleted PGAM variant with {Delta}phaEC deletion, while a nitrogen fade-out cultivation strategy achieved ~14 mg/L succinate. Conclusion: This study shows that succinate excretion depends on how carbon is partitioned between storage, growth, and excretion, and that this partitioning can be shifted by combining genetic and cultivation strategies to improve the performance of green-cell producer strains such as Synechocystis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.13.773200",
+    "date": "2026-12-15",
+    "authors": "Becker, N. S., Leon-Ramirez, A., Miller, D., Kulik, A., Zini, A., Gutbrod, K., Dörmann, P., Töpfer, N., Forchhammer, K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773200v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6865,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.13.773200"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5fc4957732ac243c074b0a7597a84b8e11690a58c08187eaff48d91e8c22135b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8c002355c4e07094c11e1e8c4b6ca17694d01cf27aead8d5b33463261b99509c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Synechocystis sp. PCC 6803におけるコハク酸排泄量増加に向けた、PGAM-PirCバルブおよびPHBシンクにおける炭素分配の代謝工学と計算モデリングの統合",
+    "abstract_ja": "背景：シアノバクテリアは、CO2から有機酸を光駆動で生産し、窒素飢餓下でそれらを排出する有望な宿主である。しかし、Synechocystis sp. PCC 6803においては、炭素の大部分が排出産物ではなく貯蔵化合物へと振り分けられている。本研究では、炭素シンクの遮断と、炭素フラックス調節の鍵酵素であるホスホグリセリン酸ムターゼPGAMの代謝工学的改変を組み合わせることで、炭素フラックスをコハク酸などの有用な代謝物の排出へと誘導することを目的とした。方法：窒素飢餓状態に7日間置いたSynechocystis細胞の代謝工学的改変と、データ統合モデリングを組み合わせた。したがって、炭素シンクであるグリコーゲンおよびポリヒドロキシ酪酸（PHB）のレベル、ならびに排出代謝物の濃度を、炭素シンク改変変異株および代謝工学的に改変したPGAM株において定量した。得られたデータを用いて、Synechocystisのゲノムスケール代謝モデルを制約し、各株における内部フラックスおよび排出速度を予測した。結果：最後の2つの生合成酵素（{Delta}phaEC）を欠損させてPHBシンクを遮断すると、窒素飢餓下でオーバーフロー代謝が誘発され、PGAMバルブを通過する予測フラックスが増加した。最初の2つのPHB生合成酵素を欠損させた変異株（{Delta}phaAB）はWTと同様の挙動を示し、フィードバック調節が示唆された。さらに、WTと比較して、{Delta}phaECおよびPGAM阻害剤であるPirCを欠損させた変異株（{Delta}pirC）では、より多くの炭素が膜脂肪酸合成へと誘導された。これは、膜脂肪酸合成が別の炭素シンクとして機能し得ることを示唆している。PHB遮断とPGAM過剰発現を組み合わせることで、PirCによる阻害を克服し、低次解糖系への炭素フローを制御する調節バルブを開くことができた。ゲノムスケール代謝モデルのシミュレーションにより、改変株の排出増加にさらなるエネルギー供給は必要ないことが示された。むしろ、それは細胞内炭素の再分配と整合しており、そのためにはPGAMを通過するより高いフラックスが必要となる。窒素ダウンシフトにおける最大のコハク酸排出は、C末端欠損PGAM変異体の過剰発現と{Delta}phaEC欠損を組み合わせることで達成され、一方、窒素フェードアウト培養戦略により約14 mg/Lのコハク酸が得られた。結論：本研究は、コハク酸の排出が炭素の貯蔵、増殖、および排出への分配の仕方に依存していること、また、この分配を遺伝的戦略と培養戦略を組み合わせることでシフトさせ、Synechocystisのような緑色細胞生産株の性能を向上させることができることを示した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.23.707474",
+    "doi": "10.64898/2026.02.23.707474",
+    "title": "Metabolic stress reveals widespread accumulation of cap-unmethylated RNAs",
+    "abstract": "RNA polymerase II transcripts are capped with N7-methylguanosine (mG), a conserved modification important for mRNA function. Although traditionally viewed as constitutive, we developed a mass spectrometry-based method to demonstrate that in both yeast and mammalian cells, a substantial population of mRNAs lack cap methylation in response to SAM-limiting conditions and other stress conditions, which may be frequently encountered across organisms. Through developing two transcriptome-wide approaches, we found that methylation is enriched on specific transcripts and uncovered an unexpected connection between histone H3K36me3 and cap methylation, with both marks preferentially associated with stress-responsive MAPK signaling pathways. Strikingly, cap-unmethylated mRNAs exhibit features of canonical mRNAs. They are polyadenylated, exported to the cytosol, and translated. Enforced cap methylation reduces cell growth under SAM limitation, suggesting that unmethylated mRNAs confer an adaptive advantage during stress. These findings establish mRNA cap methylation as a modification responsive to metabolic stress and a previously underappreciated layer of gene expression control.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.23.707474"
+    ],
+    "date": "2026-10-29",
+    "authors": "Xing, Z.; Sutter, B. M.; Freitas, A. V.; Dang, N. K.; Ingolia, N. T.; Tu, B. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.23.707474v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5867,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "3201a52cea48f47b335b09713b006ab3fd122823f7d97ccb8d63643bce8daa8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5ac39c6326fb8fc7fd5dc873d4bd8e16e0b4174ccfc1a5a59e178e92ff91b47c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:37:17.706118+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝ストレスによりキャップ非メチル化RNAの広範な蓄積が明らかになる",
+    "abstract_ja": "RNAポリメラーゼII転写産物は、mRNAの機能に重要な保存的修飾であるN7-メチルグアノシン（mG）によってキャップ形成される。従来は構成的であると考えられてきたが、我々は、酵母および哺乳類細胞の双方において、SAM制限条件やその他のストレス条件（生物種を問わず頻繁に遭遇し得る）に応答して、相当数のmRNAがキャップメチル化を欠くことを実証する、質量分析法に基づく手法を開発した。2つのトランスクリプトーム全域的なアプローチを開発した結果、特定の転写産物においてメチル化が濃縮されていることを見出し、ヒストンH3K36me3とキャップメチル化との間に予期せぬ関連性があることを明らかにした。これら両方の標識は、ストレス応答性MAPKシグナル伝達経路に優先的に関連していた。特筆すべきことに、キャップ未メチル化mRNAは正準的なmRNAの特徴を示す。すなわち、ポリアデニル化され、細胞質へ輸送され、翻訳される。強制的なキャップメチル化はSAM制限下での細胞増殖を抑制し、未メチル化mRNAがストレス時に適応上の優位性をもたらすことを示唆している。これらの知見は、mRNAキャップメチル化が代謝ストレスに応答する修飾であり、これまで十分に認識されてこなかった遺伝子発現制御の一層であることを立証するものである。"
   }
 ]
