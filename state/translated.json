@@ -416665,5 +416665,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "複雑な環境への適応により、広範なトレードオフと多面的効果を持つ遺伝的標的が明らかになる",
     "abstract_ja": "単一および複数のストレス要因下におけるSaccharomyces cerevisiaeの実験的進化は、併存するストレス要因が集団の適応的景観をいかに変容させるかを明らかにしており、複雑な環境における進化を予測するための潜在的な道筋を提示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2000024",
+    "title": "Akkermansia muciniphila alleviates osteoarthritis progression by attenuating inflammation and improving autophagy-related protein expression",
+    "abstract": "BackgroundOsteoarthritis (OA) exhibits the typical features of progressive articular cartilage degeneration and abnormal subchondral bone remodeling. Currently, there is a lack of disease-modifying therapeutics capable of effectively slowing disease progression. Akkermansia muciniphila (AKK) is a core functional bacterium in the intestinal microecosystem, yet the specific molecular mechanism by which AKK modulates OA cartilage inflammation and autophagic homeostasis via the gut-joint axis remains unclear.MethodsOsteoarthritis mouse models were established via destabilization of the medial meniscus (DMM), and received viable AKK or pasteurized AKK via intragastric gavage starting 7 days before surgery. Cartilage and subchondral bone damage were assessed via histopathological staining and micro-computed tomography (Micro-CT). Immunohistochemistry, immunofluorescence, enzyme-linked immunosorbent assay (ELISA) and Western blot were performed to detect the expression of inflammatory factors and autophagy-associated proteins. Autophagosome formation was observed via transmission electron microscopy. Concurrently, 16S ribosomal RNA (16S rRNA) gene amplicon sequencing, untargeted metabolomics and bulk RNA sequencing (Bulk RNA-seq) were integrated to explore potential upstream regulatory networks associated with the chondroprotective effects of AKK.ResultsThe abundance of AKK was significantly decreased in the intestinal tract of OA mice. Intervention with viable AKK and pasteurized AKK significantly alleviated cartilage thinning and extracellular matrix loss and reduced OARSI scores. Viable AKK comprehensively ameliorated the microstructural damage to the subchondral bone, whereas pasteurized AKK primarily improved trabecular thickness. At the molecular level, AKK treatment was accompanied by upregulated expression of endogenous IL-1Ra in cartilage tissue, reduced local IL-1β and serum IL-6 levels, and suppressed phosphorylation of p65 in the NF-κB signaling pathway. Furthermore, AKK treatment was associated with restored chondrocyte autophagic activity, as evidenced by increased Beclin-1 expression, the LC3-II/LC3-I ratio, and the number of autophagosomes. Integrated multi-omics analysis further suggested that the glutathione metabolic pathway was significantly enriched and that the differential metabolite mannitol was positively correlated with IL-1Ra (encoded by Il1rn) and LC3 (encoded by Map1lc3b) but negatively correlated with IL-1β (encoded by Il1b) at the group level.ConclusionViable and pasteurized AKK attenuated OA progression in the destabilization of the DMM mouse model. The IL-1Ra–NF-κB–autophagy signaling axis and microbiota-derived metabolite–mediated pathways are proposed as candidate mechanistic frameworks warranting rigorous experimental validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2000024",
+    "date": "2026-12-16",
+    "authors": "Jijie Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2000024",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s ribosomal",
+        "16s rrna",
+        "bacterium",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6891,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2000024"
+    ],
+    "translation": {
+      "title": {
+        "hash": "95597d4292991b74717a198872bfe67fcb4ca2d71c3741b01c2db76b2b792411",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2f24a36104142b0c4f30e7dda138cbc97acf21a9353ae72071c9da05d606b7e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Akkermansia muciniphilaは、炎症の軽減とオートファジー関連タンパク質の発現改善により、変形性関節症の進行を緩和する。",
+    "abstract_ja": "背景変形性関節症（OA）は、進行性の関節軟骨変性および軟骨下骨の異常リモデリングという典型的な特徴を示す。現在、疾患の進行を効果的に抑制できる疾患修飾性治療薬は不足している。Akkermansia muciniphila（AKK）は腸内微小生態系における中核的な機能細菌であるが、AKKが腸管-関節軸を介してOAの軟骨炎症およびオートファジー恒常性を調節する具体的な分子メカニズムは依然として不明である。方法内側半月板（DMM）の不安定化により変形性関節症マウスモデルを作製し、手術の7日前から胃内投与により生菌AKKまたは低温殺菌AKKを投与した。軟骨および軟骨下骨の損傷は、組織病理学的染色およびマイクロコンピュータ断層撮影（Micro-CT）により評価した。炎症因子およびオートファジー関連タンパク質の発現を検出するため、免疫組織化学、免疫蛍光法、酵素結合免疫吸着法（ELISA）、およびウェスタンブロット法を実施した。オートファゴソームの形成は、透過型電子顕微鏡により観察した。並行して、16SリボソームRNA（16S rRNA）遺伝子アンプリコンシーケンシング、非標的メタボロミクス、およびバルクRNAシーケンシング（Bulk RNA-seq）を統合し、AKKの軟骨保護効果に関連する潜在的な上流調節ネットワークを探索した。結果OAマウスの腸管において、AKKの存在量は有意に減少していた。生菌AKKおよび低温殺菌AKKによる介入は、軟骨の菲薄化および細胞外マトリックスの喪失を有意に軽減し、OARSIスコアを低下させた。生菌AKKは軟骨下骨の微細構造損傷を包括的に改善したのに対し、低温殺菌AKKは主に海綿骨の厚みを改善した。分子レベルでは、AKK投与に伴い、軟骨組織における内因性IL-1Raの発現亢進、局所的なIL-1βおよび血清IL-6レベルの低下、ならびにNF-κBシグナル伝達経路におけるp65のリン酸化抑制が認められた。さらに、AKK投与は、Beclin-1発現の増加、LC3-II/LC3-I比、およびオートファゴソーム数の増加によって示されるように、軟骨細胞のオートファジー活性の回復に関連していた。統合的なマルチオミクス解析により、グルタチオン代謝経路が有意に濃縮されていること、および差次的代謝物であるマンニトールが、群レベルでIL-1Ra（Il1rnによりコード）およびLC3（Map1lc3bによりコード）と正の相関を示し、IL-1β（Il1bによりコード）と負の相関を示すことがさらに示唆された。結論生菌および低温殺菌AKKは、DMMマウスモデルの不安定化においてOAの進行を抑制した。IL-1Ra–NF-κB–オートファジーシグナル軸および微生物叢由来の代謝物介在性経路は、厳密な実験的検証を要する候補的な機序的枠組みとして提案される。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag368",
+    "title": "Unlocking Hidden Microbial Signals under Ammonium Perturbation in Anaerobic Digestion via Volatile Metabolites",
+    "abstract": "AbstractAnaerobic digestion (AD) is an economically viable and environmentally sustainable technology for waste and wastewater valorization. However, its efficiency is often constrained by process instability, with ammonia toxicity representing a common trigger. Early detection of such disturbances is therefore critical. Microbial volatile metabolites can reflect the physiological status of microbial communities in AD systems, offering potential for improved process monitoring. In this study, we profiled microbial volatile organic compounds (mVOCs) across ammonium perturbation conditions to characterize their dynamic responses. Exploratory multivariate analysis identified 38 mVOCs whose relative abundances changed in association with ammonium perturbation, spanning multiple chemical classes. These compounds were annotated to diverse KEGG pathways, though pathway activity cannot be inferred from the present data. Differential mVOCs exhibited distinct temporal trajectories, and several compounds, including 4-methyl-5-ethylthiazole and 2,4,6-trimethyl-pyridine, were among the responsive subset. Statistically inferred co-occurrence probabilities linked specific mVOCs to microbial taxa, but the causal relationships remain unresolved. This work provides a descriptive account of mVOC responses to ammonium perturbation and identifies candidate compounds for future evaluation. The findings are exploratory and correlative; predictive validity requires longitudinal assessment against defined deterioration endpoints, while mechanistic validity requires direct functional assays. The potential of the full mVOC profile for process monitoring remains to be demonstrated.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag368",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag368/9244569?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6879,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag368"
+    ],
+    "translation": {
+      "title": {
+        "hash": "482cd5d68ec8b67c06f56fc8eea9387befc9e5fb1de865689356b2072661fa29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "57debcbfd2c4707304fb50969dfc76d9a25aebec9245caf6ee4e5118c54a1582",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "嫌気性消化における揮発性代謝物を介したアンモニウム摂動下の隠れた微生物シグナルの解明",
+    "abstract_ja": "要旨嫌気性消化（AD）は、廃棄物および廃水の資源化において経済的に実現可能かつ環境的に持続可能な技術である。しかし、その効率はプロセスの不安定性によって制約されることが多く、中でもアンモニア毒性が一般的な誘因となっている。したがって、こうした擾乱を早期に検出することが極めて重要である。微生物の揮発性代謝物は、ADシステムにおける微生物群集の生理的状態を反映し得るため、プロセスモニタリングの向上に寄与する可能性がある。本研究では、アンモニウム摂動条件下における微生物揮発性有機化合物（mVOCs）のプロファイルを作成し、その動的応答を特性評価した。探索的多変数解析により、アンモニウム摂動に伴って相対存在量が変動する38種類のmVOCsが同定され、これらは複数の化学クラスにわたっていた。これらの化合物は多様なKEGGパスウェイにアノテーションされたが、パスウェイ活性を本データから推論することはできない。差異的なmVOCsはそれぞれ異なる時間的軌跡を示し、4-メチル-5-エチルチアゾールや2,4,6-トリメチルピリジンを含む複数の化合物が応答性サブセットに含まれていた。統計的に推定された共起確率により、特定のmVOCsが微生物分類群に関連付けられたが、因果関係は未解明のままである。本研究は、アンモニウム摂動に対するmVOCsの応答に関する記述的な説明を提供し、今後の評価に向けた候補化合物を特定した。得られた知見は探索的かつ相関的なものであり、予測的妥当性には定義された劣化エンドポイントに対する経時的評価が、機序的妥当性には直接的な機能アッセイが必要である。プロセスモニタリングにおける完全なmVOCプロファイルの可能性については、今後の実証が待たれる。"
+  },
+  {
+    "id": "10.1186/s40168-026-02602-7",
+    "title": "Glutamate shapes the rhizosphere microbiome and enhances phosphorus acquisition in Brassica napus: association with Bacillus enrichment and auxin-related responses",
+    "abstract": "Background\n                     Low phosphorus (P) availability limits crop growth and agricultural productivity worldwide. Root exudates can shape rhizosphere microbial communities and thereby influence nutrient acquisition, yet it remains unclear how individual metabolites coordinate root developmental plasticity with microbe-mediated P mobilization in oilseed rape (Brassica napus L.). We tested whether glutamate acts as a rhizosphere signal that couples root architectural responses with microbiome-mediated P acquisition under P deficiency.\n                  \n                     Results\n                     Under P limitation, both endogenous glutamate accumulation in roots and glutamate exudation into the rhizosphere increased markedly, and both were higher in heat-treated soil than in natural soil. Elevated glutamate was accompanied by increased expression of auxin-responsive genes (BnaA03.IAA13, BnaA07.GH3, and BnaA03.IAA7), higher root indole-3-acetic acid (IAA) concentrations, and pronounced root elongation and architectural remodeling. Glutamate exudation also coincided with the enrichment of Bacillus as a core rhizosphere taxon at all developmental stages examined. Inoculation with a defined consortium of 12 Bacillus isolates was associated with altered soil P fractionation and higher plant P acquisition efficiency (PAE), and these effects were accompanied by stronger auxin-responsive signaling in roots, consistent with coordinated plant–microbe interactions.\n                  \n                     Conclusions\n                     Taken together, the data indicate that root-derived glutamate may act as a dual-function signal that links the regulation of root development with the enrichment of P-solubilizing microbiota. Glutamate accumulation coincided with altered expression of auxin-responsive genes, higher IAA concentrations, and enhanced root growth, whereas Bacillus enrichment coincided with shifts in rhizosphere P fractions and improved P acquisition. These results point to a role for amino acid signaling in rhizosphere microbiome assembly and nutrient mobilization and provide a conceptual basis for metabolite-informed strategies to improve P use efficiency in low-input agricultural systems.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02602-7",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02602-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6904,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1186/s40168-026-02602-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d3c41fd1d311a135c9cdf85db35446a849178fb15986265469ee3849b9693d40",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2edb318b0d59562deb6356144a4a734b669ffc1d00535aa71ff3180caab1c91d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グルタミン酸は根圏微生物叢を形成し、ブラッシカ・ナプスにおけるリン獲得を促進する：バチルスの富化およびオーキシン関連応答との関連性",
+    "abstract_ja": "背景\n                     リン（P）の利用可能性の低さは、世界的に作物の生育と農業生産性を制限している。根分泌物は根圏微生物群集を形成し、それによって養分獲得に影響を及ぼし得るが、ナタネ（Brassica napus L.）において、個々の代謝物が根の発達可塑性と微生物介在性のP動員をどのように協調させているかは依然として不明である。本研究では、P欠乏条件下において、グルタミン酸が根の構造応答とマイクロバイオーム介在性のP獲得を結びつける根圏シグナルとして機能するかどうかを検証した。\n                  \n                     結果\n                     P制限下では、根における内因性グルタミン酸蓄積と根圏へのグルタミン酸分泌の両方が著しく増加し、いずれも自然土壌よりも熱処理土壌において高値を示した。グルタミン酸の増加に伴い、オーキシン応答性遺伝子（BnaA03.IAA13、BnaA07.GH3、およびBnaA03.IAA7）の発現上昇、根におけるインドール-3-酢酸（IAA）濃度の上昇、ならびに顕著な根の伸長と構造再構築が認められた。また、グルタミン酸分泌は、検討したすべての発達段階において、根圏の中核分類群としてのBacillusの濃縮と時期を同じくしていた。12種のBacillus分離株からなる定義済みコンソーシアムの接種は、土壌P分画の変化および植物のP獲得効率（PAE）の向上に関連しており、これらの効果には根におけるより強力なオーキシン応答性シグナル伝達が伴っていた。これは、植物と微生物の協調的な相互作用と一致している。\n                  \n                     結論\n                     以上のデータから、根由来のグルタミン酸は、根の発達調節とP可溶化微生物叢の濃縮を結びつける二重機能シグナルとして作用している可能性が示唆される。グルタミン酸の蓄積は、オーキシン応答性遺伝子の発現変化、IAA濃度の上昇、および根の成長促進と時期を同じくしており、一方でBacillusの濃縮は、根圏P分画の変化およびP獲得の向上と時期を同じくしていた。これらの結果は、根圏マイクロバイオームの構築および養分動員におけるアミノ酸シグナル伝達の役割を指し示すものであり、低投入農業システムにおけるP利用効率を向上させるための、代謝物情報に基づく戦略の概念的基盤を提供するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1093/nar/gkag1194",
+    "title": "Ensembl 2027",
+    "abstract": "AbstractThe Ensembl project (www.ensembl.org) underpins genomic research by developing genome annotations, visualizations, and tools to facilitate analysis across a wide diversity of species. In 2026, the project reached a significant milestone transitioning fully to a new web platform and consolidating the previously distinct component sites. The new Ensembl infrastructure, based on an updated core data model, has been re-engineered using contemporary technologies and is built to scale with the vast amount of new genomic data being generated. Over the last year, the number of genomes displayed on the new site increased from 2919 to 8185 (5652 eukaryotes and 2533 prokaryotes) and this number will reach 33 317 by the end of 2026 with the migration of 24 796 microbial genomes. While Ensembl’s focus is currently on reaching feature parity between the old and new sites, and helping users to negotiate the switch over, new features are actively being developed. For example, to increase support for comparative genomics, a novel sequence view has been developed to enable the investigation of structural variation in the context of pairwise genomic alignments. Feedback from users has been, and will continue to be, essential in shaping development of Ensembl to ensure its functionality fully meets their needs.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1194",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1194/9252866?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6887,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/nar/gkag1194"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ddcc04d5b66e778a300fd28be9a016283f0c9c849351793694288c11bc0ac282",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c30850ee7f90dd8dea9fc6f0d93cd6775a847b2e31c703270097a08e9af22eeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:39:19.844120+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンサンブル2027",
+    "abstract_ja": "要旨Ensemblプロジェクト（www.ensembl.org）は、多種多様な生物種にわたる解析を容易にするため、ゲノムアノテーション、可視化、およびツールの開発を通じてゲノム研究を支えている。2026年、本プロジェクトは新たなウェブプラットフォームへの完全移行と、従来個別に運用されていたコンポーネントサイトの統合という重要な節目を迎えた。更新されたコアデータモデルに基づく新たなEnsemblインフラストラクチャは、最新技術を用いて再設計されており、生成され続ける膨大な量の新規ゲノムデータに対応して拡張可能な設計となっている。この1年間で、新サイトで表示されるゲノム数は2,919から8,185（真核生物5,652、原核生物2,533）へと増加し、2026年末までには24,796の微生物ゲノムの移行により、この数は33,317に達する見込みである。現在、Ensemblは旧サイトと新サイトの機能の同等化と、ユーザーの移行支援に注力しているが、新たな機能の開発も積極的に進められている。例えば、比較ゲノミクスへのサポートを強化するため、ペアワイズゲノムアライメントの文脈で構造変異の解析を可能にする新たな配列ビューが開発された。ユーザーからのフィードバックは、Ensemblの機能がユーザーのニーズを十分に満たすものとなるよう、その開発を方向付ける上で不可欠であり、今後も引き続き重要となる。"
   }
 ]
