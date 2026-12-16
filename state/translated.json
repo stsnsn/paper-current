@@ -414687,5 +414687,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生成的拡張は、検出力不足のトランスクリプトームデータセットから予後指標となる疾患シグネチャーを復元する。",
     "abstract_ja": "小規模なトランスクリプトームデータセットから信頼性の高い遺伝子発現シグネチャーを同定することは、依然として困難な課題である。本研究では、解析的に可逆な潜在空間におけるガウス混合モデリングを用いてデータセットの検出力不足を補完し、拡張処理を通じて再現性をもって回収された遺伝子を保持し、さらにベイズ的PubMed共起スコアであるEvidenceClockを先行・後続・未報告の指標として用いて各データセットを文献と照らし合わせるフレームワーク「GeneLift」を提案する。乳がん、卵巣がん、糖尿病、敗血症、および結核にわたる52件のマイクロアレイおよびRNA-seqデータセットにおいて、GeneLiftは、乳がんで326個、卵巣がんで976個を含む、これら5疾患すべてにおいて標準的な発現変動解析では見逃された候補遺伝子を回収した。これらの候補遺伝子は、生存率に関連するARL4Dのように最大18年後に報告された遺伝子や、独立したコホートであるTCGA-BRCAおよびMETABRIC（log-rank P=6e-21および1e-42）、ならびにTCGA高グレード漿液性卵巣がん（P=1e-37）における層別全生存期間など、疾患特異的な文献的裏付けを有していた。ベンチマーク評価において、ガウス混合モデリングは、より計算負荷の高いTransformerベースの敵対的生成ネットワークを凌駕する性能を示した。総じて、GeneLiftとEvidenceClockは、検出力不足のトランスクリプトーム研究から予後的に有益なシグネチャーを回収するための、効率的かつ再現性の高いフレームワークを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.20.760565",
+    "doi": "10.64898/2026.10.20.760565",
+    "title": "Pre-saccadic suppression and compensatory cortical distortions support predictive visual remapping",
+    "abstract": "Perceptual continuity across saccades relies on the predictive remapping of receptive fields (RFs) of visual neurons, driven by corollary discharge (CD). However, how the brain achieves accurate and coherent remapping within its non-uniform visual representation remains unclear. Here, we present a generalized framework of recurrent 2D network in which neurons conjunctively tuned to retinotopic location and planned saccade direction integrate CD signals to predictively remap. We show that pre-saccadic suppression (PS) stabilizes this process by counteracting direction selectivity distortions, while recurrent connectivity preserves cell-cell RF relationship against input noise by constraining the cortical map to a low-dimensional manifold. Analyzing macaque V2 recordings, we validate saccade direction selectivity, the role of PS, and conserved RF relationships. Lastly, we show that while non-uniform representation introduces eccentricity-dependent remapping errors in the model, countervailing distortions systematically reduce them. Our study reveals how network architecture can reconcile the demands of visual acuity and perceptual continuity.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.20.760565"
+    ],
+    "date": "2026-10-26",
+    "authors": "Xu, X.; Denagamage, S.; Nandy, A. S.; Jadi, M. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760565v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5788,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "df0d0df675dd0d405353ee424d6af3d9af8d09a54e66695028b2c8c62c081ad1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cadcb2a29358eb9348ea13e0effa24bc3a90ded73e78edf7ef54e819069ef59a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "前サッカード抑制と代償性皮質歪みが予測的視覚再マッピングを支える",
+    "abstract_ja": "サッカード間の知覚的連続性は、随伴放電（CD）によって駆動される視覚ニューロンの受容野（RF）の予測的再マッピングに依存している。しかし、脳が非一様な視覚表現において、いかにして正確かつ一貫した再マッピングを実現しているのかは依然として不明である。本研究では、網膜局所の位置と計画されたサッカード方向に共時的に同調したニューロンが、CD信号を統合して予測的に再マッピングを行う、再帰的2次元ネットワークの一般化された枠組みを提示する。我々は、サッカード前抑制（PS）が方向選択性の歪みに対抗することでこのプロセスを安定化させる一方、再帰的結合が皮質マップを低次元多様体に制限することで、入力ノイズに対する細胞間RF関係を保持することを示す。マカクザルのV2記録を解析し、サッカード方向選択性、PSの役割、および保存されたRF関係を検証した。最後に、非一様な表現がモデルに偏心依存的な再マッピング誤差をもたらす一方で、それに対抗する歪みがそれらを系統的に低減させることを示す。本研究は、ネットワークアーキテクチャがいかにして視覚鋭敏性と知覚的連続性の要求を両立させ得るかを明らかにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.12.711057",
+    "doi": "10.64898/2026.03.12.711057",
+    "title": "pamiR: INVESTIGATING PLANT CELLS ONE ORGANELLE AT A TIME",
+    "abstract": "Plant cell biochemistry is highly compartmentalized. Hence, forward genetic screening in an organelle-specific manner holds great potential to reveal novel loci controlling cell physiology. However, conventional forward genetics is a) limited by functional redundancy that can mask phenotypes in plant gene families and b) lacks organelle specificity. Here, we present the plastid-focused artificial microRNA (pamiR) resource designed to silence individual nuclear genes or co-targetable gene-family subsets encoding the organelle's proteome. The library contains 2,285 artificial microRNAs directed against 2,202 genes selected from a plastid-enriched, proteomics-supported target set. The constructs are expressed by a constitutive UBQ10 promoter in a binary vector carrying the FAST seed-fluorescence marker, allowing transformant selection before germination. Two proof-of-concept screens, one using photosynthetic phenotyping and one using paclobutrazol, a gibberellin biosynthesis inhibitor, recovered lines with phenotypes previously associated with simultaneous perturbation of multiple members of redundant plastid gene families such as light-harvesting complex b1 (LHCB1), K+ efflux antiporter (KEA), and 9-cis-epoxycarotenoid dioxygenase (NCED). We experimentally confirmed specific target depletion for selected candidates, including paralogue-resolved LHCB1 depletion by mass spectrometry, and provide predicted off-target annotations for all 2,285 guides. Untargeted LHCB family members remained unchanged, and across the proteins included in the proteome-wide differential-abundance analysis, no additional significantly decreased protein was detected. KEA1 immunoreactive signal also fell below the immunoblot detection limit in pamiRkea1/2 and an independent KEA1/KEA2 amiRNA line. Together, these data establish pamiR as a plastid-specific screening resource and provide a framework for prioritizing and independently validating candidate phenotypes.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.12.711057"
+    ],
+    "date": "2026-10-26",
+    "authors": "Brandt, B.; Pratt, A. I.; Engstler, C.; Schwarz, D.; Schneider, D.; Hauser, F.; Lewis, C. L.; Lewis, C. M.; Schwacke, R.; Kunz, H.-H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.12.711057v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "proteome",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5793,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "ae02939c67dccea0b7e06054410a7162b026913d3d02126ea536b8ca4c4cc0da",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39e2552c2767c5bf99f488f6d9ec4e50a524aaf9a6ce6c98246d845200d5c40d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "pamiR: 植物細胞のオルガネラを一つずつ調べる",
+    "abstract_ja": "植物細胞生化学は高度に区画化されている。したがって、オルガネラ特異的なフォワードジェネティックススクリーニングは、細胞生理を制御する新規遺伝子座を明らかにする大きな可能性を秘めている。しかし、従来のフォワードジェネティクスは、a) 植物遺伝子ファミリーにおける表現型を覆い隠してしまう機能的冗長性によって制限されており、b) オルガネラ特異性に欠けている。本研究では、個々の核遺伝子、あるいはオルガネラのプロテオームをコードする共標的可能な遺伝子ファミリーサブセットをサイレンシングするように設計された、プラスチド特化型の人工マイクロRNA（pamiR）リソースを提案する。本ライブラリには、プラスチド濃縮かつプロテオミクスで裏付けられたターゲットセットから選定された2,202個の遺伝子を標的とする2,285個の人工マイクロRNAが含まれている。これらのコンストラクトは、FASTシード蛍光マーカーを搭載したバイナリベクター内の構成的UBQ10プロモーターによって発現し、発芽前の形質転換体の選別を可能にする。光合成フェノタイピングを用いたスクリーニングと、ジベレリン生合成阻害剤であるパクロブトラゾールを用いたスクリーニングという2つの概念実証スクリーニングにより、光捕集複合体b1（LHCB1）、K+排出アンチポーター（KEA）、および9-cis-エポキシカロテノイドジオキシゲナーゼ（NCED）といった冗長なプラスチド遺伝子ファミリーの複数のメンバーを同時に撹乱した際に関連することが既知の表現型を示す系統が得られた。我々は、質量分析法によるパラログ分解されたLHCB1の枯渇を含む、選定した候補遺伝子に対する特異的なターゲット枯渇を実験的に確認し、全2,285個のガイドについて予測されたオフターゲットアノテーションを提供した。非標的のLHCBファミリーメンバーに変化は見られず、プロテオーム全域の差次的存在量解析に含まれたタンパク質全体においても、有意に減少したタンパク質は検出されなかった。KEA1の免疫反応性シグナルも、pamiRkea1/2および独立したKEA1/KEA2 amiRNA系統において、イムノブロットの検出限界を下回った。以上のデータにより、pamiRがプラスチド特異的なスクリーニングリソースであることが立証され、候補表現型の優先順位付けおよび独立した検証のためのフレームワークが提供される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.29.735174",
+    "doi": "10.64898/2026.06.29.735174",
+    "title": "False discovery rate control enables trustworthy deep-learning-based de novo peptide sequencing",
+    "abstract": "Deep-learning-based de novo peptide sequencing identifies peptides beyond predefined databases, but confidence thresholds do not consistently indicate false discovery rates (FDRs). We develop Counterpart Calibration Theory (CCT), which uses counterpart counts to estimate incorrect target predictions and defines conditions for conservative FDR estimation and threshold selection. We implement CCT in {pi}-NovoQC at the peptide-spectrum match and peptide levels, integrating it with {pi}-xNovo sequencing models, protein inference and quantification. Evaluations across sequencing models and datasets examine FDR estimation and correct-identification retention. Isotope-labelled data provide complementary evidence for identifications recovered from database-unidentified spectra. In the Deep Human Proteome dataset, the workflow recovers low-abundance peptide evidence that extends protein-group inference and quantification. These results support the incorporation of de novo identifications into proteomic analyses at specified FDR thresholds.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.29.735174"
+    ],
+    "date": "2026-10-26",
+    "authors": "Liang, Z.; Dai, C.; Ling, T.; Yang, T.; Yang, Y.; Leng, Y.; Xie, L.; He, Y.; He, F.; Wang, Y.; Chang, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735174v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "inference",
+        "protein",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "inference",
+          "protein",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5794,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "279deb7dda7b435fd25862646e2ce60fa95d718e07620172722e1d9c0095a439",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd45766792634f92a4a537e5bbef187fda9d44d0bbed3d589c6ea427257f40a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "偽発見率制御により、信頼性の高い深層学習ベースのde novoペプチドシーケンシングが可能になる。",
+    "abstract_ja": "深層学習に基づくde novoペプチドシーケンシングは、事前定義済みデータベースを超えたペプチドを同定するが、信頼度閾値が偽発見率（FDR）を一貫して示すわけではない。本研究では、カウンターパート数を用いて誤ったターゲット予測を推定し、保守的なFDR推定および閾値選択のための条件を定義するカウンターパート較正理論（CCT）を開発した。{pi}-NovoQCのペプチドスペクトルマッチおよびペプチドレベルにおいてCCTを実装し、{pi}-xNovoシーケンシングモデル、タンパク質推論、および定量化と統合した。シーケンシングモデルおよびデータセットにわたる評価により、FDR推定と正しい同定の保持について検証した。同位体標識データは、データベースで同定されなかったスペクトルから回収された同定結果を補完する根拠となる。Deep Human Proteomeデータセットにおいて、本ワークフローは、タンパク質群の推論および定量化を拡張する低存在量ペプチドの証拠を回収した。これらの結果は、指定されたFDR閾値において、de novo同定をプロテオーム解析に組み込むことを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.22.761041",
+    "doi": "10.64898/2026.10.22.761041",
+    "title": "Multimodal functional characterization of the LDLR noncoding landscape",
+    "abstract": "The expression level of the low-density lipoprotein receptor (LDLR) gene is a critical determinant of circulating low-density lipoprotein concentrations and the corresponding risk of atherosclerotic cardiovascular disease. While the importance of sterol response elements in LDLR transcriptional regulation has been firmly established, the functional contribution of other potential cis-regulatory elements (CREs) remains poorly understood. In this study, we developed and applied a variety of high throughput functional genomic tools to systematically interrogate the noncoding space at the LDLR locus. These included saturation CRISPR nuclease, CRISPR activation, and CRISPR inhibition screening as well as a massively parallel reporter assay. With each approach, we observed robust discrimination of control sequences and significant effects for other regions with a previously unrecognized influence on LDLR expression. The CREs identified by each modality were overlapping but distinct, both in relation to each other and to those regions predicted to harbor CRE activity. Collectively, our findings clarify the functional landscape of the LDLR locus and highlight the complementary nature of different functional genomic approaches to CRE identification.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.22.761041"
+    ],
+    "date": "2026-10-25",
+    "authors": "Vyas, H. S.; Leix, K.; Burugula, B. B.; Paye, S. M.; Raut, C.; Speliotes, E. K.; Emmer, B. T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.22.761041v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5773,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "62f4006f05ac7c2a0d62899d082f87ee9ae830e2a82e6af5e25187029242c972",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "79ecd6aab762cbcd1fe3656402cfbe4844a227c1945c2f9830d6e5857cddd111",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T08:14:45.577260+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LDLR非コードランドスケープのマルチモーダルな機能的特性解析",
+    "abstract_ja": "低密度リポタンパク質受容体（LDLR）遺伝子の発現レベルは、血中低密度リポタンパク質濃度およびそれに伴う動脈硬化性心血管疾患のリスクを決定づける重要な因子である。LDLRの転写調節におけるステロール応答エレメントの重要性は十分に確立されているが、その他の潜在的なシス調節エレメント（CRE）の機能的寄与については依然として十分に解明されていない。本研究では、LDLR遺伝子座の非コード領域を系統的に解析するため、多様なハイスループット機能ゲノミクスツールを開発・適用した。これには、飽和型CRISPRヌクレアーゼ、CRISPR活性化、およびCRISPR阻害スクリーニングに加え、大規模並列レポーターアッセイが含まれる。各手法において、コントロール配列の頑健な識別が認められたほか、これまでLDLR発現に影響を及ぼすことが認識されていなかった領域において有意な効果が観察された。各手法によって同定されたCREは、互いに重複しつつも明確に区別されており、またCRE活性を有すると予測される領域とも明確に異なっていた。総じて、本研究の知見はLDLR遺伝子座の機能的ランドスケープを明らかにするとともに、CRE同定における異なる機能ゲノミクスアプローチの相補的な性質を浮き彫りにするものである。"
   }
 ]
