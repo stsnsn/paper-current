@@ -420154,5 +420154,283 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "GENESISによる実験再現性に近い単一細胞摂動予測",
     "abstract_ja": "単一細胞摂動アトラスは現在、数百万個の細胞にわたる細胞応答を測定しているが、生物学的コンテキスト、摂動、用量、およびその他の実験変数の取り得る組み合わせが膨大であるため、網羅的な測定は現実的ではない。本研究では、実験条件を定義する共変量から単一細胞応答分布を直接予測する生成的フレームワーク「GENESIS（Generative ENErgy-based Single-cell Intervention Simulator）」を提案する。GENESISは、分布に対する厳密に適切なスコアリング規則であるエネルギースコアを用いて学習させた軽量なニューラルネットワークを採用している。また、予測誤差を同一条件下での反復測定の再現性に照らして解釈する、実験で較正された評価フレームワークを導入する。Tahoe-100M低分子アトラスおよび大規模なPBMCサイトカインアトラスにおいて、GENESISは既存の生成モデルや統計的ベースラインを大幅に上回り、独立して反復された条件下でも実験的な再現性に近づいた。重要な点として、GENESISは利用可能な実験条件や細胞のごく一部のみで学習させても精度を維持し、生成されたプロファイルは実験的に観察されたコンテキスト依存的な転写プログラムを復元する。同等の学習細胞予算において、GENESISは、少数の条件をより深くプロファイリングするよりも、より多くの実験条件にわたって測定を行うことで、より正確な予測を実現する。以上の知見は、摂動研究における相補的な戦略を示唆している。すなわち、より広範で深度の低い測定によって実験のカバー範囲を拡大できる一方で、GENESISは疎にサンプリングされた集団を補完し、未測定条件における応答を予測するのである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.20.752837",
+    "doi": "10.64898/2026.09.20.752837",
+    "title": "MCseg: AI agent-guided workflow search for no-code cell segmentation and transcript attribution in spatial transcriptomics",
+    "abstract": "Cell-level analysis of high-resolution spatial transcriptomics depends on accurate segmentation and transcript assignment, yet current workflows often trade transcript capture for boundary purity and can require substantial image-analysis expertise. We developed MCseg, a downloadable no-code platform whose fixed segmentation engine was derived by an AI-agent-guided search in which an AI agent iteratively proposed and evaluated combinations of image-processing and segmentation operations against Xenium-derived cell boundaries. In a lung adenocarcinoma development set, fixed-parameter MCseg increased mean panoptic quality from 0.432 to 0.472 relative to an Optuna-tuned two-diameter Cellpose baseline, while a reference-guided calibration analysis reached 0.554. In an independent expert-annotated colorectal cancer region, MCseg showed higher lineage recall and micro-F1 than the StarDist-based ENACT workflow among cells covered by both methods. Across 15 colorectal cancer regions, MCseg increased neighborhood expression discordance and reduced lineage-exclusive co-expression relative to Space Ranger at similar UMI density. The fixed workflow also transferred to fresh-frozen breast cancer without tissue-specific architecture search, illustrating an agent-guided route to reproducible, locally deployable cell-level spatial transcriptomic analysis.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.20.752837"
+    ],
+    "date": "2026-11-01",
+    "authors": "Chan, C.-R.; Chang, N.-W.; Wang, C.-Y.; Tan, H.-Y.; Lin, S.-J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.20.752837v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5931,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "f1fe2fc02fe2d9a14509adbdb142dc57e1b99636ca1984d5911b7dbbd75f3ca6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e2be49bf3db3d8f4cb9a35b8b3cc3b0a7a8ff0b78b164ec09a12c75f56316403",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MCseg: 空間トランスクリプトミクスにおけるノーコードの細胞セグメンテーションおよびトランスクリプト帰属のためのAIエージェント誘導型ワークフロー検索",
+    "abstract_ja": "高解像度空間トランスクリプトミクスの細胞レベル解析は、正確なセグメンテーションとトランスクリプトの割り当てに依存するが、現行のワークフローではトランスクリプトの捕捉を境界の純度と引き換えにすることが多く、また高度な画像解析の専門知識を要する場合がある。我々は、ダウンロード可能なノーコードプラットフォームであるMCsegを開発した。その固定セグメンテーションエンジンは、AIエージェントがXenium由来の細胞境界に対して画像処理とセグメンテーション操作の組み合わせを反復的に提案・評価する、AIエージェント誘導型探索によって導出された。肺腺癌の開発セットにおいて、固定パラメータのMCsegは、Optunaでチューニングされた2径Cellposeベースラインと比較して、平均パノプティック品質を0.432から0.472へと向上させ、リファレンス誘導型のキャリブレーション解析では0.554に達した。独立した専門家アノテーション済みの大腸癌領域では、両手法でカバーされた細胞において、MCsegはStarDistベースのENACTワークフローよりも高い系統想起率とマイクロF1を示した。15の大腸癌領域において、MCsegはSpace Rangerと同等のUMI密度で、近傍発現不一致を増加させ、系統特異的な共発現を減少させた。この固定ワークフローは、組織特異的なアーキテクチャ探索を行うことなく新鮮凍結乳癌にも適用可能であり、再現性があり局所的に展開可能な細胞レベル空間トランスクリプトミクス解析へのエージェント誘導型アプローチを実証した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.25.727614",
+    "doi": "10.64898/2026.05.25.727614",
+    "title": "Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance",
+    "abstract": "Most organisms become increasingly likely to die as they grow older, a phenomenon known as demographic senescence. We develop a general mathematical framework for modelling senescence in which individuals are viewed as comprising a fixed number of interacting intra-organismal sub-systems, each characterised by stochastic failure and repair rates. In many organisms, `failure begets failure' because sub-systems are typically interdependent. We use diffusion approximations to derive an expression for population-level mortality curves in this setting, and demonstrate that greater interdependence leads to faster rates of senescence. Since individuals who die can no longer age, observed cohorts become increasingly composed of `lucky' individuals that avoided death by (stochastically) taking paths in failure space associated with lower mortality despite no intrinsic differences in their quality. Selective disappearance of `unlucky' individuals generates deviations of population-level measurements from individual-level trajectories, causing late-life mortality plateaus. We show that while these deviations must always exist, they may often be too small to detect, either because the failure accumulation process is stereotyped or because detection requires unreasonably large cohort sizes. We provide necessary and asymptotically sufficient conditions for Gompertz-Makeham mortality in our framework, with falsifiable predictions in terms of a scaling law for mortality near complete failure. We also show that the simplest null model in our framework leads to exact Gompertz-Makeham curves. Our work establishes a general framework for modelling demographic senescence and selective disappearance from biological first principles, and provides concrete predictions for when Gompertz-Makeham mortality emerges in such models.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.25.727614"
+    ],
+    "date": "2026-11-01",
+    "authors": "Bhat, A. S.; Kokko, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.25.727614v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5932,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "b548ccfee02d313f5c34956d33404d6e4197c6f05e39e78062f526720bc56c8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4bb4755bdd92fe8094180c1c7f380e538def9fe77a703f60e10d41416cdf3343",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "指数的死亡と選択的消失の基盤となる確率的故障蓄積",
+    "abstract_ja": "ほとんどの生物は加齢に伴い死亡する可能性が高まり、この現象は人口統計学的老化として知られている。本研究では、個体を、それぞれが確率的な故障率と修復率によって特徴付けられる、相互作用する固定数の個体内サブシステムから構成されるものと見なす、老化をモデル化するための一般的な数学的枠組みを構築する。多くの生物において、サブシステムは通常相互に依存しているため、「故障がさらなる故障を招く」ことになる。本設定において、拡散近似を用いて個体群レベルの死亡曲線の表現式を導出し、相互依存性が高まるほど老化速度が速まることを示す。死亡した個体はもはや加齢できないため、観測されるコホートは、質的な本質的な差異がないにもかかわらず、（確率的に）死亡率の低い故障空間の経路を辿ることで死を免れた「幸運な」個体で構成されるようになる。「不運な」個体の選択的消失は、個体群レベルの測定値を個体レベルの軌跡から逸脱させ、晩年の死亡率のプラトーを引き起こす。こうした逸脱は常に存在するものの、故障の蓄積プロセスが定型化されているか、あるいは検出に不合理に大きなコホートサイズが必要となるため、検出できないほど小さいことが多いことを示す。本枠組みにおいて、ゴンペルツ＝メイクハム死亡率に関する必要十分条件を提示するとともに、完全故障近傍の死亡率に関するスケーリング則の観点から、反証可能な予測を行う。また、本枠組みにおける最も単純な帰無モデルが、厳密なゴンペルツ＝メイクハム曲線を導くことを示す。本研究は、生物学的第一原理に基づき、人口統計学的老化と選択的消失をモデル化するための一般的な枠組みを確立し、このようなモデルにおいてゴンペルツ＝メイクハム死亡率が出現する条件について具体的な予測を提示する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.02.729387",
+    "doi": "10.64898/2026.06.02.729387",
+    "title": "A collaborative submission model for building high-quality data resources at scale through partnership: lessons from single-cell genomics",
+    "abstract": "Community data resources that aggregate datasets across studies are critical infrastructure for modern biomedical research, accelerating discovery, and rapidly-advancing Artificial Intelligence (AI) models place ever-greater demand on large, well-described data corpora. However, building these resources involves a fundamental tension: comprehensive metadata is imperative for reuse, yet capturing this information systematically requires substantial effort that limits growth. We detail how CZ CELLxGENE Discover has used a collaborative submission model, whereby data contributors partner with dedicated resource curators, to become a large, widely used single-cell genomics resource for diverse analytical applications including AI model development and integrative analysis. This partnership leverages contributors' intimate study knowledge and curators' focus on data reuse and expertise in standardization to improve data quality, metadata accuracy, and richness. This is achieved by motivating researcher participation through tangible benefits while minimizing submission burden. We contrast this collaborative model with contributor-driven and resource-driven approaches, highlighting tradeoffs in scalability, consistency across submissions, and quality assurance. The principles and practices we describe provide a framework for building high-quality community data resources across diverse biological data types.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.02.729387"
+    ],
+    "date": "2026-11-01",
+    "authors": "Hilton, J. A.; Chaffer, J.; Chien, J.; Gabdank, I.; Mott, B.; Rutherford, E.; Small, C.; Zamanian, J.; Aevermann, B.; Cherry, J. M.; Klein, T. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.02.729387v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5933,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "9340b4530e328ad9dc70fe57c9b4ec06b61503866149734491a767e094ee9a36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd760aa2c6ff04e7aae188265aa9ab408e87422cb774333f181046592354ad53",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パートナーシップによる高品質なデータリソースの大規模構築に向けた共同投稿モデル：シングルセルゲノミクスからの知見",
+    "abstract_ja": "研究横断的にデータセットを集約するコミュニティデータリソースは、現代の生物医学研究における不可欠なインフラであり、発見を加速させている。また、人工知能（AI）モデルの急速な発展により、詳細に記述された大規模なデータコーパスへの需要がますます高まっている。しかし、これらのリソースを構築する際には根本的な緊張関係が存在する。再利用には包括的なメタデータが不可欠である一方、この情報を体系的に収集するには多大な労力を要し、それが成長を制限する要因となる。本稿では、CZ CELLxGENE Discoverが、データコントリビューターが専任のリソースキュレーターと連携する共同投稿モデルを採用し、AIモデルの開発や統合解析を含む多様な解析用途に幅広く利用される大規模なシングルセルゲノミクスリソースへと発展させた経緯を詳述する。このパートナーシップは、コントリビューターの深い研究知見と、キュレーターのデータ再利用への注力および標準化の専門知識を活用することで、データの品質、メタデータの正確性、および充実度を向上させている。これは、投稿負担を最小限に抑えつつ、具体的なメリットを通じて研究者の参加を促すことで実現されている。本稿では、この共同モデルを、コントリビューター主導型およびリソース主導型のアプローチと比較し、スケーラビリティ、投稿間の一貫性、および品質保証におけるトレードオフを明らかにする。本稿で述べる原則と実践は、多様な生物学的データタイプにわたる高品質なコミュニティデータリソースを構築するための枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.27.727615",
+    "doi": "10.64898/2026.05.27.727615",
+    "title": "An agent-built, verified atlas of public spatial transcriptomics shows that breadth across studies drives transfer and reproducibility",
+    "abstract": "Public spatial transcriptomics data are deposited study by study, in formats that differ from one laboratory to the next, and no resource has yet indexed or verified them as a whole. Here we present SpatialDataAgent-DB, an atlas built from the Gene Expression Omnibus (GEO) by SpatialDataAgent, a workflow in which language-model agents do the work and every output is checked rather than trusted. An assay index covering all 298,179 GEO series identifies 2,411 spatial series, which gives public spatial data an explicit denominator. For each series, an agent writes conversion code instead of editing the data directly, and a frozen, rule-based scorer recomputes every released value from the source files. In a held-out test, the scorer rejected all 1,231 corrupted copies. We also visually reviewed every released sample, including the 4,386 H&E-registered Visium samples of our earlier HESRT release. SpatialDataAgent-DB contains 12,163 samples from 12 platforms and 42 species in a single format, each with its provenance and defect flags. Its 8,211 image-paired samples are 5.9 times as many as in the next image-paired resource, and at least 71% of all samples are absent from five existing catalogues. Without batch correction, sequencing-based samples group by organ more than by platform: with platforms balanced, organ explains 32% of the variance of human pseudobulk profiles and platform 13% (mouse, 47% and 18%). We then used the atlas in two applications. Image-to-expression models trained on it transfer to unseen studies, and their accuracy rises steadily with training data and, at a fixed number of patches, with the number of training studies over the range tested (for H&E, Pearson r gains 0.0056 per doubling of training patches up to 524,288); 11 of 13 forecasts locked in advance were confirmed. Adding studies helps more than adding patches from the same studies, because each study leaves a fingerprint in its images. Intent-based search over the same index assembled 70 single-cell dementia studies, and the replication of disease signatures in held-out studies rose steadily with the number of studies (direction agreement averaged over 28 held-out studies, 63% with one study and 77% with 16). In both applications, performance kept rising with the number of independent studies, which a complete and verified atlas is built to provide.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.27.727615"
+    ],
+    "date": "2026-11-01",
+    "authors": "Ji, J.-H.; Zou, Q.; Cheng, J.; She, Z.; Hao, Y.; Liu, W.; Zhang, D.; Wang, Z.; Yu, J.-T.; Yuan, Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.27.727615v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5934,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "304fcabe11b3b647e76542ee6b3b5b464b683d22c26b07f144e146cc5dc5cc3b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "50a2edadcf0eda15a0e9a2fd0f082a9d629df74105562c1d905561cd082a4f23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:17:50.145001+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "研究者が構築・検証した公開空間トランスクリプトミクス・アトラスは、研究間の網羅性が転移性と再現性を促進することを示している。",
+    "abstract_ja": "公開空間トランスクリプトミクスデータは、研究ごとに、また研究室ごとに異なる形式で寄託されており、それらを全体として索引付けまたは検証したリソースはまだ存在しない。本稿では、SpatialDataAgentがGene Expression Omnibus (GEO) から構築したアトラスであるSpatialDataAgent-DBを提示する。これは、言語モデルエージェントが作業を行い、すべての出力を鵜呑みにせず検証するというワークフローである。全298,179件のGEOシリーズを網羅するアッセイインデックスにより2,411件の空間シリーズが特定され、これにより公開空間データに明示的な分母が設けられた。各シリーズにおいて、エージェントはデータを直接編集する代わりに変換コードを記述し、凍結されたルールベースのスコアラーがソースファイルから公開されたすべての値を再計算する。ホールドアウトテストにおいて、スコアラーは1,231件の破損コピーをすべて除外した。また、以前のHESRTリリースに含まれる4,386件のH&E登録Visiumサンプルを含む、すべての公開サンプルを目視でレビューした。SpatialDataAgent-DBには、12のプラットフォームと42種からなる12,163件のサンプルが単一の形式で収録されており、それぞれに来歴と欠陥フラグが付与されている。画像ペア付きサンプル8,211件は、次の画像ペア付きリソースの5.9倍に相当し、全サンプルの少なくとも71%が既存の5つのカタログに存在しない。バッチ補正を行わない場合、シーケンシングベースのサンプルはプラットフォームよりも臓器ごとに多くグループ化される。プラットフォームのバランスを調整した場合、ヒトの擬似バルクプロファイルの分散の32%を臓器が、13%をプラットフォーム（マウス：47%および18%）が説明する。次に、このアトラスを2つのアプリケーションで使用した。本アトラスで学習させた画像-発現モデルは未知の研究にも転移し、その精度は学習データとともに、また固定されたパッチ数において、テスト範囲にわたる学習研究数とともに着実に向上した（H&Eの場合、学習パッチが2倍になるごとにピアソンのrは0.0056増加し、最大524,288まで増加）。事前にロックされていた13件の予測のうち11件が確認された。同一研究からのパッチを追加するよりも、研究を追加する方が効果的であった。これは、各研究が画像にフィンガープリントを残すためである。同一インデックスに対する意図ベースの検索により、70件のシングルセル認知症研究が抽出され、ホールドアウト研究における疾患シグネチャーの再現率は、研究数とともに着実に上昇した（方向一致率は28件のホールドアウト研究で平均化され、1件の研究で63%、16件の研究で77%であった）。両方のアプリケーションにおいて、パフォーマンスは独立した研究数とともに向上し続けたが、これは完全かつ検証済みのアトラスが提供するものである。"
   }
 ]
