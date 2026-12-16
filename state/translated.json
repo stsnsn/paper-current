@@ -412050,5 +412050,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "神経変性疾患におけるスルフォラファン標的の統合的トランスクリプトーム・構造的優先順位付け：マルチデータセットin silico研究",
     "abstract_ja": "アブラナ科野菜由来の天然イソチオシアネートであるスルフォラファン（SFN）は、古典的なNrf2/ARE活性化にとどまらない機序を介して神経保護効果を発揮する。本研究では、トランスクリプトーム解析、多基準ターゲット優先順位付け、および構造ドッキング評価を統合したマルチデータセット計算フレームワークを開発した。R-およびS-SFNをAutoDock Vinaを用いて優先順位付けされた693個のターゲットにドッキングさせ、続いてクロスバリデーション、脳発現プロファイリング、および分子動力学シミュレーションを実施した。4つの遺伝子（IGSF9、KCNQ5、KCTD12、およびNFIX）が、4つのデータセットすべてにおいて発現調節不全を示した。693個のターゲットのうち、88個が良好な予測ドッキングスコア（deltaG ≤ -4.0 kcal/mol）を示し、そのうち65個（73.9%）が少なくとも1つのGTEx脳領域で発現していた。独立したクロスバリデーションにより、SFN応答性アルツハイマー病トランスクリプトームデータセットにおいて、優先順位付けされたターゲットの有意な濃縮が認められた（OR = 1.44, 95% CI: 1.08-1.89, p = 0.0104）。相補的な疾患遺伝子セットの濃縮により、強力なヒットの33%（29/88）が、FDA承認の抗AD薬の標的であるACHEを含む、AD、PD、およびALSにわたる既定の神経変性遺伝子セットと重複し、3つの疾患カテゴリーすべてにおいて極めて有意な濃縮が認められた（OR範囲: 67-127, すべて p < 0.001）。R-SFNは、88個の強力なヒットにおいて、S-SFNに対してわずかではあるが統計的に検出可能な選好性を示した（Wilcoxon p = 0.0081; 対応のあるt検定 p = 0.0047）。TMEM45A、GRIK2、およびFABP3が、神経変性に関連する推定ターゲットとして浮上した。分子動力学シミュレーションは、TMEM45A、GRIK2、およびFABP3に対するR-SFNポーズの構造的安定性を支持し、一方でMM-GBSAは、GRIK2（deltaG_bind = -19.78 kcal/mol）およびFABP3（deltaG_bind = -14.49 kcal/mol）に対して良好な結合エネルギーを推定した。これらの知見は、SFNの神経保護作用に寄与し得る、これまで十分に探索されてこなかった分子ターゲットに関する検証可能な仮説を提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.12.773537",
+    "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+    "abstract": "Inherited risk for B-cell malignancies (BCM) maps largely to noncoding regions, yet causal variants, target genes and developmental contexts remain poorly understood. Here, we integrated a gene-regulatory roadmap of human B-cell differentiation with genome-wide association studies of seven BCM using epiCOGS, a framework we developed for functional fine-mapping and gene prioritization. Compared with standard fine-mapping, our approach identified 1.4-fold more high-confidence candidate variants, refined credible sets, and prioritized novel variants that were subsequently functionally validated. Candidate causal variants were highly enriched in active enhancers at the normal cellular counterparts, but also showed unexpected enrichment at earlier B-cell differentiation stages. We prioritized 840 protein-coding genes, including 89 druggable ones, with a mean variant-to-gene distance of 187 kb, revealing challenges of proximity-based assignment. Across BCM, independent candidate causal variants and regulatory mechanisms converged on shared target genes, uncovering cross-disease convergence beyond variant-level pleiotropy. Finally, intronic variants at the ERG locus implicated ETS2, PSMG1, and HMGN1 as new candidate pediatric B-ALL susceptibility genes. Together, these findings illuminate the complex genetic architecture underlying BCM susceptibility and provide a foundation for its clinical translation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.12.773537",
+    "date": "2026-12-15",
+    "authors": "Lopez-Marti, P., Robert-Finestra, T., Medvedeva, G., Calsina, M., Martinez-Miralles, J., de Haro-Blazquez, R., Tomas-Daza, L., Fanlo-Escudero, L., Nieto-Aliseda, A., Valero, B., Panarotto, M., Wittibschlager, S., Chapuy, B., Seruggia, D., Valencia, A., Wallace, C., Javierre, B. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773537v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6870,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.64898/2026.12.12.773537"
+    ],
+    "translation": {
+      "title": {
+        "hash": "914e6a0a2e6c6a5cb461981ab13df70cc9fcde4e8752370377422b3063022d11",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f44b7336cfda36b615fea62cea34906f2e36140173703e7509c9f182f2c1f844",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合的3次元エピゲノミクスによるB細胞悪性化感受性の解明",
+    "abstract_ja": "B細胞悪性腫瘍（BCM）の遺伝性リスクは主に非コード領域に起因するが、因果的バリアント、標的遺伝子、および発生学的背景については依然として十分に解明されていない。本研究では、我々が機能的ファインマッピングおよび遺伝子優先順位付けのために開発したフレームワークであるepiCOGSを用い、ヒトB細胞分化の遺伝子調節ロードマップと、7種類のBCMに関するゲノムワイド関連解析を統合した。標準的なファインマッピングと比較して、本手法では信頼度の高い候補バリアントを1.4倍多く同定し、信頼できるセットを精緻化するとともに、その後機能的に検証された新規バリアントの優先順位付けを行った。候補因果バリアントは、正常な細胞における対応する部位の活性エンハンサーに高度に濃縮されていただけでなく、より初期のB細胞分化段階においても予期せぬ濃縮が認められた。我々は、薬剤化可能な89個を含む840個のタンパク質コード遺伝子を優先順位付けし、遺伝子あたりの平均バリアント距離は187 kbであり、近接性に基づく割り当ての課題が明らかになった。BCM全体において、独立した候補因果バリアントと調節機構は共通の標的遺伝子に収束しており、バリアントレベルの多面発現を超えた疾患横断的な収束が明らかになった。最後に、ERG遺伝子座のイントロンバリアントにより、ETS2、PSMG1、およびHMGN1が小児B細胞白血病（B-ALL）の新たな感受性候補遺伝子として示唆された。これらの知見を総合すると、BCMの感受性の根底にある複雑な遺伝的構造が明らかになり、その臨床応用に向けた基盤が提供される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.11.711020",
+    "doi": "10.64898/2026.03.11.711020",
+    "title": "Structural Basis for Dual Peptidoglycan Hydrolysis by an E. faecium Minhovirus Tail Spike Lysin",
+    "abstract": "Bacteriophages rely on breaching the bacterial cell wall as the first step of infection. We characterise ORF11, a putative tail-spike lysin from the 19 kbp Minhovirus SHEF14, a podovirus infecting Enterococcus faecium. The ORF11 2.5 Angstrom crystal structure reveals that ORF11 comprises four domains: a predicted glycosyl hydrolase (D1) a cysteine, histidine-dependent amidohydrolase/peptidase (CHAP, D4), separated by a helical linker (D2) and a CHAP like domain (D3). The crystal form reveals a dimeric assembly with the predicted glycosyl hydrolase (D1) and CHAP peptidase (D4) domains located adjacent to each other (but at opposite ends of the dimer) within one subunit and separated by domains D2 and D3- positioned at the dimer interface. The presence of the D3 CHAP-like domain is unusual among related bacteriophage tail-lysins from related small podoviruses but conserved in E. faecium Minhoviruses. Biochemical assays using recombinant ORF11 and LC-MS/MS confirmed dual peptidoglycan degrading activity. ORF11 functions as both an N-acetylglucosaminidase and a D,D-endopeptidase, cleaving the bond between the D-alanine in position-4 and the D-aspartate residue at the end of the side chain. Together, these results provide the first structural description of an Enterococcus podovirus tail-spike lysin and demonstrate bifunctional enzymatic activity. This dual action likely facilitates initial surface recognition and localised peptidoglycan degradation during infection of E. faecium, offering new insights into how small-genome phages target this clinically significant antimicrobial-resistant pathogen.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.11.711020"
+    ],
+    "date": "2026-10-28",
+    "authors": "MESNAGE, S.; Wilson, J. S.; Yue, Z.; Alrafaie, A.; Robertson, M.; Smith, E.; Evans, C.; Jinquan, L.; Rafferty, J.; Stafford, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.11.711020v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5818,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "c8f3326d43038147798ef1d59282797d876a8b726748afaab71aa79ef2306da4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b335114e1f93c94652731a517de419de0abe54a0f3e6ae72caa5030b623d5003",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "E. faeciumミンホウイルステイルスパイクリシンによる二重ペプチドグリカン加水分解の構造的基盤",
+    "abstract_ja": "バクテリオファージは、感染の第一段階として細菌細胞壁の突破に依存している。本研究では、Enterococcus faeciumに感染するポドウイルスである19 kbpのMinhovirus SHEF14由来の推定テールスパイクリシンORF11の特性解析を行った。ORF11の2.5オングストローム結晶構造から、ORF11は、予測されるグリコシルヒドロラーゼ（D1）、システイン・ヒスチジン依存性アミドヒドロラーゼ／ペプチダーゼ（CHAP, D4）、らせんリンカー（D2）で隔てられたCHAP様ドメイン（D3）の4つのドメインから構成されていることが明らかになった。結晶形態からは、予測されるグリコシルヒドロラーゼ（D1）ドメインとCHAPペプチダーゼ（D4）ドメインが同一サブユニット内で隣接して（ただし二量体の両端に）配置され、二量体界面に位置するドメインD2およびD3によって隔てられた二量体構造が認められた。D3 CHAP様ドメインの存在は、近縁な小型ポドウイルス由来のバクテリオファージテールリシンの中では異例であるが、E. faecium Minhovirusesでは保存されている。組換えORF11を用いた生化学的アッセイおよびLC-MS/MSにより、二重のペプチドグリカン分解活性が確認された。ORF11はN-アセチルグルコサミニダーゼおよびD,D-エンドペプチダーゼの両方として機能し、4位のD-アラニンと側鎖末端のD-アスパラギン酸残基との結合を切断する。以上の結果は、Enterococcusポドウイルスのテールスパイクリシンの初の構造記述であり、二機能性酵素活性を実証するものである。この二重作用は、E. faeciumへの感染における初期の表面認識および局所的なペプチドグリカン分解を促進すると考えられ、小型ゲノムファージがいかにしてこの臨床的に重要な薬剤耐性病原体を標的とするかについて、新たな知見を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.04.743498",
+    "doi": "10.64898/2026.09.04.743498",
+    "title": "Assembly and Interfacial Mechanics of Recombinant Surfactant Protein B in Mixed Detergent Systems and Lipid Monolayers",
+    "abstract": "Although surfactant protein B (SP-B) is essential for pulmonary surfactant function, the experimental structure of mature SP-B remains undetermined, and the molecular basis of its function is unclear. Here, we characterize the structural and functional behavior of a recombinant SP-B construct (rSP-B) in DPC/SDS detergent micelles and DPPC/POPG lipid monolayers. Light scattering showed that dilute DPC/SDS (9:1, 0.2% w/v) is intrinsically heterogeneous, containing both micellar (~4 nm) and supramicellar structures (~68-400 nm), consistent with non-ideal surfactant mixing at low detergent concentration. Dialysis resulted in a dominant, reproducible mesoscale structure (~600 nm) in which rSP-B retained predominantly alpha-helical structure (~47%), whereas 200 nm filtration removed most of the protein and helical signal, suggesting that rSP-B is associated with the large assemblies, although the resulting complex sizes exceed the regime typically accessible to solution NMR. In separate detergent-only measurements, higher detergent concentrations (0.5-2% w/v) gave monomodal micelles (3.6-4.1 nm), suggesting that detergent concentration influences assembly size. In parallel, incorporation of rSP-B into DPPC/POPG monolayers stabilized the hysteretic response and attenuated cycling-induced area loss relative to protein-free films, with compressibility signatures consistent with out-of-plane deformation and reversible reorganization of collapsed material. These results inform strategies for optimizing detergent conditions for future structural studies and support a model in which rSP-B may promote retention and reversible reorganization of collapsed interfacial material, potentially through mechanically coupled reservoirs.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.04.743498"
+    ],
+    "date": "2026-10-28",
+    "authors": "Asrat, T. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.04.743498v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5819,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "1a42c27bbb5b4bc434ecb03f15863a7ab31b5bec1449667e2bf59158f4d0baeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1851e74ce66cb95f2af7ebe29320ff4a77c92f6ff462dbe67dcd23a98100028d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "混合洗剤系および脂質単分子層における組換え界面活性剤タンパク質Bの集合と界面力学",
+    "abstract_ja": "界面活性剤タンパク質B（SP-B）は肺サーファクタント機能に不可欠であるものの、成熟SP-Bの実験的構造は未解明であり、その機能の分子基盤も明らかになっていない。本研究では、DPC/SDS界面活性剤ミセルおよびDPPC/POPG脂質単分子層における組換えSP-Bコンストラクト（rSP-B）の構造的・機能的挙動を特性評価した。光散乱解析により、希薄なDPC/SDS（9:1, 0.2% w/v）は本質的に不均一であり、ミセル構造（～4 nm）と超ミセル構造（～68-400 nm）の両方を含んでいることが示され、これは低界面活性剤濃度における非理想的な界面活性剤混合と一致していた。透析の結果、支配的かつ再現性のあるメソスケール構造（～600 nm）が形成され、その中でrSP-Bは主にα-ヘリックス構造（～47%）を保持していた。一方、200 nmのろ過によりタンパク質およびヘリックスシグナルの大部分が除去されたことから、rSP-Bは大型アセンブリに関連していることが示唆されたが、得られた複合体のサイズは溶液NMRで通常到達可能な領域を超えていた。界面活性剤のみを用いた別の測定では、より高い界面活性剤濃度（0.5-2% w/v）で単峰性ミセル（3.6-4.1 nm）が得られたことから、界面活性剤濃度がアセンブリサイズに影響を与えることが示唆された。並行して、DPPC/POPG単分子層へのrSP-Bの導入は、ヒステリシス応答を安定化させ、タンパク質不含フィルムと比較してサイクリング誘発性の面積減少を抑制した。その圧縮性シグネチャーは、面外変形および崩壊物質の可逆的再編成と一致していた。これらの結果は、今後の構造研究に向けた界面活性剤条件の最適化戦略に資するものであり、rSP-Bが機械的に結合したリザーバーを介して、崩壊した界面物質の保持および可逆的再編成を促進する可能性があるというモデルを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.10.10.681325",
+    "doi": "10.1101/2025.10.10.681325",
+    "title": "Cholesterol-activated VapC12 toxin modulates growth and drug susceptibility in Mycobacterium tuberculosis",
+    "abstract": "Tuberculosis eradication efforts are severely hampered by antimicrobial resistance and bacterial persistence. We previously reported that the VapBC12 toxin antitoxin (TA) system in Mycobacterium tuberculosis (M. tuberculosis) regulates disease progression and antibiotic persistence. In this study, we investigated the molecular mechanisms underlying VapC12 dependent modulation of bacterial growth and antibiotic susceptibility. We identified a Cholesterol Recognition Amino acid Consensus (CRAC) motif in the VapC12 toxin that is critical for cholesterol binding and interaction with its cognate antitoxin, VapB12. Heterologous expression of VapC12 in Mycobacterium smegmatis induced toxicity, providing a model to investigate its functional activity. We determined the crystal structure of VapB12 at 1.6 Angstorm resolution and used molecular modelling to predict the VapBC12 complex structure. Structure-function analyses identified specific residues critical for complex assembly and toxin activity. Mechanistically, our findings suggest that cholesterol activates VapC12 by competitively displacing VapB12 from the CRAC motif, thereby restricting M. tuberculosis growth. Finally, we showed that pharmacologically inhibiting VapC12 alleviates cholesterol-mediated growth restriction and enhances antibiotic activity. Collectively, these findings establish a mechanistic link between cholesterol sensing, toxin-antitoxin regulation, and antibiotic susceptibility in M. tuberculosis, highlighting VapC12 as a potential target for therapeutic strategies to combat tuberculosis persistence.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.10.10.681325"
+    ],
+    "date": "2026-10-28",
+    "authors": "Hashmi, Z.; Singh, S. P.; Talwar, S.; Megta, A.; Srivastava, M.; Sarmadhikari, D.; Babele, P.; Kundu, S.; Sharma, T.; Sharma, C.; Asthana, S.; Krishnan, V.; Pandey, A. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.10.10.681325v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5821,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "d4b1809e9ee9ebe3ce811d9f4694384e3be27b3ff3b07522c531362a4ed07f77",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b08259e8f6dba4cb6144ea4081c86bb40f508a368ac477959821f13b2431fef7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:46:34.699580+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コレステロール活性化型VapC12毒素は結核菌の増殖と薬剤感受性を調節する",
+    "abstract_ja": "結核の根絶に向けた取り組みは、薬剤耐性と細菌の持続性によって著しく阻害されている。我々は以前、結核菌（M. tuberculosis）におけるVapBC12毒素・抗毒素（TA）系が、疾患の進行と抗生物質耐性を調節することを報告した。本研究では、VapC12依存的な細菌増殖および抗生物質感受性の調節を支える分子機構について検討した。我々は、VapC12毒素において、コレステロール結合および同族抗毒素であるVapB12との相互作用に不可欠なコレステロール認識アミノ酸コンセンサス（CRAC）モチーフを同定した。Mycobacterium smegmatisにおけるVapC12の異種発現は毒性を誘発し、その機能的活性を調べるためのモデルとなった。我々はVapB12の結晶構造を1.6 Å分解能で決定し、分子モデリングを用いてVapBC12複合体の構造を予測した。構造機能解析により、複合体の構築および毒素活性に不可欠な特定の残基が同定された。機構的に、我々の知見は、コレステロールがCRACモチーフからVapB12を競合的に置換することでVapC12を活性化し、それによってM. tuberculosisの増殖を制限することを示唆している。最後に、VapC12を薬理学的に阻害すると、コレステロール介在性の増殖制限が緩和され、抗生物質活性が増強されることを示した。総じて、これらの知見は、M. tuberculosisにおけるコレステロール感知、毒素・抗毒素調節、および抗生物質感受性の間の機構的な関連性を確立するものであり、結核の持続性に対抗するための治療戦略の潜在的な標的としてVapC12を浮き彫りにしている。"
   }
 ]
