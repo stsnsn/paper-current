@@ -418979,5 +418979,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "臨床的尿路病原性大腸菌におけるRdarバイオフィルム形態型の調節可塑性とシプロフロキサシンによるその調節",
     "abstract_ja": "背景：大腸菌（Escherichia coli）における赤色、乾燥かつ粗造な（rdar）バイオフィルム形成は、細胞外セルロースとアミロイド性カーリ菌糸の協調的な産生を特徴とする。rdarバイオフィルム形成は実験室株において広範に特性解析されてきたが、その臨床的意義および抗菌薬治療への影響については依然として十分に解明されていない。方法：パキスタン・ラホールの尿路感染症患者由来の連続した大腸菌分離株146株を対象に、28℃および37℃でコンゴレッド形態型のスクリーニングを行った。抗菌薬感受性はディスク拡散法により判定し、フィッシャーの正確確率検定を用いて形態型間で比較した。14株の分離株について全ゲノム配列解析を行い、csgD-csgBA遺伝子間領域のアライメントを実施し、qRT-PCRによりcsgDの発現量を定量した。シプロフロキサシン耐性分離株（MIC 128 μg/mL以上）において、10 μg/mLのシプロフロキサシンがrdar形態型の発現、マトリックス超微細構造、およびバイオフィルム形成に及ぼす影響を検討した。結果：rdar様コロニー形態型は、28℃で36.3%（53/146株）、37℃で29.5%（43/146株）の分離株で発現していた。csgD-csgBA遺伝子間領域のヌクレオチド多型は、アノテーション済みのOmpR、IHF、およびCsgD結合領域内にクラスターを形成しており、rdar形態型の発現様式と関連していたが、個別に予測することはできなかった。rdar形態型を有する分離株は、多様な大腸菌フィログルプおよび配列型にわたって分布していた。アズトレオナム、セフルオキシム、およびセフラジンへの耐性は平滑型および白色型分離株でより高頻度に認められた一方、ニトロフラントインへの耐性は28℃でrdar陽性の分離株でより高頻度に認められた（45.2%対20.2%、p = 0.0097）。フルオロキノロン系薬剤への耐性は形態型間で差が認められなかった。亜阻害用量のシプロフロキサシン（10 μg/mL）は、シプロフロキサシン耐性分離株においてrdarバイオフィルム形成を抑制し、細胞外マトリックス構造を破壊し、ガラス上での表面定着を消失させた。結論：本研究の知見は、尿路病原性大腸菌においてrdar形態型が臨床的に意義のあるバイオフィルム表現型であることを立証し、亜阻害用量のシプロフロキサシンがシプロフロキサシン耐性分離株においてrdarバイオフィルム形成を抑制することを示した。これらの結果は、治療反応の解釈および持続性尿路感染症に対抗するための戦略設計において、抗菌薬によるバイオフィルム挙動の調節を考慮することの重要性を強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.11.757724",
+    "doi": "10.64898/2026.10.11.757724",
+    "title": "SMARTFlexDB: a paired apo-holo RNA structure database and analysis platform for RNA conformational flexibility and small-molecule recognition",
+    "abstract": "RNA structures can undergo substantial conformational changes upon small-molecule binding, yet existing structural resources provide only static RNA-ligand snapshots without connecting ligand-bound (holo) RNA structures to corresponding ligand-free (apo) conformations. SMARTFlexDB is a curated database and analysis platform that uses paired apo-holo RNA structures to characterize conformational differences and RNA-small molecule recognition. Candidate pairs were identified from the Protein Data Bank by matching RNA chains with at least 90% sequence identity and coverage, and fully conserved binding pocket nucleotides. The current release contains 434 binding pockets from 266 holo structures, linked to 186 apo structures to yield 1187 pocket-level apo-holo pairs organized into 734 database entries, spanning 150 small molecules and 23 RNA functional classes. Each entry integrates RNA sequence and secondary-structure annotations, apo and holo three-dimensional structures, RNA-ligand atomic interactions, and quantitative descriptors of global and local conformational changes. An interactive web interface enables users to explore sequence alignments and structural overlays, compare secondary structures and RNA motifs, and upload paired apo-holo structures for customized analysis. By linking ligand-bound and ligand-free RNA structures, SMARTFlexDB provides a robust foundation for investigating RNA structural flexibility and supporting RNA-targeted small-molecule drug discovery. The database and analysis platform are available at https://aidd.rc.ufl.edu/app/smartflexdb/.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.11.757724"
+    ],
+    "date": "2026-11-02",
+    "authors": "Jiang, S.; Wei, J.; Taghavi, A.; Seabra, G.; Childs-Disney, J. L.; Li, C.; Disney, M. D.; Li, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.11.757724v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "database"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5940,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "01da805ada8383fb3a88d205b40705f2eaa9eb31e65601bb15e05fc56f078027",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "279ef8223fa81699ae7a238efb7e7e207e6296827cc15d6852b7035d0872d063",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SMARTFlexDB: RNAの立体構造柔軟性と低分子認識のためのペア型アポホロRNA構造データベースおよび解析プラットフォーム",
+    "abstract_ja": "RNA構造は低分子結合に伴い著しいコンフォメーション変化を起こし得るが、既存の構造リソースが提供するのは静的なRNA-リガンドスナップショットのみであり、リガンド結合状態（ホロ）のRNA構造を対応するリガンド非結合状態（アポ）のコンフォメーションに結びつけることはできていない。SMARTFlexDBは、ペアとなったアポ-ホロRNA構造を用いてコンフォメーション差およびRNA-低分子認識を特性評価する、キュレーション済みのデータベースおよび解析プラットフォームである。候補ペアは、RNA鎖を少なくとも90%の配列同一性とカバレッジ、および完全に保存された結合ポケットヌクレオチドと照合することで、Protein Data Bankから同定された。本リリースには、266のホロ構造由来の434個の結合ポケットが含まれており、これらが186のアポ構造に紐付けられ、1,187組のポケットレベルのアポ-ホロペアが734件のデータベースエントリとして整理されている。これらは150種類の低分子および23種類のRNA機能クラスを網羅している。各エントリには、RNA配列と二次構造アノテーション、アポおよびホロの三次元構造、RNA-リガンド間の原子間相互作用、ならびに大域的および局所的なコンフォメーション変化の定量的記述子が統合されている。インタラクティブなウェブインターフェースにより、ユーザーは配列アライメントや構造オーバーレイの探索、二次構造やRNAモチーフの比較、およびカスタマイズ解析のためのペアとなったアポ-ホロ構造のアップロードが可能である。リガンド結合状態およびリガンド非結合状態のRNA構造を紐付けることで、SMARTFlexDBはRNAの構造的柔軟性の調査およびRNA標的型低分子創薬を支援する強固な基盤を提供する。本データベースおよび解析プラットフォームは、https://aidd.rc.ufl.edu/app/smartflexdb/ で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2025.12.22.695654",
+    "doi": "10.64898/2025.12.22.695654",
+    "title": "Identification of cis-Acting Elements that Regulate Influenza A Virus Segment 7 Differential mRNA Splicing",
+    "abstract": "Influenza A virus segment 7 encodes the M1 matrix protein and M2 ion channel from an unspliced primary transcript (mRNA1) and spliced mRNA2, respectively. Both proteins are essential for efficient virus replication, but the intrinsic sequences that determine segment 7 splicing balance are not fully defined. Here, we systematically investigated how conserved cis-acting splicing elements regulate segment splicing. We found that while the splice acceptor sequence is optimal, both potential upstream polypyrimidine tracts regulate splicing, with the 5' region acting positively and the 3' region negatively to maintain M1 expression. Nucleotide A713 is the most likely mRNA2 branch point, but potentially with redundancy from other local adenosines. Mutagenesis of the mRNA2 splice donor sequence showed that it is nearly optimal but that nucleotides 51 and 55 modestly downregulate splicing efficiency. Most introduced mutations that change splicing balance are nonsynonymous in M1. Nevertheless, polypyrimidine tract and branch point mutations that significantly perturbed M1:M2 balance resulted in viable viruses. In contrast, the splice donor sequence was largely intolerant of mutation. We conclude that M1:M2 balance is maintained via suboptimal splice donor and polypyrimidine tract splicing signals, with the latter allowing more evolutionary flexibility to vary the ratio and/or M1 sequence",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2025.12.22.695654"
+    ],
+    "date": "2026-11-02",
+    "authors": "Zhou, S.; Pinto, R. M.; Chook, H. W.; Lee, H. M.; Gaunt, E. R.; Digard, P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695654v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5941,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "03366af2ea6dea7a05333c1325c06550aae4564d6ec9c8f689f4d75796bdb7b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "157c6bee74878b9f197d4431fe5fd0b6f890873700a399184d6d6ce418a3fdeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "A型インフルエンザウイルスセグメント7の差異的mRNAスプライシングを制御するシス活性エレメントの同定",
+    "abstract_ja": "A型インフルエンザウイルスのセグメント7は、未スプライシングの一次転写産物（mRNA1）およびスプライシング済みmRNA2から、それぞれM1マトリックスタンパク質とM2イオンチャネルをコードしている。両タンパク質は効率的なウイルス複製に不可欠であるが、セグメント7のスプライシングバランスを決定する固有の配列は完全には解明されていない。本研究では、保存されたシス作用性スプライシングエレメントがセグメントスプライシングをどのように制御しているかを系統的に検討した。その結果、スプライスアクセプター配列は最適である一方、潜在的な上流ポリピリミジントラクトの両方がスプライシングを制御しており、5'領域が正に、3'領域が負に作用することでM1の発現が維持されていることが明らかになった。ヌクレオチドA713はmRNA2の分岐点である可能性が最も高いが、他の局所的なアデノシンによる冗長性が存在する可能性がある。mRNA2のスプライスドナー配列に変異を導入したところ、この配列はほぼ最適であるものの、ヌクレオチド51および55がスプライシング効率をわずかに低下させることが示された。スプライシングバランスを変化させる導入変異の多くは、M1において非同義である。それにもかかわらず、M1:M2バランスを著しく乱すポリピリミジントラクトおよび分岐点の変異は、生存可能なウイルスをもたらした。対照的に、スプライスドナー配列は変異に対してほとんど耐性を示さなかった。以上のことから、M1:M2バランスは、最適ではないスプライスドナーおよびポリピリミジントラクトのスプライシングシグナルを介して維持されており、後者が比率および／またはM1配列を変化させるためのより大きな進化的柔軟性を可能にしていると結論付ける。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.11.26.690685",
+    "doi": "10.1101/2025.11.26.690685",
+    "title": "RegEvol: detection of directional selection in regulatory sequences through phenotypic predictions and phenotype-to-fitness functions",
+    "abstract": "Regulatory DNA controls when and where genes are expressed, making it a key driver of phenotypic evolution. Yet detecting selection in non-coding regions remains difficult, as most approaches rely on sequence conservation or changes in substitution rate rather than molecular effects. RegEvol bridges this gap by linking machine learning-based predictions of transcription factor binding to explicit evolutionary models. It uses the distribution of predicted mutational effects to infer fitness functions under different evolutionary scenarios including random drift, stabilising selection, and directional selection. Through maximum-likelihood estimation, it identifies the regime that best explains observed changes along a lineage from an ancestral sequence. When substitution numbers are limited, such as along short evolutionary branches, likelihood differences can be aggregated across sets of regulatory elements to increase statistical power. RegEvol corrects biases that affected previous tests based on machine learning of transcription factor binding, while remaining conservative across different levels of divergence. Applied to over 3 million Drosophila melanogaster regulatory regions, we identify 5.1% under directional selection, enriched near reproductive and immune genes. Applying the aggregation strategy to human CTCF binding across tissues reveals enrichment of directional signals in nervous and male reproductive systems. The framework is readily applicable to experimentally detected regulatory elements with alignable ancestral sequences and is flexible to future advances in understanding regulatory function, providing a powerful basis for investigating adaptation in non-coding regions.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.11.26.690685"
+    ],
+    "date": "2026-11-02",
+    "authors": "Laverre, A.; Latrille, T.; Robinson-Rechavi, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.26.690685v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5942,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "db1219b87a3aebc85f8a3106760bfed348544805a25c30f59f5e5d65274fa2b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4d3c6614fc1575b1a93e07f61d3beea4f1ec928bffb00b751dde37421eddaf5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RegEvol: 表現型予測と表現型-適応度関数による調節配列の方向性選択の検出",
+    "abstract_ja": "調節DNAは、遺伝子がいつどこで発現するかを制御しており、表現型進化の主要な駆動要因となっている。しかし、ほとんどの手法が分子レベルの効果ではなく配列の保存性や置換率の変化に依存しているため、非コード領域における選択の検出は依然として困難である。RegEvolは、転写因子結合の機械学習に基づく予測を明示的な進化モデルに結びつけることで、このギャップを埋める。本手法は、予測された変異効果の分布を用いて、ランダムドリフト、安定化選択、方向性選択を含む異なる進化シナリオ下での適応度関数を推定する。最尤推定を通じて、祖先配列から系統に沿って観察された変化を最も適切に説明するレジームを特定する。短い進化分岐に沿って置換数が限られている場合、調節エレメントのセット間で尤度差を集約することで、統計的検出力を高めることができる。RegEvolは、転写因子結合の機械学習に基づく従来の検定に影響を与えていたバイアスを補正しつつ、異なる分岐レベルにおいても保守的な挙動を維持する。300万箇所以上のDrosophila melanogasterの調節領域に適用した結果、方向性選択下で5.1%が同定され、生殖および免疫遺伝子の近傍で濃縮されていることが明らかになった。この集約戦略を組織横断的なヒトCTCF結合に適用したところ、神経系および雄の生殖系において方向性シグナルの濃縮が確認された。本フレームワークは、祖先配列のアライメントが可能な実験的に検出された調節エレメントに容易に適用でき、調節機能の理解における今後の進展にも柔軟に対応できるため、非コード領域における適応を調査するための強力な基盤となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.05.23.595463",
+    "doi": "10.1101/2024.05.23.595463",
+    "title": "Bayesian model-based method for clustering gene expression time series with multiple replicates",
+    "abstract": "Background: In this study, we introduce a Bayesian model-based method for clustering transcriptomics time series data with multiple replicates. This technique is based on sampling Gaussian processes (GPs) within an infinite mixture model from a Dirichlet process (DP). Our method uses multiple GP models to accommodate for multiple differently behaving experimental replicates within each cluster. We call it multiple models Dirichlet process Gaussian process (MMDPGP) mixture model. We compare our method with state-of-the-art model-based clustering approaches for handling gene expression time series with multiple replicates. Results: To demonstrate the accuracy of our method we use it to cluster synthetically generated data sets. The clusters produced by our method on the synthetic data had a significantly higher purity score compared to the state-of-the- art approaches. We also present a case study where all methods are applied for clustering RNA-Seq time series of Clostridium botulinum with three different experimental replicates. The results obtained from the gene enrichment analysis showed that the number of significantly enriched sets of genes is larger in the clusters produced by MMDPGP. Conclusions: By modelling each replicate with a separate GP, our method can use the natural variability between experimental replicates to learn more about the underlying biology.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.05.23.595463"
+    ],
+    "date": "2026-11-02",
+    "authors": "Nushi, E.; Douillard, F. P.; Selby, K.; Lindström, M.; Honkela, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.05.23.595463v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "gene",
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5943,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "51a090cf49e117ffe910bc77e19989059529f07a32580a282b68a576c2f925c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b69853c391683b49deba3085649c71278c070e410477c2f47388bd7344f4c5f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:06:17.001067+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複数反復による遺伝子発現時系列のクラスタリングのためのベイズモデルに基づく手法",
+    "abstract_ja": "背景：本研究では、複数レプリカを有するトランスクリプトミクス時系列データのクラスタリングのための、ベイズモデルに基づく手法を提案する。本手法は、ディリクレ過程（DP）から無限混合モデル内のガウス過程（GP）をサンプリングすることに基づいている。本手法では、各クラスター内で挙動が異なる複数の実験レプリカに対応するため、複数のGPモデルを用いる。我々はこれを複数モデル・ディリクレ過程ガウス過程（MMDPGP）混合モデルと呼ぶ。複数レプリカを有する遺伝子発現時系列データの処理において、本手法を最先端のモデルベースのクラスタリング手法と比較する。結果：本手法の精度を実証するため、合成的に生成したデータセットを用いてクラスタリングを行った。合成データに対して本手法で得られたクラスターは、最先端の手法と比較して有意に高い純度スコアを示した。また、3つの異なる実験レプリカを用いたClostridium botulinumのRNA-Seq時系列データのクラスタリングに、すべての手法を適用したケーススタディを提示する。遺伝子エンリッチメント解析から得られた結果により、有意にエンリッチされた遺伝子セットの数は、MMDPGPによって生成されたクラスターにおいてより多いことが示された。結論：各レプリカを個別のGPでモデル化することで、本手法は実験レプリカ間の自然な変動を利用し、基礎となる生物学的特性についてより深い知見を得ることが可能となる。"
   }
 ]
