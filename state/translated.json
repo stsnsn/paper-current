@@ -421626,5 +421626,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "蛍光寿命イメージング顕微鏡法（FLIM）が明らかにする外洋の光共生の多様性と複雑性",
     "abstract_ja": "レタリアは、光合成を行う内共生生物を宿す海洋原生生物の系統群であり、こうした共生関係は外洋の食物網の動態において重要な役割を果たしている。こうした関係性の重要性にもかかわらず、これらの系統群を培養することが現状では不可能であり、培養を伴わない直接的な観察が必要となるため、プランクトン性レタリア光共生生物の多様性に関する知見は依然として限られている。蛍光in situハイブリダイゼーション（FISH）は、自然界におけるレタリア光共生生物を同定するために一般的に用いられる手法であるが、藻類のプラスチドに顕著な自家蛍光が存在するため、これらのデータの解釈は困難である。本研究では、FISHと蛍光寿命イメージング顕微鏡法（FLIM）を適用し、一般的な藻類光共生生物系統群の分布を評価した。この手法は、極めて近い波長域においても自家蛍光からシグナルを分離できる可能性を有しているためである。我々は、環境プランクトン試料にレタリア光共生生物のFISHプローブを適用し、71種の宿主にわたる92種の光共生生物の蛍光寿命を解析した。その結果、レタリアの光共生関係は当初の記述よりもはるかに複雑であり、レタリアは通常、1細胞内に複数の藻類系統を宿し、さらに最も一般的な系統群以外の光共生生物も宿していることが示された。これらの結果は、宿主と微生物の共生関係の研究においてFLIMが十分に活用されていないことを示しており、環境試料においてクロロフィルの自家蛍光をFISHプローブ信号から区別できる大きな可能性を秘めている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.06.04.657781",
+    "doi": "10.1101/2025.06.04.657781",
+    "title": "Mantpy: a framework for extracellular matrix analysis in spatial proteomics",
+    "abstract": "Spatial proteomics technologies now profile cells and the extracellular matrix (ECM) together in situ. Yet analysis tools remain cell-centric, despite the ECM playing an essential role in health and disease. Here we present Mantpy, a framework that represents the ECM, and its interface with cells, as spatial graphs. Mantpy builds ECM graphs directly from matrix markers and links them with cell graphs for joint cell-ECM analysis, supporting graph statistics, explainable graph deep learning and visualisation. Mantpy extends from a single ECM marker to multiplexed cell-ECM panels. It recovers layered tissue architecture in the intestine from collagen IV alone, quantifies infection-associated ECM remodelling in mouse liver, and relates cells to the surrounding matrix in mouse lung, where cellular context recovers synthetically corrupted matrix labels. Released with ECM-inclusive datasets and interoperating with the scverse ecosystem and pytorch geometric.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.06.04.657781"
+    ],
+    "date": "2026-10-30",
+    "authors": "Ghafoor, M.; Parkinson, J. E.; Pham, T.; Georgaka, S.; Hayley, M. J.; Jokl, E.; Hanley, K. P.; Allen, J. E.; Sutherland, T. E.; Rattray, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.04.657781v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "proteomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5916,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "4d0f5ae32df7e48f721d9ef33c319c258b3b66247e77dfcb64809674f0557d97",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "153fa25dc68edd849ef8fd583ebccb041147c999efd298a6878694543d58aa5e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Mantpy: 空間プロテオミクスにおける細胞外マトリックス解析のためのフレームワーク",
+    "abstract_ja": "空間プロテオミクス技術により、現在では細胞と細胞外マトリックス（ECM）を同時にin situでプロファイリングすることが可能となっている。しかし、ECMが健康と疾患において不可欠な役割を果たしているにもかかわらず、解析ツールは依然として細胞中心のままである。本稿では、ECMおよび細胞とのインターフェースを空間グラフとして表現するフレームワーク「Mantpy」を提案する。Mantpyは、マトリックスマーカーから直接ECMグラフを構築し、それらを細胞グラフと紐付けることで細胞-ECMの統合解析を実現し、グラフ統計、説明可能なグラフ深層学習、および可視化をサポートする。Mantpyは、単一のECMマーカーからマルチプレックス化された細胞-ECMパネルまで拡張可能である。また、コラーゲンIVのみから腸管における層状組織構造を復元し、マウス肝臓における感染関連のECMリモデリングを定量化し、さらにマウス肺において細胞を周囲のマトリックスに関連付けることで、細胞コンテキストが合成的に破損したマトリックスラベルを復元する。本フレームワークは、ECMを含むデータセットと共にリリースされ、scverseエコシステムおよびpytorch geometricと相互運用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2025.12.10.693541",
+    "doi": "10.64898/2025.12.10.693541",
+    "title": "A Condition-Informed Framework for Evaluating Temperature-Responsive Gene Sets Using Protein Interaction Data",
+    "abstract": "Computational models of genomic responses to environmental perturbations identify genes underlying physiological adaptation, but their utility requires further evaluation. Often, gene activity reflects both adaptive mechanisms and noise. Here, we develop a framework that leverages public databases to support the subselection of biologically supported model genes involved in temperature responses. We test our framework on a model that identified differentially expressed genes (DEGs) and categorized some into Key-Response, Treatment-Specific, Noisy, and Support groups based on inter-individual gene expression variability before and after treatment. The first three groups were hypothesized to constitute a Principal Response. To validate these groupings, we constructed protein-protein interaction (PPI) networks using the Human Protein Atlas and STRING. The main contribution of this work is the implementation of second-order connections restricted to those made via DEGs, ensuring connectivity reflects condition-specific responses rather than generic hubs. We show applying our DEG filter to second-order connections can change the conclusions drawn from the same selected gene sets. Support Group genes also showed strong interconnectivity and overlap with housekeeping genes. STRING confirmed PPI enrichment but produced less stable results. By emphasizing DEG-restricted second-order protein interactions, we address limitations of context-free enrichment methods and strengthen biological evaluation of computational models of differential gene expression. Our framework is designed to support the prioritization of subsets of DEGs for experimental follow up but not to predict exactly how an environmental input produces a physiological output.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2025.12.10.693541"
+    ],
+    "date": "2026-10-29",
+    "authors": "Frishman, B. A.; Gonzalez, J. L.; Forbes, V. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.10.693541v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "framework",
+        "gene",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5888,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "f7c543c3adff2258f63b08be755ef05fc769a992c36b3f1c765f9da48b5e897f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8f94681e0005b83f05e3347a5490aae474d6ad0a9527de22d7e76d970a6ff69b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タンパク質相互作用データを用いた温度応答性遺伝子セット評価のための条件情報フレームワーク",
+    "abstract_ja": "環境摂動に対するゲノム応答の計算モデルは、生理学的適応の基盤となる遺伝子を同定するが、その有用性についてはさらなる評価が必要である。多くの場合、遺伝子活性は適応機構とノイズの両方を反映している。本研究では、公開データベースを活用し、温度応答に関与する生物学的に根拠のあるモデル遺伝子のサブセレクションを支援するフレームワークを開発する。我々は、発現変動遺伝子（DEG）を同定し、処理前後の個体間遺伝子発現変動に基づいて、一部の遺伝子をKey-Response、Treatment-Specific、Noisy、およびSupportの各グループに分類したモデルを用いて、本フレームワークを検証した。最初の3つのグループがPrincipal Responseを構成するという仮説を立てた。これらのグループ分けを検証するため、Human Protein AtlasおよびSTRINGを用いてタンパク質間相互作用（PPI）ネットワークを構築した。本研究の主な貢献は、DEGを介して形成される接続に限定した二次接続を実装し、接続性が汎用的なハブではなく、条件特異的な応答を反映するようにした点にある。DEGフィルターを二次接続に適用することで、同一の選択遺伝子セットから導き出される結論が変わり得ることを示す。Supportグループの遺伝子も、ハウスキーピング遺伝子と強い相互接続性と重複を示した。STRINGはPPIエンリッチメントを確認したが、結果の安定性は低かった。DEGに限定した二次タンパク質相互作用を強調することで、コンテキストフリーなエンリッチメント手法の限界に対処し、遺伝子発現変動の計算モデルの生物学的評価を強化する。本フレームワークは、実験的なフォローアップに向けたDEGサブセットの優先順位付けを支援するように設計されており、環境入力が具体的にどのように生理学的出力をもたらすかを予測することを目的としたものではない。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.08.06.668731",
+    "doi": "10.1101/2025.08.06.668731",
+    "title": "An open structure-guided RNA foundation model for generalizable prediction",
+    "abstract": "RNA language models have achieved strong performance across diverse downstream tasks by leveraging large-scale sequence data. However, RNA function is fundamentally shaped by hierarchical structure, making structural information important for pre-training. Existing approaches often depend on noisy annotations or task-specific objectives that can limit generalizability. Here we present structRFM, a structure-guided RNA foundation model pre-trained on 21 million RNA sequence--structure pairs by integrating base-pairing interactions into masked language modelling through a pair-matching operation. We also introduce MUSES, a multi-source ensemble of secondary structures designed to mitigate predictor bias, and a dynamic masking ratio that balances structure-guided and nucleotide-level masking. structRFM learns joint sequence and structure representations as sequence-level, nucleotide-level and pairwise features for broad downstream adaptation. It ranks among the leading models in zero-shot homology classification and establishes new benchmarks for secondary-structure prediction. Its tertiary-structure adaptation, Zfold, consistently improves both three-dimensional predictions and their extracted secondary structures, with performance comparable to AlphaFold3 across CASP15-natural, CASP16 and RNA-Puzzles. structRFM also improves performance on function-prediction tasks and generalizes to newly released RNA families and long non-coding RNAs. Together, these results demonstrate the effectiveness of structure-guided pre-training and highlight multimodal RNA language models for robust structural and functional inference. The complete 21-million-pair dataset, model weights and source code are openly available to support multimodal RNA foundation-model development.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.08.06.668731"
+    ],
+    "date": "2026-10-29",
+    "authors": "Zhu, H.; Li, R.; Chang, A.; Chen, H.; Zhang, F.; Tang, F.; Ye, T.; Li, X.; Gu, Y.; Xiong, P.; Zhou, S. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.08.06.668731v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5889,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "646a22ab53b65bc43bf91b532654a6766b5cf31dc14d3b9a163889c7b410a037",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9f8cd4cf86f638e23fbc8a52b92028da863ad7fb209b34cf140793e74670db1e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "汎用的な予測のためのオープンな構造ガイド型RNA基盤モデル",
+    "abstract_ja": "RNA言語モデルは、大規模な配列データを活用することで、多様なダウンストリームタスクにおいて高い性能を達成してきた。しかし、RNAの機能は本質的に階層構造によって規定されるため、事前学習において構造情報は重要となる。既存の手法は、ノイズの多いアノテーションやタスク固有の目的に依存することが多く、それが汎化性能を制限する要因となり得る。本研究では、ペアマッチング操作を通じて塩基対相互作用をマスク言語モデリングに統合し、2,100万組のRNA配列・構造ペアで事前学習させた構造ガイド型RNA基盤モデル「structRFM」を提案する。また、予測バイアスを軽減するために設計された二次構造のマルチソースアンサンブル「MUSEs」と、構造ガイド型マスキングとヌクレオチドレベルのマスキングのバランスを取る動的マスキング比を導入する。structRFMは、広範なダウンストリーム適応のため、配列レベル、ヌクレオチドレベル、およびペアワイズ特徴量として、配列と構造の結合表現を学習する。本モデルは、ゼロショット相同性分類における主要モデルの一つに数えられ、二次構造予測の新たなベンチマークを確立した。三次構造適応手法であるZfoldは、三次元予測とその抽出された二次構造の双方を一貫して改善し、CASP15-natural、CASP16、およびRNA-PuzzlesにおいてAlphaFold3に匹敵する性能を示した。さらに、structRFMは機能予測タスクにおいても性能を向上させ、新たに公開されたRNAファミリーや長鎖非コードRNAへの汎化も示した。これらの結果を総合すると、構造ガイド型事前学習の有効性が実証されるとともに、頑健な構造・機能推論のためのマルチモーダルRNA言語モデルの重要性が浮き彫りとなった。マルチモーダルRNA基盤モデルの開発を支援するため、2,100万ペアの完全なデータセット、モデル重み、およびソースコードを公開している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.25.720773",
+    "doi": "10.64898/2026.04.25.720773",
+    "title": "A knowledge graph-guided framework for multitask single-cell analysis",
+    "abstract": "Connecting cell identity to biological function is central to understanding how tumors change during treatment. Here, we introduce scKNIFE, a knowledge-guided nonnegative matrix factorization framework that integrates gene expression with a heterogeneous graph of functional annotations, metabolic reactions and metabolites, and signaling interactions. scKNIFE jointly learns cellular rep resentations and biological-entity loadings, linking the factors that organize cells to their constituent genes and connected functions. Across breast-cancer cohorts, the learned representations retained broad cellular organization without using per-cell identity labels as factorization targets. scKNIFE identified baseline tumor programs associated with subsequent clinical response or T-cell clonotype expansion and resolved treatment-associated functional variation within immune and stromal popula tions. In a seven-patient triple-negative breast cancer atlas, analysis alongside tissue metabolomics identified distinct trajectories of inferred fatty acid activation and carnitine-associated activities, in cluding higher myeloid L-octanoylcarnitine scores at biopsy in all seven patients. Communication analysis further resolved an endothelial-perivascular PDGF connection with lower inferred scores at surgery in six patients. scKNIFE brings cellular identity, metabolic programs and candidate intercellular communication into one representation, enabling functional interpretation of tumor heterogeneity across patients and treatment states.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.25.720773"
+    ],
+    "date": "2026-10-24",
+    "authors": "Mathew, B.; Maity, A.; Ganguly, R.; Halder, A.; Sabu, J. T.; Gupta, N.; Peela, S. C. M.; Samanta, S.; Kumari, S.; Bhattacharjee, N.; Joshi, S.; Gupta, S.; Ahuja, G.; Farooq, M.; Herwig, R.; Vingron, M.; Majumdar, A.; Hasan, S.; Sengupta, D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.25.720773v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5768,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "28c0183d3a0d8e5da422287a973297f189024aaaac03d52ae85ae7b3f3489ee1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4dab9e6be0267cbdaa3497fbed0e5357ddb593450f91cba05b5bb7750efc15bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:33:08.768828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチタスク単一細胞解析のためのナレッジグラフ誘導型フレームワーク",
+    "abstract_ja": "細胞アイデンティティを生物学的機能に結びつけることは、治療中に腫瘍がどのように変化するかを理解する上で中核となる。本研究では、遺伝子発現と、機能アノテーション、代謝反応および代謝物、ならびにシグナル伝達相互作用からなるヘテロなグラフを統合する、知識誘導型非負行列因子分解フレームワーク「scKNIFE」を提案する。scKNIFEは、細胞表現と生物学的実体のローディングを共同で学習し、細胞を構成づける因子を、その構成遺伝子および関連する機能へと結びつける。乳がんコホートにおいて、学習された表現は、細胞ごとのアイデンティティラベルを因子分解の標的とすることなく、広範な細胞組織化を保持した。scKNIFEは、その後の臨床反応やT細胞クローノタイプの拡大に関連するベースラインの腫瘍プログラムを同定し、免疫および間質集団における治療関連の機能的変動を解明した。7例のトリプルネガティブ乳がんアトラスにおいて、組織メタボロミクスと併せた解析により、推定される脂肪酸活性化およびカルニチン関連活性の明確な軌跡が同定され、7例すべてにおいて生検時の骨髄系L-オクタノイルカルニチンスコアの上昇が確認された。さらに、コミュニケーション解析により、6例において手術時の推定スコアが低い内皮・血管周囲PDGF結合が解明された。scKNIFEは、細胞アイデンティティ、代謝プログラム、および候補となる細胞間コミュニケーションを単一の表現に統合することで、患者間および治療状態にわたる腫瘍の不均一性の機能的解釈を可能にする。"
   }
 ]
