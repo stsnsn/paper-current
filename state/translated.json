@@ -412334,5 +412334,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "コレステロール活性化型VapC12毒素は結核菌の増殖と薬剤感受性を調節する",
     "abstract_ja": "結核の根絶に向けた取り組みは、薬剤耐性と細菌の持続性によって著しく阻害されている。我々は以前、結核菌（M. tuberculosis）におけるVapBC12毒素・抗毒素（TA）系が、疾患の進行と抗生物質耐性を調節することを報告した。本研究では、VapC12依存的な細菌増殖および抗生物質感受性の調節を支える分子機構について検討した。我々は、VapC12毒素において、コレステロール結合および同族抗毒素であるVapB12との相互作用に不可欠なコレステロール認識アミノ酸コンセンサス（CRAC）モチーフを同定した。Mycobacterium smegmatisにおけるVapC12の異種発現は毒性を誘発し、その機能的活性を調べるためのモデルとなった。我々はVapB12の結晶構造を1.6 Å分解能で決定し、分子モデリングを用いてVapBC12複合体の構造を予測した。構造機能解析により、複合体の構築および毒素活性に不可欠な特定の残基が同定された。機構的に、我々の知見は、コレステロールがCRACモチーフからVapB12を競合的に置換することでVapC12を活性化し、それによってM. tuberculosisの増殖を制限することを示唆している。最後に、VapC12を薬理学的に阻害すると、コレステロール介在性の増殖制限が緩和され、抗生物質活性が増強されることを示した。総じて、これらの知見は、M. tuberculosisにおけるコレステロール感知、毒素・抗毒素調節、および抗生物質感受性の間の機構的な関連性を確立するものであり、結核の持続性に対抗するための治療戦略の潜在的な標的としてVapC12を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.08.750126",
+    "doi": "10.64898/2026.09.08.750126",
+    "title": "PHACTn enables training-free, context-independent inference of nucleotide variant tolerance across the genome",
+    "abstract": "Accurate prediction of single-nucleotide variant (SNV) tolerability across the entire human genome remains a fundamental challenge in computational genomics, particularly for non-coding regions where the regulatory landscape is vast and poorly understood. Machine learning classifiers suffer from data circularity and demographic bias, while genomic language models demand massive computational resources and offer little biological interpretability. Here, we present PHACTn (Phylogeny-Aware Computing of Tolerance for nucleotide variants), a training-free, parameter-minimal method that infers nucleotide variant tolerability by traversing the mammalian phylogenetic tree and explicitly modeling the evolutionary independence of observed substitutions and their distance from the query species. With only 4 interpretable parameters, no training and no GPU requirement, PHACTn outperforms all evaluated tools on non-coding variants curated from both the ClinVar, and on non-coding variants potentially responsible for selected Mendelian diseases curated from OMIM. Additionally, it achieves state-of-the-art performance on variants within the informative range of alignment-based inference. These results establish that principled probabilistic phylogenetic modeling captures evolutionary constraint signals that large-scale sequence models fail to recover, offering a powerful, accessible, and mechanistically transparent alternative for genome-wide variant effect prediction.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.08.750126"
+    ],
+    "date": "2026-10-28",
+    "authors": "Yildirim, C.; Kuru, N.; Adebali, O.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.08.750126v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "inference",
+        "method",
+        "nucleotide",
+        "phylogenetic",
+        "phylogeny"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5822,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "9fcd5d3e7c5021f56bebc351a8d92eda1a8321681a21f4d13698d71457bfce47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9c20b702316f227a130eeb08a388c3a391b4b7064d48a4a47353a05f9e114679",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PHACTnは、ゲノム全体にわたるヌクレオチド変異耐性の、学習不要かつコンテキストに依存しない推論を可能にする。",
+    "abstract_ja": "ヒトゲノム全体における一塩基変異（SNV）耐性の正確な予測は、計算ゲノミクスにおける根本的な課題であり続けており、特に調節ランドスケープが広大で十分に解明されていない非コード領域においてその傾向が顕著である。機械学習分類器はデータの循環性と人口統計学的バイアスの問題を抱えており、一方でゲノム言語モデルは膨大な計算リソースを必要とし、生物学的な解釈可能性に乏しい。本研究では、哺乳類の系統樹を走査し、観測された置換の進化的独立性とクエリ種からの距離を明示的にモデル化することで核酸変異耐性を推論する、学習不要かつパラメータ数を最小限に抑えた手法PHACTn（Phylogeny-Aware Computing of Tolerance for nucleotide variants）を提案する。解釈可能なパラメータをわずか4つに抑え、学習やGPUを必要としないPHACTnは、ClinVarからキュレートされた非コード変異、およびOMIMからキュレートされた特定のメンデル遺伝性疾患の原因となり得る非コード変異の双方において、評価したすべてのツールを上回る性能を示した。さらに、アライメントに基づく推論の情報量範囲内にある変異においても、最先端の性能を達成した。これらの結果は、原理に基づいた確率的系統モデリングが、大規模な配列モデルでは捉えきれない進化的制約シグナルを捉えることを実証しており、ゲノムワイドな変異効果予測のための、強力かつ利用しやすく、メカニズム的に透明性の高い代替手法を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.27.762129",
+    "doi": "10.64898/2026.10.27.762129",
+    "title": "Membrane-mediated cooperativity of antigen receptors and CD2 adhesion receptors in CAR-T cell activation",
+    "abstract": "Chimeric antigen receptor (CAR)-T cells exhibit a major defect in antigen recognition, often requiring 100-1000-fold higher antigen densities for activation than the native T cell receptor (TCR). Recent work has traced this defect to the inefficient use of CD2/CD58 adhesion by CAR-T cells and demonstrated that matching the extracellular dimensions of CD2/CD58 and CAR/antigen complexes can dramatically enhance antigen sensitivity. Remarkably, modest nanometre-scale changes in CD2/CD58 dimensions produce orders-of-magnitude changes in antigen sensitivity, while having little effect on T cell activation at high antigen densities. Here, we present a general model for the length-dependent cooperativity of antigen receptors and CD2 adhesion receptors in CAR-T cell activation, combining statistical-physical theory with coarse-grained simulations. The model predicts that the antigen concentration required for activation increases sharply with the length mismatch between antigen-receptor and adhesion-receptor complexes until a critical mismatch is reached, at which the complexes segregate. Beyond this critical mismatch when complexes segregate, antigen sensitivity becomes largely independent of complex length, consistent with experimental observations. For small to moderate mismatches, the antigen concentration required for activation exhibits a Gaussian dependence on length mismatch with a characteristic width of only a few nanometres, explaining how nanometre-scale changes in CD2 length can alter antigen sensitivity by orders of magnitude. Fitting the model to measurements of CD2-length-dependent CAR-T cell activation further enables estimation of characteristic molecular length scales and concentrations of antigen-receptor and adhesion-receptor complexes. These results provide a quantitative physical framework connecting nanometre-scale organization of the cell-cell interface to CAR-T cell antigen sensitivity and highlight molecular dimensions as a design parameter for T cell-based immunotherapies.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.27.762129"
+    ],
+    "date": "2026-10-28",
+    "authors": "Weikl, T. R.; van der Merwe, P. A.; Dushek, O.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.27.762129v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5823,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "5a420187f12e07b6c7a19f728d7b4b2f3c870478fe73749dc353d54bdf4e48db",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e6414177c75539be51d07e5a69b55fd46443b7a775945e82d6a9cc5cb58206fd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CAR-T細胞活性化における抗原受容体とCD2接着受容体の膜介在性協調作用",
+    "abstract_ja": "キメラ抗原受容体（CAR）-T細胞は抗原認識に重大な欠陥を有しており、活性化には天然のT細胞受容体（TCR）よりも100～1000倍高い抗原密度が必要となることが多い。近年の研究では、この欠陥の原因がCAR-T細胞によるCD2/CD58接着の非効率的な利用にあることが突き止められ、CD2/CD58とCAR/抗原複合体の細胞外寸法を一致させることで、抗原感受性を劇的に向上させられることが実証された。特筆すべきことに、CD2/CD58の寸法におけるわずかなナノメートルスケールの変化が抗原感受性に桁違いの変化をもたらす一方で、高抗原密度におけるT細胞の活性化にはほとんど影響を及ぼさない。本研究では、統計物理学理論と粗視化シミュレーションを組み合わせ、CAR-T細胞活性化における抗原受容体とCD2接着受容体の全長依存的な協同性に関する一般モデルを提示する。本モデルは、活性化に必要な抗原濃度が、抗原受容体複合体と接着受容体複合体の全長ミスマッチに伴い急激に上昇し、臨界ミスマッチに達すると複合体が分離すると予測する。この臨界ミスマッチを超えて複合体が分離すると、抗原感受性は複合体の長さにほとんど依存しなくなり、これは実験的な観察結果と一致する。小～中程度のミスマッチの場合、活性化に必要な抗原濃度は全長ミスマッチに対してガウス依存性を示し、その特徴的な幅はわずか数ナノメートルであり、CD2の長さのナノメートルスケールの変化が抗原感受性を桁違いに変化させる仕組みを説明している。本モデルをCD2全長依存的なCAR-T細胞活性化の測定値に適合させることで、特徴的な分子長スケールならびに抗原受容体および接着受容体複合体の濃度をさらに推定することが可能となる。これらの結果は、細胞間界面のナノメートルスケールの組織化をCAR-T細胞の抗原感受性に結びつける定量的な物理的枠組みを提供するとともに、T細胞ベースの免疫療法における設計パラメータとして分子寸法の重要性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.26.761803",
+    "doi": "10.64898/2026.10.26.761803",
+    "title": "I. Phantom: a multiplex CRISPR-Cas9 gRNA toolkit for efficient generation of fully unpigmented F0 zebrafish",
+    "abstract": "Zebrafish are an increasingly popular model organism, valued for their natural transparency during embryonic stages. However, imaging at later developmental stages is affected by several types of pigments distributed over the body surface. These pigments partially or completely absorb or reflect light, and some also exhibit fluorescence, thereby interfering with imaging. Chemical approaches, such as phenylthiourea (PTU), are available to address this problem. However, PTU only inhibits melanin production and can affect development, making its use controversial. Many mutant zebrafish lines lacking single pigments have already been described, and combinations of melanin and iridophore deficient lines such as the casper and crystal fish greatly improved in vivo imaging at late stages. However, breeding multiple recessive mutations with a desired reporter transgene is laborious, and xanthophores remain in these lines. Here, we address these limitations by developing and optimising a multiplex CRISPR-Cas9 gRNA set that simultaneously targets the three major pigment types, while minimising mortality. This approach generates a new phenotype, termed phantom, characterised by the complete absence of visible pigmentation directly in F0 zebrafish larvae, while retaining the ability to survive to adulthood and reproduce.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.26.761803"
+    ],
+    "date": "2026-10-28",
+    "authors": "BENCHETRIT, A.; Jenett, A.; Juchaux, M.; Levraud, J.-P.; Affaticati, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761803v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5829,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "7f78b89acd36729243e9db29f5db55e345ccdd800f7d111e657d37a91cafb39c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fdacd9f591eecea6d3d3a9354bec04675df50b1ce370ed59d2c2873e3df34f15",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "I. Phantom：完全に無色素のF0ゼブラフィッシュを効率的に作出するためのマルチプレックスCRISPR-Cas9 gRNAツールキット",
+    "abstract_ja": "ゼブラフィッシュは、胚期における自然な透明性が評価され、モデル生物としてますます普及している。しかし、その後の発生段階におけるイメージングは、体表に分布する数種類の色素の影響を受ける。これらの色素は光を部分的または完全に吸収・反射し、また一部は蛍光を示すため、イメージングを妨げる。この問題に対処するため、フェニルチオ尿素（PTU）などの化学的手法が利用可能である。しかし、PTUはメラニン産生を抑制するのみであり、発生に影響を及ぼす可能性があるため、その使用には議論がある。単一の色素を欠く変異ゼブラフィッシュ系統はすでに数多く報告されており、キャスパーやクリスタルフィッシュのようなメラニンおよびイリドフォア欠損系統の組み合わせは、後期段階におけるin vivoイメージングを大幅に向上させた。しかし、目的のレポータートランスジーンを伴う複数の劣性変異を作出することは多大な労力を要し、これらの系統には依然としてキサントフォアが残存している。本研究では、死亡率を最小限に抑えつつ、3つの主要な色素タイプを同時に標的とするマルチプレックスCRISPR-Cas9 gRNAセットを開発・最適化することで、これらの限界に対処する。このアプローチにより、F0ゼブラフィッシュ幼生において可視的な色素沈着が完全に欠如することを特徴とし、かつ成体まで生存し繁殖する能力を保持した、「ファントム」と呼ばれる新たな表現型が創出される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.22.760799",
+    "doi": "10.64898/2026.10.22.760799",
+    "title": "Neopep: Reinforcement Learning From Machine-Learned Force Field Energy for Non-Canonical Peptide Structure Prediction",
+    "abstract": "Peptide therapeutics occupy a compelling middle ground between small molecules and larger proteins, and in practice, most approved peptide drugs incorporate non-canonical amino acids (ncAAs) or other non-peptidic chemistries to elicit improved physiochemical properties (Yaseen Khan et al. (2026)). The chemical space of known ncAAs numbers in the thousands, yet current state-of-theart sequence-to-structure prediction models handle them poorly, because fewer than 0.02% of residues deposited in the Protein Data Bank (PDB) (Berman et al. (2003)), the main source of training data, correspond to ncAAs. Our central idea is that this data bottleneck can be overcome by coupling generative structure prediction with reinforcement learning (RL) from machine-learned force field (MLFF)-derived energy. We present Neopep, a sequence-conditioned diffusion model for ncAA-containing peptide structure prediction, first pretrained on PDB structures to establish a structural prior and then fine-tuned via RL: for ncAAcontaining peptide sequences, the model proposes structures that are scored by a frozen MLFF, and this energy signal is backpropagated directly into the model to progressively lower the energy of its predictions. MLFFs have demonstrated near-quantum accuracy across much of chemical space, approacing DFT-level accuracy at a fraction of the computational cost (Kabylda et al. (2025)). This makes them substantially more accurate than classical, empirically derived force fields, which are parametrised for the canonical 20 amino acids and do not generalise to arbitrary chemistries. While Neopep is trained on a fixed set of 189 ncAAs, the underlying architecture operates at atom-level granularity and is in principle generalisable to any chemistry. We show that our model is able to produce structures of ncAA-containing peptides that achieve lower RMSD values on average to the ground truth structures, in comparison to without finetuning and other state-of the-art structure prediction models.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.22.760799"
+    ],
+    "date": "2026-10-28",
+    "authors": "Jagannathan, D.; Kim, P. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.22.760799v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5831,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a7728149fce8613d659af26d258dc3889296ec755797d7e3bf0a3302948673ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3daeaae1193fd09f0f4a7e01f90bbc062087582bdec126e1aefc753c9eadae10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:49:47.756932+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Neopep: 非正準ペプチド構造予測のための機械学習による力場エネルギーを用いた強化学習",
+    "abstract_ja": "ペプチド治療薬は、低分子化合物と大型タンパク質の中間に位置する極めて重要な領域にあり、実際に承認されているペプチド医薬品の多くは、物理化学的特性を向上させるために非カノニカルアミノ酸（NCAA）やその他の非ペプチド化学構造を組み込んでいる（Yaseen Khan et al. (2026)）。既知のNCAAの化学空間は数千種類に及ぶが、現在の最先端の配列から構造への予測モデルではこれらを十分に扱えていない。これは、学習データの主要なソースであるProtein Data Bank（PDB）に登録された残基のうち、NCAAに該当するものが0.02%未満であるためである（Berman et al. (2003)）。我々の核心的なアイデアは、生成的構造予測と、機械学習による力場（MLFF）由来のエネルギーを用いた強化学習（RL）を結合させることで、このデータボトルネックを克服できるという点にある。我々は、NCAA含有ペプチドの構造予測のための配列条件付き拡散モデルであるNeopepを提案する。本モデルは、まずPDB構造を用いて構造事前分布を構築し、その後RLによってファインチューニングを行う。NCAA含有ペプチド配列に対し、モデルは凍結されたMLFFによってスコア付けされた構造を提案し、このエネルギー信号がモデルに直接逆伝播されることで、予測のエネルギーが段階的に低下していく。MLFFは、化学空間の大部分において量子レベルに近い精度を示しており、計算コストを大幅に抑えつつDFTレベルの精度に接近している（Kabylda et al. (2025)）。このため、カノニカルな20種類のアミノ酸でパラメータ化され、任意の化学構造に一般化できない古典的な経験的力場よりも、格段に高い精度を実現している。Neopepは189種類のNCAAからなる固定セットで学習されているが、基盤となるアーキテクチャは原子レベルの粒度で動作し、原理的にはあらゆる化学構造に一般化可能である。我々は、本モデルが、ファインチューニングを行わない他の最先端の構造予測モデルと比較して、正解構造に対する平均RMSD値がより低いNCAA含有ペプチドの構造を生成できることを示す。"
   }
 ]
