@@ -421331,5 +421331,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ブラスト菌エフェクターが肥満体型様F-boxタンパク質を標的として植物の免疫を抑制する",
     "abstract_ja": "いもち病菌 Magnaporthe oryzae はイネにとって最も破壊的な病原体の一つであり、宿主細胞をリプログラミングして感染を可能にするエフェクタータンパク質を分泌する。これらの真菌エフェクターの植物標的を同定することは、いもち病がどのように成立するかを理解する上で極めて重要であるが、ほとんどのエフェクターの標的および機構は依然として不明である。本研究では、Zinc finger (ZiF) ファミリーのエフェクターである Tie1 が、正確な機能が定義されていない膜結合型植物免疫調節因子であるイネの Tubby-like タンパク質 (TLP) ファミリーを標的とすることを示す。Tie1 は広範なイネ TLP に結合し、特に OsTLP7 の Tubby-like ドメインに結合する。植物体において Tie1 と共発現させると、このドメインが細胞膜から細胞質および核へと再局在し、このシフトはエフェクター不在下で OsTLP7 のホスファチジルイノシトール 4,5-ビスリン酸 (PIP2) 結合部位を破壊した場合にも観察された。AlphaFold3 による構造予測とアレル変異を組み合わせることで、PIP2 結合部位より遠位にある推定的な Tie1/OsTLP7 界面を定義した。さらに、Tie1 は OsTLP7 の Tubby-like ドメインの転写活性化活性を誘導し、安定なシロイヌナズナ系統において Tie1 を過剰発現させると、ジャスモン酸 (JA) シグナル伝達を抑制する遺伝子の発現上昇が認められた。以上の結果を総合すると、Tie1 は OsTLP7 による PIP2 結合を阻害して核への再局在を促し、それによって転写を調節することで JA 介在性の植物免疫を抑制することが示唆される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.28.762473",
+    "doi": "10.64898/2026.10.28.762473",
+    "title": "Oxygen drives a rapid, reversible photoprotective switch in photosynthetic antennae",
+    "abstract": "Oxygen is the archetypal agent of photooxidative damage, and it is generally countered by removing its reactive products or by regulated, energy-costly responses. We show that in photosynthetic light-harvesting complexes, oxygen also drives a rapid, reversible photoprotective switch. Using a new bulk fluorescence method that separates reversible dark states from irreversible photobleaching, together with single-molecule spectroscopy, we find that illumination and oxygen generate a reversible, protein-stabilized charge-separated state comprising oxidized chlorophyll and superoxide. Access to this state increasingly outcompetes irreversible photodamage as excitation intensity falls to physiological levels and is strongly accelerated by ascorbic acid in native thylakoid membranes. These findings identify a constitutive oxygen-dependent photoprotective pathway and suggest that redox-state recovery can determine whether oxygen-associated chemistry protects or damages photoactive systems.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.28.762473"
+    ],
+    "date": "2026-10-30",
+    "authors": "van Heerden, B.; Kyeyune, F.; Conradie, F.; Millan, S.; Gardiner, A. T.; Cogdell, R. J.; Sarewicz, M.; Osyczka, A.; Gwizdala, M.; Krüger, T. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762473v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5903,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "79b16cfcf90daed58ac4dc68eff44c66f059e3d738325aedf7933f4814c8912b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bfacd5a929e11e8fd7435108598a2718d8af3583897c4cd099ba194495e8ec03",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酸素は光合成アンテナにおいて迅速かつ可逆的な光保護スイッチを作動させる",
+    "abstract_ja": "酸素は光酸化損傷の典型的な要因であり、一般にその反応生成物の除去や、エネルギー消費の大きい制御された応答によって対抗される。本研究では、光合成の光捕集複合体において、酸素が迅速かつ可逆的な光保護スイッチを駆動することも示す。可逆的な暗状態と不可逆的な光退色を分離する新たなバルク蛍光法と単分子分光法を併用し、照射と酸素が、酸化型クロロフィルとスーパーオキシドからなる、タンパク質によって安定化された可逆的な電荷分離状態を生成することを見出した。励起強度が生理的レベルまで低下するにつれて、この状態へのアクセスは不可逆的な光損傷を次第に凌駕し、天然のチラコイド膜においてはアスコルビン酸によって著しく促進される。これらの知見は、構成的な酸素依存性光保護経路を同定するものであり、酸化還元状態の回復が、酸素関連化学反応が光活性系を保護するか損傷させるかを決定し得ることを示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.04.709505",
+    "doi": "10.64898/2026.03.04.709505",
+    "title": "Impact of ecotourism on the diversity of bacteria, archaea, and fungi in the freshwater stream of the Agua Azul Waterfalls in southeastern Mexico",
+    "abstract": "Freshwater streams harbor microbial communities that support ecosystem functioning. Due to their great biodiversity and geomorphological characteristics, these ecosystems are often very attractive ecotourism destinations, which makes them highly vulnerable to anthropogenic disturbances. The Agua Azul Waterfalls (Cascadas de Agua Azul, in Spanish), a major ecotourist destination located in Indigenous territories of southeastern Mexico (Chiapas, Mexico), offer a unique setting to investigate how sustained human activity influences microbial diversity and quality of water and sediments, as well as the role of local management in conserving biodiversity. To determine the sensitivity of the ecosystem to human presence, we took samples at sites encompassing gradients of ecotourism activity and performed an integrated analysis of the physicochemical properties, elemental composition, and microbial community structure of the water and sediment samples. We used more specific primers targeting the 16S rRNA genes of bacteria and archaea, and ITS2 markers for fungi. Areas associated with ecotourism activities showed changes in physicochemical parameters and microbial community composition, indicating localized human-induced impacts on this ecosystem. Although no significant differences were observed between zones, the detection of methanogenic archaea, ammonia-oxidizing archaea, sulfur-oxidizing bacteria, and saprophytic fungi in shallow sediments suggests that acetoclastic and hydrogenotrophic methanogenesis, nitrogen and sulfur cycles, cellulose degradation, and oxygen availability may influence key ecological processes within this ecosystem. Our findings highlight the potential of microbial diversity in combination with physicochemical parameters as a tool to detect early stages of human impacts on freshwater ecosystems and establish a basis for future monitoring and conservation efforts.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.04.709505"
+    ],
+    "date": "2026-10-30",
+    "authors": "Hernandez-Mendez, J. M. E.; Ovando-Ovando, C. I.; Dominguez-Espinosa, M. E.; Del Mazo-Monsalvo, I.; Reyes-Vallejo, O.; Cruz-Salomon, A.; Santiago-Martinez, M. G.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709505v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "archaea",
+        "bacteria",
+        "fungi",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 5910,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "d59ae5800696831844253e9864a1ad64aac627cd4cec2b8ff00e1f5ca1899e54",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "337fefc4b14bb25eba0a77ed8d1885a971ac877c8f299a660ba43a3a43680593",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メキシコ南東部アグア・アズール滝の淡水渓流における細菌、古細菌、および真菌の多様性に及ぼすエコツーリズムの影響",
+    "abstract_ja": "淡水河川には、生態系の機能を支える微生物群集が生息している。こうした生態系は、その豊かな生物多様性と地形的特性から、エコツーリズムの目的地として非常に魅力的な場所となることが多く、それゆえに人為的な攪乱に対して極めて脆弱である。メキシコ南東部（チアパス州）の先住民族居住地域に位置する主要なエコツーリズム目的地であるアグア・アズール滝（スペイン語：Cascadas de Agua Azul）は、持続的な人間活動が微生物の多様性や水・堆積物の質にどのような影響を及ぼすか、また、生物多様性の保全における地域管理の役割を調査するための類まれな環境を提供している。人間の存在に対する生態系の感受性を明らかにするため、我々はエコツーリズム活動の勾配にわたる地点で試料を採取し、水および堆積物試料の物理化学的特性、元素組成、および微生物群集構造の統合解析を行った。細菌および古細菌の16S rRNA遺伝子を標的としたより特異的なプライマーと、真菌用のITS2マーカーを用いた。エコツーリズム活動に関連する区域では、物理化学的パラメータおよび微生物群集組成に変化が認められ、この生態系に対する局所的な人為的影響が示唆された。区域間で有意な差は認められなかったものの、浅層堆積物からメタン生成古細菌、アンモニア酸化古細菌、硫黄酸化細菌、および腐生真菌が検出されたことは、酢酸分解型および水素栄養型のメタン生成、窒素・硫黄循環、セルロース分解、および酸素の利用可能性が、この生態系内の主要な生態学的プロセスに影響を及ぼしている可能性を示唆している。本研究の知見は、物理化学的パラメータと組み合わせた微生物多様性が、淡水生態系に対する人間活動の初期段階を検出するためのツールとして、また将来のモニタリングおよび保全活動の基盤を確立するための手段として持つ可能性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.13.718216",
+    "doi": "10.64898/2026.04.13.718216",
+    "title": "Beyond single markers: bacterial synergies identified by Multidimensional Feature Selection reveal conserved microbiome disease signatures",
+    "abstract": "The gut microbiome encodes disease-relevant information not only in the abundance of individual taxa and functions, but in the way they co-occur and interact. Yet metagenomic analyses have largely relied on univariate approaches that evaluate features in isolation, systematically overlooking the combinatorial signals that arise from meaningful, disease-informative patterns of microbial co-occurrence. Here, we introduce a framework based on the Multidimensional Feature Selection (MDFS) algorithm to identify synergistic feature pairs - combinations of taxa and functions in which the information carried by a feature significantly increases in the presence of a partner. This includes features which carry no detectable individual information and may therefore be overlooked by univariate analyses. We first validated the approach on a meta-analysis of colorectal cancer (CRC) cohorts - one of the most competitive microbiome classification benchmarks available - using a leave-one-cohort-out cross-validation framework. Classifiers built solely on our synergy-derived features achieved performance comparable to the state-of-the-art benchmark (AUC = 0.84 vs 0.85). This confirmed that we were able to capture an informative disease signal while revealing microbial interactions not provided by univariate methods. A subset of the pairs was repeatedly selected by the models during feature selection, which indicated their stability. Post-selection effect size analysis revealed their consistent differences between cases and controls. To learn more about diseases beyond CRC, we extended our framework to 13 additional datasets spanning inflammatory bowel disease, cardiometabolic disease, liver cirrhosis and atherosclerotic cardiovascular disease. We identified 80,790 synergistic pairs in eight of them as well as a set of candidate markers recurring across independent cohorts. Overall, synergistic pairs carried substantially more information about disease status than their individual constituents. Our framework therefore established meaningful microbial co-occurrence patterns which would not be possible with univariate methods alone. The framework is freely available at https://github.com/Kizielins/MDFS_synergies. Importance Most microbiome studies search for individual gut bacterial species associated with disease. However, bacteria do not act in isolation, and their combined presence or relative balance may be far more informative than any single microbe considered alone. This study presents a computational framework which identifies pairs of gut microorganisms whose co-occurrence or relative abundance carries significantly more information about disease status than their importance alone. Applied to stool metagenomic data from patients with colorectal cancer, as well as individuals with other conditions, we demonstrate that these synergistic interactions are: 1) widespread; 2) reproducible across independent patient cohorts; 3) and resolve disease-relevant microbial relationships which single-feature analyses do not report. Our framework offers a more complete view of how the gut microbiome is altered in disease and provides a principled basis for identifying robust, interaction-based biomarkers.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.13.718216"
+    ],
+    "date": "2026-10-30",
+    "authors": "Zielinska, K.; Rudnicki, W.; Labaj, P. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.13.718216v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5913,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "a70c53b2215d7e6c1ecff19062638188e4a9fce2ca3836dfffdcab3e42e59252",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0baa2c386ee5303d03071e222f1daa42a783f78476b7a527deed493e249b87bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一マーカーを超えて：多次元特徴量選択により同定された細菌間の相乗効果が明かす、保存されたマイクロバイオーム疾患シグネチャー",
+    "abstract_ja": "腸内マイクロバイオームは、個々の分類群や機能の存在量だけでなく、それらが共起し相互作用する様式においても、疾患に関連する情報を符号化している。しかし、メタゲノム解析の多くは、特徴量を個別に評価する単変数アプローチに依存しており、疾患に関する有意義な微生物共起パターンから生じる組み合わせシグナルを体系的に見落としてきた。本研究では、相乗効果のある特徴量ペア――ある特徴量がパートナーの存在下で持つ情報を有意に増加させる、分類群と機能の組み合わせ――を同定するための、多次元特徴量選択（Multidimensional Feature Selection: MDFS）アルゴリズムに基づくフレームワークを提案する。これには、検出可能な個別情報を持たず、そのため単変数解析では見落とされる可能性のある特徴量も含まれる。まず、最も競争力のあるマイクロバイオーム分類ベンチマークの一つである大腸がん（CRC）コホートのメタ解析において、leave-one-cohort-out交差検証フレームワークを用いて本アプローチを検証した。相乗効果由来の特徴量のみを用いて構築した分類器は、最先端のベンチマークに匹敵する性能を達成した（AUC = 0.84 vs 0.85）。これにより、単変数手法では得られない微生物間相互作用を明らかにしつつ、有益な疾患シグナルを捉えられることが確認された。特徴量選択の過程で、モデルによって一部のペアが繰り返し選択されており、これはそれらの安定性を示している。選択後の効果量解析により、症例群と対照群の間で一貫した差異が認められた。CRC以外の疾患についてさらに検討するため、本フレームワークを、炎症性腸疾患、心代謝疾患、肝硬変、および動脈硬化性心血管疾患にわたる13の追加データセットに拡張した。そのうち8つのデータセットにおいて80,790組の相乗効果ペアを同定したほか、独立したコホート間で繰り返し現れる候補マーカー群を特定した。全体として、相乗効果ペアは、個々の構成要素よりも疾患状態に関する実質的に多い情報を保持していた。したがって、本フレームワークは、単変数手法だけでは不可能であった有意義な微生物共起パターンを確立した。本フレームワークは、https://github.com/Kizielins/MDFS_synergies で無料で公開されている。重要性 ほとんどのマイクロバイオーム研究では、疾患に関連する個々の腸内細菌種を探索している。しかし、細菌は単独で作用するわけではなく、それらの共存や相対的なバランスは、単一の微生物を単独で検討するよりもはるかに有益な情報をもたらす可能性がある。本研究は、共起または相対存在量が、単独の重要性よりも疾患状態に関する有意に多くの情報を保持する腸内微生物ペアを同定する計算フレームワークを提示する。大腸がん患者およびその他の疾患を有する個人の便メタゲノムデータに適用した結果、これらの相乗効果的相互作用が以下の特性を持つことを実証した：1) 広範に認められること、2) 独立した患者コホート間で再現性があること、3) 単一特徴量解析では報告されない疾患関連の微生物関係を明らかにすること。本フレームワークは、疾患において腸内マイクロバイオームがどのように変化するかについてより包括的な視点を提供し、堅牢な相互作用ベースのバイオマーカーを同定するための原理的な基盤を提示する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.16.750219",
+    "doi": "10.64898/2026.09.16.750219",
+    "title": "Fluorescence Lifetime Imaging Microscopy (FLIM) reveals the diversity and complexities of an open ocean photosymbiosis",
+    "abstract": "The Retaria are a marine protist lineage that host photosynthetic endosymbionts, where these symbioses play an important role in open ocean food web dynamics. Despite the importance of these relationships, our knowledge about planktonic Retaria photosymbiont diversity remains limited due to the present inability to cultivate these lineages, requiring direct, culture-free observations. Fluorescence in situ Hybridization (FISH) is a common tool that could be used to identify Retarian photosymbionts in nature, but it is challenging to interpret these data due to the substantial autofluorescence of algal plastids. Here, we applied FISH and Fluorescence Lifetime Imaging Microscopy (FLIM) to assess the prevalence of common algal photosymbiont lineages, as this method has the potential to disentangle signal from autofluorescence, even at very similar wavelengths. We applied retarian photosymbiont FISH probes to environmental plankton samples and analyzed the fluorescence lifetime of 92 photosymbionts across 71 hosts. We show that the retarian photosymbiosis is far more complex than originally described, where Retaria commonly host multiple algal lineages per cell and host photosymbionts beyond the most common lineages. These results demonstrate that FLIM is underused in the study of host-microbe associations, with significant potential to distinguish chlorophyll autofluorescence from FISH probe signal in environmental samples.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.16.750219"
+    ],
+    "date": "2026-10-30",
+    "authors": "Coots, N. L.; Blanco Bercial, L. L.; Cutten, I. H.; Beaven, C.; Keeling, P. J.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.16.750219v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "protist"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean",
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 5915,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "e65915af227785a76f33cc80690a65b353df2c8af3beae87e2d54b837f040e35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "272582317cb3e51be294c4d7b606a2872ec72df5c39a32540a85b84237be6c0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:29:49.548679+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "蛍光寿命イメージング顕微鏡法（FLIM）が明らかにする外洋の光共生の多様性と複雑性",
+    "abstract_ja": "レタリアは、光合成を行う内共生生物を宿す海洋原生生物の系統群であり、こうした共生関係は外洋の食物網の動態において重要な役割を果たしている。こうした関係性の重要性にもかかわらず、これらの系統群を培養することが現状では不可能であり、培養を伴わない直接的な観察が必要となるため、プランクトン性レタリア光共生生物の多様性に関する知見は依然として限られている。蛍光in situハイブリダイゼーション（FISH）は、自然界におけるレタリア光共生生物を同定するために一般的に用いられる手法であるが、藻類のプラスチドに顕著な自家蛍光が存在するため、これらのデータの解釈は困難である。本研究では、FISHと蛍光寿命イメージング顕微鏡法（FLIM）を適用し、一般的な藻類光共生生物系統群の分布を評価した。この手法は、極めて近い波長域においても自家蛍光からシグナルを分離できる可能性を有しているためである。我々は、環境プランクトン試料にレタリア光共生生物のFISHプローブを適用し、71種の宿主にわたる92種の光共生生物の蛍光寿命を解析した。その結果、レタリアの光共生関係は当初の記述よりもはるかに複雑であり、レタリアは通常、1細胞内に複数の藻類系統を宿し、さらに最も一般的な系統群以外の光共生生物も宿していることが示された。これらの結果は、宿主と微生物の共生関係の研究においてFLIMが十分に活用されていないことを示しており、環境試料においてクロロフィルの自家蛍光をFISHプローブ信号から区別できる大きな可能性を秘めている。"
   }
 ]
