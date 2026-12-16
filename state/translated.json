@@ -419270,5 +419270,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "複数反復による遺伝子発現時系列のクラスタリングのためのベイズモデルに基づく手法",
     "abstract_ja": "背景：本研究では、複数レプリカを有するトランスクリプトミクス時系列データのクラスタリングのための、ベイズモデルに基づく手法を提案する。本手法は、ディリクレ過程（DP）から無限混合モデル内のガウス過程（GP）をサンプリングすることに基づいている。本手法では、各クラスター内で挙動が異なる複数の実験レプリカに対応するため、複数のGPモデルを用いる。我々はこれを複数モデル・ディリクレ過程ガウス過程（MMDPGP）混合モデルと呼ぶ。複数レプリカを有する遺伝子発現時系列データの処理において、本手法を最先端のモデルベースのクラスタリング手法と比較する。結果：本手法の精度を実証するため、合成的に生成したデータセットを用いてクラスタリングを行った。合成データに対して本手法で得られたクラスターは、最先端の手法と比較して有意に高い純度スコアを示した。また、3つの異なる実験レプリカを用いたClostridium botulinumのRNA-Seq時系列データのクラスタリングに、すべての手法を適用したケーススタディを提示する。遺伝子エンリッチメント解析から得られた結果により、有意にエンリッチされた遺伝子セットの数は、MMDPGPによって生成されたクラスターにおいてより多いことが示された。結論：各レプリカを個別のGPでモデル化することで、本手法は実験レプリカ間の自然な変動を利用し、基礎となる生物学的特性についてより深い知見を得ることが可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.20.726473",
+    "doi": "10.64898/2026.05.20.726473",
+    "title": "Dynamic adhesion device of phage OE33PA drives Gram-positive host recognition",
+    "abstract": "Bacteriophages (phages) infecting Gram-positive bacteria must bind to host receptors across thick cell walls to initiate infection, yet the underlying structural mechanisms remain unclear. Here, we report cryo-electron microscopy structures of the Oenococcus oeni siphophage OE33PA, providing the first high-resolution view of a phage infecting this wine-industry bacterium. While the overall virion architecture is conserved, the adhesion device displays distinctive features. Its receptor-binding proteins adopt multiple orientations, revealing an intrinsically dynamic assembly. In situ cryo-electron tomography captures distinct conformations upon host attachment, providing rare structural insight into interactions with Gram-positive hosts. Functional assays further show that a mobile carbohydrate-binding module in the distal tail protein mediates host cell binding. Additionnally, the tape measure protein adopts a hexameric organization, updating the prevailing trimeric model in siphophages. Together, these findings reveal a dynamic adhesion device in a phage infecting Gram-positive bacteria and highlight the structural and functional diversity of phages.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.20.726473"
+    ],
+    "date": "2026-11-02",
+    "authors": "Schmitt, L.; Chaib, A.; Ptchelkine, D.; Kandiah, E.; Le Marrec, C.; Cambillau, C.; Goulet, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.20.726473v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacteriophage",
+        "bacteriophages",
+        "bacterium",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5944,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "2162b0ec35683e953bae9bbcdb9c412333f9bf1d70f7ba30bdc3c0f1e37df24e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "880ea7796a3d86facabb231c8fc3d5e20ff28f60e95171bf21d502763c0d08ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファージOE33PAの動的接着装置がグラム陽性菌の宿主認識を駆動する",
+    "abstract_ja": "グラム陽性菌に感染するバクテリオファージ（ファージ）は、感染を開始するために厚い細胞壁を介した宿主受容体への結合を必要とするが、その根底にある構造的メカニズムは依然として不明である。本報では、Oenococcus oeni シフォファージOE33PAのクライオ電子顕微鏡構造を報告し、このワイン産業細菌に感染するファージの高分解能構造を初めて明らかにした。ビリオン全体の構造は保存されているが、接着装置には特徴的な形態が見られる。その受容体結合タンパク質は複数の配向をとり、本質的に動的な集合体であることが明らかになった。in situクライオ電子トモグラフィーにより、宿主付着時の異なるコンフォメーションが捉えられ、グラム陽性菌宿主との相互作用に関する稀有な構造的知見が得られた。機能アッセイにより、遠位尾部タンパク質の可動性糖結合モジュールが宿主細胞への結合を媒介することがさらに示された。加えて、メジャーテープタンパク質は六量体構造をとり、シフォファージにおける従来の三量体モデルを更新した。これらの知見を総合すると、グラム陽性菌に感染するファージにおける動的な接着装置が明らかになり、ファージの構造的・機能的多様性が浮き彫りとなった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.06.736671",
+    "doi": "10.64898/2026.07.06.736671",
+    "title": "Guide-tree bias of whole genome alignment can mislead phylogenomic analyses",
+    "abstract": "Whole-genome alignment (WGA) is widely used for genome-scale phylogenetic inference, and most scalable WGA pipelines rely on progressive alignment guided by a pre-specified tree. Among progressive whole-genome aligners, Progressive Cactus is a successful state-of-the-art method. However, analyses of real and simulated avian data indicate that guide-tree choice can influence downstream tree inference; star guide trees do not remove this effect and can exacerbate long-branch attraction artefacts. We have developed a consensus strategy based on the Progressive Cactus framework by generating a small set of alternative guide-tree alignments and retaining only homology relationships consistently recovered across all alignments. In simulation experiments, consensus alignments improve precision, bring inferred site-pattern frequency distributions closer to those of the true alignments, and recover more true splits than single guide-tree alignments. In a real landbird (Telluraves) dataset, we observe a strong bias towards single binary guide trees and long-branch attraction for less resolved trees. While the reconstructed tree still depends on the phylogenetic method and taxa sampling, our consensus alignment has no clear bias. We implemented a hierarchical consensus workflow that only locally resolves uncertainty in the guide tree. Therefore, the computational cost increases only moderately, for example by an estimated 68 percent for a recently published large-scale alignment of more than 300 modern birds (Neoaves) taxa.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.06.736671"
+    ],
+    "date": "2026-11-02",
+    "authors": "Tao, Q.; Grünewald, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.06.736671v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5945,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "054e84a728bd74de21d979d62e1055610b385ec6e5fe6ef2e937388fe187ab98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6d924a3744342db5b8c097f6ae10d3095e4734dd63ad11473efe105798cb56e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "全ゲノムアライメントのガイドツリーバイアスは、系統ゲノム解析に誤導をもたらす可能性がある。",
+    "abstract_ja": "全ゲノムアライメント（WGA）は、ゲノム規模の系統推定に広く用いられており、スケーラブルなWGAパイプラインの多くは、あらかじめ指定された系統樹に基づく漸進的アライメントに依存している。漸進的全ゲノムアライメント手法の中でも、Progressive Cactusは最先端の手法として成功を収めている。しかし、実際の鳥類データおよびシミュレーションデータの解析により、ガイド系統樹の選択が後続の系統推定に影響を及ぼし得ることが示されている。スター型ガイド系統樹はこの影響を除去できず、長枝誘引のアーティファクトを悪化させる可能性がある。我々は、Progressive Cactusのフレームワークに基づき、少数の代替ガイド系統樹アライメントを生成し、すべてのアライメントにおいて一貫して回収された相同関係のみを保持するというコンセンサス戦略を開発した。シミュレーション実験において、コンセンサスアライメントは精度を向上させ、推定されたサイトパターン頻度分布を真のアライメントにより近づけ、単一のガイド系統樹アライメントよりも多くの真の分岐を回収した。実際の陸鳥（Telluraves）データセットでは、単一の二値ガイド系統樹への強い偏りと、分解能の低い系統樹における長枝誘引が観察された。再構築された系統樹は依然として系統推定手法や分類群のサンプリングに依存するが、我々のコンセンサスアライメントに明確な偏りは見られない。我々は、ガイド系統樹の不確実性を局所的にのみ解消する階層型コンセンサスワークフローを実装した。したがって、計算コストの増加は緩やかであり、例えば、最近発表された300以上の現生鳥類（Neoaves）分類群を対象とした大規模アライメントでは、推定で68%の増加にとどまった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.30.763010",
+    "doi": "10.64898/2026.10.30.763010",
+    "title": "Resource competition controls the length-dependence of synaptic protein synthesis",
+    "abstract": "Synaptic plasticity is dependent on the availability of specific proteins at the synapse with distinct requirements for potentiation and depression. Specifically, experimental evidence suggests an upregulation of short proteins and a downregulation for long proteins during long-term depression (LTD). The mechanism of this length-dependent protein synthesis regulation is yet unknown. In this work, we propose an computational model of ribosomal regulation of protein synthesis than can reproduce the length-dependent shift in protein expression seen when ribosome levels are elevated. By analysing the model dynamics, we discover that this effect is due to a shift from initiation-restricted to elongation-restricted protein synthesis of short mRNAs. Thus, our model predicts that ribosome numbers along can explain length-dependent differences in protein synthesis, provided that there is a competition for both amino acids and for ribosomes. Due to the correlation between protein length and its function, this work presents a novel mechanism for the regulation of de-novo protein synthesis during synaptic plasticity. Moreover, it predicts the loss of ribosomal control when ribosome availability is no longer a limiting factor offering a novel explanation for the abnormal translation in ribosome-related pathologies.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.30.763010"
+    ],
+    "date": "2026-11-02",
+    "authors": "Rubisch, P.; Raak, S. B.; Wodke, J. A. H.; Stefan, M. I.; O'Donnell, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763010v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "protein",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5946,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "eedb09ab5f441f93063ef2973687436dd8fc803e5830a43c159e5cb21d7ebaf7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b3d6eb7f52b607a06513e5e538c7d0644b8416870e4229d8e777f2e9103125fd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "資源競合がシナプスタンパク質合成の長依存性を制御する",
+    "abstract_ja": "シナプス可塑性は、シナプスにおける特定のタンパク質の利用可能性に依存しており、増強と抑制でそれぞれ異なる要件を持つ。具体的には、実験的証拠により、長期抑圧（LTD）時に短鎖タンパク質が発現亢進し、長鎖タンパク質が発現低下することが示唆されている。この長さ依存的なタンパク質合成調節のメカニズムは未だ解明されていない。本研究では、リボソームレベルが上昇した際に見られるタンパク質発現の長鎖依存的なシフトを再現できる、リボソームによるタンパク質合成調節の計算モデルを提案する。モデルのダイナミクスを解析した結果、この効果は短鎖mRNAのタンパク質合成が、開始制限型から伸長制限型へとシフトすることに起因することが判明した。したがって、本モデルは、アミノ酸とリボソームの双方に競合が存在する場合、リボソーム数がタンパク質合成における長鎖依存的な差異を説明し得ることを予測する。タンパク質の長さとその機能との相関関係から、本研究はシナプス可塑性におけるde-novoタンパク質合成調節の新たなメカニズムを提示する。さらに、リボソームの利用可能性がもはや制限因子ではなくなった際にリボソーム制御が失われることを予測しており、リボソーム関連疾患における異常な翻訳に対する新たな説明を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.30.760413",
+    "doi": "10.64898/2026.10.30.760413",
+    "title": "Modeling ATN1 mutations in human iPSCs reveals early developmental roles of atrophin-1",
+    "abstract": "Atrophin-1 (ATN1), encoded by the ATN1 gene, is an evolutionarily conserved transcriptional corepressor implicated in neuronal development and severe incurable disorders, including the polyglutamine (polyQ) disease - dentatorubral-pallidoluysian atrophy (DRPLA), and the neurodevelopmental syndrome CHEDDA. However, the cellular function of ATN1 and its role during early human development remain largely uncharacterized. Here, we generated an isogenic panel of human induced pluripotent stem cell (iPSC) lines, establishing a novel resource for comprehensive studies of ATN1 function and dysfunction. This panel includes a DRPLA patient-derived line (wt/mut), CRISPR-Cas9-corrected wild-type controls (wt/wt), complete ATN1 knock-out clones (-/-), and heterozygous lines expressing either a wild-type or a mutant allele (wt/- and -/mut). While pluripotency markers remained unaffected across all variants, further characterization revealed marked proliferation deficits in ATN1 knock-out lines and heterozygous iPSCs without wild-type allele expression. Moreover, the formation of punctate ATN1 assemblies was enhanced in iPSCs with -/mut variants. The pronounced phenotype observed in cells expressing only the mutant ATN1 allele may result from a combination of loss-of-function and toxic gain-of-function mechanisms. Overall, the generated panel of iPSC lines provides a unique cellular platform for investigating ATN1-dependent molecular mechanisms and their contribution to neuronal development and disease.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.30.760413"
+    ],
+    "date": "2026-11-02",
+    "authors": "Kozlowska, E.; Ziojla, N.; Nowak, B.; Joachimiak, P.; Dabrowska-Maroszek, M.; Sikora, M.; Brodka, O.; Olejniczak, M.; Fiszer, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.760413v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5948,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "ad531ed37ca669e8643f556390c6c0346126ea4afc6436353e94c07784ed3d14",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd94843310f94d950c6c71455116865e5297d3ed8d2c0a1a125499bcb233b1b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:09:03.462521+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトiPS細胞におけるATN1変異のモデリングにより、アトロビン-1の初期発生における役割が明らかとなった。",
+    "abstract_ja": "ATN1遺伝子によってコードされるアトロフィン-1（ATN1）は、神経細胞の発達や、ポリグルタミン（polyQ）病である歯状回・乳頭路・視床路萎縮症（DRPLA）、および神経発達症候群CHEDDAを含む重篤な不治性疾患に関与する、進化的に保存された転写共抑制因子である。しかしながら、ATN1の細胞機能およびヒトの初期発達における役割については、依然として大部分が未解明である。本研究では、ヒト人工多能性幹細胞（iPSC）株のアイソジェニックパネルを作製し、ATN1の機能および機能不全に関する包括的な研究のための新たなリソースを確立した。このパネルには、DRPLA患者由来株（wt/mut）、CRISPR-Cas9で補正した野生型対照株（wt/wt）、完全なATN1ノックアウトクローン（-/-）、および野生型または変異アレルのいずれかを発現するヘテロ接合株（wt/-および-/mut）が含まれる。多能性マーカーはすべてのバリアントにおいて影響を受けなかったが、さらなる特性解析により、ATN1ノックアウト株および野生型アレルを発現しないヘテロ接合iPSCにおいて、顕著な増殖不全が認められた。さらに、-/mutバリアントを有するiPSCでは、点状のATN1アセンブリの形成が亢進していた。変異型ATN1アレルのみを発現する細胞で観察された顕著な表現型は、機能喪失メカニズムと毒性を伴う機能獲得メカニズムの組み合わせに起因する可能性がある。総じて、作製したiPSC株パネルは、ATN1依存的な分子メカニズムと、それらが神経細胞の発達および疾患に及ぼす寄与を調査するための独自の細胞プラットフォームを提供するものである。"
   }
 ]
