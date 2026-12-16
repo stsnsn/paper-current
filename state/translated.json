@@ -55437,64 +55437,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77860-y",
-    "title": "Proximity biotinylation at the host-Shigella interface reveals UFMylation as an antibacterial pathway.",
-    "abstract": "Host cells contest invasion by intracellular bacterial pathogens with multiple strategies that recognise and/or damage the bacterial surface. To identify host defence factors targeted to intracellular bacteria, we developed a proximity biotinylation approach coupled to quantitative mass spectrometry that maps the host-bacterial interface during infection. Using this method, we discovered that intracellular Shigella and Salmonella become targeted by UFM1-protein ligase 1 (UFL1), an E3 ligase that catalyses the covalent attachment of Ubiquitin-fold modifier 1 (UFM1) to target substrates in a process called UFMylation. Shigella antagonises UFMylation in a dual manner: first, using its lipopolysaccharide to shield from UFL1 recruitment; second, preventing UFM1 decoration by the bacterial effector IpaH9.8. Absence of UFMylation leads to an increase of bacterial burden in human cells and zebrafish larvae. Contrary to ubiquitylation, the protective role of UFMylation is independent of autophagy. Altogether, our proximity mapping of the host-bacterial interface identifies UFMylation as an ancient antibacterial pathway and holds great promise to reveal other cell-autonomous immunity mechanisms.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77860-y",
-    "date": "2026-09-17",
-    "authors": "López-Jiménez AT, Théry F, Wright K, Painter H, Hoffmeister ST, Jarche L, Benjamin J, van der Heden van Noort GJ, Brokatzky D, Gomes MC, Miles SL, Lobato-Márquez D, Frickel EM, Rohde J, Pruneda JN, Impens F, Mostowy S.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42897205",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "bacteria",
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77860-y"
-    ],
-    "translation": {
-      "title": {
-        "hash": "b642bcae2802f30062f08f03dfb162e20324aec2929d9797602bf7908dbfee7a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T12:58:44.757592+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "6f3af5b9b74cfd7ce2914d426502d8198d9be1a1aaca70bc2fe1d98775b06865",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T12:58:44.757592+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "宿主－赤痢菌界面における近接ビオチン化は、UFMylationが抗菌経路であることを明らかにしている。",
-    "abstract_ja": "宿主細胞は、細菌表面を認識および／または損傷させる複数の戦略を用いて、細胞内細菌病原体の侵入に対抗する。細胞内細菌を標的とする宿主防御因子を同定するため、我々は、感染過程における宿主-細菌界面をマッピングする、定量質量分析法と組み合わせた近接ビオチン化手法を開発した。この手法により、細胞内のShigellaおよびSalmonellaが、UFMylationと呼ばれるプロセスにおいてユビキチンフォールド修飾因子1（UFM1）の標的基質への共有結合的付加を触媒するE3リガーゼであるUFM1-タンパク質リガーゼ1（UFL1）の標的となることを見出した。Shigellaは二重の機序でUFMylationに拮抗する。第一に、自身のリポ多糖を用いてUFL1の動員から遮蔽し、第二に、細菌エフェクターIpaH9.8によるUFM1の修飾を阻害する。UFMylationが欠如すると、ヒト細胞およびゼブラフィッシュ幼魚において細菌負荷が増加する。ユビキチン化とは異なり、UFMylationの保護的役割はオートファジーに依存しない。総じて、宿主-細菌界面の近接マッピングにより、UFMylationが古くから存在する抗菌経路であることが同定され、他の細胞自律的な免疫機構を解明する上で大きな可能性を秘めている。",
-    "discovery": []
-  },
-  {
     "id": "10.1128/jcm.01124-26",
     "title": "Comparative evaluation of commercial gradient diffusion and disk diffusion tests for aztreonam-avibactam susceptibility testing.",
     "abstract": "Aztreonam-avibactam (AZA) is a recently approved agent active against metallo-β-lactamase-producing Enterobacterales. However, independent evaluations of commercially available antimicrobial susceptibility testing (AST) products remain limited. We evaluated 56 carbapenem-resistant Enterobacterales isolates using four newly available AZA AST products, including two gradient diffusion tests (bioMérieux Etest; Liofilchem MIC Test Strip) and two disk diffusion tests (Hardy, Liofilchem) across three Mueller-Hinton agar manufacturers at two independent clinical laboratories. A diverse isolate collection enriched for nonsusceptible and breakpoint-adjacent MICs was used to rigorously assess categorical agreement (CA). Broth microdilution (BMD) was used as the reference method. Essential agreement (EA), categorical agreement, error rates, and reproducibility were analyzed. All four commercial AST products demonstrated acceptable analytical performance compared with reference BMD. Gradient diffusion demonstrated high EA (bioMérieux 92.6%, Liofilchem 89.6%), whereas CA ranged from 81.5% to 89.3% across all four products. Minor errors accounted for all categorical discrepancies and occurred almost exclusively among breakpoint-adjacent isolates. Medium-related variability was modest, and quality control (QC) performance was generally high, with strong within-site precision and consistent performance across laboratories. This study provides the first comprehensive head-to-head comparison of commercial AZA susceptibility testing products and supports their implementation in clinical microbiology laboratories.IMPORTANCEAztreonam-avibactam is an important new treatment option for infections caused by carbapenem-resistant Enterobacterales, particularly metallo-β-lactamase-producing organisms, but its clinical use requires reliable susceptibility testing. We provide the first head-to-head evaluation of four newly available commercial gradient and disk diffusion products across two independent laboratories and three Mueller-Hinton agar manufacturers. By using a diverse isolate collection enriched for MICs near clinical breakpoints, we also subjected these products to a stringent assessment of categorical agreement. Gradient diffusion demonstrated high essential agreement, and no major or very major errors remained after repeat and discrepancy testing with any product. These findings provide timely, practical evidence to guide clinical laboratories implementing aztreonam-avibactam susceptibility testing.",
