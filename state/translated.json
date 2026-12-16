@@ -408883,5 +408883,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "HIV陽性者におけるプロバイオティクスおよびシンバイオティクス補給が薬剤耐性菌の腸内定着に及ぼす影響：二重盲検ランダム化比較試験の探索的サブ解析",
     "abstract_ja": "背景HIV陽性者（PLWH）は、HIV関連免疫抑制、頻回な入院、腸内細菌叢の乱れ、および長期にわたる抗菌薬予防投与などの要因により、薬剤耐性菌（ARB）の定着および感染のリスクが高まる可能性がある。腸内細菌叢は免疫調節において重要な役割を果たしており、ARBに対する定着耐性を付与する。プロバイオティクスおよび／またはシンバイオティクスによる治療は、ARBの置換や定着の防止を通じて、細菌叢のバランス回復に寄与し得る。本探索的サブ解析では、プロバイオティクスまたはシンバイオティクスの補充が、HIV陽性者における腸内ARB定着動態、特にARBの獲得およびクリアランスまでの期間に影響を及ぼすかを検討することを目的とした。材料および方法二重盲検ランダム化（1,2,2）対照試験において、PLWHにプラセボ、プロバイオティクス（Lactiplantibacillus plantarumおよびPediococcus acidilactici）、またはシンバイオティクス（植物由来繊維を併用したプロバイオティクス）を6か月間投与し、その後3か月間のウォッシュアウト期間を設けた。被験者はベースライン時および0～1、3～6、9か月時点でモニタリングされた。5つの調査時点で収集された71例の患者から得られた計316検体の便サンプルを解析した。便サンプルを各種抗菌薬で濃縮した後、選択培地で培養し、MRSA、VRE、ESBLおよび／またはカルバペネマーゼ産生菌を分離した。分離した細菌はMALDI-TOF質量分析法を用いて同定し、その耐性プロファイルを表現型解析、イムノクロマトグラフィー、およびマルチプレックスPCRにより確認した。結果ベースライン時において、患者の22.5%に少なくとも1種類のARBが定着していた。試験期間を通じて、3つの治療群間で定着率に統計的に有意な差は認められなかった。計84種類のARBが分離された。シンバイオティクス、特にプロバイオティクスへの曝露は、ベースライン時にARBを保有していなかった被験者において、ARB定着までの期間を遅延させた（p = 0.007）。しかし、ARBキャリア状態のウォッシュアウトの迅速性を評価した場合には、3群間で統計的有意差は認められなかった（p = 0.3）。結論PLWHではARB定着の有病率が高い。本コホートにおいて、プロバイオティクス、特にシンバイオティクスの補充は、ARB定着の獲得遅延およびより迅速なクリアランスに関連していたが、これらの知見は統計的有意性に達しなかった。これらの予備的な観察結果を検証するには、より大規模で検出力の高い研究が必要である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag940",
+    "title": "ToxKAN: A Knowledge-Guided Kolmogorov-Arnold Framework for Mechanistic Drug Toxicity Prediction",
+    "abstract": "AbstractMotivationToxicity assessment is essential for drug development and clinical safety. However, computational toxicology faces a persistent trade-off between predictive performance and mechanistic interpretability: conventional machine learning offers greater transparency, whereas deep learning typically achieves higher accuracy. This trade-off hinders the adoption of models in regulatory decision-making, where understanding the biological basis for toxicity is as vital as the prediction itself.ResultsWe present ToxKAN, an adverse outcome pathway (AOP)-guided Kolmogorov-Arnold framework that integrates chemical structures and gene expression profiles for mechanistic drug toxicity prediction. ToxKAN achieves competitive predictive performance in both binary toxicity classification and fine-grained multi-label pathological phenotype prediction. Critically, the model identifies biologically coherent hierarchical reasoning paths, prioritizes core toxicity genes in low-signal settings where conventional differential expression analysis fails, and learns latent representations organized around toxicity-relevant mechanisms. These results indicate that mechanism-aware architectural design can achieve a defensible trade-off between predictive performance and biological interpretability.Availability and implementationThe source code and processed datasets are publicly available in the GitHub repository at https://github.com/shuangquanZW/ToxKAN and are archived on Zenodo at https://zenodo.org/records/21131553.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag940",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag940/9238877?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6839,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/bioinformatics/btag940"
+    ],
+    "translation": {
+      "title": {
+        "hash": "04438b9c3fbe38298e39592a71331d048eb4ac2e51c9a23f616635d3d3f726a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "50aeb3514f17684ef9475918cbaeff476568eec4da9b79c1a124a862fad46f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ToxKAN: メカニズムに基づく薬物毒性予測のための知識誘導型コルモゴロフ・アーノルドフレームワーク",
+    "abstract_ja": "要旨動機毒性評価は、医薬品開発および臨床安全性において不可欠である。しかし、計算毒性学においては、予測性能と機序的解釈可能性との間に根強いトレードオフが存在する。従来の機械学習はより高い透明性を提供する一方、深層学習は通常、より高い精度を実現する。このトレードオフは、毒性の生物学的根拠の理解が予測そのものと同様に重要となる規制上の意思決定におけるモデルの導入を妨げる要因となっている。結果我々は、化学構造と遺伝子発現プロファイルを統合して機序的な薬物毒性予測を行う、有害転帰パスウェイ（AOP）誘導型コルモゴロフ・アーノルドフレームワーク「ToxKAN」を提案する。ToxKANは、二値毒性分類および細粒度なマルチラベル病理表現型予測の双方において、競争力のある予測性能を達成する。極めて重要な点として、本モデルは生物学的に整合性のある階層的な推論パスを特定し、従来の発現変動解析では不十分な低シグナル環境において中核的な毒性遺伝子を優先させ、毒性関連機序を中心に構成された潜在表現を学習する。これらの結果は、機序を考慮したアーキテクチャ設計により、予測性能と生物学的解釈可能性の間で妥当なトレードオフを実現できることを示している。利用可能性と実装ソースコードおよび処理済みデータセットは、GitHubリポジトリ（https://github.com/shuangquanZW/ToxKAN）で公開されており、Zenodo（https://zenodo.org/records/21131553）にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70521",
+    "title": "Biofilm Growth and Functional Resilience Driven by Physiological Transitions Under Environmental Constraints",
+    "abstract": "Environmental constraints reshape biofilm development by altering resource acquisition, energy allocation and microbial community assembly. Weak constraints promote rapid transitions towards functional activity, whereas low temperature and strong pharmaceutical stresses favour conservative physiological states and delay functional recovery. Biofilm resilience therefore emerges from coordinated energy redistribution, ecological adaptation and physiological‐state transitions rather than structural persistence alone.\n\nABSTRACT\nBiofilm functional resilience under environmental constraints depends on coordinated structural, ecological and physiological adaptation, yet the mechanisms linking these processes remain unclear. Here, we investigated denitrifying biofilms exposed to individual or combined pharmaceutical stress at 10°C and 25°C. The approach integrated one‐dimensional biofilm modelling, optical coherence tomography, microbial community profiling and assembly analysis and dynamic energy budget modelling. The model incorporated substrate diffusion, biomass growth, intracellular reserve energy and energy allocation among growth, biofilm formation, pharmaceutical degradation and stress adaptation. Temperature mainly controlled the timescale of biofilm development, whereas pharmaceutical stress altered energy allocation and delayed stabilization. Low temperature increased homogeneous selection and favoured stress‐adapted populations. A multidimensional homeostasis index integrating thickness, biomass, reserve energy, allocation pattern and removal efficiency showed that structural stabilization preceded physiological and functional convergence. Model‐based partitioning of biomass into five physiological states predicted that weak constraints promoted rapid transitions towards functional activity, whereas strong constraints prolonged low‐metabolism and stress‐tolerance states. These results show that biofilm resilience emerges from coordinated energy redistribution, community assembly and physiological‐state transitions rather than structural persistence alone.\n\nEnvironmental constraints reshape biofilm development by altering resource acquisition, energy allocation and microbial community assembly. Weak constraints promote rapid transitions towards functional activity, whereas low temperature and strong pharmaceutical stresses favour conservative physiological states and delay functional recovery. Biofilm resilience therefore emerges from coordinated energy redistribution, ecological adaptation and physiological-state transitions rather than structural persistence alone.\n\nABSTRACT\nBiofilm functional resilience under environmental constraints depends on coordinated structural, ecological and physiological adaptation, yet the mechanisms linking these processes remain unclear. Here, we investigated denitrifying biofilms exposed to individual or combined pharmaceutical stress at 10°C and 25°C. The approach integrated one-dimensional biofilm modelling, optical coherence tomography, microbial community profiling and assembly analysis and dynamic energy budget modelling. The model incorporated substrate diffusion, biomass growth, intracellular reserve energy and energy allocation among growth, biofilm formation, pharmaceutical degradation and stress adaptation. Temperature mainly controlled the timescale of biofilm development, whereas pharmaceutical stress altered energy allocation and delayed stabilization. Low temperature increased homogeneous selection and favoured stress-adapted populations. A multidimensional homeostasis index integrating thickness, biomass, reserve energy, allocation pattern and removal efficiency showed that structural stabilization preceded physiological and functional convergence. Model-based partitioning of biomass into five physiological states predicted that weak constraints promoted rapid transitions towards functional activity, whereas strong constraints prolonged low-metabolism and stress-tolerance states. These results show that biofilm resilience emerges from coordinated energy redistribution, community assembly and physiological-state transitions rather than structural persistence alone.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70521",
+    "date": "2026-12-15",
+    "authors": "Zhihui Chen, \nQianqian Li, \nLili Jin, \nHongqiang Ren, \nHui Huang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70521?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6854,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1111/1462-2920.70521"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d0d1a39b3c7d76bfc4cf42d181503f15899740e6723ce68bef7076569167bf7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fc1de0b157a123ad43913bfbfd8db7ca04ae5c2a85a06b1d8573f75a09ef3d5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境制約下における生理的遷移が駆動するバイオフィルムの増殖と機能的レジリエンス",
+    "abstract_ja": "環境制約は、資源獲得、エネルギー配分、および微生物群集の形成を変化させることで、バイオフィルムの発達を再編する。弱い制約は機能的活性への迅速な移行を促進する一方、低温や強い薬剤ストレスは保守的な生理状態を有利にし、機能的回復を遅らせる。したがって、バイオフィルムのレジリエンスは、構造的な持続性のみではなく、協調的なエネルギー再分配、生態学的適応、および生理状態の遷移から生じる。\n\n要旨\n環境制約下におけるバイオフィルムの機能的レジリエンスは、協調的な構造的、生態学的、および生理的適応に依存するが、これらのプロセスを結びつけるメカニズムは依然として不明である。本研究では、10°Cおよび25°Cにおいて、単独または複合的な薬剤ストレスに曝露された脱窒性バイオフィルムを調査した。本アプローチでは、一次元バイオフィルムモデリング、光干渉断層撮影、微生物群集プロファイリングおよび集合解析、ならびに動的エネルギー収支モデリングを統合した。モデルには、基質拡散、バイオマス増殖、細胞内予備エネルギー、ならびに増殖、バイオフィルム形成、薬剤分解、およびストレス適応間のエネルギー配分を組み込んだ。温度は主にバイオフィルム発達の時間スケールを制御したが、薬剤ストレスはエネルギー配分を変化させ、安定化を遅延させた。低温は同質選択を増加させ、ストレス適応集団を有利にした。厚さ、バイオマス、予備エネルギー、配分パターン、および除去効率を統合した多次元恒常性指数により、構造的安定化が生理的および機能的収束に先行することが示された。モデルに基づくバイオマスの5つの生理状態への区分により、弱い制約は機能的活性への迅速な移行を促進し、強い制約は低代謝状態およびストレス耐性状態を持続させることが予測された。これらの結果は、バイオフィルムのレジリエンスが、構造的な持続性のみではなく、協調的なエネルギー再分配、群集形成、および生理状態の遷移から生じることを示している。\n\n環境制約は、資源獲得、エネルギー配分、および微生物群集の形成を変化させることで、バイオフィルムの発達を再編する。弱い制約は機能的活性への迅速な移行を促進する一方、低温や強い薬剤ストレスは保守的な生理状態を有利にし、機能的回復を遅らせる。したがって、バイオフィルムのレジリエンスは、構造的な持続性のみではなく、協調的なエネルギー再分配、生態学的適応、および生理状態の遷移から生じる。\n\n要旨\n環境制約下におけるバイオフィルムの機能的レジリエンスは、協調的な構造的、生態学的、および生理的適応に依存するが、これらのプロセスを結びつけるメカニズムは依然として不明である。本研究では、10°Cおよび25°Cにおいて、単独または複合的な薬剤ストレスに曝露された脱窒性バイオフィルムを調査した。本アプローチでは、一次元バイオフィルムモデリング、光干渉断層撮影、微生物群集プロファイリングおよび集合解析、ならびに動的エネルギー収支モデリングを統合した。モデルには、基質拡散、バイオマス増殖、細胞内予備エネルギー、ならびに増殖、バイオフィルム形成、薬剤分解、およびストレス適応間のエネルギー配分を組み込んだ。温度は主にバイオフィルム発達の時間スケールを制御したが、薬剤ストレスはエネルギー配分を変化させ、安定化を遅延させた。低温は同質選択を増加させ、ストレス適応集団を有利にした。厚さ、バイオマス、予備エネルギー、配分パターン、および除去効率を統合した多次元恒常性指数により、構造的安定化が生理的および機能的収束に先行することが示された。モデルに基づくバイオマスの5つの生理状態への区分により、弱い制約は機能的活性への迅速な移行を促進し、強い制約は低代謝状態およびストレス耐性状態を持続させることが予測された。これらの結果は、バイオフィルムのレジリエンスが、構造的な持続性のみではなく、協調的なエネルギー再分配、群集形成、および生理状態の遷移から生じることを示している。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag053",
+    "title": "Assessing Martian Habitability: The effects of Perchlorates, γ Radiation, and Regolith simulant on the black fungus Cryomyces antarcticus",
+    "abstract": "AbstractThe habitability of present-day Mars is strongly influenced by the lack of liquid water and by its harsh radiation environment. Under current Martian conditions, transient liquid water may occur at or near the surface in the form of brines. However, the strong oxidizing and chaotropic nature of perchlorates, with the high radiation level and Martian regolith, may pose severe challenges to hypothetical life-forms survival. In this study, we investigated the responses of the Antarctic black fungus Cryomyces antarcticus, a polyextremophilic microorganisms isolated from the McMurdo Dry Valleys to simulated Martian conditions. Fungal colonies, both metabolically active and inactive, were exposed to two Martian regolith simulants supplemented with calcium and magnesium perchlorates (240 mM ClO₄⁻ ions) and exposed to increasing doses of γ-radiation (27, 56 and 117 kGy). The experiments aimed to assess fungal survivability, cellular membrane integrity, and DNA damage under environmental factors relevant to Mars. Results show that C. antarcticus retains measurable viability and membranes preservation, with limited DNA damages, even under high radiation doses and perchlorate exposure. These findings contribute to redefining the limits of terrestrial life, advancing our understanding of Martian habitability, and supporting the exploitation of this test organism in future space synthetic biology research and planetary protection strategies.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag053",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag053/9244319?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6837,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/femsmc/xtag053"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0e45f18e3c065fbbd01c53fd66f325b4e19707571b3fe3e313ce09dc6c27b82a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0e6431f395c726fd8ceb3c3f7224b9139f7c31aef752cb6a98c3b54200dee90a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "火星の居住可能性の評価：過塩素酸塩、γ線、およびレゴリス模擬物質が黒色真菌Cryomyces antarcticusに及ぼす影響",
+    "abstract_ja": "要旨 現在の火星の居住可能性は、液体水の欠如と過酷な放射線環境に強く影響されている。現在の火星の条件下では、一時的な液体水が塩水の形態で地表またはその近傍に存在する可能性がある。しかし、高放射線レベルおよび火星のレゴリスにおける過塩素酸塩の強い酸化性およびカオストロピー的な性質は、仮説上の生命体の生存にとって深刻な課題となる可能性がある。本研究では、マクマードドライバレーから単離された多極限環境微生物である南極黒菌類Cryomyces antarcticusの、模擬火星条件に対する応答を調査した。代謝活性を有するコロニーおよび有しないコロニーの双方を、カルシウムおよびマグネシウム過塩素酸塩（240 mM ClO₄⁻イオン）を添加した2種類の火星レゴリス模擬物質に曝露させ、さらに漸増的なγ線照射（27、56および117 kGy）に曝露させた。本実験は、火星に関連する環境要因下における菌類の生存能、細胞膜の完全性、およびDNA損傷を評価することを目的とした。その結果、C. antarcticusは、高放射線量および過塩素酸塩曝露下においても、測定可能な生存能と膜の保持を維持し、DNA損傷も限定的であることが示された。これらの知見は、地球生命の限界を再定義し、火星の居住可能性に関する理解を深めるとともに、将来の宇宙合成生物学研究や惑星保護戦略における本試験生物の活用を後押しするものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2040615",
+    "title": "Integrated multi-omics reveals rumen microbial and metabolic signatures associated with feed efficiency and methane emissions in Angus and Yanhuang cattle",
+    "abstract": "BackgroundEnteric methane (CH₄) emissions represent both a loss of dietary energy and a major contributor to agricultural greenhouse gas emissions, so improving feed efficiency while reducing CH4 emission is a central challenge for sustainable beef production. The microbial and metabolic mechanisms that link feed efficiency to CH4 emission efficiency in different cattle breeds remain poorly defined.MethodsWe integrated rumen metagenomics, metatranscriptomics, and untargeted metabolomics with host phenotypic traits (including dry matter intake and residual feed intake) and enteric CH4 and CO₂ emissions measured in respiration chambers, in Angus (group A, n = 4) and Yanhuang (group Y, n = 4) cattle fed the same diet.ResultsGroup A had higher DMI and greater within-group variation in RFI, and lower CH4 yield and CH4 intensity despite greater absolute CH4 production. Rumen concentrations of propionate, butyrate, valerate and microbial protein were higher in group A. Metagenomics identified differentially abundant taxa, with Sodaliphilus, Evtepia, and Bacteroides enriched in group A. Metabolomics showed upregulation of L-phenylalanine, L-tyrosine and L-ornithine and enrichment of phenylalanine metabolism and 2-oxocarboxylic acid metabolism. Metatranscriptomics showed higher expression of genes encoding glycine amidinotransferase in Evtepia and isocitrate dehydrogenase in Sodaliphilus, linking enhanced amino acid degradation to propionate synthesis. Integrated network analysis indicated that the group A microbiome operates in a high-flux metabolic state that couples enhanced amino acid metabolism with propionate-oriented fermentation and reduced methanogenic hydrogen flow, whereas group Y accumulated fatty acids and tricarboxylic acid cycle intermediates alongside lower feed efficiency and higher CH4 emission.ConclusionThese findings identify microbial taxa, genes and metabolites associated with a propionate oriented, low CH4 yield phenotype and provide candidate targets for improving feed efficiency and mitigating CH4 emissions in beef cattle.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2040615",
+    "date": "2026-12-16",
+    "authors": "Wenfa Lyu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040615",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "methanogen",
+        "methanogenic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6842,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2040615"
+    ],
+    "translation": {
+      "title": {
+        "hash": "510fc3b57bd09588c818333a9c3f56b7d2276970a23fdf10ff450dfb7b8888ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2cf6b36d3f17b6f6cb8cfb5907c3eb9e9ae66e3eed3f9b5a58ac5189d93d96b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:09:35.213839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合マルチオミクス解析により明らかになったアンガス牛およびヤンファン牛における飼料効率とメタン排出量に関連するルーメン微生物および代謝シグネチャー",
+    "abstract_ja": "背景腸内メタン（CH₄）排出量は、飼料エネルギーの損失であると同時に、農業由来の温室効果ガス排出量の主要な要因でもあるため、CH₄排出量を削減しつつ飼料効率を向上させることは、持続可能な牛肉生産における中心的な課題である。異なる牛品種において、飼料効率とCH₄排出効率を結びつける微生物学的・代謝的メカニズムは、依然として十分に解明されていない。方法同一の飼料を給与したアンガス種（グループA, n = 4）およびヤンファン種（グループY, n = 4）の牛を対象に、ルーメンメタゲノミクス、メタトランスクリプトミクス、および非標的メタボロミクスを、宿主の表現型形質（乾物摂取量および残飼料摂取量を含む）ならびに呼吸チャンバーで測定した腸内CH₄およびCO₂排出量と統合した。結果グループAは、絶対的なCH₄生産量はより多かったものの、DMIが高く、RFIの群内変動が大きく、CH₄収量およびCH₄強度が低かった。ルーメン中のプロピオン酸、酪酸、吉草酸、および微生物タンパク質の濃度はグループAで高かった。メタゲノミクスでは、存在量に差のある分類群が同定され、グループAではSodaliphilus、Evtepia、およびBacteroidesが濃縮されていた。メタボロミクスでは、L-フェニルアラニン、L-チロシン、およびL-オルニチンの発現亢進、ならびにフェニルアラニン代謝および2-オキソカルボン酸代謝の濃縮が認められた。メタトランスクリプトミクスでは、Evtepiaにおいてグリシンアミド転移酵素を、Sodaliphilusにおいてイソクエン酸脱水素酵素をコードする遺伝子の発現亢進が認められ、アミノ酸分解の亢進がプロピオン酸合成に関連していることが示された。統合ネットワーク解析により、グループAのマイクロバイオームは、アミノ酸代謝の亢進をプロピオン酸指向性発酵およびメタン生成水素流の減少と結びつけた高フラックス代謝状態で機能している一方、グループYでは飼料効率の低下およびCH₄排出量の増加に伴い、脂肪酸およびトリカルボン酸回路中間体が蓄積していることが示された。結論これらの知見は、プロピオン酸指向性かつ低CH₄収量の表現型に関連する微生物分類群、遺伝子、および代謝物を特定するものであり、肉牛における飼料効率の向上およびCH₄排出量の軽減に向けた候補標的を提供するものである。"
   }
 ]
