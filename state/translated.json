@@ -413210,5 +413210,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "突然変異バイアスは適応速度の重要な予測因子である。",
     "abstract_ja": "一部の変異タイプが他のタイプよりも頻繁に発生する「変異バイアス」が、適応の遺伝的基盤や新規変異による適応度効果の分布に影響を及ぼし得ることを示唆する知見が蓄積されつつある。例えば、特定のDNA修復遺伝子の喪失により、大腸菌（Escherichia coli）における変異スペクトルは、遷移バイアス状態から転位バイアス状態へとシフトする。この祖先的な変異バイアスの逆転は、サンプリングが不十分な変異へのアクセスを高め、有益な変異の供給量を増加させる。しかし、これらの効果は適応結果を変化させるほど強いのだろうか。我々は、変異バイアスの逆転が実際に大腸菌の適応速度を約5%向上させ、反復集団間における適応速度のばらつきを半減させることを示す。同一株の反復集団が分岐し、時間の経過とともに適応速度が低下する場合であっても、有益な変異供給が適応速度に及ぼす影響はより強くなる。バイアス逆転による優位性は、有益な変異供給量の増加によってもたらされ、バイアスが強化された株と比較して約2〜3倍多くの有益な変異が存在する。総じて、変異バイアスは適応の遺伝的基盤に強く影響を及ぼし、その後の進化を形作り得る蓄積されたゲノム変異のタイプを変化させる。我々の結果は、変異バイアスが進化の予測において重要であることを示しており、変異プロセスが適応の遺伝的および表現型的な結果を形作り得る多様なメカニズムを浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.11.28.691189",
+    "doi": "10.1101/2025.11.28.691189",
+    "title": "Recurrent expansion and rapid evolution of the Drosophilid RNAi pathway in testis",
+    "abstract": "Multiple classes of selfish genetic elements, including transposable elements, meiotic drivers, and viruses, are suppressed by small interfering RNAs (siRNAs) that guide RNA interference (RNAi). These are interlocked within continually evolving genetic conflicts that are characterized by extremely rapid dynamics of change in both sequence and copy number. Indeed, it was shown that across Drosophila, the core RNAi machinery evolves under positive selection, and that the RNAi effector AGO2 has additional copies in some species. This contrasts with the core microRNA (miRNA) machinery in Drosophila, which evolves under negative selection and maintains one-to-one orthologs not only amongst flies, but even to mammals. Here, we analyze >300 long read genome assemblies of Drosophila species to generalize these attributes. Not only do we find recurrent expansion of AGO2 across ~100 species, including lineages with ongoing amplification of AGO2, we also find dozens of species with extra copies of the other core RNAi factors, r2d2 and dicer-2. In many cases, these additional RNAi factor copies co-exist, or are nested, within a lineage bearing an ancestral expansion of AGO2. Transcriptome data provide evidence that core RNAi factors, including certain lineage-specific copies, are biased for testis expression. Finally, we use small RNA data to annotate hairpin RNAs (hpRNAs) in D. pseudoobscura, one of the species with prominent amplification of RNAi factors. We find rampant de novo hpRNA loci in this species, whose siRNAs are predominantly expressed in testis. All together, these findings highlight evolutionary plasticity of the fly RNAi pathway and affirm that it is preferentially deployed in the germline of the heterogametic sex. When considered alongside abundant genetic data for recurrent sex ratio meiotic drive against the Y chromosome, these genomic data strongly imply that a fundamental role of endogenous RNAi is to control sex chromosome conflicts.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.11.28.691189"
+    ],
+    "date": "2026-10-28",
+    "authors": "Elicker, K.; Quraishi, M.; Setia, G.; Jiang, X. Y. Z.; Kan, L.; Flynt, A. S.; Wen, J.; Wahba, L.; Lai, E. C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.28.691189v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5845,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "87738e52aaad02950d872eaf9909db15e8a5b75a702faa42607d12513c4899bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd62384f65bd4963d0159c39086925457fe0f6c4549c7a189945c5f40c6c82c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "精巣におけるショウジョウバエRNAi経路の反復的な拡張と急速な進化",
+    "abstract_ja": "転移因子、減数分裂ドライバー、ウイルスを含む複数のクラスの利己的な遺伝要素は、RNA干渉（RNAi）を誘導する小干渉RNA（siRNA）によって抑制されている。これらは、配列とコピー数の双方において極めて急速な変化のダイナミクスを特徴とする、絶えず進化する遺伝的対立の中で相互に絡み合っている。実際、ショウジョウバエにおいて、中核となるRNAi機構は正の選択の下で進化し、RNAiエフェクターであるAGO2は一部の種で追加のコピーを持つことが示されている。これは、負の選択の下で進化し、ショウジョウバエのみならず哺乳類に至るまで一対一のオルソログを維持する、ショウジョウバエの中核的なマイクロRNA（miRNA）機構とは対照的である。本研究では、これらの特性を一般化するため、ショウジョウバエ種の300を超えるロングリードゲノムアセンブリを解析した。AGO2の継続的な増幅が見られる系統を含む約100種においてAGO2の反復的な拡大が見出されただけでなく、他の中核的なRNAi因子であるr2d2およびdicer-2の追加コピーを持つ種が数十種存在することも判明した。多くの場合、これらの追加RNAi因子コピーは、AGO2の祖先的な拡大を持つ系統内で共存、あるいは入れ子状に存在している。トランスクリプトームデータは、特定の系統特異的なコピーを含む中核的なRNAi因子が、精巣での発現に偏っているという証拠を示している。最後に、RNAi因子の顕著な増幅が見られる種の一つであるD. pseudoobscuraにおいて、小分子RNAデータを用いてヘアピンRNA（hpRNA）のアノテーションを行った。この種では、siRNAが主に精巣で発現する、広範なde novo hpRNA遺伝子座が見出された。総じて、これらの知見はショウジョウバエのRNAi経路の進化的可塑性を浮き彫りにし、それがヘテロゲームティックな性の生殖細胞系列において優先的に展開されることを裏付けている。Y染色体に対する反復的な性比減数分裂ドライブに関する豊富な遺伝データと併せて検討すると、これらのゲノムデータは、内因性RNAiの根本的な役割が性染色体間の対立を制御することにあることを強く示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.09.30.679633",
+    "doi": "10.1101/2025.09.30.679633",
+    "title": "Isolation of structural constraints by ensemble-conditioned protein sequence design",
+    "abstract": "Natural sequences have long been the assumed ground truth for protein sequence design methods. But natural sequences encode more than the structural fold, carrying evolutionary history that reflects ancestry, drift, and function. Deep learning models for protein sequence design inherit this signal, achieving higher native sequence recovery but lower predicted foldability. Motivated by this trade-off, we introduce Caliby, a Potts model-based sequence design method capable of conditioning on structural ensembles. By conditioning on synthetic ensembles generated from an input backbone, Caliby samples sequences consistent with shared structural constraints while averaging out native sequence confounders. This strategy improves designability while reducing native sequence recovery, and generalizes across sequence design models. Mechanistically, designed sequences show reduced covariation between non-contacting residues and lower energetic frustration, indicating more precise structural encoding. We demonstrate experimental applicability by designing thermostable proteins, functional lanthanide binders, and soluble membrane protein variants, including a pentameric assembly confirmed by cryo-EM.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.09.30.679633"
+    ],
+    "date": "2026-10-28",
+    "authors": "Shuai, R. W.; Zhou, L.; El Nesr, G.; Lin, J.; Lu, T.; Mathews, I. I.; Bhatti, S.; Yuan, J.; Kouba, P.; Huang, P.-S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.30.679633v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5846,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "4983046e4c2e363c7a6cc04a18e7b564f8b0d77f84d5622f3c55bffabd61e333",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d00aeddf265622e8c54c2d17c1e56c46ed4a93db2e391f964277f1538c347a61",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンサンブル条件付きタンパク質配列設計による構造制約の単離",
+    "abstract_ja": "天然配列は、長らくタンパク質配列設計手法における標準的な正解とされてきた。しかし、天然配列は構造フォールド以上の情報を符号化しており、祖先系統、ドリフト、および機能を反映した進化史を保持している。タンパク質配列設計のための深層学習モデルはこのシグナルを継承するため、天然配列の再現率は向上する一方で、予測されるフォールド形成能は低下する。このトレードオフに着目し、我々は構造アンサンブルを条件付け可能なPottsモデルベースの配列設計手法「Caliby」を提案する。入力バックボーンから生成された合成アンサンブルを条件付けることで、Calibyは共有構造制約に整合する配列をサンプリングしつつ、天然配列の交絡因子を平均化する。この戦略は、天然配列の再現率を低下させつつ設計性を向上させ、異なる配列設計モデル間でも汎化する。機構的には、設計された配列では非接触残基間の共変動が減少し、エネルギー的フラストレーションも低減しており、より精密な構造符号化がなされていることが示される。我々は、耐熱性タンパク質、機能性ランタノイド結合体、および可溶性膜タンパク質バリアント（クライオ電子顕微鏡法で確認された五量体アセンブリを含む）の設計を通じて、実験的な適用可能性を実証する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.12.757977",
+    "doi": "10.64898/2026.10.12.757977",
+    "title": "Generative design of functional disordered regions in a developmental transcription factor",
+    "abstract": "Rapid advances in protein structure design have not translated to intrinsically disordered regions (IDRs). This is largely due to our incomplete understanding of how IDR sequence encodes function. Here, we use stem cell differentiation as a model to map functional sequence features in the IDR of transcription factor RUNX2. We show that RUNX2 requires its C-terminal IDR to bind chromatin and regulate gene expression during osteogenesis. Surprisingly, linear IDR sequence is dispensable, and instead features of the conformational ensemble predict function. We develop an algorithm for rational IDR design based on biophysical principles, and use it to generate functional IDRs de novo. Together, these results illustrate the central role for TF IDRs in chromatin binding and extend generative protein design beyond the folded proteome.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.12.757977"
+    ],
+    "date": "2026-10-28",
+    "authors": "Denes, L. T.; Emenecker, R.; Wang, N.; Chirumamilla, D.; Mohotti, R.; Holehouse, A. S.; Holt, L. J.; Lionnet, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.12.757977v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5847,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "adaa3090417060de62d688dcab523de794ba20a49cb4cfe23c9a34e006f3d261",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f7eacf2cab03071eb766222f60b0f7c97dd3ee9e39ef682125d37bbb1444a5c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "発生転写因子における機能的異常領域の生成的設計",
+    "abstract_ja": "タンパク質構造設計の急速な進展は、天然変性領域（IDR）の解明には結びついていない。これは主に、IDR配列がどのように機能をコードしているかについての理解が不十分であることに起因する。本研究では、幹細胞分化をモデルとして、転写因子RUNX2のIDRにおける機能的配列特徴をマッピングする。我々は、RUNX2が骨形成過程において、そのC末端IDRがクロマチンに結合し、遺伝子発現を調節することを明らかにする。驚くべきことに、線状のIDR配列は不要であり、代わりにコンフォメーションアンサンブルの特徴が機能を予測する。我々は、生物物理学的原理に基づく合理的IDR設計アルゴリズムを開発し、それを用いて機能的なIDRをde novoで生成する。これらの結果を総合すると、クロマチン結合におけるTF IDRの中心的な役割が示され、生成的タンパク質設計をフォールディングされたプロテオームの枠を超えて拡張することになる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.14.758696",
+    "doi": "10.64898/2026.10.14.758696",
+    "title": "Prior Bombyx mori latent virus exposure alters subsequent BmNPV infection in the silkworm, B. mori",
+    "abstract": "Bombyx mori latent virus (BmLV) is a persistent RNA virus frequently detected in silkworm-derived cell lines and has been reported to interact with B. mori nucleopolyhedrovirus (BmNPV). However, whether previous BmLV exposure alters subsequent BmNPV infection in silkworm larvae remains unclear. Here, we examined how BmLV exposure history affects subsequent BmNPV infection in cultured cells and fifth-instar B. mori larvae. Persistent BmLV infection increased BmNPV-mediated reporter protein expression and BmNPV genome abundance in cultured cells, whereas short-term BmLV exposures, including simultaneous exposure to BmLV and BmNPV, did not reproduce these effects. In contrast, 24 h BmLV pre-exposure before BmNPV challenge increased BmNPV-mediated reporter protein expression and BmNPV genome abundance in f38 and n22 silkworm larvae. BmLV antigenome RNA was detected in multiple larval tissues after BmLV exposure, indicating BmLV replication during the pre-exposure period. Notably, following subsequent BmNPV infection, BmLV-pre-exposed larvae showed reduced induction of Dicer-2, R2D2, and stimulator of interferon genes (STING) in the fat body. These findings indicate that prior BmLV exposure enhances subsequent BmNPV infection and is associated with attenuated induction of host antiviral genes. This study expands our understanding of how sequential viral infections shape host-virus interactions and suggests that BmLV exposure history may influence baculovirus-based recombinant protein expression.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.14.758696"
+    ],
+    "date": "2026-10-28",
+    "authors": "Abubakar, N.; Mon, H.; Fujii, T.; Fujimoto, T.; Kusakabe, T.; Hino, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.14.758696v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5849,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "8b4b573719e4063a9941f6480cfead172a5e13f36fad79f97a98d0029def8842",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3779f393d0466eef4c94e02ea4b4f015647cfa1d7d0a0a2f858e407598941f2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:59:11.962587+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Bombyx moriの潜伏ウイルスへの事前曝露は、カイコ（B. mori）におけるその後のBmNPV感染を変化させる。",
+    "abstract_ja": "Bombyx mori潜在ウイルス（BmLV）は、カイコ由来の細胞株で頻繁に検出される持続性RNAウイルスであり、B. mori核多角ウイルス（BmNPV）と相互作用することが報告されている。しかし、過去のBmLV曝露がカイコ幼虫におけるその後のBmNPV感染を変化させるかどうかは不明である。本研究では、BmLV曝露歴が培養細胞および5齢B. mori幼虫におけるその後のBmNPV感染にどのように影響するかを検討した。持続性BmLV感染は、培養細胞におけるBmNPV介在性レポータータンパク質発現およびBmNPVゲノム量を増加させたが、BmLVとBmNPVへの同時曝露を含む短期間のBmLV曝露では、これらの効果は再現されなかった。対照的に、BmNPVチャレンジ前の24時間のBmLV事前曝露は、f38およびn22カイコ幼虫におけるBmNPV介在性レポータータンパク質発現およびBmNPVゲノム量を増加させた。BmLV曝露後、複数の幼虫組織でBmLV抗原体RNAが検出され、事前曝露期間中にBmLVが複製されたことが示された。特筆すべきことに、その後のBmNPV感染後、BmLV事前曝露幼虫では脂肪体におけるDicer-2、R2D2、および刺激性インターフェロン遺伝子（STING）の誘導が低下した。これらの知見は、事前のBmLV曝露がその後のBmNPV感染を増強し、宿主抗ウイルス遺伝子の誘導減弱に関連していることを示している。本研究は、逐次的なウイルス感染が宿主-ウイルス相互作用をどのように形成するかについての理解を広げるものであり、BmLV曝露歴がバキュロウイルスベースの組換えタンパク質発現に影響を及ぼす可能性を示唆している。"
   }
 ]
