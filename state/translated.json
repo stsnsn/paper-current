@@ -409157,5 +409157,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "統合マルチオミクス解析により明らかになったアンガス牛およびヤンファン牛における飼料効率とメタン排出量に関連するルーメン微生物および代謝シグネチャー",
     "abstract_ja": "背景腸内メタン（CH₄）排出量は、飼料エネルギーの損失であると同時に、農業由来の温室効果ガス排出量の主要な要因でもあるため、CH₄排出量を削減しつつ飼料効率を向上させることは、持続可能な牛肉生産における中心的な課題である。異なる牛品種において、飼料効率とCH₄排出効率を結びつける微生物学的・代謝的メカニズムは、依然として十分に解明されていない。方法同一の飼料を給与したアンガス種（グループA, n = 4）およびヤンファン種（グループY, n = 4）の牛を対象に、ルーメンメタゲノミクス、メタトランスクリプトミクス、および非標的メタボロミクスを、宿主の表現型形質（乾物摂取量および残飼料摂取量を含む）ならびに呼吸チャンバーで測定した腸内CH₄およびCO₂排出量と統合した。結果グループAは、絶対的なCH₄生産量はより多かったものの、DMIが高く、RFIの群内変動が大きく、CH₄収量およびCH₄強度が低かった。ルーメン中のプロピオン酸、酪酸、吉草酸、および微生物タンパク質の濃度はグループAで高かった。メタゲノミクスでは、存在量に差のある分類群が同定され、グループAではSodaliphilus、Evtepia、およびBacteroidesが濃縮されていた。メタボロミクスでは、L-フェニルアラニン、L-チロシン、およびL-オルニチンの発現亢進、ならびにフェニルアラニン代謝および2-オキソカルボン酸代謝の濃縮が認められた。メタトランスクリプトミクスでは、Evtepiaにおいてグリシンアミド転移酵素を、Sodaliphilusにおいてイソクエン酸脱水素酵素をコードする遺伝子の発現亢進が認められ、アミノ酸分解の亢進がプロピオン酸合成に関連していることが示された。統合ネットワーク解析により、グループAのマイクロバイオームは、アミノ酸代謝の亢進をプロピオン酸指向性発酵およびメタン生成水素流の減少と結びつけた高フラックス代謝状態で機能している一方、グループYでは飼料効率の低下およびCH₄排出量の増加に伴い、脂肪酸およびトリカルボン酸回路中間体が蓄積していることが示された。結論これらの知見は、プロピオン酸指向性かつ低CH₄収量の表現型に関連する微生物分類群、遺伝子、および代謝物を特定するものであり、肉牛における飼料効率の向上およびCH₄排出量の軽減に向けた候補標的を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag916",
+    "title": "ConfMux-DTA: Confidence-aware unified multi-affinity regression for million-scale drug–target binding prediction",
+    "abstract": "AbstractMotivationLarge-scale drug–target affinity prediction requires models that integrate different experimental measurements and quantify uncertainty.ResultsConfMux-DTA combined sequence encoding, reliability weighting, and LightGBM regression to model three affinity endpoints from over two million BindingDB records. Random-split validation with training-only preprocessing yielded R² = 0.815 and a root mean squared error of 0.663 log units. Nominal 90% prediction intervals covered 89.98% of observations overall and 87.05% for dissociation constants, with no efficiency gain over standard conformal baselines. On 144 590 temporally held-out records, R² fell to 0.600. For unseen targets, R² was 0.282. These findings support screening within the represented target domain.Availability and ImplementationCode: https://github.com/daizhoutong/ConfMux-DTA. Reproducibility archive: https://doi.org/10.5281/zenodo.22747289.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag916",
+    "date": "2026-12-14",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag916/9238259?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6840,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/bioinformatics/btag916"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ab269b55bc2e935ef1583a56ad7587b338a7170bf271537cf9d6c40644de386c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d10c35dd0ad7b5ae03c67c078af5ca55b9727846d88252bd8d70bf0797f94ac0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ConfMux-DTA: 百万規模の薬物-標的結合予測に向けた信頼度を考慮した統合型マルチアフィニティ回帰",
+    "abstract_ja": "要旨動機大規模な薬物－標的親和性予測には、異なる実験測定値を統合し、不確実性を定量化するモデルが必要である。結果ConfMux-DTAは、シーケンスエンコーディング、信頼性重み付け、およびLightGBM回帰を組み合わせることで、200万件以上のBindingDBレコードから3つの親和性エンドポイントをモデル化した。学習専用の前処理を用いたランダム分割検証により、R² = 0.815、二乗平均平方根誤差 0.663 log unitsが得られた。名目上の90%予測区間は、全体として観測値の89.98%を、解離定数については87.05%をカバーしたが、標準的なコンフォーマルベースラインに対する効率向上は認められなかった。時間的にホールドアウトされた144,590件のレコードでは、R²は0.600まで低下した。未見の標的に対するR²は0.282であった。これらの知見は、表現された標的ドメイン内でのスクリーニングを支持するものである。利用可能性および実装コード: https://github.com/daizhoutong/ConfMux-DTA. 再現可能性アーカイブ: https://doi.org/10.5281/zenodo.22747289. 補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70522",
+    "title": "Exploring Past Ecological Relationships Through the Metagenomic Analysis of Archaeological Dog Palaeofaeces From Aotearoa New Zealand",
+    "abstract": "This study analyses dog palaeofaeces from Aotearoa New Zealand for host DNA, as well as bacterial and dietary content. We show that palaeofaeces can be a valuable source for host DNA, present the first molecular signals for seasonal fish preservation practices, and identify several candidate pathogens associated with the dogs' diet, such as fish pathogens.\n\nABSTRACT\nThis study generates shotgun sequencing data from 30 kurī (Polynesian dog, Canis familiaris) palaeofaeces recovered from four archaeological contexts across Aotearoa New Zealand. We demonstrate how these data can be integrated with archaeological and ethnographic records to examine how palaeofaecal metagenomics can elucidate human‐animal‐environmental relationships. By comparing our data to published faecal datasets from modern dogs and wildlife species, we demonstrate that palaeofaeces can serve as an excellent source of host DNA, particularly for animals consuming an omnivorous or carnivorous diet that includes bone. Comparisons of microbial signatures further show that the kurī palaeofaeces appear to contain several food spoilage bacteria that are mostly absent from modern dog faeces. In particular, palaeofaecal comparisons reveal a regional pattern in southern Aotearoa, where the occurrence of fish spoilage bacteria seems to align with high amounts of barracouta (Thyrsites atun) DNA in the palaeofaeces and with ethnographically documented Māori barracouta preservation practices. This association provides new biomolecular insights into these traditional food practices and highlights close ecological relationships. Further, we identify candidate signals associated with bacteria linked to gastrointestinal illnesses or known as fish pathogens. Several are present in Aotearoa today, suggesting these taxa may have been present in the region historically.\n\nThis study analyses dog palaeofaeces from Aotearoa New Zealand for host DNA, as well as bacterial and dietary content. We show that palaeofaeces can be a valuable source for host DNA, present the first molecular signals for seasonal fish preservation practices, and identify several candidate pathogens associated with the dogs' diet, such as fish pathogens.\n\nABSTRACT\nThis study generates shotgun sequencing data from 30 kurī (Polynesian dog, Canis familiaris) palaeofaeces recovered from four archaeological contexts across Aotearoa New Zealand. We demonstrate how these data can be integrated with archaeological and ethnographic records to examine how palaeofaecal metagenomics can elucidate human-animal-environmental relationships. By comparing our data to published faecal datasets from modern dogs and wildlife species, we demonstrate that palaeofaeces can serve as an excellent source of host DNA, particularly for animals consuming an omnivorous or carnivorous diet that includes bone. Comparisons of microbial signatures further show that the kurī palaeofaeces appear to contain several food spoilage bacteria that are mostly absent from modern dog faeces. In particular, palaeofaecal comparisons reveal a regional pattern in southern Aotearoa, where the occurrence of fish spoilage bacteria seems to align with high amounts of barracouta (Thyrsites atun) DNA in the palaeofaeces and with ethnographically documented Māori barracouta preservation practices. This association provides new biomolecular insights into these traditional food practices and highlights close ecological relationships. Further, we identify candidate signals associated with bacteria linked to gastrointestinal illnesses or known as fish pathogens. Several are present in Aotearoa today, suggesting these taxa may have been present in the region historically.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70522",
+    "date": "2026-12-15",
+    "authors": "Meriam van Os, \nAtholl Anderson, \nMatthew Campbell, \nMichael Knapp, \nBrooke Tucker, \nRichard Walter, \nCatherine Collins, \nKaren Greig",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70522?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6855,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1111/1462-2920.70522"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c62b2f780d2d034818872d44bfaa650086e8ab1dc80f2b4a593f0f1b3fd207d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "808bac660de36a4a2d7e79e59d18fd133b6b5d9ab3898ee31ee2337ac7076caa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アオテアロア・ニュージーランドの考古学的イヌの古糞便のメタゲノム解析による過去の生態学的関係の探究",
+    "abstract_ja": "本研究では、アオテアロア・ニュージーランドのイヌの古糞便を対象に、宿主DNAならびに細菌および食事成分の解析を行った。その結果、古糞便が宿主DNAの貴重な供給源となり得ること、季節的な魚類保存慣行に関する初の分子シグナルを提示すること、および魚類病原体などイヌの食事に関連する複数の病原体候補を同定したことを明らかにした。\n\n要旨\n本研究では、アオテアロア・ニュージーランド全域の4つの考古学的遺跡から回収された30体のクリ（ポリネシアイヌ、Canis familiaris）の古糞便から、ショットガンシーケンシングデータを取得した。これらのデータを考古学的および民族誌的記録と統合することで、古糞便メタゲノミクスが人間・動物・環境間の関係性をいかに解明し得るかを示す。現代のイヌおよび野生動物種から公表されている糞便データセットと本研究のデータを比較することにより、古糞便が宿主DNAの優れた供給源となり得ること、特に骨を含む雑食性または肉食性の食事を摂る動物においてその有用性を実証した。微生物シグネチャーの比較により、クリの古糞便には、現代のイヌの糞便にはほとんど見られない食品腐敗細菌がいくつか含まれていることがさらに示された。特に、古糞便の比較からは、アオテアロア南部において地域的なパターンが認められ、魚類腐敗細菌の出現が、古糞便中のバラコウタ（Thyrsites atun）DNAの高含有量および民族誌的に記録されたマオリのバラコウタ保存慣行と一致していることが明らかになった。この関連性は、これらの伝統的な食習慣に関する新たな生体分子レベルの知見を提供し、密接な生態学的関係を浮き彫りにする。さらに、消化器疾患に関連する細菌、あるいは魚類病原体として知られる細菌に関連するシグナル候補を同定した。そのいくつかは現在のアオテアロアにも存在しており、これらの分類群が歴史的にこの地域に存在していた可能性を示唆している。\n\n本研究では、アオテアロア・ニュージーランドのイヌの古糞便を対象に、宿主DNAならびに細菌および食事成分の解析を行った。その結果、古糞便が宿主DNAの貴重な供給源となり得ること、季節的な魚類保存慣行に関する初の分子シグナルを提示すること、および魚類病原体などイヌの食事に関連する複数の病原体候補を同定したことを明らかにした。\n\n要旨\n本研究では、アオテアロア・ニュージーランド全域の4つの考古学的遺跡から回収された30体のクリ（ポリネシアイヌ、Canis familiaris）の古糞便から、ショットガンシーケンシングデータを取得した。これらのデータを考古学的および民族誌的記録と統合することで、古糞便メタゲノミクスが人間・動物・環境間の関係性をいかに解明し得るかを示す。現代のイヌおよび野生動物種から公表されている糞便データセットと本研究のデータを比較することにより、古糞便が宿主DNAの優れた供給源となり得ること、特に骨を含む雑食性または肉食性の食事を摂る動物においてその有用性を実証した。微生物シグネチャーの比較により、クリの古糞便には、現代のイヌの糞便にはほとんど見られない食品腐敗細菌がいくつか含まれていることがさらに示された。特に、古糞便の比較からは、アオテアロア南部において地域的なパターンが認められ、魚類腐敗細菌の出現が、古糞便中のバラコウタ（Thyrsites atun）DNAの高含有量および民族誌的に記録されたマオリのバラコウタ保存慣行と一致していることが明らかになった。この関連性は、これらの伝統的な食習慣に関する新たな生体分子レベルの知見を提供し、密接な生態学的関係を浮き彫りにする。さらに、消化器疾患に関連する細菌、あるいは魚類病原体として知られる細菌に関連するシグナル候補を同定した。そのいくつかは現在のアオテアロアにも存在しており、これらの分類群が歴史的にこの地域に存在していた可能性を示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2020236",
+    "title": "Amino acid metabolic remodeling in B2 stricturing Crohn’s disease: a parallel fecal metabolomics, metagenomics, and metaproteomics study",
+    "abstract": "BackgroundCrohn’s disease (CD) exhibits dynamically evolving behavior; the B2 stricturing phenotype is a major cause of surgery and disability. Clinically applicable non-invasive markers distinguishing stricturing behavior and predicting fibrotic progression remain lacking, and parallel fecal multi-omics studies in stricturing CD are scarce. This exploratory study characterized trend-level gut microbial dysbiosis and amino acid metabolic remodeling associated with the B2 phenotype, without assuming stricture- or fibrosis-specificity.MethodsFecal samples from 11 newly diagnosed CD patients (B2, n = 5; B1, n = 3; B3, n = 3) and 3 age- and sex-matched healthy controls (HC) underwent parallel untargeted UPLC-MS metabolomics, DNBSEQ metagenomics, and DIA metaproteomics. Differential metabolites required fold change ≥1.2 or ≤0.83 and BH-adjusted q  1. The primary contrast was B2 vs. HC; B2 vs. non-B2 was exploratory. KEGG/GO enrichment and pathway co-annotation were descriptive.Results358 metabolites met BH-adjusted q < 0.05 in B2 vs. HC (187 upregulated, 171 downregulated), mainly amino acid-related; given the small sample size, q values are unstable, and findings remain exploratory. B2 showed a trend toward decreased SCFA-producing or mucin-degrading bacteria and enriched potential pathogens; no significant alpha or beta diversity differences were observed. Metagenomic functional prediction indicated alterations in amino acid metabolism, secondary bile acid biosynthesis, and vitamin B1 metabolism. Metaproteomics quantified 3,943 proteins and identified seven differentially expressed proteins (six upregulated, one downregulated) by nominal p-value; glutamine synthetase (GS) and glycyl-tRNA synthetase 1 (GARS1) were upregulated, but hypothetical proteins and low-abundance quantitative noise limit credibility. map00250 was co-annotated across omics layers.ConclusionThis study preliminarily describes trend-level gut microbial dysbiosis and amino acid metabolic remodeling associated with the B2 behavioral phenotype. map00250 is a descriptive candidate pathway hub; L-cystine, taurine, L-glutamine, GS, and GARS1 are exploratory candidate correlates, not validated or B2-specific biomarkers. Given the small sample size, single-centre design, lack of inflammatory/fibrotic stratification, and absence of individual-level multi-omics association analysis, these findings are hypothesis-generating and require expanded multicentre validation and functional assays such as WB or PRM; they should not be interpreted as stricture-specific or fibrosis-specific conclusions.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2020236",
+    "date": "2026-12-16",
+    "authors": "Xiaoping Xu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2020236",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6843,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2020236"
+    ],
+    "translation": {
+      "title": {
+        "hash": "45f3064ae480088d99b968f3cc2f122f2ec350457b960314b456b12921513cff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "28e39dc5106ca09908fb51074b5118b3453df8d3d3b75c21bcd5b4b04b5e6de9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "B2狭窄を伴うクローン病におけるアミノ酸代謝リモデリング：便中メタボロミクス、メタゲノミクス、およびメタプロテオミクスの並行研究",
+    "abstract_ja": "背景クローン病（CD）は動的に変化する挙動を示し、B2狭窄表現型は手術や障害の主要な原因となる。狭窄挙動を識別し、線維化の進行を予測できる臨床的に有用な非侵襲的マーカーは依然として不足しており、狭窄型CDにおける並行的な便マルチオミクス研究も限られている。本探索的研究では、狭窄や線維化への特異性を仮定することなく、B2表現型に関連するトレンドレベルの腸内細菌叢のディスバイオーシスおよびアミノ酸代謝リモデリングを特性評価した。方法新たに診断されたCD患者11例（B2, n = 5; B1, n = 3; B3, n = 3）および年齢・性別を一致させた健常対照群3例（HC）の便検体に対し、並行的な非標的型UPLC-MSメタボロミクス、DNBSEQメタゲノミクス、およびDIAメタプロテオミクスを実施した。差次的代謝物は、フォールドチェンジが≥1.2または≤0.83、かつBH補正q  1を満たすものとした。主要な対比はB2対HCとし、B2対非B2は探索的なものとした。KEGG/GOエンリッチメントおよびパスウェイの共同アノテーションは記述的なものとした。結果B2対HCにおいて、BH補正q < 0.05を満たす代謝物は358種類（発現上昇187種類、発現低下171種類）であり、その多くはアミノ酸関連であった。サンプルサイズが小さいためq値は不安定であり、知見は依然として探索的な段階にある。B2では、SCFA産生菌またはムチン分解菌の減少傾向が認められ、潜在的な病原体が濃縮されていた。有意なαまたはβ多様性の差は認められなかった。メタゲノム機能予測では、アミノ酸代謝、二次胆汁酸生合成、およびビタミンB1代謝の変化が示された。メタプロテオミクスでは3,943種類のタンパク質を定量し、名目p値により7種類の発現変動タンパク質（発現上昇6種類、発現低下1種類）を同定した。グルタミン合成酵素（GS）およびグリシルtRNA合成酵素1（GARS1）は発現上昇していたが、仮説上のタンパク質や低存在量の定量的ノイズが信頼性を制限している。map00250はオミクス層を横断して共同アノテーションされた。結論本研究では、B2行動表現型に関連するトレンドレベルの腸内細菌叢のディスバイオーシスおよびアミノ酸代謝リモデリングについて予備的に報告する。map00250は記述的な候補パスウェイハブであり、L-シスチン、タウリン、L-グルタミン、GS、およびGARS1は探索的な候補相関因子であり、検証済みまたはB2特異的なバイオマーカーではない。サンプルサイズの小ささ、単一施設設計、炎症・線維化層別化の欠如、および個人レベルのマルチオミクス関連解析の不在を考慮すると、これらの知見は仮説生成的なものであり、さらなる多施設検証およびWBやPRMなどの機能アッセイが必要である。これらを狭窄特異的または線維化特異的な結論として解釈すべきではない。"
+  },
+  {
+    "id": "10.1186/s13059-026-04334-1",
+    "title": "DecoDiPhy: deconvolving phylogenetic distance mixtures",
+    "abstract": "Mixtures of multiple organisms are sequenced in many applications, including metagenomics, but characterizing their composition faces two challenges: constituents are evolutionarily related, and individual short reads provide limited signal. Here, we introduce phylogenetic distance deconvolution (PDD), a framework that jointly addresses these challenges by using distances from mixtures to reference genomes to place samples on multiple branches of a phylogeny with associated abundances. We develop both exact and heuristic algorithms, implemented in DecoDiPhy. In metagenomic analyses, DecoDiPhy consolidates overdispersed per-read placements into a small set of phylogenetic features, thereby improving interpretability and enhancing downstream phenotype differentiation and differential abundance analysis.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04334-1",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04334-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "phylogenetic",
+        "phylogeny"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6857,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1186/s13059-026-04334-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "436eeafbfc995842f2f5af37ddf4e111e34e9fea8a71273ae14022dfb57432c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7388b1030de6af6eddafbb4503bfb986674c030c635ae70c955b69864a0cc6aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:13:20.414199+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DecoDiPhy: 系統距離混合のデコンボリューション",
+    "abstract_ja": "複数の生物の混合集団のシーケンシングは、メタゲノミクスを含む多くの応用分野で実施されているが、その組成の特性解析には2つの課題がある。すなわち、構成成分が進化的に近縁であることと、個々のショートリードから得られるシグナルが限られていることである。本研究では、混合集団からリファレンスゲノムまでの距離を用いてサンプルを系統樹の複数の枝に配置し、それらに関連付けられた存在量を付与することで、これらの課題に同時に対処するフレームワークである系統距離デコンボリューション（PDD）を提案する。我々は、DecoDiPhyに実装された厳密なアルゴリズムとヒューリスティックなアルゴリズムの両方を開発した。メタゲノム解析において、DecoDiPhyはリードごとの過剰分散した配置を少数の系統学的特徴へと集約し、これにより解釈可能性を向上させるとともに、後続の表現型の識別および存在量差解析を強化する。"
   }
 ]
