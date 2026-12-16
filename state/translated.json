@@ -408612,5 +408612,276 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生態進化発生研究モデルであるトウワタカメムシ Oncopeltus fasciatus の染色体レベルのゲノムアセンブリと新たな公式遺伝子セット",
     "abstract_ja": "トウワタカメムシ（Oncopeltus fasciatus）は、植食性のカメムシ類（半翅目：Heteroptera）、ひいては半代謝性昆虫全般における確立された研究モデルである。近年のツール開発とリソースの進展により、発生遺伝学や分子進化から生態生理学的なトレードオフに至るまで、機能的な研究が可能となっている。しかしながら、そのゲノムおよび公式遺伝子セット（OGS）は、これまで断片的なドラフト品質のアセンブリによって提供されてきた。本研究では、ロングリードおよびHi-C gDNAデータに基づき、フィルタリング済みの自動遺伝子アノテーションと手動キュレーションを厳密に統合することで、新たな染色体スケールのゲノムアセンブリihOncFasc1.1と、それに伴う遺伝子セットOGSv2.0を提示する。解析の結果、想定通りの7本の常染色体を回収し、XおよびY性染色体を同定した。全9本の染色体には半翅類特有のテロメア反復変異が含まれており、そのうち6本ではテロメア間アセンブリが起きている可能性がある。ロングリードシーケンシングにより、これまで報告されていなかったタンデムパラログのアセンブリも裏付けられ、これらは最近の遺伝子誕生を捉えたものである可能性が高い。遺伝子キュレーションにより、大規模なマルチエクソン遺伝子座やヒストンおよびhsp70クラスターを含む、高いレベルの隣接性とシンテニーが確認された。また、完全なミトコンドリアゲノムおよび遺伝子セットを回収し、本種におけるミトコンドリア翻訳コードの存在を確認した。総じて、本研究では、この重要な昆虫種に関する継続的な研究を促進するため、i5k Workspace@NALでホストされる専用のゲノムブラウザを備えた高品質な新規ゲノムリソースを提示する。さらに、EGAPxアノテーションを半翅類特有のゲノム特徴に合わせて調整することで得られる知見や、ロングリードシーケンシングデータの利点と課題（特に急速に進化するタンデムクラスター遺伝子ファミリーにおいて）についても考察する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag917",
+    "title": "PVminerLLM2: Improving Structured Extraction of Patient Voice via Preference Optimization",
+    "abstract": "AbstractMotivationPatient-generated text contains critical information on patients’ lived experiences, social context, and care engagement, but remains largely unstructured, limiting its use in patient-centered outcomes research. Prior work introduced the PV-Miner benchmark and PVminerLLM models for structured extraction. However, supervised fine-tuning (SFT) alone struggles with rare, fine-grained, and unevenly distributed errors, particularly in token-critical structured outputs.ResultsWe present PVminerLLM2, an improved set of large language models (LLMs) spanning 1.5B–70B parameters for structured patient voice extraction that applies preference optimization to address token-critical errors beyond the reach of supervised fine-tuning. Our method introduces (i) a preference objective with a token-level gated stabilization term that prevents degradation of absolute token likelihood, and (ii) confusion-aware preference pair construction to better capture low-separation distinctions. We further incorporate token-importance weighting and inverse-frequency reweighting to address token imbalance and class skew. Across six backbones, including two recent-generation models, PVminerLLM2 improves over its SFT baseline by up to 4.43% (Code), 3.50% (Sub-code) and 1.55% (Span), and outperforms existing preference optimization methods.Availability and ImplementationThe supplementary material, code, and trained models for PVminerLLM2 are publicly available at https://github.com/Data-Mining-Lab-Yale/PVminerLLM2. An archival snapshot of the code is available at Zenodo (https://doi.org/10.5281/zenodo.23488087).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag917",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag917/9244260?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6838,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/bioinformatics/btag917"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7d3b032c0e3fe6edcaebaf4d5f54710696428b2e4094c0c2bc788b378c0fc984",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "57ced77e75950da9ecfb5d943a1ab1e4c921c362106ba21cf29d87d02a70276a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PVminerLLM2: 選好最適化による患者音声の構造化抽出の向上",
+    "abstract_ja": "要旨動機患者が生成したテキストには、患者の実体験、社会的背景、およびケアへの関与に関する重要な情報が含まれているが、その大部分は非構造化のままであり、患者中心のアウトカム研究における活用が制限されている。先行研究では、構造化抽出のためのPV-MinerベンチマークおよびPVminerLLMモデルが導入された。しかし、教師ありファインチューニング（SFT）だけでは、特にトークンに依存する構造化出力において、稀で粒度の細かい、かつ不均一に分布するエラーへの対処が困難である。結果構造化患者ボイス抽出のための改良型大規模言語モデル（LLM）セットであるPVminerLLM2を提案する。本モデルは1.5B～70Bパラメータの規模を持ち、教師ありファインチューニングでは対処できないトークン依存のエラーに対処するため、選好最適化を適用している。本手法では、(i) 絶対的なトークン尤度の低下を防ぐトークンレベルのゲート付き安定化項を備えた選好目的関数、および (ii) 低分離の区別をより適切に捉えるための混同を考慮した選好ペア構築を導入する。さらに、トークンの不均衡とクラススキューに対処するため、トークン重要度重み付けと逆頻度再重み付けを組み込んでいる。直近世代のモデル2種を含む6つのバックボーンにおいて、PVminerLLM2はSFTベースラインを最大4.43%（Code）、3.50%（Sub-code）、1.55%（Span）上回り、既存の選好最適化手法を凌駕する。利用可能性と実装PVminerLLM2の補足資料、コード、および学習済みモデルは、https://github.com/Data-Mining-Lab-Yale/PVminerLLM2 で公開されている。コードのアーカイブスナップショットはZenodo (https://doi.org/10.5281/zenodo.23488087) で利用可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70524",
+    "title": "Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis",
+    "abstract": "The population genetics and bacterial and fungal microbiome of the mosquito Culex tarsalis was investigated across its species range in the United States. Microbiome composition did not correlate with mosquito population structure but rather is shaped primarily by environmental and spatial factors.\n\nABSTRACT\nMicrobial communities are influenced by interactions among microbes, host genetics and environment and can affect mosquito pathogen transmission. Here, we characterize genetic differentiation and population structure among natural populations of the West Nile virus (WNV) mosquito vector Culex tarsalis and its associated bacterial and fungal communities. PoolRADSeq identified four mosquito population genetic clusters, consistent with patterns previously identified using microsatellites and RADSeq on individuals. Genetic differentiation on pooled population samples exhibited strong isolation by distance, with linearized FST correlated with geographic distance. Bacterial microbiome composition (16S rRNA V3‐V4) grouped mosquitoes into three proposed geographic clusters, each characterized by dominant bacterial taxa (Ralstonia, Pseudomonas, or Zymobacter/Providencia). Clustering was less pronounced in fungal (ITS) communities. Geographic distance was positively correlated with microbiome dissimilarity. Bacterial richness was negatively correlated with temperature and positively correlated with precipitation, whereas fungal richness and diversity were positively correlated with temperature. Population genetics and microbiome composition in Cx. tarsalis are geographically structured, but microbiome divergence did not track host genetic differentiation. Rather, microbial communities were associated with environmental and spatial variation. As microbiota can influence mosquito pathogen transmission, understanding drivers of microbiome variation has important implications for ecology and spread of vector‐borne pathogens.\n\nThe population genetics and bacterial and fungal microbiome of the mosquito Culex tarsalis was investigated across its species range in the United States. Microbiome composition did not correlate with mosquito population structure but rather is shaped primarily by environmental and spatial factors.\n\nABSTRACT\nMicrobial communities are influenced by interactions among microbes, host genetics and environment and can affect mosquito pathogen transmission. Here, we characterize genetic differentiation and population structure among natural populations of the West Nile virus (WNV) mosquito vector Culex tarsalis and its associated bacterial and fungal communities. PoolRADSeq identified four mosquito population genetic clusters, consistent with patterns previously identified using microsatellites and RADSeq on individuals. Genetic differentiation on pooled population samples exhibited strong isolation by distance, with linearized FST correlated with geographic distance. Bacterial microbiome composition (16S rRNA V3-V4) grouped mosquitoes into three proposed geographic clusters, each characterized by dominant bacterial taxa (Ralstonia, Pseudomonas, or Zymobacter/Providencia). Clustering was less pronounced in fungal (ITS) communities. Geographic distance was positively correlated with microbiome dissimilarity. Bacterial richness was negatively correlated with temperature and positively correlated with precipitation, whereas fungal richness and diversity were positively correlated with temperature. Population genetics and microbiome composition in Cx. tarsalis are geographically structured, but microbiome divergence did not track host genetic differentiation. Rather, microbial communities were associated with environmental and spatial variation. As microbiota can influence mosquito pathogen transmission, understanding drivers of microbiome variation has important implications for ecology and spread of vector-borne pathogens.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70524",
+    "date": "2026-12-15",
+    "authors": "Eunho Suh, \nNaomi Huntley, \nTravis van Warmerdam, \nJamie P. Spychalla, \nNajmeh Nejat, \nJason L. Rasgon",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70524?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6853,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1111/1462-2920.70524"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bb3b74b979b5b62c6282e69c7f40def88c52879514824b0a5605a0aa1f383e90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "41966d3c00f6bb3cfecfcc4e94d7e2d24af2381fefeae4e647985e01b0e34f31",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウエストナイルウイルス媒介蚊 Culex tarsalis における細菌および真菌群集のホロゲノミクス解析",
+    "abstract_ja": "米国における蚊 Culex tarsalis の種分布域全域を対象に、その集団遺伝学ならびに細菌および真菌マイクロバイオームを調査した。マイクロバイオーム組成は蚊の集団構造とは相関せず、むしろ主に環境的・空間的要因によって規定されていた。\n\n要旨\n微生物群集は、微生物間の相互作用、宿主の遺伝的特性、および環境の影響を受け、蚊の病原体伝播に影響を及ぼし得る。本研究では、ウエストナイルウイルス（WNV）媒介蚊 Culex tarsalis の自然集団、およびそれに付随する細菌・真菌群集における遺伝的分化と集団構造を明らかにした。PoolRADSeqにより4つの蚊集団遺伝クラスターが同定され、これは個体を対象としたマイクロサテライトおよびRADSeqを用いて以前に同定されたパターンと一致していた。プールされた集団サンプルにおける遺伝的分化は強い距離隔離を示し、線形化したFSTは地理的距離と相関していた。細菌マイクロバイオーム組成（16S rRNA V3‐V4）により、蚊は3つの地理的クラスターにグループ化され、それぞれが優占的な細菌分類群（Ralstonia、Pseudomonas、または Zymobacter/Providencia）によって特徴づけられた。真菌（ITS）群集におけるクラスター形成はそれほど顕著ではなかった。地理的距離はマイクロバイオームの非類似性と正の相関を示した。細菌の豊富度は温度と負の相関を、降水量と正の相関を示した一方、真菌の豊富度と多様性は温度と正の相関を示した。Cx. tarsalis の集団遺伝学およびマイクロバイオーム組成は地理的に構造化されているが、マイクロバイオームの分岐は宿主の遺伝的分化に追随しなかった。むしろ、微生物群集は環境的・空間的な変動に関連していた。微生物叢は蚊の病原体伝播に影響を及ぼし得るため、マイクロバイオーム変動の駆動要因を理解することは、生態学および媒介生物伝播性病原体の拡散にとって重要な意義を持つ。\n\n米国における蚊 Culex tarsalis の種分布域全域を対象に、その集団遺伝学ならびに細菌および真菌マイクロバイオームを調査した。マイクロバイオーム組成は蚊の集団構造とは相関せず、むしろ主に環境的・空間的要因によって規定されていた。\n\n要旨\n微生物群集は、微生物間の相互作用、宿主の遺伝的特性、および環境の影響を受け、蚊の病原体伝播に影響を及ぼし得る。本研究では、ウエストナイルウイルス（WNV）媒介蚊 Culex tarsalis の自然集団、およびそれに付随する細菌・真菌群集における遺伝的分化と集団構造を明らかにした。PoolRADSeqにより4つの蚊集団遺伝クラスターが同定され、これは個体を対象としたマイクロサテライトおよびRADSeqを用いて以前に同定されたパターンと一致していた。プールされた集団サンプルにおける遺伝的分化は強い距離隔離を示し、線形化したFSTは地理的距離と相関していた。細菌マイクロバイオーム組成（16S rRNA V3-V4）により、蚊は3つの地理的クラスターにグループ化され、それぞれが優占的な細菌分類群（Ralstonia、Pseudomonas、または Zymobacter/Providencia）によって特徴づけられた。真菌（ITS）群集におけるクラスター形成はそれほど顕著ではなかった。地理的距離はマイクロバイオームの非類似性と正の相関を示した。細菌の豊富度は温度と負の相関を、降水量と正の相関を示した一方、真菌の豊富度と多様性は温度と正の相関を示した。Cx. tarsalis の集団遺伝学およびマイクロバイオーム組成は地理的に構造化されているが、マイクロバイオームの分岐は宿主の遺伝的分化に追随しなかった。むしろ、微生物群集は環境的・空間的な変動に関連していた。微生物叢は蚊の病原体伝播に影響を及ぼし得るため、マイクロバイオーム変動の駆動要因を理解することは、生態学および媒介生物伝播性病原体の拡散にとって重要な意義を持つ。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag063",
+    "title": "Food-related antibiotic-resistant bacteria and their clinical relevance – proposition of novel priority group «SEEKS»",
+    "abstract": "AbstractAntibiotic resistance (AR) is a major global health challenge, and food may contribute to the circulation of antibiotic-resistant bacteria (ARB) and antibiotic-resistance genes (ARG) across human, animal and environmental compartments. This review evaluates the relevance of food for bacterial pathogens included in the 2024 World Health Organization Bacterial Priority Pathogens List (WHO BPPL). The analysis covers critical-priority pathogens, including third-generation cephalosporin-resistant and carbapenem-resistant Enterobacterales, carbapenem-resistant Acinetobacter baumannii and rifampicin-resistant Mycobacterium tuberculosis, as well as high-priority pathogens with potential relevance to food, food-producing animals or food-processing environments. Available evidence confirms that several priority ARB and clinically relevant ARG can occur in foods, particularly in raw animal-derived products and fresh produce. However, their detection does not necessarily imply bacterial viability, intestinal colonization, horizontal gene transfer or clinically relevant transmission to consumers. Evidence for food-to-human transmission is strongest for established foodborne pathogens, whereas food is more appropriately classified as occasional contamination or potential exposure route for many opportunistic and healthcare-associated pathogens. A structured PubMed MeSH-term search and a multiple-criteria decision analysis identified Staphylococcus aureus, Escherichia coli, Enterococcus faecium, Klebsiella pneumoniae and Salmonella spp. as BPPL pathogens with the greatest relative relevance at the food interface. Based on this analysis, the novel priority group SEEKS is proposed as a conceptual group for prioritizing surveillance and research on WHO priority pathogens in food systems. Integrated antibiotic stewardship, surveillance and risk-reduction measures across human medicine, animal production, food processing and environmental management are required to clarify and reduce the contribution of food systems to global AR.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag063",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag063/9244327?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6836,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/femsmc/xtag063"
+    ],
+    "translation": {
+      "title": {
+        "hash": "33f87c7025653eaa053f2ae5fe967406feeec2bc7b945c039a3f409ec3e67469",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5e43ed4f316ce7b831bcb4f676fbe0b3e14b65f310ab2a22015b8636656845c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食品由来の薬剤耐性菌とその臨床的意義 ― 新規優先グループ「SEEKS」の提案",
+    "abstract_ja": "要旨 抗生物質耐性（AR）は世界的な重大な保健課題であり、食品はヒト、動物、および環境の各コンパートメントにおける抗生物質耐性菌（ARB）および抗生物質耐性遺伝子（ARG）の循環に関与している可能性がある。本総説では、2024年の世界保健機関（WHO）細菌優先病原体リスト（BPPL）に含まれる細菌性病原体に対する食品の関連性を評価する。解析対象には、第3世代セファロスポリン耐性およびカルバペネム耐性Enterobacterales、カルバペネム耐性Acinetobacter baumannii、およびリファンピシン耐性Mycobacterium tuberculosisを含む重要優先病原体に加え、食品、食品生産動物、または食品加工環境に関連し得る高優先病原体が含まれる。入手可能なエビデンスにより、いくつかの優先ARBおよび臨床的に関連のあるARGが食品、特に生の動物由来製品や生鮮農産物に存在し得ることが確認されている。しかし、それらの検出が必ずしも細菌の生存能、腸内定着、水平遺伝子伝播、あるいは消費者への臨床的に関連のある伝播を意味するわけではない。食品からヒトへの伝播に関するエビデンスは、確立された食品由来病原体において最も強く認められる一方、多くの日和見性病原体や医療関連病原体については、食品は偶発的な汚染または潜在的な曝露経路として分類するのがより適切である。構造化PubMed MeSHターム検索および多基準意思決定分析により、Staphylococcus aureus、Escherichia coli、Enterococcus faecium、Klebsiella pneumoniae、およびSalmonella spp.が、食品界面において相対的に最も関連性の高いBPPL病原体として特定された。この解析に基づき、食品システムにおけるWHO優先病原体のサーベイランスおよび研究の優先順位付けのための概念的グループとして、新たな優先グループSEEKSを提案する。食品システムが世界的なARに及ぼす寄与を明らかにし低減するためには、ヒト医療、動物生産、食品加工、および環境管理にわたる統合的な抗生物質スチュワードシップ、サーベイランス、およびリスク低減策が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1954541",
+    "title": "Effect of probiotic and synbiotic supplementation on intestinal colonization with antimicrobial-resistant bacteria in people living with HIV: an exploratory sub-analysis of a double-blind randomized controlled trial",
+    "abstract": "BackgroundPeople living with HIV (PLWH) may be at increased risk for colonization and infection by antimicrobial-resistant bacteria (ARB) due to factors such as HIV-associated immunosuppression, frequent hospitalizations, dysbiosis, and prolonged antibiotic prophylaxis. The intestinal microbiota plays a critical role in immune regulation and provides colonization resistance against ARB. Probiotic and/or synbiotic treatments could contribute to restoring the microbiota balance, potentially by displacing ARB or preventing colonization. This exploratory sub-analysis aimed to investigate whether probiotic or synbiotic supplementation affected intestinal ARB colonization dynamics in people living with HIV, particularly the time to ARB acquisition and clearance.Materials and methodsIn a double-blind, randomized (1,2,2) controlled trial, PLWH received either placebo, a probiotic (Lactiplantibacillus plantarum and Pediococcus acidilactici) or a synbiotic (probiotic co-administrated with plant-derived fibers) for 6 months, followed by a three-month washout period. Participants were monitored at baseline and at months 0–1–3-6-9. A total of 316 stool samples from 71 patients collected at the five study timepoints were analyzed. Stool samples were cultured on selective media for the isolation of MRSA, VRE, and ESBL and/or carbapenemase-producing bacteria, after enrichment with different antibiotics. Isolated bacteria were identified using MALDI-TOF mass spectrometry, and their resistance profiles were confirmed by phenotypic methods, immunochromatography and multiplex PCR.ResultsAt baseline, 22.5% of the patients were colonized by at least one ARB. Throughout the study, no statistically significant differences in colonization rates were observed between the 3 treatment groups. A total of 84 ARBs were isolated. Synbiotic and, particularly, probiotic exposure, delayed time to colonization by an ARB in subjects not carrying an ARB at baseline (p = 0.007). However, no statistical significance was detected among the three groups when a faster washout of ARB carrier status was assessed (p = 0.3).ConclusionPLWH exhibit high prevalence of ARB colonization. In our cohort, probiotic and, particularly, synbiotic supplementation was associated with delayed acquisition and more rapid clearance of ARB colonization, though findings did not reach statistically significance. Larger, powered studies are required to validate these preliminary observations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1954541",
+    "date": "2026-12-16",
+    "authors": "Jordi Vila",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1954541",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6841,
+    "collected_at": "2026-12-16T06:43:55.746151+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1954541"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5a6167c464dd8fddda940d45806d657b3f926b5c19e3ca3f3e19322077a5226f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1a605313fe4711af12712b28b1db0933e5c99a3fc28b3260e686b52f8d81f2b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T07:05:30.172913+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "HIV陽性者におけるプロバイオティクスおよびシンバイオティクス補給が薬剤耐性菌の腸内定着に及ぼす影響：二重盲検ランダム化比較試験の探索的サブ解析",
+    "abstract_ja": "背景HIV陽性者（PLWH）は、HIV関連免疫抑制、頻回な入院、腸内細菌叢の乱れ、および長期にわたる抗菌薬予防投与などの要因により、薬剤耐性菌（ARB）の定着および感染のリスクが高まる可能性がある。腸内細菌叢は免疫調節において重要な役割を果たしており、ARBに対する定着耐性を付与する。プロバイオティクスおよび／またはシンバイオティクスによる治療は、ARBの置換や定着の防止を通じて、細菌叢のバランス回復に寄与し得る。本探索的サブ解析では、プロバイオティクスまたはシンバイオティクスの補充が、HIV陽性者における腸内ARB定着動態、特にARBの獲得およびクリアランスまでの期間に影響を及ぼすかを検討することを目的とした。材料および方法二重盲検ランダム化（1,2,2）対照試験において、PLWHにプラセボ、プロバイオティクス（Lactiplantibacillus plantarumおよびPediococcus acidilactici）、またはシンバイオティクス（植物由来繊維を併用したプロバイオティクス）を6か月間投与し、その後3か月間のウォッシュアウト期間を設けた。被験者はベースライン時および0～1、3～6、9か月時点でモニタリングされた。5つの調査時点で収集された71例の患者から得られた計316検体の便サンプルを解析した。便サンプルを各種抗菌薬で濃縮した後、選択培地で培養し、MRSA、VRE、ESBLおよび／またはカルバペネマーゼ産生菌を分離した。分離した細菌はMALDI-TOF質量分析法を用いて同定し、その耐性プロファイルを表現型解析、イムノクロマトグラフィー、およびマルチプレックスPCRにより確認した。結果ベースライン時において、患者の22.5%に少なくとも1種類のARBが定着していた。試験期間を通じて、3つの治療群間で定着率に統計的に有意な差は認められなかった。計84種類のARBが分離された。シンバイオティクス、特にプロバイオティクスへの曝露は、ベースライン時にARBを保有していなかった被験者において、ARB定着までの期間を遅延させた（p = 0.007）。しかし、ARBキャリア状態のウォッシュアウトの迅速性を評価した場合には、3群間で統計的有意差は認められなかった（p = 0.3）。結論PLWHではARB定着の有病率が高い。本コホートにおいて、プロバイオティクス、特にシンバイオティクスの補充は、ARB定着の獲得遅延およびより迅速なクリアランスに関連していたが、これらの知見は統計的有意性に達しなかった。これらの予備的な観察結果を検証するには、より大規模で検出力の高い研究が必要である。"
   }
 ]
