@@ -422199,5 +422199,77 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノム分割と機能分割の系統樹上の不一致がZygophylloideaeの系統推定に及ぼす影響",
     "abstract_ja": "ツゲ科のツゲ亜科（Zygophylloideae）は7属約180種を含み、世界中に分布している。特に乾燥地帯に多く、C4およびCAM光合成を含む乾燥適応形質を示す。ツゲ亜科の系統関係は、サンガーシーケンシングマーカーを用いた複数の研究で解析されてきたが、亜科内の属間におけるより詳細な関係をすべて解明できた研究はない。本研究では、葉緑体および核リボソーム領域のイオン半導体シーケンシングを用いてこれらの関係を解析し、なぜ解明がこれほど困難であったのかを評価する。Zygophyllum sensu stricto、Roepera、Tetraena、Fagonia、Zygophyllum stapffii、および単型種のAugea capensisの主要種、ならびに外群としてトリブルス亜科（Tribuloideae）のTribulusについて、葉緑体遺伝子39個、核リボソームの18S、5.8S、26S遺伝子、および内部転写スペーサー（ITS）をシーケンシングした。これらを既報の葉緑体ゲノムデータとアライメントし、最尤法およびベイズ法を用いて系統解析を行った。系統解析の結果は、非コードイントロンおよび遺伝子間スペーサー、ならびに光合成に関与する遺伝子と関与しない遺伝子に分けてまとめた。葉緑体データは、より多くの分類群を対象とした先行研究で用いられた、変異性の高い3つの非コード葉緑体領域の配列と組み合わせた。同様に、核リボソームデータについても、より高密度にサンプリングされたITS配列と組み合わせ、このようなデータの追加が一貫したトポロジーの支持度向上につながるかを評価した。葉緑体配列マトリックスを用いて年代推定された系統樹を導出した。データの追加が必ずしも系統解像度の向上につながるとは限らず、これは葉緑体光合成関連遺伝子における非情報量的変異や、葉緑体と核のシグナルの不一致による影響があったと考えられる。光合成に関連しない葉緑体遺伝子は、独立したデータと整合するトポロジーを強固に支持しており、したがって有用な種系統樹仮説となり得る。遺伝子系統樹の矛盾の原因は依然として不明である。考えられる説明としては、光合成関連遺伝子における機能的制約や、古代の急速な分岐過程における遺伝子浸透を伴う交雑および／または不完全な系統分化などが挙げられる。さらなる検証には、異なる光合成様式を持つ系統のより広範なサンプリングと、情報量が多く、独立しており、かつ選択的に中立な複数の遺伝子系統樹が必要となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.11.758284",
+    "doi": "10.64898/2026.10.11.758284",
+    "title": "Mechanism-guided Discovery of Fluoroacetate Dehalogenase (FAcD) Variants for Enzymatic PFAS Defluorination",
+    "abstract": "Per- and polyfluoroalkyl substances (PFAS) are persistent anthropogenic \"forever chemicals\" whose strong C-F bonds (~460-533 kJ mol-1) resist defluorination, and the recast EU Drinking Water Directive sets parametric values of 0.10 ug L-1 for the sum of 20 specified PFAS and 0.50 ug L-1 for total PFAS. Here, we present DeFluorX, a mechanism-first pipeline that uses Boltz-2 to co-fold 2,150 bacterial fluoroacetate dehalogenase (FAcD) variants with 26 PFAS and fluoroacetate, generating uniformly high model confidence (rho = +0.08) but poorly tracked catalytic competence. Thus, the complexes were ranked and tiered by SN2-defluorination geometry based on the known mechanism of control of FAcDs RPA1163 with fluoroacetate: Odelta...C-alpha distance and Odelta-C-alpha-F angle; relay; carboxylate clamp; F-stabiliser; F-cradle; and penalties for scissile bond strength, backside occlusion, beta-fluorination and bond multiplicity. The tiering identified eight complexes (med angle 173.2 degrees, distance 2.91 A) with a high probability of degradation, including Alphaproteobacterial enzymes, with mono-, di- and trifluoroacetate attacking at 172-178 degrees versus 163 degrees for the control. We performed WaterMap, restrained 1 us Desmond MD, MM-GBSA and scans of the three WaterMap-aware best MD frames per complex using B3LYP/6-31G** QM/MM. All 12 frames exhibited product-end C-F cleavage with barriers ranging from 1.1 to 11.8 kcal mol-1, and the departing fluoride carried -0.43 to -0.63 e. The Laboratory validation is ongoing.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.11.758284"
+    ],
+    "date": "2026-10-23",
+    "authors": "Ahmad, S.; Forouzandeh, A.; Togni, B.; Randloev, J. B.; Ogden, M.; Nielsen, T. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.11.758284v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5751,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "fb9a89c1b03dd06eee7f0ae909580d04c670d5cfaffbdb6b40f7659904c36e07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:38:59.042719+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "65b1053e4594611c96ee6cf3cb4bb4f178dd825dd36da16214aeb722faaafdbd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:38:59.042719+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酵素的PFAS脱フッ素化に向けたフルオロ酢酸脱ハロゲン化酵素（FAcD）変異体の機構的探索",
+    "abstract_ja": "ペルフルオロアルキルおよびポリフルオロアルキル物質（PFAS）は、強固なC-F結合（約460-533 kJ mol-1）により脱フッ素化に抵抗する、残留性の人為的「永遠の化学物質」である。改定されたEU飲料水指令では、指定された20種類のPFASの合計に対して0.10 μg L-1、全PFASに対して0.50 μg L-1というパラメータ値が設定されている。本研究では、Boltz-2を用いて2,150種類の細菌由来フルオロ酢酸脱ハロゲン化酵素（FAcD）変異体を26種類のPFASおよびフルオロ酢酸と共折りたたみさせ、均一に高いモデル信頼度（ρ = +0.08）を得つつも、触媒能の追跡が不十分なメカニズム優先型パイプライン「DeFluorX」を提案する。そこで、FAcDの既知の制御メカニズムであるフルオロ酢酸に対するRPA1163の制御機構（Odelta...C-α距離およびOdelta-C-α-F角、リレー、カルボキシレートクランプ、F安定化剤、Fクレードル、および切断結合強度、背面閉塞、β-フッ素化、結合多重性に対するペナルティ）に基づき、複合体をSN2脱フッ素化幾何構造によってランク付けおよび階層化した。この階層化により、アルファプロテオバクテリア酵素を含む、分解確率の高い8つの複合体（平均角度173.2度、距離2.91 Å）が特定された。これらは、対照群の163度に対し、172-178度でモノ-、ジ-、およびトリフルオロ酢酸が攻撃する構造であった。我々は、1 μSで制限したDesmond MD、MM-GBSA、およびB3LYP/6-31G** QM/MMを用いた複合体あたり3つのWaterMap対応ベストMDフレームのスキャンによるWaterMap解析を実施した。全12フレームにおいて、1.1から11.8 kcal mol-1の障壁を持つ生成物末端のC-F切断が認められ、脱離したフッ化物は-0.43から-0.63 eであった。現在、ラボでの検証を継続中である。"
   }
 ]
