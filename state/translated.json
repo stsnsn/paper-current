@@ -416385,5 +416385,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチドメインタンパク質および複合体のコンフォメーションアンサンブル予測",
     "abstract_ja": "IDPFold2は、フォールドドメイン、天然変性領域、およびマルチドメインタンパク質のコンフォメーションアンサンブルを正確に予測する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995198",
+    "title": "Andes virus: molecular biology, epidemiology, and evidence for human-to-human transmission in the context of the 2026 MV Hondius outbreak",
+    "abstract": "Andes virus (ANDV) is the only hantavirus for which human-to-human (H2H) transmission has been documented. It has been recorded in several outbreaks over the past 30 years in Argentina and Chile and H2H was first documented in 1996. In April 2026, ANDV caused an outbreak in an unusual setting when a cluster of cases was detected on board the expedition cruise ship Motor Vessel (MV) Hondius, departing from Ushuaia, Argentina. This review covers the molecular virology, the ecology, the dynamics of transmission, the clinical spectrum, diagnostic approaches, and public-health implications of ANDV as seen through the lens of the 2026 outbreak. Both ANDV and Sin Nombre virus use PCDH1 for entry, so receptor usage alone does not explain differences in H2H transmissibility among New World hantaviruses. At the ecological level, rodent abundance follows a regular annual cycle, with additional rare irruptions (ratadas) associated with warm, wet years and bamboo seeding. Pathologically, ANDV is associated with a three-phase cardiopulmonary syndrome and carries a case fatality rate of 20%–40%, with an undercharacterized post-acute burden. There is no antiviral proven to be clinically effective and vaccine and monoclonal antibody candidates are still in the pre-licensure phase. The MV Hondius outbreak highlighted pre-existing preparedness limitations, the uneven availability of specialized diagnostics, challenges in coordinating international contact tracing, and the need for harmonized infection prevention and control procedures in non-endemic and maritime settings. The international response nevertheless identified cases, traced contacts and interrupted transmission.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995198",
+    "date": "2026-12-16",
+    "authors": "Kangmei Wu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995198",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6890,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995198"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3f63638b2a3a29d883e24251e2b80b5aeffeeca1bf7161271fcc7b93c2481c05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b7cdf2ad0fb6d9673e6d9b79afa6b403d099e8b0f5a60e3e5281a34bcc2b665f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンデスウイルス：2026年のMVホンディウス流行における分子生物学、疫学、およびヒトからヒトへの伝播の証拠",
+    "abstract_ja": "アンデスウイルス（ANDV）は、ヒトからヒト（H2H）への伝播が報告されている唯一のハンタウイルスである。過去30年間にわたり、アルゼンチンおよびチリで複数のアウトブレイクが記録されており、H2Hは1996年に初めて報告された。2026年4月、アルゼンチンのウシュアイアを出港した探検クルーズ船「モーター・ヴェッセル（MV）ホンディウス」号内で症例のクラスターが検出されるという、異例の状況下でANDVによるアウトブレイクが発生した。本総説では、2026年のアウトブレイクの観点から、ANDVの分子ウイルス学、生態学、伝播動態、臨床スペクトラム、診断手法、および公衆衛生上の影響について概説する。ANDVとシンノンブレウイルスはいずれも侵入にPCDH1を利用するため、受容体の利用だけでは、新世界ハンタウイルス間におけるH2H伝播性の差異を説明できない。生態学的レベルでは、齧歯類の個体数は規則的な年次サイクルに従っており、温暖多雨な年や竹の播種に伴い、稀な突発的発生（ratadas）が見られる。病理学的には、ANDVは3相の心肺症候群に関連し、致死率は20%～40%に達し、急性期後の負担については十分に解明されていない。臨床的に有効であることが証明された抗ウイルス薬はなく、ワクチンおよびモノクローナル抗体の候補物質は依然として承認前段階にある。MVホンディウス号でのアウトブレイクは、既存の準備体制の限界、専門的な診断法の不均等な利用状況、国際的な接触者追跡の調整における課題、および非流行地域や海上環境における調和のとれた感染予防・管理手順の必要性を浮き彫りにした。それにもかかわらず、国際的な対応によって症例の特定、接触者の追跡、および伝播の遮断が実現した。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag369",
+    "title": "Intricate asymbiotic hyphal interactions of Rhizophagus irregularis revealed with single-plane observations in a new microfluidic device",
+    "abstract": "AbstractArbuscular mycorrhizal fungi (AMF) are essential symbionts to most land plants. There is great interest in using AMF inoculation treatments to enhance restoration or agricultural efforts. However, little is known about AMF asymbiotic interactions that could shape soil ecosystems and inoculation outcomes. Studying these early traits is challenging given the obligate nature of AMF. Microfluidic devices enable high-resolution, single-plane, time-resolved observation of AMF hyphal traits in controlled, plant-less environments. The AMF-AnastomosisChip, introduced herein, separates spores and hyphae into lanes for detailed observations prior to entering a shared interaction zone. Using this device with Rhizophagus irregularis, we phenotyped key hyphal traits from germination to anastomosis. We compared the effect of a fatty acid (FA) treatment to other environmental factors in shaping AMF growth and fusion (anastomosis). We confirm known effects of the FA treatment in increasing hyphal branching and longevity but interestingly show that multiple hyphae in a lane can negate FA effects. We also uncovered the first indication that anastomosis may occur for all interactions among hyphae from different lanes, but much less for in-lane interactions, highlighting the discovery potential enabled by the precise tracking capabilities of the AMF-AnastomosisChip. This is essential for increasing discovery in trait-based microbial ecology, including for asymbiotic AMF interactions with environmental factors. This work sets the foundation for future studies on the effects of nutrient content, plant-derived molecules, or microbial community members on microfluidic-compatible AMF traits.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag369",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag369/9244570?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6878,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag369"
+    ],
+    "translation": {
+      "title": {
+        "hash": "863b676c037abf6b8922927ad869173d10162aa730b8d0b5ccea59a00e8effa8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "634eec83dec62b90c2656ba6b85f02350a89097b2d8935672e5b66a52f2d4b4c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新規マイクロ流体デバイスを用いた単平面観察により明らかになったRhizophagus irregularisの複雑な非共生性菌糸相互作用",
+    "abstract_ja": "要旨アーバスキュラー菌根菌（AMF）は、ほとんどの陸上植物にとって不可欠な共生菌である。復元活動や農業的取り組みを強化するために、AMF接種処理を用いることへの関心が高まっている。しかし、土壌生態系や接種結果を左右し得るAMFの非共生的相互作用については、ほとんど解明されていない。AMFの絶対共生性という性質から、こうした初期形質の研究は困難である。マイクロ流体デバイスを用いることで、植物が存在しない制御環境下において、AMFの菌糸形質を高解像度、単一平面、かつ時間分解で観察することが可能となる。本報で紹介するAMF-AnastomosisChipは、共通の相互作用領域に入る前に、胞子と菌糸をレーンごとに分離して詳細な観察を可能にする。本デバイスをRhizophagus irregularisを用いて適用し、発芽からアナストモーシスに至るまでの主要な菌糸形質を表現型解析した。脂肪酸（FA）処理が、AMFの成長および融合（アナストモーシス）に及ぼす影響を、他の環境要因と比較して検討した。その結果、FA処理が菌糸の分枝増加と寿命延長に寄与するという既知の効果が確認されたが、興味深いことに、同一レーン内の複数の菌糸がFAの効果を打ち消し得ることが示された。また、異なるレーン間の菌糸間の相互作用ではアナストモーシスが起こり得るという初の兆候が得られた一方で、同一レーン内の相互作用ではその可能性が著しく低く、AMF-AnastomosisChipの精密な追跡能力によって実現される発見の可能性が浮き彫りとなった。これは、環境要因との非共生的なAMF相互作用を含め、形質ベースの微生物生態学における発見を増やす上で不可欠である。本研究は、マイクロ流体デバイスに対応したAMF形質に対する、栄養含有量、植物由来分子、あるいは微生物群集メンバーの影響に関する今後の研究の基礎を築くものである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02601-8",
+    "title": "Continental-scale metagenomes unravel ecological drivers of antibiotic resistance dissemination across aquatic and terrestrial ecosystems in China",
+    "abstract": "Background\n                     Environmental dissemination of antibiotic resistance genes (ARGs) is a major component of the global antimicrobial resistance (AMR) crisis, yet the ecological mechanisms underlying ARG persistence across natural ecosystems remain poorly understood. In particular, the roles of microbial diversity and community assembly processes in shaping resistome distribution have not been systematically evaluated at large spatial scales. Here, we analyzed 2,107 metagenomes across river water, river sediment, lake water, and soil ecosystems in mainland China to investigate ecological associations among microbial communities, ARG-carrying bacteria (ACB), and ARGs.\n                  \n                     Results\n                     A total of 2,247 ARGs were detected, representing 81.9% of the SARG database. River water exhibited the highest ARG richness, abundance, and proportion of ecosystem-specific ARGs. Across all ecosystems, ARG composition was strongly associated with microbial community composition, and microbial diversity showed significant positive correlations with resistome diversity. Species-level analyses identified 481 putative ACB in river water, 296 in lake water, 132 in soil, and 99 in river sediment. Although ACB accounted for a relatively small proportion of microbial species, they contributed substantially to community abundance and were positively associated with ARG abundance. Ecological analyses revealed that ACB were more likely to have a widespread distribution but were generally not keystone taxa. Neutral model analyses suggested contrasting assembly patterns of ARGs and ACB. Network analyses showed that ACB did not form the structural backbone of ecological networks.\n                  \n                     Conclusions\n                     Our findings suggest that microbial diversity and ecological assembly processes are closely associated with ARG distribution across natural ecosystems, highlighting the importance of integrating microbial community characteristics with resistome profiles to better understand environmental AMR.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02601-8",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02601-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "lake",
+          "river"
+        ],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6903,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1186/s40168-026-02601-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ce8c59d63fcaea40a622efe297214095a47d79005b891f7af14fcd71dd9605ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ce65de5bb312cb407f6f234c1884f2a914faf5d838dd135e7407539e3296fe7e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国の水圏および陸圏生態系における抗生物質耐性拡散の生態学的駆動要因を解明する大陸規模のメタゲノム解析",
+    "abstract_ja": "背景\n                     薬剤耐性遺伝子（ARG）の環境中への拡散は、世界的な薬剤耐性（AMR）危機の主要な構成要素であるが、自然生態系におけるARGの持続性を支える生態学的メカニズムは十分に解明されていない。特に、レジストーム分布を形成する上での微生物多様性と群集形成プロセスの役割については、大規模な空間スケールで系統的に評価されていない。本研究では、中国本土の河川水、河川堆積物、湖水、および土壌生態系にわたる2,107個のメタゲノムを解析し、微生物群集、ARG保有細菌（ACB）、およびARG間の生態学的関連性を調査した。\n                  \n                     結果\n                     計2,247個のARGが検出され、これはSARGデータベースの81.9%に相当する。河川水では、ARGの豊富さ、存在量、および生態系特異的ARGの割合が最も高い値を示した。すべての生態系において、ARG組成は微生物群集組成と強く関連しており、微生物多様性はレジストーム多様性と有意な正の相関を示した。種レベルの解析では、河川水で481種、湖水で296種、土壌で132種、河川堆積物で99種の推定ACBが同定された。ACBは微生物種に占める割合は比較的小さかったものの、群集の存在量に大きく寄与しており、ARGの存在量と正の関連を示した。生態学的解析の結果、ACBは広範に分布する傾向があったが、一般的にキーストーン分類群ではないことが明らかになった。中立モデル解析では、ARGとACBで対照的な形成パターンが示唆された。ネットワーク解析では、ACBが生態学的ネットワークの構造的骨格を形成していないことが示された。\n                  \n                     結論\n                     本研究の知見は、微生物多様性と生態学的形成プロセスが自然生態系におけるARG分布と密接に関連していることを示唆しており、環境中のAMRをより深く理解するために、微生物群集特性とレジストームプロファイルを統合することの重要性を強調するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1038/s41559-026-03250-8",
+    "title": "Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects",
+    "abstract": "Experimental evolution of Saccharomyces cerevisiae under single and multiple stressors reveals how co-occurring stressors reshape the adaptive landscape of populations, highlighting potential avenues for predicting evolution in complex environments.",
+    "journal": "Nature Ecology & Evolution",
+    "doi": "10.1038/s41559-026-03250-8",
+    "date": "2026-12-16",
+    "authors": "Rike Stelkens",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41559-026-03250-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/natecolevol.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6901,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.nature.com/natecolevol.rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1038/s41559-026-03250-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "53005a4a4eb9ac76c2d70df8f4ba87cbb944cecd2eaa0bf41dd74d1f9553d916",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5e84fe843ab62ddda693db42d85773936f33885b905d8acbb3ce1110e45a690b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:36:22.884686+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複雑な環境への適応により、広範なトレードオフと多面的効果を持つ遺伝的標的が明らかになる",
+    "abstract_ja": "単一および複数のストレス要因下におけるSaccharomyces cerevisiaeの実験的進化は、併存するストレス要因が集団の適応的景観をいかに変容させるかを明らかにしており、複雑な環境における進化を予測するための潜在的な道筋を提示している。"
   }
 ]
