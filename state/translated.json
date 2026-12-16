@@ -415802,5 +415802,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アライメントフリーの配列組成に基づく特徴量は、パラログタンパク質を識別できる。",
     "abstract_ja": "パラログタンパク質は共通の祖先を持つが、機能面では分岐している。相同性および類似性に基づく手法では、依然として大部分が解析困難な微妙な配列・機能関係が存在するため、パラログタンパク質を区別できないことが多い。こうした手法の枠を超え、我々はタンパク質から様々な配列組成に基づく特徴表現を抽出し、それらを用いてパラログペアを識別する分類器を学習させる。20組のパラログペアデータセットを検討し、各データセットに対して線形サポートベクターマシン（SVM）分類器を学習させることで、それらの識別を行う。アミノ酸組成（AAC）および2-順序アミノ酸組成（2-OAAC）の特徴量は、サンプルサイズが小さくラベルノイズが存在する可能性があるにもかかわらず、これらのデータセットにおいて高い予測性能を示す。さらに、限界寄与特徴量重要度（MCI）を利用して、分類を駆動する特定のアミノ酸を同定する。MCI順位上位$k$個のアミノ酸のみを保持することで、正則化として機能しつつ、ほぼすべての予測能力が維持されることを示す。グロビン、チューブリン、ヒストンなどのファミリーにおけるこれら上位特徴量の構造マッピングにより、それらがしばしば重要な機能界面やオリゴマー化界面に局在することが明らかになる。最終的に、我々の解釈可能な機械学習フレームワークは、配列組成とタンパク質活性の橋渡しに成功し、将来のウェットラボにおける部位特異的変異導入実験をタンパク質機能の研究へと導く、潜在的な機能的決定因子を同定するためのスケーラブルな計算手法を提供する。"
+  },
+  {
+    "id": "10.1093/femsre/fuag068",
+    "title": "Bacterial plant pathobiomes: ecological framework and insights from crown gall disease",
+    "abstract": "AbstractThe pathobiome concept places the primary causative agent within the broader ecological context, including associated microorganisms and their interactions. Plant pathobiomes vary with host, plant developmental stage, affected plant compartment, associated microbiota, pathogen characteristics, disease progression and environmental conditions. This review first examines representative ecological types of bacterial plant pathobiomes in relation to pathogen-driven host modification and the distinct disease habitats formed across plant compartments. Crown gall is then examined as a neoplastic pathosystem in which tumorigenic agrobacteria genetically transform plant cells and construct a metabolically reprogrammed ecological niche. Although these bacteria are the primary and sufficient causal agents of the disease, crown gall tumors harbor additional microorganisms whose origins and ecological roles remain incompletely understood. The tumor-associated component of the crown gall pathobiome is considered here as the gallobiome, which represents the main focus of this review. Available evidence indicates that gall communities vary with location and season and may be influenced by surrounding microbial source pools, while nonpathogenic agrobacteria are among the most consistently documented co-colonizers. Opine-driven selection, plasmid-mediated adaptation and microbial interactions, including competition, facilitation, antagonism, regulatory interference, quorum-sensing and horizontal gene transfer, may further shape gall community structure and function.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag068",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag068/9257446?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6886,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/femsre/fuag068"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ede53b6de2d9a8d20a3892e4fafb6dc43532d3c230f80dbdddf957a044a0a02a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "928840c028ab5eafd9c18938cdc45a02f4fc7ba302209c3a3c840d1c33188bf7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌性植物病原バイオーム：生態学的枠組みと根頭がん腫病からの知見",
+    "abstract_ja": "要旨 パソバイオームの概念では、主要な原因因子を、関連する微生物およびその相互作用を含むより広範な生態学的文脈の中に位置づける。植物パソバイオームは、宿主、植物の発生段階、罹患した植物部位、関連微生物叢、病原体の特性、病害の進行、および環境条件によって異なる。本総説では、まず細菌性植物パソバイオームの代表的な生態学的タイプについて、病原体による宿主改変および植物部位ごとに形成される異なる病害生息環境との関連から検討する。次に、腫瘍形成性アグロバクテリアが植物細胞を遺伝子変換し、代謝的に再プログラムされた生態的ニッチを構築する腫瘍性病原システムとして、根頭がんを考察する。これらの細菌は本病害の主要かつ十分な原因因子であるが、根頭がん腫瘍には、その起源や生態学的役割が未だ十分に解明されていない追加の微生物も存在する。ここでは、根頭がんパソバイオームの腫瘍関連成分を「ゴールバイオーム」とみなし、これを本総説の主眼とする。入手可能な証拠によれば、ゴール群集は場所や季節によって異なり、周囲の微生物ソースプールの影響を受ける可能性がある一方、非病原性アグロバクテリアは、最も一貫して報告されている共定着菌の一つである。個体群圧による選択、プラスミド介在性適応、および競争、促進、拮抗、調節干渉、クオラムセンシング、水平遺伝子伝達を含む微生物間相互作用が、ゴール群集の構造と機能をさらに形作っている可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024727",
+    "title": "New genotypes of recombinant human adenovirus identified in Beijing, China, during a temporal shift in the predominant species from B to C in 2024–2025",
+    "abstract": "IntroductionHuman adenovirus (HAdV) is recognized as a causal etiology in a wide range of human diseases. A novel HAdV-B114 subtype was first reported in Germany in 2023. However, sufficient data is lacking on the prevalent status of this novel HAdV-B114 subtype in Beijing, China.MethodsTo investigate the molecular epidemiological characteristics and genetic variations of HAdV in acute respiratory tract infections in Beijing, 20,856 clinical specimens from influenza-like illness (ILI) cases of outpatients and emergencies were collected from the week 39 of 2024 to the week 38 of 2025.ResultsOur findings indicate that HAdV was detected at a comparatively low positive rate (1.28%) and the predominant HAdV-positive cases were children younger than 15 years. We also found that human adenovirus infections in Beijing displayed significant seasonal differences, with significantly higher positivity rates in autumn and winter (1.87%, 184/9,856) than in spring and summer (0.75%, 83/11,000). Notably, we also observed a temporal shift in the predominant species from B to C for this time frame. Phylogenetic analysis of the three capsid genes (penton, hexon and fiber) revealed that isolated HAdV-B species can be divided into two genotypes, B114 (P7H3F3) and B7 (P7H7F7). The most predominant subtype was recombinant HAdV-B114, a negligent, non-emerging novel subtype, often misidentified as HAdV-B3. HAdV-C species can be divided into eight genotypes, including C1, C2, C5, C6, C89, C108, P89H5F5 and P6H2F2. In our study, we identified newly emerged intraspecific recombinant strains of the genotypes P89H5F5 and P6H2F2, indicative of ongoing genetic recombination and diversification within the HAdVs. Overall, whole genome sequencing and phylogenetic analyses were performed for HAdV strains with different types in Beijing during the studied period. The 34-nt and 57-nt deletion mutants of HAdV B114 and B7, respectively, were observed to be associated with ILI in Beijing in 2024–2025.DiscussionHow these newly identified genotypes and deletion mutants affect viral transmission and pathogenicity is of yet unknown. Our findings reinforce that continuous population-wide molecular epidemiological surveillance of HAdVs, especially of the newly recombinant evolution of adenovirus species, is essential for the prevention and control of respiratory infectious diseases.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024727",
+    "date": "2026-12-16",
+    "authors": "Guilan Lu",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024727",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6888,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024727"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dfc3f73a03c70fcd2967f0d899ae4a1cf7c1c73ca0afaa2949d5625394d2df64",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ab59ba887168f4520f8630b63b2d602b89e8c6ddaab43cb68b4835c5360bf8d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2024–2025年における優占種のBからCへの時間的移行期に、中国・北京で同定された組換えヒトアデノウイルスの新規遺伝子型",
+    "abstract_ja": "はじめにヒトアデノウイルス（HAdV）は、広範なヒト疾患の原因病原体として認識されている。2023年にドイツで初めて新規HAdV-B114亜型が報告された。しかし、中国の北京におけるこの新規HAdV-B114亜型の流行状況に関する十分なデータは得られていない。方法北京における急性呼吸器感染症におけるHAdVの分子疫学的特性および遺伝的変異を調査するため、2024年第39週から2025年第38週にかけて、外来および救急患者のインフルエンザ様疾患（ILI）症例から20,856検体の臨床検体を収集した。結果本研究の結果、HAdVの検出陽性率は比較的低く（1.28%）、HAdV陽性例の大部分は15歳未満の小児であった。また、北京におけるヒトアデノウイルス感染症には顕著な季節差が認められ、春・夏（0.75%, 83/11,000）よりも秋・冬（1.87%, 184/9,856）において陽性率が有意に高かった。特筆すべき点として、この期間において、優勢種がBからCへと時間的にシフトしたことが観察された。3つのカプシド遺伝子（ペントン、ヘクソン、ファイバー）の系統解析により、分離されたHAdV-B種はB114 (P7H3F3) とB7 (P7H7F7) の2つの遺伝子型に分類できることが明らかとなった。最も優勢な亜型は組換えHAdV-B114であり、これは無視できる程度かつ新興ではない新規亜型で、しばしばHAdV-B3と誤認される。HAdV-C種は、C1、C2、C5、C6、C89、C108、P89H5F5、P6H2F2を含む8つの遺伝子型に分類できる。本研究では、遺伝子型P89H5F5およびP6H2F2の新たに出現した種内組換え株を同定し、HAdV内での継続的な遺伝子組換えと多様化が進んでいることが示された。全体として、調査期間中に北京で確認された異なる型のHAdV株について、全ゲノム解析および系統解析を実施した。2024年から2025年にかけての北京におけるILIには、それぞれHAdV B114およびB7の34 ntおよび57 ntの欠失変異株が関連していることが観察された。考察これらの新たに同定された遺伝子型および欠失変異株が、ウイルスの伝播および病原性にどのような影響を及ぼすかは未だ不明である。本研究の結果は、呼吸器感染症の予防および制御において、HAdV、特にアデノウイルス種の新たな組換え進化に関する集団全体の継続的な分子疫学的サーベイランスが不可欠であることを裏付けるものである。"
+  },
+  {
+    "id": "10.1101/gr.281694.125",
+    "title": "Extending proteomic accessibility to transcriptome-only single-cell data through adaptive consensus learning",
+    "abstract": "Proteins are central to cellular function and key markers of immune and developmental states. However, protein-resolved single-cell datasets remain scarce due to the high cost and technical complexity of assays. Consequently, millions of transcriptomes lack proteomic accessibility, and RNA-protein prediction remains a major bottleneck owing to the inconsistent performance of existing computational approaches. Here, we present AdaPro, an adaptive consensus learning framework that reformulates RNA-protein prediction as an optimization problem rather than a static ensemble task. AdaPro first normalizes heterogeneous predictions from diverse base methods and then employs an iterative reweighting procedure that progressively refines consensus profiles and method-specific weights. This strategy amplifies base predictors with mutually consistent predictions and suppresses those that diverge. Across benchmarks involving limited references, dropout noise, batch variation, and biological heterogeneity, AdaPro consistently outperforms the evaluated baselines. In real scRNA-seq applications, it recovers biologically coherent marker patterns, preserves inter-cell-type structure, and resolves intra-cell-type diversity. Collectively, AdaPro provides an optimization-based, adaptive, and interpretable consensus framework for robust RNA-protein prediction.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.281694.125",
+    "date": "2026-12-15",
+    "authors": "Bo Li",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/15/gr281694125",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6906,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1101/gr.281694.125"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8457544e166959677ea8063d8693df99652ed5d1c9d792d27f2f1efaf68467bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2212b4ae3f14a0e33e4ab5df9749378afa2982c35b3f5fe7f1e04ab4f8205414",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "適応的コンセンサス学習による、トランスクリプトームのみの単一細胞データへのプロテオームアクセシビリティの拡張",
+    "abstract_ja": "タンパク質は細胞機能の中核をなし、免疫状態や発生状態の重要なマーカーである。しかし、アッセイの高コストと技術的複雑さにより、タンパク質分解能で解析された単一細胞データセットは依然として乏しい。その結果、数百万ものトランスクリプトームにおいてプロテオームアクセシビリティが欠如しており、既存の計算手法の性能にばらつきがあるため、RNA-タンパク質予測は依然として大きなボトルネックとなっている。本研究では、RNA-タンパク質予測を静的なアンサンブルタスクではなく、最適化問題として再定式化する適応型コンセンサス学習フレームワークAdaProを提案する。AdaProはまず、多様なベース手法から得られた不均一な予測値を正規化し、次いで、コンセンサスプロファイルと手法固有の重みを段階的に精緻化する反復的な再重み付け手順を採用する。この戦略により、相互に整合した予測を行うベース予測器が強化され、乖離する予測器が抑制される。限定的なリファレンス、ドロップアウトノイズ、バッチ変動、および生物学的不均一性を伴うベンチマークにおいて、AdaProは評価したベースラインを一貫して上回る性能を示した。実際のscRNA-seqアプリケーションにおいて、本手法は生物学的に一貫したマーカーパターンを復元し、細胞型間構造を保持し、細胞型内多様性を解消する。総じて、AdaProは堅牢なRNA-タンパク質予測のための、最適化ベースで適応的かつ解釈可能なコンセンサスフレームワークを提供する。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag375",
+    "title": "Ecological inference from fungal microbiome data with q2-fungal-traits",
+    "abstract": "AbstractFungi are key members of microbial communities, yet microbiome surveys often lack trait-based information required for ecologically meaningful interpretation of mycobiome data. To demonstrate the value of fungal trait-based phenotyping in microbiome research, we re-analyzed N=3,221 samples across four case studies spanning human, agricultural, and environmental systems. In human cancer and vineyard datasets, trait-based analysis detected fungi producing macroscopic fruiting bodies, likely introduced via airborne spore dispersal, indicating widespread contributions of transient fungi that can confound interpretation of sequencing data from tumor biopsies and grape berries. In sourdough fermentations, filamentous fungi were highly abundant alongside traditionally recognized yeast and occupied distinct ecological niches. In forest soils, increasing habitat disturbance was associated with increased prevalence and abundance of plant pathogens, and a marked decline in ectomycorrhizal and lichenized fungi. These changes were accompanied by a shift toward large-spored taxa in urban soils, consistent with enhanced stress tolerance. To facilitate broader adoption of fungal phenotyping in microbiome studies, we introduce q2-fungal-traits, a QIIME2 plugin for automated integration of fungal taxonomy derived from marker-gene or shotgun metagenome sequencing surveys with ecological and functional trait data. The plugin assigns lifestyle-related traits and spore size estimates through hierarchical taxonomic matching and integrates directly into standard microbiome workflows. Our case studies demonstrate that integrating trait-based ecology with mycobiota datasets can generate novel findings and testable hypotheses, enabling inference of the functional (ir)relevance of community constituents. Our work contributes to bridging the gap between descriptive community profiling and functional ecology in microbiome research.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag375",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag375/9257461?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "metagenom",
+        "metagenome",
+        "microbial",
+        "microbiome",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6876,
+    "collected_at": "2026-12-16T18:08:09.070904+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-16",
+    "related_dois": [
+      "10.1093/ismeco/ycag375"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0aec001499278388b765c8d4ed30b67fb3369d68e6c20078241c88fce920ef9f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5bc968c4a70066bd4f0f188ed1ee830deab242cc7b82866f518e8acee59a4822",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T18:30:00.879625+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "q2-fungal-traitsを用いた真菌マイクロバイオームデータからの生態学的推論",
+    "abstract_ja": "要旨真菌は微生物群集の主要な構成員であるが、マイクロバイオーム調査では、マイコバイオームデータの生態学的に有意義な解釈に必要となる形質ベースの情報が不足していることが多い。マイクロバイオーム研究における真菌の形質ベースのフェノタイピングの有用性を実証するため、ヒト、農業、および環境システムにわたる4つのケーススタディにおいて、N=3,221のサンプルを再解析した。ヒトのがんおよびブドウ園のデータセットでは、形質ベースの解析により、空気中の胞子散布を介して導入されたと考えられる肉眼的な子実体を形成する真菌が検出された。これは、腫瘍生検やブドウの果実のシーケンシングデータの解釈を混乱させ得る一過性真菌が広く寄与していることを示している。サワードウ発酵では、従来認識されていた酵母とともに糸状菌が非常に豊富に存在し、それぞれ異なる生態的ニッチを占めていた。森林土壌では、生息地の攪乱の増加が、植物病原菌の出現率および存在量の増加、ならびに外生菌根菌および地衣類菌の顕著な減少と関連していた。これらの変化に伴い、都市土壌では大型胞子を持つ分類群への移行が見られ、これはストレス耐性の向上と一致していた。マイクロバイオーム研究における真菌フェノタイピングのより広範な導入を促進するため、我々は、マーカー遺伝子またはショットガンメタゲノムシーケンシング調査から得られた真菌分類学と、生態学的および機能的形質データを自動的に統合するためのQIIME2プラグイン「q2-fungal-traits」を提案する。本プラグインは、階層的な分類学的マッチングを通じて生活様式に関連する形質と胞子サイズの推定値を割り当て、標準的なマイクロバイオームワークフローに直接統合される。我々のケーススタディは、形質ベースの生態学をマイコバイオータデータセットと統合することで、新たな知見や検証可能な仮説を導き出し、群集構成員の機能的（非）関連性を推論できることを示している。本研究は、マイクロバイオーム研究における記述的な群集プロファイリングと機能生態学の間の隔たりを埋めることに寄与するものである。"
   }
 ]
