@@ -419565,5 +419565,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒトiPS細胞におけるATN1変異のモデリングにより、アトロビン-1の初期発生における役割が明らかとなった。",
     "abstract_ja": "ATN1遺伝子によってコードされるアトロフィン-1（ATN1）は、神経細胞の発達や、ポリグルタミン（polyQ）病である歯状回・乳頭路・視床路萎縮症（DRPLA）、および神経発達症候群CHEDDAを含む重篤な不治性疾患に関与する、進化的に保存された転写共抑制因子である。しかしながら、ATN1の細胞機能およびヒトの初期発達における役割については、依然として大部分が未解明である。本研究では、ヒト人工多能性幹細胞（iPSC）株のアイソジェニックパネルを作製し、ATN1の機能および機能不全に関する包括的な研究のための新たなリソースを確立した。このパネルには、DRPLA患者由来株（wt/mut）、CRISPR-Cas9で補正した野生型対照株（wt/wt）、完全なATN1ノックアウトクローン（-/-）、および野生型または変異アレルのいずれかを発現するヘテロ接合株（wt/-および-/mut）が含まれる。多能性マーカーはすべてのバリアントにおいて影響を受けなかったが、さらなる特性解析により、ATN1ノックアウト株および野生型アレルを発現しないヘテロ接合iPSCにおいて、顕著な増殖不全が認められた。さらに、-/mutバリアントを有するiPSCでは、点状のATN1アセンブリの形成が亢進していた。変異型ATN1アレルのみを発現する細胞で観察された顕著な表現型は、機能喪失メカニズムと毒性を伴う機能獲得メカニズムの組み合わせに起因する可能性がある。総じて、作製したiPSC株パネルは、ATN1依存的な分子メカニズムと、それらが神経細胞の発達および疾患に及ぼす寄与を調査するための独自の細胞プラットフォームを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.20.719644",
+    "doi": "10.64898/2026.04.20.719644",
+    "title": "Conserved catalytic activity of animal TIR domains functions in TLR4 signaling",
+    "abstract": "The Toll/interleukin-1 receptor (TIR) domain is important for immune signaling across bacteria, plants, and animals. In animal innate immunity, TIR domains are thought to function as adaptors mediating protein-protein interactions, yet studies in bacteria and plants revealed that TIR domains often act as enzymes that produce immune signaling molecules. Here, we show that catalytic activity is a conserved property of TIR domains across the animal tree of life. We find that TIR domains from evolutionarily diverse animals, including the TIR domain of human TLR4, are enzymes that can produce cyclic ADP-ribose (cADPR). We further show that the catalytic residue of TLR4 TIR domain is required for TLR4 signal transduction in human macrophages. Substitution of the catalytic glutamate abolishes LPS-induced inflammatory responses and disrupts Myddosome assembly, revealing a previously unrecognized functional requirement for the TIR catalytic site in TLR4 signaling. Beyond animals, we identify a TIR domain from green algae that produces 3'cADPR, suggesting deep evolutionary conservation of TIR-mediated signaling. Together, our findings establish enzymatic activity as a widespread and evolutionarily conserved property of TIR domains and reveal a functional role for the conserved catalytic site in mammalian innate immune signaling.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.20.719644"
+    ],
+    "date": "2026-11-02",
+    "authors": "Hurieva, B.; Christ, S. B.; Schwojer, S. J.; Osterman, I.; Bergmaier, A.-L.; Falkovich, A. H.; Yirmiya, E.; Leavitt, A.; Garb, J.; Roth, O.; Amitai, G.; Hornung, V.; Sorek, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.20.719644v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5953,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "547df8fd32e4bea4ff1aa96f9a06c668ecc835c5bc825ea8d6d56e19c054ea8d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6e70615fa1cb20fa56f4bf18339b3ba0c606388810ce6bcf9025a5663b16d55d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "動物TIRドメインの保存された触媒活性はTLR4シグナル伝達において機能する",
+    "abstract_ja": "Toll/インターロイキン-1受容体（TIR）ドメインは、細菌、植物、動物における免疫シグナル伝達において重要である。動物の自然免疫において、TIRドメインはタンパク質間相互作用を媒介するアダプターとして機能すると考えられているが、細菌や植物を用いた研究により、TIRドメインはしばしば免疫シグナル伝達分子を産生する酵素として機能することが明らかになった。本研究では、触媒活性が動物の系統樹全体においてTIRドメインの保存された特性であることを示す。我々は、ヒトTLR4のTIRドメインを含む、進化的に多様な動物由来のTIRドメインが、環状ADP-リボース（cADPR）を産生できる酵素であることを見出した。さらに、TLR4 TIRドメインの触媒残基が、ヒトマクロファージにおけるTLR4シグナル伝達に必要であることを示す。触媒グルタミン酸を置換すると、LPS誘導性の炎症反応が消失し、ミドソームの組み立てが阻害されることから、TLR4シグナル伝達におけるTIR触媒部位の、これまで認識されていなかった機能的要件が明らかになった。動物以外では、3'cADPRを産生する緑藻由来のTIRドメインを同定し、TIR介在性シグナル伝達の深い進化的保存性を示唆した。以上の知見を総合すると、酵素活性がTIRドメインの広範かつ進化的に保存された特性であることが立証され、保存された触媒部位が哺乳類の自然免疫シグナル伝達において機能的な役割を果たしていることが明らかになった。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.31.741971",
+    "doi": "10.64898/2026.07.31.741971",
+    "title": "Pangenome Graph Node-Phenotype Association shows GWAS-like quality results with only few individuals",
+    "abstract": "Purpose: We introduce GraNPA (Graph Node-Phenotype Association), a method that performs a phenotype-sequence association analysis on a pangenome vari- ation graph (PVG). This PVG is built using a small number of individual genome sequences and does not require additional population materials or kinship information for qualitative phenotypes. This approach minimizes the number of individuals required for association studies and mitigates the impact of reference bias in variant calling within these types of analyses. Background: A PVG is a representation of the multiple alignment of a set of complete genomes. It contains all variations, ranging from single nucleotide poly- morphisms (SNPs) to large structural variations (SVs), and these are represented as nodes in the graph. By integrating phenotype information within these nodes, we can assign a Score (S ) to each one and identify regions related to the phe- notype directly within the PVG. These regions represent statistically significant shifts in S distribution, indicating their involvement in the phenotype. Finally, GraNPA provides their positions and scores for further analysis. Results: This method was tested using different simulated contexts and two publicly available datasets: the Sub1A gene locus for Asian rice Oryza sativa in a 13 individuals PVG, and the insertion responsible for the white-headed in cattle (Bos taurus) with a PVG of 24 individuals. Source code of GraNPA is available here https://forge.ird.fr/diade/graphgwas/granpa under GNU GPLv3. Conclusion: GraNPA was able to identify the expected area in two simulated datasets, as well as the loci responsible for these two known traits, using only a few dozen complete genomes from these PVGs. Although this method is currently limited to qualitative phenotypes, it paves the way for more efficient methods that rely on PVGs and a small number of individuals.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.31.741971"
+    ],
+    "date": "2026-11-02",
+    "authors": "Carrette, C.; Sabot, F.; Muller, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.31.741971v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "pangenome",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5954,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "3e5d47d73827bed9671232007e314e061e9b89310ea7804972fdc170f6f7daf2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2daa93d03f5c059aee9b4a3d94cad670b695f66579ee94a18e6ad729d75459cd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Pangenome Graph Node-Phenotype Associationは、わずか数例の個体でGWASに匹敵する品質の結果を示している。",
+    "abstract_ja": "目的：本研究では、パンゲノム変異グラフ（PVG）を用いて表現型－配列関連解析を行う手法「GraNPA（Graph Node-Phenotype Association）」を提案する。このPVGは少数の個別ゲノム配列を用いて構築されており、定性的な表現型に関する追加の集団材料や血縁情報を必要としない。このアプローチにより、関連解析に必要な個体数を最小限に抑え、こうした解析におけるバリアントコールの参照バイアスの影響を軽減できる。背景：PVGは、一連の全ゲノムの多重アライメントを表現したものである。これには、一塩基多型（SNP）から大規模な構造変異（SV）に至るまであらゆる変異が含まれており、これらがグラフ上のノードとして表現される。これらのノードに表現型情報を統合することで、各ノードにスコア（S）を割り当て、PVG内で表現型に関連する領域を直接特定することが可能となる。これらの領域はS分布における統計的に有意なシフトを示しており、表現型への関与を示唆する。最後に、GraNPAはさらなる解析のために、これらの位置とスコアを提供する。結果：本手法を、異なるシミュレーション環境および2つの公開データセットを用いて検証した。具体的には、13個体のPVGを用いたアジアイネ（Oryza sativa）のSub1A遺伝子座、および24個体のPVGを用いたウシ（Bos taurus）の白頭病の原因となる挿入部位である。GraNPAのソースコードは、GNU GPLv3に基づき、こちら https://forge.ird.fr/diade/graphgwas/granpa で入手可能である。結論：GraNPAは、これらのPVGから得られたわずか数十個の全ゲノムを用いて、2つのシミュレーションデータセットにおいて期待される領域、およびこれら2つの既知形質の原因となる遺伝子座を特定することができた。本手法は現時点では定性的な表現型に限定されているが、PVGと少数の個体に依存するより効率的な手法への道を切り拓くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.21.744909",
+    "doi": "10.64898/2026.08.21.744909",
+    "title": "Novel, highly divergent clones in Listeria monocytogenes serotype 4b in North America: Sublineages 782 and 1039, members of the hypervirulent clonal complex 2",
+    "abstract": "Listeria monocytogenes is a Gram-positive bacterial foodborne pathogen responsible for the severe illness listeriosis. Of the 14 L. monocytogenes serotypes, serotype 4b is a major contributor to human listeriosis and encompasses all four leading hypervirulent clonal complexes (CCs), including the ancient, ubiquitous CC2. CC2 is globally dominated by sublineage (SL) 2, responsible for most human CC2-associated cases. Here we describe two other CC2 SLs, SLs 782 and 1039. These SLs are newly recognized, having been reported only since 2002, and to date are encountered exclusively in North America. Phylogenetic analysis revealed that they are strikingly divergent from each other as well as from SL2. SL782 and SL1039 have been implicated in human listeriosis and have also been repeatedly isolated from surface water and wildlife in North America, with several of these environmental strains exhibiting high genomic similarity ([≤]7 core genome allelic mismatches) to strains from human listeriosis. They share an unusual resistance profile towards a panel of Listeria wide-host-range-phages and exhibit several distinct lineage-specific traits. Specifically, SL782 universally lacks a gene otherwise unique to and conserved in serotype 4b and harbors the Listeria pathogenicity island LIPI-4, while SL1039 harbors LIPI-3 and is almost always resistant to tetracycline, harboring the novel Tn916-like transposon Tn916.1039. These and other traits may have driven clonal emergence of SL782 and SL1039, potentially via adaptations in natural ecosystems.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.21.744909"
+    ],
+    "date": "2026-11-02",
+    "authors": "Brown, P. E.; Kucerova, Z.; Perot, P.; Sadat, A.; Jackson, J. H.; Elhanafi, D.; Gadin, E.; Lecuit, M.; Kathariou, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.21.744909v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5957,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "b67215a898d84afeb9cdb3dedebadf516f1b2e8be64f091f82afda9009898efd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5075337ef01da5548cf012daf7681ca6b1bf296eecfe9c29e1e56faec51a3b6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "北米におけるListeria monocytogenes血清型4bの新規かつ高度に分岐したクローン：超強毒性クローン複合体2に属する亜系統782および1039",
+    "abstract_ja": "Listeria monocytogenesは、重篤な疾患であるリステリア症の原因となるグラム陽性細菌性食中毒病原体である。14種類のL. monocytogenes血清型のうち、血清型4bはヒトリステリア症の主要な原因となっており、古くから普遍的に存在するCC2を含む、主要な4つの超強毒クローン複合体（CC）をすべて包含している。CC2は世界的にサブラインエイジ（SL）2が支配的であり、ヒトにおけるCC2関連症例の大部分の原因となっている。本稿では、他の2つのCC2 SLであるSL782およびSL1039について述べる。これらのSLは2002年以降に報告されたばかりの新たに認識されたものであり、現在のところ北米でのみ確認されている。系統解析の結果、これらは互いに、またSL2とも著しく分岐していることが明らかになった。SL782およびSL1039はヒトリステリア症への関与が指摘されており、北米の地表水や野生生物からも繰り返し分離されている。これらの環境株のいくつかは、ヒトリステリア症の株と高いゲノム類似性（[≤]7箇所のコアゲノムアレルミスマッチ）を示す。これらは、広範な宿主適合性を持つリステリアファージ群に対する特異な耐性プロファイルを共有しており、いくつかの明確な系統特異的形質を示す。具体的には、SL782は血清型4bに固有かつ保存されている遺伝子を普遍的に欠いており、リステリア病原性アイランドLIPI-4を保有している。一方、SL1039はLIPI-3を保有し、テトラサイクリン系薬剤に対してほぼ常に耐性を示し、新規のTn916様トランスポゾンTn916.1039を保有している。これらおよびその他の形質が、おそらく自然生態系における適応を介して、SL782およびSL1039のクローン出現を促した可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.08.09.607319",
+    "doi": "10.1101/2024.08.09.607319",
+    "title": "Rapid gastrointestinal tract transit time in volant vertebrates, with implications for gut microbiome convergence: Results from a meta-analysis",
+    "abstract": "Flying birds and bats have simplified gastrointestinal tracts (GITs) and low intestinal mass to support flight. While previous work showed reduced GIT passage times in birds relative to other vertebrates, GIT passage times have never been collectively quantified for bats. We conducted a meta-analysis of published digesta passage times across vertebrates, comparing volant and non-volant vertebrates, while considering the effects of body mass and diet. We hypothesized that, like flying birds, bats have significantly faster digesta passage times relative to nonvolant vertebrates, likely due to their adaptations for flight. Our study supports this, revealing significant differences in passage times among flying and non-flying groups, with bats exhibiting faster transit times compared to non-volant vertebrates. Using a phylogenetic comparative analysis, we show that flight and diet have a strong effect on GIT transit times across diverse taxa, while body mass plays a more limited role. Accelerated transit times in bats likely promote the rapid turnover of gut contents, which may contribute to their distinct GIT microbe compositions. Unique among mammals, bat GIT microbiomes are dominated by Pseudomonadota bacteria, a pattern also observed in flying birds. We hypothesize this convergence may result from rapid GIT transit times quantified here for volant taxa.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.08.09.607319"
+    ],
+    "date": "2026-11-02",
+    "authors": "Cornelius Ruhs, E.; McFerrin, K.; Jones, D. N.; Cortes-Delgado, N.; Ravelomanantsoa, N. A. F.; Yeoman, C. J.; Plowright, R. K.; Brook, C. E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.08.09.607319v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbe",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5959,
+    "collected_at": "2026-12-16T17:57:31.332713+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "efc2a8c3058bcb4021f1f15ed36b5c15d1a76f79fae21d867b6232a2d867178b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b0af70e73ddd51f2bb3d17157c7c371092bcc31eff3f0ea8d33af8287de9e6f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:11:50.798323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "有翼脊椎動物における消化管通過時間の迅速性と腸内細菌叢の収束への示唆：メタ解析の結果",
+    "abstract_ja": "飛翔する鳥類やコウモリは、飛行を支えるために消化管（GIT）を単純化し、腸管質量を低くしている。先行研究では、他の脊椎動物と比較して鳥類のGIT通過時間が短縮していることが示されていたが、コウモリのGIT通過時間について包括的に定量化された例はこれまでなかった。本研究では、脊椎動物全般にわたる既報の消化管通過時間のメタ解析を行い、飛行性脊椎動物と非飛行性脊椎動物を比較するとともに、体重および食性の影響を考慮した。我々は、飛翔する鳥類と同様に、コウモリも非飛行性脊椎動物に比べて消化管通過時間が有意に速いという仮説を立てた。これは、おそらく飛行への適応によるものと考えられる。本研究はこの仮説を支持するものであり、飛行性群と非飛行性群の間で通過時間に有意な差が認められ、コウモリは非飛行性脊椎動物よりも通過時間が短いことが明らかになった。系統比較解析を用いた結果、多様な分類群において飛行と食性がGIT通過時間に強い影響を及ぼす一方で、体重の役割はより限定的であることが示された。コウモリにおける通過時間の短縮は、腸内容物の急速な入れ替わりを促進し、それが独自のGIT微生物組成に寄与している可能性が高い。哺乳類の中で特異なことに、コウモリのGIT微生物叢はPseudomonadota属細菌が優占しており、このパターンは飛翔する鳥類でも観察されている。我々は、この収斂が、本研究で飛行性分類群について定量化した迅速なGIT通過時間に起因するのではないかと仮説を立てている。"
   }
 ]
