@@ -421908,5 +421908,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチタスク単一細胞解析のためのナレッジグラフ誘導型フレームワーク",
     "abstract_ja": "細胞アイデンティティを生物学的機能に結びつけることは、治療中に腫瘍がどのように変化するかを理解する上で中核となる。本研究では、遺伝子発現と、機能アノテーション、代謝反応および代謝物、ならびにシグナル伝達相互作用からなるヘテロなグラフを統合する、知識誘導型非負行列因子分解フレームワーク「scKNIFE」を提案する。scKNIFEは、細胞表現と生物学的実体のローディングを共同で学習し、細胞を構成づける因子を、その構成遺伝子および関連する機能へと結びつける。乳がんコホートにおいて、学習された表現は、細胞ごとのアイデンティティラベルを因子分解の標的とすることなく、広範な細胞組織化を保持した。scKNIFEは、その後の臨床反応やT細胞クローノタイプの拡大に関連するベースラインの腫瘍プログラムを同定し、免疫および間質集団における治療関連の機能的変動を解明した。7例のトリプルネガティブ乳がんアトラスにおいて、組織メタボロミクスと併せた解析により、推定される脂肪酸活性化およびカルニチン関連活性の明確な軌跡が同定され、7例すべてにおいて生検時の骨髄系L-オクタノイルカルニチンスコアの上昇が確認された。さらに、コミュニケーション解析により、6例において手術時の推定スコアが低い内皮・血管周囲PDGF結合が解明された。scKNIFEは、細胞アイデンティティ、代謝プログラム、および候補となる細胞間コミュニケーションを単一の表現に統合することで、患者間および治療状態にわたる腫瘍の不均一性の機能的解釈を可能にする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.20.760340",
+    "doi": "10.64898/2026.10.20.760340",
+    "title": "The GA4GH Workflow Execution Service: A Standard API for Workflow Execution and Management in Genomics",
+    "abstract": "Rapid growth in life science data generation has led to large and increasingly distributed collections of sensitive genomic data. To analyse this data, researchers increasingly rely on computational workflows to enable scalable, portable and reproducible analysis. However, these workflows are executed by specialized workflow engines across heterogeneous compute environments, each with its own requirements. As a result, users often need engine- and compute-environment-specific knowledge to submit, monitor and manage workflow execution, increasing the barriers to interoperability. These challenges are compounded in large-scale projects, where workflow runs must be dispatched to local clusters, cloud platforms or data hosting infrastructures with different underlying technologies. We describe the Global Alliance for Genomics and Health (GA4GH) Workflow Execution Service (WES) API, an approved GA4GH standard first released in 2018, together with its data model and the endpoints that define a unified interface for workflow execution. By standardizing workflow invocation, the WES API allows a single client to submit, monitor and cancel workflow runs across diverse workflow engines and compute backends, such as scheduling clusters or cloud platforms. We surveyed thirteen adoptions of the standard, covering standalone services and platforms in four programming languages. In a two-site demonstration, a WES implementation from Germany and one from Japan executed the same federated allele-frequency analysis with site-specific adjustments and only aggregated results leaving either site, demonstrating that it is possible to run the same analysis across independently built and operated WES services in different countries. From the gaps identified, we propose extensions for community discussion.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.20.760340"
+    ],
+    "date": "2026-10-24",
+    "authors": "Schneider-Lunitz, V.; Kraatz, L.; Magee, P.; Malladi, V. S.; O'Connor, B. D.; Varma, S.; Eddy, J.; Suetake, H.; Gentry, J.; Crusoe, M. R.; Pizarro, A.; Zhang, J.; Yuen, D.; Ellrott, K.; Kensche, P. R.; Lukowski, M.; Thomas, R.; Siegel, S. V.; Kanitz, A.; Ohta, T.; Twardziok, S. O.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760340v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5770,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "56e78e679202f5549ab9c309ddd9e421cc31bd80e7cf0266625ac23df194b1ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a6e1f3147b392e10fc73583ef3da06232c7629061084e54f731ffcfce78bf2f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GA4GHワークフロー実行サービス：ゲノミクスにおけるワークフロー実行・管理のための標準API",
+    "abstract_ja": "ライフサイエンス分野におけるデータ生成の急速な拡大に伴い、機密性の高いゲノムデータのコレクションは大規模化し、ますます分散化している。これらのデータを解析するため、研究者はスケーラブルでポータブル、かつ再現性のある解析を実現する計算ワークフローへの依存度を高めている。しかし、こうしたワークフローは、それぞれ固有の要件を持つ異種計算環境上の専用ワークフローエンジンによって実行される。その結果、ユーザーはワークフローの実行を送信、監視、管理するために、エンジンや計算環境に特化した知識を必要とすることが多く、相互運用性への障壁が高まっている。こうした課題は、ワークフローの実行を、異なる基盤技術を持つローカルクラスター、クラウドプラットフォーム、あるいはデータホスティングインフラストラクチャに分散して割り当てる必要がある大規模プロジェクトにおいてさらに深刻化する。本稿では、2018年に初めて公開された承認済みのGA4GH標準である「Global Alliance for Genomics and Health (GA4GH) Workflow Execution Service (WES) API」について、そのデータモデルおよびワークフロー実行のための統一インターフェースを定義するエンドポイントとともに解説する。ワークフローの呼び出しを標準化することで、WES APIは、単一のクライアントが、スケジューリングクラスターやクラウドプラットフォームといった多様なワークフローエンジンや計算バックエンドにわたって、ワークフローの実行を送信、監視、キャンセルすることを可能にする。本研究では、4つのプログラミング言語によるスタンドアロンサービスおよびプラットフォームを含む、本標準の13件の導入事例を調査した。2拠点でのデモンストレーションでは、ドイツと日本のWES実装が、拠点固有の調整を加えつつ、同一のフェデレーション対立遺伝子頻度解析を実行し、いずれかの拠点を離れた結果のみを集約した。これにより、異なる国で独立して構築・運用されているWESサービス間で、同一の解析を実行することが可能であることが実証された。特定された課題を踏まえ、コミュニティでの議論に向けた拡張案を提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.21.760315",
+    "doi": "10.64898/2026.10.21.760315",
+    "title": "Vision Transformers as a Framework for Imaging Fluorescence Correlation Spectroscopy",
+    "abstract": "Fluorescence correlation spectroscopy (FCS) is widely used for quantifying molecular dynamics in live cells. However, conventional FCS relies on the autocorrelation function (ACF), a lossy transformation that discards higher-order information, mathematically couples distinct biophysical parameters, and requires long measurements (~50,000 frames, or ~1 minute) that obscure short-lived transient events. To overcome this information bottleneck, we introduce ImFCSViT, a spatiotemporal Vision Transformer-based framework that bypasses the ACF representation entirely, operating directly on raw fluorescence image stacks. By introducing a dedicated normalization token to preserve global intensity statistics, our approach simultaneously extracts four biophysical parameters (diffusion coefficient D, particle density N, particle brightness B, and PSF structure factor {sigma}0) in a single forward pass. Requiring only 2.5 s of data, and potentially down to 1 s (a 1-2 order reduction in data requirement), our approach accurately recovers diffusion coefficients while utilizing its spatial field-of-view to reveal spatially heterogeneous, slow-diffusing sub-populations in lipid bilayers and live-cell plasma membranes that are invisible to classical FCS. By leveraging the data-driven representational learning capabilities of deep learning, we present a flexible, generalizable, and powerful tool for mapping complex, multi-parameter spatiotemporal dynamics in biological systems.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.21.760315"
+    ],
+    "date": "2026-10-24",
+    "authors": "Sim, S. R.; Wang, Z.; Zhou, S.; Pandey, S.; Wohland, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.21.760315v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5771,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "6816dac9870af6b21e981f0a06cccc95d14d1fcb882ad02ccc223e2e32fee6dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c2824831207e43239fe02fd7b64859cc369eca1d1dada14659734e4532617e0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "イメージング蛍光相関分光法の枠組みとしてのビジョントランスフォーマー",
+    "abstract_ja": "蛍光相関分光法（FCS）は、生細胞における分子動態の定量に広く用いられている。しかし、従来のFCSは、高次情報を破棄し、異なる生物物理学的パラメータを数学的に結合させる損失付き変換である自己相関関数（ACF）に依存しており、また、短寿命の過渡現象を不明瞭にする長時間の測定（約50,000フレーム、または約1分）を必要とする。この情報ボトルネックを克服するため、我々は、ACF表現を完全に回避し、生の蛍光画像スタックを直接処理する、時空間Vision TransformerベースのフレームワークImFCSViTを提案する。大域的な強度統計を保持するための専用の正規化トークンを導入することで、本手法は単一のフォワードパスで4つの生物物理学的パラメータ（拡散係数D、粒子密度N、粒子輝度B、およびPSF構造因子{sigma}0）を同時に抽出する。必要データ量はわずか2.5秒、場合によっては1秒まで短縮可能（データ要件を1〜2桁削減）であり、本手法は拡散係数を正確に復元しつつ、その空間視野を活用することで、従来のFCSでは不可視であった脂質二重層や生細胞の細胞膜における空間的に不均一で拡散速度の遅いサブ集団を明らかにする。深層学習のデータ駆動型表現学習能力を活用することで、生物学的システムにおける複雑な多パラメータ時空間動態をマッピングするための、柔軟で汎用的かつ強力なツールを提示する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.09.731204",
+    "doi": "10.64898/2026.06.09.731204",
+    "title": "A Neuronal Gene Expression Program Underlying Sustained Network Activity",
+    "abstract": "Neurons function within interconnected networks and must continuously adjust their firing properties to maintain stable network activity. Although these adjustments require long-lasting molecular changes, the neuronal gene expression programs that support sustained network activity remain largely unknown. To address this, we developed CalTRAP-seq, a method for profiling gene expression in active neurons via calcium-dependent ribosome tagging. Applying CalTRAP-seq to primary neurons exhibiting synchronous network bursting revealed a gene expression program distinct from stimulus-induced immediate early gene responses, instead enriched for regulators of neuronal excitability. This program was accompanied by widespread alternative splicing of synaptic genes. Notably, neurons participating in network activity exhibited increased nuclear speckle formation, condensates implicated in splicing regulation. Disruption of nuclear speckles impaired synchronous burst dynamics. Together, these findings identify a gene expression program associated with sustained network activity that is complementary to stimulus-responsive gene expression, providing insight into how neurons coordinate gene expression to support stable network function.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.09.731204"
+    ],
+    "date": "2026-10-23",
+    "authors": "Kim, J. W.; Eliscu, R.; Yong, A. J.; Lee, S.; Park, H.; Jan, Y. N.; Hwang, T.; Lareau, L. F.; Ingolia, N. T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.09.731204v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5749,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "09c5c1ac0b75a69396fa3a8baa3840bf2003a31f7dae9fa843c66be5edde668e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3343c775bbd387b26b65fddd9f0ee9c32ddafed530855fb11e01bc6284ec999a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "持続的なネットワーク活動を支える神経細胞の遺伝子発現プログラム",
+    "abstract_ja": "ニューロンは相互接続されたネットワーク内で機能しており、安定したネットワーク活動を維持するために発火特性を継続的に調整する必要がある。こうした調整には持続的な分子変化が必要であるが、持続的なネットワーク活動を支えるニューロンの遺伝子発現プログラムについては、大部分が未解明のままである。この課題に対処するため、我々はカルシウム依存性リボソーム標識法を用いて活性ニューロンの遺伝子発現をプロファイリングする手法、CalTRAP-seqを開発した。同期的なネットワークバーストを示す初代ニューロンにCalTRAP-seqを適用したところ、刺激誘発性の即時早期遺伝子応答とは異なる遺伝子発現プログラムが明らかになり、代わりにニューロンの興奮性調節因子が濃縮されていた。このプログラムには、シナプス遺伝子の広範な選択的スプライシングが伴っていた。特筆すべきことに、ネットワーク活動に関与するニューロンでは、スプライシング調節に関与する凝縮体である核スペックルの形成が増加していた。核スペックルの破壊は、同期的なバースト動態を損なった。以上の知見を総合すると、これらの結果は、刺激応答性遺伝子発現を補完する、持続的なネットワーク活動に関連する遺伝子発現プログラムを特定するものであり、ニューロンが安定したネットワーク機能を支えるためにどのように遺伝子発現を調整しているかについての洞察を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.01.16.699981",
+    "doi": "10.64898/2026.01.16.699981",
+    "title": "Gene tree conflict between genomic and functional partitions impacts phylogenetic inference in Zygophylloideae",
+    "abstract": "The Zygophyllaceae subfamily Zygophylloideae includes seven genera and around 180 species distributed worldwide particularly in arid areas where they show adaptations to drought including C4 and CAM photosynthesis. Phylogenetic relationships of Zygophylloideae have been analysed in several studies using Sanger sequenced markers, but none have been able to resolve all deeper relationships between genera in the subfamily. Here, we use ion semi-conductor sequencing of chloroplast and nuclear ribosomal regions to analyse these relationships and assess why they have proved so challenging to resolve. We sequenced 39 chloroplast genes and nuclear ribosomal 18S, 5.8S, and 26S genes and internal transcribed spacers (ITS) for key species of Zygophyllum sensu stricto, Roepera, Tetraena, Fagonia, Zygophyllum stapffii and monotypic Augea capensis; and Tribulus of the subfamily Tribuloideae as outgroup. We aligned these with data from published chloroplast genomes followed by phylogenetic analyses using Maximum Likelihood and Bayesian approaches, summarising phylogenetic results separately for non-coding introns and intergenic spacers, and for genes that are, or are not, involved in photosynthesis. We combined the chloroplast data with sequences of three highly variable noncoding chloroplast regions used in previous studies of greater numbers of taxa, and similarly the nuclear ribosomal data with more densely sampled ITS sequences and assessed whether adding such data resulted in improved support for consistent topologies. We used a chloroplast sequence matrix to infer a dated phylogeny. Adding data did not always improve phylogenetic resolution which was apparently impacted by non-informative variation in chloroplast photosynthesis related genes as well as by conflicting chloroplast and nuclear signals. Chloroplast genes not related to photosynthesis provide robust support for a topology that is consistent with independent data and may therefore represent a useful species tree hypothesis. The cause of the gene tree conflicts remains unclear: potential explanations include functional constraints in photosynthesis related genes and introgressive hybridization and/or incomplete lineage sorting during an ancient rapid divergence. Further testing will require a broader sampling of lineages with different photosynthetic modes and multiple informative, independent, and selectively neutral gene trees.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.01.16.699981"
+    ],
+    "date": "2026-10-23",
+    "authors": "van der Merwe, P. D. W.; Pirie, M. D.; Bellstedt, D. U.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.01.16.699981v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genomic",
+        "inference",
+        "phylogenetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5750,
+    "collected_at": "2026-12-16T06:33:19.171353+00:00",
+    "collected_date": "2026-12-16",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-16",
+    "translation": {
+      "title": {
+        "hash": "35210f9c0c35228bf96876cb9800b33ac1de46c6d69e069a78d5f5d24c99a989",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c1948bbe3e2deeca4feca4718a66061ac30955e952dc0d2b3edafbd483d596ed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-16T19:35:53.822694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム分割と機能分割の系統樹上の不一致がZygophylloideaeの系統推定に及ぼす影響",
+    "abstract_ja": "ツゲ科のツゲ亜科（Zygophylloideae）は7属約180種を含み、世界中に分布している。特に乾燥地帯に多く、C4およびCAM光合成を含む乾燥適応形質を示す。ツゲ亜科の系統関係は、サンガーシーケンシングマーカーを用いた複数の研究で解析されてきたが、亜科内の属間におけるより詳細な関係をすべて解明できた研究はない。本研究では、葉緑体および核リボソーム領域のイオン半導体シーケンシングを用いてこれらの関係を解析し、なぜ解明がこれほど困難であったのかを評価する。Zygophyllum sensu stricto、Roepera、Tetraena、Fagonia、Zygophyllum stapffii、および単型種のAugea capensisの主要種、ならびに外群としてトリブルス亜科（Tribuloideae）のTribulusについて、葉緑体遺伝子39個、核リボソームの18S、5.8S、26S遺伝子、および内部転写スペーサー（ITS）をシーケンシングした。これらを既報の葉緑体ゲノムデータとアライメントし、最尤法およびベイズ法を用いて系統解析を行った。系統解析の結果は、非コードイントロンおよび遺伝子間スペーサー、ならびに光合成に関与する遺伝子と関与しない遺伝子に分けてまとめた。葉緑体データは、より多くの分類群を対象とした先行研究で用いられた、変異性の高い3つの非コード葉緑体領域の配列と組み合わせた。同様に、核リボソームデータについても、より高密度にサンプリングされたITS配列と組み合わせ、このようなデータの追加が一貫したトポロジーの支持度向上につながるかを評価した。葉緑体配列マトリックスを用いて年代推定された系統樹を導出した。データの追加が必ずしも系統解像度の向上につながるとは限らず、これは葉緑体光合成関連遺伝子における非情報量的変異や、葉緑体と核のシグナルの不一致による影響があったと考えられる。光合成に関連しない葉緑体遺伝子は、独立したデータと整合するトポロジーを強固に支持しており、したがって有用な種系統樹仮説となり得る。遺伝子系統樹の矛盾の原因は依然として不明である。考えられる説明としては、光合成関連遺伝子における機能的制約や、古代の急速な分岐過程における遺伝子浸透を伴う交雑および／または不完全な系統分化などが挙げられる。さらなる検証には、異なる光合成様式を持つ系統のより広範なサンプリングと、情報量が多く、独立しており、かつ選択的に中立な複数の遺伝子系統樹が必要となる。"
   }
 ]
