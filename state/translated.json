@@ -424570,5 +424570,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "T細胞受容体-pHLA結合を正確に予測するための機械学習データセットおよびベンチマーク。",
     "abstract_ja": "免疫学および治療設計における中心的な課題は、T細胞受容体とペプチド-ヒト白血球抗原（pHLA）複合体との間の多様な相互作用を正確に予測することである。既存の機械学習ツールは、不完全な配列データやバイアスのかかった非結合例によって制約を受けている。本研究では、非結合データを生成するためのオンザフライ選択手法を備えた大規模階層型データセットであるHi-TPHを提案する。さらに、Hi-TPHでファインチューニングを施した、多様なアーキテクチャとスケールを持つタンパク質言語モデル（PLM）のコレクションであるHi-TPH-PLMsを開発した。これらのモデルは、外部のウェットラボテストセットにおいて、最先端のツールを19.2%上回る性能を達成した。Hi-TPHの階層構造を活用することで、詳細な解析により異なる分子構成要素の結合予測への寄与を解明し、それらの相乗的な相互作用を明らかにした。例えば、HLAの予測寄与は、完全なT細胞受容体鎖の存在に依存している。Hi-TPHおよびHi-TPH-PLMsは、高度な免疫情報学研究および個別化免疫療法のための、より信頼性の高いツールの開発を支援するため、公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1960711",
+    "title": "Sequential one factor at a time and response surface optimization enhances cellulase yield by insect gut-derived Micrococcus luteus VIT-AN3",
+    "abstract": "Microbial cellulases are industrially relevant enzymes used in biofuel production, textile processing and waste bioconversion. We evaluated cellulase production by Micrococcus luteus VIT-AN3, isolated from the gut of Earias vittella larvae, and enhanced it by sequential one-factor-at-a-time (OFAT) screening and response surface methodology using a Box–Behnken design (BBD). Activity was measured in culture supernatant by the dinitrosalicylic acid method and is expressed as U/100 mL. In basal minimal salt medium with 0.5% carboxymethyl cellulose (CMC), peak activity was 24.05 ± 0.07 U/100 mL at 360 h. OFAT optimization raised this to 34.23 ± 0.07 U/100 mL at 48 h. The BBD (CMC, yeast extract, pH) generated a significant quadratic model with a significant pH × yeast extract interaction. The best BBD run (Run 5) had the highest observed activity of 35.89 U/100 mL at 24 h (Run 5: 1.5% CMC, 0.25% yeast extract, pH 7), a 1.5-fold increase in peak activity over the basal culture and only a modest gain (about 5%) over OFAT. Ridge analysis and numerical optimization of the fitted quadratic model predicted a maximum of 39.96–39.98 U/100 mL at 1.5% CMC, 0.4% yeast extract and pH 7, at the boundary of the design space. In the experimental validation of this model-predicted optimum, activity was 42.51 ± 0.64 U/100 mL at 24 h, within the 95% prediction interval (34.4–45.5 U/100 mL) and a 1.77-fold increase over the basal culture. In a separate kinetics experiment in the Run 5 medium, activity peaked at 38.58 ± 0.25 U/100 mL at 21 h, and the generation time was 2.4 h, compared with 57 h in the initial minimal-salt culture; however, the two cultures differed in medium composition, temperature, inoculum volume and sampling interval, so this difference cannot be attributed to medium optimization alone. These shake-flask results identify M. luteus VIT-AN3 as an insect gut-derived cellulase producer that merits further evaluation; scale-up and enzyme characterization remain to be done.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1960711",
+    "date": "2026-12-17",
+    "authors": "Neenu Augustine",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1960711",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6978,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1960711"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1dd9dc0f3e73ae19727bf3c507bd14adc3a755c9bdf124f41c1f2f4e82215173",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0062a8f98ab19c8c3c16e3e7906436c658016990852eb8d31bb267ddfd279d74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "一因子ずつの逐次的な反応曲面最適化により、昆虫腸由来のMicrococcus luteus VIT-AN3によるセルラーゼ収量が向上する。",
+    "abstract_ja": "微生物由来のセルラーゼは、バイオ燃料生産、繊維加工、および廃棄物のバイオコンバージョンに用いられる工業的に重要な酵素である。本研究では、Earias vittella幼虫の腸管から単離したMicrococcus luteus VIT-AN3によるセルラーゼ生産を評価し、Box–Behnken設計（BBD）を用いた逐次的単一因子（OFAT）スクリーニングおよび応答曲面法によってその効率を向上させた。活性は培養上清中でジニトロサリチル酸法により測定し、U/100 mLとして表した。0.5%カルボキシメチルセルロース（CMC）を含む基礎最小塩媒体において、360 h時点でのピーク活性は24.05 ± 0.07 U/100 mLであった。OFATによる最適化により、48 h時点で34.23 ± 0.07 U/100 mLまで上昇した。BBD（CMC、酵母エキス、pH）では、pH × 酵母エキス間の有意な相互作用を示す有意な二次モデルが得られた。最良のBBDラン（Run 5）では、24 h時点で35.89 U/100 mLという最高の活性が観察され（Run 5: 1.5% CMC, 0.25% 酵母エキス, pH 7）、これは基礎培養と比較してピーク活性が1.5倍に増加し、OFATによる向上はわずか（約5%）であった。リッジ解析および適合二次モデルの数値最適化により、設計空間の境界において、1.5% CMC, 0.4% 酵母エキス, pH 7で39.96–39.98 U/100 mLの最大値が得られると予測された。このモデル予測による最適条件の実験的検証では、24 h時点での活性は42.51 ± 0.64 U/100 mLであり、95%予測区間（34.4–45.5 U/100 mL）内に収まり、基礎培養と比較して1.77倍に増加した。Run 5の媒体を用いた別の速度論的実験では、21 h時点で活性が38.58 ± 0.25 U/100 mLでピークに達し、生成時間は2.4 hであった（初期最小塩培養では57 h）。しかし、これら2つの培養は媒体組成、温度、接種量、およびサンプリング間隔が異なっていたため、この差異を媒体の最適化のみに起因するものとは言えない。これらの振盪フラスコによる結果は、M. luteus VIT-AN3がさらなる評価に値する昆虫腸管由来のセルラーゼ産生菌であることを示しており、スケールアップおよび酵素特性解析が今後の課題である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.01062-26",
+    "title": "Complete genome sequence of <i>Bifidobacterium pseudocatenulatum</i> strain iVE-2.",
+    "abstract": "We report the complete genome of Bifidobacterium pseudocatenulatum iVE-2, isolated from the fecal sample of a healthy adult. The genome contains many genes for traits potentially beneficial to human health, including carbohydrate metabolism and production of B vitamins and bioactive metabolites.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.01062-26",
+    "date": "2026-11-05",
+    "authors": "Chacón-Vargas K, Van Haute MJ, Yumul SRP, Christensen CM, Hutkins R, Auchtung TA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164630",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854186",
+    "pmid": "43164630",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 13,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.01062-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "21c5768e62722f0d5b4b2ce05eb1ab9ff73575e910f819bcecd959b65d905611",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae5a7c62f8d9adc47375cb23bcfb809996ccf2ff5f3328580b84f1a8881059df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Bifidobacterium pseudocatenulatum</i> 株 iVE-2 の全ゲノム配列",
+    "abstract_ja": "健常成人の糞便検体から分離されたBifidobacterium pseudocatenulatum iVE-2の全ゲノムを報告する。本ゲノムには、糖質代謝やビタミンB群および生理活性代謝物の産生など、ヒトの健康に有益となり得る形質に関わる多くの遺伝子が含まれている。"
+  },
+  {
+    "id": "10.1186/s40168-026-02598-0",
+    "title": "Viromic exploration of carbohydrate-active enzymes (CAZymes) in a hypersaline solar saltern with a deep dive into a glycoside hydrolase 24 endolysin characterization",
+    "abstract": "Background\n                     Metagenomics facilitates the discovery of novel enzymes that can be applied to tackle major challenges in the healthcare and agricultural industries. While metagenomics from extreme environments such as thermal vents, soda lakes or salterns have been used to probe the biotechnological potential of extreme prokaryotes, there are very few examples of searching for enzymes of interest in viruses inhabiting extreme conditions. Here, we explored the diversity of viral carbohydrate-active enzymes (CAZymes) in viromes from hypersaline ponds in Alicante (Spain) and characterized a unique viral CAZyme.\n                  \n                     Results\n                     The most abundant CAZyme family in the total halovirome was glycoside hydrolase 24 (GH24), responsible for peptidoglycan degradation of the bacterial host during viral infection. Sequence similarity networks (SSN) based on both publicly available GH24 and hereby sequenced halophilic GH24 proteins guided the selection of a highly original GH24 from a crystallizer pond (CR30), named LysBDP. Structural modelling and rational truncation suggest LysBDP is an endolysin that comprises one catalytic domain and one membrane-interacting α-helix. Several assays confirmed peptidoglycan degradation via the hydrolytic cleavage between N-acetylmuramic acid and N-acetylglucosamine. Yet LysBDP showed an inverse correlation between activity with respect to increased NaCl concentration. Although the activity is diminished at high concentrations of NaCl, the solubility increased due to the formation of a soluble aggregate. The catalytic residues, E16 and D25, were identified via site-directed mutagenesis.\n                  \n                     Conclusions\n                     Through viromics, we determined GH24 to be the most abundant CAZyme family found in Bras del Port solar hypersaline salterns due to the crucial peptidoglycan-degrading activity utilized during infection and lysis processes. Computational and biochemical characterization of a highly original endolysin found among those GH24 viral enzymes revealed a lysozyme fold but a novel C-terminal helix that likely localizes the catalytic domain to the membrane for later lytic process. Although the enzyme originates from a halovirus found in 39% salinity pools, it is not active in solutions of highest salinity. One explanation is the natural environment of the endolysin, i.e. the bacterial host cytosol, contains low salt.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02598-0",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02598-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "prokaryote",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6990,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s40168-026-02598-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e101e70da4d1d4ceeaf31382775b49c8fe6c805297fdb45942f3c02987e5f872",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "32fa893685b50c6f893c96523e1ca32429f5ce627d71521dc7e0514b11f5bf86",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高塩濃度太陽塩田における糖質活性酵素（CAZymes）のウイルス学的探索とグリコシド加水分解酵素24エンドリシンの特性解析の深化",
+    "abstract_ja": "背景\n                     メタゲノミクスは、ヘルスケアおよび農業分野における主要な課題の解決に応用可能な新規酵素の発見を促進する。熱水噴出孔、ソーダ湖、あるいは塩田などの極限環境由来のメタゲノムは、極限環境下で生存する原核生物のバイオテクノロジー的潜在能力を探るために利用されてきたが、極限条件下に生息するウイルスにおいて関心対象の酵素を探索した例は極めて少ない。本研究では、スペインのアリカンテにある高塩濃度池のバイロームにおけるウイルス性糖質活性酵素（CAZymes）の多様性を調査し、独自のウイルス性CAZymeを特性評価した。\n                  \n                     結果\n                     全ハロバイロームにおいて最も豊富に存在したCAZymeファミリーはグリコシド加水分解酵素24（GH24）であり、ウイルス感染時に細菌宿主のペプチドグリカン分解を担っていた。公開されているGH24および今回配列決定した好塩性GH24タンパク質の両方に基づく配列類似性ネットワーク（SSN）を用いて、結晶化池（CR30）由来の極めて独創的なGH24であるLysBDPを同定した。構造モデリングおよび合理的切断により、LysBDPは1つの触媒ドメインと1つの膜相互作用αヘリックスからなるエンドリゾリンであることが示唆された。複数のアッセイにより、N-アセチルムラミン酸とN-アセチルグルコサミン間の加水分解切断を介したペプチドグリカン分解が確認された。しかし、LysBDPはNaCl濃度の増加に対する活性に逆相関を示した。高濃度のNaClでは活性が低下するものの、可溶性凝集体の形成により溶解度が増加した。触媒残基であるE16およびD25は、部位特異的変異導入法により同定された。\n                  \n                     結論\n                     バイロミクスを通じて、感染および溶菌過程において不可欠なペプチドグリカン分解活性を有することから、Bras del Portの太陽熱高塩濃度塩田において最も豊富に存在するCAZymeファミリーはGH24であることを明らかにした。これらのGH24ウイルス酵素群の中から発見された極めて独創的なエンドリゾリンの計算科学的および生化学的特性評価により、リゾチームフォールドに加え、後の溶菌過程に向けて触媒ドメインを膜に局在させると考えられる新規のC末端ヘリックスが明らかになった。この酵素は39%の塩分濃度プールに存在するハロウイルスに由来するが、最高塩分濃度の溶液では活性を示さない。一つの説明として、エンドリゾリンの自然環境、すなわち細菌宿主の細胞質に含まれる塩分濃度が低いことが挙げられる。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2046373",
+    "title": "Multifunctional Rhodococcus siderophores: their role under fluctuating environmental conditions and possible applications",
+    "abstract": "This review summarizes current data, primarily from the past 25 years, on bacterial siderophores, with a particular focus on environmentally and biotechnologically significant actinomycetes of the genus Rhodococcus. Representatives of this genus predominantly synthesize mixed-ligand catecholate–hydroxamate siderophores—including heterobactins (A, B, S1, S2, and C), rhodobactin, and rhodochelin—alongside pure catecholate (rhequibactin, chrysobactin-type) and hydroxamate (rhequichelin, erythrochelin-like) chelators, via non-ribosomal peptide synthetase (NRPS) and NRPS-independent (NIS) pathways. Intracellular iron homeostasis and siderophore biosynthesis in Rhodococcus are governed primarily by the DtxR-like iron-dependent repressor IdeR and ABC-type transport systems (such as IupABC). Beyond iron acquisition, Rhodococcus siderophores chelate non-ferrous metals and metalloids, contributing to heavy-metal tolerance, rhizosphere competition, and bioremediation of co-contaminated soil and aquatic ecosystems. Despite growing genomic insights, critical knowledge gaps remain: several genetically predicted siderophores lack complete chemical structure elucidation, experimental thermodynamic stability constants (log K and pFe) have not yet been determined for rhodococcal siderophores, and the mechanisms of intracellular iron release, potential membrane-vesicle-mediated transport, environmental persistence, and field-scale ecological impacts remain largely uncharacterized. Addressing these gaps will facilitate the rational development of Rhodococcus-based biocatalysts and bioremediation technologies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2046373",
+    "date": "2026-12-17",
+    "authors": "Maria S. Kuyukina",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2046373",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6979,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2046373"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cb3e15ce0c102eccce58cb3261b9dfd631cb9ed8f69a8c484472d238b4f61760",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb2261d68f1c365b939cf47b1c9ce8c742e901065b39f46d9c1387beb2df2cd8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:37:27.490807+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多機能性ロドコッカス・シデロフォア：変動する環境条件下における役割と応用の可能性",
+    "abstract_ja": "本総説では、主に過去25年間にわたる細菌性シデロフォアに関する最新のデータをまとめ、特に環境的・生物工学的に重要なロドコッカス属の放線菌に焦点を当てる。本属の代表種は、非リボソームペプチド合成酵素（NRPS）経路およびNRPS非依存性（NIS）経路を介して、ヘテロバクチン（A、B、S1、S2、C）、ロドバクチン、ロドケリンを含む混合リガンド型カテコール酸－ヒドロキサム酸シデロフォアを、純粋なカテコール酸（レキバクチン、クリソバクチン型）およびヒドロキサム酸（レキケリン、エリスロケリン様）キレート剤とともに主に合成する。ロドコッカス属における細胞内鉄恒常性とシデロフォア生合成は、主にDtxR様鉄依存性リプレッサーIdeRおよびABC型輸送系（IupABCなど）によって制御されている。鉄獲得以外にも、ロドコッカス属のシデロフォアは非鉄金属や準金属をキレートし、重金属耐性、根圏競合、および共汚染された土壌や水圏生態系のバイオレメディエーションに寄与している。ゲノムに関する知見は蓄積されつつあるものの、依然として重大な知識の空白が存在する。遺伝的に予測されているいくつかのシデロフォアは化学構造が完全に解明されておらず、ロドコッカス属のシデロフォアの実験的な熱力学的安定度定数（log KおよびpFe）はまだ決定されていない。また、細胞内鉄の放出機構、膜小胞を介した輸送の可能性、環境中での持続性、および圃場規模の生態学的影響については、大部分が未解明のままである。これらの空白を埋めることは、ロドコッカス属を基盤とした生体触媒およびバイオレメディエーション技術の合理的な開発を促進するだろう。"
   }
 ]
