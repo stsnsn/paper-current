@@ -427566,5 +427566,170 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "無酸素の冷水湧出域の堆積物に適応した無腔孔類軟体動物における化学共生用の多層性細胞小器官。",
     "abstract_ja": "熱水噴出孔などの還元的生息環境に生息する多くの動物系統において、化学独立栄養細菌との共生が進化しており、これによりこれらの全細胞生物は暗黒の生物圏で繁栄することが可能となっている。場合によっては、共生菌は細胞内に移行し、特化した細菌細胞内に生息している。微生物共生菌と真核細胞の統合形態は既知の動物種によって多様であるが、化学合成に特化した専用の細胞小器官は同定されていない。本研究では、低温浸透性無腔孔類軟体動物であるChaetoderma shenloongにおいて、硫黄酸化細菌が球状の多層構造コンパートメント（ ~ 12 μm）内で培養される共生様式について報告する。我々が「ドラコスフェラ（dracosphera）」と名付けたこの細胞小器官は、腸管の大部分を失ったC. shenloongの肥大し複雑な網状構造を持つ消化腺内に遍在している。共生菌が微小好気性であり、宿主が地表から数十センチメートル下の無酸素堆積物に生息していることを踏まえると、我々のゲノム解析および空間トランスクリプトーム解析によって裏付けられているように、ドラコスフェラは微生物ジアゾ栄養生物やシロアリの後腸で観察される機構と同様に、細菌への酸素拡散を最小限に抑えている可能性がある。低酸素状態は、ヒドロゲノソームの獲得に代表されるように、間期動物において劇的な適応を誘導することが知られている。C. shenloongにおいて同様の適応を発見したことは、より大型の動物におけるこうした細胞小器官の進化に関する知見を与えるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78968-x",
+    "title": "Structural basis for curvature generation and functional specialization in spirochete flagella.",
+    "abstract": "Spirochetes are spiral-shaped bacteria whose curved periplasmic flagella drive corkscrew-like motility through viscous environments. Despite their clinical importance, molecular mechanisms underlying flagellar assembly remain poorly understood. Here, we combine cryo-EM of flagellar filaments natively isolated from oral pathogen Treponema denticola, with proteomics and comparative genomics to characterise the molecular organisation. We resolve two filament types to sub-3 Å resolution: thin FlaB3-only cores, and thick filaments with a FlaB1/2 core asymmetrically decorated by a sheath comprising FlaA1/2/3 and lattice proteins FlaL1/2. We show sheath asymmetry imposes differential axial compaction on the FlaB1/2 core, generating convex and concave filament faces and establishing curvature. FlaB sequence and glycosylation differences at sheath-core interfaces correlate with selective incorporation into distinct filament types, supporting a mechanism for regulated filament architecture. Phylogenetic analysis reveals FlaL conservation across spirochete lineages, suggesting modular sheath lattices provide an adaptable mechanism for tuning flagellar mechanics across diverse pathogenic lifestyles.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78968-x",
+    "date": "2026-10-30",
+    "authors": "Troman L, Paul B, Kim J, Fenno JC, Goetting-Minesky MP, Reynolds EC, Banfield JF, Veith PD, Ghosal D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43108082",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13816986",
+    "pmid": "43108082",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1257,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78968-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "28362708def3f80e7b277fd9af3873ccef3e2433f144fbbc585a6ad3cd9b03a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:14:00.977681+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "000aad4e7f026188ae050e3b9f3019b040b7f2b9c8cadc8a3752767080331710",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:14:00.977681+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スピロヘータの鞭毛における曲率形成と機能特化の構造的基盤",
+    "abstract_ja": "スピロヘータは螺旋状の細菌であり、湾曲した周質鞭毛が粘性の高い環境下でコルク抜きのような運動を推進する。臨床上の重要性にもかかわらず、鞭毛形成の根底にある分子機構は依然として十分に解明されていない。本研究では、口腔病原体Treponema denticolaから天然に単離した鞭毛フィラメントのクライオ電子顕微鏡法に、プロテオミクスおよび比較ゲノミクスを組み合わせて、分子構造の特性解析を行った。その結果、2種類のフィラメント型を3Å未満の分解能で同定した。すなわち、細いFlaB3単独コアと、FlaB1/2コアをFlaA1/2/3および格子タンパク質FlaL1/2からなる鞘が非対称に装飾した太いフィラメントである。鞘の非対称性がFlaB1/2コアに異なる軸方向の圧縮を及ぼし、フィラメント面に凸面と凹面を形成して曲率を生み出すことを示した。鞘とコアの界面におけるFlaB配列および糖鎖付加の差異は、異なるフィラメント型への選択的な組み込みと相関しており、調節されたフィラメント構造の機構を支持するものである。系統解析により、スピロヘータの系統群間でFlaLが保存されていることが明らかになり、モジュール式の鞘格子が、多様な病原性生活様式に応じて鞭毛の力学的特性を調整するための適応的な機構を提供していることが示唆された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78788-z",
+    "title": "Genome-scale eCLIP mapping of SARS-CoV-2 RNA interactions with NSP8, NSP12, and N reveals regulatory sites.",
+    "abstract": "The global impact of the COVID-19 pandemic highlights the need for a deeper understanding of SARS-CoV-2 replication. Although the essential roles of the RNA-dependent RNA polymerase (NSP12), primase (NSP8), and nucleocapsid (N) proteins are established, their contact points with the full-length viral RNA genome during active infection require further characterization. Here, we used enhanced crosslinking and immunoprecipitation (eCLIP) to map direct interactions of NSP8, NSP12, and N across the SARS-CoV-2 genome during live virus infection at early and late stages of replication. We mapped NSP8 and NSP12 binding to the 5' and 3' ends of positive- and negative-sense RNA, consistent with their roles in viral replication, transcription, and translation. We also observed an NSP12 binding site within the conserved Y1 domain of NSP3 that modulates RNA and protein abundance. In addition, N binds the 5' untranslated region (UTR), supporting a role in translational regulation early in infection, and associates with the frameshift element, where it modulates ribosomal frameshifting. Together, these findings map SARS-CoV-2 RNA-protein interactions across the viral genome and delineate specific regulatory regions for potential antiviral intervention.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78788-z",
+    "date": "2026-10-30",
+    "authors": "Xiang JS, Zhao KX, Tadri L, Tamaru K, Yee BA, Rothamel K, Schmok JC, Mueller JR, Park SS, Madrigal AA, McVicar RN, Kwong EM, Croker BA, Clark AE, Carlin AF, Acevedo C, McCole DF, O'Leary SE, Hai R, Leibel SL, Yeo GW.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43108031",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13816932",
+    "pmid": "43108031",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1852,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78788-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fea0143ee48a2215f9048352d79e2e35a866ddc7a96b7a38965e0a00ac7ffbeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:14:00.977681+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c67a9027d290ccdab97a00984f21ddc3df946f751a147ee76ee2cbcf27596e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:14:00.977681+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SARS-CoV-2 RNAとNSP8、NSP12、Nとの相互作用のゲノムスケールeCLIPマッピングにより、調節部位が明らかになった。",
+    "abstract_ja": "COVID-19パンデミックが世界に及ぼした影響は、SARS-CoV-2の複製に関するより深い理解の必要性を浮き彫りにしている。RNA依存性RNAポリメラーゼ（NSP12）、プライマーゼ（NSP8）、およびヌクレオカプシド（N）タンパク質の不可欠な役割は確立されているものの、活性感染時にこれらが全長ウイルスRNAゲノムと接触する部位については、さらなる特性解析が必要である。本研究では、強化架橋・免疫沈降法（eCLIP）を用いて、複製の初期および後期段階における生ウイルス感染時の、SARS-CoV-2ゲノム全域にわたるNSP8、NSP12、およびNの直接的な相互作用をマッピングした。我々は、NSP8およびNSP12が正鎖および負鎖RNAの5'末端および3'末端に結合することをマッピングし、これがウイルスの複製、転写、および翻訳におけるそれぞれの役割と一致することを明らかにした。また、NSP3の保存されたY1ドメイン内に、RNAおよびタンパク質の量を調節するNSP12結合部位が存在することも観察した。さらに、Nは5'非翻訳領域（UTR）に結合し、感染初期の翻訳調節における役割を裏付けるとともに、フレームシフトエレメントと会合してリボソームのフレームシフトを調節する。これらの知見を総合すると、SARS-CoV-2のRNA-タンパク質相互作用がウイルスゲノム全域にわたってマッピングされ、潜在的な抗ウイルス介入のための特定の調節領域が明らかとなった。"
   }
 ]
