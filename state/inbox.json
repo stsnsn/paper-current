@@ -616646,5 +616646,238 @@
     "related_dois": [
       "10.3389/fmicb.2026.2025514"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.00190-26",
+    "title": "Complete genome sequence of a goatpox virus isolated from a goat in Bangladesh.",
+    "abstract": "Goatpox is an economically significant disease in goats caused by strains of goatpox virus. Here, we report the genome sequence of Capripoxvirus goatpox isolate BLRI_Bangladesh_GTPV-43 obtained from a goat in Bangladesh in 2021, contributing to the limited genomic data available for goatpox in South Asia and providing a foundation for future comparative and evolutionary studies.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.00190-26",
+    "date": "2026-11-05",
+    "authors": "Hossen A, Samad MA, Karim MR, Uddin ASMA, Akter MN, Shithi KN, Islam A, Selleck PW, Bulach DM, Bowden TR.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164631",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854228",
+    "pmid": "43164631",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 12,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.00190-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.01062-26",
+    "title": "Complete genome sequence of <i>Bifidobacterium pseudocatenulatum</i> strain iVE-2.",
+    "abstract": "We report the complete genome of Bifidobacterium pseudocatenulatum iVE-2, isolated from the fecal sample of a healthy adult. The genome contains many genes for traits potentially beneficial to human health, including carbohydrate metabolism and production of B vitamins and bioactive metabolites.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.01062-26",
+    "date": "2026-11-05",
+    "authors": "Chacón-Vargas K, Van Haute MJ, Yumul SRP, Christensen CM, Hutkins R, Auchtung TA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164630",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854186",
+    "pmid": "43164630",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 13,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.01062-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.00716-26",
+    "title": "Complete circularized whole genome of a <i>Staphylococcus aureus</i> strain isolated from the urine of an asymptomatic postmenopausal woman.",
+    "abstract": "Here, we report the circularized whole-genome sequence of Staphylococcus aureus strain Sau1478_C163 isolated from the midstream urine of an asymptomatic postmenopausal woman. This serves as a reference genome of a urinary S. aureus isolate for comparative studies related to urinary tract colonization and infection.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.00716-26",
+    "date": "2026-11-05",
+    "authors": "Arugonda R, Salapu C, Besikci MS, Konnjbearry NS, De Nisco NJ, Dong X, Dillon NA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164632",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854210",
+    "pmid": "43164632",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 26,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.00716-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\" OR JOURNAL:\"PLOS ONE\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1186/s12915-026-02770-w",
+    "title": "The brilliant future of non-traditional model organisms in biology.",
+    "abstract": "",
+    "journal": "BMC Biology",
+    "doi": "10.1186/s12915-026-02770-w",
+    "date": "2026-10-26",
+    "authors": "Gazave E, Hampl V, E Podrabsky J, Whitworth D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42934738",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13700528",
+    "pmid": "42934738",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13700528/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 75,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s12915-026-02770-w"
+    ]
   }
 ]
