@@ -616026,5 +616026,271 @@
     "related_dois": [
       "10.64898/2026.12.15.768589"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.07.717093",
+    "doi": "10.64898/2026.04.07.717093",
+    "title": "AI-Guided Structure-Aware Modeling and Thermal Proteomics Reveal Direct Demethylzeylasteral-ACLY Interaction",
+    "abstract": "Identifying the direct molecular targets of bioactive natural products remains a central challenge in chemical biology. Here we present an integrated experimental-computational framework, that combines matrix-augmented thermal proteomics with HoloGNN, a holistic graph neural network, to systematically prioritize and validate protein-ligand interactions. Benchmarking with PDBbind datasets HoloGNN achieves state-of-the-art performance. Applying this framework to 50 structurally diverse natural products identified Demethylzeylasteral as a direct interactor of ACLY. Orthogonal biochemical assays confirmed micromolar binding and enzymatic inhibition. In an imiquimod-induced psoriasis-like mouse model, Demethylzeylasteral reduced disease severity and inflammatory cytokine expression. Single-cell transcriptomics revealed that Demethylzeylasteral reverses keratinocyte hyperproliferation and suppresses ACLY-dependent lipid metabolic reprogramming. Together, this scalable, closed-loop strategy integrates thermal proteomics and machine learning to uncover direct targets of natural products and provides mechanistic evidence linking ACLY inhibition to therapeutic modulation of inflammatory pathology.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.07.717093"
+    ],
+    "date": "2026-11-03",
+    "authors": "Wang, Q.; Yu, N.; Song, Y.; Fan, X.; Tian, J.; Chang, S.; Guo, Y.; Tan, C. S. H.; Ji, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.07.717093v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5977,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.10.710786",
+    "doi": "10.64898/2026.03.10.710786",
+    "title": "Benchmarking DNA Foundation Models: Biological Blind Spots in Evo2 Variant-Effect Prediction",
+    "abstract": "DNA foundation models such as Evo2 and DNABERT-2 show promise for variant-effect prediction (VEP), yet rigorous benchmarks assessing their ability to capture established biological constraints remain limited. Here, we introduce controlled benchmarks based on well-characterized nuclear and mitochondrial sequence features. Although Evo2 achieves strong aggregate performance on mitochondrial variants (AUROC = 0.927), our analyses reveal systematic blind spots in short-range signals, including codon usage bias, as well as spurious sensitivity to biologically neutral sequence context. Notably, changes in flanking sequences can cause pathogenic tRNA variants to be misclassified as benign. These findings suggest that Evo2's predictive performance may rely more heavily on learned sequence regularities than on the biological constraints governing variant function, raising concerns about the clinical utility of zero-shot genomic foundation models.Our framework provides a principled basis for standardized model evaluation and for guiding the development of architectures better aligned with biological constraints.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.10.710786"
+    ],
+    "date": "2026-11-03",
+    "authors": "Mathur, V.; Sachidanandam, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.10.710786v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "benchmark",
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5979,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.12.731890",
+    "doi": "10.64898/2026.06.12.731890",
+    "title": "Integrated transcriptomic and metabolite analyses link DMSP cleavage to acetate overflow in the coral symbiont Endozoicomonas ruthgatesiae",
+    "abstract": "Endozoicomonas, a dominant bacterial symbiont of corals, degrades dimethylsulfoniopropionate (DMSP) and produces dimethylsulfide (DMS), a key compound in the global sulfur cycle. By contrast, the carbon backbone of DMSP has received far less attention. Using Endozoicomonas ruthgatesiae strain 8E as a model, we exposed cultures to DMSP at 25 and 31, simulating an ambient condition and thermal stress, respectively. Using gas chromatography-mass spectrometry (GC-MS) to monitor DMS and acetate production, we observed a significant increase in acetate efflux from 8E during DMSP metabolism in a growth phase-dependent manner. This increase in acetate was not observed when the native compound was replaced with 13C-labeled DMSP, suggesting that the additional acetate originated from DMSP. Transcriptomic analysis revealed that DMSP exposure upregulated dddD expression and triggered a reconfiguration of 8E's central carbon metabolism, with upregulation of genes associated with the glyoxylate shunt-associated genes, and down-regulation of the TCA cycle and the Pta-AckA pathway. These findings suggest that DMSP-derived acetate overflows when its assimilation into biomass is restricted. Notably, elevated temperature diminished DMSP cleavage activity of 8E, indicating thermal sensitivity of this bacterial metabolic activity. Together, our results indicate that exposure to DMSP redirects carbon flow in Endozoicomonas, resulting in overflow of DMSP-derived acetate.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.12.731890"
+    ],
+    "date": "2026-11-03",
+    "authors": "Chen, Y.-C.; Yen, J.-H.; Hsu, T.-C.; Liao, W.-T.; Chang, H.-F.; Lu, C.-Y.; Lin, L.-R.; Chuang, P.-S.; Tang, S.-L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.12.731890v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5981,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.29.762851",
+    "doi": "10.64898/2026.10.29.762851",
+    "title": "TileScope quantifies spatial gene expression relationships beyond colocalization",
+    "abstract": "Gene expression patterns within the same tissue region can exhibit similar correlation or enrichment, but still differ in their organization within regions and at their boundaries. We present TileScope, a framework for analysing genes and transcriptional programs within predefined tissue regions, their components and their contacts with neighbouring regions. TileScope combines regional enrichment, within-region correlation, cross-correlation over distance and expression differences near specific boundaries. Repeated spatial partitions and consensus aggregation show how these measurements depend on the grouping of spots or cells. Across 30 controlled constructions derived from glioblastoma and hepatocellular carcinoma data representing ten spatial expression scenarios, combined measurements separated arrangements that individual statistics left ambiguous, including coincident patches, gradients and expression localised at region boundaries. In 30 human glioblastoma sections, TileScope distinguished shared regional enrichment from internal covariation and identified hypoxia-associated expression localised at region boundary despite negligible within-region correlation. In newly acquired Visium profiles of control and myeloid-targeted MCT1-knockout (KO) orthotopic GL261 mouse gliomas, proliferation and myeloid programs were enriched in tumour peripheries but showed opposite within-periphery-region correlations. Proliferation was higher near the tumour-facing boundary in both samples, whereas myeloid expression was higher near the tumour-facing boundary in the control and farther within periphery in the KO condition. Xenium applications on glioblastoma and breast cancer samples demonstrated feasibility with irregularly spaced individual cells and different regional annotations. TileScope provides spatially explicit descriptions of gene and program relationships, linking their organization within tissue compartments to their sensitivity to aggregation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.29.762851"
+    ],
+    "date": "2026-11-03",
+    "authors": "Macha, N.; Arrieta-Lobo, M.; Lillo, S.; Dartigues, B.; Chalopin, D.; Saleh, M.; Daubon, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.29.762851v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5985,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.06.743174",
+    "doi": "10.64898/2026.08.06.743174",
+    "title": "AdaGeneBudget: Cell-Adaptive Gene-Token Allocation for Efficient Single-Cell Foundation Models",
+    "abstract": "Single-cell foundation models (scFMs) represent each cell using sequences of gene-associated tokens, making embedding extraction increasingly costly as the number of cells and expressed genes grows. Existing input policies typically rely on fixed input budgets, with retained genes determined by random subsampling, model-native ranking, or a dataset-level highly variable gene (HVG) panel. However, they do not jointly determine, for each cell, which genes to retain and how many tokens to allocate. We introduce AdaGeneBudget, a training-free gene-token selection method that combines each gene's expression with reference-derived inverse detection frequency and retains the shortest ranked prefix that captures a target fraction of the cell's expression-specificity score mass. The resulting cell-specific budget is bounded by minimum and maximum lengths, requires no cell-type labels, and leaves the pretrained backbone unchanged. We evaluated AdaGeneBudget in a frozen-backbone inference setting using pretrained scGPT and Geneformer models on Kang and PBMC reference-mapping tasks, with an additional scPRINT comparison against its official HVG policy and an expressed-only HVG control. Across four scGPT and Geneformer backbone-dataset pairs, AdaGeneBudget substantially reduced mean gene-token counts and peak GPU memory while increasing embedding-extraction throughput by up to 4.63x. Despite this compression, it preserved native-level aggregate annotation utility and numerically outperformed token-matched random and Top-Expression baselines. AdaGeneBudget also preserved fine-grained and low-support cell identities and retained lineage-marker programs and stimulation-associated pathway genes under compression. In scPRINT, both HVG controls achieved higher annotation macro-F1, whereas AdaGeneBudget more faithfully preserved the stimulation-induced embedding direction. These results establish biologically informed, cell-adaptive gene-token allocation as a practical complement to architectural and systems-level efficiency methods for applying existing scFMs to new datasets. They also suggest that cell-adaptive input allocation may be a useful design principle for future models operating under finite token budgets.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.06.743174"
+    ],
+    "date": "2026-11-03",
+    "authors": "Kim, D.; Hwang, U.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.06.743174v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5987,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
   }
 ]

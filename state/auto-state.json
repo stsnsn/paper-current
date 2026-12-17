@@ -170,7 +170,7 @@
   "backfill_request_status": {
     "id": "collection-recovery-2026-11-10",
     "phase": "in_progress",
-    "additional": 2,
+    "additional": 5,
     "coverage": {
       "Europe PMC watchlist": {
         "ok": true,
@@ -281,7 +281,7 @@
     },
     "collection_exit_code": 2,
     "budget_exhausted": false,
-    "updated_at": "2026-12-17T00:06:12.031221+00:00"
+    "updated_at": "2026-12-17T05:54:47.315170+00:00"
   },
   "last_publication_slot": "2026-12-17T03:12:00+09:00"
 }
