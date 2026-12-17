@@ -613175,5 +613175,116 @@
     "related_dois": [
       "10.64898/2026.12.15.773518"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.10.723372",
+    "doi": "10.64898/2026.05.10.723372",
+    "title": "PhoPQ is an upstream regulator of quorum sensing in small colony variant subpopulations of Pseudomonas aeruginosa",
+    "abstract": "Pseudomonas aeruginosa is an opportunistic human pathogen that is hospital-endemic, forming biofilms on medical equipment and causing thousands of hospital-acquired infections each year. The success of P. aeruginosa as an opportunistic pathogen is linked to its phenotypic and genotypic adaptability. Relatedly, P. aeruginosa forms a small colony subpopulation in response to stresses like oxygen limitation and antibiotic exposure. Additionally, P. aeruginosa coordinates population-level decisions using a mechanism of cell-cell communication called quorum sensing. P. aeruginosa is notorious for these signaling pathways to control virulence factor production and biofilm formation in the host. We show that certain quorum-sensing mutations promote phenotypic switching; specifically, deletion of lasR and autoinducer modulating mutations in rhlI enhanced small colony formation in a time course-dependent manner. Using transcriptome analyses of isogenic small and large colony variants, we show that small colony formation is driven in part by the PhoPQ two-component signal transduction system in quorum-sensing mutant backgrounds. Specifically, our data show that unphosphorylated PhoP represses rhlR gene expression, and that subsequent de-repression of quorum sensing contributes to the production of virulence factors and the small colony phenotype. In total, these findings provide insight on how mutations evolved by clinical strains might serve as a bet-hedging strategy to promote the formation of a small colony phenotype and alter quorum-sensing signaling within a subpopulation of a given community.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.10.723372"
+    ],
+    "date": "2026-11-03",
+    "authors": "Simanek, K. A.; Mendoza, A. G.; Kurtz, A. F.; Schumacher, M. L.; Pope, A. N.; Paczkowski, J. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.10.723372v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5973,
+    "collected_at": "2026-12-17T00:02:36.869469+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.17.752499",
+    "doi": "10.64898/2026.09.17.752499",
+    "title": "Genome-wide characterization of host factors involved in single-stranded RNA and DNA phage infection pathways",
+    "abstract": "Single-stranded RNA (ssRNA) and single-stranded DNA (ssDNA) bacteriophages form a key component of the global virome, yet the host genetic networks supporting their infection cycles remain poorly understood. Here we present a genome-wide map of the host factors involved in infection by F pilus-dependent ssRNA and ssDNA phages in Escherichia coli. Screens across ssRNA phages spanning all four genogroups of the Leviviricetes reveal a conserved network of host dependencies, with the notable exception of the F plasmid gene traD. Primary structural receptor components and DsbA-mediated disulfide bond formation are universally required to ensure F pilus integrity, whereas traD shows a strict genogroup-specific requirement during entry despite all lineages sharing the same receptor. Gene dosage screens identify elevated copy number of the genomic fragments encoding the HslU protease or the RNA chaperone StpA as barriers that restrict infection. Parallel assays with filamentous ssDNA phages confirm reliance on the host TolQRA complex for entry downstream of pilus engagement and track negative fitness signatures across envelope homeostasis clusters, reflecting the physiological burden of non-lytic virion extrusion. Comparative genomics and high-throughput genetics trace the selectivity of the isolation host, E. coli HSF, to a horizontally acquired Klebsiella capsule that excludes a large panel of double-stranded DNA phages isolated on other E. coli strains while allowing ssRNA and ssDNA virions to engage the extended F pilus and bypass the barrier through native pilus retraction. The work delivers a systematic, class-wide map of single-stranded phage-host interactions, a host platform for accessing uncultured viral diversity, and a functional blueprint for diagnostics, protein antibiotics and biocontrol tools that halt horizontal gene transfer.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.17.752499"
+    ],
+    "date": "2026-11-03",
+    "authors": "Murray, I.; Magar, R. T.; Piya, D.; Selvakumar, H.; Moriniere, L.; Koderivalappil, S.; Svab, M.; Thongchol, J.; Kazakov, A.; Elisabeth, N. H.; Alayouni, M.; Singh, P. P.; Muszynski, A.; Azadi, P.; Owen, S. V.; Zhang, J.; Friedman, S. D.; Arkin, A. P.; Deutschbauer, A.; Roux, S.; Mutalik, V. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.17.752499v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral",
+        "virome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5976,
+    "collected_at": "2026-12-17T00:02:36.869469+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17"
   }
 ]
