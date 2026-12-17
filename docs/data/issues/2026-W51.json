@@ -1017,50 +1017,111 @@
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-18T04:16:44.307357+09:00",
+        "papers": [
+          {
+            "id": "10.1038/s41467-026-79073-9",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/molbev/msag245",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-78968-x",
+            "preprint": false
+          },
+          {
+            "id": "10.1099/mgen.0.001907",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79169-2",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2023907",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79223-z",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79059-7",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsec/fiag129",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/molbev/msag281",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79305-y",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/molbev/msag285",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-78965-0",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-79124-1",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bib/bbag684",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-78788-z",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-78952-5",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/gbe/evag283",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-14",
     "publication_mode": "daily",
-    "updated_at": "2026-12-17T22:59:12.346878+09:00",
-    "daily_updated_at": "2026-12-17T22:59:12.346878+09:00",
+    "updated_at": "2026-12-18T04:16:44.307357+09:00",
+    "daily_updated_at": "2026-12-18T04:16:44.307357+09:00",
     "week_ends_at": "2026-12-21T00:00:00+09:00",
     "added_ids": [
-      "10.3389/fmicb.2026.2046373",
-      "10.1128/mra.01062-26",
-      "10.3389/fmicb.2026.1999454",
-      "10.64898/2026.12.15.773982",
-      "10.3389/fmicb.2026.2024644",
-      "10.64898/2026.12.15.774361",
-      "10.64898/2026.12.15.773496",
-      "10.3389/fmicb.2026.1967201",
-      "10.1186/s40168-026-02589-1",
-      "10.1128/mra.00716-26",
-      "10.1186/s40168-026-02598-0",
-      "10.3389/fmicb.2026.2058404",
-      "10.1038/s43588-026-01073-y",
-      "10.1128/mra.00190-26",
-      "10.64898/2026.12.14.774072",
-      "10.1186/s42523-026-00669-z",
-      "10.64898/2026.12.15.774285",
-      "10.64898/2026.12.15.774096",
-      "10.64898/2026.12.15.773557",
-      "10.3389/fmicb.2026.2007796",
-      "10.3389/fmicb.2026.2049804",
-      "10.3389/fmicb.2026.1960711",
-      "10.64898/2026.12.16.774268",
-      "10.64898/2026.12.15.774125",
-      "10.3389/fmicb.2026.1899387",
-      "10.1111/1462-2920.70510",
-      "10.3389/fmicb.2026.2007144",
-      "10.64898/2026.12.16.774479",
-      "10.1186/s13059-026-04384-5",
-      "10.64898/2026.12.15.774228",
-      "10.3389/fmicb.2026.2053593",
-      "10.3389/fmicb.2026.2024245",
-      "10.3389/fmicb.2026.1981671",
-      "10.64898/2026.12.16.774678"
+      "10.1038/s41467-026-79073-9",
+      "10.1093/molbev/msag245",
+      "10.1038/s41467-026-78968-x",
+      "10.1099/mgen.0.001907",
+      "10.1038/s41467-026-79169-2",
+      "10.3389/fmicb.2026.2023907",
+      "10.1038/s41467-026-79223-z",
+      "10.1038/s41467-026-79059-7",
+      "10.1093/femsec/fiag129",
+      "10.1093/molbev/msag281",
+      "10.1038/s41467-026-79305-y",
+      "10.1093/molbev/msag285",
+      "10.1038/s41467-026-78965-0",
+      "10.1038/s41467-026-79124-1",
+      "10.1093/bib/bbag684",
+      "10.1038/s41467-026-78788-z",
+      "10.1038/s41467-026-78952-5",
+      "10.1093/gbe/evag283"
     ],
-    "added_date": "2026-12-17"
+    "added_date": "2026-12-18"
   },
   "papers": [
     {
@@ -27610,6 +27671,1638 @@
         "Journal of dentistry",
         "Environmental technology"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC watchlist",
+          "query": "(TITLE:\"SAR11\" OR ABSTRACT:\"SAR11\" OR TITLE:\"Pelagibacter\" OR ABSTRACT:\"Pelagibacter\" OR TITLE:\"Poseidoniia\" OR ABSTRACT:\"Poseidoniia\" OR TITLE:\"Poseidoniales\" OR ABSTRACT:\"Poseidoniales\" OR TITLE:\"SAR86\" OR ABSTRACT:\"SAR86\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        },
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79073-9",
+      "title": "Hierarchical mode of evolution in freshwater SAR11 driven by species dispersal and lake history.",
+      "abstract": "Microorganisms dominate aquatic ecosystems, yet the evolutionary forces shaping their population structure especially across fragmented freshwater habitats remain poorly understood. Here, we apply comparative population genomics to the globally distributed freshwater SAR11 genus Fontibacterium, analysing genome-wide single nucleotide variants from three species with contrasting dispersal capacities across 21 lakes on five continents. The geographic scale of genetic differentiation was predictable from species traits, ranging from complete isolation between ancient rift lakes in an African endemic (F. africanum), through regional connectivity limited by continental barriers in a temperate specialist (F. temperatum), to global cohesion in a cosmopolitan species (F. commune), where ecosystem properties, not distance, shaped genetic structure. Geographic distance shaped population differentiation in the dispersal-limited species independently of environmental confounders, while ecosystem age, size, and geological setting were the primary predictors for the cosmopolitan species. Within lakes, ancient African Great Lake populations exhibited elevated pN/pS ratios consistent with relaxed purifying selection, a pattern absent in another ancient, but smaller lake (Lake Biwa), suggesting that ecosystem size and physical structure drive selective dynamics rather than lake age alone. These findings support a hierarchical model in which intrinsic dispersal capacity sets the geographic scale for gene flow, while local ecosystem properties shape within-population evolutionary dynamics.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79073-9",
+      "date": "2026-11-02",
+      "authors": "Fernandes C, Okazaki Y, Salcher MM.",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43145071",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13841904",
+      "pmid": "43145071",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "watchlist_keyword",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "SAR11"
+        ],
+        "context": {
+          "marine": [
+            "SAR11"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "collection_order": 87,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics",
+        "Europe PMC watchlist"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79073-9"
+      ],
+      "translation": {
+        "title": {
+          "hash": "58d94c9b6b29db33287c03ca37f76341626e17f1315ed2a658ad84f99f987525",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "3afc79ce62a3374e730b71da109859743b24cc3ef5427857002ea8d7a1817180",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "種の分散と湖沼史が駆動する淡水SAR11の階層的進化様式",
+      "abstract_ja": "微生物は水圏生態系において優占的な存在であるが、特に断片化した淡水生息地における個体群構造を形作る進化的要因については、依然として十分に解明されていない。本研究では、世界的に分布する淡水SAR11属のFontibacterium属を対象に比較集団ゲノミクスを適用し、5大陸21の湖沼において、分散能力が対照的な3種のゲノム全域にわたる一塩基変異を解析した。遺伝的分化の地理的スケールは種の形質から予測可能であり、アフリカ固有種（F. africanum）における古代リフト湖間の完全な隔離から、温帯特化種（F. temperatum）における大陸障壁による地域的な連結性の制限、さらには距離ではなく生態系の特性が遺伝的構造を決定した汎世界的な種（F. commune）における世界的な結束に至るまで、多岐にわたっていた。地理的距離は、環境的な交絡因子とは独立して、分散が制限された種の個体群分化を規定した一方、汎世界的な種においては、生態系の年代、規模、および地質学的環境が主要な予測因子であった。湖内においては、古代アフリカ大湖の個体群が、緩和された浄化選択と整合する高いpN/pS比を示しており、これは別の古代の小規模な湖（琵琶湖）には見られないパターンである。このことは、湖の年代単体ではなく、生態系の規模と物理的構造が選択動態を駆動していることを示唆している。これらの知見は、固有の分散能力が遺伝子流動の地理的スケールを決定し、一方で局所的な生態系特性が個体群内の進化動態を形作るという階層的モデルを支持するものである。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Zhonghua yi xue za zhi",
+        "Gait & posture",
+        "Nature Communications",
+        "Journal of genetics and genomics = Yi chuan xue bao"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/molbev/msag245",
+      "title": "Synteny and linkage decay in actinobacteriophage pangenomes.",
+      "abstract": "Bacteriophages are rich in genetic diversity, due to frequent horizontal gene transfer and recombination. This makes traditional microbial phylogenetic analyses, often based on the assumption of vertical inheritance, not suitable for interpreting this diversity. Here, inspired by recent work on bacterial pangenomes, we investigate the evolution of a collection of 3,425 actinobacteriophage genomes. We find that synteny is strongly conserved: core genes have a well-defined order, and most accessory genes are localized in a few locations along the core genome backbone. Within the core genome alignment, linkage disequilibrium decays rapidly with distance in some groups, while long-range linkage in other groups reveals phylogenetic structure. Our quantitative characterizations extend across many groups of phages and indicate widespread homologous recombination restricted by strong gene order conservation.",
+      "journal": "Molecular Biology and Evolution",
+      "doi": "10.1093/molbev/msag245",
+      "date": "2026-11-01",
+      "authors": "Fendley JM, Molari M, Neher RA, Shraiman BI.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43144978",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13841215",
+      "pmid": "43144978",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "bacteriophage",
+          "bacteriophages",
+          "microbial",
+          "phage",
+          "phages"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genome",
+            "pangenom",
+            "pangenome",
+            "phylogen",
+            "phylogenetic"
+          ],
+          "evolution": [
+            "evolution",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 143,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/molbev/msag245"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7ccab5a9b9c8bf85f49ab939d3743e43e307ae6cfa3f9b531ef142f2d9414dad",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "910847dcdad57daed8af86ca1907ba4c8ea8fc7b2ce01332253e5187172212ed",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "アクチノバクテリオファージPangenomesにおけるシンテニーおよびリンケージの分解",
+      "abstract_ja": "バクテリオファージは、頻繁な水平遺伝子転移と組換えにより、遺伝的多様性に富んでいる。このため、垂直遺伝の仮定に基づくことが多い従来の微生物系統解析では、この多様性を解釈するには適していない。本研究では、細菌パンゲノムに関する最近の研究に着想を得て、3,425個のアクチノバクテリオファージゲノム群の進化を調査した。その結果、シンテニーが強く保存されており、コア遺伝子は明確に定義された順序を持ち、ほとんどの補助遺伝子はコアゲノムの骨格に沿った少数の部位に局在していることが明らかになった。コアゲノムのアライメント内では、一部のグループでは連鎖不平衡が距離とともに急速に減衰する一方、他のグループでは長距離連鎖が系統構造を明らかにしている。我々の定量的特性解析は多くのファージグループにわたっており、強い遺伝子順序保存によって制限された広範な相同組換えが存在することを示している。",
+      "answer_journal": "Molecular Biology and Evolution",
+      "question_type": "published",
+      "options": [
+        "Immunity",
+        "Annales pharmaceutiques francaises",
+        "Health communication",
+        "Molecular Biology and Evolution"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article",
+        "research support, n.i.h., extramural"
+      ],
+      "id": "10.1038/s41467-026-78968-x",
+      "title": "Structural basis for curvature generation and functional specialization in spirochete flagella.",
+      "abstract": "Spirochetes are spiral-shaped bacteria whose curved periplasmic flagella drive corkscrew-like motility through viscous environments. Despite their clinical importance, molecular mechanisms underlying flagellar assembly remain poorly understood. Here, we combine cryo-EM of flagellar filaments natively isolated from oral pathogen Treponema denticola, with proteomics and comparative genomics to characterise the molecular organisation. We resolve two filament types to sub-3 Å resolution: thin FlaB3-only cores, and thick filaments with a FlaB1/2 core asymmetrically decorated by a sheath comprising FlaA1/2/3 and lattice proteins FlaL1/2. We show sheath asymmetry imposes differential axial compaction on the FlaB1/2 core, generating convex and concave filament faces and establishing curvature. FlaB sequence and glycosylation differences at sheath-core interfaces correlate with selective incorporation into distinct filament types, supporting a mechanism for regulated filament architecture. Phylogenetic analysis reveals FlaL conservation across spirochete lineages, suggesting modular sheath lattices provide an adaptable mechanism for tuning flagellar mechanics across diverse pathogenic lifestyles.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78968-x",
+      "date": "2026-10-30",
+      "authors": "Troman L, Paul B, Kim J, Fenno JC, Goetting-Minesky MP, Reynolds EC, Banfield JF, Veith PD, Ghosal D.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43108082",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13816986",
+      "pmid": "43108082",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly",
+            "genom",
+            "genomic",
+            "phylogen",
+            "phylogenetic"
+          ],
+          "evolution": [
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 1257,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-78968-x"
+      ],
+      "translation": {
+        "title": {
+          "hash": "28362708def3f80e7b277fd9af3873ccef3e2433f144fbbc585a6ad3cd9b03a6",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:14:00.977681+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "000aad4e7f026188ae050e3b9f3019b040b7f2b9c8cadc8a3752767080331710",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:14:00.977681+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "スピロヘータの鞭毛における曲率形成と機能特化の構造的基盤",
+      "abstract_ja": "スピロヘータは螺旋状の細菌であり、湾曲した周質鞭毛が粘性の高い環境下でコルク抜きのような運動を推進する。臨床上の重要性にもかかわらず、鞭毛形成の根底にある分子機構は依然として十分に解明されていない。本研究では、口腔病原体Treponema denticolaから天然に単離した鞭毛フィラメントのクライオ電子顕微鏡法に、プロテオミクスおよび比較ゲノミクスを組み合わせて、分子構造の特性解析を行った。その結果、2種類のフィラメント型を3Å未満の分解能で同定した。すなわち、細いFlaB3単独コアと、FlaB1/2コアをFlaA1/2/3および格子タンパク質FlaL1/2からなる鞘が非対称に装飾した太いフィラメントである。鞘の非対称性がFlaB1/2コアに異なる軸方向の圧縮を及ぼし、フィラメント面に凸面と凹面を形成して曲率を生み出すことを示した。鞘とコアの界面におけるFlaB配列および糖鎖付加の差異は、異なるフィラメント型への選択的な組み込みと相関しており、調節されたフィラメント構造の機構を支持するものである。系統解析により、スピロヘータの系統群間でFlaLが保存されていることが明らかになり、モジュール式の鞘格子が、多様な病原性生活様式に応じて鞭毛の力学的特性を調整するための適応的な機構を提供していることが示唆された。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Revue neurologique",
+        "Structure (London, England : 1993)",
+        "Gene therapy",
+        "Nature Communications"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1099/mgen.0.001907",
+      "title": "Genomic epidemiology and niche adaptation of opportunistic <i>Agrobacterium pusense</i> from clinical infections.",
+      "abstract": "Human-associated environments are often reservoirs for potential opportunistic bacterial pathogens. Agrobacterium is a species complex of primarily soil- and plant-associated bacteria most well-known for causing disease in plants. However, one Agrobacterium species, Agrobacterium pusense, is the main aetiological agent of infrequent opportunistic human infections caused by members of the Rhizobiaceae. We sequenced and characterized the genomes of two A. pusense strains isolated from a patient with bacteraemia. We used genomic epidemiology approaches along with publicly available A. pusense genomes to gain insight into infection events of this clinical case. We found that genetically similar but distinct A. pusense strains caused recurrent infections in this patient. We also analysed the global genetic diversity, niche adaptation and plasmid profiles of sequenced A. pusense strains from plant and clinical/built environments. We found that clinical strains belong to diverse A. pusense lineages and are closely related to strains from built, hospital and plant/soil environments. Few genes differentiate clinical A. pusense strains from A. pusense isolated from plant and soil environments. However, nearly all A. pusense genomes encode multiple terminal oxidase systems, including two conserved cytochrome oxidase loci that are absent from most other Agrobacterium and Rhizobium lineages. These genetic changes may predispose A. pusense taxa to better adapt in the built and clinical environments and cause human infection.",
+      "journal": "Microbial Genomics",
+      "doi": "10.1099/mgen.0.001907",
+      "date": "2026-11-01",
+      "authors": "Rahman A, Schiffer AM, Hoekema P, Fuqua C, Woods RJ, Weisberg AJ.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43111391",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13819130",
+      "pmid": "43111391",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1731,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1099/mgen.0.001907"
+      ],
+      "translation": {
+        "title": {
+          "hash": "265d52ace954e6d1c64909901d34251c87765f6f9b0a246b6feface3fed26ecc",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "063511b9dca3f00fa55858242d7f777a64c5c94efeeb555813fa145e7d33a1e5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "臨床感染症における日和見性<i>Agrobacterium pusense</i>のゲノム疫学およびニッチ適応",
+      "abstract_ja": "ヒトに関連する環境は、日和見的な細菌性病原体の温床となることが多い。アグロバクテリウム属は、主に土壌および植物に関連する細菌からなる種複合体であり、植物に疾患を引き起こすことで最もよく知られている。しかし、アグロバクテリウム属の一種であるA. pusenseは、根粒菌科（Rhizobiaceae）の菌種によって引き起こされる稀な日和見性ヒト感染症の主要な原因菌である。我々は、菌血症患者から分離された2株のA. pusenseのゲノムを解読し、その特性解析を行った。この臨床症例における感染事象の知見を得るため、ゲノム疫学的手法と公開されているA. pusenseのゲノムを用いた。その結果、遺伝的に類似しながらも異なるA. pusense株が、この患者において反復性の感染症を引き起こしていたことが判明した。また、植物および臨床・人工環境から得られた解読済みA. pusense株の、世界的な遺伝的多様性、ニッチ適応、およびプラスミドプロファイルを解析した。その結果、臨床株は多様なA. pusense系統に属しており、人工環境、病院、および植物・土壌環境由来の株と密接に関連していることが明らかになった。臨床株を、植物および土壌環境から分離されたA. pusenseと区別する遺伝子はほとんど存在しない。しかし、ほぼすべてのA. pusenseゲノムは複数の末端酸化酵素系をコードしており、その中には、他のほとんどのアグロバクテリウム属および根粒菌属の系統には見られない2つの保存型シトクロム酸化酵素遺伝子座が含まれている。これらの遺伝的変化により、A. pusense分類群が人工環境や臨床環境により適応しやすくなり、ヒトへの感染を引き起こす可能性がある。",
+      "answer_journal": "Microbial Genomics",
+      "question_type": "published",
+      "options": [
+        "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "Microbial Genomics",
+        "Journal of environmental radioactivity",
+        "iMeta"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79169-2",
+      "title": "ATP-dependent dimerization of BrxC coordinates BrxBCZ assembly for phage exclusion.",
+      "abstract": "Bacteriophage Exclusion (BREX) systems protect bacterial genomes via sequence-specific DNA methylation while blocking phage replication through a poorly understood \"restriction-without-cleavage\" mechanism. Here, we present cryo-EM structures and functional characterization of the core BREX machinery from Escherichia coli. We determined the structures of the ATPase BrxC in its monomeric state and two ATPγS-bound dimeric conformations, showing that ATP binding, not hydrolysis, triggers dimerization. The conserved Arg328 couples dimer formation to ATP hydrolysis and is required for both phage restriction and host methylation; the R328A mutant supports assembly but abolishes defense. We further resolved the BrxBCZ ternary complex, revealing BrxB as a central scaffold bridging the BrxC dimer and BrxZ without direct BrxC-BrxZ contact. Biochemical assays show that BrxZ is a dual-function enzyme with alkaline phosphatase and metal-dependent nuclease activities. Thus, ATP drives BrxC assembly and inhibits BrxZ activities. Disruption of the BrxB-BrxC interface or the BrxC ATPase cycle selectively eliminates restriction while preserving methylation, establishing BrxBCZ as a restriction-specific structural core. Collectively, these findings delineate the structural basis for ATP-dependent coordination of BREX, revealing how energy metabolism is integrated into bacterial innate immunity.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79169-2",
+      "date": "2026-11-02",
+      "authors": "Li S, Xu T, Zhang W, Du S, Qi L, Tang Y, Xie R, Chen G, Zhu L, Sun L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43145087",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13841933",
+      "pmid": "43145087",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia",
+          "bacteria",
+          "bacterial",
+          "bacteriophage",
+          "phage"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 322,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79169-2"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9167143ad53912a679569305e09688278e21f09d6948d2335561ff0a8b20c83b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "426a8ec36649b56741b05e4a4f2e0404bab50af941ec6a845335298bcb6702a9",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ATP依存的なBrxCの二量体化は、ファージ排除のためのBrxBCZの組み立てを協調させる。",
+      "abstract_ja": "バクテリオファージ排除（BREX）システムは、配列特異的なDNAメチル化によって細菌ゲノムを保護するとともに、十分に解明されていない「切断を伴わない制限」機構を介してファージの複製を阻止する。本報では、大腸菌のコアBREX機構のクライオ電子顕微鏡構造解析および機能特性解析の結果を報告する。我々は、ATPase BrxCの単量体状態および2つのATPγS結合二量体コンフォメーションの構造を決定し、加水分解ではなくATP結合が二量体化を誘発することを示した。保存されたArg328は、二量体形成をATP加水分解に連動させ、ファージの制限と宿主のメチル化の両方に必要である。R328A変異体はアセンブリをサポートするが、防御機能は消失する。さらに、BrxBCZ三元複合体の構造を解明し、BrxBがBrxC二量体とBrxZを、BrxC-BrxZの直接接触なしに橋渡しする中心的な足場であることを明らかにした。生化学的アッセイにより、BrxZはアルカリホスファターゼ活性と金属依存性ヌクレアーゼ活性を有する二重機能酵素であることが示された。したがって、ATPはBrxCのアセンブリを駆動し、BrxZの活性を阻害する。BrxB-BrxC界面またはBrxC ATPaseサイクルの破壊は、メチル化を維持したまま制限を選択的に消失させ、BrxBCZを制限特異的な構造コアとして確立する。総じて、これらの知見はBREXのATP依存的協調の構造的基盤を解明し、エネルギー代謝が細菌の自然免疫にどのように組み込まれているかを明らかにするものである。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Nature Communications",
+        "Microbiome",
+        "Physiologia plantarum",
+        "Tissue barriers"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2023907",
+      "title": "Multi-omics analysis reveals microbiota-gut-brain metabolic remodeling associated with Mongolian medicine Zhennaoshu therapy in migraine",
+      "abstract": "BackgroundMigraine is a recurrent neurological disorder characterized by trigeminovascular activation, nociceptive sensitization, neuroinflammation, and metabolic disturbances. Emerging evidence suggests that the microbiota-gut-brain axis contributes to migraine pathophysiology through microbial metabolites, immune signaling, and lipid-mediated communication. Mongolian Medicine Zhennaoshu Therapy (MMZT) is a traditional external intervention used clinically for neurological disorders, but its effects on migraine and the underlying microbiota-metabolite-brain mechanisms remain poorly understood.MethodsA recurrent migraine-like model was established in male Sprague-Dawley rats by repeated subcutaneous administration of nitroglycerin (NTG). Rats were treated with MMZT or flunarizine hydrochloride. Behavioral responses were assessed using the open field, hot plate, and von Frey tests. Brain histopathology, CGRP and c-FOS expression, oxidative stress, and lipid-related biochemical indices were evaluated. Shotgun metagenomic sequencing was performed to characterize gut microbial alterations, while untargeted metabolomics were conducted on intestinal contents, serum, and brain tissue. Integrated microbiota-metabolite correlation analysis was combined with immunofluorescence and western blotting to assess glial activation, tight-junction proteins, neuroplasticity-related proteins, and lipid-signaling molecules.ResultsMMZT significantly alleviated NTG-induced locomotor impairment and thermal and mechanical hypersensitivity, reduced brain histopathological injury, and suppressed CGRP and c-FOS activation. MMZT also restored GSH and SOD levels, reduced MDA accumulation, and decreased elevated TC, TG, and FFA levels. Gut microbial profiling showed marked remodeling of family-level microbial composition, particularly involving Akkermansiaceae, Muribaculaceae, Bifidobacteriaceae, Lactobacillaceae, Erysipelotrichaceae, and Bacteroidaceae. Intestinal metabolomics revealed prominent regulation of glycerophospholipid, fatty-acid, and sphingolipid metabolism, including LPCs, LPEs, FAHFAs, and C-8 ceramide. Serum metabolomics further identified MMZT-responsive fatty-acid-derived metabolites, including FAHFA 16:0, FAHFA 18:0, 9,10-DHOME, and 13(S)-HODE. In brain tissue, MMZT reversed migraine-associated alterations in N-stearoyl dopamine and modulated broader amino-acid, lipid, nucleotide, and energy-related metabolic pathways. Integrated correlation analysis linked specific bacterial families with stearoyl ethanolamide, histamine, xanthosine, thiamine, LPC O-18:1, and other metabolites. These multi-omics alterations were accompanied by reduced GFAP and IBA1 expression, restoration of Occludin and ZO-1, increased CB1 and PPARα, decreased FAAH and TRPV1, and normalization of BDNF/SYN1-related signaling.ConclusionMMZT alleviated NTG-induced migraine-like phenotypes and was associated with coordinated remodeling of gut microbial communities and lipid-related metabolic profiles across intestinal, circulating, and central compartments. These alterations were accompanied by attenuated neuroinflammatory responses, increased expression of barrier-associated tight-junction proteins, and modulation of CB1/FAAH/PPARα/TRPV1-related signaling proteins. Collectively, these findings suggest that microbiota-associated lipid metabolic remodeling and its interactions with central neuroinflammatory and nociceptive signaling may contribute to the anti-migraine effects of MMZT through the microbiota-gut-brain axis.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2023907",
+      "date": "2026-12-17",
+      "authors": "Chaolumen",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2023907",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "metagenom",
+          "metagenomic",
+          "microbial",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7006,
+      "collected_at": "2026-12-17T18:36:17.082239+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.3389/fmicb.2026.2023907"
+      ],
+      "translation": {
+        "title": {
+          "hash": "cf66d1dd2677ef90ed356b87a04b4c371c7af797bbbebd5a9c1f1ef5b5a6efcb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "222c6909c74b5364b02c1c171f743a6ff5923fbb032f94a17e1644eddd646a4d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "マルチオミクス解析により明らかになった、片頭痛におけるモンゴル伝統医学・振脳術に関連する微生物叢－腸－脳代謝リモデリング",
+      "abstract_ja": "背景片頭痛は、三叉神経血管の活性化、侵害受容性感作、神経炎症、および代謝異常を特徴とする再発性の神経疾患である。近年の知見では、微生物叢-腸-脳軸が、微生物代謝物、免疫シグナル伝達、および脂質介在性コミュニケーションを通じて片頭痛の病態生理に寄与していることが示唆されている。モンゴル医学全脳輸血療法（MMZT）は、神経疾患に対して臨床的に用いられる伝統的な外部介入法であるが、片頭痛およびその根底にある微生物叢-代謝物-脳メカニズムに対する効果については十分に解明されていない。方法雄Sprague-Dawleyラットを用い、ニトログリセリン（NTG）の反復皮下投与により再発性片頭痛様モデルを作製した。ラットにMMZTまたはフルナリジン塩酸塩を投与した。行動反応は、オープンフィールド試験、ホットプレート試験、およびフォン・フレイ試験を用いて評価した。脳の組織病理学的所見、CGRPおよびc-FOSの発現、酸化ストレス、および脂質関連生化学的指標を評価した。腸内微生物の変化を特性評価するためにショットガンメタゲノムシーケンシングを行い、同時に腸内容物、血清、および脳組織に対して非標的メタボロミクスを実施した。統合的な微生物叢-代謝物相関解析を、免疫蛍光法およびウェスタンブロッティングと組み合わせて行い、グリア活性化、タイトジャンクションタンパク質、神経可塑性関連タンパク質、および脂質シグナル伝達分子を評価した。結果MMZTは、NTG誘発性の運動機能障害ならびに熱および機械過敏性を有意に軽減し、脳の組織病理学的損傷を減少させ、CGRPおよびc-FOSの活性化を抑制した。また、MMZTはGSHおよびSODレベルを回復させ、MDAの蓄積を減少させ、上昇したTC、TG、およびFFAレベルを低下させた。腸内微生物プロファイリングでは、ファミリーレベルの微生物組成に顕著なリモデリングが認められ、特にAkkermansiaceae、Muribaculaceae、Bifidobacteriaceae、Lactobacillaceae、Erysipelotrichaceae、およびBacteroidaceaeが関与していた。腸管メタボロミクスでは、LPCs、LPEs、FAHFAs、およびC-8セラミドを含む、グリセロリン脂質、脂肪酸、およびスフィンゴ脂質代謝の顕著な調節が明らかになった。血清メタボロミクスでは、FAHFA 16:0、FAHFA 18:0、9,10-DHOME、および13(S)-HODEを含む、MMZT応答性の脂肪酸由来代謝物がさらに同定された。脳組織において、MMZTは片頭痛に関連するN-ステアロイルドーパミンの変化を逆転させ、より広範なアミノ酸、脂質、ヌクレオチド、およびエネルギー関連の代謝経路を調節した。統合相関解析により、特定の細菌ファミリーがステアロイルエタノールアミド、ヒスタミン、キサントシン、チアミン、LPC O-18:1、およびその他の代謝物と関連していることが示された。これらのマルチオミクス的な変化には、GFAPおよびIBA1の発現低下、OccludinおよびZO-1の回復、CB1およびPPARαの増加、FAAHおよびTRPV1の減少、ならびにBDNF/SYN1関連シグナル伝達の正常化が伴っていた。結論MMZTはNTG誘発性の片頭痛様表現型を軽減し、腸管、循環系、および中枢コンパートメントにわたる腸内微生物群集および脂質関連代謝プロファイルの協調的なリモデリングに関連していた。これらの変化には、神経炎症反応の減弱、バリア関連タイトジャンクションタンパク質の発現増加、およびCB1/FAAH/PPARα/TRPV1関連シグナル伝達タンパク質の調節が伴っていた。総じて、これらの知見は、微生物叢関連の脂質代謝リモデリングと、それが中枢の神経炎症および侵害受容性シグナル伝達と相互作用することが、微生物叢-腸-脳軸を通じてMMZTの抗片頭痛効果に寄与している可能性を示唆している。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Nature plants",
+        "Frontiers in Microbiology",
+        "MicrobiologyOpen",
+        "The Journal of biological chemistry"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79223-z",
+      "title": "A distinct class of conjugative megaplasmids is associated with prophages in distantly related bacterial lineages.",
+      "abstract": "Closely related prophages have been found in phylogenetically distant bacteria in the human gut, despite limited evidence of productive phage infections across broad host ranges. It remains enigmatic how the wide distribution of prophages could emerge. Here, we identify a previously unrecognized association between a distinct group of conjugative megaplasmids and prophage genomes. We describe two related but diverged groups of conjugative megaplasmids (>300 kilobases) in the human gut microbiome, which we named Hodors. Hodors encode conserved replication, partitioning, and type IV secretion systems, along with a complex surface-associated gene module. A subset of Hodors harbors complete, intact prophage genomes, and closely related prophages (≥95% nucleotide identity) were detected across phylogenetically distant lineages within the bacterial phylum Bacillota, including both Bacilli and Clostridia. We detected signatures consistent with extracellular particle formation and transcriptional activity of Hodor-associated prophages. Our findings suggest that conjugative megaplasmids could contribute to the movement of related prophage genomes between distantly related bacteria, potentially explaining the widespread occurrence of closely related prophages in phylogenetically distant gut bacteria and the apparent uncoupling between lysogenic and infective host ranges.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79223-z",
+      "date": "2026-11-02",
+      "authors": "Yuan L, Qin Y, West-Roberts J, Anantharaman K, Wang H, Zou Y, Duan Y, Camargo AP, Koonin EV, Chen L.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43132817",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13834202",
+      "pmid": "43132817",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbiome",
+          "phage"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "phylogen",
+            "phylogenetic",
+            "transcript"
+          ],
+          "evolution": [
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 323,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79223-z"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9803ff66a73c331c882cbbef8103434afdb9558ec19b784c83f579a4585cb212",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "bb93ad607248f9aa93353a13ae6cb48ea87deef38cf14375f9449fdc2fa7c775",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "遠縁の細菌系統において、特異なクラスの共役型メガプラスミドがプロファージと関連している。",
+      "abstract_ja": "広範な宿主種にわたって生産的なファージ感染の証拠は限られているものの、ヒト腸内の系統的に離れた細菌において近縁なプロファージが見つかっている。プロファージの広範な分布がどのようにして生じたのかは依然として謎である。本研究では、接合性メガプラスミドの明確なグループとプロファージゲノムとの間に、これまで認識されていなかった関連性があることを明らかにする。我々は、ヒト腸内細菌叢において、関連しつつも分岐した2つの接合性メガプラスミド（>300キロベース）のグループを同定し、これらをHodorsと命名した。Hodorsは、保存された複製、分配、およびIV型分泌系に加え、複雑な表面関連遺伝子モジュールをコードしている。Hodorsのサブセットは完全で無傷のプロファージゲノムを保持しており、BacilliおよびClostridiaの両方を含む細菌門Bacillota内の系統的に離れた系統において、近縁なプロファージ（ヌクレオチド同一性≥95%）が検出された。我々は、Hodor関連プロファージの細胞外粒子形成および転写活性と一致するシグネチャーを検出した。我々の知見は、接合性メガプラスミドが遠縁な細菌間での関連プロファージゲノムの移動に寄与している可能性を示唆しており、これにより、系統的に離れた腸内細菌における近縁プロファージの広範な出現や、溶原性宿主範囲と感染性宿主範囲の見かけ上の脱結合を説明できる可能性がある。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Microbial cell factories",
+        "Journal of natural products",
+        "Reproductive toxicology (Elmsford, N.Y.)",
+        "Nature Communications"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79059-7",
+      "title": "Host diet may shape bat RNA viromes within geographic and phylogenetic constraints at a global-scale.",
+      "abstract": "Bats are key models for studying the ecological mechanisms driving viral community structure, yet the role of diet remains unclear. By integrating 1627 RNA virome libraries from 78 bat species across 13 countries, we recovered 309,546 vOTUs spanning 66 recognized RNA virus families, whereas 82.74% remained unclassified, suggesting extensive viral \"dark matter\". Classified viruses were associated with vertebrates, invertebrates, plants and plant-associated fungi, with invertebrate-associated viruses contributing prominently to overall diversity. Viral community composition differed significantly among feeding guilds, with sanguivorous bats exhibiting a specialized viral community structure. However, sampling site and host phylogeny explained substantially more variation than feeding guild, indicating that broad-scale bat virome structure is primarily shaped by geography and host evolutionary history. Analyses restricted to vertebrate-associated viruses further showed that feeding guild was associated with community composition but not viral species diversity. Viral sharing was more strongly structured by sampling site and host phylogenetic distance than by shared diet. Together, these findings indicate that geography and host phylogeny dominate broad-scale viral community structure, whereas diet plays a secondary role by modulating exposure to viruses through predation. This improves our understanding of bat viral assemblages and informs assessments of host-virus associations and spillover risk.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79059-7",
+      "date": "2026-10-30",
+      "authors": "Huang Z, Liu Y, Wang Z, Ke C, Si M, Geng Y, Liu Y, Feng J, He B, Jiang T.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43113640",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13820677",
+      "pmid": "43113640",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "fungi",
+          "viral",
+          "virome",
+          "viromes",
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "phylogen",
+            "phylogenetic",
+            "phylogeny"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary",
+            "phylogeny",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 542,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79059-7"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0954101713ce8245c19f92e81a9b2b66d93c9ceed45194c03de5ff64616e8740",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a8dd75bb57cc66797e05e3ad5f47cd2d8e910491a909e9a52b620a290c4541b8",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "宿主の食性は、地球規模の地理的・系統的制約の中で、コウモリのRNAウイルス叢を形成し得る。",
+      "abstract_ja": "コウモリは、ウイルス群集構造を駆動する生態学的メカニズムを研究する上で重要なモデル生物であるが、食性の役割については依然として不明である。13カ国、78種のコウモリから得られた1,627のRNAウイルスームライブラリを統合した結果、既知の66のRNAウイルス科にわたる309,546個のvOTUが回収されたが、82.74%は未分類のままであり、広範なウイルスの「ダークマター」の存在が示唆された。分類されたウイルスは、脊椎動物、無脊椎動物、植物、および植物関連真菌に関連しており、特に無脊椎動物関連ウイルスが全体の多様性に大きく寄与していた。ウイルス群集組成は摂食ギルド間で有意に異なり、吸血性のコウモリは特化したウイルス群集構造を示した。しかし、サンプリング地点と宿主の系統発生は、摂食ギルドよりもはるかに大きな変異を説明しており、広域的なコウモリのウイルスーム構造が主に地理的要因と宿主の進化史によって形成されていることを示している。脊椎動物関連ウイルスに限定した解析では、摂食ギルドは群集組成とは関連していたが、ウイルス種の多様性とは関連していないことがさらに示された。ウイルスの共有は、共通の食性よりも、サンプリング地点や宿主の系統発生的距離によってより強く構造化されていた。これらの知見を総合すると、地理的要因と宿主の系統発生が広域的なウイルス群集構造を支配しており、一方で食性は捕食を通じたウイルスへの曝露を調節することで二次的な役割を果たしていることが示される。これにより、コウモリのウイルスアセンブラージュに関する理解が深まり、宿主・ウイルス間の関連性やスピルオーバーリスクの評価に資することとなる。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Nature Communications",
+        "International journal of hygiene and environmental health",
+        "Pharmaceutical statistics",
+        "Evolution; international journal of organic evolution"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/femsec/fiag129",
+      "title": "Predicting, culturing, and characterizing candidate beneficial or detrimental bacteria whose abundance correlates with plant phenotypes.",
+      "abstract": "Plant associated bacteria impact plant health, either positively or negatively, through diverse mechanisms. Harnessing the power of plant growth promoting bacteria (PGPB) remains challenging. While many studies have described beneficial taxa under controlled conditions, few have linked field microbial data with experimental validation of microbial function. Here, we partially bridge this gap by developing and testing a pipeline that integrates computationally predicted candidate beneficial or detrimental bacteria with characterization of isolated organisms. We applied a spatial modeling framework to a sorghum field dataset to account for environmental heterogeneity and identified bacteria whose abundance significantly correlated with plant phenotypes. We then isolated two Pseudomonas strains, AOC36 and AOC87, predicted to have negative and positive correlations with plant phenotypes, respectively. Genome analysis revealed that the AOC36 genome encodes a nearly complete type III secretion system typical of plant pathogens, whereas the genome of AOC87 carries an indole-3-acetic acid degradation operon, a common feature among PGPB. In vitro assays confirmed that AOC87 rapidly degraded IAA, suggesting a potential mechanism for plant growth promotion, however, in both cases functional effects of these strains on plant phenotypes remains hypothetical. Significant future work will be required to validate the impacts of these strains on plant health.",
+      "journal": "FEMS Microbiology Ecology",
+      "doi": "10.1093/femsec/fiag129",
+      "date": "2026-11-01",
+      "authors": "Onyshchenko A, Sumner J, Qi M, Schachtman DP, Bart RS.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43109268",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13846630",
+      "pmid": "43109268",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Pseudomonas",
+          "bacteria",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1174,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/femsec/fiag129"
+      ],
+      "translation": {
+        "title": {
+          "hash": "154ec6e76ae6322c3103d17648b49c8532696e4bfb9253c151ef2ddc33e26b3c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "6138b91c7a24f1a773ca9000310a8887866cdf707b14564b1bbf807686981f6d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "植物の表現型と存在量に相関を示す、有益または有害な候補細菌の予測、培養、および特性解析。",
+      "abstract_ja": "植物関連細菌は、多様なメカニズムを通じて、正または負の影響を植物の健全性に及ぼす。植物成長促進細菌（PGPB）の能力を活用することは、依然として困難な課題である。多くの研究で制御条件下における有益菌群について報告されてきたが、圃場微生物データと微生物機能の実験的検証を結びつけた研究はほとんどない。本研究では、計算機予測による有益または有害な候補細菌と、単離された微生物の特性解析を統合するパイプラインを開発・検証することで、このギャップを部分的に埋める。我々は、環境の不均一性を考慮するため、ソルガムの圃場データセットに空間モデリングフレームワークを適用し、植物の表現型と存在量が有意に相関する細菌を同定した。次いで、植物の表現型とそれぞれ負および正の相関を持つと予測された2つのPseudomonas株、AOC36およびAOC87を単離した。ゲノム解析の結果、AOC36のゲノムには植物病原菌に典型的なほぼ完全なIII型分泌系がコードされている一方、AOC87のゲノムにはPGPBに共通する特徴であるインドール-3-酢酸分解オペロンが存在することが明らかになった。in vitroアッセイにより、AOC87がIAAを速やかに分解することが確認され、植物成長促進の潜在的なメカニズムが示唆されたが、いずれの場合においても、これらの株が植物の表現型に及ぼす機能的影響は仮説段階に留まっている。これらの株が植物の健全性に及ぼす影響を検証するには、今後さらなる重要な研究が必要となる。",
+      "answer_journal": "FEMS Microbiology Ecology",
+      "question_type": "published",
+      "options": [
+        "Cell and tissue banking",
+        "Environmental Microbiology",
+        "Metabolism: clinical and experimental",
+        "FEMS Microbiology Ecology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/molbev/msag281",
+      "title": "TyCHE enables time-resolved lineage tracing of B cells and other heterogeneously evolving populations.",
+      "abstract": "Phylogenetic methods for cell lineage tracing have driven significant insights into organismal development, immune responses, and tumor evolution. While many methods estimate trees with branch lengths representing mutations, time-resolved lineage trees with branch lengths representing calendar time are more interpretable and could relate events like cellular migration and differentiation to perturbations like vaccines and drug treatments. However, in many evolving systems such as B cells, tumor lineages, and hypermutating bacterial populations, evolutionary rates often vary dramatically by genomic background or cell state, significantly biasing existing methods that build time trees using either a strict molecular clock rate or a relaxed clock without a mechanistic model of molecular clock rate variation. We introduce TyCHE (Type-linked Clocks for Heterogeneous Evolution), a Bayesian phylogenetics package that infers time-resolved phylogenies of populations in which the molecular clock rate is linked to discrete states like genomic background or cell type. We demonstrate that TyCHE improves the accuracy of estimated time trees using a new simulation package SimBLE (Simulator of B cell Lineage Evolution). We use TyCHE to infer patterns of memory B cell differentiation during HIV infection, dynamics of recall germinal centers following influenza vaccination, evolution of a glioma tumor lineage, and progression of a bacterial lung infection, showing the applicability of our model to a wide range of systems and across different scales. TyCHE and SimBLE are available as open-source software packages compatible with the BEAST2 and Immcantation ecosystems.",
+      "journal": "Molecular Biology and Evolution",
+      "doi": "10.1093/molbev/msag281",
+      "date": "2026-11-01",
+      "authors": "Fielding JJ, Wu S, Melton HJ, Wang CZ, Fisk N, du Plessis L, Hoehn KB.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43043094",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13841221",
+      "pmid": "43043094",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genomic",
+            "phylogen",
+            "phylogenetic"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 768,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/molbev/msag281"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f32b94ed9cdbb5b8989d1166aff6efe38880ec76d98d94b397f948fe99c7a24a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "8096ed132bc272b9c96be0024ed35c9ea35c997b5a787e6a6605ba484a2edafe",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "TyCHEは、B細胞やその他の不均一に分化する集団の時間分解系統追跡を可能にする。",
+      "abstract_ja": "細胞系譜追跡のための系統学的手法は、生物の発生、免疫応答、および腫瘍の進化に関する重要な知見をもたらしてきた。多くの手法では、分岐長を突然変異として表す系統樹を推定しているが、分岐長を暦時間として表す時間分解系譜樹の方が解釈しやすく、細胞の遊走や分化といった事象を、ワクチンや薬物治療などの摂動と関連付けることが可能である。しかし、B細胞、腫瘍系譜、超変異性細菌集団など、進化し続ける多くの系において、進化速度はゲノム背景や細胞状態によって劇的に変動することが多く、厳密な分子時計速度、あるいは分子時計速度変動の機構的モデルを欠いた緩和的な時計を用いて時間系統樹を構築する既存の手法に、著しいバイアスをもたらしている。本稿では、分子時計速度がゲノム背景や細胞型といった離散的な状態に連動する集団の時間分解系統樹を推定するベイズ系統解析パッケージ、TyCHE（Type-linked Clocks for Heterogeneous Evolution）を提案する。我々は、新しいシミュレーションパッケージSimBLE（Simulator of B cell Lineage Evolution）を用いて、TyCHEが推定時間系統樹の精度を向上させることを実証する。TyCHEを用いて、HIV感染時のメモリーB細胞分化パターン、インフルエンザワクチン接種後の想起胚中心の動態、グリオーマ腫瘍系譜の進化、および細菌性肺感染症の進行を推定し、本モデルが広範な系および異なるスケールに適用可能であることを示す。TyCHEおよびSimBLEは、BEAST2およびImmcantationエコシステムと互換性のあるオープンソースソフトウェアパッケージとして提供されている。",
+      "answer_journal": "Molecular Biology and Evolution",
+      "question_type": "published",
+      "options": [
+        "Molecular Biology and Evolution",
+        "Liver international : official journal of the International Association for the Study of the Liver",
+        "Tropical diseases, travel medicine and vaccines",
+        "Current pharmaceutical design"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79305-y",
+      "title": "Personalized adjunctive phage therapy for difficult-to-treat musculoskeletal infections.",
+      "abstract": "Musculoskeletal infections (MSIs), including fracture-related infections (FRIs) and periprosthetic joint infections (PJIs), remain difficult to treat because of biofilm formation and increasing antimicrobial resistance. Bacteriophage therapy (PT) has re-emerged as a promising adjunctive strategy, although prospective clinical evidence remains scarce. Here, we prospectively evaluated adjunctive local PT in 13 patients with refractory MSIs treated within the multidisciplinary PHAGEFORCE framework at University Hospitals Leuven (BE). Following surgery, personalized phage preparations were administered through a closed drain system for 8-10 days alongside systemic antibiotics. Clinical, microbiological, immunological, and genomic data were collected. Four patients with refractory MSIs lacking suitable phages served as a control cohort. Clinical remission was observed in nine of eleven evaluable phage-treated patients (82%), whereas all control patients experienced infection recurrence during follow-up. PT was well tolerated, with no serious adverse reactions or clinically meaningful toxicity. Local phage titers remained detectable throughout therapy despite interpatient variability. Serum-mediated phage neutralization was observed during and after PT, and longitudinal genomic monitoring revealed patient-specific phage dynamics, neither of which was clearly associated with clinical outcome. These findings demonstrate the feasibility and safety of standardized local PT and support further evaluation of this approach in controlled clinical trials.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79305-y",
+      "date": "2026-11-05",
+      "authors": "Bessems L, Sykora L, Depypere M, Debaveye Y, Spriet I, Devolder D, De Munter P, Henckaerts L, Vles G, Wafa H, Lavigne R, Verwimp S, Van Noort V, Green S, Merabishvili M, Pirnay JP, Molenberghs G, Onsea J, Metsemakers WJ.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43193492",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13874427",
+      "pmid": "43193492",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteriophage",
+          "microbiological",
+          "phage",
+          "phages"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1578,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79305-y"
+      ],
+      "translation": {
+        "title": {
+          "hash": "51f4877fa8f6238b785e17347ecaf2076f1f8b05dc13f5f5bfb23688086debbd",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "eabc7f07c0bf69406305457f4ceaa3c9b6794f5b782b85d285e015027c42c490",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:03:05.588435+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "治療困難な筋骨格系感染症に対する個別化併用ファージ療法。",
+      "abstract_ja": "骨折関連感染症（FRI）や人工関節周囲感染症（PJI）を含む筋骨格系感染症（MSI）は、バイオフィルム形成や薬剤耐性の増大により、依然として治療が困難な疾患である。バクテリオファージ療法（PT）は、有望な補助療法として再注目されているが、前向き臨床エビデンスは依然として乏しい。本研究では、ルーヴェン大学病院（BE）の多職種連携PHAGEFORCEフレームワークにおいて治療を受けた難治性MSI患者13例を対象に、補助的な局所PTを前向きに評価した。術後、全身性抗菌薬の投与と並行して、個別化ファージ製剤を閉鎖式ドレーンシステムを介して8～10日間投与した。臨床的、微生物学的、免疫学的、およびゲノムデータを収集した。適切なファージを保有していない難治性MSI患者4例を対照群とした。評価可能であったファージ投与患者11例中9例（82%）で臨床的寛解が認められた一方、対照群の全例でフォローアップ中に感染の再発が認められた。PTの忍容性は良好であり、重篤な有害反応や臨床的に意味のある毒性は認められなかった。患者間のばらつきはあるものの、治療期間を通じて局所ファージ価は検出可能な状態を維持した。PT中および治療後に血清介在性ファージ中和が認められ、経時的なゲノムモニタリングにより患者固有のファージ動態が明らかになったが、いずれも臨床転帰と明確に関連してはいなかった。これらの知見は、標準化された局所PTの実現可能性と安全性を示すものであり、対照臨床試験における本アプローチのさらなる評価を支持するものである。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "F1000Research",
+        "ACS chemical biology",
+        "Nature Communications",
+        "Marine pollution bulletin"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/molbev/msag285",
+      "title": "Massive, sustained gene duplication without divergence during the adaptive transition to new metabolic resources in Escherichia coli.",
+      "abstract": "Organisms expand their metabolism by repurposing promiscuous enzymes to perform new reactions. To be repurposed, an enzyme often must balance its original and new functions-if it cannot, another promiscuous candidate may be recruited instead. Here, we investigate how metabolic evolution of a glucokinase-deficient bacterium is impacted by environmental changes wherein the canonical substrate of the preferred recruitment candidate, N-acetyl-D-mannosamine kinase (NanK), is gradually depleted while a new resource, glucose, is abundantly available. Despite the presence of three additional genomically encoded promiscuous glucokinases, we find that NanK is still recruited to restore glycolysis via two distinct mechanisms that leave native activity largely unaltered. In one mechanism, small-scale gene amplification precedes the appearance of two nonsynonymous mutations in nanK that increase glucokinase activity but have little or no effect on N-acetyl-D-mannosamine kinase activity. In another mechanism, recruitment occurs via amplification of a ∼1,000 base pair fragment that narrowly encompasses nanK and reaches copy numbers as high as 127. Despite maintenance of amplification for hundreds of generations, we observe no persistent mutations in any nanK duplicate at the level of resolution provided by 75× whole-genome sequencing coverage. Our results demonstrate that variable selection for multiple functions does not prevent recruitment of the preferred glucokinase candidate despite the existence of other, seemingly equal candidates. Our findings also reveal that evolution by the innovation-amplification-divergence model may only be facilitated at moderate levels of gene amplification, and hindered by massive amplification, as increased gene copy number diminishes returns of individual adaptive point mutations.",
+      "journal": "Molecular Biology and Evolution",
+      "doi": "10.1093/molbev/msag285",
+      "date": "2026-11-01",
+      "authors": "Reid CZ, Zorio DAR, Miller BG.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43038354",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13841214",
+      "pmid": "43038354",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia",
+          "bacterium",
+          "gene",
+          "resource"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": [
+            "evolution"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 772,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/molbev/msag285"
+      ],
+      "translation": {
+        "title": {
+          "hash": "70f11f4a8509c9ec8ecc68e4126077efa0a923ec42d7f5a8025867f83cfa3251",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "181ba8017919a710824d4dd18ac59c9adc25dd7f3610d433591bf6fa2273b8d0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大腸菌における新たな代謝資源への適応移行過程における、分岐を伴わない大規模かつ持続的な遺伝子重複。",
+      "abstract_ja": "生物は、プロミシック酵素を転用して新たな反応を行うことで、代謝を拡張する。転用されるためには、酵素が元の機能と新たな機能のバランスを保つ必要があることが多く、それが不可能な場合は、代わりに別のプロミシック候補がリクルートされることがある。本研究では、グルコキナーゼ欠損細菌の代謝進化が、優先的にリクルートされる候補の正準基質であるN-アセチル-D-マンノサミンキナーゼ（NanK）が次第に枯渇し、一方で新たな資源であるグルコースが豊富に存在するという環境変化によってどのような影響を受けるかを調査した。ゲノムにコードされた3種類の追加的なプロミシックグルコキナーゼが存在するにもかかわらず、NanKは、本来の活性をほとんど変えない2つの異なるメカニズムを介して、解糖系を回復させるために依然としてリクルートされることが分かった。一方のメカニズムでは、小規模な遺伝子増幅が、グルコキナーゼ活性を亢進させるがN-アセチル-D-マンノサミンキナーゼ活性にはほとんど、あるいは全く影響を与えないnanKの2つの非同義変異の出現に先行して起こる。もう一方のメカニズムでは、nanKをわずかに包含し、コピー数が最大127に達する約1,000塩基対の断片の増幅を介してリクルートが起こる。数百世代にわたって増幅が維持されているにもかかわらず、75×全ゲノムシーケンシングのカバレッジで提供される解像度レベルにおいて、いずれのnanK重複コピーにも持続的な変異は認められない。我々の結果は、他の一見同等な候補が存在するにもかかわらず、複数の機能に対する可変的な選択が、優先的に選ばれるグルコキナーゼ候補のリクルートを妨げないことを示している。また、我々の知見は、イノベーション-増幅-分岐モデルによる進化は、遺伝子コピー数の増加が個々の適応的点突然変異のリターンを減少させるため、中程度の遺伝子増幅レベルにおいてのみ促進され、大規模な増幅によって阻害される可能性があることを明らかにしている。",
+      "answer_journal": "Molecular Biology and Evolution",
+      "question_type": "published",
+      "options": [
+        "Journal of Korean medical science",
+        "Special care in dentistry : official publication of the American Association of Hospital Dentists, the Academy of Dentistry for the Handicapped, and the American Society for Geriatric Dentistry",
+        "Molecular oncology",
+        "Molecular Biology and Evolution"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-78965-0",
+      "title": "A multilamellar organelle for chemo-symbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment.",
+      "abstract": "Symbiosis with chemoautotrophic bacteria has evolved in many animal lineages inhabiting reducing habitats such as hydrothermal vents, allowing these holobionts to thrive in dark biospheres. In certain cases, the symbionts have become intracellular, residing within specialised bacteriocytes. Although the integration of microbial symbionts with eukaryotic cells varies across known animals, no specialised organelle dedicated to chemosynthesis has been identified. Here, we report a mode of symbiosis where sulphur-oxidising bacteria are cultured within spherical multilamellar compartments ( ~ 12 μm) in the cold-seep aplacophoran mollusc Chaetoderma shenloong. This organelle, which we name 'dracosphera', is ubiquitous within the hypertrophied and intricately reticulate digestive gland of C. shenloong, which has otherwise lost most of its gut. Given that the symbionts are microaerobic and the host resides in anoxic sediments tens of centimetres below the surface, the dracosphera may minimise oxygen diffusion to the bacteria, akin to mechanisms observed in microbial diazotrophs and termite hindguts, as supported by our genomic and spatial transcriptomic analyses. Hypoxia is known to induce radical adaptations in meiofauna, exemplified by the acquisition of hydrogenosomes. Our discovery of similar adaptations in C. shenloong provides insights into the evolution of such organelles in larger animals.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78965-0",
+      "date": "2026-10-30",
+      "authors": "Li Y, Chen C, Liu X, Li M, Yan G, Zhou H, Wang H, Zheng X, He X, Liu S, Qiu JW, Qian PY, Sun J.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43181505",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13864719",
+      "pmid": "43181505",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genomic",
+            "transcript"
+          ],
+          "evolution": [
+            "evolution"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 1254,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-78965-0"
+      ],
+      "translation": {
+        "title": {
+          "hash": "efcbebc1a1fd58bd575873e8ece3a2746b4b0231a77f3ca93b1f321c72187cdb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "244dfb5cf6d3edce8bbe237eeaf29e368b5135f119bdd4637e44dc5d8494bb47",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "無酸素の冷水湧出域の堆積物に適応した無腔孔類軟体動物における化学共生用の多層性細胞小器官。",
+      "abstract_ja": "熱水噴出孔などの還元的生息環境に生息する多くの動物系統において、化学独立栄養細菌との共生が進化しており、これによりこれらの全細胞生物は暗黒の生物圏で繁栄することが可能となっている。場合によっては、共生菌は細胞内に移行し、特化した細菌細胞内に生息している。微生物共生菌と真核細胞の統合形態は既知の動物種によって多様であるが、化学合成に特化した専用の細胞小器官は同定されていない。本研究では、低温浸透性無腔孔類軟体動物であるChaetoderma shenloongにおいて、硫黄酸化細菌が球状の多層構造コンパートメント（ ~ 12 μm）内で培養される共生様式について報告する。我々が「ドラコスフェラ（dracosphera）」と名付けたこの細胞小器官は、腸管の大部分を失ったC. shenloongの肥大し複雑な網状構造を持つ消化腺内に遍在している。共生菌が微小好気性であり、宿主が地表から数十センチメートル下の無酸素堆積物に生息していることを踏まえると、我々のゲノム解析および空間トランスクリプトーム解析によって裏付けられているように、ドラコスフェラは微生物ジアゾ栄養生物やシロアリの後腸で観察される機構と同様に、細菌への酸素拡散を最小限に抑えている可能性がある。低酸素状態は、ヒドロゲノソームの獲得に代表されるように、間期動物において劇的な適応を誘導することが知られている。C. shenloongにおいて同様の適応を発見したことは、より大型の動物におけるこうした細胞小器官の進化に関する知見を与えるものである。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Free radical biology & medicine",
+        "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+        "Nature Communications",
+        "AJNR. American journal of neuroradiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79124-1",
+      "title": "Gut microbiome of children with Autism Spectrum Disorder associates with clinical severity.",
+      "abstract": "Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental condition. Although the gut microbiome has been implicated in ASD, prior studies have insufficiently addressed clinical heterogeneity. Here, we perform shotgun metagenomic sequencing on stool samples from 720 children with ASD (median age 8 years, 87% male) and 151 matched controls. Children with ASD are stratified into three severity groups using 14 symptom subscales covering core features and co-occurring psychopathologies. Microbiome composition is significantly associated with clinical severity and individual symptoms; however, the proportion of microbiome variance explained by these clinical factors is modest (R2 = 0.0017-0.0065). Children with higher severity show reduced abundance of Lachnospiraceae bacterium AM48_27BH, a short-chain fatty acid producer, together with reduced predicted capacity of GABA-related modules (GABA synthesis II, putrescine degradation and GHB degradation), while NAD+ salvage pathways show trend-level associations with severity. Sensory atypicalities have the largest number of associated microbial markers and show trend-level links to reduced predicted capacity for degradation of excitatory neurotransmitters. These findings demonstrate that gut microbiome composition varies across the ASD severity spectrum and that different symptom domains differ in their relevance to microbiome alterations. Whether alterations in GABAergic metabolism contribute to clinical severity, and whether microbial features are preferentially linked to sensory atypicalities, remain to be tested in mechanistic and longitudinal studies.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79124-1",
+      "date": "2026-11-03",
+      "authors": "Wong OW, Liang S, Chen Y, Peng Y, Su Q, Cheung CP, Wu Y, Tang W, Ho SW, Lo HH, Lam AM, Chan SS, Leung PW, Mo FY, Shea CK, Ho CS, Leung TF, Chan FK, Ng SC, Tun HM.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43161293",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13852333",
+      "pmid": "43161293",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacterium",
+          "metagenom",
+          "metagenomic",
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1105,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-79124-1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a497c26832f95d587d7ed70b1b2a6f6dcdb363daae8bd5cd6b750a0bd26f3c40",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ae4331faf97321ff8c6087f80fbc176dcd695069243681a55f209ba959f05191",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:06:34.641733+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "自閉スペクトラム症児の腸内細菌叢は臨床的重症度と関連している。",
+      "abstract_ja": "自閉スペクトラム症（ASD）は不均一な神経発達疾患である。腸内マイクロバイオームはASDに関与していることが示唆されているが、これまでの研究では臨床的な不均一性が十分に検討されてこなかった。本研究では、ASD児720例（年齢中央値8歳、男性87%）およびマッチングさせた対照群151例の便検体に対し、ショットガンメタゲノムシーケンシングを実施した。ASD児を、中核的特徴および併存する精神病理を網羅する14種類の症状サブスケールを用いて、重症度に応じて3つの群に分類した。マイクロバイオーム組成は臨床的重症度および個々の症状と有意に関連していたが、これらの臨床的因子によって説明されるマイクロバイオーム変動の割合は限定的であった（R2 = 0.0017-0.0065）。重症度の高い児では、短鎖脂肪酸産生菌であるLachnospiraceae属細菌AM48_27BHの存在量の減少とともに、GABA関連モジュール（GABA合成II、プトレシン分解、およびGHB分解）の予測能の低下が認められた一方、NAD+サルベージ経路は重症度と傾向レベルの関連を示した。感覚特異性は関連する微生物マーカーの数が最も多く、興奮性神経伝達物質の分解予測能の低下と傾向レベルの関連を示した。これらの知見は、腸内マイクロバイオーム組成がASDの重症度スペクトラムにわたって異なり、症状領域によってマイクロバイオーム変化への関連性が異なることを示している。GABA作動性代謝の変化が臨床的重症度に寄与しているか、また微生物学的特徴が優先的に感覚特異性と関連しているかについては、今後、機序的研究および縦断的研究で検証される必要がある。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Journal of computational biology : a journal of computational molecular cell biology",
+        "Nature Communications",
+        "Acta biomaterialia",
+        "Journal of clinical medicine"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "im",
+        "journal article"
+      ],
+      "id": "10.1093/bib/bbag684",
+      "title": "geneML: gene annotation across diverse fungal species using deep learning.",
+      "abstract": "Accurate gene prediction remains a major bottleneck in fungal genomics, where lineage diversity and alternative splicing challenge existing ab initio methods. Here, we present geneML, a deep learning-based gene prediction tool tailored to fungal genomes. Across nine reference genomes spanning diverse fungal taxa, geneML improved gene-level F1 score from 64.9 to 67.1 compared to BRAKER3 with protein-based hints, driven by substantially higher recall (69.0 versus 64.1) at equivalent precision. geneML also remains fast, averaging ~6 min per genome on a standard 8-core CPU. A key feature of geneML is its ability to predict alternative transcripts. Validated independently against long-read transcriptome data from four fungal species, geneML achieved the highest recall of both primary and alternative transcripts, although full recovery of isoform diversity remained limited across all tools. The predicted transcript diversity is consistent with experimentally observed fungal alternative splicing patterns. Reannotation of the curated training dataset further suggests improved biological completeness, with geneML finding 10.2% more genes than the reference annotation, most of which were supported by Pfam or homology evidence. These results demonstrate that geneML enables faster, more sensitive, and more biologically informative fungal genome annotation. geneML is available as an open-source command-line tool at https://github.com/hexagonbio/geneML.",
+      "journal": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag684",
+      "date": "2026-11-01",
+      "authors": "Vader L, Harvey CJB, Weber T, Hon LS.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43197958",
+      "preprint": false,
+      "review": false,
+      "pmcid": "",
+      "pmid": "43197958",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "annotation",
+          "fungal",
+          "gene",
+          "genome",
+          "prediction",
+          "tool"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "genom",
+            "genome",
+            "genomic",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1159,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/bib/bbag684"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f7fe9d02cf114e74fb7138f21827352e779efd34171b00e160ea33e8490439a7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d767abfc6e681a18bd5b6135dbdfe44032212cc0b23faf55c91aa38f49fe060c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "geneML: 深層学習を用いた多様な真菌種にわたる遺伝子アノテーション。",
+      "abstract_ja": "正確な遺伝子予測は、真菌ゲノミクスにおける主要なボトルネックであり続けており、系統多様性と選択的スプライシングが既存のab initio手法の課題となっている。本研究では、真菌ゲノムに特化した深層学習ベースの遺伝子予測ツール「geneML」を提案する。多様な真菌分類群にわたる9つのリファレンスゲノムにおいて、geneMLは、同等の精度で再現率が大幅に高い（69.0対64.1）ことにより、タンパク質ベースのヒントを用いたBRAKER3と比較して、遺伝子レベルのF1スコアを64.9から67.1へと向上させた。また、geneMLは高速であり、標準的な8コアCPUで1ゲノムあたり平均約6分で処理できる。geneMLの主要な特徴は、選択的転写産物を予測できる点にある。4種の真菌のロングリードトランスクリプトームデータを用いて独立して検証した結果、geneMLは一次転写産物と選択的転写産物の双方において最高の再現率を達成したが、アイソフォーム多様性の完全な復元はすべてのツールにおいて限定的であった。予測された転写産物の多様性は、実験的に観察された真菌の選択的スプライシングパターンと一致している。キュレートされたトレーニングデータセットの再アノテーションにより、生物学的完全性がさらに向上したことが示唆されており、geneMLはリファレンスアノテーションよりも10.2%多くの遺伝子を検出し、その大部分はPfamまたは相同性の根拠によって裏付けられていた。これらの結果は、geneMLがより高速で感度が高く、かつ生物学的に情報量の多い真菌ゲノムアノテーションを可能にすることを示している。geneMLは、オープンソースのコマンドラインツールとして https://github.com/hexagonbio/geneML で利用可能である。",
+      "answer_journal": "Briefings in Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Genes & development",
+        "European journal of immunology",
+        "Briefings in Bioinformatics",
+        "Nature genetics"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research support, non-u.s. gov't",
+        "research-article",
+        "journal article",
+        "research support, n.i.h., extramural"
+      ],
+      "id": "10.1038/s41467-026-78788-z",
+      "title": "Genome-scale eCLIP mapping of SARS-CoV-2 RNA interactions with NSP8, NSP12, and N reveals regulatory sites.",
+      "abstract": "The global impact of the COVID-19 pandemic highlights the need for a deeper understanding of SARS-CoV-2 replication. Although the essential roles of the RNA-dependent RNA polymerase (NSP12), primase (NSP8), and nucleocapsid (N) proteins are established, their contact points with the full-length viral RNA genome during active infection require further characterization. Here, we used enhanced crosslinking and immunoprecipitation (eCLIP) to map direct interactions of NSP8, NSP12, and N across the SARS-CoV-2 genome during live virus infection at early and late stages of replication. We mapped NSP8 and NSP12 binding to the 5' and 3' ends of positive- and negative-sense RNA, consistent with their roles in viral replication, transcription, and translation. We also observed an NSP12 binding site within the conserved Y1 domain of NSP3 that modulates RNA and protein abundance. In addition, N binds the 5' untranslated region (UTR), supporting a role in translational regulation early in infection, and associates with the frameshift element, where it modulates ribosomal frameshifting. Together, these findings map SARS-CoV-2 RNA-protein interactions across the viral genome and delineate specific regulatory regions for potential antiviral intervention.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78788-z",
+      "date": "2026-10-30",
+      "authors": "Xiang JS, Zhao KX, Tadri L, Tamaru K, Yee BA, Rothamel K, Schmok JC, Mueller JR, Park SS, Madrigal AA, McVicar RN, Kwong EM, Croker BA, Clark AE, Carlin AF, Acevedo C, McCole DF, O'Leary SE, Hai R, Leibel SL, Yeo GW.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43108031",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13816932",
+      "pmid": "43108031",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "viral",
+          "virus"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1852,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-78788-z"
+      ],
+      "translation": {
+        "title": {
+          "hash": "fea0143ee48a2215f9048352d79e2e35a866ddc7a96b7a38965e0a00ac7ffbeb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:14:00.977681+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2c67a9027d290ccdab97a00984f21ddc3df946f751a147ee76ee2cbcf27596e1",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:14:00.977681+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "SARS-CoV-2 RNAとNSP8、NSP12、Nとの相互作用のゲノムスケールeCLIPマッピングにより、調節部位が明らかになった。",
+      "abstract_ja": "COVID-19パンデミックが世界に及ぼした影響は、SARS-CoV-2の複製に関するより深い理解の必要性を浮き彫りにしている。RNA依存性RNAポリメラーゼ（NSP12）、プライマーゼ（NSP8）、およびヌクレオカプシド（N）タンパク質の不可欠な役割は確立されているものの、活性感染時にこれらが全長ウイルスRNAゲノムと接触する部位については、さらなる特性解析が必要である。本研究では、強化架橋・免疫沈降法（eCLIP）を用いて、複製の初期および後期段階における生ウイルス感染時の、SARS-CoV-2ゲノム全域にわたるNSP8、NSP12、およびNの直接的な相互作用をマッピングした。我々は、NSP8およびNSP12が正鎖および負鎖RNAの5'末端および3'末端に結合することをマッピングし、これがウイルスの複製、転写、および翻訳におけるそれぞれの役割と一致することを明らかにした。また、NSP3の保存されたY1ドメイン内に、RNAおよびタンパク質の量を調節するNSP12結合部位が存在することも観察した。さらに、Nは5'非翻訳領域（UTR）に結合し、感染初期の翻訳調節における役割を裏付けるとともに、フレームシフトエレメントと会合してリボソームのフレームシフトを調節する。これらの知見を総合すると、SARS-CoV-2のRNA-タンパク質相互作用がウイルスゲノム全域にわたってマッピングされ、潜在的な抗ウイルス介入のための特定の調節領域が明らかとなった。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+        "Nature Communications",
+        "Small methods",
+        "Wound repair and regeneration : official publication of the Wound Healing Society [and] the European Tissue Repair Society"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article",
+        "research support, n.i.h., extramural"
+      ],
+      "id": "10.1038/s41467-026-78952-5",
+      "title": "Culture-independent strain typing of Clostridioides difficile in fecal samples.",
+      "abstract": "Clostridioides difficile (C. difficile), the leading cause of healthcare-associated diarrhea, is a spore-forming obligate anaerobe that colonizes the intestinal tract and causes colitis in patients with compromised microbiome-mediated defenses. C. difficile is genomically diverse and is subtyped into ribotypes (RTs) and sequence types (STs) that vary in virulence and epidemic potential. Since secretion of the TcdB exotoxin is common to nearly all disease-associated C. difficile strains, PCR detection of TcdB has become a key clinical test used to diagnose C. difficile infection (CDI). This test and other available clinical laboratory tests, however, do not determine the prevalence of different C. difficile STs, making it impossible to identify transmission events or outbreaks in healthcare settings. Strain typing, because it requires technically demanding and time-consuming anaerobic fecal culturing of C. difficile, is not routinely performed, leaving healthcare epidemiologists unable to distinguish sporadic from epidemic occurrences of CDI. Herein, we optimized the established strain-level profiling tool, MetaPhlAn4 and StrainPhlAn, to distinguish C. difficile strains in the complex fecal microbiomes of hospitalized patients and demonstrate the utility of metagenomic short-read sequencing for culture-independent, rapid epidemiologic surveillance of CDI in healthcare environments.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-78952-5",
+      "date": "2026-11-02",
+      "authors": "Son SS, Ramaswamy R, Blanco-Míguez A, Punčochář M, Mengoni C, Burgo V, Smith R, Woodson C, Metcalfe C, McSpadden E, Adler E, Moran A, Sundararajan A, Lin H, Segata N, Pamer EG.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43132766",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13834221",
+      "pmid": "43132766",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomic",
+          "microbiome",
+          "microbiomes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic",
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 1131,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1038/s41467-026-78952-5"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8bc9a86362d42104d9342db060db6397099d57576a3a084ca58015af1c969b00",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d9a5c161e7637a94357f3ca2e4b3e01cf91a74828f3855a5305b4983fe452f67",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T19:10:22.346338+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "糞便検体におけるClostridioides difficileの培養非依存的菌株同定",
+      "abstract_ja": "医療関連下痢症の主要な原因であるClostridioides difficile（C. difficile）は、芽胞を形成する偏性嫌気性菌であり、腸管に定着して、微生物叢を介した防御機能が低下した患者に大腸炎を引き起こす。C. difficileはゲノム的に多様であり、病原性や流行性が異なるリボタイプ（RT）および配列型（ST）に分類される。TcdB外毒素の分泌はほぼすべての疾患関連C. difficile株に共通して認められるため、TcdBのPCR検出はC. difficile感染症（CDI）の診断に用いられる重要な臨床検査となっている。しかしながら、この検査やその他の利用可能な臨床検査では、異なるC. difficile STの保有率を判定できず、医療現場における伝播事象やアウトブレイクを特定することは不可能である。菌株タイピングは、技術的に困難で時間を要するC. difficileの嫌気性糞便培養を必要とするため、日常的に行われておらず、医療疫学者はCDIの散発的な発生と流行性の発生を区別することができない。本研究では、確立された菌株レベルのプロファイリングツールであるMetaPhlAn4およびStrainPhlAnを最適化し、入院患者の複雑な糞便微生物叢におけるC. difficile株の識別を行い、医療環境におけるCDIの培養に依存しない迅速な疫学サーベイランスに対するメタゲノム・ショートリードシーケンシングの有用性を実証した。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Ecology and evolution",
+        "Nature Communications",
+        "Arteriosclerosis, thrombosis, and vascular biology",
+        "Neuropeptides"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/gbe/evag283",
+      "title": "Evolutionary Dynamics of the Vertebrate Wnt Gene Repertoire.",
+      "abstract": "The Wnt gene family plays a central role in vertebrate development, yet its evolutionary dynamics across lineages remain largely unexplored. Here, we present the most comprehensive analysis of Wnt gene evolution in vertebrates to date, leveraging a large-scale comparative genomics approach of 38,886 Wnt gene sequences mined from 1,961 species. We first investigate overall patterns of gene retention, duplication, and loss, and then focus specifically on the impact of whole-genome duplications (WGDs). We uncover striking variation in Wnt gene repertoire sizes, with ray-finned fishes (Actinopterygii) exhibiting the largest repertoires-even after excluding taxa with recent WGDs. Notably, we identify extreme expansions in polyploid cyprinids, including an octoploid hybrid harboring 99 Wnt genes, the highest number observed. Unexpectedly elevated Wnt copy numbers in diploid species, such as in the Antarctic lanternfish (Electrona antarctica) and the brook lamprey (Lethenteron reissneri), point to lineage-specific expansions, although the potential adaptive significance of these expansions remains to be tested. Evolutionary rate analyses reveal that certain Wnt clades-especially Wnt8 and Wnt16-exhibit elevated dN/dS ratios and high birth-death rates, consistent with repeated episodes of relaxed constraint and/or adaptive diversification. Contrary to our expectations, there was no relationship between developmental expression timing and evolutionary rates, suggesting pleiotropic regulation and functional redundancy of Wnt genes. Altogether, our findings reveal widespread variation in Wnt copy number and turnover among lineages, shaped by both genome duplication history and divergent evolutionary trajectories. This work provides a high-resolution framework for understanding the molecular evolution of a key developmental toolkit and highlights candidate genes for future studies of vertebrate eco-morphological diversity.",
+      "journal": "Genome Biology and Evolution",
+      "doi": "10.1093/gbe/evag283",
+      "date": "2026-11-01",
+      "authors": "Fogg LG, Policarpo M, Salzburger W.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43023360",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13817886",
+      "pmid": "43023360",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "scoped_query",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "collection_order": 1771,
+      "collected_at": "2026-12-17T18:25:47.402298+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-17",
+      "related_dois": [
+        "10.1093/gbe/evag283"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9db0b66fee22f9ff82d88eacf7ed0b38592a834fa01947ee36addff9b3d47029",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b396ff538799e17ede0a8469016050fdcfa0bda7b0b49faef3542cf900ede475",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-17T18:58:30.096690+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "脊椎動物Wnt遺伝子レパートリーの進化動態",
+      "abstract_ja": "Wnt遺伝子ファミリーは脊椎動物の発生において中心的な役割を担っているが、系統間におけるその進化動態は依然として大部分が未解明である。本研究では、1,961種から抽出した38,886個のWnt遺伝子配列を用いた大規模比較ゲノミクス手法により、脊椎動物におけるWnt遺伝子進化に関するこれまでで最も包括的な解析結果を提示する。まず、遺伝子の保持、重複、および喪失の全体的なパターンを調査し、次いで全ゲノム重複（WGD）の影響に焦点を当てる。その結果、Wnt遺伝子レパートリーのサイズに顕著な多様性があることが明らかになり、最近WGDが生じた分類群を除外した後でも、条鰭類（Actinopterygii）において最大のレパートリーが認められた。特筆すべきは、多倍体コイ科魚類において極端な拡大が認められ、中でも99個のWnt遺伝子を保持する八倍体ハイブリッドが、観測された中で最多の数を示した点である。南極ランタンフィッシュ（Electrona antarctica）やブルックヤツメ（Lethenteron reissneri）などの二倍体種においてWntコピー数が予想外に上昇していることは、系統特異的な拡大を示唆しているが、これらの拡大が持つ潜在的な適応的意義については今後の検証が必要である。進化速度解析の結果、特定のWntクレード（特にWnt8およびWnt16）においてdN/dS比の上昇と高い出生・死亡率が観察され、これは制約の緩和および／または適応的多様化が繰り返し起こったことと整合している。予想に反して、発生上の発現タイミングと進化速度との間に相関は認められず、Wnt遺伝子の多面的調節と機能的冗長性が示唆された。総じて、本研究の知見は、ゲノム重複の履歴と分岐的な進化経路の双方によって形作られた、系統間におけるWntコピー数とターンオーバーの広範な多様性を明らかにするものである。本研究は、主要な発生ツールキットの分子進化を理解するための高解像度な枠組みを提供するとともに、脊椎動物の生態形態学的多様性に関する今後の研究に向けた候補遺伝子を提示するものである。",
+      "answer_journal": "Genome Biology and Evolution",
+      "question_type": "published",
+      "options": [
+        "Tree physiology",
+        "Genome Biology and Evolution",
+        "Current drug safety",
+        "International journal of legal medicine"
+      ]
     }
   ],
   "journal_catalog": [
@@ -27617,6 +29310,13 @@
       "name": "3 Biotech",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "aBIOTECH",
+      "scope": [
         "genomics",
         "microbiology"
       ]
@@ -27834,6 +29534,13 @@
       ]
     },
     {
+      "name": "Advances in applied microbiology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Advances in biochemical engineering/biotechnology",
       "scope": [
         "genomics",
@@ -27933,6 +29640,13 @@
     },
     {
       "name": "American journal of clinical dermatology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "The American journal of clinical nutrition",
       "scope": [
         "genomics",
         "microbiology"
@@ -29978,6 +31692,13 @@
       ]
     },
     {
+      "name": "Comparative immunology reports",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Comprehensive reviews in food science and food safety",
       "scope": [
         "ecology",
@@ -31208,6 +32929,13 @@
       ]
     },
     {
+      "name": "Food microbiology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Food research international (Ottawa, Ont.)",
       "scope": [
         "ecology",
@@ -31764,6 +33492,13 @@
     },
     {
       "name": "IEEE transactions on pattern analysis and machine intelligence",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "IJID regions",
       "scope": [
         "genomics",
         "microbiology"
@@ -32688,6 +34423,13 @@
       ]
     },
     {
+      "name": "Journal of Cancer",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of cardiovascular development and disease",
       "scope": [
         "genomics",
@@ -32731,6 +34473,13 @@
     },
     {
       "name": "Journal of cellular physiology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of chemical education",
       "scope": [
         "genomics",
         "microbiology"
@@ -32991,6 +34740,13 @@
     },
     {
       "name": "Journal of experimental botany",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of experimental & clinical cancer research : CR",
       "scope": [
         "genomics",
         "microbiology"
@@ -33866,6 +35622,13 @@
       ]
     },
     {
+      "name": "Journal of veterinary science",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of viral hepatitis",
       "scope": [
         "genomics",
@@ -34188,6 +35951,7 @@
     {
       "name": "Medical mycology",
       "scope": [
+        "ecology",
         "genomics",
         "microbiology"
       ]
@@ -34245,6 +36009,13 @@
     },
     {
       "name": "Medicine and pharmacy reports",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Medicine in microecology",
       "scope": [
         "genomics",
         "microbiology"
@@ -35467,6 +37238,13 @@
       ]
     },
     {
+      "name": "Pakistan journal of biological sciences : PJBS",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Pakistan journal of pharmaceutical sciences",
       "scope": [
         "genomics",
@@ -35845,6 +37623,13 @@
       "name": "Plant disease",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Plant diversity",
+      "scope": [
         "genomics",
         "microbiology"
       ]
@@ -36412,6 +38197,13 @@
       ]
     },
     {
+      "name": "Science & justice : journal of the Forensic Science Society",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Science signaling",
       "scope": [
         "genomics",
@@ -36737,6 +38529,13 @@
       ]
     },
     {
+      "name": "Translational pediatrics",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Translational psychiatry",
       "scope": [
         "genomics",
@@ -36889,6 +38688,13 @@
       ]
     },
     {
+      "name": "Urologiia (Moscow, Russia : 1999)",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Vaccine",
       "scope": [
         "genomics",
@@ -36961,6 +38767,13 @@
     },
     {
       "name": "Veterinary parasitology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Veterinary parasitology, regional studies and reports",
       "scope": [
         "genomics",
         "microbiology"
@@ -37107,6 +38920,13 @@
       "name": "Water science and technology : a journal of the International Association on Water Pollution Research",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Wei sheng yan jiu = Journal of hygiene research",
+      "scope": [
         "genomics",
         "microbiology"
       ]
