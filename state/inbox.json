@@ -386354,7 +386354,7 @@
     "id": "10.1038/s43588-026-01073-y",
     "title": "Machine learning dataset and benchmark for accurate T cell receptor-pHLA binding prediction.",
     "abstract": "A central challenge in immunology and therapeutic design is accurately predicting the diverse interactions between T cell receptors and peptide-human leukocyte antigen (pHLA) complexes. Existing machine learning tools are hindered by incomplete sequence data and biased nonbinding examples. Here we present Hi-TPH, a large-scale hierarchical dataset featuring an on-the-fly selection method for generating nonbinding data. We further develop Hi-TPH-PLMs, a collection of protein language models (PLMs) with varied architectures and scales, fine-tuned on Hi-TPH. These models achieve a 19.2% performance gain over state-of-the-art tools on an external wet-lab test set. Leveraging the hierarchical structure of Hi-TPH, detailed analyses dissect the contribution of different molecular components to binding prediction and reveal their synergistic interplay; for instance, the prediction contribution of HLA relies on the presence of full T cell receptor chains. Hi-TPH and Hi-TPH-PLMs are publicly released to support the development of more reliable tools for advanced immunoinformatics research and personalized immunotherapy.",
-    "journal": "Nature computational science",
+    "journal": "Nature Computational Science",
     "doi": "10.1038/s43588-026-01073-y",
     "date": "2026-10-26",
     "authors": "Zhu X, Lu J, Lu Y, Zhang Y, Feng F.",
@@ -616878,6 +616878,1641 @@
     "first_seen": "2026-12-17",
     "related_dois": [
       "10.1186/s12915-026-02770-w"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1981671",
+    "title": "Bioeroding Ostreobium algae promote metamorphosis and recruitment of scleractinian coral larvae",
+    "abstract": "IntroductionCarbonates colonized by microborers are dominant benthic substrates for coral larvae recruitment. Yet the impacts of microbioeroding Ostreobineae filaments (Bryopsidale algae) on scleractinian larval settlement and recruit fitness are unknown.MethodsHere, reef-collected Stylophora pistillata larvae were exposed in vivo to natural microboring assemblages colonizing dead coral skeletons. In addition, aquarium-collected Pocillopora acuta larvae were exposed in vitro to four monoalgal (non-axenic) microbioeroding Ostreobium strain representatives of the (reef-detected, aquarium-persistent) rbcL P1 lineage, or crude organic extracts of three of these strains. Metamorphosed larvae, settlement profiles, and post-settlement clonal polyp budding were recorded across short (3–5 days) to long-term (20–77 days) periods.Results and discussionBesides time’s main influence on larval metamorphosis, we showed a positive in vivo influence of Ostreobium natural communities, which was also demonstrated in vitro with monoalgal endolithic Ostreobium (3/4 strains) and a single dose of the active strain’s organic extracts. Additionally, we found that clonal budding was accelerated in settled coral recruits exposed to Ostreobium and was also strain-dependent. These findings reveal that beneficial interactions between non-axenic microbioeroding Ostreobium spp. and Pocilloporid coral larvae facilitate coral larval settlement and suggest chemical communication. This novel functional role of microbioeroding Ostreobium in a key life cycle transition of scleractinian corals opens perspectives for Ostreobium microbiome manipulation of carbonate reef substrates as nature-based solutions to promote coral recruitment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981671",
+    "date": "2026-12-17",
+    "authors": "I. Domart-Coulon",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1981671",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6976,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981671"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1967201",
+    "title": "Aging and the gut-liver axis in metabolic dysfunction-associated steatotic liver disease: evidence, candidate mechanisms, and therapeutic implications",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is an important concern in older adults, but associations in older populations do not establish that aging modifies those associations. This structured narrative review draws on an initial PubMed and Web of Science candidate library (21 June 2026; 363 records, 320 after deduplication), retained source-selection records, and supplementary targeted PubMed searches on 11 November 2026. We distinguish older-population representation, dedicated age-gradient analyses and formal age-by-exposure interactions, and separate natural aging from experimentally induced cellular senescence. Claim-specific descriptors distinguish descriptive associations, prospective or randomized contrasts, specified experimental perturbations and human mediation; they are not a study-quality ranking. Human taxonomic associations vary by population. None of the selected human studies reported a formal age-by-microbial-exposure interaction test. Naturally aged animal studies identify selected microbiota-host links, including sex- and compartment-dependent bile-acid responses, but do not establish age-dependent mediation in older humans. Barrier and metabolite findings depend on source confirmation, anatomical compartment, host processing and clearance. Null and discordant results limit generalization: microbial target engagement can occur without improved liver fat, and biochemical or imaging responses do not independently establish fibrosis reversal or clinical-event benefit. We prioritize testable hypotheses linking microbial bile-acid functions, measured host exposure, frailty-related responsiveness and liver outcomes, with explicit age comparisons and source validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1967201",
+    "date": "2026-12-17",
+    "authors": "Chenzhou Xu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1967201",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6977,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1967201"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1960711",
+    "title": "Sequential one factor at a time and response surface optimization enhances cellulase yield by insect gut-derived Micrococcus luteus VIT-AN3",
+    "abstract": "Microbial cellulases are industrially relevant enzymes used in biofuel production, textile processing and waste bioconversion. We evaluated cellulase production by Micrococcus luteus VIT-AN3, isolated from the gut of Earias vittella larvae, and enhanced it by sequential one-factor-at-a-time (OFAT) screening and response surface methodology using a Box–Behnken design (BBD). Activity was measured in culture supernatant by the dinitrosalicylic acid method and is expressed as U/100 mL. In basal minimal salt medium with 0.5% carboxymethyl cellulose (CMC), peak activity was 24.05 ± 0.07 U/100 mL at 360 h. OFAT optimization raised this to 34.23 ± 0.07 U/100 mL at 48 h. The BBD (CMC, yeast extract, pH) generated a significant quadratic model with a significant pH × yeast extract interaction. The best BBD run (Run 5) had the highest observed activity of 35.89 U/100 mL at 24 h (Run 5: 1.5% CMC, 0.25% yeast extract, pH 7), a 1.5-fold increase in peak activity over the basal culture and only a modest gain (about 5%) over OFAT. Ridge analysis and numerical optimization of the fitted quadratic model predicted a maximum of 39.96–39.98 U/100 mL at 1.5% CMC, 0.4% yeast extract and pH 7, at the boundary of the design space. In the experimental validation of this model-predicted optimum, activity was 42.51 ± 0.64 U/100 mL at 24 h, within the 95% prediction interval (34.4–45.5 U/100 mL) and a 1.77-fold increase over the basal culture. In a separate kinetics experiment in the Run 5 medium, activity peaked at 38.58 ± 0.25 U/100 mL at 21 h, and the generation time was 2.4 h, compared with 57 h in the initial minimal-salt culture; however, the two cultures differed in medium composition, temperature, inoculum volume and sampling interval, so this difference cannot be attributed to medium optimization alone. These shake-flask results identify M. luteus VIT-AN3 as an insect gut-derived cellulase producer that merits further evaluation; scale-up and enzyme characterization remain to be done.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1960711",
+    "date": "2026-12-17",
+    "authors": "Neenu Augustine",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1960711",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6978,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1960711"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2046373",
+    "title": "Multifunctional Rhodococcus siderophores: their role under fluctuating environmental conditions and possible applications",
+    "abstract": "This review summarizes current data, primarily from the past 25 years, on bacterial siderophores, with a particular focus on environmentally and biotechnologically significant actinomycetes of the genus Rhodococcus. Representatives of this genus predominantly synthesize mixed-ligand catecholate–hydroxamate siderophores—including heterobactins (A, B, S1, S2, and C), rhodobactin, and rhodochelin—alongside pure catecholate (rhequibactin, chrysobactin-type) and hydroxamate (rhequichelin, erythrochelin-like) chelators, via non-ribosomal peptide synthetase (NRPS) and NRPS-independent (NIS) pathways. Intracellular iron homeostasis and siderophore biosynthesis in Rhodococcus are governed primarily by the DtxR-like iron-dependent repressor IdeR and ABC-type transport systems (such as IupABC). Beyond iron acquisition, Rhodococcus siderophores chelate non-ferrous metals and metalloids, contributing to heavy-metal tolerance, rhizosphere competition, and bioremediation of co-contaminated soil and aquatic ecosystems. Despite growing genomic insights, critical knowledge gaps remain: several genetically predicted siderophores lack complete chemical structure elucidation, experimental thermodynamic stability constants (log K and pFe) have not yet been determined for rhodococcal siderophores, and the mechanisms of intracellular iron release, potential membrane-vesicle-mediated transport, environmental persistence, and field-scale ecological impacts remain largely uncharacterized. Addressing these gaps will facilitate the rational development of Rhodococcus-based biocatalysts and bioremediation technologies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2046373",
+    "date": "2026-12-17",
+    "authors": "Maria S. Kuyukina",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2046373",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6979,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2046373"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2053593",
+    "title": "Mangrove-associated fungal communities: assessing evidence across habitat compartments",
+    "abstract": "Mangrove plants and sediments harbor fungal assemblages that vary across tissues, surfaces and substrates. This critical narrative review uses representative molecular surveys, cultivation studies and experiments to assess what the evidence supports about community patterns and fungal roles. Five primary studies illustrate differences in fungal composition among compartments. A published cross-study reanalysis found the highest mean genus-level Shannon diversity in non-rhizosphere sediment; rankings within hosts depend on the compartments and diversity measures compared. For example, one survey of a mangrove fern recovered 1,644 fungal sequence clusters from rhizomes and 1,304 from leaves when samples were pooled by tissue; these counts do not represent confirmed species totals. Host identity and local conditions are both associated with community composition, but their effects are often difficult to separate. In representative experiments, selected fungi modified plant detritus or caused lesions under defined conditions, and two mycorrhizal inoculation studies documented growth or nutrient benefits in particular mangrove seedlings. These findings establish specific capacities and host responses. Their contributions to ecosystem processes, including nutrient fluxes under natural tidal conditions, remain unresolved. Future studies should pair replicated compartment sampling and host trait measurements with fungal identification, controlled experiments and field process measurements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2053593",
+    "date": "2026-12-17",
+    "authors": "Yu-Chung Chiang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2053593",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6980,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2053593"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2058404",
+    "title": "Functional evaluation and multi-omics analysis of two human milk-derived lactobacilli that alleviate uric acid accumulation in Caenorhabditis elegans",
+    "abstract": "IntroductionGut microorganisms regulate purine homeostasis and uric acid accumulation, but host responses to relevant strains remain unclear. We evaluated two human milk-derived lactobacilli in a Caenorhabditis elegans model.MethodsLacticaseibacillus rhamnosus HM126 and Limosilactobacillus reuteri HM108 were selected from 48 human-derived isolates. Nucleoside removal was assessed by high-performance liquid chromatography using external calibration after incubation with inosine and guanosine for 60 min at 37 °C. Uric acid concentrations and xanthine oxidase (XOD) activity were measured in xanthine-exposed worms. Untargeted metabolomics and transcriptomics were also performed.ResultsBoth strains removed more than 98% of each nucleoside in vitro. Relative to the model group, uric acid concentrations in worm homogenates decreased by 43.17% and 41.16% in the HM126 and HM108 groups, respectively, and XOD activity decreased by 18.58% and 18.39%, respectively (Holm-adjusted p < 0.05). The two groups showed 6 and 16 differential metabolic features and 1,416 and 473 differentially expressed genes, respectively. These genes were enriched in lysosome and fatty acid degradation pathways. Joint analysis identified butanoate metabolism, lysine degradation, and propanoate metabolism as candidate pathways associated with HM108 treatment (joint q ≤ 0.05). These pathways involved upregulation of ech-9, hacd-1, gbh-2, and acox-1.6, downregulation of ech-6, ech-7, and alh-8, and increased abundance of a feature putatively annotated as succinic acid.DiscussionBoth strains alleviated uric acid accumulation in this model, accompanied by transcriptomic and metabolic responses. Joint pathway evidence was driven primarily by the transcriptomic data. Causal links between the molecular changes and uric acid reduction remain to be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2058404",
+    "date": "2026-12-17",
+    "authors": "Lijun Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2058404",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6981,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2058404"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1999454",
+    "title": "Seasonal restructuring of heterotrophic microbial communities is differentially affected by glacier type in Greenland fjords",
+    "abstract": "IntroductionAccelerated retreat of the Greenland Ice Sheet is increasing freshwater discharge to coastal fjords and promoting transitions from marine-terminating glacier (MTG) regimes to land-terminating glacier (LTG) ones. These changes strongly affect the physical and chemical features of the water column, which in turn impact the structure and functioning of fjord ecosystems.MethodsWe used high-throughput imaging and DNA metabarcoding approaches to investigate seasonal (spring vs. summer) differences in the structure of pelagic microbial communities in two contrasting fjord systems (MTG vs. LTG) in southwest Greenland, with a focus on the bacterial and heterotrophic protist components, which to date remain understudied in Greenland fjords.ResultsOur analyses revealed a marked seasonal restructuring in the microbial communities, especially in the surface layers. In spring, heterotrophic community composition in both fjords manifested a strong link with the diatom spring bloom, being dominated by typical phytoplankton-associated and copiotrophic bacterial groups that can utilize algal-derived organic matter, and protists grazing on phytoplankton. In summer, heterotrophic communities strongly diverged between the two fjords, coincident with an increasingly dissimilar water column structure and chemistry related to contrasting glacial influences in different geomorphological fjord settings. There was a marked increase in pico- and nano-sized heterotrophs, parasitic protists (dinoflagellate Syndiniales), and bacterial groups indicative of low-nutrient environments. In addition, bacterial, phytoplankton and heterotrophic protist communities became more strongly coupled, either through stronger interactions and/or stronger environmental filtering acting on all groups simultaneously.DiscussionThese observations are indicative of a shift from resource-replete systems in spring to more resource-depleted systems in summer. However, this shift was less pronounced in the MTG fjord, where subglacial upwelling enabled the persistence of diatom bloom related communities into summer. Finally, we uncovered the presence of a unique, ice mélange associated inner fjord microbial community, which shows similarities with both supraglacial and sea-ice associated communities, in the inner part of the MTG impacted fjord.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1999454",
+    "date": "2026-12-17",
+    "authors": "Koen Sabbe",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1999454",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterial",
+        "diatom",
+        "dinoflagellate",
+        "microbial",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "marine",
+          "phytoplankton"
+        ],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6982,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1999454"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024644",
+    "title": "Potential of deep biosphere microorganisms for environmental pollution remediation: diversity, function, and challenges",
+    "abstract": "The deep biosphere is the largest microbial habitat on Earth by volume and is characterized by extreme energy limitation, redox stratification, low permeability, high pressure, elevated temperature, and high salinity. These conditions have selected for taxonomically and metabolically diverse microorganisms, including bacteria, archaea, and fungi, many of which remain uncultured. This review synthesizes current knowledge on the diversity, pollutant-remediation mechanisms, and application potential of deep-biosphere microorganisms. It first summarizes their habitat differentiation and representative lineages, and then examines remediation mechanisms at the molecular, enzymatic, and community levels. These mechanisms include biosorption, redox transformation, biomineralization, biovolatilization, anaerobic degradation, reductive dehalogenation, extremozyme catalysis, syntrophic cooperation, and quorum-sensing regulation. The review further discusses applications in heavy-metal-contaminated sites, acid mine drainage, petroleum hydrocarbons, contaminated groundwater, geological CO₂ sequestration, and acidic pit lakes. Despite this potential, major bottlenecks remain, including sampling contamination, limited culturability, extreme energy and nutrient limitation, aquifer heterogeneity, scale-up uncertainty, and difficulty verifying in situ degradation. Integrating in situ omics, single-cell analysis, AI/ML-assisted genome binning, multi-omics, and synthetic biology will be essential for translating the metabolic potential of deep microorganisms into reliable engineering remediation. This review provides an integrated framework linking deep-biosphere diversity, function, and application.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024644",
+    "date": "2026-12-17",
+    "authors": "Ruiqi Li",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024644",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "fungi",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "binning",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6983,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024644"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2007796",
+    "title": "Gut microbiome features associated with screen-detected cognitive impairment in adults with colorectal polyps: an exploratory cross-sectional pilot study",
+    "abstract": "BackgroundBoth colorectal polyps and cognitive decline have been tied to shifts in the gut microbiota, but almost nothing is known about the microbiome of individuals who carry both conditions. In this exploratory pilot study, we profiled fecal microbiota in healthy controls, polyp patients with normal cognition, and polyp patients screening positive for cognitive impairment.MethodsWe enrolled 63 adults: 21 healthy controls (HC), 21 colorectal polyp patients with normal cognition (PCN, MoCA ≥ 26), and 21 polyp patients with screen-detected cognitive impairment (PCI, MoCA<26). Fecal bacteria were profiled by V3-V4 16S rRNA sequencing. We compared alpha and beta diversity, Gut Microbiome Health Index (GMHI), Microbiome Dysbiosis Index (MDI), and genus-level abundances and score correlations, applying Benjamini–Hochberg correction across all 363 genera to the univariate genus-level tests and score correlations, and ANCOM-BC2 with mixed directional false-discovery-rate control to pairwise contrasts.ResultsNo alpha-diversity index separated the groups. Bray–Curtis composition showed no global separation (PERMANOVA p = 0.584); adjusted Aitchison PERMANOVA was non-significant (p = 0.083); PERMDISP was only nominally significant (p = 0.044, uncorrected). PCI exhibited higher Mediterraneibacter and lower unclassified Prevotellaceae than PCN (nominal p < 0.05, uncorrected). Monoglobus (ρ = 0.35, nominal p < 0.01) and Intestinibacter (ρ = 0.25, nominal p < 0.05) correlated positively with MoCA. In ANCOM-BC2 sensitivity analyses retaining structural zeros, unclassified Erysipelotrichaceae was enriched in PCI versus HC (logFC = 1.63, adjusted p = 0.009); Comamonas was enriched and unclassified Prevotellaceae depleted in PCI versus PCN (logFC = 3.19 and −3.25, adjusted p < 0.002); none passed the internal pseudo-count check.ConclusionNo genus-level signal of cognitive status was robust to multiple-testing correction or the primary composition-aware model; several taxa, including Prevotellaceae depletion and Comamonas enrichment—reached significance in ANCOM-BC2 sensitivity analyses retaining structural zeros, and none passed the internal pseudo-count check. These findings are hypothesis-generating: all significant taxa were low-abundance, the “cognitive impairment without polyps” control group was absent, so the polyp and cognition axes cannot be disentangled, and causal or temporal inference is precluded. Mean ages (47.6–52.8 years) lie below the typical onset of idiopathic neurodegeneration, precluding extrapolation to diagnosed cognitive impairment or dementia. Replication in a larger 2 × 2 factorial cohort with controlled multiplicity is warranted.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2007796",
+    "date": "2026-12-17",
+    "authors": "Shunliang Xu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007796",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6984,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2007796"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2049804",
+    "title": "Soil-sensing IoT and cloud platforms for carbon-smart straw return monitoring, modeling, and decision support",
+    "abstract": "Straw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild soil organic carbon (SOC) in intensive cropping systems while sustaining yields. The carbon gains attributed to it are increasingly counted in climate policy and in carbon markets, yet the amounts claimed often exceed what measurement and verification can support. Work bearing on the problem is scattered across three communities, soil-sensing hardware, soil-carbon modeling, and agronomic decision support tied to carbon accounting, and each is usually studied on its own. The plant-soil processes that link residue input to stabilized carbon are rarely represented explicitly in any of them. This review treats carbon-smart straw return as a property of an end-to-end chain rather than of a single component, and organizes the evidence around three coupling dimensions: sensor-to-model fidelity, model-to-decision actionability, and decision-to-sensor feedback. Three sensing families are examined, in-situ wireless nodes, proximal spectroscopy, and remote sensing with digital soil mapping, with attention to how each contributes error that no downstream layer removes. Edge-cloud platforms are assessed as the data-to-model backbone, process-based and hybrid machine-learning models as representations of residue decomposition, microbial turnover and carbon stabilization, and decision support and digital monitoring, reporting and verification (MRV) systems as the loop that re-specifies sensing requirements. The evidence is asymmetric. Non-dispersive infrared (NDIR) carbon dioxide probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept. Three integration gaps account for most of the distance, sensor-model data standardization, real-time assimilation of noisy sensor streams, and unified platforms that serve both farmers and carbon markets. A four-stage research roadmap closes the review, arguing that progress will come less from better components in isolation than from tighter feedback between what is measured in the field and how the crop and soil are managed.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2049804",
+    "date": "2026-12-17",
+    "authors": "Shun-an Zheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2049804",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6985,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2049804"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2007144",
+    "title": "Far-red acclimation enhances UVC resistance in FaRLiP desert cyanobacteria: implications for the oxygenic photosynthetic habitability of M-dwarf planets exposed to stellar flares",
+    "abstract": "IntroductionExoplanets in the habitable zone of M-dwarf stars are exposed to strong stellar winds, intense high-energy radiation and starlight peaking in the far-red and infrared spectrum. Whether oxygenic photosynthesis can persist under such conditions depends, among other factors, on UVR tolerance.MethodsTwo desert strains of Chroococcidiopsis, CCMEE 010 (Negev Desert) and CCMEE 130 (Utah Desert), both capable of far-red light photoacclimation (FaRLiP), were exposed to UVC used as a proxy for stellar flares. The experimental setup left cyanobacteria undisturbed, so that cell-cell shading could enhance radioresistance, simulating quiet, shallow-water environments relevant to planetary habitability scenarios, and with agitation, for comparison. The presence of UV-screening compounds was investigated by confocal laser scanning microscopy and by analysis of cell extracts.ResultsBoth cyanobacteria survived increasing UVC doses (12-51 kJm−2), with CCMEE 130 being more resistant than CCMEE 010. Acclimation to far-red light (FRL) increased UVC resistance in both strains, resulting into a comparable survival. FRL-acclimated CCMEE 130 survived a dose as high as 78 kJm−2, while shaking during UVC irradiation lowered its survival. Confocal laser scanning microscopy revealed an autofluorescent, putatively UV-absorbing compound accumulated in the envelope, whereas neither scytonemin nor mycosporine-like amino acids were detected in cell extracts. After intense UVC exposure, photosynthetic pigments retained their typical spectral emission features.DiscussionThe molecular basis of the UVC resistance of FRL-acclimated cyanobacteria remains unresolved. The results suggest that, if repeated stellar flares sterilize exoplanetary surface layers, UVC-resistant photosynthetic life in protected deeper layers could potentially recolonize the upper layers. Moreover, the retention of pigment spectral features after intense UVC exposure supports their potential use as exoplanetary surface biosignatures.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2007144",
+    "date": "2026-12-17",
+    "authors": "Daniela Billi",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007144",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6986,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2007144"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1899387",
+    "title": "A proposed framework to evaluate high-level taxonomy annotation accuracy in small subunit ribosomal (16S) DNA databases",
+    "abstract": "IntroductionSmall subunit ribosomal DNA databases are widely used to classify microbiomics study sequences, but the classification accuracy of the databases themselves has proven difficult to directly measure.MethodsThis work describes measures of database accuracy based on the trueness of the high-level taxonomic annotation of each sequence to a suite of profile hidden Markov models using the ribosensor program.ResultsThe 16S databases GTDB, SILVA, Greengenes2, RDP, and RefSeq were between 99 and 100% true to model. More than 12,000 untrue-to-model annotations were identified across GTDB, Greengenes2 and SILVA. Independent validation confirmed the high-level taxonomic accuracy of the cyanobacteria and chloroplast profile hidden Markov models while also confirming the high-level taxonomic accuracy of untrue-to-model mitochondria database annotations.DiscussionSeveral profile hidden Markov models for mitochondria may benefit from updated coverage relative to the under-modeled diversity in the 16S databases. The large, public 16S databases might also benefit from having a more comprehensive and consistent set of negative control exemplar categories for training sequence classifiers. Furthermore, database curators could include profile hidden Markov model validation in their quality assurance pipelines to filter out high-level taxonomic misclassifications. A failing sequence with strong evidence of correct high-level taxonomic annotation could be checked for consistency with existing small subunit ribosomal RNA secondary structure templates and considered for addition to an improved or new alignment seed and profile hidden Markov model for a particular high-level taxonomic category. In this way, periodically curated 16S databases and robust ribosomal RNA profile hidden Markov models can work in tandem to improve one another over time.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1899387",
+    "date": "2026-12-17",
+    "authors": "Tara G. McDaneld",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1899387",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "annotation",
+        "cyanobacteria",
+        "database",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6987,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1899387"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024245",
+    "title": "Transmission and control of antibiotic resistance genes from livestock manure to soil and crops",
+    "abstract": "Livestock manure supports nutrient recycling but can introduce antibiotic resistance genes (ARGs), resistant bacteria, and residual selective agents into agricultural environments. This narrative review examines dissemination across manure, soil, water, and crop compartments, distinguishing physical transport from horizontal gene transfer and environmental detection from demonstrated health effects. Soil acts as a receiving compartment and potential secondary source, while runoff, leaching, and microbial movement connect agricultural habitats. Shared ARG profiles and associations with mobile genetic elements suggest connectivity but do not establish transfer direction or human health outcomes. Risk interpretation therefore requires information on abundance, host identity, genetic mobility, and exposure. Interventions are evaluated at source, during manure treatment, and after land application. Their performance depends on manure properties, operating conditions, receiving soils, and measured endpoints; lower total abundance may coexist with persistent mobile or clinically relevant determinants. A conceptual framework links dissemination pathways to control opportunities and emphasizes field validation, coordinated monitoring, and explicit evidence boundaries. These priorities can strengthen One Health assessment while preserving the agronomic benefits of manure recycling.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024245",
+    "date": "2026-12-17",
+    "authors": "Song Guo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024245",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6988,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024245"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02589-1",
+    "title": "Unveiling the hidden biodiversity of chemosensitive microorganisms in the rare biosphere",
+    "abstract": "Background\n                     Chemoreception plays a central role in microbial adaptability, influencing both community structure and interactions with the environment. However, many chemosensitive microorganisms occur at low abundances in natural ecosystems, limiting their detection and study using conventional metagenomic sequencing. This detection challenge is compounded by the fact that chemoreceptor (CR) genes are among the most diverse prokaryotic gene families, requiring high sequencing depth to fully characterize. Here, we employed a custom-designed target capture sequencing approach, encompassing all known chemoreceptor genes from both cultured and uncultured microorganisms, to uncover and characterize the vast chemosensory potential and biodiversity within the rarest fractions of the microbiome.\n                  \n                     Results\n                     Compared to standard environmental sequencing methods, our approach enhanced the detection of chemoreceptor (CR) genes and their associated sensing domains by orders of magnitude across diverse environments, including the rhizosphere, phyllosphere, soil, aquatic ecosystems, the human gut, and bovine rumen. This enabled the identification of thousands of low-abundance chemosensitive microorganisms that remained undetectable using conventional sequencing approaches, including known plant pathogens and symbionts. Phylogenetic analysis revealed highly divergent CR diversity, potentially derived from poorly characterized chemosensitive lineages at the phylum or class level.\n                  \n                     Conclusions\n                     Our study provides a new perspective on the chemoreception capabilities of environmental microbes and opens new avenues for discovering and characterizing novel microbial sensing mechanisms. Beyond chemoreceptors, this work establishes a generalizable framework for targeting the high-depth sequencing of large and highly diverse gene families with full phylogenetic coverage, enabling systematic access to previously unknown functional diversity.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02589-1",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02589-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6989,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s40168-026-02589-1"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02598-0",
+    "title": "Viromic exploration of carbohydrate-active enzymes (CAZymes) in a hypersaline solar saltern with a deep dive into a glycoside hydrolase 24 endolysin characterization",
+    "abstract": "Background\n                     Metagenomics facilitates the discovery of novel enzymes that can be applied to tackle major challenges in the healthcare and agricultural industries. While metagenomics from extreme environments such as thermal vents, soda lakes or salterns have been used to probe the biotechnological potential of extreme prokaryotes, there are very few examples of searching for enzymes of interest in viruses inhabiting extreme conditions. Here, we explored the diversity of viral carbohydrate-active enzymes (CAZymes) in viromes from hypersaline ponds in Alicante (Spain) and characterized a unique viral CAZyme.\n                  \n                     Results\n                     The most abundant CAZyme family in the total halovirome was glycoside hydrolase 24 (GH24), responsible for peptidoglycan degradation of the bacterial host during viral infection. Sequence similarity networks (SSN) based on both publicly available GH24 and hereby sequenced halophilic GH24 proteins guided the selection of a highly original GH24 from a crystallizer pond (CR30), named LysBDP. Structural modelling and rational truncation suggest LysBDP is an endolysin that comprises one catalytic domain and one membrane-interacting α-helix. Several assays confirmed peptidoglycan degradation via the hydrolytic cleavage between N-acetylmuramic acid and N-acetylglucosamine. Yet LysBDP showed an inverse correlation between activity with respect to increased NaCl concentration. Although the activity is diminished at high concentrations of NaCl, the solubility increased due to the formation of a soluble aggregate. The catalytic residues, E16 and D25, were identified via site-directed mutagenesis.\n                  \n                     Conclusions\n                     Through viromics, we determined GH24 to be the most abundant CAZyme family found in Bras del Port solar hypersaline salterns due to the crucial peptidoglycan-degrading activity utilized during infection and lysis processes. Computational and biochemical characterization of a highly original endolysin found among those GH24 viral enzymes revealed a lysozyme fold but a novel C-terminal helix that likely localizes the catalytic domain to the membrane for later lytic process. Although the enzyme originates from a halovirus found in 39% salinity pools, it is not active in solutions of highest salinity. One explanation is the natural environment of the endolysin, i.e. the bacterial host cytosol, contains low salt.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02598-0",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02598-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "prokaryote",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6990,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s40168-026-02598-0"
+    ]
+  },
+  {
+    "id": "10.1186/s42523-026-00669-z",
+    "title": "Dynamic distribution and functional potential of gastrointestinal microbiome across growth stages in Hu sheep: metagenomic perspective",
+    "abstract": "Background\n                     The gastrointestinal microbiome is pivotal for ruminant health and productivity. However, its spatiotemporal assembly characteristics across different growth stages remain poorly characterized. Here, we conducted deep metagenomic sequencing of samples from key anatomical sites across critical growth stages associated with dietary transitions in Hu sheep.\n                  \n                     Results\n                     We recovered 12,647 metagenome-assembled genomes (MAGs), substantially expanding the genomic resources available for the Hu sheep gastrointestinal microbiome. Our analyses revealed distinct developmental and spatial patterns of microbial community succession associated with host maturation and dietary transitions. Early-life microbial communities were characterized by a relatively high representation of Bacteroides, whereas Prevotella, Cryptobacteroides, and Alistipes showed greater representation during later developmental stages. Genome-resolved functional analyses revealed diverse carbohydrate-active enzyme (CAZyme) and polysaccharide utilization locus (PUL) repertoires, with distinct distribution patterns across growth stages and gastrointestinal tract. Notably, Bacteroides thetaiotaomicron encoded an extensive predicted PUL repertoire and exhibited broad carbohydrate utilization capabilities in vitro, highlighting its metabolic versatility. Microbial composition and predicted carbohydrate utilization potential also differed among gastrointestinal regions, reflecting their distinct ecological environments. These findings highlight developmental changes in gastrointestinal microbial community composition, particularly those observed around weaning and rumination.\n                  \n                     Conclusions\n                     This study provides a comprehensive genomic resource for the Hu sheep gastrointestinal microbiome, highlighting its spatiotemporal dynamics and carbohydrate utilization potential, and laying a foundation for future functional and nutritional studies.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00669-z",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00669-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6991,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s42523-026-00669-z"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70510",
+    "title": "Microbial Succession and Variable Resistome Trajectories During Insect Bioconversion of Low‐Microbial‐Load Food Waste",
+    "abstract": "This study provides new insights into microbial succession and biological risk dynamics during insect bioconversion. We demonstrated that resistome dynamics during black soldier fly larvae bioconversion were influenced by initial resistome levels.\n\nABSTRACT\nInsect bioconversion transforms organic waste into valuable biomass, offering a sustainable approach to food production and resource management. However, whether substrates with low initial biological risk gene burdens may undergo endogenous enrichment during insect bioconversion remains unclear. We combined industrial‐scale field investigations of low‐microbial‐load food waste bioconversion with controlled experiments. Metagenomic and metatranscriptomic analyses characterized microbial succession across two natural succession states and associated changes in metabolic functions and risk‐related genetic traits, including antibiotic resistance genes (ARGs) and virulence factor genes (VFGs). Microbial turnover occurred alongside stable core metabolic functions, while ARGs and VFGs accumulated during bioconversion and varied with microbial host succession. Risk gene carriers also contributed extensively to core metabolic functions. Controlled black soldier fly larvae experiments with a 5.10‐fold difference in initial ARG relative abundance examined ARG dynamics under contrasting initial resistance burdens. ARG relative abundances rapidly converged, increasing 3.43‐fold in the low‐burden treatment but remaining near initial levels in the high‐burden treatment (0.97‐fold) at the endpoint, compared with a 21.05‐fold increase in the larvae‐free control. This study provides new insights into microbial succession and resistome dynamics for biological risk assessment in insect bioconversion.\n\nThis study provides new insights into microbial succession and biological risk dynamics during insect bioconversion. We demonstrated that resistome dynamics during black soldier fly larvae bioconversion were influenced by initial resistome levels.\n\nABSTRACT\nInsect bioconversion transforms organic waste into valuable biomass, offering a sustainable approach to food production and resource management. However, whether substrates with low initial biological risk gene burdens may undergo endogenous enrichment during insect bioconversion remains unclear. We combined industrial-scale field investigations of low-microbial-load food waste bioconversion with controlled experiments. Metagenomic and metatranscriptomic analyses characterized microbial succession across two natural succession states and associated changes in metabolic functions and risk-related genetic traits, including antibiotic resistance genes (ARGs) and virulence factor genes (VFGs). Microbial turnover occurred alongside stable core metabolic functions, while ARGs and VFGs accumulated during bioconversion and varied with microbial host succession. Risk gene carriers also contributed extensively to core metabolic functions. Controlled black soldier fly larvae experiments with a 5.10-fold difference in initial ARG relative abundance examined ARG dynamics under contrasting initial resistance burdens. ARG relative abundances rapidly converged, increasing 3.43-fold in the low-burden treatment but remaining near initial levels in the high-burden treatment (0.97-fold) at the endpoint, compared with a 21.05-fold increase in the larvae-free control. This study provides new insights into microbial succession and resistome dynamics for biological risk assessment in insect bioconversion.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70510",
+    "date": "2026-12-16",
+    "authors": "Xinyue Kang, \nFan Lü, \nNana Zang, \nLong Chen, \nHua Zhang, \nPinjing He",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70510?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6992,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1111/1462-2920.70510"
+    ]
+  },
+  {
+    "id": "10.1186/s13059-026-04384-5",
+    "title": "Benchmarking long-read germline structural variant calling across linear, pangenome-graph and assembly-based genome representations",
+    "abstract": "Background\n                     Long-read sequencing improves structural variant (SV) detection, but how sequencing technology, genome representation and calling strategy affect SV calling performance remains incompletely characterized.\n                  \n                     Results\n                     We benchmark four workflows across 14 SV callers using two established truth sets (Platinum Pedigree and GIAB Medically-Relevant Genes), and an in-house set of independently validated clinical variants. Linear-reference and assembly-based workflows generally provide the strongest balance of sensitivity and precision. Under the linear workflow, Sawfish and DeBreak were the top F1-score performers on PacBio HiFi and ONT data, respectively. Under GRCh38-based linear-coordinate evaluation graph alignment followed by projection to linear coordinates (graph +P) reduces performance for most callers. Cross-caller analyses reveal a stable core of high-confidence variants alongside substantial caller-specific contributions, indicating that no single caller captures the full SV landscape. Under the linear workflow, union ensembles increase sensitivity at the expense of precision, with DeBreak+Sawfish+Severus and DeBreak+Dysgu+Kled achieving the highest sensitivity for PacBio HiFi and ONT, respectively. However, consensus ensembles do not deliver the expected precision improvement, possibly reflecting inconsistent SV representations that complicate merging of calls across tools.\n                  \n                     Conclusion\n                     Linear-reference workflows currently provide a robust approach to SV detection, achieving F1 scores of up to 0.84 across the evaluated callers and sequencing technologies. Graph-based approaches remain promising, but their full potential requires SV callers and benchmarking frameworks that account for graph-native variant representations.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04384-5",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04384-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "benchmark",
+        "genome",
+        "pangenome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6993,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s13059-026-04384-5"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.774125",
+    "title": "Infection-induced lipid modulation is diet and pathogen specific",
+    "abstract": "Infection places major metabolic demands on the host and triggers changes in lipid handling across tissues. The liver acts as a central regulator of lipid transport, storage, and inflammatory activation. However, the clinical outcomes associated with lipid shifts during systemic infection are inconsistent, and the impact of diet is largely unknown. We investigated these relationships in a mouse model of infection using distinct dietary lipid interventions. Hepatic lipid load, transcriptional reprogramming and infection severity differed by diet and infectious agent. Most strikingly, omega-3 fatty acids could improve or worsen clinical presentation, depending on the infecting organism. We identified host and microbial factors that underscore these differences, highlighting the ability of the pathogen to proliferate in adipose tissue and lipid breakdown, as major determinants of systemic lipid responses. These novel findings into the role of the adipose tissue-liver axis inform opportunities for personalised interventions tailored to the host metabolic status during bacterial sepsis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774125",
+    "date": "2026-12-17",
+    "authors": "Davies, B. J., Waters, J. K., Blake, S. J., Haracic, E., Yu, L., Janet-Maitre, M., Frolich, S., Zang, M., Alquethamy, S., Skinner, M., Foulis, A., Snel, M. F., Feldman, M., Fraser-Miller, S. J., Bulone, V., Trim, P., Lynn, D. J., Trappetti, C., Eijkelkamp, B. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774125v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6994,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774125"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.16.774479",
+    "title": "An Organotypic Human Skin Model for Arbovirus Infection",
+    "abstract": "Mosquito-borne infections such as Zika virus (ZIKV) begin in the skin, where deposited virus replicates locally before disseminating. This spatially and temporally confined window is arguably the decisive step of infection, but is hard to access experimentally. Animal models are physiologically divergent, human skin explants are variable and scarce, and two-dimensional cultures lack tissue architecture and any route for intradermal delivery. Here, an organotypic full-thickness human skin equivalent at the air-liquid interface (ALI-Skin) is established from primary fibroblasts and keratinocytes on a chitosan-stabilized collagen scaffold, to model arbovirus infection at the \"site of bite\". Mature ALI-Skins support productive ZIKV replication after intradermal microinjection mimicking a bite, with titers rising several orders of magnitude within five days. Infection-associated transcriptional changes are dominated by interferon-stimulated genes, with type I interferon signaling most strongly enriched and dermal matrix transcripts depleted; ALI-Skins accordingly release cytokines in an infection-dependent manner. As proof of concept for in-tissue antiviral testing, co-injected NITD008, an adenosine analog polymerase inhibitor, suppresses replication by 2.67 log10 (~470-fold) and dampens this cytokine response. The model provides a reproducible, animal-free human system for dissecting the earliest events of arbovirus transmission and for evaluating locally delivered antivirals and, potentially, antibody- or vaccine-mediated protection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774479",
+    "date": "2026-12-17",
+    "authors": "Asuzano, A. J., Lawrenz, J., Olari, L.-R., Chatterjee, S., Ressin, H., Nell, J., Krueger, J., Barth, T. F. E., Muench, J., Gross, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774479v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6995,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774479"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.16.774268",
+    "title": "Beyond ESX-1 and PDIM: host response via interferon-stimulated genes acts against phagosomal membrane disruption by Mycobacterium tuberculosis",
+    "abstract": "Phagosomal membrane damage (PMD) is a critical event in the intracellular life of Mycobacterium tuberculosis (Mtb), enabling cytosolic access and triggering host immune responses. While the bacterial factors ESX-1 and PDIM are characterized as cooperative drivers of PMD, the host factors that regulate or counteract this process remain poorly defined. Here, we combined transcriptomic profiling with a targeted siRNA functional screen to identify host factors involved in PMD during Mtb infection of human monocyte-derived macrophages (hMDMs). RNA-sequencing of hMDMs infected with Mtb H37Rv or isogenic mutants deficient in ESX-1, PDIM, or both, revealed that full activation of the macrophage transcriptional program, and particularly the interferon pathway, requires the cooperative activity of ESX-1 and PDIM. A subsequent siRNA screen coupled with high-content galectin-3 imaging validated 72 host factors whose silencing reproducibly increased PMD upon infection with WT. Our findings demonstrate that activation of interferon stimulated genes (ISGs) is not merely a downstream consequence of PMD but that ISGs function as cellular effectors that act against PMD induced by Mtb. This finding points to a previously unrecognized feedback mechanism in which the interferon response actively contributes to the containment of mycobacterial cytosolic access.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774268",
+    "date": "2026-12-17",
+    "authors": "SIMEONE, R., Brosch, R., Settelen, M., Kempf, N., Camard, L., Mahtal, N., Danckaert, A., Aulner, N., Zettor, A., Chiaravalli, J., Chalut, C., Orgeur, M., Grassart, a., Brodin, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774268v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6996,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774268"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.773982",
+    "title": "A capsule-tolerant Acinetobacter baumannii phage infects via the outer membrane porin CarO and tolerates insertion of a capsular depolymerase payload",
+    "abstract": "Acinetobacter baumannii is a multidrug-resistant pathogen and a major global health concern. Most therapeutic Acinetobacter phages isolated to date are capsule-dependent and highly specific to capsular types, which limits their host range and accelerates resistance development. Here, we report a novel orphan and capsule-tolerant phage SL01, that infects both capsulated and capsule-deficient A. baumannii strains. Comparative genomics, resistant mutant analysis, and complementation assays indicated the conserved outer membrane protein CarO as the receptor. SL01 encodes a predicted unusually long central tail fiber which we hypothesise may provide access to CarO and contribute to its unique infection profile. SL01 lacks detectable capsular degrading activity yet retained infectivity across multiple capsular types, suggesting a new alternative adsorption mechanism for receptor access. It also retained activity against capsule-deficient mutants and acted as a complementary agent when combined in a cocktail with a capsule-dependent phage, improving antibacterial activity and delaying the emergence of bacterial regrowth. Furthermore, engineered phage SL01::dpo, designed to express a capsular depolymerase as a payload, gained enhanced antibacterial efficacy. Together, these findings expand the known diversity of A. baumannii phage infection strategies, highlight the advantages of combining mechanistically distinct phages, and demonstrate the potential of synthetic phage engineering to improve antibacterial efficacy.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773982",
+    "date": "2026-12-16",
+    "authors": "Lorenz, S., Turner, D., Veljkovic, M., Fieseler, L., Mark, V. B., Kintses, B., Oliveira, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773982v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6997,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773982"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.774096",
+    "title": "Post-integration restriction of HIV-1 by genome maintenance factors and transcriptional regulators",
+    "abstract": "Viral fitness is shaped by antiviral defenses as well as cellular factors and processes that viruses exploit for productive infection. While dedicated antiviral factors are well studied, host-dependency and cell-state regulators remain poorly understood. To systematically identify cellular constraints on HIV-1 replication, we developed a genome-wide CRISPR-Cas9 screen using fully replication-competent HIV-1 libraries encoding >77,000 sgRNAs. At endogenous expression levels, HIV-1 replication was mainly restricted by host-dependency and cell-state regulators rather than interferon-induced antiviral sensors and effectors. Functionally diverse hits converged on proviral transcription and included genome maintenance factors and structurally diverse C2H2 zinc-finger proteins. Among these, ZNF628, a constitutively expressed zinc-finger protein lacking a KRAB domain, potently and selectively suppressed HIV-1 LTR activity. All eleven candidates examined restricted HIV-1 replication in primary CD4 T cells. Our findings reveal genome maintenance and transcriptional regulation as determinants of HIV-1 fitness and establish proviral gene expression as recurrent target of cellular restriction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774096",
+    "date": "2026-12-16",
+    "authors": "Volcic, M., Gosalbez, G., Betzler, A. C., Prelli Bozzo, C., Laliberte, A., Xie, Q., Pastorio, C., Noettger, S., Clesle, D., Kmiec, D., Krebs, S., Graf, A., Dutilleul, A., Bendoumou, M., Petitjean, G., Benkirane, M., Van Lint, C. M., Sparrer, K. M., Kirchhoff, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774096v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6998,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774096"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.774228",
+    "title": "Maintenance of Macrophage Tropism During Acute Infection of Rhesus Macaques by Macrophage-Tropic SHIV-AD8",
+    "abstract": "During HIV infection, ongoing viral replication and host selective pressures drive rapid evolution of viral phenotypes. Macrophage-tropic (M-tropic) HIV-1 variants are distinguished by their ability to efficiently utilize low levels of surface CD4, enabling infection of macrophages and other cells with limited CD4 expression. Highly M-tropic variants are frequently associated with tissue compartments such as the central nervous system, although M-tropic viruses can also be detected in blood and other tissues. Whether macrophage tropism is maintained during acute infection, when rapid viral expansion may favor variants optimized for replication in CD4+ T cells, remains unclear.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774228",
+    "date": "2026-12-16",
+    "authors": "Marshall, G., Moezpoor, M. R., Rodionova, E., Sharkey, M., Martinez-Navio, J., Stevenson, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774228v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6999,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774228"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.774361",
+    "title": "Secreted tryptophan metabolites mediate reductive iron acquisition by Rhodanobacter in a heavy metal contaminated aquifer",
+    "abstract": "Uranium processing at the Oak Ridge Reservation (ORR) has created steep well-to-well gradients in pH, nitrate, and heavy metals, where 16S metagenomic surveys at this site place the Rhodanobacter genus at up to 82% of the microbial community in the most contaminated wells. Here, we investigated iron bioavailability and iron acquisition strategies as key selective pressures at the ORR. Sequential extraction data from sediment cores confirm that the fraction of bioavailable iron is severely depleted, with the vast majority sequestered in reducible iron oxides and crystalline lattices. Comparative genomics across 37 publicly available Rhodanobacter genomes (36 from the ORR) revealed a lack of canonical high-affinity ferric iron acquisition, and an abundance of Fur-regulated siderophore receptors, yet no siderophore biosynthetic clusters or canonical high-affinity ferric iron transporters. While this points to xenosiderophore piracy, it leaves open how Rhodanobacter acquires iron in heavily contaminated wells where heterospecific siderophore donors are scarce. This question motivated our functional screens. Pooled transposon fitness profiling (RB-TnSeq) uncovered a graded response: moderate iron depletion selected for vitamin B12-dependent ribonucleotide synthesis and mild reliance on a Fur-regulated TonB-dependent receptor (TBDR), whereas severe starvation intensified dependence on exogenous scavenging while simultaneously requiring the export and re-import machinery of a self-supplied route: a MarR-regulated tripartite efflux pump and Fur-regulated Ftr1-family transporter. Correspondingly, severely iron-starved Rhodanobacter isolates secrete a suite of redox-active tryptophan catabolites, including 3-hydroxyanthranilic acid (3-HAA) alongside its oxidative dimer cinnabarinic acid, xanthurenic acid, and kynurenic acid, which were all identified by LC-MS/MS and UV-visible spectroscopy against authentic standards. Low-iron supernatants reduced insoluble Fe3+ to bioavailable Fe2+ and mobilized iron from both soluble complexes and amorphous ferric oxyhydroxide (ferrihydrite)-coated particles, though not from crystalline hematite, representing an operational lower bound of 101-207 M 3-HAA-equivalent reductant based on 3-HAA's 3:1 molar stoichiometry. Targeted transposon mutants for 3-hydroxyanthranilate 3,4-dioxygenase (HAO) and tryptophan 2,3-dioxygenase (TDO) displayed increased and decreased fitness under low iron, respectively, directly linking kynurenine-pathway flux to survival. Because 3-HAA undergoes irreversible oxidative dimerization into cinnabarinic acid, this pathway likely acts as a consumable extracellular reductant pool produced at the high bioenergetic cost of catabolizing tryptophan. Rhodanobacter therefore layers a costly, single-use extracellular reductant onto metabolic iron-sparing and xenosiderophore scavenging, reserving self-supplied reduction for severe iron limitation when exogenous chelators fail.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774361",
+    "date": "2026-12-16",
+    "authors": "Hung, A., Kazakov, A., Kosina, S. M., Hernandez, C. M., Northen, T. R., Arkin, A. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774361v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7000,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774361"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.773496",
+    "title": "Beached plastics as reservoirs of cultivable fungal diversity: from high-throughput culturomics to functional screening",
+    "abstract": "Plastic-associated microbial communities harbour diverse fungi whose ecological roles and functional potential remain poorly characterized. Here, we investigated the cultivable fungal diversity associated with beached plastics and screened selected isolates for growth in polymer-containing media. Fifty-seven plastic items comprising fragments, films and fibres were collected from two coastal sites in Tenerife, Spain. Surface-associated microorganisms were subjected to high-throughput cultivation, using laser nephelometry, under 84 conditions combining six polymers (LDPE, PET, PS, PVC, PHBV and PCL) or polymer-free controls, glucose supplementation, sea salt supplementation and inoculum dilutions. Fungal growth was detected in 166 wells originating from 24 plastic items, finally yielding 180 purified isolates. MSP-PCR-based dereplication and multi-marker sequencing of representative isolates assigned the collection to 36 taxa belonging to 17 genera. Ascomycota dominated the recovered taxon richness, with Cladosporium accounting for 61.7% (n=111 isolates). Nine representative isolates were subsequently analyzed by laser nephelometry, revealing growth responses in polymer-containing media for seven isolates under at least one of the tested conditions. Hortaea werneckii displayed the broadest response profile, whereas an isolate assigned to Cladosporium produced the highest modelled maximum signal. Interestingly, more isolates showed growth under marine-like conditions, with sea salt supplementation, than without added sea salts. These findings established beached plastics as reservoirs of cultivable fungal diversity and identify candidates for further functional investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773496",
+    "date": "2026-12-16",
+    "authors": "Illien, J., de La Moneda, A., Rainbow, T., Coton, E., Burgaud, G.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773496v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7001,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773496"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.774285",
+    "title": "Implications for Greenhouse Gas Emissions based on Microbial Communities and Functional Potential in Nonsewered Wastewater during Storage",
+    "abstract": "Despite the global relevance, the connection between greenhouse gas emissions (GHG) and microbial communities in wastewater that is stored in septic and holding tanks prior to transport to treatment, remains poorly characterized. Anaerobic degradation takes place during storage, yet the methanogenic pathways responsible for methane (CH4) production are not known. This study combined amplicon sequencing and shotgun metagenomics of septic tanks in Southern Coastal British Columbia, Canada (n=18) and holding tanks in Kampala, Uganda (n=19) to characterize both the taxonomic composition and functional gene potential of the microbiomes in stored wastewater. Results showed similarly abundant community members at the phylum level (Firmicutes, Bacteroidota, Synergistota) alongside genus-level variability between locations and among individual containments. Representation of energy metabolism pathways in a subset of samples, specifically methanogenic gene potential, was consistent between individual containments and across depths in both study sites even where compositional taxonomic profiles differed. However, predicted methanogenic gene presence and physicochemical characteristics of stored wastewater, together with management practices, demographics, and containment type did not fully explain measured CH4 emission variability. These findings illustrate the complexity of the physicochemical and microbiological processes involved in methanogenesis, and that identifying community structure and/or functional potential alone is insufficient to predict CH4 production. The results provide evidence that current assumptions used for interpreting CH4 flux measurements from tanks, and subsequent citywide estimates, may not adequately reflect reality. Rather, these findings point to parameters indicative of substrate availability in incoming and stored wastewater and the resulting utilization by methanogens, will improve estimates of CH4 production. This has important implications for improving regional GHG inventories and sanitation planning to mitigate emissions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774285",
+    "date": "2026-12-16",
+    "authors": "Shaw, K., Walser, J.-C., Niwagaba, C. B., Dorea, C. C., Strande, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774285v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "methanogens",
+        "microbial",
+        "microbiological",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7002,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774285"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.15.773557",
+    "title": "Linking recombination and error correction in Coronavirus replication",
+    "abstract": "Coronaviruses combine proofreading by the nsp14 exonuclease (ExoN) with extensive genetic recombination, balancing genome integrity and adaptive potential. ExoN has been implicated in subgenomic mRNA formation, itself a recombination process, but its mechanistic role and any link to genome-level recombination remain unclear. An experimental barrier is the inability to handle ExoN-deficient viruses, due to severe attenuation. Here, we rescued a highly replicative inactivation mutant using a cell culture-adapted SARS-CoV-2, showing that proofreading loss raises mutation frequency 16-fold and accelerates adaptation, yet reduces viable recombinant viruses from 10.7% to 4.3% and yields fewer, more aberrant subgenomic RNA junctions. Reverse genetic manipulation of transcription-regulating sequences guiding template switching revealed that ExoN either corrects mismatches, allowing transcript extension, or causes their loss, depending on mismatch position and duplex stability. We propose separable but linked ExoN functions in proofreading and recombination, with RNA-end accessibility and hybrid persistence during replication complex backtracking determining transcript fate.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773557",
+    "date": "2026-12-16",
+    "authors": "Metzger, S. M., Muehlemann, B., Friedmann, K., Diegmueller, N., Meier, J. I. J., Heinze, J., Drosten, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773557v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7003,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773557"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.16.774678",
+    "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
+    "abstract": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms fixed-window approaches. Application to putatively neutral variants from 54,773 genomes of European and African ancestry in the Genome Aggregation Database identifies hotspots across seven mutation types that vary in genomic coverage (1--14% of the genome) and characteristic spatial scales (100kb -- 10Mb). These hotspots are conserved between populations and enriched for de novo mutations but exhibit mutation type-specific associations with genomic features. Notably, hotspots for most mutation types show greater enrichment for maternal than paternal mutations, implicating both female germline-specific and sex-shared mutational processes in shaping regional heterogeneity. Our findings establish a framework for multiscale hotspot discovery and provide new insights into the mechanisms underlying mutation rate variation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774678",
+    "date": "2026-12-17",
+    "authors": "Cramer, N., Gao, Z., Moorjani, P. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7004,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774678"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.14.774072",
+    "title": "NEBULA: navigating protein embedding space across the Eukaryote Tree of Life",
+    "abstract": "Protein language models (pLMs) encode sequences as high-dimensional embeddings that capture molecular similarities beyond those detected by sequence alignment, offering a complementary perspective on protein evolution. Yet the evolutionary organization of embedding space remains poorly understood, and tools to navigate it at scale are limited. Here, we introduce NEBULA (Nearest-neighbour Embedding-Based search in protein space for Ultra-LArge datasets), a BLAST-like framework for exact nearest-neighbour searches across approximately 139 million protein embeddings from 6,063 organisms spanning animals, plants, fungi, protists and Asgard archaea, inferred with ProtT5. In a benchmark of 5,028 animal orthogroups, NEBULA achieved 92.1% mean precision among the ten highest-ranked hits, compared with 96.1% for DIAMOND, although DIAMOND performed better over complete retrieval lists. Among sequence-divergent proteins, NEBULA recovered more than twice as many same-fold hits below 20% sequence identity as DIAMOND searches. Analyses of intrinsically disordered and putative orphan proteins further revealed molecular neighbourhoods that conventional sequence- and structure-based approaches may struggle to characterize. By searching embeddings directly, NEBULA complements sequence alignment when detectable similarity is weak, without requiring experimentally determined or predicted structures for queries. NEBULA combines broad taxonomic representation with efficient searches and functional metadata, making poorly characterized regions of protein space accessible for comparative investigation and establishes a foundation for exploring how evolutionary history, molecular constraints and functional diversification shape the organization of protein embedding space across the Eukaryote Tree of Life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.774072",
+    "date": "2026-12-16",
+    "authors": "Carbonetto, B., Burnes, D., El Hany Milada, H., de Martin-Agirre, I., Rion, E., Rojas, A. M., Bombarely, A., Fernandez, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774072v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "framework",
+        "fungi",
+        "protein",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7005,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.14.774072"
     ]
   }
 ]
