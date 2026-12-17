@@ -424864,5 +424864,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "多機能性ロドコッカス・シデロフォア：変動する環境条件下における役割と応用の可能性",
     "abstract_ja": "本総説では、主に過去25年間にわたる細菌性シデロフォアに関する最新のデータをまとめ、特に環境的・生物工学的に重要なロドコッカス属の放線菌に焦点を当てる。本属の代表種は、非リボソームペプチド合成酵素（NRPS）経路およびNRPS非依存性（NIS）経路を介して、ヘテロバクチン（A、B、S1、S2、C）、ロドバクチン、ロドケリンを含む混合リガンド型カテコール酸－ヒドロキサム酸シデロフォアを、純粋なカテコール酸（レキバクチン、クリソバクチン型）およびヒドロキサム酸（レキケリン、エリスロケリン様）キレート剤とともに主に合成する。ロドコッカス属における細胞内鉄恒常性とシデロフォア生合成は、主にDtxR様鉄依存性リプレッサーIdeRおよびABC型輸送系（IupABCなど）によって制御されている。鉄獲得以外にも、ロドコッカス属のシデロフォアは非鉄金属や準金属をキレートし、重金属耐性、根圏競合、および共汚染された土壌や水圏生態系のバイオレメディエーションに寄与している。ゲノムに関する知見は蓄積されつつあるものの、依然として重大な知識の空白が存在する。遺伝的に予測されているいくつかのシデロフォアは化学構造が完全に解明されておらず、ロドコッカス属のシデロフォアの実験的な熱力学的安定度定数（log KおよびpFe）はまだ決定されていない。また、細胞内鉄の放出機構、膜小胞を介した輸送の可能性、環境中での持続性、および圃場規模の生態学的影響については、大部分が未解明のままである。これらの空白を埋めることは、ロドコッカス属を基盤とした生体触媒およびバイオレメディエーション技術の合理的な開発を促進するだろう。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2053593",
+    "title": "Mangrove-associated fungal communities: assessing evidence across habitat compartments",
+    "abstract": "Mangrove plants and sediments harbor fungal assemblages that vary across tissues, surfaces and substrates. This critical narrative review uses representative molecular surveys, cultivation studies and experiments to assess what the evidence supports about community patterns and fungal roles. Five primary studies illustrate differences in fungal composition among compartments. A published cross-study reanalysis found the highest mean genus-level Shannon diversity in non-rhizosphere sediment; rankings within hosts depend on the compartments and diversity measures compared. For example, one survey of a mangrove fern recovered 1,644 fungal sequence clusters from rhizomes and 1,304 from leaves when samples were pooled by tissue; these counts do not represent confirmed species totals. Host identity and local conditions are both associated with community composition, but their effects are often difficult to separate. In representative experiments, selected fungi modified plant detritus or caused lesions under defined conditions, and two mycorrhizal inoculation studies documented growth or nutrient benefits in particular mangrove seedlings. These findings establish specific capacities and host responses. Their contributions to ecosystem processes, including nutrient fluxes under natural tidal conditions, remain unresolved. Future studies should pair replicated compartment sampling and host trait measurements with fungal identification, controlled experiments and field process measurements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2053593",
+    "date": "2026-12-17",
+    "authors": "Yu-Chung Chiang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2053593",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6980,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2053593"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f4c52cc1de2ec85d202e3de84100add39b0129b9e08cf2e4f0ff6c1072bac250",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "37eca9421b8087968c4e76229c69b1c03839b3f01f274de3f9e4c5869ef55915",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マングローブ関連真菌群集：生息地区画間における証拠の評価",
+    "abstract_ja": "マングローブ植物および堆積物には、組織、表面、基質によって異なる菌類群集が存在する。本クリティカル・ナラティブ・レビューでは、代表的な分子生物学的調査、培養研究、および実験を用いて、群集パターンと菌類の役割についてどのような証拠が得られているかを評価する。5つの主要な研究により、コンパートメント間における菌類組成の差異が示されている。既報の研究間再解析では、非根圏堆積物において属レベルの平均シャノン多様性が最も高いことが判明した。宿主内での順位は、比較対象となるコンパートメントや多様性指標によって異なる。例えば、あるマングローブシダの調査では、組織ごとにサンプルを統合した結果、根茎から1,644個、葉から1,304個の菌類配列クラスターが検出されたが、これらの計数は確認された種の総数を示すものではない。宿主の特性と局所的条件はいずれも群集組成に関連しているが、その影響を切り分けることは困難な場合が多い。代表的な実験では、特定の菌類が規定条件下で植物デトリタスを改変したり、病斑を形成したりし、2つの菌根接種研究では、特定のマングローブ実生における成長または栄養上の利点が記録された。これらの知見は、固有の能力と宿主の応答を明らかにするものである。自然の潮汐条件下における栄養フラックスを含む生態系プロセスへの寄与については、依然として解明されていない。今後の研究では、再現されたコンパートメントサンプリングと宿主形質の測定を、菌類同定、対照実験、および野外プロセスの測定と組み合わせるべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.00716-26",
+    "title": "Complete circularized whole genome of a <i>Staphylococcus aureus</i> strain isolated from the urine of an asymptomatic postmenopausal woman.",
+    "abstract": "Here, we report the circularized whole-genome sequence of Staphylococcus aureus strain Sau1478_C163 isolated from the midstream urine of an asymptomatic postmenopausal woman. This serves as a reference genome of a urinary S. aureus isolate for comparative studies related to urinary tract colonization and infection.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.00716-26",
+    "date": "2026-11-05",
+    "authors": "Arugonda R, Salapu C, Besikci MS, Konnjbearry NS, De Nisco NJ, Dong X, Dillon NA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164632",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854210",
+    "pmid": "43164632",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 26,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.00716-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "90af2b68d1ea2d4214599b3a4193392a5dbfe110bc792a3105127c3926f1513e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8ff2d03dae6b6f9c827dcc5e830e96dfe94c1d4e0c1c7465f7706e748df11973",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "無症状の閉経後女性の尿から分離された<i>Staphylococcus aureus</i>株の完全環状化全ゲノム。",
+    "abstract_ja": "本報では、無症状の閉経後女性の中間尿から分離されたStaphylococcus aureus株Sau1478_C163の環状化全ゲノム配列を報告する。これは、尿路定着および感染に関する比較研究のための、尿中S. aureus分離株のリファレンスゲノムとなる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2058404",
+    "title": "Functional evaluation and multi-omics analysis of two human milk-derived lactobacilli that alleviate uric acid accumulation in Caenorhabditis elegans",
+    "abstract": "IntroductionGut microorganisms regulate purine homeostasis and uric acid accumulation, but host responses to relevant strains remain unclear. We evaluated two human milk-derived lactobacilli in a Caenorhabditis elegans model.MethodsLacticaseibacillus rhamnosus HM126 and Limosilactobacillus reuteri HM108 were selected from 48 human-derived isolates. Nucleoside removal was assessed by high-performance liquid chromatography using external calibration after incubation with inosine and guanosine for 60 min at 37 °C. Uric acid concentrations and xanthine oxidase (XOD) activity were measured in xanthine-exposed worms. Untargeted metabolomics and transcriptomics were also performed.ResultsBoth strains removed more than 98% of each nucleoside in vitro. Relative to the model group, uric acid concentrations in worm homogenates decreased by 43.17% and 41.16% in the HM126 and HM108 groups, respectively, and XOD activity decreased by 18.58% and 18.39%, respectively (Holm-adjusted p < 0.05). The two groups showed 6 and 16 differential metabolic features and 1,416 and 473 differentially expressed genes, respectively. These genes were enriched in lysosome and fatty acid degradation pathways. Joint analysis identified butanoate metabolism, lysine degradation, and propanoate metabolism as candidate pathways associated with HM108 treatment (joint q ≤ 0.05). These pathways involved upregulation of ech-9, hacd-1, gbh-2, and acox-1.6, downregulation of ech-6, ech-7, and alh-8, and increased abundance of a feature putatively annotated as succinic acid.DiscussionBoth strains alleviated uric acid accumulation in this model, accompanied by transcriptomic and metabolic responses. Joint pathway evidence was driven primarily by the transcriptomic data. Causal links between the molecular changes and uric acid reduction remain to be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2058404",
+    "date": "2026-12-17",
+    "authors": "Lijun Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2058404",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6981,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2058404"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2ffc53cd5dd48510004a912a22d16abc21e7949631b9c5c952a931873bc82ad7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d5ec57cf0b36dfc7a97546594fa55333bde3511bf066056fdf26411b67ba5a95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "線虫C. elegansにおける尿酸蓄積を軽減する2種のヒト乳由来乳酸菌の機能評価およびマルチオミクス解析",
+    "abstract_ja": "はじめに腸内微生物はプリン恒常性および尿酸蓄積を調節するが、関連菌株に対する宿主の応答は依然として不明である。本研究では、Caenorhabditis elegansモデルを用いて、ヒト乳由来の2種の乳酸菌を評価した。方法ヒト由来の48株の分離株から、Lacticaseibacillus rhamnosus HM126およびLimosilactobacillus reuteri HM108を選定した。ヌクレオシド除去能は、37°Cでイノシンおよびグアノシンとともに60分間インキュベートした後、外部校正を用いた高速液体クロマトグラフィーにより評価した。キサンチン曝露した線虫において、尿酸濃度およびキサンチンオキシダーゼ（XOD）活性を測定した。また、非標的メタボロミクスおよびトランスクリプトミクスも実施した。結果両菌株ともに、in vitroで各ヌクレオシドの98%以上を除去した。モデル群と比較して、線虫ホモジネート中の尿酸濃度はHM126群で43.17%、HM108群で41.16%それぞれ低下し、XOD活性はそれぞれ18.58%および18.39%低下した（Holm補正 p < 0.05）。両群では、それぞれ6個および16個の代謝的特徴の差異が認められ、発現変動遺伝子数はそれぞれ1,416個および473個であった。これらの遺伝子は、リソソームおよび脂肪酸分解経路に濃縮されていた。統合解析により、HM108処理に関連する候補経路として、ブタノ酸代謝、リシン分解、およびプロパノ酸代謝が同定された（統合 p ≤ 0.05）。これらの経路には、ech-9、hacd-1、gbh-2、およびacox-1.6の発現亢進、ech-6、ech-7、およびalh-8の発現低下、ならびにスクシン酸と推定される特徴の存在量増加が関与していた。考察両菌株は本モデルにおいて尿酸蓄積を軽減し、それに伴いトランスクリプトームおよび代謝応答が認められた。統合的な経路の根拠は、主にトランスクリプトームデータによってもたらされた。分子レベルの変化と尿酸減少との間の因果関係については、今後解明される必要がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1999454",
+    "title": "Seasonal restructuring of heterotrophic microbial communities is differentially affected by glacier type in Greenland fjords",
+    "abstract": "IntroductionAccelerated retreat of the Greenland Ice Sheet is increasing freshwater discharge to coastal fjords and promoting transitions from marine-terminating glacier (MTG) regimes to land-terminating glacier (LTG) ones. These changes strongly affect the physical and chemical features of the water column, which in turn impact the structure and functioning of fjord ecosystems.MethodsWe used high-throughput imaging and DNA metabarcoding approaches to investigate seasonal (spring vs. summer) differences in the structure of pelagic microbial communities in two contrasting fjord systems (MTG vs. LTG) in southwest Greenland, with a focus on the bacterial and heterotrophic protist components, which to date remain understudied in Greenland fjords.ResultsOur analyses revealed a marked seasonal restructuring in the microbial communities, especially in the surface layers. In spring, heterotrophic community composition in both fjords manifested a strong link with the diatom spring bloom, being dominated by typical phytoplankton-associated and copiotrophic bacterial groups that can utilize algal-derived organic matter, and protists grazing on phytoplankton. In summer, heterotrophic communities strongly diverged between the two fjords, coincident with an increasingly dissimilar water column structure and chemistry related to contrasting glacial influences in different geomorphological fjord settings. There was a marked increase in pico- and nano-sized heterotrophs, parasitic protists (dinoflagellate Syndiniales), and bacterial groups indicative of low-nutrient environments. In addition, bacterial, phytoplankton and heterotrophic protist communities became more strongly coupled, either through stronger interactions and/or stronger environmental filtering acting on all groups simultaneously.DiscussionThese observations are indicative of a shift from resource-replete systems in spring to more resource-depleted systems in summer. However, this shift was less pronounced in the MTG fjord, where subglacial upwelling enabled the persistence of diatom bloom related communities into summer. Finally, we uncovered the presence of a unique, ice mélange associated inner fjord microbial community, which shows similarities with both supraglacial and sea-ice associated communities, in the inner part of the MTG impacted fjord.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1999454",
+    "date": "2026-12-17",
+    "authors": "Koen Sabbe",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1999454",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterial",
+        "diatom",
+        "dinoflagellate",
+        "microbial",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "marine",
+          "phytoplankton"
+        ],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6982,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1999454"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b6f34f780cf961c7e4e25eb33fd327bb13aefa750baf1e547d0224da1fc3400e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b3d4ef8f9f7ef38ae4dd032f6c2509d003985e955b77031380053e1bf5cf9c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:41:02.480617+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "グリーンランドのフィヨルドにおける従属栄養微生物群集の季節的再編は、氷河の種類によって異なる影響を受ける。",
+    "abstract_ja": "はじめにグリーンランド氷床の加速的な後退により、沿岸フィヨルドへの淡水流出量が増加しており、海洋終端型氷河（MTG）レジームから陸端型氷河（LTG）レジームへの移行が促進されている。これらの変化は水柱の物理的・化学的特性に強い影響を及ぼし、ひいてはフィヨルド生態系の構造と機能に影響を与える。方法ハイスループットイメージングおよびDNAメタバーコーディング手法を用い、グリーンランド南西部の対照的な2つのフィヨルド系（MTG対LTG）における外洋性微生物群集の構造の季節的（春対夏）差異を調査した。特に、これまでグリーンランドのフィヨルドにおいて十分に研究されてこなかった細菌および従属栄養原生生物成分に着目した。結果解析の結果、微生物群集、特に表層において顕著な季節的再構造化が認められた。春には、両フィヨルドにおける従属栄養群集の組成が珪藻の春季ブルームと強い関連性を示し、藻類由来の有機物を利用可能な典型的な植物プランクトン関連およびコピオトロフ性細菌群、ならびに植物プランクトンを摂食する原生生物が支配的であった。夏には、2つのフィヨルド間で従属栄養群集が著しく乖離したが、これは異なる地形学的フィヨルド環境における対照的な氷河の影響に関連した、水柱構造および化学組成の相違の拡大と一致していた。ピコ・ナノサイズの従属栄養生物、寄生性原生生物（渦鞭毛藻類Syndiniales）、および低栄養環境を示す細菌群の顕著な増加が認められた。さらに、細菌、植物プランクトン、および従属栄養原生生物の群集は、より強い相互作用、あるいはすべての群集に同時に作用するより強力な環境フィルタリングを通じて、より強く結合するようになった。考察これらの観察結果は、春の資源豊富な系から夏のより資源不足な系への移行を示唆している。しかし、この移行はMTGフィヨルドではそれほど顕著ではなく、氷底湧昇によって珪藻ブルーム関連群集が夏まで存続することができた。最後に、MTGの影響を受けたフィヨルドの内部領域において、氷メランジュに関連する特異な内部フィヨルド微生物群集の存在を明らかにした。この群集は、氷上および海氷関連の群集の両方と類似性を示している。"
   }
 ]
