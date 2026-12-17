@@ -425428,5 +425428,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "遠赤色順応はFaRLiP砂漠シアノバクテリアのUVC耐性を高める：恒星フレアにさらされるM型矮小惑星の酸素発生型光合成居住可能性への示唆",
     "abstract_ja": "はじめにM型矮星のハビタブルゾーンにある系外惑星は、強力な恒星風、強烈な高エネルギー放射、および遠赤色および赤外線スペクトルでピークを持つ星光にさらされている。このような条件下で酸素発生型光合成が維持できるかどうかは、他の要因に加え、UVR耐性に依存する。方法遠赤色光光順化（FaRLiP）能を有する2種のクロオコッキディオプシス属の砂漠株、CCMEE 010（ネゲブ砂漠）とCCMEE 130（ユタ砂漠）を、恒星フレアの代理指標として用いたUVCに曝露した。実験系では、静穏で浅水の環境をシミュレートして惑星の居住可能性シナリオに関連する条件を再現するため、細胞間の遮光によって耐放射線性を高め、比較のために撹拌を加えた。UV遮蔽化合物の存在については、共焦点レーザー走査顕微鏡法および細胞抽出液の分析により調査した。結果両シアノバクテリアはUVC照射量の増加（12-51 kJm−2）に対して生存し、CCMEE 130はCCMEE 010よりも耐性が高かった。遠赤色光（FRL）への順化は両株においてUVC耐性を高め、結果として同等の生存率をもたらした。FRL順化させたCCMEE 130は最大78 kJm−2の照射量まで生存したが、UVC照射中の振盪により生存率は低下した。共焦点レーザー走査顕微鏡法により、外膜に自発蛍光性でUV吸収性と考えられる化合物が蓄積していることが明らかになった一方、細胞抽出液からはサイトネミンやマイコスポリン様アミノ酸は検出されなかった。強烈なUVC曝露後も、光合成色素は典型的な分光発光特性を保持していた。考察FRL順化させたシアノバクテリアのUVC耐性の分子基盤は未解明のままである。本結果は、繰り返される恒星フレアが系外惑星の表面層を滅菌した場合、保護された深層にあるUVC耐性を持つ光合成生命が上層に再定着する可能性があることを示唆している。さらに、強烈なUVC曝露後も色素の分光特性が保持されていることは、系外惑星の表面バイオシグネチャーとして利用できる可能性を支持するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1899387",
+    "title": "A proposed framework to evaluate high-level taxonomy annotation accuracy in small subunit ribosomal (16S) DNA databases",
+    "abstract": "IntroductionSmall subunit ribosomal DNA databases are widely used to classify microbiomics study sequences, but the classification accuracy of the databases themselves has proven difficult to directly measure.MethodsThis work describes measures of database accuracy based on the trueness of the high-level taxonomic annotation of each sequence to a suite of profile hidden Markov models using the ribosensor program.ResultsThe 16S databases GTDB, SILVA, Greengenes2, RDP, and RefSeq were between 99 and 100% true to model. More than 12,000 untrue-to-model annotations were identified across GTDB, Greengenes2 and SILVA. Independent validation confirmed the high-level taxonomic accuracy of the cyanobacteria and chloroplast profile hidden Markov models while also confirming the high-level taxonomic accuracy of untrue-to-model mitochondria database annotations.DiscussionSeveral profile hidden Markov models for mitochondria may benefit from updated coverage relative to the under-modeled diversity in the 16S databases. The large, public 16S databases might also benefit from having a more comprehensive and consistent set of negative control exemplar categories for training sequence classifiers. Furthermore, database curators could include profile hidden Markov model validation in their quality assurance pipelines to filter out high-level taxonomic misclassifications. A failing sequence with strong evidence of correct high-level taxonomic annotation could be checked for consistency with existing small subunit ribosomal RNA secondary structure templates and considered for addition to an improved or new alignment seed and profile hidden Markov model for a particular high-level taxonomic category. In this way, periodically curated 16S databases and robust ribosomal RNA profile hidden Markov models can work in tandem to improve one another over time.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1899387",
+    "date": "2026-12-17",
+    "authors": "Tara G. McDaneld",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1899387",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "annotation",
+        "cyanobacteria",
+        "database",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6987,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1899387"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94f7c0eec9e434507ff5a54a593eb32375b408b286b6a477b565606bb23c6df8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "57527a0b154903b355bca0e5395772d7101d9b66390f386ba2d8db72975ab92f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小型サブユニットリボソーム（16S）DNAデータベースにおける高レベル分類アノテーション精度を評価するためのフレームワーク案",
+    "abstract_ja": "はじめに 小サブユニットリボソームDNAデータベースは、マイクロバイオミクス研究の配列分類に広く用いられているが、データベース自体の分類精度を直接的に測定することは困難であることが判明している。方法 本研究では、ribosensorプログラムを用い、各配列の一連のプロファイル隠れマルコフモデルに対する高次分類アノテーションの真偽度に基づく、データベース精度の測定手法について述べる。結果 16SデータベースであるGTDB、SILVA、Greengenes2、RDP、およびRefSeqは、モデルに対する真偽度が99%から100%の間であった。GTDB、Greengenes2、およびSILVAにおいて、モデルに対する真偽度が不適切なアノテーションが12,000件以上特定された。独立した検証により、シアノバクテリアおよび葉緑体プロファイル隠れマルコフモデルの高次分類精度が確認されたとともに、モデルに対する真偽度が不適切なミトコンドリアデータベースアノテーションの高次分類精度も確認された。考察 ミトコンドリアに関するいくつかのプロファイル隠れマルコフモデルは、16Sデータベースにおけるモデル化が不十分な多様性に照らして、カバレッジを更新することで改善される可能性がある。また、大規模な公開16Sデータベースにおいても、配列分類器の学習用に、より包括的かつ一貫したネガティブコントロール例示カテゴリセットを設けることが有益であると考えられる。さらに、データベースキュレーターは、高次分類の誤分類を排除するため、品質保証パイプラインにプロファイル隠れマルコフモデルの検証を組み込むことが可能である。正しい高次分類アノテーションの強力な証拠がある不正解配列については、既存の小サブユニットリボソームRNA二次構造テンプレートとの整合性を確認し、特定の高次分類カテゴリに対する改良版または新規のアライメントシードおよびプロファイル隠れマルコフモデルへの追加を検討することができる。このようにして、定期的にキュレーションされる16Sデータベースと堅牢なリボソームRNAプロファイル隠れマルコフモデルが連携することで、時間の経過とともに相互に改善し合うことができる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024245",
+    "title": "Transmission and control of antibiotic resistance genes from livestock manure to soil and crops",
+    "abstract": "Livestock manure supports nutrient recycling but can introduce antibiotic resistance genes (ARGs), resistant bacteria, and residual selective agents into agricultural environments. This narrative review examines dissemination across manure, soil, water, and crop compartments, distinguishing physical transport from horizontal gene transfer and environmental detection from demonstrated health effects. Soil acts as a receiving compartment and potential secondary source, while runoff, leaching, and microbial movement connect agricultural habitats. Shared ARG profiles and associations with mobile genetic elements suggest connectivity but do not establish transfer direction or human health outcomes. Risk interpretation therefore requires information on abundance, host identity, genetic mobility, and exposure. Interventions are evaluated at source, during manure treatment, and after land application. Their performance depends on manure properties, operating conditions, receiving soils, and measured endpoints; lower total abundance may coexist with persistent mobile or clinically relevant determinants. A conceptual framework links dissemination pathways to control opportunities and emphasizes field validation, coordinated monitoring, and explicit evidence boundaries. These priorities can strengthen One Health assessment while preserving the agronomic benefits of manure recycling.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024245",
+    "date": "2026-12-17",
+    "authors": "Song Guo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024245",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6988,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024245"
+    ],
+    "translation": {
+      "title": {
+        "hash": "27e3efb73854959865ab9d457564b1ebdc1fe03303af270d3b6c0be0c628737b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "495e9df7a30edcd110275f014c060c1d046013861b2b8c4a4d1fa81c66d4cfad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "家畜糞尿から土壌および作物への抗生物質耐性遺伝子の伝播と制御",
+    "abstract_ja": "家畜糞尿は栄養循環を支える一方で、抗生物質耐性遺伝子（ARG）、耐性菌、および残留選択剤を農業環境に持ち込む可能性がある。本ナラティブレビューでは、糞尿、土壌、水、および作物の各コンパートメントにおける拡散について検討し、物理的輸送と水平遺伝子伝播、および環境中での検出と実証された健康影響を区別して論じる。土壌は受容コンパートメントおよび潜在的な二次供給源として機能し、流出、溶脱、および微生物の移動が農業生息地を連結する。共通のARGプロファイルや可動性遺伝要素との関連性は連結性を示唆するが、伝播方向やヒトの健康への影響を確定させるものではない。したがって、リスクの解釈には、存在量、宿主の同定、遺伝的移動能、および曝露に関する情報が必要となる。介入策は、発生源、糞尿処理中、および土地施用後において評価される。その有効性は、糞尿の特性、運用条件、受容土壌、および測定されたエンドポイントに依存する。総存在量が低くても、持続的な可動性因子や臨床的に意義のある決定因子が共存し得る。概念的枠組みは、拡散経路を管理機会へと結びつけ、圃場での検証、連携したモニタリング、および明示的なエビデンス境界を重視する。これらの優先事項は、糞尿リサイクルによる農学的利点を維持しつつ、ワンヘルス（One Health）評価を強化し得る。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774125",
+    "title": "Infection-induced lipid modulation is diet and pathogen specific",
+    "abstract": "Infection places major metabolic demands on the host and triggers changes in lipid handling across tissues. The liver acts as a central regulator of lipid transport, storage, and inflammatory activation. However, the clinical outcomes associated with lipid shifts during systemic infection are inconsistent, and the impact of diet is largely unknown. We investigated these relationships in a mouse model of infection using distinct dietary lipid interventions. Hepatic lipid load, transcriptional reprogramming and infection severity differed by diet and infectious agent. Most strikingly, omega-3 fatty acids could improve or worsen clinical presentation, depending on the infecting organism. We identified host and microbial factors that underscore these differences, highlighting the ability of the pathogen to proliferate in adipose tissue and lipid breakdown, as major determinants of systemic lipid responses. These novel findings into the role of the adipose tissue-liver axis inform opportunities for personalised interventions tailored to the host metabolic status during bacterial sepsis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774125",
+    "date": "2026-12-17",
+    "authors": "Davies, B. J., Waters, J. K., Blake, S. J., Haracic, E., Yu, L., Janet-Maitre, M., Frolich, S., Zang, M., Alquethamy, S., Skinner, M., Foulis, A., Snel, M. F., Feldman, M., Fraser-Miller, S. J., Bulone, V., Trim, P., Lynn, D. J., Trappetti, C., Eijkelkamp, B. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774125v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6994,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774125"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fd20a15d272389433cc8bab379747071e54d7d59bfaad8b23834069e8796700",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "067d833157d1a7a1ef819d57c1ad5bdb2d107226ad40419e5e909dcc4f551c99",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "感染誘導性の脂質調節は食事および病原体特異的である",
+    "abstract_ja": "感染症は宿主に多大な代謝負荷を課し、組織全体の脂質処理に変化をもたらす。肝臓は、脂質の輸送、貯蔵、および炎症活性化の中心的な調節因子として機能する。しかし、全身性感染症における脂質変動に伴う臨床転帰は一貫しておらず、食事の影響については大部分が不明である。我々は、異なる食事性脂質介入を用いた感染マウスモデルにおいて、これらの関連性を検討した。肝脂質負荷、転写リプログラミング、および感染重症度は、食事および感染菌によって異なっていた。最も顕著だったのは、感染菌に応じて、オメガ3脂肪酸が臨床像を改善あるいは悪化させ得た点である。我々は、これらの差異を裏付ける宿主および微生物因子を同定し、脂肪組織における病原体の増殖能と脂質分解が、全身性脂質応答の主要な決定因子であることを明らかにした。脂肪組織－肝臓軸の役割に関するこれらの新たな知見は、細菌性敗血症における宿主の代謝状態に合わせた個別化介入の可能性を提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774479",
+    "title": "An Organotypic Human Skin Model for Arbovirus Infection",
+    "abstract": "Mosquito-borne infections such as Zika virus (ZIKV) begin in the skin, where deposited virus replicates locally before disseminating. This spatially and temporally confined window is arguably the decisive step of infection, but is hard to access experimentally. Animal models are physiologically divergent, human skin explants are variable and scarce, and two-dimensional cultures lack tissue architecture and any route for intradermal delivery. Here, an organotypic full-thickness human skin equivalent at the air-liquid interface (ALI-Skin) is established from primary fibroblasts and keratinocytes on a chitosan-stabilized collagen scaffold, to model arbovirus infection at the \"site of bite\". Mature ALI-Skins support productive ZIKV replication after intradermal microinjection mimicking a bite, with titers rising several orders of magnitude within five days. Infection-associated transcriptional changes are dominated by interferon-stimulated genes, with type I interferon signaling most strongly enriched and dermal matrix transcripts depleted; ALI-Skins accordingly release cytokines in an infection-dependent manner. As proof of concept for in-tissue antiviral testing, co-injected NITD008, an adenosine analog polymerase inhibitor, suppresses replication by 2.67 log10 (~470-fold) and dampens this cytokine response. The model provides a reproducible, animal-free human system for dissecting the earliest events of arbovirus transmission and for evaluating locally delivered antivirals and, potentially, antibody- or vaccine-mediated protection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774479",
+    "date": "2026-12-17",
+    "authors": "Asuzano, A. J., Lawrenz, J., Olari, L.-R., Chatterjee, S., Ressin, H., Nell, J., Krueger, J., Barth, T. F. E., Muench, J., Gross, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774479v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6995,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774479"
+    ],
+    "translation": {
+      "title": {
+        "hash": "112fce6c45e8264b2afe41ab5ac6b507278d4392ff30b7c7500ecdf80900b72d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "26b75ad3d9a7d9f32a92d20f457d1ff38d9fd60895a4579990b4dd62ed7f33e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:48:01.645839+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アルボウイルス感染のオルガノタイプヒト皮膚モデル",
+    "abstract_ja": "ジカウイルス（ZIKV）などの蚊媒介感染症は皮膚で始まり、沈着したウイルスが局所的に複製された後に拡散する。この空間的・時間的に限定されたウィンドウは、感染における決定的な段階であると言えるが、実験的に捉えることは困難である。動物モデルは生理学的に異なり、ヒト皮膚エクスプラントは個体差があり希少であり、二次元培養では組織構造を欠き、皮内投与経路も存在しない。本研究では、「咬傷部位」におけるアルボウイルス感染をモデル化するため、キトサン安定化コラーゲン足場上の初代線維芽細胞および角化細胞から、気液界面における器官特異的な全層ヒト皮膚相当物（ALI-Skin）を構築した。成熟したALI-Skinは、咬傷を模した皮内マイクロインジェクション後のZIKVの効率的な複製を支え、抗体価は5日以内に数桁上昇した。感染に伴う転写変化はインターフェロン刺激遺伝子が支配的であり、特にI型インターフェロンシグナル伝達が最も強く増強され、真皮基質転写産物が減少していた。これに伴い、ALI-Skinは感染依存的にサイトカインを放出する。組織内抗ウイルス試験の概念実証として、アデノシン類似ポリメラーゼ阻害剤であるNITD008を共注入すると、複製が2.67 log10（約470倍）抑制され、このサイトカイン応答も減弱した。本モデルは、アルボウイルス伝播の最早期事象を解析し、局所投与された抗ウイルス薬、および潜在的には抗体やワクチンを介した保護効果を評価するための、再現性のある動物フリーのヒトシステムを提供する。"
   }
 ]
