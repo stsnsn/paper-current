@@ -426276,5 +426276,152 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "貯留中の非下水道排水における微生物群集と機能ポテンシャルに基づく温室効果ガス排出への影響",
     "abstract_ja": "世界的な重要性にもかかわらず、処理施設へ輸送される前に浄化槽や貯留槽に貯留される廃水中の温室効果ガス（GHG）排出量と微生物群集との関連性については、依然として十分に解明されていない。貯留期間中には嫌気性分解が起こるが、メタン（CH4）生成を担うメタン生成経路は解明されていない。本研究では、カナダ・ブリティッシュコロンビア州南部沿岸部の浄化槽（n=18）およびウガンダ・カンパラの貯留槽（n=19）を対象に、アンプリコンシーケンシングとショットガンメタゲノミクスを組み合わせ、貯留廃水中のマイクロバイオームの分類学的組成と機能的遺伝子ポテンシャルの双方を解析した。その結果、門レベルでは同様の豊富な群集構成員（Firmicutes、Bacteroidota、Synergistota）が認められた一方で、地点間および個々の貯留槽間で属レベルの多様性が認められた。一部のサンプルにおけるエネルギー代謝経路の代表性、具体的にはメタン生成遺伝子ポテンシャルは、組成の分類学的プロファイルが異なる場合であっても、個々の貯留槽間および両調査地点の深度にわたって一貫していた。しかし、貯留廃水における予測されたメタン生成遺伝子の存在および物理化学的特性を、管理手法、人口統計学的特性、および貯留槽の種類と併せて検討しても、測定されたCH4排出変動を完全に説明することはできなかった。これらの知見は、メタン生成に関与する物理化学的および微生物学的プロセスの複雑性を浮き彫りにしており、群集構造および／または機能的ポテンシャルを特定するだけでは、CH4生成を予測するには不十分であることを示している。本結果は、浄化槽からのCH4フラックス測定値およびその後の市全域の推定値を解釈する際に用いられている現在の仮定が、実態を十分に反映していない可能性があることを示す証拠となる。むしろ、流入および貯留廃水中の基質利用可能性と、それに伴うメタン生成菌による利用を示すパラメータを明らかにすることが、CH4生成の推定精度の向上につながる。これは、排出量を抑制するための地域的なGHGインベントリの改善および衛生計画の策定において重要な意味を持つ。"
+  },
+  {
+    "id": "10.64898/2026.12.15.773557",
+    "title": "Linking recombination and error correction in Coronavirus replication",
+    "abstract": "Coronaviruses combine proofreading by the nsp14 exonuclease (ExoN) with extensive genetic recombination, balancing genome integrity and adaptive potential. ExoN has been implicated in subgenomic mRNA formation, itself a recombination process, but its mechanistic role and any link to genome-level recombination remain unclear. An experimental barrier is the inability to handle ExoN-deficient viruses, due to severe attenuation. Here, we rescued a highly replicative inactivation mutant using a cell culture-adapted SARS-CoV-2, showing that proofreading loss raises mutation frequency 16-fold and accelerates adaptation, yet reduces viable recombinant viruses from 10.7% to 4.3% and yields fewer, more aberrant subgenomic RNA junctions. Reverse genetic manipulation of transcription-regulating sequences guiding template switching revealed that ExoN either corrects mismatches, allowing transcript extension, or causes their loss, depending on mismatch position and duplex stability. We propose separable but linked ExoN functions in proofreading and recombination, with RNA-end accessibility and hybrid persistence during replication complex backtracking determining transcript fate.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773557",
+    "date": "2026-12-16",
+    "authors": "Metzger, S. M., Muehlemann, B., Friedmann, K., Diegmueller, N., Meier, J. I. J., Heinze, J., Drosten, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773557v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7003,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773557"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94eccaf988ce41cea2891320c8c0699f206030aded9992cc5939196cd4d749ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:57:03.898884+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "45bc82402ce5d9c12c028682e9684a17de36466aa6d3927997c5f5786767b93c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:57:03.898884+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コロナウイルス複製における組換えとエラー訂正の連動",
+    "abstract_ja": "コロナウイルスは、nsp14エキソヌクレアーゼ（ExoN）による校正と広範な遺伝子組換えを併せ持ち、ゲノムの完全性と適応能のバランスを維持している。ExoNは、それ自体が組換え過程であるサブゲノムmRNAの形成に関与していると考えられているが、その機構的な役割やゲノムレベルの組換えとの関連性は依然として不明である。実験的な障壁となっているのは、重度の弱毒化によりExoN欠損ウイルスを扱えない点である。本研究では、細胞培養に適応させたSARS-CoV-2を用いて高複製能を持つ不活化変異体をレスキューし、校正機能の喪失が変異頻度を16倍に上昇させ適応を加速させる一方で、生存可能な組換えウイルスの割合を10.7%から4.3%に低下させ、より異常性の高いサブゲノムRNA接合部をより多く生成することを示した。テンプレートスイッチングを制御する転写調節配列を逆遺伝学的に操作した結果、ExoNはミスマッチの位置と二本鎖安定性に応じて、ミスマッチを修復して転写産物の伸長を可能にするか、あるいはその喪失を引き起こすことが明らかになった。我々は、校正と組換えにおいて分離可能でありながら相互に関連したExoN機能を提案し、複製複合体のバックトラッキングにおけるRNA末端へのアクセス性とハイブリッドの持続性が、転写産物の運命を決定すると考える。"
+  },
+  {
+    "id": "10.64898/2026.12.14.774072",
+    "title": "NEBULA: navigating protein embedding space across the Eukaryote Tree of Life",
+    "abstract": "Protein language models (pLMs) encode sequences as high-dimensional embeddings that capture molecular similarities beyond those detected by sequence alignment, offering a complementary perspective on protein evolution. Yet the evolutionary organization of embedding space remains poorly understood, and tools to navigate it at scale are limited. Here, we introduce NEBULA (Nearest-neighbour Embedding-Based search in protein space for Ultra-LArge datasets), a BLAST-like framework for exact nearest-neighbour searches across approximately 139 million protein embeddings from 6,063 organisms spanning animals, plants, fungi, protists and Asgard archaea, inferred with ProtT5. In a benchmark of 5,028 animal orthogroups, NEBULA achieved 92.1% mean precision among the ten highest-ranked hits, compared with 96.1% for DIAMOND, although DIAMOND performed better over complete retrieval lists. Among sequence-divergent proteins, NEBULA recovered more than twice as many same-fold hits below 20% sequence identity as DIAMOND searches. Analyses of intrinsically disordered and putative orphan proteins further revealed molecular neighbourhoods that conventional sequence- and structure-based approaches may struggle to characterize. By searching embeddings directly, NEBULA complements sequence alignment when detectable similarity is weak, without requiring experimentally determined or predicted structures for queries. NEBULA combines broad taxonomic representation with efficient searches and functional metadata, making poorly characterized regions of protein space accessible for comparative investigation and establishes a foundation for exploring how evolutionary history, molecular constraints and functional diversification shape the organization of protein embedding space across the Eukaryote Tree of Life.",
+    "journal": "",
+    "doi": "10.64898/2026.12.14.774072",
+    "date": "2026-12-16",
+    "authors": "Carbonetto, B., Burnes, D., El Hany Milada, H., de Martin-Agirre, I., Rion, E., Rojas, A. M., Bombarely, A., Fernandez, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774072v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "framework",
+        "fungi",
+        "protein",
+        "protist",
+        "protists"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7005,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.14.774072"
+    ],
+    "translation": {
+      "title": {
+        "hash": "02903592b6daa8a82050029974e6f4509900aeb519c74b169367f6bcfdfc528c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:57:03.898884+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4fb149f33b246f5331d92df750013250bb1d414689055ba1378c76a2b3dd0f97",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:57:03.898884+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NEBULA：真核生物生命の樹におけるタンパク質埋め込み空間の探索",
+    "abstract_ja": "タンパク質言語モデル（pLM）は、配列アライメントで検出される範囲を超えた分子間の類似性を捉える高次元埋め込みとして配列をエンコードし、タンパク質進化に関する補完的な視点を提供する。しかし、埋め込み空間の進化的構造は依然として十分に解明されておらず、大規模に探索するためのツールも限られている。本研究では、ProtT5を用いて推定された、動物、植物、真菌、原生生物、およびアスガルド古細菌にわたる6,063生物由来の約1億3,900万件のタンパク質埋め込みを対象に、BLASTのような手法で厳密な最近傍探索を行うフレームワークNEBULA（Nearest-neighbour Embedding-Based search in protein space for Ultra-LArge datasets）を提案する。5,028個の動物オーソグループを対象としたベンチマークにおいて、NEBULAは上位10件のヒットのうち平均適合率92.1%を達成した。これに対し、DIAMONDは完全検索リストにおいてより優れた性能を示したものの、適合率は96.1%であった。配列分岐タンパク質においては、NEBULAはDIAMONDによる探索と比較して、配列同一性20%未満の同一フォールドヒットを2倍以上多く回収した。天然変性タンパク質および推定オーファンタンパク質の解析により、従来の配列・構造ベースの手法では特性評価が困難な分子近傍領域がさらに明らかになった。埋め込みを直接探索することで、NEBULAは検出可能な類似性が弱い場合に、クエリに実験的に決定または予測された構造を必要とせず、配列アライメントを補完する。NEBULAは、広範な分類学的表現と効率的な探索および機能的メタデータを組み合わせ、タンパク質空間の特性評価が不十分な領域を比較研究可能にするとともに、進化史、分子制約、および機能的多様化が、真核生物の生命の樹（Eukaryote Tree of Life）全体におけるタンパク質埋め込み空間の構造をどのように形成しているかを探究するための基盤を構築する。"
   }
 ]
