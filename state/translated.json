@@ -422853,5 +422853,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "一本鎖RNAおよびDNAファージ感染経路に関与する宿主因子のゲノムワイドな特性解析",
     "abstract_ja": "一本鎖RNA（ssRNA）および一本鎖DNA（ssDNA）バクテリオファージは、世界的なビロームの主要な構成要素であるが、その感染サイクルを支える宿主の遺伝的ネットワークについては依然として十分に解明されていない。本研究では、大腸菌（Escherichia coli）におけるFピルス依存性ssRNAおよびssDNAファージの感染に関与する宿主因子のゲノムワイドマップを提示する。Leviviricetesの全4遺伝子群にわたるssRNAファージのスクリーニングにより、Fプラスミド遺伝子traDという顕著な例外を除き、宿主依存性の保存されたネットワークが明らかになった。Fピルスの完全性を確保するには、一次構造受容体構成因子およびDsbA介在性のジスルフィド結合形成が普遍的に必要である一方、traDは、すべての系統が同一の受容体を共有しているにもかかわらず、侵入時に厳格な遺伝子群特異的な要求性を示す。遺伝子量スクリーニングにより、HslUプロテアーゼまたはRNAシャペロンStpAをコードするゲノム断片のコピー数の増加が、感染を制限する障壁として同定された。糸状ssDNAファージを用いた並行アッセイにより、ピルスの係合後の侵入において宿主のTolQRA複合体に依存していることが確認され、エンベロープ恒常性クラスターにわたる負の適応度シグネチャーが追跡された。これは、非溶菌性ビリオンの排出に伴う生理学的負荷を反映している。比較ゲノミクスおよびハイスループット遺伝学的解析により、単離宿主である大腸菌HSFの選択性は、水平伝播したクレブシエラ（Klebsiella）カプセルに起因することが明らかになった。このカプセルは、他の大腸菌株で単離された広範な二本鎖DNAファージを排除する一方で、ssRNAおよびssDNAビリオンが伸長したFピルスに係合し、天然のピルス退縮を通じて障壁を回避することを可能にしている。本研究は、一本鎖ファージと宿主の相互作用に関する系統的なクラスワイドマップ、未培養のウイルス多様性にアクセスするための宿主プラットフォーム、および水平遺伝子伝達を阻止する診断法、タンパク質抗生物質、生物制御ツールのための機能的ブループリントを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774327",
+    "title": "BdelloBrowser: an integrated multi-omics browser for the predatory bacterium Bdellovibrio bacteriovorus",
+    "abstract": "Bdellovibrio bacteriovorus is an obligate predatory bacterium that invades and kills other Gram-negative bacteria. It is studied both as a model of bacterial predation and as a source of antibacterial enzymes. Proteomic, transcriptomic, and genetic datasets for this organism are dispersed across supplementary tables, repositories, and publications. We developed BdelloBrowser, an interactive multi-omics browser for Bdellovibrio bacteriovorus strain HD100. For each catalogued locus, it integrates protein abundance across the predatory cycle, seven transcriptomic datasets, transcription start sites, a transposon-insertion screen, secreted proteins, a genome-scale metabolic model, predicted structures, protein association data, functional annotations, and a curated literature index. To demonstrate its utility, we examined when predicted hydrolytic enzymes are produced. Precomputed gene set enrichment analysis separates an early response, enriched in peptidases and cell wall-related functions, from a later response involving nucleic acid and amino acid metabolism. Of 95 predicted exported lytic hydrolases, nearly half are induced by 15 minutes after mixing with prey, during attachment and the onset of invasion, as are five experimentally characterized prey cell-wall-modifying enzymes. Many of these enzymes may therefore act on the prey cell envelope early in invasion. Integrating protein association, genomic context, secretion, and expression data also highlights two unstudied glycoside hydrolase family 13 enzymes predicted to be exported and encoded adjacent to a maltodextrin uptake system. Of the 95 candidates, 65 have no linked publication in the literature index. BdelloBrowser is freely available at https://vaceratti.github.io/BdelloBrowser/, runs in a web browser without installation or programming skills, and accepts user corrections and new datasets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774327",
+    "date": "2026-12-16",
+    "authors": "Milcarz, K., Zakrzewska-Czerwinska, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774327v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6965,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774327"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a88a8af620b6791938417b3fd3e95692f7daba53fe0e7e89edbac014de06f99f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1153ac5234f189258d81fe62b9a84e7fb4149c33559aa2f52d8731f8ddeec265",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BdelloBrowser: 捕食性細菌Bdellovibrio bacteriovorus向け統合マルチオミクスブラウザ",
+    "abstract_ja": "Bdellovibrio bacteriovorusは、他のグラム陰性細菌に侵入して死滅させる絶対捕食性細菌である。本菌は、細菌捕食のモデルとして、また抗菌酵素の供給源として研究されている。本生物に関するプロテオーム、トランスクリプトーム、および遺伝データセットは、補足表、リポジトリ、および論文に分散して記載されている。我々は、Bdellovibrio bacteriovorus株HD100向けのインタラクティブなマルチオミクスブラウザであるBdelloBrowserを開発した。カタログ化された各遺伝子座について、捕食サイクル全体にわたるタンパク質存在量、7つのトランスクリプトームデータセット、転写開始部位、トランスポゾン挿入スクリーニング、分泌タンパク質、ゲノムスケールの代謝モデル、予測構造、タンパク質関連データ、機能アノテーション、およびキュレートされた文献索引を統合している。その有用性を実証するため、予測された加水分解酵素がいつ産生されるかを検討した。事前計算による遺伝子セット濃縮解析により、ペプチダーゼおよび細胞壁関連機能に富む初期応答と、核酸およびアミノ酸代謝を伴う後期応答が区別された。予測された95種類の輸出型溶菌加水分解酵素のうち、ほぼ半数は、獲物との混合から15分後、すなわち付着および侵入開始時に誘導され、実験的に特性解析された5種類の獲物細胞壁修飾酵素も同様であった。したがって、これらの酵素の多くは、侵入初期に獲物細胞の外被に作用している可能性がある。タンパク質関連、ゲノムコンテキスト、分泌、および発現データを統合することで、輸出され、マルトデキストリン取り込み系に隣接してコードされると予測される、未研究のグリコシド加水分解酵素ファミリー13の2種類が浮き彫りになった。95種類の候補のうち、65種類は文献索引に関連論文が存在しない。BdelloBrowserはhttps://vaceratti.github.io/BdelloBrowser/で無料で利用可能であり、インストールやプログラミングのスキルなしにウェブブラウザ上で動作し、ユーザーによる修正や新しいデータセットの追加を受け付けている。"
+  },
+  {
+    "id": "10.64898/2026.12.15.773926",
+    "title": "Nitrosomarinus as a major ammonia-oxidizing archaeal ecotype in the open ocean",
+    "abstract": "Ammonia-oxidizing archaea (AOA) are critical players in global nitrogen cycling and dominate ammonia oxidation in oligotrophic oceans. Diverse marine AOA occupy distinct oceanic regions and depths, responding differently to environmental variables such as nutrient and trace metal availability. To investigate niche differentiation and environmental controls of major AOA ecotypes, we conducted a comprehensive study along two Northeastern Pacific transects spanning coastal, high-nutrient low-chlorophyll (HNLC), and subtropical gyre regions. Notably, Nitrosomarinus, typically regarded as a coastal ecotype, was also abundant in HNLC waters, particularly near the primary nitrite maximum (PNM). Compared with the shallow-water oceanic ecotype Nitrosopelagicus, Nitrosomarinus occupied shallower layers within HNLC waters and was more prevalent at higher latitudes. Comparative genomics of four newly constructed Nitrosomarinus and Nitrosopelagicus metagenome-assembled genomes, together with reference AOA genomes, revealed that oceanic Nitrosomarinus are enriched in genes for UV-induced DNA damage repair and stress responses linked to nutrient depletion, traits likely associated with adaptation to oceanic waters near the PNM. Kinetic measurements indicated that AOA from both HNLC and subtropical gyre regions exhibit exceptionally high substrate affinity for ammonia, in the low nM range, consistent with their competitive advantage in oligotrophic oceans. Additionally, copper amendment experiments demonstrated copper limitation of marine ammonia oxidation, underscoring the essential role of copper in regulating AOA activity across oceanic regimes. Together, these findings highlight the niche differentiation, adaptive capacity, and trace metal dependencies of dominant marine AOA ecotypes, providing new insights into factors shaping their distribution and activity across major biogeochemical gradients in the Northeastern Pacific.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773926",
+    "date": "2026-12-16",
+    "authors": "Qin, W., Shen, H., Hou, L., Li, H., Sun, X., Zhang, Z., Zhao, D., Wang, B., Horak, R. E. A., Han, Y., Karolewski, J., Carlson, L. T., Meinhardt, K. A., Wan, X. S., Amin, S. A., Heal, K. R., Heller, M. I., Ahlgren, N. A., Tao, X., John, S. G., Fuhrman, J. A., Fu, F.-X., Hutchins, D. A., Casciotti, K. L., Zhou, J., Zhang, Y., Armbrust, V., Devol, A. H., Moffett, J. W., Ingalls, A. E., Stahl, D. A., Zheng, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773926v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6966,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773926"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d57658e1395df9509b35d86095a467742a67cd2de35cf60429a1eaa3100d4198",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a774ef74f790a3611d9ecb674843e8d461930f7b8083fcf57cd344b29fea92d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "外洋における主要なアンモニア酸化古細菌エコタイプとしてのNitrosomarinus",
+    "abstract_ja": "アンモニア酸化古細菌（AOA）は、地球規模の窒素循環において極めて重要な役割を担っており、貧栄養海洋におけるアンモニア酸化を支配している。多様な海洋AOAは、それぞれ異なる海域や水深に分布し、栄養塩や微量金属の利用可能性といった環境変数に対して異なる応答を示す。主要なAOAエコタイプのニッチ分化と環境制御を調査するため、我々は、沿岸域、高栄養・低クロロフィル（HNLC）域、および亜熱帯環流域にわたる北東太平洋の2つの横断海域で包括的な研究を実施した。特筆すべきは、通常、沿岸域のエコタイプとされるNitrosomarinusが、HNLC海域、特に一次亜硝酸塩極大（PNM）付近でも豊富に存在していたことである。浅海の海洋エコタイプであるNitrosopelagicusと比較して、NitrosomarinusはHNLC海域においてより浅い層に分布し、高緯度域でより多く見られた。新たに構築したNitrosomarinusおよびNitrosopelagicusのメタゲノムアセンブルゲノム4種と、参照AOAゲノムの比較ゲノミクスにより、海洋性Nitrosomarinusは、UV誘導性DNA損傷修復および栄養塩枯渇に関連するストレス応答の遺伝子に富んでいることが明らかになった。これらの形質は、PNM付近の海洋水域への適応に関連している可能性が高い。速度論的測定の結果、HNLC域および亜熱帯環流域の両方のAOAは、低nM範囲においてアンモニアに対して極めて高い基質親和性を示し、これは貧栄養海洋における競争優位性と一致していた。さらに、銅添加実験により、海洋アンモニア酸化における銅制限が実証され、海洋レジーム全体にわたるAOA活性の調節における銅の不可欠な役割が浮き彫りとなった。以上の知見は、主要な海洋AOAエコタイプのニッチ分化、適応能、および微量金属依存性を浮き彫りにするものであり、北東太平洋の主要な生物地球化学的勾配における分布と活性を規定する要因について、新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774270",
+    "title": "Fungicidal Cysteine Derivatives Active against Azole-Resistant Cryptococcus Induce Transcriptional Responses Distinct from Azoles and Polyenes",
+    "abstract": "Cryptococcal meningitis causes an estimated 112,000 deaths each year. The three available drug classes are limited by toxicity, fungistatic activity, or emerging resistance. Through phenotypic screening of an in-house library, we identified an L-cysteine derivative as a hit compound with modest activity against Cryptococcus neoformans. This prompted a structure-activity optimization campaign across the eastern, western, and central regions of the hit compound and generated analogs with MIC values as low as 2 g/mL and selectivity indices up to 32 over three mammalian cell lines. Lead compound 11 demonstrated fungicidal activity against C. neoformans with time-kill kinetics matching amphotericin B. Compound 11 retained potency against fluconazole-resistant clinical isolates of C. neoformans and C. gattii and also showed activity against Candida species and Aspergillus fumigatus isolates. Interestingly, RNA sequencing revealed an early transcriptional response to 11 that is distinct from that of fluconazole and amphotericin B, characterized by the upregulation of ABC transporters, lipid metabolism genes, redox-associated enzymes, and mitochondrially encoded oxidative phosphorylation transcripts. Moreover, compound 11 did not inhibit mammalian respiratory complexes I, II, or IV at concentrations ten-fold above its antifungal IC50, indicating a lack of host mitochondrial toxicity. We also observed that compound 11 reached the brain with a brain/plasma ratio of ~0.25 following intraperitoneal administration in mice, and reduced the fungal burden in the brain, spleen, and lung in a murine model of cryptococcosis, despite limited exposure. These findings identify L-cysteine derivatives as a new class of fungicidal agents that retain activity against drug-resistant fungal pathogens and show proof-of-concept in vivo efficacy. Given their favorable safety profile, these derivatives demonstrate strong potential for further development as therapeutics for cryptococcal meningitis and other invasive fungal infections.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774270",
+    "date": "2026-12-16",
+    "authors": "Abd El-Gaber, M. K., Djugovski, M., Hefina, M. M., Berida, T., Watson, R. G., Hole, C. R., Roy, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774270v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Candida",
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6967,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774270"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e1df9ab4b2ee5b0da007870a95d03fda6b7220342ff1f5a4992647bf127927a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ff66ed0b5ac819ab13bda186a232af36c97167e5be9ed6b5c2daf743d95a4dd8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アゾール耐性クリプトコックスに活性を示す殺菌性システイン誘導体は、アゾール類やポリエン類とは異なる転写応答を誘導する",
+    "abstract_ja": "クリプトコックス髄膜炎は、年間推定112,000人の死亡原因となっている。利用可能な3つの薬剤クラスは、毒性、抗真菌活性、あるいは新たな耐性の出現によって制限されている。社内ライブラリの表現型スクリーニングを通じて、我々はL-システイン誘導体を、Cryptococcus neoformansに対して中程度の活性を示すヒット化合物として同定した。これをきっかけに、当該ヒット化合物の東部、西部、および中部地域にわたる構造活性最適化キャンペーンを実施し、3種類の哺乳類細胞株において、MIC値が2 g/mLという低値から選択性指数が最大32に達するアナログを作製した。リード化合物11は、C. neoformansに対して殺菌活性を示し、そのタイムキル動態はアンフォテリシンBに匹敵した。化合物11は、フルコナゾール耐性のC. neoformansおよびC. gattiiの臨床分離株に対しても効力を維持し、さらにCandida属菌およびAspergillus fumigatus分離株に対しても活性を示した。興味深いことに、RNAシーケンシングにより、11に対する初期の転写応答が明らかとなり、これはフルコナゾールやアンフォテリシンBのものとは異なり、ABCトランスポーター、脂質代謝遺伝子、酸化還元関連酵素、およびミトコンドリアでコードされる酸化的リン酸化転写産物の発現上昇によって特徴づけられた。さらに、化合物11は、抗真菌IC50の10倍の濃度において哺乳類の呼吸複合体I、II、またはIVを阻害せず、宿主のミトコンドリア毒性がないことが示された。また、マウスへの腹腔内投与後、化合物11は脳／血漿比約0.25で脳に到達し、曝露量が限られていたにもかかわらず、クリプトコックス症のマウスモデルにおいて脳、脾臓、および肺の真菌負荷を減少させることが観察された。これらの知見は、L-システイン誘導体を、薬剤耐性真菌病原体に対しても活性を維持し、in vivoでの有効性の概念実証を示した新たなクラスの殺菌剤として特定するものである。良好な安全性プロファイルを有することから、これらの誘導体は、クリプトコックス髄膜炎およびその他の侵襲性真菌感染症の治療薬としてさらなる開発に向けた高い可能性を示している。"
+  },
+  {
+    "id": "10.64898/2026.12.15.768589",
+    "title": "Cross-platform analysis links protection against Rift Valley fever virus to a multifactorial antibody response trajectory involving class switching and Fc engagement",
+    "abstract": "Rift Valley fever virus (RVFV) is a mosquito-borne arbovirus with expanding geographic range. No human vaccine is yet licensed, and current veterinary vaccines have important safety and efficacy limitations. Additionally, few head-to-head comparisons of leading vaccine platforms have been reported, limiting qualitative assessment of various vaccine platforms. To address this, we provide side by side comparisons of novel nucleic acid lipid nanoparticle (LNP), protein subunit, and VSV-vectored vaccines, benchmarking each against the live attenuated RVFV-{Delta}NSs{Delta}NSm strain. Using a lethal murine challenge model, we tested multiple antigen designs, profiled the immune response in depth, and applied machine learning pipelines to uncover integrated immune correlates of protection. Nucleic acid LNPs encoding the full Gn/Gc glycoproteins and a VSV-chimeric vaccine emerged as superior vaccine platforms. Both vaccines fully protected mice and produced class-switched IgG with broad Fc gamma receptor engagement. Truncated and single-glycoprotein constructs, along with protein subunit vaccines, failed to generate this optimal immune profile. Using machine learning analyses, protection from lethal RVFV challenge was associated with a multivariate immune signature rather than a single immune parameter: early priming of the antibody response, and class-switched IgG with broad Fc{gamma}R binding, directed at an antigen that includes the receptor-binding portion of Gn, were consistently observed for high-performing vaccines. These findings help to explain why neutralization titers alone failed to predict outcome. Using RVFV as a prototype, our findings may help inform the selection of platforms and antigens for testing vaccines against other emerging bunyaviruses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.768589",
+    "date": "2026-12-16",
+    "authors": "Rush, R. E., Divens, A. M., Shenoy, S. V., Connors, K. A., Queen, C. L., Vincent, A., Kindsvogel, A. M., Benton, A. J., Snow, B. A., McGaughey, J. M., Pontelli, M. C., dos Anjos Carvalho, D. C., Price, D. A., Donermeyer, D. L., Fatma, F., Romano, G. R., Duprex, W. P., McCarthy, K. R., Whelan, S. P., Leung, D. W., Amarasinghe, G. K., Das, J., McElroy, A. K., Hartman, A. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.768589v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "protein",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6968,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.768589"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9556dc6af9111f6d7ce3b0e0d170a41507e080d18131e8bf90c26d67f1fe9608",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2f9a9df508811d88930e2dcd8d380474afdf864748dec69617b0bef3340912e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:33:32.865462+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クロスプラットフォーム解析により、リフトバレー熱ウイルスに対する防御が、クラススイッチングとFc結合を伴う多因子的な抗体応答軌跡に関連していることが明らかになった。",
+    "abstract_ja": "リフトバレー熱ウイルス（RVFV）は、地理的分布を拡大している蚊媒介性アルボウイルスである。ヒト用ワクチンはまだ承認されておらず、現行の獣用ワクチンには安全性および有効性に関する重要な限界がある。さらに、主要なワクチンプラットフォーム間の直接的な比較報告が少なく、さまざまなワクチンプラットフォームの定性的評価が制限されている。この課題に対処するため、本研究では、新規の核酸脂質ナノ粒子（LNP）、タンパク質サブユニット、およびVSVベクター搭載ワクチンの比較を行い、それぞれを生弱毒化RVFV-{Delta}NSs{Delta}NSm株に対して評価した。致死性マウスチャレンジモデルを用いて複数の抗原設計を検証し、免疫応答を詳細に解析するとともに、機械学習パイプラインを適用して保護作用の統合的な免疫相関因子を明らかにした。完全なGn/Gc糖タンパク質をコードする核酸LNPおよびVSVキメラワクチンが、より優れたワクチンプラットフォームであることが示された。両ワクチンともマウスを完全に保護し、広範なFcγ受容体結合を有するクラススイッチ型IgGを産生した。一方、切断型および単一糖タンパク質構築体、ならびにタンパク質サブユニットワクチンでは、この最適な免疫プロファイルを得ることはできなかった。機械学習解析の結果、致死性RVFVチャレンジに対する保護効果は、単一の免疫パラメータではなく、多変数的な免疫シグネチャーに関連していることが示された。すなわち、抗体応答の早期プライミング、およびGnの受容体結合部位を含む抗原を標的とした広範なFc{γ}R結合を有するクラススイッチ型IgGが、高性能なワクチンにおいて一貫して観察された。これらの知見は、中和抗体価のみでは転帰を予測できなかった理由を説明する一助となる。RVFVをプロトタイプとして用いることで、本研究の知見は、他の新興ブニヤウイルスに対するワクチン試験におけるプラットフォームおよび抗原の選定に役立つ可能性がある。"
   }
 ]
