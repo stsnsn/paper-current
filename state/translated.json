@@ -423690,5 +423690,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AI誘導型構造認識モデリングと熱プロテオミクスによるデメチルゼイラスターアル-ACLYの直接相互作用の解明",
     "abstract_ja": "生物活性天然物の直接的な分子標的の同定は、化学生物学における中心的な課題であり続けている。本研究では、マトリックス拡張型熱プロテオミクスと包括的グラフニューラルネットワークであるHoloGNNを組み合わせた統合的な実験・計算フレームワークを提示し、タンパク質-リガンド相互作用の体系的な優先順位付けと検証を行う。PDBbindデータセットを用いたベンチマークにおいて、HoloGNNは最先端の性能を達成した。本フレームワークを構造的に多様な50種類の天然物に適用した結果、DemethylzeylasteralがACLYの直接的な相互作用因子として同定された。直交する生化学的アッセイにより、マイクロモルオーダーの結合および酵素阻害が確認された。イミキモド誘発性乾癬様マウスモデルにおいて、Demethylzeylasteralは疾患の重症度および炎症性サイトカインの発現を低減させた。シングルセルトランスクリプトミクスにより、Demethylzeylasteralが角化細胞の過剰増殖を逆転させ、ACLY依存的な脂質代謝リプログラミングを抑制することが明らかになった。総じて、このスケーラブルなクローズドループ戦略は、熱プロテオミクスと機械学習を統合することで天然物の直接的な標的を明らかにし、ACLY阻害と炎症性病態の治療的調節を結びつける機序的根拠を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.10.710786",
+    "doi": "10.64898/2026.03.10.710786",
+    "title": "Benchmarking DNA Foundation Models: Biological Blind Spots in Evo2 Variant-Effect Prediction",
+    "abstract": "DNA foundation models such as Evo2 and DNABERT-2 show promise for variant-effect prediction (VEP), yet rigorous benchmarks assessing their ability to capture established biological constraints remain limited. Here, we introduce controlled benchmarks based on well-characterized nuclear and mitochondrial sequence features. Although Evo2 achieves strong aggregate performance on mitochondrial variants (AUROC = 0.927), our analyses reveal systematic blind spots in short-range signals, including codon usage bias, as well as spurious sensitivity to biologically neutral sequence context. Notably, changes in flanking sequences can cause pathogenic tRNA variants to be misclassified as benign. These findings suggest that Evo2's predictive performance may rely more heavily on learned sequence regularities than on the biological constraints governing variant function, raising concerns about the clinical utility of zero-shot genomic foundation models.Our framework provides a principled basis for standardized model evaluation and for guiding the development of architectures better aligned with biological constraints.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.10.710786"
+    ],
+    "date": "2026-11-03",
+    "authors": "Mathur, V.; Sachidanandam, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.10.710786v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "benchmark",
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5979,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "db0626d032dd5c666a11d3c7653a53efd01a4d4068a16fb6479a8c1fb17ef463",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94cd6ee7359bcc4a5514f0ba571a6d3c42e513f75b5a6f927dfb5a32c36a1356",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA基盤モデルのベンチマーク：Evo2バリアント効果予測における生物学的盲点",
+    "abstract_ja": "Evo2やDNABERT-2といったDNA基盤モデルは、変異効果予測（VEP）において有望視されているが、確立された生物学的制約を捉える能力を評価する厳格なベンチマークは依然として限られている。本研究では、十分に特性解析された核およびミトコンドリアの配列特徴量に基づく制御されたベンチマークを提案する。Evo2はミトコンドリア変異において高い集約性能（AUROC = 0.927）を示すものの、我々の解析により、コドン使用バイアスを含む短距離シグナルにおける系統的な盲点や、生物学的に中立な配列コンテキストに対する偽の感度が明らかになった。特筆すべきは、隣接配列の変化によって、病原性tRNA変異が良性として誤分類される可能性がある点である。これらの知見は、Evo2の予測性能が、変異機能を規定する生物学的制約よりも、学習された配列規則性に依存している可能性を示唆しており、ゼロショットゲノム基盤モデルの臨床的有用性に懸念を抱かせるものである。我々のフレームワークは、標準化されたモデル評価の原理的な基盤を提供するとともに、生物学的制約により適合したアーキテクチャの開発を導くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.12.731890",
+    "doi": "10.64898/2026.06.12.731890",
+    "title": "Integrated transcriptomic and metabolite analyses link DMSP cleavage to acetate overflow in the coral symbiont Endozoicomonas ruthgatesiae",
+    "abstract": "Endozoicomonas, a dominant bacterial symbiont of corals, degrades dimethylsulfoniopropionate (DMSP) and produces dimethylsulfide (DMS), a key compound in the global sulfur cycle. By contrast, the carbon backbone of DMSP has received far less attention. Using Endozoicomonas ruthgatesiae strain 8E as a model, we exposed cultures to DMSP at 25 and 31, simulating an ambient condition and thermal stress, respectively. Using gas chromatography-mass spectrometry (GC-MS) to monitor DMS and acetate production, we observed a significant increase in acetate efflux from 8E during DMSP metabolism in a growth phase-dependent manner. This increase in acetate was not observed when the native compound was replaced with 13C-labeled DMSP, suggesting that the additional acetate originated from DMSP. Transcriptomic analysis revealed that DMSP exposure upregulated dddD expression and triggered a reconfiguration of 8E's central carbon metabolism, with upregulation of genes associated with the glyoxylate shunt-associated genes, and down-regulation of the TCA cycle and the Pta-AckA pathway. These findings suggest that DMSP-derived acetate overflows when its assimilation into biomass is restricted. Notably, elevated temperature diminished DMSP cleavage activity of 8E, indicating thermal sensitivity of this bacterial metabolic activity. Together, our results indicate that exposure to DMSP redirects carbon flow in Endozoicomonas, resulting in overflow of DMSP-derived acetate.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.12.731890"
+    ],
+    "date": "2026-11-03",
+    "authors": "Chen, Y.-C.; Yen, J.-H.; Hsu, T.-C.; Liao, W.-T.; Chang, H.-F.; Lu, C.-Y.; Lin, L.-R.; Chuang, P.-S.; Tang, S.-L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.12.731890v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5981,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "2f4df3765e9b013b55c948b70bf7cd7a2afbd0ca2453a41b2e7e3f342edf3c21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4df272058af48b1f4499c874ef878fc159945604372a53410c7e31eec047c1fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合的なトランスクリプトーム解析および代謝物解析により、サンゴ共生生物Endozoicomonas ruthgatesiaeにおけるDMSP切断と酢酸オーバーフローとの関連性が明らかになった。",
+    "abstract_ja": "サンゴの優占共生細菌であるEndozoicomonasは、ジメチルスルホニオプロピオネート（DMSP）を分解し、地球規模の硫黄循環における鍵化合物であるジメチルスルフィド（DMS）を産生する。対照的に、DMSPの炭素骨格はこれまでほとんど注目されてこなかった。Endozoicomonas ruthgatesiae株8Eをモデルとして、環境条件および熱ストレスをそれぞれシミュレートし、培養物を25℃および31℃でDMSPに曝露させた。ガスクロマトグラフ質量分析法（GC-MS）を用いてDMSおよび酢酸の産生をモニタリングしたところ、増殖段階依存的に、DMSP代謝中に8Eからの酢酸流出が有意に増加することが観察された。天然化合物を13C標識DMSPに置換した場合にはこの酢酸の増加は認められず、追加の酢酸がDMSPに由来することが示唆された。トランスクリプトーム解析により、DMSP曝露がdddDの発現を亢進させ、8Eの中心炭素代謝の再構成を誘発し、グリオキシル酸シャント関連遺伝子の発現上昇、ならびにTCAサイクルおよびPta-AckA経路の発現低下をもたらすことが明らかになった。これらの知見は、バイオマスへの同化が制限されると、DMSP由来の酢酸が過剰流出することを示唆している。特筆すべきは、温度上昇が8EのDMSP切断活性を低下させたことであり、この細菌の代謝活性が熱感受性であることを示している。以上の結果を総合すると、DMSPへの曝露がEndozoicomonasにおける炭素流を転換させ、その結果としてDMSP由来の酢酸が過剰流出することが示される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.29.762851",
+    "doi": "10.64898/2026.10.29.762851",
+    "title": "TileScope quantifies spatial gene expression relationships beyond colocalization",
+    "abstract": "Gene expression patterns within the same tissue region can exhibit similar correlation or enrichment, but still differ in their organization within regions and at their boundaries. We present TileScope, a framework for analysing genes and transcriptional programs within predefined tissue regions, their components and their contacts with neighbouring regions. TileScope combines regional enrichment, within-region correlation, cross-correlation over distance and expression differences near specific boundaries. Repeated spatial partitions and consensus aggregation show how these measurements depend on the grouping of spots or cells. Across 30 controlled constructions derived from glioblastoma and hepatocellular carcinoma data representing ten spatial expression scenarios, combined measurements separated arrangements that individual statistics left ambiguous, including coincident patches, gradients and expression localised at region boundaries. In 30 human glioblastoma sections, TileScope distinguished shared regional enrichment from internal covariation and identified hypoxia-associated expression localised at region boundary despite negligible within-region correlation. In newly acquired Visium profiles of control and myeloid-targeted MCT1-knockout (KO) orthotopic GL261 mouse gliomas, proliferation and myeloid programs were enriched in tumour peripheries but showed opposite within-periphery-region correlations. Proliferation was higher near the tumour-facing boundary in both samples, whereas myeloid expression was higher near the tumour-facing boundary in the control and farther within periphery in the KO condition. Xenium applications on glioblastoma and breast cancer samples demonstrated feasibility with irregularly spaced individual cells and different regional annotations. TileScope provides spatially explicit descriptions of gene and program relationships, linking their organization within tissue compartments to their sensitivity to aggregation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "1",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.29.762851"
+    ],
+    "date": "2026-11-03",
+    "authors": "Macha, N.; Arrieta-Lobo, M.; Lillo, S.; Dartigues, B.; Chalopin, D.; Saleh, M.; Daubon, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.29.762851v1",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5985,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "64983af454b1d7eb58454b67a454820e0cd98fd6932397efba05021dc697d44b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c8f8c3905af4bfef36f7ae8d40f79f94a6cbc8c8f18752e38ccb0c33f51fa3d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TileScopeは、共局在を超えた空間的な遺伝子発現関係を定量化する。",
+    "abstract_ja": "同一組織領域内における遺伝子発現パターンは、類似した相関や濃縮を示すことがあるが、領域内における構成や領域境界における構成には差異が見られる。本稿では、あらかじめ定義された組織領域内における遺伝子および転写プログラム、その構成要素、ならびに隣接領域との接触を解析するためのフレームワークであるTileScopeを提案する。TileScopeは、領域内濃縮、領域内相関、距離に応じた相互相関、および特定の境界近傍における発現差を統合的に解析する。反復的な空間分割とコンセンサス集約により、これらの測定値がスポットや細胞のグループ化にどのように依存するかが示される。膠芽腫および肝細胞癌のデータから導出された、10種類の空間的発現シナリオを代表する30の制御構築において、統合的な測定により、偶然のパッチや勾配、領域境界に局在する発現など、個々の統計量では曖昧であった配置が分離された。30例のヒト膠芽腫切片において、TileScopeは共通の領域内濃縮と内部共変動を区別し、領域内相関が無視できるレベルであるにもかかわらず、領域境界に局在する低酸素関連発現を同定した。対照群および骨髄系標的MCT1ノックアウト（KO）オルソトピックGL261マウスグリオーマの新たに取得したVisiumプロファイルでは、増殖プログラムおよび骨髄系プログラムが腫瘍辺縁部で濃縮されていたが、辺縁部内部では相反する領域間相関を示した。両サンプルにおいて、増殖は腫瘍側境界付近でより高かった一方、骨髄系発現は対照群では腫瘍側境界付近で、KO条件では辺縁部のより内部でより高かった。膠芽腫および乳癌サンプルへのXeniumの適用により、不規則な間隔で配置された個々の細胞や異なる領域アノテーションを用いた場合の実現可能性が実証された。TileScopeは、遺伝子とプログラムの関係を空間的に明示的に記述し、組織コンパートメント内での構成と集約に対する感受性とを関連付ける。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.08.06.743174",
+    "doi": "10.64898/2026.08.06.743174",
+    "title": "AdaGeneBudget: Cell-Adaptive Gene-Token Allocation for Efficient Single-Cell Foundation Models",
+    "abstract": "Single-cell foundation models (scFMs) represent each cell using sequences of gene-associated tokens, making embedding extraction increasingly costly as the number of cells and expressed genes grows. Existing input policies typically rely on fixed input budgets, with retained genes determined by random subsampling, model-native ranking, or a dataset-level highly variable gene (HVG) panel. However, they do not jointly determine, for each cell, which genes to retain and how many tokens to allocate. We introduce AdaGeneBudget, a training-free gene-token selection method that combines each gene's expression with reference-derived inverse detection frequency and retains the shortest ranked prefix that captures a target fraction of the cell's expression-specificity score mass. The resulting cell-specific budget is bounded by minimum and maximum lengths, requires no cell-type labels, and leaves the pretrained backbone unchanged. We evaluated AdaGeneBudget in a frozen-backbone inference setting using pretrained scGPT and Geneformer models on Kang and PBMC reference-mapping tasks, with an additional scPRINT comparison against its official HVG policy and an expressed-only HVG control. Across four scGPT and Geneformer backbone-dataset pairs, AdaGeneBudget substantially reduced mean gene-token counts and peak GPU memory while increasing embedding-extraction throughput by up to 4.63x. Despite this compression, it preserved native-level aggregate annotation utility and numerically outperformed token-matched random and Top-Expression baselines. AdaGeneBudget also preserved fine-grained and low-support cell identities and retained lineage-marker programs and stimulation-associated pathway genes under compression. In scPRINT, both HVG controls achieved higher annotation macro-F1, whereas AdaGeneBudget more faithfully preserved the stimulation-induced embedding direction. These results establish biologically informed, cell-adaptive gene-token allocation as a practical complement to architectural and systems-level efficiency methods for applying existing scFMs to new datasets. They also suggest that cell-adaptive input allocation may be a useful design principle for future models operating under finite token budgets.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.08.06.743174"
+    ],
+    "date": "2026-11-03",
+    "authors": "Kim, D.; Hwang, U.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.06.743174v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5987,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "cb1e244a1a2f680119ab49c939c727605b7e50e32eda9dcf9044bad3fe7e966b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0ba1111dff8228ace91b711522fc2cfe225cc421b238b8f82d5c1fa5692eb4fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:22:38.862239+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AdaGeneBudget: 効率的なシングルセル基盤モデルのための細胞適応型遺伝子トークン割り当て",
+    "abstract_ja": "シングルセル基盤モデル（scFMs）は、各細胞を遺伝子関連トークンのシーケンスを用いて表現するため、細胞数や発現遺伝子数が増加するにつれて、埋め込み抽出のコストが増大する。既存の入力ポリシーは通常、固定の入力予算に依存しており、保持される遺伝子は、ランダムサブサンプリング、モデル固有のランキング、あるいはデータセットレベルの高変動遺伝子（HVG）パネルによって決定される。しかし、これらの手法では、各細胞に対してどの遺伝子を保持し、どれだけのトークンを割り当てるかを共同で決定することはない。本研究では、各遺伝子の発現量とリファレンス由来の逆検出頻度を組み合わせ、細胞の発現特異性スコアの質量の目標割合を捉える最短ランクのプレフィックスを保持する、学習不要の遺伝子トークン選択手法「AdaGeneBudget」を提案する。得られた細胞固有の予算は、最小および最大長によって制限され、細胞タイプのラベルを必要とせず、事前学習済みバックボーンを変更することもない。我々は、事前学習済みのscGPTおよびGeneformerモデルを用い、KangおよびPBMCリファレンスマッピングタスクにおけるフローズンバックボーン推論設定でAdaGeneBudgetを評価した。さらに、公式のHVGポリシーおよび発現のみのHVGコントロールとの比較としてscPRINTを用いた評価も行った。4組のscGPTおよびGeneformerバックボーン・データセットペアにおいて、AdaGeneBudgetは平均遺伝子トークン数とピークGPUメモリを大幅に削減しつつ、埋め込み抽出のスループットを最大4.63倍に向上させた。この圧縮にもかかわらず、ネイティブレベルの集約アノテーション有用性は維持され、トークンマッチングによるランダムベースラインおよびTop-Expressionベースラインを数値的に上回った。また、AdaGeneBudgetは細粒度かつ低支持の細胞アイデンティティを保持し、圧縮下においても系統マーカープログラムや刺激関連パスウェイ遺伝子を保持した。scPRINTでは、両HVGコントロールがより高いアノテーションのマクロF1を達成した一方、AdaGeneBudgetは刺激誘導性の埋め込み方向をより忠実に保持した。これらの結果は、生物学的知見に基づいた細胞適応型遺伝子トークン割り当てが、既存のscFMsを新しいデータセットに適用するためのアーキテクチャおよびシステムレベルの効率化手法を補完する実用的な手段となることを示すものである。また、細胞適応型入力割り当てが、有限のトークン予算下で動作する将来のモデルにとって有用な設計原則となる可能性を示唆している。"
   }
 ]
