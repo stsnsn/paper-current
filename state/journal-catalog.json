@@ -2353,6 +2353,13 @@
     "scope": []
   },
   {
+    "name": "Communications medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Comparative biochemistry and physiology. Part B, Biochemistry & molecular biology",
     "scope": [
       "ecology",
@@ -3437,6 +3444,13 @@
   },
   {
     "name": "Expert opinion on investigational drugs",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Expert opinion on pharmacotherapy",
     "scope": [
       "genomics",
       "microbiology"
@@ -5640,6 +5654,13 @@
     ]
   },
   {
+    "name": "Journal of immunology (Baltimore, Md. : 1950)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of immunotherapy and precision oncology",
     "scope": [
       "genomics",
@@ -5731,6 +5752,13 @@
     "name": "The Journal of investigative dermatology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of Korean Academy of Nursing",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -6083,6 +6111,13 @@
   },
   {
     "name": "The journal of physical chemistry. B",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The journal of physical chemistry letters",
     "scope": [
       "genomics",
       "microbiology"
@@ -8073,6 +8108,7 @@
   {
     "name": "Pesticide biochemistry and physiology",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -9215,6 +9251,13 @@
     ]
   },
   {
+    "name": "Translational gastroenterology and hepatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Translational oncology",
     "scope": [
       "genomics",
@@ -9726,6 +9769,13 @@
   },
   {
     "name": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Zhonghua wei zhong bing ji jiu yi xue",
     "scope": [
       "genomics",
       "microbiology"
