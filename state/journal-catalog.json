@@ -8,6 +8,13 @@
     ]
   },
   {
+    "name": "aBIOTECH",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Access microbiology",
     "scope": [
       "ecology",
@@ -220,6 +227,13 @@
     ]
   },
   {
+    "name": "Advances in applied microbiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Advances in biochemical engineering/biotechnology",
     "scope": [
       "genomics",
@@ -319,6 +333,13 @@
   },
   {
     "name": "American journal of clinical dermatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The American journal of clinical nutrition",
     "scope": [
       "genomics",
       "microbiology"
@@ -2364,6 +2385,13 @@
     ]
   },
   {
+    "name": "Comparative immunology reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Comprehensive reviews in food science and food safety",
     "scope": [
       "ecology",
@@ -3594,6 +3622,13 @@
     ]
   },
   {
+    "name": "Food microbiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Food research international (Ottawa, Ont.)",
     "scope": [
       "ecology",
@@ -4150,6 +4185,13 @@
   },
   {
     "name": "IEEE transactions on pattern analysis and machine intelligence",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "IJID regions",
     "scope": [
       "genomics",
       "microbiology"
@@ -5074,6 +5116,13 @@
     ]
   },
   {
+    "name": "Journal of Cancer",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of cardiovascular development and disease",
     "scope": [
       "genomics",
@@ -5117,6 +5166,13 @@
   },
   {
     "name": "Journal of cellular physiology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of chemical education",
     "scope": [
       "genomics",
       "microbiology"
@@ -5377,6 +5433,13 @@
   },
   {
     "name": "Journal of experimental botany",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of experimental & clinical cancer research : CR",
     "scope": [
       "genomics",
       "microbiology"
@@ -6252,6 +6315,13 @@
     ]
   },
   {
+    "name": "Journal of veterinary science",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of viral hepatitis",
     "scope": [
       "genomics",
@@ -6574,6 +6644,7 @@
   {
     "name": "Medical mycology",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -6631,6 +6702,13 @@
   },
   {
     "name": "Medicine and pharmacy reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Medicine in microecology",
     "scope": [
       "genomics",
       "microbiology"
@@ -7853,6 +7931,13 @@
     ]
   },
   {
+    "name": "Pakistan journal of biological sciences : PJBS",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Pakistan journal of pharmaceutical sciences",
     "scope": [
       "genomics",
@@ -8231,6 +8316,13 @@
     "name": "Plant disease",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Plant diversity",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -8798,6 +8890,13 @@
     ]
   },
   {
+    "name": "Science & justice : journal of the Forensic Science Society",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Science signaling",
     "scope": [
       "genomics",
@@ -9123,6 +9222,13 @@
     ]
   },
   {
+    "name": "Translational pediatrics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Translational psychiatry",
     "scope": [
       "genomics",
@@ -9275,6 +9381,13 @@
     ]
   },
   {
+    "name": "Urologiia (Moscow, Russia : 1999)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Vaccine",
     "scope": [
       "genomics",
@@ -9347,6 +9460,13 @@
   },
   {
     "name": "Veterinary parasitology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Veterinary parasitology, regional studies and reports",
     "scope": [
       "genomics",
       "microbiology"
@@ -9493,6 +9613,13 @@
     "name": "Water science and technology : a journal of the International Association on Water Pollution Research",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Wei sheng yan jiu = Journal of hygiene research",
+    "scope": [
       "genomics",
       "microbiology"
     ]

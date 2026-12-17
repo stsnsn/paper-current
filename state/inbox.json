@@ -622945,5 +622945,61 @@
     "related_dois": [
       "10.21037/tcr-2026-2564"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2023907",
+    "title": "Multi-omics analysis reveals microbiota-gut-brain metabolic remodeling associated with Mongolian medicine Zhennaoshu therapy in migraine",
+    "abstract": "BackgroundMigraine is a recurrent neurological disorder characterized by trigeminovascular activation, nociceptive sensitization, neuroinflammation, and metabolic disturbances. Emerging evidence suggests that the microbiota-gut-brain axis contributes to migraine pathophysiology through microbial metabolites, immune signaling, and lipid-mediated communication. Mongolian Medicine Zhennaoshu Therapy (MMZT) is a traditional external intervention used clinically for neurological disorders, but its effects on migraine and the underlying microbiota-metabolite-brain mechanisms remain poorly understood.MethodsA recurrent migraine-like model was established in male Sprague-Dawley rats by repeated subcutaneous administration of nitroglycerin (NTG). Rats were treated with MMZT or flunarizine hydrochloride. Behavioral responses were assessed using the open field, hot plate, and von Frey tests. Brain histopathology, CGRP and c-FOS expression, oxidative stress, and lipid-related biochemical indices were evaluated. Shotgun metagenomic sequencing was performed to characterize gut microbial alterations, while untargeted metabolomics were conducted on intestinal contents, serum, and brain tissue. Integrated microbiota-metabolite correlation analysis was combined with immunofluorescence and western blotting to assess glial activation, tight-junction proteins, neuroplasticity-related proteins, and lipid-signaling molecules.ResultsMMZT significantly alleviated NTG-induced locomotor impairment and thermal and mechanical hypersensitivity, reduced brain histopathological injury, and suppressed CGRP and c-FOS activation. MMZT also restored GSH and SOD levels, reduced MDA accumulation, and decreased elevated TC, TG, and FFA levels. Gut microbial profiling showed marked remodeling of family-level microbial composition, particularly involving Akkermansiaceae, Muribaculaceae, Bifidobacteriaceae, Lactobacillaceae, Erysipelotrichaceae, and Bacteroidaceae. Intestinal metabolomics revealed prominent regulation of glycerophospholipid, fatty-acid, and sphingolipid metabolism, including LPCs, LPEs, FAHFAs, and C-8 ceramide. Serum metabolomics further identified MMZT-responsive fatty-acid-derived metabolites, including FAHFA 16:0, FAHFA 18:0, 9,10-DHOME, and 13(S)-HODE. In brain tissue, MMZT reversed migraine-associated alterations in N-stearoyl dopamine and modulated broader amino-acid, lipid, nucleotide, and energy-related metabolic pathways. Integrated correlation analysis linked specific bacterial families with stearoyl ethanolamide, histamine, xanthosine, thiamine, LPC O-18:1, and other metabolites. These multi-omics alterations were accompanied by reduced GFAP and IBA1 expression, restoration of Occludin and ZO-1, increased CB1 and PPARα, decreased FAAH and TRPV1, and normalization of BDNF/SYN1-related signaling.ConclusionMMZT alleviated NTG-induced migraine-like phenotypes and was associated with coordinated remodeling of gut microbial communities and lipid-related metabolic profiles across intestinal, circulating, and central compartments. These alterations were accompanied by attenuated neuroinflammatory responses, increased expression of barrier-associated tight-junction proteins, and modulation of CB1/FAAH/PPARα/TRPV1-related signaling proteins. Collectively, these findings suggest that microbiota-associated lipid metabolic remodeling and its interactions with central neuroinflammatory and nociceptive signaling may contribute to the anti-migraine effects of MMZT through the microbiota-gut-brain axis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2023907",
+    "date": "2026-12-17",
+    "authors": "Chaolumen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2023907",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7006,
+    "collected_at": "2026-12-17T18:36:17.082239+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2023907"
+    ]
   }
 ]
