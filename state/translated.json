@@ -424259,5 +424259,316 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "線形、パンゲノムグラフ、およびアセンブリに基づくゲノム表現におけるロングリード生殖細胞系列構造変異コールのベンチマーク",
     "abstract_ja": "背景\n                     ロングリードシーケンシングは構造変異（SV）の検出精度を向上させるが、シーケンシング技術、ゲノム表現、およびコール戦略がSVコール性能にどのような影響を及ぼすかについては、いまだ十分に解明されていない。\n                  \n                     結果\n                     本研究では、2つの確立されたトゥルースセット（Platinum PedigreeおよびGIAB Medically-Relevant Genes）と、独自に検証した臨床変異セットを用い、14種類のSVコーラーにわたる4つのワークフローをベンチマーク評価した。線形リファレンスおよびアセンブリベースのワークフローは、一般的に感度と適合率のバランスが最も良好であった。線形ワークフローにおいて、PacBio HiFiおよびONTデータでは、それぞれSawfishとDeBreakが最高のF1スコアを記録した。GRCh38ベースの線形座標評価グラフアライメントに続き線形座標へ投影する手法（graph +P）は、ほとんどのコーラーにおいて性能を低下させた。コーラー間の解析により、高信頼度変異の安定したコアが存在する一方で、コーラー固有の寄与も顕著であることが明らかになり、単一のコーラーではSVランドスケープの全体像を捉えきれないことが示された。線形ワークフローにおいて、ユニオンアンサンブルは適合率を犠牲にして感度を向上させ、DeBreak+Sawfish+SeverusおよびDeBreak+Dysgu+KledがそれぞれPacBio HiFiおよびONTで最高の感度を達成した。しかし、コンセンサスアンサンブルでは期待された適合率の向上が得られず、これはツール間でのコールの統合を困難にする、一貫性のないSV表現を反映している可能性がある。\n                  \n                     結論\n                     線形リファレンスワークフローは現在、SV検出における堅牢なアプローチであり、評価したコーラーおよびシーケンシング技術全体で最大0.84のF1スコアを達成している。グラフベースのアプローチは依然として有望であるが、その潜在能力を最大限に引き出すには、グラフネイティブな変異表現を考慮したSVコーラーおよびベンチマークフレームワークが必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1967201",
+    "title": "Aging and the gut-liver axis in metabolic dysfunction-associated steatotic liver disease: evidence, candidate mechanisms, and therapeutic implications",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is an important concern in older adults, but associations in older populations do not establish that aging modifies those associations. This structured narrative review draws on an initial PubMed and Web of Science candidate library (21 June 2026; 363 records, 320 after deduplication), retained source-selection records, and supplementary targeted PubMed searches on 11 November 2026. We distinguish older-population representation, dedicated age-gradient analyses and formal age-by-exposure interactions, and separate natural aging from experimentally induced cellular senescence. Claim-specific descriptors distinguish descriptive associations, prospective or randomized contrasts, specified experimental perturbations and human mediation; they are not a study-quality ranking. Human taxonomic associations vary by population. None of the selected human studies reported a formal age-by-microbial-exposure interaction test. Naturally aged animal studies identify selected microbiota-host links, including sex- and compartment-dependent bile-acid responses, but do not establish age-dependent mediation in older humans. Barrier and metabolite findings depend on source confirmation, anatomical compartment, host processing and clearance. Null and discordant results limit generalization: microbial target engagement can occur without improved liver fat, and biochemical or imaging responses do not independently establish fibrosis reversal or clinical-event benefit. We prioritize testable hypotheses linking microbial bile-acid functions, measured host exposure, frailty-related responsiveness and liver outcomes, with explicit age comparisons and source validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1967201",
+    "date": "2026-12-17",
+    "authors": "Chenzhou Xu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1967201",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6977,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1967201"
+    ],
+    "translation": {
+      "title": {
+        "hash": "05e86c49a273d6c413b62bb5992733c66d6b5b59c7e34803cad790e4598bfed3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ceadc7f83a4580a208ed1ef99fee8341af4bce7033d25ea05e147bf71875b251",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝機能障害に伴う脂肪性肝疾患における加齢と腸肝軸：エビデンス、候補機序、および治療的意義",
+    "abstract_ja": "代謝機能障害関連脂肪性肝疾患（MASLD）は高齢者において重要な懸念事項であるが、高齢集団における関連性は、加齢がそれらの関連性を変化させることを立証するものではない。本構造化ナラティブレビューでは、初期のPubMedおよびWeb of Science候補ライブラリ（2026年6月21日時点；363件、重複排除後320件）、保持されたソース選択レコード、および2026年11月11日に実施した補足的なPubMedターゲット検索を活用している。我々は、高齢集団の代表性、専用の年齢勾配解析および正式な年齢・曝露間相互作用を区別し、自然な加齢と実験的に誘導された細胞老化を分離して扱う。エビデンス固有の記述子により、記述的な関連性、前向きまたはランダム化比較、特定の実験的摂動、およびヒト介在性を区別しており、これらは研究の質のランキングではない。ヒトにおける分類学的関連性は集団によって異なる。選定したヒト研究の中で、正式な年齢・微生物曝露間相互作用試験を報告したものはなかった。自然加齢動物研究では、性やコンパートメント依存的な胆汁酸反応を含む特定の微生物叢・宿主間の関連性が特定されているが、高齢ヒトにおける年齢依存的な介在性は立証されていない。バリアおよび代謝物に関する知見は、ソースの確認、解剖学的コンパートメント、宿主の処理およびクリアランスに依存する。無効または不一致の結果は一般化を制限する。微生物の標的への関与は肝脂肪の増加なしに起こり得るほか、生化学的または画像学的反応は、線維化の逆転や臨床事象への有益性を独立して立証するものではない。我々は、微生物の胆汁酸機能、測定された宿主曝露、フレイル関連の反応性、および肝アウトカムを結びつける、明示的な年齢比較とソース検証を伴う検証可能な仮説を優先する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/mra.00190-26",
+    "title": "Complete genome sequence of a goatpox virus isolated from a goat in Bangladesh.",
+    "abstract": "Goatpox is an economically significant disease in goats caused by strains of goatpox virus. Here, we report the genome sequence of Capripoxvirus goatpox isolate BLRI_Bangladesh_GTPV-43 obtained from a goat in Bangladesh in 2021, contributing to the limited genomic data available for goatpox in South Asia and providing a foundation for future comparative and evolutionary studies.",
+    "journal": "Microbiology Resource Announcements",
+    "doi": "10.1128/mra.00190-26",
+    "date": "2026-11-05",
+    "authors": "Hossen A, Samad MA, Karim MR, Uddin ASMA, Akter MN, Shithi KN, Islam A, Selleck PW, Bulach DM, Bowden TR.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43164631",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854228",
+    "pmid": "43164631",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 12,
+    "collected_at": "2026-12-17T12:59:19.014241+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1128/mra.00190-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b608e17a48b4a24559c8aa497274a397badf9113f45668cad94306b227ba9c8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "65970ec494e3105c40bc790c9f5ffb60f2ae5041e34a4244bfcea743d8d45fc7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バングラデシュのヤギから分離されたヤギ痘ウイルスの全ゲノム配列。",
+    "abstract_ja": "ヤギ痘は、ヤギ痘ウイルスの株によって引き起こされる、ヤギにおける経済的に重要な疾患である。本報では、2021年にバングラデシュのヤギから得られたヤギ痘ウイルス分離株BLRI_Bangladesh_GTPV-43のゲノム配列を報告する。これにより、南アジアにおけるヤギ痘に関して利用可能な限られたゲノムデータに寄与し、今後の比較研究および進化研究の基盤を提供する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02589-1",
+    "title": "Unveiling the hidden biodiversity of chemosensitive microorganisms in the rare biosphere",
+    "abstract": "Background\n                     Chemoreception plays a central role in microbial adaptability, influencing both community structure and interactions with the environment. However, many chemosensitive microorganisms occur at low abundances in natural ecosystems, limiting their detection and study using conventional metagenomic sequencing. This detection challenge is compounded by the fact that chemoreceptor (CR) genes are among the most diverse prokaryotic gene families, requiring high sequencing depth to fully characterize. Here, we employed a custom-designed target capture sequencing approach, encompassing all known chemoreceptor genes from both cultured and uncultured microorganisms, to uncover and characterize the vast chemosensory potential and biodiversity within the rarest fractions of the microbiome.\n                  \n                     Results\n                     Compared to standard environmental sequencing methods, our approach enhanced the detection of chemoreceptor (CR) genes and their associated sensing domains by orders of magnitude across diverse environments, including the rhizosphere, phyllosphere, soil, aquatic ecosystems, the human gut, and bovine rumen. This enabled the identification of thousands of low-abundance chemosensitive microorganisms that remained undetectable using conventional sequencing approaches, including known plant pathogens and symbionts. Phylogenetic analysis revealed highly divergent CR diversity, potentially derived from poorly characterized chemosensitive lineages at the phylum or class level.\n                  \n                     Conclusions\n                     Our study provides a new perspective on the chemoreception capabilities of environmental microbes and opens new avenues for discovering and characterizing novel microbial sensing mechanisms. Beyond chemoreceptors, this work establishes a generalizable framework for targeting the high-depth sequencing of large and highly diverse gene families with full phylogenetic coverage, enabling systematic access to previously unknown functional diversity.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02589-1",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02589-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6989,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s40168-026-02589-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4cfe0a34d9140c470a3088e27ec5caf0589d22ffc5203439a8f236424e4cfa07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "742b4bc52d7aea6923829572c1c72bc75633ea31e900373ac3bfe436270dc834",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "希少生物圏における化学感受性微生物の隠れた生物多様性の解明",
+    "abstract_ja": "背景\n                     化学受容は微生物の適応能において中心的な役割を果たし、群集構造と環境との相互作用の両方に影響を与える。しかし、多くの化学感受性微生物は自然生態系において低存在量であるため、従来のメタゲノムシーケンシングによる検出や研究が制限されている。この検出上の課題は、化学受容体（CR）遺伝子が最も多様な原核生物遺伝子ファミリーの一つであり、完全に特性解析するには高いシーケンシング深度が必要であるという事実によってさらに深刻化している。本研究では、培養および未培養の微生物の両方から既知のすべての化学受容体遺伝子を網羅する、独自に設計したターゲットキャプチャシーケンシング手法を用い、マイクロバイオームの最も希少な画分における膨大な化学感覚ポテンシャルと生物多様性を明らかにし、その特性を解析した。\n                  \n                     結果\n                     標準的な環境シーケンシング手法と比較して、我々の手法は、根圏、葉圏、土壌、水圏生態系、ヒト腸管、ウシ第一胃を含む多様な環境において、化学受容体（CR）遺伝子およびそれらに関連する感知ドメインの検出能を数桁向上させた。これにより、既知の植物病原体や共生菌を含む、従来のシーケンシング手法では検出できなかった数千種類の低存在量の化学感受性微生物を同定することが可能となった。系統解析の結果、高度に分岐したCR多様性が明らかになり、これは門または綱レベルで特性解析が不十分な化学感受性系統に由来する可能性がある。\n                  \n                     結論\n                     本研究は、環境微生物の化学受容能に関する新たな視点を提供し、新規の微生物感知機構を発見し特性解析するための新たな道を切り拓くものである。化学受容体にとどまらず、本研究は、完全な系統的網羅性を備えた大規模かつ極めて多様な遺伝子ファミリーの高深度シーケンシングを標的とする汎用的なフレームワークを確立し、これまで未知であった機能的多様性への体系的なアクセスを可能にする。\n                     \nビデオ抄録"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01073-y",
+    "title": "Machine learning dataset and benchmark for accurate T cell receptor-pHLA binding prediction.",
+    "abstract": "A central challenge in immunology and therapeutic design is accurately predicting the diverse interactions between T cell receptors and peptide-human leukocyte antigen (pHLA) complexes. Existing machine learning tools are hindered by incomplete sequence data and biased nonbinding examples. Here we present Hi-TPH, a large-scale hierarchical dataset featuring an on-the-fly selection method for generating nonbinding data. We further develop Hi-TPH-PLMs, a collection of protein language models (PLMs) with varied architectures and scales, fine-tuned on Hi-TPH. These models achieve a 19.2% performance gain over state-of-the-art tools on an external wet-lab test set. Leveraging the hierarchical structure of Hi-TPH, detailed analyses dissect the contribution of different molecular components to binding prediction and reveal their synergistic interplay; for instance, the prediction contribution of HLA relies on the presence of full T cell receptor chains. Hi-TPH and Hi-TPH-PLMs are publicly released to support the development of more reliable tools for advanced immunoinformatics research and personalized immunotherapy.",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01073-y",
+    "date": "2026-10-26",
+    "authors": "Zhu X, Lu J, Lu Y, Zhang Y, Feng F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42934405",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42934405",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4649,
+    "collected_at": "2026-11-15T17:43:20.738046+00:00",
+    "collected_date": "2026-11-16",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-11-15",
+    "related_dois": [
+      "10.1038/s43588-026-01073-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d51825011ba5197d7ce9d24d30a0a40cab7b7e50208a06c0c8651c2739807d22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f052b5a6d76745017e2a606839142a29462f4efaea889c095101c0521454baa2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:34:38.919926+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "T細胞受容体-pHLA結合を正確に予測するための機械学習データセットおよびベンチマーク。",
+    "abstract_ja": "免疫学および治療設計における中心的な課題は、T細胞受容体とペプチド-ヒト白血球抗原（pHLA）複合体との間の多様な相互作用を正確に予測することである。既存の機械学習ツールは、不完全な配列データやバイアスのかかった非結合例によって制約を受けている。本研究では、非結合データを生成するためのオンザフライ選択手法を備えた大規模階層型データセットであるHi-TPHを提案する。さらに、Hi-TPHでファインチューニングを施した、多様なアーキテクチャとスケールを持つタンパク質言語モデル（PLM）のコレクションであるHi-TPH-PLMsを開発した。これらのモデルは、外部のウェットラボテストセットにおいて、最先端のツールを19.2%上回る性能を達成した。Hi-TPHの階層構造を活用することで、詳細な解析により異なる分子構成要素の結合予測への寄与を解明し、それらの相乗的な相互作用を明らかにした。例えば、HLAの予測寄与は、完全なT細胞受容体鎖の存在に依存している。Hi-TPHおよびHi-TPH-PLMsは、高度な免疫情報学研究および個別化免疫療法のための、より信頼性の高いツールの開発を支援するため、公開されている。"
   }
 ]
