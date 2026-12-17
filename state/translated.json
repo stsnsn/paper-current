@@ -422271,5 +422271,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "酵素的PFAS脱フッ素化に向けたフルオロ酢酸脱ハロゲン化酵素（FAcD）変異体の機構的探索",
     "abstract_ja": "ペルフルオロアルキルおよびポリフルオロアルキル物質（PFAS）は、強固なC-F結合（約460-533 kJ mol-1）により脱フッ素化に抵抗する、残留性の人為的「永遠の化学物質」である。改定されたEU飲料水指令では、指定された20種類のPFASの合計に対して0.10 μg L-1、全PFASに対して0.50 μg L-1というパラメータ値が設定されている。本研究では、Boltz-2を用いて2,150種類の細菌由来フルオロ酢酸脱ハロゲン化酵素（FAcD）変異体を26種類のPFASおよびフルオロ酢酸と共折りたたみさせ、均一に高いモデル信頼度（ρ = +0.08）を得つつも、触媒能の追跡が不十分なメカニズム優先型パイプライン「DeFluorX」を提案する。そこで、FAcDの既知の制御メカニズムであるフルオロ酢酸に対するRPA1163の制御機構（Odelta...C-α距離およびOdelta-C-α-F角、リレー、カルボキシレートクランプ、F安定化剤、Fクレードル、および切断結合強度、背面閉塞、β-フッ素化、結合多重性に対するペナルティ）に基づき、複合体をSN2脱フッ素化幾何構造によってランク付けおよび階層化した。この階層化により、アルファプロテオバクテリア酵素を含む、分解確率の高い8つの複合体（平均角度173.2度、距離2.91 Å）が特定された。これらは、対照群の163度に対し、172-178度でモノ-、ジ-、およびトリフルオロ酢酸が攻撃する構造であった。我々は、1 μSで制限したDesmond MD、MM-GBSA、およびB3LYP/6-31G** QM/MMを用いた複合体あたり3つのWaterMap対応ベストMDフレームのスキャンによるWaterMap解析を実施した。全12フレームにおいて、1.1から11.8 kcal mol-1の障壁を持つ生成物末端のC-F切断が認められ、脱離したフッ化物は-0.43から-0.63 eであった。現在、ラボでの検証を継続中である。"
+  },
+  {
+    "id": "10.1038/s41564-026-02515-z",
+    "title": "MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry",
+    "abstract": "GWAS in Japanese individuals identified East Asian-specific protective loci, including MUC19 and CAMK1G, against severe COVID-19, highlighting population-specific genetic factors and altered mucin expression in salivary glands during infection.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02515-z",
+    "date": "2026-12-16",
+    "authors": "Ho Namkoong",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02515-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6912,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41564-026-02515-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ba2732529e92f6be2255a843628085fea850d698849eee1be25e34731d098243",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0f85b239fbba3993d416547d9c16a899f630a1425259ee175e7e5209dbe470b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MUC19は東アジア系における重症COVID-19の遺伝的因子である",
+    "abstract_ja": "日本人を対象としたGWASにより、重症COVID-19に対するMUC19やCAMK1Gを含む東アジア特有の保護遺伝子座が同定された。このことは、集団特異的な遺伝的要因および感染時の唾液腺におけるムチン発現の変化を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1371/journal.pbio.3004162",
+    "title": "Directed evolution of the Drosophila microbiome improves intestinal health and extends life span",
+    "abstract": "by Matt Ulgherait, Yiwei Sun, Yiming Huang, Pritika Pandey, Aaron Colley, Timothy Y. Chang, Carly Y. Lam, Julie C. Canman, Harris H. Wang, Mimi Shirasu-Hiza\n\nThe gut microbiome and its bacterially derived metabolites are known to affect many aspects of the host organism’s health, including metabolism, immune response, intestinal inflammation, oxidative stress, and even life span. Because pathological changes in the gut microbiome and these functions are associated with aging, many have hypothesized that we could protect against aging by generating beneficial changes to the gut microbiome. Here, we directed evolution outside of the host (ex vivo) and generated a Drosophila gut microbiome resistant to paraquat, a toxin that causes oxidative stress. Compared to a control microbiome, this paraquat-resistant (PQR) microbiome transplanted back into the Drosophila gut endowed the host with multiple health benefits: increased resistance to paraquat ingestion, reduced reactive oxygen species (ROS) levels in the gut, and extended life span. We identified the beneficial species of the PQR microbiome as Lactiplantibacillus plantarum and further identified mutations specific to life span-extending isolates linked to greater production of acetate. Directly feeding this short-chain fatty acid, acetate, to Drosophila decreased reactive oxygen levels in the gut, decreased intestinal leakage typically associated with old age, and extended life span, similar to the effects of PQR bacteria in the gut. These results serve as proof of principle that increasing the resistance of the microbiome to paraquat via directed ex vivo evolution could serve as a therapeutic strategy to protect against aging.",
+    "journal": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3004162",
+    "date": "2026-12-16",
+    "authors": "Mimi Shirasu-Hiza",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosbiology/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6962,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://journals.plos.org/plosbiology/feed/atom"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1371/journal.pbio.3004162"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a58ccb6b771ab534d3dcc91b45e128a88b9ca0ae6ea5d90f8409420556f0b3ba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "625a3de918e6321afeb08b2a9a0d79731c30bcba43888e434bb788aa4b992e22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ショウジョウバエのマイクロバイオームの指向性進化は、腸管の健康を改善し、寿命を延ばす。",
+    "abstract_ja": "Matt Ulgherait, Yiwei Sun, Yiming Huang, Pritika Pandey, Aaron Colley, Timothy Y. Chang, Carly Y. Lam, Julie C. Canman, Harris H. Wang, Mimi Shirasu-Hiza 著\n\n腸内マイクロバイオームおよびその細菌由来代謝物は、代謝、免疫応答、腸管炎症、酸化ストレス、さらには寿命に至るまで、宿主生物の健康の多くの側面に影響を及ぼすことが知られている。腸内マイクロバイオームの病理学的変化およびこれらの機能は加齢に関連しているため、腸内マイクロバイオームに有益な変化をもたらすことで老化を防止できるのではないかという仮説が多く提唱されてきた。本研究では、宿主外での進化誘導（ex vivo）を行い、酸化ストレスを引き起こす毒素であるパラコートに耐性を持つショウジョウバエの腸内マイクロバイオームを作製した。対照マイクロバイオームと比較して、このパラコート耐性（PQR）マイクロバイオームをショウジョウバエの腸内に再移植したところ、宿主に複数の健康上の利点がもたらされた：パラコート摂取に対する耐性の向上、腸内における活性酸素種（ROS）レベルの低下、および寿命の延長である。我々は、PQRマイクロバイオームの有益な菌種としてLactiplantibacillus plantarumを同定し、さらに酢酸の産生増加に関連する寿命延長分離株に特有の変異を同定した。この短鎖脂肪酸である酢酸をショウジョウバエに直接給餌したところ、腸内の活性酸素レベルが低下し、通常加齢に伴う腸管漏出が減少し、寿命が延長した。これは、腸内におけるPQR細菌の効果と同様であった。これらの結果は、指向性ex vivo進化によってマイクロバイオームのパラコート耐性を高めることが、老化を防止するための治療戦略となり得るという原理実証となる。"
+  },
+  {
+    "id": "10.1038/s41564-026-02558-2",
+    "title": "Light history drives accumulation of heritable energy stores that enhance diatom growth",
+    "abstract": "Microfluidics-based time-resolved single-cell tracking of Thalassiosira pseudonana shows how cells growing in the dark can achieve growth rates similar to those grown in the light.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02558-2",
+    "date": "2026-12-16",
+    "authors": "Roman Stocker",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02558-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "diatom"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6913,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41564-026-02558-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a3170f3bb3e2facbcae0fb808c2e6e01940fddc24071d3b3a8e767a6c8e1068b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c31cef77a6a15d078d3ca264486a2f80ee50f9359e11bd211f9dc5369572d195",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "光合成は、珪藻の成長を促進する遺伝性エネルギー貯蔵量の蓄積を促す。",
+    "abstract_ja": "マイクロ流体工学を用いたThalassiosira pseudonanaの時間分解単一細胞追跡により、暗所で増殖する細胞が明所で増殖する場合と同様の増殖速度を達成し得ることが示された。"
+  },
+  {
+    "id": "10.1038/s41564-026-02553-7",
+    "title": "An uncultivated Rickettsiales is implicated in diatom mortality and nitrogen siphoning",
+    "abstract": "Investigation of an extracellular algicidal bacterium suggests it could be an evolutionary intermediate between free-living bacteria and obligate parasites within the Rickettsiales.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02553-7",
+    "date": "2026-12-16",
+    "authors": "Xavier Mayali",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02553-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Diatom",
+        "bacteria",
+        "bacterium",
+        "diatom"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6914,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41564-026-02553-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b1f5cbeba93f165de4363f769e21067b45f8c438ed4aeeaba9f35d3a4ef8c60b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "27d54524237fb4db845ec006c5bc84caa38a5e256a5219a361684ad725f98f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:28:23.451452+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "未培養のリケッチア目菌が、珪藻の死亡および窒素吸収阻害に関与している。",
+    "abstract_ja": "細胞外殺藻細菌の調査により、本菌がリケッチア目における自由生活性細菌と絶対寄生菌との間の進化的中間形態である可能性が示唆された。"
   }
 ]
