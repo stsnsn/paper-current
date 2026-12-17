@@ -422548,5 +422548,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "未培養のリケッチア目菌が、珪藻の死亡および窒素吸収阻害に関与している。",
     "abstract_ja": "細胞外殺藻細菌の調査により、本菌がリケッチア目における自由生活性細菌と絶対寄生菌との間の進化的中間形態である可能性が示唆された。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774251",
+    "title": "Generalist viruses with distinct ecological strategies persist in the dynamic subseafloor",
+    "abstract": "Viruses shape microbial communities and global biogeochemical cycles, yet our understanding of viral dynamics comes largely from the sunlit ocean rather than the subsurface biosphere that harbors much of Earth's microbial life. Here, using a two-year time series of 40 metagenomes from a deep-sea hydrothermal vent, we analyze the temporal dynamics and host range of subsurface virus-host interactions. We identified a small but persistent number of generalist viruses infecting multiple phyla, and in some rare cases, domains. These generalist viruses have distinct ecological strategies compared to specialist viruses: they persist longer, harbor a distinct suite of auxiliary metabolic genes (AMGs), and encode more diverse anti-defense systems than specialist viruses, suggesting that these dense, dynamic habitats select for viral host flexibility. Together, our findings reveal a distinct viral regime in the dark ocean and identify broad host range as a key viral strategy in dynamic subsurface ecosystems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774251",
+    "date": "2026-12-16",
+    "authors": "Anderson, R. E., Borden, W., Opria, K., Tran, A., Caplan, B., Osborn, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774251v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6963,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774251"
+    ],
+    "translation": {
+      "title": {
+        "hash": "63d6fd564c3c23f2c4f43159ea600912320ef2e839f8a8efebc1e6700c38129c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a47256738d2442cac223540c89527f2d78dc75f09543e435fdd36bb990a881eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "明確な生態戦略を持つジェネラリストウイルスは、動的な海底底質に生存している。",
+    "abstract_ja": "ウイルスは微生物群集や地球規模の生物地球化学的循環を形成しているが、ウイルス動態に関する我々の理解は、地球の微生物生命の多くが生息する地下生物圏よりも、むしろ太陽光が降り注ぐ海洋から得られたものが大きい。本研究では、深海熱水噴出孔由来のメタゲノム40セットの2年間にわたる時系列データを用い、地下におけるウイルスと宿主の相互作用の時間的動態および宿主範囲を解析した。その結果、複数の門、さらには稀にいくつかのドメインに感染する、少数ながらも持続的に存在するジェネラリストウイルスを同定した。これらのジェネラリストウイルスは、スペシャリストウイルスと比較して明確な生態学的戦略を有している。すなわち、生存期間がより長く、特有の補助代謝遺伝子（AMGs）群を保持しており、さらにスペシャリストウイルスよりも多様な防御システムをコードしている。このことは、こうした高密度で動的な生息環境が、ウイルスの宿主柔軟性を淘汰していることを示唆している。以上の知見を総合すると、暗黒の海洋における特有のウイルスレジームが明らかになるとともに、動的な地下生態系において広範な宿主範囲を持つことが主要なウイルス戦略であることが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.10.723372",
+    "doi": "10.64898/2026.05.10.723372",
+    "title": "PhoPQ is an upstream regulator of quorum sensing in small colony variant subpopulations of Pseudomonas aeruginosa",
+    "abstract": "Pseudomonas aeruginosa is an opportunistic human pathogen that is hospital-endemic, forming biofilms on medical equipment and causing thousands of hospital-acquired infections each year. The success of P. aeruginosa as an opportunistic pathogen is linked to its phenotypic and genotypic adaptability. Relatedly, P. aeruginosa forms a small colony subpopulation in response to stresses like oxygen limitation and antibiotic exposure. Additionally, P. aeruginosa coordinates population-level decisions using a mechanism of cell-cell communication called quorum sensing. P. aeruginosa is notorious for these signaling pathways to control virulence factor production and biofilm formation in the host. We show that certain quorum-sensing mutations promote phenotypic switching; specifically, deletion of lasR and autoinducer modulating mutations in rhlI enhanced small colony formation in a time course-dependent manner. Using transcriptome analyses of isogenic small and large colony variants, we show that small colony formation is driven in part by the PhoPQ two-component signal transduction system in quorum-sensing mutant backgrounds. Specifically, our data show that unphosphorylated PhoP represses rhlR gene expression, and that subsequent de-repression of quorum sensing contributes to the production of virulence factors and the small colony phenotype. In total, these findings provide insight on how mutations evolved by clinical strains might serve as a bet-hedging strategy to promote the formation of a small colony phenotype and alter quorum-sensing signaling within a subpopulation of a given community.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.10.723372"
+    ],
+    "date": "2026-11-03",
+    "authors": "Simanek, K. A.; Mendoza, A. G.; Kurtz, A. F.; Schumacher, M. L.; Pope, A. N.; Paczkowski, J. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.10.723372v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5973,
+    "collected_at": "2026-12-17T00:02:36.869469+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "399ffda3a1bf47cac8acf013eb5af049e893082b7ee458f78d4ffdf8a4e60884",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f920171a2e113548acb65fd8f0c1401e1f66da4ec8a29b3f2d39058609c211c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PhoPQは、Pseudomonas aeruginosaの小規模コロニー変異亜集団におけるクオラムセンシングの上流調節因子である。",
+    "abstract_ja": "Pseudomonas aeruginosaは、院内常在性を示す日和見性ヒト病原体であり、医療機器上にバイオフィルムを形成し、毎年数千件の院内感染を引き起こしている。日和見性病原体としてのP. aeruginosaの成功は、その表現型および遺伝子型の適応能に関連している。これに関連して、P. aeruginosaは酸素制限や抗生物質曝露などのストレスに応答して、小コロニー亜集団を形成する。さらに、P. aeruginosaはクオラムセンシングと呼ばれる細胞間コミュニケーション機構を用いて、集団レベルの意思決定を調整する。P. aeruginosaは、宿主における病原性因子の産生およびバイオフィルム形成を制御するこれらのシグナル伝達経路で知られている。我々は、特定のクオラムセンシング変異が表現型スイッチングを促進することを示す。具体的には、lasRの欠失およびrhlIにおける自己誘導調節変異が、経時的に依存した形で小コロニー形成を増強した。同系小コロニーおよび大コロニー変異体のトランスクリプトーム解析を用いて、クオラムセンシング変異体背景において、小コロニー形成が部分的にPhoPQ二成分シグナル伝達系によって駆動されることを示す。具体的に、我々のデータは、非リン酸化型PhoPがrhlR遺伝子の発現を抑制すること、およびその後のクオラムセンシングの脱抑制が病原性因子の産生と小コロニー表現型に寄与することを示している。総じて、これらの知見は、臨床株によって進化した変異が、小コロニー表現型の形成を促進し、特定のコミュニティ内の亜集団においてクオラムセンシングシグナル伝達を変化させるためのリスクヘッジ戦略としてどのように機能し得るかについての洞察を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774328",
+    "title": "First molecular detection and genetic characterization of RFAV (Amdoparvovirus carnivoran3) in a domestic dog in Russia",
+    "abstract": "Raccoon dog and fox amdoparvovirus (RFAV), a member of the species Amdoparvovirus carnivoran3, has recently emerged as a potential pathogen of domestic dogs, with two epidemiologically linked cases reported in Serbia and Croatia. Here, we report the first molecular detection and genomic characterization of RFAV in a domestic dog in Russia. Viral DNA was detected in a 20-month-old male Doberman Pinscher presenting with enteropathy, hepatopathy, progressive hypergammaglobulinemia, uveitis, and a perianal abscess. A newly developed whole-genome amplification assay enabled the recovery of a near-complete RFAV genome directly from the clinical specimen. Whole-genome phylogenetic analysis revealed a close relationship between the Russian and Serbian RFAV strains. In the VP2-based phylogeny, all three dog-associated RFAV sequences formed a distinct, strongly supported clade (bootstrap support, 99%). Comparative genomic analysis identified distinctive nucleotide substitutions at the NS1 splice donor and NS3 splice acceptor sites, as well as several amino acid substitutions in the NS1 and VP2 proteins, including substitutions within two antigenic loops of VP2. The functional significance of these genetic differences remains to be established. Our findings expand the known geographical distribution of RFAV infections in domestic dogs and suggest a common evolutionary origin of the dog-associated viruses. However, the limited availability of genomic and epidemiological data precludes definitive conclusions regarding their geographical origin and transmission routes. These findings underscore the importance of integrated genomic surveillance of RFAV in domestic and wild carnivores within the One Health framework to elucidate its evolutionary dynamics, cross-species transmission, and potential impact on canine health.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774328",
+    "date": "2026-12-16",
+    "authors": "Komissarov, A., Bragina, S., Yolshin, N., Ksenafontov, A., Perederiy, A., Icheva, A., Kudrya, K., Ivanova, A., Korzhanova, M., Danilenko, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774328v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6964,
+    "collected_at": "2026-12-17T00:06:23.124302+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774328"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6cb4c75008294ec52e51d8eac7a07461f57fa7809c42c76bdcae7f94b25cb2d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7477fd8c675fd11565076b6c58610766bb79b5b3ba69dde22d0e749e5d0776a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ロシアの家庭犬におけるRFAV（Amdoparvovirus carnivoran3）の初の分子学的検出および遺伝学的特性解析",
+    "abstract_ja": "Amdoparvovirus carnivoran3種に属するタヌキおよびキツネのアムドパルボウイルス（RFAV）は、最近、飼い犬の潜在的な病原体として浮上しており、セルビアとクロアチアで疫学的に関連した2例が報告されている。本報では、ロシアの飼い犬におけるRFAVの初の分子検出およびゲノム特性解析について報告する。腸症、肝症、進行性高ガンマグロブリン血症、ぶどう膜炎、および肛門周囲膿瘍を呈した20ヵ月齢のオスのドーベルマン・ピンシャーからウイルスDNAが検出された。新たに開発した全ゲノム増幅アッセイにより、臨床検体から直接、ほぼ完全なRFAVゲノムを回収することができた。全ゲノム系統解析により、ロシア株とセルビア株のRFAV系統間に密接な関係があることが明らかになった。VP2に基づく系統樹では、犬関連の3つのRFAV配列すべてが、明確に支持された独立したクレードを形成した（ブートストラップ支持率99%）。比較ゲノム解析により、NS1スプライスドナー部位およびNS3スプライスアクセプター部位における特徴的な塩基置換に加え、VP2の2つの抗原ループ内での置換を含む、NS1およびVP2タンパク質における複数のアミノ酸置換が同定された。これらの遺伝的差異の機能的意義については、まだ解明されていない。本知見は、飼い犬におけるRFAV感染の既知の地理的分布を拡大するものであり、犬関連ウイルスの共通の進化的起源を示唆している。しかし、ゲノムデータおよび疫学データの入手が限られているため、地理的起源や伝播経路に関する確定的な結論を導き出すことはできない。これらの知見は、進化動態、種間伝播、および犬の健康への潜在的な影響を解明するため、ワンヘルスの枠組みにおいて、飼い犬および野生の食肉目動物におけるRFAVの統合的なゲノムサーベイランスが重要であることを強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.17.752499",
+    "doi": "10.64898/2026.09.17.752499",
+    "title": "Genome-wide characterization of host factors involved in single-stranded RNA and DNA phage infection pathways",
+    "abstract": "Single-stranded RNA (ssRNA) and single-stranded DNA (ssDNA) bacteriophages form a key component of the global virome, yet the host genetic networks supporting their infection cycles remain poorly understood. Here we present a genome-wide map of the host factors involved in infection by F pilus-dependent ssRNA and ssDNA phages in Escherichia coli. Screens across ssRNA phages spanning all four genogroups of the Leviviricetes reveal a conserved network of host dependencies, with the notable exception of the F plasmid gene traD. Primary structural receptor components and DsbA-mediated disulfide bond formation are universally required to ensure F pilus integrity, whereas traD shows a strict genogroup-specific requirement during entry despite all lineages sharing the same receptor. Gene dosage screens identify elevated copy number of the genomic fragments encoding the HslU protease or the RNA chaperone StpA as barriers that restrict infection. Parallel assays with filamentous ssDNA phages confirm reliance on the host TolQRA complex for entry downstream of pilus engagement and track negative fitness signatures across envelope homeostasis clusters, reflecting the physiological burden of non-lytic virion extrusion. Comparative genomics and high-throughput genetics trace the selectivity of the isolation host, E. coli HSF, to a horizontally acquired Klebsiella capsule that excludes a large panel of double-stranded DNA phages isolated on other E. coli strains while allowing ssRNA and ssDNA virions to engage the extended F pilus and bypass the barrier through native pilus retraction. The work delivers a systematic, class-wide map of single-stranded phage-host interactions, a host platform for accessing uncultured viral diversity, and a functional blueprint for diagnostics, protein antibiotics and biocontrol tools that halt horizontal gene transfer.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.17.752499"
+    ],
+    "date": "2026-11-03",
+    "authors": "Murray, I.; Magar, R. T.; Piya, D.; Selvakumar, H.; Moriniere, L.; Koderivalappil, S.; Svab, M.; Thongchol, J.; Kazakov, A.; Elisabeth, N. H.; Alayouni, M.; Singh, P. P.; Muszynski, A.; Azadi, P.; Owen, S. V.; Zhang, J.; Friedman, S. D.; Arkin, A. P.; Deutschbauer, A.; Roux, S.; Mutalik, V. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.17.752499v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral",
+        "virome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5976,
+    "collected_at": "2026-12-17T00:02:36.869469+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "970b93f5cd5450ec84fc9d5a0a266a1a61f0063291055e46f3faaa892a18db34",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8ffd3d03ff7f07ac499d2ef15b3c80384a1fa20418644fb045e5b7687cb77e27",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T00:30:28.836837+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "一本鎖RNAおよびDNAファージ感染経路に関与する宿主因子のゲノムワイドな特性解析",
+    "abstract_ja": "一本鎖RNA（ssRNA）および一本鎖DNA（ssDNA）バクテリオファージは、世界的なビロームの主要な構成要素であるが、その感染サイクルを支える宿主の遺伝的ネットワークについては依然として十分に解明されていない。本研究では、大腸菌（Escherichia coli）におけるFピルス依存性ssRNAおよびssDNAファージの感染に関与する宿主因子のゲノムワイドマップを提示する。Leviviricetesの全4遺伝子群にわたるssRNAファージのスクリーニングにより、Fプラスミド遺伝子traDという顕著な例外を除き、宿主依存性の保存されたネットワークが明らかになった。Fピルスの完全性を確保するには、一次構造受容体構成因子およびDsbA介在性のジスルフィド結合形成が普遍的に必要である一方、traDは、すべての系統が同一の受容体を共有しているにもかかわらず、侵入時に厳格な遺伝子群特異的な要求性を示す。遺伝子量スクリーニングにより、HslUプロテアーゼまたはRNAシャペロンStpAをコードするゲノム断片のコピー数の増加が、感染を制限する障壁として同定された。糸状ssDNAファージを用いた並行アッセイにより、ピルスの係合後の侵入において宿主のTolQRA複合体に依存していることが確認され、エンベロープ恒常性クラスターにわたる負の適応度シグネチャーが追跡された。これは、非溶菌性ビリオンの排出に伴う生理学的負荷を反映している。比較ゲノミクスおよびハイスループット遺伝学的解析により、単離宿主である大腸菌HSFの選択性は、水平伝播したクレブシエラ（Klebsiella）カプセルに起因することが明らかになった。このカプセルは、他の大腸菌株で単離された広範な二本鎖DNAファージを排除する一方で、ssRNAおよびssDNAビリオンが伸長したFピルスに係合し、天然のピルス退縮を通じて障壁を回避することを可能にしている。本研究は、一本鎖ファージと宿主の相互作用に関する系統的なクラスワイドマップ、未培養のウイルス多様性にアクセスするための宿主プラットフォーム、および水平遺伝子伝達を阻止する診断法、タンパク質抗生物質、生物制御ツールのための機能的ブループリントを提供するものである。"
   }
 ]
