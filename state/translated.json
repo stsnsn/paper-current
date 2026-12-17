@@ -423971,5 +423971,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AdaGeneBudget: 効率的なシングルセル基盤モデルのための細胞適応型遺伝子トークン割り当て",
     "abstract_ja": "シングルセル基盤モデル（scFMs）は、各細胞を遺伝子関連トークンのシーケンスを用いて表現するため、細胞数や発現遺伝子数が増加するにつれて、埋め込み抽出のコストが増大する。既存の入力ポリシーは通常、固定の入力予算に依存しており、保持される遺伝子は、ランダムサブサンプリング、モデル固有のランキング、あるいはデータセットレベルの高変動遺伝子（HVG）パネルによって決定される。しかし、これらの手法では、各細胞に対してどの遺伝子を保持し、どれだけのトークンを割り当てるかを共同で決定することはない。本研究では、各遺伝子の発現量とリファレンス由来の逆検出頻度を組み合わせ、細胞の発現特異性スコアの質量の目標割合を捉える最短ランクのプレフィックスを保持する、学習不要の遺伝子トークン選択手法「AdaGeneBudget」を提案する。得られた細胞固有の予算は、最小および最大長によって制限され、細胞タイプのラベルを必要とせず、事前学習済みバックボーンを変更することもない。我々は、事前学習済みのscGPTおよびGeneformerモデルを用い、KangおよびPBMCリファレンスマッピングタスクにおけるフローズンバックボーン推論設定でAdaGeneBudgetを評価した。さらに、公式のHVGポリシーおよび発現のみのHVGコントロールとの比較としてscPRINTを用いた評価も行った。4組のscGPTおよびGeneformerバックボーン・データセットペアにおいて、AdaGeneBudgetは平均遺伝子トークン数とピークGPUメモリを大幅に削減しつつ、埋め込み抽出のスループットを最大4.63倍に向上させた。この圧縮にもかかわらず、ネイティブレベルの集約アノテーション有用性は維持され、トークンマッチングによるランダムベースラインおよびTop-Expressionベースラインを数値的に上回った。また、AdaGeneBudgetは細粒度かつ低支持の細胞アイデンティティを保持し、圧縮下においても系統マーカープログラムや刺激関連パスウェイ遺伝子を保持した。scPRINTでは、両HVGコントロールがより高いアノテーションのマクロF1を達成した一方、AdaGeneBudgetは刺激誘導性の埋め込み方向をより忠実に保持した。これらの結果は、生物学的知見に基づいた細胞適応型遺伝子トークン割り当てが、既存のscFMsを新しいデータセットに適用するためのアーキテクチャおよびシステムレベルの効率化手法を補完する実用的な手段となることを示すものである。また、細胞適応型入力割り当てが、有限のトークン予算下で動作する将来のモデルにとって有用な設計原則となる可能性を示唆している。"
+  },
+  {
+    "id": "10.1186/s42523-026-00669-z",
+    "title": "Dynamic distribution and functional potential of gastrointestinal microbiome across growth stages in Hu sheep: metagenomic perspective",
+    "abstract": "Background\n                     The gastrointestinal microbiome is pivotal for ruminant health and productivity. However, its spatiotemporal assembly characteristics across different growth stages remain poorly characterized. Here, we conducted deep metagenomic sequencing of samples from key anatomical sites across critical growth stages associated with dietary transitions in Hu sheep.\n                  \n                     Results\n                     We recovered 12,647 metagenome-assembled genomes (MAGs), substantially expanding the genomic resources available for the Hu sheep gastrointestinal microbiome. Our analyses revealed distinct developmental and spatial patterns of microbial community succession associated with host maturation and dietary transitions. Early-life microbial communities were characterized by a relatively high representation of Bacteroides, whereas Prevotella, Cryptobacteroides, and Alistipes showed greater representation during later developmental stages. Genome-resolved functional analyses revealed diverse carbohydrate-active enzyme (CAZyme) and polysaccharide utilization locus (PUL) repertoires, with distinct distribution patterns across growth stages and gastrointestinal tract. Notably, Bacteroides thetaiotaomicron encoded an extensive predicted PUL repertoire and exhibited broad carbohydrate utilization capabilities in vitro, highlighting its metabolic versatility. Microbial composition and predicted carbohydrate utilization potential also differed among gastrointestinal regions, reflecting their distinct ecological environments. These findings highlight developmental changes in gastrointestinal microbial community composition, particularly those observed around weaning and rumination.\n                  \n                     Conclusions\n                     This study provides a comprehensive genomic resource for the Hu sheep gastrointestinal microbiome, highlighting its spatiotemporal dynamics and carbohydrate utilization potential, and laying a foundation for future functional and nutritional studies.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00669-z",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00669-z",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6991,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s42523-026-00669-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2bdf8b1ce8b1b7ef397f6fb4eab62fb78415aa021f682b585b1c1c9bcfc857e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9d832d7e69b5e136a408973b4eff005181d5fb65910f96db195674c13dc8814",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Hu羊の成長段階における消化管マイクロバイオームの動的分布と機能的ポテンシャル：メタゲノム学的視点から",
+    "abstract_ja": "背景\n                     消化管マイクロバイオームは、反芻動物の健康と生産性において極めて重要である。しかし、異なる成長段階におけるその時空間的な集合特性については、依然として十分に解明されていない。本研究では、Hu羊の飼料移行に関連する重要な成長段階における主要な解剖学的部位のサンプルを対象に、深層メタゲノムシーケンシングを実施した。\n                  \n                     結果\n                     12,647個のメタゲノム集合ゲノム（MAGs）を回収し、Hu羊の消化管マイクロバイオームに利用可能なゲノムリソースを大幅に拡充した。解析の結果、宿主の成熟および飼料移行に伴う微生物群集の遷移について、明確な発達的・空間的パターンが明らかになった。初期段階の微生物群集ではBacteroidesが比較的多く検出された一方、後期の発達段階ではPrevotella、Cryptobacteroides、およびAlistipesの割合が高まった。ゲノム分解能による機能解析では、多様な糖質活性酵素（CAZyme）および多糖類利用遺伝子座（PUL）のレパートリーが認められ、成長段階や消化管によって明確な分布パターンを示した。特に、Bacteroides thetaiotaomicronは広範な予測PULレパートリーを有し、in vitroで広範な糖質利用能を示したことから、その代謝上の汎用性が浮き彫りとなった。微生物組成および予測される糖質利用能は消化管の部位によっても異なり、それぞれの異なる生態環境を反映していた。これらの知見は、消化管微生物群集組成の発達的変化、特に離乳期や反芻期周辺に見られる変化を浮き彫りにするものである。\n                  \n                     結論\n                     本研究は、Hu羊の消化管マイクロバイオームに関する包括的なゲノムリソースを提供し、その時空間的動態と糖質利用能を明らかにするとともに、今後の機能および栄養学的研究の基盤を築くものである。"
+  },
+  {
+    "id": "10.1111/1462-2920.70510",
+    "title": "Microbial Succession and Variable Resistome Trajectories During Insect Bioconversion of Low‐Microbial‐Load Food Waste",
+    "abstract": "This study provides new insights into microbial succession and biological risk dynamics during insect bioconversion. We demonstrated that resistome dynamics during black soldier fly larvae bioconversion were influenced by initial resistome levels.\n\nABSTRACT\nInsect bioconversion transforms organic waste into valuable biomass, offering a sustainable approach to food production and resource management. However, whether substrates with low initial biological risk gene burdens may undergo endogenous enrichment during insect bioconversion remains unclear. We combined industrial‐scale field investigations of low‐microbial‐load food waste bioconversion with controlled experiments. Metagenomic and metatranscriptomic analyses characterized microbial succession across two natural succession states and associated changes in metabolic functions and risk‐related genetic traits, including antibiotic resistance genes (ARGs) and virulence factor genes (VFGs). Microbial turnover occurred alongside stable core metabolic functions, while ARGs and VFGs accumulated during bioconversion and varied with microbial host succession. Risk gene carriers also contributed extensively to core metabolic functions. Controlled black soldier fly larvae experiments with a 5.10‐fold difference in initial ARG relative abundance examined ARG dynamics under contrasting initial resistance burdens. ARG relative abundances rapidly converged, increasing 3.43‐fold in the low‐burden treatment but remaining near initial levels in the high‐burden treatment (0.97‐fold) at the endpoint, compared with a 21.05‐fold increase in the larvae‐free control. This study provides new insights into microbial succession and resistome dynamics for biological risk assessment in insect bioconversion.\n\nThis study provides new insights into microbial succession and biological risk dynamics during insect bioconversion. We demonstrated that resistome dynamics during black soldier fly larvae bioconversion were influenced by initial resistome levels.\n\nABSTRACT\nInsect bioconversion transforms organic waste into valuable biomass, offering a sustainable approach to food production and resource management. However, whether substrates with low initial biological risk gene burdens may undergo endogenous enrichment during insect bioconversion remains unclear. We combined industrial-scale field investigations of low-microbial-load food waste bioconversion with controlled experiments. Metagenomic and metatranscriptomic analyses characterized microbial succession across two natural succession states and associated changes in metabolic functions and risk-related genetic traits, including antibiotic resistance genes (ARGs) and virulence factor genes (VFGs). Microbial turnover occurred alongside stable core metabolic functions, while ARGs and VFGs accumulated during bioconversion and varied with microbial host succession. Risk gene carriers also contributed extensively to core metabolic functions. Controlled black soldier fly larvae experiments with a 5.10-fold difference in initial ARG relative abundance examined ARG dynamics under contrasting initial resistance burdens. ARG relative abundances rapidly converged, increasing 3.43-fold in the low-burden treatment but remaining near initial levels in the high-burden treatment (0.97-fold) at the endpoint, compared with a 21.05-fold increase in the larvae-free control. This study provides new insights into microbial succession and resistome dynamics for biological risk assessment in insect bioconversion.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70510",
+    "date": "2026-12-16",
+    "authors": "Xinyue Kang, \nFan Lü, \nNana Zang, \nLong Chen, \nHua Zhang, \nPinjing He",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70510?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6992,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1111/1462-2920.70510"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2aef1612b3fe2b0d5b90ed6e727d05e7db8a6cf8d25ecded1935dd01e2044f0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "416bf37d41ad79d5dd6496c0b86a6075d06a739502efa880d0c3a6a87ff13cc5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物負荷の低い食品廃棄物の昆虫による生物変換における微生物の遷移とレジストーム軌跡の変動",
+    "abstract_ja": "本研究は、昆虫のバイオコンバージョンにおける微生物の遷移と生物学的リスク動態に関する新たな知見を提供するものである。我々は、クロ Soldier Fly幼虫のバイオコンバージョンにおけるレジストーム動態が、初期のレジストームレベルの影響を受けることを実証した。\n\n要旨\n昆虫のバイオコンバージョンは、有機廃棄物を価値あるバイオマスへと変換し、食料生産および資源管理における持続可能なアプローチを提供する。しかし、初期の生物学的リスク遺伝子負荷が低い基質が、昆虫のバイオコンバージョン過程で内因性の濃縮を受けるか否かは依然として不明である。我々は、微生物負荷の低い食品廃棄物のバイオコンバージョンに関する産業規模のフィールド調査と、対照実験を組み合わせた。メタゲノムおよびメタトランスクリプトーム解析により、2つの自然遷移状態における微生物の遷移と、抗生物質耐性遺伝子（ARG）および病原性因子遺伝子（VFG）を含む代謝機能およびリスク関連遺伝形質の関連する変化を特性評価した。微生物のターンオーバーは安定した中核代謝機能と並行して進行した一方、ARGおよびVFGはバイオコンバージョン中に蓄積し、微生物宿主の遷移に伴って変動した。リスク遺伝子の担体もまた、中核代謝機能に大きく寄与していた。初期ARG相対存在量に5.10倍の差があるクロ Soldier Fly幼虫の対照実験により、対照的な初期耐性負荷条件下におけるARG動態を検討した。ARG相対存在量は急速に収束し、低負荷処理では3.43倍に増加したが、高負荷処理（0.97倍）ではエンドポイントにおいて初期レベル付近に留まったのに対し、幼虫非存在対照群では21.05倍の増加が認められた。本研究は、昆虫のバイオコンバージョンにおける生物学的リスク評価のための、微生物の遷移とレジストーム動態に関する新たな知見を提供するものである。\n\n本研究は、昆虫のバイオコンバージョンにおける微生物の遷移と生物学的リスク動態に関する新たな知見を提供するものである。我々は、クロ Soldier Fly幼虫のバイオコンバージョンにおけるレジストーム動態が、初期のレジストームレベルの影響を受けることを実証した。\n\n要旨\n昆虫のバイオコンバージョンは、有機廃棄物を価値あるバイオマスへと変換し、食料生産および資源管理における持続可能なアプローチを提供する。しかし、初期の生物学的リスク遺伝子負荷が低い基質が、昆虫のバイオコンバージョン過程で内因性の濃縮を受けるか否かは依然として不明である。我々は、微生物負荷の低い食品廃棄物のバイオコンバージョンに関する産業規模のフィールド調査と、対照実験を組み合わせた。メタゲノムおよびメタトランスクリプトーム解析により、2つの自然遷移状態における微生物の遷移と、抗生物質耐性遺伝子（ARG）および病原性因子遺伝子（VFG）を含む代謝機能およびリスク関連遺伝形質の関連する変化を特性評価した。微生物のターンオーバーは安定した中核代謝機能と並行して進行した一方、ARGおよびVFGはバイオコンバージョン中に蓄積し、微生物宿主の遷移に伴って変動した。リスク遺伝子の担体もまた、中核代謝機能に大きく寄与していた。初期ARG相対存在量に5.10倍の差があるクロ Soldier Fly幼虫の対照実験により、対照的な初期耐性負荷条件下におけるARG動態を検討した。ARG相対存在量は急速に収束し、低負荷処理では3.43倍に増加したが、高負荷処理（0.97倍）ではエンドポイントにおいて初期レベル付近に留まったのに対し、幼虫非存在対照群では21.05倍の増加が認められた。本研究は、昆虫のバイオコンバージョンにおける生物学的リスク評価のための、微生物の遷移とレジストーム動態に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1981671",
+    "title": "Bioeroding Ostreobium algae promote metamorphosis and recruitment of scleractinian coral larvae",
+    "abstract": "IntroductionCarbonates colonized by microborers are dominant benthic substrates for coral larvae recruitment. Yet the impacts of microbioeroding Ostreobineae filaments (Bryopsidale algae) on scleractinian larval settlement and recruit fitness are unknown.MethodsHere, reef-collected Stylophora pistillata larvae were exposed in vivo to natural microboring assemblages colonizing dead coral skeletons. In addition, aquarium-collected Pocillopora acuta larvae were exposed in vitro to four monoalgal (non-axenic) microbioeroding Ostreobium strain representatives of the (reef-detected, aquarium-persistent) rbcL P1 lineage, or crude organic extracts of three of these strains. Metamorphosed larvae, settlement profiles, and post-settlement clonal polyp budding were recorded across short (3–5 days) to long-term (20–77 days) periods.Results and discussionBesides time’s main influence on larval metamorphosis, we showed a positive in vivo influence of Ostreobium natural communities, which was also demonstrated in vitro with monoalgal endolithic Ostreobium (3/4 strains) and a single dose of the active strain’s organic extracts. Additionally, we found that clonal budding was accelerated in settled coral recruits exposed to Ostreobium and was also strain-dependent. These findings reveal that beneficial interactions between non-axenic microbioeroding Ostreobium spp. and Pocilloporid coral larvae facilitate coral larval settlement and suggest chemical communication. This novel functional role of microbioeroding Ostreobium in a key life cycle transition of scleractinian corals opens perspectives for Ostreobium microbiome manipulation of carbonate reef substrates as nature-based solutions to promote coral recruitment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1981671",
+    "date": "2026-12-17",
+    "authors": "I. Domart-Coulon",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1981671",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6976,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1981671"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a7b335ce029e8b75761b68a4e3daa9b666d60d0d80fdc320ee774bf3270ac97f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "59f82ed65bd1c03ecb95ac87ca042f8ac53a27545972f8b97302aa601750e596",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生物工学的Ostreobium藻類は、硬骨サンゴ幼生の変態と加入を促進する。",
+    "abstract_ja": "はじめに炭酸塩岩に定着したマイクロボラーは、サンゴ幼生の加入における主要な底生基質である。しかし、微生物根圏形成性のOstreobineae糸状体（Bryopsidale藻類）が、硬骨サンゴ幼生の定着および加入適応度に及ぼす影響は不明である。方法本研究では、礁で採集したStylophora pistillata幼生を、死サンゴ骨格に定着する天然のマイクロボリング群集にin vivoで曝露させた。さらに、水槽で採集したPocillopora acuta幼生を、（礁で検出され、水槽でも維持される）rbcL P1系統の単藻類（非軸性）微生物根圏形成性Ostreobium株4種の代表株、またはこれらのうち3種の粗有機抽出物にin vitroで曝露させた。変態後の幼生、定着プロファイル、および定着後のクローンポリプ出芽を、短期（3～5日）から長期（20～77日）の期間にわたって記録した。結果および考察幼生の変態に対する時間の主たる影響に加え、Ostreobium天然群集がin vivoで正の影響を及ぼすことを示し、これは単藻類エンドリティックOstreobium（3/4株）および活性株の有機抽出物の単回投与を用いたin vitro実験でも実証された。さらに、Ostreobiumに曝露された定着サンゴの加入個体において、クローン出芽が促進され、かつそれが株依存的であることも判明した。これらの知見は、非軸性の微生物根圏形成性Ostreobium属とPocilloporidサンゴ幼生との間の有益な相互作用が、サンゴ幼生の定着を促進することを明らかにしており、化学的コミュニケーションの存在を示唆している。硬骨サンゴの重要な生活環遷移における微生物根圏形成性Ostreobiumのこの新たな機能的役割は、サンゴ加入を促進するための自然由来の解決策として、炭酸塩岩礁基質におけるOstreobiumマイクロバイオーム操作の可能性を切り拓くものである。"
+  },
+  {
+    "id": "10.1186/s13059-026-04384-5",
+    "title": "Benchmarking long-read germline structural variant calling across linear, pangenome-graph and assembly-based genome representations",
+    "abstract": "Background\n                     Long-read sequencing improves structural variant (SV) detection, but how sequencing technology, genome representation and calling strategy affect SV calling performance remains incompletely characterized.\n                  \n                     Results\n                     We benchmark four workflows across 14 SV callers using two established truth sets (Platinum Pedigree and GIAB Medically-Relevant Genes), and an in-house set of independently validated clinical variants. Linear-reference and assembly-based workflows generally provide the strongest balance of sensitivity and precision. Under the linear workflow, Sawfish and DeBreak were the top F1-score performers on PacBio HiFi and ONT data, respectively. Under GRCh38-based linear-coordinate evaluation graph alignment followed by projection to linear coordinates (graph +P) reduces performance for most callers. Cross-caller analyses reveal a stable core of high-confidence variants alongside substantial caller-specific contributions, indicating that no single caller captures the full SV landscape. Under the linear workflow, union ensembles increase sensitivity at the expense of precision, with DeBreak+Sawfish+Severus and DeBreak+Dysgu+Kled achieving the highest sensitivity for PacBio HiFi and ONT, respectively. However, consensus ensembles do not deliver the expected precision improvement, possibly reflecting inconsistent SV representations that complicate merging of calls across tools.\n                  \n                     Conclusion\n                     Linear-reference workflows currently provide a robust approach to SV detection, achieving F1 scores of up to 0.84 across the evaluated callers and sequencing technologies. Graph-based approaches remain promising, but their full potential requires SV callers and benchmarking frameworks that account for graph-native variant representations.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04384-5",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04384-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "benchmark",
+        "genome",
+        "pangenome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6993,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1186/s13059-026-04384-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c69095454c97fd283db2da75adb4c9c406889202b5be7700d803d2c6c423c9cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "154b7364821c4b5dbe14c640028eff2bf774699d6cb21b443695ebba6a78b5a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:31:02.519748+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "線形、パンゲノムグラフ、およびアセンブリに基づくゲノム表現におけるロングリード生殖細胞系列構造変異コールのベンチマーク",
+    "abstract_ja": "背景\n                     ロングリードシーケンシングは構造変異（SV）の検出精度を向上させるが、シーケンシング技術、ゲノム表現、およびコール戦略がSVコール性能にどのような影響を及ぼすかについては、いまだ十分に解明されていない。\n                  \n                     結果\n                     本研究では、2つの確立されたトゥルースセット（Platinum PedigreeおよびGIAB Medically-Relevant Genes）と、独自に検証した臨床変異セットを用い、14種類のSVコーラーにわたる4つのワークフローをベンチマーク評価した。線形リファレンスおよびアセンブリベースのワークフローは、一般的に感度と適合率のバランスが最も良好であった。線形ワークフローにおいて、PacBio HiFiおよびONTデータでは、それぞれSawfishとDeBreakが最高のF1スコアを記録した。GRCh38ベースの線形座標評価グラフアライメントに続き線形座標へ投影する手法（graph +P）は、ほとんどのコーラーにおいて性能を低下させた。コーラー間の解析により、高信頼度変異の安定したコアが存在する一方で、コーラー固有の寄与も顕著であることが明らかになり、単一のコーラーではSVランドスケープの全体像を捉えきれないことが示された。線形ワークフローにおいて、ユニオンアンサンブルは適合率を犠牲にして感度を向上させ、DeBreak+Sawfish+SeverusおよびDeBreak+Dysgu+KledがそれぞれPacBio HiFiおよびONTで最高の感度を達成した。しかし、コンセンサスアンサンブルでは期待された適合率の向上が得られず、これはツール間でのコールの統合を困難にする、一貫性のないSV表現を反映している可能性がある。\n                  \n                     結論\n                     線形リファレンスワークフローは現在、SV検出における堅牢なアプローチであり、評価したコーラーおよびシーケンシング技術全体で最大0.84のF1スコアを達成している。グラフベースのアプローチは依然として有望であるが、その潜在能力を最大限に引き出すには、グラフネイティブな変異表現を考慮したSVコーラーおよびベンチマークフレームワークが必要である。"
   }
 ]
