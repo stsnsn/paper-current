@@ -426243,5 +426243,321 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "NEBULA：真核生物生命の樹におけるタンパク質埋め込み空間の探索",
     "abstract_ja": "タンパク質言語モデル（pLM）は、配列アライメントで検出される範囲を超えた分子間の類似性を捉える高次元埋め込みとして配列をエンコードし、タンパク質進化に関する補完的な視点を提供する。しかし、埋め込み空間の進化的構造は依然として十分に解明されておらず、大規模に探索するためのツールも限られている。本研究では、ProtT5を用いて推定された、動物、植物、真菌、原生生物、およびアスガルド古細菌にわたる6,063生物由来の約1億3,900万件のタンパク質埋め込みを対象に、BLASTのような手法で厳密な最近傍探索を行うフレームワークNEBULA（Nearest-neighbour Embedding-Based search in protein space for Ultra-LArge datasets）を提案する。5,028個の動物オーソグループを対象としたベンチマークにおいて、NEBULAは上位10件のヒットのうち平均適合率92.1%を達成した。これに対し、DIAMONDは完全検索リストにおいてより優れた性能を示したものの、適合率は96.1%であった。配列分岐タンパク質においては、NEBULAはDIAMONDによる探索と比較して、配列同一性20%未満の同一フォールドヒットを2倍以上多く回収した。天然変性タンパク質および推定オーファンタンパク質の解析により、従来の配列・構造ベースの手法では特性評価が困難な分子近傍領域がさらに明らかになった。埋め込みを直接探索することで、NEBULAは検出可能な類似性が弱い場合に、クエリに実験的に決定または予測された構造を必要とせず、配列アライメントを補完する。NEBULAは、広範な分類学的表現と効率的な探索および機能的メタデータを組み合わせ、タンパク質空間の特性評価が不十分な領域を比較研究可能にするとともに、進化史、分子制約、および機能的多様化が、真核生物の生命の樹（Eukaryote Tree of Life）全体におけるタンパク質埋め込み空間の構造をどのように形成しているかを探究するための基盤を構築する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "im",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag684",
+    "title": "geneML: gene annotation across diverse fungal species using deep learning.",
+    "abstract": "Accurate gene prediction remains a major bottleneck in fungal genomics, where lineage diversity and alternative splicing challenge existing ab initio methods. Here, we present geneML, a deep learning-based gene prediction tool tailored to fungal genomes. Across nine reference genomes spanning diverse fungal taxa, geneML improved gene-level F1 score from 64.9 to 67.1 compared to BRAKER3 with protein-based hints, driven by substantially higher recall (69.0 versus 64.1) at equivalent precision. geneML also remains fast, averaging ~6 min per genome on a standard 8-core CPU. A key feature of geneML is its ability to predict alternative transcripts. Validated independently against long-read transcriptome data from four fungal species, geneML achieved the highest recall of both primary and alternative transcripts, although full recovery of isoform diversity remained limited across all tools. The predicted transcript diversity is consistent with experimentally observed fungal alternative splicing patterns. Reannotation of the curated training dataset further suggests improved biological completeness, with geneML finding 10.2% more genes than the reference annotation, most of which were supported by Pfam or homology evidence. These results demonstrate that geneML enables faster, more sensitive, and more biologically informative fungal genome annotation. geneML is available as an open-source command-line tool at https://github.com/hexagonbio/geneML.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag684",
+    "date": "2026-11-01",
+    "authors": "Vader L, Harvey CJB, Weber T, Hon LS.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43197958",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43197958",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "fungal",
+        "gene",
+        "genome",
+        "prediction",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1159,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bib/bbag684"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f7fe9d02cf114e74fb7138f21827352e779efd34171b00e160ea33e8490439a7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d767abfc6e681a18bd5b6135dbdfe44032212cc0b23faf55c91aa38f49fe060c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "geneML: 深層学習を用いた多様な真菌種にわたる遺伝子アノテーション。",
+    "abstract_ja": "正確な遺伝子予測は、真菌ゲノミクスにおける主要なボトルネックであり続けており、系統多様性と選択的スプライシングが既存のab initio手法の課題となっている。本研究では、真菌ゲノムに特化した深層学習ベースの遺伝子予測ツール「geneML」を提案する。多様な真菌分類群にわたる9つのリファレンスゲノムにおいて、geneMLは、同等の精度で再現率が大幅に高い（69.0対64.1）ことにより、タンパク質ベースのヒントを用いたBRAKER3と比較して、遺伝子レベルのF1スコアを64.9から67.1へと向上させた。また、geneMLは高速であり、標準的な8コアCPUで1ゲノムあたり平均約6分で処理できる。geneMLの主要な特徴は、選択的転写産物を予測できる点にある。4種の真菌のロングリードトランスクリプトームデータを用いて独立して検証した結果、geneMLは一次転写産物と選択的転写産物の双方において最高の再現率を達成したが、アイソフォーム多様性の完全な復元はすべてのツールにおいて限定的であった。予測された転写産物の多様性は、実験的に観察された真菌の選択的スプライシングパターンと一致している。キュレートされたトレーニングデータセットの再アノテーションにより、生物学的完全性がさらに向上したことが示唆されており、geneMLはリファレンスアノテーションよりも10.2%多くの遺伝子を検出し、その大部分はPfamまたは相同性の根拠によって裏付けられていた。これらの結果は、geneMLがより高速で感度が高く、かつ生物学的に情報量の多い真菌ゲノムアノテーションを可能にすることを示している。geneMLは、オープンソースのコマンドラインツールとして https://github.com/hexagonbio/geneML で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/femsec/fiag129",
+    "title": "Predicting, culturing, and characterizing candidate beneficial or detrimental bacteria whose abundance correlates with plant phenotypes.",
+    "abstract": "Plant associated bacteria impact plant health, either positively or negatively, through diverse mechanisms. Harnessing the power of plant growth promoting bacteria (PGPB) remains challenging. While many studies have described beneficial taxa under controlled conditions, few have linked field microbial data with experimental validation of microbial function. Here, we partially bridge this gap by developing and testing a pipeline that integrates computationally predicted candidate beneficial or detrimental bacteria with characterization of isolated organisms. We applied a spatial modeling framework to a sorghum field dataset to account for environmental heterogeneity and identified bacteria whose abundance significantly correlated with plant phenotypes. We then isolated two Pseudomonas strains, AOC36 and AOC87, predicted to have negative and positive correlations with plant phenotypes, respectively. Genome analysis revealed that the AOC36 genome encodes a nearly complete type III secretion system typical of plant pathogens, whereas the genome of AOC87 carries an indole-3-acetic acid degradation operon, a common feature among PGPB. In vitro assays confirmed that AOC87 rapidly degraded IAA, suggesting a potential mechanism for plant growth promotion, however, in both cases functional effects of these strains on plant phenotypes remains hypothetical. Significant future work will be required to validate the impacts of these strains on plant health.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag129",
+    "date": "2026-11-01",
+    "authors": "Onyshchenko A, Sumner J, Qi M, Schachtman DP, Bart RS.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43109268",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846630",
+    "pmid": "43109268",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1174,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/femsec/fiag129"
+    ],
+    "translation": {
+      "title": {
+        "hash": "154ec6e76ae6322c3103d17648b49c8532696e4bfb9253c151ef2ddc33e26b3c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6138b91c7a24f1a773ca9000310a8887866cdf707b14564b1bbf807686981f6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物の表現型と存在量に相関を示す、有益または有害な候補細菌の予測、培養、および特性解析。",
+    "abstract_ja": "植物関連細菌は、多様なメカニズムを通じて、正または負の影響を植物の健全性に及ぼす。植物成長促進細菌（PGPB）の能力を活用することは、依然として困難な課題である。多くの研究で制御条件下における有益菌群について報告されてきたが、圃場微生物データと微生物機能の実験的検証を結びつけた研究はほとんどない。本研究では、計算機予測による有益または有害な候補細菌と、単離された微生物の特性解析を統合するパイプラインを開発・検証することで、このギャップを部分的に埋める。我々は、環境の不均一性を考慮するため、ソルガムの圃場データセットに空間モデリングフレームワークを適用し、植物の表現型と存在量が有意に相関する細菌を同定した。次いで、植物の表現型とそれぞれ負および正の相関を持つと予測された2つのPseudomonas株、AOC36およびAOC87を単離した。ゲノム解析の結果、AOC36のゲノムには植物病原菌に典型的なほぼ完全なIII型分泌系がコードされている一方、AOC87のゲノムにはPGPBに共通する特徴であるインドール-3-酢酸分解オペロンが存在することが明らかになった。in vitroアッセイにより、AOC87がIAAを速やかに分解することが確認され、植物成長促進の潜在的なメカニズムが示唆されたが、いずれの場合においても、これらの株が植物の表現型に及ぼす機能的影響は仮説段階に留まっている。これらの株が植物の健全性に及ぼす影響を検証するには、今後さらなる重要な研究が必要となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2023907",
+    "title": "Multi-omics analysis reveals microbiota-gut-brain metabolic remodeling associated with Mongolian medicine Zhennaoshu therapy in migraine",
+    "abstract": "BackgroundMigraine is a recurrent neurological disorder characterized by trigeminovascular activation, nociceptive sensitization, neuroinflammation, and metabolic disturbances. Emerging evidence suggests that the microbiota-gut-brain axis contributes to migraine pathophysiology through microbial metabolites, immune signaling, and lipid-mediated communication. Mongolian Medicine Zhennaoshu Therapy (MMZT) is a traditional external intervention used clinically for neurological disorders, but its effects on migraine and the underlying microbiota-metabolite-brain mechanisms remain poorly understood.MethodsA recurrent migraine-like model was established in male Sprague-Dawley rats by repeated subcutaneous administration of nitroglycerin (NTG). Rats were treated with MMZT or flunarizine hydrochloride. Behavioral responses were assessed using the open field, hot plate, and von Frey tests. Brain histopathology, CGRP and c-FOS expression, oxidative stress, and lipid-related biochemical indices were evaluated. Shotgun metagenomic sequencing was performed to characterize gut microbial alterations, while untargeted metabolomics were conducted on intestinal contents, serum, and brain tissue. Integrated microbiota-metabolite correlation analysis was combined with immunofluorescence and western blotting to assess glial activation, tight-junction proteins, neuroplasticity-related proteins, and lipid-signaling molecules.ResultsMMZT significantly alleviated NTG-induced locomotor impairment and thermal and mechanical hypersensitivity, reduced brain histopathological injury, and suppressed CGRP and c-FOS activation. MMZT also restored GSH and SOD levels, reduced MDA accumulation, and decreased elevated TC, TG, and FFA levels. Gut microbial profiling showed marked remodeling of family-level microbial composition, particularly involving Akkermansiaceae, Muribaculaceae, Bifidobacteriaceae, Lactobacillaceae, Erysipelotrichaceae, and Bacteroidaceae. Intestinal metabolomics revealed prominent regulation of glycerophospholipid, fatty-acid, and sphingolipid metabolism, including LPCs, LPEs, FAHFAs, and C-8 ceramide. Serum metabolomics further identified MMZT-responsive fatty-acid-derived metabolites, including FAHFA 16:0, FAHFA 18:0, 9,10-DHOME, and 13(S)-HODE. In brain tissue, MMZT reversed migraine-associated alterations in N-stearoyl dopamine and modulated broader amino-acid, lipid, nucleotide, and energy-related metabolic pathways. Integrated correlation analysis linked specific bacterial families with stearoyl ethanolamide, histamine, xanthosine, thiamine, LPC O-18:1, and other metabolites. These multi-omics alterations were accompanied by reduced GFAP and IBA1 expression, restoration of Occludin and ZO-1, increased CB1 and PPARα, decreased FAAH and TRPV1, and normalization of BDNF/SYN1-related signaling.ConclusionMMZT alleviated NTG-induced migraine-like phenotypes and was associated with coordinated remodeling of gut microbial communities and lipid-related metabolic profiles across intestinal, circulating, and central compartments. These alterations were accompanied by attenuated neuroinflammatory responses, increased expression of barrier-associated tight-junction proteins, and modulation of CB1/FAAH/PPARα/TRPV1-related signaling proteins. Collectively, these findings suggest that microbiota-associated lipid metabolic remodeling and its interactions with central neuroinflammatory and nociceptive signaling may contribute to the anti-migraine effects of MMZT through the microbiota-gut-brain axis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2023907",
+    "date": "2026-12-17",
+    "authors": "Chaolumen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2023907",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7006,
+    "collected_at": "2026-12-17T18:36:17.082239+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2023907"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cf66d1dd2677ef90ed356b87a04b4c371c7af797bbbebd5a9c1f1ef5b5a6efcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "222c6909c74b5364b02c1c171f743a6ff5923fbb032f94a17e1644eddd646a4d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクス解析により明らかになった、片頭痛におけるモンゴル伝統医学・振脳術に関連する微生物叢－腸－脳代謝リモデリング",
+    "abstract_ja": "背景片頭痛は、三叉神経血管の活性化、侵害受容性感作、神経炎症、および代謝異常を特徴とする再発性の神経疾患である。近年の知見では、微生物叢-腸-脳軸が、微生物代謝物、免疫シグナル伝達、および脂質介在性コミュニケーションを通じて片頭痛の病態生理に寄与していることが示唆されている。モンゴル医学全脳輸血療法（MMZT）は、神経疾患に対して臨床的に用いられる伝統的な外部介入法であるが、片頭痛およびその根底にある微生物叢-代謝物-脳メカニズムに対する効果については十分に解明されていない。方法雄Sprague-Dawleyラットを用い、ニトログリセリン（NTG）の反復皮下投与により再発性片頭痛様モデルを作製した。ラットにMMZTまたはフルナリジン塩酸塩を投与した。行動反応は、オープンフィールド試験、ホットプレート試験、およびフォン・フレイ試験を用いて評価した。脳の組織病理学的所見、CGRPおよびc-FOSの発現、酸化ストレス、および脂質関連生化学的指標を評価した。腸内微生物の変化を特性評価するためにショットガンメタゲノムシーケンシングを行い、同時に腸内容物、血清、および脳組織に対して非標的メタボロミクスを実施した。統合的な微生物叢-代謝物相関解析を、免疫蛍光法およびウェスタンブロッティングと組み合わせて行い、グリア活性化、タイトジャンクションタンパク質、神経可塑性関連タンパク質、および脂質シグナル伝達分子を評価した。結果MMZTは、NTG誘発性の運動機能障害ならびに熱および機械過敏性を有意に軽減し、脳の組織病理学的損傷を減少させ、CGRPおよびc-FOSの活性化を抑制した。また、MMZTはGSHおよびSODレベルを回復させ、MDAの蓄積を減少させ、上昇したTC、TG、およびFFAレベルを低下させた。腸内微生物プロファイリングでは、ファミリーレベルの微生物組成に顕著なリモデリングが認められ、特にAkkermansiaceae、Muribaculaceae、Bifidobacteriaceae、Lactobacillaceae、Erysipelotrichaceae、およびBacteroidaceaeが関与していた。腸管メタボロミクスでは、LPCs、LPEs、FAHFAs、およびC-8セラミドを含む、グリセロリン脂質、脂肪酸、およびスフィンゴ脂質代謝の顕著な調節が明らかになった。血清メタボロミクスでは、FAHFA 16:0、FAHFA 18:0、9,10-DHOME、および13(S)-HODEを含む、MMZT応答性の脂肪酸由来代謝物がさらに同定された。脳組織において、MMZTは片頭痛に関連するN-ステアロイルドーパミンの変化を逆転させ、より広範なアミノ酸、脂質、ヌクレオチド、およびエネルギー関連の代謝経路を調節した。統合相関解析により、特定の細菌ファミリーがステアロイルエタノールアミド、ヒスタミン、キサントシン、チアミン、LPC O-18:1、およびその他の代謝物と関連していることが示された。これらのマルチオミクス的な変化には、GFAPおよびIBA1の発現低下、OccludinおよびZO-1の回復、CB1およびPPARαの増加、FAAHおよびTRPV1の減少、ならびにBDNF/SYN1関連シグナル伝達の正常化が伴っていた。結論MMZTはNTG誘発性の片頭痛様表現型を軽減し、腸管、循環系、および中枢コンパートメントにわたる腸内微生物群集および脂質関連代謝プロファイルの協調的なリモデリングに関連していた。これらの変化には、神経炎症反応の減弱、バリア関連タイトジャンクションタンパク質の発現増加、およびCB1/FAAH/PPARα/TRPV1関連シグナル伝達タンパク質の調節が伴っていた。総じて、これらの知見は、微生物叢関連の脂質代謝リモデリングと、それが中枢の神経炎症および侵害受容性シグナル伝達と相互作用することが、微生物叢-腸-脳軸を通じてMMZTの抗片頭痛効果に寄与している可能性を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/gbe/evag283",
+    "title": "Evolutionary Dynamics of the Vertebrate Wnt Gene Repertoire.",
+    "abstract": "The Wnt gene family plays a central role in vertebrate development, yet its evolutionary dynamics across lineages remain largely unexplored. Here, we present the most comprehensive analysis of Wnt gene evolution in vertebrates to date, leveraging a large-scale comparative genomics approach of 38,886 Wnt gene sequences mined from 1,961 species. We first investigate overall patterns of gene retention, duplication, and loss, and then focus specifically on the impact of whole-genome duplications (WGDs). We uncover striking variation in Wnt gene repertoire sizes, with ray-finned fishes (Actinopterygii) exhibiting the largest repertoires-even after excluding taxa with recent WGDs. Notably, we identify extreme expansions in polyploid cyprinids, including an octoploid hybrid harboring 99 Wnt genes, the highest number observed. Unexpectedly elevated Wnt copy numbers in diploid species, such as in the Antarctic lanternfish (Electrona antarctica) and the brook lamprey (Lethenteron reissneri), point to lineage-specific expansions, although the potential adaptive significance of these expansions remains to be tested. Evolutionary rate analyses reveal that certain Wnt clades-especially Wnt8 and Wnt16-exhibit elevated dN/dS ratios and high birth-death rates, consistent with repeated episodes of relaxed constraint and/or adaptive diversification. Contrary to our expectations, there was no relationship between developmental expression timing and evolutionary rates, suggesting pleiotropic regulation and functional redundancy of Wnt genes. Altogether, our findings reveal widespread variation in Wnt copy number and turnover among lineages, shaped by both genome duplication history and divergent evolutionary trajectories. This work provides a high-resolution framework for understanding the molecular evolution of a key developmental toolkit and highlights candidate genes for future studies of vertebrate eco-morphological diversity.",
+    "journal": "Genome Biology and Evolution",
+    "doi": "10.1093/gbe/evag283",
+    "date": "2026-11-01",
+    "authors": "Fogg LG, Policarpo M, Salzburger W.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43023360",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817886",
+    "pmid": "43023360",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1771,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/gbe/evag283"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9db0b66fee22f9ff82d88eacf7ed0b38592a834fa01947ee36addff9b3d47029",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b396ff538799e17ede0a8469016050fdcfa0bda7b0b49faef3542cf900ede475",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T18:58:30.096690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "脊椎動物Wnt遺伝子レパートリーの進化動態",
+    "abstract_ja": "Wnt遺伝子ファミリーは脊椎動物の発生において中心的な役割を担っているが、系統間におけるその進化動態は依然として大部分が未解明である。本研究では、1,961種から抽出した38,886個のWnt遺伝子配列を用いた大規模比較ゲノミクス手法により、脊椎動物におけるWnt遺伝子進化に関するこれまでで最も包括的な解析結果を提示する。まず、遺伝子の保持、重複、および喪失の全体的なパターンを調査し、次いで全ゲノム重複（WGD）の影響に焦点を当てる。その結果、Wnt遺伝子レパートリーのサイズに顕著な多様性があることが明らかになり、最近WGDが生じた分類群を除外した後でも、条鰭類（Actinopterygii）において最大のレパートリーが認められた。特筆すべきは、多倍体コイ科魚類において極端な拡大が認められ、中でも99個のWnt遺伝子を保持する八倍体ハイブリッドが、観測された中で最多の数を示した点である。南極ランタンフィッシュ（Electrona antarctica）やブルックヤツメ（Lethenteron reissneri）などの二倍体種においてWntコピー数が予想外に上昇していることは、系統特異的な拡大を示唆しているが、これらの拡大が持つ潜在的な適応的意義については今後の検証が必要である。進化速度解析の結果、特定のWntクレード（特にWnt8およびWnt16）においてdN/dS比の上昇と高い出生・死亡率が観察され、これは制約の緩和および／または適応的多様化が繰り返し起こったことと整合している。予想に反して、発生上の発現タイミングと進化速度との間に相関は認められず、Wnt遺伝子の多面的調節と機能的冗長性が示唆された。総じて、本研究の知見は、ゲノム重複の履歴と分岐的な進化経路の双方によって形作られた、系統間におけるWntコピー数とターンオーバーの広範な多様性を明らかにするものである。本研究は、主要な発生ツールキットの分子進化を理解するための高解像度な枠組みを提供するとともに、脊椎動物の生態形態学的多様性に関する今後の研究に向けた候補遺伝子を提示するものである。"
   }
 ]
