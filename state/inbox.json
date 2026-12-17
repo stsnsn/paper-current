@@ -616292,5 +616292,359 @@
       "bioRxiv"
     ],
     "first_seen": "2026-12-17"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag949",
+    "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+    "abstract": "AbstractMotivationPromoters are key cis-regulatory elements that govern transcriptional activity in prokaryotes. Their strength is jointly shaped by local sequence patterns, functional-region organization, sequence context, and DNA conformation-related properties. However, most existing methods focus on promoter identification or coarse-grained strength classification, and have limited capacity to integrate these regulatory factors for continuous expression-strength prediction.ResultsWe present Phi-HDB, a physics-informed heterogeneous dual-branch framework for continuous promoter strength prediction. Its sequence branch captures contiguous nucleotide patterns and contextual dependencies, whereas the graph branch models k-mer connectivity, positional relationships, and biophysical information. Phi-HDB further incorporates biophysical supervision and applies sample-level gating to adaptively integrate branch-specific and fused predictions. The model achieved R² values of 0.5161 and 0.7638 on the MBRS-core and trc-variant datasets, respectively. Ablation and representation analyses demonstrated branch complementarity and showed that biophysical supervision and dependence regularization improved representation organization. Multi-level interpretation further localized stable expression-associated sequence grammar signals to the −10 neighborhood.Availabilityhttps://github.com/LANNXXX/Phi-HDBSupplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag949",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag949/9258347?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6969,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag949"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag902",
+    "title": "Bioinformatics, machine learning, and in vitro experiments elucidate the comorbid mechanisms of the aqueous extract of Flueggea virosa in osteoarthritis and rheumatoid arthritis: TNF and STAT3 are key target proteins",
+    "abstract": "AbstractMotivationThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.ResultsThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.AvailabilityThe quick brown fox jumps over the lazy dog.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag902",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag902/9258346?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6970,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag902"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag942",
+    "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets",
+    "abstract": "AbstractSummaryOptME is an open-access web server for computational metabolic-engineering target prediction that combines multi-constraint genome-scale metabolic models with a large language model (LLM) target-prediction module. Users select an organism, substrate and product, and OptME runs five published algorithms—FSEOF and OptForcemust on stoichiometric models, iBridge on covariance-guided metabolite-bridge reaction analysis, and ET-FSEOF and ET-EComp on thermo-enzyme-constrained models—and, in parallel, an LLM module that directly predicts up-regulation, down-regulation and knockout targets with short rationales. Results include ranked target tables and global and local pathway visualizations.Availability and ImplementationOptME runs in any modern browser over HTTPS at https://optme.biodesign.ac.cn and requires no registration. Source code, example jobs with guided setup tutorial are freely available for at https://github.com/Jingyi-Cai/OptME.Supplementary informationSupplementary methods (algorithms, equations, model construction), an extended case study are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag942",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag942/9258345?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6971,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag942"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag939",
+    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data",
+    "abstract": "AbstractMotivationChromatin Interaction Analysis with Paired-End Tag (ChIA-PET) sequencing is a genome-wide, high-throughput technology for detecting chromatin interactions associated with specific proteins of interest. Despite its effectiveness, ChIA-PET data often contain substantial background noise resulting from random ligation events, which can obscure true chromatin interaction signals and lead to unreliable inferences. To address this challenge, we propose a Bayesian modeling framework for selecting significant chromatin interactions from candidate interactions provided by other ChIA-PET loop callers. Specifically, we introduce two complementary latent variable models that distinguish signal from noise based on different characterizations of the transition between noise and signal interaction intensities. The first approach, referred to as the Binary Latent Indicator Model (BLIM), adopts a discrete classification of interactions, whereas the second approach employs a more flexible Continuous Latent Variable Model (CLVM) to represent heterogeneity in signal strength across interaction pairs. Parameter estimation is performed using an efficient Markov Chain Monte Carlo (MCMC) sampling scheme, yielding posterior probabilities that quantify the strength and credibility of detected interactions.ResultsWe evaluate the performance of the proposed framework using both simulated and real ChIA-PET datasets from four cell lines (GM12878, HCT116, K562, and MCF7), spanning three protein factors (CTCF, RAD21, and RNA Pol II), and compare it with ChIA-PET2/MICC. The results demonstrate that our Bayesian approach consistently achieves high aggregate Hi-C contact enrichment across cell lines and protein factors. The two proposed model variants (BLIM and CLVM) perform comparably to one another, differing on average by less than 2%, while decisively outperforming ChIA-PET2/MICC at matched interaction counts, with higher enrichment in all 8 of 8 cell-line/factor/threshold combinations tested and average advantages of up to 1017%. By integrating statistical rigor with biological interpretability, the proposed framework provides a robust and extensible foundation for the analysis of high-throughput chromatin conformation data.Availability and ImplementationThe source code and documentation for the proposed BLIM and CLVM models, including the Gibbs sampling algorithms, are publicly available at https://github.com/zareifard/BLIM-CLVM and archived on Zenodo (https://doi.org/10.5281/zenodo.24524966).Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag939",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag939/9247257?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6972,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag939"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag703",
+    "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction",
+    "abstract": "AbstractMotivationLarge protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy.ResultsWe introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide CαRMSD of 1.136 Å, and produces 79.49% of predictions with an RMSD below 2 Å. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements.Availability and implementationCode and model weights are available via Zenodo (https://doi.org/10.5281/zenodo.19688392) and the repository on Bitbucket (https://bitbucket.org/abc-group/mhc-fine/src/compressed/).Supplementary informationSupplementary materials are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag703",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6973,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag703"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1959700",
+    "title": "In vitro evidence of microbial carbonate precipitation associated to microplastic particles",
+    "abstract": "IntroductionMicrobial Carbonate Precipitation (MCP) results from cellular control, activity of microbes within organic matrixes (biofilm), and interactions among metabolic byproducts, Extracellular Polymeric Substances (EPS) and environmental molecules. MCP is important for the formation of minerals and rocks in aquatic environments, although it is still unclear how it is affected by anthropogenic impacts, as the increasing plastic pollution. The widespread occurrence of “new geological materials produced by humans” has been reported in aquatic systems worldwide, generally referred as “plastic rocks”, “plastistones” or “anthropoquinas.” This study investigated the MCP potential by microorganisms from freshwater coastal lakes of southern Brazil in the presence of microplastics (glitter particles).MethodsCarbonates produced with and without microplastics by four microbial communities and 40 bacterial isolates were evaluated by Scanning Electron Microscopy (SEM). Biofilms from selected bacteria were analyzed by Fourier-Transform Infrared spectroscopy (FTIR), and their precipitates characterized by SEM and Micro-Raman spectroscopy.ResultsMicrobial communities produced several precipitate morphologies. Isolates forming biofilms and/or carbonates significantly increased the medium pH, and their precipitates were characterized as calcite. Visual observations revealed that the presence of glitter promoted a higher frequency of strong biofilms and high precipitation levels among isolates, compared to cultures without these particles. Moreover, SEM and Micro-Raman revealed that microplastics can be included into carbonates during MCP.DiscussionThese novel qualitative results indicate that microplastics may impact MCP in nature. They also provide a fundamental basis for investigating the retention of plastics during MCP in aquatic environments and for biotechnological purposes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1959700",
+    "date": "2026-12-17",
+    "authors": "Caroline Zilio-Lopes",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1959700",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6974,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1959700"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025514",
+    "title": "High soluble dietary fiber promotes prostate cancer progression in association with gut microbiota remodeling and PI3K/AKT/mTOR activation",
+    "abstract": "Dietary fiber is primarily fermented by gut microbiota, which have been implicated in the pathogenesis of various tumors. However, the mechanisms through which gut microbiota impact extraintestinal prostate cancer (PCa) remain to be fully elucidated. This study aims to provide preliminary insights into the relationship between dietary fiber-induced changes in gut microbiota and their potential impact on PCa. PCa model mice were fed diets differing in soluble fiber content to evaluate tumor progression. Cecal contents were collected for 16S rRNA sequencing and for SCFA quantification by GC–MS, and serum was collected for untargeted metabolomics. The results were validated using antibiotic-treated mice, fecal microbiota transplantation (FMT), and in vitro cell experiments. A high-fiber diet promoted tumor progression in PCa mouse models. This effect was not observed after antibiotic depletion of the gut microbiota: no significant difference in tumor growth was detected between HF-fed and NF-fed antibiotic-treated mice, whereas FMT from high-fiber diet donors increased PCa progression in recipients. Cecal microbiota profiling and serum metabolomics revealed that high soluble fiber diet altered gut microbiota composition, reduced microbial diversity, and increased short-chain fatty acid (SCFAs)-producing bacteria. These metabolic changes were associated with mTOR pathway activation. Both in vivo and in vitro experiments indicated that elevated gut SCFAs levels induced by high-fiber diet were accompanied by activation of the PI3K/AKT/mTOR axis, and that pharmacological inhibition of mTOR attenuated high-fiber diet-driven tumor growth, supporting a contributory role for this axis in PCa progression. This study shows that a high soluble dietary fiber intake is associated with an altered gut microbiota composition and elevated gut SCFA levels, which promote PCa progression; activation of the PI3K/AKT/mTOR axis may contribute to this effect at least in part.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025514",
+    "date": "2026-12-17",
+    "authors": "Xiaopeng Hu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025514",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6975,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025514"
+    ]
   }
 ]
