@@ -425702,5 +425702,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アルボウイルス感染のオルガノタイプヒト皮膚モデル",
     "abstract_ja": "ジカウイルス（ZIKV）などの蚊媒介感染症は皮膚で始まり、沈着したウイルスが局所的に複製された後に拡散する。この空間的・時間的に限定されたウィンドウは、感染における決定的な段階であると言えるが、実験的に捉えることは困難である。動物モデルは生理学的に異なり、ヒト皮膚エクスプラントは個体差があり希少であり、二次元培養では組織構造を欠き、皮内投与経路も存在しない。本研究では、「咬傷部位」におけるアルボウイルス感染をモデル化するため、キトサン安定化コラーゲン足場上の初代線維芽細胞および角化細胞から、気液界面における器官特異的な全層ヒト皮膚相当物（ALI-Skin）を構築した。成熟したALI-Skinは、咬傷を模した皮内マイクロインジェクション後のZIKVの効率的な複製を支え、抗体価は5日以内に数桁上昇した。感染に伴う転写変化はインターフェロン刺激遺伝子が支配的であり、特にI型インターフェロンシグナル伝達が最も強く増強され、真皮基質転写産物が減少していた。これに伴い、ALI-Skinは感染依存的にサイトカインを放出する。組織内抗ウイルス試験の概念実証として、アデノシン類似ポリメラーゼ阻害剤であるNITD008を共注入すると、複製が2.67 log10（約470倍）抑制され、このサイトカイン応答も減弱した。本モデルは、アルボウイルス伝播の最早期事象を解析し、局所投与された抗ウイルス薬、および潜在的には抗体やワクチンを介した保護効果を評価するための、再現性のある動物フリーのヒトシステムを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774268",
+    "title": "Beyond ESX-1 and PDIM: host response via interferon-stimulated genes acts against phagosomal membrane disruption by Mycobacterium tuberculosis",
+    "abstract": "Phagosomal membrane damage (PMD) is a critical event in the intracellular life of Mycobacterium tuberculosis (Mtb), enabling cytosolic access and triggering host immune responses. While the bacterial factors ESX-1 and PDIM are characterized as cooperative drivers of PMD, the host factors that regulate or counteract this process remain poorly defined. Here, we combined transcriptomic profiling with a targeted siRNA functional screen to identify host factors involved in PMD during Mtb infection of human monocyte-derived macrophages (hMDMs). RNA-sequencing of hMDMs infected with Mtb H37Rv or isogenic mutants deficient in ESX-1, PDIM, or both, revealed that full activation of the macrophage transcriptional program, and particularly the interferon pathway, requires the cooperative activity of ESX-1 and PDIM. A subsequent siRNA screen coupled with high-content galectin-3 imaging validated 72 host factors whose silencing reproducibly increased PMD upon infection with WT. Our findings demonstrate that activation of interferon stimulated genes (ISGs) is not merely a downstream consequence of PMD but that ISGs function as cellular effectors that act against PMD induced by Mtb. This finding points to a previously unrecognized feedback mechanism in which the interferon response actively contributes to the containment of mycobacterial cytosolic access.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774268",
+    "date": "2026-12-17",
+    "authors": "SIMEONE, R., Brosch, R., Settelen, M., Kempf, N., Camard, L., Mahtal, N., Danckaert, A., Aulner, N., Zettor, A., Chiaravalli, J., Chalut, C., Orgeur, M., Grassart, a., Brodin, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774268v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6996,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774268"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ad8fec930ed30674556fa735f728bc499d3166234c55e9722b05dc00b301228",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c1da721f7b09fc64e6b99513ffd38740c30c75850dfa48b1411c819054025505",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ESX-1およびPDIMを超えて：インターフェロン刺激遺伝子を介した宿主応答が結核菌の食作用体膜破壊に作用する",
+    "abstract_ja": "ファゴソーム膜損傷（PMD）は、結核菌（Mtb）の細胞内生活における重要な事象であり、細胞質へのアクセスを可能にし、宿主の免疫応答を誘発する。細菌因子ESX-1およびPDIMはPMDの協調的な駆動因子として特徴づけられているが、この過程を調節または拮抗する宿主因子については十分に解明されていない。本研究では、トランスクリプトームプロファイリングと標的siRNA機能スクリーニングを組み合わせ、ヒト単球由来マクロファージ（hMDM）へのMtb感染時にPMDに関与する宿主因子を同定した。Mtb H37Rv、またはESX-1、PDIM、あるいはその両方を欠損するアイソジェニック変異体を感染させたhMDMのRNAシーケンシングにより、マクロファージの転写プログラム、特にインターフェロン経路の完全な活性化には、ESX-1とPDIMの協調的な活性が必要であることが明らかになった。続いて実施したsiRNAスクリーニングと高コンテンツガレクチン-3イメージングにより、WT感染時にそのサイレンシングが再現性をもってPMDを増加させる72種類の宿主因子が検証された。我々の知見は、インターフェロン刺激遺伝子（ISGs）の活性化が単にPMDの下流的な結果であるのではなく、ISGsがMtbによって誘導されるPMDに対抗して作用する細胞エフェクターとして機能することを示している。この知見は、インターフェロン応答がマイコバクテリアの細胞質アクセスの封じ込めに積極的に寄与するという、これまで認識されていなかったフィードバック機構を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774678",
+    "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
+    "abstract": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms fixed-window approaches. Application to putatively neutral variants from 54,773 genomes of European and African ancestry in the Genome Aggregation Database identifies hotspots across seven mutation types that vary in genomic coverage (1--14% of the genome) and characteristic spatial scales (100kb -- 10Mb). These hotspots are conserved between populations and enriched for de novo mutations but exhibit mutation type-specific associations with genomic features. Notably, hotspots for most mutation types show greater enrichment for maternal than paternal mutations, implicating both female germline-specific and sex-shared mutational processes in shaping regional heterogeneity. Our findings establish a framework for multiscale hotspot discovery and provide new insights into the mechanisms underlying mutation rate variation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774678",
+    "date": "2026-12-17",
+    "authors": "Cramer, N., Gao, Z., Moorjani, P. G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7004,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774678"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eb294e4fca7adb809162935f18c2bffeec27f4ca4a5ba8157f0ae7d9319ae4aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9ea8cac5c39ecbce9d93d53a82aa5778a4849f3d2dd0401516b979e60c39fcec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト生殖細胞系列の変異ホットスポットは複数のゲノムスケールに及び、母系変異誘発が重要な役割を担っていることを浮き彫りにしている。",
+    "abstract_ja": "ヒトゲノム全体で変異率は変動するが、その空間的構成や根底にあるメカニズムについては十分に解明されていない。本研究では、ゲノムスケールにわたる変異密度の局所的な上昇を検出するためのウェーブレットベースの手法「HOTSPOTS」を提案する。シミュレーションにより、本手法の精度が高く、固定ウィンドウ法を上回ることが示された。Genome Aggregation Databaseに含まれる欧州系およびアフリカ系の祖先を持つ54,773ゲノムの推定中立変異体に本手法を適用したところ、ゲノムカバレッジ（ゲノムの1～14%）および特徴的な空間スケール（100kb～10Mb）が異なる7種類の変異タイプにわたるホットスポットが同定された。これらのホットスポットは集団間で保存されており、de novo変異に富む一方で、ゲノム特徴と変異タイプ特異的な関連を示した。特筆すべきは、ほとんどの変異タイプのホットスポットにおいて、父方変異よりも母方変異の濃縮度が高いことであり、これは地域的な不均一性の形成に、女性生殖細胞系列特異的な変異プロセスと性共有の変異プロセスの両方が関与していることを示唆している。本研究の知見は、マルチスケールなホットスポット探索の枠組みを確立し、変異率変動の根底にあるメカニズムに関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.773982",
+    "title": "A capsule-tolerant Acinetobacter baumannii phage infects via the outer membrane porin CarO and tolerates insertion of a capsular depolymerase payload",
+    "abstract": "Acinetobacter baumannii is a multidrug-resistant pathogen and a major global health concern. Most therapeutic Acinetobacter phages isolated to date are capsule-dependent and highly specific to capsular types, which limits their host range and accelerates resistance development. Here, we report a novel orphan and capsule-tolerant phage SL01, that infects both capsulated and capsule-deficient A. baumannii strains. Comparative genomics, resistant mutant analysis, and complementation assays indicated the conserved outer membrane protein CarO as the receptor. SL01 encodes a predicted unusually long central tail fiber which we hypothesise may provide access to CarO and contribute to its unique infection profile. SL01 lacks detectable capsular degrading activity yet retained infectivity across multiple capsular types, suggesting a new alternative adsorption mechanism for receptor access. It also retained activity against capsule-deficient mutants and acted as a complementary agent when combined in a cocktail with a capsule-dependent phage, improving antibacterial activity and delaying the emergence of bacterial regrowth. Furthermore, engineered phage SL01::dpo, designed to express a capsular depolymerase as a payload, gained enhanced antibacterial efficacy. Together, these findings expand the known diversity of A. baumannii phage infection strategies, highlight the advantages of combining mechanistically distinct phages, and demonstrate the potential of synthetic phage engineering to improve antibacterial efficacy.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773982",
+    "date": "2026-12-16",
+    "authors": "Lorenz, S., Turner, D., Veljkovic, M., Fieseler, L., Mark, V. B., Kintses, B., Oliveira, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773982v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6997,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773982"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f2ace05c50b13985c6e4b693b31b878ed9363179e9d0c2a4ef2d31bec3cf3e50",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "565c23f1698494d368d30a0c856b87e16fabd7bde44c99b0a0ffd8be6894b7da",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "莢膜耐性を有するAcinetobacter baumanniiファージは、外膜ポリンCarOを介して感染し、莢膜脱重合酵素ペイロードの挿入に耐える。",
+    "abstract_ja": "Acinetobacter baumanniiは多剤耐性病原体であり、世界的な重大な健康問題となっている。これまでに単離された治療用Acinetobacterファージの多くは莢膜依存性であり、かつ莢膜型に対して極めて特異的であるため、宿主範囲が限定され、耐性獲得が加速する。本報では、莢膜を有するA. baumannii株と莢膜欠損株の双方に感染する、新規のオーファンかつ莢膜耐性ファージSL01について報告する。比較ゲノミクス、耐性変異体解析、および相補性アッセイにより、保存された外膜タンパク質CarOが受容体であることが示された。SL01は、特異的に長い中央尾部繊維をコードしており、これがCarOへのアクセスを可能にし、その独特な感染プロファイルに寄与しているという仮説を立てている。SL01は検出可能な莢膜分解活性を欠くものの、複数の莢膜型にわたって感染能を維持しており、受容体アクセスのための新たな代替吸着機構の存在が示唆される。また、莢膜欠損変異体に対しても活性を保持し、莢膜依存性ファージとカクテルとして組み合わせた際に相補剤として機能することで、抗菌活性を向上させ、細菌の再増殖の出現を遅らせた。さらに、莢膜脱重合酵素をペイロードとして発現させるよう設計されたエンジニアリングファージSL01::dpoは、抗菌効果の向上を示した。以上の知見を総合すると、A. baumanniiファージの感染戦略の既知の多様性が拡大し、機構的に異なるファージを組み合わせる利点が浮き彫りになるとともに、抗菌効果を向上させるための合成ファージ工学の可能性が実証される。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774096",
+    "title": "Post-integration restriction of HIV-1 by genome maintenance factors and transcriptional regulators",
+    "abstract": "Viral fitness is shaped by antiviral defenses as well as cellular factors and processes that viruses exploit for productive infection. While dedicated antiviral factors are well studied, host-dependency and cell-state regulators remain poorly understood. To systematically identify cellular constraints on HIV-1 replication, we developed a genome-wide CRISPR-Cas9 screen using fully replication-competent HIV-1 libraries encoding >77,000 sgRNAs. At endogenous expression levels, HIV-1 replication was mainly restricted by host-dependency and cell-state regulators rather than interferon-induced antiviral sensors and effectors. Functionally diverse hits converged on proviral transcription and included genome maintenance factors and structurally diverse C2H2 zinc-finger proteins. Among these, ZNF628, a constitutively expressed zinc-finger protein lacking a KRAB domain, potently and selectively suppressed HIV-1 LTR activity. All eleven candidates examined restricted HIV-1 replication in primary CD4 T cells. Our findings reveal genome maintenance and transcriptional regulation as determinants of HIV-1 fitness and establish proviral gene expression as recurrent target of cellular restriction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774096",
+    "date": "2026-12-16",
+    "authors": "Volcic, M., Gosalbez, G., Betzler, A. C., Prelli Bozzo, C., Laliberte, A., Xie, Q., Pastorio, C., Noettger, S., Clesle, D., Kmiec, D., Krebs, S., Graf, A., Dutilleul, A., Bendoumou, M., Petitjean, G., Benkirane, M., Van Lint, C. M., Sparrer, K. M., Kirchhoff, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774096v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6998,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774096"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36dc15d59c2fc01b912557db489ada4017b727ff97ca08f362bcf9a7418d5efb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f701eda367e4a5f529d6d39a27065dcf5cac10b63ccc330b48a35dc8c9196009",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:50:46.152672+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム維持因子および転写調節因子によるHIV-1の統合後制限",
+    "abstract_ja": "ウイルスの適応度は、抗ウイルス防御機構に加え、ウイルスが効率的な感染に利用する細胞因子や細胞プロセスによって決定される。特異的な抗ウイルス因子については十分に研究されているが、宿主依存性因子や細胞状態調節因子については依然として十分に解明されていない。HIV-1複製に対する細胞レベルの制約を系統的に同定するため、我々は77,000種類以上のsgRNAをコードする完全複製能を有するHIV-1ライブラリを用いたゲノムワイドCRISPR-Cas9スクリーニングを開発した。内因性発現レベルにおいて、HIV-1の複製は、インターフェロン誘導性の抗ウイルスセンサーやエフェクターよりも、主に宿主依存性因子や細胞状態調節因子によって制限されていた。機能的に多様なヒット候補はプロウイルス転写に収束しており、ゲノム維持因子や構造的に多様なC2H2ジンクフィンガータンパク質が含まれていた。これらのうち、KRABドメインを欠く構成的に発現するジンクフィンガータンパク質であるZNF628は、HIV-1のLTR活性を強力かつ選択的に抑制した。検討した11種類の候補すべてが、初代CD4 T細胞においてHIV-1の複製を制限した。本研究の知見は、ゲノム維持と転写調節がHIV-1の適応度の決定要因であることを明らかにするとともに、プロウイルス遺伝子発現が細胞制限の反復的な標的であることを立証するものである。"
   }
 ]
