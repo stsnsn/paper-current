@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T06:26:54.153325+00:00",
-  "count": 5956,
+  "generated_at": "2026-12-17T14:00:23.371413+00:00",
+  "count": 5990,
   "years": [
     {
       "year": "2026",
-      "count": 5956,
-      "path": "data/explorer/2026-489079e40bf9.json",
-      "bytes": 30190973
+      "count": 5990,
+      "path": "data/explorer/2026-c3806d3b5fcf.json",
+      "bytes": 30361559
     }
   ],
   "journals": [
@@ -305,6 +305,7 @@
     "Nature",
     "Nature Biotechnology",
     "Nature Communications",
+    "Nature Computational Science",
     "Nature Ecology & Evolution",
     "Nature Methods",
     "Nature Microbiology",
