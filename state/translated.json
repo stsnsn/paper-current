@@ -423422,5 +423422,273 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "高水溶性食物繊維は、腸内細菌叢のリモデリングおよびPI3K/AKT/mTORの活性化と関連して前立腺癌の進展を促進する。",
     "abstract_ja": "食物繊維は主に腸内細菌叢によって発酵され、腸内細菌叢は様々な腫瘍の病態形成に関与していることが示唆されている。しかし、腸内細菌叢が腸管外前立腺癌（PCa）に影響を及ぼす機序については、未だ十分に解明されていない。本研究は、食物繊維誘発性の腸内細菌叢の変化とPCaへの潜在的な影響との関係について、予備的な知見を提供することを目的とする。PCaモデルマウスに水溶性食物繊維含有量の異なる飼料を投与し、腫瘍の進行を評価した。16S rRNAシーケンシングおよびGC–MSによるSCFA定量のために盲腸内容物を採取し、非標的メタボロミクスのために血清を採取した。結果は、抗生物質投与マウス、糞便微生物叢移植（FMT）、およびin vitro細胞実験を用いて検証した。高食物繊維食は、PCaマウスモデルにおいて腫瘍の進行を促進した。この効果は、腸内細菌叢の抗生物質除去後には認められなかった。すなわち、抗生物質投与マウスにおいて、HF投与群とNF投与群の間で腫瘍増殖に有意な差は認められなかった一方、高食物繊維食ドナーからのFMTは、レシピエントにおけるPCaの進行を亢進させた。盲腸微生物叢プロファイリングおよび血清メタボロミクスにより、高水溶性食物繊維食が腸内細菌叢の組成を変化させ、微生物多様性を低下させ、短鎖脂肪酸（SCFA）産生菌を増加させることが明らかになった。これらの代謝変化は、mTOR経路の活性化に関連していた。in vivoおよびin vitroの両実験において、高食物繊維食によって誘導された腸内SCFAレベルの上昇にはPI3K/AKT/mTOR軸の活性化が伴うこと、またmTORの薬理学的阻害が高食物繊維食による腫瘍増殖を抑制することが示され、PCaの進行における同軸の寄与的な役割が支持された。本研究は、高水溶性食物繊維の摂取が腸内細菌叢の組成変化および腸内SCFAレベルの上昇に関連し、これらがPCaの進行を促進すること、およびPI3K/AKT/mTOR軸の活性化が少なくとも部分的にこの効果に寄与している可能性があることを示している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag942",
+    "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets",
+    "abstract": "AbstractSummaryOptME is an open-access web server for computational metabolic-engineering target prediction that combines multi-constraint genome-scale metabolic models with a large language model (LLM) target-prediction module. Users select an organism, substrate and product, and OptME runs five published algorithms—FSEOF and OptForcemust on stoichiometric models, iBridge on covariance-guided metabolite-bridge reaction analysis, and ET-FSEOF and ET-EComp on thermo-enzyme-constrained models—and, in parallel, an LLM module that directly predicts up-regulation, down-regulation and knockout targets with short rationales. Results include ranked target tables and global and local pathway visualizations.Availability and ImplementationOptME runs in any modern browser over HTTPS at https://optme.biodesign.ac.cn and requires no registration. Source code, example jobs with guided setup tutorial are freely available for at https://github.com/Jingyi-Cai/OptME.Supplementary informationSupplementary methods (algorithms, equations, model construction), an extended case study are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag942",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag942/9258345?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6971,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag942"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1b473b3be461ef538772ba4a18a4b21ce3bbcd156d640a9223f7b529739efc91",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bdea3628d94e17e3401332b1865207245c8b16e5f15556e35742f546333b06e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "OptME：代謝工学ターゲット予測のための機構・AI駆動型ウェブサーバー",
+    "abstract_ja": "要旨OptMEは、マルチ制約のゲノムスケール代謝モデルと大規模言語モデル（LLM）による標的予測モジュールを組み合わせた、計算代謝工学のためのオープンアクセスWebサーバーである。ユーザーは生物種、基質、および生成物を選択し、OptMEは5つの公開アルゴリズム――化学量論モデル向けのFSEOFおよびOptForce、共分散誘導型代謝物-ブリッジ反応解析向けのiBridge、および熱酵素制約モデル向けのET-FSEOFおよびET-EComp――と、並行して、簡潔な根拠に基づきアップレギュレーション、ダウンレギュレーション、およびノックアウト標的を直接予測するLLMモジュールを実行する。結果には、順位付けされた標的テーブルならびにグローバルおよびローカルなパスウェイの可視化が含まれる。利用可能性と実装OptMEは、https://optme.biodesign.ac.cn のHTTPS経由で任意の最新ブラウザで動作し、登録は不要である。ソースコード、ガイド付きセットアップチュートリアル付きのサンプルジョブは、https://github.com/Jingyi-Cai/OptME で無料で公開されている。補足情報補足手法（アルゴリズム、数式、モデル構築）および拡張ケーススタディは、Bioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag939",
+    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data",
+    "abstract": "AbstractMotivationChromatin Interaction Analysis with Paired-End Tag (ChIA-PET) sequencing is a genome-wide, high-throughput technology for detecting chromatin interactions associated with specific proteins of interest. Despite its effectiveness, ChIA-PET data often contain substantial background noise resulting from random ligation events, which can obscure true chromatin interaction signals and lead to unreliable inferences. To address this challenge, we propose a Bayesian modeling framework for selecting significant chromatin interactions from candidate interactions provided by other ChIA-PET loop callers. Specifically, we introduce two complementary latent variable models that distinguish signal from noise based on different characterizations of the transition between noise and signal interaction intensities. The first approach, referred to as the Binary Latent Indicator Model (BLIM), adopts a discrete classification of interactions, whereas the second approach employs a more flexible Continuous Latent Variable Model (CLVM) to represent heterogeneity in signal strength across interaction pairs. Parameter estimation is performed using an efficient Markov Chain Monte Carlo (MCMC) sampling scheme, yielding posterior probabilities that quantify the strength and credibility of detected interactions.ResultsWe evaluate the performance of the proposed framework using both simulated and real ChIA-PET datasets from four cell lines (GM12878, HCT116, K562, and MCF7), spanning three protein factors (CTCF, RAD21, and RNA Pol II), and compare it with ChIA-PET2/MICC. The results demonstrate that our Bayesian approach consistently achieves high aggregate Hi-C contact enrichment across cell lines and protein factors. The two proposed model variants (BLIM and CLVM) perform comparably to one another, differing on average by less than 2%, while decisively outperforming ChIA-PET2/MICC at matched interaction counts, with higher enrichment in all 8 of 8 cell-line/factor/threshold combinations tested and average advantages of up to 1017%. By integrating statistical rigor with biological interpretability, the proposed framework provides a robust and extensible foundation for the analysis of high-throughput chromatin conformation data.Availability and ImplementationThe source code and documentation for the proposed BLIM and CLVM models, including the Gibbs sampling algorithms, are publicly available at https://github.com/zareifard/BLIM-CLVM and archived on Zenodo (https://doi.org/10.5281/zenodo.24524966).Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag939",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag939/9247257?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6972,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag939"
+    ],
+    "translation": {
+      "title": {
+        "hash": "103039440ae05ac0078446523fb18a4394e1174c5bcf4af22bda5c36378c2b62",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a9f6aee08b40b1f22add3d2bfac759f9e7ac0f1570fcc2729efa5981efb56959",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ChIA-PETデータから有意なクロマチン相互作用を検出するためのギブスサンプラー",
+    "abstract_ja": "要旨動機ペアエンドタグ（ChIA-PET）シーケンシングによるクロマチン相互作用解析は、特定の関心タンパク質に関連するクロマチン相互作用を検出するための、ゲノムワイドかつハイスループットな技術である。その有効性にもかかわらず、ChIA-PETデータには、ランダムなライゲーション事象に起因する相当なバックグラウンドノイズが含まれることが多く、これが真のクロマチン相互作用シグナルを不明瞭にし、信頼性の低い推論を招く可能性がある。この課題に対処するため、我々は、他のChIA-PETループコーラーによって提供された候補相互作用の中から、有意なクロマチン相互作用を選択するためのベイズモデリングフレームワークを提案する。具体的には、ノイズとシグナルの相互作用強度の遷移に関する異なる特性評価に基づき、シグナルとノイズを区別する2つの相補的な潜在変数モデルを導入する。バイナリ潜在指標モデル（BLIM）と呼ばれる第1のアプローチは、相互作用の離散的な分類を採用するのに対し、第2のアプローチは、相互作用ペア間のシグナル強度の不均一性を表現するために、より柔軟な連続潜在変数モデル（CLVM）を用いる。パラメータ推定は効率的なマルコフ連鎖モンテカルロ（MCMC）サンプリングスキームを用いて行われ、検出された相互作用の強度と信頼性を定量化する事後確率が得られる。結果4つの細胞株（GM12878、HCT116、K562、MCF7）から得られた、3つのタンパク質因子（CTCF、RAD21、RNA Pol II）にわたるシミュレーションおよび実際のChIA-PETデータセットを用いて提案フレームワークの性能を評価し、ChIA-PET2/MICCと比較した。その結果、我々のベイズ的アプローチは、細胞株およびタンパク質因子にわたって一貫して高い総体的なHi-Cコンタクト濃縮を達成することが示された。提案した2つのモデルバリアント（BLIMおよびCLVM）は互いに同等の性能を示し、平均差は2%未満であった。一方で、一致した相互作用数においてChIA-PET2/MICCを決定的に上回り、テストした全8通りの細胞株/因子/閾値の組み合わせすべてでより高い濃縮を示し、平均で最大1017%の優位性を示した。統計的な厳密性と生物学的な解釈可能性を統合することで、提案フレームワークは、ハイスループットなクロマチンコンフォメーションデータの解析のための堅牢かつ拡張可能な基盤を提供する。利用可能性と実装ギブスサンプリングアルゴリズムを含む、提案したBLIMおよびCLVMモデルのソースコードとドキュメントは、https://github.com/zareifard/BLIM-CLVM で公開されており、Zenodo（https://doi.org/10.5281/zenodo.24524966）にアーカイブされている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag703",
+    "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction",
+    "abstract": "AbstractMotivationLarge protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy.ResultsWe introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide CαRMSD of 1.136 Å, and produces 79.49% of predictions with an RMSD below 2 Å. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements.Availability and implementationCode and model weights are available via Zenodo (https://doi.org/10.5281/zenodo.19688392) and the repository on Bitbucket (https://bitbucket.org/abc-group/mhc-fine/src/compressed/).Supplementary informationSupplementary materials are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag703",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6973,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag703"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae9b551802b03b916fdf49bb21d4123508925394ade9f134236f484837678396",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13e72e8209d3825c1ebb306e210a6d1fbca542d4da6c53db2cfa2e4bff7a2f23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ドメイン特化型AlphaFoldモデルの圧縮可能性について：MHC-ペプチド構造予測を事例として",
+    "abstract_ja": "要旨動機AlphaFold 2のような大規模なタンパク質構造予測モデルは、広範なパラメータ化と多重配列アライメント（MSA）データに依存しており、その結果、多大な計算コストを要する。しかし、主要組織適合性複合体（MHC）タンパク質のような構造的に高度に保存されたタンパク質ファミリーにおいては、こうした複雑性の多くが不要である可能性がある。本研究では、高い予測精度を維持しつつ、ドメイン特化型モデルを大幅に圧縮できるかを検討する。結果MHC-Fineから派生した、圧縮型かつ軽量なモデルであるMHC-Fine Lightを提案する。MSA入力の段階的なノージング、MSAアクティベーションの削減、およびスキップ接続の導入により、強力な予測性能を維持しつつ、MSAデータに完全に依存しないモデルを開発した。さらに、Evoformerブロック数を削減したことで、計算コストの大幅な低減を実現した。MHC-Fine Lightは推論時間を50%短縮し、ペプチドCαRMSDの中央値1.136 Åを達成し、予測の79.49%でRMSD 2 Å未満を実現した。これらの結果は、高度に圧縮されたドメイン特化型モデルが、高い構造精度を維持しながら、計算要件を大幅に削減できることを示している。利用可能性と実装コードおよびモデルの重みは、Zenodo (https://doi.org/10.5281/zenodo.19688392) およびBitbucket上のリポジトリ (https://bitbucket.org/abc-group/mhc-fine/src/compressed/) で入手可能である。補足情報補足資料はBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.07.717093",
+    "doi": "10.64898/2026.04.07.717093",
+    "title": "AI-Guided Structure-Aware Modeling and Thermal Proteomics Reveal Direct Demethylzeylasteral-ACLY Interaction",
+    "abstract": "Identifying the direct molecular targets of bioactive natural products remains a central challenge in chemical biology. Here we present an integrated experimental-computational framework, that combines matrix-augmented thermal proteomics with HoloGNN, a holistic graph neural network, to systematically prioritize and validate protein-ligand interactions. Benchmarking with PDBbind datasets HoloGNN achieves state-of-the-art performance. Applying this framework to 50 structurally diverse natural products identified Demethylzeylasteral as a direct interactor of ACLY. Orthogonal biochemical assays confirmed micromolar binding and enzymatic inhibition. In an imiquimod-induced psoriasis-like mouse model, Demethylzeylasteral reduced disease severity and inflammatory cytokine expression. Single-cell transcriptomics revealed that Demethylzeylasteral reverses keratinocyte hyperproliferation and suppresses ACLY-dependent lipid metabolic reprogramming. Together, this scalable, closed-loop strategy integrates thermal proteomics and machine learning to uncover direct targets of natural products and provides mechanistic evidence linking ACLY inhibition to therapeutic modulation of inflammatory pathology.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.07.717093"
+    ],
+    "date": "2026-11-03",
+    "authors": "Wang, Q.; Yu, N.; Song, Y.; Fan, X.; Tian, J.; Chang, S.; Guo, Y.; Tan, C. S. H.; Ji, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.07.717093v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5977,
+    "collected_at": "2026-12-17T05:49:18.187676+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2026-12-17",
+    "translation": {
+      "title": {
+        "hash": "63a16ff5f0630dd2ef9b60a9087fa92f93078a4777b0bc8bfe95f643c3ef7fbf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6290a533bf94ea8cf91d1f6f00f3ff60abbfd9c26497725632b7cb05e86c793f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:19:36.885711+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AI誘導型構造認識モデリングと熱プロテオミクスによるデメチルゼイラスターアル-ACLYの直接相互作用の解明",
+    "abstract_ja": "生物活性天然物の直接的な分子標的の同定は、化学生物学における中心的な課題であり続けている。本研究では、マトリックス拡張型熱プロテオミクスと包括的グラフニューラルネットワークであるHoloGNNを組み合わせた統合的な実験・計算フレームワークを提示し、タンパク質-リガンド相互作用の体系的な優先順位付けと検証を行う。PDBbindデータセットを用いたベンチマークにおいて、HoloGNNは最先端の性能を達成した。本フレームワークを構造的に多様な50種類の天然物に適用した結果、DemethylzeylasteralがACLYの直接的な相互作用因子として同定された。直交する生化学的アッセイにより、マイクロモルオーダーの結合および酵素阻害が確認された。イミキモド誘発性乾癬様マウスモデルにおいて、Demethylzeylasteralは疾患の重症度および炎症性サイトカインの発現を低減させた。シングルセルトランスクリプトミクスにより、Demethylzeylasteralが角化細胞の過剰増殖を逆転させ、ACLY依存的な脂質代謝リプログラミングを抑制することが明らかになった。総じて、このスケーラブルなクローズドループ戦略は、熱プロテオミクスと機械学習を統合することで天然物の直接的な標的を明らかにし、ACLY阻害と炎症性病態の治療的調節を結びつける機序的根拠を提供するものである。"
   }
 ]
