@@ -425982,5 +425982,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノム維持因子および転写調節因子によるHIV-1の統合後制限",
     "abstract_ja": "ウイルスの適応度は、抗ウイルス防御機構に加え、ウイルスが効率的な感染に利用する細胞因子や細胞プロセスによって決定される。特異的な抗ウイルス因子については十分に研究されているが、宿主依存性因子や細胞状態調節因子については依然として十分に解明されていない。HIV-1複製に対する細胞レベルの制約を系統的に同定するため、我々は77,000種類以上のsgRNAをコードする完全複製能を有するHIV-1ライブラリを用いたゲノムワイドCRISPR-Cas9スクリーニングを開発した。内因性発現レベルにおいて、HIV-1の複製は、インターフェロン誘導性の抗ウイルスセンサーやエフェクターよりも、主に宿主依存性因子や細胞状態調節因子によって制限されていた。機能的に多様なヒット候補はプロウイルス転写に収束しており、ゲノム維持因子や構造的に多様なC2H2ジンクフィンガータンパク質が含まれていた。これらのうち、KRABドメインを欠く構成的に発現するジンクフィンガータンパク質であるZNF628は、HIV-1のLTR活性を強力かつ選択的に抑制した。検討した11種類の候補すべてが、初代CD4 T細胞においてHIV-1の複製を制限した。本研究の知見は、ゲノム維持と転写調節がHIV-1の適応度の決定要因であることを明らかにするとともに、プロウイルス遺伝子発現が細胞制限の反復的な標的であることを立証するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774228",
+    "title": "Maintenance of Macrophage Tropism During Acute Infection of Rhesus Macaques by Macrophage-Tropic SHIV-AD8",
+    "abstract": "During HIV infection, ongoing viral replication and host selective pressures drive rapid evolution of viral phenotypes. Macrophage-tropic (M-tropic) HIV-1 variants are distinguished by their ability to efficiently utilize low levels of surface CD4, enabling infection of macrophages and other cells with limited CD4 expression. Highly M-tropic variants are frequently associated with tissue compartments such as the central nervous system, although M-tropic viruses can also be detected in blood and other tissues. Whether macrophage tropism is maintained during acute infection, when rapid viral expansion may favor variants optimized for replication in CD4+ T cells, remains unclear.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774228",
+    "date": "2026-12-16",
+    "authors": "Marshall, G., Moezpoor, M. R., Rodionova, E., Sharkey, M., Martinez-Navio, J., Stevenson, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774228v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 6999,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774228"
+    ],
+    "translation": {
+      "title": {
+        "hash": "152de00c7c95cc2031608a1cde0cd6fa07f3f41d0677f33f0d48dae392bfb15c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea78f9213fb710203b706baf1ffa004fb65a4687e429257f5e304a36d9cb9824",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マクロファージ指向性SHIV-AD8によるアカゲザル急性感染時のマクロファージ指向性の維持",
+    "abstract_ja": "HIV感染時には、継続的なウイルス複製と宿主の選択圧により、ウイルス表現型の急速な進化が促進される。マクロファージ指向性（M-指向性）HIV-1変異株は、低レベルの表面CD4を効率的に利用し、CD4発現が限定的なマクロファージやその他の細胞への感染を可能にする点に特徴がある。高度にM-指向性を示す変異株は、中枢神経系などの組織コンパートメントと関連することが多いが、M-指向性ウイルスは血液やその他の組織においても検出される。急速なウイルス増殖がCD4+ T細胞での複製に最適化された変異株に有利に働く可能性がある急性感染期においても、マクロファージ指向性が維持されるかどうかは明らかではない。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774361",
+    "title": "Secreted tryptophan metabolites mediate reductive iron acquisition by Rhodanobacter in a heavy metal contaminated aquifer",
+    "abstract": "Uranium processing at the Oak Ridge Reservation (ORR) has created steep well-to-well gradients in pH, nitrate, and heavy metals, where 16S metagenomic surveys at this site place the Rhodanobacter genus at up to 82% of the microbial community in the most contaminated wells. Here, we investigated iron bioavailability and iron acquisition strategies as key selective pressures at the ORR. Sequential extraction data from sediment cores confirm that the fraction of bioavailable iron is severely depleted, with the vast majority sequestered in reducible iron oxides and crystalline lattices. Comparative genomics across 37 publicly available Rhodanobacter genomes (36 from the ORR) revealed a lack of canonical high-affinity ferric iron acquisition, and an abundance of Fur-regulated siderophore receptors, yet no siderophore biosynthetic clusters or canonical high-affinity ferric iron transporters. While this points to xenosiderophore piracy, it leaves open how Rhodanobacter acquires iron in heavily contaminated wells where heterospecific siderophore donors are scarce. This question motivated our functional screens. Pooled transposon fitness profiling (RB-TnSeq) uncovered a graded response: moderate iron depletion selected for vitamin B12-dependent ribonucleotide synthesis and mild reliance on a Fur-regulated TonB-dependent receptor (TBDR), whereas severe starvation intensified dependence on exogenous scavenging while simultaneously requiring the export and re-import machinery of a self-supplied route: a MarR-regulated tripartite efflux pump and Fur-regulated Ftr1-family transporter. Correspondingly, severely iron-starved Rhodanobacter isolates secrete a suite of redox-active tryptophan catabolites, including 3-hydroxyanthranilic acid (3-HAA) alongside its oxidative dimer cinnabarinic acid, xanthurenic acid, and kynurenic acid, which were all identified by LC-MS/MS and UV-visible spectroscopy against authentic standards. Low-iron supernatants reduced insoluble Fe3+ to bioavailable Fe2+ and mobilized iron from both soluble complexes and amorphous ferric oxyhydroxide (ferrihydrite)-coated particles, though not from crystalline hematite, representing an operational lower bound of 101-207 M 3-HAA-equivalent reductant based on 3-HAA's 3:1 molar stoichiometry. Targeted transposon mutants for 3-hydroxyanthranilate 3,4-dioxygenase (HAO) and tryptophan 2,3-dioxygenase (TDO) displayed increased and decreased fitness under low iron, respectively, directly linking kynurenine-pathway flux to survival. Because 3-HAA undergoes irreversible oxidative dimerization into cinnabarinic acid, this pathway likely acts as a consumable extracellular reductant pool produced at the high bioenergetic cost of catabolizing tryptophan. Rhodanobacter therefore layers a costly, single-use extracellular reductant onto metabolic iron-sparing and xenosiderophore scavenging, reserving self-supplied reduction for severe iron limitation when exogenous chelators fail.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774361",
+    "date": "2026-12-16",
+    "authors": "Hung, A., Kazakov, A., Kosina, S. M., Hernandez, C. M., Northen, T. R., Arkin, A. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774361v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7000,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774361"
+    ],
+    "translation": {
+      "title": {
+        "hash": "be18ac4bb5d203386c34d7dc17a09482d6ba87d21224351bb90e9d2bbdf28678",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "97fcbcdcc4327e9577e5199c880042f2165fd7dbea21b8a05fa5b9c8287f782d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "分泌型トリプトファン代謝物は、重金属汚染帯水層におけるロダノバクターの還元的鉄獲得を媒介する。",
+    "abstract_ja": "オークリッジ保留地（ORR）におけるウラン処理により、pH、硝酸塩、および重金属に急峻な井戸間勾配が生じており、同地点での16Sメタゲノム解析では、最も汚染された井戸の微生物群集の最大82%をRhodanobacter属が占めていることが示された。本研究では、ORRにおける主要な選択圧として、鉄の生体利用能および鉄獲得戦略について検討した。堆積物コアからの逐次抽出データにより、生体利用可能な鉄の割合が著しく枯渇しており、その大部分が還元性酸化鉄および結晶格子に隔離されていることが確認された。公開されている37件のRhodanobacterゲノム（うち36件はORR由来）を用いた比較ゲノミクス解析の結果、典型的な高親和性三価鉄獲得能が欠如している一方で、Fur調節型シデロフォア受容体が豊富に存在することが明らかになった。しかし、シデロフォア生合成クラスターや典型的な高親和性三価鉄輸送体は認められなかった。これはゼノシデロフォアの盗用を示唆するものであるが、異種シデロフォア供与体が乏しい重度に汚染された井戸において、Rhodanobacterがどのように鉄を獲得するのかという点は未解明のままである。この疑問が、我々の機能スクリーニングの動機となった。プール型トランスポゾン適応度プロファイリング（RB-TnSeq）により、段階的な応答が明らかになった。すなわち、中程度の鉄枯渇状態ではビタミンB12依存性リボヌクレオチド合成が選択され、Fur調節型TonB依存性受容体（TBDR）への依存度が軽度となったのに対し、重度の飢餓状態では外因性スカベンジングへの依存が強まると同時に、自己供給経路であるMarR調節型三成分排出ポンプおよびFur調節型Ftr1ファミリー輸送体の輸出・再輸入機構が必要となった。これに対応して、重度の鉄飢餓状態にあるRhodanobacter分離株は、3-ヒドロキシアントラニル酸（3-HAA）およびその酸化型二量体であるシナバリン酸、キサンチュレン酸、キヌレン酸を含む一連の酸化還元活性型トリプトファン異化産物を分泌した。これらはすべて、真正標準物質を用いたLC-MS/MSおよび紫外可視分光法によって同定された。低鉄状態の上清は、不溶性のFe3+を生体利用可能なFe2+へと還元し、可溶性複合体および非晶質の三価鉄オキシ水酸化物（フェリハイドライト）被覆粒子の両方から鉄を動員したが、結晶性赤鉄鉱からは動員しなかった。これは、3-HAAの3:1のモル化学量論に基づくと、101～207 Mの3-HAA相当還元剤という運用上の下限値を示す。3-ヒドロキシアントラニル酸3,4-ジオキシゲナーゼ（HAO）およびトリプトファン2,3-ジオキシゲナーゼ（TDO）の標的トランスポゾン変異体では、低鉄条件下でそれぞれ適応度の上昇および低下が認められ、キヌレニン経路のフラックスが生存に直接的に結びついていることが示された。3-HAAは不可逆的な酸化二量化を経てシナバリン酸となるため、この経路は、トリプトファン異化という高い生体エネルギーコストを伴う、消費型の細胞外還元剤プールとして機能している可能性が高い。したがって、Rhodanobacterは、代謝的な鉄節約およびゼノシデロフォアスカベンジングの上に、コストの高い使い捨ての細胞外還元剤を層状に重ねており、外因性キレート剤が機能しない重度の鉄制限時に備えて、自己供給による還元能を温存しているのである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.773496",
+    "title": "Beached plastics as reservoirs of cultivable fungal diversity: from high-throughput culturomics to functional screening",
+    "abstract": "Plastic-associated microbial communities harbour diverse fungi whose ecological roles and functional potential remain poorly characterized. Here, we investigated the cultivable fungal diversity associated with beached plastics and screened selected isolates for growth in polymer-containing media. Fifty-seven plastic items comprising fragments, films and fibres were collected from two coastal sites in Tenerife, Spain. Surface-associated microorganisms were subjected to high-throughput cultivation, using laser nephelometry, under 84 conditions combining six polymers (LDPE, PET, PS, PVC, PHBV and PCL) or polymer-free controls, glucose supplementation, sea salt supplementation and inoculum dilutions. Fungal growth was detected in 166 wells originating from 24 plastic items, finally yielding 180 purified isolates. MSP-PCR-based dereplication and multi-marker sequencing of representative isolates assigned the collection to 36 taxa belonging to 17 genera. Ascomycota dominated the recovered taxon richness, with Cladosporium accounting for 61.7% (n=111 isolates). Nine representative isolates were subsequently analyzed by laser nephelometry, revealing growth responses in polymer-containing media for seven isolates under at least one of the tested conditions. Hortaea werneckii displayed the broadest response profile, whereas an isolate assigned to Cladosporium produced the highest modelled maximum signal. Interestingly, more isolates showed growth under marine-like conditions, with sea salt supplementation, than without added sea salts. These findings established beached plastics as reservoirs of cultivable fungal diversity and identify candidates for further functional investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.773496",
+    "date": "2026-12-16",
+    "authors": "Illien, J., de La Moneda, A., Rainbow, T., Coton, E., Burgaud, G.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773496v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7001,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.773496"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5c981c5fb636941d27d52e6e368c8fd1d56545b742325be35a408b40771bb00",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efa60c8bd322cfdc9e7a5793060d8ad8f72cbbe6ecbbead5142d5a71e8fbd2df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "耕作可能な菌類多様性の宝庫としての漂着プラスチック：ハイスループット培養オミクスから機能スクリーニングまで",
+    "abstract_ja": "プラスチック関連の微生物群集には多様な真菌が生息しているが、その生態学的役割や機能的ポテンシャルについては十分に解明されていない。本研究では、漂着プラスチックに関連する培養可能な真菌の多様性を調査し、選定した分離株についてポリマー含有培地での増殖性をスクリーニングした。スペインのテネリフェ島にある2つの沿岸地点から、断片、フィルム、繊維からなる57点のプラスチック試料を採取した。表面付着微生物に対し、レーザーネフェロメトリーを用いたハイスループット培養を行い、6種類のポリマー（LDPE、PET、PS、PVC、PHBV、PCL）またはポリマー不含対照、グルコース添加、海塩添加、および接種菌希釈を組み合わせた84の条件下で試験を実施した。24点のプラスチック試料に由来する166個のウェルで真菌の増殖が検出され、最終的に180株の精製分離株が得られた。MSP-PCRに基づく脱複製および代表的な分離株のマルチマーカーシーケンシングにより、本採取物は17属36分類群に属することが判明した。回収された分類群の豊富さでは子嚢菌門が支配的であり、Cladosporium属が61.7%（n=111株）を占めた。続いて、代表的な9株の分離株をレーザーネフェロメトリーで解析したところ、試験した条件のうち少なくとも1つにおいて、7株でポリマー含有培地での増殖反応が認められた。Hortaea werneckiiが最も広範な反応プロファイルを示した一方、Cladosporium属に分類された分離株が最も高いモデル最大信号を示した。興味深いことに、海塩を添加しない条件よりも、海塩を添加した海洋様条件下でより多くの分離株が増殖を示した。これらの知見は、漂着プラスチックが培養可能な真菌多様性のリザーバーであることを立証し、さらなる機能的調査に向けた候補を特定するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774285",
+    "title": "Implications for Greenhouse Gas Emissions based on Microbial Communities and Functional Potential in Nonsewered Wastewater during Storage",
+    "abstract": "Despite the global relevance, the connection between greenhouse gas emissions (GHG) and microbial communities in wastewater that is stored in septic and holding tanks prior to transport to treatment, remains poorly characterized. Anaerobic degradation takes place during storage, yet the methanogenic pathways responsible for methane (CH4) production are not known. This study combined amplicon sequencing and shotgun metagenomics of septic tanks in Southern Coastal British Columbia, Canada (n=18) and holding tanks in Kampala, Uganda (n=19) to characterize both the taxonomic composition and functional gene potential of the microbiomes in stored wastewater. Results showed similarly abundant community members at the phylum level (Firmicutes, Bacteroidota, Synergistota) alongside genus-level variability between locations and among individual containments. Representation of energy metabolism pathways in a subset of samples, specifically methanogenic gene potential, was consistent between individual containments and across depths in both study sites even where compositional taxonomic profiles differed. However, predicted methanogenic gene presence and physicochemical characteristics of stored wastewater, together with management practices, demographics, and containment type did not fully explain measured CH4 emission variability. These findings illustrate the complexity of the physicochemical and microbiological processes involved in methanogenesis, and that identifying community structure and/or functional potential alone is insufficient to predict CH4 production. The results provide evidence that current assumptions used for interpreting CH4 flux measurements from tanks, and subsequent citywide estimates, may not adequately reflect reality. Rather, these findings point to parameters indicative of substrate availability in incoming and stored wastewater and the resulting utilization by methanogens, will improve estimates of CH4 production. This has important implications for improving regional GHG inventories and sanitation planning to mitigate emissions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774285",
+    "date": "2026-12-16",
+    "authors": "Shaw, K., Walser, J.-C., Niwagaba, C. B., Dorea, C. C., Strande, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774285v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "methanogens",
+        "microbial",
+        "microbiological",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7002,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.15.774285"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4bd1f1fa1a6c2070f884878dec9d20b1ba62d61984de126eda3768786a423f3c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1c5cc1177c0123bb52f8e2ce11881475afff13c0a9c0be85ab78cb2b59677e10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:53:28.220890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "貯留中の非下水道排水における微生物群集と機能ポテンシャルに基づく温室効果ガス排出への影響",
+    "abstract_ja": "世界的な重要性にもかかわらず、処理施設へ輸送される前に浄化槽や貯留槽に貯留される廃水中の温室効果ガス（GHG）排出量と微生物群集との関連性については、依然として十分に解明されていない。貯留期間中には嫌気性分解が起こるが、メタン（CH4）生成を担うメタン生成経路は解明されていない。本研究では、カナダ・ブリティッシュコロンビア州南部沿岸部の浄化槽（n=18）およびウガンダ・カンパラの貯留槽（n=19）を対象に、アンプリコンシーケンシングとショットガンメタゲノミクスを組み合わせ、貯留廃水中のマイクロバイオームの分類学的組成と機能的遺伝子ポテンシャルの双方を解析した。その結果、門レベルでは同様の豊富な群集構成員（Firmicutes、Bacteroidota、Synergistota）が認められた一方で、地点間および個々の貯留槽間で属レベルの多様性が認められた。一部のサンプルにおけるエネルギー代謝経路の代表性、具体的にはメタン生成遺伝子ポテンシャルは、組成の分類学的プロファイルが異なる場合であっても、個々の貯留槽間および両調査地点の深度にわたって一貫していた。しかし、貯留廃水における予測されたメタン生成遺伝子の存在および物理化学的特性を、管理手法、人口統計学的特性、および貯留槽の種類と併せて検討しても、測定されたCH4排出変動を完全に説明することはできなかった。これらの知見は、メタン生成に関与する物理化学的および微生物学的プロセスの複雑性を浮き彫りにしており、群集構造および／または機能的ポテンシャルを特定するだけでは、CH4生成を予測するには不十分であることを示している。本結果は、浄化槽からのCH4フラックス測定値およびその後の市全域の推定値を解釈する際に用いられている現在の仮定が、実態を十分に反映していない可能性があることを示す証拠となる。むしろ、流入および貯留廃水中の基質利用可能性と、それに伴うメタン生成菌による利用を示すパラメータを明らかにすることが、CH4生成の推定精度の向上につながる。これは、排出量を抑制するための地域的なGHGインベントリの改善および衛生計画の策定において重要な意味を持つ。"
   }
 ]
