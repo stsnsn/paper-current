@@ -4,7 +4,7 @@ import requests,feedparser
 from concurrent.futures import ThreadPoolExecutor
 from topic_scope import scoped_query, field_query, SPECIFIC, bioinformatics_query
 from topic_filter import annotate,journal_excluded,watchlist_hits
-from rss_records import rss_record,merge_record,normalize_rss_record
+from rss_records import rss_record,merge_record,normalize_rss_record,enrich_biogeosciences_rss
 from preprints import arxiv_query, arxiv_record
 from epmc_metadata import enrich_core
 from epmc_search import publication_start,discovery_query,recent_publication,watchlist_query
@@ -112,6 +112,14 @@ with ThreadPoolExecutor(max_workers=8) as pool:
             if not row:continue
             if not row.get('date') or row['date']<(args.since or max(start_for(url),publication_start(collection_now,cfg))):continue
             if args.until and row['date']>args.until:continue
+            if journal=='Biogeosciences' and row['topic_filter']['reason']!='excluded_article_type':
+                enrichment['checked']+=1
+                try:
+                    row=enrich_biogeosciences_rss(row,get,Path(args.out).parent/'cache/biogeosciences')
+                    row=annotate(row,cfg)
+                    enrichment['abstracts_recovered']+=int(bool(row['abstract']))
+                except Exception as exc:
+                    enrichment['errors'].append({'source':url,'id':row['id'],'error':str(exc)})
             row['discovery']=[{'source':url,'query':'RSS feed','scope':'journal' if cfg.get('source_journals',{}).get(journal,{}).get('filter')=='none' else 'candidate'}]
             remember_decision(row,url)
             decision=row['topic_filter'];filter_counts['accepted' if decision['accepted'] else 'metadata_pending' if decision['reason']=='metadata_pending' else 'rejected']+=1

@@ -19,7 +19,9 @@ def main():
             'if_kind':entry['kind'],'if_checked_on':entry['checked_on']})
         for field in ('proxy_for','note'):
             if field in entry:profile['if_'+field]=entry[field]
-    missing=set(profiles)-{entry['name'] for entry in metrics}
+    # Newly tracked journals can use scope-only matching. Continue requiring
+    # provenance for every numeric IF already present in a profile.
+    missing={name for name,profile in profiles.items() if 'if' in profile}-{entry['name'] for entry in metrics}
     if missing:raise ValueError('Missing quiz IF: '+', '.join(sorted(missing)))
     source=source[:start]+json.dumps(profiles,ensure_ascii=False,indent=2)+source[end:]
     aliases=load(ROOT/'config/sources.json').get('journal_aliases',{})

@@ -6,7 +6,13 @@ run(fs.readFileSync('docs/journal-options.js','utf8'));
 run(fs.readFileSync('docs/data/journal-metrics.js','utf8'));
 let source=fs.readFileSync('docs/app.js','utf8');run(source.slice(0,source.lastIndexOf('(async()=>')));
 const metrics=JSON.parse(fs.readFileSync('config/quiz-journal-metrics.json','utf8')).journals;
-assert.equal(run('Object.keys(JOURNAL_PROFILES).length'),92);
+const configured=Object.keys(JSON.parse(fs.readFileSync('config/sources.json','utf8')).source_journals);
+assert.equal(run('Object.keys(JOURNAL_PROFILES).length'),new Set([...configured,...metrics.map(x=>x.name)]).size);
+for(const name of ['Biogeosciences','Nature Computational Science']){
+ ctx.journalName=name;
+ assert(run('journalProfile(journalName).scope.length>0'));
+ assert.equal(run('journalProfile(journalName).if'),undefined);
+}
 for(const metric of metrics){
  ctx.journalName=metric.name;
  assert.equal(run('journalProfile(journalName).if'),metric.value);
@@ -27,4 +33,4 @@ for(const name of ['ISME Host Microbe','Animal Microbiology','ASM Animal Microbi
  assert(!run('paperImpactHTML({journal:journalName})').includes('2025 IF'));
 }
 assert.equal(run('window.PAPER_JOURNAL_METRICS.journals.length'),43);
-console.log('All 92 quiz IFs have provenance; proxies, aliases and historical weights work without entering displayed JIFs.');
+console.log('Quiz IFs have provenance; scope-only profiles, proxies, aliases and historical weights do not enter displayed JIFs.');

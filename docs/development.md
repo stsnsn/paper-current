@@ -168,6 +168,8 @@ python scripts/summarize_journals.py
 
 `config/sources.json`の`source_journals`で収集先、スコープ、フィルタ方式を管理します。微生物専門誌・review専門誌は`filter: none`、一般誌は`strict`です。一般誌はタイトルか要旨の明示的な微生物語・属名で判定し、海洋・DNA・進化はテーマ分類にも利用します。bioRxivは微生物語または海洋語がある候補を採用します。判定は正規表現・設定語だけで行い、LLMは翻訳にだけ使用します。NAR／NAR Genomics and Bioinformatics／Bioinformaticsは手法論文を拾うため、現在は無条件採用の設定です。
 
+Biogeosciences と Nature Computational Science は出版社公式RSSから収集し、PLOS Computational Biology や Scientific Reports と同じ分野フィルターを適用します。Biogeosciences は掲載済みDOIのみを対象とし、RSSの短い紹介文でなく出版社の論文XMLから抄録を取得します。
+
 採否理由は各レコードの`topic_filter`と収集出力の`.filter.json`、RSS/APIの成功・失敗は`.report.json`の`coverage`に記録します。除外した保存済みレコードは削除せず、`scripts/refilter.py`で設定変更後に再判定できます。RSS要旨を保持し、不足分は雑誌名指定のEurope PMC検索で補います。RSSが403等でも、その配信元の失敗を隠しません。
 
 ```bash
@@ -223,7 +225,7 @@ IF順のデータは `docs/data/journal-metrics.js` で管理します。2026年
 
 ## 4択生成専用のIF
 
-`config/quiz-journal-metrics.json` を編集し、`python3 scripts/sync_journal_profiles.py` で `docs/journal-options.js` のプロフィールへ反映します。元の91誌と追加したASM Animal Microbiologyの計92誌に正の数値を登録しています。値・対象年・出典・確認日・種類（publisher / third_party / existing_reference / historical / unofficial / proxy）を保持します。existing_referenceは既存の画面表示用データから引き継いだ値です。
+`config/quiz-journal-metrics.json` を編集し、`python3 scripts/sync_journal_profiles.py` で `docs/journal-options.js` のプロフィールへ反映します。IFを登録していない対象誌は、分野タグだけで選択肢の近さを比較します。値・対象年・出典・確認日・種類（publisher / third_party / existing_reference / historical / unofficial / proxy）を保持します。existing_referenceは既存の画面表示用データから引き継いだ値です。
 
 Professionalの距離計算では、分野タグの距離に、IF比の自然対数の絶対値（上限1）×0.35を加えます。対象年が異なる場合も、利用可能な過去値を比較に使います。eLifeは2023年の6.4、microLifeは第三者サイトの非公式値3.17です。ISME Host MicrobeはISME Communicationsの6.4、ASM Animal Microbiology（別名Animal Microbiology）はAnimal Microbiomeの4.5を借用します。proxyは当該誌の実測JIFではありません。
 

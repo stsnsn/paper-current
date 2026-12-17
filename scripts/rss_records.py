@@ -1,14 +1,17 @@
 """RSS metadata parsing, without fabricating abstract text."""
 import calendar,datetime as dt,hashlib,re
 from html.parser import HTMLParser
-from common import without_license_metadata,text,doi
+from pathlib import Path
+from common import without_license_metadata,text,doi,load,write
+from epmc_metadata import parse_fulltext_metadata
 from topic_filter import annotate
 
 NATURE_RSS_JOURNALS={
     'Nature','Nature Biotechnology','Nature Communications','Nature Ecology & Evolution',
     'Nature Microbiology','Nature Reviews Microbiology','Communications Biology',
-    'npj Biofilms and Microbiomes',
+    'npj Biofilms and Microbiomes','Nature Computational Science',
 }
+BIOGEOSCIENCES_DOI = re.compile(r'10\.5194/(bg-(\d+)-(\d+)-(\d{4}))')
 METADATA_ONLY_JOURNALS={'Science','Science Advances','Molecular Phylogenetics and Evolution'}
 
 class _RSSBlocks(HTMLParser):
@@ -22,6 +25,10 @@ class _RSSBlocks(HTMLParser):
     def handle_data(self,data):self.parts.append(data)
 
 def rss_abstract(raw,journal,identifier=''):
+    if journal=='Biogeosciences':
+        # The publisher's RSS description contains citation metadata and a
+        # separately written short summary, not the article's abstract.
+        return ''
     if journal not in NATURE_RSS_JOURNALS|METADATA_ONLY_JOURNALS|{'PNAS'}:
         return text(raw)
     parser=_RSSBlocks();parser.feed(raw or '')
@@ -61,6 +68,9 @@ def rss_record(entry,url,cfg):
     # Some feeds contain navigation/teasers, not abstracts; retain source provenance.
     if not title:return None
     d=next((doi(v) for v in [entry.get('prism_doi',''),entry.get('dc_identifier',''),entry.get('link',''),entry.get('id','')] if doi(v)), '')
+    # This Copernicus feed is labeled as combined. Only published BG DOIs
+    # may be assigned to Biogeosciences, never EGUsphere/legacy discussions.
+    if journal=='Biogeosciences' and not BIOGEOSCIENCES_DOI.fullmatch(d):return None
     abstract=rss_abstract('\n'.join(c.get('value','') for c in entry.get('content',[])) or entry.get('summary',''),journal,d)
     key=d or 'rss:'+hashlib.sha256((title+entry.get('link','')).encode()).hexdigest()[:20]
     raw_date=entry.get('published_parsed') or entry.get('updated_parsed')
@@ -68,6 +78,29 @@ def rss_record(entry,url,cfg):
     row=dict(id=key,title=title,abstract=abstract,journal=journal,doi=d,date=date,authors=text(entry.get('author','')),tags=[],
         source_url=entry.get('link',''),abstract_source='rss',preprint=url in cfg.get('preprint_feeds',[]) or 'biorxiv' in url)
     return annotate(row,cfg)
+
+def enrich_biogeosciences_rss(row,fetch,cache_dir):
+    """Use the official article JATS for the abstract; verify the exact DOI."""
+    identifier=row.get('doi','')
+    match=BIOGEOSCIENCES_DOI.fullmatch(identifier)
+    if row.get('journal')!='Biogeosciences' or not match or row.get('abstract'):
+        return row
+    slug,volume,page,year=match.groups()
+    url=f'https://bg.copernicus.org/articles/{volume}/{page}/{year}/{slug}.xml'
+    cache=Path(cache_dir)/(slug+'.json')
+    data=load(cache)
+    if data is None:
+        data=parse_fulltext_metadata(fetch(url).content)
+        if data.get('doi')!=identifier:
+            raise ValueError('Biogeosciences XML DOI differs from the RSS entry')
+        write(cache,data)
+    if data.get('doi')!=identifier:
+        raise ValueError('Biogeosciences cached DOI differs from the RSS entry')
+    if not data.get('abstractText'):
+        return row
+    return {**row,'abstract':data['abstractText'],
+            'abstract_source':'Biogeosciences full-text XML','metadata_source_url':url}
+
 
 def merge_record(before,row,source):
     before=normalize_rss_record(before)

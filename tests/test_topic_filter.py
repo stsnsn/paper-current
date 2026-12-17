@@ -19,6 +19,23 @@ class TopicFilterTests(unittest.TestCase):
   for term in ('SAR11', 'Poseidoniia', 'Poseidoniales'):
    self.assertTrue(automatic_journal_eligible({**row, 'abstract': f'We studied {term}.'}, CFG))
 
+ def test_added_journals_use_the_existing_strict_topic_filter(self):
+  for journal in ('Biogeosciences','Nature Computational Science','PLOS Computational Biology','Scientific Reports'):
+   profile=CFG['source_journals'][journal]
+   self.assertEqual(profile['filter'],'strict')
+   self.assertIn(journal,CFG['journals'])
+   self.assertIn(profile['feed'],CFG['feeds'])
+   self.assertEqual(CFG['feed_journals'][profile['feed']],journal)
+   accepted={'journal':journal,'title':'Scalable pangenome reconstruction for bacteria','abstract':'A genome comparison across marine bacteria.'}
+   rejected={'journal':journal,'title':'Parameter estimation for battery materials','abstract':'We model solid-state batteries.'}
+   for row in (accepted,rejected):
+    self.assertTrue(automatic_journal_eligible(row,CFG))
+   self.assertTrue(classify(accepted,CFG)['accepted'],journal)
+   self.assertFalse(classify(rejected,CFG)['accepted'],journal)
+  row={'journal':'Nat. Comput. Sci.','title':'A sequence alignment method','abstract':'A new tool for genome alignments.'}
+  self.assertTrue(automatic_journal_eligible(row,CFG))
+  self.assertEqual(annotate(row,CFG)['journal'],'Nature Computational Science')
+
  def test_excluded_journal_overrides_microbiology_relevance(self):
   for journal in ['Frontiers in endocrinology','FRONTIERS IN ENDOCRINOLOGY','Frontiers in Endocrinology (Lausanne)','Front Endocrinol (Lausanne)']:
    decision=classify({'journal':journal,'title':'Marine bacterial microbiome evolution'},CFG)

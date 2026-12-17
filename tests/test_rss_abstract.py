@@ -1,7 +1,8 @@
-import sys,unittest
+import sys,tempfile,unittest
+from types import SimpleNamespace
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from rss_records import rss_abstract,NATURE_RSS_JOURNALS,merge_record,normalize_rss_record,rss_record
+from rss_records import rss_abstract,NATURE_RSS_JOURNALS,merge_record,normalize_rss_record,rss_record,enrich_biogeosciences_rss
 
 class RSSAbstractTests(unittest.TestCase):
     def test_nature_html_boundaries_preserve_first_body_character(self):
@@ -50,6 +51,31 @@ class RSSAbstractTests(unittest.TestCase):
                 'summary':f'<p>{journal}, Published online: today; doi:10.1038/new-doi</p><p>Bacteria evolve.</p>'},
                 url,{'feed_journals':{url:journal}})
             self.assertEqual(row['abstract'],'Bacteria evolve.')
+
+    def test_biogeosciences_uses_final_doi_and_primary_abstract(self):
+        url='https://bg.copernicus.org/articles/xml/rss2_0.xml'
+        cfg={'feed_journals':{url:'Biogeosciences'}}
+        entry={'title':'Ocean communities','link':'https://doi.org/10.5194/bg-23-123-2026',
+               'summary':'Title, authors, citation metadata and a short summary.'}
+        row=rss_record(entry,url,cfg)
+        self.assertEqual(row['abstract'],'')
+        for identifier in ('10.5194/egusphere-2026-123','10.5194/bgd-12-123-2015'):
+            self.assertIsNone(rss_record({**entry,'link':'https://doi.org/'+identifier},url,cfg))
+        def response(identifier):
+            return SimpleNamespace(content=(
+                f'<article><front><article-meta><article-id pub-id-type="doi">{identifier}</article-id>'
+                '<abstract><p>We measured the diversity of marine bacteria.</p></abstract>'
+                '</article-meta></front></article>').encode())
+        def fetch(target):
+            self.assertEqual(target,'https://bg.copernicus.org/articles/23/123/2026/bg-23-123-2026.xml')
+            return response(row['doi'])
+        with tempfile.TemporaryDirectory() as cache:
+            with self.assertRaisesRegex(ValueError,'DOI differs'):
+                enrich_biogeosciences_rss(row,lambda _:response('10.5194/bg-23-124-2026'),cache)
+            enriched=enrich_biogeosciences_rss(row,fetch,cache)
+            self.assertEqual(enriched['abstract'],'We measured the diversity of marine bacteria.')
+            self.assertEqual(enriched['abstract_source'],'Biogeosciences full-text XML')
+            self.assertEqual(enrich_biogeosciences_rss(row,lambda _:self.fail('Should use cache'),cache),enriched)
 
     def test_metadata_only_saved_row_does_not_restore_old_header(self):
         old=dict(journal='Science',abstract_source='rss',abstract='Science, Volume 394, Issue 6824, November 2026.',abstract_ja='巻号情報')
