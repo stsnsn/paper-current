@@ -426894,5 +426894,335 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "TyCHEは、B細胞やその他の不均一に分化する集団の時間分解系統追跡を可能にする。",
     "abstract_ja": "細胞系譜追跡のための系統学的手法は、生物の発生、免疫応答、および腫瘍の進化に関する重要な知見をもたらしてきた。多くの手法では、分岐長を突然変異として表す系統樹を推定しているが、分岐長を暦時間として表す時間分解系譜樹の方が解釈しやすく、細胞の遊走や分化といった事象を、ワクチンや薬物治療などの摂動と関連付けることが可能である。しかし、B細胞、腫瘍系譜、超変異性細菌集団など、進化し続ける多くの系において、進化速度はゲノム背景や細胞状態によって劇的に変動することが多く、厳密な分子時計速度、あるいは分子時計速度変動の機構的モデルを欠いた緩和的な時計を用いて時間系統樹を構築する既存の手法に、著しいバイアスをもたらしている。本稿では、分子時計速度がゲノム背景や細胞型といった離散的な状態に連動する集団の時間分解系統樹を推定するベイズ系統解析パッケージ、TyCHE（Type-linked Clocks for Heterogeneous Evolution）を提案する。我々は、新しいシミュレーションパッケージSimBLE（Simulator of B cell Lineage Evolution）を用いて、TyCHEが推定時間系統樹の精度を向上させることを実証する。TyCHEを用いて、HIV感染時のメモリーB細胞分化パターン、インフルエンザワクチン接種後の想起胚中心の動態、グリオーマ腫瘍系譜の進化、および細菌性肺感染症の進行を推定し、本モデルが広範な系および異なるスケールに適用可能であることを示す。TyCHEおよびSimBLEは、BEAST2およびImmcantationエコシステムと互換性のあるオープンソースソフトウェアパッケージとして提供されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/molbev/msag285",
+    "title": "Massive, sustained gene duplication without divergence during the adaptive transition to new metabolic resources in Escherichia coli.",
+    "abstract": "Organisms expand their metabolism by repurposing promiscuous enzymes to perform new reactions. To be repurposed, an enzyme often must balance its original and new functions-if it cannot, another promiscuous candidate may be recruited instead. Here, we investigate how metabolic evolution of a glucokinase-deficient bacterium is impacted by environmental changes wherein the canonical substrate of the preferred recruitment candidate, N-acetyl-D-mannosamine kinase (NanK), is gradually depleted while a new resource, glucose, is abundantly available. Despite the presence of three additional genomically encoded promiscuous glucokinases, we find that NanK is still recruited to restore glycolysis via two distinct mechanisms that leave native activity largely unaltered. In one mechanism, small-scale gene amplification precedes the appearance of two nonsynonymous mutations in nanK that increase glucokinase activity but have little or no effect on N-acetyl-D-mannosamine kinase activity. In another mechanism, recruitment occurs via amplification of a ∼1,000 base pair fragment that narrowly encompasses nanK and reaches copy numbers as high as 127. Despite maintenance of amplification for hundreds of generations, we observe no persistent mutations in any nanK duplicate at the level of resolution provided by 75× whole-genome sequencing coverage. Our results demonstrate that variable selection for multiple functions does not prevent recruitment of the preferred glucokinase candidate despite the existence of other, seemingly equal candidates. Our findings also reveal that evolution by the innovation-amplification-divergence model may only be facilitated at moderate levels of gene amplification, and hindered by massive amplification, as increased gene copy number diminishes returns of individual adaptive point mutations.",
+    "journal": "Molecular Biology and Evolution",
+    "doi": "10.1093/molbev/msag285",
+    "date": "2026-11-01",
+    "authors": "Reid CZ, Zorio DAR, Miller BG.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43038354",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841214",
+    "pmid": "43038354",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacterium",
+        "gene",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 772,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/molbev/msag285"
+    ],
+    "translation": {
+      "title": {
+        "hash": "70f11f4a8509c9ec8ecc68e4126077efa0a923ec42d7f5a8025867f83cfa3251",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "181ba8017919a710824d4dd18ac59c9adc25dd7f3610d433591bf6fa2273b8d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大腸菌における新たな代謝資源への適応移行過程における、分岐を伴わない大規模かつ持続的な遺伝子重複。",
+    "abstract_ja": "生物は、プロミシック酵素を転用して新たな反応を行うことで、代謝を拡張する。転用されるためには、酵素が元の機能と新たな機能のバランスを保つ必要があることが多く、それが不可能な場合は、代わりに別のプロミシック候補がリクルートされることがある。本研究では、グルコキナーゼ欠損細菌の代謝進化が、優先的にリクルートされる候補の正準基質であるN-アセチル-D-マンノサミンキナーゼ（NanK）が次第に枯渇し、一方で新たな資源であるグルコースが豊富に存在するという環境変化によってどのような影響を受けるかを調査した。ゲノムにコードされた3種類の追加的なプロミシックグルコキナーゼが存在するにもかかわらず、NanKは、本来の活性をほとんど変えない2つの異なるメカニズムを介して、解糖系を回復させるために依然としてリクルートされることが分かった。一方のメカニズムでは、小規模な遺伝子増幅が、グルコキナーゼ活性を亢進させるがN-アセチル-D-マンノサミンキナーゼ活性にはほとんど、あるいは全く影響を与えないnanKの2つの非同義変異の出現に先行して起こる。もう一方のメカニズムでは、nanKをわずかに包含し、コピー数が最大127に達する約1,000塩基対の断片の増幅を介してリクルートが起こる。数百世代にわたって増幅が維持されているにもかかわらず、75×全ゲノムシーケンシングのカバレッジで提供される解像度レベルにおいて、いずれのnanK重複コピーにも持続的な変異は認められない。我々の結果は、他の一見同等な候補が存在するにもかかわらず、複数の機能に対する可変的な選択が、優先的に選ばれるグルコキナーゼ候補のリクルートを妨げないことを示している。また、我々の知見は、イノベーション-増幅-分岐モデルによる進化は、遺伝子コピー数の増加が個々の適応的点突然変異のリターンを減少させるため、中程度の遺伝子増幅レベルにおいてのみ促進され、大規模な増幅によって阻害される可能性があることを明らかにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79124-1",
+    "title": "Gut microbiome of children with Autism Spectrum Disorder associates with clinical severity.",
+    "abstract": "Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental condition. Although the gut microbiome has been implicated in ASD, prior studies have insufficiently addressed clinical heterogeneity. Here, we perform shotgun metagenomic sequencing on stool samples from 720 children with ASD (median age 8 years, 87% male) and 151 matched controls. Children with ASD are stratified into three severity groups using 14 symptom subscales covering core features and co-occurring psychopathologies. Microbiome composition is significantly associated with clinical severity and individual symptoms; however, the proportion of microbiome variance explained by these clinical factors is modest (R2 = 0.0017-0.0065). Children with higher severity show reduced abundance of Lachnospiraceae bacterium AM48_27BH, a short-chain fatty acid producer, together with reduced predicted capacity of GABA-related modules (GABA synthesis II, putrescine degradation and GHB degradation), while NAD+ salvage pathways show trend-level associations with severity. Sensory atypicalities have the largest number of associated microbial markers and show trend-level links to reduced predicted capacity for degradation of excitatory neurotransmitters. These findings demonstrate that gut microbiome composition varies across the ASD severity spectrum and that different symptom domains differ in their relevance to microbiome alterations. Whether alterations in GABAergic metabolism contribute to clinical severity, and whether microbial features are preferentially linked to sensory atypicalities, remain to be tested in mechanistic and longitudinal studies.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79124-1",
+    "date": "2026-11-03",
+    "authors": "Wong OW, Liang S, Chen Y, Peng Y, Su Q, Cheung CP, Wu Y, Tang W, Ho SW, Lo HH, Lam AM, Chan SS, Leung PW, Mo FY, Shea CK, Ho CS, Leung TF, Chan FK, Ng SC, Tun HM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43161293",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13852333",
+    "pmid": "43161293",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1105,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79124-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a497c26832f95d587d7ed70b1b2a6f6dcdb363daae8bd5cd6b750a0bd26f3c40",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae4331faf97321ff8c6087f80fbc176dcd695069243681a55f209ba959f05191",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自閉スペクトラム症児の腸内細菌叢は臨床的重症度と関連している。",
+    "abstract_ja": "自閉スペクトラム症（ASD）は不均一な神経発達疾患である。腸内マイクロバイオームはASDに関与していることが示唆されているが、これまでの研究では臨床的な不均一性が十分に検討されてこなかった。本研究では、ASD児720例（年齢中央値8歳、男性87%）およびマッチングさせた対照群151例の便検体に対し、ショットガンメタゲノムシーケンシングを実施した。ASD児を、中核的特徴および併存する精神病理を網羅する14種類の症状サブスケールを用いて、重症度に応じて3つの群に分類した。マイクロバイオーム組成は臨床的重症度および個々の症状と有意に関連していたが、これらの臨床的因子によって説明されるマイクロバイオーム変動の割合は限定的であった（R2 = 0.0017-0.0065）。重症度の高い児では、短鎖脂肪酸産生菌であるLachnospiraceae属細菌AM48_27BHの存在量の減少とともに、GABA関連モジュール（GABA合成II、プトレシン分解、およびGHB分解）の予測能の低下が認められた一方、NAD+サルベージ経路は重症度と傾向レベルの関連を示した。感覚特異性は関連する微生物マーカーの数が最も多く、興奮性神経伝達物質の分解予測能の低下と傾向レベルの関連を示した。これらの知見は、腸内マイクロバイオーム組成がASDの重症度スペクトラムにわたって異なり、症状領域によってマイクロバイオーム変化への関連性が異なることを示している。GABA作動性代謝の変化が臨床的重症度に寄与しているか、また微生物学的特徴が優先的に感覚特異性と関連しているかについては、今後、機序的研究および縦断的研究で検証される必要がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC watchlist",
+        "query": "(TITLE:\"SAR11\" OR ABSTRACT:\"SAR11\" OR TITLE:\"Pelagibacter\" OR ABSTRACT:\"Pelagibacter\" OR TITLE:\"Poseidoniia\" OR ABSTRACT:\"Poseidoniia\" OR TITLE:\"Poseidoniales\" OR ABSTRACT:\"Poseidoniales\" OR TITLE:\"SAR86\" OR ABSTRACT:\"SAR86\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      },
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79073-9",
+    "title": "Hierarchical mode of evolution in freshwater SAR11 driven by species dispersal and lake history.",
+    "abstract": "Microorganisms dominate aquatic ecosystems, yet the evolutionary forces shaping their population structure especially across fragmented freshwater habitats remain poorly understood. Here, we apply comparative population genomics to the globally distributed freshwater SAR11 genus Fontibacterium, analysing genome-wide single nucleotide variants from three species with contrasting dispersal capacities across 21 lakes on five continents. The geographic scale of genetic differentiation was predictable from species traits, ranging from complete isolation between ancient rift lakes in an African endemic (F. africanum), through regional connectivity limited by continental barriers in a temperate specialist (F. temperatum), to global cohesion in a cosmopolitan species (F. commune), where ecosystem properties, not distance, shaped genetic structure. Geographic distance shaped population differentiation in the dispersal-limited species independently of environmental confounders, while ecosystem age, size, and geological setting were the primary predictors for the cosmopolitan species. Within lakes, ancient African Great Lake populations exhibited elevated pN/pS ratios consistent with relaxed purifying selection, a pattern absent in another ancient, but smaller lake (Lake Biwa), suggesting that ecosystem size and physical structure drive selective dynamics rather than lake age alone. These findings support a hierarchical model in which intrinsic dispersal capacity sets the geographic scale for gene flow, while local ecosystem properties shape within-population evolutionary dynamics.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79073-9",
+    "date": "2026-11-02",
+    "authors": "Fernandes C, Okazaki Y, Salcher MM.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145071",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841904",
+    "pmid": "43145071",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "watchlist_keyword",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "SAR11"
+      ],
+      "context": {
+        "marine": [
+          "SAR11"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 87,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics",
+      "Europe PMC watchlist"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79073-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "58d94c9b6b29db33287c03ca37f76341626e17f1315ed2a658ad84f99f987525",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3afc79ce62a3374e730b71da109859743b24cc3ef5427857002ea8d7a1817180",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "種の分散と湖沼史が駆動する淡水SAR11の階層的進化様式",
+    "abstract_ja": "微生物は水圏生態系において優占的な存在であるが、特に断片化した淡水生息地における個体群構造を形作る進化的要因については、依然として十分に解明されていない。本研究では、世界的に分布する淡水SAR11属のFontibacterium属を対象に比較集団ゲノミクスを適用し、5大陸21の湖沼において、分散能力が対照的な3種のゲノム全域にわたる一塩基変異を解析した。遺伝的分化の地理的スケールは種の形質から予測可能であり、アフリカ固有種（F. africanum）における古代リフト湖間の完全な隔離から、温帯特化種（F. temperatum）における大陸障壁による地域的な連結性の制限、さらには距離ではなく生態系の特性が遺伝的構造を決定した汎世界的な種（F. commune）における世界的な結束に至るまで、多岐にわたっていた。地理的距離は、環境的な交絡因子とは独立して、分散が制限された種の個体群分化を規定した一方、汎世界的な種においては、生態系の年代、規模、および地質学的環境が主要な予測因子であった。湖内においては、古代アフリカ大湖の個体群が、緩和された浄化選択と整合する高いpN/pS比を示しており、これは別の古代の小規模な湖（琵琶湖）には見られないパターンである。このことは、湖の年代単体ではなく、生態系の規模と物理的構造が選択動態を駆動していることを示唆している。これらの知見は、固有の分散能力が遺伝子流動の地理的スケールを決定し、一方で局所的な生態系特性が個体群内の進化動態を形作るという階層的モデルを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79169-2",
+    "title": "ATP-dependent dimerization of BrxC coordinates BrxBCZ assembly for phage exclusion.",
+    "abstract": "Bacteriophage Exclusion (BREX) systems protect bacterial genomes via sequence-specific DNA methylation while blocking phage replication through a poorly understood \"restriction-without-cleavage\" mechanism. Here, we present cryo-EM structures and functional characterization of the core BREX machinery from Escherichia coli. We determined the structures of the ATPase BrxC in its monomeric state and two ATPγS-bound dimeric conformations, showing that ATP binding, not hydrolysis, triggers dimerization. The conserved Arg328 couples dimer formation to ATP hydrolysis and is required for both phage restriction and host methylation; the R328A mutant supports assembly but abolishes defense. We further resolved the BrxBCZ ternary complex, revealing BrxB as a central scaffold bridging the BrxC dimer and BrxZ without direct BrxC-BrxZ contact. Biochemical assays show that BrxZ is a dual-function enzyme with alkaline phosphatase and metal-dependent nuclease activities. Thus, ATP drives BrxC assembly and inhibits BrxZ activities. Disruption of the BrxB-BrxC interface or the BrxC ATPase cycle selectively eliminates restriction while preserving methylation, establishing BrxBCZ as a restriction-specific structural core. Collectively, these findings delineate the structural basis for ATP-dependent coordination of BREX, revealing how energy metabolism is integrated into bacterial innate immunity.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79169-2",
+    "date": "2026-11-02",
+    "authors": "Li S, Xu T, Zhang W, Du S, Qi L, Tang Y, Xie R, Chen G, Zhu L, Sun L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145087",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841933",
+    "pmid": "43145087",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 322,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79169-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9167143ad53912a679569305e09688278e21f09d6948d2335561ff0a8b20c83b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "426a8ec36649b56741b05e4a4f2e0404bab50af941ec6a845335298bcb6702a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:06:34.641733+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ATP依存的なBrxCの二量体化は、ファージ排除のためのBrxBCZの組み立てを協調させる。",
+    "abstract_ja": "バクテリオファージ排除（BREX）システムは、配列特異的なDNAメチル化によって細菌ゲノムを保護するとともに、十分に解明されていない「切断を伴わない制限」機構を介してファージの複製を阻止する。本報では、大腸菌のコアBREX機構のクライオ電子顕微鏡構造解析および機能特性解析の結果を報告する。我々は、ATPase BrxCの単量体状態および2つのATPγS結合二量体コンフォメーションの構造を決定し、加水分解ではなくATP結合が二量体化を誘発することを示した。保存されたArg328は、二量体形成をATP加水分解に連動させ、ファージの制限と宿主のメチル化の両方に必要である。R328A変異体はアセンブリをサポートするが、防御機能は消失する。さらに、BrxBCZ三元複合体の構造を解明し、BrxBがBrxC二量体とBrxZを、BrxC-BrxZの直接接触なしに橋渡しする中心的な足場であることを明らかにした。生化学的アッセイにより、BrxZはアルカリホスファターゼ活性と金属依存性ヌクレアーゼ活性を有する二重機能酵素であることが示された。したがって、ATPはBrxCのアセンブリを駆動し、BrxZの活性を阻害する。BrxB-BrxC界面またはBrxC ATPaseサイクルの破壊は、メチル化を維持したまま制限を選択的に消失させ、BrxBCZを制限特異的な構造コアとして確立する。総じて、これらの知見はBREXのATP依存的協調の構造的基盤を解明し、エネルギー代謝が細菌の自然免疫にどのように組み込まれているかを明らかにするものである。"
   }
 ]
