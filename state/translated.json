@@ -425152,5 +425152,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "グリーンランドのフィヨルドにおける従属栄養微生物群集の季節的再編は、氷河の種類によって異なる影響を受ける。",
     "abstract_ja": "はじめにグリーンランド氷床の加速的な後退により、沿岸フィヨルドへの淡水流出量が増加しており、海洋終端型氷河（MTG）レジームから陸端型氷河（LTG）レジームへの移行が促進されている。これらの変化は水柱の物理的・化学的特性に強い影響を及ぼし、ひいてはフィヨルド生態系の構造と機能に影響を与える。方法ハイスループットイメージングおよびDNAメタバーコーディング手法を用い、グリーンランド南西部の対照的な2つのフィヨルド系（MTG対LTG）における外洋性微生物群集の構造の季節的（春対夏）差異を調査した。特に、これまでグリーンランドのフィヨルドにおいて十分に研究されてこなかった細菌および従属栄養原生生物成分に着目した。結果解析の結果、微生物群集、特に表層において顕著な季節的再構造化が認められた。春には、両フィヨルドにおける従属栄養群集の組成が珪藻の春季ブルームと強い関連性を示し、藻類由来の有機物を利用可能な典型的な植物プランクトン関連およびコピオトロフ性細菌群、ならびに植物プランクトンを摂食する原生生物が支配的であった。夏には、2つのフィヨルド間で従属栄養群集が著しく乖離したが、これは異なる地形学的フィヨルド環境における対照的な氷河の影響に関連した、水柱構造および化学組成の相違の拡大と一致していた。ピコ・ナノサイズの従属栄養生物、寄生性原生生物（渦鞭毛藻類Syndiniales）、および低栄養環境を示す細菌群の顕著な増加が認められた。さらに、細菌、植物プランクトン、および従属栄養原生生物の群集は、より強い相互作用、あるいはすべての群集に同時に作用するより強力な環境フィルタリングを通じて、より強く結合するようになった。考察これらの観察結果は、春の資源豊富な系から夏のより資源不足な系への移行を示唆している。しかし、この移行はMTGフィヨルドではそれほど顕著ではなく、氷底湧昇によって珪藻ブルーム関連群集が夏まで存続することができた。最後に、MTGの影響を受けたフィヨルドの内部領域において、氷メランジュに関連する特異な内部フィヨルド微生物群集の存在を明らかにした。この群集は、氷上および海氷関連の群集の両方と類似性を示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024644",
+    "title": "Potential of deep biosphere microorganisms for environmental pollution remediation: diversity, function, and challenges",
+    "abstract": "The deep biosphere is the largest microbial habitat on Earth by volume and is characterized by extreme energy limitation, redox stratification, low permeability, high pressure, elevated temperature, and high salinity. These conditions have selected for taxonomically and metabolically diverse microorganisms, including bacteria, archaea, and fungi, many of which remain uncultured. This review synthesizes current knowledge on the diversity, pollutant-remediation mechanisms, and application potential of deep-biosphere microorganisms. It first summarizes their habitat differentiation and representative lineages, and then examines remediation mechanisms at the molecular, enzymatic, and community levels. These mechanisms include biosorption, redox transformation, biomineralization, biovolatilization, anaerobic degradation, reductive dehalogenation, extremozyme catalysis, syntrophic cooperation, and quorum-sensing regulation. The review further discusses applications in heavy-metal-contaminated sites, acid mine drainage, petroleum hydrocarbons, contaminated groundwater, geological CO₂ sequestration, and acidic pit lakes. Despite this potential, major bottlenecks remain, including sampling contamination, limited culturability, extreme energy and nutrient limitation, aquifer heterogeneity, scale-up uncertainty, and difficulty verifying in situ degradation. Integrating in situ omics, single-cell analysis, AI/ML-assisted genome binning, multi-omics, and synthetic biology will be essential for translating the metabolic potential of deep microorganisms into reliable engineering remediation. This review provides an integrated framework linking deep-biosphere diversity, function, and application.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024644",
+    "date": "2026-12-17",
+    "authors": "Ruiqi Li",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024644",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "fungi",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "binning",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6983,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024644"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ac684ec3631f726194470a9af86d0762f4b9863b7110be4f3dff2232ed9b1a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f28ff1ac2d8ee6cf2b4c624159dea364da0ca4febbfaff6dbc577a2b33567e6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境汚染浄化における深層生物圏微生物の可能性：多様性、機能、および課題",
+    "abstract_ja": "深層生物圏は、体積ベースで地球上最大の微生物生息域であり、極端なエネルギー制限、酸化還元成層、低透水性、高圧、高温、および高塩分という特徴を持つ。これらの条件により、細菌、古細菌、真菌を含む、分類学的・代謝的に多様な微生物が選択されてきており、その多くは未培養のままである。本総説では、深層生物圏微生物の多様性、汚染物質浄化機構、および応用可能性に関する現在の知見を統合的に提示する。まず、それらの生息域の分化と代表的な系統を概説し、次いで分子、酵素、および群集レベルにおける浄化機構を検討する。これらの機構には、生物吸着、酸化還元変換、生物鉱物化、生物揮発化、嫌気性分解、還元的脱ハロゲン化、エクストリーム酵素触媒作用、共生協調、およびクオラムセンシング調節が含まれる。さらに、重金属汚染地域、酸性鉱山廃水、石油系炭化水素、汚染地下水、地質学的CO₂隔離、および酸性ピット湖における応用について論じる。こうした潜在能力にもかかわらず、サンプリング時の汚染、培養性の限界、極端なエネルギーおよび栄養制限、帯水層の不均質性、スケールアップの不確実性、および原位置分解の検証の困難さといった主要なボトルネックが依然として存在する。原位置オミクス、単一細胞解析、AI/ML支援型ゲノムビニング、マルチオミクス、および合成生物学を統合することは、深層微生物の代謝ポテンシャルを信頼性の高い工学的浄化へと転換する上で不可欠となる。本総説は、深層生物圏の多様性、機能、および応用を結びつける統合的な枠組みを提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2007796",
+    "title": "Gut microbiome features associated with screen-detected cognitive impairment in adults with colorectal polyps: an exploratory cross-sectional pilot study",
+    "abstract": "BackgroundBoth colorectal polyps and cognitive decline have been tied to shifts in the gut microbiota, but almost nothing is known about the microbiome of individuals who carry both conditions. In this exploratory pilot study, we profiled fecal microbiota in healthy controls, polyp patients with normal cognition, and polyp patients screening positive for cognitive impairment.MethodsWe enrolled 63 adults: 21 healthy controls (HC), 21 colorectal polyp patients with normal cognition (PCN, MoCA ≥ 26), and 21 polyp patients with screen-detected cognitive impairment (PCI, MoCA<26). Fecal bacteria were profiled by V3-V4 16S rRNA sequencing. We compared alpha and beta diversity, Gut Microbiome Health Index (GMHI), Microbiome Dysbiosis Index (MDI), and genus-level abundances and score correlations, applying Benjamini–Hochberg correction across all 363 genera to the univariate genus-level tests and score correlations, and ANCOM-BC2 with mixed directional false-discovery-rate control to pairwise contrasts.ResultsNo alpha-diversity index separated the groups. Bray–Curtis composition showed no global separation (PERMANOVA p = 0.584); adjusted Aitchison PERMANOVA was non-significant (p = 0.083); PERMDISP was only nominally significant (p = 0.044, uncorrected). PCI exhibited higher Mediterraneibacter and lower unclassified Prevotellaceae than PCN (nominal p < 0.05, uncorrected). Monoglobus (ρ = 0.35, nominal p < 0.01) and Intestinibacter (ρ = 0.25, nominal p < 0.05) correlated positively with MoCA. In ANCOM-BC2 sensitivity analyses retaining structural zeros, unclassified Erysipelotrichaceae was enriched in PCI versus HC (logFC = 1.63, adjusted p = 0.009); Comamonas was enriched and unclassified Prevotellaceae depleted in PCI versus PCN (logFC = 3.19 and −3.25, adjusted p < 0.002); none passed the internal pseudo-count check.ConclusionNo genus-level signal of cognitive status was robust to multiple-testing correction or the primary composition-aware model; several taxa, including Prevotellaceae depletion and Comamonas enrichment—reached significance in ANCOM-BC2 sensitivity analyses retaining structural zeros, and none passed the internal pseudo-count check. These findings are hypothesis-generating: all significant taxa were low-abundance, the “cognitive impairment without polyps” control group was absent, so the polyp and cognition axes cannot be disentangled, and causal or temporal inference is precluded. Mean ages (47.6–52.8 years) lie below the typical onset of idiopathic neurodegeneration, precluding extrapolation to diagnosed cognitive impairment or dementia. Replication in a larger 2 × 2 factorial cohort with controlled multiplicity is warranted.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2007796",
+    "date": "2026-12-17",
+    "authors": "Shunliang Xu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007796",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6984,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2007796"
+    ],
+    "translation": {
+      "title": {
+        "hash": "767722ab04603f6ba9f1b270002ec1577f011db8440b951a1bd8a6c8d93f39be",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "01c5d464333d1f8132e3279b8b14e10172ac61efcb5ac58448cbddd67372e354",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大腸ポリープを有する成人におけるスクリーニングで検出された認知機能障害に関連する腸内細菌叢の特徴：探索的横断的パイロット研究",
+    "abstract_ja": "背景大腸ポリープと認知機能低下はいずれも腸内細菌叢の変化との関連が指摘されているが、これら両方の疾患を有する個人のマイクロバイオームについてはほとんど解明されていない。本探索的パイロット研究では、健常対照群、認知機能が正常なポリープ患者、およびスクリーニングで認知機能障害が認められたポリープ患者を対象に、糞便微生物叢のプロファイル解析を行った。方法成人63名を登録した：健常対照群（HC）21名、認知機能が正常な大腸ポリープ患者（PCN, MoCA ≥ 26）21名、およびスクリーニングで認知機能障害が検出されたポリープ患者（PCI, MoCA < 26）21名。糞便細菌のプロファイル解析には、V3-V4 16S rRNAシーケンシングを用いた。アルファ多様性およびベータ多様性、腸内細菌叢健康指数（GMHI）、マイクロバイオーム・ディスバイオーシス指数（MDI）、ならびに属レベルの存在量およびスコア相関を比較した。単変数の属レベル検定およびスコア相関には全363属に対してBenjamini–Hochberg補正を適用し、ペアワイズ対比には混合方向偽発見率制御を用いたANCOM-BC2を適用した。結果アルファ多様性指数では群間の分離は認められなかった。Bray–Curtis組成では全体的な分離は認められなかった（PERMANOVA p = 0.584）。調整済みAitchison PERMANOVAは有意ではなかった（p = 0.083）。PERMDISPは名目上有意であった（p = 0.044, 未補正）。PCIではPCNと比較してMediterraneibacterが高く、未分類のPrevotellaceaeが低かった（名目 p < 0.05, 未補正）。Monoglobus（ρ = 0.35, 名目 p < 0.01）およびIntestinibacter（ρ = 0.25, 名目 p < 0.05）はMoCAと正の相関を示した。構造的ゼロを保持したANCOM-BC2感度解析において、未分類のErysipelotrichaceaeはHCと比較してPCIで濃縮されていた（logFC = 1.63, 調整後 p = 0.009）。ComamonasはPCIで濃縮され、未分類のPrevotellaceaeはPCIで減少していた（logFC = 3.19 および −3.25, 調整後 p < 0.002）。いずれも内部擬似カウントチェックを通過しなかった。結論認知状態に関する属レベルのシグナルは、多重検定補正や主要な組成考慮モデルに対しても頑健ではなかった。未分類のErysipelotrichaceaeの減少やComamonasの濃縮を含む複数の分類群が、構造的ゼロを保持したANCOM-BC2感度解析において有意となったが、いずれも内部擬似カウントチェックを通過しなかった。これらの知見は仮説生成的なものである。すなわち、有意な分類群はすべて存在量が少なく、「ポリープを伴わない認知機能障害」の対照群が存在しなかったため、ポリープ軸と認知軸を分離することはできず、因果関係や時間的推論も不可能である。平均年齢（47.6–52.8歳）は特発性神経変性疾患の典型的な発症年齢を下回っており、診断済みの認知機能障害や認知症への外挿は困難である。多重性を制御したより大規模な2 × 2因子コホートでの再現研究が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2049804",
+    "title": "Soil-sensing IoT and cloud platforms for carbon-smart straw return monitoring, modeling, and decision support",
+    "abstract": "Straw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild soil organic carbon (SOC) in intensive cropping systems while sustaining yields. The carbon gains attributed to it are increasingly counted in climate policy and in carbon markets, yet the amounts claimed often exceed what measurement and verification can support. Work bearing on the problem is scattered across three communities, soil-sensing hardware, soil-carbon modeling, and agronomic decision support tied to carbon accounting, and each is usually studied on its own. The plant-soil processes that link residue input to stabilized carbon are rarely represented explicitly in any of them. This review treats carbon-smart straw return as a property of an end-to-end chain rather than of a single component, and organizes the evidence around three coupling dimensions: sensor-to-model fidelity, model-to-decision actionability, and decision-to-sensor feedback. Three sensing families are examined, in-situ wireless nodes, proximal spectroscopy, and remote sensing with digital soil mapping, with attention to how each contributes error that no downstream layer removes. Edge-cloud platforms are assessed as the data-to-model backbone, process-based and hybrid machine-learning models as representations of residue decomposition, microbial turnover and carbon stabilization, and decision support and digital monitoring, reporting and verification (MRV) systems as the loop that re-specifies sensing requirements. The evidence is asymmetric. Non-dispersive infrared (NDIR) carbon dioxide probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept. Three integration gaps account for most of the distance, sensor-model data standardization, real-time assimilation of noisy sensor streams, and unified platforms that serve both farmers and carbon markets. A four-stage research roadmap closes the review, arguing that progress will come less from better components in isolation than from tighter feedback between what is measured in the field and how the crop and soil are managed.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2049804",
+    "date": "2026-12-17",
+    "authors": "Shun-an Zheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2049804",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6985,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2049804"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7747c89c571f24ea9a288accfbb63ae7ebbe1feca6e6c29bbb4974bf2d70b858",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3c2de37db8077582e03baa8df87ac08ca942f3a93b89a1be657832d60fd015a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カーボンスマート・ストロー返却モニタリング、モデリング、および意思決定支援のための土壌センシングIoT・クラウドプラットフォーム",
+    "abstract_ja": "わら還元（収穫後の作物残渣の組み込みまたは保持）は、集約的な作付体系において収量を維持しつつ、土壌有機炭素（SOC）を再構築できる数少ない管理手法の一つである。これによる炭素増分は、気候政策や炭素市場においてますます重視されるようになっているが、その主張される量は、測定および検証で裏付け可能な範囲を超えることが多い。この問題に関する研究は、土壌センシングハードウェア、土壌炭素モデリング、および炭素会計に紐づく農学的意思決定支援という3つのコミュニティに分散しており、それぞれが通常個別に研究されている。残渣の投入と安定化炭素を結びつける植物・土壌プロセスが、これらのいずれにおいても明示的に表現されることは稀である。本レビューでは、炭素スマートわら還元を単一の構成要素ではなく、エンドツーエンドのチェーンの特性として扱い、センサーからモデルへの忠実度、モデルから意思決定への実行可能性、および意思決定からセンサーへのフィードバックという3つの結合次元を中心にエビデンスを整理する。3つのセンシング手法――in-situ無線ノード、近接分光法、およびデジタル土壌マッピングを伴うリモートセンシング――を検討し、それぞれが後続のどのレイヤーでも除去できない誤差をどのように寄与させるかに着目する。データからモデルへのバックボーンとしてエッジクラウドプラットフォームを、残渣分解、微生物ターンオーバー、および炭素安定化の表現としてプロセスベースおよびハイブリッド機械学習モデルを、そしてセンシング要件を再規定するループとして意思決定支援およびデジタルモニタリング・報告・検証（MRV）システムを評価する。エビデンスは非対称である。非拡散型赤外線（NDIR）二酸化炭素プローブ、長距離広域ネットワーク（LoRaWAN）リンク、RothC型モデル、およびハイブリッドプロセス・機械学習推定器は成熟し、現場での検証も完了している。統合パイプラインは依然として概念実証の段階にある。統合における3つのギャップが、距離、センサー・モデル間のデータ標準化、ノイズを含むセンサーストリームのリアルタイム同化、および農家と炭素市場の双方に資する統一プラットフォームという、課題の大部分を占めている。本レビューは4段階の研究ロードマップで締めくくられ、進展は、個々の構成要素が単独で改善されることよりも、現場で測定される内容と、作物および土壌の管理方法との間のより緊密なフィードバックによってもたらされると論じている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2007144",
+    "title": "Far-red acclimation enhances UVC resistance in FaRLiP desert cyanobacteria: implications for the oxygenic photosynthetic habitability of M-dwarf planets exposed to stellar flares",
+    "abstract": "IntroductionExoplanets in the habitable zone of M-dwarf stars are exposed to strong stellar winds, intense high-energy radiation and starlight peaking in the far-red and infrared spectrum. Whether oxygenic photosynthesis can persist under such conditions depends, among other factors, on UVR tolerance.MethodsTwo desert strains of Chroococcidiopsis, CCMEE 010 (Negev Desert) and CCMEE 130 (Utah Desert), both capable of far-red light photoacclimation (FaRLiP), were exposed to UVC used as a proxy for stellar flares. The experimental setup left cyanobacteria undisturbed, so that cell-cell shading could enhance radioresistance, simulating quiet, shallow-water environments relevant to planetary habitability scenarios, and with agitation, for comparison. The presence of UV-screening compounds was investigated by confocal laser scanning microscopy and by analysis of cell extracts.ResultsBoth cyanobacteria survived increasing UVC doses (12-51 kJm−2), with CCMEE 130 being more resistant than CCMEE 010. Acclimation to far-red light (FRL) increased UVC resistance in both strains, resulting into a comparable survival. FRL-acclimated CCMEE 130 survived a dose as high as 78 kJm−2, while shaking during UVC irradiation lowered its survival. Confocal laser scanning microscopy revealed an autofluorescent, putatively UV-absorbing compound accumulated in the envelope, whereas neither scytonemin nor mycosporine-like amino acids were detected in cell extracts. After intense UVC exposure, photosynthetic pigments retained their typical spectral emission features.DiscussionThe molecular basis of the UVC resistance of FRL-acclimated cyanobacteria remains unresolved. The results suggest that, if repeated stellar flares sterilize exoplanetary surface layers, UVC-resistant photosynthetic life in protected deeper layers could potentially recolonize the upper layers. Moreover, the retention of pigment spectral features after intense UVC exposure supports their potential use as exoplanetary surface biosignatures.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2007144",
+    "date": "2026-12-17",
+    "authors": "Daniela Billi",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007144",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6986,
+    "collected_at": "2026-12-17T13:09:29.658888+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2007144"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d6a61f91322349f16e0bcb6107e275bc62a2c80bc4aec32c3c19f79fb6878943",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6f95b156dce7c55ea0e703bcf1bd18ee585f14c826cf9b988893ac12b079ba57",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T13:44:08.094307+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遠赤色順応はFaRLiP砂漠シアノバクテリアのUVC耐性を高める：恒星フレアにさらされるM型矮小惑星の酸素発生型光合成居住可能性への示唆",
+    "abstract_ja": "はじめにM型矮星のハビタブルゾーンにある系外惑星は、強力な恒星風、強烈な高エネルギー放射、および遠赤色および赤外線スペクトルでピークを持つ星光にさらされている。このような条件下で酸素発生型光合成が維持できるかどうかは、他の要因に加え、UVR耐性に依存する。方法遠赤色光光順化（FaRLiP）能を有する2種のクロオコッキディオプシス属の砂漠株、CCMEE 010（ネゲブ砂漠）とCCMEE 130（ユタ砂漠）を、恒星フレアの代理指標として用いたUVCに曝露した。実験系では、静穏で浅水の環境をシミュレートして惑星の居住可能性シナリオに関連する条件を再現するため、細胞間の遮光によって耐放射線性を高め、比較のために撹拌を加えた。UV遮蔽化合物の存在については、共焦点レーザー走査顕微鏡法および細胞抽出液の分析により調査した。結果両シアノバクテリアはUVC照射量の増加（12-51 kJm−2）に対して生存し、CCMEE 130はCCMEE 010よりも耐性が高かった。遠赤色光（FRL）への順化は両株においてUVC耐性を高め、結果として同等の生存率をもたらした。FRL順化させたCCMEE 130は最大78 kJm−2の照射量まで生存したが、UVC照射中の振盪により生存率は低下した。共焦点レーザー走査顕微鏡法により、外膜に自発蛍光性でUV吸収性と考えられる化合物が蓄積していることが明らかになった一方、細胞抽出液からはサイトネミンやマイコスポリン様アミノ酸は検出されなかった。強烈なUVC曝露後も、光合成色素は典型的な分光発光特性を保持していた。考察FRL順化させたシアノバクテリアのUVC耐性の分子基盤は未解明のままである。本結果は、繰り返される恒星フレアが系外惑星の表面層を滅菌した場合、保護された深層にあるUVC耐性を持つ光合成生命が上層に再定着する可能性があることを示唆している。さらに、強烈なUVC曝露後も色素の分光特性が保持されていることは、系外惑星の表面バイオシグネチャーとして利用できる可能性を支持するものである。"
   }
 ]
