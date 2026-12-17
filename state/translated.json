@@ -423147,5 +423147,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "クロスプラットフォーム解析により、リフトバレー熱ウイルスに対する防御が、クラススイッチングとFc結合を伴う多因子的な抗体応答軌跡に関連していることが明らかになった。",
     "abstract_ja": "リフトバレー熱ウイルス（RVFV）は、地理的分布を拡大している蚊媒介性アルボウイルスである。ヒト用ワクチンはまだ承認されておらず、現行の獣用ワクチンには安全性および有効性に関する重要な限界がある。さらに、主要なワクチンプラットフォーム間の直接的な比較報告が少なく、さまざまなワクチンプラットフォームの定性的評価が制限されている。この課題に対処するため、本研究では、新規の核酸脂質ナノ粒子（LNP）、タンパク質サブユニット、およびVSVベクター搭載ワクチンの比較を行い、それぞれを生弱毒化RVFV-{Delta}NSs{Delta}NSm株に対して評価した。致死性マウスチャレンジモデルを用いて複数の抗原設計を検証し、免疫応答を詳細に解析するとともに、機械学習パイプラインを適用して保護作用の統合的な免疫相関因子を明らかにした。完全なGn/Gc糖タンパク質をコードする核酸LNPおよびVSVキメラワクチンが、より優れたワクチンプラットフォームであることが示された。両ワクチンともマウスを完全に保護し、広範なFcγ受容体結合を有するクラススイッチ型IgGを産生した。一方、切断型および単一糖タンパク質構築体、ならびにタンパク質サブユニットワクチンでは、この最適な免疫プロファイルを得ることはできなかった。機械学習解析の結果、致死性RVFVチャレンジに対する保護効果は、単一の免疫パラメータではなく、多変数的な免疫シグネチャーに関連していることが示された。すなわち、抗体応答の早期プライミング、およびGnの受容体結合部位を含む抗原を標的とした広範なFc{γ}R結合を有するクラススイッチ型IgGが、高性能なワクチンにおいて一貫して観察された。これらの知見は、中和抗体価のみでは転帰を予測できなかった理由を説明する一助となる。RVFVをプロトタイプとして用いることで、本研究の知見は、他の新興ブニヤウイルスに対するワクチン試験におけるプラットフォームおよび抗原の選定に役立つ可能性がある。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag949",
+    "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+    "abstract": "AbstractMotivationPromoters are key cis-regulatory elements that govern transcriptional activity in prokaryotes. Their strength is jointly shaped by local sequence patterns, functional-region organization, sequence context, and DNA conformation-related properties. However, most existing methods focus on promoter identification or coarse-grained strength classification, and have limited capacity to integrate these regulatory factors for continuous expression-strength prediction.ResultsWe present Phi-HDB, a physics-informed heterogeneous dual-branch framework for continuous promoter strength prediction. Its sequence branch captures contiguous nucleotide patterns and contextual dependencies, whereas the graph branch models k-mer connectivity, positional relationships, and biophysical information. Phi-HDB further incorporates biophysical supervision and applies sample-level gating to adaptively integrate branch-specific and fused predictions. The model achieved R² values of 0.5161 and 0.7638 on the MBRS-core and trc-variant datasets, respectively. Ablation and representation analyses demonstrated branch complementarity and showed that biophysical supervision and dependence regularization improved representation organization. Multi-level interpretation further localized stable expression-associated sequence grammar signals to the −10 neighborhood.Availabilityhttps://github.com/LANNXXX/Phi-HDBSupplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag949",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag949/9258347?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prokaryote",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6969,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag949"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5732a70730d6598eeea268b73150f4ee2d971720c25072d86c4347bdc87fba16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f38bc61335c91a40dda12b9992e212d59becf7983431b77ce5149e220bdc52d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Phi-HDB: 原核生物プロモーター強度モデリングおよび文法解釈のための物理情報に基づくヘテロジニアス・デュアルブランチフレームワーク",
+    "abstract_ja": "要旨動機プロモーターは、原核生物における転写活性を制御する重要なシス調節エレメントである。その強度は、局所的な配列パターン、機能領域の構成、配列コンテキスト、およびDNA立体構造に関連する特性によって共同的に決定される。しかし、既存の手法の多くはプロモーターの同定や粗粒度の強度分類に焦点を当てており、これらの調節因子を統合して連続的な発現強度予測を行う能力は限定的である。結果我々は、連続的なプロモーター強度予測のための物理情報に基づくヘテロジニアスなデュアルブランチフレームワーク「Phi-HDB」を提案する。その配列ブランチは連続的なヌクレオチドパターンとコンテキスト依存性を捉え、一方でグラフブランチはk-mer接続性、位置関係、および生物物理学的情報をモデル化する。Phi-HDBはさらに生物物理学的教師信号を取り入れ、サンプルレベルのゲーティングを適用することで、ブランチ固有の予測と融合予測を適応的に統合する。本モデルは、MBRS-coreおよびtrc-variantデータセットにおいて、それぞれ0.5161および0.7638のR²値を達成した。アブレーション解析および表現解析により、ブランチの相補性が実証され、生物物理学的教師信号と依存性正則化が表現の組織化を改善することが示された。マルチレベル解釈により、安定な発現に関連する配列グラマーシグナルを−10近傍にさらに局在化させた。利用可能性https://github.com/LANNXXX/Phi-HDB補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1959700",
+    "title": "In vitro evidence of microbial carbonate precipitation associated to microplastic particles",
+    "abstract": "IntroductionMicrobial Carbonate Precipitation (MCP) results from cellular control, activity of microbes within organic matrixes (biofilm), and interactions among metabolic byproducts, Extracellular Polymeric Substances (EPS) and environmental molecules. MCP is important for the formation of minerals and rocks in aquatic environments, although it is still unclear how it is affected by anthropogenic impacts, as the increasing plastic pollution. The widespread occurrence of “new geological materials produced by humans” has been reported in aquatic systems worldwide, generally referred as “plastic rocks”, “plastistones” or “anthropoquinas.” This study investigated the MCP potential by microorganisms from freshwater coastal lakes of southern Brazil in the presence of microplastics (glitter particles).MethodsCarbonates produced with and without microplastics by four microbial communities and 40 bacterial isolates were evaluated by Scanning Electron Microscopy (SEM). Biofilms from selected bacteria were analyzed by Fourier-Transform Infrared spectroscopy (FTIR), and their precipitates characterized by SEM and Micro-Raman spectroscopy.ResultsMicrobial communities produced several precipitate morphologies. Isolates forming biofilms and/or carbonates significantly increased the medium pH, and their precipitates were characterized as calcite. Visual observations revealed that the presence of glitter promoted a higher frequency of strong biofilms and high precipitation levels among isolates, compared to cultures without these particles. Moreover, SEM and Micro-Raman revealed that microplastics can be included into carbonates during MCP.DiscussionThese novel qualitative results indicate that microplastics may impact MCP in nature. They also provide a fundamental basis for investigating the retention of plastics during MCP in aquatic environments and for biotechnological purposes.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1959700",
+    "date": "2026-12-17",
+    "authors": "Caroline Zilio-Lopes",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1959700",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6974,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.1959700"
+    ],
+    "translation": {
+      "title": {
+        "hash": "58a455a87f314482d356864e1e25145416429140a26836a3192bb5aa0ab43718",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "129b5e5cb373793a851531d1584a782a3be749e41bae38c6a77440369dbaf782",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロプラスチック粒子に伴う微生物による炭酸塩沈殿のin vitroにおける証拠",
+    "abstract_ja": "はじめに微生物による炭酸塩沈殿（MCP）は、細胞レベルの制御、有機マトリックス（バイオフィルム）内における微生物の活性、および代謝副産物、細胞外高分子物質（EPS）、環境分子間の相互作用によってもたらされる。MCPは水圏環境における鉱物や岩石の形成に重要であるが、プラスチック汚染の拡大に伴い、人為的影響をどのように受けるかは依然として不明である。世界中の水圏系において、「人間によって生成された新たな地質物質」が広く分布していることが報告されており、一般に「プラスチック岩」、「プラスティストーン」、あるいは「アントロポキナ」と呼ばれている。本研究では、マイクロプラスチック（ラメ粒子）が存在するブラジル南部の淡水沿岸湖において、微生物によるMCPの可能性を調査した。方法4つの微生物群集および40株の細菌分離株が、マイクロプラスチックの有無にかかわらず生成した炭酸塩を、走査型電子顕微鏡（SEM）を用いて評価した。選定した細菌のバイオフィルムをフーリエ変換赤外分光法（FTIR）で分析し、その沈殿物をSEMおよびマイクロラマン分光法により特性評価した。結果微生物群集は、数種類の沈殿形態を生成した。バイオフィルムおよび／または炭酸塩を形成した分離株は培地のpHを有意に上昇させ、その沈殿物は方解石として特性評価された。目視観察の結果、ラメ粒子の存在は、これらの粒子を含まない培養物と比較して、分離株における強固なバイオフィルムの形成頻度を高め、沈殿量を増加させることが明らかになった。さらに、SEMおよびマイクロラマン分光法により、MCPの過程でマイクロプラスチックが炭酸塩に取り込まれ得ることが明らかになった。考察これらの新たな定性的結果は、自然界においてマイクロプラスチックがMCPに影響を及ぼし得ることを示している。また、水圏環境におけるMCP中のプラスチックの保持、およびバイオテクノロジー目的の研究に向けた基礎的な基盤を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag902",
+    "title": "Bioinformatics, machine learning, and in vitro experiments elucidate the comorbid mechanisms of the aqueous extract of Flueggea virosa in osteoarthritis and rheumatoid arthritis: TNF and STAT3 are key target proteins",
+    "abstract": "AbstractMotivationThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.ResultsThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.AvailabilityThe quick brown fox jumps over the lazy dog.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag902",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag902/9258346?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6970,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag902"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e88b4970682e255f279cdc7fe9311420a533f9bc51824ef2aed657632a170319",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22e3d57c03b8abd129212a1359fef83ff71434302d46ee8c574fcf5281558094",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バイオインフォマティクス、機械学習、およびin vitro実験により、変形性関節症および関節リウマチにおけるFlueggea virosa水抽出物の併発機序を解明する：TNFとSTAT3が主要な標的タンパク質である",
+    "abstract_ja": "要旨動機迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。結果迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。迅速な茶色のキツネが怠け者の犬を飛び越える。利用可能性迅速な茶色のキツネが怠け者の犬を飛び越える。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025514",
+    "title": "High soluble dietary fiber promotes prostate cancer progression in association with gut microbiota remodeling and PI3K/AKT/mTOR activation",
+    "abstract": "Dietary fiber is primarily fermented by gut microbiota, which have been implicated in the pathogenesis of various tumors. However, the mechanisms through which gut microbiota impact extraintestinal prostate cancer (PCa) remain to be fully elucidated. This study aims to provide preliminary insights into the relationship between dietary fiber-induced changes in gut microbiota and their potential impact on PCa. PCa model mice were fed diets differing in soluble fiber content to evaluate tumor progression. Cecal contents were collected for 16S rRNA sequencing and for SCFA quantification by GC–MS, and serum was collected for untargeted metabolomics. The results were validated using antibiotic-treated mice, fecal microbiota transplantation (FMT), and in vitro cell experiments. A high-fiber diet promoted tumor progression in PCa mouse models. This effect was not observed after antibiotic depletion of the gut microbiota: no significant difference in tumor growth was detected between HF-fed and NF-fed antibiotic-treated mice, whereas FMT from high-fiber diet donors increased PCa progression in recipients. Cecal microbiota profiling and serum metabolomics revealed that high soluble fiber diet altered gut microbiota composition, reduced microbial diversity, and increased short-chain fatty acid (SCFAs)-producing bacteria. These metabolic changes were associated with mTOR pathway activation. Both in vivo and in vitro experiments indicated that elevated gut SCFAs levels induced by high-fiber diet were accompanied by activation of the PI3K/AKT/mTOR axis, and that pharmacological inhibition of mTOR attenuated high-fiber diet-driven tumor growth, supporting a contributory role for this axis in PCa progression. This study shows that a high soluble dietary fiber intake is associated with an altered gut microbiota composition and elevated gut SCFA levels, which promote PCa progression; activation of the PI3K/AKT/mTOR axis may contribute to this effect at least in part.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025514",
+    "date": "2026-12-17",
+    "authors": "Xiaopeng Hu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025514",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 6975,
+    "collected_at": "2026-12-17T05:54:58.505199+00:00",
+    "collected_date": "2026-12-17",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025514"
+    ],
+    "translation": {
+      "title": {
+        "hash": "46f52c350e4b86d31bf80eeece7061b20681b5163203d75fd34ad52450077b39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6530651e0708b1fccd4fa3f48d56009e77e54af66846190ffb070e75e4746b8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T06:16:36.762653+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高水溶性食物繊維は、腸内細菌叢のリモデリングおよびPI3K/AKT/mTORの活性化と関連して前立腺癌の進展を促進する。",
+    "abstract_ja": "食物繊維は主に腸内細菌叢によって発酵され、腸内細菌叢は様々な腫瘍の病態形成に関与していることが示唆されている。しかし、腸内細菌叢が腸管外前立腺癌（PCa）に影響を及ぼす機序については、未だ十分に解明されていない。本研究は、食物繊維誘発性の腸内細菌叢の変化とPCaへの潜在的な影響との関係について、予備的な知見を提供することを目的とする。PCaモデルマウスに水溶性食物繊維含有量の異なる飼料を投与し、腫瘍の進行を評価した。16S rRNAシーケンシングおよびGC–MSによるSCFA定量のために盲腸内容物を採取し、非標的メタボロミクスのために血清を採取した。結果は、抗生物質投与マウス、糞便微生物叢移植（FMT）、およびin vitro細胞実験を用いて検証した。高食物繊維食は、PCaマウスモデルにおいて腫瘍の進行を促進した。この効果は、腸内細菌叢の抗生物質除去後には認められなかった。すなわち、抗生物質投与マウスにおいて、HF投与群とNF投与群の間で腫瘍増殖に有意な差は認められなかった一方、高食物繊維食ドナーからのFMTは、レシピエントにおけるPCaの進行を亢進させた。盲腸微生物叢プロファイリングおよび血清メタボロミクスにより、高水溶性食物繊維食が腸内細菌叢の組成を変化させ、微生物多様性を低下させ、短鎖脂肪酸（SCFA）産生菌を増加させることが明らかになった。これらの代謝変化は、mTOR経路の活性化に関連していた。in vivoおよびin vitroの両実験において、高食物繊維食によって誘導された腸内SCFAレベルの上昇にはPI3K/AKT/mTOR軸の活性化が伴うこと、またmTORの薬理学的阻害が高食物繊維食による腫瘍増殖を抑制することが示され、PCaの進行における同軸の寄与的な役割が支持された。本研究は、高水溶性食物繊維の摂取が腸内細菌叢の組成変化および腸内SCFAレベルの上昇に関連し、これらがPCaの進行を促進すること、およびPI3K/AKT/mTOR軸の活性化が少なくとも部分的にこの効果に寄与している可能性があることを示している。"
   }
 ]
