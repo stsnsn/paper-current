@@ -427224,5 +427224,347 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ATP依存的なBrxCの二量体化は、ファージ排除のためのBrxBCZの組み立てを協調させる。",
     "abstract_ja": "バクテリオファージ排除（BREX）システムは、配列特異的なDNAメチル化によって細菌ゲノムを保護するとともに、十分に解明されていない「切断を伴わない制限」機構を介してファージの複製を阻止する。本報では、大腸菌のコアBREX機構のクライオ電子顕微鏡構造解析および機能特性解析の結果を報告する。我々は、ATPase BrxCの単量体状態および2つのATPγS結合二量体コンフォメーションの構造を決定し、加水分解ではなくATP結合が二量体化を誘発することを示した。保存されたArg328は、二量体形成をATP加水分解に連動させ、ファージの制限と宿主のメチル化の両方に必要である。R328A変異体はアセンブリをサポートするが、防御機能は消失する。さらに、BrxBCZ三元複合体の構造を解明し、BrxBがBrxC二量体とBrxZを、BrxC-BrxZの直接接触なしに橋渡しする中心的な足場であることを明らかにした。生化学的アッセイにより、BrxZはアルカリホスファターゼ活性と金属依存性ヌクレアーゼ活性を有する二重機能酵素であることが示された。したがって、ATPはBrxCのアセンブリを駆動し、BrxZの活性を阻害する。BrxB-BrxC界面またはBrxC ATPaseサイクルの破壊は、メチル化を維持したまま制限を選択的に消失させ、BrxBCZを制限特異的な構造コアとして確立する。総じて、これらの知見はBREXのATP依存的協調の構造的基盤を解明し、エネルギー代謝が細菌の自然免疫にどのように組み込まれているかを明らかにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79223-z",
+    "title": "A distinct class of conjugative megaplasmids is associated with prophages in distantly related bacterial lineages.",
+    "abstract": "Closely related prophages have been found in phylogenetically distant bacteria in the human gut, despite limited evidence of productive phage infections across broad host ranges. It remains enigmatic how the wide distribution of prophages could emerge. Here, we identify a previously unrecognized association between a distinct group of conjugative megaplasmids and prophage genomes. We describe two related but diverged groups of conjugative megaplasmids (>300 kilobases) in the human gut microbiome, which we named Hodors. Hodors encode conserved replication, partitioning, and type IV secretion systems, along with a complex surface-associated gene module. A subset of Hodors harbors complete, intact prophage genomes, and closely related prophages (≥95% nucleotide identity) were detected across phylogenetically distant lineages within the bacterial phylum Bacillota, including both Bacilli and Clostridia. We detected signatures consistent with extracellular particle formation and transcriptional activity of Hodor-associated prophages. Our findings suggest that conjugative megaplasmids could contribute to the movement of related prophage genomes between distantly related bacteria, potentially explaining the widespread occurrence of closely related prophages in phylogenetically distant gut bacteria and the apparent uncoupling between lysogenic and infective host ranges.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79223-z",
+    "date": "2026-11-02",
+    "authors": "Yuan L, Qin Y, West-Roberts J, Anantharaman K, Wang H, Zou Y, Duan Y, Camargo AP, Koonin EV, Chen L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132817",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13834202",
+    "pmid": "43132817",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiome",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 323,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79223-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9803ff66a73c331c882cbbef8103434afdb9558ec19b784c83f579a4585cb212",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bb93ad607248f9aa93353a13ae6cb48ea87deef38cf14375f9449fdc2fa7c775",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遠縁の細菌系統において、特異なクラスの共役型メガプラスミドがプロファージと関連している。",
+    "abstract_ja": "広範な宿主種にわたって生産的なファージ感染の証拠は限られているものの、ヒト腸内の系統的に離れた細菌において近縁なプロファージが見つかっている。プロファージの広範な分布がどのようにして生じたのかは依然として謎である。本研究では、接合性メガプラスミドの明確なグループとプロファージゲノムとの間に、これまで認識されていなかった関連性があることを明らかにする。我々は、ヒト腸内細菌叢において、関連しつつも分岐した2つの接合性メガプラスミド（>300キロベース）のグループを同定し、これらをHodorsと命名した。Hodorsは、保存された複製、分配、およびIV型分泌系に加え、複雑な表面関連遺伝子モジュールをコードしている。Hodorsのサブセットは完全で無傷のプロファージゲノムを保持しており、BacilliおよびClostridiaの両方を含む細菌門Bacillota内の系統的に離れた系統において、近縁なプロファージ（ヌクレオチド同一性≥95%）が検出された。我々は、Hodor関連プロファージの細胞外粒子形成および転写活性と一致するシグネチャーを検出した。我々の知見は、接合性メガプラスミドが遠縁な細菌間での関連プロファージゲノムの移動に寄与している可能性を示唆しており、これにより、系統的に離れた腸内細菌における近縁プロファージの広範な出現や、溶原性宿主範囲と感染性宿主範囲の見かけ上の脱結合を説明できる可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78952-5",
+    "title": "Culture-independent strain typing of Clostridioides difficile in fecal samples.",
+    "abstract": "Clostridioides difficile (C. difficile), the leading cause of healthcare-associated diarrhea, is a spore-forming obligate anaerobe that colonizes the intestinal tract and causes colitis in patients with compromised microbiome-mediated defenses. C. difficile is genomically diverse and is subtyped into ribotypes (RTs) and sequence types (STs) that vary in virulence and epidemic potential. Since secretion of the TcdB exotoxin is common to nearly all disease-associated C. difficile strains, PCR detection of TcdB has become a key clinical test used to diagnose C. difficile infection (CDI). This test and other available clinical laboratory tests, however, do not determine the prevalence of different C. difficile STs, making it impossible to identify transmission events or outbreaks in healthcare settings. Strain typing, because it requires technically demanding and time-consuming anaerobic fecal culturing of C. difficile, is not routinely performed, leaving healthcare epidemiologists unable to distinguish sporadic from epidemic occurrences of CDI. Herein, we optimized the established strain-level profiling tool, MetaPhlAn4 and StrainPhlAn, to distinguish C. difficile strains in the complex fecal microbiomes of hospitalized patients and demonstrate the utility of metagenomic short-read sequencing for culture-independent, rapid epidemiologic surveillance of CDI in healthcare environments.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78952-5",
+    "date": "2026-11-02",
+    "authors": "Son SS, Ramaswamy R, Blanco-Míguez A, Punčochář M, Mengoni C, Burgo V, Smith R, Woodson C, Metcalfe C, McSpadden E, Adler E, Moran A, Sundararajan A, Lin H, Segata N, Pamer EG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132766",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13834221",
+    "pmid": "43132766",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 1131,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78952-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8bc9a86362d42104d9342db060db6397099d57576a3a084ca58015af1c969b00",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9a5c161e7637a94357f3ca2e4b3e01cf91a74828f3855a5305b4983fe452f67",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "糞便検体におけるClostridioides difficileの培養非依存的菌株同定",
+    "abstract_ja": "医療関連下痢症の主要な原因であるClostridioides difficile（C. difficile）は、芽胞を形成する偏性嫌気性菌であり、腸管に定着して、微生物叢を介した防御機能が低下した患者に大腸炎を引き起こす。C. difficileはゲノム的に多様であり、病原性や流行性が異なるリボタイプ（RT）および配列型（ST）に分類される。TcdB外毒素の分泌はほぼすべての疾患関連C. difficile株に共通して認められるため、TcdBのPCR検出はC. difficile感染症（CDI）の診断に用いられる重要な臨床検査となっている。しかしながら、この検査やその他の利用可能な臨床検査では、異なるC. difficile STの保有率を判定できず、医療現場における伝播事象やアウトブレイクを特定することは不可能である。菌株タイピングは、技術的に困難で時間を要するC. difficileの嫌気性糞便培養を必要とするため、日常的に行われておらず、医療疫学者はCDIの散発的な発生と流行性の発生を区別することができない。本研究では、確立された菌株レベルのプロファイリングツールであるMetaPhlAn4およびStrainPhlAnを最適化し、入院患者の複雑な糞便微生物叢におけるC. difficile株の識別を行い、医療環境におけるCDIの培養に依存しない迅速な疫学サーベイランスに対するメタゲノム・ショートリードシーケンシングの有用性を実証した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79059-7",
+    "title": "Host diet may shape bat RNA viromes within geographic and phylogenetic constraints at a global-scale.",
+    "abstract": "Bats are key models for studying the ecological mechanisms driving viral community structure, yet the role of diet remains unclear. By integrating 1627 RNA virome libraries from 78 bat species across 13 countries, we recovered 309,546 vOTUs spanning 66 recognized RNA virus families, whereas 82.74% remained unclassified, suggesting extensive viral \"dark matter\". Classified viruses were associated with vertebrates, invertebrates, plants and plant-associated fungi, with invertebrate-associated viruses contributing prominently to overall diversity. Viral community composition differed significantly among feeding guilds, with sanguivorous bats exhibiting a specialized viral community structure. However, sampling site and host phylogeny explained substantially more variation than feeding guild, indicating that broad-scale bat virome structure is primarily shaped by geography and host evolutionary history. Analyses restricted to vertebrate-associated viruses further showed that feeding guild was associated with community composition but not viral species diversity. Viral sharing was more strongly structured by sampling site and host phylogenetic distance than by shared diet. Together, these findings indicate that geography and host phylogeny dominate broad-scale viral community structure, whereas diet plays a secondary role by modulating exposure to viruses through predation. This improves our understanding of bat viral assemblages and informs assessments of host-virus associations and spillover risk.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79059-7",
+    "date": "2026-10-30",
+    "authors": "Huang Z, Liu Y, Wang Z, Ke C, Si M, Geng Y, Liu Y, Feng J, He B, Jiang T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43113640",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13820677",
+    "pmid": "43113640",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 542,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79059-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0954101713ce8245c19f92e81a9b2b66d93c9ceed45194c03de5ff64616e8740",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a8dd75bb57cc66797e05e3ad5f47cd2d8e910491a909e9a52b620a290c4541b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主の食性は、地球規模の地理的・系統的制約の中で、コウモリのRNAウイルス叢を形成し得る。",
+    "abstract_ja": "コウモリは、ウイルス群集構造を駆動する生態学的メカニズムを研究する上で重要なモデル生物であるが、食性の役割については依然として不明である。13カ国、78種のコウモリから得られた1,627のRNAウイルスームライブラリを統合した結果、既知の66のRNAウイルス科にわたる309,546個のvOTUが回収されたが、82.74%は未分類のままであり、広範なウイルスの「ダークマター」の存在が示唆された。分類されたウイルスは、脊椎動物、無脊椎動物、植物、および植物関連真菌に関連しており、特に無脊椎動物関連ウイルスが全体の多様性に大きく寄与していた。ウイルス群集組成は摂食ギルド間で有意に異なり、吸血性のコウモリは特化したウイルス群集構造を示した。しかし、サンプリング地点と宿主の系統発生は、摂食ギルドよりもはるかに大きな変異を説明しており、広域的なコウモリのウイルスーム構造が主に地理的要因と宿主の進化史によって形成されていることを示している。脊椎動物関連ウイルスに限定した解析では、摂食ギルドは群集組成とは関連していたが、ウイルス種の多様性とは関連していないことがさらに示された。ウイルスの共有は、共通の食性よりも、サンプリング地点や宿主の系統発生的距離によってより強く構造化されていた。これらの知見を総合すると、地理的要因と宿主の系統発生が広域的なウイルス群集構造を支配しており、一方で食性は捕食を通じたウイルスへの曝露を調節することで二次的な役割を果たしていることが示される。これにより、コウモリのウイルスアセンブラージュに関する理解が深まり、宿主・ウイルス間の関連性やスピルオーバーリスクの評価に資することとなる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78965-0",
+    "title": "A multilamellar organelle for chemo-symbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment.",
+    "abstract": "Symbiosis with chemoautotrophic bacteria has evolved in many animal lineages inhabiting reducing habitats such as hydrothermal vents, allowing these holobionts to thrive in dark biospheres. In certain cases, the symbionts have become intracellular, residing within specialised bacteriocytes. Although the integration of microbial symbionts with eukaryotic cells varies across known animals, no specialised organelle dedicated to chemosynthesis has been identified. Here, we report a mode of symbiosis where sulphur-oxidising bacteria are cultured within spherical multilamellar compartments ( ~ 12 μm) in the cold-seep aplacophoran mollusc Chaetoderma shenloong. This organelle, which we name 'dracosphera', is ubiquitous within the hypertrophied and intricately reticulate digestive gland of C. shenloong, which has otherwise lost most of its gut. Given that the symbionts are microaerobic and the host resides in anoxic sediments tens of centimetres below the surface, the dracosphera may minimise oxygen diffusion to the bacteria, akin to mechanisms observed in microbial diazotrophs and termite hindguts, as supported by our genomic and spatial transcriptomic analyses. Hypoxia is known to induce radical adaptations in meiofauna, exemplified by the acquisition of hydrogenosomes. Our discovery of similar adaptations in C. shenloong provides insights into the evolution of such organelles in larger animals.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78965-0",
+    "date": "2026-10-30",
+    "authors": "Li Y, Chen C, Liu X, Li M, Yan G, Zhou H, Wang H, Zheng X, He X, Liu S, Qiu JW, Qian PY, Sun J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43181505",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13864719",
+    "pmid": "43181505",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 1254,
+    "collected_at": "2026-12-17T18:25:47.402298+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78965-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "efcbebc1a1fd58bd575873e8ece3a2746b4b0231a77f3ca93b1f321c72187cdb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "244dfb5cf6d3edce8bbe237eeaf29e368b5135f119bdd4637e44dc5d8494bb47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-17T19:10:22.346338+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "無酸素の冷水湧出域の堆積物に適応した無腔孔類軟体動物における化学共生用の多層性細胞小器官。",
+    "abstract_ja": "熱水噴出孔などの還元的生息環境に生息する多くの動物系統において、化学独立栄養細菌との共生が進化しており、これによりこれらの全細胞生物は暗黒の生物圏で繁栄することが可能となっている。場合によっては、共生菌は細胞内に移行し、特化した細菌細胞内に生息している。微生物共生菌と真核細胞の統合形態は既知の動物種によって多様であるが、化学合成に特化した専用の細胞小器官は同定されていない。本研究では、低温浸透性無腔孔類軟体動物であるChaetoderma shenloongにおいて、硫黄酸化細菌が球状の多層構造コンパートメント（ ~ 12 μm）内で培養される共生様式について報告する。我々が「ドラコスフェラ（dracosphera）」と名付けたこの細胞小器官は、腸管の大部分を失ったC. shenloongの肥大し複雑な網状構造を持つ消化腺内に遍在している。共生菌が微小好気性であり、宿主が地表から数十センチメートル下の無酸素堆積物に生息していることを踏まえると、我々のゲノム解析および空間トランスクリプトーム解析によって裏付けられているように、ドラコスフェラは微生物ジアゾ栄養生物やシロアリの後腸で観察される機構と同様に、細菌への酸素拡散を最小限に抑えている可能性がある。低酸素状態は、ヒドロゲノソームの獲得に代表されるように、間期動物において劇的な適応を誘導することが知られている。C. shenloongにおいて同様の適応を発見したことは、より大型の動物におけるこうした細胞小器官の進化に関する知見を与えるものである。"
   }
 ]
