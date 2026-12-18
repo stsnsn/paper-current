@@ -428035,5 +428035,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "単細胞性Synechocystis系統におけるnif遺伝子クラスターの水平伝播の証拠",
     "abstract_ja": "レオナルド・ケン・オクムラ、馬場真理、上坂一真、野々山翔太、藤田雄一、増田真司 著\n\n窒素固定は、水圏生態系における一次生産性と窒素循環において中心的な役割を担っているが、シアノバクテリアの系統間におけるその分布については未だ十分に解明されていない。生物学的窒素固定はエネルギー消費が大きく、酸素感受性も高いため、好気性光栄養生物においては制約となる。単細胞シアノバクテリアのSynechocystis属は、長らく厳密な非窒素固定菌であると考えられてきた。本研究では、Synechocystis LKSZ1が機能的な窒素固定系を有することを報告する。比較ゲノミクスにより、株LKSZ1は配列が決定された他の培養Synechocystis株とは明確に異なり、これらの株の中で唯一、完全なnif遺伝子クラスターを保持していることが明らかになった。系統解析および構造解析の結果、このクラスターは糸状シアノバクテリアからの水平遺伝子伝達によって獲得されたことが示された。本株の生理学的特性解析により、窒素欠乏条件下での光独立栄養的な増殖能と、嫌気条件下でのニフェラーゼ活性が確認された。以上の知見を総合すると、株LKSZ1の窒素固定能は、完全なnif遺伝子クラスターの水平伝達を通じて獲得された可能性が高いことが示唆される。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag943",
+    "title": "Leakage-Free Evaluation of Layer Choice in Protein Language Models for Mutation Effect Prediction",
+    "abstract": "AbstractMotivationMulti-layer embedding fusion is widely used with protein language models (PLMs) such as ESM-2, on the assumption that different layers carry complementary mutation-relevant information. This assumption has not been tested systematically for mutation effect prediction.ResultsWe benchmarked ESM-2 and the structure-aware SaProt (650M parameters each) on 63 ProteinGym substitution assays using per-layer probing under four train–test splits, multi-scale pooling, a logit lens, and a position-lookup control. Under the standard random split all 33 layers performed alike (ρ≈0.60), but random position vectors reproduced this level and collapsed to 0.10–0.14 under leakage-free splits: random-split layer interchangeability is a property of the evaluation, not of the representations. Under leakage-free splits, performance rose with depth (ESM-2: ρ=0.23 at layer 0, 0.46 at layer 32), and the best layer (layers 27–32) exceeded the final layer by at most Δρ=0.019 (90% upper bound 0.036). This deficit is small relative to the cross-dataset standard deviation of 0.17. Multi-scale pooling did not reliably improve on the final layer under leakage-free evaluation (1 of 96 comparisons significantly better, 55 worse), whereas fusion gains appeared under the random split. Real 3Di structure tokens improved SaProt slightly under the random split and substantially under leakage-free splits (+0.06 to +0.13). A validated logit lens peaked at the final layer and reproduced published ProteinGym zero-shot scores on single-substitution assays. Depth matters, and the final layer is a sufficient choice.Availability and ImplementationCode and per-dataset results are available at https://github.com/schwarzeteeguo-creator/esm2-layer-invariance and archived at Zenodo (DOI: 10.5281/zenodo.22844290).Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag943",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag943/9258429?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7008,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag943"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2549a05852471af2560ed2dec1d956db138689e31435af81a801efaff3b168dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "80f72e1f6619c54e8cb0f6a719ba52318a9dc00142d3b0bc65983bb769280607",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "変異効果予測のためのタンパク質言語モデルにおける層選択のリークフリー評価",
+    "abstract_ja": "要旨動機マルチレイヤー埋め込み融合は、異なるレイヤーが相補的な変異関連情報を保持しているという仮定に基づき、ESM-2などのタンパク質言語モデル（PLM）で広く用いられている。この仮定は、変異効果予測において体系的に検証されてこなかった。結果ESM-2および構造認識型SaProt（それぞれ650Mパラメータ）を、4つの訓練・テスト分割、マルチスケールプーリング、ロジットレンズ、および位置ルックアップ制御を用いたレイヤーごとのプロービングにより、63種類のProteinGym置換アッセイでベンチマーク評価した。標準的なランダム分割では全33レイヤーが同等の性能を示した（ρ≈0.60）が、ランダム位置ベクトルでもこの水準が再現され、リークフリー分割では0.10–0.14まで低下した。すなわち、ランダム分割におけるレイヤー間の相互置換性は、表現ではなく評価手法の特性である。リークフリー分割では、深度の増加に伴い性能が向上し（ESM-2：レイヤー0でρ=0.23、レイヤー32で0.46）、最良のレイヤー（レイヤー27–32）は最終レイヤーを最大Δρ=0.019（90%上界 0.036）上回る結果となった。この差は、データセット間の標準偏差0.17に比べて小さい。マルチスケールプーリングは、リークフリー評価において最終レイヤーの性能を確実に向上させることはできず（96回の比較のうち有意に良好だったのは1件、悪化したのは55件）、一方で融合による性能向上はランダム分割で認められた。実3Di構造トークンは、ランダム分割ではSaProtをわずかに改善し、リークフリー分割では大幅に改善した（+0.06～+0.13）。検証済みのロジットレンズは最終レイヤーでピークに達し、単一置換アッセイにおいて既報のProteinGymゼロショットスコアを再現した。深度は重要であり、最終レイヤーは十分な選択肢である。利用可能性と実装コードおよびデータセットごとの結果は https://github.com/schwarzeteeguo-creator/esm2-layer-invariance で公開されており、Zenodoにアーカイブされている（DOI: 10.5281/zenodo.22844290）。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "im",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78640-4",
+    "title": "Non-canonical FOXO1 signaling governs epithelial barrier integrity through spatial regulation of the E-cadherin-β-catenin complex.",
+    "abstract": "The epithelial barrier serves as a critical defense against bacterial invasion that is traditionally thought to be disrupted by transcriptional or proteolytic turnover of adherens junctions. Here, we reveal a striking, non-canonical mechanism of barrier failure in which the transcription factor FOXO1 mediates rapid bacteria-induced loss of barrier function independent of gene transcription or proteolysis. Using a 3D microfluidic device and an in vivo murine model, we demonstrate that bacteria or lipopolysaccharide trigger dramatic relocalization of FOXO1 to the nucleus with subsequent redistribution of E-cadherin from the membrane to the cytoplasm, resulting in an increase in epithelial leakiness. Furthermore, we found that stimulation increased FOXO1 binding to β-catenin and enhanced β-catenin Tyr654 phosphorylation, which were accompanied by disruption of the β-catenin-E-cadherin complex and destabilization of epithelial barrier integrity. Nuclear-restricted FOXO1 expression alone is sufficient to replicate bacterial effects and induce barrier failure, while cytoplasmic retention or epithelial-specific Foxo1 deletion rescues barrier function and preserves membrane-localized E-cadherin and β-catenin despite bacterial challenge. These findings define a FOXO1-β-catenin-E-cadherin spatiotemporal axis as a previously unrecognized rapid-response mechanism controlling epithelial barrier integrity.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78640-4",
+    "date": "2026-11-06",
+    "authors": "Alimperti S, Lialios P, Kim M, Patil R, Surrency S, Grafton A, Heo YJ, Fatima N, Kim M, Lee EJ, Graves DT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43199430",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43199430",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3295,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78640-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5f975dcaa50b1874c169fc705bfdf44fa45294e517f1e3eb2d4c7d0c79dd3f34",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47f736f58e70926e77d86c8d2ed66a469834b22e183e8ba759ba00f104aac4a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "非正準的なFOXO1シグナル伝達は、E-カドヘリン-β-カテニン複合体の空間的調節を介して上皮バリアの完全性を制御する。",
+    "abstract_ja": "上皮バリアは、従来、接着結合の転写またはタンパク質分解による入れ替わりによって破壊されると考えられてきた細菌侵入に対する重要な防御機構である。本研究では、転写因子FOXO1が、遺伝子の転写やタンパク質分解とは無関係に、細菌誘導性のバリア機能の急速な喪失を媒介するという、顕著な非定型的バリア破綻機構を明らかにする。3次元マイクロ流体デバイスとin vivoマウスモデルを用いて、細菌またはリポ多糖がFOXO1の核への劇的な再局在化を引き起こし、続いてE-カドヘリンが膜から細胞質へと再分布することで、上皮の漏出性が増大することを実証する。さらに、刺激によってFOXO1のβ-カテニンへの結合が増加し、β-カテニンTyr654のリン酸化が亢進すること、これらに伴いβ-カテニン-E-カドヘリン複合体の崩壊と上皮バリア完全性の不安定化が生じることを見出した。核に限定されたFOXO1発現のみで細菌による影響が再現され、バリア破綻が誘発される一方、細胞質への保持または上皮特異的なFoxo1欠失は、バリア機能を救済し、細菌負荷にもかかわらず膜局在型のE-カドヘリンおよびβ-カテニンを保持する。これらの知見は、FOXO1-β-カテニン-E-カドヘリンの時空間軸を、上皮バリアの完全性を制御する、これまで認識されていなかった迅速応答機構として定義するものである。"
+  },
+  {
+    "id": "10.1371/journal.pgen.1012113",
+    "title": "The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae",
+    "abstract": "by Upasana Basu, Anna Isabell Weaver, Nicole Lin, Asraa Ahmed, Sebastian Krautwurst, Kai Papenfort, Tobias Dörr\n\nThe bacterial peptidoglycan (PG) cell wall, a polymer made of amino-acid-bearing glycan strands, maintains cell shape, provides structural integrity, and protects against osmotic lysis. PG maintenance is an active process that requires regulated PG breakdown to make space for insertion of new PG strands. PG breakdown is accomplished by ‘autolysins’, i.e., endogenous enzymes with cell wall cleavage activity. The lytic transglycosylases (LTGs), a class of autolysins, for example, cleave glycan strands during PG remodeling. LTGs are broadly conserved and are highly redundant in bacteria, but their physiological role is poorly-defined. In this study, we interrogated physiological consequences of LTG insufficiency in Vibrio cholerae using TnSeq to gain insights about roles of these enzymes. We identify an uncharacterized transcription factor, Vca0578 (renamed to DsvR), which alleviates defects associated with deletion of multiple LTGs, specifically in a ∆6LTG mutant (missing six out of the eight LTGs encoded by V. cholerae). We demonstrate that DsvR positively regulates the expression of ZapC, a typically non-essential protein with a poorly-characterized role in cell division. In the absence of zapC, cell division is impaired during perturbations of cell envelope homeostasis caused by absence of LTGs, or by exposure to antibiotics inhibiting cell elongation; either condition rendered zapC conditionally essential. This essentiality could be overcome by increasing levels of FtsZ, the tubulin homolog that serves as the central organizer of the division septum. Lastly, we found that ZapC contributes to length homeostasis during normal growth. This work thus uncovers a novel transcriptional circuit that contributes to effective cell division in ∆6LTG cells, and suggests an essential role for ZapC in cell division under stress conditions that cause perturbation of cell length-width homeostasis.",
+    "journal": "PLOS Genetics",
+    "doi": "10.1371/journal.pgen.1012113",
+    "date": "2026-12-17",
+    "authors": "Tobias Dörr",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012113",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://journals.plos.org/plosgenetics/feed/atom",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7058,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://journals.plos.org/plosgenetics/feed/atom"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1371/journal.pgen.1012113"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b13ef0b26b46b2913afe9f4a614dfa9440f3ca490481ca4851220caa3ebbdc35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "24f2aa0e4faf769e84815eac7f7cc84e5c6b66c0301e92de5abfcb4a9d01e7d5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ビブリオ・コレラエの溶菌性トランスグリコシラーゼ不全における細胞分裂の促進には、転写因子Vca0578 (DsvR) を介したZapCの発現が必要である。",
+    "abstract_ja": "Upasana Basu, Anna Isabell Weaver, Nicole Lin, Asraa Ahmed, Sebastian Krautwurst, Kai Papenfort, Tobias Dörr 著\n\nアミノ酸含有糖鎖鎖からなる高分子である細菌のペプチドグリカン（PG）細胞壁は、細胞形状の維持、構造的完全性の確保、および浸透圧溶解からの保護を担っている。PGの維持は能動的なプロセスであり、新たなPG鎖が挿入されるための空間を確保するには、制御されたPG分解が必要である。PG分解は、「オートリシン」、すなわち細胞壁切断活性を有する内因性酵素によって行われる。例えば、オートリシンの一種である溶菌性トランスグリコシラーゼ（LTG）は、PGリモデリングの際に糖鎖鎖を切断する。LTGは細菌において広範に保存されており、極めて冗長であるが、その生理学的役割は十分に解明されていない。本研究では、TnSeqを用いてVibrio choleraeにおけるLTG不足の生理学的影響を解析し、これらの酵素の役割に関する知見を得た。我々は、複数のLTGの欠損に伴う欠陥を軽減する未特性化の転写因子Vca0578（DsvRに改称）を同定した。これは特に∆6LTG変異体（V. choleraeがコードする8つのLTGのうち6つを欠く）において認められる。我々は、DsvRが、細胞分裂における役割が十分に解明されていない典型的な非必須タンパク質であるZapCの発現を正に制御することを実証した。zapCが存在しない場合、LTGの欠如による細胞外被恒常性の乱れ、あるいは細胞伸長を阻害する抗生物質への曝露によって細胞分裂が障害されるが、いずれの条件下においてもzapCは条件的に必須となった。この必須性は、分裂隔壁の中心的なオーガナイザーとして機能するチューブリンホモログであるFtsZのレベルを上昇させることで克服可能であった。最後に、ZapCが正常な増殖過程における長さの恒常性に寄与していることを見出した。以上の結果から、本研究は∆6LTG細胞における効果的な細胞分裂に寄与する新規の転写回路を明らかにするとともに、細胞の長さ・幅の恒常性を乱すストレス条件下において、細胞分裂におけるZapCの必須的な役割を示唆するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag941",
+    "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
+    "abstract": "AbstractMotivationGene expression signatures are central to characterizing cell identities, cell states and responses to treatment in single-cell RNA-seq data. Of particular interest are signatures that recur across patients, as these capture shared biology rather than patient-specific variation.ResultsHere, we present kaleidoCell, a GPU-accelerated Python framework for consensus non-negative matrix factorization that identifies reproducible meta-programs across independent samples. When benchmarked against its principal counterpart, the geneNMF R package, kaleidoCell achieves a twofold speed improvement on large datasets. In addition, it includes an integrated analysis module that generates a comprehensive HTML report containing key results and visualizations—including marker genes corresponding to the meta-programs, gene set enrichment analysis, UMAP projections and violin plots—without requiring additional user code. In a glioblastoma panobinostat-treated cohort, kaleidoCell resolves the cellular landscape of the tumor microenvironment and delineates how HDAC inhibition reshapes malignant cell states at single-cell resolution. We extend prior descriptions of the metallothionein-associated stress program in treatment response and identify co-induction of IER3 as a candidate component of the associated survival signalling. In addition, we uncover novel transcriptional signatures associated with HDAC inhibition. Beyond confirming suppression of a neural progenitor cell-/oligodendrocyte progenitor cell-like program which is consistent with prior reports, kaleidoCell identifies loss of an astrocyte-like identity program as a previously unrecognized candidate mechanism of panobinostat action in glioblastoma. Together, these results establish kaleidoCell as a fast, user-friendly framework that enables robust discovery of biologically meaningful transcriptional programs in large, heterogeneous single-cell datasets.Availability and implementationkaleidoCell is available at https://github.com/JeanRadig/KaleidoCell and can be installed via pip install kaleidocell.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag941",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag941/9258412?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7009,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag941"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5aaa280c1d596e65c32b9a6fbb6a7dd4b81b82185a172ec1421d5a236e8db1aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47e352eb4db6c005e38b57fddeecc12e1d0895d421e8ceb13439fbe38b1460f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:53:46.864174+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KaleidoCellを用いた膠芽腫における治療関連シグネチャーの同定",
+    "abstract_ja": "要旨動機遺伝子発現シグネチャーは、シングルセルRNA-seqデータにおける細胞アイデンティティ、細胞状態、および治療応答を特性評価する上で中核的な役割を果たす。特に、患者固有の変動ではなく共通の生物学的特性を捉えるため、患者間で繰り返し現れるシグネチャーが注目される。結果本研究では、独立したサンプル間で再現性のあるメタプログラムを同定する、GPU加速型のコンセンサス非負行列因子分解Pythonフレームワーク「kaleidoCell」を提案する。主要な対抗手段であるgeneNMF Rパッケージとベンチマーク比較したところ、kaleidoCellは大規模データセットにおいて2倍の高速化を実現した。さらに、追加のユーザーコードを必要とせず、主要な結果や可視化（メタプログラムに対応するマーカー遺伝子、遺伝子セットエンリッチメント解析、UMAP投影図、バイオリンプロットを含む）をまとめた包括的なHTMLレポートを生成する統合解析モジュールを備えている。膠芽腫のパノビノスタット治療コホートにおいて、kaleidoCellは腫瘍微小環境の細胞ランドスケープを解明し、HDAC阻害がシングルセル解像度で悪性細胞状態をどのように再形成するかを明らかにした。我々は、治療応答におけるメタロチオン関連ストレスプログラムに関する既報の内容を拡張し、IER3の共誘導を関連する生存シグナル伝達の候補構成要素として同定した。加えて、HDAC阻害に関連する新規の転写シグネチャーを発見した。既報と一致する神経前駆細胞／オリゴデンドロサイト前駆細胞様プログラムの抑制を確認しただけでなく、kaleidoCellはアストロサイト様アイデンティティプログラムの喪失を、膠芽腫におけるパノビノスタット作用のこれまで認識されていなかった候補メカニズムとして同定した。これらの結果を総合すると、kaleidoCellは、大規模で不均一なシングルセルデータセットにおいて、生物学的に意義のある転写プログラムを堅牢に発見することを可能にする、高速でユーザーフレンドリーなフレームワークであることが実証された。利用可能性と実装kaleidoCellは https://github.com/JeanRadig/KaleidoCell で利用可能であり、pip install kaleidocell でインストールできる。補足情報補足データはBioinformatics onlineで入手可能である。"
   }
 ]
