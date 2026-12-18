@@ -6,411 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-16T17:25:50.100730+09:00",
-        "papers": [
-          {
-            "id": "10.64898/2026.02.09.704686",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.08.10.743984",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41564-026-02577-z",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.14.758696",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.06.07.730742",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773930",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.05.26.656144",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.12.773539",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag372",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.05.09.724037",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.06.12.731834",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.28.714542",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.04.22.720062",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.27.762129",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.08.26.747234",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.06.19.660549",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.22.761041",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1983469",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.06.29.735174",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.07.16.739000",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.25.761640",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.12.757977",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2025.12.22.695963",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.17.712455",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.26.761941",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.26.762062",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.02.756312",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.19.726271",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.10.720506",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.04.23.720348",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.12.773571",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2018381",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.09.08.750126",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773840",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag916",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2024.04.26.591291",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1462-2920.70522",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.26.761803",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.20.760565",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1462-2920.70524",
-            "preprint": false
-          },
-          {
-            "id": "10.1371/journal.pgen.1012399",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2045576",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.26.761949",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag917",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.03.18.712764",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.10.08.681298",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773793",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.10.10.681325",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.11.28.691189",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/femsmc/xtag063",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.08.31.748319",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1462-2920.70521",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.05.23.727380",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41559-026-03253-5",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2020236",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.04.06.716771",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.20.760417",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773753",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.31.729144",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773942",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.09.22.677663",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismejo/wrag315",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.12.758580",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s13059-026-04334-1",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2025.08.05.668750",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/femsmc/xtag053",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismehm/aazag034",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.03.16.712109",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.05.756883",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.04.743498",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.22.760799",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.19.725729",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.13.773200",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2021228",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2025.06.02.657486",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.02.23.707474",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773789",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag940",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.23.761358",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.07.751851",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.12.773537",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1977344",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2023.02.06.527297",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.08.20.746112",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.28.762425",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.06.08.730896",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.14.725289",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.28.762523",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773863",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.09.10.675274",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2014933",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.09.25.754511",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1954541",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2040615",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.14.773579",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.13.773593",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.12.711057",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.28.755010",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.11.711020",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.09.30.679633",
-            "preprint": true
-          }
-        ]
-      },
-      {
         "at": "2026-12-17T04:40:59.849667+09:00",
         "papers": [
           {
@@ -1183,35 +778,194 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-18T19:36:08.282851+09:00",
+        "papers": [
+          {
+            "id": "10.3389/fmicb.2026.1955397",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2013042",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsre/fuag067",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774706",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.16.774580",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.16.774549",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.15.774443",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2009399",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774576",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2010206",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2055513",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsle/fnag152",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1960708",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.773803",
+            "preprint": true
+          },
+          {
+            "id": "10.1111/1462-2920.70525",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1956581",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.15.774384",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.16.774493",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2056025",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1974276",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1951203",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774059",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2068523",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774556",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.1996016",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.17.774145",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.17.774759",
+            "preprint": true
+          },
+          {
+            "id": "10.1186/s13059-026-04372-9",
+            "preprint": false
+          },
+          {
+            "id": "10.1186/s42523-026-00667-1",
+            "preprint": false
+          },
+          {
+            "id": "10.1186/s40168-026-02606-3",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774560",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2054265",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2040164",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2059159",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.12.16.774252",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-14",
     "publication_mode": "daily",
-    "updated_at": "2026-12-18T12:11:07.977684+09:00",
-    "daily_updated_at": "2026-12-18T12:11:07.977684+09:00",
+    "updated_at": "2026-12-18T19:36:08.282851+09:00",
+    "daily_updated_at": "2026-12-18T19:36:08.282851+09:00",
     "week_ends_at": "2026-12-21T00:00:00+09:00",
     "added_ids": [
-      "10.1371/journal.pgen.1012376",
-      "10.1038/s41467-026-79302-1",
-      "10.1093/bioinformatics/btag936",
-      "10.1093/bioinformatics/btag937",
-      "10.1038/s41467-026-78868-0",
-      "10.1038/s41467-026-78640-4",
-      "10.1093/nar/gkag1347",
-      "10.1038/s41467-026-78923-w",
-      "10.1038/s41467-026-79280-4",
-      "10.1093/bioinformatics/btag931",
-      "10.64898/2026.12.16.774539",
-      "10.1038/s41467-026-81115-1",
-      "10.1093/bioinformatics/btag943",
-      "10.1038/s41467-026-79327-6",
-      "10.64898/2026.12.16.774511",
-      "10.1038/s41467-026-79107-2",
-      "10.1093/bioinformatics/btag941",
-      "10.1371/journal.pgen.1012113",
-      "10.64898/2026.12.16.774444",
-      "10.1093/bioinformatics/btag925",
-      "10.1093/bioinformatics/btag948"
+      "10.3389/fmicb.2026.1955397",
+      "10.3389/fmicb.2026.2013042",
+      "10.1093/femsre/fuag067",
+      "10.64898/2026.12.16.774706",
+      "10.64898/2026.12.16.774580",
+      "10.64898/2026.12.16.774549",
+      "10.64898/2026.12.15.774443",
+      "10.3389/fmicb.2026.2009399",
+      "10.64898/2026.12.16.774576",
+      "10.3389/fmicb.2026.2010206",
+      "10.3389/fmicb.2026.2055513",
+      "10.1093/femsle/fnag152",
+      "10.3389/fmicb.2026.1960708",
+      "10.64898/2026.12.16.773803",
+      "10.1111/1462-2920.70525",
+      "10.3389/fmicb.2026.1956581",
+      "10.64898/2026.12.15.774384",
+      "10.64898/2026.12.16.774493",
+      "10.3389/fmicb.2026.2056025",
+      "10.3389/fmicb.2026.1974276",
+      "10.3389/fmicb.2026.1951203",
+      "10.64898/2026.12.16.774059",
+      "10.3389/fmicb.2026.2068523",
+      "10.64898/2026.12.16.774556",
+      "10.3389/fmicb.2026.1996016",
+      "10.64898/2026.12.17.774145",
+      "10.64898/2026.12.17.774759",
+      "10.1186/s13059-026-04372-9",
+      "10.1186/s42523-026-00667-1",
+      "10.1186/s40168-026-02606-3",
+      "10.64898/2026.12.16.774560",
+      "10.3389/fmicb.2026.2054265",
+      "10.3389/fmicb.2026.2040164",
+      "10.3389/fmicb.2026.2059159",
+      "10.64898/2026.12.16.774252"
     ],
     "added_date": "2026-12-18"
   },
@@ -31099,6 +30853,2852 @@ window.PAPER_DATA = {
         "Integrative zoology",
         "Military medicine",
         "Bioinformatics"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1955397",
+      "title": "Beyond single genomes: species-level biosynthetic diversity across the marine microbiome",
+      "abstract": "Biosynthetic gene clusters (BGCs) encode microbial specialized metabolites with important ecological and biotechnological functions. However, biosynthetic diversity has been investigated primarily at the level of individual genomes, leaving the extent, patterns, and recovery of species-level biosynthetic diversity largely unexplored. Here, we analyzed 128,147 marine metagenome-assembled genomes representing 13,907 species-level groups and clustered predicted BGCs into gene cluster families (GCFs) to characterize biosynthetic diversity across marine microorganisms. Species-level groups consistently contained substantially more GCFs than individual genomes, demonstrating extensive biosynthetic variation within microbial species. Observed species-level GCF richness was positively associated with both MAG number and mean GCF richness per MAG, with the latter accounting for a larger proportion of the variance explained by the two predictors. Subsampling analyses of two selected groups showed progressively smaller gains as additional MAGs recovered GCFs from repertoires observed in the available datasets. Together, our findings establish a species-level framework for understanding microbial biosynthetic diversity and provide a foundation for future studies of microbial specialized metabolism, natural product discovery, and evolutionary ecology.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1955397",
+      "date": "2026-12-18",
+      "authors": "Zhenghong Zuo",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1955397",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenome",
+          "microbial",
+          "microbiome",
+          "microorganism",
+          "microorganisms"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7070,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1955397"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1440795d211285c2d76945f80b61621bf5d15d493e473242daf1283a8ab7b822",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e4a7d9a94f8a5cb502c4b8f7415391f3811c8d01cad93eaf89ab5f0120f302a0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "単一ゲノムを超えて：海洋マイクロバイオームにおける種レベルの生合成多様性",
+      "abstract_ja": "生合成遺伝子クラスター（BGC）は、生態学的およびバイオテクノロジー的に重要な機能を持つ微生物特異的代謝物をコードしている。しかし、生合成の多様性は主に個々のゲノムレベルで研究されており、種レベルの生合成多様性の範囲、パターン、および復元については大部分が未解明のままである。本研究では、13,907の種レベルグループを代表する128,147の海洋メタゲノムアセンブルゲノムを解析し、予測されたBGCを遺伝子クラスターファミリー（GCF）にクラスタリングすることで、海洋微生物における生合成多様性を特性評価した。種レベルグループには、個々のゲノムよりも一貫して大幅に多くのGCFが含まれており、微生物種内で広範な生合成変異が存在することが示された。観察された種レベルのGCFリッチネスは、MAG数およびMAGあたりの平均GCFリッチネスの両方と正の相関を示し、後者がこれら2つの予測因子によって説明される分散のより大きな割合を占めていた。選択した2つのグループのサブサンプリング解析では、利用可能なデータセットで観察されたレパートリーから追加のMAGがGCFを復元するにつれて、得られる利得が漸次的に小さくなることが示された。以上の知見を総合すると、本研究は微生物の生合成多様性を理解するための種レベルの枠組みを確立し、微生物の特異的代謝、天然物探索、および進化生態学に関する今後の研究の基盤となるものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Infectious agents and cancer",
+        "Glia",
+        "Journal of food science",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2013042",
+      "title": "Temporal succession of gut microbiota in wintering Whooper Swans (Cygnus cygnus) at Manas National Wetland Park, arid Northwestern China",
+      "abstract": "We sampled 46 fresh fecal droppings from wild, overwintering Whooper Swans (Cygnus cygnus) at Manas National Wetland Park across four sequential stages—NOV, DEC, JAN, and MAR—to trace how the gut microbiota changes over the course of a single wintering season and what ecological pressures may shape that change. High-throughput 16S rRNA gene amplicon sequencing, combined with PICRUSt2 functional prediction, allowed us to characterize taxonomic composition, alpha and beta diversity, LEfSe biomarkers, and functional pathway dynamics across the four stages. Beta diversity differed markedly by stage (P < 0.01), and Chao1 richness was significantly higher in NOV than in JAN and MAR, while Shannon diversity was significantly higher in NOV than in JAN. Six phyla—Firmicutes, Fusobacteriota, Campylobacterota, Proteobacteria, Bacteroidota, and Actinobacteriota—remained core across all stages, but the dominant genera shifted considerably: Clostridium_sensu_stricto_1 and Helicobacter led in NOV, Fusobacterium and Romboutsia rose sharply by DEC, and by JAN and MAR the community had consolidated around a narrow, stable core dominated by Romboutsia, which peaked at 30.43%. LEfSe analysis showed that MAR biomarkers converged on fermentative taxa, including Romboutsia ilealis, Ligilactobacillus, and Turicibacter. Functional predictions told a complementary story: broad KEGG Level 1 categories stayed largely stable (Metabolism accounting for over 75%), even as several Level 2 and 3 pathways—tied to energy expenditure (Glycolysis/Gluconeogenesis), protein synthesis (Ribosome, Aminoacyl-tRNA biosynthesis), and nucleic acid replenishment (Purine and Pyrimidine metabolism)—were jointly enriched toward the end of the season, peaking in MAR (P < 0.05). Together, these results demonstrate continuous, stage-specific restructuring of the gut microbiota across the wintering season, with shifts in both composition and function that are consistent with seasonal dietary transitions and host physiological adjustments.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2013042",
+      "date": "2026-12-18",
+      "authors": "Yongjun Zhang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2013042",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16S rRNA",
+          "16s rrna",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "16S rRNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7065,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2013042"
+      ],
+      "translation": {
+        "title": {
+          "hash": "841967d9d7fa311652b7742f1d3aef1b8c95d74ab05ac3020bf5c3393a5f4c45",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "42f385874c1cac2d33da06d47346c4fe92df818bc24254c3bfb5cf2bebfeb7c0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "中国北西部乾燥地帯のマナス国立湿地公園における越冬オオハクチョウ（Cygnus cygnus）の腸内細菌叢の時間的推移",
+      "abstract_ja": "マナス国立湿地公園において、越冬中の野生オオハクチョウ（Cygnus cygnus）から採取した46検体の新鮮な糞便を、11月、12月、1月、3月の4つの連続した段階でサンプリングし、単一の越冬シーズンを通じて腸内微生物叢がどのように変化するか、またどのような生態学的圧力がその変化を形作るかを追跡した。ハイスループット16S rRNA遺伝子アンプリコンシーケンシングとPICRUSt2機能予測を組み合わせることで、4つの段階にわたる分類学的組成、αおよびβ多様性、LEfSeバイオマーカー、および機能パスウェイの動態を特性評価した。β多様性は段階によって顕著に異なり（P < 0.01）、Chao1リッチ度は1月よりも11月で有意に高く、一方でシャノン多様性は1月よりも11月で有意に高かった。Firmicutes、Fusobacteriota、Campylobacterota、Proteobacteria、Bacteroidota、Actinobacteriotaの6つの門はすべての段階において中核的なままであったが、優占属は大幅にシフトした。11月ではClostridium_sensu_stricto_1とHelicobacterが主導し、12月までにはFusobacteriumとRomboutsiaが急激に上昇し、1月および3月までにはコミュニティはRomboutsiaが支配する狭く安定した中核へと集約され、その割合は30.43%でピークに達した。LEfSe解析の結果、3月のバイオマーカーはRomboutsia ilealis、Ligilactobacillus、Turicibacterを含む発酵性分類群に収束することが示された。機能予測からも補完的な結果が得られた。広範なKEGGレベル1カテゴリーは概ね安定していたが（代謝が75%以上を占める）、エネルギー消費（解糖系／糖新生）、タンパク質合成（リボソーム、アミノアシルtRNA生合成）、および核酸補充（プリンおよびピリミジン代謝）に関連する複数のレベル2および3パスウェイは、シーズン終盤にかけて共同で濃縮され、3月にピークに達した（P < 0.05）。これらの結果を総合すると、越冬シーズンを通じて腸内微生物叢が段階特異的に継続的に再構成されており、その組成と機能の両方のシフトが、季節的な食性の移行および宿主の生理的調節と整合していることが示された。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Translational research : the journal of laboratory and clinical medicine",
+        "Journal of biochemistry",
+        "Current HIV research",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "id": "10.1093/femsre/fuag067",
+      "title": "Dynamics and cascades of the livestock aeromicrobiome: A One Health perspective",
+      "abstract": "AbstractIntensive livestock farming is a major source of bioaerosols, with profound implications for environmental quality and human health. Traditional research has frequently regarded bioaerosols as static clouds of pathogens, overlooking their inherent ecological complexity. Here, we propose a paradigm shift by conceptualizing them as a dynamic livestock aeromicrobiome—a distinct “aerial ecosystem” shaped by host, environment, and anthropogenic factors. This review deconstructs this ecosystem, tracing its “source-to-sink” lifecycle from emission to deposition, and highlights its role as a key vector for antimicrobial resistance. We then expand this perspective to demonstrate how bioaerosols trigger cascading effects across atmospheric, terrestrial and aquatic interfaces, disrupting microbial community structures, nutrient cycles and climate regulation. To address these interconnected challenges, we propose a framework that combines intelligent surveillance, sustainable waste valorization targeted interventions and global coordinated governance, resolving the issue through the integrative lens of the circular bioeconomy and the “One Health” approach. This framework ultimately aims to shift the focus from pollution control to the circular bioeconomy, bridging the fields of microbial ecology, environmental science, and public health to offer a roadmap for risk mitigation and sustainable innovation in animal agriculture.",
+      "journal": "FEMS Microbiology Reviews",
+      "doi": "10.1093/femsre/fuag067",
+      "date": "2026-12-17",
+      "authors": "",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag067/9259270?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "aquatic"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7064,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/femsre/fuag067"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7e7da872b0827236e32d99f952dd2d1fd1bc9ca56edab340a312dff241b4944a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d8db155e8ffa1cf88b1169ef8c0cec4702dd10caa7ca8889d25a67dfa7208018",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "家畜エアロマイクロバイオームの動態とカスケード：ワンヘルスの視点から",
+      "abstract_ja": "要旨集約型畜産はバイオエアロゾルの主要な発生源であり、環境品質および人の健康に重大な影響を及ぼす。従来の研究では、バイオエアロゾルを病原体の静的な雲として捉えることが多く、その固有の生態学的複雑性が見落とされてきた。本研究では、これらを動的な家畜エアロマイクロバイオーム――宿主、環境、および人為的要因によって形成される独自の「空中生態系」――として概念化することで、パラダイムシフトを提案する。本総説では、この生態系を分解的に解析し、排出から沈着に至る「ソース・トゥ・シンク」のライフサイクルを辿るとともに、薬剤耐性の主要な媒介因子としての役割を明らかにする。次いで、この視点を拡張し、バイオエアロゾルが大気・陸域・水域の界面においてどのように連鎖的な影響を引き起こし、微生物群集構造、栄養循環、および気候調節を攪乱するかを示す。これらの相互に関連する課題に対処するため、インテリジェントな監視、持続可能な廃棄物資源化を目的とした介入、およびグローバルな協調的ガバナンスを組み合わせたフレームワークを提案し、循環型バイオエコノミーと「ワンヘルス」アプローチという統合的な視点からこの問題の解決を図る。このフレームワークは、最終的に汚染制御から循環型バイオエコノミーへと焦点を移し、微生物生態学、環境科学、および公衆衛生の分野を橋渡しすることで、畜産業におけるリスク軽減と持続可能なイノベーションのためのロードマップを提示することを目指している。",
+      "answer_journal": "FEMS Microbiology Reviews",
+      "question_type": "published",
+      "options": [
+        "Movement disorders : official journal of the Movement Disorder Society",
+        "FEMS Microbiology Reviews",
+        "ChemSusChem",
+        "Cancer prevention research (Philadelphia, Pa.)"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774706",
+      "title": "A middle ear pneumococcal isolate with a truncated amiE exhibits reduced in vivo fitness and distinct responses to bacterial co-infection",
+      "abstract": "Ear infections can cause significant pain and in chronic cases, lead to years of antibiotic treatment, multiple surgeries, and ultimately hearing loss that can contribute to developmental delays. Streptococcus pneumoniae resides in the nasopharynx but can spread to the middle ear. However, the mechanisms driving this transition and the survival of pneumococcus in this site remain unclear. Here, we examined a patient-matched pair of S. pneumoniae serotype 3, ST180, GPSC12 clinical isolates. One pneumococcal isolate was obtained from the nasopharynx (Nose_SN37507) and another from the middle ear fluid (Ear_SN37506). We performed whole-genome sequencing and identified a putative loss-of-function mutation in the amiE gene of the Ear_SN37506 isolate, which encodes a component of the Ami-AliA/AliB oligopeptide importer. Compared with Nose_SN37507, Ear_SN37506 had reduced tolerance to amino acid deprivation and increased resistance to synthetic inhibitory peptides in vitro. The Ear_SN37506 isolate was also associated with reduced bacterial fitness in murine infection models. Previous studies have linked the Ami-AliA/AliB transporter with reduced susceptibility to oligopeptide-mediated inhibition by other bacteria. Here, we observed that co-infection with non-typeable Haemophilus influenzae (NTHi) or Moraxella catarrhalis (MCat) did not significantly alter the fitness of the Nose_SN37507 isolate in the murine lung. However, the Ear_SN37506 isolate displayed different responses to MCat and NTHi co-infection in this site. Together, these findings suggest that loss of AmiE function is associated with impaired pneumococcal fitness across multiple host niches, including the lungs, nasopharynx, and brain, with fitness in the lung associated with distinct changes in response to NTHi and MCat co-infection.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774706",
+      "date": "2026-12-17",
+      "authors": "Whyte, K., Gallasch, C. R., Basso, J. W. R., McLean, K. T., Chin, R. W. Y., Van Der Linden, M., Sheppard, A., Paton, J. C., Brazel, E. B.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774706v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7088,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774706"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6c199c3288e925d6c6b1624b7b2f4298c23ea19c76dd58db3ed97c188cf77f6c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "915443fed68aa27d18366966095d8214a6af96220398d2fb8eaacb9906c93fa3",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "切断型amiEを有する中耳肺炎球菌分離株は、生体内適応性が低下しており、細菌の共感染に対して特異的な応答を示す。",
+      "abstract_ja": "耳感染症は著しい疼痛を引き起こす可能性があり、慢性化した場合には数年間にわたる抗菌薬治療や複数回の手術を招き、最終的には発達遅滞の一因となり得る聴力喪失につながることがある。肺炎球菌（Streptococcus pneumoniae）は鼻咽頭に生息するが、中耳へと広がることがある。しかし、この移行を駆動する機序や、同部位における肺炎球菌の生存機序は依然として不明である。本研究では、患者にマッチしたS. pneumoniae血清型3、ST180、GPSC12の臨床分離株ペアを検討した。肺炎球菌分離株の一方は鼻咽頭から（Nose_SN37507）、もう一方は中耳液から（Ear_SN37506）得られた。全ゲノム配列解析を行い、Ear_SN37506分離株のamiE遺伝子に、Ami-AliA/AliBオリゴペプチドインポーターの構成成分をコードする推定機能喪失変異を同定した。Nose_SN37507と比較して、Ear_SN37506はin vitroにおいてアミノ酸欠乏に対する耐性が低下し、合成阻害ペプチドに対する耐性が亢進していた。また、Ear_SN37506分離株は、マウス感染モデルにおいて細菌の適応度の低下と関連していた。先行研究では、Ami-AliA/AliBトランスポーターが、他の細菌によるオリゴペプチド介在性阻害への感受性低下に関連していることが示されている。本研究では、非型別化インフルエンザ菌（NTHi）またはモラクセラ・カタラーリス（MCat）との共感染が、マウス肺におけるNose_SN37507分離株の適応度を有意に変化させないことを観察した。しかし、Ear_SN37506分離株は、同部位におけるMCatおよびNTHiとの共感染に対して異なる反応を示した。以上の知見を総合すると、AmiE機能の喪失は、肺、鼻咽頭、脳を含む複数の宿主ニッチにおける肺炎球菌の適応度低下に関連しており、肺における適応度は、NTHiおよびMCatとの共感染に対する反応において明確な変化を伴うことが示唆される。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Genetics, selection, evolution : GSE",
+        "Global cardiology science & practice",
+        "Clinica chimica acta; international journal of clinical chemistry",
+        "General and comparative endocrinology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774580",
+      "title": "First Molecular and Cytological Evidence of Philaster-Associated Scuticociliatosis and Microbiome Shifts in the Invasive Sea Urchin Diadema setosum from the Eastern Mediterranean Sea",
+      "abstract": "Recurrent mass mortality events (MMEs) of diadematoid sea urchins have caused widespread ecological disruption across tropical and subtropical benthic marine ecosystems. The invasive long-spined sea urchin Diadema setosum has rapidly expanded across the eastern Mediterranean Sea since 2006, where widespread die-offs have been reported. In the Caribbean Sea, the Red Sea, and the western Indian Ocean, mass mortalities of Diadema species have been linked to a pathogenic scuticociliate of the genus Philaster. However, the etiology of Mediterranean mortality events remains uncertain, with previous investigations attributing mortality to opportunistic Vibrio bacteria without detecting eukaryotic parasites. Here, we report the first molecular and cytological evidence of a previously reported disease-associated Philaster lineage in symptomatic D. setosum individuals, sampled in June 2026 at a flow-through seawater facility in Michmoret, on the Mediterranean coast of Israel. Symptomatic individuals exhibited acute spine loss and epidermal lesions, and actively swimming, pyriform scuticociliates were observed in the coelomic fluid. Lineage-specific 18S rRNA gene PCR was performed on coelomic fluid, peristomial tissue, and lesion samples from five symptomatic individuals. All five tested positive in at least one anatomical site. Among asymptomatic individuals, only one weak amplification was detected, in the external peristomial tissue of one individual. Sanger sequencing of positive amplicons confirmed 100% identity with previously reported Philaster apodigitiformis sequences from diseased D. setosum in the Red Sea and southern Aegean Sea. To characterize the disease-associated microbiome, 16S and 18S rRNA metabarcoding was performed across anatomical compartments. 18S rRNA gene sequencing detected Philasterida-related sequences in all symptomatic individuals and across all anatomical compartments examined. Bacterial community composition in the peristomial tissue differed significantly between symptomatic and asymptomatic individuals. Symptomatic peristomial samples showed pronounced enrichment of Nitrincolaceae (mean relative abundance 38.2% versus 0.24% in asymptomatic individuals) and higher relative representation of Vibrio. Vibrio was also detected in affected tissue and coelomic fluid. These findings provide the first molecular and cytological support for Philaster-associated scuticociliatosis in Mediterranean D. setosum and highlight the need for further investigation of its distribution and potential ecological implications for native sea urchin populations.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774580",
+      "date": "2026-12-17",
+      "authors": "Yavetz, R., Finkelstein, S., Kantorowitz, M., Tchernov, D., Oren, M., Meron, D.",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774580v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "18S rRNA",
+          "18s rrna",
+          "Vibrio",
+          "bacteria",
+          "bacterial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [
+            "marine",
+            "ocean",
+            "seawater"
+          ],
+          "genomics": [
+            "18S rRNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7086,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774580"
+      ],
+      "translation": {
+        "title": {
+          "hash": "e8127412ccb0dd355ca4c542ce5ae6f919267088f9c75c7194e84c24308686ff",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e990be94275e1b1f519addee9878f9170ab00b83e18373514b90eacf2696ae9c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "東地中海産の侵略的ウニDiadema setosumにおけるフィラスター関連鱗片繊毛症およびマイクロバイオーム変動の初の分子・細胞学的証拠",
+      "abstract_ja": "ディアデマ属のウニにおける反復性大量死事象（MME）は、熱帯および亜熱帯の底生海洋生態系に広範な生態学的攪乱をもたらしてきた。侵入種であるナガトゲウニ Diadema setosum は、2006年以降、東地中海全域で急速に分布を拡大しており、そこでは広範な大量死が報告されている。カリブ海、紅海、および西インド洋では、ディアデマ属種の大量死が Philaster 属の病原性スクティコシリアト類に関連しているとされてきた。しかし、地中海における大量死事象の病因は依然として不明であり、これまでの調査では、真核寄生虫は検出されず、日和見的なビブリオ属細菌が死因であるとされていた。本研究では、2026年6月にイスラエルの地中海沿岸ミシュモレットにある海水フロースルー施設で採取した有症状の D. setosum 個体において、既報の疾患関連 Philaster 系統の初の分子生物学的および細胞学的証拠を報告する。有症状個体では急性の棘喪失と表皮病変が認められ、体腔液中には活発に遊泳する梨状のスクティコシリアト類が観察された。有症状個体5個体の体腔液、周口組織、および病変サンプルを用いて、系統特異的な18S rRNA遺伝子PCRを実施した。5個体すべてにおいて、少なくとも1つの解剖学的部位で陽性反応が認められた。無症状個体では、1個体の外部周口組織においてのみ弱い増幅が検出された。陽性アンプリコンのサンガーシーケンシングにより、紅海およびエーゲ海南部の疾患罹患 D. setosum から既報の Philaster apodigitiformis 配列と100%の同一性が確認された。疾患関連マイクロバイオームを特性評価するため、解剖学的区画にわたって16Sおよび18S rRNAのメタバーコーディングを実施した。18S rRNA遺伝子シーケンシングにより、すべての有症状個体および調査したすべての解剖学的区画において Philasterida 関連配列が検出された。周口組織における細菌群集組成は、有症状個体と無症状個体の間で有意に異なっていた。有症状の周口組織サンプルでは、Nitrincolaceae の顕著な濃縮（無症状個体の相対存在量0.24%に対し、平均相対存在量38.2%）と、ビブリオ属の相対的な割合の上昇が認められた。ビブリオ属は罹患組織および体腔液からも検出された。これらの知見は、地中海の D. setosum における Philaster 関連スクティコシリアト症の初の分子生物学的および細胞学的根拠を提供するものであり、その分布および在来のウニ個体群への潜在的な生態学的影響に関するさらなる調査の必要性を浮き彫りにしている。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Cancer prevention research (Philadelphia, Pa.)",
+        "International journal of chronic obstructive pulmonary disease",
+        "International journal of oral science",
+        "Journal of natural medicines"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774549",
+      "title": "Genomic relatedness and phenotypic similarity of Escherichia coli strains co-occurring in human gut microbiome samples",
+      "abstract": "Distinct strains of the same species can coexist within an individual's gut microbiome, yet the ecological basis for coexistence of closely related lineages remains unclear. Here, we hypothesized average genomic and phenotypic similarity would differ for sets of Escherichia coli strains from the same versus different individuals' gut microbiomes, with the direction of any difference informing our understanding of which ecological processes determine within-individual-microbiome strain diversity. To test this, we sampled E. coli diversity in stool from ten healthy individuals by fingerprinting 100 chromogenically selected colonies per sample using REP-PCR, detecting co-occurring strains (multiple strains in a single sample) in 40% of samples. Co-occurring strains tended to be genomically more closely related than we would expect by chance, but this signal reflected their enrichment within phylogroups A and B1, rather than greater similarity at finer genomic scales. Co-occurring strain pairs had more similar metabolic profiles than random pairs across 95 single-carbon-source environments, primarily because of similar average biomass production across substrates, rather than which carbon sources they could use. We detected inhibitory interactions between some strain pairs, but found no evidence of reduced reciprocal inhibition among co-occurring strains. Finally, although accessory-genome composition showed no consistent association with co-occurrence, one co-occurring pair uniquely shared an antagonism-related genomic island. Overall, the genomic and phenotypic similarities observed among co-occurring E. coli strains are more consistent with habitat filtering by shared environmental constraints than with reduced intraspecific competition as a driver of strain co-occurrence in gut microbiome samples.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774549",
+      "date": "2026-12-17",
+      "authors": "Boumasmoud, M., Rigendinger, E., Hall, A. R.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774549v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia",
+          "microbiome",
+          "microbiomes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7091,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774549"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6467d7d3bd0904f764368bed0521501d69d5c81ea5f093f3d8493e1786ff10ed",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ae196d1b75694d341e09e455f8a20798d028013460fdae05702fea78166c7ce4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ヒト腸内細菌叢サンプルに共起する大腸菌株のゲノム関連性と表現型類似性",
+      "abstract_ja": "同一種の異なる菌株が個体の腸内マイクロバイオーム内で共存し得るが、近縁な系統が共存する生態学的基盤は依然として不明である。本研究では、同一個体と異なる個体の腸内マイクロバイオーム由来の大腸菌（Escherichia coli）菌株群において、ゲノムおよび表現型の平均類似度が異なるという仮説を立て、その差異の方向性が、個体内マイクロバイオームにおける菌株多様性を決定づける生態学的プロセスの理解に寄与すると考えた。これを検証するため、健常者10名の便から大腸菌の多様性をサンプリングし、REP-PCRを用いて1検体あたり100個の発色性選抜コロニーをフィンガープリント解析した結果、検体の40%において共起菌株（単一検体中に複数の菌株が存在する状態）が検出された。共起菌株は、偶然に期待されるよりもゲノム的に近縁である傾向が見られたが、このシグナルは、より微細なゲノムスケールでの類似性の向上ではなく、フィログルプAおよびB1における濃縮を反映したものであった。共起菌株ペアは、95種類の単一炭素源環境において、ランダムなペアよりも代謝プロファイルが類似していた。これは主に、どの炭素源を利用できるかではなく、基質を横断した平均バイオマス生産量が類似していたためである。一部の菌株ペア間で抑制相互作用が検出されたが、共起菌株間で相互抑制の低下を示す証拠は見出されなかった。最後に、補助ゲノム組成は共起性と一貫した関連を示さなかったが、ある共起ペアのみが拮抗作用に関連するゲノムアイランドを共有していた。総じて、共起する大腸菌菌株間で観察されたゲノムおよび表現型の類似性は、腸内マイクロバイオーム検体における菌株共起の駆動要因として、種内競争の低下よりも、共通の環境制約による生息地フィルタリングと整合的である。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Wei sheng yan jiu = Journal of hygiene research",
+        "American journal of clinical and experimental urology",
+        "Zhonghua yi xue za zhi",
+        "Biochemistry"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.15.774443",
+      "title": "Contact-dependent cyanobactericidal activity of Chromobacterium rhizoryzae UM16 against Microcystis aeruginosa revealed by comparative proteomics and electron microscopy",
+      "abstract": "Harmful cyanobacterial blooms driven by Microcystis aeruginosa pose increasing threats to freshwater ecosystems and public health worldwide. Although biological control has emerged as a promising and sustainable mitigation strategy, the molecular mechanisms underlying contact-dependent algicidal bacteria remain largely uncharacterized. In this study, Chromobacterium rhizoryzae UM16, a potent cyanobactericidal bacterium, was isolated from the epiphytic microbiome of submerged macrophyte Myriophyllum spicatum. Co-culture assays demonstrated near-complete suppression of M. aeruginosa within 48 h, whereas no inhibitory activity was observed in treatments using cell-free filtrates, indicating a contact-dependent mode of attack. Scanning electron microscopy revealed pores on the surface of M. aeruginosa cells. Cryo-transmission electron microscopy further identified type VI secretion system, R-type tailocin-like structures, flagella, and pili in UM16. Comparative proteomic analyses during co-culture uncovered coordinated upregulation of proteins involved in chemotaxis, flagellar assembly, type VI secretion systems, tailocin-related proteins, and diverse hydrolytic enzymes, suggesting the deployment of a multifaceted contact-killing arsenal. Collectively, these findings indicate that C. rhizoryzae UM16 employs a sophisticated search-and-destroy strategy: chemotactic tracking followed by synergistic membrane-disrupting and enzymatic attacks on cyanobacterial cells. As an ecologically native freshwater bacterium exhibiting high target specificity, UM16 represents a promising candidate for the precise and sustainable control of harmful cyanobacterial blooms.",
+      "journal": "",
+      "doi": "10.64898/2026.12.15.774443",
+      "date": "2026-12-17",
+      "authors": "Jeong, S., Lee, G. S., Ko, S.-R., Lee, H., Son, M., Kwon, Y.-K., Moon, J. H., Kim, H.-S., Ahn, C.-Y.",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774443v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterium",
+          "cyanobacteria",
+          "cyanobacterial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [
+            "freshwater"
+          ],
+          "genomics": [
+            "assembly"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7094,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.15.774443"
+      ],
+      "translation": {
+        "title": {
+          "hash": "885e3c73321b834c973c90399169e27df1b39c49a42600ca8cab2148b04d4a8c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "fe6d5585460560b2d7906d58f15d3eee0f46ad46b5d77e1b627bfc352262e958",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "比較プロテオミクスおよび電子顕微鏡観察により明らかになったChromobacterium rhizoryzae UM16のMicrocystis aeruginosaに対する接触依存的なシアノバクテリア殺菌活性",
+      "abstract_ja": "Microcystis aeruginosaによって引き起こされる有害なシアノバクテリアの大発生は、世界中の淡水生態系および公衆衛生に対する脅威を増大させている。生物学的防除は有望かつ持続可能な軽減策として台頭しているが、接触依存性藻類殺滅細菌の根底にある分子メカニズムは依然として大部分が未解明である。本研究では、強力なシアノバクテリア殺滅細菌であるChromobacterium rhizoryzae UM16を、沈水大型藻類Myriophyllum spicatumの着生微生物叢から単離した。共培養アッセイにより、48時間以内にM. aeruginosaがほぼ完全に抑制されたことが示された一方、無細胞ろ液を用いた処理では抑制活性が認められず、接触依存的な攻撃様式であることが示された。走査型電子顕微鏡観察により、M. aeruginosa細胞表面に孔が存在することが明らかになった。クライオ透過型電子顕微鏡観察により、UM16においてタイプVI分泌系、R型テイルオシン様構造、鞭毛、および線毛がさらに同定された。共培養中の比較プロテオーム解析により、走化性、鞭毛形成、タイプVI分泌系、テイルオシン関連タンパク質、および多様な加水分解酵素に関与するタンパク質の協調的な発現上昇が明らかになり、多面的な接触殺滅手段が展開されていることが示唆された。総じて、これらの知見は、C. rhizoryzae UM16が精緻な「探索・破壊」戦略、すなわち走化性追跡に続く、シアノバクテリア細胞に対する相乗的な膜破壊および酵素攻撃を採用していることを示している。高い標的特異性を示す生態学的に在来の淡水細菌であるUM16は、有害なシアノバクテリアの大発生を精密かつ持続的に制御するための有望な候補である。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Science",
+        "Marine drugs",
+        "Journal of vascular and interventional radiology : JVIR",
+        "Clinical otolaryngology : official journal of ENT-UK ; official journal of Netherlands Society for Oto-Rhino-Laryngology & Cervico-Facial Surgery"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2009399",
+      "title": "Anaerobic catabolism of ergothioneine via a two-subunit thiourocanate reductase in gut bacteria",
+      "abstract": "Ergothioneine is an essential dietary micronutrient for humans. Elucidating the genetic and biochemical basis of its catabolism by gut microbes is crucial both for understanding the resulting impact on host health and for enabling accurate profiling of this specific catabolic capacity within gut microbial communities. Here, we report the biochemical characterization of a hydrogenation pathway for gut bacterial catabolism of ergothioneine. In this pathway, ergothioneine undergoes initial demethylation to generate thiourocanate, which is subsequently reduced by a two-subunit thiourocanate reductase via alkene hydrogenation to yield thioimidazole propionate. In vivo assays suggest that Leminorella grimontii ATCC 33999 may use this hydrogenation pathway for anaerobic growth, with thiourocanate serving as a putative terminal electron acceptor. This discovery expands the known repertoire of respiratory reductases targeting α,β-unsaturated carboxylic acids. Furthermore, taxonomic distribution analysis based on available genomic sequences from public databases shows that the genes encoding this hydrogenation pathway are predominantly present within the phylum Pseudomonadota, occurring in anoxic habitats beyond the human gut.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2009399",
+      "date": "2026-12-18",
+      "authors": "Xinshuai Zhang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009399",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbe",
+          "microbes",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7074,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2009399"
+      ],
+      "translation": {
+        "title": {
+          "hash": "20f2ebcd408a272465f4a4037112ad4386bff93214027746e7dc57974472b3bb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "5730f024436a393ab1b9989b275bb9dfb75c4042cba8fa2e04e20cf2a70ad178",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "腸内細菌における2サブユニット型チウロカン酸還元酵素を介したエルゴチオネインの嫌気的異化",
+      "abstract_ja": "エルゴチオネインは、ヒトにとって必須の食事性微量栄養素である。腸内微生物によるその異化作用の遺伝的・生化学的基盤を解明することは、宿主の健康に及ぼす影響を理解する上でも、腸内微生物群集におけるこの特定の異化能を正確にプロファイリングする上でも極めて重要である。本報では、腸内細菌によるエルゴチオネイン異化作用の水素化経路の生化学的特性解析について報告する。この経路では、エルゴチオネインが初期脱メチル化を受けてチウロカン酸を生成し、続いて2サブユニット型チウロカン酸還元酵素によってアルケン水素化により還元され、チオイミダゾールプロピオン酸が生成される。in vivoアッセイの結果から、Leminorella grimontii ATCC 33999が嫌気的増殖にこの水素化経路を利用している可能性が示唆され、チウロカン酸が推定される終端電子受容体として機能している。この発見は、α,β-不飽和カルボン酸を標的とする呼吸性還元酵素の既知のレパートリーを拡充するものである。さらに、公開データベースから入手可能なゲノム配列に基づく分類学的分布解析により、この水素化経路をコードする遺伝子は主にPseudomonadota門に存在し、ヒトの腸管外の無酸素生息域に分布していることが示された。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Journal of Alzheimer's disease : JAD",
+        "Frontiers in Microbiology",
+        "Journal of molecular graphics & modelling",
+        "Journal of immunology (Baltimore, Md. : 1950)"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774576",
+      "title": "Extracellular polymeric substances retain molybdenum in sulfate-reducing biofilms of Desulfomicrobium escambiense and a groundwater SRB enrichment culture",
+      "abstract": "Removing molybdenum contamination from water resources is a complex challenge due to its high solubility. Water treatment utilizing sulfate-reducing bacteria (SRB) has been proposed as a promising strategy for metal bioremediation, yet the influence of biofilm growth on molybdenum sequestration and microbial responses remains poorly understood. In this study, we investigated the effects of molybdenum exposure on biofilm formation and gene expression in a molybdenum-sequestering enrichment culture derived from coal combustion product (CCP)-impacted groundwater, and a pure culture of Desulfomicrobium escambiense, a dominant member of the groundwater enrichment culture. Growth was unaffected up to 0.1 mM molybdate, but higher concentrations reduced the apparent growth of both cultures. Molybdate also reduced biofilm biomass in both cultures at 0.1 mM, and in the monoculture of D. escambiense at the environmentally relevant concentration of 1.564 M. RNA sequencing revealed that growth mode (planktonic vs. biofilm-association) was the primary driver of transcriptional variation, with 131 differentially expressed genes. More genes were significant in molybdate response in biofilms than in planktonic cells, including differential expression of genes associated with cyclic di-GMP signaling, quorum sensing, metal sensing, and molybdenum metabolism. Despite reduced biofilm biomass under molybdenum stress, molybdate exposure increased molybdenum most in the biofilm-associated fraction of the enrichment community. In D. escambiense, the biofilm-associated fraction showed the largest increase in molybdenum accumulation when compared with planktonic cells. These findings suggest that extracellular polymeric substances may be sites of molybdenum accumulation and that biofilms exhibit distinct transcriptional responses to molybdenum exposure, highlighting their potential importance in SRB-mediated molybdenum bioremediation.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774576",
+      "date": "2026-12-17",
+      "authors": "Rossier, M., Ojeda, A. S., Tollerson, R.",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774576v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "plankton"
+          ],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7089,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774576"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1d8bbc1cf0b9ca2b3e64da040adb12d8a92797ed4968392af64841a73dbbe765",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "3317257c3d10e2469d746e57c67279cc82955af85124330a6b3998be6dd3e7c0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "細胞外高分子物質は、Desulfomicrobium escambienseの硫酸還元バイオフィルムおよび地下水SRB濃縮培養物においてモリブデンを保持する。",
+      "abstract_ja": "水資源からのモリブデン汚染の除去は、その溶解度の高さから複雑な課題となっている。硫酸還元菌（SRB）を利用した水処理は、金属バイオレメディエーションの有望な戦略として提案されているが、バイオフィルムの増殖がモリブデンの隔離および微生物応答に及ぼす影響については、依然として十分に解明されていない。本研究では、石炭燃焼生成物（CCP）の影響を受けた地下水由来のモリブデン隔離濃縮培養物、および地下水濃縮培養物の優占種であるDesulfomicrobium escambienseの純粋培養物において、モリブデン曝露がバイオフィルム形成および遺伝子発現に及ぼす影響を検討した。増殖は0.1 mMのモリブジン酸塩まで影響を受けなかったが、より高濃度では両培養物の見かけ上の増殖が抑制された。また、モリブジン酸塩は0.1 mMにおいて両培養物のバイオフィルムバイオマスを減少させ、環境的に意義のある濃度である1.564 MのD. escambiense単培養においても同様の結果が得られた。RNAシーケンシングにより、増殖様式（プランクトン型 vs. バイオフィルム結合型）が転写変動の主要な要因であり、131個の発現変動遺伝子が存在することが明らかになった。プランクトン細胞と比較して、バイオフィルムではモリブジン酸塩応答においてより多くの遺伝子が有意であり、これには環状ジGMPシグナル伝達、クオラムセンシング、金属感知、およびモリブデン代謝に関連する遺伝子の発現変動が含まれていた。モリブデンストレス下でバイオフィルムバイオマスは減少したものの、モリブジン酸塩曝露は、濃縮群のバイオフィルム結合画分において最もモリブデンを増加させた。D. escambienseでは、プランクトン細胞と比較して、バイオフィルム結合画分においてモリブデン蓄積の最大の増加が認められた。これらの知見は、細胞外高分子物質がモリブデン蓄積部位となり得ること、ならびにバイオフィルムがモリブデン曝露に対して異なる転写応答を示すことを示唆しており、SRB介在性のモリブデンバイオレメディエーションにおける潜在的な重要性を浮き彫りにしている。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Health science reports",
+        "American journal of veterinary research",
+        "Se pu = Chinese journal of chromatography",
+        "Neoplasia (New York, N.Y.)"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2010206",
+      "title": "Physiological and biochemical characterization of methoxylated aromatic compound utilization in the thermophilic archaeon Methermicoccus shengliensis",
+      "abstract": "The thermophilic archaeon Methermicoccus shengliensis was the first methanogen identified as capable of producing methane from methoxylated aromatic compounds (MACs), which are ubiquitous in nature as the monomeric building blocks of lignin. The Mto methyltransferase system catalyzes MAC O-demethylation and transfers the methyl group to tetrahydromethanopterin rather than coenzyme M, distinguishing it from previously characterized catabolic methyltransferase systems. This study expands the physiological, biochemical, and regulatory understanding of MAC conversion by M. shengliensis. Growth assays using 3,4,5-trimethoxybenzoate (TMB) and methanol revealed that while methanol is the preferred substrate, both can be utilized simultaneously, resulting in a higher ODmax. Furthermore, M. shengliensis demonstrated an unusual tolerance to chloromethane (CM), a potent inhibitor of most methanogens. RT-qPCR revealed that the methyltransferase paralog mtoB2 is upregulated in response to a significantly broader substrate spectrum than mtoB1. Biochemical characterization of MtoB2 unveiled a temperature optimum of 60 °C, a pH optimum of approximately 5.5 and a broad substrate spectrum with a preference for multimethoxylated aromatics. The corrinoid activating enzyme of the Mto system, MtoD, is more closely related to dimeric bacterial RamQ-like activators than to monomeric archaeal RamA-like activators. Furthermore, we identified the putative K+-binding site of MtoD and demonstrated that K+ moderately enhances MtoD's activity. Altogether, these results clarify the enzymology, substrate scope and physiology underlying archaeal lignin-derived carbon utilization.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2010206",
+      "date": "2026-12-18",
+      "authors": "Julia M. Kurth",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2010206",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "archaeon",
+          "bacteria",
+          "bacterial",
+          "methanogen",
+          "methanogens"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7066,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2010206"
+      ],
+      "translation": {
+        "title": {
+          "hash": "93b13695bed0f6593ad51f102139bf0ec2641fda6bd9fea036db97438998c9af",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "de2f4d84be8ef42fff1ea77cfe31c8624a32e100339ed9451151ae9de1da03ff",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "好熱性古細菌Methermicoccus shengliensisにおけるメトキシ化芳香族化合物利用の生理学的・生化学的特性解析",
+      "abstract_ja": "好熱性古細菌Methermicoccus shengliensisは、リグニンの単量体構成単位として自然界に遍在するメトキシ化芳香族化合物（MACs）からメタンを生成できることが確認された初のメタン生成菌である。Mtoメチルトランスフェラーゼ系は、MACのO-脱メチル化を触媒し、メチル基を補酵素Mではなくテトラヒドロメタンオプテリンへと転移させる点で、既報の異化型メチルトランスフェラーゼ系とは区別される。本研究は、M. shengliensisによるMAC変換の生理学的、生化学的、および調節的な理解を拡張するものである。3,4,5-トリメトキシブンゾエート（TMB）およびメタノールを用いた増殖アッセイにより、メタノールが優先的な基質であるものの、両者を同時に利用することが可能であり、その結果、より高いODmaxが得られることが明らかになった。さらに、M. shengliensisは、ほとんどのメタン生成菌に対する強力な阻害剤であるクロロメタン（CM）に対して、特異的な耐性を示した。RT-qPCRにより、メチルトランスフェラーゼパラログmtoB2が、mtoB1よりも著しく広範な基質スペクトルに応答して発現上昇していることが明らかになった。MtoB2の生化学的特性解析により、至適温度60 °C、至適pH約5.5、および多メトキシ化芳香族化合物を好む広範な基質スペクトルが明らかになった。Mto系のコリノイド活性化酵素であるMtoDは、単量体の古細菌RamA様活性化因子よりも、二量体の細菌RamQ様活性化因子により近縁である。さらに、MtoDの推定K+結合部位を同定し、K+がMtoDの活性を適度に亢進させることを示した。以上の結果を総合すると、古細菌のリグニン由来炭素利用の根底にある酵素学、基質範囲、および生理学的特性が明らかになる。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Archiv der Pharmazie",
+        "Current research in microbial sciences",
+        "The Lancet. Neurology",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2055513",
+      "title": "Whole-genome molecular epidemiology of Clostridioides difficile in a tertiary hospital in Meizhou, Southern China (2024–2026), integrated within a global phylogenomic framework",
+      "abstract": "BackgroundPost-pandemic genomic data from prefecture-level hospitals in southern China remain scarce. We sequenced 61 clinical Clostridioides difficile isolates from a tertiary hospital in Meizhou (2024–2026) and analyzed them with 297 public genomes used as a phylogenetic background scaffold.MethodsAll isolates underwent whole-genome sequencing, multilocus sequence typing (MLST), clade/toxin/TcdB typing, antimicrobial resistance (AMR) and mobile genetic element (MGE) screening. Core-genome SNPs were called against C. difficile 630, recombination-filtered with Gubbins, and a maximum-likelihood phylogeny was inferred for 358 genomes. Transmission distances were recomputed on lineage/sequence-type (ST)-specific maximal cores; resistance-target variants were verified per isolate.ResultsThe 61 isolates resolved into 18 sequence types (STs) dominated by ST3 (19.7%), ST42 (16.4%) and ST54 (14.8%); 59/61 were clade 1, two clade 5, with no RT027/RT017. Most were binary-toxin (CDT) negative (tcdA + tcdB + CDT−; 58/61). Full-length TcdB typing gave 56 TcdB1, one TcdB3 (ST142), two TcdB5 (ST11) and two unresolved. GyrA T82I occurred in 12 isolates; GyrB S366A/S366V/D426N in five; no RpoB H502/R505 or resistance-associated nimB-promoter variants were found. Local isolates were enriched for erm(B) (72.1% vs. 31.0%), aac(6′)-Ie-aph(2″) (62.3% vs. 14.1%), aph(3′)-II (59.0% vs. 9.4%) and tetA(P)/tetB(P) (39.3% vs. 2.0%); cfr(B) was absent. On maximal within-ST cores (∼2.2–2.6 Mbp), the closest isolates were 7–13 SNPs apart (≥ 15–39 after recombination filtering), with no pair at the ≤ 2-SNP threshold; short-core near-identical pairs were artifacts, and no direct patient-to-patient transmission was supported. The pangenome was open (10,109 clusters; 2,758 core; 72.7% accessory), and no genome-wide temporal signal was detected (R2 = 0.003, P = 0.32).ConclusionPost-pandemic Clostridioides difficile infection (CDI) here is driven by diverse clade-1 lineages with a distinctive macrolide/aminoglycoside/tetracycline-rich resistome, but without genomic evidence of direct within-hospital transmission; isolates reflect endemic, largely independently acquired lineages. Contextual genomes and correctly specified within-lineage distances sharpen regional CDI interpretation.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2055513",
+      "date": "2026-12-18",
+      "authors": "Xuemin Guo",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2055513",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic",
+            "pangenom",
+            "pangenome",
+            "phylogen",
+            "phylogenetic",
+            "phylogenomic",
+            "phylogeny"
+          ],
+          "evolution": [
+            "phylogeny",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7072,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2055513"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d7700d047418d67c34b793d414e086bf61cd701c61b6b9b9aef69254640d9546",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f4d2caabec07ebe56d11cb99b9d528a83299bc7799f28bbed3e9fa9734d2d2ef",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "中国南部梅州市の三次病院におけるClostridioides difficileの全ゲノム分子疫学（2024–2026年）―グローバルな系統ゲノム解析フレームワークへの統合―",
+      "abstract_ja": "背景中国南部の県レベルの病院におけるパンデミック後のゲノムデータは依然として乏しい。我々は、梅州の三次病院から得られた61株の臨床用Clostridioides difficile分離株をシーケンシングし（2024–2026年）、系統学的背景スキャフォールドとして297件の公開ゲノムを用いて解析した。方法すべての分離株に対し、全ゲノムシーケンシング、マルチローカス配列タイピング（MLST）、クレード/毒素/TcdBタイピング、薬剤耐性（AMR）および可動性遺伝因子（MGE）スクリーニングを実施した。C. difficile 630を基準としてコアゲノムSNPをコールし、Gubbinsを用いて組換えフィルタリングを行った後、358件のゲノムについて最大尤度系統樹を推定した。伝播距離は、系統/配列型（ST）特異的な最大コアを用いて再計算し、耐性標的変異については分離株ごとに検証した。結果61株の分離株は18の配列型（ST）に分類され、ST3（19.7%）、ST42（16.4%）、ST54（14.8%）が大部分を占めた。61株中59株がクレード1、2株がクレード5であり、RT027/RT017は認められなかった。大部分がバイナリ毒素（CDT）陰性であった（tcdA + tcdB + CDT−; 58/61）。全長TcdBタイピングの結果、TcdB1が56株、TcdB3が1株（ST142）、TcdB5が2株（ST11）、未同定が2株であった。GyrA T82Iは12株に、GyrB S366A/S366V/D426Nは5株に認められた。RpoB H502/R505および耐性関連のnimBプロモーター変異は認められなかった。地域の分離株では、erm(B)（72.1% vs. 31.0%）、aac(6′)-Ie-aph(2″)（62.3% vs. 14.1%）、aph(3′)-II（59.0% vs. 9.4%）、およびtetA(P)/tetB(P)（39.3% vs. 2.0%）が高頻度に認められたが、cfr(B)は認められなかった。ST内最大コア（∼2.2–2.6 Mbp）において、最も近縁な分離株間のSNP数は7–13個（組換えフィルタリング後 ≥ 15–39個）であり、≤ 2-SNPの閾値に該当するペアは認められなかった。ショートコアにおけるほぼ同一のペアはアーティファクトであり、患者間の直接的な伝播は支持されなかった。パンゲノムはオープンであり（10,109クラスター、2,758コア、72.7%がアクセサリ）、ゲノム全域にわたる時間的シグナルは検出されなかった（R2 = 0.003, P = 0.32）。結論本研究におけるパンデミック後のClostridioides difficile感染症（CDI）は、特徴的なマクロライド/アミノグリコシド/テトラサイクリン系薬剤に富むレジストームを持つ多様なクレード1系統によって駆動されているが、院内での直接的な伝播を示すゲノム上の証拠は認められない。分離株は、主に独立して獲得された地域固有の系統を反映している。コンテキストゲノムおよび適切に特定された系統内距離により、地域的なCDIの解釈がより精緻になる。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Journal of theoretical biology",
+        "Frontiers in Microbiology",
+        "Cytotechnology",
+        "Signal transduction and targeted therapy"
+      ]
+    },
+    {
+      "id": "10.1093/femsle/fnag152",
+      "title": "Computational Characterisation of a Structurally Intact Prophage Mobilome and Genomic Profiling of Virulence and Resistance Hotspots in the Extraintestinal Pathogenic Escherichia coli ST354 Lineage",
+      "abstract": "AbstractThe emerging multidrug-resistant extraintestinal pathogenic Escherichia coli (ExPEC) sequence type 354 (ST354) lineage is a major zoonotic concern. Building upon baseline genomic profiling of the multidrug-resistant clinical isolate QA5221, we characterise its prophage mobilome. Sequence analysis identified a 42.3-kb temperate lambdoid prophage region (class Caudoviricetes) encoding complete structural virion and regulatory modules alongside an atypical single-protein lysis element. The prophage carries a putative enterohaemolysin/cytolysin (AC4NUP_00305), structurally evaluated using ESMFold (mean pLDDT 88.4) and Foldseek. Explicit-solvent molecular dynamics simulations evaluate the conformational stability of a novel prophage-encoded antirepressor switch. The host’s intact Type I-E CRISPR array (16 repeats, 15 spacers) lacks prophage-targeting matches, revealing a spacer-naive immune gap compatible with prophage persistence in the absence of detectable CRISPR targeting. Genome-wide screening reveals 10 acquired antimicrobial resistance genes across 7 classes (alongside 2 biocide tolerance markers), alongside chromosomal fluoroquinolone resistance mutations (gyrA, parC, parE). A comparative pan-GWAS across 31 genomes (n = 28 ST354 isolates vs. n = 3 outgroup controls) combined with population-scale prevalence screening across 400 genomes demonstrates that prophage genes behave as mobile cloud variables rather than fixed clonal lineage markers. These findings highlight how temperate prophages and CRISPR immune gaps may jointly contribute to the carriage and potential dissemination of virulence and resistance determinants in emerging ExPEC ST354 pathogens.",
+      "journal": "FEMS Microbiology Letters",
+      "doi": "10.1093/femsle/fnag152",
+      "date": "2026-12-17",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag152/9259274?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7063,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/femsle/fnag152"
+      ],
+      "translation": {
+        "title": {
+          "hash": "44103aea1036e8a886890731d3bd9b9cf98bcb4d38ab84b9dc4cc5b5c2ec228d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a5bc75013b15eb106af19faefa3239b33b5d0607bf667a5a22a695208317309b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "構造的に完全なプロファージモビロームの計算科学的特性解析、および腸管外病原性大腸菌ST354系統における病原性・耐性ホットスポットのゲノムプロファイリング",
+      "abstract_ja": "要旨：新興の多剤耐性腸管外病原性大腸菌（ExPEC）配列型354（ST354）系統は、重大な人獣共通感染症上の懸念事項である。多剤耐性臨床分離株QA5221のベースラインゲノムプロファイリングに基づき、本株のプロファージモジュロームの特性解析を行った。配列解析により、完全な構造的ビリオンおよび調節モジュールと、非典型的な単一タンパク質溶解エレメントをコードする42.3 kbの温帯ラムダ型プロファージ領域（Caudoviricetes綱）が同定された。このプロファージは推定される腸管溶血素・細胞溶解素（AC4NUP_00305）を保有しており、ESMFold（平均pLDDT 88.4）およびFoldseekを用いて構造評価を行った。明示的溶媒分子動力学シミュレーションにより、プロファージがコードする新規の抗抑圧スイッチのコンフォメーション安定性を評価した。宿主の完全なType I-E CRISPRアレイ（16リピート、15スペーサー）にはプロファージを標的とする一致配列が認められず、検出可能なCRISPR標的が存在しない状況下でのプロファージの持続性と整合する、スペーサー非認識型の免疫ギャップが明らかになった。ゲノムワイドスクリーニングにより、7つのクラスにわたる10個の獲得性抗菌薬耐性遺伝子（および2つの殺生物剤耐性マーカー）と、染色体上のフルオロキノロン耐性変異（gyrA, parC, parE）が検出された。31のゲノム（n = 28のST354分離株 vs. n = 3のアウトグループ対照）にわたる比較パンGWASと、400のゲノムにわたる集団規模の有病率スクリーニングを組み合わせた結果、プロファージ遺伝子は固定的なクローン系統マーカーではなく、可動的なクラウド変数として振る舞うことが示された。これらの知見は、温帯プロファージとCRISPR免疫ギャップが、新興のExPEC ST354病原体における病原性および耐性決定因子の保有と潜在的な拡散に共同して寄与している可能性を浮き彫りにしている。",
+      "answer_journal": "FEMS Microbiology Letters",
+      "question_type": "published",
+      "options": [
+        "Vox sanguinis",
+        "Physiologia plantarum",
+        "FEMS Microbiology Letters",
+        "MethodsX"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1960708",
+      "title": "Longitudinal single-cell analysis of interferon-stimulated gene expression during hyperacute HIV-1 infection",
+      "abstract": "IntroductionType I interferon (IFN-I) responses contribute to antiviral defence during early HIV-1 infection, but their cellular dynamics and associations with other transcriptional programmes remain incompletely characterised.MethodsWe reanalysed single-cell RNA-sequencing data from 59,286 peripheral blood mononuclear cells (PBMCs) collected from four antiretroviral-naive women before infection and at seven post-infection timepoints during the first year of untreated infection. Expression was summarised using a 29-gene interferon-stimulated gene (ISG) panel divided into four functional classes.ResultsIn the six populations represented at 1w, pooled mean ISG scores were highest at 1w and lower at 3w. Monocyte scores remained above baseline in three of four donors at 3w. Among the evaluable populations, monocytes showed the largest increase from pre-infection to 1w in each paired donor. The Hallmark IFN-α response score showed the same early rise and subsequent decline in monocytes. In all three donors with paired samples, monocyte IFI27 and USP18 expression increased from pre-infection to 1w. Both Hallmark interferon-response gene sets were positively enriched in monocytes, CD4+ T cells and all PBMCs. In monocytes, MX1 detection increased more than MX2 from pre-infection to 1w in each of the three paired HIV-1 donors (mean difference, 17.1 percentage points; 95% CI, −8.2 to 42.3). In a complementary in vitro experiment, 6 h of IFN-β stimulation increased monocyte MX1 detection more than MX2 detection in all eight donors with systemic lupus erythematosus (SLE) (mean difference, 21.3 percentage points; 95% CI, 18.6–24.0). Median within-visit correlations were negative in all four donors for ISG and proliferation scores in proliferating cells (median across donors, ρ = −0.294) and positive for ISG and granule-cytotoxicity scores in NK cells (ρ = 0.082). In cytotoxic CD8+ T cells, donor medians were positive in P1–P3 and negative in P4.DiscussionThis reanalysis characterises a transient interferon-associated transcriptional response and its associations with cytotoxicity- and proliferation-related gene expression.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1960708",
+      "date": "2026-12-18",
+      "authors": "Tong Zhang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1960708",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7073,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1960708"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a6667a0b0efe9b36eb5081e202c042d03adae9ef575ffc3605b8537810b9f501",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "1b132b49d79a718c73675a50008395c82c944aeec64206907a165c2dfa735d1f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "超急性HIV-1感染におけるインターフェロン刺激遺伝子発現の縦断的単一細胞解析",
+      "abstract_ja": "はじめにI型インターフェロン（IFN-I）応答は、HIV-1感染初期の抗ウイルス防御に寄与するが、その細胞動態および他の転写プログラムとの関連性は未だ十分に解明されていない。方法抗レトロウイルス薬未投与の女性4名から、感染前および未治療感染の初年度における感染後7時点の末梢血単核球（PBMCs）59,286個のシングルセルRNAシーケンシングデータを再解析した。発現は、4つの機能クラスに分類した29遺伝子のインターフェロン刺激遺伝子（ISG）パネルを用いて要約した。結果1週時点で代表される6つの集団において、プール平均ISGスコアは1週時点で最も高く、3週時点で低かった。3週時点で、ドナー4名中3名において単球スコアがベースラインを上回っていた。評価可能な集団のうち、各ペアドナーにおいて、単球は感染前から1週時点にかけて最大の増加を示した。Hallmark IFN-α応答スコアにおいても、単球で同様の初期上昇とその後の低下が認められた。ペアサンプルを用いた3名のドナーすべてにおいて、単球のIFI27およびUSP18の発現は感染前から1週時点にかけて増加した。両Hallmarkインターフェロン応答遺伝子セットは、単球、CD4+ T細胞、およびすべてのPBMCにおいて陽性に濃縮されていた。単球では、3名のペアHIV-1ドナーすべてにおいて、感染前から1週時点にかけてMX1の検出がMX2よりも増加した（平均差 17.1パーセントポイント；95% CI −8.2～42.3）。相補的なin vitro実験では、全身性エリテマトーデス（SLE）を有する8名のドナーすべてにおいて、6時間のIFN-β刺激により、単球のMX1検出がMX2検出よりも増加した（平均差 21.3パーセントポイント；95% CI 18.6–24.0）。来院時の相関の中央値は、4名のドナーすべてにおいて、ISGスコアおよび増殖細胞の増殖スコアで負であり（ドナー間の中央値 ρ = -0.294）、NK細胞のISGスコアおよび顆粒細胞傷害性スコアで正であった（ρ = 0.082）。細胞傷害性CD8+ T細胞では、ドナーの中央値はP1–P3で正、P4で負であった。考察本再解析により、一過性のインターフェロン関連転写応答と、細胞傷害性および増殖関連遺伝子発現との関連性が明らかとなった。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Biology letters",
+        "Frontiers in Microbiology",
+        "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology",
+        "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.773803",
+      "title": "Sex-biased population genetic models of local ancestry: a phase-type distribution approach",
+      "abstract": "The genomes of admixed individuals can be modeled as mosaics of segments, or tracts, inherited from different source populations. Because recombination breaks down these tracts over generations, their length distribution is informative about the timing and magnitude of admixture. Existing inference tools using tract lengths rely on Markovian approximations that are biased for recent admixture and are restricted to autosomes, which prevents the inference of sex-specific migration. Here we generalize tract-length inference to include sex-biased migration and the X chromosome. To do so, we present a framework to build Markovian approximations of genetic transmission, which starts by modeling recombination during a single meiosis as a Markov process along the genome, and then derives Markov models of ancestral lineages as Quotient Markov Chains. This framework clarifies the relationship between classical Markovian approximations, provides generic formulae for their transition rates, and yields models of increasing accuracy and biological realism. We then show that, under any such model, the distribution of tract lengths can be expressed as a phase-type distribution (or a mixture of them), which avoids tedious model-specific calculations. These methods are implemented in tracts 2.0, which also adopts a standardized, Demes-based specification of demographic models. The suitability of tracts 2.0 is illustrated through demographic inference from local ancestry on six admixed populations from the 1000 Genomes Project, in which tracts on the autosomes and the X chromosome are analyzed jointly. Inferred models with a single pulse of gene flow recapitulate previously documented patterns of male-biased European gene flow in most populations. The best-fit models, however, feature recurrent gene flow. In the Colombian and Puerto Rican populations, inferred gene flow in more recent generations features male bias from multiple source populations, implying a female-biased contribution from the admixed population.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.773803",
+      "date": "2026-12-17",
+      "authors": "Gonzalez-Delgado, J., Serdiuk, A., Krim-Yee, V., Gravel, S.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773803v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene",
+          "genetic",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7097,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.773803"
+      ],
+      "translation": {
+        "title": {
+          "hash": "540919ede3d66e7ebaf7ba2762f49538b8d09156e130f6beb806f983cc8b6daa",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d812c9c03cc6895cd0a9ca24a9283af3645fdb903c0520725cdd44e7dbd9366e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "局所祖先系統の性偏向型集団遺伝モデル：相型分布アプローチ",
+      "abstract_ja": "混血個体のゲノムは、異なる祖先集団から継承されたセグメント、あるいはトラクトのモザイクとしてモデル化できる。組換えによって世代を重ねるごとにこれらのトラクトが分断されるため、その長さの分布は、混血の時期や規模に関する有用な情報となる。トラクト長を用いた既存の推論ツールは、最近の混血にバイアスを持つマルコフ近似に依存しており、かつ常染色体に限定されているため、性特異的な移動の推論を妨げている。本研究では、トラクト長の推論を一般化し、性バイアスを伴う移動およびX染色体を組み込む。そのために、遺伝的伝播のマルコフ近似を構築するフレームワークを提案する。このフレームワークでは、まず単一の減数分裂における組換えをゲノムに沿ったマルコフ過程としてモデル化し、次いで祖先系統のマルコフモデルを商マルコフ連鎖として導出する。このフレームワークは、古典的なマルコフ近似間の関係を明確にし、その遷移率に関する汎用的な公式を提供するとともに、精度と生物学的現実性が向上したモデルを実現する。次に、このようなあらゆるモデルの下で、トラクト長の分布を位相型分布（あるいはそれらの混合分布）として表現でき、これにより煩雑なモデル固有の計算を回避できることを示す。これらの手法はtracts 2.0に実装されており、同バージョンでは標準化されたDemesベースの人口統計モデルの仕様も採用している。tracts 2.0の有用性は、1000 Genomes Projectの6つの混血集団における局所的な祖先に基づく人口統計的推論を通じて例証されており、そこでは常染色体とX染色体のトラクトが共同で解析されている。単一の遺伝子流動パルスによる推論モデルは、ほとんどの集団において、既報の男性バイアスを伴う欧州系遺伝子流動のパターンを再現している。しかし、最良適合モデルでは反復的な遺伝子流動が認められる。コロンビアおよびプエルトリコの集団では、より最近の世代における推論された遺伝子流動に複数の祖先集団からの男性バイアスが認められ、これは混血集団からの女性バイアスを伴う寄与を示唆している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "PLOS ONE",
+        "Current topics in medicinal chemistry",
+        "Journal of hepatocellular carcinoma",
+        "Experimental and therapeutic medicine"
+      ]
+    },
+    {
+      "id": "10.1111/1462-2920.70525",
+      "title": "Microbiological Mechanisms Underlying Ethanol‐Mediated Biogenic Coalbed Methane Production: The Interplay Between Metabolic Activation and Community Selection",
+      "abstract": "Ethanol‐mediated enhancement of biogenic coalbed methane is accompanied by coordinated changes in microbial transcription and community selection. These changes couple bacterial carbon metabolism to archaeal methanogenic functions across dilution‐induced ecological bottlenecks.\n\nABSTRACT\nEthanol can enhance coalbed methane (CBM) production, but whether community composition, microbial transcription or both drive this response remains unresolved. In this study, we combined dilution‐to‐extinction with metatranscriptomics, 16S amplicon sequencing and exploratory network analysis to distinguish functional responses from community selection. Compared with the control, ethanol addition altered step‐specific glycolysis transcripts and increased pyruvate: ferredoxin oxidoreductase (POR) and fermentation‐associated transcripts, reflecting a distributed multi‐taxon response involving taxa such as Lutispora. Metatranscriptomic profiling further revealed a shift in archaeal methanogenesis‐related expression: increased Methanosarcina‐assigned acetate‐utilization transcripts, increased methylotrophic corrinoid‐protein transcripts from the Methanomassiliicoccales member PtaU1.Bin030 and lower transcripts for several upstream hydrogenotrophic genes. Dilution progressively weakened methanogenesis. In the ethanol‐amended treatment, methane production remained substantial at a 10−10 dilution (31.89 mL/g coal) but declined sharply to 0.79 mL/g coal at a 10−11 dilution, defining a functional transition between these dilution levels. Across the sequenced dilution series, methane yield was associated with several network descriptors and the inferred association network at 10−12 was markedly simplified relative to 10−10. Collectively, ethanol‐mediated CBM enhancement is linked to transcriptional reprogramming of bacterial carbon metabolism and a compositional shift among archaea expressing methanogenesis‐related genes, with the response becoming less persistent as community complexity decreases.\n\nEthanol-mediated enhancement of biogenic coalbed methane is accompanied by coordinated changes in microbial transcription and community selection. These changes couple bacterial carbon metabolism to archaeal methanogenic functions across dilution-induced ecological bottlenecks.\n\nABSTRACT\nEthanol can enhance coalbed methane (CBM) production, but whether community composition, microbial transcription or both drive this response remains unresolved. In this study, we combined dilution-to-extinction with metatranscriptomics, 16S amplicon sequencing and exploratory network analysis to distinguish functional responses from community selection. Compared with the control, ethanol addition altered step-specific glycolysis transcripts and increased pyruvate: ferredoxin oxidoreductase (POR) and fermentation-associated transcripts, reflecting a distributed multi-taxon response involving taxa such as Lutispora. Metatranscriptomic profiling further revealed a shift in archaeal methanogenesis-related expression: increased Methanosarcina-assigned acetate-utilization transcripts, increased methylotrophic corrinoid-protein transcripts from the Methanomassiliicoccales member PtaU1.Bin030 and lower transcripts for several upstream hydrogenotrophic genes. Dilution progressively weakened methanogenesis. In the ethanol-amended treatment, methane production remained substantial at a 10−10 dilution (31.89 mL/g coal) but declined sharply to 0.79 mL/g coal at a 10−11 dilution, defining a functional transition between these dilution levels. Across the sequenced dilution series, methane yield was associated with several network descriptors and the inferred association network at 10−12 was markedly simplified relative to 10−10. Collectively, ethanol-mediated CBM enhancement is linked to transcriptional reprogramming of bacterial carbon metabolism and a compositional shift among archaea expressing methanogenesis-related genes, with the response becoming less persistent as community complexity decreases.",
+      "journal": "Environmental Microbiology",
+      "doi": "10.1111/1462-2920.70525",
+      "date": "2026-12-17",
+      "authors": "Yingying Li, \nXindan Xu, \nMingqiang Qiao, \nXiuqing Yang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70525?af=R",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "bacteria",
+          "bacterial",
+          "metatranscriptom",
+          "metatranscriptomic",
+          "metatranscriptomics",
+          "methanogen",
+          "methanogenesis",
+          "methanogenic",
+          "microbial",
+          "microbiological"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7082,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1111/1462-2920.70525"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ea9302308e05d63dbb42b291402d6471a3789dc6cd2181881e926bba1db6189f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2791e6f2fce67cc9a05b14090ab9f58dac4da58db0a0e8764a0b77b0b6440c26",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "エタノールを介した生物起源石炭層メタン生成の微生物学的メカニズム：代謝活性化と群集選択の相互作用",
+      "abstract_ja": "エタノールによる生物起源石炭層メタンの増強には、微生物の転写および群集選択の協調的な変化が伴う。これらの変化は、希釈誘導性の生態学的ボトルネックにおいて、細菌の炭素代謝を古細菌のメタン生成機能と結びつける。\n\n要旨\nエタノールは石炭層メタン（CBM）の生成を増強し得るが、この応答を駆動するのが群集組成、微生物の転写、あるいはその両方であるかは未解明である。本研究では、希釈から絶滅に至る条件設定を、メタトランスクリプトミクス、16Sアンプリコンシーケンシング、および探索的ネットワーク解析と組み合わせることで、機能的な応答と群集選択を区別した。対照群と比較して、エタノール添加は段階特異的な解糖系転写産物を変化させ、ピルビン酸：フェレドキシン酸化還元酵素（POR）および発酵関連転写産物を増加させた。これは、Lutisporaなどの分類群を含む分散的な多分類群応答を反映している。メタトランスクリプトミクスプロファイリングにより、さらに古細菌のメタン生成関連発現のシフトが明らかになった。具体的には、Methanosarcinaに割り当てられた酢酸利用転写産物の増加、MethanomassiliicoccalesのメンバーであるPtaU1.Bin030由来のメチル栄養性コリノイドタンパク質転写産物の増加、およびいくつかの上流水素栄養性遺伝子の転写産物の減少が認められた。希釈に伴い、メタン生成は漸次的に弱まった。エタノール添加処理において、メタン生成量は10⁻¹⁰希釈（31.89 mL/g石炭）では相当量を維持したが、10⁻¹¹希釈では0.79 mL/g石炭へと急激に減少し、これらの希釈レベル間に機能的な遷移があることが示された。シーケンシングされた希釈系列全体において、メタン収量はいくつかのネットワーク記述子と関連しており、10⁻¹²における推定関連ネットワークは、10⁻¹⁰と比較して著しく単純化していた。総じて、エタノールによるCBM増強は、細菌の炭素代謝の転写リプログラミングと、メタン生成関連遺伝子を発現する古細菌間の組成シフトに関連しており、群集の複雑性が低下するにつれてこの応答の持続性は低下する。\n\nエタノールによる生物起源石炭層メタンの増強には、微生物の転写および群集選択の協調的な変化が伴う。これらの変化は、希釈誘導性の生態学的ボトルネックにおいて、細菌の炭素代謝を古細菌のメタン生成機能と結びつける。\n\n要旨\nエタノールは石炭層メタン（CBM）の生成を増強し得るが、この応答を駆動するのが群集組成、微生物の転写、あるいはその両方であるかは未解明である。本研究では、希釈から絶滅に至る条件設定を、メタトランスクリプトミクス、16Sアンプリコンシーケンシング、および探索的ネットワーク解析と組み合わせることで、機能的な応答と群集選択を区別した。対照群と比較して、エタノール添加は段階特異的な解糖系転写産物を変化させ、ピルビン酸：フェレドキシン酸化還元酵素（POR）および発酵関連転写産物を増加させた。これは、Lutisporaなどの分類群を含む分散的な多分類群応答を反映している。メタトランスクリプトミクスプロファイリングにより、さらに古細菌のメタン生成関連発現のシフトが明らかになった。具体的には、Methanosarcinaに割り当てられた酢酸利用転写産物の増加、MethanomassiliicoccalesのメンバーであるPtaU1.Bin030由来のメチル栄養性コリノイドタンパク質転写産物の増加、およびいくつかの上流水素栄養性遺伝子の転写産物の減少が認められた。希釈に伴い、メタン生成は漸次的に弱まった。エタノール添加処理において、メタン生成量は10⁻¹⁰希釈（31.89 mL/g石炭）では相当量を維持したが、10⁻¹¹希釈では0.79 mL/g石炭へと急激に減少し、これらの希釈レベル間に機能的な遷移があることが示された。シーケンシングされた希釈系列全体において、メタン収量はいくつかのネットワーク記述子と関連しており、10⁻¹²における推定関連ネットワークは、10⁻¹⁰と比較して著しく単純化していた。総じて、エタノールによるCBM増強は、細菌の炭素代謝の転写リプログラミングと、メタン生成関連遺伝子を発現する古細菌間の組成シフトに関連しており、群集の複雑性が低下するにつれてこの応答の持続性は低下する。",
+      "answer_journal": "Environmental Microbiology",
+      "question_type": "published",
+      "options": [
+        "mLife",
+        "Infectious Disease Modelling",
+        "Journal of applied microbiology",
+        "Environmental Microbiology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1956581",
+      "title": "Large-scale characterization reveals that Gastrodia elata cultivation reshapes soil microbial communities in the root zone",
+      "abstract": "Gastrodia elata Blume is a medicinal and edible plant of the Orchidaceae family, highly dependent on exogenous symbiotic fungi during its germination and growth. However, the understanding of how G. elata reshapes the original soil microbial community structure after planting remains relatively limited. This study used artificially cultivated G. elata and its rhizosphere soil from major cultivation regions in China (including Yunnan, Guizhou, Shaanxi, Sichuan, Hubei and Tibet) as samples. Through amplicon sequencing and Ultra high performance liquid chromatography techniques, it systematically analyzed the differences in microbial community structure between the rhizosphere soil of G. elata and soil from non-cultivation areas, as well as the correlation between soil microbial communities and the active components of G. elata. The results showed that the bacterial community in the rhizosphere soil of G. elata was mainly composed of Proteobacteria, Acinetobacteria, and Actinobacteria, while the fungal community was mainly composed of Ascomycota and Basidiomycota. There is no significant difference in the alpha diversity of soil bacteria and fungi between planting and non-planting areas. However, Beta diversity analysis showed significant differences in soil bacterial and fungal community structures between G. elata planting areas and non-planting areas. Among them, planting G. elata produced 348 unique bacteria and 84 unique fungi, all of which accounted for less than 8% of the total microbial community. Meanwhile, single factor correlation network analysis also found that the interactions between bacterial communities were strengthened.In addition, this study also revealed the statistical relationship between the active ingredients of G. elata and root microoragnisms, and found a significant correlation between Armillaria and Parishin a, B, and C of G. elata (P < 0.05). These results indicate that after cultivating G. elata, changes in the richness of the original microbial community and the emergence of unique microbial communities with lower richness to some extent drive changes in soil microbial structure, but the influence of geographical environmental factors is more significant, which further promotes significant changes in bacterial interactions. Meanwhile, environmental factors may have a greater impact on the accumulation of active ingredients in G. elata than soil microbial. This provides a theoretical basis for subsequent related research.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1956581",
+      "date": "2026-12-18",
+      "authors": "Junsong Zhao",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1956581",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "fungal",
+          "fungi",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7068,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1956581"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d43d5eee455e6ee576fbef52d9522bbf70a3cc8947c28a38678876bfcdbed446",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a3a920436ea111b6aaf4480ac00b7165cad1ef219f5c7f85d1ed86fa7dbb7bcf",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大規模特性解析により、Gastrodia elataの栽培が根圏の土壌微生物群集を再編することが明らかになった。",
+      "abstract_ja": "Gastrodia elata Blumeはラン科の薬用および食用植物であり、発芽および生育過程において外生共生菌に強く依存している。しかし、植栽後にG. elataが元の土壌微生物群集構造をどのように変化させるかについての理解は、依然として比較的限られている。本研究では、中国の主要栽培地域（雲南、貴州、陝西、四川、湖北、チベットを含む）で人工栽培されたG. elataおよびその根圏土壌をサンプルとして用いた。アンプリコンシーケンシングおよび超高速液体クロマトグラフィー技術により、G. elataの根圏土壌と非栽培地域の土壌における微生物群集構造の差異、ならびに土壌微生物群集とG. elataの活性成分との相関関係を系統的に解析した。その結果、G. elataの根圏土壌における細菌群集は主にプロテオバクテリア、アシネトバクターテリア、およびアクチノバクテリアで構成され、真菌群集は主に子嚢菌門および担子菌門で構成されていた。土壌細菌および真菌のα多様性については、植栽地域と非植栽地域の間で有意な差は認められなかった。しかし、β多様性解析では、G. elataの植栽地域と非植栽地域の間で土壌細菌および真菌の群集構造に有意な差が認められた。その中でも、G. elataの植栽により348種の固有細菌と84種の固有真菌が産生され、これらはすべて微生物群集全体の8%未満を占めていた。一方、単因子相関ネットワーク解析においても、細菌群集間の相互作用が強化されていることが判明した。さらに、本研究ではG. elataの活性成分と根の微生物叢との統計的関係を明らかにし、G. elataのアラミラリア（Armillaria）およびパリシンa、B、Cとの間に有意な相関（P < 0.05）を見出した。これらの結果は、G. elataの栽培後、元の微生物群集の富度の変化や、富度の低い固有微生物群集の出現が、ある程度土壌微生物構造の変化を駆動することを示しているが、地理的環境要因の影響の方がより顕著であり、それが細菌間の相互作用にさらなる大きな変化をもたらすことが示唆される。同時に、環境要因は土壌微生物よりもG. elataにおける活性成分の蓄積に大きな影響を及ぼす可能性がある。これは、今後の関連研究に向けた理論的根拠となるものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Vox sanguinis",
+        "Frontiers in Microbiology",
+        "Precision clinical medicine",
+        "The Journal of hospital infection"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.15.774384",
+      "title": "Strain level diagnostics of a key forest pathogen from complex environmental DNA samples at scale",
+      "abstract": "Environmental DNA (eDNA) based detection is an emerging tool to identify pathogens that are dispersed via airborne particles including fungal spores. Most current eDNA approaches focus on the detection of a specific pathogen species and do not differentiate between pathogen lineages of biosecurity concern. Here we report on a large-scale proof-of-concept eDNA pathogen monitoring network that combined quantitative pathogen detection with strain level diagnostics. Our study was tested on the fungal pathogen Austropuccinia psidii that infects trees in the Myrtaceae family, and classed as a key threatening disease to Australian native flora. The primary transmission route of A. psidii is through airborne spores capable of travelling long distances, potentially over thousands of kilometers via dynamic atmospheric pathways. We deployed cutting edge fully automated cyclone samplers in nine Botanical Gardens across Australia to sample airborne particles, focusing on fungal spores. Samples were first screened by quantitative PCR (qPCR) to confirm the presence and quantity of A. psidii. Those exceeding a defined A. psidii quantity were PCR amplified and sequenced with Oxford Nanopore Technologies and analyzed with a strain-level diagnostic pipeline. A total of 2380 spatiotemporal samples were collected and analyzed for the presence of A. psidii resulting in 350 detections in five of the nine monitored Botanic Gardens. Of these 136 samples underwent detailed strain level diagnostic analysis with 88 being sequenced and 22 obtaining a strain-level diagnostic classification. Results from the study samples confirmed the presence of the pandemic biotype of A. psidii, with no other exotic strains being detected. Our study exemplifies the challenges to implement strain level diagnostics on eDNA at scale while highlighting the value of eDNA-based approaches for pathogen detection in a biosecurity setting and where understanding dynamic distribution is paramount.",
+      "journal": "",
+      "doi": "10.64898/2026.12.15.774384",
+      "date": "2026-12-17",
+      "authors": "Luo, Z., Heng, N., Hill, K., Moeller, M., Lang, Y., Jones, A., Giblot-Ducray, D., Thompson, N., Stonor, J., Baker, A., Coldrey, P., Boufleur, T. R., McKee, L., Tobias, P. A., Kimber, R., Schwessinger, B.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774384v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "fungal"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7090,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.15.774384"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9ae16887dcfee21686328255980b96a7fb4f31f331350c12100895e643bd0fd9",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "148cba93eecaefdcdc238b93943ca7030f333f702733b753a44fe24189c3a4f1",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "複雑な環境DNAサンプルを用いた主要な森林病原体の大規模株レベル診断",
+      "abstract_ja": "環境DNA（eDNA）に基づく検出法は、真菌胞子を含む空気中の粒子を介して拡散する病原体を同定するための新たな手法である。現在のeDNAアプローチの多くは、特定の病原体種の検出に焦点を当てており、バイオセキュリティ上の懸念がある病原体系統間の区別は行っていない。本報では、定量的な病原体検出と系統レベルの診断を組み合わせた、大規模なeDNA病原体モニタリングネットワークの概念実証について報告する。本研究では、フトモモ科の樹木に感染し、オーストラリアの在来植物相にとって主要な脅威となる病害に分類される真菌病原体Austropuccinia psidiiを対象に検証を行った。A. psidiiの主要な伝播経路は、動的な大気経路を通じて数千キロメートルに及ぶ長距離を移動可能な空気中の胞子である。我々は、真菌胞子に焦点を当てて空気中の粒子を採取するため、オーストラリア全土の9つの植物園に最先端の完全自動化サイクロンサンプラーを導入した。まず、定量PCR（qPCR）を用いて試料をスクリーニングし、A. psidiiの存在と量を確認した。規定のA. psidii量を超えた試料についてはPCR増幅を行い、Oxford Nanopore Technologiesを用いてシーケンシングを実施し、系統レベルの診断パイプラインで解析した。計2,380件の時空間サンプルを収集してA. psidiiの有無を解析した結果、モニタリング対象となった9つの植物園のうち5つで350件の検出が確認された。これらのうち136件のサンプルについて詳細な系統レベルの診断解析を行い、88件でシーケンシングを実施し、22件で系統レベルの診断分類が得られた。研究サンプルの結果から、A. psidiiのパンデミックバイオタイプの存在が確認され、その他の外来系統は検出されなかった。本研究は、eDNAを用いた系統レベルの診断を大規模に実施する際の課題を示すとともに、バイオセキュリティ環境下および動的な分布の把握が極めて重要となる状況における病原体検出へのeDNAベースのアプローチの有用性を浮き彫りにするものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Genome Biology and Evolution",
+        "Trends in Microbiology",
+        "Molecular Phylogenetics and Evolution",
+        "Toxics"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774493",
+      "title": "FIRST REPORT OF PARAHENIPAVIRUS IN THE UNITED KINGDOM IDENTIFIES A PREVIOUSLY OVERLOOKED OPEN READING FRAME AND REVEALS STEPWISE DIVERSIFICATION OF GENE CONTENT",
+      "abstract": "Members of the genus Parahenipavirus (PhV) are Henipavirus-like rodent- and shrew-associated paramyxoviruses. Despite a growing number of available genomes and the reported zoonotic potential of two members, PhV remains poorly characterised, particularly with limited understanding of the unique accessory proteins that define the genus. Here, we used comparative metagenomic surveillance of native Sorex minutus, Sorex araneus, and Neomys fodiens and invasive Crocidura russula, across three regions of England. PhV was detected in S. araneus and C. russula, representing the first report of the genus in the United Kingdom. Although PhV was only detected in three out of eleven S. araneus specimens, frequent co-infection enabled the recovery of eight near-complete genomes representing at least seven novel lineages. Additionally, the previously described Denwin virus was identified in eleven out of thirty-two C. russula specimens. Phylogeny and comparative genomic analysis revealed three distinct genomic architectures within PhV and identified a previously overlooked open reading frame (ORF) encoding a putative accessory protein we term XA (X-associated) that is present in all available PhV genomes. In conjunction with the previously described X and X1 hypothetical proteins, XA forms a repertoire of hypothetical accessory proteins, unique to PhV, that we propose to term the accessory X locus. Structural predictions, multimer modelling, and sequence analysis further revealed lineage-specific motifs within this accessory X locus, providing a framework for future experimental investigation of these uncharacterised accessory proteins.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774493",
+      "date": "2026-12-17",
+      "authors": "Maskell, D., Briggs, T., Amaya-Cuesta, J., Schlachter, A.-L., Jorge, D., Bernard, M., Henderson, D., Graham, C., Smith, G. C., Gupta, Y. K., McElhinney, L. M., Schilling, M. C.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774493v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomic",
+          "virus"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic",
+            "metagenom",
+            "metagenomic",
+            "phylogen",
+            "phylogeny"
+          ],
+          "evolution": [
+            "phylogeny"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7092,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774493"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a5d37421c1ba71a16ed184cccaeded78e2aca4d42bf53f2427075de044c857aa",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "63342092ea181c7e581f1a94f72f54a0e1ec670d4b7a65a37dac5faa325ff4e0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "英国におけるパラヘニパウイルスの初報告により、これまで見落とされていたオープンリーディングフレームが特定され、遺伝子内容の段階的な多様化が明らかになった。",
+      "abstract_ja": "Parahenipavirus（PhV）属のメンバーは、ヘニパウイルス様の齧歯類およびトガリネズミ関連パラミクソウイルスである。利用可能なゲノム数が増加し、2つのメンバーについて人獣共通感染の可能性が報告されているものの、PhVの特性解析は依然として不十分であり、特に本属を定義づける特有のアクセサリータンパク質に関する理解は限られている。本研究では、イングランドの3つの地域において、在来種のSorex minutus、Sorex araneus、Neomys fodiens、および外来種のCrocidura russulaを対象とした比較メタゲノムサーベイランスを実施した。PhVはS. araneusおよびC. russulaから検出され、これは英国における本属の初の報告となった。PhVはS. araneusの11検体のうち3検体からのみ検出されたが、頻繁な共感染により、少なくとも7つの新規系統を代表する8つのほぼ完全なゲノムを回収することができた。さらに、既報のDenwinウイルスがC. russulaの32検体のうち11検体から同定された。系統解析および比較ゲノム解析により、PhV内に3つの異なるゲノム構造が存在することが明らかになり、また、利用可能なすべてのPhVゲノムに存在する、我々がXA（X-associated）と呼ぶ推定アクセサリータンパク質をコードする、これまで見落とされていたオープンリーディングフレーム（ORF）が同定された。既報のXおよびX1仮説タンパク質と併せて、XAはPhVに特有の仮説アクセサリータンパク質のレパートリーを形成しており、我々はこれをアクセサリーX遺伝子座と呼ぶことを提案する。構造予測、マルチマーモデリング、および配列解析により、このアクセサリーX遺伝子座内に系統特異的なモチーフがさらに明らかとなり、未特性解析のこれらのアクセサリータンパク質に関する今後の実験的研究のための枠組みが提供された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of applied physiology (Bethesda, Md. : 1985)",
+        "Polymers",
+        "Chinese medicine",
+        "Public health reports (Washington, D.C. : 1974)"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2056025",
+      "title": "Diversity and cross-feeding structure of the microbiome of caryopsis-derived seedlings in rice landraces from Yunnan",
+      "abstract": "IntroductionThe rice caryopsis is the main component of the seed and the edible grain, and it is also a key niche for the seed-borne microbiome. However, whether caryopsis-derived seedlings of genetically diverse rice landraces harbor structured and conserved bacterial communities remains unclear.MethodsIn this study, surface-sterilized caryopses of 110 Yunnan rice landraces and 11 modern cultivars were grown for 14 days under axenic conditions. The composition, structure, and trophic relationships of the bacterial communities were characterized by 16S rRNA gene amplicon sequencing.ResultsBacteria were undetectable in all tested modern cultivars and in 49 landraces, whereas 4,414 bacterial amplicon sequence variants (ASVs), assigned to 723 genera, were recovered from 61 landraces. Richness varied significantly among accessions and reached 647 ASVs in one landrace. Only 11 ASVs, belonging to seven genera, occurred in more than 30% of the landraces in which bacteria were detected, indicating strong accession specificity. The 20 genera with a prevalence above 40% showed a clear cross-feeding structure, and many were anaerobic taxa that have also been detected in the human gut. In the co-occurrence network, positively associated edges between trophic tiers accounted for 75.9% of all edges, and modularity was 0.114, indicating that cooperative interactions predominated. PICRUSt2 (Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2) predicted that key KEGG (Kyoto Encyclopedia of Genes and Genomes) functions related to hydrolytic enzymes, lactate dehydrogenase, and butyrate kinase were conserved across accessions, consistent with selection on function. We also identified 148 plant-beneficial bacterial genera, and 30.3% of all detected genera have been recorded in the gut of healthy humans.DiscussionThis is the first report of a conserved cross-feeding structure in the microbiome of caryopsis-derived seedlings of rice landraces. These findings provide a basis for mining microbial resources from rice seeds and for designing their use in sustainable agriculture and human health.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2056025",
+      "date": "2026-12-18",
+      "authors": "Chengyun Li",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2056025",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16s rrna",
+          "bacteria",
+          "bacterial",
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "phylogen",
+            "phylogenetic"
+          ],
+          "evolution": [
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7075,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2056025"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f05b7005b34fef46f79c58258b9e34dd832f7f0f2aeb8f9c4067dc807cebd822",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "3a66d5cfddcc2f6fe4ae4766e13bd5e432929527d211b3062c383442e737ab08",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "雲南省のイネ在来種における穎果由来実生の微生物叢の多様性と交雑構造",
+      "abstract_ja": "はじめにイネの穎果は種子および可食粒の主要構成要素であり、種子媒介性マイクロバイオームの重要なニッチでもある。しかし、遺伝的に多様なイネ在来種の穎果由来実生に、構造化され保存された細菌群集が存在するかどうかは不明である。方法本研究では、雲南省産イネ在来種110種および現代栽培品種11種の表面殺菌済み穎果を、無菌条件下で14日間栽培した。細菌群集の組成、構造、および栄養関係を、16S rRNA遺伝子アンプリコンシーケンシングにより解析した。結果試験したすべての現代栽培品種および49種の在来種では細菌は検出されなかったが、61種の在来種からは723属に属する4,414種類の細菌アンプリコン配列変異体（ASV）が回収された。豊富さはアクセッション間で有意に異なり、ある在来種では647 ASVに達した。細菌が検出された在来種の30%以上で認められたのは、7属に属するわずか11 ASVのみであり、強いアクセッション特異性が示された。出現率が40%を超える20属は明確なクロスフィーディング構造を示し、その多くはヒトの腸内でも検出されている嫌気性分類群であった。共起ネットワークでは、栄養階層間の正の関連エッジが全エッジの75.9%を占め、モジュラリティは0.114であり、協調的な相互作用が支配的であることが示された。PICRUSt2（Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2）は、加水分解酵素、乳酸脱水素酵素、および酪酸キナーゼに関連する主要なKEGG（Kyoto Encyclopedia of Genes and Genomes）機能がアクセッション間で保存されていることを予測し、機能選択と一致していた。また、植物に有益な細菌属を148属同定し、検出された全属の30.3%が健康なヒトの腸内で記録されている。考察本研究は、イネ在来種の穎果由来実生のマイクロバイオームにおいて、保存されたクロスフィーディング構造が存在することを初めて報告したものである。これらの知見は、イネ種子から微生物資源を採取し、持続可能な農業およびヒトの健康への利用を設計するための基礎となるものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Small (Weinheim an der Bergstrasse, Germany)",
+        "Frontiers in Microbiology",
+        "Science",
+        "Lancet (London, England)"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1974276",
+      "title": "Genomic potential for root association in Methylomonas and rice seedling growth promotion by paddy-isolated strain",
+      "abstract": "Methanotrophic bacteria oxidize methane and contribute to carbon cycling in diverse environments, including the root zone of rice paddies. In this study, two methanotrophic strains, MS20 and MED-D, were isolated from paddy soil and rice roots in northern Thailand and identified as members of the genus Methylomonas. Both strains grew on methane under mesophilic conditions, and methane consumption by MED-D was confirmed in pure culture. Comparative pangenome analysis of 24 Methylomonas genomes revealed a highly diverse and open pangenome, with only 0.4% core genes, indicating substantial genomic plasticity, and suggested that genomic diversity is more closely associated with taxonomic relationships than with isolation source. Genome annotation detected genes associated with chemotaxis, motility, root attachment, biofilm formation, oxidative stress tolerance, and nutrient acquisition (nitrogen fixation, phosphate metabolism, and siderophore biosynthesis), indicating genomic potential for root association and plant nutrient support; these predictions were not tested for expression or activity. In vitro assays showed that MED-D grew in nitrogen-free medium, and both strains increased soluble phosphate from Ca₃(PO₄)₂. In a hydroponic experiment, inoculation with MED-D increased biomass and total chlorophyll content of KDML105 rice seedlings, and SEM showed MED-D cells on the root surface. Together, these findings identify Methylomonas as a promising yet underexplored group of rice-associated methanotrophs that combines methane-oxidizing capacity with plant-associated traits. They also provide a genomic and experimental basis for future work on whether methane-oxidizing bacteria can serve as dual-function inoculants that support rice growth and help mitigate methane emissions from paddy fields.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1974276",
+      "date": "2026-12-18",
+      "authors": "Nuttapol Noirungsee",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974276",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "methanotroph",
+          "methanotrophic",
+          "methanotrophs"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "genom",
+            "genome",
+            "genomic",
+            "pangenom",
+            "pangenome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7076,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1974276"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ec50c74e764c85710ea1a085579d9bf057cbc05a155dbdf8594f41adb53c2cb7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "cf8775702c6be775a716cc1d95e91761e9c4457e7955b20ef24247cb595deae9",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Methylomonasにおける根共生のゲノム的可能性と水田単離株によるイネ苗の生育促進",
+      "abstract_ja": "メタン酸化細菌はメタンを酸化し、水田の根圏を含む多様な環境において炭素循環に寄与する。本研究では、タイ北部の水田土壌およびイネ根から2株のメタン酸化菌MS20およびMED-Dを単離し、これらがMethylomonas属に属することを同定した。両株は中温条件下でメタンにより増殖し、純粋培養においてMED-Dによるメタン消費が確認された。24株のMethylomonasゲノムの比較パンゲノム解析により、コア遺伝子がわずか0.4%という極めて多様かつ開放的なパンゲノムが明らかとなり、顕著なゲノム可塑性が示されたとともに、ゲノム多様性は分離源よりも分類学的関係とより密接に関連していることが示唆された。ゲノムアノテーションにより、走化性、運動性、根の付着、バイオフィルム形成、酸化ストレス耐性、および栄養獲得（窒素固定、リン酸代謝、シデロフォア生合成）に関連する遺伝子が検出され、根への付着および植物への栄養供給におけるゲノム上の潜在能力が示された。これらの予測については、発現や活性の検証は行われていない。in vitroアッセイでは、MED-Dが窒素非含有培地で増殖し、両株ともにCa₃(PO₄)₂から可溶性リン酸を増加させることが示された。水耕栽培実験では、MED-Dの接種によりKDML105イネ苗のバイオマスおよび総クロロフィル含有量が増加し、SEM観察により根表面にMED-D細胞が確認された。以上の知見を総合すると、Methylomonasは、メタン酸化能と植物関連形質を兼ね備えた、有望ながらも十分に探索されていないイネ関連メタン酸化菌群であることが明らかとなった。また、メタン酸化細菌が、イネの生育を支えつつ水田からのメタン排出の軽減に寄与する二重機能接種剤となり得るかについて、今後の研究に向けたゲノム的および実験的な基盤を提供するものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Royal Society open science",
+        "Microbial cell (Graz, Austria)",
+        "Frontiers in Microbiology",
+        "Diagnostics (Basel, Switzerland)"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1951203",
+      "title": "Meeting the genomic era of antimicrobial resistance surveillance in African laboratories: assessing genomic proficiency among SeqAfrica partners",
+      "abstract": "BackgroundAntimicrobial resistance (AMR) is a major public health threat in Africa, but comparable surveillance data remain limited. Whole-genome sequencing (WGS) can strengthen AMR surveillance, provided laboratories generate consistently high-quality data.MethodsWe assessed WGS performance of African laboratories in the DTU Genomic Proficiency Tests (Genomic PTs) via the Fleming Fund SeqAfrica project (2020–2022) and benchmarked results against European Union National Reference Laboratories (EU-NRLs). Laboratories sequenced paired live cultures (BACT) after DNA extraction and/or purified DNA (pDNA). Raw reads were assembled and evaluated using predefined, species-specific quality thresholds.ResultsWe analyzed 107 African submissions (54 BACT, 53 pDNA). Overall pass rates increased from 67.6% (23/34) in 2020 to 84.8% (39/46) in 2022, driven by improved pDNA sequencing performance (55.0% to 95.0%), while BACT remained broadly stable (85.7% to 76.9%). In 47 BACT-pDNA comparisons, no consistent submission type effect was observed (McNemar’s p = 0.752). Across 706 submissions from African and EU-NRL laboratories, African pass proportions fell within the EU-NRL range with no evidence of a systematic regional difference in pass probability. Moreover, the African pDNA assemblies showed modestly lower N50.ConclusionAfrican laboratories participating in the Genomic PT through SeqAfrica generated WGS data that met predefined Genomic PT quality criteria, with improved performance observed across successive rounds. These findings support the role of Genomic PTs in benchmarking laboratory performance, identifying workflow strengths and limitations, and promoting comparable high-quality genomic data generation. Sustained WGS-based AMR surveillance will require continued access to PT schemes, quality management, and operational support alongside sequencing scale-up.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1951203",
+      "date": "2026-12-18",
+      "authors": "Rene S. Hendriksen",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1951203",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "assemblies",
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7069,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1951203"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d84ed4ffea109bbb4609af8f824b9788e167d75c970ae04eea912cfdb42d9544",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "83b8de6a674abba2216ae22f4a3623cbe0f5bfc9c21d2bd5142b0cd726cf8210",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "アフリカの検査機関における薬剤耐性サーベイランスのゲノム時代を迎えて：SeqAfricaパートナーのゲノム習熟度の評価",
+      "abstract_ja": "背景 薬剤耐性（AMR）はアフリカにおける重大な公衆衛生上の脅威であるが、比較可能なサーベイランスデータは依然として限られている。研究室が一貫して高品質なデータを生成できれば、全ゲノムシーケンシング（WGS）によってAMRサーベイランスを強化することが可能である。方法 Fleming Fund SeqAfricaプロジェクト（2020–2022年）を通じて、DTUゲノム習熟度試験（Genomic PTs）におけるアフリカの研究室のWGS性能を評価し、その結果を欧州連合国立参照研究所（EU-NRLs）と比較検証した。各研究室では、DNA抽出後のペア生培養物（BACT）および／または精製DNA（pDNA）のシーケンシングを実施した。生リードをアセンブルし、あらかじめ定義された種特異的な品質閾値を用いて評価した。結果 アフリカからの提出データ107件（BACT 54件、pDNA 53件）を解析した。pDNAのシーケンシング性能の向上（55.0%から95.0%）により、全体の合格率は2020年の67.6%（23/34）から2022年には84.8%（39/46）に上昇したが、BACTは概ね安定していた（85.7%から76.9%）。47件のBACT-pDNA比較において、提出タイプによる一貫した影響は認められなかった（McNemar’s p = 0.752）。アフリカおよびEU-NRLの研究室からの提出データ706件において、アフリカの合格率はEU-NRLの範囲内に収まり、合格率に系統的な地域差は認められなかった。さらに、アフリカのpDNAアセンブリではN50がわずかに低い値を示した。結論 SeqAfricaを通じてGenomic PTに参加したアフリカの研究室は、あらかじめ定義されたGenomic PT品質基準を満たすWGSデータを生成し、回を重ねるごとに性能の向上が認められた。これらの知見は、研究室の性能ベンチマーク、ワークフローの強みと限界の特定、および比較可能な高品質なゲノムデータ生成の促進におけるGenomic PTsの役割を裏付けるものである。WGSに基づく持続的なAMRサーベイランスには、シーケンシングの規模拡大と並行して、PTスキーム、品質管理、および運用支援への継続的なアクセスが必要となる。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Research (Washington, D.C.)",
+        "Frontiers in Microbiology",
+        "Mitochondrial DNA. Part B, Resources",
+        "Alcohol, clinical & experimental research"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774059",
+      "title": "Muribaculaceae colonize complex gut microbiotas and reshape host-microbiota interactions",
+      "abstract": "The bacterial family Muribaculaceae (previously known as S24-7) is a highly conserved member of the microbiome across warm-blooded animals, yet its functional characterization remains incomplete. Here, we report culturing conditions and genomic annotation of 19 isolated Muribaculaceae strains, and the impact of colonization by 16 representative isolates on murine microbiota composition and function, intestinal mucus, and immune homeostasis in vivo. Our data indicate a role for Muribaculaceae colonization in short-chain fatty acid metabolism, identify Muribaculaceae as a key contributor to colonic mucosal homeostasis. Further, genetically distinct Muribaculaceae clusters were bound by fecal IgA binding with differing probabilities, indicating specific immune recognition. Despite these observations, the effects of colonization on immune homeostasis were limited. Collectively, these novel insights into host-Muribaculaceae interactions demonstrate the potential of MB as a model for bacterial engraftment in complex microbial communities.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774059",
+      "date": "2026-12-17",
+      "authors": "Pepin, D. M., Popple, S. J., Srinivas, A., Portas, M. B., He, J., Sie, C., McCallum, G., Seo, J. H., Ghezzi, H., Wong, E. O. Y., Ganobis, C., Ng, K. M., Allen-Vercoe, E., Navarre, W. W., Tropini, C., Osborne, L. C.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774059v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbial",
+          "microbiome",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "genom",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7096,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774059"
+      ],
+      "translation": {
+        "title": {
+          "hash": "c6e37838c39bebf7b65365da80c56f20dfbaf705ee4ea8725e8ddb8e7cb74c6e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d99e4175706897c656a21b42798818da6428c372e60be90d9dab831eb9c307cb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ムリバクルス科は複雑な腸内微生物叢に定着し、宿主-微生物叢間の相互作用を再構築する。",
+      "abstract_ja": "ムリバクル科（旧称S24-7）は、温血動物のマイクロバイオームにおいて高度に保存された菌群であるが、その機能的特性解析は未だ不十分である。本研究では、単離した19株のムリバクル科菌株の培養条件およびゲノムアノテーション、ならびに代表的な16株の分離株による定着が、in vivoにおけるマウス微生物叢の組成と機能、腸管粘液、および免疫恒常性に及ぼす影響について報告する。我々のデータは、ムリバクル科の定着が短鎖脂肪酸代謝において役割を果たしていることを示しており、同菌群が結腸粘膜の恒常性に寄与する主要な因子であることを明らかにしている。さらに、遺伝的に異なるムリバクル科クラスター間では、糞便中IgA結合の確率に差が認められ、特異的な免疫認識が示唆された。これらの観察結果にもかかわらず、定着が免疫恒常性に及ぼす影響は限定的であった。総じて、宿主とムリバクル科の相互作用に関するこれらの新たな知見は、複雑な微生物群集における細菌定着のモデルとしてMBが持つ可能性を示すものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+        "Huan jing ke xue= Huanjing kexue",
+        "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+        "Experimental eye research"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2068523",
+      "title": "Eravacycline susceptibility testing in carbapenem-resistant Klebsiella pneumoniae: a four-method comparison and genomic correlates of false-positive resistance",
+      "abstract": "ObjectivesTo compare four eravacycline susceptibility testing methods with broth microdilution (BMD) in carbapenem-resistant Klebsiella pneumoniae (CRKP) and assess the implications for laboratory reporting.MethodsWe tested 94 non-duplicate CRKP isolates from clinical and surveillance specimens using standard Kirby–Bauer disk diffusion (KB1), disk diffusion supplemented with EDTA (KB2), MIC test strips (MTS), and VITEK 2 Compact (VITEK 2), with BMD as the reference. ChinaCAST breakpoints were used for the primary analysis. Whole-genome sequencing was used to explore associations between genomic features and false-positive resistance (FPR).ResultsBy BMD, 82/94 isolates (87.2%) were susceptible under ChinaCAST criteria. CA was 30.9%, 95.7%, 64.9%, and 73.4% for KB1, KB2, MTS, and VITEK 2, respectively. ME rates were 65/82 (79.3%), 1/82 (1.2%), 33/82 (40.2%), and 25/82 (30.5%); VME rates were 0/12, 3/12 (25.0%), 0/12, and 0/12, respectively. Among BMD-susceptible isolates, tet(A).v1 carriage was associated with KB1 FPR (OR 5.4, 95% CI 1.5–19.7, p = 0.014). The combination of tet(A).v1, OmpK35/OmpK36 alterations, and KPC carriage was also associated with KB1 FPR (OR 3.9, 95% CI 1.3–12.3, p = 0.024).ConclusionNone of the four alternative methods met all prespecified performance targets in this collection. The findings do not support their standalone use for routine eravacycline susceptibility reporting in CRKP. Broader validation and access to reference testing are needed before a screening and confirmation workflow can be recommended.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2068523",
+      "date": "2026-12-18",
+      "authors": "Li Mo",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2068523",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "genomic",
+          "method"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7077,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2068523"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8c380fef03abc19bcd201ef1ebba788663601dcc4f49291051e179e0179fa1f2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "326e10f30677cb528cfef84eac7b02090ed5b8e856bdb7cb7e76d7c2bc8cbe95",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "カルバペネム耐性肺炎桿菌におけるエラバシクリン感受性試験：4手法の比較と偽陽性耐性のゲノム相関",
+      "abstract_ja": "目的 カルバペネム耐性肺炎桿菌（CRKP）における4種類のエラバシクリン感受性試験法とブロスマイクロダイリューション（BMD）を比較し、検査報告への示唆を評価すること。方法 臨床検体およびサーベイランス検体から得られた非重複のCRKP分離株94株を対象に、標準的Kirby–Bauerディスク拡散法（KB1）、EDTA添加ディスク拡散法（KB2）、MIC試験紙（MTS）、およびVITEK 2 Compact（VITEK 2）を用い、BMDを基準として試験を実施した。一次解析にはChinaCASTブレイクポイントを使用した。ゲノム特徴と偽陽性耐性（FPR）との関連を調べるため、全ゲノムシーケンシングを用いた。結果 BMDでは、94株中82株（87.2%）がChinaCAST基準で感受性であった。CAは、KB1、KB2、MTS、VITEK 2でそれぞれ30.9%、95.7%、64.9%、73.4%であった。ME率は65/82（79.3%）、1/82（1.2%）、33/82（40.2%）、25/82（30.5%）であり、VME率はそれぞれ0/12、3/12（25.0%）、0/12、0/12であった。BMD感受性株において、tet(A).v1の保菌はKB1 FPRと関連していた（OR 5.4, 95% CI 1.5–19.7, p = 0.014）。tet(A).v1、OmpK35/OmpK36変異、およびKPC保菌の組み合わせもKB1 FPRと関連していた（OR 3.9, 95% CI 1.3–12.3, p = 0.024）。結論 本検体群において、4つの代替法のいずれも、事前に設定したすべての性能目標を達成しなかった。これらの知見は、CRKPにおける日常的なエラバシクリン感受性報告において、これらの手法を単独で使用することを支持するものではない。スクリーニングおよび確定診断のワークフローを推奨する前に、より広範な検証と参照検査へのアクセスが必要である。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Acta pharmacologica Sinica",
+        "ACS chemical neuroscience",
+        "Frontiers in Microbiology",
+        "Current oncology reports"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774556",
+      "title": "COMPARATIVE GENOMICS REVEALS CANDIDATE MARKERS ASSOCIATED WITH SOMATIC CELL COUNT IN AEROCOCCUS URINAEEQUI FROM DAIRY COWS",
+      "abstract": "Aerococcus urinaeequi is frequently isolated from bovine milk samples, yet its ecological role in the mammary gland (MG) and its relationship to udder health remain poorly understood. In the literature, several studies have identified A. urinaeequi as a beneficial member of the bovine udder microbiome, while other studies have correlated its presence with subclinical mastitis and hypothesized that it may be a mammary pathogen. In this study, we hypothesized that genomic differences at the subspecies level may underlie the differences in inflammation observed in the MG in cattle colonized by A. urinaeequi. To investigate this hypothesis, we used comparative genomics to characterize and compare 71 A. urinaeequi isolates from dairy cows with low ( 200,000 cells/mL; 14 isolates) somatic cell counts (SCCs). Whole genome sequencing data revealed substantial intraspecies diversity, with an open pangenome comprising 2,877 orthogroups (OGs), including 1,477 core and 1,400 accessory OGs. Core genome phylogeny and accessory genome analyses showed partial concordance, with Group A composed exclusively of low and medium SCC isolates and forming a coherent accessory genome cluster. Screening of accessory functional features showed broad conservation of clpP, vanT and vanY, whereas other antimicrobial resistance genes, putative virulence factors, and bacteriocin genes were unevenly distributed and did not clearly separate isolates by SCC category. Machine learning analyses using Random Forest and elastic net identified complementary sets of OGs that distinguished SCC categories. Across both analyses, several markers enriched in low SCC isolates were linked to carbohydrate catabolism, sugar processing, substrate transport, and broader metabolic functions. In contrast, some OGs depleted in low SCC isolates included genes associated with mobile elements, stress response, and genome plasticity. No clear virulence factors were identified to suggest that a pathotype of A. urinaeequi exists. Instead, these findings suggest that some differences in A. urinaeequi found in high and low SCC milk samples may reflect their ability to survive in a highly inflammatory environment, rather than being the cause of that inflammation.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774556",
+      "date": "2026-12-17",
+      "authors": "Cai, Z., Rich, K., Dagenais, V., Sinkins, M., Feng, Z., Nguyen, N. S., Brouillette, E., Dufour, S., Malouin, F., De Buck, J., Ronholm, J.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774556v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic",
+            "pangenom",
+            "pangenome",
+            "phylogen",
+            "phylogeny"
+          ],
+          "evolution": [
+            "phylogeny"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7093,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774556"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b20022f18212262da57737d3c469970509f979effbcac3a1bc9926bc9f140e44",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b42531c697ec6b700e833f3bb89f696d1285e156ee5b9d64baf5bd0e0f3e2d9b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:30:07.566320+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "比較ゲノミクスにより明らかになった乳牛由来Aerococous urinaeequiの体細胞数に関連する候補マーカー",
+      "abstract_ja": "Aerococcus urinaeequiはウシの乳検体から頻繁に分離されるが、乳腺（MG）における生態学的役割や乳房の健康との関連性については十分に解明されていない。文献では、複数の研究がA. urinaeequiをウシ乳房マイクロバイオームの有益な構成員として同定している一方で、他の研究ではその存在を不顕性乳腺炎と関連付け、乳腺病原体である可能性を仮説として立てている。本研究では、亜種レベルのゲノム差異が、A. urinaeequiが定着したウシの乳腺で観察される炎症の差異の根底にある可能性を仮説として立てた。この仮説を検証するため、比較ゲノミクスを用いて、体細胞数（SCC）が低い（200,000 cells/mL；14株）乳牛由来のA. urinaeequi分離株71株の特性解析および比較を行った。全ゲノムシーケンシングデータにより、種内に大きな多様性が認められ、1,477個のコアOGと1,400個のアクセサリーOGを含む、2,877個のオルソグループ（OG）からなるオープンパンゲノムが明らかになった。コアゲノムの系統解析およびアクセサリーゲノム解析では部分的な一致が見られ、グループAは低および中SCC分離株のみで構成され、一貫したアクセサリーゲノムクラスターを形成していた。アクセサリー機能形質のスクリーニングでは、clpP、vanTおよびvanYの広範な保存が認められたが、その他の薬剤耐性遺伝子、推定病原因子、およびバクテリオシン遺伝子は不均一に分布しており、SCCカテゴリーによる分離を明確に示すものではなかった。ランダムフォレストおよびエラスティックネットを用いた機械学習解析により、SCCカテゴリーを区別する相補的なOGセットが同定された。両解析において、低SCC分離株に豊富に含まれる複数のマーカーが、炭水化物異化、糖処理、基質輸送、およびより広範な代謝機能に関連していた。対照的に、低SCC分離株で減少していた一部のOGには、可動性エレメント、ストレス応答、およびゲノム可塑性に関連する遺伝子が含まれていた。A. urinaeequiのパスタイプが存在することを示唆する明確な病原因子は同定されなかった。むしろ、これらの知見は、高SCCおよび低SCCの乳検体に見られるA. urinaeequiのいくつかの差異が、炎症の原因であるというよりも、高度に炎症的な環境下で生存する能力を反映している可能性を示唆している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Revista brasileira de parasitologia veterinaria = Brazilian journal of veterinary parasitology : Orgao Oficial do Colegio Brasileiro de Parasitologia Veterinaria",
+        "Protein science : a publication of the Protein Society",
+        "Journal of contaminant hydrology",
+        "Cytometry. Part A : the journal of the International Society for Analytical Cytology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1996016",
+      "title": "Long-read characterisation of carbapenemase-encoding plasmids in carbapenem-resistant Klebsiella pneumoniae from Cape Town hospitals",
+      "abstract": "IntroductionKlebsiella pneumoniae is a leading driver of multidrug-resistant (MDR) healthcare-associated infections among vulnerable patients in South Africa, with key resistance determinants predominantly plasmid-borne.MethodsWe used long-read whole-genome sequencing to characterise the genomic lineages and plasmid content of 24 MDR K. pneumoniae isolates recovered from five out of six Cape Town hospitals between November 2020 and November 2022.ResultsFourteen of the 24 patients had documented HIV co-infection, while HIV status was not recorded for the remaining ten. Invasive device use, prior surgery and previous carbapenem exposure were common. The majority of isolates belonged to recognised global high-risk lineages including ST2497-K64 (n = 7), ST17-K25 (n = 5), ST307-K102 (n = 5), ST1927-K2 (n = 3), and ST219-K114 (n = 2). We identified plasmids of high genetic similarity shared between distinct host backgrounds: ColKP3/IncX3 multireplicon plasmids carrying blaOXA-181 in ST17 (n = 5) and ST307 (n = 3), and IncL/M(pOXA-48) plasmids carrying blaOXA-48 in ST1927 (n = 3) and ST219 (n = 2). A cluster of eight indistinguishable ColKP3 plasmids was recovered from ST2497 (n = 7) and ST6787 (n = 1), seven of which carried blaOXA-232. However, core-genome comparison indicated that these two sequence types belong to a single clone; therefore this cluster reflects vertical inheritance rather than horizontal transfer between lineages. Furthermore, we detected instances where structurally distinct plasmid clusters shared the same replicon profile and antimicrobial resistance (AMR) genes. These included IncFIB(K) plasmids carrying blaCTX-M-15 in ST1927 (n = 3), as well as IncFIB(K)/IncFII multireplicon plasmids carrying blaCTX-M-15 distributed across genetically distinct plasmids in ST17 (n = 4) and ST307 (n = 4). Chromosomal integration of blaCTX-M-15 was identified in ST2497 (n = 2), ST6787 (n = 1), and both ST219 (n = 2) isolates, while blaNDM-1 was chromosomally integrated in one ST17 isolate.DiscussionThese findings demonstrate that near-identical AMR plasmids are present in genetically distinct bacterial lineages infecting vulnerable hospitalised patients in South Africa. They also highlight the value of long-read sequencing in resolving the genetic context of the extended-spectrum beta-lactamase and carbapenem-resistance determinants that drive healthcare-associated infections in this setting.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1996016",
+      "date": "2026-12-18",
+      "authors": "Hermine V. Mkrtchyan",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1996016",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7079,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.1996016"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9d3e8530ca8970e864698dab36b5d5ece6632313aae5ec58e8c4973b82f2a831",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0a0590545807f933a6c1d384528e7933b3fd37095a48e67bc1fda09ae3fd3e13",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ケープタウンの病院由来のカルバペネム耐性肺炎桿菌におけるカルバペネマーゼ符号化プラスミドの長期にわたる特性解析",
+      "abstract_ja": "はじめにKlebsiella pneumoniaeは、南アフリカの脆弱な患者における多剤耐性（MDR）医療関連感染症の主要な原因となっており、その主要な耐性決定因子は主にプラスミド媒介性である。方法2020年11月から2022年11月の間にケープタウンの6つの病院のうち5施設から回収された24株のMDR K. pneumoniae分離株について、ロングリード全ゲノムシーケンシングを用いてゲノム系統およびプラスミド含有量を解析した。結果24例中14例でHIV共感染が確認され、残りの10例ではHIVステータスが記録されていなかった。侵襲的デバイスの使用、既往手術、およびカルバペネム系薬剤への曝露歴が認められた。分離株の大部分は、ST2497-K64 (n = 7)、ST17-K25 (n = 5)、ST307-K102 (n = 5)、ST1927-K2 (n = 3)、およびST219-K114 (n = 2) を含む、世界的に認められた高リスク系統に属していた。また、異なる宿主背景間で共有される遺伝的類似性の高いプラスミドを同定した。具体的には、ST17 (n = 5) および ST307 (n = 3) では blaOXA-181 を保持する ColKP3/IncX3 マルチレプリコンプラスミドが、ST1927 (n = 3) および ST219 (n = 2) では blaOXA-48 を保持する IncL/M(pOXA-48) プラスミドが検出された。ST2497 (n = 7) および ST6787 (n = 1) からは、区別不能な8株の ColKP3 プラスミドクラスターが回収され、そのうち7株が blaOXA-232 を保持していた。しかし、コアゲノム比較により、これら2つの配列型は単一のクローンに属することが示された。したがって、このクラスターは系統間の水平伝播ではなく、垂直伝播を反映している。さらに、構造的に異なるプラスミドクラスターが、同一のレプリコンプロファイルおよび薬剤耐性（AMR）遺伝子を共有している事例が検出された。これには、ST1927 (n = 3) における blaCTX-M-15 を保持する IncFIB(K) プラスミドや、ST17 (n = 4) および ST307 (n = 4) の遺伝的に異なるプラスミドに分散して分布する blaCTX-M-15 保持 IncFIB(K)/IncFII マルチレプリコンプラスミドが含まれていた。blaCTX-M-15 の染色体組み込みは ST2497 (n = 2)、ST6787 (n = 1)、および ST219 (n = 2) の両分離株で確認され、blaNDM-1 は ST17 の1株で染色体組み込みが認められた。考察これらの知見は、南アフリカの脆弱な入院患者に感染する遺伝的に異なる細菌系統において、ほぼ同一のAMRプラスミドが存在することを示している。また、本環境における医療関連感染症を惹起する広域β-ラクタマーゼおよびカルバペネム耐性決定因子の遺伝的背景を解明する上で、ロングリードシーケンシングが有効であることを強調するものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Microbiology",
+        "European journal of radiology",
+        "Nanoscale",
+        "The Journal of allergy and clinical immunology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774145",
+      "title": "Nucleoid-associated proteins in bacteriophages",
+      "abstract": "In the evolutionary arms race between phages and their bacterial hosts, chromatin is a recurrent battleground. To counteract chromatin-based silencing, facilitate integration into the host genome, or subvert the host's ability to launch appropriate transcriptional responses, phages have evolved to manipulate the nucleoid-associated proteins (NAPs) that govern bacterial genome accessibility and regulation. In a few documented instances, this manipulation toolkit includes NAPs themselves, acquired by the phage and then co-opted for its own ends. Whether NAPs are regular constituents of phage genomes, however, and how they are typically deployed to benefit phage fitness remains unknown. Here, we survey more than 150,000 phage genomes to find homologs of three bacterial NAPs -- Lsr2, Hc1, and HU -- to be common parts of phage coding repertoires. Phage NAP homologs often diverge significantly from their closest bacterial counterparts. For Lsr2 and HU, sequence diversity is conspicuously elevated in protein regions important for DNA binding or oligomerization, suggestive of adaptive divergence. Phage NAP homologs often co-segregate with other chromatin-associated proteins, suggesting deployment as part of an integrated programme to manipulate host chromatin or chromatinize the phage's own DNA. Finally, phages that encode NAP homologs tend to have longer genomes and a higher AT content compared to controls suggesting that the acquisition of NAPs has affected phage genome evolution. Overall, our results indicate that NAPs are an important feature of phage biology, extending well beyond the scattered examples known to date.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.774145",
+      "date": "2026-12-17",
+      "authors": "Misson, P., Warnecke, T.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774145v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "bacteriophage",
+          "bacteriophages",
+          "phage",
+          "phages"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "evolution",
+            "genom",
+            "genome",
+            "transcript"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7084,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.17.774145"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0960901abb493cc91ec2c8e02bf25212b234674c052b5304d658198c9b985b70",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "451b2d811a9c568e8d1bcbd1dd8c0d0d3e27614a723b31d5b77bd528b9d4f20b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "バクテリオファージにおける核様体関連タンパク質",
+      "abstract_ja": "ファージとその細菌宿主との間で繰り広げられる進化的な軍拡競争において、クロマチンは繰り返し現れる戦場となっている。クロマチンを介したサイレンシングに対抗し、宿主ゲノムへの組み込みを促進し、あるいは宿主の適切な転写応答の発動能力を阻害するため、ファージは細菌ゲノムのアクセシビリティと調節を司る核様体関連タンパク質（NAPs）を操作するように進化してきた。報告されている数少ない事例では、この操作ツールキットにNAPs自体が含まれており、ファージがこれを獲得した上で、自らの目的のために転用している。しかし、NAPsがファージゲノムの常在的な構成要素であるのか、また通常どのように展開されてファージの適応度を高めるのかは依然として不明である。本研究では、15万件以上のファージゲノムを調査し、3種類の細菌NAPs（Lsr2、Hc1、HU）のホモログがファージのコーディングレパートリーの共通構成要素であることを見出した。ファージNAPホモログは、最も近縁な細菌の対応タンパク質から著しく分岐していることが多い。Lsr2およびHUについては、DNA結合やオリゴマー化に重要なタンパク質領域で配列多様性が顕著に高く、これは適応的分岐を示唆している。ファージNAPホモログは、他のクロマチン関連タンパク質と共分離することが多く、宿主クロマチンを操作したり、ファージ自身のDNAをクロマチン化したりするための統合的なプログラムの一環として展開されていることが示唆される。最後に、NAPホモログをコードするファージは、対照群と比較してゲノム長が長く、AT含有量が高い傾向にあり、これはNAPの獲得がファージゲノムの進化に影響を与えたことを示唆している。総じて、我々の結果は、NAPsがファージ生物学の重要な特徴であり、これまで知られていた散発的な例をはるかに超えて存在していることを示している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Pediatric cardiology",
+        "MMWR. Morbidity and mortality weekly report",
+        "Journal of clinical laboratory analysis",
+        "Prostate cancer"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774759",
+      "title": "Genome-resolved metatranscriptomics reveals dominant biogeochemistry in an Antarctic methane seep",
+      "abstract": "Antarctica represents a large and climatically vulnerable reservoir of methane with many recently discovered seeps. However, the microbial community and the biogeochemical processes that limit and are impacted by the release of methane from Antarctic cold seep sediments remain poorly understood. Through metagenomics and metatranscriptomics, we carried out a genome-resolved study of an emerging Antarctic cold seep and explored how the microbiome was impacted by increased methane concentrations. We recovered 304 medium to high-quality metagenome-assembled genomes (MAGs) representing a functionally and taxonomically diverse, yet poorly constrained community, indicating the potential of abundant Antarctic endemic microbial taxa. Metatranscriptomic mapping revealed depth-stratified microbial activity and gene-specific changes in response to methane exposure. MAGs identified as Methanococcoides alaskense, relying predominantly on methylotrophic methanogenesis, exhibited observable downregulation of methanogenic and energy generation genes under methane incubation. Denitrification was active, with Psychromonas spp. driving nitrate reduction in the deep sediment and sulfur-oxidizing bacteria mediating the subsequent denitrification steps, the latter appearing to be slowed in the presence of methane. Sulfate reduction was significantly more active in surface sediment, carried out predominantly by Desulfocapsa, Desulforhopalus, and Desulfomarina, with methane presence potentially causing different effects to their activity across depths. Together, these findings reveal a diverse and stratified microbial community in Antarctic cold seep sediments, with methane incubation influencing nitrogen and sulfur cycling in a depth-dependent manner.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.774759",
+      "date": "2026-12-17",
+      "authors": "Li, Z., Wynne, J., Thurber, A.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774759v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "metagenom",
+          "metagenome",
+          "metagenome-assembled genome",
+          "metagenomics",
+          "metatranscriptom",
+          "metatranscriptomic",
+          "metatranscriptomics",
+          "methanogen",
+          "methanogenesis",
+          "methanogenic",
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7087,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.17.774759"
+      ],
+      "translation": {
+        "title": {
+          "hash": "e4fa25e8fe1a56cfa9c68c581f237da0f08dcaca82b03f732715059e57c23d21",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "cb0710ea93ad80b70a8d42c83f049b95a975e76f5b16defffa6f4892efe92065",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:26:49.562694+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ゲノム分解能メタトランスクリプトミクスにより明らかになった南極メタン湧出域における支配的な生物地球化学的特性",
+      "abstract_ja": "南極大陸は、近年多くの湧出域が発見された、広大かつ気候的に脆弱なメタン貯留層である。しかし、南極の冷湧水堆積物からのメタン放出を制限し、またその影響を受ける微生物群集および生物地球化学的プロセスについては、依然として十分に解明されていない。我々はメタゲノミクスおよびメタトランスクリプトミクスを用いて、新たに出現した南極の冷湧水のゲノム分解能解析を行い、メタン濃度の上昇がマイクロバイオームにどのような影響を及ぼすかを検討した。その結果、機能的・分類学的に多様でありながら制約の少ない群集を代表する、中～高品質のメタゲノムアセンブルドゲノム（MAG）を304件回収し、南極固有の微生物分類群が豊富に存在する可能性が示された。メタトランスクリプトームマッピングにより、深度方向に層状化した微生物活性と、メタン曝露に応じた遺伝子特異的な変化が明らかになった。主にメチル栄養性メタン生成に依存するMethanococcoides alaskenseと同定されたMAGでは、メタンインキュベーション下でメタン生成およびエネルギー産生遺伝子の顕著な発現低下が認められた。脱窒活性は活発であり、深層堆積物ではPsychromonas属が硝酸塩の還元を駆動し、その後の脱窒段階を硫黄酸化細菌が媒介していたが、後者はメタン存在下で速度が低下するようであった。硫酸塩還元は表層堆積物において有意に活発であり、主にDesulfocapsa、Desulforhopalus、およびDesulfomarinaによって行われていたが、メタンの存在は深度に応じてこれらの活性に異なる影響を及ぼす可能性がある。以上の知見を総合すると、南極の冷湧水堆積物には多様で層状化した微生物群集が存在し、メタンインキュベーションが深度依存的に窒素および硫黄の循環に影響を及ぼしていることが明らかとなった。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Water science and technology : a journal of the International Association on Water Pollution Research",
+        "Animal : an international journal of animal bioscience",
+        "Biomolecular NMR assignments",
+        "Journal of biomedical research"
+      ]
+    },
+    {
+      "id": "10.1186/s13059-026-04372-9",
+      "title": "PrimalScheme: open-source community resources for low-cost viral genome sequencing",
+      "abstract": "Tiling amplicon sequencing is a standard tool for viral genomic surveillance, driven by its low cost and high sensitivity. Widespread adoption of the ARTIC and Midnight panels during the SARS-CoV-2 pandemic generated an estimated 18 million viral genomes. Here, we describe PrimalScheme v3, a major update that supports sequencing of genetically diverse, segmented, and large-genome viruses. Algorithmic improvements produce schemes that tolerate viral sequence diversity, extending amplicon sequencing beyond conserved outbreak strains. We demonstrate these capabilities with pan-genotypic measles virus and short-amplicon mpox virus schemes. We also introduce PrimalScheme Labs, a versioned community repository that supports reproducible surveillance.",
+      "journal": "Genome Biology",
+      "doi": "10.1186/s13059-026-04372-9",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s13059-026-04372-9",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "genome",
+          "resource",
+          "sequencing",
+          "viral",
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7083,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=13059"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1186/s13059-026-04372-9"
+      ],
+      "translation": {
+        "title": {
+          "hash": "509ce3eef7e4113b2fa92438b12bfe957a5b4eebedb3f846461187447a8cb30e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "12d1c4417c6ff32485b05e3929d0011c770685a660a83f231659059a6aeebccf",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "PrimalScheme: 低コストなウイルスゲノムシーケンシングのためのオープンソース・コミュニティリソース",
+      "abstract_ja": "タイル型アンプリコンシーケンシングは、低コストかつ高感度であることから、ウイルスゲノムサーベイランスの標準的な手法となっている。SARS-CoV-2パンデミックにおけるARTICおよびMidnightパネルの広範な導入により、推定1,800万件のウイルスゲノムが生成された。本稿では、遺伝的に多様で分節化され、かつゲノムサイズの大きいウイルスのシーケンシングをサポートする主要なアップデートであるPrimalScheme v3について述べる。アルゴリズムの改良により、ウイルス配列の多様性に耐性を持つスキームが実現し、アンプリコンシーケンシングの適用範囲が保存されたアウトブレイク株を超えて拡大した。我々は、汎遺伝子型麻疹ウイルスおよび短アンプリコンmpoxウイルススキームを用いて、これらの機能を実証する。また、再現性のあるサーベイランスをサポートするバージョン管理型コミュニティリポジトリであるPrimalScheme Labsを紹介する。",
+      "answer_journal": "Genome Biology",
+      "question_type": "published",
+      "options": [
+        "Medical physics",
+        "Journal of photochemistry and photobiology. B, Biology",
+        "Genome Biology",
+        "Access microbiology"
+      ]
+    },
+    {
+      "id": "10.1186/s42523-026-00667-1",
+      "title": "Integrating metagenomics and serum metabolomics to identify features associated with feed conversion ratio in Duroc pigs",
+      "abstract": "Background\n                     Feed conversion ratio (FCR) is a pivotal economic trait in swine production, yet the integrated microbial and metabolic profiles associated with FCR in Duroc pigs remain insufficiently understood. This study aimed to investigate the potential crosstalk between fecal microbial functions and host systemic metabolism in pigs with divergent feed efficiency.\n                  \n                     Methods\n                     From a population of 600 Duroc boars, individuals with extreme phenotypes were stratified into high-FCR (HFCR, n = 25) and low-FCR (LFCR, n = 25) groups for design verification. We integrated fecal metagenomic sequencing with untargeted serum metabolomics (HFCR, n = 15 and LFCR, n = 15) to characterize taxonomic compositions, functional gene profiles, and differential metabolites.\n                  \n                     Results\n                     LFCR pigs exhibited a significant enrichment of butyrate-producing and fiber-degrading taxa, including Faecalibacterium, Aristaeella, and Paenibacillus, while HFCR pigs were characterized by a marked increase in lactate-producing bacteria, including Limosilactobacillus and Ligilactobacillus. Functional profiling suggested that the LFCR microbiome was enriched in hemicellulose-degrading enzymes (e.g., GH10), whereas the HFCR microbiome showed higher abundance of genes related to starch metabolism (GH31) and stress-related signaling (MAPK and cAMP pathways). Serum metabolomics identified 33 differentially accumulated metabolites, with steroid hormone biosynthesis as an exploratory candidate pathway. Notably, testosterone glucuronide and epitestosterone glucuronide were significantly upregulated in LFCR pigs. Correlation analysis suggested that these steroid metabolites were positively correlated with HFCR-enriched lactate producers (e.g., Limosilactobacillus reuteri, r = 0.59) but negatively correlated with LFCR-enriched genera such as Faecalibacterium species (e.g., Faecalibacterium sp. CAG:74 and Faecalibacterium sp. CAG:74_58_120, r = − 0.40, P < 0.05).\n                  \n                     Conclusion\n                     Our findings suggest that superior feed efficiency in Duroc pigs is associated with a different fecal-metabolic signature: a fecal microbiota specialized in complex dietary fiber extraction and butyrate production, coupled with a systemic metabolic shift toward steroid hormone biosynthesis. The inverse correlations between LFCR-enriched bacteria and androgens may suggest potential niche adaptations or metabolic co-variations within the fecal microbiome–endocrine axis. These results provide potential exploratory candidate signatures associated with feed efficiency in swine.",
+      "journal": "Animal Microbiome",
+      "doi": "10.1186/s42523-026-00667-1",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s42523-026-00667-1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "metagenom",
+          "metagenomic",
+          "metagenomics",
+          "microbial",
+          "microbiome",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7081,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=42523"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1186/s42523-026-00667-1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8e599eb29e2f34b2e4dd78cbbcdc777238bc780b0d750d1fc3ab8d86d9290d24",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e3a5f7943aac1d960da4043e5c1f9add59f02b52fb9a0948d8e8a7f645a50326",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:03:39.718553+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "メタゲノミクスと血清メタボロミクスの統合によるデュロック種豚の飼料効率に関連する形質の同定",
+      "abstract_ja": "背景\n                     飼料変換率（FCR）は豚生産における極めて重要な経済的特性であるが、デュロック種豚におけるFCRに関連する統合的な微生物および代謝プロファイルについては、依然として十分に解明されていない。本研究では、飼料効率に差異のある豚において、糞便微生物機能と宿主の全身代謝との間に生じ得る相互作用を調査することを目的とした。\n                  \n                     方法\n                     デュロック種雄豚600頭の個体群から、極端な表現型を示す個体を、設計検証のために高FCR群（HFCR, n = 25）および低FCR群（LFCR, n = 25）に層別化した。糞便メタゲノムシーケンシングと非標的血清メタボロミクス（HFCR, n = 15およびLFCR, n = 15）を統合し、分類学的組成、機能遺伝子プロファイル、および差異代謝物を特性評価した。\n                  \n                     結果\n                     LFCR豚では、Faecalibacterium、Aristaeella、Paenibacillusを含む酪酸産生菌および繊維分解菌の有意な濃縮が認められた一方、HFCR豚ではLimosilactobacillusやLigilactobacillusを含む乳酸産生菌の顕著な増加が認められた。機能プロファイリングの結果、LFCRマイクロバイオームではヘミセルロース分解酵素（例：GH10）が濃縮されていたのに対し、HFCRマイクロバイオームではデンプン代謝（GH31）およびストレス関連シグナル伝達（MAPKおよびcAMP経路）に関連する遺伝子の存在量が高いことが示唆された。血清メタボロミクスでは33種類の差異的に蓄積した代謝物が同定され、探索的な候補経路としてステロイドホルモン生合成が挙げられた。特筆すべき点として、テストステロングルクロニドおよびエピテストステロングルクロニドがLFCR豚において有意に亢進していた。相関解析の結果、これらのステロイド代謝物は、HFCRで濃縮された乳酸産生菌（例：Limosilactobacillus reuteri, r = 0.59）と正の相関を示したが、Faecalibacterium属などのLFCRで濃縮された菌属（例：Faecalibacterium sp. CAG:74およびFaecalibacterium sp. CAG:74_58_120, r = − 0.40, P < 0.05）とは負の相関を示した。\n                  \n                     結論\n                     本研究の知見は、デュロック種豚における優れた飼料効率が、異なる糞便・代謝シグネチャー、すなわち複雑な食物繊維抽出と酪酸産生に特化した糞便微生物叢と、ステロイドホルモン生合成への全身的な代謝シフトと関連していることを示唆している。LFCRで濃縮された細菌とアンドロゲンとの逆相関は、糞便マイクロバイオーム－内分泌軸における潜在的なニッチ適応または代謝共変動を示唆している可能性がある。これらの結果は、豚の飼料効率に関連する潜在的な探索的候補シグネチャーを提供するものである。",
+      "answer_journal": "Animal Microbiome",
+      "question_type": "published",
+      "options": [
+        "Animal Microbiome",
+        "Veterinary parasitology",
+        "Clinical chemistry and laboratory medicine",
+        "Mycorrhiza"
+      ]
+    },
+    {
+      "id": "10.1186/s40168-026-02606-3",
+      "title": "Diaphorobacter sp. inhibited lung adenocarcinoma progression by downregulating GlcNAc-1P and inducing ferroptosis",
+      "abstract": "Background\n                     Lung adenocarcinoma (LUAD) is one of the most common malignancies with a high fatality worldwide. The intratumor microbiota have been increasingly implicated in cancer development; however, their role in LUAD remains largely unclear. In this study, we profiled the microbiome, metabolome, and transcriptome of tumor and tumor-adjacent tissues from 65 LUAD patients to characterize lung host-microbiome interactions in LUAD. Cancer tissues (TT) and adjacent non-malignant tissues (TN) were collected and analyzed by 16S rRNA gene sequencing, RNA-seq, metabolomics, and integrated multi-omics approaches. The spontaneous lung cancer and subcutaneous tumor mouse model, LUAD cell lines, and observational cohorts were used to investigate the effects of Diaphorobacter in LUAD.\n                  \n                     Results\n                     Diaphorobacter was enriched in TN, and showed a negative association with the metabolite N-acetylglucosamine 1-phosphate (GlcNAc-1P). Intratracheal inoculation with Diaphorobacter nitroreducens (D. nitroreducens) suppressed tumor progression in the spontaneous lung cancer mouse model, whereas gavage administration of GlcNAc-1P promoted LUAD progression in a subcutaneous tumor mouse model. RNA-seq analysis suggested that GlcNAc-1P is associated with the upregulation of cell cycle-related pathways, potentially involving phosphatidylinositol 3-kinase (PI3K) and mitogen-activated protein kinase (MAPK) signaling pathways. Mechanistically, the anti-tumor effects of D. nitroreducens were associated with reduced levels of GlcNAc-1P and ferroptosis-related changes, as evidenced by modulation of key ferroptosis-related molecules including NRF2 (nuclear factor erythroid 2-related factor 2), SLC7A11 (solute carrier family 7 member 11), and GPX4 (glutathione peroxidase 4).\n                  \n                     Conclusions\n                     These results provide in vivo and in vitro experimental evidence that D. nitroreducens inhibits LUAD progression, and suggest that this effect may involve suppression of GlcNAc-1P and modulation of the NRF2/SLC7A11/GPX4 ferroptosis pathway.\n                     \nVideo Abstract\n                  \n                     Graphical Abstract",
+      "journal": "Microbiome",
+      "doi": "10.1186/s40168-026-02606-3",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s40168-026-02606-3",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16s rrna",
+          "microbiome",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7080,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=40168"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1186/s40168-026-02606-3"
+      ],
+      "translation": {
+        "title": {
+          "hash": "c507bf87c088ba9c98b8c14e950d5b1eb9e1c4a06acb23c5aa0fc3e3b5b7284b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b8fcfa97acdcf54af09eaa2c459e4d904d8e65841ce3f4b37ece328d86c861c4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:08:10.630569+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Diaphorobacter sp.は、GlcNAc-1Pの発現を抑制し、フェロトーシスを誘導することで肺腺癌の進展を抑制した。",
+      "abstract_ja": "背景\n                     肺腺癌（LUAD）は、世界的に死亡率の高い最も頻度の高い悪性腫瘍の一つである。腫瘍内微生物叢は癌の発生に関与することがますます指摘されているが、LUADにおけるその役割は依然として大部分が不明である。本研究では、LUAD患者65例の腫瘍および腫瘍隣接組織のマイクロバイオーム、メタボローム、およびトランスクリプトームを解析し、LUADにおける肺宿主-微生物叢相互作用を特性評価した。癌組織（TT）および隣接非悪性組織（TN）を採取し、16S rRNA遺伝子シーケンシング、RNA-seq、メタボロミクス、および統合マルチオミクス手法を用いて解析した。自然発症肺癌および皮下腫瘍マウスモデル、LUAD細胞株、および観察コホートを用いて、LUADにおけるDiaphorobacterの影響を検討した。\n                  \n                     結果\n                     DiaphorobacterはTNにおいて濃縮されており、代謝物であるN-アセチルグルコサミン-1-リン酸（GlcNAc-1P）と負の関連を示した。Diaphorobacter nitroreducens（D. nitroreducens）の気管内接種は、自然発症肺癌マウスモデルにおいて腫瘍の進行を抑制したが、GlcNAc-1Pの胃管投与は、皮下腫瘍マウスモデルにおいてLUADの進行を促進した。RNA-seq解析により、GlcNAc-1Pは細胞周期関連経路の亢進に関連しており、ホスファチジルイノシトール3-キナーゼ（PI3K）およびミトゲン活性化プロテインキナーゼ（MAPK）シグナル伝達経路が関与している可能性が示唆された。機序的には、D. nitroreducensの抗腫瘍効果は、GlcNAc-1Pレベルの低下およびフェロトーシス関連の変化に関連しており、これはNRF2（nuclear factor erythroid 2-related factor 2）、SLC7A11（solute carrier family 7 member 11）、およびGPX4（glutathione peroxidase 4）を含む主要なフェロトーシス関連分子の調節によって裏付けられた。\n                  \n                     結論\n                     これらの結果は、D. nitroreducensがLUADの進行を抑制するというin vivoおよびin vitroの実験的根拠を提供するものであり、この効果にはGlcNAc-1Pの抑制およびNRF2/SLC7A11/GPX4フェロトーシス経路の調節が関与している可能性を示唆している。\n                     \nビデオ抄録\n                  \n                     グラフィカル抄録",
+      "answer_journal": "Microbiome",
+      "question_type": "published",
+      "options": [
+        "ZooKeys",
+        "Nature Communications",
+        "Microbiome",
+        "Sensors (Basel, Switzerland)"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774560",
+      "title": "Methylobacterium palousense sp. nov. and Methylobacterium bryoriae sp. nov., isolated from the lichen and soil of a temperate conifer forest.",
+      "abstract": "Many Methylobacterium species have been isolated from flowering plants in agricultural settings, but relatively few have been taken from forest conifers. We isolated methylotrophic bacteria from the soil of a Ponderosa pine (Pinus ponderosa) and the lichen of a Western redcedar (Thuja plicata) in a mixed conifer forest. Isolates are rod-shaped and can grow on methanol, methylamine, succinate, and malate as sole carbon sources. Additionally, one isolate can grow on the sugar xylose and the aromatic compound vanillic acid. These isolates belong to groups A and D of the genus Methylobacterium. Based on a core genome phylogeny, isolates were most closely related to M. bullatum and M. mesophilicum. The new isolates shared <95% average nucleotide identity (ANI) and <70% digital DNA-DNA hybridization (dDDH) with other Methylobacterium. Based on these phylogenetic distinctions and other physiological parameters, we find support that these are two novel species in the genus Methylobacterium, for which the names Methylobacterium palousense sp. nov. (type strain CM6244 =DSM122948), and Methylobacterium bryoriae sp. nov. (type strain CM6246 =DSM12297) are proposed.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774560",
+      "date": "2026-12-17",
+      "authors": "Arts, N. M., Adams, K. J., Chubiz, L. M., Marx, C. J., Alleman, A. B.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774560v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "genom",
+            "genome",
+            "phylogen",
+            "phylogenetic",
+            "phylogeny"
+          ],
+          "evolution": [
+            "phylogeny",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7095,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774560"
+      ],
+      "translation": {
+        "title": {
+          "hash": "64b178b4da92a11cb019c786b31d73cb0ed263ca2bd392e5b70bca988fad1838",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ee0607ed8e6704333e99564588255c82fe915db8ef6cdaa513a8c74c10876d7a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:33:24.451043+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "温帯針葉樹林の地衣類および土壌から分離されたMethylobacterium palousense sp. nov.およびMethylobacterium bryoriae sp. nov.",
+      "abstract_ja": "農業環境下の被子植物からは多くのメチロバクターリウム属菌が分離されているが、森林針葉樹から得られたものは比較的少ない。我々は、混交針葉樹林におけるポンデローサマツ（Pinus ponderosa）の土壌およびウェスタンレッドシダー（Thuja plicata）の地衣類から、メチロトロフ性細菌を分離した。分離株は桿状であり、唯一の炭素源としてメタノール、メチルアミン、コハク酸、およびリンゴ酸で生育可能である。さらに、1株の分離株は糖のキシロースおよび芳香族化合物であるバニリン酸でも生育可能である。これらの分離株は、メチロバクターリウム属のグループAおよびDに属する。コアゲノム系統樹に基づくと、分離株はM. bullatumおよびM. mesophilicumと最も近縁であった。新規分離株は、他のメチロバクターリウム属菌と平均塩基同一性（ANI）95%未満、およびデジタルDNA-DNAハイブリダイゼーション（dDDH）70%未満であった。これらの系統学的区別およびその他の生理学的パラメータに基づき、これらはメチロバクターリウム属の2つの新種であるという根拠が得られ、Methylobacterium palousense sp. nov.（タイプ株 CM6244 =DSM122948）およびMethylobacterium bryoriae sp. nov.（タイプ株 CM6246 =DSM12297）という名称が提案される。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of Clinical Microbiology",
+        "3 Biotech",
+        "Veterinary medicine international",
+        "Wiener medizinische Wochenschrift (1946)"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2054265",
+      "title": "Bacillus subtilis preserves carbohydrate-fermenting gut microbial functions and microbial community composition compared with carbadox in Escherichia coli-challenged piglets",
+      "abstract": "Growing evidence suggests that direct-fed microbials (DFM) can improve growth performance and immune responses in pigs and may serve as promising alternatives to antibiotic growth promoters. This study compared the impacts of carbadox and Bacillus subtilis on the fecal microbiome, functional metabolic pathways, and antimicrobial resistance (AMR) gene profiles of weaned pigs challenged with Escherichia coli (E. coli) F18. Four experimental treatments were: (1) negative control, without E. coli challenge, (2) positive control, with E. coli challenge, (3) antibiotic group, 50 mg/kg of carbadox with E. coli challenge, and (4) DFM group, 2.56 × 109 CFU/kg of Bacillus subtilis with E. coli challenge. Fecal samples (n = 32) were directly collected from the rectum on day 21 after the first E. coli inoculation. Total microbial DNA was extracted and subjected to Whole Genome Shotgun Sequencing (NovaSeq S4 PE150). At the genus level, DFM maintained (p < 0.05) the relative abundance of Lactobacillus, Bifidobacterium, and Gemmiger, compared with carbadox. DFM supplementation also decreased (p < 0.05) the relative abundance of Streptococcus and Clostridium. Functionally, the DFM group exhibited greater (p < 0.05) relative abundances of pathways involved in carbohydrate metabolism, including glucose and xylose degradation than the carbadox group. Core metabolic pathways, including glycolysis, were less (p < 0.05) abundant in the carbadox group. DFM group exhibited greater (p < 0.05) abundance of L-lysine and L-methionine biosynthesis I, compared with carbadox group. Negative control group had the highest (p < 0.05) total count of AMR genes, while carbadox group had the lowest among all treatments. Carbadox increased (p < 0.05) the abundances of aminoglycoside resistance genes, while reducing the rifamycin resistance gene. In contrast, DFM supplementation reduced (p < 0.05) the abundance of the cephamycin resistance gene compared with negative control. Overall, Bacillus subtilis helped preserve beneficial gut microbial populations and metabolic functions while reducing selected antimicrobial resistance genes, supporting its potential as a promising feed additive for improving overall gut health in weaned pigs challenged with E. coli F18.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2054265",
+      "date": "2026-12-18",
+      "authors": "Yanhong Liu",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2054265",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Bacillus",
+          "Escherichia",
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7071,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2054265"
+      ],
+      "translation": {
+        "title": {
+          "hash": "695dd602fedfe65fddc80b91e0a50c6e1121578e340b0c3e3848677b9e51d6f4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "cfee810deaa288974876b0e7b8d2876f84b3b0e63d91d755e8136b375bab09eb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:15:06.180731+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Bacillus subtilisは、Escherichia coliを接種した子豚において、carbadoxと比較して炭水化物発酵に関わる腸内微生物機能および微生物群集組成を維持する。",
+      "abstract_ja": "直接給餌微生物（DFM）が豚の成長成績および免疫応答を改善し、抗生物質系成長促進剤に代わる有望な選択肢となり得ることが、ますます明らかになってきている。本研究では、Escherichia coli（E. coli）F18を負荷した離乳豚を対象に、カルバドックスおよびBacillus subtilisが糞便微生物叢、機能的代謝経路、および薬剤耐性（AMR）遺伝子プロファイルに及ぼす影響を比較した。実験処置は、(1) E. coli負荷なしの陰性対照、(2) E. coli負荷ありの陽性対照、(3) E. coli負荷ありのカルバドックス50 mg/kg投与抗生物質群、(4) E. coli負荷ありのBacillus subtilis 2.56 × 10⁹ CFU/kg投与DFM群の4種類とした。糞便試料（n = 32）は、初回E. coli接種後21日目に直腸から直接採取した。総微生物DNAを抽出し、全ゲノムショットガンシーケンシング（NovaSeq S4 PE150）に供した。属レベルでは、DFMはカルバドックスと比較して、Lactobacillus、Bifidobacterium、およびGemmigerの相対存在量を維持した（p < 0.05）。また、DFMの補充により、StreptococcusおよびClostridiumの相対存在量も減少した（p < 0.05）。機能的には、DFM群はカルバドックス群と比較して、グルコースおよびキシロース分解を含む炭水化物代謝に関与する経路の相対存在量が高かった（p < 0.05）。解糖系を含む主要な代謝経路は、カルバドックス群で存在量が低かった（p < 0.05）。DFM群は、カルバドックス群と比較して、L-リシンおよびL-メチオニン生合成Iの存在量が高かった（p < 0.05）。陰性対照群はAMR遺伝子の総数が最も多く（p < 0.05）、一方でカルバドックス群はすべての処置の中で最も少なかった。カルバドックスはアミノグリコシド耐性遺伝子の存在量を増加させ（p < 0.05）、リファマイシン耐性遺伝子を減少させた。対照的に、DFMの補充は、陰性対照と比較してセファマイシン耐性遺伝子の存在量を減少させた（p < 0.05）。総じて、Bacillus subtilisは有益な腸内微生物集団と代謝機能の維持を助けるとともに、選択された薬剤耐性遺伝子を減少させた。このことは、E. coli F18を負荷した離乳豚の全体的な腸管健康を改善するための有望な飼料添加物としての可能性を裏付けるものである。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Microbiology",
+        "Transplant infectious disease : an official journal of the Transplantation Society",
+        "Irish medical journal",
+        "JMIR serious games"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2040164",
+      "title": "Effects of WWTP sludge-based PGPB biofertilizers on Quercus petraea growth, nutritional performance and rhizosphere microbial communities in mercury-contaminated soils",
+      "abstract": "IntroductionMercury (Hg)-contaminated mining soils present constraints to vegetation recovery, particularly for late-successional species such as Quercus petraea. Plant growth-promoting bacteria (PGPB) formulated with recovered wastewater treatment plant (WWTP) sludge may provide a strategy, but their effects on the rhizosphere microbiome and biosafety require assessment.MethodsThree PGPB strains were evaluated: Pseudomonas agronomica C69, Methalobacillus radiculiexplorans C204 and Neobacillus phytotutelans C211, delivered in water, raw WWTP sludge or sterilised WWTP sludge, using Q. petraea seedlings grown for 14 weeks in low- and high-metal soils from Mieres, Asturias, Spain. Plant growth and nutritional performance, Biolog EcoPlate™ metabolic profiles, community-level antibiotic susceptibility and 16S rRNA amplicon sequencing were assessed.ResultsPGPB effects on plant performance were soil- and matrix-dependent. Under low-metal conditions, inoculation produced differences in shoot biomass, shoot length and leaf number, whereas responses were more limited under high-metal conditions. Nutritional variables differed among treatments, and the highest nutritional phytoprotection index (PI) was observed for strain C69 applied in water (PI ≈ 27), while sterilised WWTP formulations produced negative PI values. In contrast, microbial substrate-use diversity and alpha diversity remained stable, with no detectable effects of matrix or inoculation on community composition. Soil condition was the main factor associated with beta-diversity differences, although it explained only 4.8–8.4% of compositional variance. No taxa differed between matrices or inoculation treatments after correction. Although antibiotic susceptibility profiles varied among biofertilizer treatments, these differences were not indicative of a broad-scale increase in phenotypic antibiotic resistance within the resident microbial community.DiscussionWWTP-based PGPB formulations modified Q. petraea growth and nutritional performance without broad restructuring of the rhizosphere microbiome, highlighting the importance of soil context and formulation in restoration-oriented applications.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2040164",
+      "date": "2026-12-18",
+      "authors": "Marina Robas-Mora",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040164",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16S rRNA",
+          "16s rrna",
+          "Pseudomonas",
+          "bacteria",
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "16S rRNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7067,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2040164"
+      ],
+      "translation": {
+        "title": {
+          "hash": "c11b7390266a9ee4012ffd6df84978ed84dd1d22855307fec1abb7f0f46e8c89",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "30fc2416b7b6d51d23588bf7e078c4a7f7238bc4764035e808fea93560ec353b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:11:43.445312+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "水銀汚染土壌におけるWWTP汚泥由来PGPB生物肥料がQuercus petraeaの生育、栄養性能および根圏微生物群集に及ぼす影響",
+      "abstract_ja": "はじめに水銀（Hg）汚染を受けた鉱山土壌は、特にQuercus petraeaのような遷移後期の種において、植生回復の制約となる。回収された廃水処理場（WWTP）汚泥を配合した植物成長促進細菌（PGPB）が一つの戦略となり得るが、根圏微生物叢およびバイオセーフティへの影響については評価が必要である。方法3種類のPGPB株（Pseudomonas agronomica C69、Methalobacillus radiculiexplorans C204、およびNeobacillus phytotutelans C211）を、スペイン・アストゥリアス州ミエレスの低金属および高金属土壌で14週間育成したQ. petraea苗に、水、未処理のWWTP汚泥、または滅菌済みWWTP汚泥を用いて投与し、評価した。植物の成長および栄養性能、Biolog EcoPlate™代謝プロファイル、群集レベルの抗生物質感受性、および16S rRNAアンプリコンシーケンシングを評価した。結果植物性能に対するPGPBの影響は、土壌およびマトリックスに依存していた。低金属条件下では、接種によりシュートバイオマス、シュート長、および葉数に差異が認められたが、高金属条件下では反応はより限定的であった。栄養変数は処理間で異なり、水で投与したC69株で最大の栄養植物保護指数（PI）が観察された（PI ≈ 27）一方、滅菌済みWWTP配合物では負のPI値が得られた。対照的に、微生物の基質利用多様性およびアルファ多様性は安定しており、マトリックスや接種が群集組成に及ぼす検出可能な影響は認められなかった。土壌条件はベータ多様性の差異に関連する主要な要因であったが、組成分散の説明能は4.8–8.4%にとどまった。補正後においても、マトリックス間または接種処理間で異なる分類群は認められなかった。抗生物質感受性プロファイルは生物肥料処理間で異なっていたが、これらの差異は、定着微生物群集における表現型的な抗生物質耐性の広範な増加を示すものではなかった。考察WWTPベースのPGPB配合物は、根圏微生物叢の広範な再構成を伴わずにQ. petraeaの成長および栄養性能を変化させた。このことは、復元を目的とした応用において、土壌コンテキストと配合の重要性を明確に示している。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Microbiology",
+        "Molecular and cellular probes",
+        "Cardiovascular research",
+        "Pharmacogenetics and genomics"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2059159",
+      "title": "Contrasting C–N–P–S cycling and carbohydrate-degradation gene profiles beneath three biocrust types in an alpine sandy ecosystem",
+      "abstract": "Biological soil crusts create contrasting surface environments, yet the organization of carbon (C), nitrogen (N), phosphorus (P), sulfur (S), and carbohydrate-degradation genes beneath different crust types remains poorly resolved. We analyzed nine shotgun metagenomes from soil beneath algal-, lichen-, and moss-dominated biocrusts in an alpine sandy ecosystem, with three composite biological replicates per cover type. KEGG and CAZy annotations were reorganized into ecology-guided Strict matrices containing 12 C, 35 N, 47 P, and 37 S KOs and 55 catalytic CAZy families. Exact PERMANOVA, PERMDISP, and feature-level permutation tests were combined with Expanded-set, global-FDR, and cross-layer sensitivity analyses. All Strict profiles differed among cover types. Carbon and sulfur separated without detected dispersion differences, whereas N, P, and CAZy also showed unequal dispersion. Algal soil had the highest Calvin-Benson-Bassham marker sum and several N- and P-acquisition genes. Lichen soil had the highest acetate, denitrification-associated, phosphonate-utilization, and organic-S module means. Moss soil had the highest mean catalytic CAZy coverage_relative, including cellulose/hemicellulose and pectin modules, and higher means for putative inorganic-P solubilization and several sulfate-assimilation genes. All 10 full-sample cross-layer distance correlations were significant; C-N, C-P, N-P, N-S, and P-S remained significant in a group-preserving sensitivity analysis. Expanded feature sets retained the multivariate group pattern in every layer, and leave-one-layer-out consensus analyses were stable. Environmental associations followed the same cover-associated gradient but were not retained after group-preserving tests.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2059159",
+      "date": "2026-12-18",
+      "authors": "Ning Chen",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2059159",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "metagenom",
+            "metagenome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7078,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.3389/fmicb.2026.2059159"
+      ],
+      "translation": {
+        "title": {
+          "hash": "02f9714fffd692084ea60a85aed59d23db43e2f48ebebc1086ce84b8ffc46df9",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "dd8ce59a86e120df3c692f8b7ca161ed78f926f6110ffb6875c7ba3dbfba9fa4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:19:15.332149+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "高山砂地生態系における3種の生物地殻タイプ下でのC–N–P–Sサイクリングと糖質分解遺伝子プロファイルの対比",
+      "abstract_ja": "生物起源の土壌クラストは対照的な表面環境を形成するが、異なるクラストタイプ下における炭素（C）、窒素（N）、リン（P）、硫黄（S）、および炭水化物分解遺伝子の組織化については、依然として十分に解明されていない。我々は、高山帯の砂質生態系において、藻類、地衣類、およびコケが優占する生物クラスト下の土壌から得られた9つのショットガンメタゲノムを、被覆タイプごとに3つの複合生物学的レプリケートを用いて解析した。KEGGおよびCAZyアノテーションは、生態学的指針に基づくStrictマトリクスへと再編成され、そこには12個のC、35個のN、47個のP、および37個のS KOと、55個の触媒型CAZyファミリーが含まれていた。厳密なPERMANOVA、PERMDISP、および特徴量レベルの置換検定を、Expanded-set、グローバルFDR、および層間感度解析と組み合わせた。すべてのStrictプロファイルは被覆タイプ間で異なっていた。炭素と硫黄は分散の差が検出されずに分離していたが、N、P、およびCAZyにおいても不均等な分散が認められた。藻類土壌では、カルビン・ベンソン・バッシャムマーカーの総和と、複数のNおよびP獲得遺伝子が最も多く認められた。地衣類土壌では、酢酸、脱窒関連、ホスホネート利用、および有機硫黄モジュールの平均値が最も高かった。コケ土壌では、セルロース/ヘミセルロースおよびペクチンモジュールを含む触媒型CAZyの相対的被覆率の平均値が最も高く、推定無機P可溶化および複数の硫酸同化遺伝子の平均値も高かった。全サンプルを対象とした10件の層間距離相関はすべて有意であり、C-N、C-P、N-P、N-S、およびP-Sは、グループ保持感度解析においても有意であった。拡張特徴量セットは、すべての層において多変数のグループパターンを保持し、1層除外コンセンサス解析においても安定していた。環境関連性は同様の被覆関連勾配に従っていたが、グループ保持検定後には保持されなかった。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Biosensors & bioelectronics",
+        "microPublication biology",
+        "Soft matter",
+        "Frontiers in Microbiology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.16.774252",
+      "title": "Hospital sink drains harbour species-rich microbial communities and are enriched in resistance elements",
+      "abstract": "Hospital sink drains are reservoirs of antimicrobial resistance (AMR) and opportunistic pathogens and may act as potential hotspots for the dissemination of clinically-important AMR genes (ARGs). Whilst sink drains have previously been described as harbouring a diverse microbiome, their microbial ecology remains poorly characterised in relation to other habitats. Here, we characterised the microbiome of 14 hospital sink drain traps using shotgun metagenomic sequencing and whole-genome sequencing of isolates, followed by formal comparisons of species richness, diversity, and ARG content with other published sink drain datasets and 50 samples from various published human- and environmental-associated microbiomes. We show that hospital sink drain samples contain a mixture of environmental-associated species and opportunistic pathogens and harbour diverse collection of ARGs, many of which were associated with MGEs. Comparisons with other microbiomes revealed that sink drains are compositionally distinct, with comparable if not greater observed species richness and Shannon diversity to human microbiomes, and lower than more complex environmental habitats such as soil. Strikingly, sink drains harboured amongst the highest ARG burdens and observed ARG-family richness of the habitats tested. Collectively, our findings provide novel insights into hospital sink drains, placing them within a broader microbial ecological context and highlighting their role as reservoirs of diverse microbial populations containing environmental taxa, opportunistic pathogens, and a substantial resistance gene load.",
+      "journal": "",
+      "doi": "10.64898/2026.12.16.774252",
+      "date": "2026-12-17",
+      "authors": "McCallum, G. E., Kelbrick, M., Al Farsi, B., Wheatley, S. R., McDonald, C., Khan, M. R., Moore, G., Mclaughlan, D., Folb, J., Hall, J. P. J.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774252v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomic",
+          "microbial",
+          "microbiome",
+          "microbiomes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7085,
+      "collected_at": "2026-12-18T09:42:02.572178+00:00",
+      "collected_date": "2026-12-18",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.64898/2026.12.16.774252"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b11a85b648fe7268766ed21994644c604ba9c7240a00772d80c619df544fdc9b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "63f7e173917afe15aebd28206749e1807c8247aa0d055892731a471ca2813e7a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T10:22:50.517399+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "病院の排水口には生物多様性に富んだ微生物群集が生息しており、耐性元素が豊富に含まれている。",
+      "abstract_ja": "病院のシンク排水口は、薬剤耐性（AMR）および日和見病原体のリザーバーであり、臨床的に重要なAMR遺伝子（ARG）の拡散における潜在的なホットスポットとなり得る。これまで、シンク排水口は多様な微生物叢を宿していると記述されてきたが、他の生息環境と比較した微生物生態学的特性は十分に解明されていない。本研究では、ショットガンメタゲノムシーケンシングおよび分離株の全ゲノムシーケンシングを用いて、14箇所の病院シンク排水口トラップの微生物叢を特性評価し、次いで、種豊富度、多様性、およびARG含有量を、既報の他のシンク排水口データセットおよび、既報の様々なヒト・環境関連微生物叢から得られた50検体と正式に比較した。その結果、病院のシンク排水口検体には環境関連種と日和見病原体が混在しており、多様なARG群を宿していることが示され、その多くはMGEに関連していた。他の微生物叢との比較により、シンク排水口は組成的に異なっており、ヒト微生物叢と同等かそれ以上の種豊富度とシャノン多様性が観察される一方で、土壌のようなより複雑な環境生息地よりも低いことが明らかになった。特筆すべきことに、シンク排水口は、試験した生息環境の中で最高レベルのARG負荷量およびARGファミリー豊富度を示した。総じて、本知見は病院のシンク排水口に関する新たな洞察を与えるものであり、それらをより広範な微生物生態学的文脈の中に位置づけるとともに、環境分類群、日和見病原体、および相当な耐性遺伝子負荷を含む多様な微生物集団のリザーバーとしての役割を浮き彫りにしている。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of the National Cancer Institute",
+        "Nature",
+        "Journal of dairy science",
+        "Frontiers in nutrition"
       ]
     }
   ],
