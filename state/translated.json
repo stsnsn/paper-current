@@ -431613,5 +431613,226 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "比較プロテオミクスおよび電子顕微鏡観察により明らかになったChromobacterium rhizoryzae UM16のMicrocystis aeruginosaに対する接触依存的なシアノバクテリア殺菌活性",
     "abstract_ja": "Microcystis aeruginosaによって引き起こされる有害なシアノバクテリアの大発生は、世界中の淡水生態系および公衆衛生に対する脅威を増大させている。生物学的防除は有望かつ持続可能な軽減策として台頭しているが、接触依存性藻類殺滅細菌の根底にある分子メカニズムは依然として大部分が未解明である。本研究では、強力なシアノバクテリア殺滅細菌であるChromobacterium rhizoryzae UM16を、沈水大型藻類Myriophyllum spicatumの着生微生物叢から単離した。共培養アッセイにより、48時間以内にM. aeruginosaがほぼ完全に抑制されたことが示された一方、無細胞ろ液を用いた処理では抑制活性が認められず、接触依存的な攻撃様式であることが示された。走査型電子顕微鏡観察により、M. aeruginosa細胞表面に孔が存在することが明らかになった。クライオ透過型電子顕微鏡観察により、UM16においてタイプVI分泌系、R型テイルオシン様構造、鞭毛、および線毛がさらに同定された。共培養中の比較プロテオーム解析により、走化性、鞭毛形成、タイプVI分泌系、テイルオシン関連タンパク質、および多様な加水分解酵素に関与するタンパク質の協調的な発現上昇が明らかになり、多面的な接触殺滅手段が展開されていることが示唆された。総じて、これらの知見は、C. rhizoryzae UM16が精緻な「探索・破壊」戦略、すなわち走化性追跡に続く、シアノバクテリア細胞に対する相乗的な膜破壊および酵素攻撃を採用していることを示している。高い標的特異性を示す生態学的に在来の淡水細菌であるUM16は、有害なシアノバクテリアの大発生を精密かつ持続的に制御するための有望な候補である。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774560",
+    "title": "Methylobacterium palousense sp. nov. and Methylobacterium bryoriae sp. nov., isolated from the lichen and soil of a temperate conifer forest.",
+    "abstract": "Many Methylobacterium species have been isolated from flowering plants in agricultural settings, but relatively few have been taken from forest conifers. We isolated methylotrophic bacteria from the soil of a Ponderosa pine (Pinus ponderosa) and the lichen of a Western redcedar (Thuja plicata) in a mixed conifer forest. Isolates are rod-shaped and can grow on methanol, methylamine, succinate, and malate as sole carbon sources. Additionally, one isolate can grow on the sugar xylose and the aromatic compound vanillic acid. These isolates belong to groups A and D of the genus Methylobacterium. Based on a core genome phylogeny, isolates were most closely related to M. bullatum and M. mesophilicum. The new isolates shared <95% average nucleotide identity (ANI) and <70% digital DNA-DNA hybridization (dDDH) with other Methylobacterium. Based on these phylogenetic distinctions and other physiological parameters, we find support that these are two novel species in the genus Methylobacterium, for which the names Methylobacterium palousense sp. nov. (type strain CM6244 =DSM122948), and Methylobacterium bryoriae sp. nov. (type strain CM6246 =DSM12297) are proposed.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774560",
+    "date": "2026-12-17",
+    "authors": "Arts, N. M., Adams, K. J., Chubiz, L. M., Marx, C. J., Alleman, A. B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774560v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7095,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774560"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64b178b4da92a11cb019c786b31d73cb0ed263ca2bd392e5b70bca988fad1838",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ee0607ed8e6704333e99564588255c82fe915db8ef6cdaa513a8c74c10876d7a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "温帯針葉樹林の地衣類および土壌から分離されたMethylobacterium palousense sp. nov.およびMethylobacterium bryoriae sp. nov.",
+    "abstract_ja": "農業環境下の被子植物からは多くのメチロバクターリウム属菌が分離されているが、森林針葉樹から得られたものは比較的少ない。我々は、混交針葉樹林におけるポンデローサマツ（Pinus ponderosa）の土壌およびウェスタンレッドシダー（Thuja plicata）の地衣類から、メチロトロフ性細菌を分離した。分離株は桿状であり、唯一の炭素源としてメタノール、メチルアミン、コハク酸、およびリンゴ酸で生育可能である。さらに、1株の分離株は糖のキシロースおよび芳香族化合物であるバニリン酸でも生育可能である。これらの分離株は、メチロバクターリウム属のグループAおよびDに属する。コアゲノム系統樹に基づくと、分離株はM. bullatumおよびM. mesophilicumと最も近縁であった。新規分離株は、他のメチロバクターリウム属菌と平均塩基同一性（ANI）95%未満、およびデジタルDNA-DNAハイブリダイゼーション（dDDH）70%未満であった。これらの系統学的区別およびその他の生理学的パラメータに基づき、これらはメチロバクターリウム属の2つの新種であるという根拠が得られ、Methylobacterium palousense sp. nov.（タイプ株 CM6244 =DSM122948）およびMethylobacterium bryoriae sp. nov.（タイプ株 CM6246 =DSM12297）という名称が提案される。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774059",
+    "title": "Muribaculaceae colonize complex gut microbiotas and reshape host-microbiota interactions",
+    "abstract": "The bacterial family Muribaculaceae (previously known as S24-7) is a highly conserved member of the microbiome across warm-blooded animals, yet its functional characterization remains incomplete. Here, we report culturing conditions and genomic annotation of 19 isolated Muribaculaceae strains, and the impact of colonization by 16 representative isolates on murine microbiota composition and function, intestinal mucus, and immune homeostasis in vivo. Our data indicate a role for Muribaculaceae colonization in short-chain fatty acid metabolism, identify Muribaculaceae as a key contributor to colonic mucosal homeostasis. Further, genetically distinct Muribaculaceae clusters were bound by fecal IgA binding with differing probabilities, indicating specific immune recognition. Despite these observations, the effects of colonization on immune homeostasis were limited. Collectively, these novel insights into host-Muribaculaceae interactions demonstrate the potential of MB as a model for bacterial engraftment in complex microbial communities.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774059",
+    "date": "2026-12-17",
+    "authors": "Pepin, D. M., Popple, S. J., Srinivas, A., Portas, M. B., He, J., Sie, C., McCallum, G., Seo, J. H., Ghezzi, H., Wong, E. O. Y., Ganobis, C., Ng, K. M., Allen-Vercoe, E., Navarre, W. W., Tropini, C., Osborne, L. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774059v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7096,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774059"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c6e37838c39bebf7b65365da80c56f20dfbaf705ee4ea8725e8ddb8e7cb74c6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d99e4175706897c656a21b42798818da6428c372e60be90d9dab831eb9c307cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ムリバクルス科は複雑な腸内微生物叢に定着し、宿主-微生物叢間の相互作用を再構築する。",
+    "abstract_ja": "ムリバクル科（旧称S24-7）は、温血動物のマイクロバイオームにおいて高度に保存された菌群であるが、その機能的特性解析は未だ不十分である。本研究では、単離した19株のムリバクル科菌株の培養条件およびゲノムアノテーション、ならびに代表的な16株の分離株による定着が、in vivoにおけるマウス微生物叢の組成と機能、腸管粘液、および免疫恒常性に及ぼす影響について報告する。我々のデータは、ムリバクル科の定着が短鎖脂肪酸代謝において役割を果たしていることを示しており、同菌群が結腸粘膜の恒常性に寄与する主要な因子であることを明らかにしている。さらに、遺伝的に異なるムリバクル科クラスター間では、糞便中IgA結合の確率に差が認められ、特異的な免疫認識が示唆された。これらの観察結果にもかかわらず、定着が免疫恒常性に及ぼす影響は限定的であった。総じて、宿主とムリバクル科の相互作用に関するこれらの新たな知見は、複雑な微生物群集における細菌定着のモデルとしてMBが持つ可能性を示すものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.773803",
+    "title": "Sex-biased population genetic models of local ancestry: a phase-type distribution approach",
+    "abstract": "The genomes of admixed individuals can be modeled as mosaics of segments, or tracts, inherited from different source populations. Because recombination breaks down these tracts over generations, their length distribution is informative about the timing and magnitude of admixture. Existing inference tools using tract lengths rely on Markovian approximations that are biased for recent admixture and are restricted to autosomes, which prevents the inference of sex-specific migration. Here we generalize tract-length inference to include sex-biased migration and the X chromosome. To do so, we present a framework to build Markovian approximations of genetic transmission, which starts by modeling recombination during a single meiosis as a Markov process along the genome, and then derives Markov models of ancestral lineages as Quotient Markov Chains. This framework clarifies the relationship between classical Markovian approximations, provides generic formulae for their transition rates, and yields models of increasing accuracy and biological realism. We then show that, under any such model, the distribution of tract lengths can be expressed as a phase-type distribution (or a mixture of them), which avoids tedious model-specific calculations. These methods are implemented in tracts 2.0, which also adopts a standardized, Demes-based specification of demographic models. The suitability of tracts 2.0 is illustrated through demographic inference from local ancestry on six admixed populations from the 1000 Genomes Project, in which tracts on the autosomes and the X chromosome are analyzed jointly. Inferred models with a single pulse of gene flow recapitulate previously documented patterns of male-biased European gene flow in most populations. The best-fit models, however, feature recurrent gene flow. In the Colombian and Puerto Rican populations, inferred gene flow in more recent generations features male bias from multiple source populations, implying a female-biased contribution from the admixed population.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.773803",
+    "date": "2026-12-17",
+    "authors": "Gonzalez-Delgado, J., Serdiuk, A., Krim-Yee, V., Gravel, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773803v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7097,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.773803"
+    ],
+    "translation": {
+      "title": {
+        "hash": "540919ede3d66e7ebaf7ba2762f49538b8d09156e130f6beb806f983cc8b6daa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d812c9c03cc6895cd0a9ca24a9283af3645fdb903c0520725cdd44e7dbd9366e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:33:24.451043+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "局所祖先系統の性偏向型集団遺伝モデル：相型分布アプローチ",
+    "abstract_ja": "混血個体のゲノムは、異なる祖先集団から継承されたセグメント、あるいはトラクトのモザイクとしてモデル化できる。組換えによって世代を重ねるごとにこれらのトラクトが分断されるため、その長さの分布は、混血の時期や規模に関する有用な情報となる。トラクト長を用いた既存の推論ツールは、最近の混血にバイアスを持つマルコフ近似に依存しており、かつ常染色体に限定されているため、性特異的な移動の推論を妨げている。本研究では、トラクト長の推論を一般化し、性バイアスを伴う移動およびX染色体を組み込む。そのために、遺伝的伝播のマルコフ近似を構築するフレームワークを提案する。このフレームワークでは、まず単一の減数分裂における組換えをゲノムに沿ったマルコフ過程としてモデル化し、次いで祖先系統のマルコフモデルを商マルコフ連鎖として導出する。このフレームワークは、古典的なマルコフ近似間の関係を明確にし、その遷移率に関する汎用的な公式を提供するとともに、精度と生物学的現実性が向上したモデルを実現する。次に、このようなあらゆるモデルの下で、トラクト長の分布を位相型分布（あるいはそれらの混合分布）として表現でき、これにより煩雑なモデル固有の計算を回避できることを示す。これらの手法はtracts 2.0に実装されており、同バージョンでは標準化されたDemesベースの人口統計モデルの仕様も採用している。tracts 2.0の有用性は、1000 Genomes Projectの6つの混血集団における局所的な祖先に基づく人口統計的推論を通じて例証されており、そこでは常染色体とX染色体のトラクトが共同で解析されている。単一の遺伝子流動パルスによる推論モデルは、ほとんどの集団において、既報の男性バイアスを伴う欧州系遺伝子流動のパターンを再現している。しかし、最良適合モデルでは反復的な遺伝子流動が認められる。コロンビアおよびプエルトリコの集団では、より最近の世代における推論された遺伝子流動に複数の祖先集団からの男性バイアスが認められ、これは混血集団からの女性バイアスを伴う寄与を示唆している。"
   }
 ]
