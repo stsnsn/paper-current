@@ -431020,5 +431020,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "東地中海産の侵略的ウニDiadema setosumにおけるフィラスター関連鱗片繊毛症およびマイクロバイオーム変動の初の分子・細胞学的証拠",
     "abstract_ja": "ディアデマ属のウニにおける反復性大量死事象（MME）は、熱帯および亜熱帯の底生海洋生態系に広範な生態学的攪乱をもたらしてきた。侵入種であるナガトゲウニ Diadema setosum は、2006年以降、東地中海全域で急速に分布を拡大しており、そこでは広範な大量死が報告されている。カリブ海、紅海、および西インド洋では、ディアデマ属種の大量死が Philaster 属の病原性スクティコシリアト類に関連しているとされてきた。しかし、地中海における大量死事象の病因は依然として不明であり、これまでの調査では、真核寄生虫は検出されず、日和見的なビブリオ属細菌が死因であるとされていた。本研究では、2026年6月にイスラエルの地中海沿岸ミシュモレットにある海水フロースルー施設で採取した有症状の D. setosum 個体において、既報の疾患関連 Philaster 系統の初の分子生物学的および細胞学的証拠を報告する。有症状個体では急性の棘喪失と表皮病変が認められ、体腔液中には活発に遊泳する梨状のスクティコシリアト類が観察された。有症状個体5個体の体腔液、周口組織、および病変サンプルを用いて、系統特異的な18S rRNA遺伝子PCRを実施した。5個体すべてにおいて、少なくとも1つの解剖学的部位で陽性反応が認められた。無症状個体では、1個体の外部周口組織においてのみ弱い増幅が検出された。陽性アンプリコンのサンガーシーケンシングにより、紅海およびエーゲ海南部の疾患罹患 D. setosum から既報の Philaster apodigitiformis 配列と100%の同一性が確認された。疾患関連マイクロバイオームを特性評価するため、解剖学的区画にわたって16Sおよび18S rRNAのメタバーコーディングを実施した。18S rRNA遺伝子シーケンシングにより、すべての有症状個体および調査したすべての解剖学的区画において Philasterida 関連配列が検出された。周口組織における細菌群集組成は、有症状個体と無症状個体の間で有意に異なっていた。有症状の周口組織サンプルでは、Nitrincolaceae の顕著な濃縮（無症状個体の相対存在量0.24%に対し、平均相対存在量38.2%）と、ビブリオ属の相対的な割合の上昇が認められた。ビブリオ属は罹患組織および体腔液からも検出された。これらの知見は、地中海の D. setosum における Philaster 関連スクティコシリアト症の初の分子生物学的および細胞学的根拠を提供するものであり、その分布および在来のウニ個体群への潜在的な生態学的影響に関するさらなる調査の必要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774759",
+    "title": "Genome-resolved metatranscriptomics reveals dominant biogeochemistry in an Antarctic methane seep",
+    "abstract": "Antarctica represents a large and climatically vulnerable reservoir of methane with many recently discovered seeps. However, the microbial community and the biogeochemical processes that limit and are impacted by the release of methane from Antarctic cold seep sediments remain poorly understood. Through metagenomics and metatranscriptomics, we carried out a genome-resolved study of an emerging Antarctic cold seep and explored how the microbiome was impacted by increased methane concentrations. We recovered 304 medium to high-quality metagenome-assembled genomes (MAGs) representing a functionally and taxonomically diverse, yet poorly constrained community, indicating the potential of abundant Antarctic endemic microbial taxa. Metatranscriptomic mapping revealed depth-stratified microbial activity and gene-specific changes in response to methane exposure. MAGs identified as Methanococcoides alaskense, relying predominantly on methylotrophic methanogenesis, exhibited observable downregulation of methanogenic and energy generation genes under methane incubation. Denitrification was active, with Psychromonas spp. driving nitrate reduction in the deep sediment and sulfur-oxidizing bacteria mediating the subsequent denitrification steps, the latter appearing to be slowed in the presence of methane. Sulfate reduction was significantly more active in surface sediment, carried out predominantly by Desulfocapsa, Desulforhopalus, and Desulfomarina, with methane presence potentially causing different effects to their activity across depths. Together, these findings reveal a diverse and stratified microbial community in Antarctic cold seep sediments, with methane incubation influencing nitrogen and sulfur cycling in a depth-dependent manner.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774759",
+    "date": "2026-12-17",
+    "authors": "Li, Z., Wynne, J., Thurber, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774759v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "metatranscriptomics",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7087,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.17.774759"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e4fa25e8fe1a56cfa9c68c581f237da0f08dcaca82b03f732715059e57c23d21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cb0710ea93ad80b70a8d42c83f049b95a975e76f5b16defffa6f4892efe92065",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノム分解能メタトランスクリプトミクスにより明らかになった南極メタン湧出域における支配的な生物地球化学的特性",
+    "abstract_ja": "南極大陸は、近年多くの湧出域が発見された、広大かつ気候的に脆弱なメタン貯留層である。しかし、南極の冷湧水堆積物からのメタン放出を制限し、またその影響を受ける微生物群集および生物地球化学的プロセスについては、依然として十分に解明されていない。我々はメタゲノミクスおよびメタトランスクリプトミクスを用いて、新たに出現した南極の冷湧水のゲノム分解能解析を行い、メタン濃度の上昇がマイクロバイオームにどのような影響を及ぼすかを検討した。その結果、機能的・分類学的に多様でありながら制約の少ない群集を代表する、中～高品質のメタゲノムアセンブルドゲノム（MAG）を304件回収し、南極固有の微生物分類群が豊富に存在する可能性が示された。メタトランスクリプトームマッピングにより、深度方向に層状化した微生物活性と、メタン曝露に応じた遺伝子特異的な変化が明らかになった。主にメチル栄養性メタン生成に依存するMethanococcoides alaskenseと同定されたMAGでは、メタンインキュベーション下でメタン生成およびエネルギー産生遺伝子の顕著な発現低下が認められた。脱窒活性は活発であり、深層堆積物ではPsychromonas属が硝酸塩の還元を駆動し、その後の脱窒段階を硫黄酸化細菌が媒介していたが、後者はメタン存在下で速度が低下するようであった。硫酸塩還元は表層堆積物において有意に活発であり、主にDesulfocapsa、Desulforhopalus、およびDesulfomarinaによって行われていたが、メタンの存在は深度に応じてこれらの活性に異なる影響を及ぼす可能性がある。以上の知見を総合すると、南極の冷湧水堆積物には多様で層状化した微生物群集が存在し、メタンインキュベーションが深度依存的に窒素および硫黄の循環に影響を及ぼしていることが明らかとなった。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774706",
+    "title": "A middle ear pneumococcal isolate with a truncated amiE exhibits reduced in vivo fitness and distinct responses to bacterial co-infection",
+    "abstract": "Ear infections can cause significant pain and in chronic cases, lead to years of antibiotic treatment, multiple surgeries, and ultimately hearing loss that can contribute to developmental delays. Streptococcus pneumoniae resides in the nasopharynx but can spread to the middle ear. However, the mechanisms driving this transition and the survival of pneumococcus in this site remain unclear. Here, we examined a patient-matched pair of S. pneumoniae serotype 3, ST180, GPSC12 clinical isolates. One pneumococcal isolate was obtained from the nasopharynx (Nose_SN37507) and another from the middle ear fluid (Ear_SN37506). We performed whole-genome sequencing and identified a putative loss-of-function mutation in the amiE gene of the Ear_SN37506 isolate, which encodes a component of the Ami-AliA/AliB oligopeptide importer. Compared with Nose_SN37507, Ear_SN37506 had reduced tolerance to amino acid deprivation and increased resistance to synthetic inhibitory peptides in vitro. The Ear_SN37506 isolate was also associated with reduced bacterial fitness in murine infection models. Previous studies have linked the Ami-AliA/AliB transporter with reduced susceptibility to oligopeptide-mediated inhibition by other bacteria. Here, we observed that co-infection with non-typeable Haemophilus influenzae (NTHi) or Moraxella catarrhalis (MCat) did not significantly alter the fitness of the Nose_SN37507 isolate in the murine lung. However, the Ear_SN37506 isolate displayed different responses to MCat and NTHi co-infection in this site. Together, these findings suggest that loss of AmiE function is associated with impaired pneumococcal fitness across multiple host niches, including the lungs, nasopharynx, and brain, with fitness in the lung associated with distinct changes in response to NTHi and MCat co-infection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774706",
+    "date": "2026-12-17",
+    "authors": "Whyte, K., Gallasch, C. R., Basso, J. W. R., McLean, K. T., Chin, R. W. Y., Van Der Linden, M., Sheppard, A., Paton, J. C., Brazel, E. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774706v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7088,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774706"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c199c3288e925d6c6b1624b7b2f4298c23ea19c76dd58db3ed97c188cf77f6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "915443fed68aa27d18366966095d8214a6af96220398d2fb8eaacb9906c93fa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "切断型amiEを有する中耳肺炎球菌分離株は、生体内適応性が低下しており、細菌の共感染に対して特異的な応答を示す。",
+    "abstract_ja": "耳感染症は著しい疼痛を引き起こす可能性があり、慢性化した場合には数年間にわたる抗菌薬治療や複数回の手術を招き、最終的には発達遅滞の一因となり得る聴力喪失につながることがある。肺炎球菌（Streptococcus pneumoniae）は鼻咽頭に生息するが、中耳へと広がることがある。しかし、この移行を駆動する機序や、同部位における肺炎球菌の生存機序は依然として不明である。本研究では、患者にマッチしたS. pneumoniae血清型3、ST180、GPSC12の臨床分離株ペアを検討した。肺炎球菌分離株の一方は鼻咽頭から（Nose_SN37507）、もう一方は中耳液から（Ear_SN37506）得られた。全ゲノム配列解析を行い、Ear_SN37506分離株のamiE遺伝子に、Ami-AliA/AliBオリゴペプチドインポーターの構成成分をコードする推定機能喪失変異を同定した。Nose_SN37507と比較して、Ear_SN37506はin vitroにおいてアミノ酸欠乏に対する耐性が低下し、合成阻害ペプチドに対する耐性が亢進していた。また、Ear_SN37506分離株は、マウス感染モデルにおいて細菌の適応度の低下と関連していた。先行研究では、Ami-AliA/AliBトランスポーターが、他の細菌によるオリゴペプチド介在性阻害への感受性低下に関連していることが示されている。本研究では、非型別化インフルエンザ菌（NTHi）またはモラクセラ・カタラーリス（MCat）との共感染が、マウス肺におけるNose_SN37507分離株の適応度を有意に変化させないことを観察した。しかし、Ear_SN37506分離株は、同部位におけるMCatおよびNTHiとの共感染に対して異なる反応を示した。以上の知見を総合すると、AmiE機能の喪失は、肺、鼻咽頭、脳を含む複数の宿主ニッチにおける肺炎球菌の適応度低下に関連しており、肺における適応度は、NTHiおよびMCatとの共感染に対する反応において明確な変化を伴うことが示唆される。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774576",
+    "title": "Extracellular polymeric substances retain molybdenum in sulfate-reducing biofilms of Desulfomicrobium escambiense and a groundwater SRB enrichment culture",
+    "abstract": "Removing molybdenum contamination from water resources is a complex challenge due to its high solubility. Water treatment utilizing sulfate-reducing bacteria (SRB) has been proposed as a promising strategy for metal bioremediation, yet the influence of biofilm growth on molybdenum sequestration and microbial responses remains poorly understood. In this study, we investigated the effects of molybdenum exposure on biofilm formation and gene expression in a molybdenum-sequestering enrichment culture derived from coal combustion product (CCP)-impacted groundwater, and a pure culture of Desulfomicrobium escambiense, a dominant member of the groundwater enrichment culture. Growth was unaffected up to 0.1 mM molybdate, but higher concentrations reduced the apparent growth of both cultures. Molybdate also reduced biofilm biomass in both cultures at 0.1 mM, and in the monoculture of D. escambiense at the environmentally relevant concentration of 1.564 M. RNA sequencing revealed that growth mode (planktonic vs. biofilm-association) was the primary driver of transcriptional variation, with 131 differentially expressed genes. More genes were significant in molybdate response in biofilms than in planktonic cells, including differential expression of genes associated with cyclic di-GMP signaling, quorum sensing, metal sensing, and molybdenum metabolism. Despite reduced biofilm biomass under molybdenum stress, molybdate exposure increased molybdenum most in the biofilm-associated fraction of the enrichment community. In D. escambiense, the biofilm-associated fraction showed the largest increase in molybdenum accumulation when compared with planktonic cells. These findings suggest that extracellular polymeric substances may be sites of molybdenum accumulation and that biofilms exhibit distinct transcriptional responses to molybdenum exposure, highlighting their potential importance in SRB-mediated molybdenum bioremediation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774576",
+    "date": "2026-12-17",
+    "authors": "Rossier, M., Ojeda, A. S., Tollerson, R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774576v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7089,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774576"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1d8bbc1cf0b9ca2b3e64da040adb12d8a92797ed4968392af64841a73dbbe765",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3317257c3d10e2469d746e57c67279cc82955af85124330a6b3998be6dd3e7c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞外高分子物質は、Desulfomicrobium escambienseの硫酸還元バイオフィルムおよび地下水SRB濃縮培養物においてモリブデンを保持する。",
+    "abstract_ja": "水資源からのモリブデン汚染の除去は、その溶解度の高さから複雑な課題となっている。硫酸還元菌（SRB）を利用した水処理は、金属バイオレメディエーションの有望な戦略として提案されているが、バイオフィルムの増殖がモリブデンの隔離および微生物応答に及ぼす影響については、依然として十分に解明されていない。本研究では、石炭燃焼生成物（CCP）の影響を受けた地下水由来のモリブデン隔離濃縮培養物、および地下水濃縮培養物の優占種であるDesulfomicrobium escambienseの純粋培養物において、モリブデン曝露がバイオフィルム形成および遺伝子発現に及ぼす影響を検討した。増殖は0.1 mMのモリブジン酸塩まで影響を受けなかったが、より高濃度では両培養物の見かけ上の増殖が抑制された。また、モリブジン酸塩は0.1 mMにおいて両培養物のバイオフィルムバイオマスを減少させ、環境的に意義のある濃度である1.564 MのD. escambiense単培養においても同様の結果が得られた。RNAシーケンシングにより、増殖様式（プランクトン型 vs. バイオフィルム結合型）が転写変動の主要な要因であり、131個の発現変動遺伝子が存在することが明らかになった。プランクトン細胞と比較して、バイオフィルムではモリブジン酸塩応答においてより多くの遺伝子が有意であり、これには環状ジGMPシグナル伝達、クオラムセンシング、金属感知、およびモリブデン代謝に関連する遺伝子の発現変動が含まれていた。モリブデンストレス下でバイオフィルムバイオマスは減少したものの、モリブジン酸塩曝露は、濃縮群のバイオフィルム結合画分において最もモリブデンを増加させた。D. escambienseでは、プランクトン細胞と比較して、バイオフィルム結合画分においてモリブデン蓄積の最大の増加が認められた。これらの知見は、細胞外高分子物質がモリブデン蓄積部位となり得ること、ならびにバイオフィルムがモリブデン曝露に対して異なる転写応答を示すことを示唆しており、SRB介在性のモリブデンバイオレメディエーションにおける潜在的な重要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774384",
+    "title": "Strain level diagnostics of a key forest pathogen from complex environmental DNA samples at scale",
+    "abstract": "Environmental DNA (eDNA) based detection is an emerging tool to identify pathogens that are dispersed via airborne particles including fungal spores. Most current eDNA approaches focus on the detection of a specific pathogen species and do not differentiate between pathogen lineages of biosecurity concern. Here we report on a large-scale proof-of-concept eDNA pathogen monitoring network that combined quantitative pathogen detection with strain level diagnostics. Our study was tested on the fungal pathogen Austropuccinia psidii that infects trees in the Myrtaceae family, and classed as a key threatening disease to Australian native flora. The primary transmission route of A. psidii is through airborne spores capable of travelling long distances, potentially over thousands of kilometers via dynamic atmospheric pathways. We deployed cutting edge fully automated cyclone samplers in nine Botanical Gardens across Australia to sample airborne particles, focusing on fungal spores. Samples were first screened by quantitative PCR (qPCR) to confirm the presence and quantity of A. psidii. Those exceeding a defined A. psidii quantity were PCR amplified and sequenced with Oxford Nanopore Technologies and analyzed with a strain-level diagnostic pipeline. A total of 2380 spatiotemporal samples were collected and analyzed for the presence of A. psidii resulting in 350 detections in five of the nine monitored Botanic Gardens. Of these 136 samples underwent detailed strain level diagnostic analysis with 88 being sequenced and 22 obtaining a strain-level diagnostic classification. Results from the study samples confirmed the presence of the pandemic biotype of A. psidii, with no other exotic strains being detected. Our study exemplifies the challenges to implement strain level diagnostics on eDNA at scale while highlighting the value of eDNA-based approaches for pathogen detection in a biosecurity setting and where understanding dynamic distribution is paramount.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774384",
+    "date": "2026-12-17",
+    "authors": "Luo, Z., Heng, N., Hill, K., Moeller, M., Lang, Y., Jones, A., Giblot-Ducray, D., Thompson, N., Stonor, J., Baker, A., Coldrey, P., Boufleur, T. R., McKee, L., Tobias, P. A., Kimber, R., Schwessinger, B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774384v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7090,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.15.774384"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9ae16887dcfee21686328255980b96a7fb4f31f331350c12100895e643bd0fd9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "148cba93eecaefdcdc238b93943ca7030f333f702733b753a44fe24189c3a4f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:26:49.562694+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複雑な環境DNAサンプルを用いた主要な森林病原体の大規模株レベル診断",
+    "abstract_ja": "環境DNA（eDNA）に基づく検出法は、真菌胞子を含む空気中の粒子を介して拡散する病原体を同定するための新たな手法である。現在のeDNAアプローチの多くは、特定の病原体種の検出に焦点を当てており、バイオセキュリティ上の懸念がある病原体系統間の区別は行っていない。本報では、定量的な病原体検出と系統レベルの診断を組み合わせた、大規模なeDNA病原体モニタリングネットワークの概念実証について報告する。本研究では、フトモモ科の樹木に感染し、オーストラリアの在来植物相にとって主要な脅威となる病害に分類される真菌病原体Austropuccinia psidiiを対象に検証を行った。A. psidiiの主要な伝播経路は、動的な大気経路を通じて数千キロメートルに及ぶ長距離を移動可能な空気中の胞子である。我々は、真菌胞子に焦点を当てて空気中の粒子を採取するため、オーストラリア全土の9つの植物園に最先端の完全自動化サイクロンサンプラーを導入した。まず、定量PCR（qPCR）を用いて試料をスクリーニングし、A. psidiiの存在と量を確認した。規定のA. psidii量を超えた試料についてはPCR増幅を行い、Oxford Nanopore Technologiesを用いてシーケンシングを実施し、系統レベルの診断パイプラインで解析した。計2,380件の時空間サンプルを収集してA. psidiiの有無を解析した結果、モニタリング対象となった9つの植物園のうち5つで350件の検出が確認された。これらのうち136件のサンプルについて詳細な系統レベルの診断解析を行い、88件でシーケンシングを実施し、22件で系統レベルの診断分類が得られた。研究サンプルの結果から、A. psidiiのパンデミックバイオタイプの存在が確認され、その他の外来系統は検出されなかった。本研究は、eDNAを用いた系統レベルの診断を大規模に実施する際の課題を示すとともに、バイオセキュリティ環境下および動的な分布の把握が極めて重要となる状況における病原体検出へのeDNAベースのアプローチの有用性を浮き彫りにするものである。"
   }
 ]
