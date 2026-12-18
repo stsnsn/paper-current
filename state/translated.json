@@ -428895,5 +428895,304 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "2つの異なるLRRドメインを有するNLRタンパク質が、コムギうどんこ病に対する抵抗性を媒介する。",
     "abstract_ja": "うどんこ病は、小麦に甚大な被害をもたらす真菌性病害である。普通小麦の野生近縁種であるAegilops caudataは、うどんこ病に対して極めて高い抵抗性を示す。しかし、Ae. caudataにおける染色体構造変異の存在および参照ゲノムの欠如により、本種からの抵抗性遺伝子のクローニングおよび育種への応用が著しく妨げられてきた。本報では、マップベースクローニング、共線性、およびPm7C直接ドナートランスクリプトーム解析を統合することにより、Ae. caudataからうどんこ病抵抗性遺伝子Pm7Cをクローニングしたことを報告する。Pm7Cは、2つの異なるLRRドメインを有するヌクレオチド結合型ロイシンリッチリピート（NLR）タンパク質をコードしている。Pm7Cの抵抗性機能は、変異導入、遺伝子サイレンシング、およびトランスジェニックアッセイによって検証された。Pm7Cのコイルドコイル（CC）ドメインは細胞死を誘導し、自己会合する。さらに、我々はPm7Cの遺伝子浸透系統群およびPm7C特異的な診断用分子マーカーを開発した。Pm7Cのクローニングは、NLRタンパク質を介した病害抵抗性を解明し、小麦育種への導入を加速させるであろう。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78868-0",
+    "title": "Ketogenic diet stimulates tumor cGAS-Sting pathway and attenuates systemic inflammation via Flavonifractor plautii derived uridine.",
+    "abstract": "Cancer progression is frequently accompanied by systemic inflammation and host-wide disturbances, including neuroinflammation-associated cognitive impairment, yet interventions that simultaneously target tumor growth and host dysfunction remain limited. Here we show that a ketogenic diet suppresses tumor growth while improving emotional and cognitive deficits in tumor-bearing mice. The diet elevates circulating and intratumoral uridine and enriches Flavonifractor plautii, a gut bacterium that contributes to host uridine availability. In tumor cells and patient-derived organoids, uridine cooperates with β-hydroxybutyrate to promote cytosolic DNA accumulation and activate cGAS-Sting signaling, consistent with enhanced antitumor immune activity. In parallel, ketogenic diet, uridine supplementation and F. plautii transplantation reduce systemic and hippocampal inflammatory readouts and improve neurobehavioral phenotypes. These findings identify a diet-microbiota-metabolite axis that links ketogenic metabolism to tumor immune signaling and reduced peripheral-to-brain inflammation in preclinical cancer models.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78868-0",
+    "date": "2026-11-02",
+    "authors": "Zhang H, Deng L, Xie H, Shi J, Qin Q, Xu C, Liu C, Xu Z, Lin S, Ruan G, Li X, Bu Z, Wang Y, Ruan H, Li X, Zhang L, Wang S, Chen Y, Li C, Chen Y, Luo C, Wang J, Wang Z, Tang M, Liu T, Chen Y, Zheng X, Liu X, Zhao H, Hu H, Guo B, Chen Z, Yuan Z, Zhu S, Jiang X, Shi H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145064",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841862",
+    "pmid": "43145064",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3505,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78868-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38f986f21f1ffc469298162c88755b28641c0d57f32433866e3147a80fd8c9a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4ce6ca5d3a4686039c68ef174d9932754598ea716c78422da9f5b6df135c5dbf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ケトジェニック食は、Flavonifractor plautii由来のウリジンを介して腫瘍のcGAS-Sting経路を活性化し、全身性炎症を軽減する。",
+    "abstract_ja": "がんの進行には、神経炎症に伴う認知機能障害を含む全身性炎症や宿主全体の障害がしばしば伴うが、腫瘍増殖と宿主機能障害の双方に同時に作用する介入策は依然として限られている。本研究では、ケトジェニック食が腫瘍担持マウスにおいて腫瘍増殖を抑制するとともに、情動および認知機能の障害を改善することを示す。この食事療法は、循環血中および腫瘍内尿素を上昇させ、宿主における尿素の利用能に寄与する腸内細菌であるFlavonifractor plautiiを増殖させる。腫瘍細胞および患者由来オルガノイドにおいて、尿素はβ-ヒドロキシ酪酸と協調して細胞質DNAの蓄積を促進し、cGAS-Stingシグナル伝達を活性化させ、これは抗腫瘍免疫活性の亢進と一致する。並行して、ケトジェニック食、尿素補充、およびF. plautii移植は、全身性および海馬の炎症指標を低下させ、神経行動学的表現型を改善する。これらの知見は、前臨床がんモデルにおいて、ケトジェニック代謝を腫瘍免疫シグナル伝達および末梢から脳への炎症軽減に結びつける「食事-微生物叢-代謝物軸」を特定するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79107-2",
+    "title": "The Genome Atlas of 1,020 Probands and 409 Unaffected Parents Decodes the Clinical Heterogeneity in β-thalassemia.",
+    "abstract": "β-thalassemia is an extensively studied monogenic disorder, yet the basis of its striking phenotypic diversity remains unresolved. Here we present the 1000 β-Thalassemia Genomes Project (KbTGP), providing the first comprehensive atlas of 1,429 Chinese genomes (1,020 probands and 409 unaffected parents, 61.63× coverage) linked to 77 clinical traits. We identify 11 independent phenotype-associated loci in probands, and 15 additional loci by integrating 2,746 ethnically matched controls from the NyuWa Project and the 1000 Genomes Project. Functional experiments further highlight non-coding regions at 17p13.3 and the autophagy-related gene PIK3C3 as modulators of thalassemic phenotypes. Loss-of-function structural variants are enriched in hemoglobinopathy-related genes, and structural variants in TF and SLC25A37 are significantly associated with iron metabolism and fetal hemoglobin, respectively. Notably, de novo structural variants and clonal hematopoiesis mutations are enriched in severe cases. These findings collectively establish a phenome-genome resource that delineates the genetic architecture of β-thalassemia, offering candidate targets for precision therapies and laying the groundwork for future research into dissecting the Mendelian disease variability.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79107-2",
+    "date": "2026-11-02",
+    "authors": "Ye Y, Huang Y, Deng L, Liu X, Guo X, Zhang Q, Zhao Y, Xie D, Long Y, Li S, Fang M, Niu C, Zhang P, Qin L, Zeng J, Gao Y, Li Y, Liao L, Cai J, Liu R, Zhang X, Zeng L, Li Y, Lin B, Li K, Hua X, Huang B, Qin H, Huang Y, Huang Z, Lao J, Qu X, Chen J, Feng X, Liu Q, Chen X, Chen W, Lin W, Zhou X, Ling L, Lu Z, Song X, Zeng Q, Chen Y, Liang Y, Long X, Qin J, Yan L, Zhu W, Yu L, Fan C, Tang D, Zhong T, Tan J, Zhu H, Sun Y, Li L, Tang X, Tan X, Yang Z, Shi Y, Yan X, Yu D, Jin L, Mohandas N, Rao S, He S, Jin X, Xu S, Xu X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132767",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13834190",
+    "pmid": "43132767",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3507,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79107-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5e7fbb327ca6fb1ed8088a13fb311e63db6c8fa312e052ea6c894e1853a8038c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "88a40afa9efb96d04e03dde97e097b41841ed258fa0cbda53cc7668a4c1b0262",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "1,020名の被験者と409名の非罹患親を対象としたゲノムアトラスは、β-サラセミアにおける臨床的不均一性を解明する。",
+    "abstract_ja": "β-サラセミアは広範に研究されてきた単一遺伝子疾患であるが、その顕著な表現型の多様性の根拠は依然として解明されていない。本研究では、1,000 β-サラセミア・ゲノム・プロジェクト（KbTGP）を提示し、77の臨床形質に関連付けられた1,429の中国人ゲノム（プロバンド1,020例、非罹患親409例、カバレッジ61.63×）からなる初の包括的アトラスを提供する。プロバンドにおいて11の独立した表現型関連遺伝子座を同定し、さらにNyuWaプロジェクトおよび1,000ゲノムプロジェクトから得られた2,746例の民族的にマッチした対照群を統合することで、15の追加遺伝子座を同定した。機能実験により、17p13.3の非コード領域およびオートファジー関連遺伝子PIK3C3が、サラセミア表現型の調節因子であることがさらに明らかになった。機能喪失型構造変異はヘモグロビン異常関連遺伝子に濃縮されており、TFおよびSLC25A37の構造変異は、それぞれ鉄代謝および胎児ヘモグロビンと有意に関連していた。特筆すべきは、重症症例においてde novo構造変異およびクローン性造血変異が濃縮されていることである。これらの知見を総合すると、β-サラセミアの遺伝的構造を解明する表現型ゲノムリソースが確立され、精密医療の候補標的が提示されるとともに、メンデル遺伝疾患の多様性を解析する今後の研究の基盤が築かれる。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774539",
+    "title": "Silent neuroinvasion and lethal disease: a Collaborative Cross mouse model of peripheral St. Louis encephalitis virus infection",
+    "abstract": "St. Louis encephalitis virus (SLEV) is a mosquito-borne orthoflavivirus that re-emerged in the western United States in 2015. Most human infections are asymptomatic or mild, yet existing mouse models rely largely on immunodeficient animals, intracranial inoculation, or mouse brain-passaged virus, modeling only lethal neurovirulence. We inoculated genetically diverse Collaborative Cross (CC) mice subcutaneously with minimally passaged SLEV. CC 071 mice developed progressive neurologic disease reaching humane endpoints with infectious virus in the brain. By contrast, five CC recombinant inbred intercross (RIX) lines remained clinically normal while supporting viral RNA replication in blood, spleen, and draining popliteal lymph node and generating neutralizing antibody. SLEV RNA nonetheless reached the brain in four of five lines, and infectious virus was recovered from some clinically normal animals, dissociating neuroinvasion from disease. Neuroinvasion frequency (0/8 to 3/10 per line) was not explained by peripheral viral burden. Interferon pathway gene expression was inversely associated with SLEV RNA levels 3 dpi, consistently in direction across all six genes but significant for Rigi alone after correction for multiple comparisons. Comparing a historical 2003 SLEV strain with five post-2015 strains in CC RIX 024 x 023, the most recently isolated strains reached the highest draining lymph node RNA levels, although the historical strain was the most neuroinvasive overall. Collectively these CC lines span asymptomatic neuroinvasion to lethal encephalitis and show that host genetic background and viral strain each shape SLEV outcomes, providing a new clinically relevant tool for SLEV modeling.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774539",
+    "date": "2026-12-17",
+    "authors": "Flores Rodriguez, M. A., Liu, H., Carroll, T. D., Pinto, A., Coffey, L. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774539v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "tool",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "genetic",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7059,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774539"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1a1b1644358162a944491bb69eac661469cadcb22edb7fc8640faa959fc144f6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39162ad71aa6badecec52538c1cdd84a7361519a9d9bf3834d2b742b43a6ee79",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "不顕性神経侵襲と致死性疾患：末梢性セントルイス脳炎ウイルス感染の共同研究型マウスモデル",
+    "abstract_ja": "セントルイス脳炎ウイルス（SLEV）は、2015年に米国西部で再出現した蚊媒介性オルソフラビウイルスである。ヒトへの感染の多くは無症状または軽症であるが、既存のマウスモデルは主に免疫不全動物、頭蓋内接種、あるいはマウス脳通過ウイルスに依存しており、致死的な神経病原性のみをモデル化している。我々は、遺伝的多様性を有するCollaborative Cross（CC）マウスに、最小限の継代を行ったSLEVを皮下接種した。CC 071マウスでは進行性の神経疾患が発症し、脳内に感染性ウイルスが認められる人道的エンドポイントに達した。対照的に、5系統のCC組換え近交系交雑（RIX）系統は、血液、脾臓、および所属リンパ節においてウイルスRNAの複製を維持し、中和抗体を産生しながらも、臨床的には正常であった。それにもかかわらず、5系統中4系統でSLEV RNAが脳に到達し、一部の臨床的に正常な動物から感染性ウイルスが回収されたことから、神経侵襲と疾患は切り離されていることが示された。神経侵襲の頻度（1系統あたり0/8～3/10）は、末梢のウイルス量では説明できなかった。インターフェロン経路遺伝子の発現は、3日齢（dpi）におけるSLEV RNAレベルと逆相関しており、6つの遺伝子すべてで一貫して同様の傾向を示したが、多重比較補正後ではRigiのみで有意であった。CC RIX 024 x 023において、2003年の歴史的なSLEV株と2015年以降の5つの株を比較したところ、最も最近に分離された株が所属リンパ節RNAレベルの最高値を示したが、全体としては歴史的な株が最も神経侵襲性が高かった。総じて、これらのCC系統は無症状の神経侵襲から致死的な脳炎までを網羅しており、宿主の遺伝的背景とウイルス株がそれぞれSLEVの転帰を規定することを示しており、SLEVモデリングのための新たな臨床的意義を持つツールを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774444",
+    "title": "A Study on Strain-Level SNV Signatures in Tongue Coating Microbiota Associated with Halitosis",
+    "abstract": "Objectives To assess how strain-level variation within the tongue coating microbiome in relation to halitosis-associated microbial dysbiosis and sulfur metabolic potential. Methods We explored contributions of tongue-coating microbial dysbiosis and strain-level SNV variation to sulfur metabolism and volatile sulfur compounds production via metagenomic profiling of 60 young adults, comprising 33 individuals with halitosis and 27 non-halitosis controls. Candidate antimicrobial peptides (AMP) were profiled for differential peptide features and assess their associations with odor-associated bacteria. Results The halitosis group exhibited sparsely connected microbial networks with clear modularity, and Eubacterium sulci, Mogibacterium diversum and Alloprevotella tannerae formed a tightly correlated subnetwork. Further strain-level analysis identified shared SNVs, including SNV8 and SNV31, that were associated with enrichment of these three odor-associated bacteria, which were further linked to enhanced sulfur amino acid biosynthesis and may thereby contribute to the production of multiple odor-related gases. Five-fold cross-validation confirmed good diagnostic performance of halitosis, achieving AUCs of 0.856 (95% CI: 0.741-0.951) for the species-only model and 0.861 (95% CI: 0.756-0.948) for the species-plus-SNV model. Beyond bacterial features, AMP profiling revealed peptide signatures inversely associated with most odor-associated bacteria, which were specifically present in a subset of non-halitosis samples. Conclusions These findings clarify microbial mechanisms underlying oral malodor and uncover the combined predictive value of microbial taxa, strain variants and AMPs, offering new perspectives for the diagnosis and microbiome-targeted management of halitosis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774444",
+    "date": "2026-12-17",
+    "authors": "Li, X., Zhang, H., Wang, X., Qin, H., Nan, L., Wei, Z., Kuang, Z., Zeng, X., Chen, X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774444v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7060,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774444"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2c33cd615155b58b1f6a2342e4c6fd1bdbc8175e51d7daf3aaf3ee8e96ba7478",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "74498541b726e4a6c5f2893806e4625e5049e628aa7042e15b09a70a085f17ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:05:03.615335+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口臭に関連する舌苔微生物叢における菌株レベルのSNVシグネチャーに関する研究",
+    "abstract_ja": "目的 舌苔マイクロバイオームにおける菌株レベルの変動が、口臭関連の微生物叢異常および硫黄代謝能とどのように関連しているかを評価すること。方法 口臭を有する33名および口臭のない対照群27名の若年成人計60名を対象にメタゲノムプロファイリングを行い、舌苔の微生物叢異常および菌株レベルのSNV変動が硫黄代謝および揮発性硫黄化合物の産生に及ぼす寄与を検討した。候補抗菌ペプチド（AMP）についてペプチド特性の差異をプロファイリングし、臭気関連細菌との関連性を評価した。結果 口臭群では、明確なモジュール性を有する疎な微生物ネットワークが認められ、Eubacterium sulci、Mogibacterium diversum、およびAlloprevotella tanneraeが密接に相関したサブネットワークを形成していた。さらなる菌株レベルの解析により、SNV8およびSNV31を含む共通のSNVが同定され、これらはこれら3種の臭気関連細菌の濃縮に関連していた。また、これらは硫黄アミノ酸生合成の亢進に関連しており、それによって複数の臭気関連ガスの産生に寄与している可能性がある。5分割交差検証により、口臭の良好な診断性能が確認され、種のみのモデルでAUC 0.856（95% CI: 0.741-0.951）、種＋SNVモデルでAUC 0.861（95% CI: 0.756-0.948）が得られた。細菌特性に加え、AMPプロファイリングにより、ほとんどの臭気関連細菌と逆相関するペプチドシグネチャーが明らかになり、これらは口臭のないサンプルの一部に特異的に認められた。結論 本知見は、口腔異臭の根底にある微生物学的メカニズムを解明するとともに、微生物分類群、菌株変異体、およびAMPの複合的な予測価値を明らかにするものであり、口臭の診断およびマイクロバイオームを標的とした管理に新たな視点を提供するものである。"
   }
 ]
