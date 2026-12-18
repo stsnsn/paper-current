@@ -430717,5 +430717,308 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "高山砂地生態系における3種の生物地殻タイプ下でのC–N–P–Sサイクリングと糖質分解遺伝子プロファイルの対比",
     "abstract_ja": "生物起源の土壌クラストは対照的な表面環境を形成するが、異なるクラストタイプ下における炭素（C）、窒素（N）、リン（P）、硫黄（S）、および炭水化物分解遺伝子の組織化については、依然として十分に解明されていない。我々は、高山帯の砂質生態系において、藻類、地衣類、およびコケが優占する生物クラスト下の土壌から得られた9つのショットガンメタゲノムを、被覆タイプごとに3つの複合生物学的レプリケートを用いて解析した。KEGGおよびCAZyアノテーションは、生態学的指針に基づくStrictマトリクスへと再編成され、そこには12個のC、35個のN、47個のP、および37個のS KOと、55個の触媒型CAZyファミリーが含まれていた。厳密なPERMANOVA、PERMDISP、および特徴量レベルの置換検定を、Expanded-set、グローバルFDR、および層間感度解析と組み合わせた。すべてのStrictプロファイルは被覆タイプ間で異なっていた。炭素と硫黄は分散の差が検出されずに分離していたが、N、P、およびCAZyにおいても不均等な分散が認められた。藻類土壌では、カルビン・ベンソン・バッシャムマーカーの総和と、複数のNおよびP獲得遺伝子が最も多く認められた。地衣類土壌では、酢酸、脱窒関連、ホスホネート利用、および有機硫黄モジュールの平均値が最も高かった。コケ土壌では、セルロース/ヘミセルロースおよびペクチンモジュールを含む触媒型CAZyの相対的被覆率の平均値が最も高く、推定無機P可溶化および複数の硫酸同化遺伝子の平均値も高かった。全サンプルを対象とした10件の層間距離相関はすべて有意であり、C-N、C-P、N-P、N-S、およびP-Sは、グループ保持感度解析においても有意であった。拡張特徴量セットは、すべての層において多変数のグループパターンを保持し、1層除外コンセンサス解析においても安定していた。環境関連性は同様の被覆関連勾配に従っていたが、グループ保持検定後には保持されなかった。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1996016",
+    "title": "Long-read characterisation of carbapenemase-encoding plasmids in carbapenem-resistant Klebsiella pneumoniae from Cape Town hospitals",
+    "abstract": "IntroductionKlebsiella pneumoniae is a leading driver of multidrug-resistant (MDR) healthcare-associated infections among vulnerable patients in South Africa, with key resistance determinants predominantly plasmid-borne.MethodsWe used long-read whole-genome sequencing to characterise the genomic lineages and plasmid content of 24 MDR K. pneumoniae isolates recovered from five out of six Cape Town hospitals between November 2020 and November 2022.ResultsFourteen of the 24 patients had documented HIV co-infection, while HIV status was not recorded for the remaining ten. Invasive device use, prior surgery and previous carbapenem exposure were common. The majority of isolates belonged to recognised global high-risk lineages including ST2497-K64 (n = 7), ST17-K25 (n = 5), ST307-K102 (n = 5), ST1927-K2 (n = 3), and ST219-K114 (n = 2). We identified plasmids of high genetic similarity shared between distinct host backgrounds: ColKP3/IncX3 multireplicon plasmids carrying blaOXA-181 in ST17 (n = 5) and ST307 (n = 3), and IncL/M(pOXA-48) plasmids carrying blaOXA-48 in ST1927 (n = 3) and ST219 (n = 2). A cluster of eight indistinguishable ColKP3 plasmids was recovered from ST2497 (n = 7) and ST6787 (n = 1), seven of which carried blaOXA-232. However, core-genome comparison indicated that these two sequence types belong to a single clone; therefore this cluster reflects vertical inheritance rather than horizontal transfer between lineages. Furthermore, we detected instances where structurally distinct plasmid clusters shared the same replicon profile and antimicrobial resistance (AMR) genes. These included IncFIB(K) plasmids carrying blaCTX-M-15 in ST1927 (n = 3), as well as IncFIB(K)/IncFII multireplicon plasmids carrying blaCTX-M-15 distributed across genetically distinct plasmids in ST17 (n = 4) and ST307 (n = 4). Chromosomal integration of blaCTX-M-15 was identified in ST2497 (n = 2), ST6787 (n = 1), and both ST219 (n = 2) isolates, while blaNDM-1 was chromosomally integrated in one ST17 isolate.DiscussionThese findings demonstrate that near-identical AMR plasmids are present in genetically distinct bacterial lineages infecting vulnerable hospitalised patients in South Africa. They also highlight the value of long-read sequencing in resolving the genetic context of the extended-spectrum beta-lactamase and carbapenem-resistance determinants that drive healthcare-associated infections in this setting.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1996016",
+    "date": "2026-12-18",
+    "authors": "Hermine V. Mkrtchyan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1996016",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7079,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.1996016"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d3e8530ca8970e864698dab36b5d5ece6632313aae5ec58e8c4973b82f2a831",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0a0590545807f933a6c1d384528e7933b3fd37095a48e67bc1fda09ae3fd3e13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ケープタウンの病院由来のカルバペネム耐性肺炎桿菌におけるカルバペネマーゼ符号化プラスミドの長期にわたる特性解析",
+    "abstract_ja": "はじめにKlebsiella pneumoniaeは、南アフリカの脆弱な患者における多剤耐性（MDR）医療関連感染症の主要な原因となっており、その主要な耐性決定因子は主にプラスミド媒介性である。方法2020年11月から2022年11月の間にケープタウンの6つの病院のうち5施設から回収された24株のMDR K. pneumoniae分離株について、ロングリード全ゲノムシーケンシングを用いてゲノム系統およびプラスミド含有量を解析した。結果24例中14例でHIV共感染が確認され、残りの10例ではHIVステータスが記録されていなかった。侵襲的デバイスの使用、既往手術、およびカルバペネム系薬剤への曝露歴が認められた。分離株の大部分は、ST2497-K64 (n = 7)、ST17-K25 (n = 5)、ST307-K102 (n = 5)、ST1927-K2 (n = 3)、およびST219-K114 (n = 2) を含む、世界的に認められた高リスク系統に属していた。また、異なる宿主背景間で共有される遺伝的類似性の高いプラスミドを同定した。具体的には、ST17 (n = 5) および ST307 (n = 3) では blaOXA-181 を保持する ColKP3/IncX3 マルチレプリコンプラスミドが、ST1927 (n = 3) および ST219 (n = 2) では blaOXA-48 を保持する IncL/M(pOXA-48) プラスミドが検出された。ST2497 (n = 7) および ST6787 (n = 1) からは、区別不能な8株の ColKP3 プラスミドクラスターが回収され、そのうち7株が blaOXA-232 を保持していた。しかし、コアゲノム比較により、これら2つの配列型は単一のクローンに属することが示された。したがって、このクラスターは系統間の水平伝播ではなく、垂直伝播を反映している。さらに、構造的に異なるプラスミドクラスターが、同一のレプリコンプロファイルおよび薬剤耐性（AMR）遺伝子を共有している事例が検出された。これには、ST1927 (n = 3) における blaCTX-M-15 を保持する IncFIB(K) プラスミドや、ST17 (n = 4) および ST307 (n = 4) の遺伝的に異なるプラスミドに分散して分布する blaCTX-M-15 保持 IncFIB(K)/IncFII マルチレプリコンプラスミドが含まれていた。blaCTX-M-15 の染色体組み込みは ST2497 (n = 2)、ST6787 (n = 1)、および ST219 (n = 2) の両分離株で確認され、blaNDM-1 は ST17 の1株で染色体組み込みが認められた。考察これらの知見は、南アフリカの脆弱な入院患者に感染する遺伝的に異なる細菌系統において、ほぼ同一のAMRプラスミドが存在することを示している。また、本環境における医療関連感染症を惹起する広域β-ラクタマーゼおよびカルバペネム耐性決定因子の遺伝的背景を解明する上で、ロングリードシーケンシングが有効であることを強調するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774145",
+    "title": "Nucleoid-associated proteins in bacteriophages",
+    "abstract": "In the evolutionary arms race between phages and their bacterial hosts, chromatin is a recurrent battleground. To counteract chromatin-based silencing, facilitate integration into the host genome, or subvert the host's ability to launch appropriate transcriptional responses, phages have evolved to manipulate the nucleoid-associated proteins (NAPs) that govern bacterial genome accessibility and regulation. In a few documented instances, this manipulation toolkit includes NAPs themselves, acquired by the phage and then co-opted for its own ends. Whether NAPs are regular constituents of phage genomes, however, and how they are typically deployed to benefit phage fitness remains unknown. Here, we survey more than 150,000 phage genomes to find homologs of three bacterial NAPs -- Lsr2, Hc1, and HU -- to be common parts of phage coding repertoires. Phage NAP homologs often diverge significantly from their closest bacterial counterparts. For Lsr2 and HU, sequence diversity is conspicuously elevated in protein regions important for DNA binding or oligomerization, suggestive of adaptive divergence. Phage NAP homologs often co-segregate with other chromatin-associated proteins, suggesting deployment as part of an integrated programme to manipulate host chromatin or chromatinize the phage's own DNA. Finally, phages that encode NAP homologs tend to have longer genomes and a higher AT content compared to controls suggesting that the acquisition of NAPs has affected phage genome evolution. Overall, our results indicate that NAPs are an important feature of phage biology, extending well beyond the scattered examples known to date.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774145",
+    "date": "2026-12-17",
+    "authors": "Misson, P., Warnecke, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774145v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7084,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.17.774145"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0960901abb493cc91ec2c8e02bf25212b234674c052b5304d658198c9b985b70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "451b2d811a9c568e8d1bcbd1dd8c0d0d3e27614a723b31d5b77bd528b9d4f20b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バクテリオファージにおける核様体関連タンパク質",
+    "abstract_ja": "ファージとその細菌宿主との間で繰り広げられる進化的な軍拡競争において、クロマチンは繰り返し現れる戦場となっている。クロマチンを介したサイレンシングに対抗し、宿主ゲノムへの組み込みを促進し、あるいは宿主の適切な転写応答の発動能力を阻害するため、ファージは細菌ゲノムのアクセシビリティと調節を司る核様体関連タンパク質（NAPs）を操作するように進化してきた。報告されている数少ない事例では、この操作ツールキットにNAPs自体が含まれており、ファージがこれを獲得した上で、自らの目的のために転用している。しかし、NAPsがファージゲノムの常在的な構成要素であるのか、また通常どのように展開されてファージの適応度を高めるのかは依然として不明である。本研究では、15万件以上のファージゲノムを調査し、3種類の細菌NAPs（Lsr2、Hc1、HU）のホモログがファージのコーディングレパートリーの共通構成要素であることを見出した。ファージNAPホモログは、最も近縁な細菌の対応タンパク質から著しく分岐していることが多い。Lsr2およびHUについては、DNA結合やオリゴマー化に重要なタンパク質領域で配列多様性が顕著に高く、これは適応的分岐を示唆している。ファージNAPホモログは、他のクロマチン関連タンパク質と共分離することが多く、宿主クロマチンを操作したり、ファージ自身のDNAをクロマチン化したりするための統合的なプログラムの一環として展開されていることが示唆される。最後に、NAPホモログをコードするファージは、対照群と比較してゲノム長が長く、AT含有量が高い傾向にあり、これはNAPの獲得がファージゲノムの進化に影響を与えたことを示唆している。総じて、我々の結果は、NAPsがファージ生物学の重要な特徴であり、これまで知られていた散発的な例をはるかに超えて存在していることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774252",
+    "title": "Hospital sink drains harbour species-rich microbial communities and are enriched in resistance elements",
+    "abstract": "Hospital sink drains are reservoirs of antimicrobial resistance (AMR) and opportunistic pathogens and may act as potential hotspots for the dissemination of clinically-important AMR genes (ARGs). Whilst sink drains have previously been described as harbouring a diverse microbiome, their microbial ecology remains poorly characterised in relation to other habitats. Here, we characterised the microbiome of 14 hospital sink drain traps using shotgun metagenomic sequencing and whole-genome sequencing of isolates, followed by formal comparisons of species richness, diversity, and ARG content with other published sink drain datasets and 50 samples from various published human- and environmental-associated microbiomes. We show that hospital sink drain samples contain a mixture of environmental-associated species and opportunistic pathogens and harbour diverse collection of ARGs, many of which were associated with MGEs. Comparisons with other microbiomes revealed that sink drains are compositionally distinct, with comparable if not greater observed species richness and Shannon diversity to human microbiomes, and lower than more complex environmental habitats such as soil. Strikingly, sink drains harboured amongst the highest ARG burdens and observed ARG-family richness of the habitats tested. Collectively, our findings provide novel insights into hospital sink drains, placing them within a broader microbial ecological context and highlighting their role as reservoirs of diverse microbial populations containing environmental taxa, opportunistic pathogens, and a substantial resistance gene load.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774252",
+    "date": "2026-12-17",
+    "authors": "McCallum, G. E., Kelbrick, M., Al Farsi, B., Wheatley, S. R., McDonald, C., Khan, M. R., Moore, G., Mclaughlan, D., Folb, J., Hall, J. P. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774252v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7085,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774252"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b11a85b648fe7268766ed21994644c604ba9c7240a00772d80c619df544fdc9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "63f7e173917afe15aebd28206749e1807c8247aa0d055892731a471ca2813e7a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病院の排水口には生物多様性に富んだ微生物群集が生息しており、耐性元素が豊富に含まれている。",
+    "abstract_ja": "病院のシンク排水口は、薬剤耐性（AMR）および日和見病原体のリザーバーであり、臨床的に重要なAMR遺伝子（ARG）の拡散における潜在的なホットスポットとなり得る。これまで、シンク排水口は多様な微生物叢を宿していると記述されてきたが、他の生息環境と比較した微生物生態学的特性は十分に解明されていない。本研究では、ショットガンメタゲノムシーケンシングおよび分離株の全ゲノムシーケンシングを用いて、14箇所の病院シンク排水口トラップの微生物叢を特性評価し、次いで、種豊富度、多様性、およびARG含有量を、既報の他のシンク排水口データセットおよび、既報の様々なヒト・環境関連微生物叢から得られた50検体と正式に比較した。その結果、病院のシンク排水口検体には環境関連種と日和見病原体が混在しており、多様なARG群を宿していることが示され、その多くはMGEに関連していた。他の微生物叢との比較により、シンク排水口は組成的に異なっており、ヒト微生物叢と同等かそれ以上の種豊富度とシャノン多様性が観察される一方で、土壌のようなより複雑な環境生息地よりも低いことが明らかになった。特筆すべきことに、シンク排水口は、試験した生息環境の中で最高レベルのARG負荷量およびARGファミリー豊富度を示した。総じて、本知見は病院のシンク排水口に関する新たな洞察を与えるものであり、それらをより広範な微生物生態学的文脈の中に位置づけるとともに、環境分類群、日和見病原体、および相当な耐性遺伝子負荷を含む多様な微生物集団のリザーバーとしての役割を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774580",
+    "title": "First Molecular and Cytological Evidence of Philaster-Associated Scuticociliatosis and Microbiome Shifts in the Invasive Sea Urchin Diadema setosum from the Eastern Mediterranean Sea",
+    "abstract": "Recurrent mass mortality events (MMEs) of diadematoid sea urchins have caused widespread ecological disruption across tropical and subtropical benthic marine ecosystems. The invasive long-spined sea urchin Diadema setosum has rapidly expanded across the eastern Mediterranean Sea since 2006, where widespread die-offs have been reported. In the Caribbean Sea, the Red Sea, and the western Indian Ocean, mass mortalities of Diadema species have been linked to a pathogenic scuticociliate of the genus Philaster. However, the etiology of Mediterranean mortality events remains uncertain, with previous investigations attributing mortality to opportunistic Vibrio bacteria without detecting eukaryotic parasites. Here, we report the first molecular and cytological evidence of a previously reported disease-associated Philaster lineage in symptomatic D. setosum individuals, sampled in June 2026 at a flow-through seawater facility in Michmoret, on the Mediterranean coast of Israel. Symptomatic individuals exhibited acute spine loss and epidermal lesions, and actively swimming, pyriform scuticociliates were observed in the coelomic fluid. Lineage-specific 18S rRNA gene PCR was performed on coelomic fluid, peristomial tissue, and lesion samples from five symptomatic individuals. All five tested positive in at least one anatomical site. Among asymptomatic individuals, only one weak amplification was detected, in the external peristomial tissue of one individual. Sanger sequencing of positive amplicons confirmed 100% identity with previously reported Philaster apodigitiformis sequences from diseased D. setosum in the Red Sea and southern Aegean Sea. To characterize the disease-associated microbiome, 16S and 18S rRNA metabarcoding was performed across anatomical compartments. 18S rRNA gene sequencing detected Philasterida-related sequences in all symptomatic individuals and across all anatomical compartments examined. Bacterial community composition in the peristomial tissue differed significantly between symptomatic and asymptomatic individuals. Symptomatic peristomial samples showed pronounced enrichment of Nitrincolaceae (mean relative abundance 38.2% versus 0.24% in asymptomatic individuals) and higher relative representation of Vibrio. Vibrio was also detected in affected tissue and coelomic fluid. These findings provide the first molecular and cytological support for Philaster-associated scuticociliatosis in Mediterranean D. setosum and highlight the need for further investigation of its distribution and potential ecological implications for native sea urchin populations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774580",
+    "date": "2026-12-17",
+    "authors": "Yavetz, R., Finkelstein, S., Kantorowitz, M., Tchernov, D., Oren, M., Meron, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774580v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18S rRNA",
+        "18s rrna",
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean",
+          "seawater"
+        ],
+        "genomics": [
+          "18S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7086,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774580"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e8127412ccb0dd355ca4c542ce5ae6f919267088f9c75c7194e84c24308686ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e990be94275e1b1f519addee9878f9170ab00b83e18373514b90eacf2696ae9c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:22:50.517399+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "東地中海産の侵略的ウニDiadema setosumにおけるフィラスター関連鱗片繊毛症およびマイクロバイオーム変動の初の分子・細胞学的証拠",
+    "abstract_ja": "ディアデマ属のウニにおける反復性大量死事象（MME）は、熱帯および亜熱帯の底生海洋生態系に広範な生態学的攪乱をもたらしてきた。侵入種であるナガトゲウニ Diadema setosum は、2006年以降、東地中海全域で急速に分布を拡大しており、そこでは広範な大量死が報告されている。カリブ海、紅海、および西インド洋では、ディアデマ属種の大量死が Philaster 属の病原性スクティコシリアト類に関連しているとされてきた。しかし、地中海における大量死事象の病因は依然として不明であり、これまでの調査では、真核寄生虫は検出されず、日和見的なビブリオ属細菌が死因であるとされていた。本研究では、2026年6月にイスラエルの地中海沿岸ミシュモレットにある海水フロースルー施設で採取した有症状の D. setosum 個体において、既報の疾患関連 Philaster 系統の初の分子生物学的および細胞学的証拠を報告する。有症状個体では急性の棘喪失と表皮病変が認められ、体腔液中には活発に遊泳する梨状のスクティコシリアト類が観察された。有症状個体5個体の体腔液、周口組織、および病変サンプルを用いて、系統特異的な18S rRNA遺伝子PCRを実施した。5個体すべてにおいて、少なくとも1つの解剖学的部位で陽性反応が認められた。無症状個体では、1個体の外部周口組織においてのみ弱い増幅が検出された。陽性アンプリコンのサンガーシーケンシングにより、紅海およびエーゲ海南部の疾患罹患 D. setosum から既報の Philaster apodigitiformis 配列と100%の同一性が確認された。疾患関連マイクロバイオームを特性評価するため、解剖学的区画にわたって16Sおよび18S rRNAのメタバーコーディングを実施した。18S rRNA遺伝子シーケンシングにより、すべての有症状個体および調査したすべての解剖学的区画において Philasterida 関連配列が検出された。周口組織における細菌群集組成は、有症状個体と無症状個体の間で有意に異なっていた。有症状の周口組織サンプルでは、Nitrincolaceae の顕著な濃縮（無症状個体の相対存在量0.24%に対し、平均相対存在量38.2%）と、ビブリオ属の相対的な割合の上昇が認められた。ビブリオ属は罹患組織および体腔液からも検出された。これらの知見は、地中海の D. setosum における Philaster 関連スクティコシリアト症の初の分子生物学的および細胞学的根拠を提供するものであり、その分布および在来のウニ個体群への潜在的な生態学的影響に関するさらなる調査の必要性を浮き彫りにしている。"
   }
 ]
