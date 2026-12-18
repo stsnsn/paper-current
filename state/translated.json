@@ -431311,5 +431311,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "複雑な環境DNAサンプルを用いた主要な森林病原体の大規模株レベル診断",
     "abstract_ja": "環境DNA（eDNA）に基づく検出法は、真菌胞子を含む空気中の粒子を介して拡散する病原体を同定するための新たな手法である。現在のeDNAアプローチの多くは、特定の病原体種の検出に焦点を当てており、バイオセキュリティ上の懸念がある病原体系統間の区別は行っていない。本報では、定量的な病原体検出と系統レベルの診断を組み合わせた、大規模なeDNA病原体モニタリングネットワークの概念実証について報告する。本研究では、フトモモ科の樹木に感染し、オーストラリアの在来植物相にとって主要な脅威となる病害に分類される真菌病原体Austropuccinia psidiiを対象に検証を行った。A. psidiiの主要な伝播経路は、動的な大気経路を通じて数千キロメートルに及ぶ長距離を移動可能な空気中の胞子である。我々は、真菌胞子に焦点を当てて空気中の粒子を採取するため、オーストラリア全土の9つの植物園に最先端の完全自動化サイクロンサンプラーを導入した。まず、定量PCR（qPCR）を用いて試料をスクリーニングし、A. psidiiの存在と量を確認した。規定のA. psidii量を超えた試料についてはPCR増幅を行い、Oxford Nanopore Technologiesを用いてシーケンシングを実施し、系統レベルの診断パイプラインで解析した。計2,380件の時空間サンプルを収集してA. psidiiの有無を解析した結果、モニタリング対象となった9つの植物園のうち5つで350件の検出が確認された。これらのうち136件のサンプルについて詳細な系統レベルの診断解析を行い、88件でシーケンシングを実施し、22件で系統レベルの診断分類が得られた。研究サンプルの結果から、A. psidiiのパンデミックバイオタイプの存在が確認され、その他の外来系統は検出されなかった。本研究は、eDNAを用いた系統レベルの診断を大規模に実施する際の課題を示すとともに、バイオセキュリティ環境下および動的な分布の把握が極めて重要となる状況における病原体検出へのeDNAベースのアプローチの有用性を浮き彫りにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774549",
+    "title": "Genomic relatedness and phenotypic similarity of Escherichia coli strains co-occurring in human gut microbiome samples",
+    "abstract": "Distinct strains of the same species can coexist within an individual's gut microbiome, yet the ecological basis for coexistence of closely related lineages remains unclear. Here, we hypothesized average genomic and phenotypic similarity would differ for sets of Escherichia coli strains from the same versus different individuals' gut microbiomes, with the direction of any difference informing our understanding of which ecological processes determine within-individual-microbiome strain diversity. To test this, we sampled E. coli diversity in stool from ten healthy individuals by fingerprinting 100 chromogenically selected colonies per sample using REP-PCR, detecting co-occurring strains (multiple strains in a single sample) in 40% of samples. Co-occurring strains tended to be genomically more closely related than we would expect by chance, but this signal reflected their enrichment within phylogroups A and B1, rather than greater similarity at finer genomic scales. Co-occurring strain pairs had more similar metabolic profiles than random pairs across 95 single-carbon-source environments, primarily because of similar average biomass production across substrates, rather than which carbon sources they could use. We detected inhibitory interactions between some strain pairs, but found no evidence of reduced reciprocal inhibition among co-occurring strains. Finally, although accessory-genome composition showed no consistent association with co-occurrence, one co-occurring pair uniquely shared an antagonism-related genomic island. Overall, the genomic and phenotypic similarities observed among co-occurring E. coli strains are more consistent with habitat filtering by shared environmental constraints than with reduced intraspecific competition as a driver of strain co-occurrence in gut microbiome samples.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774549",
+    "date": "2026-12-17",
+    "authors": "Boumasmoud, M., Rigendinger, E., Hall, A. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774549v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7091,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774549"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6467d7d3bd0904f764368bed0521501d69d5c81ea5f093f3d8493e1786ff10ed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae196d1b75694d341e09e455f8a20798d028013460fdae05702fea78166c7ce4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト腸内細菌叢サンプルに共起する大腸菌株のゲノム関連性と表現型類似性",
+    "abstract_ja": "同一種の異なる菌株が個体の腸内マイクロバイオーム内で共存し得るが、近縁な系統が共存する生態学的基盤は依然として不明である。本研究では、同一個体と異なる個体の腸内マイクロバイオーム由来の大腸菌（Escherichia coli）菌株群において、ゲノムおよび表現型の平均類似度が異なるという仮説を立て、その差異の方向性が、個体内マイクロバイオームにおける菌株多様性を決定づける生態学的プロセスの理解に寄与すると考えた。これを検証するため、健常者10名の便から大腸菌の多様性をサンプリングし、REP-PCRを用いて1検体あたり100個の発色性選抜コロニーをフィンガープリント解析した結果、検体の40%において共起菌株（単一検体中に複数の菌株が存在する状態）が検出された。共起菌株は、偶然に期待されるよりもゲノム的に近縁である傾向が見られたが、このシグナルは、より微細なゲノムスケールでの類似性の向上ではなく、フィログルプAおよびB1における濃縮を反映したものであった。共起菌株ペアは、95種類の単一炭素源環境において、ランダムなペアよりも代謝プロファイルが類似していた。これは主に、どの炭素源を利用できるかではなく、基質を横断した平均バイオマス生産量が類似していたためである。一部の菌株ペア間で抑制相互作用が検出されたが、共起菌株間で相互抑制の低下を示す証拠は見出されなかった。最後に、補助ゲノム組成は共起性と一貫した関連を示さなかったが、ある共起ペアのみが拮抗作用に関連するゲノムアイランドを共有していた。総じて、共起する大腸菌菌株間で観察されたゲノムおよび表現型の類似性は、腸内マイクロバイオーム検体における菌株共起の駆動要因として、種内競争の低下よりも、共通の環境制約による生息地フィルタリングと整合的である。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774493",
+    "title": "FIRST REPORT OF PARAHENIPAVIRUS IN THE UNITED KINGDOM IDENTIFIES A PREVIOUSLY OVERLOOKED OPEN READING FRAME AND REVEALS STEPWISE DIVERSIFICATION OF GENE CONTENT",
+    "abstract": "Members of the genus Parahenipavirus (PhV) are Henipavirus-like rodent- and shrew-associated paramyxoviruses. Despite a growing number of available genomes and the reported zoonotic potential of two members, PhV remains poorly characterised, particularly with limited understanding of the unique accessory proteins that define the genus. Here, we used comparative metagenomic surveillance of native Sorex minutus, Sorex araneus, and Neomys fodiens and invasive Crocidura russula, across three regions of England. PhV was detected in S. araneus and C. russula, representing the first report of the genus in the United Kingdom. Although PhV was only detected in three out of eleven S. araneus specimens, frequent co-infection enabled the recovery of eight near-complete genomes representing at least seven novel lineages. Additionally, the previously described Denwin virus was identified in eleven out of thirty-two C. russula specimens. Phylogeny and comparative genomic analysis revealed three distinct genomic architectures within PhV and identified a previously overlooked open reading frame (ORF) encoding a putative accessory protein we term XA (X-associated) that is present in all available PhV genomes. In conjunction with the previously described X and X1 hypothetical proteins, XA forms a repertoire of hypothetical accessory proteins, unique to PhV, that we propose to term the accessory X locus. Structural predictions, multimer modelling, and sequence analysis further revealed lineage-specific motifs within this accessory X locus, providing a framework for future experimental investigation of these uncharacterised accessory proteins.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774493",
+    "date": "2026-12-17",
+    "authors": "Maskell, D., Briggs, T., Amaya-Cuesta, J., Schlachter, A.-L., Jorge, D., Bernard, M., Henderson, D., Graham, C., Smith, G. C., Gupta, Y. K., McElhinney, L. M., Schilling, M. C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774493v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7092,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774493"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a5d37421c1ba71a16ed184cccaeded78e2aca4d42bf53f2427075de044c857aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "63342092ea181c7e581f1a94f72f54a0e1ec670d4b7a65a37dac5faa325ff4e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "英国におけるパラヘニパウイルスの初報告により、これまで見落とされていたオープンリーディングフレームが特定され、遺伝子内容の段階的な多様化が明らかになった。",
+    "abstract_ja": "Parahenipavirus（PhV）属のメンバーは、ヘニパウイルス様の齧歯類およびトガリネズミ関連パラミクソウイルスである。利用可能なゲノム数が増加し、2つのメンバーについて人獣共通感染の可能性が報告されているものの、PhVの特性解析は依然として不十分であり、特に本属を定義づける特有のアクセサリータンパク質に関する理解は限られている。本研究では、イングランドの3つの地域において、在来種のSorex minutus、Sorex araneus、Neomys fodiens、および外来種のCrocidura russulaを対象とした比較メタゲノムサーベイランスを実施した。PhVはS. araneusおよびC. russulaから検出され、これは英国における本属の初の報告となった。PhVはS. araneusの11検体のうち3検体からのみ検出されたが、頻繁な共感染により、少なくとも7つの新規系統を代表する8つのほぼ完全なゲノムを回収することができた。さらに、既報のDenwinウイルスがC. russulaの32検体のうち11検体から同定された。系統解析および比較ゲノム解析により、PhV内に3つの異なるゲノム構造が存在することが明らかになり、また、利用可能なすべてのPhVゲノムに存在する、我々がXA（X-associated）と呼ぶ推定アクセサリータンパク質をコードする、これまで見落とされていたオープンリーディングフレーム（ORF）が同定された。既報のXおよびX1仮説タンパク質と併せて、XAはPhVに特有の仮説アクセサリータンパク質のレパートリーを形成しており、我々はこれをアクセサリーX遺伝子座と呼ぶことを提案する。構造予測、マルチマーモデリング、および配列解析により、このアクセサリーX遺伝子座内に系統特異的なモチーフがさらに明らかとなり、未特性解析のこれらのアクセサリータンパク質に関する今後の実験的研究のための枠組みが提供された。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774556",
+    "title": "COMPARATIVE GENOMICS REVEALS CANDIDATE MARKERS ASSOCIATED WITH SOMATIC CELL COUNT IN AEROCOCCUS URINAEEQUI FROM DAIRY COWS",
+    "abstract": "Aerococcus urinaeequi is frequently isolated from bovine milk samples, yet its ecological role in the mammary gland (MG) and its relationship to udder health remain poorly understood. In the literature, several studies have identified A. urinaeequi as a beneficial member of the bovine udder microbiome, while other studies have correlated its presence with subclinical mastitis and hypothesized that it may be a mammary pathogen. In this study, we hypothesized that genomic differences at the subspecies level may underlie the differences in inflammation observed in the MG in cattle colonized by A. urinaeequi. To investigate this hypothesis, we used comparative genomics to characterize and compare 71 A. urinaeequi isolates from dairy cows with low ( 200,000 cells/mL; 14 isolates) somatic cell counts (SCCs). Whole genome sequencing data revealed substantial intraspecies diversity, with an open pangenome comprising 2,877 orthogroups (OGs), including 1,477 core and 1,400 accessory OGs. Core genome phylogeny and accessory genome analyses showed partial concordance, with Group A composed exclusively of low and medium SCC isolates and forming a coherent accessory genome cluster. Screening of accessory functional features showed broad conservation of clpP, vanT and vanY, whereas other antimicrobial resistance genes, putative virulence factors, and bacteriocin genes were unevenly distributed and did not clearly separate isolates by SCC category. Machine learning analyses using Random Forest and elastic net identified complementary sets of OGs that distinguished SCC categories. Across both analyses, several markers enriched in low SCC isolates were linked to carbohydrate catabolism, sugar processing, substrate transport, and broader metabolic functions. In contrast, some OGs depleted in low SCC isolates included genes associated with mobile elements, stress response, and genome plasticity. No clear virulence factors were identified to suggest that a pathotype of A. urinaeequi exists. Instead, these findings suggest that some differences in A. urinaeequi found in high and low SCC milk samples may reflect their ability to survive in a highly inflammatory environment, rather than being the cause of that inflammation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774556",
+    "date": "2026-12-17",
+    "authors": "Cai, Z., Rich, K., Dagenais, V., Sinkins, M., Feng, Z., Nguyen, N. S., Brouillette, E., Dufour, S., Malouin, F., De Buck, J., Ronholm, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774556v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7093,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.16.774556"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b20022f18212262da57737d3c469970509f979effbcac3a1bc9926bc9f140e44",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b42531c697ec6b700e833f3bb89f696d1285e156ee5b9d64baf5bd0e0f3e2d9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "比較ゲノミクスにより明らかになった乳牛由来Aerococous urinaeequiの体細胞数に関連する候補マーカー",
+    "abstract_ja": "Aerococcus urinaeequiはウシの乳検体から頻繁に分離されるが、乳腺（MG）における生態学的役割や乳房の健康との関連性については十分に解明されていない。文献では、複数の研究がA. urinaeequiをウシ乳房マイクロバイオームの有益な構成員として同定している一方で、他の研究ではその存在を不顕性乳腺炎と関連付け、乳腺病原体である可能性を仮説として立てている。本研究では、亜種レベルのゲノム差異が、A. urinaeequiが定着したウシの乳腺で観察される炎症の差異の根底にある可能性を仮説として立てた。この仮説を検証するため、比較ゲノミクスを用いて、体細胞数（SCC）が低い（200,000 cells/mL；14株）乳牛由来のA. urinaeequi分離株71株の特性解析および比較を行った。全ゲノムシーケンシングデータにより、種内に大きな多様性が認められ、1,477個のコアOGと1,400個のアクセサリーOGを含む、2,877個のオルソグループ（OG）からなるオープンパンゲノムが明らかになった。コアゲノムの系統解析およびアクセサリーゲノム解析では部分的な一致が見られ、グループAは低および中SCC分離株のみで構成され、一貫したアクセサリーゲノムクラスターを形成していた。アクセサリー機能形質のスクリーニングでは、clpP、vanTおよびvanYの広範な保存が認められたが、その他の薬剤耐性遺伝子、推定病原因子、およびバクテリオシン遺伝子は不均一に分布しており、SCCカテゴリーによる分離を明確に示すものではなかった。ランダムフォレストおよびエラスティックネットを用いた機械学習解析により、SCCカテゴリーを区別する相補的なOGセットが同定された。両解析において、低SCC分離株に豊富に含まれる複数のマーカーが、炭水化物異化、糖処理、基質輸送、およびより広範な代謝機能に関連していた。対照的に、低SCC分離株で減少していた一部のOGには、可動性エレメント、ストレス応答、およびゲノム可塑性に関連する遺伝子が含まれていた。A. urinaeequiのパスタイプが存在することを示唆する明確な病原因子は同定されなかった。むしろ、これらの知見は、高SCCおよび低SCCの乳検体に見られるA. urinaeequiのいくつかの差異が、炎症の原因であるというよりも、高度に炎症的な環境下で生存する能力を反映している可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.15.774443",
+    "title": "Contact-dependent cyanobactericidal activity of Chromobacterium rhizoryzae UM16 against Microcystis aeruginosa revealed by comparative proteomics and electron microscopy",
+    "abstract": "Harmful cyanobacterial blooms driven by Microcystis aeruginosa pose increasing threats to freshwater ecosystems and public health worldwide. Although biological control has emerged as a promising and sustainable mitigation strategy, the molecular mechanisms underlying contact-dependent algicidal bacteria remain largely uncharacterized. In this study, Chromobacterium rhizoryzae UM16, a potent cyanobactericidal bacterium, was isolated from the epiphytic microbiome of submerged macrophyte Myriophyllum spicatum. Co-culture assays demonstrated near-complete suppression of M. aeruginosa within 48 h, whereas no inhibitory activity was observed in treatments using cell-free filtrates, indicating a contact-dependent mode of attack. Scanning electron microscopy revealed pores on the surface of M. aeruginosa cells. Cryo-transmission electron microscopy further identified type VI secretion system, R-type tailocin-like structures, flagella, and pili in UM16. Comparative proteomic analyses during co-culture uncovered coordinated upregulation of proteins involved in chemotaxis, flagellar assembly, type VI secretion systems, tailocin-related proteins, and diverse hydrolytic enzymes, suggesting the deployment of a multifaceted contact-killing arsenal. Collectively, these findings indicate that C. rhizoryzae UM16 employs a sophisticated search-and-destroy strategy: chemotactic tracking followed by synergistic membrane-disrupting and enzymatic attacks on cyanobacterial cells. As an ecologically native freshwater bacterium exhibiting high target specificity, UM16 represents a promising candidate for the precise and sustainable control of harmful cyanobacterial blooms.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.774443",
+    "date": "2026-12-17",
+    "authors": "Jeong, S., Lee, G. S., Ko, S.-R., Lee, H., Son, M., Kwon, Y.-K., Moon, J. H., Kim, H.-S., Ahn, C.-Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774443v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium",
+        "cyanobacteria",
+        "cyanobacterial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7094,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.64898/2026.12.15.774443"
+    ],
+    "translation": {
+      "title": {
+        "hash": "885e3c73321b834c973c90399169e27df1b39c49a42600ca8cab2148b04d4a8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fe6d5585460560b2d7906d58f15d3eee0f46ad46b5d77e1b627bfc352262e958",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:30:07.566320+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "比較プロテオミクスおよび電子顕微鏡観察により明らかになったChromobacterium rhizoryzae UM16のMicrocystis aeruginosaに対する接触依存的なシアノバクテリア殺菌活性",
+    "abstract_ja": "Microcystis aeruginosaによって引き起こされる有害なシアノバクテリアの大発生は、世界中の淡水生態系および公衆衛生に対する脅威を増大させている。生物学的防除は有望かつ持続可能な軽減策として台頭しているが、接触依存性藻類殺滅細菌の根底にある分子メカニズムは依然として大部分が未解明である。本研究では、強力なシアノバクテリア殺滅細菌であるChromobacterium rhizoryzae UM16を、沈水大型藻類Myriophyllum spicatumの着生微生物叢から単離した。共培養アッセイにより、48時間以内にM. aeruginosaがほぼ完全に抑制されたことが示された一方、無細胞ろ液を用いた処理では抑制活性が認められず、接触依存的な攻撃様式であることが示された。走査型電子顕微鏡観察により、M. aeruginosa細胞表面に孔が存在することが明らかになった。クライオ透過型電子顕微鏡観察により、UM16においてタイプVI分泌系、R型テイルオシン様構造、鞭毛、および線毛がさらに同定された。共培養中の比較プロテオーム解析により、走化性、鞭毛形成、タイプVI分泌系、テイルオシン関連タンパク質、および多様な加水分解酵素に関与するタンパク質の協調的な発現上昇が明らかになり、多面的な接触殺滅手段が展開されていることが示唆された。総じて、これらの知見は、C. rhizoryzae UM16が精緻な「探索・破壊」戦略、すなわち走化性追跡に続く、シアノバクテリア細胞に対する相乗的な膜破壊および酵素攻撃を採用していることを示している。高い標的特異性を示す生態学的に在来の淡水細菌であるUM16は、有害なシアノバクテリアの大発生を精密かつ持続的に制御するための有望な候補である。"
   }
 ]
