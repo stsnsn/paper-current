@@ -428615,5 +428615,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "多祖先集団におけるゲノムワイドおよびトランスクリプトームワイドな関連解析により、炎症性腸疾患の新たなリスク遺伝子座および遺伝子が同定された。",
     "abstract_ja": "炎症性腸疾患（IBD）の遺伝学的理解を深めるため、我々は欧州系および東アジア系の63,415例を対象に多祖先ゲノムワイド関連解析（GWAS）のメタ解析を実施し、これまで報告されていなかった60箇所の感受性遺伝子座を同定した。欧州系707例および東アジア系364例の正常結腸組織から得られたRNAシーケンシングデータを用い、多祖先トランスクリプトームワイド関連解析（TWAS）、細胞種特異的TWAS、選択的スプライシング解析、および選択的ポリアデニル化解析を統合した結果、GWASやTWASではこれまで関与が示唆されていなかった324箇所を含む441箇所の候補リスク遺伝子を同定した。このうち291箇所は、共局在解析または要約データに基づくメンデルランダム化解析によってさらに裏付けられた。これらの遺伝子はIBDの病態形成に中心的な役割を果たす経路（例：免疫調節）に集約されており、その半数以上でシングルセル解析および空間オミクス解析により転写調節異常が認められた。さらに、承認済み薬剤または第II/III相臨床段階の化合物221件に関連する44箇所の薬剤化可能遺伝子を同定した。本研究の知見は、IBDの遺伝学に関する理解を深めるとともに、IBDの精密医療に関連する今後の研究に知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag931",
+    "title": "Task-wise model selection for heterogeneous ADMET prediction",
+    "abstract": "AbstractMotivationAccurate ADMET prediction is essential for prioritizing compounds before costly experimental validation, yet ADMET tasks are highly heterogeneous. Properties such as solubility, permeability, protein binding, clearance, transporter activity and toxicity are governed by different molecular signals, ranging from local functional groups and physicochemical descriptors to bonded topology and three-dimensional geometry. Consequently, a single molecular representation or backbone is unlikely to be optimal across all ADMET tasks.ResultsWe present Trimole-Hybrid, a task-wise model-selection framework that addresses ADMET heterogeneity by selecting or combining predictors built from complementary molecular representations. Trimole-Hybrid constructs a candidate pool of SMILES-, graph-, geometry-sensitive EPT/3D- and chemical descriptor-based predictors. For each task, Trimole-Hybrid selects the best-performing predictor to obtain the final prediction. On 22 Therapeutics Data Commons ADMET benchmarks, Trimole-Hybrid numerically matched or exceeded the public TDC top-1 reference on 10 tasks and ranked within the top 10 for 21 tasks. Ablation studies showed that performance dropped most when chemical-feature predictors were removed, while other predictors had task-dependent effects. In two small-molecule case studies, Trimole-Hybrid showed sensitivity to changes in functional motifs.Availability and implementationThe source code and processed datasets are available at https://github.com/dchen0212/trimole_hybrid and on Zenodo at https://doi.org/10.5281/zenodo.24188443. All experimental data are derived from public sources.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag931",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag931/9258409?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7012,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag931"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6cdcd178db43cce6c7c1b10fbeb79f6ffe9f7a92c2fbf687d5930abaeea30f22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "81624202374beef2c3c74d1e613c9375d83b77f678a2796eb928c26d38ad2cc6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "不均一なADMET予測におけるタスク別モデル選択",
+    "abstract_ja": "要旨動機コストのかかる実験的検証に先立ち化合物の優先順位付けを行うには、正確なADMET予測が不可欠であるが、ADMETタスクは極めて多様である。溶解性、透過性、タンパク質結合、クリアランス、トランスポーター活性、毒性といった特性は、局所的な官能基や物理化学的記述子から、結合トポロジーや三次元幾何学に至るまで、異なる分子シグナルによって支配されている。したがって、単一の分子表現やバックボーンが、すべてのADMETタスクにおいて最適である可能性は低い。結果我々は、相補的な分子表現に基づいて構築された予測器を選択または組み合わせることでADMETの多様性に対処する、タスク別モデル選択フレームワーク「Trimole-Hybrid」を提案する。Trimole-Hybridは、SMILES、グラフ、幾何学に感度を持つEPT/3D、および化学記述子に基づく予測器の候補プールを構築する。各タスクにおいて、Trimole-Hybridは最も性能の高い予測器を選択して最終的な予測を行う。22件のTherapeutics Data Commons ADMETベンチマークにおいて、Trimole-Hybridは10件のタスクで公開TDC top-1リファレンスに数値的に匹敵またはそれを上回り、21件のタスクでトップ10に入った。アブレーションスタディの結果、化学的特徴予測器を除去した際に性能が最も低下し、その他の予測器はタスク依存的な影響を示した。2つの低分子ケーススタディにおいて、Trimole-Hybridは機能的モチーフの変化に対する感度を示した。利用可能性と実装ソースコードおよび処理済みデータセットは、https://github.com/dchen0212/trimole_hybrid およびZenodoの https://doi.org/10.5281/zenodo.24188443 で公開されている。すべての実験データは公開ソースから取得されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78923-w",
+    "title": "Visual LLM-guided consensus spatial domain detection with L-STAR.",
+    "abstract": "Spatial transcriptomics measures gene activity while preserving the locations of cells within tissue. A key analysis step is to divide the tissue into spatial domains, but the performance of computational methods varies considerably across datasets, and no single method consistently performs best. Here we show that a large language model can compare spatial domain maps and identify the better-performing methods. We developed L-STAR, which visually compares and ranks candidate methods, then builds a consensus map from the highest-ranked results. Across datasets representing different tissues, species, and technologies, L-STAR matched expert annotations more closely than individual methods or consensus analysis using a fixed set of methods. Its rankings were reproducible and generally stable when image colors or presentation order changed. L-STAR also provided rationales for its comparisons and assigned biologically meaningful names to the detected domains. These findings show that large language models can make spatial transcriptomics analysis more adaptive, robust, and interpretable.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78923-w",
+    "date": "2026-11-03",
+    "authors": "Zhao C, Ji Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43155077",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13848832",
+    "pmid": "43155077",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3452,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-78923-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c7a014654d899c34fccb92f049ad8e20f77ee8409ddaa774260116ddd6be49e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "924b5b48b58d0ddf6aa439cf280cacdd44973a3471902f80397b182279fdf51e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "L-STARを用いた視覚型LLM誘導型コンセンサス空間領域検出",
+    "abstract_ja": "空間トランスクリプトミクスは、組織内における細胞の位置を保持したまま遺伝子活性を測定する。重要な解析ステップは組織を空間領域に分割することだが、計算手法の性能はデータセットによって大きく異なり、一貫して最高の性能を示す単一の手法は存在しない。本研究では、大規模言語モデルが空間領域マップを比較し、より優れた手法を特定できることを示す。我々は、候補手法を視覚的に比較・順位付けし、上位の結果からコンセンサスマップを構築するL-STARを開発した。異なる組織、種、技術を代表するデータセットにおいて、L-STARは、個々の手法や固定された手法セットを用いたコンセンサス解析よりも、専門家によるアノテーションにより密接に一致した。その順位付けは再現性があり、画像の色や提示順序が変更されても概ね安定していた。また、L-STARは比較の根拠を提示し、検出された領域に生物学的に意味のある名称を付与した。これらの知見は、大規模言語モデルが空間トランスクリプトミクス解析をより適応的で頑健、かつ解釈可能なものにできることを示している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag937",
+    "title": "ISOTRYX: a user friendly tool for extraction and correction of stable isotope labelling data from LC-MS data",
+    "abstract": "AbstractMotivationStable isotope probing with isotopic tracers is a powerful approach to trace metabolic fluxes in plant-microbe systems, yet data analysis remains fragmented and complex. There is a need for a comprehensive, user-friendly tool that simplifies stable isotope metabolomics data processing, lowers the barrier for non-specialist metabolomics researchers, and enables reproducibility without requiring advanced bioinformatics skills.ResultsISOTRYX, a Streamlit-based web application that integrates raw mass spectrometric data extraction, natural abundance and tracer purity correction, blank filtering, retention time (RT) alignment, quality control (QC) visualization, principal component analysis (PCA), and interactive reporting. The tool supports multiple isotopes and complex experimental designs through a tab interface. This is demonstrated using a case study about coffee, in which ¹³CO₂ labeling of Coffea canephora (Robusta) plants was used to calculate isotopic enrichment and extract mass isotopomer distributions (MIDs) from root samples. The graphical interface accelerates the mzML-to-insight pipeline, lowers the barrier for non-specialist metabolomics researchers, and enables reproducibility through session restoration and automated export of fully corrected isotopologue distributions. ISOTRYX offers an open-source user-friendly alternative for comprehensive stable isotope metabolomics data processing without requiring advanced bioinformatics skills.AvailabilityISOTRYX is implemented in Python 3.11+ using Streamlit, pyteomics, scipy, numpy, pandas and Plotly. It can be run locally without mandatory registration on github page at https://github.com/ArtemChemist1/ISOTRYX. The dataset is available on Zenodo at https://doi.org/10.5281/zenodo.21628589.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag937",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag937/9258408?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7013,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag937"
+    ],
+    "translation": {
+      "title": {
+        "hash": "97c7b09874eec4da7467f10e987bfa4c9cbe5822ba9f1a105ca9455454a050e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d5a4e23064d71004ffcadca5f7bbeefcefe47c12310b2d30e045b3453aab63e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ISOTRYX: LC-MSデータからの安定同位体標識データの抽出・補正のためのユーザーフレンドリーなツール",
+    "abstract_ja": "要旨動機同位体トレーサーを用いた安定同位体プロービングは、植物・微生物系における代謝フラックスを追跡するための強力な手法であるが、データ解析は依然として断片的かつ複雑である。安定同位体メタボロミクスデータの処理を簡素化し、非専門家のメタボロミクス研究者の参入障壁を下げ、高度なバイオインフォマティクスのスキルを必要とせずに再現性を確保できる、包括的でユーザーフレンドリーなツールが求められている。結果ISOTRYXは、生の質量分析データの抽出、天然存在比およびトレーサー純度の補正、ブランクフィルタリング、保持時間（RT）アライメント、品質管理（QC）の可視化、主成分分析（PCA）、およびインタラクティブなレポート作成を統合したStreamlitベースのウェブアプリケーションである。本ツールは、タブインターフェースを通じて複数の同位体および複雑な実験設計をサポートしている。これはコーヒーに関するケーススタディを用いて実証されており、Coffea canephora (Robusta) 植物の¹³CO₂標識を用いて同位体濃縮度を算出し、根試料から質量同位体分布（MIDs）を抽出した。グラフィカルインターフェースにより、mzML-to-insightパイプラインが高速化され、非専門家のメタボロミクス研究者の参入障壁が下げられるとともに、セッションの復元および完全に補正された同位体分布の自動エクスポートを通じて再現性が確保される。ISOTRYXは、高度なバイオインフォマティクスのスキルを必要とせず、包括的な安定同位体メタボロミクスデータ処理を実現する、オープンソースのユーザーフレンドリーな代替手段を提供する。利用可能性ISOTRYXは、Streamlit、pyteomics、scipy、numpy、pandas、およびPlotlyを用いてPython 3.11+で実装されている。GitHubページ（https://github.com/ArtemChemist1/ISOTRYX）での必須の登録なしに、ローカルで実行可能である。データセットはZenodo（https://doi.org/10.5281/zenodo.21628589）で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79327-6",
+    "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew.",
+    "abstract": "Powdery mildew is a devastating fungal disease of wheat. Aegilops caudata, a wild relative of common wheat, is highly resistant to powdery mildew. However, the presence of chromosomal structural variations and the absence of a reference genome for Ae. caudata have significantly hindered the cloning and breeding application of resistance genes from this species. Here, we report the cloning of powdery mildew resistance gene Pm7C from Ae. caudata by integrating map-based cloning, collinearity and Pm7C-direct donor transcriptome analysis. Pm7C encodes a nucleotide-binding leucine-rich repeat (NLR) protein containing two distinct LRR domains. The resistance function of Pm7C is validated by mutagenesis, gene silencing and transgenic assay. The coiled coil (CC) domain of Pm7C induces cell death and self-associates. Additionally, we develop a set of Pm7C introgression lines and a Pm7C-specific diagnostic molecular marker. Cloning of Pm7C will shed light on NLR protein-mediated disease resistance and accelerate its deployment in wheat breeding.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79327-6",
+    "date": "2026-11-02",
+    "authors": "Ren Y, Ma C, He X, Luo M, Zhao Y, Liu Q, Wei L, Kong W, Liu S, Zhong S, Yang X, Chu S, Chen Y, Jia R, Cao A, Ma P, He F, Zhao Y, Xu W, Liu W, Li H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132789",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13834271",
+    "pmid": "43132789",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2467,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79327-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "65e35efff69cf7358c32ac241726c6e6ff44fdcbbc022ca0908581fece553c1e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f8dfdb92971e1c77bdd2aca110683e232ac171cee401a36f49c02225ac2fe197",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:01:27.095502+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2つの異なるLRRドメインを有するNLRタンパク質が、コムギうどんこ病に対する抵抗性を媒介する。",
+    "abstract_ja": "うどんこ病は、小麦に甚大な被害をもたらす真菌性病害である。普通小麦の野生近縁種であるAegilops caudataは、うどんこ病に対して極めて高い抵抗性を示す。しかし、Ae. caudataにおける染色体構造変異の存在および参照ゲノムの欠如により、本種からの抵抗性遺伝子のクローニングおよび育種への応用が著しく妨げられてきた。本報では、マップベースクローニング、共線性、およびPm7C直接ドナートランスクリプトーム解析を統合することにより、Ae. caudataからうどんこ病抵抗性遺伝子Pm7Cをクローニングしたことを報告する。Pm7Cは、2つの異なるLRRドメインを有するヌクレオチド結合型ロイシンリッチリピート（NLR）タンパク質をコードしている。Pm7Cの抵抗性機能は、変異導入、遺伝子サイレンシング、およびトランスジェニックアッセイによって検証された。Pm7Cのコイルドコイル（CC）ドメインは細胞死を誘導し、自己会合する。さらに、我々はPm7Cの遺伝子浸透系統群およびPm7C特異的な診断用分子マーカーを開発した。Pm7Cのクローニングは、NLRタンパク質を介した病害抵抗性を解明し、小麦育種への導入を加速させるであろう。"
   }
 ]
