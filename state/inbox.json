@@ -634711,5 +634711,2318 @@
     "related_dois": [
       "10.3390/biology15211953"
     ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag319",
+    "title": "Oxygen buffering by a heterotrophic partner expands the ecological niche of a methanogen in the absence of externally supplied organic carbon",
+    "abstract": "AbstractMethanogenic archaea are major contributors to global methane production and play a central role in global carbon cycling. Because their core metabolic enzymes are highly sensitive to oxygen, methanogens are considered strict anaerobes. This is especially true for methanogens without cytochrome, which are among the more oxygen-sensitive methanogenic groups. Yet, viable methanogens are often detected in microoxic environments, challenging this view. Here, we report that a two-species coculture consisting of a hydrogenotrophic methanogen, Methanococcus maripaludis, and a heterotrophic bacterium, Vibrio alginolyticus, recovered methanogenic activity after repeated exposure to 2 kPa oxygen, without externally supplied organic carbon. Growth, metabolite, and transcriptomic analyses showed that V. alginolyticus scavenges oxygen, thereby providing conditions suitable for M. maripaludis growth. The persistence of V. alginolyticus in the absence of externally supplied organic carbon and its transcriptional response were consistent with the utilization of organic compounds generated within the coculture, while its transcriptional and metabolite profiles during anoxic periods were consistent with a shift toward fermentative metabolism. This function was maintained with a stable low abundance of V. alginolyticus accounting on average for about 2% of the coculture population (0.6 – 7.7% across replicates and transfers). Furthermore, NanoSIMS-based sulfur isotope tracing shows that sulfur assimilated by V. alginolyticus from sulfate is transferred to M. maripaludis, which cannot assimilate sulfate directly. Together, these results show that oxygen resilience can emerge as a community-level property in which environmental buffering and interspecies resource exchange allow a strict anaerobe to remain active across fluctuating redox conditions.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag319",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag319/9260600?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "archaea",
+        "bacterium",
+        "methanogen",
+        "methanogenic",
+        "methanogens"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7105,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/ismejo/wrag319"
+    ]
+  },
+  {
+    "id": "10.1093/femsle/fnag153",
+    "title": "Establishment of a protoplasting mediated transformation and CRISPR/Cas9 genome editing system in the multinucleate basidiomycete fungus Irpex laceratus",
+    "abstract": "AbstractIrpex laceratus is a promising candidate for the production of sustainable mycelium-based materials, including composites and leather substitutes. This study aimed to establish a genetic transformation and genome editing system for I. laceratus to facilitate molecular breeding for improved productivity and functionality of mycelium-based materials. Microscopic observations revealed that I. laceratus strain KMCC02967 contained an average of 14.68 nuclei per cell. By modifying the culture conditions, protoplasts with a high (7.60%) regeneration frequency were successfully obtained. Subsequently, the hygromycin-resistant plasmid pPHT1 was introduced into I. laceratus protoplasts using a polyethylene glycol /CaCl2-mediated protocol, and genomic polymerase chain reaction (PCR) confirmed the presence of hph in most hygromycin-resistant regenerated strains, suggesting successful transformation. In CRISPR/Cas9 genome editing experiments, disrupting pyrG conferred 5-fluoroorotic acid (5-FOA) resistance, and multiple 5-FOA-resistant strains were isolated. PCR and Sanger sequencing confirmed the isolation of both homokaryotic and heterokaryotic pyrG-disrupted strains with mutations at the target site. These results indicate that genome editing combined with protoplast transformation is an effective method for obtaining desired mutant strains from a multinucleate heterokaryotic fungus.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag153",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag153/9260755?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7106,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsle/fnag153"
+    ]
+  },
+  {
+    "id": "10.1093/femsre/fuag071",
+    "title": "Modelling the human respiratory tract: cellular and tissue-based platforms for respiratory virus research",
+    "abstract": "AbstractRespiratory viruses remain a major cause of human disease, highlighting the need for experimental models that accurately reproduce the cellular and physiological features of the human respiratory tract. Although conventional cell lines and animal models have provided fundamental insights into respiratory virus biology, their limitations in reproducing human respiratory physiology have driven the development of increasingly sophisticated human-based experimental systems. In this review, we examine the main cellular sources and experimental platforms available for respiratory virus research, ranging from immortalized and primary airway epithelial cells to stem cell-derived and co-culture systems. We then discuss in vitro models of increasing complexity, including submerged monolayers, air-liquid interface cultures, organoids, spheroids, scaffold-based systems, 3D bioprinted constructs and lung-on-a-chip platforms, together with ex vivo approaches such as precision-cut lung slices and lung tissue explants. Particular attention is given to their ability to reproduce epithelial differentiation and tissue architecture, capture donor-dependent variability, and incorporate immune and dynamic mechanical components. We also highlight the principal technical and biological limitations affecting reproducibility, scalability and experimental throughput. Taken together, these platforms should not be viewed as interchangeable alternatives, but rather as complementary systems that capture different levels of biological complexity and address distinct experimental questions.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag071",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag071/9260730?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7107,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsre/fuag071"
+    ]
+  },
+  {
+    "id": "10.1093/femsmc/xtag066",
+    "title": "Integrative Fecal Multi-Omics Analysis Reveals Shared Microbiota–Metabolome Signatures and Limited Discrimination Between Biliary Atresia and Non-Biliary Atresia Cholestasis",
+    "abstract": "AbstractIntroductionBiliary atresia (BA) is a severe cholestatic disorder requiring early diagnosis. However, distinguishing BA from other causes of neonatal cholestasis remains clinically challenging. Emerging evidence suggests that gut microbiome and metabolome alterations may provide non-invasive biomarkers, but their specificity to BA is unclear.MethodsWe performed an integrative multi-omics analysis of fecal samples from 84 infants, including 28 BA, 28 non-BA cholestasis, and 28 healthy controls. Gut microbiota composition was assessed using 16S rRNA sequencing, and fecal metabolomic profiles were obtained using GC–MS. Microbiota–metabolome integration was conducted using correlation analysis, network analysis, and statistical comparison of microbiota and metabolite profiles.ResultsBoth microbiota and metabolome analyses demonstrated clear separation between cholestatic patients and healthy controls, while substantial overlap was observed between BA and non-BA groups. Cholestasis was characterized by enrichment of opportunistic pathogens, including Escherichia-Shigella, Klebsiella, and Pseudomonas, along with significant alterations in bacterial diversity. Metabolomic profiling identified 21 metabolites associated with cholestasis, primarily related to amino acid and energy metabolism. Although global profiles showed limited discrimination between BA and non-BA, several metabolites, including glutaric acid, 2-methylbutanoic acid, and L-alanine, exhibited differential patterns.ConclusionOur findings demonstrate that cholestasis is characterized by shared microbiota–metabolome alterations rather than disease-specific signatures. While fecal multi-omics profiling effectively distinguishes cholestatic infants from healthy controls, its ability to differentiate BA from non-BA remains limited. These results highlight both the potential and current limitations of gut-derived biomarkers for non-invasive BA detection.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag066",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag066/9260752?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Escherichia",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7108,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsmc/xtag066"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag944",
+    "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models",
+    "abstract": "AbstractBackgroundThe exponential growth of Mendelian randomization (MR) literature has created challenges for systematically organising and synthesising evidence, with key information fragmented across heterogeneous publications. We present MR-KG, a knowledge graph resource using large language models (LLMs) to systematically extract and structure published MR evidence at scale.MethodsWe evaluated eight OpenAI and local LLMs for extracting structured information from MR study abstracts. Two reviewers independently assessed extraction quality across 100 randomly selected studies. We applied the pipeline to over 15,000 MR studies published between 2003 and 2025, implementing trait profile similarity matching to identify related research questions and evidence profile similarity matching to assess concordance across studies.ResultsThe LLM extractors achieved high scores across all assessment dimensions, and the resulting MR-KG resource provides comprehensive coverage of the MR literature. Semantically related studies showed low exact overlap of indexed trait labels. Temporal analysis documented substantial increases in trait diversity per study and significant improvements in reporting completeness following STROBE-MR guidelines. Reproducibility analysis showed that whilst a majority of study summaries had high concordance, a non-trivial minority showed discordant results, with substantial domain-specific variation.ConclusionsLLM-based extraction can address information overload in MR research by extracting structured, queryable knowledge from fragmented literature. MR-KG enables systematic evidence synthesis, reveals domain-specific reproducibility patterns, and provides a continuously updated resource for the research community. This approach is generalisable to other research domains facing similar challenges.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag944",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag944/9260663?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7109,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/bioinformatics/btag944"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag953",
+    "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
+    "abstract": "AbstractMotivationGenome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions. Existing tools suffer from performance bottlenecks (CrossMap), limited format support (liftOver), or inflexible thread control (FastRemap).ResultsWe developed FastCrossMap, a high-performance genome coordinate liftover tool implemented in Rust. By employing the BITS (Binary Indexed Tree Search) algorithm, zero-copy parsing, and streaming architecture, FastCrossMap achieves 10.78× speedup for BED format and 12.75× speedup for BAM format compared to CrossMap in single-threaded mode, while reducing memory consumption by 63.20× for BAM and by 2.00 to 4.85× on the remaining formats. FastCrossMap supports all 8 commonly used genomic formats (BED, BAM/SAM, VCF, GVCF, GFF/GTF, Wiggle, BigWig, MAF), provides user-definable multi-threading reaching up to 4.62× at 16 threads for BED and 2.28× at 4 threads for BAM, and runs on Linux, macOS, and Windows platforms.AvailabilityFastCrossMap is implemented in Rust and released under the MIT license. Source code and pre-compiled binaries are freely available at  https://github.com/biodancerwangzhi/fast-crossmap  . The crate is also published on crates.io with API documentation at  https://docs.rs/fast-crossmap  , and the benchmark data, figures and analysis scripts supporting this manuscript are archived on Zenodo under DOI 10.5281/zenodo.23373898.  A quick-start guide, along with sample data and scripts to reproduce the benchmarks, is provided in the paper/ directory to facilitate reproducibility. Detailed documentation is hosted at  https://github.com/biodancerwangzhi/fast-crossmap/wiki.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag953",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag953/9260662?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7110,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/bioinformatics/btag953"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag946",
+    "title": "Computing the optimal BWT and r-index of very large string collections",
+    "abstract": "AbstractMotivationIt is known that the exact form of the Burrows-Wheeler Transform (BWT) of a string collection depends, in most implementations, on the input order of the strings in the collection. Reordering strings of an input collection affects the number of equal-letter runs r, arguably the most important parameter of BWT-based data structures, such as the FM-index or the r-index. Bentley, Gibney, and Thankachan [ESA 2020] showed that the ordering of the strings in a collection minimizing BWT-runs can be computed in linear time.ResultsWe present the first tool that constructs a Burrows-Wheeler Transform with guaranteed minimum number of runs (optBWT), by combining i) an algorithm that builds the BWT from a string collection (either SAIS-based [Boucher et al., SPIRE 2021] or BCR [Bauer et al., TCS 2013]); ii) the SAP-array data structure introduced by Cox et al. [Bioinformatics, 2012]; and iii) the algorithm by Bentley et al. [ESA 2020]. The reduction in the number of runs r is biggest on large sets of short similar sequences, such as sequencing read collections. We present results both on real-life and simulated data, showing that the improvement achieved in terms of r w.r.t. the input order is significant and the overhead due to the computation of the optimal BWT negligible, making our tool competitive with other tools for BWT-computation, both in terms of running time and space usage. In particular, on different read collections, the optBWT obtains up to 31 times fewer runs with only a 1.39× slowdown for the construction when compared to computing the BWT of the collection as given in input. It also improves significantly over the best existing heuristic colexBWT (a.k.a. rlo), reducing the run-count by up to 15%. We further show that the optBWT significantly reduces the size of the r-index: on real data, the r-index based on the optBWT is up to 6.36 times smaller than the original r-index.Availabilitygithub.com/davidecenzato/optimalBWT, github.com/davidecenzato/optimal-r-index, https://doi.org/10.5281/zenodo.23696109",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag946",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag946/9259950?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7111,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/bioinformatics/btag946"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aea4857",
+    "title": "Distinct phenotype and effector function of CD4 coreceptor-disparate iNKT cell subsets",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aea4857",
+    "date": "2026-12-18",
+    "authors": "Nurcin Liman, Shunqun Luo, Min-Kyung Joo, Can Li, Hee Yeun Won, Megan A. Luckey, Dominic Lanasa, Yixing Han, Myeong-seok Lee, Sihyung Joo, You Jeong Lee, Joo-Young Park, Jung-Hyun Park",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aea4857?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7112,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aea4857"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeb4157",
+    "title": "SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeb4157",
+    "date": "2026-12-18",
+    "authors": "Xuge Lou, Lanyang Ren, Xulv Cao, Jiahui Wang, Yu Chen, Yongfeng Wang, Anle Chen, Xianglei Wei, Lingyu Mi, Yingying Tian, Ting Zhang, Daojie Wang, Shiqiang Wei, Ronghui Pan, Xinping Chen, Fangjie Zhao, Nannan Li",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeb4157?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7113,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeb4157"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aec6421",
+    "title": "Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aec6421",
+    "date": "2026-12-18",
+    "authors": "Souvick Biswas, Koushik Mondal, Jia Wang, Dababrata Paul, Ralf I. Kaiser",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7114,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aec6421"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aed7154",
+    "title": "Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aed7154",
+    "date": "2026-12-18",
+    "authors": "Eoin C. Whelan, John J. Swain, Antonia Rotolo, Jonathan H. Sussman, Mingyue Guo, Nicolae A. Leu, David Smith, Mary R. Avarbock, Ryo Yokomizo, Fan Yang, Elise Krespan, Daniel P. Beiting, Kotaro Sasaki, Ralph L. Brinster",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aed7154?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7115,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aed7154"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aed8391",
+    "title": "Chimeric antigen receptors transmit piconewton forces to their target",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aed8391",
+    "date": "2026-12-18",
+    "authors": "Hemakshi J. Mishra, Lauren Mahoney, Dominique R. Smith, Luke Kalcheim, Kartikey Kansal, Nat Murren, Myrna Chang, Rebecca M. Richards, Joshua M. Brockman",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aed8391?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7116,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aed8391"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aee0340",
+    "title": "Striated fiber assemblins localize within the feeding groove of the excavate flagellate Paratrimastix pyriformis",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aee0340",
+    "date": "2026-12-18",
+    "authors": "Aaron A. Heiss, Priscila Peña-Diaz, Yi-Kai Fang, Anežka Konupková, Justyna Zítek, Jiří Novák, Adam Šmída, Marie Zelená, Ezra Švagr, Jiří Mikšátko, Niklas Steube, Niccolò Banterle, Gautam Dey, David Liebl, Vladimír Hampl",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aee0340?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7117,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aee0340"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aee0440",
+    "title": "Angled feather barbs enhance lift through orthotropic vane deformation",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aee0440",
+    "date": "2026-12-18",
+    "authors": "Zixiong Lin, Lianxin Yang, Bo Song, Xinyan Li, Junduo Zhang, Weixi Huang, Yiding Zhu, Zhihua Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aee0440?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7118,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aee0440"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aee9645",
+    "title": "A genome-wide map of PROX1, GATA2, FOXC2, and NFATC1 binding identifies genes important for lymphatic vascular development",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aee9645",
+    "date": "2026-12-18",
+    "authors": "Anna Oszmiana, Genevieve A. Secker, Drew L. Sutton, Jan Kazenwadel, Stefan Butz, Kelly L. Betterman, David Lawrence, John Toubia, Melanie Smith, Srimayee Vaidyanathan, Katherine A. Pillman, Dietmar Vestweber, Natasha L. Harvey",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aee9645?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7119,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aee9645"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aef3208",
+    "title": "Finite time and energy constraints shape human activity patterns",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aef3208",
+    "date": "2026-12-18",
+    "authors": "Sebastien FM. Chastin, Veronica Cabanas-Sánchez, David Martinez Gomez, Silvio Maltagliati, Lisa K. Micklesfield, Herman Pontzer, David Raichlen, Time Rantalainen, Fernando Rodríguez-Artalejo, Severine Sabia, Olga L. Sarmiento, Katherine M. Sayre, Elina Sillanpää, Maria Wilches-Mogollon, Brian M. Wood, Borja del Pozo Cruz",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aef3208?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7120,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aef3208"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeg0297",
+    "title": "Observation of a family of all-charm tetraquarks",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeg0297",
+    "date": "2026-12-18",
+    "authors": "CMS Collaboration",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg0297?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7121,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeg0297"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeg7107",
+    "title": "Podocyte-derived CCL20 drives lipid metabolic dysregulation and ferroptotic injury in lupus nephritis",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeg7107",
+    "date": "2026-12-18",
+    "authors": "Rong Fu, Chaohuan Guo, Wenliang Pan, Hao Li, Limor Rubin, Hyshem H. Lancia, Shilpa Venkataraman, Shuoshuo Wang, Sheethal Umesh Nagalakshmi, Yin Yin, Antonella Arruda de Amaral, Patrick Foley, Vivek Kasinath, Joel Henderson, Reza Abdi, Maria G. Tsokos, Ioannis S. Vlachos, George C. Tsokos",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7107?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7122,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeg7107"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh2931",
+    "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh2931",
+    "date": "2026-12-18",
+    "authors": "Sophie M. Morgani, Kevin Leclerc, Gabrielle Pack, Raven Weng, Ziyan Lin, Margaux Sambon, Matthew Rytel, Rohan Phadke, Aristotelis Tsirigos, Philipp Leucht",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2931?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7123,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh2931"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh3391",
+    "title": "Nearly distortion-free fabrication of 3D inorganic microstructures via suspended pyrolysis",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh3391",
+    "date": "2026-12-18",
+    "authors": "Huace Hu, Mingduo Zhang, Daqian Li, Fayu Chen, Hui Gao, Xuhao Fan, Chunsan Deng, Songyan Xue, Zexu Zhang, Yuncheng Liu, Minjing Li, Wei Xiong",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh3391?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7124,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh3391"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh4397",
+    "title": "Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh4397",
+    "date": "2026-12-18",
+    "authors": "Vaibhav P. Pai, James A. Traer, Megan M. Sperry, Yuxin Zeng, Michael Levin",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4397?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7125,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh4397"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh4781",
+    "title": "Sulfate-bearing subduction zone fluids drove secular changes in arc magma redox",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh4781",
+    "date": "2026-12-18",
+    "authors": "Jesse B. Walters, Horst R. Marschall, Kevin Klimm, Tobias Grützner, Dominik C. Hezel, Heidi E. Höfer, Patrick Beaudry, Brian Konecke, Max Wilke",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4781?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7126,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh4781"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh5044",
+    "title": "Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh5044",
+    "date": "2026-12-18",
+    "authors": "Nicole Kucharowski, Marie A. König, Darla P. Dancourt Ramos, Hannah Soyka, Min Su, Julia Benirschke, Klaus Wunderling, Torsten R. Bülow, Mohamed H. Yaghmour, Julia SteinhausenAlexandra Chadt,, Christoph Thiele, Michael Lämmerhofer, Jan M. AcheLars Kuerschner, Margret H. Bülow",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5044?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7127,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh5044"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh5971",
+    "title": "RNF167 reinforces DNA damage–induced chromatin ubiquitin signaling and restricts PARP inhibitor sensitivity in pancreatic cancer",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh5971",
+    "date": "2026-12-18",
+    "authors": "Rongli Xu, Xin Xu, Xin Chen, Zhenyu Huo, Jiaqi Zhai, Zhenkun Lou, Xiangyu Zeng, Min Deng",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5971?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7128,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh5971"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh7164",
+    "title": "Integrated quantum-secured cryptographic memory in customizable single nanodiamonds",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh7164",
+    "date": "2026-12-18",
+    "authors": "Tongtong Zhang, Jiaqi Li, Zhiqin Chu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh7164?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7129,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh7164"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeh9050",
+    "title": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeh9050",
+    "date": "2026-12-18",
+    "authors": "Runze Chen, Zhao Yao, Xiang Chen, Hongji Qiu, Yaonan Wang, Yimin Wang, Lijuan Liu, Lilu Liu, Erik Meijering, Min Liu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7130,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeh9050"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei0188",
+    "title": "Ultrafast single-photon emission through mid-infrared gating",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei0188",
+    "date": "2026-12-18",
+    "authors": "Chenglai Wang, Bin Yang, Guoxin Yin, Jianyu Ren, Wei Xiong",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7131,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei0188"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei0898",
+    "title": "Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei0898",
+    "date": "2026-12-18",
+    "authors": "Boxuan Zhou, Yuancheng Jing, Chun-Chieh Yu, Haoyang Li, Ran Wang, Xingxu Yan, Xiaoqing Pan, Yu Huang, Wei Xiong, Xiangfeng Duan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7132,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei0898"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei1020",
+    "title": "NSUN2-dependent 5-methylcytosine modification regulates influenza A virus gene expression and genomic packaging",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei1020",
+    "date": "2026-12-18",
+    "authors": "Jing Hu, Shengqiang Jiang, Wanling You, Jianchao Li, Mengqing Xue, Ruiwei Hao, ShuJuan Gong, Xiao Xiao, Haiyan Zhao, Qian Wang, Long Liu, Hongying Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei1020?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7133,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei1020"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei4014",
+    "title": "A single residue modulates catalytic mode switching between glycosylase and AP-lyase activities in AlkA-like DNA glycosylases",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei4014",
+    "date": "2026-12-18",
+    "authors": "Qian Jia, Pengcheng Jiang, Yucheng Yu, Hui Zeng, Wei Xie",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei4014?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7134,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei4014"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei4247",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei4247",
+    "date": "2026-12-18",
+    "authors": "Lamia Halaseh, Rachel Rapoport, Fernando M. Castellani, Hagit Masika, David Gomes, Ellice Wang, Alon Goren, Itamar Simon, Howard Cedar, Yehudit Bergman",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei4247?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7135,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei4247"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei6083",
+    "title": "Fast thermal-switching fibrillar adhesion enabled by embedded thermal regulation for 3D object manipulation",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei6083",
+    "date": "2026-12-18",
+    "authors": "Haoyu Jiang, Shizhuo Weng, Yuheng Sun, Yingjie Fu, Zihao Du, Yan Li, Wentao Mao, I’zzul Amirullah Bin Rosli, Weizheng Wu, Hongling Li, Edwin Hang Tong Teo, Huajian Gao, K. Jimmy Hsia, Yangchengyi Liu, Changhong Linghu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei6083?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7136,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei6083"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei6521",
+    "title": "Viscous mechanical cytometry reveals calcium-dependent fate divergence in glioblastoma cells",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei6521",
+    "date": "2026-12-18",
+    "authors": "Yi Jian, Chao Xu, Cheng Zeng, JiaChun Wang, Lan Deng, Haotian Jiang, Chuan Shao, Gang Zhang, Yigang Shen, Ming Li, Yaxiaer Yalikun, Tao Tang, Nan Wu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei6521?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7137,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei6521"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei8611",
+    "title": "Wnt7a is required for Müllerian duct fusion at the body midline for bipartite uterus formation",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei8611",
+    "date": "2026-12-18",
+    "authors": "Diana A. Machado, Akio Kobayashi, Rachel D. Mullen, Bin Liu, Richard R. Behringer",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei8611?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7138,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei8611"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei8903",
+    "title": "Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei8903",
+    "date": "2026-12-18",
+    "authors": "Yi Hu, Anurag Jamaiyar, Jingshu Chen, Mark W Feinberg",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei8903?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7139,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei8903"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aej0977",
+    "title": "MCM8, in complex with MCM9, promotes G-quadruplex DNA resolution to preserve replication integrity and genome stability",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aej0977",
+    "date": "2026-12-18",
+    "authors": "Xiaoran Guo, Jun Li, Yiyi Zhou, Hongjun Zheng, Siyu Feng, Yuzhou Peng, Zhenting Liu, Bing Song, Shu Xu, Huanhuan Liang, Zhuangfeng Weng, Yingfang Liu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aej0977?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7140,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aej0977"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aej1497",
+    "title": "Toward nonclassical phonon pairs via bichromatic pulses",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aej1497",
+    "date": "2026-12-18",
+    "authors": "Yu Wang, Zhen Shen, Mai Zhang, Zhi-Peng Shi, Hong-Yi Kuang, Shuai Wan, Fang-Wen Sun, Guang-Can Guo, Chun-Hua Dong",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aej1497?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7141,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aej1497"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aej7650",
+    "title": "Site-resolved ion recognition in an ordered-defect metal-organic framework",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aej7650",
+    "date": "2026-12-18",
+    "authors": "Kunyi Leng, Genki Hatakeyama, Akihiro Suguno, Tappei Tanabe, Teppei Yamada",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aej7650?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7142,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aej7650"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aej8798",
+    "title": "Postpartum exercise enriches breast milk with small extracellular vesicles capable of altering metabolic function in recipient cells",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aej8798",
+    "date": "2026-12-18",
+    "authors": "Devanshi Gupta, Kyle J. Sevits, Katherine A. Klaus, Shiana S. Loona, Vidhi D. Parmar, Yohan Kim, Carrie J. Heppelmann, Robert G. Leija, Hawley E. Kunz, Fabrice Lucien, Austin L. Kindall, Linda M. Szymanski, Aoife M. Egan, Mark W. Pataky",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aej8798?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7143,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aej8798"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aek0601",
+    "title": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aek0601",
+    "date": "2026-12-18",
+    "authors": "Shangbo Ning, Ling Li, Linjun Tang, Xiuting Wu, Shaohua Chen, Chuanyun Yang, Jinhua Ye",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aek0601?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7144,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aek0601"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aek0631",
+    "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aek0631",
+    "date": "2026-12-18",
+    "authors": "Kun Yin, Yafei Qin, Rui Cheng, Wenyao Zhang, Shanshan Zhang, Pei Liu, Manyu Li, Yiling Xu, Jiao Cao, Meijuan Zhao, Lingling Wu, Liu Yang, Jia Song, Shichao Lin, Chaoyong Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aek0631?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7145,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aek0631"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aek2891",
+    "title": "Strain-release–enabled regioselective skeletal reorganization of methylenecyclobutanes for distal dicarbofunctionalization",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aek2891",
+    "date": "2026-12-18",
+    "authors": "Chao Ma, Junwei Wang, Meihong Luo, Jianbiao Liu, Gang Zhao, Hongyu Wang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aek2891?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7146,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aek2891"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.ael4103",
+    "title": "A distinct RNA-directed DNA methylation mechanism drives the pioneering round of DNA methylation in plants",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.ael4103",
+    "date": "2026-12-18",
+    "authors": "Vivek Hari-Sundar Gandhivel, Yu-Hung Hung, Seth A. Edwards, Thivanka Sandaruwan Ratnayake, Courtney N. Duncan, Natacha Bies-Ethève, Thierry Lagrange, R. Keith Slotkin",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.ael4103?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7147,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.ael4103"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aem0918",
+    "title": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aem0918",
+    "date": "2026-12-18",
+    "authors": "Wanfeng Yang, Zhangsheng Shi, Yong Zhao, Libo Sun, Qun He, Dongxue Yu, Guanhua Cheng, Wei Chen, Xin Wang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7148,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aem0918"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aem9401",
+    "title": "Tree rings show global CO2-driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aem9401",
+    "date": "2026-12-18",
+    "authors": "Marja Haagsma, Linnia R. Hawkins, Stephen P. Good, Abigail L. S. Swann, Benjamin G. Buchovecky, Amy X. Liu, Gabriel J. Kooperman, Ashley E. Cornish, Claire M. Zarakas, Charles D. Koven, James T. Randerson, Steven L. Voelker, Dragomira Zheleva, Christopher J. Still",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aem9401?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7149,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aem9401"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aef5671",
+    "title": "Nanoindentation study of the mechanical properties of lead soap protrusions in oil paints",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aef5671",
+    "date": "2026-12-18",
+    "authors": "Alexandra Bridarolli, Naoki Fujisawa, Jonah Halili, Jorien R. Duivenvoorden, Katrien Keune, Sam B. Kislevitz, Cale E. Lewis, Seraina Murphy, Michał Łukomski",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aef5671?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7150,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aef5671"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aei1048",
+    "title": "Rate heterogeneity unifies first-passage-time distributions in molecular diffusion and bursty human dynamics",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei1048",
+    "date": "2026-12-18",
+    "authors": "Morten Møller, Philipp Rahe, Sadegh Ghaderzadeh, Elena Besley, Philip Moriarty",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei1048?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7151,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aei1048"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aej3442",
+    "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aej3442",
+    "date": "2026-12-18",
+    "authors": "Rares A. Dorcioman, Mengli Feng, Francisco Páscoa dos Santos, Abhirup Bandyopadhyay, Jorge F. Mejias",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aej3442?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7152,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aej3442"
+    ]
+  },
+  {
+    "id": "10.1126/sciadv.aeo8917",
+    "title": "Erratum for the Review Article “Topology, imaging, and emergent phenomena of spin textures”",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aeo8917",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeo8917?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7153,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1126/sciadv.aeo8917"
+    ]
   }
 ]

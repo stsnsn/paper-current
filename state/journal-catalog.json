@@ -870,6 +870,13 @@
     ]
   },
   {
+    "name": "Arthritis research & therapy",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Artificial intelligence in medicine",
     "scope": [
       "genomics",
@@ -3102,6 +3109,13 @@
     ]
   },
   {
+    "name": "Environmental health perspectives",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Environmental Microbiology",
     "scope": [
       "ecology",
@@ -3374,6 +3388,13 @@
   },
   {
     "name": "Evolution; international journal of organic evolution",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Evolution, medicine, and public health",
     "scope": [
       "genomics",
       "microbiology"
@@ -3835,6 +3856,13 @@
     ]
   },
   {
+    "name": "Gastro hep advances",
+    "scope": [
+      "ecology",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Gels (Basel, Switzerland)",
     "scope": [
       "genomics",
@@ -4122,6 +4150,13 @@
   },
   {
     "name": "Hepatology communications",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Hepatology forum",
     "scope": [
       "genomics",
       "microbiology"
@@ -8697,6 +8732,13 @@
   },
   {
     "name": "Protein science : a publication of the Protein Society",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Proteomes",
     "scope": [
       "genomics",
       "microbiology"
