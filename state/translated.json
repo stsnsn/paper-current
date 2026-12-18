@@ -428314,5 +428314,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KaleidoCellを用いた膠芽腫における治療関連シグネチャーの同定",
     "abstract_ja": "要旨動機遺伝子発現シグネチャーは、シングルセルRNA-seqデータにおける細胞アイデンティティ、細胞状態、および治療応答を特性評価する上で中核的な役割を果たす。特に、患者固有の変動ではなく共通の生物学的特性を捉えるため、患者間で繰り返し現れるシグネチャーが注目される。結果本研究では、独立したサンプル間で再現性のあるメタプログラムを同定する、GPU加速型のコンセンサス非負行列因子分解Pythonフレームワーク「kaleidoCell」を提案する。主要な対抗手段であるgeneNMF Rパッケージとベンチマーク比較したところ、kaleidoCellは大規模データセットにおいて2倍の高速化を実現した。さらに、追加のユーザーコードを必要とせず、主要な結果や可視化（メタプログラムに対応するマーカー遺伝子、遺伝子セットエンリッチメント解析、UMAP投影図、バイオリンプロットを含む）をまとめた包括的なHTMLレポートを生成する統合解析モジュールを備えている。膠芽腫のパノビノスタット治療コホートにおいて、kaleidoCellは腫瘍微小環境の細胞ランドスケープを解明し、HDAC阻害がシングルセル解像度で悪性細胞状態をどのように再形成するかを明らかにした。我々は、治療応答におけるメタロチオン関連ストレスプログラムに関する既報の内容を拡張し、IER3の共誘導を関連する生存シグナル伝達の候補構成要素として同定した。加えて、HDAC阻害に関連する新規の転写シグネチャーを発見した。既報と一致する神経前駆細胞／オリゴデンドロサイト前駆細胞様プログラムの抑制を確認しただけでなく、kaleidoCellはアストロサイト様アイデンティティプログラムの喪失を、膠芽腫におけるパノビノスタット作用のこれまで認識されていなかった候補メカニズムとして同定した。これらの結果を総合すると、kaleidoCellは、大規模で不均一なシングルセルデータセットにおいて、生物学的に意義のある転写プログラムを堅牢に発見することを可能にする、高速でユーザーフレンドリーなフレームワークであることが実証された。利用可能性と実装kaleidoCellは https://github.com/JeanRadig/KaleidoCell で利用可能であり、pip install kaleidocell でインストールできる。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag925",
+    "title": "scGRIP: A Graph-Based Explainable AI Framework for Single-Cell Multi-Omics Gene Regulatory Inference with Prior Knowledge",
+    "abstract": "AbstractMotivationMulti-omics sequencing technologies can jointly measure transcriptome and chromatin accessibility at the single-cell resolution. This enables inference of gene regulatory networks (GRNs) at the cellular level, supporting both cell-type-specific GRN reconstruction and differential GRN analysis between conditions, thereby elucidating disease-associated regulatory shifts. However, existing methods lack interpretability and scalability.ResultsscGRIP, evaluated against existing regulatory inference frameworks such as LINGER and scGLUE, demonstrates that integrating prior regulatory knowledge yields regulatory interaction features that improve discrimination of cell types and disease conditions. In particular, scGRIP identified coordinated activation of immune signaling, amyloid-related responses, and downstream target gene programs. The inferred GRNs for Alzheimer’s disease were supported by functional enrichment analyses and independent reference dataset.Availability and ImplementationWe present single-cell Gene Regulatory Inference with Prior knowledge (scGRIP), a graph variational autoencoder with three technical contributions. First, we construct a prior cis-regulatory knowledge graph in which transcription factors (TFs), regulatory elements (REs), and target genes (TGs) are connected through TF–RE and RE–TG edges. Second, we encode paired gene-expression and chromatin-accessibility values through a shared learnable codebook to obtain cell-specific dynamic embeddings. Third, we adapt GraphSVX to estimate regulator attributions at single-cell resolution. All original code has been deposited at https://github.com/li-lab-mcgill/scGRIP.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag925",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag925/9258411?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7010,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag925"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a6a72417357365dded0efe52053ccf80f411ec1dc50624111efc7ae3e5f8af4e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66a88bb268e7947bd6b3ba86f53c28b7376ed3c925056ab2ce4846f61bd2b95e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scGRIP: 事前知識を用いた単一細胞マルチオミクス遺伝子調節推論のためのグラフベース説明可能AIフレームワーク",
+    "abstract_ja": "要旨動機マルチオミクスシーケンシング技術を用いることで、シングルセル解像度でトランスクリプトームとクロマチンアクセシビリティを同時に測定することが可能となる。これにより、細胞レベルでの遺伝子調節ネットワーク（GRN）の推論が可能となり、細胞種特異的なGRNの再構築および条件間のGRN差異解析の双方がサポートされ、疾患に関連する調節シフトの解明につながる。しかし、既存の手法には解釈可能性とスケーラビリティが欠けている。結果scGRIPを、LINGERやscGLUEといった既存の調節推論フレームワークと比較評価した結果、事前の調節知識を統合することで、細胞種や疾患状態の識別精度を向上させる調節相互作用特徴量が得られることが示された。特に、scGRIPは免疫シグナル伝達、アミロイド関連応答、および下流の標的遺伝子プログラムの協調的な活性化を同定した。アルツハイマー病について推論されたGRNは、機能エンリッチメント解析および独立したリファレンスデータセットによって裏付けられた。利用可能性と実装本研究では、3つの技術的貢献を伴うグラフ変分オートエンコーダ「single-cell Gene Regulatory Inference with Prior knowledge (scGRIP)」を提案する。第一に、転写因子（TF）、調節エレメント（RE）、および標的遺伝子（TG）がTF–REおよびRE–TGのエッジで接続された事前シス調節知識グラフを構築する。第二に、共有学習可能なコードブックを用いて、遺伝子発現値とクロマチンアクセシビリティ値のペアをエンコードし、細胞特異的な動的埋め込みを得る。第三に、GraphSVXを適応させ、シングルセル解像度で調節因子の帰属を推定する。すべてのオリジナルコードは https://github.com/li-lab-mcgill/scGRIP に寄託されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79280-4",
+    "title": "The modular evolution of chitinases is governed by coevolution of auxiliary and catalytic domains.",
+    "abstract": "The modular architecture of multi-domain enzymes is a key source of functional diversity. GH18 chitinases exemplify this, possessing a variety of auxiliary domains that have been postulated to underpin their role as essential global nutrient cyclers. However, there is no evolutionary framework that accounts for the vast assortment of domain compositions observed across the protein family. Here, we map the sequence space of prokaryotic chitinases, integrating phylogenetics with a quantitative analysis of domain promiscuity to decode their evolutionary history. We reveal that diversification follows distinct trajectories: enzymes necessary for environmental chitin scavenging evolve via high modular plasticity and structural elaboration of the catalytic core, whereas sequences required for specialized, essential developmental roles fix their domain architecture to fulfil lineage-specific physiological roles. By resolving how domain accretion co-evolves with catalytic scaffolds, this work provides a framework for understanding how multi-domain enzymes adapt to complex environments.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79280-4",
+    "date": "2026-11-05",
+    "authors": "Pulsford SB, Dalton JAT, Smith OB, Horton J, Frkic RL, Chen JZ, Kaczmarski J, Jackson CJ.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43193483",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13873916",
+    "pmid": "43193483",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 2324,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79280-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6d61e51d5f69810f72cbdfd76f601fb4fef02524a4130b94cbd223b377aa9035",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b9a2d46d33822cbdad9e21d88289d4719f3179d77c8bcdadc7d47601d75086bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キチナーゼのモジュール進化は、補助ドメインと触媒ドメインの共進化によって制御されている。",
+    "abstract_ja": "マルチドメイン酵素のモジュール式アーキテクチャは、機能的多様性の重要な源泉である。GH18キチン分解酵素はその好例であり、必須の全球的栄養循環因子としての役割を支えると想定される多様な補助ドメインを備えている。しかし、タンパク質ファミリー全体に見られる膨大なドメイン構成の多様性を説明できる進化的枠組みは存在しない。本研究では、系統解析とドメインプロミシュアリティの定量的解析を統合して原核生物キチン分解酵素の配列空間をマッピングし、その進化史を解明する。我々は、多様化がそれぞれ異なる軌跡をたどることを明らかにした。すなわち、環境中のキチン除去に必要な酵素は、高いモジュール可塑性と触媒コアの構造的精緻化を通じて進化する一方、特化した必須の発生上役割を担う配列は、系統特異的な生理学的役割を果たすためにドメインアーキテクチャを固定する。ドメイン付加が触媒足場とどのように共進化するかを解明することで、本研究はマルチドメイン酵素が複雑な環境にどのように適応するかを理解するための枠組みを提供する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag936",
+    "title": "Modelling the Brain Structural Modulation on Genetic Predisposition Enables Personalised Ischaemic Stroke Risk Prediction",
+    "abstract": "AbstractMotivationIschaemic stroke (IS) risk arises from complex interactions between genetic susceptibility and environmental factors. While polygenic risk scores have improved population-level risk stratification, their predictive performance varies substantially at the individual level because the heterogeneous nature of environmental exposures and their biological consequences differ significantly across individuals. Modelling how environmental factors modulate genetic susceptibility remains challenging. In this work, we use brain microstructural phenotypes as an individual-specific physiological context for genomic modelling to improve IS risk prediction. We propose IDPGeno, a deep learning framework that integrates genome-wide variants with baseline brain Imaging-Derived Phenotypes (IDPs).ResultsIDPGeno achieved an AUROC of 0.837, outperforming gene-only baselines (AUROC ≈ 0.65), traditional machine learning approaches (AUROC 0.73–0.76), and other multimodal baselines (highest AUROC = 0.807). Downstream analyses identified anatomically structured patterns of model-derived gene–IDP dependence, involving diffusion-derived phenotypes and vascular genes (e.g., COL4A2, NOTCH3). This study demonstrates that modelling the context-dependent interaction between inherited risk and brain structure provides a more accurate and biologically grounded approach for personalised stroke risk prediction.Availability and ImplementationIDPGeno is publicly available at: https://github.com/cireyy/IDPGeno",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag936",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag936/9258410?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic",
+        "genome",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7011,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1093/bioinformatics/btag936"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0889270cbf03ad358df71d4c75d7961f28a6f8f9b1b6f64d70778b701a1e3c14",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94156d3422563b90c2deb8d3be2d624f79711264df78f733502b0038f7bd52ad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝的素因に基づく脳構造調節のモデリングにより、個別化された虚血性脳卒中リスク予測が可能となる",
+    "abstract_ja": "要旨動機虚血性脳卒中（IS）のリスクは、遺伝的感受性と環境要因の複雑な相互作用に起因する。多遺伝子リスクスコアにより集団レベルのリスク層別化は向上したが、環境曝露の不均一な性質とその生物学的帰結が個人間で大きく異なるため、個人レベルでの予測性能には著しいばらつきがある。環境要因が遺伝的感受性をどのように調節するかをモデル化することは、依然として困難な課題である。本研究では、ISリスク予測を向上させるためのゲノムモデリングにおける個人固有の生理学的コンテキストとして、脳微小構造表現型を用いる。我々は、ゲノムワイドなバリアントとベースラインの脳画像由来表現型（IDPs）を統合した深層学習フレームワーク「IDPGeno」を提案する。結果IDPGenoは0.837のAUROCを達成し、遺伝子のみのベースライン（AUROC ≈ 0.65）、従来の機械学習手法（AUROC 0.73–0.76）、およびその他のマルチモーダルベースライン（最高AUROC = 0.807）を上回った。ダウンストリーム解析により、拡散由来の表現型および血管遺伝子（例：COL4A2、NOTCH3）を含む、モデル由来の遺伝子–IDP依存性の解剖学的に構造化されたパターンが特定された。本研究は、遺伝的リスクと脳構造のコンテキスト依存的な相互作用をモデル化することが、個別化された脳卒中リスク予測のための、より正確で生物学的根拠に基づいたアプローチとなることを示す。利用可能性および実装IDPGenoは、以下で公開されている：https://github.com/cireyy/IDPGeno"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "meta-analysis",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79302-1",
+    "title": "Multi-ancestry genome-wide and transcriptome-wide association analyses identify new risk loci and genes for inflammatory bowel disease.",
+    "abstract": "To advance genetic understanding of inflammatory bowel disease (IBD), we conduct multi-ancestry genome-wide association studies (GWAS) meta-analyses of 63,415 cases of Europeans and East Asians, and identified 60 previously unreported susceptibility loci. Integrating multi-ancestry transcriptome-wide association studies (TWAS), cell type-specific TWAS, alternative splicing, and alternative polyadenylation analyses using RNA-sequencing data from normal colon tissues of 707 Europeans and 364 East Asians, we identify 441 candidate risk genes, including 324 not previously implicated by GWAS or TWAS, of which 291 were further supported by colocalization or summary-data-based Mendelian randomization analyses. These genes converge on pathways central to IBD pathogenesis (e.g., immune regulation), with over half showing transcriptional dysregulation supported by single-cell and spatial omics analyses. We further identify 44 druggable genes linked to 221 approved drugs or Phase II/III clinical-stage compounds. Our findings deepen the understanding of IBD genetics and provide insights for future research relevant to precision medicine for IBD.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79302-1",
+    "date": "2026-11-04",
+    "authors": "Lyu L, Li Q, Li C, Dawwas GK, Chen Y, Tao R, Liu Q, Wen W, Shu XO, Washington K, Schwartz DA, Zheng W, Yin Z, Lau KS, Guo X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43167274",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13855955",
+    "pmid": "43167274",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 2367,
+    "collected_at": "2026-12-17T22:48:51.938572+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.1038/s41467-026-79302-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c347ab13c063353492453d482cc49e94c4bdf5e4daf47a69c8fa10e7c8a7117",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7499d384ac2912f92051346d6f3ec4fb1b6a250f7722913c40d2fec204299608",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T02:57:57.586437+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多祖先集団におけるゲノムワイドおよびトランスクリプトームワイドな関連解析により、炎症性腸疾患の新たなリスク遺伝子座および遺伝子が同定された。",
+    "abstract_ja": "炎症性腸疾患（IBD）の遺伝学的理解を深めるため、我々は欧州系および東アジア系の63,415例を対象に多祖先ゲノムワイド関連解析（GWAS）のメタ解析を実施し、これまで報告されていなかった60箇所の感受性遺伝子座を同定した。欧州系707例および東アジア系364例の正常結腸組織から得られたRNAシーケンシングデータを用い、多祖先トランスクリプトームワイド関連解析（TWAS）、細胞種特異的TWAS、選択的スプライシング解析、および選択的ポリアデニル化解析を統合した結果、GWASやTWASではこれまで関与が示唆されていなかった324箇所を含む441箇所の候補リスク遺伝子を同定した。このうち291箇所は、共局在解析または要約データに基づくメンデルランダム化解析によってさらに裏付けられた。これらの遺伝子はIBDの病態形成に中心的な役割を果たす経路（例：免疫調節）に集約されており、その半数以上でシングルセル解析および空間オミクス解析により転写調節異常が認められた。さらに、承認済み薬剤または第II/III相臨床段階の化合物221件に関連する44箇所の薬剤化可能遺伝子を同定した。本研究の知見は、IBDの遺伝学に関する理解を深めるとともに、IBDの精密医療に関連する今後の研究に知見を提供するものである。"
   }
 ]
