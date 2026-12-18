@@ -6,367 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-17T04:40:59.849667+09:00",
-        "papers": [
-          {
-            "id": "10.64898/2026.09.16.750219",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.20.760340",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismejo/wrag314",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.13.758929",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag366",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag370",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.15.773518",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.30.763081",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s40168-026-02601-8",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.05.11.724381",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.29.755341",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.20.726473",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismejo/wrag313",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.01.16.699981",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag373",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.21.760315",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.04.709505",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.04.20.719644",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag371",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.03.26.714232",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2021108",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.30.762849",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.11.758284",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/059881",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.11.749989",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.20.752837",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2024.08.09.607319",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag375",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.05.25.727614",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.06.09.731204",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2025.12.10.693541",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.05.07.720061",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773898",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2024727",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1990533",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2024.11.06.622033",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s40168-026-02619-y",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41586-026-11440-4",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2022089",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.15.759101",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.06.02.729387",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.09.22.753331",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.04.756538",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s40168-026-02602-7",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2025.11.26.690685",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2021.08.26.457839",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.07.06.736671",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1995198",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1952441",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.04.13.718216",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.07.06.736881",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.1996008",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag362",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2025.06.04.657781",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/gr.281694.125",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag367",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.30.763010",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2040248",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag317",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2036260",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag369",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2024.05.23.595463",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismejo/wrag308",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/2025.08.06.668731",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2000024",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.11.757724",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.28.762473",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.07.31.741971",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/femsre/fuag068",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.14.773873",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2025.12.22.695654",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.08.21.744909",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41559-026-03250-8",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.03.02.709032",
-            "preprint": true
-          },
-          {
-            "id": "10.1101/2025.01.30.635689",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.02.09.704676",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773914",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.04.04.716423",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/ismeco/ycag368",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.10.05.756766",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/nar/gkag1369",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag318",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/nar/gkag1194",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.05.27.727615",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.04.25.720773",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.30.760413",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.14.773856",
-            "preprint": true
-          },
-          {
-            "id": "10.3389/fmicb.2026.2006156",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.04.22.719398",
-            "preprint": true
-          }
-        ]
-      },
-      {
         "at": "2026-12-17T09:36:44.790124+09:00",
         "papers": [
           {
@@ -968,24 +607,54 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-19T06:48:06.669186+09:00",
+        "papers": [
+          {
+            "id": "10.1093/bioinformatics/btag946",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismejo/wrag319",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsmc/xtag066",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag944",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag953",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsre/fuag071",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsle/fnag153",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-14",
     "publication_mode": "daily",
-    "updated_at": "2026-12-19T01:58:21.090570+09:00",
-    "daily_updated_at": "2026-12-19T01:58:21.090570+09:00",
+    "updated_at": "2026-12-19T06:48:06.669186+09:00",
+    "daily_updated_at": "2026-12-19T06:48:06.669186+09:00",
     "week_ends_at": "2026-12-21T00:00:00+09:00",
     "added_ids": [
-      "10.1093/ismejo/wrag312",
-      "10.1093/nar/gkag1372",
-      "10.1093/nar/gkag1028",
-      "10.1093/nar/gkag1196",
-      "10.1093/bib/bbag687",
-      "10.1186/s40168-026-02616-1",
-      "10.1038/s41564-026-02559-1",
-      "10.1099/ijsem.0.007341",
-      "10.1093/nar/gkag1277",
-      "10.1093/ismejo/wrag320"
+      "10.1093/bioinformatics/btag946",
+      "10.1093/ismejo/wrag319",
+      "10.1093/femsmc/xtag066",
+      "10.1093/bioinformatics/btag944",
+      "10.1093/bioinformatics/btag953",
+      "10.1093/femsre/fuag071",
+      "10.1093/femsle/fnag153"
     ],
     "added_date": "2026-12-19"
   },
@@ -34555,6 +34224,538 @@
         "Experimental & molecular medicine",
         "The ISME Journal"
       ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag946",
+      "title": "Computing the optimal BWT and r-index of very large string collections",
+      "abstract": "AbstractMotivationIt is known that the exact form of the Burrows-Wheeler Transform (BWT) of a string collection depends, in most implementations, on the input order of the strings in the collection. Reordering strings of an input collection affects the number of equal-letter runs r, arguably the most important parameter of BWT-based data structures, such as the FM-index or the r-index. Bentley, Gibney, and Thankachan [ESA 2020] showed that the ordering of the strings in a collection minimizing BWT-runs can be computed in linear time.ResultsWe present the first tool that constructs a Burrows-Wheeler Transform with guaranteed minimum number of runs (optBWT), by combining i) an algorithm that builds the BWT from a string collection (either SAIS-based [Boucher et al., SPIRE 2021] or BCR [Bauer et al., TCS 2013]); ii) the SAP-array data structure introduced by Cox et al. [Bioinformatics, 2012]; and iii) the algorithm by Bentley et al. [ESA 2020]. The reduction in the number of runs r is biggest on large sets of short similar sequences, such as sequencing read collections. We present results both on real-life and simulated data, showing that the improvement achieved in terms of r w.r.t. the input order is significant and the overhead due to the computation of the optimal BWT negligible, making our tool competitive with other tools for BWT-computation, both in terms of running time and space usage. In particular, on different read collections, the optBWT obtains up to 31 times fewer runs with only a 1.39× slowdown for the construction when compared to computing the BWT of the collection as given in input. It also improves significantly over the best existing heuristic colexBWT (a.k.a. rlo), reducing the run-count by up to 15%. We further show that the optBWT significantly reduces the size of the r-index: on real data, the r-index based on the optBWT is up to 6.36 times smaller than the original r-index.Availabilitygithub.com/davidecenzato/optimalBWT, github.com/davidecenzato/optimal-r-index, https://doi.org/10.5281/zenodo.23696109",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag946",
+      "date": "2026-12-17",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag946/9259950?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7111,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/bioinformatics/btag946"
+      ],
+      "translation": {
+        "title": {
+          "hash": "4102cc841d5702702707b54cb7a1c9044f4fde3c4a744b325307b00f6c0c3310",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d5fdfd00a1ac81a72df42988a5e9f37eeae097416e322fbf00fff21762f1fe15",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "極めて大規模な文字列コレクションの最適BWTおよびr-インデックスの計算",
+      "abstract_ja": "要旨動機文字列コレクションのBurrows-Wheeler変換（BWT）の厳密な形式は、ほとんどの実装において、コレクション内の文字列の入力順序に依存することが知られている。入力コレクションの文字列を並べ替えると、等文字ラン数 r に影響が及ぶ。これは、FMインデックスやr-インデックスといったBWTベースのデータ構造において、おそらく最も重要なパラメータであると言える。Bentley, Gibney, and Thankachan [ESA 2020] は、BWTラン数を最小化するコレクション内の文字列の順序を線形時間で計算できることを示した。結果最小のラン数を保証するBurrows-Wheeler変換（optBWT）を構築する初のツールを提案する。本ツールは、i) 文字列コレクションからBWTを構築するアルゴリズム（SAISベース [Boucher et al., SPIRE 2021] またはBCR [Bauer et al., TCS 2013]）、ii) Coxら [Bioinformatics, 2012] によって導入されたSAP-arrayデータ構造、および iii) Bentleyら [ESA 2020] によるアルゴリズムを組み合わせることで実現される。ラン数 r の減少幅は、リードコレクションのシーケンシングのような、類似した短い配列の大規模なセットにおいて最大となる。実データおよびシミュレーションデータの両方で結果を提示し、入力順序に対する r の改善が顕著であること、および最適なBWTの計算に伴うオーバーヘッドが無視できることを示し、本ツールが実行時間とメモリ使用量の両面において、他のBWT計算ツールに匹敵することを証明する。特に、異なるリードコレクションにおいて、optBWTは入力として与えられたコレクションのBWTを計算する場合と比較して、構築時の処理速度の低下がわずか1.39倍にとどまり、最大31倍少ないラン数を実現する。また、既存の最良のヒューリスティック手法であるcolexBWT（別名 rlo）に対しても大幅に改善されており、ラン数を最大15%削減する。さらに、optBWTがr-インデックスのサイズを大幅に削減することを示す。実データにおいて、optBWTに基づくr-インデックスは、元のr-インデックスよりも最大6.36倍小さい。入手先github.com/davidecenzato/optimalBWT, github.com/davidecenzato/optimal-r-index, https://doi.org/10.5281/zenodo.23696109",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "The Lancet regional health. Western Pacific",
+        "Communications Earth & Environment",
+        "Cell systems",
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "10.1093/ismejo/wrag319",
+      "title": "Oxygen buffering by a heterotrophic partner expands the ecological niche of a methanogen in the absence of externally supplied organic carbon",
+      "abstract": "AbstractMethanogenic archaea are major contributors to global methane production and play a central role in global carbon cycling. Because their core metabolic enzymes are highly sensitive to oxygen, methanogens are considered strict anaerobes. This is especially true for methanogens without cytochrome, which are among the more oxygen-sensitive methanogenic groups. Yet, viable methanogens are often detected in microoxic environments, challenging this view. Here, we report that a two-species coculture consisting of a hydrogenotrophic methanogen, Methanococcus maripaludis, and a heterotrophic bacterium, Vibrio alginolyticus, recovered methanogenic activity after repeated exposure to 2 kPa oxygen, without externally supplied organic carbon. Growth, metabolite, and transcriptomic analyses showed that V. alginolyticus scavenges oxygen, thereby providing conditions suitable for M. maripaludis growth. The persistence of V. alginolyticus in the absence of externally supplied organic carbon and its transcriptional response were consistent with the utilization of organic compounds generated within the coculture, while its transcriptional and metabolite profiles during anoxic periods were consistent with a shift toward fermentative metabolism. This function was maintained with a stable low abundance of V. alginolyticus accounting on average for about 2% of the coculture population (0.6 – 7.7% across replicates and transfers). Furthermore, NanoSIMS-based sulfur isotope tracing shows that sulfur assimilated by V. alginolyticus from sulfate is transferred to M. maripaludis, which cannot assimilate sulfate directly. Together, these results show that oxygen resilience can emerge as a community-level property in which environmental buffering and interspecies resource exchange allow a strict anaerobe to remain active across fluctuating redox conditions.",
+      "journal": "The ISME Journal",
+      "doi": "10.1093/ismejo/wrag319",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag319/9260600?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Vibrio",
+          "archaea",
+          "bacterium",
+          "methanogen",
+          "methanogenic",
+          "methanogens"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7105,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/ismejo/wrag319"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a01e2fdc77f70fe7eb4dda2fe3a93956f16f895287ec23be84bc69673125e89f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "918b964b22c85f41c7c6316f8407bb51e80bfe1f50b483f151dd08295aeed6d8",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "従属栄養パートナーによる酸素緩衝作用は、外部から有機炭素が供給されない状況において、メタン生成菌の生態的ニッチを拡大させる。",
+      "abstract_ja": "要旨メタン生成古細菌は、地球規模のメタン生成の主要な寄与因子であり、地球規模の炭素循環において中心的な役割を果たしている。その中核となる代謝酵素が酸素に対して極めて敏感であるため、メタン生成菌は厳格な嫌気性菌であると考えられている。これは、酸素感受性の高いメタン生成菌群の一つであるシトクロムを持たないメタン生成菌において特に当てはまる。しかし、生存可能なメタン生成菌は微小好気環境下でしばしば検出されており、この見解に疑問が投げかけられている。本研究では、水素栄養性メタン生成菌であるMethanococcus maripaludisと、従属栄養細菌であるVibrio alginolyticusからなる2種共培養系が、外部から有機炭素を供給することなく、2 kPaの酸素に繰り返し曝露された後にメタン生成活性を回復したことを報告する。増殖、代謝物、およびトランスクリプトーム解析により、V. alginolyticusが酸素を消費し、それによってM. maripaludisの増殖に適した条件を提供していることが示された。外部から有機炭素を供給しない条件下におけるV. alginolyticusの生存とその転写応答は、共培養系内で生成された有機化合物の利用と一致しており、一方で無酸素期におけるその転写および代謝物プロファイルは、発酵代謝への移行と一致していた。この機能は、共培養集団の平均約2%（反復および移入間で0.6～7.7%）という安定した低存在量のV. alginolyticusによって維持されていた。さらに、NanoSIMSを用いた硫黄同位体トレーシングにより、V. alginolyticusが硫酸塩から同化した硫黄が、硫酸塩を直接同化できないM. maripaludisへと転移することが示された。以上の結果を総合すると、酸素耐性は、環境緩衝作用と種間資源交換によって、厳格な嫌気性菌が変動する酸化還元条件下でも活性を維持できるコミュニティレベルの特性として現れ得ることが示される。",
+      "answer_journal": "The ISME Journal",
+      "question_type": "published",
+      "options": [
+        "IDCases",
+        "The ISME Journal",
+        "Molecular pharmaceutics",
+        "Npj soil ecology"
+      ]
+    },
+    {
+      "id": "10.1093/femsmc/xtag066",
+      "title": "Integrative Fecal Multi-Omics Analysis Reveals Shared Microbiota–Metabolome Signatures and Limited Discrimination Between Biliary Atresia and Non-Biliary Atresia Cholestasis",
+      "abstract": "AbstractIntroductionBiliary atresia (BA) is a severe cholestatic disorder requiring early diagnosis. However, distinguishing BA from other causes of neonatal cholestasis remains clinically challenging. Emerging evidence suggests that gut microbiome and metabolome alterations may provide non-invasive biomarkers, but their specificity to BA is unclear.MethodsWe performed an integrative multi-omics analysis of fecal samples from 84 infants, including 28 BA, 28 non-BA cholestasis, and 28 healthy controls. Gut microbiota composition was assessed using 16S rRNA sequencing, and fecal metabolomic profiles were obtained using GC–MS. Microbiota–metabolome integration was conducted using correlation analysis, network analysis, and statistical comparison of microbiota and metabolite profiles.ResultsBoth microbiota and metabolome analyses demonstrated clear separation between cholestatic patients and healthy controls, while substantial overlap was observed between BA and non-BA groups. Cholestasis was characterized by enrichment of opportunistic pathogens, including Escherichia-Shigella, Klebsiella, and Pseudomonas, along with significant alterations in bacterial diversity. Metabolomic profiling identified 21 metabolites associated with cholestasis, primarily related to amino acid and energy metabolism. Although global profiles showed limited discrimination between BA and non-BA, several metabolites, including glutaric acid, 2-methylbutanoic acid, and L-alanine, exhibited differential patterns.ConclusionOur findings demonstrate that cholestasis is characterized by shared microbiota–metabolome alterations rather than disease-specific signatures. While fecal multi-omics profiling effectively distinguishes cholestatic infants from healthy controls, its ability to differentiate BA from non-BA remains limited. These results highlight both the potential and current limitations of gut-derived biomarkers for non-invasive BA detection.",
+      "journal": "FEMS Microbes",
+      "doi": "10.1093/femsmc/xtag066",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag066/9260752?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "16S rRNA",
+          "16s rrna",
+          "Escherichia",
+          "Pseudomonas",
+          "bacteria",
+          "bacterial",
+          "microbiome",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "16S rRNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7108,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/femsmc/xtag066"
+      ],
+      "translation": {
+        "title": {
+          "hash": "69d1425914aef4cd77cd6237ff99c5a0a3bf8ff6f6aab43ede1f559232b48133",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2eb4be4415dbf2c12da89000b31f75663fff0e71808b9cabf09abc0c6ae52c6b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "統合的糞便マルチオミクス解析により明らかになった共通の微生物叢・メタボロームシグネチャーと、胆道閉鎖症と非胆道閉鎖症性胆汁うっ滞における限定的な鑑別能",
+      "abstract_ja": "要旨はじめに胆道閉鎖症（BA）は早期診断を要する重篤な胆汁うっ滞性疾患である。しかし、新生児胆汁うっ滞の他の原因とBAを鑑別することは、臨床的に依然として困難である。新たなエビデンスにより、腸内マイクロバイオームおよびメタボロームの変化が非侵襲的なバイオマーカーとなり得ることが示唆されているが、そのBAに対する特異性は不明である。方法BA患者28例、非BAの胆汁うっ滞患者28例、および健常対照群28例を含む計84例の乳児の便検体を用いて、統合的なマルチオミクス解析を行った。腸内細菌叢の組成は16S rRNAシーケンシングにより評価し、便メタボロームプロファイルはGC–MSを用いて取得した。細菌叢とメタボロームの統合解析は、相関解析、ネットワーク解析、および細菌叢と代謝物プロファイルの統計的比較を用いて実施した。結果細菌叢およびメタボロームの解析の双方において、胆汁うっ滞患者と健常対照群との間に明確な分離が認められた一方、BA群と非BA群の間には相当な重複が認められた。胆汁うっ滞は、Escherichia-Shigella、Klebsiella、Pseudomonasを含む日和見病原体の濃縮と、細菌多様性の著しい変化を特徴としていた。メタボロームプロファイリングにより、主にアミノ酸およびエネルギー代謝に関連する、胆汁うっ滞に関与する21種類の代謝物が同定された。全体的なプロファイルではBAと非BAの判別能は限定的であったが、グルタル酸、2-メチルブタン酸、L-アラニンを含むいくつかの代謝物では異なるパターンが認められた。結論本研究の知見は、胆汁うっ滞が疾患特異的なシグネチャーではなく、共通の細菌叢・メタボロームの変化によって特徴づけられることを示している。便マルチオミクスプロファイリングは、胆汁うっ滞乳児と健常対照群を効果的に区別できるが、BAと非BAを鑑別する能力は依然として限定的である。これらの結果は、非侵襲的なBA検出における腸由来バイオマーカーの潜在的な可能性と現状の限界の双方を浮き彫りにしている。",
+      "answer_journal": "FEMS Microbes",
+      "question_type": "published",
+      "options": [
+        "FEMS Microbes",
+        "Biomolecules",
+        "Molecular immunology",
+        "Journal of natural products"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag944",
+      "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models",
+      "abstract": "AbstractBackgroundThe exponential growth of Mendelian randomization (MR) literature has created challenges for systematically organising and synthesising evidence, with key information fragmented across heterogeneous publications. We present MR-KG, a knowledge graph resource using large language models (LLMs) to systematically extract and structure published MR evidence at scale.MethodsWe evaluated eight OpenAI and local LLMs for extracting structured information from MR study abstracts. Two reviewers independently assessed extraction quality across 100 randomly selected studies. We applied the pipeline to over 15,000 MR studies published between 2003 and 2025, implementing trait profile similarity matching to identify related research questions and evidence profile similarity matching to assess concordance across studies.ResultsThe LLM extractors achieved high scores across all assessment dimensions, and the resulting MR-KG resource provides comprehensive coverage of the MR literature. Semantically related studies showed low exact overlap of indexed trait labels. Temporal analysis documented substantial increases in trait diversity per study and significant improvements in reporting completeness following STROBE-MR guidelines. Reproducibility analysis showed that whilst a majority of study summaries had high concordance, a non-trivial minority showed discordant results, with substantial domain-specific variation.ConclusionsLLM-based extraction can address information overload in MR research by extracting structured, queryable knowledge from fragmented literature. MR-KG enables systematic evidence synthesis, reveals domain-specific reproducibility patterns, and provides a continuously updated resource for the research community. This approach is generalisable to other research domains facing similar challenges.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag944",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag944/9260663?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7109,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/bioinformatics/btag944"
+      ],
+      "translation": {
+        "title": {
+          "hash": "18853d9020dfc49881a90b671d92371615863d872b9e246ee09e383d390816ae",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "016627f766824e7c68af97c7bfa540cd3326720a6390e210f8c30c055bb06178",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "MR-KG: 大規模言語モデルを活用したメンデルランダム化エビデンスのナレッジグラフ",
+      "abstract_ja": "要旨背景メンデルランダム化（MR）に関する文献の指数関数的な増加により、主要な情報が異種の文献に断片化され、エビデンスを体系的に整理・統合することが困難な状況となっている。本研究では、大規模言語モデル（LLM）を用いて、公表済みのMRエビデンスを大規模かつ体系的に抽出・構造化するナレッジグラフリソース「MR-KG」を提案する。方法MR研究の抄録から構造化情報を抽出するため、OpenAIおよびローカルLLMの8種類を評価した。2名の査読者が、無作為に選定した100件の研究を対象に、抽出品質を独立して評価した。このパイプラインを2003年から2025年の間に公表された15,000件以上のMR研究に適用し、特性プロファイルの類似性マッチングを用いて関連する研究課題を特定し、エビデンスプロファイルの類似性マッチングを用いて研究間の一致性を評価した。結果LLM抽出器はすべての評価指標において高いスコアを達成し、得られたMR-KGリソースはMR文献を網羅的にカバーしている。意味的に関連のある研究間では、インデックス化された特性ラベルの厳密な重複率が低いことが示された。時系列分析により、研究ごとの特性多様性の大幅な増加と、STROBE-MRガイドラインに従った報告の網羅性の著しい向上が確認された。再現性分析の結果、研究要約の大部分は高い一致性を示した一方で、無視できない少数の要約では結果に不一致が見られ、ドメイン固有の顕著なばらつきが認められた。結論LLMベースの抽出は、断片化した文献から構造化されクエリ可能な知識を抽出することで、MR研究における情報過多の問題を解決できる。MR-KGは体系的なエビデンス統合を可能にし、ドメイン固有の再現性パターンを明らかにするとともに、研究コミュニティに継続的に更新されるリソースを提供する。このアプローチは、同様の課題に直面している他の研究領域にも一般化可能である。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Biology open",
+        "IDCases",
+        "Analytical chemistry",
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag953",
+      "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
+      "abstract": "AbstractMotivationGenome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions. Existing tools suffer from performance bottlenecks (CrossMap), limited format support (liftOver), or inflexible thread control (FastRemap).ResultsWe developed FastCrossMap, a high-performance genome coordinate liftover tool implemented in Rust. By employing the BITS (Binary Indexed Tree Search) algorithm, zero-copy parsing, and streaming architecture, FastCrossMap achieves 10.78× speedup for BED format and 12.75× speedup for BAM format compared to CrossMap in single-threaded mode, while reducing memory consumption by 63.20× for BAM and by 2.00 to 4.85× on the remaining formats. FastCrossMap supports all 8 commonly used genomic formats (BED, BAM/SAM, VCF, GVCF, GFF/GTF, Wiggle, BigWig, MAF), provides user-definable multi-threading reaching up to 4.62× at 16 threads for BED and 2.28× at 4 threads for BAM, and runs on Linux, macOS, and Windows platforms.AvailabilityFastCrossMap is implemented in Rust and released under the MIT license. Source code and pre-compiled binaries are freely available at  https://github.com/biodancerwangzhi/fast-crossmap  . The crate is also published on crates.io with API documentation at  https://docs.rs/fast-crossmap  , and the benchmark data, figures and analysis scripts supporting this manuscript are archived on Zenodo under DOI 10.5281/zenodo.23373898.  A quick-start guide, along with sample data and scripts to reproduce the benchmarks, is provided in the paper/ directory to facilitate reproducibility. Detailed documentation is hosted at  https://github.com/biodancerwangzhi/fast-crossmap/wiki.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag953",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag953/9260662?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "genome",
+          "tool"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly",
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7110,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/bioinformatics/btag953"
+      ],
+      "translation": {
+        "title": {
+          "hash": "4d07747fd044fdf7674b8b9e7c1e8c514f686c93b80ffe51f12e2103862639dc",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "118c94ce9eac6dfc1afddc3f9085b9964389805be7e136fe361d4599be8475fe",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:44:41.639236+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "FastCrossMap: ゲノム座標リフトオーバーのための高性能ツール",
+      "abstract_ja": "要旨動機ゲノム座標リフトオーバーはバイオインフォマティクスにおける基礎的なタスクであり、異なるリファレンスアセンブリバージョン間でゲノムデータを統合するために不可欠である。既存のツールには、パフォーマンスのボトルネック（CrossMap）、フォーマット対応の制限（liftOver）、あるいは柔軟なスレッド制御の欠如（FastRemap）といった課題がある。結果Rustで実装された高性能なゲノム座標リフトオーバーツール「FastCrossMap」を開発した。BITS（Binary Indexed Tree Search）アルゴリズム、ゼロコピーパース、およびストリーミングアーキテクチャを採用することで、FastCrossMapはシングルスレッドモードにおいて、CrossMapと比較してBEDフォーマットで10.78倍、BAMフォーマットで12.75倍の高速化を実現し、メモリ消費量をBAMで63.20分の1に、その他のフォーマットで2.00～4.85分の1に削減した。FastCrossMapは、一般的に用いられる全8種類のゲノムフォーマット（BED, BAM/SAM, VCF, GVCF, GFF/GTF, Wiggle, BigWig, MAF）をサポートし、ユーザー定義可能なマルチスレッド処理を提供し、16スレッド時にBEDで最大4.62倍、4スレッド時にBAMで最大2.28倍の高速化を実現する。また、Linux、macOS、およびWindowsプラットフォームで動作する。利用可能性FastCrossMapはRustで実装されており、MITライセンスの下で公開されている。ソースコードおよびプリコンパイル済みバイナリは、https://github.com/biodancerwangzhi/fast-crossmap で自由に入手可能である。また、本クレートはcrates.ioにも公開されており、APIドキュメントは https://docs.rs/fast-crossmap で確認できる。本論文を補完するベンチマークデータ、図、および解析スクリプトは、Zenodo（DOI 10.5281/zenodo.23373898）にアーカイブされている。再現性を高めるため、サンプルデータおよびベンチマークを再現するためのスクリプトを含むクイックスタートガイドをpaper/ディレクトリに用意している。詳細なドキュメントは https://github.com/biodancerwangzhi/fast-crossmap/wiki で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Microbial Biotechnology",
+        "Bioinformatics",
+        "Genes & development",
+        "Journal of microbiology and biotechnology"
+      ]
+    },
+    {
+      "id": "10.1093/femsre/fuag071",
+      "title": "Modelling the human respiratory tract: cellular and tissue-based platforms for respiratory virus research",
+      "abstract": "AbstractRespiratory viruses remain a major cause of human disease, highlighting the need for experimental models that accurately reproduce the cellular and physiological features of the human respiratory tract. Although conventional cell lines and animal models have provided fundamental insights into respiratory virus biology, their limitations in reproducing human respiratory physiology have driven the development of increasingly sophisticated human-based experimental systems. In this review, we examine the main cellular sources and experimental platforms available for respiratory virus research, ranging from immortalized and primary airway epithelial cells to stem cell-derived and co-culture systems. We then discuss in vitro models of increasing complexity, including submerged monolayers, air-liquid interface cultures, organoids, spheroids, scaffold-based systems, 3D bioprinted constructs and lung-on-a-chip platforms, together with ex vivo approaches such as precision-cut lung slices and lung tissue explants. Particular attention is given to their ability to reproduce epithelial differentiation and tissue architecture, capture donor-dependent variability, and incorporate immune and dynamic mechanical components. We also highlight the principal technical and biological limitations affecting reproducibility, scalability and experimental throughput. Taken together, these platforms should not be viewed as interchangeable alternatives, but rather as complementary systems that capture different levels of biological complexity and address distinct experimental questions.",
+      "journal": "FEMS Microbiology Reviews",
+      "doi": "10.1093/femsre/fuag071",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag071/9260730?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7107,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/femsre/fuag071"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6a5b4948fc118496f3ded1a1bd18b07dc77d9a93ff2f38ffeabfeeac6a609023",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a3a33d5c9382404ba9a7ef3b53badbe9486e3a9364f5d6ca588d40d9a976619c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ヒト呼吸器系のモデリング：呼吸器ウイルス研究のための細胞・組織基盤",
+      "abstract_ja": "要旨呼吸器ウイルスは依然としてヒト疾患の主要な原因となっており、ヒト呼吸器系の細胞的・生理学的特性を正確に再現する実験モデルの必要性が浮き彫りとなっている。従来の細胞株や動物モデルは呼吸器ウイルスの生物学に関する基礎的な知見をもたらしてきたが、ヒトの呼吸生理学を再現する上での限界から、より高度なヒトベースの実験系の開発が進められてきた。本総説では、不死化および初代気道上皮細胞から、幹細胞由来および共培養系に至るまで、呼吸器ウイルス研究に利用可能な主要な細胞源および実験プラットフォームについて検討する。次いで、浸漬単層、気液界面培養、オルガノイド、スフェロイド、足場ベースのシステム、3Dバイオプリント構築体、肺オンチッププラットフォームといった複雑性を増していくin vitroモデルに加え、精密切断肺スライスや肺組織エクスプラントなどのex vivoアプローチについて論じる。特に、上皮分化や組織構造の再現能、ドナー依存的な変動の捕捉、および免疫的・動的な機械的構成要素の組み込み能力に着目する。また、再現性、スケーラビリティ、および実験スループットに影響を与える主要な技術的・生物学的限界についても指摘する。総じて、これらのプラットフォームは相互に代替可能なものではなく、むしろ生物学的複雑性の異なるレベルを捉え、それぞれ異なる実験上の課題に対応する相補的なシステムとして捉えるべきである。",
+      "answer_journal": "FEMS Microbiology Reviews",
+      "question_type": "published",
+      "options": [
+        "Journal of neuro-oncology",
+        "ISME Host Microbe",
+        "FEMS Microbiology Reviews",
+        "Clinical Microbiology Reviews"
+      ]
+    },
+    {
+      "id": "10.1093/femsle/fnag153",
+      "title": "Establishment of a protoplasting mediated transformation and CRISPR/Cas9 genome editing system in the multinucleate basidiomycete fungus Irpex laceratus",
+      "abstract": "AbstractIrpex laceratus is a promising candidate for the production of sustainable mycelium-based materials, including composites and leather substitutes. This study aimed to establish a genetic transformation and genome editing system for I. laceratus to facilitate molecular breeding for improved productivity and functionality of mycelium-based materials. Microscopic observations revealed that I. laceratus strain KMCC02967 contained an average of 14.68 nuclei per cell. By modifying the culture conditions, protoplasts with a high (7.60%) regeneration frequency were successfully obtained. Subsequently, the hygromycin-resistant plasmid pPHT1 was introduced into I. laceratus protoplasts using a polyethylene glycol /CaCl2-mediated protocol, and genomic polymerase chain reaction (PCR) confirmed the presence of hph in most hygromycin-resistant regenerated strains, suggesting successful transformation. In CRISPR/Cas9 genome editing experiments, disrupting pyrG conferred 5-fluoroorotic acid (5-FOA) resistance, and multiple 5-FOA-resistant strains were isolated. PCR and Sanger sequencing confirmed the isolation of both homokaryotic and heterokaryotic pyrG-disrupted strains with mutations at the target site. These results indicate that genome editing combined with protoplast transformation is an effective method for obtaining desired mutant strains from a multinucleate heterokaryotic fungus.",
+      "journal": "FEMS Microbiology Letters",
+      "doi": "10.1093/femsle/fnag153",
+      "date": "2026-12-18",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag153/9260755?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7106,
+      "collected_at": "2026-12-18T21:19:23.355252+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+      ],
+      "first_seen": "2026-12-18",
+      "related_dois": [
+        "10.1093/femsle/fnag153"
+      ],
+      "translation": {
+        "title": {
+          "hash": "160339dcc7d2498ae0dc28e3c9a91b5de6d7c29196ad7d4086ee3e37c56496bb",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "958fcef6c4d3318d98080d6bbd05d1384d7fd3411d0f58ca48f46dd1a312cd42",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-18T21:41:26.359393+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "多核担子菌類Irpex laceratusにおけるプロトプラスト介在性形質転換およびCRISPR/Cas9ゲノム編集システムの確立",
+      "abstract_ja": "要旨Irpex laceratusは、複合材料や皮革代替品を含む、持続可能な菌糸体ベースの材料生産における有望な候補種である。本研究では、菌糸体ベースの材料の生産性と機能性を向上させるための分子育種を容易にすべく、I. laceratusの遺伝子形質転換およびゲノム編集システムの確立を目指した。顕微鏡観察により、I. laceratus株KMCC02967は1細胞あたり平均14.68個の核を有することが明らかとなった。培養条件を調整することで、高い（7.60%）再生頻度を示すプロトプラストの作製に成功した。続いて、ポリエチレングリコール／CaCl2媒介プロトコルを用いて、ハイグロマイシン耐性プラスミドpPHT1をI. laceratusプロトプラストに導入し、ゲノムポリメラーゼ連鎖反応（PCR）により、ほとんどのハイグロマイシン耐性再生株においてhphの存在が確認され、形質転換が成功したことが示唆された。CRISPR/Cas9ゲノム編集実験では、pyrGの破壊により5-フルオロオロ酸（5-FOA）耐性が付与され、複数の5-FOA耐性株が単離された。PCRおよびサンガーシーケンシングにより、標的部位に変異を有するホモ核型およびヘテロ核型の両方のpyrG破壊株の単離が確認された。これらの結果は、ゲノム編集とプロトプラスト形質転換を組み合わせることが、多核ヘテロ核型真菌から目的の変異株を得るための有効な手法であることを示している。",
+      "answer_journal": "FEMS Microbiology Letters",
+      "question_type": "published",
+      "options": [
+        "Fungal biology",
+        "Mycorrhiza",
+        "Developmental and comparative immunology",
+        "FEMS Microbiology Letters"
+      ]
     }
   ],
   "journal_catalog": [
@@ -35423,6 +35624,13 @@
     },
     {
       "name": "Arteriosclerosis, thrombosis, and vascular biology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Arthritis research & therapy",
       "scope": [
         "genomics",
         "microbiology"
@@ -37661,6 +37869,13 @@
       ]
     },
     {
+      "name": "Environmental health perspectives",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Environmental Microbiology",
       "scope": [
         "ecology",
@@ -37933,6 +38148,13 @@
     },
     {
       "name": "Evolution; international journal of organic evolution",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Evolution, medicine, and public health",
       "scope": [
         "genomics",
         "microbiology"
@@ -38394,6 +38616,13 @@
       ]
     },
     {
+      "name": "Gastro hep advances",
+      "scope": [
+        "ecology",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Gels (Basel, Switzerland)",
       "scope": [
         "genomics",
@@ -38681,6 +38910,13 @@
     },
     {
       "name": "Hepatology communications",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Hepatology forum",
       "scope": [
         "genomics",
         "microbiology"
@@ -43256,6 +43492,13 @@
     },
     {
       "name": "Protein science : a publication of the Protein Society",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Proteomes",
       "scope": [
         "genomics",
         "microbiology"

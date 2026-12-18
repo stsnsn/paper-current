@@ -8004,9 +8004,9 @@
       "year": 2026,
       "month": 12,
       "path": "data/issues/2026-W51.json",
-      "count": 414,
+      "count": 421,
       "week_ends_at": "2026-12-21T00:00:00+09:00",
-      "updated_at": "2026-12-19T01:58:21.090570+09:00",
+      "updated_at": "2026-12-19T06:48:06.669186+09:00",
       "archive_available_at": "2026-12-26T00:00:00+09:00",
       "doi_keys": [
         "10.1038/s41467-026-78640-4",
@@ -8065,15 +8065,21 @@
         "10.1093/bioinformatics/btag941",
         "10.1093/bioinformatics/btag942",
         "10.1093/bioinformatics/btag943",
+        "10.1093/bioinformatics/btag944",
+        "10.1093/bioinformatics/btag946",
         "10.1093/bioinformatics/btag948",
         "10.1093/bioinformatics/btag949",
+        "10.1093/bioinformatics/btag953",
         "10.1093/femsec/fiag129",
         "10.1093/femsle/fnag152",
+        "10.1093/femsle/fnag153",
         "10.1093/femsmc/xtag053",
         "10.1093/femsmc/xtag063",
+        "10.1093/femsmc/xtag066",
         "10.1093/femsml/uqag045",
         "10.1093/femsre/fuag067",
         "10.1093/femsre/fuag068",
+        "10.1093/femsre/fuag071",
         "10.1093/femsyr/foag068",
         "10.1093/g3journal/jkag309",
         "10.1093/gbe/evag283",
@@ -8097,6 +8103,7 @@
         "10.1093/ismejo/wrag315",
         "10.1093/ismejo/wrag317",
         "10.1093/ismejo/wrag318",
+        "10.1093/ismejo/wrag319",
         "10.1093/ismejo/wrag320",
         "10.1093/molbev/msag245",
         "10.1093/molbev/msag281",
@@ -8508,7 +8515,7 @@
         "pmid:43197958",
         "pmid:43199430"
       ],
-      "sha256": "26f78f0ec6d69484adf66d71428982249d9776ce391444cc686b94d308761dbf"
+      "sha256": "819ad834df5a1430dd89b428cb776b5ddd167d4c35c34417de4ad706603282cd"
     }
   ]
 }
