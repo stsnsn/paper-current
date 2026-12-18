@@ -431777,5 +431777,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "局所祖先系統の性偏向型集団遺伝モデル：相型分布アプローチ",
     "abstract_ja": "混血個体のゲノムは、異なる祖先集団から継承されたセグメント、あるいはトラクトのモザイクとしてモデル化できる。組換えによって世代を重ねるごとにこれらのトラクトが分断されるため、その長さの分布は、混血の時期や規模に関する有用な情報となる。トラクト長を用いた既存の推論ツールは、最近の混血にバイアスを持つマルコフ近似に依存しており、かつ常染色体に限定されているため、性特異的な移動の推論を妨げている。本研究では、トラクト長の推論を一般化し、性バイアスを伴う移動およびX染色体を組み込む。そのために、遺伝的伝播のマルコフ近似を構築するフレームワークを提案する。このフレームワークでは、まず単一の減数分裂における組換えをゲノムに沿ったマルコフ過程としてモデル化し、次いで祖先系統のマルコフモデルを商マルコフ連鎖として導出する。このフレームワークは、古典的なマルコフ近似間の関係を明確にし、その遷移率に関する汎用的な公式を提供するとともに、精度と生物学的現実性が向上したモデルを実現する。次に、このようなあらゆるモデルの下で、トラクト長の分布を位相型分布（あるいはそれらの混合分布）として表現でき、これにより煩雑なモデル固有の計算を回避できることを示す。これらの手法はtracts 2.0に実装されており、同バージョンでは標準化されたDemesベースの人口統計モデルの仕様も採用している。tracts 2.0の有用性は、1000 Genomes Projectの6つの混血集団における局所的な祖先に基づく人口統計的推論を通じて例証されており、そこでは常染色体とX染色体のトラクトが共同で解析されている。単一の遺伝子流動パルスによる推論モデルは、ほとんどの集団において、既報の男性バイアスを伴う欧州系遺伝子流動のパターンを再現している。しかし、最良適合モデルでは反復的な遺伝子流動が認められる。コロンビアおよびプエルトリコの集団では、より最近の世代における推論された遺伝子流動に複数の祖先集団からの男性バイアスが認められ、これは混血集団からの女性バイアスを伴う寄与を示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag687",
+    "title": "MIL2Het: learning patient phenotypes from single-cell heterogeneity with multi-view prior-knowledge-informed graph learning.",
+    "abstract": "Analysis of single-cell transcriptome data provides valuable insights into biological mechanisms at molecular resolution. However, learning phenotype-informative, patient-level representations from single-cell data while supporting interpretable, cell-type-resolved gene prioritization remains a major challenge. Current approaches struggle to (i) capture cellular state heterogeneity and network-structured molecular contexts, (ii) train patient-level predictors under scarce supervision despite abundant single-cell data, and (iii) navigate the vast combinatorial search space of genes and cell types for meaningful prioritization. To address these limitations, we introduce MIL2Het (Multi-view prior knowledge-Informed graph Learning and Multiple Instance Learning for cellular Heterogeneity-aware patient representation), a deep learning framework available as an installable Python package for phenotype prediction and post-hoc interpretation of single-cell RNA sequencing (scRNA-seq) data with patient labels. Evaluating MIL2Het across diverse scRNA-seq cohorts-including breast cancer, COVID-19, asthma, and systemic lupus erythematosus-demonstrated strong, consistent classification performance. Beyond prediction, the trained framework yields biologically coherent, cell-type-resolved gene prioritizations that adapt to disease contexts and clinical settings. Furthermore, perturbation-based ranking case studies recovered plausible, phenotype-associated candidates that complement standard differentially expressed gene analysis. Together, these results demonstrate that MIL2Het offers a practical, robust framework for patient-level prediction and context-aware biomarker hypothesis generation from single-cell transcriptomics.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag687",
+    "date": "2026-11-01",
+    "authors": "Choi J, Cho C, Yun I, Jeong D, Kim AS, Kim D, Seo S, Won S, Kim TB, Chung W, Lee HB, Kim S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43183203",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13865982",
+    "pmid": "43183203",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "prediction",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 4910,
+    "collected_at": "2026-12-18T16:14:10.514044+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/bib/bbag687"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d027ab31ef25bd671e18bc0532220b27d14952b7e83f9f1112c904bf722def1f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fdcd2235d926d39cb70a47b39c65c468dda888dce38aa6bd43a446e81e339ee8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MIL2Het: マルチビュー事前知識情報付きグラフ学習による単一細胞不均一性からの患者表現型の学習",
+    "abstract_ja": "単一細胞トランスクリプトームデータの解析は、分子レベルでの生物学的メカニズムに関する貴重な知見をもたらす。しかし、解釈可能で細胞種を識別した遺伝子優先順位付けを支援しつつ、単一細胞データから表現型情報を含む患者レベルの表現を学習することは、依然として大きな課題である。現行の手法では、(i) 細胞状態の不均一性とネットワーク構造を持つ分子コンテキストの捕捉、(ii) 豊富な単一細胞データが存在するにもかかわらず、限られた教師信号の下での患者レベルの予測器の学習、および (iii) 有意義な優先順位付けのための遺伝子と細胞種にわたる膨大な組み合わせ探索空間の探索、が困難である。これらの限界に対処するため、我々はMIL2Het（Multi-view prior knowledge-Informed graph Learning and Multiple Instance Learning for cellular Heterogeneity-aware patient representation）を提案する。これは、患者ラベル付きの単一細胞RNAシーケンシング（scRNA-seq）データの表現型予測および事後解釈のための、インストール可能なPythonパッケージとして提供される深層学習フレームワークである。乳がん、COVID-19、喘息、および全身性エリテマトーデスを含む多様なscRNA-seqコホートでMIL2Hetを評価した結果、強力かつ一貫した分類性能が実証された。予測にとどまらず、学習済みフレームワークは、疾患コンテキストや臨床現場に適応した、生物学的に整合性のある細胞種識別済みの遺伝子優先順位付けを提供する。さらに、摂動ベースのランキング事例研究では、標準的な発現変動遺伝子解析を補完する、表現型に関連した妥当な候補が抽出された。以上の結果を総合すると、MIL2Hetは、単一細胞トランスクリプトミクスからの患者レベルの予測およびコンテキストを考慮したバイオマーカー仮説の生成のための、実用的かつ堅牢なフレームワークを提供することが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1099/ijsem.0.007341",
+    "title": "Phylogenomic and comparative genomic analyses of the family <i>Promicromonosporaceae</i> support <i>Cellulosimicrobium uticense</i> sp. nov., five new combinations, and the reclassification of <i>Oerskovia gallyi</i> as a later heterotypic synonym of <i>Oerskovia paurometabola</i>.",
+    "abstract": "The family Promicromonosporaceae contains several taxa whose classification remains unresolved because of the limited resolution of 16S rRNA gene analyses. Here, we combined a polyphasic taxonomic approach with phylogenomic and comparative genomic analyses to determine the taxonomic position of strain BMG9.23ᵀ and reassess selected relationships within the family. Strain BMG9.23ᵀ was a yellow-pigmented, aerobic actinobacterium exhibiting a rod-coccus growth cycle. Growth occurred at 20-35 °C, pH 4.0-9.0 and with 0-10% (wt/v) NaCl. The peptidoglycan was of type A4α with an l-Lys-l-Thr-d-Asp interpeptide bridge, and the cell-wall sugars were mannose, glucose and xylose. MK-9(H₄) was the predominant menaquinone. The major cellular fatty acids were anteiso-C15 : 0, iso-C15 : 0 and anteiso-C17 : 0, while diphosphatidylglycerol, phosphatidylglycerol and phosphatidylinositol were the major polar lipids. The draft genome comprised 4.75 Mbp with a DNA G+C content of 73.5 mol%. Phylogenetic and phylogenomic analyses placed strain BMG9.23ᵀ within the genus Cellulosimicrobium. ANI values of 85.11-85.47% and dDDH values of 24.1-26.0% with its closest relatives were below accepted species delineation thresholds, supporting recognition of strain BMG9.23ᵀ (=HAMBI 3853ᵀ=CGMCC 1.66535ᵀ) as the type strain of a novel species, for which the name Cellulosimicrobium uticense sp. nov. is proposed. Family-wide phylogenomic analyses revealed several incongruences between current taxonomy and inferred evolutionary relationships, supporting the reclassification of Krasilnikoviella flava as Isoptericola flavus comb. nov., Puerhibacterium puerhi as Xylanimonas puerhi comb. nov. and Sediminihabitans luteus as Paraoerskovia lutea comb. nov. Backbone-constrained 16S rRNA gene analyses further supported the reclassification of Krasilnikoviella muralis as Isoptericola muralis comb. nov. and Tropicihabitans flavus as Paraoerskovia flava comb. nov., although genome sequencing of the type strains is recommended for independent confirmation. Whole-genome comparisons indicated that Oerskovia gallyi is a later heterotypic synonym of Oerskovia paurometabola.",
+    "journal": "International Journal of Systematic and Evolutionary Microbiology",
+    "doi": "10.1099/ijsem.0.007341",
+    "date": "2026-11-01",
+    "authors": "Kammoun I, Hamra R, Dali H, Boussoufa D, Sbissi I, Igual JM, Montero Calasanz MDC, Ghodhbane-Gtari F, Gtari M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111395",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43111395",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5003,
+    "collected_at": "2026-12-18T16:14:10.514044+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1099/ijsem.0.007341"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1c98776b14abe2312e895b103deb588851f9d7d1a9e0c317c4f3aa3598e8fe5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3b1dc036a461df8da774d2c882d84b186dd6e2ac18e5dac194ba3fc6570a9ac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Promicromonosporaceae</i>科の系統ゲノム解析および比較ゲノム解析により、<i>Cellulosimicrobium uticense</i> sp. nov.、5つの新組み合わせ、および<i>Oerskovia gallyi</i>の<i>Oerskovia paurometabola</i>の後代の異型同物異名としての再分類が支持された。",
+    "abstract_ja": "プロミクロモナス科（Promicromonosporaceae）には、16S rRNA遺伝子解析の解像度が限られているため、分類が未確定な分類群がいくつか存在する。本研究では、多相的分類学的アプローチを系統ゲノム解析および比較ゲノム解析と組み合わせることで、株BMG9.23ᵀの分類学的位置を決定し、本科内における選定された系統関係を再評価した。株BMG9.23ᵀは、桿球菌増殖サイクルを示す黄色色素を有する好気性放線菌であった。増殖は20-35 °C、pH 4.0-9.0、および0-10% (wt/v) NaCl条件下で認められた。ペプチドグリカンはA型4αであり、l-Lys-l-Thr-d-Asp間ペプチドブリッジを有し、細胞壁糖はマンノース、グルコース、およびキシロースであった。主要なメナキノンはMK-9(H₄)であった。主要な細胞脂肪酸はanteiso-C15 : 0、iso-C15 : 0、およびanteiso-C17 : 0であり、主要な極性脂質はジホスファチジルグリセロール、ホスファチジルグリセロール、およびホスファチジルイノシトールであった。ドラフトゲノムは4.75 Mbpで、DNA G+C含量は73.5 mol%であった。系統解析および系統ゲノム解析により、株BMG9.23ᵀはCellulosimicrobium属に分類された。最も近縁な種とのANI値（85.11-85.47%）およびdDDH値（24.1-26.0%）は、認められている種境界の閾値を下回っており、株BMG9.23ᵀ（=HAMBI 3853ᵀ=CGMCC 1.66535ᵀ）を新種のタイプ株として認めることを支持し、Cellulosimicrobium uticense sp. nov.という名称を提案する。科全体の系統ゲノム解析により、現在の分類体系と推定される進化的関係との間にいくつかの不一致が認められ、Krasilnikoviella flavaをIsoptericola flavus comb. nov.に、Puerhibacterium puerhiをXylanimonas puerhi comb. nov.に、そしてSediminihabitans luteusをParaoerskovia lutea comb. nov.に再分類することが支持された。バックボーン制約付き16S rRNA遺伝子解析により、Krasilnikoviella muralisをIsoptericola muralis comb. nov.に、Tropicihabitans flavusをParaoerskovia flava comb. nov.に再分類することがさらに支持されたが、独立した確認のためにはタイプ株のゲノムシーケンシングが推奨される。全ゲノム比較により、Oerskovia gallyiはOerskovia paurometabolaの後代の異型同物異名であることが示された。"
+  },
+  {
+    "id": "10.1186/s40168-026-02616-1",
+    "title": "Engineered probiotics producing aromatic lactic acids suppress colorectal cancer: association with aryl hydrocarbon receptor signaling and apoptosis",
+    "abstract": "Background\n                     Colorectal cancer (CRC) remains a major cause of cancer mortality worldwide, with increasing evidence implicating the gut microbiota in its pathogenesis and prevention. Although certain bacterial genera have been associated with a reduced risk of CRC, the specific metabolites and molecular mechanisms through which they act remain poorly understood. This study aimed to identify bacterial genera differentially associated with CRC, define their functional metabolites, and characterize the mechanisms underlying their anti-tumor activity.\n                  \n                     Results\n                     We identified the bacterial genus Bifidobacterium as significantly enriched in the gut microbiome of healthy individuals compared with CRC patients. Through comprehensive metabolomic analysis, we demonstrated that Bifidobacterium produces aromatic lactic acids, specifically indole-3-lactic acid (ILA) and 3-phenyllactic acid (PLA), which inhibit the growth of CRC cells. We characterized a Bifidobacterium-specific lactate dehydrogenase that converts aromatic pyruvic acids into ILA and PLA without concurrent lactate production. Engineered probiotic strains overproducing these compounds selectively reduced the viability of CRC cells while sparing normal colon cells. Oral administration of the live engineered probiotics significantly reduced tumor number and weight in the AOM/DSS colitis-associated CRC model, and their culture supernatants suppressed tumor growth in the colitis-independent CT-26 subcutaneous model and in ex vivo tumor slice cultures. Mechanistically, ILA downregulated aryl hydrocarbon receptor (AHR) target and downstream AHR-associated functional genes while inducing apoptosis.\n                  \n                     Conclusions\n                     Our findings demonstrate that microbial production of aromatic lactic acids represents a mechanism by which Bifidobacterium is associated with suppression of CRC in preclinical models. The development of engineered probiotics capable of overproducing ILA and PLA offers a promising therapeutic strategy for CRC prevention and treatment, providing a foundation for microbiome-based interventions in cancer therapy.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02616-1",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02616-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7104,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1186/s40168-026-02616-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b6483a454a7070c22c29266d90ccadfce84460a724d62adbd43e99710c6c9d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cd3639d88d1114b23f203ceced9ac604965c9829c5ba4801fa5e10455db20655",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "芳香族乳酸を産生する設計プロバイオティクスが大腸癌を抑制する：アリール炭化水素受容体シグナル伝達およびアポトーシスとの関連",
+    "abstract_ja": "背景\n                     大腸癌（CRC）は依然として世界的な癌死亡の主要な原因であり、その病態形成および予防に腸内細菌叢が関与していることを示す証拠が増えつつある。特定の細菌属がCRCのリスク低下と関連していることが示されているものの、それらが作用する具体的な代謝物および分子メカニズムについては十分に解明されていない。本研究では、CRCと差異的に関連している細菌属を同定し、その機能性代謝物を定義するとともに、抗腫瘍活性の根底にあるメカニズムを解明することを目的とした。\n                  \n                     結果\n                     我々は、CRC患者と比較して健常者の腸内細菌叢においてBifidobacterium属が有意に濃縮されていることを同定した。包括的なメタボローム解析を通じて、Bifidobacteriumが芳香族乳酸、特にインドール-3-乳酸（ILA）および3-フェニル乳酸（PLA）を産生し、これらがCRC細胞の増殖を抑制することを実証した。また、乳酸の同時産生を伴わずに芳香族ピルビン酸をILAおよびPLAに変換する、Bifidobacterium特異的な乳酸脱水素酵素を特性評価した。これらの化合物を過剰産生するように改変したプロバイオティクス株は、正常な結腸細胞を温存しつつ、CRC細胞の生存能を選択的に低下させた。生菌の改変プロバイオティクスを経口投与したところ、AOM/DSS結腸炎関連CRCモデルにおいて腫瘍数および重量が有意に減少し、その培養上清は、結腸炎非依存性のCT-26皮下モデルおよびex vivo腫瘍スライス培養において腫瘍増殖を抑制した。機序としては、ILAがアリール炭化水素受容体（AHR）標的および下流のAHR関連機能性遺伝子の発現を低下させるとともに、アポトーシスを誘導した。\n                  \n                     結論\n                     本研究の知見は、微生物による芳香族乳酸の産生が、前臨床モデルにおいてBifidobacteriumがCRCの抑制に関与するメカニズムであることを示している。ILAおよびPLAを過剰産生可能な改変プロバイオティクスの開発は、CRCの予防および治療における有望な治療戦略となり、がん治療におけるマイクロバイオームに基づく介入の基盤となるものである。"
+  },
+  {
+    "id": "10.1038/s41564-026-02559-1",
+    "title": "RicO promotes chromosome segregation by anchoring replication origins to the membrane in Staphylococcus aureus",
+    "abstract": "Regulator and Insulator of Chromosomal Origins (RicO) binds sequence-specific motifs near the chromosomal replication origin and interacts with the cell membrane, anchoring DNA to the cell envelope, influencing chromosomal organization and promoting effective chromosome segregation in Staphylococcus aureus.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02559-1",
+    "date": "2026-12-18",
+    "authors": "Mariana G. Pinho",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02559-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7103,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1038/s41564-026-02559-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5f00004e4e58eb8bd1fdd5ddd69ce40cc457b162ba034639975e8e1b00474adf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f0965ab0343aa892263cfd0e1d717d0572b9322921762e6b8c16797fe08acda7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:47:12.536449+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RicOは黄色ブドウ球菌において複製起点を膜に固定することで染色体分離を促進する。",
+    "abstract_ja": "染色体起点調節・絶縁因子（RicO）は、染色体複製起点近傍の配列特異的モチーフに結合し、細胞膜と相互作用することでDNAを細胞包膜に固定し、染色体の編成に影響を及ぼし、黄色ブドウ球菌における効果的な染色体分離を促進する。"
   }
 ]
