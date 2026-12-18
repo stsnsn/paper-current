@@ -429194,5 +429194,79 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "口臭に関連する舌苔微生物叢における菌株レベルのSNVシグネチャーに関する研究",
     "abstract_ja": "目的 舌苔マイクロバイオームにおける菌株レベルの変動が、口臭関連の微生物叢異常および硫黄代謝能とどのように関連しているかを評価すること。方法 口臭を有する33名および口臭のない対照群27名の若年成人計60名を対象にメタゲノムプロファイリングを行い、舌苔の微生物叢異常および菌株レベルのSNV変動が硫黄代謝および揮発性硫黄化合物の産生に及ぼす寄与を検討した。候補抗菌ペプチド（AMP）についてペプチド特性の差異をプロファイリングし、臭気関連細菌との関連性を評価した。結果 口臭群では、明確なモジュール性を有する疎な微生物ネットワークが認められ、Eubacterium sulci、Mogibacterium diversum、およびAlloprevotella tanneraeが密接に相関したサブネットワークを形成していた。さらなる菌株レベルの解析により、SNV8およびSNV31を含む共通のSNVが同定され、これらはこれら3種の臭気関連細菌の濃縮に関連していた。また、これらは硫黄アミノ酸生合成の亢進に関連しており、それによって複数の臭気関連ガスの産生に寄与している可能性がある。5分割交差検証により、口臭の良好な診断性能が確認され、種のみのモデルでAUC 0.856（95% CI: 0.741-0.951）、種＋SNVモデルでAUC 0.861（95% CI: 0.756-0.948）が得られた。細菌特性に加え、AMPプロファイリングにより、ほとんどの臭気関連細菌と逆相関するペプチドシグネチャーが明らかになり、これらは口臭のないサンプルの一部に特異的に認められた。結論 本知見は、口腔異臭の根底にある微生物学的メカニズムを解明するとともに、微生物分類群、菌株変異体、およびAMPの複合的な予測価値を明らかにするものであり、口臭の診断およびマイクロバイオームを標的とした管理に新たな視点を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774511",
+    "title": "The development-specific genetic regulatory effects in chickens",
+    "abstract": "How the regulatory effects of genomic variants shift across development to influence complex and adaptive traits remains poorly understood. Here, we present Chicken developmental Genotype-Tissue Expression (Chicken-dGTEx) project, an integrative resource comprising 14,659 RNA-seq datasets and matched whole-genome sequencing from 942 commercial broilers across 16 primary tissues, three postnatal stages (days 1, 20, and 40), and balanced sexes, complemented by a single-nucleus transcriptomic atlas of 861,863 nuclei spanning 84 cell types. We uncover extensive developmental dynamics in genetic regulation of gene expression characterized by pronounced tissue, and sex specificity. Integrating these regulatory effects with genome-wide associations for 1,496 metabolites and 60 complex traits links early developmental regulation to phenotypic variation later in life. Comparisons with indigenous chicken populations further implicate development-dependent regulatory variants in the effects of intensive artificial selection during modern broiler breeding, while cross-species analyses suggest conserved vertebrate regulatory mechanisms. Together, Chicken-dGTEx provides a valuable resource for investigating developmental genetic regulation, complex traits, and artificial selection, and comparative biology.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774511",
+    "date": "2026-12-17",
+    "authors": "An, B., Zheng, J., Yang, Z., Liu, P., Li, Z., Zhu, D., He, Z., Zeng, X., Guan, D., Li, H., Gong, M., Lin, B., Zhang, Z., Liu, X., Zheng, W., Zhang, T., Liu, D., Ying, F., Li, S., Pan, Z., Zhao, P., Cui, H., Wang, Q., Liu, L., Li, Q., Zheng, M., Zhou, H., Zhao, X., MacHugh, D. E., Lund, M., Janss, L., Li, B., Crooijmans, R., Wen, J., Zhang, H., Hou, Y., Liu, R., Fang, L., Zhao, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774511v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "genome",
+        "resource",
+        "sequencing",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7061,
+    "collected_at": "2026-12-17T22:59:16.692177+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-17",
+    "related_dois": [
+      "10.64898/2026.12.16.774511"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dfad56a1416d461bd26aca81eb62390df203e2c0dd8ad17a334466ee71f1eabe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:08:52.064035+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b9ae233e2f08bfe0e85929c4a2522407eafdb5a1335c7938d840bfa43bc501c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T03:08:52.064035+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ニワトリにおける発生特異的な遺伝的調節効果",
+    "abstract_ja": "ゲノム変異の調節効果が発生過程を通じてどのように変化し、複雑かつ適応的な形質に影響を与えるかについては、依然として十分に解明されていない。本研究では、14,659件のRNA-seqデータセットと、16種類の主要組織、3つの出生後段階（1日、20日、40日）、および雌雄を揃えた市販ブロイラ942羽の対応する全ゲノムシーケンシングからなる統合リソース「Chicken developmental Genotype-Tissue Expression (Chicken-dGTEx)」プロジェクトを提示する。さらに、84種類の細胞種にわたる861,863個の核からなる単核トランスクリプトームアトラスを併せて提供する。我々は、組織および性特異性が顕著に認められる、遺伝子発現の遺伝的調節における広範な発生動態を明らかにした。これらの調節効果を、1,496種類の代謝物および60種類の複雑形質に関するゲノムワイドな関連解析と統合することで、初期の発生調節と、その後の生涯における表現型の変異との関連性を紐付けた。在来鶏集団との比較により、現代のブロイラ育種における集中的な人為選択の影響に、発生依存的な調節変異が関与していることがさらに示唆された一方、種間解析では脊椎動物に共通する調節機構の存在が示唆された。総じて、Chicken-dGTExは、発生遺伝的調節、複雑形質、人為選択、および比較生物学を研究するための貴重なリソースとなる。"
   }
 ]
