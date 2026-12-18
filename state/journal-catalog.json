@@ -3245,6 +3245,13 @@
     ]
   },
   {
+    "name": "ERJ open research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "ESMO open",
     "scope": [
       "genomics",
@@ -4943,6 +4950,13 @@
     ]
   },
   {
+    "name": "The journal of allergy and clinical immunology. Global",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of Alzheimer's disease : JAD",
     "scope": [
       "genomics",
@@ -6329,6 +6343,13 @@
     ]
   },
   {
+    "name": "Journal of the Pediatric Orthopaedic Society of North America",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of thermal biology",
     "scope": [
       "genomics",
@@ -6365,6 +6386,13 @@
   },
   {
     "name": "Journal of translational autoimmunity",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of translational medicine",
     "scope": [
       "genomics",
       "microbiology"
@@ -8074,6 +8102,13 @@
     ]
   },
   {
+    "name": "Pathobiology : journal of immunopathology, molecular and cellular biology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Pathogens (Basel, Switzerland)",
     "scope": [
       "ecology",
@@ -8277,6 +8312,13 @@
     "name": "Physical chemistry chemical physics : PCCP",
     "scope": [
       "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Physical review letters",
+    "scope": [
+      "ecology",
       "microbiology"
     ]
   },
