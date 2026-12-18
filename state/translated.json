@@ -429556,5 +429556,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "家畜エアロマイクロバイオームの動態とカスケード：ワンヘルスの視点から",
     "abstract_ja": "要旨集約型畜産はバイオエアロゾルの主要な発生源であり、環境品質および人の健康に重大な影響を及ぼす。従来の研究では、バイオエアロゾルを病原体の静的な雲として捉えることが多く、その固有の生態学的複雑性が見落とされてきた。本研究では、これらを動的な家畜エアロマイクロバイオーム――宿主、環境、および人為的要因によって形成される独自の「空中生態系」――として概念化することで、パラダイムシフトを提案する。本総説では、この生態系を分解的に解析し、排出から沈着に至る「ソース・トゥ・シンク」のライフサイクルを辿るとともに、薬剤耐性の主要な媒介因子としての役割を明らかにする。次いで、この視点を拡張し、バイオエアロゾルが大気・陸域・水域の界面においてどのように連鎖的な影響を引き起こし、微生物群集構造、栄養循環、および気候調節を攪乱するかを示す。これらの相互に関連する課題に対処するため、インテリジェントな監視、持続可能な廃棄物資源化を目的とした介入、およびグローバルな協調的ガバナンスを組み合わせたフレームワークを提案し、循環型バイオエコノミーと「ワンヘルス」アプローチという統合的な視点からこの問題の解決を図る。このフレームワークは、最終的に汚染制御から循環型バイオエコノミーへと焦点を移し、微生物生態学、環境科学、および公衆衛生の分野を橋渡しすることで、畜産業におけるリスク軽減と持続可能なイノベーションのためのロードマップを提示することを目指している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2013042",
+    "title": "Temporal succession of gut microbiota in wintering Whooper Swans (Cygnus cygnus) at Manas National Wetland Park, arid Northwestern China",
+    "abstract": "We sampled 46 fresh fecal droppings from wild, overwintering Whooper Swans (Cygnus cygnus) at Manas National Wetland Park across four sequential stages—NOV, DEC, JAN, and MAR—to trace how the gut microbiota changes over the course of a single wintering season and what ecological pressures may shape that change. High-throughput 16S rRNA gene amplicon sequencing, combined with PICRUSt2 functional prediction, allowed us to characterize taxonomic composition, alpha and beta diversity, LEfSe biomarkers, and functional pathway dynamics across the four stages. Beta diversity differed markedly by stage (P < 0.01), and Chao1 richness was significantly higher in NOV than in JAN and MAR, while Shannon diversity was significantly higher in NOV than in JAN. Six phyla—Firmicutes, Fusobacteriota, Campylobacterota, Proteobacteria, Bacteroidota, and Actinobacteriota—remained core across all stages, but the dominant genera shifted considerably: Clostridium_sensu_stricto_1 and Helicobacter led in NOV, Fusobacterium and Romboutsia rose sharply by DEC, and by JAN and MAR the community had consolidated around a narrow, stable core dominated by Romboutsia, which peaked at 30.43%. LEfSe analysis showed that MAR biomarkers converged on fermentative taxa, including Romboutsia ilealis, Ligilactobacillus, and Turicibacter. Functional predictions told a complementary story: broad KEGG Level 1 categories stayed largely stable (Metabolism accounting for over 75%), even as several Level 2 and 3 pathways—tied to energy expenditure (Glycolysis/Gluconeogenesis), protein synthesis (Ribosome, Aminoacyl-tRNA biosynthesis), and nucleic acid replenishment (Purine and Pyrimidine metabolism)—were jointly enriched toward the end of the season, peaking in MAR (P < 0.05). Together, these results demonstrate continuous, stage-specific restructuring of the gut microbiota across the wintering season, with shifts in both composition and function that are consistent with seasonal dietary transitions and host physiological adjustments.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2013042",
+    "date": "2026-12-18",
+    "authors": "Yongjun Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2013042",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7065,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2013042"
+    ],
+    "translation": {
+      "title": {
+        "hash": "841967d9d7fa311652b7742f1d3aef1b8c95d74ab05ac3020bf5c3393a5f4c45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "42f385874c1cac2d33da06d47346c4fe92df818bc24254c3bfb5cf2bebfeb7c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国北西部乾燥地帯のマナス国立湿地公園における越冬オオハクチョウ（Cygnus cygnus）の腸内細菌叢の時間的推移",
+    "abstract_ja": "マナス国立湿地公園において、越冬中の野生オオハクチョウ（Cygnus cygnus）から採取した46検体の新鮮な糞便を、11月、12月、1月、3月の4つの連続した段階でサンプリングし、単一の越冬シーズンを通じて腸内微生物叢がどのように変化するか、またどのような生態学的圧力がその変化を形作るかを追跡した。ハイスループット16S rRNA遺伝子アンプリコンシーケンシングとPICRUSt2機能予測を組み合わせることで、4つの段階にわたる分類学的組成、αおよびβ多様性、LEfSeバイオマーカー、および機能パスウェイの動態を特性評価した。β多様性は段階によって顕著に異なり（P < 0.01）、Chao1リッチ度は1月よりも11月で有意に高く、一方でシャノン多様性は1月よりも11月で有意に高かった。Firmicutes、Fusobacteriota、Campylobacterota、Proteobacteria、Bacteroidota、Actinobacteriotaの6つの門はすべての段階において中核的なままであったが、優占属は大幅にシフトした。11月ではClostridium_sensu_stricto_1とHelicobacterが主導し、12月までにはFusobacteriumとRomboutsiaが急激に上昇し、1月および3月までにはコミュニティはRomboutsiaが支配する狭く安定した中核へと集約され、その割合は30.43%でピークに達した。LEfSe解析の結果、3月のバイオマーカーはRomboutsia ilealis、Ligilactobacillus、Turicibacterを含む発酵性分類群に収束することが示された。機能予測からも補完的な結果が得られた。広範なKEGGレベル1カテゴリーは概ね安定していたが（代謝が75%以上を占める）、エネルギー消費（解糖系／糖新生）、タンパク質合成（リボソーム、アミノアシルtRNA生合成）、および核酸補充（プリンおよびピリミジン代謝）に関連する複数のレベル2および3パスウェイは、シーズン終盤にかけて共同で濃縮され、3月にピークに達した（P < 0.05）。これらの結果を総合すると、越冬シーズンを通じて腸内微生物叢が段階特異的に継続的に再構成されており、その組成と機能の両方のシフトが、季節的な食性の移行および宿主の生理的調節と整合していることが示された。"
+  },
+  {
+    "id": "10.1186/s13059-026-04372-9",
+    "title": "PrimalScheme: open-source community resources for low-cost viral genome sequencing",
+    "abstract": "Tiling amplicon sequencing is a standard tool for viral genomic surveillance, driven by its low cost and high sensitivity. Widespread adoption of the ARTIC and Midnight panels during the SARS-CoV-2 pandemic generated an estimated 18 million viral genomes. Here, we describe PrimalScheme v3, a major update that supports sequencing of genetically diverse, segmented, and large-genome viruses. Algorithmic improvements produce schemes that tolerate viral sequence diversity, extending amplicon sequencing beyond conserved outbreak strains. We demonstrate these capabilities with pan-genotypic measles virus and short-amplicon mpox virus schemes. We also introduce PrimalScheme Labs, a versioned community repository that supports reproducible surveillance.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04372-9",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04372-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "resource",
+        "sequencing",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7083,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1186/s13059-026-04372-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "509ce3eef7e4113b2fa92438b12bfe957a5b4eebedb3f846461187447a8cb30e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12d1c4417c6ff32485b05e3929d0011c770685a660a83f231659059a6aeebccf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PrimalScheme: 低コストなウイルスゲノムシーケンシングのためのオープンソース・コミュニティリソース",
+    "abstract_ja": "タイル型アンプリコンシーケンシングは、低コストかつ高感度であることから、ウイルスゲノムサーベイランスの標準的な手法となっている。SARS-CoV-2パンデミックにおけるARTICおよびMidnightパネルの広範な導入により、推定1,800万件のウイルスゲノムが生成された。本稿では、遺伝的に多様で分節化され、かつゲノムサイズの大きいウイルスのシーケンシングをサポートする主要なアップデートであるPrimalScheme v3について述べる。アルゴリズムの改良により、ウイルス配列の多様性に耐性を持つスキームが実現し、アンプリコンシーケンシングの適用範囲が保存されたアウトブレイク株を超えて拡大した。我々は、汎遺伝子型麻疹ウイルスおよび短アンプリコンmpoxウイルススキームを用いて、これらの機能を実証する。また、再現性のあるサーベイランスをサポートするバージョン管理型コミュニティリポジトリであるPrimalScheme Labsを紹介する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02606-3",
+    "title": "Diaphorobacter sp. inhibited lung adenocarcinoma progression by downregulating GlcNAc-1P and inducing ferroptosis",
+    "abstract": "Background\n                     Lung adenocarcinoma (LUAD) is one of the most common malignancies with a high fatality worldwide. The intratumor microbiota have been increasingly implicated in cancer development; however, their role in LUAD remains largely unclear. In this study, we profiled the microbiome, metabolome, and transcriptome of tumor and tumor-adjacent tissues from 65 LUAD patients to characterize lung host-microbiome interactions in LUAD. Cancer tissues (TT) and adjacent non-malignant tissues (TN) were collected and analyzed by 16S rRNA gene sequencing, RNA-seq, metabolomics, and integrated multi-omics approaches. The spontaneous lung cancer and subcutaneous tumor mouse model, LUAD cell lines, and observational cohorts were used to investigate the effects of Diaphorobacter in LUAD.\n                  \n                     Results\n                     Diaphorobacter was enriched in TN, and showed a negative association with the metabolite N-acetylglucosamine 1-phosphate (GlcNAc-1P). Intratracheal inoculation with Diaphorobacter nitroreducens (D. nitroreducens) suppressed tumor progression in the spontaneous lung cancer mouse model, whereas gavage administration of GlcNAc-1P promoted LUAD progression in a subcutaneous tumor mouse model. RNA-seq analysis suggested that GlcNAc-1P is associated with the upregulation of cell cycle-related pathways, potentially involving phosphatidylinositol 3-kinase (PI3K) and mitogen-activated protein kinase (MAPK) signaling pathways. Mechanistically, the anti-tumor effects of D. nitroreducens were associated with reduced levels of GlcNAc-1P and ferroptosis-related changes, as evidenced by modulation of key ferroptosis-related molecules including NRF2 (nuclear factor erythroid 2-related factor 2), SLC7A11 (solute carrier family 7 member 11), and GPX4 (glutathione peroxidase 4).\n                  \n                     Conclusions\n                     These results provide in vivo and in vitro experimental evidence that D. nitroreducens inhibits LUAD progression, and suggest that this effect may involve suppression of GlcNAc-1P and modulation of the NRF2/SLC7A11/GPX4 ferroptosis pathway.\n                     \nVideo Abstract\n                  \n                     Graphical Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02606-3",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02606-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7080,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1186/s40168-026-02606-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c507bf87c088ba9c98b8c14e950d5b1eb9e1c4a06acb23c5aa0fc3e3b5b7284b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b8fcfa97acdcf54af09eaa2c459e4d904d8e65841ce3f4b37ece328d86c861c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Diaphorobacter sp.は、GlcNAc-1Pの発現を抑制し、フェロトーシスを誘導することで肺腺癌の進展を抑制した。",
+    "abstract_ja": "背景\n                     肺腺癌（LUAD）は、世界的に死亡率の高い最も頻度の高い悪性腫瘍の一つである。腫瘍内微生物叢は癌の発生に関与することがますます指摘されているが、LUADにおけるその役割は依然として大部分が不明である。本研究では、LUAD患者65例の腫瘍および腫瘍隣接組織のマイクロバイオーム、メタボローム、およびトランスクリプトームを解析し、LUADにおける肺宿主-微生物叢相互作用を特性評価した。癌組織（TT）および隣接非悪性組織（TN）を採取し、16S rRNA遺伝子シーケンシング、RNA-seq、メタボロミクス、および統合マルチオミクス手法を用いて解析した。自然発症肺癌および皮下腫瘍マウスモデル、LUAD細胞株、および観察コホートを用いて、LUADにおけるDiaphorobacterの影響を検討した。\n                  \n                     結果\n                     DiaphorobacterはTNにおいて濃縮されており、代謝物であるN-アセチルグルコサミン-1-リン酸（GlcNAc-1P）と負の関連を示した。Diaphorobacter nitroreducens（D. nitroreducens）の気管内接種は、自然発症肺癌マウスモデルにおいて腫瘍の進行を抑制したが、GlcNAc-1Pの胃管投与は、皮下腫瘍マウスモデルにおいてLUADの進行を促進した。RNA-seq解析により、GlcNAc-1Pは細胞周期関連経路の亢進に関連しており、ホスファチジルイノシトール3-キナーゼ（PI3K）およびミトゲン活性化プロテインキナーゼ（MAPK）シグナル伝達経路が関与している可能性が示唆された。機序的には、D. nitroreducensの抗腫瘍効果は、GlcNAc-1Pレベルの低下およびフェロトーシス関連の変化に関連しており、これはNRF2（nuclear factor erythroid 2-related factor 2）、SLC7A11（solute carrier family 7 member 11）、およびGPX4（glutathione peroxidase 4）を含む主要なフェロトーシス関連分子の調節によって裏付けられた。\n                  \n                     結論\n                     これらの結果は、D. nitroreducensがLUADの進行を抑制するというin vivoおよびin vitroの実験的根拠を提供するものであり、この効果にはGlcNAc-1Pの抑制およびNRF2/SLC7A11/GPX4フェロトーシス経路の調節が関与している可能性を示唆している。\n                     \nビデオ抄録\n                  \n                     グラフィカル抄録"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2010206",
+    "title": "Physiological and biochemical characterization of methoxylated aromatic compound utilization in the thermophilic archaeon Methermicoccus shengliensis",
+    "abstract": "The thermophilic archaeon Methermicoccus shengliensis was the first methanogen identified as capable of producing methane from methoxylated aromatic compounds (MACs), which are ubiquitous in nature as the monomeric building blocks of lignin. The Mto methyltransferase system catalyzes MAC O-demethylation and transfers the methyl group to tetrahydromethanopterin rather than coenzyme M, distinguishing it from previously characterized catabolic methyltransferase systems. This study expands the physiological, biochemical, and regulatory understanding of MAC conversion by M. shengliensis. Growth assays using 3,4,5-trimethoxybenzoate (TMB) and methanol revealed that while methanol is the preferred substrate, both can be utilized simultaneously, resulting in a higher ODmax. Furthermore, M. shengliensis demonstrated an unusual tolerance to chloromethane (CM), a potent inhibitor of most methanogens. RT-qPCR revealed that the methyltransferase paralog mtoB2 is upregulated in response to a significantly broader substrate spectrum than mtoB1. Biochemical characterization of MtoB2 unveiled a temperature optimum of 60 °C, a pH optimum of approximately 5.5 and a broad substrate spectrum with a preference for multimethoxylated aromatics. The corrinoid activating enzyme of the Mto system, MtoD, is more closely related to dimeric bacterial RamQ-like activators than to monomeric archaeal RamA-like activators. Furthermore, we identified the putative K+-binding site of MtoD and demonstrated that K+ moderately enhances MtoD's activity. Altogether, these results clarify the enzymology, substrate scope and physiology underlying archaeal lignin-derived carbon utilization.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2010206",
+    "date": "2026-12-18",
+    "authors": "Julia M. Kurth",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2010206",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "archaeon",
+        "bacteria",
+        "bacterial",
+        "methanogen",
+        "methanogens"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7066,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2010206"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93b13695bed0f6593ad51f102139bf0ec2641fda6bd9fea036db97438998c9af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "de2f4d84be8ef42fff1ea77cfe31c8624a32e100339ed9451151ae9de1da03ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:08:10.630569+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "好熱性古細菌Methermicoccus shengliensisにおけるメトキシ化芳香族化合物利用の生理学的・生化学的特性解析",
+    "abstract_ja": "好熱性古細菌Methermicoccus shengliensisは、リグニンの単量体構成単位として自然界に遍在するメトキシ化芳香族化合物（MACs）からメタンを生成できることが確認された初のメタン生成菌である。Mtoメチルトランスフェラーゼ系は、MACのO-脱メチル化を触媒し、メチル基を補酵素Mではなくテトラヒドロメタンオプテリンへと転移させる点で、既報の異化型メチルトランスフェラーゼ系とは区別される。本研究は、M. shengliensisによるMAC変換の生理学的、生化学的、および調節的な理解を拡張するものである。3,4,5-トリメトキシブンゾエート（TMB）およびメタノールを用いた増殖アッセイにより、メタノールが優先的な基質であるものの、両者を同時に利用することが可能であり、その結果、より高いODmaxが得られることが明らかになった。さらに、M. shengliensisは、ほとんどのメタン生成菌に対する強力な阻害剤であるクロロメタン（CM）に対して、特異的な耐性を示した。RT-qPCRにより、メチルトランスフェラーゼパラログmtoB2が、mtoB1よりも著しく広範な基質スペクトルに応答して発現上昇していることが明らかになった。MtoB2の生化学的特性解析により、至適温度60 °C、至適pH約5.5、および多メトキシ化芳香族化合物を好む広範な基質スペクトルが明らかになった。Mto系のコリノイド活性化酵素であるMtoDは、単量体の古細菌RamA様活性化因子よりも、二量体の細菌RamQ様活性化因子により近縁である。さらに、MtoDの推定K+結合部位を同定し、K+がMtoDの活性を適度に亢進させることを示した。以上の結果を総合すると、古細菌のリグニン由来炭素利用の根底にある酵素学、基質範囲、および生理学的特性が明らかになる。"
   }
 ]
