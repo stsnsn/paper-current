@@ -429839,5 +429839,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "好熱性古細菌Methermicoccus shengliensisにおけるメトキシ化芳香族化合物利用の生理学的・生化学的特性解析",
     "abstract_ja": "好熱性古細菌Methermicoccus shengliensisは、リグニンの単量体構成単位として自然界に遍在するメトキシ化芳香族化合物（MACs）からメタンを生成できることが確認された初のメタン生成菌である。Mtoメチルトランスフェラーゼ系は、MACのO-脱メチル化を触媒し、メチル基を補酵素Mではなくテトラヒドロメタンオプテリンへと転移させる点で、既報の異化型メチルトランスフェラーゼ系とは区別される。本研究は、M. shengliensisによるMAC変換の生理学的、生化学的、および調節的な理解を拡張するものである。3,4,5-トリメトキシブンゾエート（TMB）およびメタノールを用いた増殖アッセイにより、メタノールが優先的な基質であるものの、両者を同時に利用することが可能であり、その結果、より高いODmaxが得られることが明らかになった。さらに、M. shengliensisは、ほとんどのメタン生成菌に対する強力な阻害剤であるクロロメタン（CM）に対して、特異的な耐性を示した。RT-qPCRにより、メチルトランスフェラーゼパラログmtoB2が、mtoB1よりも著しく広範な基質スペクトルに応答して発現上昇していることが明らかになった。MtoB2の生化学的特性解析により、至適温度60 °C、至適pH約5.5、および多メトキシ化芳香族化合物を好む広範な基質スペクトルが明らかになった。Mto系のコリノイド活性化酵素であるMtoDは、単量体の古細菌RamA様活性化因子よりも、二量体の細菌RamQ様活性化因子により近縁である。さらに、MtoDの推定K+結合部位を同定し、K+がMtoDの活性を適度に亢進させることを示した。以上の結果を総合すると、古細菌のリグニン由来炭素利用の根底にある酵素学、基質範囲、および生理学的特性が明らかになる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2040164",
+    "title": "Effects of WWTP sludge-based PGPB biofertilizers on Quercus petraea growth, nutritional performance and rhizosphere microbial communities in mercury-contaminated soils",
+    "abstract": "IntroductionMercury (Hg)-contaminated mining soils present constraints to vegetation recovery, particularly for late-successional species such as Quercus petraea. Plant growth-promoting bacteria (PGPB) formulated with recovered wastewater treatment plant (WWTP) sludge may provide a strategy, but their effects on the rhizosphere microbiome and biosafety require assessment.MethodsThree PGPB strains were evaluated: Pseudomonas agronomica C69, Methalobacillus radiculiexplorans C204 and Neobacillus phytotutelans C211, delivered in water, raw WWTP sludge or sterilised WWTP sludge, using Q. petraea seedlings grown for 14 weeks in low- and high-metal soils from Mieres, Asturias, Spain. Plant growth and nutritional performance, Biolog EcoPlate™ metabolic profiles, community-level antibiotic susceptibility and 16S rRNA amplicon sequencing were assessed.ResultsPGPB effects on plant performance were soil- and matrix-dependent. Under low-metal conditions, inoculation produced differences in shoot biomass, shoot length and leaf number, whereas responses were more limited under high-metal conditions. Nutritional variables differed among treatments, and the highest nutritional phytoprotection index (PI) was observed for strain C69 applied in water (PI ≈ 27), while sterilised WWTP formulations produced negative PI values. In contrast, microbial substrate-use diversity and alpha diversity remained stable, with no detectable effects of matrix or inoculation on community composition. Soil condition was the main factor associated with beta-diversity differences, although it explained only 4.8–8.4% of compositional variance. No taxa differed between matrices or inoculation treatments after correction. Although antibiotic susceptibility profiles varied among biofertilizer treatments, these differences were not indicative of a broad-scale increase in phenotypic antibiotic resistance within the resident microbial community.DiscussionWWTP-based PGPB formulations modified Q. petraea growth and nutritional performance without broad restructuring of the rhizosphere microbiome, highlighting the importance of soil context and formulation in restoration-oriented applications.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2040164",
+    "date": "2026-12-18",
+    "authors": "Marina Robas-Mora",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2040164",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Pseudomonas",
+        "bacteria",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7067,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2040164"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c11b7390266a9ee4012ffd6df84978ed84dd1d22855307fec1abb7f0f46e8c89",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "30fc2416b7b6d51d23588bf7e078c4a7f7238bc4764035e808fea93560ec353b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "水銀汚染土壌におけるWWTP汚泥由来PGPB生物肥料がQuercus petraeaの生育、栄養性能および根圏微生物群集に及ぼす影響",
+    "abstract_ja": "はじめに水銀（Hg）汚染を受けた鉱山土壌は、特にQuercus petraeaのような遷移後期の種において、植生回復の制約となる。回収された廃水処理場（WWTP）汚泥を配合した植物成長促進細菌（PGPB）が一つの戦略となり得るが、根圏微生物叢およびバイオセーフティへの影響については評価が必要である。方法3種類のPGPB株（Pseudomonas agronomica C69、Methalobacillus radiculiexplorans C204、およびNeobacillus phytotutelans C211）を、スペイン・アストゥリアス州ミエレスの低金属および高金属土壌で14週間育成したQ. petraea苗に、水、未処理のWWTP汚泥、または滅菌済みWWTP汚泥を用いて投与し、評価した。植物の成長および栄養性能、Biolog EcoPlate™代謝プロファイル、群集レベルの抗生物質感受性、および16S rRNAアンプリコンシーケンシングを評価した。結果植物性能に対するPGPBの影響は、土壌およびマトリックスに依存していた。低金属条件下では、接種によりシュートバイオマス、シュート長、および葉数に差異が認められたが、高金属条件下では反応はより限定的であった。栄養変数は処理間で異なり、水で投与したC69株で最大の栄養植物保護指数（PI）が観察された（PI ≈ 27）一方、滅菌済みWWTP配合物では負のPI値が得られた。対照的に、微生物の基質利用多様性およびアルファ多様性は安定しており、マトリックスや接種が群集組成に及ぼす検出可能な影響は認められなかった。土壌条件はベータ多様性の差異に関連する主要な要因であったが、組成分散の説明能は4.8–8.4%にとどまった。補正後においても、マトリックス間または接種処理間で異なる分類群は認められなかった。抗生物質感受性プロファイルは生物肥料処理間で異なっていたが、これらの差異は、定着微生物群集における表現型的な抗生物質耐性の広範な増加を示すものではなかった。考察WWTPベースのPGPB配合物は、根圏微生物叢の広範な再構成を伴わずにQ. petraeaの成長および栄養性能を変化させた。このことは、復元を目的とした応用において、土壌コンテキストと配合の重要性を明確に示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1956581",
+    "title": "Large-scale characterization reveals that Gastrodia elata cultivation reshapes soil microbial communities in the root zone",
+    "abstract": "Gastrodia elata Blume is a medicinal and edible plant of the Orchidaceae family, highly dependent on exogenous symbiotic fungi during its germination and growth. However, the understanding of how G. elata reshapes the original soil microbial community structure after planting remains relatively limited. This study used artificially cultivated G. elata and its rhizosphere soil from major cultivation regions in China (including Yunnan, Guizhou, Shaanxi, Sichuan, Hubei and Tibet) as samples. Through amplicon sequencing and Ultra high performance liquid chromatography techniques, it systematically analyzed the differences in microbial community structure between the rhizosphere soil of G. elata and soil from non-cultivation areas, as well as the correlation between soil microbial communities and the active components of G. elata. The results showed that the bacterial community in the rhizosphere soil of G. elata was mainly composed of Proteobacteria, Acinetobacteria, and Actinobacteria, while the fungal community was mainly composed of Ascomycota and Basidiomycota. There is no significant difference in the alpha diversity of soil bacteria and fungi between planting and non-planting areas. However, Beta diversity analysis showed significant differences in soil bacterial and fungal community structures between G. elata planting areas and non-planting areas. Among them, planting G. elata produced 348 unique bacteria and 84 unique fungi, all of which accounted for less than 8% of the total microbial community. Meanwhile, single factor correlation network analysis also found that the interactions between bacterial communities were strengthened.In addition, this study also revealed the statistical relationship between the active ingredients of G. elata and root microoragnisms, and found a significant correlation between Armillaria and Parishin a, B, and C of G. elata (P < 0.05). These results indicate that after cultivating G. elata, changes in the richness of the original microbial community and the emergence of unique microbial communities with lower richness to some extent drive changes in soil microbial structure, but the influence of geographical environmental factors is more significant, which further promotes significant changes in bacterial interactions. Meanwhile, environmental factors may have a greater impact on the accumulation of active ingredients in G. elata than soil microbial. This provides a theoretical basis for subsequent related research.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1956581",
+    "date": "2026-12-18",
+    "authors": "Junsong Zhao",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1956581",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7068,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.1956581"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d43d5eee455e6ee576fbef52d9522bbf70a3cc8947c28a38678876bfcdbed446",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a3a920436ea111b6aaf4480ac00b7165cad1ef219f5c7f85d1ed86fa7dbb7bcf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大規模特性解析により、Gastrodia elataの栽培が根圏の土壌微生物群集を再編することが明らかになった。",
+    "abstract_ja": "Gastrodia elata Blumeはラン科の薬用および食用植物であり、発芽および生育過程において外生共生菌に強く依存している。しかし、植栽後にG. elataが元の土壌微生物群集構造をどのように変化させるかについての理解は、依然として比較的限られている。本研究では、中国の主要栽培地域（雲南、貴州、陝西、四川、湖北、チベットを含む）で人工栽培されたG. elataおよびその根圏土壌をサンプルとして用いた。アンプリコンシーケンシングおよび超高速液体クロマトグラフィー技術により、G. elataの根圏土壌と非栽培地域の土壌における微生物群集構造の差異、ならびに土壌微生物群集とG. elataの活性成分との相関関係を系統的に解析した。その結果、G. elataの根圏土壌における細菌群集は主にプロテオバクテリア、アシネトバクターテリア、およびアクチノバクテリアで構成され、真菌群集は主に子嚢菌門および担子菌門で構成されていた。土壌細菌および真菌のα多様性については、植栽地域と非植栽地域の間で有意な差は認められなかった。しかし、β多様性解析では、G. elataの植栽地域と非植栽地域の間で土壌細菌および真菌の群集構造に有意な差が認められた。その中でも、G. elataの植栽により348種の固有細菌と84種の固有真菌が産生され、これらはすべて微生物群集全体の8%未満を占めていた。一方、単因子相関ネットワーク解析においても、細菌群集間の相互作用が強化されていることが判明した。さらに、本研究ではG. elataの活性成分と根の微生物叢との統計的関係を明らかにし、G. elataのアラミラリア（Armillaria）およびパリシンa、B、Cとの間に有意な相関（P < 0.05）を見出した。これらの結果は、G. elataの栽培後、元の微生物群集の富度の変化や、富度の低い固有微生物群集の出現が、ある程度土壌微生物構造の変化を駆動することを示しているが、地理的環境要因の影響の方がより顕著であり、それが細菌間の相互作用にさらなる大きな変化をもたらすことが示唆される。同時に、環境要因は土壌微生物よりもG. elataにおける活性成分の蓄積に大きな影響を及ぼす可能性がある。これは、今後の関連研究に向けた理論的根拠となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1951203",
+    "title": "Meeting the genomic era of antimicrobial resistance surveillance in African laboratories: assessing genomic proficiency among SeqAfrica partners",
+    "abstract": "BackgroundAntimicrobial resistance (AMR) is a major public health threat in Africa, but comparable surveillance data remain limited. Whole-genome sequencing (WGS) can strengthen AMR surveillance, provided laboratories generate consistently high-quality data.MethodsWe assessed WGS performance of African laboratories in the DTU Genomic Proficiency Tests (Genomic PTs) via the Fleming Fund SeqAfrica project (2020–2022) and benchmarked results against European Union National Reference Laboratories (EU-NRLs). Laboratories sequenced paired live cultures (BACT) after DNA extraction and/or purified DNA (pDNA). Raw reads were assembled and evaluated using predefined, species-specific quality thresholds.ResultsWe analyzed 107 African submissions (54 BACT, 53 pDNA). Overall pass rates increased from 67.6% (23/34) in 2020 to 84.8% (39/46) in 2022, driven by improved pDNA sequencing performance (55.0% to 95.0%), while BACT remained broadly stable (85.7% to 76.9%). In 47 BACT-pDNA comparisons, no consistent submission type effect was observed (McNemar’s p = 0.752). Across 706 submissions from African and EU-NRL laboratories, African pass proportions fell within the EU-NRL range with no evidence of a systematic regional difference in pass probability. Moreover, the African pDNA assemblies showed modestly lower N50.ConclusionAfrican laboratories participating in the Genomic PT through SeqAfrica generated WGS data that met predefined Genomic PT quality criteria, with improved performance observed across successive rounds. These findings support the role of Genomic PTs in benchmarking laboratory performance, identifying workflow strengths and limitations, and promoting comparable high-quality genomic data generation. Sustained WGS-based AMR surveillance will require continued access to PT schemes, quality management, and operational support alongside sequencing scale-up.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1951203",
+    "date": "2026-12-18",
+    "authors": "Rene S. Hendriksen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1951203",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7069,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.1951203"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d84ed4ffea109bbb4609af8f824b9788e167d75c970ae04eea912cfdb42d9544",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "83b8de6a674abba2216ae22f4a3623cbe0f5bfc9c21d2bd5142b0cd726cf8210",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アフリカの検査機関における薬剤耐性サーベイランスのゲノム時代を迎えて：SeqAfricaパートナーのゲノム習熟度の評価",
+    "abstract_ja": "背景 薬剤耐性（AMR）はアフリカにおける重大な公衆衛生上の脅威であるが、比較可能なサーベイランスデータは依然として限られている。研究室が一貫して高品質なデータを生成できれば、全ゲノムシーケンシング（WGS）によってAMRサーベイランスを強化することが可能である。方法 Fleming Fund SeqAfricaプロジェクト（2020–2022年）を通じて、DTUゲノム習熟度試験（Genomic PTs）におけるアフリカの研究室のWGS性能を評価し、その結果を欧州連合国立参照研究所（EU-NRLs）と比較検証した。各研究室では、DNA抽出後のペア生培養物（BACT）および／または精製DNA（pDNA）のシーケンシングを実施した。生リードをアセンブルし、あらかじめ定義された種特異的な品質閾値を用いて評価した。結果 アフリカからの提出データ107件（BACT 54件、pDNA 53件）を解析した。pDNAのシーケンシング性能の向上（55.0%から95.0%）により、全体の合格率は2020年の67.6%（23/34）から2022年には84.8%（39/46）に上昇したが、BACTは概ね安定していた（85.7%から76.9%）。47件のBACT-pDNA比較において、提出タイプによる一貫した影響は認められなかった（McNemar’s p = 0.752）。アフリカおよびEU-NRLの研究室からの提出データ706件において、アフリカの合格率はEU-NRLの範囲内に収まり、合格率に系統的な地域差は認められなかった。さらに、アフリカのpDNAアセンブリではN50がわずかに低い値を示した。結論 SeqAfricaを通じてGenomic PTに参加したアフリカの研究室は、あらかじめ定義されたGenomic PT品質基準を満たすWGSデータを生成し、回を重ねるごとに性能の向上が認められた。これらの知見は、研究室の性能ベンチマーク、ワークフローの強みと限界の特定、および比較可能な高品質なゲノムデータ生成の促進におけるGenomic PTsの役割を裏付けるものである。WGSに基づく持続的なAMRサーベイランスには、シーケンシングの規模拡大と並行して、PTスキーム、品質管理、および運用支援への継続的なアクセスが必要となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1955397",
+    "title": "Beyond single genomes: species-level biosynthetic diversity across the marine microbiome",
+    "abstract": "Biosynthetic gene clusters (BGCs) encode microbial specialized metabolites with important ecological and biotechnological functions. However, biosynthetic diversity has been investigated primarily at the level of individual genomes, leaving the extent, patterns, and recovery of species-level biosynthetic diversity largely unexplored. Here, we analyzed 128,147 marine metagenome-assembled genomes representing 13,907 species-level groups and clustered predicted BGCs into gene cluster families (GCFs) to characterize biosynthetic diversity across marine microorganisms. Species-level groups consistently contained substantially more GCFs than individual genomes, demonstrating extensive biosynthetic variation within microbial species. Observed species-level GCF richness was positively associated with both MAG number and mean GCF richness per MAG, with the latter accounting for a larger proportion of the variance explained by the two predictors. Subsampling analyses of two selected groups showed progressively smaller gains as additional MAGs recovered GCFs from repertoires observed in the available datasets. Together, our findings establish a species-level framework for understanding microbial biosynthetic diversity and provide a foundation for future studies of microbial specialized metabolism, natural product discovery, and evolutionary ecology.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1955397",
+    "date": "2026-12-18",
+    "authors": "Zhenghong Zuo",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1955397",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7070,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.1955397"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1440795d211285c2d76945f80b61621bf5d15d493e473242daf1283a8ab7b822",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e4a7d9a94f8a5cb502c4b8f7415391f3811c8d01cad93eaf89ab5f0120f302a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:11:43.445312+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単一ゲノムを超えて：海洋マイクロバイオームにおける種レベルの生合成多様性",
+    "abstract_ja": "生合成遺伝子クラスター（BGC）は、生態学的およびバイオテクノロジー的に重要な機能を持つ微生物特異的代謝物をコードしている。しかし、生合成の多様性は主に個々のゲノムレベルで研究されており、種レベルの生合成多様性の範囲、パターン、および復元については大部分が未解明のままである。本研究では、13,907の種レベルグループを代表する128,147の海洋メタゲノムアセンブルゲノムを解析し、予測されたBGCを遺伝子クラスターファミリー（GCF）にクラスタリングすることで、海洋微生物における生合成多様性を特性評価した。種レベルグループには、個々のゲノムよりも一貫して大幅に多くのGCFが含まれており、微生物種内で広範な生合成変異が存在することが示された。観察された種レベルのGCFリッチネスは、MAG数およびMAGあたりの平均GCFリッチネスの両方と正の相関を示し、後者がこれら2つの予測因子によって説明される分散のより大きな割合を占めていた。選択した2つのグループのサブサンプリング解析では、利用可能なデータセットで観察されたレパートリーから追加のMAGがGCFを復元するにつれて、得られる利得が漸次的に小さくなることが示された。以上の知見を総合すると、本研究は微生物の生合成多様性を理解するための種レベルの枠組みを確立し、微生物の特異的代謝、天然物探索、および進化生態学に関する今後の研究の基盤となるものである。"
   }
 ]
