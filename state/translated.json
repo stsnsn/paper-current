@@ -432077,5 +432077,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "RicOは黄色ブドウ球菌において複製起点を膜に固定することで染色体分離を促進する。",
     "abstract_ja": "染色体起点調節・絶縁因子（RicO）は、染色体複製起点近傍の配列特異的モチーフに結合し、細胞膜と相互作用することでDNAを細胞包膜に固定し、染色体の編成に影響を及ぼし、黄色ブドウ球菌における効果的な染色体分離を促進する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1277",
+    "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species",
+    "abstract": "AbstractEnhancers are core noncoding cis-regulatory elements governing tissue/cell type specific gene expression and development, yet systematic identification at the genome-wide level remains constrained by limited integration of data from diverse technologies and species. We constructed EnhancerAtlas 3.0 (http://singlecelldb.com/EnhancerAtlas3/indexv3.php), a substantially expanded resource integrating enhancer annotation, and target gene prediction, and systematically benchmarked integration strategies. A Dice coefficient-based weighted integration of multi-track enhancer evidence was developed, reaching the competitive AUROC of 0.8078 for mouse forebrain and 0.8922 for human fetal heart. Integrating 45 664 datasets from 26 species and 1627 tissue/cell types via 23 high-throughput experimental technologies, we generated 40 364 393 consensus enhancers, predicted 30 301 147 enhancer-gene interactions across 602 tissue/cell types, and added 17 species and 11 new technologies relative to EnhancerAtlas 2.0. For enhancer-gene prediction, evaluation of 17 machine learning algorithms led to selection of LightGBM (human/mouse) and Random Forest (fly) as top-performing models in self-validation and cross-sample testing, generating 16 963 998, 12 418 492, and 918 657 enhancer-gene interactions in human, mouse, and fly, respectively. A web database with search, analysis, and visualization modules was implemented. The integration of multi-track enhancer evidence with systematic benchmarking establishes EnhancerAtlas 3.0 as a comprehensive resource of unprecedented scale, facilitating enhancer discovery, functional prioritization, and interpretation of disease-associated variants.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1277",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1277/9260230?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene",
+        "prediction",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7100,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/nar/gkag1277"
+    ],
+    "translation": {
+      "title": {
+        "hash": "728e89fbeefcbc953f2e8621a2ebd19da70955637831728ee518bc69b41c6c90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "539bd719f995ab6e4f398a4f3d21db417a8e3c6e219a4cb5e53d7f5c6bb88cd6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "EnhancerAtlas 3.0: 26種1627種類の組織・細胞タイプにわたるエンハンサーアノテーションおよび標的遺伝子予測のための拡張リソース",
+    "abstract_ja": "要旨エンハンサーは、組織・細胞種特異的な遺伝子発現および発生を制御する中核的な非コード性シス調節エレメントであるが、ゲノムワイドレベルでの系統的な同定は、多様な技術および種からのデータ統合の不足により依然として制約を受けている。我々は、エンハンサーアノテーションと標的遺伝子予測を統合し、大幅に拡充したリソースであるEnhancerAtlas 3.0 (http://singlecelldb.com/EnhancerAtlas3/indexv3.php) を構築し、統合戦略の系統的なベンチマーク評価を行った。マルチトラックのエンハンサーエビデンスに対するDice係数に基づく重み付き統合手法を開発し、マウス前脳で0.8078、ヒト胎児心臓で0.8922という競争力のあるAUROCを達成した。26種1,627組織・細胞種から得られた45,664のデータセットを23種類のハイスループット実験技術を用いて統合し、40,364,393個のコンセンサスエンハンサーを生成し、602の組織・細胞種にわたって30,301,147件のエンハンサー-遺伝子相互作用を予測し、EnhancerAtlas 2.0と比較して17種および11種類の新技術を追加した。エンハンサー-遺伝子予測については、17種類の機械学習アルゴリズムを評価した結果、自己検証およびクロスサンプルテストにおいてLightGBM（ヒト/マウス）およびRandom Forest（ショウジョウバエ）が最高性能のモデルとして選定され、ヒト、マウス、ショウジョウバエにおいてそれぞれ16,963,998件、12,418,492件、918,657件のエンハンサー-遺伝子相互作用が生成された。検索、解析、および可視化モジュールを備えたウェブデータベースを実装した。マルチトラックのエンハンサーエビデンスの統合と系統的なベンチマーク評価により、EnhancerAtlas 3.0は前例のない規模の包括的なリソースとして確立され、エンハンサーの発見、機能的優先順位付け、および疾患関連バリアントの解釈を促進する。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag312",
+    "title": "Grazing by predatory bacteria necessitates a paradigm shift in the microbial loop",
+    "abstract": "AbstractWe developed a conceptual model of the microbial loop describing the essential roles that marine microbes and micropredation play in the ocean’s food webby mediating the cycling of carbon, nutrients, and energy. Among micropredators, only two groups, protists and viruses, have currently been considered as important mortality agents for prokaryotes. Here we investigated the interactions and dynamics of protists and viruses with a heretofore ignored source of bacterial mortality, Halobacteriovorax, a ubiquitous group of predatory bacteria in saltwater systems. In microcosm experiments using naturally occurring multi-mortality agents, our results demonstrate the importance of predatory bacteria in the microbial loop. We found distinctly different lag times for responses, with Halobacteriovorax increasing rapidly by >4 orders of magnitude in abundance after a ~ 36 h lag time, and protists responding ~12 h later. A sustained increase in viral abundance was only noted after 60 h, likely stimulated by changes in the bacterial community in our experimental microcosms. The Halobacteriovorax bloom was relatively brief, highlighting a potential transience of these bacteria in their role as pioneer predators. Both Halobacteriovorax and protists exhibited “kill-the-winner” dynamics leading to increased microbial diversity in the experimental communities. Our results show that an improved understanding of the dynamics within the microbial loop and its impact on local-to-global scales of biogeochemical cycling cannot be accomplished without inclusion of the Halobacteriovorax and perhaps other predatory bacteria. We suggest that a re-structuring and paradigm shift in the microbial loop is warranted - one that includes the dynamics of predatory bacteria.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag312",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag312/9258744?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbes",
+        "microbial",
+        "prokaryote",
+        "protist",
+        "protists",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7098,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/ismejo/wrag312"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e3a782920f5fb45b3c08e50588457a77b9a092e3d94143cefbc6895690106d03",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a983c2ff0513f6addccf077ed58a5637ab766fde53dc38c4b6ea3b0cdbc1feb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "捕食性細菌による放牧は、微生物ループにおけるパラダイムシフトを必要とする。",
+    "abstract_ja": "要旨 本研究では、炭素、栄養塩、およびエネルギーの循環を媒介することで、海洋の食物網において海洋微生物および微小捕食者が果たす不可欠な役割を記述する、微生物ループの概念モデルを構築した。微小捕食者のうち、現在プロカリオートにとって重要な死亡要因と見なされているのは、原生生物とウイルスの2群のみである。本研究では、これまで無視されてきた細菌の死亡要因であるHalobacteriovorax（塩水系に普遍的に存在する捕食性細菌群）と、原生生物およびウイルスとの相互作用と動態を調査した。天然に存在する多因子死亡要因を用いたマイクロコスム実験の結果、捕食性細菌が微生物ループにおいて重要であることが示された。応答のラグタイムには顕著な差が認められ、Halobacteriovoraxはラグタイム約36時間後に個体数が4桁以上急激に増加したのに対し、原生生物の応答は約12時間後であった。ウイルスの個体数の持続的な増加は60時間後にのみ認められ、これは実験用マイクロコスムにおける細菌群集の変化によって促進された可能性が高い。Halobacteriovoraxのブルームは比較的短期間であり、先駆的捕食者としてのこれらの細菌の役割が一過性である可能性を浮き彫りにした。Halobacteriovoraxと原生生物はともに「勝者殺し（kill-the-winner）」の動態を示し、実験群集における微生物多様性の増大をもたらした。本研究の結果は、Halobacteriovoraxおよびおそらく他の捕食性細菌を組み込まなければ、微生物ループ内の動態およびそれが局所から地球規模の生物地球化学的循環に及ぼす影響についての理解を深めることはできないことを示している。我々は、捕食性細菌の動態を組み込んだ、微生物ループの再構築とパラダイムシフトが必要であると提言する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1028",
+    "title": "AcylationDB: a disease-centred, AI-ready database for site-resolved human protein acylation",
+    "abstract": "AbstractProtein acylation comprises a chemically diverse class of post-translational modifications (PTMs), yet data on individual acylation sites remain fragmented across proteomic datasets, publications, and existing resources. Here, we present AcylationDB (https://research.gzsys.org.cn/epa), a freely accessible, disease-centred, and site-resolved knowledgebase for human protein acylation. AcylationDB integrates acylation sites identified from 254 mass spectrometry–based proteomic datasets spanning 32 tissues and 40 cell types, together with curated evidence from publications and established PTMs resources. Following sequence-based validation, identifier harmonisation, and coordinate deduplication, AcylationDB contains 314 037 distinct acylation records across 14 145 proteins and 25 acylation types. Comparison with five established PTM resources showed that 220 133 records were not represented in any of the comparators. It also includes disease associations, variant annotations, and curated information on 180 writers, 35 erasers, and 21 readers. Each record retains its provenance and is linked to sequence features, structural annotations, evolutionary conservation, regulatory information, disease associations, and relevant publications. Interactive search and visualisation modules support exploration by protein or site. An AI agent grounded in AcylationDB converts questions in natural language into structured queries and returns records together with their sources. AcylationDB therefore provides an integrated and traceable resource for systematic analysis and computational reuse of human protein acylation data.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1028",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1028/9260229?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "knowledgebase",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7101,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/nar/gkag1028"
+    ],
+    "translation": {
+      "title": {
+        "hash": "88549adebc8795ab7c7f6dff93b4443e5285961fea43c1737a6aa1383bda55b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "731cf3c950c0a2cf7d6a3d2483205d9164587f404f6e32d91b312d93d8ffdb22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AcylationDB：部位特異的なヒトタンパク質アシル化のための、疾患中心のAI対応データベース",
+    "abstract_ja": "要旨：タンパク質アシル化は、化学的に多様な翻訳後修飾（PTM）の一群であるが、個々のアシル化部位に関するデータは、プロテオームデータセット、論文、および既存のリソースにおいて断片的なままである。本報では、ヒトタンパク質アシル化に関する、無料でアクセス可能かつ疾患中心の部位分解能を持つナレッジベースであるAcylationDB（https://research.gzsys.org.cn/epa）を提案する。AcylationDBは、32の組織および40の細胞種にわたる254の質量分析に基づくプロテオームデータセットから同定されたアシル化部位を、論文や確立されたPTMリソースからキュレートされたエビデンスと統合したものである。配列に基づく検証、識別子の整合化、および座標の重複排除を経て、AcylationDBは14,145個のタンパク質と25種類のアシル化タイプにわたる314,037件の個別のアシル化レコードを収録している。5つの確立されたPTMリソースとの比較により、220,133件のレコードがいずれの比較対象にも含まれていないことが判明した。また、疾患関連、バリアントアノテーション、および180個のライター、35個のイレイザー、21個のリーダーに関するキュレート済み情報も含まれている。各レコードはその来歴を保持し、配列特徴、構造アノテーション、進化的保存性、調節情報、疾患関連、および関連論文にリンクされている。インタラクティブな検索および可視化モジュールにより、タンパク質または部位ごとの探索が可能である。AcylationDBを基盤としたAIエージェントは、自然言語による質問を構造化クエリに変換し、レコードをその出典とともに返す。したがって、AcylationDBは、ヒトタンパク質アシル化データの系統的な解析および計算上の再利用のための、統合的かつ追跡可能なリソースを提供する。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag320",
+    "title": "Plasmid-dependent phage effectively suppress pathogenic bacteria and antibiotic resistance plasmids in the chicken gut microbiome",
+    "abstract": "AbstractConjugative plasmids are a major vehicle for the dissemination of antimicrobial resistance (AMR) in gut microbiomes. Plasmid-dependent phage (PDP) are a promising option for directly targeting AMR plasmids, but the efficacy of PDP therapy in microbial communities that act as reservoirs of AMR is poorly understood. Here we test PDP efficacy by colonizing the chicken gut with Salmonella Typhimurium carrying a conjugative AMR plasmid (RP4) and then treating with a phage that targets the RP4 plasmid (PRD1) and/or a phage that targets S. Typhimurium (pLT2). Treatments containing PRD1 effectively suppressed both S. Typhimurium and RP4 to undetectable levels and prevented the transmission of RP4 to resident E. coli. In contrast, the pLT2 phage transiently suppressed S. Typhimurium but had a weak impact on the density of the RP4 plasmid and did not prevent the transmission of RP4 to resident Escherichia coli. PDP treatments led to minimal perturbations of gut microbiome composition and were not associated with appreciable selection for phage resistance. Our findings demonstrate the translational potential of plasmid-dependent phage in the gut microbiome, an ecologically important reservoir of AMR, and highlight the need to better understand the ecological and evolutionary impacts of phage on plasmids.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag320",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag320/9258740?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7099,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/ismejo/wrag320"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2506ae1d65a8b8a6d72d10c11dfe9dba6195bf071193a6d435971753f8f6892b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "541d8228321bb0ab8faf1f266fa70c68970019b8497e63ba4477e4b676e1567d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:51:34.823410+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミド依存性ファージは、ニワトリ腸内細菌叢において病原細菌および抗生物質耐性プラスミドを効果的に抑制する。",
+    "abstract_ja": "要旨接合性プラスミドは、腸内マイクロバイオームにおける薬剤耐性（AMR）拡散の主要な媒介因子である。プラスミド依存性ファージ（PDP）は、AMRプラスミドを直接標的とする有望な選択肢であるが、AMRのリザーバーとして機能する微生物群集におけるPDP療法の有効性については十分に解明されていない。本研究では、接合性AMRプラスミド（RP4）を保持するサルモネラ・ティフィムリウムを鶏腸管に定着させ、次いでRP4プラスミドを標的とするファージ（PRD1）および／またはS. Typhimuriumを標的とするファージ（pLT2）で処理することで、PDPの有効性を検証した。PRD1を含む処理は、S. TyphimuriumとRP4の双方を検出不能なレベルまで効果的に抑制し、常在性大腸菌へのRP4の伝播を阻止した。対照的に、pLT2ファージはS. Typhimuriumを一過性に抑制したが、RP4プラスミドの密度への影響は弱く、常在性大腸菌へのRP4の伝播を阻止することはなかった。PDP処理による腸内マイクロバイオーム組成の乱れは最小限であり、ファージ耐性の顕著な選択とは関連していなかった。本知見は、AMRの生態学的に重要なリザーバーである腸内マイクロバイオームにおけるプラスミド依存性ファージのトランスレーショナルな可能性を示すとともに、ファージがプラスミドに及ぼす生態学的および進化的な影響をより深く理解する必要性を浮き彫りにしている。"
   }
 ]
