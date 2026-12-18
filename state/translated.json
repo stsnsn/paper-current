@@ -432379,5 +432379,158 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "プラスミド依存性ファージは、ニワトリ腸内細菌叢において病原細菌および抗生物質耐性プラスミドを効果的に抑制する。",
     "abstract_ja": "要旨接合性プラスミドは、腸内マイクロバイオームにおける薬剤耐性（AMR）拡散の主要な媒介因子である。プラスミド依存性ファージ（PDP）は、AMRプラスミドを直接標的とする有望な選択肢であるが、AMRのリザーバーとして機能する微生物群集におけるPDP療法の有効性については十分に解明されていない。本研究では、接合性AMRプラスミド（RP4）を保持するサルモネラ・ティフィムリウムを鶏腸管に定着させ、次いでRP4プラスミドを標的とするファージ（PRD1）および／またはS. Typhimuriumを標的とするファージ（pLT2）で処理することで、PDPの有効性を検証した。PRD1を含む処理は、S. TyphimuriumとRP4の双方を検出不能なレベルまで効果的に抑制し、常在性大腸菌へのRP4の伝播を阻止した。対照的に、pLT2ファージはS. Typhimuriumを一過性に抑制したが、RP4プラスミドの密度への影響は弱く、常在性大腸菌へのRP4の伝播を阻止することはなかった。PDP処理による腸内マイクロバイオーム組成の乱れは最小限であり、ファージ耐性の顕著な選択とは関連していなかった。本知見は、AMRの生態学的に重要なリザーバーである腸内マイクロバイオームにおけるプラスミド依存性ファージのトランスレーショナルな可能性を示すとともに、ファージがプラスミドに及ぼす生態学的および進化的な影響をより深く理解する必要性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1196",
+    "title": "PigBiobank 2.0: an expanded multi-omics genetic regulatory knowledgebase for pig complex traits",
+    "abstract": "AbstractDomestic pigs are globally important livestock and valuable large-animal models for human biology and disease. However, translating genotype-phenotype associations into biological function remains a key challenge. Within the Farm Animal Genotype-Tissue Expression project, we present PigBiobank 2.0 (https://pigbiobank.farmgtex.org), featuring major enhancements over PigBiobank 1.0. First, the resource expands substantially by integrating genotype-to-phenotype (G2P) associations across 617 pig traits from 171 941 individuals, pig molecular QTL (molQTL) data across 66 tissues, and G2P associations across over 290 human traits. Together, these multi-omics datasets bridge the mechanistic gap between genotypes and phenotypes in pigs, providing actionable insights for human translational research. Second, a completely re-engineered frontend and backend deliver a user-friendly interface and system-wide speed improvements, most prominently enabling rapid queries such as PheWAS across 13.3 billion association records. Third, new features include a database-grounded AI assistant, a curated community submission workflow, programmatic and bulk data access, global result overview, and a responsive, multilingual user interface. As the most comprehensive open-access multi-omics genetic regulatory knowledgebase for pig complex traits to date, PigBiobank 2.0 provides an essential resource for evolutionary, functional, and applied research in both pig and human community.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1196",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1196/9260227?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "knowledgebase"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7102,
+    "collected_at": "2026-12-18T16:24:56.622455+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/nar/gkag1196"
+    ],
+    "translation": {
+      "title": {
+        "hash": "552f83f9c2dda7c41216f66738111eb671b4ebeac2b5db9a9bc2951c54ab7b5e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:55:30.559507+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d00c91f7618a1ba369baf5deacfe3086e570b0cdcb523369ba285ac3db586cb9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:55:30.559507+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PigBiobank 2.0：豚の複合形質に関する拡張型マルチオミクス遺伝子調節ナレッジベース",
+    "abstract_ja": "要旨 家畜ブタは世界的に重要な家畜であり、ヒトの生物学および疾患研究における貴重な大型動物モデルである。しかし、遺伝子型と表現型の関連性を生物学的機能へと橋渡しすることは、依然として主要な課題となっている。Farm Animal Genotype-Tissue Expressionプロジェクトの一環として、我々はPigBiobank 1.0から大幅な機能強化を実現したPigBiobank 2.0（https://pigbiobank.farmgtex.org）を提示する。第一に、171,941個体にわたる617のブタ形質の遺伝子型－表現型（G2P）関連性、66組織にわたるブタ分子QTL（molQTL）データ、および290以上のヒト形質にわたるG2P関連性を統合することで、リソースを大幅に拡充した。これらのマルチオミクスデータセットが相まって、ブタにおける遺伝子型と表現型の間の機構的なギャップを埋め、ヒトのトランスレーショナルリサーチに実用的な知見を提供する。第二に、フロントエンドとバックエンドを完全に再設計したことで、ユーザーフレンドリーなインターフェースとシステム全体の高速化を実現し、特に133億件の関連レコードにわたるPheWASなどの迅速なクエリを可能にした。第三に、新機能として、データベースに基づくAIアシスタント、キュレーション済みのコミュニティ投稿ワークフロー、プログラムによるデータアクセスおよびバルクデータアクセス、グローバル結果概要、ならびにレスポンシブな多言語ユーザーインターフェースを導入した。これまでで最も包括的なオープンアクセスのマルチオミクス遺伝制御ナレッジベースであり、ブタの複合形質に関するブタおよびヒトの両コミュニティにおける進化、機能、および応用研究に不可欠なリソースを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1372",
+    "title": "Functional diversification of Z-binding domains: beyond the classical Z-nucleic acid paradigm.",
+    "abstract": "Z-binding domains (ZBDs) have long been viewed as specialized modules that recognize left-handed Z-conformation nucleic acids (Z-NAs), a paradigm established largely from studies of the Zα domain of ADAR1 and later extended to ZBP1 and other ZBD-containing proteins. Recent findings challenge this traditional view. First, ZBDs differ substantially in their ability to recognize, stabilize, and actively induce Z-conformations. In particular, ZBP1 and several viral Zα domains efficiently recognize Z-RNA but, unlike ADAR1 Zα, exhibit little capacity to induce A-to-Z-RNA conversion despite sharing highly similar structural folds. Second, biochemical studies show that both the Zα and the enigmatic Zβ domains bind G-quadruplexes (GQs) with high affinity in vitro, suggesting that ZBDs may recognize a broader repertoire of nucleic acid topologies than previously appreciated. Together, these discoveries indicate that ZBDs differ in their Z-NA recognition and remodeling activities, and may not solely sense Z-NA. Here, we discuss these recent advances that reshape our understanding of ZBD function and propose a framework in which evolution has generated ZBDs with distinct nucleic acid recognition and remodeling properties, with implications for RNA editing, innate immunity, and antiviral defense.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1372",
+    "date": "2026-11-01",
+    "authors": "Vögeli B, Krall JB, Kroft CW, Vicens Q, Henen MA.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43190379",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13870705",
+    "pmid": "43190379",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 4906,
+    "collected_at": "2026-12-18T16:14:10.514044+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/nar/gkag1372"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4261853ab8126176753cfd75602d393e80e7c0749b5f17dd5ba06ac7a0b2e5ce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:55:30.559507+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1b0f8f30486f2c675e601e4dac29d4f79ff3ab4105e37bed6d77db40cbff7643",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T16:55:30.559507+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Z結合ドメインの機能的多様化：古典的なZ-核酸パラダイムを超えて。",
+    "abstract_ja": "Z結合ドメイン（ZBD）は、左巻きZコンフォメーション核酸（Z-NA）を認識する特化したモジュールとして長らく捉えられてきた。このパラダイムは、主にADAR1のZαドメインに関する研究から確立され、後にZBP1やその他のZBD含有タンパク質へと拡張された。近年の知見は、この従来の見解に疑問を投げかけている。第一に、ZBDはZコンフォメーションの認識、安定化、および能動的な誘導能力において大きく異なる。特に、ZBP1およびいくつかのウイルスZαドメインはZ-RNAを効率的に認識するが、ADAR1 Zαとは異なり、極めて類似した構造フォールドを共有しているにもかかわらず、AからZ-RNAへの変換を誘導する能力はほとんど示さない。第二に、生化学的研究により、Zαドメインと謎に包まれたZβドメインの双方がin vitroでG四重鎖（GQ）を高親和性で結合することが示されており、ZBDが従来考えられていたよりも広範な核酸トポロジーのレパートリーを認識している可能性が示唆される。これらの発見を総合すると、ZBDはZ-NAの認識およびリモデリング活性において異なっており、Z-NAのみを感知しているわけではない可能性が示される。本稿では、ZBDの機能に関する理解を塗り替えるこれらの最新の進展について論じ、進化によって異なる核酸認識およびリモデリング特性を持つZBDが生成されたという枠組みを提案する。これは、RNA編集、自然免疫、および抗ウイルス防御に影響を及ぼすものである。"
   }
 ]
