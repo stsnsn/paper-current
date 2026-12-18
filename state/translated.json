@@ -55263,63 +55263,6 @@
     "discovery": []
   },
   {
-    "id": "10.1038/s41467-026-77823-3",
-    "title": "Cryo-EM structure of ex vivo Sup35 yeast prion and the factors defining prion phenotype.",
-    "abstract": "Human prions and amyloids exhibit structural diversity that correlates with different pathological manifestations. Yeast prions represent a convenient model for studying fundamental properties of prions and their strain diversity. The Sup35 yeast prion has multiple structural variants, divided into \"strong\" and \"weak\" groups differing in frequency of fibril fragmentation and resulting nonsense-suppression. The molecular origin of these distinctions remains unclear. Here, we show that the different frequency of prion fragmentation is determined by their stability, rather than the efficiency of chaperone binding. The fully protease-resistant part (residues 2-32) of the Sup35 prion core is a key for the prion phenotype and maintenance, whereas partially resistant part (33-72) is less important. We established the cryo-EM structure of a strong Sup35 prion variant purified from yeast, comprising residues 2-64, with 2.7 Å resolution. Comparison of this structure with that of Sup35 amyloid formed in vitro at 4˚C revealed their significant difference.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77823-3",
-    "date": "2026-09-19",
-    "authors": "Dergalev AA, Chesnokov YM, Burtseva AD, Mitkevich OV, Baymukhametov TN, Popov VO, Boyko KM, Kushnirov VV.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42901901",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v1",
-      "matched": [
-        "yeast"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77823-3"
-    ],
-    "translation": {
-      "title": {
-        "hash": "7da07b0fcebbf5522416b7a1988ad4c2131cecd0b67b50ee4b05fced137d6cf7",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T12:56:42.093933+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "ce2ce104e61a0bdbde745c63ae9c113aebff3fde82e3bf1387fe3a32bf7d6c2d",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-11-06T12:56:42.093933+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ex vivoにおける酵母Sup35プリオンおよびプリオン表現型を規定する因子のクライオ電子顕微鏡構造解析",
-    "abstract_ja": "ヒトプリオンおよびアミロイドは、異なる病理学的発現と相関する構造的多様性を示す。酵母プリオンは、プリオンの基本的特性とその株間多様性を研究するための有用なモデルである。Sup35酵母プリオンには複数の構造変異が存在し、これらは線維断片化の頻度とそれに伴うナンセンス抑制が異なる「強」群と「弱」群に分けられる。これらの差異の分子起源は依然として不明である。本研究では、プリオン断片化の頻度の違いが、シャペロン結合の効率ではなく安定性によって決定されることを示す。Sup35プリオンコアの完全プロテアーゼ耐性部位（残基2-32）は、プリオンの表現型と維持における鍵となる一方、部分耐性部位（33-72）の重要性は低い。我々は、酵母から精製した強型Sup35プリオン変異体（残基2-64で構成）のクライオ電子顕微鏡構造を、分解能2.7 Åで決定した。この構造を、in vitroで4˚C条件下に形成されたSup35アミロイドの構造と比較したところ、両者の間に顕著な相違があることが明らかになった。",
-    "discovery": []
-  },
-  {
     "id": "10.1128/jcm.01118-26",
     "title": "Evaluation of the Sysmex UF-5000 automated urine flow cytometer for detection of urethral inflammation and clinical urethritis in men.",
     "abstract": "Objective evidence of urethral inflammation is required to diagnose urethritis in men. Clinically, this is established by confirming urethral discharge on examination in symptomatic patients. Alternatively, laboratory approaches rely on identifying polymorphonuclear neutrophils (PMNs) from a urethral swab specimen or leukocyte esterase (LE) activity in urine. However, physical examination-based diagnosis may be subjective, collection of a urethral swab is invasive, and often painful, and LE has poor sensitivity. To address these limitations, we evaluated the white blood cell (WBC) parameter of the Sysmex UF-5000 automated urinary flow cytometer for the detection of urethral inflammation and clinician-diagnosed urethritis. Using 1,000 remnant male urine specimens from a sexual health clinic, we measured urinary WBC counts (WBC/μL) using the UF-5000, LE by urinalysis, and abstracted corresponding clinical data and urethral Gram stain results from the electronic medical record. Urinary WBC counts measured by the UF-5000 were significantly higher in men with urethral symptoms, LE ≥1+ status, a clinical diagnosis of urethritis, and strongly correlated with elevated and increasing urethral Gram stain PMN density. The UF-5000 demonstrated excellent diagnostic discrimination, yielding areas under the receiver operating characteristic curve (AUC) of 0.86 for Gram stain-defined urethral inflammation, and 0.90 for clinician-defined urethritis. Optimized thresholds provided >95% sensitivity for ruling out infection and >95% specificity for ruling it in, outperforming standard LE testing. In conclusion, the UF-5000 automated urine flow cytometer offers a robust, non-invasive alternative for male urethritis diagnosis. This approach could expand diagnostic reach-particularly for men who decline urethral swab collection-and warrants prospective clinical validation.ImportanceMale urethritis diagnostics are limited by the poor sensitivity of leukocyte esterase (LE) testing or the invasive nature of urethral swab collection for Gram stain microscopy. These limitations may create barriers to patient care and delay urethritis diagnosis. Automated urinary flow cytometry may overcome these limitations, but few studies exist. We analyzed 1,000 remnant male urine specimens to evaluate the Sysmex UF-5000 white blood cell (WBC) parameter for detecting urethral inflammation. Elevated urinary WBC counts strongly correlated with elevated WBCs on urethral Gram stain smear microscopy and positive LE. The UF-5000 outperformed LE for ruling in and ruling out urethral inflammation and clinical urethritis. Automated urinary flow cytometry is a powerful, non-invasive diagnostic approach that warrants prospective evaluation in point-of-care clinical studies.",
