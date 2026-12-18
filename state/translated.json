@@ -432532,5 +432532,275 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Z結合ドメインの機能的多様化：古典的なZ-核酸パラダイムを超えて。",
     "abstract_ja": "Z結合ドメイン（ZBD）は、左巻きZコンフォメーション核酸（Z-NA）を認識する特化したモジュールとして長らく捉えられてきた。このパラダイムは、主にADAR1のZαドメインに関する研究から確立され、後にZBP1やその他のZBD含有タンパク質へと拡張された。近年の知見は、この従来の見解に疑問を投げかけている。第一に、ZBDはZコンフォメーションの認識、安定化、および能動的な誘導能力において大きく異なる。特に、ZBP1およびいくつかのウイルスZαドメインはZ-RNAを効率的に認識するが、ADAR1 Zαとは異なり、極めて類似した構造フォールドを共有しているにもかかわらず、AからZ-RNAへの変換を誘導する能力はほとんど示さない。第二に、生化学的研究により、Zαドメインと謎に包まれたZβドメインの双方がin vitroでG四重鎖（GQ）を高親和性で結合することが示されており、ZBDが従来考えられていたよりも広範な核酸トポロジーのレパートリーを認識している可能性が示唆される。これらの発見を総合すると、ZBDはZ-NAの認識およびリモデリング活性において異なっており、Z-NAのみを感知しているわけではない可能性が示される。本稿では、ZBDの機能に関する理解を塗り替えるこれらの最新の進展について論じ、進化によって異なる核酸認識およびリモデリング特性を持つZBDが生成されたという枠組みを提案する。これは、RNA編集、自然免疫、および抗ウイルス防御に影響を及ぼすものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag944",
+    "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models",
+    "abstract": "AbstractBackgroundThe exponential growth of Mendelian randomization (MR) literature has created challenges for systematically organising and synthesising evidence, with key information fragmented across heterogeneous publications. We present MR-KG, a knowledge graph resource using large language models (LLMs) to systematically extract and structure published MR evidence at scale.MethodsWe evaluated eight OpenAI and local LLMs for extracting structured information from MR study abstracts. Two reviewers independently assessed extraction quality across 100 randomly selected studies. We applied the pipeline to over 15,000 MR studies published between 2003 and 2025, implementing trait profile similarity matching to identify related research questions and evidence profile similarity matching to assess concordance across studies.ResultsThe LLM extractors achieved high scores across all assessment dimensions, and the resulting MR-KG resource provides comprehensive coverage of the MR literature. Semantically related studies showed low exact overlap of indexed trait labels. Temporal analysis documented substantial increases in trait diversity per study and significant improvements in reporting completeness following STROBE-MR guidelines. Reproducibility analysis showed that whilst a majority of study summaries had high concordance, a non-trivial minority showed discordant results, with substantial domain-specific variation.ConclusionsLLM-based extraction can address information overload in MR research by extracting structured, queryable knowledge from fragmented literature. MR-KG enables systematic evidence synthesis, reveals domain-specific reproducibility patterns, and provides a continuously updated resource for the research community. This approach is generalisable to other research domains facing similar challenges.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag944",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag944/9260663?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7109,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/bioinformatics/btag944"
+    ],
+    "translation": {
+      "title": {
+        "hash": "18853d9020dfc49881a90b671d92371615863d872b9e246ee09e383d390816ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "016627f766824e7c68af97c7bfa540cd3326720a6390e210f8c30c055bb06178",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MR-KG: 大規模言語モデルを活用したメンデルランダム化エビデンスのナレッジグラフ",
+    "abstract_ja": "要旨背景メンデルランダム化（MR）に関する文献の指数関数的な増加により、主要な情報が異種の文献に断片化され、エビデンスを体系的に整理・統合することが困難な状況となっている。本研究では、大規模言語モデル（LLM）を用いて、公表済みのMRエビデンスを大規模かつ体系的に抽出・構造化するナレッジグラフリソース「MR-KG」を提案する。方法MR研究の抄録から構造化情報を抽出するため、OpenAIおよびローカルLLMの8種類を評価した。2名の査読者が、無作為に選定した100件の研究を対象に、抽出品質を独立して評価した。このパイプラインを2003年から2025年の間に公表された15,000件以上のMR研究に適用し、特性プロファイルの類似性マッチングを用いて関連する研究課題を特定し、エビデンスプロファイルの類似性マッチングを用いて研究間の一致性を評価した。結果LLM抽出器はすべての評価指標において高いスコアを達成し、得られたMR-KGリソースはMR文献を網羅的にカバーしている。意味的に関連のある研究間では、インデックス化された特性ラベルの厳密な重複率が低いことが示された。時系列分析により、研究ごとの特性多様性の大幅な増加と、STROBE-MRガイドラインに従った報告の網羅性の著しい向上が確認された。再現性分析の結果、研究要約の大部分は高い一致性を示した一方で、無視できない少数の要約では結果に不一致が見られ、ドメイン固有の顕著なばらつきが認められた。結論LLMベースの抽出は、断片化した文献から構造化されクエリ可能な知識を抽出することで、MR研究における情報過多の問題を解決できる。MR-KGは体系的なエビデンス統合を可能にし、ドメイン固有の再現性パターンを明らかにするとともに、研究コミュニティに継続的に更新されるリソースを提供する。このアプローチは、同様の課題に直面している他の研究領域にも一般化可能である。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag066",
+    "title": "Integrative Fecal Multi-Omics Analysis Reveals Shared Microbiota–Metabolome Signatures and Limited Discrimination Between Biliary Atresia and Non-Biliary Atresia Cholestasis",
+    "abstract": "AbstractIntroductionBiliary atresia (BA) is a severe cholestatic disorder requiring early diagnosis. However, distinguishing BA from other causes of neonatal cholestasis remains clinically challenging. Emerging evidence suggests that gut microbiome and metabolome alterations may provide non-invasive biomarkers, but their specificity to BA is unclear.MethodsWe performed an integrative multi-omics analysis of fecal samples from 84 infants, including 28 BA, 28 non-BA cholestasis, and 28 healthy controls. Gut microbiota composition was assessed using 16S rRNA sequencing, and fecal metabolomic profiles were obtained using GC–MS. Microbiota–metabolome integration was conducted using correlation analysis, network analysis, and statistical comparison of microbiota and metabolite profiles.ResultsBoth microbiota and metabolome analyses demonstrated clear separation between cholestatic patients and healthy controls, while substantial overlap was observed between BA and non-BA groups. Cholestasis was characterized by enrichment of opportunistic pathogens, including Escherichia-Shigella, Klebsiella, and Pseudomonas, along with significant alterations in bacterial diversity. Metabolomic profiling identified 21 metabolites associated with cholestasis, primarily related to amino acid and energy metabolism. Although global profiles showed limited discrimination between BA and non-BA, several metabolites, including glutaric acid, 2-methylbutanoic acid, and L-alanine, exhibited differential patterns.ConclusionOur findings demonstrate that cholestasis is characterized by shared microbiota–metabolome alterations rather than disease-specific signatures. While fecal multi-omics profiling effectively distinguishes cholestatic infants from healthy controls, its ability to differentiate BA from non-BA remains limited. These results highlight both the potential and current limitations of gut-derived biomarkers for non-invasive BA detection.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag066",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag066/9260752?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Escherichia",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7108,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsmc/xtag066"
+    ],
+    "translation": {
+      "title": {
+        "hash": "69d1425914aef4cd77cd6237ff99c5a0a3bf8ff6f6aab43ede1f559232b48133",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2eb4be4415dbf2c12da89000b31f75663fff0e71808b9cabf09abc0c6ae52c6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合的糞便マルチオミクス解析により明らかになった共通の微生物叢・メタボロームシグネチャーと、胆道閉鎖症と非胆道閉鎖症性胆汁うっ滞における限定的な鑑別能",
+    "abstract_ja": "要旨はじめに胆道閉鎖症（BA）は早期診断を要する重篤な胆汁うっ滞性疾患である。しかし、新生児胆汁うっ滞の他の原因とBAを鑑別することは、臨床的に依然として困難である。新たなエビデンスにより、腸内マイクロバイオームおよびメタボロームの変化が非侵襲的なバイオマーカーとなり得ることが示唆されているが、そのBAに対する特異性は不明である。方法BA患者28例、非BAの胆汁うっ滞患者28例、および健常対照群28例を含む計84例の乳児の便検体を用いて、統合的なマルチオミクス解析を行った。腸内細菌叢の組成は16S rRNAシーケンシングにより評価し、便メタボロームプロファイルはGC–MSを用いて取得した。細菌叢とメタボロームの統合解析は、相関解析、ネットワーク解析、および細菌叢と代謝物プロファイルの統計的比較を用いて実施した。結果細菌叢およびメタボロームの解析の双方において、胆汁うっ滞患者と健常対照群との間に明確な分離が認められた一方、BA群と非BA群の間には相当な重複が認められた。胆汁うっ滞は、Escherichia-Shigella、Klebsiella、Pseudomonasを含む日和見病原体の濃縮と、細菌多様性の著しい変化を特徴としていた。メタボロームプロファイリングにより、主にアミノ酸およびエネルギー代謝に関連する、胆汁うっ滞に関与する21種類の代謝物が同定された。全体的なプロファイルではBAと非BAの判別能は限定的であったが、グルタル酸、2-メチルブタン酸、L-アラニンを含むいくつかの代謝物では異なるパターンが認められた。結論本研究の知見は、胆汁うっ滞が疾患特異的なシグネチャーではなく、共通の細菌叢・メタボロームの変化によって特徴づけられることを示している。便マルチオミクスプロファイリングは、胆汁うっ滞乳児と健常対照群を効果的に区別できるが、BAと非BAを鑑別する能力は依然として限定的である。これらの結果は、非侵襲的なBA検出における腸由来バイオマーカーの潜在的な可能性と現状の限界の双方を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/femsle/fnag153",
+    "title": "Establishment of a protoplasting mediated transformation and CRISPR/Cas9 genome editing system in the multinucleate basidiomycete fungus Irpex laceratus",
+    "abstract": "AbstractIrpex laceratus is a promising candidate for the production of sustainable mycelium-based materials, including composites and leather substitutes. This study aimed to establish a genetic transformation and genome editing system for I. laceratus to facilitate molecular breeding for improved productivity and functionality of mycelium-based materials. Microscopic observations revealed that I. laceratus strain KMCC02967 contained an average of 14.68 nuclei per cell. By modifying the culture conditions, protoplasts with a high (7.60%) regeneration frequency were successfully obtained. Subsequently, the hygromycin-resistant plasmid pPHT1 was introduced into I. laceratus protoplasts using a polyethylene glycol /CaCl2-mediated protocol, and genomic polymerase chain reaction (PCR) confirmed the presence of hph in most hygromycin-resistant regenerated strains, suggesting successful transformation. In CRISPR/Cas9 genome editing experiments, disrupting pyrG conferred 5-fluoroorotic acid (5-FOA) resistance, and multiple 5-FOA-resistant strains were isolated. PCR and Sanger sequencing confirmed the isolation of both homokaryotic and heterokaryotic pyrG-disrupted strains with mutations at the target site. These results indicate that genome editing combined with protoplast transformation is an effective method for obtaining desired mutant strains from a multinucleate heterokaryotic fungus.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag153",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag153/9260755?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7106,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsle/fnag153"
+    ],
+    "translation": {
+      "title": {
+        "hash": "160339dcc7d2498ae0dc28e3c9a91b5de6d7c29196ad7d4086ee3e37c56496bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "958fcef6c4d3318d98080d6bbd05d1384d7fd3411d0f58ca48f46dd1a312cd42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多核担子菌類Irpex laceratusにおけるプロトプラスト介在性形質転換およびCRISPR/Cas9ゲノム編集システムの確立",
+    "abstract_ja": "要旨Irpex laceratusは、複合材料や皮革代替品を含む、持続可能な菌糸体ベースの材料生産における有望な候補種である。本研究では、菌糸体ベースの材料の生産性と機能性を向上させるための分子育種を容易にすべく、I. laceratusの遺伝子形質転換およびゲノム編集システムの確立を目指した。顕微鏡観察により、I. laceratus株KMCC02967は1細胞あたり平均14.68個の核を有することが明らかとなった。培養条件を調整することで、高い（7.60%）再生頻度を示すプロトプラストの作製に成功した。続いて、ポリエチレングリコール／CaCl2媒介プロトコルを用いて、ハイグロマイシン耐性プラスミドpPHT1をI. laceratusプロトプラストに導入し、ゲノムポリメラーゼ連鎖反応（PCR）により、ほとんどのハイグロマイシン耐性再生株においてhphの存在が確認され、形質転換が成功したことが示唆された。CRISPR/Cas9ゲノム編集実験では、pyrGの破壊により5-フルオロオロ酸（5-FOA）耐性が付与され、複数の5-FOA耐性株が単離された。PCRおよびサンガーシーケンシングにより、標的部位に変異を有するホモ核型およびヘテロ核型の両方のpyrG破壊株の単離が確認された。これらの結果は、ゲノム編集とプロトプラスト形質転換を組み合わせることが、多核ヘテロ核型真菌から目的の変異株を得るための有効な手法であることを示している。"
+  },
+  {
+    "id": "10.1093/femsre/fuag071",
+    "title": "Modelling the human respiratory tract: cellular and tissue-based platforms for respiratory virus research",
+    "abstract": "AbstractRespiratory viruses remain a major cause of human disease, highlighting the need for experimental models that accurately reproduce the cellular and physiological features of the human respiratory tract. Although conventional cell lines and animal models have provided fundamental insights into respiratory virus biology, their limitations in reproducing human respiratory physiology have driven the development of increasingly sophisticated human-based experimental systems. In this review, we examine the main cellular sources and experimental platforms available for respiratory virus research, ranging from immortalized and primary airway epithelial cells to stem cell-derived and co-culture systems. We then discuss in vitro models of increasing complexity, including submerged monolayers, air-liquid interface cultures, organoids, spheroids, scaffold-based systems, 3D bioprinted constructs and lung-on-a-chip platforms, together with ex vivo approaches such as precision-cut lung slices and lung tissue explants. Particular attention is given to their ability to reproduce epithelial differentiation and tissue architecture, capture donor-dependent variability, and incorporate immune and dynamic mechanical components. We also highlight the principal technical and biological limitations affecting reproducibility, scalability and experimental throughput. Taken together, these platforms should not be viewed as interchangeable alternatives, but rather as complementary systems that capture different levels of biological complexity and address distinct experimental questions.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag071",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag071/9260730?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7107,
+    "collected_at": "2026-12-18T21:19:23.355252+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsre/fuag071"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a5b4948fc118496f3ded1a1bd18b07dc77d9a93ff2f38ffeabfeeac6a609023",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a3a33d5c9382404ba9a7ef3b53badbe9486e3a9364f5d6ca588d40d9a976619c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T21:41:26.359393+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト呼吸器系のモデリング：呼吸器ウイルス研究のための細胞・組織基盤",
+    "abstract_ja": "要旨呼吸器ウイルスは依然としてヒト疾患の主要な原因となっており、ヒト呼吸器系の細胞的・生理学的特性を正確に再現する実験モデルの必要性が浮き彫りとなっている。従来の細胞株や動物モデルは呼吸器ウイルスの生物学に関する基礎的な知見をもたらしてきたが、ヒトの呼吸生理学を再現する上での限界から、より高度なヒトベースの実験系の開発が進められてきた。本総説では、不死化および初代気道上皮細胞から、幹細胞由来および共培養系に至るまで、呼吸器ウイルス研究に利用可能な主要な細胞源および実験プラットフォームについて検討する。次いで、浸漬単層、気液界面培養、オルガノイド、スフェロイド、足場ベースのシステム、3Dバイオプリント構築体、肺オンチッププラットフォームといった複雑性を増していくin vitroモデルに加え、精密切断肺スライスや肺組織エクスプラントなどのex vivoアプローチについて論じる。特に、上皮分化や組織構造の再現能、ドナー依存的な変動の捕捉、および免疫的・動的な機械的構成要素の組み込み能力に着目する。また、再現性、スケーラビリティ、および実験スループットに影響を与える主要な技術的・生物学的限界についても指摘する。総じて、これらのプラットフォームは相互に代替可能なものではなく、むしろ生物学的複雑性の異なるレベルを捉え、それぞれ異なる実験上の課題に対応する相補的なシステムとして捉えるべきである。"
   }
 ]
