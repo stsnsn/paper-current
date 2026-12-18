@@ -429268,5 +429268,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ニワトリにおける発生特異的な遺伝的調節効果",
     "abstract_ja": "ゲノム変異の調節効果が発生過程を通じてどのように変化し、複雑かつ適応的な形質に影響を与えるかについては、依然として十分に解明されていない。本研究では、14,659件のRNA-seqデータセットと、16種類の主要組織、3つの出生後段階（1日、20日、40日）、および雌雄を揃えた市販ブロイラ942羽の対応する全ゲノムシーケンシングからなる統合リソース「Chicken developmental Genotype-Tissue Expression (Chicken-dGTEx)」プロジェクトを提示する。さらに、84種類の細胞種にわたる861,863個の核からなる単核トランスクリプトームアトラスを併せて提供する。我々は、組織および性特異性が顕著に認められる、遺伝子発現の遺伝的調節における広範な発生動態を明らかにした。これらの調節効果を、1,496種類の代謝物および60種類の複雑形質に関するゲノムワイドな関連解析と統合することで、初期の発生調節と、その後の生涯における表現型の変異との関連性を紐付けた。在来鶏集団との比較により、現代のブロイラ育種における集中的な人為選択の影響に、発生依存的な調節変異が関与していることがさらに示唆された一方、種間解析では脊椎動物に共通する調節機構の存在が示唆された。総じて、Chicken-dGTExは、発生遺伝的調節、複雑形質、人為選択、および比較生物学を研究するための貴重なリソースとなる。"
+  },
+  {
+    "id": "10.1186/s42523-026-00667-1",
+    "title": "Integrating metagenomics and serum metabolomics to identify features associated with feed conversion ratio in Duroc pigs",
+    "abstract": "Background\n                     Feed conversion ratio (FCR) is a pivotal economic trait in swine production, yet the integrated microbial and metabolic profiles associated with FCR in Duroc pigs remain insufficiently understood. This study aimed to investigate the potential crosstalk between fecal microbial functions and host systemic metabolism in pigs with divergent feed efficiency.\n                  \n                     Methods\n                     From a population of 600 Duroc boars, individuals with extreme phenotypes were stratified into high-FCR (HFCR, n = 25) and low-FCR (LFCR, n = 25) groups for design verification. We integrated fecal metagenomic sequencing with untargeted serum metabolomics (HFCR, n = 15 and LFCR, n = 15) to characterize taxonomic compositions, functional gene profiles, and differential metabolites.\n                  \n                     Results\n                     LFCR pigs exhibited a significant enrichment of butyrate-producing and fiber-degrading taxa, including Faecalibacterium, Aristaeella, and Paenibacillus, while HFCR pigs were characterized by a marked increase in lactate-producing bacteria, including Limosilactobacillus and Ligilactobacillus. Functional profiling suggested that the LFCR microbiome was enriched in hemicellulose-degrading enzymes (e.g., GH10), whereas the HFCR microbiome showed higher abundance of genes related to starch metabolism (GH31) and stress-related signaling (MAPK and cAMP pathways). Serum metabolomics identified 33 differentially accumulated metabolites, with steroid hormone biosynthesis as an exploratory candidate pathway. Notably, testosterone glucuronide and epitestosterone glucuronide were significantly upregulated in LFCR pigs. Correlation analysis suggested that these steroid metabolites were positively correlated with HFCR-enriched lactate producers (e.g., Limosilactobacillus reuteri, r = 0.59) but negatively correlated with LFCR-enriched genera such as Faecalibacterium species (e.g., Faecalibacterium sp. CAG:74 and Faecalibacterium sp. CAG:74_58_120, r = − 0.40, P < 0.05).\n                  \n                     Conclusion\n                     Our findings suggest that superior feed efficiency in Duroc pigs is associated with a different fecal-metabolic signature: a fecal microbiota specialized in complex dietary fiber extraction and butyrate production, coupled with a systemic metabolic shift toward steroid hormone biosynthesis. The inverse correlations between LFCR-enriched bacteria and androgens may suggest potential niche adaptations or metabolic co-variations within the fecal microbiome–endocrine axis. These results provide potential exploratory candidate signatures associated with feed efficiency in swine.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00667-1",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00667-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7081,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1186/s42523-026-00667-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8e599eb29e2f34b2e4dd78cbbcdc777238bc780b0d750d1fc3ab8d86d9290d24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e3a5f7943aac1d960da4043e5c1f9add59f02b52fb9a0948d8e8a7f645a50326",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メタゲノミクスと血清メタボロミクスの統合によるデュロック種豚の飼料効率に関連する形質の同定",
+    "abstract_ja": "背景\n                     飼料変換率（FCR）は豚生産における極めて重要な経済的特性であるが、デュロック種豚におけるFCRに関連する統合的な微生物および代謝プロファイルについては、依然として十分に解明されていない。本研究では、飼料効率に差異のある豚において、糞便微生物機能と宿主の全身代謝との間に生じ得る相互作用を調査することを目的とした。\n                  \n                     方法\n                     デュロック種雄豚600頭の個体群から、極端な表現型を示す個体を、設計検証のために高FCR群（HFCR, n = 25）および低FCR群（LFCR, n = 25）に層別化した。糞便メタゲノムシーケンシングと非標的血清メタボロミクス（HFCR, n = 15およびLFCR, n = 15）を統合し、分類学的組成、機能遺伝子プロファイル、および差異代謝物を特性評価した。\n                  \n                     結果\n                     LFCR豚では、Faecalibacterium、Aristaeella、Paenibacillusを含む酪酸産生菌および繊維分解菌の有意な濃縮が認められた一方、HFCR豚ではLimosilactobacillusやLigilactobacillusを含む乳酸産生菌の顕著な増加が認められた。機能プロファイリングの結果、LFCRマイクロバイオームではヘミセルロース分解酵素（例：GH10）が濃縮されていたのに対し、HFCRマイクロバイオームではデンプン代謝（GH31）およびストレス関連シグナル伝達（MAPKおよびcAMP経路）に関連する遺伝子の存在量が高いことが示唆された。血清メタボロミクスでは33種類の差異的に蓄積した代謝物が同定され、探索的な候補経路としてステロイドホルモン生合成が挙げられた。特筆すべき点として、テストステロングルクロニドおよびエピテストステロングルクロニドがLFCR豚において有意に亢進していた。相関解析の結果、これらのステロイド代謝物は、HFCRで濃縮された乳酸産生菌（例：Limosilactobacillus reuteri, r = 0.59）と正の相関を示したが、Faecalibacterium属などのLFCRで濃縮された菌属（例：Faecalibacterium sp. CAG:74およびFaecalibacterium sp. CAG:74_58_120, r = − 0.40, P < 0.05）とは負の相関を示した。\n                  \n                     結論\n                     本研究の知見は、デュロック種豚における優れた飼料効率が、異なる糞便・代謝シグネチャー、すなわち複雑な食物繊維抽出と酪酸産生に特化した糞便微生物叢と、ステロイドホルモン生合成への全身的な代謝シフトと関連していることを示唆している。LFCRで濃縮された細菌とアンドロゲンとの逆相関は、糞便マイクロバイオーム－内分泌軸における潜在的なニッチ適応または代謝共変動を示唆している可能性がある。これらの結果は、豚の飼料効率に関連する潜在的な探索的候補シグネチャーを提供するものである。"
+  },
+  {
+    "id": "10.1111/1462-2920.70525",
+    "title": "Microbiological Mechanisms Underlying Ethanol‐Mediated Biogenic Coalbed Methane Production: The Interplay Between Metabolic Activation and Community Selection",
+    "abstract": "Ethanol‐mediated enhancement of biogenic coalbed methane is accompanied by coordinated changes in microbial transcription and community selection. These changes couple bacterial carbon metabolism to archaeal methanogenic functions across dilution‐induced ecological bottlenecks.\n\nABSTRACT\nEthanol can enhance coalbed methane (CBM) production, but whether community composition, microbial transcription or both drive this response remains unresolved. In this study, we combined dilution‐to‐extinction with metatranscriptomics, 16S amplicon sequencing and exploratory network analysis to distinguish functional responses from community selection. Compared with the control, ethanol addition altered step‐specific glycolysis transcripts and increased pyruvate: ferredoxin oxidoreductase (POR) and fermentation‐associated transcripts, reflecting a distributed multi‐taxon response involving taxa such as Lutispora. Metatranscriptomic profiling further revealed a shift in archaeal methanogenesis‐related expression: increased Methanosarcina‐assigned acetate‐utilization transcripts, increased methylotrophic corrinoid‐protein transcripts from the Methanomassiliicoccales member PtaU1.Bin030 and lower transcripts for several upstream hydrogenotrophic genes. Dilution progressively weakened methanogenesis. In the ethanol‐amended treatment, methane production remained substantial at a 10−10 dilution (31.89 mL/g coal) but declined sharply to 0.79 mL/g coal at a 10−11 dilution, defining a functional transition between these dilution levels. Across the sequenced dilution series, methane yield was associated with several network descriptors and the inferred association network at 10−12 was markedly simplified relative to 10−10. Collectively, ethanol‐mediated CBM enhancement is linked to transcriptional reprogramming of bacterial carbon metabolism and a compositional shift among archaea expressing methanogenesis‐related genes, with the response becoming less persistent as community complexity decreases.\n\nEthanol-mediated enhancement of biogenic coalbed methane is accompanied by coordinated changes in microbial transcription and community selection. These changes couple bacterial carbon metabolism to archaeal methanogenic functions across dilution-induced ecological bottlenecks.\n\nABSTRACT\nEthanol can enhance coalbed methane (CBM) production, but whether community composition, microbial transcription or both drive this response remains unresolved. In this study, we combined dilution-to-extinction with metatranscriptomics, 16S amplicon sequencing and exploratory network analysis to distinguish functional responses from community selection. Compared with the control, ethanol addition altered step-specific glycolysis transcripts and increased pyruvate: ferredoxin oxidoreductase (POR) and fermentation-associated transcripts, reflecting a distributed multi-taxon response involving taxa such as Lutispora. Metatranscriptomic profiling further revealed a shift in archaeal methanogenesis-related expression: increased Methanosarcina-assigned acetate-utilization transcripts, increased methylotrophic corrinoid-protein transcripts from the Methanomassiliicoccales member PtaU1.Bin030 and lower transcripts for several upstream hydrogenotrophic genes. Dilution progressively weakened methanogenesis. In the ethanol-amended treatment, methane production remained substantial at a 10−10 dilution (31.89 mL/g coal) but declined sharply to 0.79 mL/g coal at a 10−11 dilution, defining a functional transition between these dilution levels. Across the sequenced dilution series, methane yield was associated with several network descriptors and the inferred association network at 10−12 was markedly simplified relative to 10−10. Collectively, ethanol-mediated CBM enhancement is linked to transcriptional reprogramming of bacterial carbon metabolism and a compositional shift among archaea expressing methanogenesis-related genes, with the response becoming less persistent as community complexity decreases.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70525",
+    "date": "2026-12-17",
+    "authors": "Yingying Li, \nXindan Xu, \nMingqiang Qiao, \nXiuqing Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70525?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "metatranscriptom",
+        "metatranscriptomic",
+        "metatranscriptomics",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "microbial",
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7082,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1111/1462-2920.70525"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea9302308e05d63dbb42b291402d6471a3789dc6cd2181881e926bba1db6189f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2791e6f2fce67cc9a05b14090ab9f58dac4da58db0a0e8764a0b77b0b6440c26",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エタノールを介した生物起源石炭層メタン生成の微生物学的メカニズム：代謝活性化と群集選択の相互作用",
+    "abstract_ja": "エタノールによる生物起源石炭層メタンの増強には、微生物の転写および群集選択の協調的な変化が伴う。これらの変化は、希釈誘導性の生態学的ボトルネックにおいて、細菌の炭素代謝を古細菌のメタン生成機能と結びつける。\n\n要旨\nエタノールは石炭層メタン（CBM）の生成を増強し得るが、この応答を駆動するのが群集組成、微生物の転写、あるいはその両方であるかは未解明である。本研究では、希釈から絶滅に至る条件設定を、メタトランスクリプトミクス、16Sアンプリコンシーケンシング、および探索的ネットワーク解析と組み合わせることで、機能的な応答と群集選択を区別した。対照群と比較して、エタノール添加は段階特異的な解糖系転写産物を変化させ、ピルビン酸：フェレドキシン酸化還元酵素（POR）および発酵関連転写産物を増加させた。これは、Lutisporaなどの分類群を含む分散的な多分類群応答を反映している。メタトランスクリプトミクスプロファイリングにより、さらに古細菌のメタン生成関連発現のシフトが明らかになった。具体的には、Methanosarcinaに割り当てられた酢酸利用転写産物の増加、MethanomassiliicoccalesのメンバーであるPtaU1.Bin030由来のメチル栄養性コリノイドタンパク質転写産物の増加、およびいくつかの上流水素栄養性遺伝子の転写産物の減少が認められた。希釈に伴い、メタン生成は漸次的に弱まった。エタノール添加処理において、メタン生成量は10⁻¹⁰希釈（31.89 mL/g石炭）では相当量を維持したが、10⁻¹¹希釈では0.79 mL/g石炭へと急激に減少し、これらの希釈レベル間に機能的な遷移があることが示された。シーケンシングされた希釈系列全体において、メタン収量はいくつかのネットワーク記述子と関連しており、10⁻¹²における推定関連ネットワークは、10⁻¹⁰と比較して著しく単純化していた。総じて、エタノールによるCBM増強は、細菌の炭素代謝の転写リプログラミングと、メタン生成関連遺伝子を発現する古細菌間の組成シフトに関連しており、群集の複雑性が低下するにつれてこの応答の持続性は低下する。\n\nエタノールによる生物起源石炭層メタンの増強には、微生物の転写および群集選択の協調的な変化が伴う。これらの変化は、希釈誘導性の生態学的ボトルネックにおいて、細菌の炭素代謝を古細菌のメタン生成機能と結びつける。\n\n要旨\nエタノールは石炭層メタン（CBM）の生成を増強し得るが、この応答を駆動するのが群集組成、微生物の転写、あるいはその両方であるかは未解明である。本研究では、希釈から絶滅に至る条件設定を、メタトランスクリプトミクス、16Sアンプリコンシーケンシング、および探索的ネットワーク解析と組み合わせることで、機能的な応答と群集選択を区別した。対照群と比較して、エタノール添加は段階特異的な解糖系転写産物を変化させ、ピルビン酸：フェレドキシン酸化還元酵素（POR）および発酵関連転写産物を増加させた。これは、Lutisporaなどの分類群を含む分散的な多分類群応答を反映している。メタトランスクリプトミクスプロファイリングにより、さらに古細菌のメタン生成関連発現のシフトが明らかになった。具体的には、Methanosarcinaに割り当てられた酢酸利用転写産物の増加、MethanomassiliicoccalesのメンバーであるPtaU1.Bin030由来のメチル栄養性コリノイドタンパク質転写産物の増加、およびいくつかの上流水素栄養性遺伝子の転写産物の減少が認められた。希釈に伴い、メタン生成は漸次的に弱まった。エタノール添加処理において、メタン生成量は10⁻¹⁰希釈（31.89 mL/g石炭）では相当量を維持したが、10⁻¹¹希釈では0.79 mL/g石炭へと急激に減少し、これらの希釈レベル間に機能的な遷移があることが示された。シーケンシングされた希釈系列全体において、メタン収量はいくつかのネットワーク記述子と関連しており、10⁻¹²における推定関連ネットワークは、10⁻¹⁰と比較して著しく単純化していた。総じて、エタノールによるCBM増強は、細菌の炭素代謝の転写リプログラミングと、メタン生成関連遺伝子を発現する古細菌間の組成シフトに関連しており、群集の複雑性が低下するにつれてこの応答の持続性は低下する。"
+  },
+  {
+    "id": "10.1093/femsle/fnag152",
+    "title": "Computational Characterisation of a Structurally Intact Prophage Mobilome and Genomic Profiling of Virulence and Resistance Hotspots in the Extraintestinal Pathogenic Escherichia coli ST354 Lineage",
+    "abstract": "AbstractThe emerging multidrug-resistant extraintestinal pathogenic Escherichia coli (ExPEC) sequence type 354 (ST354) lineage is a major zoonotic concern. Building upon baseline genomic profiling of the multidrug-resistant clinical isolate QA5221, we characterise its prophage mobilome. Sequence analysis identified a 42.3-kb temperate lambdoid prophage region (class Caudoviricetes) encoding complete structural virion and regulatory modules alongside an atypical single-protein lysis element. The prophage carries a putative enterohaemolysin/cytolysin (AC4NUP_00305), structurally evaluated using ESMFold (mean pLDDT 88.4) and Foldseek. Explicit-solvent molecular dynamics simulations evaluate the conformational stability of a novel prophage-encoded antirepressor switch. The host’s intact Type I-E CRISPR array (16 repeats, 15 spacers) lacks prophage-targeting matches, revealing a spacer-naive immune gap compatible with prophage persistence in the absence of detectable CRISPR targeting. Genome-wide screening reveals 10 acquired antimicrobial resistance genes across 7 classes (alongside 2 biocide tolerance markers), alongside chromosomal fluoroquinolone resistance mutations (gyrA, parC, parE). A comparative pan-GWAS across 31 genomes (n = 28 ST354 isolates vs. n = 3 outgroup controls) combined with population-scale prevalence screening across 400 genomes demonstrates that prophage genes behave as mobile cloud variables rather than fixed clonal lineage markers. These findings highlight how temperate prophages and CRISPR immune gaps may jointly contribute to the carriage and potential dissemination of virulence and resistance determinants in emerging ExPEC ST354 pathogens.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag152",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag152/9259274?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7063,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsle/fnag152"
+    ],
+    "translation": {
+      "title": {
+        "hash": "44103aea1036e8a886890731d3bd9b9cf98bcb4d38ab84b9dc4cc5b5c2ec228d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a5bc75013b15eb106af19faefa3239b33b5d0607bf667a5a22a695208317309b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造的に完全なプロファージモビロームの計算科学的特性解析、および腸管外病原性大腸菌ST354系統における病原性・耐性ホットスポットのゲノムプロファイリング",
+    "abstract_ja": "要旨：新興の多剤耐性腸管外病原性大腸菌（ExPEC）配列型354（ST354）系統は、重大な人獣共通感染症上の懸念事項である。多剤耐性臨床分離株QA5221のベースラインゲノムプロファイリングに基づき、本株のプロファージモジュロームの特性解析を行った。配列解析により、完全な構造的ビリオンおよび調節モジュールと、非典型的な単一タンパク質溶解エレメントをコードする42.3 kbの温帯ラムダ型プロファージ領域（Caudoviricetes綱）が同定された。このプロファージは推定される腸管溶血素・細胞溶解素（AC4NUP_00305）を保有しており、ESMFold（平均pLDDT 88.4）およびFoldseekを用いて構造評価を行った。明示的溶媒分子動力学シミュレーションにより、プロファージがコードする新規の抗抑圧スイッチのコンフォメーション安定性を評価した。宿主の完全なType I-E CRISPRアレイ（16リピート、15スペーサー）にはプロファージを標的とする一致配列が認められず、検出可能なCRISPR標的が存在しない状況下でのプロファージの持続性と整合する、スペーサー非認識型の免疫ギャップが明らかになった。ゲノムワイドスクリーニングにより、7つのクラスにわたる10個の獲得性抗菌薬耐性遺伝子（および2つの殺生物剤耐性マーカー）と、染色体上のフルオロキノロン耐性変異（gyrA, parC, parE）が検出された。31のゲノム（n = 28のST354分離株 vs. n = 3のアウトグループ対照）にわたる比較パンGWASと、400のゲノムにわたる集団規模の有病率スクリーニングを組み合わせた結果、プロファージ遺伝子は固定的なクローン系統マーカーではなく、可動的なクラウド変数として振る舞うことが示された。これらの知見は、温帯プロファージとCRISPR免疫ギャップが、新興のExPEC ST354病原体における病原性および耐性決定因子の保有と潜在的な拡散に共同して寄与している可能性を浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/femsre/fuag067",
+    "title": "Dynamics and cascades of the livestock aeromicrobiome: A One Health perspective",
+    "abstract": "AbstractIntensive livestock farming is a major source of bioaerosols, with profound implications for environmental quality and human health. Traditional research has frequently regarded bioaerosols as static clouds of pathogens, overlooking their inherent ecological complexity. Here, we propose a paradigm shift by conceptualizing them as a dynamic livestock aeromicrobiome—a distinct “aerial ecosystem” shaped by host, environment, and anthropogenic factors. This review deconstructs this ecosystem, tracing its “source-to-sink” lifecycle from emission to deposition, and highlights its role as a key vector for antimicrobial resistance. We then expand this perspective to demonstrate how bioaerosols trigger cascading effects across atmospheric, terrestrial and aquatic interfaces, disrupting microbial community structures, nutrient cycles and climate regulation. To address these interconnected challenges, we propose a framework that combines intelligent surveillance, sustainable waste valorization targeted interventions and global coordinated governance, resolving the issue through the integrative lens of the circular bioeconomy and the “One Health” approach. This framework ultimately aims to shift the focus from pollution control to the circular bioeconomy, bridging the fields of microbial ecology, environmental science, and public health to offer a roadmap for risk mitigation and sustainable innovation in animal agriculture.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag067",
+    "date": "2026-12-17",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag067/9259270?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "aquatic"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7064,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1093/femsre/fuag067"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e7da872b0827236e32d99f952dd2d1fd1bc9ca56edab340a312dff241b4944a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d8db155e8ffa1cf88b1169ef8c0cec4702dd10caa7ca8889d25a67dfa7208018",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:03:39.718553+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "家畜エアロマイクロバイオームの動態とカスケード：ワンヘルスの視点から",
+    "abstract_ja": "要旨集約型畜産はバイオエアロゾルの主要な発生源であり、環境品質および人の健康に重大な影響を及ぼす。従来の研究では、バイオエアロゾルを病原体の静的な雲として捉えることが多く、その固有の生態学的複雑性が見落とされてきた。本研究では、これらを動的な家畜エアロマイクロバイオーム――宿主、環境、および人為的要因によって形成される独自の「空中生態系」――として概念化することで、パラダイムシフトを提案する。本総説では、この生態系を分解的に解析し、排出から沈着に至る「ソース・トゥ・シンク」のライフサイクルを辿るとともに、薬剤耐性の主要な媒介因子としての役割を明らかにする。次いで、この視点を拡張し、バイオエアロゾルが大気・陸域・水域の界面においてどのように連鎖的な影響を引き起こし、微生物群集構造、栄養循環、および気候調節を攪乱するかを示す。これらの相互に関連する課題に対処するため、インテリジェントな監視、持続可能な廃棄物資源化を目的とした介入、およびグローバルな協調的ガバナンスを組み合わせたフレームワークを提案し、循環型バイオエコノミーと「ワンヘルス」アプローチという統合的な視点からこの問題の解決を図る。このフレームワークは、最終的に汚染制御から循環型バイオエコノミーへと焦点を移し、微生物生態学、環境科学、および公衆衛生の分野を橋渡しすることで、畜産業におけるリスク軽減と持続可能なイノベーションのためのロードマップを提示することを目指している。"
   }
 ]
