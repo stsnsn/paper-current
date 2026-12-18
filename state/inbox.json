@@ -629891,5 +629891,57 @@
     "related_dois": [
       "10.1093/pcmedi/pbag033"
     ]
+  },
+  {
+    "id": "10.1038/s41467-026-81115-1",
+    "title": "A context-aware single-cell proteomics analysis pipeline",
+    "abstract": "Single-cell proteomics can measure thousands of proteins per cell, but assigning cell types to the resulting clusters is manual and hard to reproduce. Here, the authors present CASPA, a pipeline that uses large language models with experimental context to annotate single-cell proteomics data.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-81115-1",
+    "date": "2026-12-18",
+    "authors": "Alex von Kriegsheim",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-81115-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "pipeline",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "pipeline",
+          "proteomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7062,
+    "collected_at": "2026-12-18T02:28:12.093853+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.1038/s41467-026-81115-1"
+    ]
   }
 ]

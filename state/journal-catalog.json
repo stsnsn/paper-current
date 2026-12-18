@@ -304,6 +304,13 @@
     ]
   },
   {
+    "name": "AME case reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "American heart journal plus : cardiology research and practice",
     "scope": [
       "genomics",
@@ -2087,6 +2094,13 @@
     ]
   },
   {
+    "name": "China CDC weekly",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Chinese medicine",
     "scope": [
       "genomics",
@@ -3073,6 +3087,13 @@
     ]
   },
   {
+    "name": "Environmental entomology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Environmental geochemistry and health",
     "scope": [
       "ecology",
@@ -3458,6 +3479,13 @@
   },
   {
     "name": "Expert opinion on therapeutic patents",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Expert review of gastroenterology & hepatology",
     "scope": [
       "genomics",
       "microbiology"
@@ -4206,6 +4234,13 @@
   },
   {
     "name": "IJID regions",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "iLIVER",
     "scope": [
       "genomics",
       "microbiology"
@@ -5393,6 +5428,13 @@
     ]
   },
   {
+    "name": "Journal of environmental quality",
+    "scope": [
+      "ecology",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of environmental radioactivity",
     "scope": [
       "ecology",
@@ -6047,6 +6089,13 @@
     ]
   },
   {
+    "name": "Journal of pathology informatics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of periodontal research",
     "scope": [
       "genomics",
@@ -6381,6 +6430,22 @@
   {
     "name": "Journal of visualized experiments : JoVE",
     "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of water and health",
+    "scope": [
+      "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of wildlife diseases",
+    "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8523,6 +8588,13 @@
     ]
   },
   {
+    "name": "Precision clinical medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Preparative biochemistry & biotechnology",
     "scope": [
       "ecology",
@@ -8734,6 +8806,13 @@
   },
   {
     "name": "Reproductive biology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Reproductive biomedicine online",
     "scope": [
       "genomics",
       "microbiology"
@@ -9734,6 +9813,13 @@
   },
   {
     "name": "Zeitschrift fur Naturforschung. C, Journal of biosciences",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Zhongguo xue xi chong bing fang zhi za zhi = Chinese journal of schistosomiasis control",
     "scope": [
       "genomics",
       "microbiology"
