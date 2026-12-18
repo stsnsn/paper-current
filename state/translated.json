@@ -430424,5 +430424,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "腸内細菌における2サブユニット型チウロカン酸還元酵素を介したエルゴチオネインの嫌気的異化",
     "abstract_ja": "エルゴチオネインは、ヒトにとって必須の食事性微量栄養素である。腸内微生物によるその異化作用の遺伝的・生化学的基盤を解明することは、宿主の健康に及ぼす影響を理解する上でも、腸内微生物群集におけるこの特定の異化能を正確にプロファイリングする上でも極めて重要である。本報では、腸内細菌によるエルゴチオネイン異化作用の水素化経路の生化学的特性解析について報告する。この経路では、エルゴチオネインが初期脱メチル化を受けてチウロカン酸を生成し、続いて2サブユニット型チウロカン酸還元酵素によってアルケン水素化により還元され、チオイミダゾールプロピオン酸が生成される。in vivoアッセイの結果から、Leminorella grimontii ATCC 33999が嫌気的増殖にこの水素化経路を利用している可能性が示唆され、チウロカン酸が推定される終端電子受容体として機能している。この発見は、α,β-不飽和カルボン酸を標的とする呼吸性還元酵素の既知のレパートリーを拡充するものである。さらに、公開データベースから入手可能なゲノム配列に基づく分類学的分布解析により、この水素化経路をコードする遺伝子は主にPseudomonadota門に存在し、ヒトの腸管外の無酸素生息域に分布していることが示された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2056025",
+    "title": "Diversity and cross-feeding structure of the microbiome of caryopsis-derived seedlings in rice landraces from Yunnan",
+    "abstract": "IntroductionThe rice caryopsis is the main component of the seed and the edible grain, and it is also a key niche for the seed-borne microbiome. However, whether caryopsis-derived seedlings of genetically diverse rice landraces harbor structured and conserved bacterial communities remains unclear.MethodsIn this study, surface-sterilized caryopses of 110 Yunnan rice landraces and 11 modern cultivars were grown for 14 days under axenic conditions. The composition, structure, and trophic relationships of the bacterial communities were characterized by 16S rRNA gene amplicon sequencing.ResultsBacteria were undetectable in all tested modern cultivars and in 49 landraces, whereas 4,414 bacterial amplicon sequence variants (ASVs), assigned to 723 genera, were recovered from 61 landraces. Richness varied significantly among accessions and reached 647 ASVs in one landrace. Only 11 ASVs, belonging to seven genera, occurred in more than 30% of the landraces in which bacteria were detected, indicating strong accession specificity. The 20 genera with a prevalence above 40% showed a clear cross-feeding structure, and many were anaerobic taxa that have also been detected in the human gut. In the co-occurrence network, positively associated edges between trophic tiers accounted for 75.9% of all edges, and modularity was 0.114, indicating that cooperative interactions predominated. PICRUSt2 (Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2) predicted that key KEGG (Kyoto Encyclopedia of Genes and Genomes) functions related to hydrolytic enzymes, lactate dehydrogenase, and butyrate kinase were conserved across accessions, consistent with selection on function. We also identified 148 plant-beneficial bacterial genera, and 30.3% of all detected genera have been recorded in the gut of healthy humans.DiscussionThis is the first report of a conserved cross-feeding structure in the microbiome of caryopsis-derived seedlings of rice landraces. These findings provide a basis for mining microbial resources from rice seeds and for designing their use in sustainable agriculture and human health.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2056025",
+    "date": "2026-12-18",
+    "authors": "Chengyun Li",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2056025",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7075,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2056025"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f05b7005b34fef46f79c58258b9e34dd832f7f0f2aeb8f9c4067dc807cebd822",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a66d5cfddcc2f6fe4ae4766e13bd5e432929527d211b3062c383442e737ab08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "雲南省のイネ在来種における穎果由来実生の微生物叢の多様性と交雑構造",
+    "abstract_ja": "はじめにイネの穎果は種子および可食粒の主要構成要素であり、種子媒介性マイクロバイオームの重要なニッチでもある。しかし、遺伝的に多様なイネ在来種の穎果由来実生に、構造化され保存された細菌群集が存在するかどうかは不明である。方法本研究では、雲南省産イネ在来種110種および現代栽培品種11種の表面殺菌済み穎果を、無菌条件下で14日間栽培した。細菌群集の組成、構造、および栄養関係を、16S rRNA遺伝子アンプリコンシーケンシングにより解析した。結果試験したすべての現代栽培品種および49種の在来種では細菌は検出されなかったが、61種の在来種からは723属に属する4,414種類の細菌アンプリコン配列変異体（ASV）が回収された。豊富さはアクセッション間で有意に異なり、ある在来種では647 ASVに達した。細菌が検出された在来種の30%以上で認められたのは、7属に属するわずか11 ASVのみであり、強いアクセッション特異性が示された。出現率が40%を超える20属は明確なクロスフィーディング構造を示し、その多くはヒトの腸内でも検出されている嫌気性分類群であった。共起ネットワークでは、栄養階層間の正の関連エッジが全エッジの75.9%を占め、モジュラリティは0.114であり、協調的な相互作用が支配的であることが示された。PICRUSt2（Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2）は、加水分解酵素、乳酸脱水素酵素、および酪酸キナーゼに関連する主要なKEGG（Kyoto Encyclopedia of Genes and Genomes）機能がアクセッション間で保存されていることを予測し、機能選択と一致していた。また、植物に有益な細菌属を148属同定し、検出された全属の30.3%が健康なヒトの腸内で記録されている。考察本研究は、イネ在来種の穎果由来実生のマイクロバイオームにおいて、保存されたクロスフィーディング構造が存在することを初めて報告したものである。これらの知見は、イネ種子から微生物資源を採取し、持続可能な農業およびヒトの健康への利用を設計するための基礎となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1974276",
+    "title": "Genomic potential for root association in Methylomonas and rice seedling growth promotion by paddy-isolated strain",
+    "abstract": "Methanotrophic bacteria oxidize methane and contribute to carbon cycling in diverse environments, including the root zone of rice paddies. In this study, two methanotrophic strains, MS20 and MED-D, were isolated from paddy soil and rice roots in northern Thailand and identified as members of the genus Methylomonas. Both strains grew on methane under mesophilic conditions, and methane consumption by MED-D was confirmed in pure culture. Comparative pangenome analysis of 24 Methylomonas genomes revealed a highly diverse and open pangenome, with only 0.4% core genes, indicating substantial genomic plasticity, and suggested that genomic diversity is more closely associated with taxonomic relationships than with isolation source. Genome annotation detected genes associated with chemotaxis, motility, root attachment, biofilm formation, oxidative stress tolerance, and nutrient acquisition (nitrogen fixation, phosphate metabolism, and siderophore biosynthesis), indicating genomic potential for root association and plant nutrient support; these predictions were not tested for expression or activity. In vitro assays showed that MED-D grew in nitrogen-free medium, and both strains increased soluble phosphate from Ca₃(PO₄)₂. In a hydroponic experiment, inoculation with MED-D increased biomass and total chlorophyll content of KDML105 rice seedlings, and SEM showed MED-D cells on the root surface. Together, these findings identify Methylomonas as a promising yet underexplored group of rice-associated methanotrophs that combines methane-oxidizing capacity with plant-associated traits. They also provide a genomic and experimental basis for future work on whether methane-oxidizing bacteria can serve as dual-function inoculants that support rice growth and help mitigate methane emissions from paddy fields.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974276",
+    "date": "2026-12-18",
+    "authors": "Nuttapol Noirungsee",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974276",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "methanotroph",
+        "methanotrophic",
+        "methanotrophs"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7076,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974276"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ec50c74e764c85710ea1a085579d9bf057cbc05a155dbdf8594f41adb53c2cb7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cf8775702c6be775a716cc1d95e91761e9c4457e7955b20ef24247cb595deae9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Methylomonasにおける根共生のゲノム的可能性と水田単離株によるイネ苗の生育促進",
+    "abstract_ja": "メタン酸化細菌はメタンを酸化し、水田の根圏を含む多様な環境において炭素循環に寄与する。本研究では、タイ北部の水田土壌およびイネ根から2株のメタン酸化菌MS20およびMED-Dを単離し、これらがMethylomonas属に属することを同定した。両株は中温条件下でメタンにより増殖し、純粋培養においてMED-Dによるメタン消費が確認された。24株のMethylomonasゲノムの比較パンゲノム解析により、コア遺伝子がわずか0.4%という極めて多様かつ開放的なパンゲノムが明らかとなり、顕著なゲノム可塑性が示されたとともに、ゲノム多様性は分離源よりも分類学的関係とより密接に関連していることが示唆された。ゲノムアノテーションにより、走化性、運動性、根の付着、バイオフィルム形成、酸化ストレス耐性、および栄養獲得（窒素固定、リン酸代謝、シデロフォア生合成）に関連する遺伝子が検出され、根への付着および植物への栄養供給におけるゲノム上の潜在能力が示された。これらの予測については、発現や活性の検証は行われていない。in vitroアッセイでは、MED-Dが窒素非含有培地で増殖し、両株ともにCa₃(PO₄)₂から可溶性リン酸を増加させることが示された。水耕栽培実験では、MED-Dの接種によりKDML105イネ苗のバイオマスおよび総クロロフィル含有量が増加し、SEM観察により根表面にMED-D細胞が確認された。以上の知見を総合すると、Methylomonasは、メタン酸化能と植物関連形質を兼ね備えた、有望ながらも十分に探索されていないイネ関連メタン酸化菌群であることが明らかとなった。また、メタン酸化細菌が、イネの生育を支えつつ水田からのメタン排出の軽減に寄与する二重機能接種剤となり得るかについて、今後の研究に向けたゲノム的および実験的な基盤を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2068523",
+    "title": "Eravacycline susceptibility testing in carbapenem-resistant Klebsiella pneumoniae: a four-method comparison and genomic correlates of false-positive resistance",
+    "abstract": "ObjectivesTo compare four eravacycline susceptibility testing methods with broth microdilution (BMD) in carbapenem-resistant Klebsiella pneumoniae (CRKP) and assess the implications for laboratory reporting.MethodsWe tested 94 non-duplicate CRKP isolates from clinical and surveillance specimens using standard Kirby–Bauer disk diffusion (KB1), disk diffusion supplemented with EDTA (KB2), MIC test strips (MTS), and VITEK 2 Compact (VITEK 2), with BMD as the reference. ChinaCAST breakpoints were used for the primary analysis. Whole-genome sequencing was used to explore associations between genomic features and false-positive resistance (FPR).ResultsBy BMD, 82/94 isolates (87.2%) were susceptible under ChinaCAST criteria. CA was 30.9%, 95.7%, 64.9%, and 73.4% for KB1, KB2, MTS, and VITEK 2, respectively. ME rates were 65/82 (79.3%), 1/82 (1.2%), 33/82 (40.2%), and 25/82 (30.5%); VME rates were 0/12, 3/12 (25.0%), 0/12, and 0/12, respectively. Among BMD-susceptible isolates, tet(A).v1 carriage was associated with KB1 FPR (OR 5.4, 95% CI 1.5–19.7, p = 0.014). The combination of tet(A).v1, OmpK35/OmpK36 alterations, and KPC carriage was also associated with KB1 FPR (OR 3.9, 95% CI 1.3–12.3, p = 0.024).ConclusionNone of the four alternative methods met all prespecified performance targets in this collection. The findings do not support their standalone use for routine eravacycline susceptibility reporting in CRKP. Broader validation and access to reference testing are needed before a screening and confirmation workflow can be recommended.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2068523",
+    "date": "2026-12-18",
+    "authors": "Li Mo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2068523",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7077,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2068523"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8c380fef03abc19bcd201ef1ebba788663601dcc4f49291051e179e0179fa1f2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "326e10f30677cb528cfef84eac7b02090ed5b8e856bdb7cb7e76d7c2bc8cbe95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カルバペネム耐性肺炎桿菌におけるエラバシクリン感受性試験：4手法の比較と偽陽性耐性のゲノム相関",
+    "abstract_ja": "目的 カルバペネム耐性肺炎桿菌（CRKP）における4種類のエラバシクリン感受性試験法とブロスマイクロダイリューション（BMD）を比較し、検査報告への示唆を評価すること。方法 臨床検体およびサーベイランス検体から得られた非重複のCRKP分離株94株を対象に、標準的Kirby–Bauerディスク拡散法（KB1）、EDTA添加ディスク拡散法（KB2）、MIC試験紙（MTS）、およびVITEK 2 Compact（VITEK 2）を用い、BMDを基準として試験を実施した。一次解析にはChinaCASTブレイクポイントを使用した。ゲノム特徴と偽陽性耐性（FPR）との関連を調べるため、全ゲノムシーケンシングを用いた。結果 BMDでは、94株中82株（87.2%）がChinaCAST基準で感受性であった。CAは、KB1、KB2、MTS、VITEK 2でそれぞれ30.9%、95.7%、64.9%、73.4%であった。ME率は65/82（79.3%）、1/82（1.2%）、33/82（40.2%）、25/82（30.5%）であり、VME率はそれぞれ0/12、3/12（25.0%）、0/12、0/12であった。BMD感受性株において、tet(A).v1の保菌はKB1 FPRと関連していた（OR 5.4, 95% CI 1.5–19.7, p = 0.014）。tet(A).v1、OmpK35/OmpK36変異、およびKPC保菌の組み合わせもKB1 FPRと関連していた（OR 3.9, 95% CI 1.3–12.3, p = 0.024）。結論 本検体群において、4つの代替法のいずれも、事前に設定したすべての性能目標を達成しなかった。これらの知見は、CRKPにおける日常的なエラバシクリン感受性報告において、これらの手法を単独で使用することを支持するものではない。スクリーニングおよび確定診断のワークフローを推奨する前に、より広範な検証と参照検査へのアクセスが必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2059159",
+    "title": "Contrasting C–N–P–S cycling and carbohydrate-degradation gene profiles beneath three biocrust types in an alpine sandy ecosystem",
+    "abstract": "Biological soil crusts create contrasting surface environments, yet the organization of carbon (C), nitrogen (N), phosphorus (P), sulfur (S), and carbohydrate-degradation genes beneath different crust types remains poorly resolved. We analyzed nine shotgun metagenomes from soil beneath algal-, lichen-, and moss-dominated biocrusts in an alpine sandy ecosystem, with three composite biological replicates per cover type. KEGG and CAZy annotations were reorganized into ecology-guided Strict matrices containing 12 C, 35 N, 47 P, and 37 S KOs and 55 catalytic CAZy families. Exact PERMANOVA, PERMDISP, and feature-level permutation tests were combined with Expanded-set, global-FDR, and cross-layer sensitivity analyses. All Strict profiles differed among cover types. Carbon and sulfur separated without detected dispersion differences, whereas N, P, and CAZy also showed unequal dispersion. Algal soil had the highest Calvin-Benson-Bassham marker sum and several N- and P-acquisition genes. Lichen soil had the highest acetate, denitrification-associated, phosphonate-utilization, and organic-S module means. Moss soil had the highest mean catalytic CAZy coverage_relative, including cellulose/hemicellulose and pectin modules, and higher means for putative inorganic-P solubilization and several sulfate-assimilation genes. All 10 full-sample cross-layer distance correlations were significant; C-N, C-P, N-P, N-S, and P-S remained significant in a group-preserving sensitivity analysis. Expanded feature sets retained the multivariate group pattern in every layer, and leave-one-layer-out consensus analyses were stable. Environmental associations followed the same cover-associated gradient but were not retained after group-preserving tests.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2059159",
+    "date": "2026-12-18",
+    "authors": "Ning Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2059159",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7078,
+    "collected_at": "2026-12-18T09:42:02.572178+00:00",
+    "collected_date": "2026-12-18",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-18",
+    "related_dois": [
+      "10.3389/fmicb.2026.2059159"
+    ],
+    "translation": {
+      "title": {
+        "hash": "02f9714fffd692084ea60a85aed59d23db43e2f48ebebc1086ce84b8ffc46df9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd8ce59a86e120df3c692f8b7ca161ed78f926f6110ffb6875c7ba3dbfba9fa4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-18T10:19:15.332149+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高山砂地生態系における3種の生物地殻タイプ下でのC–N–P–Sサイクリングと糖質分解遺伝子プロファイルの対比",
+    "abstract_ja": "生物起源の土壌クラストは対照的な表面環境を形成するが、異なるクラストタイプ下における炭素（C）、窒素（N）、リン（P）、硫黄（S）、および炭水化物分解遺伝子の組織化については、依然として十分に解明されていない。我々は、高山帯の砂質生態系において、藻類、地衣類、およびコケが優占する生物クラスト下の土壌から得られた9つのショットガンメタゲノムを、被覆タイプごとに3つの複合生物学的レプリケートを用いて解析した。KEGGおよびCAZyアノテーションは、生態学的指針に基づくStrictマトリクスへと再編成され、そこには12個のC、35個のN、47個のP、および37個のS KOと、55個の触媒型CAZyファミリーが含まれていた。厳密なPERMANOVA、PERMDISP、および特徴量レベルの置換検定を、Expanded-set、グローバルFDR、および層間感度解析と組み合わせた。すべてのStrictプロファイルは被覆タイプ間で異なっていた。炭素と硫黄は分散の差が検出されずに分離していたが、N、P、およびCAZyにおいても不均等な分散が認められた。藻類土壌では、カルビン・ベンソン・バッシャムマーカーの総和と、複数のNおよびP獲得遺伝子が最も多く認められた。地衣類土壌では、酢酸、脱窒関連、ホスホネート利用、および有機硫黄モジュールの平均値が最も高かった。コケ土壌では、セルロース/ヘミセルロースおよびペクチンモジュールを含む触媒型CAZyの相対的被覆率の平均値が最も高く、推定無機P可溶化および複数の硫酸同化遺伝子の平均値も高かった。全サンプルを対象とした10件の層間距離相関はすべて有意であり、C-N、C-P、N-P、N-S、およびP-Sは、グループ保持感度解析においても有意であった。拡張特徴量セットは、すべての層において多変数のグループパターンを保持し、1層除外コンセンサス解析においても安定していた。環境関連性は同様の被覆関連勾配に従っていたが、グループ保持検定後には保持されなかった。"
   }
 ]
