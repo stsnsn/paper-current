@@ -390282,7 +390282,7 @@
   {
     "id": "10.1093/femsml/uqag043",
     "title": "High-dimensional single cell phenotypic profiling of phage ORFan proteins in Pseudomonas aeruginosa",
-    "abstract": "AbstractPhage-encoded early proteins alter host physiology to support viral replication. Yet, most of these proteins remain functionally unannotated as “phage ORFans”. While their characterization has largely relied on bulk interaction mapping and population-level assays, their effects at single-cell resolution remain underexplored. Here, we combined high-dimensional single-cell microscopy with quantitative feature extraction and statistical analysis to systematically characterize the phenotypic effects of eight early phiKMV gene products when recombinantly expressed in Pseudomonas aeruginosa PAO1. Single-cell phenotyping identified a robust hierarchy of phenotypic disruption, with gp04 and gp05 producing the strongest effects on host-cell organization. Despite these pronounced phenotypes, the scaling relationship between cell size and nucleoid size remained preserved. Expression of gp04 induced filamentous growth accompanied by multi-nucleoid accumulation. In contrast, gp05 expression produced enlarged cells containing a single expanded nucleoid that remained proportionally coupled to cell size despite altered nucleoid organization. Biochemical characterization identified gp05 as a non-sequence-specific nucleic acid-binding protein that interacts with both phage and host DNA. Binding efficiency varied across the substrates tested, with preferential binding to supercoiled relative to linearized plasmid DNA. To our knowledge, this represents the first experimental characterization of this previously uncharacterized ORFan protein. Together, these results show that individual early phiKMV proteins can induce distinct cellular phenotypes in P. aeruginosa PAO1 and illustrate the value of quantitative single-cell phenotyping for investigating phage proteins that lack informative sequence- or structure-based annotations.",
+    "abstract": "AbstractPhage-encoded early proteins alter host physiology to support viral replication. Yet, most of these proteins remain functionally unannotated as “phage ORFans”. While their characterization has largely relied on bulk interaction mapping and population-level assays, their effects at single-cell resolution remain underexplored. Here, we combined high-dimensional single-cell microscopy with quantitative feature extraction and statistical analysis to systematically characterize the phenotypic effects of eight early phiKMV gene products when recombinantly expressed in Pseudomonas aeruginosa PAO1. Single-cell phenotyping identified a robust hierarchy of phenotypic disruption, with gp04 and gp05 producing the strongest effects on host-cell organization. Despite these pronounced phenotypes, the scaling relationship between cell size and nucleoid size remained preserved. Expression of gp04 induced filamentous growth accompanied by multi-nucleoid accumulation. In contrast, gp05 expression produced enlarged cells containing a single expanded nucleoid that remained proportionally coupled to cell size despite altered nucleoid organization. Biochemical characterization identified gp05 as a non-sequence-specific nucleic acid-binding protein that interacts with both phage and host DNA. Binding efficiency varied across the substrates tested, with preferential binding to supercoiled relative to linearized plasmid DNA. To our knowledge, this represents the first experimental characterization of this previously uncharacterized ORFan protein. Together, these results show that individual early phiKMV proteins can induce distinct cellular phenotypes in P. aeruginosa PAO1 and illustrate the value of quantitative single-cell phenotyping for investigating phage proteins that lack informative sequence- or structure-based annotations.",
     "journal": "microLife",
     "doi": "10.1093/femsml/uqag043",
     "date": "2026-12-10",
@@ -390290,7 +390290,7 @@
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag043/9211941?rss=1",
+    "source_url": "https://academic.oup.com/microlife/article/doi/10.1093/femsml/uqag043/9211941?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -390319,12 +390319,18 @@
         "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_6277/4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 6544,
     "collected_at": "2026-12-10T18:16:17.461891+00:00",
     "collected_date": "2026-12-11",
     "sources": [
+      "https://academic.oup.com/rss/site_6277/4060.xml",
       "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
     ],
     "first_seen": "2026-12-10",
@@ -390339,15 +390345,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "12afa4884961617443058474420bd8f36ca5887457cacffc9c46e2775bf0cf5b",
+        "hash": "3fae5ea1ad614b2f9089787fa600377abffe2b1f1fbf09f5f44df3ea34395aa3",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-10T18:42:52.045274+00:00",
+        "date": "2026-12-19T01:01:37.626803+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "緑膿菌におけるファージORFanタンパク質の高次元単一細胞表現型プロファイリング",
-    "abstract_ja": "要旨ファージがコードする初期タンパク質は、ウイルス複製を支えるために宿主の生理機能を変化させる。しかし、これらのタンパク質の大部分は「ファージORFan」として機能的にアノテーションされていない。その特性解析は主にバルク相互作用マッピングや集団レベルのアッセイに依存してきたが、単一細胞解像度における影響については十分に解明されていない。本研究では、高次元単一細胞顕微鏡法と定量的特徴抽出および統計解析を組み合わせ、Pseudomonas aeruginosa PAO1において組換え的に発現させた8種類の初期phiKMV遺伝子産物の表現型への影響を系統的に解析した。単一細胞フェノタイピングにより、表現型の乱れに強固な階層構造が認められ、gp04およびgp05が宿主細胞の組織化に最も強い影響を及ぼすことが明らかになった。これらの顕著な表現型にもかかわらず、細胞サイズとヌクレオイドサイズのスケーリング関係は維持されていた。gp04の発現は、複数のヌクレオイドの蓄積を伴う糸状成長を誘導した。対照的に、gp05の発現では、単一の拡張したヌクレオイドを含む細胞の肥大化が認められ、ヌクレオイドの組織化は変化したものの、そのヌクレオイドは細胞サイズに比例して連動していた。生化学的特性解析により、gp05はファージおよび宿主DNAの両方と相互作用する、配列非特異的な核酸結合タンパク質であることが同定された。結合効率は試験した基質によって異なり、線状化したプラスミドDNAよりも超らせん化したDNAに対して優先的に結合した。我々の知る限り、これはこれまで特性解析されていなかったこのORFanタンパク質の初の実験的特性解析である。以上の結果を総合すると、個々の初期phiKMVタンパク質がP. aeruginosa PAO1において異なる細胞表現型を誘導し得ることが示され、また、有益な配列または構造ベースのアノテーションを欠くファージタンパク質を調査する上での定量的単一細胞フェノタイピングの有用性が実証された。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "要旨：ファージがコードする初期タンパク質は、ウイルス複製を支えるために宿主の生理機能を変化させる。しかし、これらのタンパク質の大部分は「ファージORFan」として機能的にアノテーションされていない。その特性解析は主にバルク相互作用マッピングや集団レベルのアッセイに依存してきたが、単一細胞解像度における影響については十分に解明されていない。本研究では、高次元単一細胞顕微鏡法と定量的特徴抽出および統計解析を組み合わせることで、Pseudomonas aeruginosa PAO1において組換え的に発現させた8種類の初期phiKMV遺伝子産物の表現型への影響を系統的に解析した。単一細胞フェノタイピングにより、表現型の乱れに強固な階層構造が認められ、gp04およびgp05が宿主細胞の組織化に最も強い影響を及ぼすことが明らかになった。これらの顕著な表現型にもかかわらず、細胞サイズとヌクレオイドサイズのスケーリング関係は維持されていた。gp04の発現は、複数のヌクレオイドの蓄積を伴う糸状成長を誘導した。対照的に、gp05の発現は、単一の拡張したヌクレオイドを含む細胞の肥大化を引き起こし、ヌクレオイドの組織化が変化したにもかかわらず、そのヌクレオイドは細胞サイズに比例して結合したままであった。生化学的特性解析により、gp05はファージおよび宿主DNAの両方と相互作用する、配列非特異的な核酸結合タンパク質であることが同定された。結合効率は試験した基質によって異なり、線状化したプラスミドDNAよりも超らせん状態のDNAに対して優先的に結合した。我々の知る限り、これはこれまで特性解析されていなかったORFanタンパク質の初の実験的特性解析である。以上の結果を総合すると、個々の初期phiKMVタンパク質がP. aeruginosa PAO1において異なる細胞表現型を誘導し得ることが示され、また、有益な配列または構造ベースのアノテーションを欠くファージタンパク質を調査する上での定量的単一細胞フェノタイピングの有用性が実証された。"
   },
   {
     "id": "10.1093/ismeco/ycag363",
@@ -408721,8 +408727,8 @@
   },
   {
     "id": "10.1093/femsmc/xtag053",
-    "title": "Assessing Martian Habitability: The effects of Perchlorates, γ Radiation, and Regolith simulant on the black fungus Cryomyces antarcticus",
-    "abstract": "AbstractThe habitability of present-day Mars is strongly influenced by the lack of liquid water and by its harsh radiation environment. Under current Martian conditions, transient liquid water may occur at or near the surface in the form of brines. However, the strong oxidizing and chaotropic nature of perchlorates, with the high radiation level and Martian regolith, may pose severe challenges to hypothetical life-forms survival. In this study, we investigated the responses of the Antarctic black fungus Cryomyces antarcticus, a polyextremophilic microorganisms isolated from the McMurdo Dry Valleys to simulated Martian conditions. Fungal colonies, both metabolically active and inactive, were exposed to two Martian regolith simulants supplemented with calcium and magnesium perchlorates (240 mM ClO₄⁻ ions) and exposed to increasing doses of γ-radiation (27, 56 and 117 kGy). The experiments aimed to assess fungal survivability, cellular membrane integrity, and DNA damage under environmental factors relevant to Mars. Results show that C. antarcticus retains measurable viability and membranes preservation, with limited DNA damages, even under high radiation doses and perchlorate exposure. These findings contribute to redefining the limits of terrestrial life, advancing our understanding of Martian habitability, and supporting the exploitation of this test organism in future space synthetic biology research and planetary protection strategies.",
+    "title": "Assessing Martian habitability: the effects of perchlorates, γ radiation, and regolith simulant on the black fungus Cryomyces antarcticus",
+    "abstract": "AbstractThe habitability of present-day Mars is strongly influenced by the lack of liquid water and by its harsh radiation environment. Under current Martian conditions, transient liquid water may occur at or near the surface in the form of brines. However, the strong oxidizing and chaotropic nature of perchlorates, with the high radiation level and Martian regolith, may pose severe challenges to hypothetical life-forms survival. In this study, we investigated the responses of the Antarctic black fungus Cryomyces antarcticus, a polyextremophilic microorganisms isolated from the McMurdo Dry Valleys to simulated Martian conditions. Fungal colonies, both metabolically active and inactive, were exposed to two Martian regolith simulants supplemented with calcium and magnesium perchlorates (240 mM ClO₄⁻ ions) and exposed to increasing doses of γ-radiation (27, 56, and 117 kGy). The experiments aimed to assess fungal survivability, cellular membrane integrity, and DNA damage under environmental factors relevant to Mars. Results show that C. antarcticus retains measurable viability and membranes preservation, with limited DNA damages, even under high radiation doses and perchlorate exposure. These findings contribute to redefining the limits of terrestrial life, advancing our understanding of Martian habitability, and supporting the exploitation of this test organism in future space synthetic biology research and planetary protection strategies.",
     "journal": "FEMS Microbes",
     "doi": "10.1093/femsmc/xtag053",
     "date": "2026-12-15",
@@ -408730,7 +408736,7 @@
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag053/9244319?rss=1",
+    "source_url": "https://academic.oup.com/femsmicrobes/article/doi/10.1093/femsmc/xtag053/9244319?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -408758,12 +408764,18 @@
         "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_6274/4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 6837,
     "collected_at": "2026-12-16T06:43:55.746151+00:00",
     "collected_date": "2026-12-16",
     "sources": [
+      "https://academic.oup.com/rss/site_6274/4057.xml",
       "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
     ],
     "first_seen": "2026-12-16",
@@ -408772,21 +408784,21 @@
     ],
     "translation": {
       "title": {
-        "hash": "0e45f18e3c065fbbd01c53fd66f325b4e19707571b3fe3e313ce09dc6c27b82a",
+        "hash": "523192393908a4b5c446a1aba33ed5a2c7f7aa2085f64b1aeada2a454e143670",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-16T07:09:35.213839+00:00",
+        "date": "2026-12-19T01:01:37.626803+00:00",
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "0e6431f395c726fd8ceb3c3f7224b9139f7c31aef752cb6a98c3b54200dee90a",
+        "hash": "717c10a7f40c717b274f779031e8780412320b59def95286ec6abd9c697a0841",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-16T07:09:35.213839+00:00",
+        "date": "2026-12-19T01:01:37.626803+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "火星の居住可能性の評価：過塩素酸塩、γ線、およびレゴリス模擬物質が黒色真菌Cryomyces antarcticusに及ぼす影響",
-    "abstract_ja": "要旨 現在の火星の居住可能性は、液体水の欠如と過酷な放射線環境に強く影響されている。現在の火星の条件下では、一時的な液体水が塩水の形態で地表またはその近傍に存在する可能性がある。しかし、高放射線レベルおよび火星のレゴリスにおける過塩素酸塩の強い酸化性およびカオストロピー的な性質は、仮説上の生命体の生存にとって深刻な課題となる可能性がある。本研究では、マクマードドライバレーから単離された多極限環境微生物である南極黒菌類Cryomyces antarcticusの、模擬火星条件に対する応答を調査した。代謝活性を有するコロニーおよび有しないコロニーの双方を、カルシウムおよびマグネシウム過塩素酸塩（240 mM ClO₄⁻イオン）を添加した2種類の火星レゴリス模擬物質に曝露させ、さらに漸増的なγ線照射（27、56および117 kGy）に曝露させた。本実験は、火星に関連する環境要因下における菌類の生存能、細胞膜の完全性、およびDNA損傷を評価することを目的とした。その結果、C. antarcticusは、高放射線量および過塩素酸塩曝露下においても、測定可能な生存能と膜の保持を維持し、DNA損傷も限定的であることが示された。これらの知見は、地球生命の限界を再定義し、火星の居住可能性に関する理解を深めるとともに、将来の宇宙合成生物学研究や惑星保護戦略における本試験生物の活用を後押しするものである。"
+    "title_ja": "火星の居住可能性の評価：過塩素酸塩、γ線、およびレゴリス模擬物質が黒カビ類Cryomyces antarcticusに及ぼす影響",
+    "abstract_ja": "要旨 現在の火星の居住可能性は、液体水の欠如と過酷な放射線環境に強く影響されている。現在の火星の条件下では、一時的な液体水が塩水の形態で地表またはその近傍に存在する可能性がある。しかし、高放射線レベルおよび火星のレゴリスにおける過塩素酸塩の強い酸化性およびカオストロピー的な性質は、仮説上の生命体の生存にとって深刻な課題となる可能性がある。本研究では、マクマードドライバレーから単離された多極限環境微生物である南極黒菌類Cryomyces antarcticusの、模擬火星条件に対する応答を調査した。代謝活性を有するコロニーおよび有しないコロニーの双方を、カルシウムおよびマグネシウム過塩素酸塩（240 mM ClO₄⁻イオン）を添加した2種類の火星レゴリス模擬物質に曝露させ、さらに漸増的なγ線照射（27、56、および117 kGy）に曝露させた。本実験は、火星に関連する環境要因下における菌類の生存能、細胞膜の完全性、およびDNA損傷を評価することを目的とした。その結果、C. antarcticusは、高放射線量および過塩素酸塩曝露下においても、測定可能な生存能と膜の保持を維持し、DNA損傷も限定的であることが示された。これらの知見は、地球生命の限界を再定義し、火星の居住可能性に関する理解を深めるとともに、将来の宇宙合成生物学研究や惑星保護戦略における本試験生物の活用を後押しするものである。"
   },
   {
     "id": "10.3389/fmicb.2026.2040615",
@@ -433008,5 +433020,144 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "極めて大規模な文字列コレクションの最適BWTおよびr-インデックスの計算",
     "abstract_ja": "要旨動機文字列コレクションのBurrows-Wheeler変換（BWT）の厳密な形式は、ほとんどの実装において、コレクション内の文字列の入力順序に依存することが知られている。入力コレクションの文字列を並べ替えると、等文字ラン数 r に影響が及ぶ。これは、FMインデックスやr-インデックスといったBWTベースのデータ構造において、おそらく最も重要なパラメータであると言える。Bentley, Gibney, and Thankachan [ESA 2020] は、BWTラン数を最小化するコレクション内の文字列の順序を線形時間で計算できることを示した。結果最小のラン数を保証するBurrows-Wheeler変換（optBWT）を構築する初のツールを提案する。本ツールは、i) 文字列コレクションからBWTを構築するアルゴリズム（SAISベース [Boucher et al., SPIRE 2021] またはBCR [Bauer et al., TCS 2013]）、ii) Coxら [Bioinformatics, 2012] によって導入されたSAP-arrayデータ構造、および iii) Bentleyら [ESA 2020] によるアルゴリズムを組み合わせることで実現される。ラン数 r の減少幅は、リードコレクションのシーケンシングのような、類似した短い配列の大規模なセットにおいて最大となる。実データおよびシミュレーションデータの両方で結果を提示し、入力順序に対する r の改善が顕著であること、および最適なBWTの計算に伴うオーバーヘッドが無視できることを示し、本ツールが実行時間とメモリ使用量の両面において、他のBWT計算ツールに匹敵することを証明する。特に、異なるリードコレクションにおいて、optBWTは入力として与えられたコレクションのBWTを計算する場合と比較して、構築時の処理速度の低下がわずか1.39倍にとどまり、最大31倍少ないラン数を実現する。また、既存の最良のヒューリスティック手法であるcolexBWT（別名 rlo）に対しても大幅に改善されており、ラン数を最大15%削減する。さらに、optBWTがr-インデックスのサイズを大幅に削減することを示す。実データにおいて、optBWTに基づくr-インデックスは、元のr-インデックスよりも最大6.36倍小さい。入手先github.com/davidecenzato/optimalBWT, github.com/davidecenzato/optimal-r-index, https://doi.org/10.5281/zenodo.23696109"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag913",
+    "title": "Correction to: Discovering reference-missing cell types in bulk transcriptomics",
+    "abstract": "This is a correction to: Yimin Fan, Yixuan Liu, Yunhua Zhong, Yue Wang, Kin Hei Lee, Yixuan Wang, Xinyuan Liu, Jiayi Li, Xuesong Wang, Ziqian Lin, Lei Li, Yu Li, Discovering reference-missing cell types in bulk transcriptomics, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag412, https://doi.org/10.1093/bioinformatics/btag412",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag913",
+    "date": "2026-12-10",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag913/9212241?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7190,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bioinformatics/btag913"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a4e000e16496a73489cc81125c3514e067061d9283896d6fde774922bf2ca7fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:01:37.626803+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8747fc7984dbf34e90a588783203f9fb1ee37b1741ab8f9624db944f46316acc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:01:37.626803+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "訂正：バルクトランスクリプトミクスにおけるリファレンス欠損細胞種の検出",
+    "abstract_ja": "本論文は、Yimin Fan, Yixuan Liu, Yunhua Zhong, Yue Wang, Kin Hei Lee, Yixuan Wang, Xinyuan Liu, Jiayi Li, Xuesong Wang, Ziqian Lin, Lei Li, Yu Li, Discovering reference-missing cell types in bulk transcriptomics, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag412, https://doi.org/10.1093/bioinformatics/btag412 の訂正である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70442",
+    "title": "Human‐Associated Viral and Parasitic Agents Detected in Free‐Ranging Sperm Whales From Mediterranean Sea",
+    "abstract": "First evidence of SARS‐CoV‐2 BA.5.1 and XBB.1.5 sublineages in the faecal samples of Mediterranean sperm whales.\n\nZoonotic parasites Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa are shared between human and wildlife as a proxy of human and environmental health.\n\nOmics approach for systematic monitoring of microbial agents in marine environments to mitigate risk for environment and human health.\n\n\n\n\n\n\n\n\n\n\nABSTRACT\nEnvironmental degradation and the release of agricultural, animal and human waste into marine ecosystems have been proposed as potential contributors to the dissemination of infectious agents, with possible implications for marine wildlife and human health. Despite evidence of coronavirus susceptibility in marine mammals, data on SARS‐CoV‐2 occurrence in free‐ranging cetaceans remain extremely limited. In this study, we report the detection of the virus in faecal samples collected from endangered wild sperm whales (Physeter macrocephalus) as part of a long‐term ecological research program conducted by the Tethys Research Institute in the Pelagos Sanctuary. Molecular screening using PCR‐based assays identified SARS‐CoV‐2 RNA in two specimens, which were subsequently characterised by Illumina whole‐genome sequencing and assigned to Omicron BA.5.1 and XBB.1.5 sublineages. In both positive samples, zoonotic Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa were also detected. Although the limited sample size and number of positive detections, these findings indicate the presence of SARS‐CoV‐2 genetic material in the marine environment and its detectability in sperm whale faeces. The study highlights existing knowledge gaps concerning the occurrence and ecological relevance of human‐associated pathogens in marine megafauna and underscores the need for systematic surveillance to better assess potential environmental and public health implications.\n\n\n\nFirst evidence of SARS-CoV-2 BA.5.1 and XBB.1.5 sublineages in the faecal samples of Mediterranean sperm whales.\n\nZoonotic parasites Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa are shared between human and wildlife as a proxy of human and environmental health.\n\nOmics approach for systematic monitoring of microbial agents in marine environments to mitigate risk for environment and human health.\n\n\nABSTRACT\nEnvironmental degradation and the release of agricultural, animal and human waste into marine ecosystems have been proposed as potential contributors to the dissemination of infectious agents, with possible implications for marine wildlife and human health. Despite evidence of coronavirus susceptibility in marine mammals, data on SARS-CoV-2 occurrence in free-ranging cetaceans remain extremely limited. In this study, we report the detection of the virus in faecal samples collected from endangered wild sperm whales (Physeter macrocephalus) as part of a long-term ecological research program conducted by the Tethys Research Institute in the Pelagos Sanctuary. Molecular screening using PCR-based assays identified SARS-CoV-2 RNA in two specimens, which were subsequently characterised by Illumina whole-genome sequencing and assigned to Omicron BA.5.1 and XBB.1.5 sublineages. In both positive samples, zoonotic Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa were also detected. Although the limited sample size and number of positive detections, these findings indicate the presence of SARS-CoV-2 genetic material in the marine environment and its detectability in sperm whale faeces. The study highlights existing knowledge gaps concerning the occurrence and ecological relevance of human-associated pathogens in marine megafauna and underscores the need for systematic surveillance to better assess potential environmental and public health implications.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70442",
+    "date": "2026-12-18",
+    "authors": "Marianna Marangi, \nSonia Boughattas, \nCaterina Lanfredi, \nSabina Airoldi",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70442?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7192,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70442"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a74e866e9a682f6a78afb9bc121abcca462677136038a75e70e81a130f25a828",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:01:37.626803+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cdc9ca371f4080e0f541606af52e33b23acd1a26e18700b8410c364b25e70c85",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:01:37.626803+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地中海の野生状態のマッコウクジラから検出されたヒト関連ウイルスおよび寄生虫",
+    "abstract_ja": "地中海マッコウクジラの糞便検体におけるSARS-CoV-2 BA.5.1およびXBB.1.5亜系統の初の証拠\n\n人獣共通寄生虫であるGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaは、人間および環境の健康の指標として、人間と野生動物の間で共通して認められる。\n\n環境および人間の健康へのリスクを軽減するための、海洋環境における微生物因子の系統的モニタリングに向けたオミクスアプローチ。\n\n\n\n\n\n\n\n\n\n\n要旨\n環境劣化や、農業・動物・人間由来の廃棄物の海洋生態系への放出は、感染性因子の拡散に寄与する潜在的な要因として指摘されており、海洋野生生物および人間の健康に影響を及ぼす可能性がある。海洋哺乳類におけるコロナウイルス感受性の証拠はあるものの、野生の鯨類におけるSARS-CoV-2の出現に関するデータは極めて限られている。本研究では、テティス研究所がペラゴス保護区で実施している長期生態学研究プログラムの一環として、絶滅危惧種である野生のマッコウクジラ（Physeter macrocephalus）から採取した糞便検体から本ウイルスを検出したことを報告する。PCRベースのアッセイを用いた分子スクリーニングにより、2検体からSARS-CoV-2 RNAが同定され、その後、Illumina全ゲノムシーケンシングによって特性解析が行われ、オミクロン株のBA.5.1およびXBB.1.5亜系統に割り当てられた。陽性検体の両方において、人獣共通のGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaも検出された。サンプルサイズおよび陽性検出数が限られているものの、これらの知見は、海洋環境中にSARS-CoV-2の遺伝物質が存在し、マッコウクジラの糞便中で検出可能であることを示している。本研究は、海洋大型動物群におけるヒト関連病原体の出現および生態学的関連性に関する既存の知見の空白を浮き彫りにし、潜在的な環境および公衆衛生上の影響をより適切に評価するための系統的なサーベイランスの必要性を強調するものである。\n\n\n\n地中海マッコウクジラの糞便検体におけるSARS-CoV-2 BA.5.1およびXBB.1.5亜系統の初の証拠。\n\n人獣共通寄生虫であるGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaは、人間および環境の健康の指標として、人間と野生動物の間で共通して認められる。\n\n環境および人間の健康へのリスクを軽減するための、海洋環境における微生物因子の系統的モニタリングに向けたオミクスアプローチ。\n\n\n要旨\n環境劣化や、農業・動物・人間由来の廃棄物の海洋生態系への放出は、感染性因子の拡散に寄与する潜在的な要因として指摘されており、海洋野生生物および人間の健康に影響を及ぼす可能性がある。海洋哺乳類におけるコロナウイルス感受性の証拠はあるものの、野生の鯨類におけるSARS-CoV-2の出現に関するデータは極めて限られている。本研究では、テティス研究所がペラゴス保護区で実施している長期生態学研究プログラムの一環として、絶滅危惧種である野生のマッコウクジラ（Physeter macrocephalus）から採取した糞便検体から本ウイルスを検出したことを報告する。PCRベースのアッセイを用いた分子スクリーニングにより、2検体からSARS-CoV-2 RNAが同定され、その後、Illumina全ゲノムシーケンシングによって特性解析が行われ、オミクロン株のBA.5.1およびXBB.1.5亜系統に割り当てられた。陽性検体の両方において、人獣共通のGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaも検出された。サンプルサイズおよび陽性検出数が限られているものの、これらの知見は、海洋環境中にSARS-CoV-2の遺伝物質が存在し、マッコウクジラの糞便中で検出可能であることを示している。本研究は、海洋大型動物群におけるヒト関連病原体の出現および生態学的関連性に関する既存の知見の空白を浮き彫りにし、潜在的な環境および公衆衛生上の影響をより適切に評価するための系統的なサーベイランスの必要性を強調するものである。"
   }
 ]
