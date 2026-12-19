@@ -438599,5 +438599,320 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生後1年間における乳児鼻咽頭マイクロバイオームの回収可能な細菌株の多様性",
     "abstract_ja": "背景\n                     ヒトの体内における微生物の定着は出生直後から始まり、各部位がそれぞれ固有の生態的ニッチを形成する。初期の腸内微生物動態と小児期の健康との関連については広範に研究されてきたが、乳児期初期における鼻咽頭の細菌定着については、特に種および菌株レベルでのサンプリングと理解が依然として不十分である。\n                  \n                     結果\n                     本研究では、西オーストラリア州の小児喘息研究（CAS）に登録された乳児58例を対象に、生後2、6、12か月の健康な時期に採取した鼻咽頭アーカイブ検体から、主要な6属に属する925株の分離株を作製し、そのゲノム解析を行った。その結果により、ゲノムリファレンスカタログが拡充され、乳児の鼻咽頭における主要な分類群内で複数の菌株クラスターが同定された。プレートスイープメタゲノミクスにより、年齢依存的な構成を持つ4つのマイクロバイオームプロファイル群（MPGs）が抽出され、これは先行研究の知見と一致すると同時に、高解像度の種および菌株解析を可能にした。抽出された分画において、主要な分類群は、生後12か月までに初期のStaphylococcus aureus優位から、Moraxella catarrhalis優位へのシフトが認められた。長期凍結保存に感受性があることが知られている分類群（例：Haemophilus）は、アーカイブ検体からほとんど検出されなかった。\n                  \n                     結論\n                     本研究は、培養された小児鼻咽頭細菌に関する公開利用可能なリファレンスゲノムコレクションを大幅に拡充し、抽出された微生物における分類群固有の定着パターンを明らかにした。また、本研究は、乳幼児期の鼻咽頭微生物叢および呼吸器アウトカムに関する機能的フォローアップ研究の基盤となるものである。\n                     \nビデオ抄録"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag696",
+    "title": "Artificial intelligence-driven metagenomic next-generation sequencing for pathogen detection: advances, challenges, and practical guidance.",
+    "abstract": "Metagenomic next-generation sequencing (mNGS) generates sequencing reads from the nucleic acids present in a clinical sample without prior assumptions; downstream bioinformatic analysis can then detect bacteria, fungi, viruses, and parasites. Its clinical adoption is limited by host background interference (often >99% of reads), low-abundance pathogen detection, and reagent contamination. Artificial intelligence (AI) offers methods to learn feature representations directly from sequencing data, reducing dependence on exact alignment. Here we review AI applications across the mNGS analysis pipeline: k-mer and alignment-based algorithms; deep learning with convolutional, recurrent and Transformer architectures; host depletion and background control; antimicrobial resistance prediction; and recent standardization efforts in China. We note where claims are supported by peer-reviewed evidence and where they rely on preprints or meeting abstracts. Challenges in data scarcity, model interpretability, and cross-platform consistency are discussed, together with evaluation-methodology pitfalls (including training-test contamination), and our recommendations are annotated with evidence levels.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag696",
+    "date": "2026-11-01",
+    "authors": "Li R, Ma H, Feng Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43209286",
+    "preprint": false,
+    "review": true,
+    "pmcid": "",
+    "pmid": "43209286",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungi",
+        "metagenom",
+        "metagenomic",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6156,
+    "collected_at": "2026-12-19T21:15:26.354195+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag696"
+    ],
+    "translation": {
+      "title": {
+        "hash": "65352d8d9e023e75f0adc2c090b2cec159fd28e3528e49ca255057caa7095502",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2100c214b4c43ae215ac17b5e06c01188bcaf3db2e9a4b8af0fa2831e7ce3715",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "人工知能駆動型メタゲノム次世代シーケンシングによる病原体検出：進展、課題、および実践的指針",
+    "abstract_ja": "メタゲノム次世代シーケンシング（mNGS）は、事前の仮定を設けることなく、臨床検体中に存在する核酸からシーケンシングリードを生成する。その後、後続のバイオインフォマティクス解析により、細菌、真菌、ウイルス、および寄生虫を検出することが可能である。その臨床応用は、宿主バックグラウンド干渉（多くの場合リードの99%超）、低存在量病原体の検出、および試薬汚染によって制限されている。人工知能（AI）は、シーケンシングデータから直接特徴表現を学習する手法を提供し、厳密なアライメントへの依存を軽減する。本稿では、mNGS解析パイプラインにおけるAIの応用例――k-merおよびアライメントベースのアルゴリズム、畳み込み・リカレント・Transformerアーキテクチャを用いた深層学習、宿主除去およびバックグラウンド制御、薬剤耐性予測、ならびに中国における近年の標準化への取り組み――について概説する。また、主張が査読済みのエビデンスによって裏付けられている点と、プレプリントや学会抄録に依拠している点について指摘する。データ不足、モデルの解釈可能性、およびクロスプラットフォームの一貫性に関する課題について、評価手法上の落とし穴（訓練・テスト間のコンタミネーションを含む）とともに論じ、我々の推奨事項にはエビデンスレベルを付記する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02587-3",
+    "title": "A cascade of localized transitions drives system-wide microbial collapse",
+    "abstract": "Background\n                     Loss of resilience often precedes abrupt, catastrophic failure in complex natural systems, yet the mechanisms underlying resilience loss remain poorly understood. Here, we experimentally induce a critical transition in a model methanogenic microbial ecosystem (anaerobic bioreactor) by gradually increasing organic loading while tracking daily changes in microbial communities, metabolites, and microbial-chemical interactions inferred using empirical dynamic modeling (EDM). This approach enabled us to identify the molecular and network-level drivers of methane production collapse.\n                  \n                     Results\n                     We show that collapse does not arise from simultaneous failure across the microbial community near the tipping point. Instead, it emerges through a cascade of localized transitions involving dynamic shifts across 234 microbial populations, 154 metabolites, 85 network properties, and 48 core biochemical processes that occur sequentially and interactively as the system progresses toward collapse. This cascade progressively displaces methane-critical microbes and metabolites from network hubs, propagating disruptions that dismantle critical network architecture and impair core metabolic pathways. The cumulative effects of these localized transitions destabilize the network dynamics and are further amplified by strengthening positive feedback within the microbial–chemical interaction network, ultimately terminating methane production. Using an EDM framework, we developed a novel method to reconstruct high-resolution molecular maps of cascading transitions, enabling direct visualization of resilience loss driven by impaired key biochemical processes that ultimately lead to system collapse.\n                  \n                     Conclusion\n                     High-resolution daily monitoring of the microbiome, metabolome, and interactome, integrated with EDM-based molecular mapping, offers detailed molecular records of the collapse trajectory and reveals how localized transitions form a cascading sequence across chemical-microbial interaction networks. This approach provides a system-level perspective on the reorganization of these networks and biochemical functions associated with resilience loss and methane production collapse.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02587-3",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02587-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogenic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7222,
+    "collected_at": "2026-12-19T17:48:16.722941+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1186/s40168-026-02587-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d70185023e99f017b3a208471b9b8d6a3db0f40f10b73a632faa6c88b0512fdc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b3dd3d2e2754c9034cdbfaf5b45a5f118a81b9d8d8be56f12d3b2991f8d62eba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "局所的な遷移の連鎖がシステム全体の微生物崩壊を引き起こす。",
+    "abstract_ja": "背景\n                     複雑な自然系では、レジリエンスの喪失が突発的かつ壊滅的な破綻に先立って起こることが多いが、レジリエンス喪失の根底にあるメカニズムは十分に解明されていない。本研究では、微生物群集、代謝物、および経験的動的モデリング（EDM）を用いて推定した微生物－化学的相互作用の日次変化を追跡しながら、有機物負荷を段階的に増加させることで、モデルメタン生成微生物生態系（嫌気性バイオリアクター）に臨界遷移を実験的に誘導した。このアプローチにより、メタン生成崩壊の分子レベルおよびネットワークレベルの駆動要因を特定することができた。\n                  \n                     結果\n                     我々は、崩壊がティッピングポイント付近で微生物群集全体が同時に破綻することによって生じるのではないことを示す。むしろ、システムが崩壊へと進行する過程で、234の微生物集団、154の代謝物、85のネットワーク特性、および48の中核生化学プロセスにわたる動的なシフトが逐次的かつ相互作用的に生じる、局所的な遷移のカスケードを通じて発生する。このカスケードは、メタン臨界微生物や代謝物をネットワークハブから段階的に排除し、臨界的なネットワーク構造を解体して中核的な代謝経路を損なう攪乱を伝播させる。これらの局所的な遷移の累積的影響はネットワークダイナミクスを不安定化させ、微生物－化学的相互作用ネットワーク内の正のフィードバックを強化することでさらに増幅され、最終的にメタン生成を終結させる。EDMフレームワークを用いて、我々はカスケード遷移の高解像度分子マップを再構成する新規手法を開発し、最終的にシステム崩壊に至る主要な生化学プロセスの障害によって駆動されるレジリエンス喪失の直接的な可視化を可能にした。\n                  \n                     結論\n                     マイクロバイオーム、メタボローム、およびインタラクトームの高解像度日次モニタリングをEDMベースの分子マッピングと統合することで、崩壊軌跡の詳細な分子記録が得られ、局所的な遷移が化学－微生物相互作用ネットワーク全体にわたってどのようにカスケードシーケンスを形成するかが明らかになる。このアプローチは、レジリエンス喪失およびメタン生成崩壊に関連するこれらのネットワークと生化学的機能の再編成について、システムレベルの視点を提供するものである。\n                     \nビデオ抄録"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag659",
+    "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx.",
+    "abstract": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles. scMutEx enhances mutation detection sensitivity in single-cell RNA sequencing (scRNA-seq) data through optimized parameter settings, barcode-aware genotype assignment, and a multi-step filtering process. Benchmarking against simulated datasets and matched whole-exome sequencing data demonstrates that scMutEx consistently outperforms existing methodologies. Beyond mutation identification, scMutEx offers extensive functional and clinical annotations and incorporates downstream analytical modules that facilitate the integrated exploration of transcriptomic characteristics and mutational landscapes at cell-population resolution. Application of scMutEx to non-small cell lung cancer samples enabled a multidimensional assessment of intratumoral heterogeneity across spatially distinct tumor regions and diverse cellular populations. Overall, scMutEx constitutes an integrated platform for the concurrent analysis of somatic mutations and gene expression derived from scRNA-seq, supporting the investigation of tumor heterogeneity, clonal evolution, and their interactions with the tumor microenvironment.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag659",
+    "date": "2026-11-01",
+    "authors": "Zhao W, Yang F, Zong W, Zheng X, Bao Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111270",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13817905",
+    "pmid": "43111270",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 6159,
+    "collected_at": "2026-12-19T21:15:26.354195+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag659"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9840521503b23e46ebadcceb7d90a9e8519b29ef093f7df74f4c6820311a0646",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ea877069cf64590a38b422095b8147b70c14f6d20abaf4ef7f0670457096d9be",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scMutExによる単一細胞トランスクリプトームデータの発現および変動の統合解析",
+    "abstract_ja": "シングルセルトランスクリプトームデータから体細胞変異を特性評価し、遺伝子発現と統合的に解析することは、腫瘍不均一性を精緻に解明する上で不可欠である。本研究では、シングルセルトランスクリプトームデータから体細胞変異を直接検出し、これらの変異を遺伝子発現プロファイルと併せて統合的に解析するために設計された包括的フレームワーク、Single-cell Mutation and Gene Expression Integration（scMutEx）を提案する。scMutExは、最適化されたパラメータ設定、バーコード認識型の遺伝子型割り当て、および多段階のフィルタリングプロセスにより、シングルセルRNAシーケンシング（scRNA-seq）データにおける変異検出感度を向上させる。シミュレーションデータセットおよび対応する全エクソームシーケンシングデータを用いたベンチマーク評価により、scMutExが既存の手法を一貫して上回ることが実証された。変異同定にとどまらず、scMutExは広範な機能的・臨床的アノテーションを提供し、細胞集団レベルでのトランスクリプトーム特性と変異ランドスケープの統合的な探索を促進するダウンストリーム解析モジュールを備えている。非小細胞肺癌検体にscMutExを適用した結果、空間的に異なる腫瘍領域および多様な細胞集団にわたる腫瘍内不均一性の多次元的な評価が可能となった。総じて、scMutExはscRNA-seq由来の体細胞変異と遺伝子発現を同時に解析するための統合プラットフォームであり、腫瘍不均一性、クローン進化、およびそれらと腫瘍微小環境との相互作用の解明を支援するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag647",
+    "title": "Systematic benchmarking of Hi-C-based scaffolding methods in genome assembly.",
+    "abstract": "High-throughput chromosome conformation capture (Hi-C) technology is crucial for scaffolding, a key step to generate chromosome-level high-quality genome assemblies. However, although several Hi-C-based scaffolding tools have been developed, their utility in genome assembly remains constrained by inconsistent performance, making a systematic benchmarking urgently needed. Here, we present a comprehensive benchmark of five prominent Hi-C scaffolders using simulated contig assemblies considering various factors, including contig lengths, chimeric contig proportions, Hi-C coverage depths, and ploidy levels. Our analysis revealed that chimeric contigs and species ploidy are the two factors with the greatest impact on scaffolding performance, making contig clustering the primary bottleneck. Additionally, we developed a novel metric termed the Hi-C scaffolding index to assess both scaffolding accuracy and genome assembly quality. We further demonstrated its utility in detecting assembly errors, thereby facilitating assembly quality improvements. Finally, evaluations across six real datasets revealed that current tools exhibit uniform reliability on diploid genomes but display marked performance disparities on polyploid genomes. Overall, our study provides a rigorous benchmark of current Hi-C scaffolding methods and offers actionable guidance for algorithm optimization and tool selection.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag647",
+    "date": "2026-11-01",
+    "authors": "Jiang Z, Wei C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43076352",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13794125",
+    "pmid": "43076352",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "benchmark",
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6165,
+    "collected_at": "2026-12-19T21:15:26.354195+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag647"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a4269a2312a8a865c37034c01ce59f48454818fb10af216ae4c98c5e62d56682",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f4b4cf0c948fbd700e9e6b49df5512f064f8bac63d6b1686b39aa220b9f74db9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T21:52:24.826341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムアセンブリにおけるHi-Cベースのスキャフォールディング手法の系統的ベンチマーク解析",
+    "abstract_ja": "ハイスループット染色体コンフォメーションキャプチャ（Hi-C）技術は、染色体レベルの高品質なゲノムアセンブリを生成するための重要なステップであるスキャフォールディングにおいて不可欠である。しかし、Hi-Cベースのスキャフォールディングツールがいくつか開発されてきたものの、ゲノムアセンブリにおける有用性は性能のばらつきによって依然として制限されており、体系的なベンチマーク評価が急務となっている。本研究では、コンティグ長、キメラコンティグの割合、Hi-Cカバレッジ深度、および倍数性レベルを含む様々な要因を考慮したシミュレーション上のコンティグアセンブリを用い、主要なHi-Cスキャフォールディングツール5種の包括的なベンチマーク評価を行う。解析の結果、キメラコンティグと種の倍数性がスキャフォールディング性能に最も大きな影響を与える2つの要因であり、コンティグのクラスタリングが主要なボトルネックとなっていることが明らかになった。さらに、スキャフォールディングの精度とゲノムアセンブリの品質の両方を評価するため、「Hi-Cスキャフォールディング指数」と呼ばれる新たな指標を開発した。また、この指標がアセンブリエラーの検出に有用であることを実証し、アセンブリ品質の向上に寄与した。最後に、6つの実データセットを用いた評価により、現行のツールは二倍体ゲノムでは均一な信頼性を示す一方で、多倍体ゲノムでは顕著な性能差があることが明らかになった。総じて、本研究は現行のHi-Cスキャフォールディング手法に関する厳格なベンチマークを提供し、アルゴリズムの最適化およびツール選定に向けた実践的な指針を提示するものである。"
   }
 ]
