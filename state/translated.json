@@ -436763,5 +436763,307 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Acinetobacter baumanniiにおけるAdeIJK不活性化と表現型の不均一性およびストレス適応との関連",
     "abstract_ja": "背景：ティゲサイクリン耐性Acinetobacter baumanniiの出現は、抗菌薬治療における重大な課題となっている。しかし、亜阻害性抗生物質への曝露が、A. baumanniiにおける抗菌薬耐性および集団の不均一性にどのような影響を及ぼすかについては、依然として十分に解明されていない。本研究では、低用量のティゲサイクリン曝露が、野生型ATCC19606株およびその同質的排出ポンプノックアウト変異株に及ぼす影響を検討した。結果：ティゲサイクリン曝露により、{Delta}adeIJ集団内に明確な増殖表現型が認められ、そこから形態的に異なる2つの亜集団、すなわち不透明なMacConkey陽性（AdeIJMP）変異株と半透明なMacConkey陰性（AdeIJMN）変異株が分離された。両変異株ともに、親株である{Delta}adeIJ株と比較してティゲサイクリンおよびテトラサイクリンに対する耐性が亢進していたが、AdeIJMPはメロペネムおよびドリペネムに対する耐性が増強していた。対照的に、AdeIJMNは宿主模倣条件下で増殖障害を示し、バイオフィルム形成が増加し、G. mellonella感染モデルにおいて病原性が著しく減弱した。全ゲノムシーケンシングにより、AdeIJMNの推定gne1遺伝子にISAba11挿入が同定され、これが表面多糖類の生合成に影響を及ぼしている可能性が示された。結論：adeIJの不活化は、抗菌薬耐性、宿主関連増殖、バイオフィルム形成、および病原性において対照的な特性を示す、明確な表現型亜集団の出現に関連している。これらの知見は、集団の不均一性と細菌の適応を形成する上でAdeIJK排出ポンプがより広範な役割を果たしていることを浮き彫りにしており、抗生物質曝露および排出ポンプの機能不全がA. baumannii集団の生理学的多様性にどのような影響を及ぼし得るかについての知見を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774874",
+    "title": "ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functional and Taxonomic Investigation of the Human Oral Microbiome",
+    "abstract": "Despite growing evidence supporting a role for the oral microbiome in human health, limited mechanistic and functional insight hinders the development of tractable clinical interventions that leverage the microbiome. State-of-the-art omics approaches that can provide such insight include shotgun metagenomics and metatranscriptomics, which assess microbial community composition and transcriptional activity, respectively. However, analyzing and interpreting these complex datasets remains challenging. To facilitate these efforts, we developed ANDROMEDA, a non-redundant gene catalog for the oral microbiome and a complementary analytical framework. Over a 100,000 microbial genomes and metagenome-assembled genomes were processed to generate the ~ 7 million non-redundant genes in ANDROMEDA. The genes are annotated with taxonomic and functional information, enabling the characterization of microbial composition, functional potential, and gene expression. This approach allows ANDROMEDA to attribute specific functions to individual taxa, thereby providing a detailed investigation of the oral microbiome. As we demonstrate, ANDROMEDA provides a foundational resource and analytical framework to advance mechanistic understanding of the oral microbiome, which will accelerate translational applications.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774874",
+    "date": "2026-12-18",
+    "authors": "Chaudry, I., France, M., Ravel, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774874v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "metagenom",
+        "metagenome",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7160,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774874"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ce24f0d97fee79c714e3bf7be02e70a5857fdc5b948638e3b0dc6f74a381bbaa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0c155fd957e0238cd93be90f98b45c96ff4e7ba0dd6103773bdaddfe5946c0ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ANDROMEDA：非冗長遺伝子カタログによるヒト口腔マイクロバイオームの機能的・分類学的解析の統合",
+    "abstract_ja": "ヒトの健康における口腔マイクロバイオームの役割を裏付けるエビデンスが蓄積されつつあるものの、機序的・機能的な知見が限られているため、マイクロバイオームを活用した扱いやすい臨床介入法の開発が妨げられている。こうした知見を提供し得る最先端のオミクス手法には、微生物群集組成を評価するショットガンメタゲノミクスと、転写活性を評価するメタトランスクリプトミクスがある。しかし、これらの複雑なデータセットの解析と解釈は依然として困難な課題である。こうした取り組みを促進するため、我々は口腔マイクロバイオーム向けの非冗長遺伝子カタログおよび補完的な解析フレームワークであるANDROMEDAを開発した。10万件の微生物ゲノムおよびメタゲノムアセンブルゲノムを処理し、ANDROMEDAにおける約700万個の非冗長遺伝子を算出した。これらの遺伝子には分類学的および機能的な情報がアノテーションされており、微生物組成、機能的ポテンシャル、および遺伝子発現の特性解析が可能となっている。このアプローチにより、ANDROMEDAは個々の分類群に特定の機能を帰属させることができ、それによって口腔マイクロバイオームの詳細な調査が可能となる。我々が実証するように、ANDROMEDAは口腔マイクロバイオームの機序的理解を深めるための基盤となるリソースおよび解析フレームワークを提供し、トランスレーショナルな応用を加速させるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774642",
+    "title": "Hawaiian bobtail squid symbiont, Leisingera sp. ANG-M7, uses a combined arms strategy to overcome competitor resistance",
+    "abstract": "Diffusible and contact-dependent interbacterial killing mechanisms have been described in numerous beneficial and pathogenic bacteria, underscoring their utility in competition for host sites. Yet little is known about why some bacteria have evolved to encode a combination of short- and long-distance weapons. To answer this question, we used a beneficial symbiont of the Hawaiian bobtail squid reproductive gland, Leisingera sp. ANG-M7, which encodes two Type VI Secretion Systems (T6SSs) and an uncharacterized diffusible killing mechanism. These killing mechanisms were tested independently against a natural competitor, Leisingera sp. ANG-DT. A transposon screen was used to identify the genetic determinants of diffusible killing, along with isolation of a spontaneous resistant ANG-DT mutant. Essential T6SS structural components were then disrupted in an ANG-M7 mutant deficient in diffusible killing. We found that when the resistant ANG-DT competitor was no longer killed by the diffusible mechanism, ANG-M7 was still able to kill ANG-DT in mixed co-culture spots where cells are in physical contact. This contact-dependent killing required the ANG-M7 T6SS cluster 2 (T6SS2), which is encoded on a plasmid only found in two other sequenced Leisingera isolates, suggesting this T6SS2 was more recently acquired through horizontal gene transfer. Together, these results reveal a model for why a combined arms strategy may be advantageous during interbacterial competition. When resistant mutants of a competitor population survive an attack by a diffusible killing mechanism, the T6SS weapon is still effective at eliminating the opponent. Thus, bacteria may accumulate multiple weapons through eco-evolutionary dynamics to ensure victory in battle.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774642",
+    "date": "2026-12-18",
+    "authors": "Suria, A. M., Zarate, D., Chen, Y., Showalter, K., Badal, K., Nyholm, S. V., Septer, A. N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774642v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7161,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.16.774642"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b417ea27f144bab231d65259b85be8c9c2bb87fbf1309676554fcf1dba837abc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "68dd5c5ae66612f3eb9a5df7cc8e1cf7ea58c65b87e979f28613996d52de6984",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハワイボブテイルイカの共生種 Leisingera sp. ANG-M7 は、競合相手の抵抗を克服するために複合的な戦略を用いる。",
+    "abstract_ja": "拡散型かつ接触依存的な細菌間殺傷機構は、数多くの有益菌および病原菌において報告されており、宿主部位をめぐる競争における有用性が強調されている。しかし、なぜ一部の細菌が短距離および長距離の兵器を組み合わせてコードするように進化したのかについては、ほとんど解明されていない。この疑問に答えるため、我々は、2つのタイプVI分泌システム（T6SS）と未特性解析の拡散型殺傷機構をコードする、ハワイボブテイルイカ生殖腺の有益共生菌 Leisingera sp. ANG-M7 を用いた。これらの殺傷機構を、天然の競合種である Leisingera sp. ANG-DT に対して独立して検証した。トランスポゾンスクリーニングを用いて拡散型殺傷の遺伝的決定因子を同定するとともに、自然耐性を持つ ANG-DT 変異体を単離した。次いで、拡散型殺傷能を欠く ANG-M7 変異体において、必須の T6SS 構造成分を破壊した。その結果、耐性を持つ ANG-DT 競合種が拡散型機構によって殺されなくなった後でも、細胞同士が物理的に接触する混合共培養スポットにおいて、ANG-M7 は依然として ANG-DT を殺傷できることが判明した。この接触依存的な殺傷には、他の2つの配列決定済み Leisingera 分離株にのみ見られるプラスミド上にコードされた ANG-M7 T6SS クラスター2（T6SS2）が必要であり、この T6SS2 が水平遺伝子伝達によってより最近に獲得されたことが示唆された。以上の結果を総合すると、細菌間競争において複合的な兵器戦略が有利に働く理由についてのモデルが明らかになる。競合種集団の耐性変異体が拡散型殺傷機構による攻撃を生き延びた場合でも、T6SS 兵器は依然として相手を排除する上で有効である。したがって、細菌は生態進化ダイナミクスを通じて複数の兵器を蓄積し、戦いにおける勝利を確実にしている可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774734",
+    "title": "Calcium stress during non-ureolytic biomineralization drives metabolic adjustments rather than detoxification in Solibacillus silvestris",
+    "abstract": "Microbially induced carbonate precipitation (MICP) is a widespread biogeochemical process with emerging applications in bio-based alternatives to cementitious materials, yet its non-ureolytic routes remain poorly understood at the molecular level. Here, we dissected the metabolic basis of non-ureolytic MICP in the efficient biomineralizing isolate Solibacillus silvestris CGN12, which couples acetate catabolism to calcium carbonate formation. Transcriptome analysis of cells exposed calcium revealed a stress response affecting about two thirds of the genome, dominated by a shift from anabolism to catabolism and energy conservation, but no apparent induction of calcium detoxification systems. Gene deletion and transcriptional reporter analyses identified the AMP-forming acetyl-CoA synthetase AcsA as the main acetate-activating enzyme, as its loss reduced growth and mineralization. While the remaining acetyl-CoA synthetases appeared to only have minor roles during the chosen experimental conditions, partial functional redundancy was seen for a succinyl-CoA:acetate CoA transferase for growth but not for precipitation. Experimental evolution under stepwise increasing calcium concentrations yielded five independent lineages, all carrying mutations in the global metabolic regulator CodY, whose S226T variant acted as a gain-of-function repressor. This strain showed improved growth at a high calcium level, albeit without altering precipitation rate or yield. These results indicate that biomineralization is likely set by acetate metabolic rate but not active calcium detoxification, and that calcium tolerance and MICP are decoupled traits that may each need to be considered independently in engineering of optimized strains.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774734",
+    "date": "2026-12-18",
+    "authors": "Seidel, M., Banepali, T., Gebhard, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774734v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7162,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774734"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ed23dbd60d7cb5899238455b1b8c5f747460809d5038f38ae84b6986767e19cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8051c8d4baacaf26e796dd23848ff7220d2e2a667586a2d080db86e278e12c39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Solibacillus silvestrisにおける非尿素分解性生物鉱物化時のカルシウムストレスは、解毒ではなく代謝調節を誘導する。",
+    "abstract_ja": "微生物誘導性炭酸塩沈殿（MICP）は、セメント系材料に代わるバイオベース代替材料への応用が期待されている広範な生物地球化学的プロセスであるが、その非ウレオリティック経路は分子レベルでは依然として十分に解明されていない。本研究では、酢酸異化を炭酸カルシウム生成に連動させる効率的な生物鉱物化分離株 Solibacillus silvestris CGN12 において、非ウレオリティックMICPの代謝基盤を解析した。カルシウムに曝露した細胞のトランスクリプトーム解析により、ゲノムの約3分の2に影響を及ぼすストレス応答が認められ、その大部分は同化から異化への転換とエネルギー保存によるものであったが、カルシウム解毒系の明らかな誘導は認められなかった。遺伝子欠失および転写レポーター解析により、AMP生成型アセチルCoA合成酵素 AcsA が主要な酢酸活性化酵素であることが同定された。この酵素の欠損により増殖と鉱物化が抑制されたためである。その他のアセチルCoA合成酵素は、選択した実験条件下ではわずかな役割しか果たしていないようであったが、スクシニルCoA:酢酸CoA転移酵素については、増殖においては部分的な機能的冗長性が認められた一方で、沈殿においては認められなかった。カルシウム濃度を段階的に上昇させた実験進化により、5つの独立した系統が得られたが、いずれもグローバルな代謝調節因子 CodY に変異を有しており、その S226T 変異体は機能獲得型抑制因子として作用していた。この株は、沈殿速度や収量を変化させることなく、高カルシウム濃度下で増殖能の向上を示した。これらの結果は、生物鉱物化が活性なカルシウム解毒ではなく酢酸代謝速度によって決定される可能性が高いこと、およびカルシウム耐性とMICPは切り離された形質であり、最適化株の設計においてはそれぞれ独立して検討する必要がある可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774629",
+    "title": "First evidence for Umatilla virus circulation in the Netherlands",
+    "abstract": "Viruses of the genus Orbivirus are non-enveloped, segmented double-stranded RNA viruses that are transmitted between a wide range of vertebrates by hematophagous arthropods, such as midges, mosquitoes and ticks. Among them, bluetongue virus and African horse sickness virus have been extensively studied as they cause disease and mortality in livestock. Umatilla virus (UMAV) was first isolated from a sample of Culex pipiens mosquitoes in 1969 in the USA and has since been isolated from various bird and mosquito species worldwide. However, it remains unclear where and to what extent UMAV circulates and which species are involved in its transmission in these areas. Here, we report the first detection and isolation of UMAV in the Netherlands. UMAV was isolated from two Cx. pipiens pools collected in the summer of 2020, and the full-length coding sequences of all ten viral genome segments were obtained for one isolate. Phylogenetic analyses indicated that all but one segment were most closely related to UMAV sequences detected in Germany in 2019. Only segment 5, encoding the tubule protein NS1, was more closely related to sequences from Japan and Australia, consistent with a reassortment event. During the same summer, UMAV was detected by RT-PCR in 18 additional pools of Cx. pipiens mosquitoes from multiple locations across the Netherlands and in a house sparrow (Passer domesticus) in the city of Lelystad. To investigate a potential association between UMAV infection and avian mortality, we also tested birds found dead during the summer and autumn of 2020, but none tested positive for UMAV. The widespread presence of UMAV in mosquitoes and its detection in a resident bird species provide evidence for UMAV circulation in the Netherlands.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774629",
+    "date": "2026-12-18",
+    "authors": "van der Most, T., Cassidy, H., Schinkel, M., Wallace, M. A., Vroom, J., Blom, R., Krol, L., Koenraadt, C. J., Schrama, M., van der Jeugd, H. P., Koopmans, M., Sikkema, R., de Bruin, E., Oude Munnink, B. B., van den Brand, J. M. A., Miesen, P., van Rij, R. P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774629v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7163,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774629"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4894f79466aced25564c40ff0064295a0a2787c091badaaf5e62d873f45a63eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9eee0baf77789ca6a90f64153ae0fe0644c2624d4fbca23e91824fb910058b0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:39:30.668056+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オランダにおけるウマティラウイルス流行の初の証拠",
+    "abstract_ja": "Orbivirus属のウイルスは、エンベロープを持たない分節型二本鎖RNAウイルスであり、ユスリカ、蚊、マダニなどの吸血性節足動物を介して、広範な脊椎動物間で伝播する。中でも、ブルータングウイルスやアフリカ馬疫ウイルスは、家畜に疾患や死亡を引き起こすため、広範に研究されてきた。ウマティラウイルス（UMAV）は、1969年に米国でアカイエカ（Culex pipiens）の検体から初めて分離され、その後、世界中の様々な鳥類および蚊の種から分離されている。しかし、これらの地域においてUMAVがどこでどの程度循環しているのか、またどの種がその伝播に関与しているのかは依然として不明である。本報では、オランダにおけるUMAVの初の検出および分離について報告する。UMAVは、2020年夏に採取された2つのアカイエカプールから分離され、1つの分離株について全10個のウイルスゲノムセグメントの全長コーディング配列が得られた。系統解析の結果、1つのセグメントを除き、すべてのセグメントが2019年にドイツで検出されたUMAV配列と最も近縁であることが示された。管状タンパク質NS1をコードするセグメント5のみが、日本およびオーストラリアの配列とより近縁であり、これは再集合事象と一致していた。同夏、オランダ各地の複数の地点で採取されたさらに18のアカイエカプール、およびレリスタッド市のイエスズメ（Passer domesticus）において、RT-PCRによりUMAVが検出された。UMAV感染と鳥類の死亡との潜在的な関連性を調べるため、2020年の夏から秋にかけて死亡が確認された鳥類についても検査を行ったが、UMAV陽性となった個体は認められなかった。蚊におけるUMAVの広範な存在と、留鳥種におけるその検出は、オランダにおけるUMAVの循環を示す証拠となる。"
   }
 ]
