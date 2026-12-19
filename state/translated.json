@@ -436470,5 +436470,298 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "真菌脂質輸送タンパク質の新規低分子阻害剤：Nakaseomyces glabratusのin vitroにおける増殖および生存の阻害",
     "abstract_ja": "侵襲性真菌感染症は、多剤耐性の増加と高い致死率により公衆衛生上の脅威となっている。新規抗真菌薬の開発は活発な研究分野となっており、近年では細胞輸送プロセスを標的とする薬剤に重点が置かれている。ホスホイノシチドシグナル伝達およびゴルジ体輸送に関与する脂質輸送タンパク質Sec14を標的とすることは、新たな抗真菌戦略となる。Saccharomyces cerevisiaeモデルにおいてSec14の低分子阻害剤（SMIs）が開発され、天然型Sec14リガンドの競合的阻害剤として強力な増殖障害を誘発することが明らかになった。病原性真菌の中でも、Nakaseomyces glabratus（旧称Candida glabrata）はS. cerevisiaeと系統学的に最も近縁であり、Sec14阻害剤を評価するための適切な病原性酵母モデルとなった。本研究では、新規SMIsの抗真菌活性を評価し、CLSI M27ガイドラインに基づき、N. glabratus CBS138に対して臨床的に意義のある力価を持つ真菌静菌剤であることを確認した。N. glabratusは、SMIs C2およびC8に対して30回の連続継代においてもMIC力価を維持しており、in vitroにおいて適応耐性の即時的な懸念はないことが示された。さらに、SMIsはバイオフィルム形成や細胞外プロテアーゼ活性を含むN. glabratusの病原性プロセスを阻害することが判明した。SMIsによって誘導されたSec14遮断の表現型は、透過型電子顕微鏡観察および液胞輸送アッセイによって確認され、分泌およびエンドサイトーシスのカーゴの乱れが認められた。さらに、in silico分子ドッキングにより、SMIs C2およびC8がN. glabratusのSec14脂質結合ポケットの競合的阻害剤として作用する機序が支持された。以上のことから、我々は、真菌Sec14の新規SMIsが、真菌静菌、抗バイオフィルム、および抗病原性特性を備えた有望な抗真菌戦略の候補となることを示す。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775077",
+    "title": "Physiological state-dependent spatial organization of Rho in Escherichia coli",
+    "abstract": "Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability. Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood. Here, we investigate the intracellular distribution of functional mCherry-Rho in Escherichia coli using structured illumination microscopy (SIM), examining its spatial relationship with the nucleoid and three RNA-associated factors: NusG, ribosomes, and RNase E. During exponential growth, Rho forms discrete patches with partial spatial overlap with the nucleoid, NusG, and ribosomes. In stationary phase, Rho, NusG, and ribosomes localize predominantly towards the cell periphery, forming a ring-like pattern around the compact nucleoid. Rifampicin-induced nucleoid decondensation is accompanied by a broader redistribution of these factors. In contrast, chloramphenicol treatment shifts ribosomes towards the cell periphery, whereas Rho and NusG remain enriched over the compact nucleoid. This arrangement may allow Rho access to transcripts that are less protected by translating ribosomes. Inhibition of Rho ATPase activity with bicyclomycin also alters its spatial relationship with the nucleoid. Rho remains largely spatially distinct from membrane-anchored RNase E, whereas removal of the RNase E membrane-targeting sequence increases their spatial overlap. Overall, our results show that Rho distribution is not static but varies with the physiological state of the cell. They provide a spatial perspective for understanding how the organization of RNA-associated factors may influence Rho access to its substrates and its role in bacterial RNA metabolism.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775077",
+    "date": "2026-12-18",
+    "authors": "Behera, A., Sen, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775077v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7156,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.18.775077"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2059e56e456a70010d2520e0c5c6a40748d2859eccbf782a5a1c37e5339e600f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "73507eaddbc9e2a8be11b01bd2422ed64164640b334db7987ae55379f9ed4306",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大腸菌におけるRhoの生理的状態依存的な空間的配置",
+    "abstract_ja": "Rhoは、転写を終結させ、転写品質管理およびゲノム安定性に寄与する必須の細菌ATP依存性RNAヘリカーゼである。これらの機能はRNAへのアクセスに依存しているが、細菌細胞内でRhoがどのように空間的に構成されているか、またその分布が生理的変化に応答するかどうかについては、依然として十分に解明されていない。本研究では、構造化照明顕微鏡法（SIM）を用いて大腸菌における機能的なmCherry-Rhoの細胞内分布を調査し、ヌクレオイドおよび3つのRNA関連因子（NusG、リボソーム、RNase E）との空間的関係を検討した。対数増殖期において、Rhoはヌクレオイド、NusG、およびリボソームと部分的に空間的に重複する離散的なパッチを形成する。定常期には、Rho、NusG、およびリボソームは主に細胞周縁部へと局在し、コンパクトなヌクレオイドの周囲に環状のパターンを形成する。リファンピシン誘導性のヌクレオイド脱凝縮に伴い、これらの因子の再分布がより広範に起こる。対照的に、クロラムフェニコール処理はリボソームを細胞周縁部へと移動させるが、RhoとNusGはコンパクトなヌクレオイドに濃縮されたままである。この配置により、Rhoは翻訳リボソームによる保護が十分でない転写産物にアクセスできる可能性がある。また、ビシクロマイシンによるRho ATPase活性の阻害も、ヌクレオイドとの空間的関係を変化させる。Rhoは膜アンカー型RNase Eとは概ね空間的に分離しているが、RNase Eの膜標的化配列を除去すると、両者の空間的な重複が増加する。総じて、本研究の結果は、Rhoの分布が静的なものではなく、細胞の生理的状態に応じて変化することを示している。これらの知見は、RNA関連因子の構成がRhoの基質へのアクセスや、細菌のRNA代謝における役割にどのように影響し得るかを理解するための空間的な視点を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775099",
+    "title": "An integrated genomic, transcriptomic, and metabolomic resource for biosynthetic gene cluster characterization in Myxococcus xanthus",
+    "abstract": "Myxococcus xanthus is a model myxobacterium with a complex multicellular life cycle and a large genome carrying numerous biosynthetic gene clusters (BGCs) that encode diverse secondary metabolites. Here, we present an integrated genomic, transcriptomic, and metabolomic dataset for M. xanthus DK1622 designed to support comprehensive BGC characterization. Using a hybrid sequencing strategy combining long and short reads, we generated a complete chromosome assembly with functional and metabolic pathway annotations. Furthermore, global transcriptomic and metabolomic profiles were generated by RNA-Seq and LC-HRMS, respectively, from cultures grown on three solid media with distinct nutrient compositions - CTT (Casitone-Tris), V6 (amino acid-glucose-rich), and INA5 (glycerol-plant nitrogen medium) at 24, 48, and 72 h. Technical validation confirmed high genome completeness and sequence accuracy, alongside strong transcriptomic and metabolomic replicate reproducibility across media and time points. All raw and processed multi-omic records are publicly available. This resource enables systematic correlation of BGC transcriptional dynamics with metabolite production and facilitates natural product discovery in myxobacteria.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775099",
+    "date": "2026-12-18",
+    "authors": "Latoch, P., Iwanska, O., Latoch, M., Radkiewicz, M., Starosta, A. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775099v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genomic",
+        "metabolomic",
+        "resource",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7157,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.18.775099"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bb502e71905fabb4c6dd647d1922d97ae79bfaf72836942e9bbd0fc7e5c8392f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "691950c57ae3475675f9b401979d97c41aca336ba8ff1639157a535eda9ef130",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Myxococcus xanthusにおける生合成遺伝子クラスター特性解析のための統合的なゲノム・トランスクリプトーム・メタボロームリソース",
+    "abstract_ja": "Myxococcus xanthusは、複雑な多細胞ライフサイクルと、多様な二次代謝物をコードする多数の生合成遺伝子クラスター（BGC）を有する大規模なゲノムを備えたモデル粘液細菌である。本研究では、包括的なBGC特性解析を支援するために設計された、M. xanthus DK1622の統合的なゲノム、トランスクリプトーム、およびメタボロームデータセットを提示する。ロングリードとショートリードを組み合わせたハイブリッドシーケンシング戦略を用い、機能的および代謝経路のアノテーションを付与した完全な染色体アセンブリを構築した。さらに、異なる栄養組成を持つ3種類の固形培地（CTT（Casitone-Tris）、V6（アミノ酸・グルコース豊富）、INA5（グリセロール・植物窒素培地））で24、48、および72時間培養した培養物から、それぞれRNA-SeqおよびLC-HRMSを用いて全ゲノムトランスクリプトームおよびメタボロームプロファイルを生成した。技術的検証により、高いゲノム完全性と配列精度が確認されるとともに、培地や時間点をまたいだトランスクリプトームおよびメタボロームの強力な再現可能性が認められた。すべての生データおよび処理済みマルチオミクスレコードは公開されている。本リソースにより、BGCの転写動態と代謝物産生の系統的な相関解析が可能となり、粘液細菌における天然物の発見が促進される。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775118",
+    "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+    "abstract": "A microbiome's past may shape not only how it develops, but also how its host ages. We investigated this possibility in two closely related colonies of wood mice (Apodemus sylvaticus) with contrasting microbial histories: Wild-like mice that retain wild-associated gut communities in captivity, whereas Lab-like mice which were established through caesarean rederivation and fostering by conventional laboratory mice (Mus musculus domesticus). We assessed gut microbiomes, DNA methylation (DNAm), and epigenetic ageing at weaning and older adults (11 months) in 45 mice. Despite increasing overlap in their core microbiomes, the colonies maintained distinct community compositions. Shannon diversity increased in Wild-like mice, and phylogenetic diversity increased in both colonies over time. Although average epigenetic-ageing rates were comparable, Wild-like mice showed nearly twice the variability in individual ageing slopes and 14% greater genome-wide CpG methylation change, biased towards methylation gains. Mean methylation and methylation entropy also followed different developmental trajectories across colonies. Longitudinal microbiome changes were not significantly associated with methylation reorganization. However, adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration, accounting for initial epigenetic age. Together, these findings suggest that contrasting microbial histories are associated with distinct patterns of microbial development and host epigenetic variation, without necessarily altering average epigenetic-ageing rates. Whether specific microbial functions contribute to these differences remains a key question for future research.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775118",
+    "date": "2026-12-18",
+    "authors": "Wolf, S. E., Bancroft, R. E., Richards, J., Little, T. J., Pedersen, A. B., Sweeny, A. R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775118v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7158,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.18.775118"
+    ],
+    "translation": {
+      "title": {
+        "hash": "84a51cabff5d158667c96e8b88683515dedd9051027edac8da3cd1426a598d26",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c783138f672b06d4c0e89e82418a4e25146a24eed8a40f9ef8c975dfeda762c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "対照的な微生物叢の履歴から、アカネズミにおける微生物叢と宿主のエピジェネティックな発達の相違が明らかとなった。",
+    "abstract_ja": "マイクロバイオームの過去は、その発達様式のみならず、宿主の老化様式をも規定し得る。我々は、微生物学的履歴が対照的な、近縁な2つのアカネズミ（Apodemus sylvaticus）コロニーにおいてこの可能性を検証した。一方は、飼育下でも野生由来の腸内細菌叢を保持する野生型に近いマウスであり、もう一方は、帝王切開による再導入と従来の実験用マウス（Mus musculus domesticus）による育成を経て確立されたラボ型に近いマウスである。我々は、45匹のマウスを対象に、離乳時および成体（11か月齢）における腸内マイクロバイオーム、DNAメチル化（DNAm）、およびエピジェネティックな老化を評価した。コアマイクロバイオームの重複は増加していたものの、各コロニーは明確に異なる微生物叢組成を維持していた。野生型に近いマウスではシャノン多様性が増加し、両コロニーにおいて経時的に系統多様性が増大した。平均エピジェネティック老化速度は同程度であったが、野生型に近いマウスでは、個体間の老化勾配の変動性がほぼ2倍であり、ゲノムワイドなCpGメチル化変化も14%大きく、メチル化の増加に偏っていた。平均メチル化量およびメチル化エントロピーも、コロニー間で異なる発達軌跡を辿った。縦断的なマイクロバイオームの変化は、メチル化の再編成と有意な関連を示さなかった。しかし、あるBray-Curtis勾配に沿った成体の微生物組成はエピジェネティックな老化の加速と関連しており、これが初期のエピジェネティック年齢を説明していた。これらの知見を総合すると、対照的な微生物学的履歴は、必ずしも平均エピジェネティック老化速度を変化させることなく、微生物の発達様式および宿主のエピジェネティック変異の明確なパターンと関連していることが示唆される。特定の微生物機能がこれらの差異に寄与しているかどうかは、今後の研究における重要な課題である。"
+  },
+  {
+    "id": "10.64898/2026.12.17.775027",
+    "title": "Association of AdeIJK inactivation with phenotypic heterogeneity and stress adaptation in Acinetobacter baumannii",
+    "abstract": "Background: The emergence of tigecycline-resistant Acinetobacter baumannii poses a major challenge to antimicrobial therapy. However, how subinhibitory antibiotic exposure influences antimicrobial tolerance and population heterogeneity in A. baumannii remains poorly understood. This study investigated the effects of low-dose tigecycline exposure on the wildtype ATCC19606 strain and its isogenic efflux pump knockout mutants. Results: Tigecycline exposure revealed distinct growth phenotypes within the {Delta}adeIJ population, from which two morphologically distinct subpopulations were isolated, opaque, MacConkey-positive (AdeIJMP) and translucent, MacConkey-negative (AdeIJMN) variants. Both variants exhibited increased tolerance to tigecycline and tetracycline relative to the parental {Delta}adeIJ strain, whereas AdeIJMP showed enhanced tolerance to meropenem and doripenem. In contrast, AdeIJMN displayed impaired growth under host-mimicking conditions, increased biofilm formation, and markedly attenuated virulence in the G. mellonella infection model. Whole-genome sequencing identified an ISAba11 insertion in the putative gne1 gene in AdeIJMN, potentially affecting surface polysaccharide biosynthesis. Conclusion: Inactivation of adeIJ is associated with the emergence of distinct phenotypic subpopulations exhibiting contrasting antimicrobial tolerance, host-associated growth, biofilm formation, and virulence. These findings highlight a broader role for the AdeIJK efflux pump in shaping population heterogeneity and bacterial adaptation, providing insight into how antibiotic exposure and efflux pump disruption may influence the physiological diversity of A. baumannii populations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.775027",
+    "date": "2026-12-18",
+    "authors": "Jin, Y., Foong, W. E., Chen, Y., Ooi, J. P., Huang, J., Tam, H.-K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775027v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7159,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.775027"
+    ],
+    "translation": {
+      "title": {
+        "hash": "78d2c1ea2564e1c01578a79281cf85efdacb09636fd86881848093f91cbd1289",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0d0a7f9b00bc1767a943189a4d7e98f7e3e210694c5d9a5547a7347b81c53f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:37:09.555309+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Acinetobacter baumanniiにおけるAdeIJK不活性化と表現型の不均一性およびストレス適応との関連",
+    "abstract_ja": "背景：ティゲサイクリン耐性Acinetobacter baumanniiの出現は、抗菌薬治療における重大な課題となっている。しかし、亜阻害性抗生物質への曝露が、A. baumanniiにおける抗菌薬耐性および集団の不均一性にどのような影響を及ぼすかについては、依然として十分に解明されていない。本研究では、低用量のティゲサイクリン曝露が、野生型ATCC19606株およびその同質的排出ポンプノックアウト変異株に及ぼす影響を検討した。結果：ティゲサイクリン曝露により、{Delta}adeIJ集団内に明確な増殖表現型が認められ、そこから形態的に異なる2つの亜集団、すなわち不透明なMacConkey陽性（AdeIJMP）変異株と半透明なMacConkey陰性（AdeIJMN）変異株が分離された。両変異株ともに、親株である{Delta}adeIJ株と比較してティゲサイクリンおよびテトラサイクリンに対する耐性が亢進していたが、AdeIJMPはメロペネムおよびドリペネムに対する耐性が増強していた。対照的に、AdeIJMNは宿主模倣条件下で増殖障害を示し、バイオフィルム形成が増加し、G. mellonella感染モデルにおいて病原性が著しく減弱した。全ゲノムシーケンシングにより、AdeIJMNの推定gne1遺伝子にISAba11挿入が同定され、これが表面多糖類の生合成に影響を及ぼしている可能性が示された。結論：adeIJの不活化は、抗菌薬耐性、宿主関連増殖、バイオフィルム形成、および病原性において対照的な特性を示す、明確な表現型亜集団の出現に関連している。これらの知見は、集団の不均一性と細菌の適応を形成する上でAdeIJK排出ポンプがより広範な役割を果たしていることを浮き彫りにしており、抗生物質曝露および排出ポンプの機能不全がA. baumannii集団の生理学的多様性にどのような影響を及ぼし得るかについての知見を与えるものである。"
   }
 ]
