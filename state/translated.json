@@ -435932,5 +435932,268 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "研究者、編集者、そしてとりわけ査読者の皆様へ。素晴らしい一年を過ごしたNucleic Acids Researchより、感謝申し上げます。",
     "abstract_ja": "オックスフォード大学出版局10.13039/501100007723"
+  },
+  {
+    "id": "10.1093/nar/gkag1353",
+    "title": "Q185 methylation and K63 hydroxylation of eRF1 regulate distinct checkpoints of human translation termination",
+    "abstract": "AbstractTranslation termination in eukaryotes requires accurate stop codon recognition by eRF1 and coordinated activation of the GTPase eRF3. Human eRF1 carries two conserved covalent modifications: Q185 methylation within the GGQ motif of the M domain and K63 hydroxylation within the N domain. Their mechanistic roles remain unclear. Here, we generated matched recombinant human eRF1 preparations carrying either or both modifications and analyzed their activities in cell-free translation, on purified pre-termination complexes, and in a reconstituted mammalian system. Under optimized conditions, neither modification alone substantially affected peptide release or post-termination complex formation. K63 hydroxylation stimulated peptide release in the absence of eRF3 and improved termination in a weak upstream coding context, consistent with a role in stop codon recognition or early eRF1 accommodation. Q185 methylation stimulated ribosome-dependent eRF3a GTPase activity, enhanced termination in eIF4G/PABP-containing complexes, short ORF-like complexes and weak upstream contexts, and partially compensated for mutations near the GGQ motif. It also reduced inhibition of ongoing translation by excess eRF1 and selectively suppressed eRF1 accommodation on the UGG sense codon. Thus, K63 hydroxylation and Q185 methylation regulate distinct checkpoints, while Q185 methylation couples productive termination at stop codons with restriction of inappropriate eRF1 accommodation during elongation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1353",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1353/9242070?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7184,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1353"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6d555c1c77d1c03fd5accccbcce8793523fd4f192d961ea70f4455eee34ea647",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "75b154053fe9fe339b1af32ba98abdb5c9e02693b7038814ef0c394a2d0d5fae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Q185 eRF1のメチル化およびK63水酸化は、ヒト翻訳終結における異なるチェックポイントを調節する",
+    "abstract_ja": "要旨 真核生物における翻訳終結には、eRF1による正確な終止コドン認識と、GTPaseであるeRF3の協調的な活性化が必要である。ヒトeRF1は、MドメインのGGQモチーフ内におけるQ185メチル化と、Nドメイン内におけるK63水酸化という2つの保存された共有結合修飾を有する。これらの機構的な役割は依然として不明である。本研究では、いずれか一方または両方の修飾を有する相同な組換えヒトeRF1調製物を作製し、無細胞翻訳、精製された早期終結複合体、および再構成された哺乳類系における活性を解析した。最適化条件下では、いずれの修飾単独でもペプチドの放出や終結後の複合体形成に実質的な影響を及ぼさなかった。K63水酸化は、eRF3不在下でのペプチド放出を促進し、弱い上流コーディングコンテキストにおける終結を改善した。これは終止コドン認識または初期eRF1アコモデーションにおける役割と一致している。Q185メチル化は、リボソーム依存的なeRF3a GTPase活性を促進し、eIF4G/PABP含有複合体、短ORF様複合体、および弱い上流コンテキストにおける終結を増強し、GGQモチーフ近傍の変異を部分的に代償した。また、過剰なeRF1による進行中の翻訳の阻害を軽減し、UGGセンスコドンにおけるeRF1アコモデーションを選択的に抑制した。したがって、K63水酸化とQ185メチル化はそれぞれ異なるチェックポイントを調節しており、一方でQ185メチル化は、終止コドンにおける生産的な終結と、伸長過程における不適切なeRF1アコモデーションの制限とを連動させている。"
+  },
+  {
+    "id": "10.1093/nar/gkag1384",
+    "title": "A sequence-to-function model to predict T7 transcription rates and redesign T7 expression systems with lowered production of immunogenic RNA byproducts",
+    "abstract": "AbstractT7 RNA polymerase is widely used to produce RNA using a canonical T7 promoter; however, it will also bind to low-affinity sites to generate RNA byproducts via cryptic transcription, which reduces full-length messenger RNA (mRNA) purity and yield. When manufacturing therapeutic RNAs for clinical applications, RNA byproducts can cause adverse immunogenicity and must be removed using costly downstream purification. To solve this challenge, we carried out massively parallel measurements on 11 588 T7 promoter sequences to develop a sequence-to-function model (the T7 Promoter Calculator) that predicts the T7 transcription rate on arbitrary DNA sequences with high accuracy (R2 = 0.80), including both canonical and low-affinity sites. We applied the model to remove cryptic transcription from a T7 expression system that produces a therapeutic RNA, resulting in a 14.5-fold reduction in antisense RNA production and a two-fold increase in full-length mRNA purity. We also identified T7 promoters with exceptionally high transcription rates, including a new one named T7Skramz. The automated design of T7 expression systems to remove undesired RNA byproducts increases mRNA purity and lowers downstream separation costs, while reducing adverse immunogenicity.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1384",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1384/9242068?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7185,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1384"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f97fa539cf1f45e64f3aa3913dc5ad7df45c5ecb1a9919ff4be04b167b132cf6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fd9720c176212e6e81feb5a51b61983326f66ca36e9efda3b931b187ed686ce2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "T7転写速度を予測し、免疫原性RNA副産物の産生を抑制したT7発現系の再設計を行うシーケンス・トゥ・ファンクションモデル",
+    "abstract_ja": "要旨T7 RNAポリメラーゼは、正準T7プロモーターを用いてRNAを作製するために広く用いられているが、低親和性部位にも結合してクリプティック転写によりRNA副産物を生成するため、全長メッセンジャーRNA（mRNA）の純度と収量が低下してしまう。臨床用途の治療用RNAを製造する場合、RNA副産物は有害な免疫原性を引き起こす可能性があり、コストのかかる下流精製によって除去する必要がある。この課題を解決するため、我々は11 588個のT7プロモーター配列に対して超並列測定を行い、正準部位と低親和性部位の両方を含む任意のDNA配列におけるT7転写速度を高精度（R2 = 0.80）で予測する配列－機能モデル（T7プロモーター計算機）を開発した。我々はこのモデルを適用して、治療用RNAを産生するT7発現系からクリプティック転写を除去した結果、アンチセンスRNAの産生量が14.5倍減少し、全長mRNAの純度が2倍向上した。また、T7Skramzと名付けた新規プロモーターを含む、極めて高い転写速度を持つT7プロモーターを同定した。不要なRNA副産物を除去するためのT7発現系の自動設計は、mRNAの純度を高め、下流の分離コストを低減させるとともに、有害な免疫原性を低減させる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1306",
+    "title": "An expanded role for DNA polymerase theta in single-strand annealing reveals a distinct repair signature in homologous recombination deficient cancers",
+    "abstract": "AbstractTumors deficient in homologous recombination (HR) rely on alternative DNA repair pathways to maintain genomic integrity, making them attractive targets for exploiting synthetic lethality. Here, we investigated the genetic drivers of one such alternative repair pathway, single-strand annealing (SSA), and its relationship with the microhomology-mediated end-joining (MMEJ) pathway in human cells. We observed a previously unidentified role of DNA polymerase theta (POLQ) in regulating the frequency of SSA, in addition to its role in MMEJ. POLQ is a key facilitator of SSA through its ability to process DNA ends via its ATPase activity and promotes the annealing of sequences with at least 80% sequence identity, independent of its polymerase function. Furthermore, these homeology-dependent repair signatures were observed across tumor genomes and were associated with HR deficiency (HRD) and elevated POLQ expression, suggesting that these mechanisms are critical repair pathways in these tumors. These findings suggest that the inclusion of indels with homeology should be part of the classification of HRD status for patients, supporting the expanded role of POLQ in alternative DNA double-strand break repair, and reinforcing POLQ as a synthetic lethal target in HRD tumors.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1306",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1306/9242066?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7186,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1306"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a255b7b1ffcb9d3526f604ac5e06c048e5e1a7a0675be499d5cd0ee52ca97eb4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c3e72217849d0cddc2385b200547f5f59f89084455a009fb5d40d3a51ef65c8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "一本鎖アニーリングにおけるDNAポリメラーゼθの役割の拡大により、相同組換え欠損がんにおける特有の修復シグネチャーが明らかになった。",
+    "abstract_ja": "要旨相同組換え（HR）欠損腫瘍は、ゲノムの完全性を維持するために代替的なDNA修復経路に依存しており、合成致死性を利用する上で魅力的な標的となる。本研究では、こうした代替修復経路の一つである一本鎖アニーリング（SSA）の遺伝的駆動因子と、ヒト細胞におけるマイクロホモロジー媒介末端結合（MMEJ）経路との関係について検討した。我々は、MMEJにおける役割に加え、DNAポリメラーゼθ（POLQ）がSSAの頻度を調節するという、これまで同定されていなかった役割を観察した。POLQは、ATPase活性を介してDNA末端を処理する能力によりSSAの重要な促進因子となり、ポリメラーゼ機能とは独立して、少なくとも80%の配列同一性を持つ配列のアニーリングを促進する。さらに、これらのホモロジー依存的な修復シグネチャーは腫瘍ゲノム全体で観察され、HR欠損（HRD）およびPOLQ発現の亢進と関連しており、これらの機構がこれらの腫瘍において重要な修復経路であることが示唆された。これらの知見は、ホモロジーを有するインデルの包含を患者のHRDステータスの分類の一部とすべきであることを示唆しており、代替的なDNA二本鎖切断修復におけるPOLQの役割の拡大を裏付けるとともに、HRD腫瘍における合成致死性標的としてのPOLQを補強するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1366",
+    "title": "Impaired synthesis of both telomere strands and adaptive TERT reduction in RTEL1 ATPase-dead cells",
+    "abstract": "AbstractRegulator of Telomere Elongation Helicase 1 (RTEL1) plays a critical role in telomere replication by disassembling DNA secondary structures such as G-quadruplexes and telomeric loops (T-loops). However, its precise mechanism remains unclear. Previously, we generated HeLa cells homozygous for ATPase-dead RTEL1. Here, we found that these cells have a 50%–77% reduction in the synthesis of both telomere strands, indicating that RTEL1 ATPase activity is important for both leading-strand and lagging-strand synthesis. Surprisingly, these cells also showed a substantial reduction in Telomerase Reverse Transcriptase (TERT) mRNA levels and an ∼80% reduction in telomerase activity, without activating Alternative Lengthening of Telomeres (ALT). Forced TERT overexpression suppressed proliferation and caused late S/G2 accumulation, implying that the naturally occurring reduction in TERT provides an adaptive mechanism for cell survival. Expressing the longest RTEL1 isoform at close to physiological levels failed to rescue growth defects, suggesting other isoforms are important for cell survival. These results reveal an unexpected interplay between RTEL1 and telomerase and show how cancer cells compensate for RTEL1 dysfunction by decreasing TERT expression.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1366",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1366/9242065?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7187,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1366"
+    ],
+    "translation": {
+      "title": {
+        "hash": "077ca69bd05d1e97179f30669dbf5f684979ec5f5437dee110340852582509c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5ad7c93e3a22d93fe930c2cc235372d6e1d21d54a977ab2444d24db3f2780914",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:32:37.209988+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RTEL1 ATPase欠損細胞におけるテロメア鎖双方の合成障害と適応的TERT短縮",
+    "abstract_ja": "要旨テロメア伸長ヘリカーゼ調節因子1（RTEL1）は、G四重鎖やテロメアループ（Tループ）などのDNA二次構造を解離させることで、テロメア複製において重要な役割を果たす。しかし、その正確な機序は依然として不明である。我々は以前、ATPase欠損型RTEL1のホモ接合体であるHeLa細胞を作製した。本研究において、これらの細胞では両テロメア鎖の合成が50%～77%減少していることが判明し、RTEL1のATPase活性がリーディング鎖とラギング鎖の双方の合成に重要であることが示された。驚くべきことに、これらの細胞ではテロメラーゼ逆転写酵素（TERT）mRNAレベルの著しい低下とテロメラーゼ活性の約80%の低下も認められたが、テロメアの代替的伸長（ALT）は活性化されなかった。TERTの強制過剰発現は増殖を抑制し、後期S/G2蓄積を引き起こしたことから、自然に起こるTERTの減少が細胞生存のための適応機構となっていることが示唆された。最長のRTEL1アイソフォームを生理的レベルに近い濃度で発現させても増殖障害を救済できず、他のアイソフォームが細胞生存に重要であることが示唆された。これらの結果は、RTEL1とテロメラーゼの予期せぬ相互作用を明らかにするとともに、がん細胞がTERT発現を低下させることでRTEL1の機能不全を代償する機構を示している。"
   }
 ]
