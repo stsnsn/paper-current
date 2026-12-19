@@ -42452,5 +42452,475 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "巨大単細胞濾過摂食者Stentor roeseliiにおけるマイクロプラスチックの恒常性調節と生理学的コスト",
     "abstract_ja": "動的な子宮内膜リモデリングは、細胞の区画化と恒常性を維持している。濾過摂食を行う繊毛虫は、単一細胞内で摂取、消化、排出を協調させ、水生微生物の食物網を通じて物質とエネルギーを輸送する。マイクロプラスチックの反復的な摂取および排出が、膜のターンオーバーや細胞の恒常性にどのような影響を及ぼすかは依然として不明である。我々は、巨大繊毛虫Stentor roeseliiのクローン培養系を確立し、生細胞イメージング、摂食アッセイ、トランスクリプトミクス、および生化学的測定を組み合わせて、1 mのポリスチレン製マイクロプラスチックに対する応答を評価した。Chlamydomonas reinhardtiiと共に摂取された粒子は食物液胞に凝集し、主に細胞突起を通じて排出された。曝露された細胞は、通常の培養系では稀にしか見られない透明な接着性鞘を形成した。皮質顆粒は疎らになり、配列の規則性が低下した。外部粒子を除去した後、個体群の純増は減少し、摂食回復は遅延した。我々は377個の発現変動遺伝子を同定した。12時間時点では、Syntaxin-likeおよびAcyl_transf_3が発現低下していた一方、Patatin-likeおよびTubulin-likeは発現上昇していた。Actin-likeおよびミトコンドリアキャリア候補であるMito_carrは、12時間および24時間の双方で発現低下していた。シャペロン、ユビキチン系、およびミトコンドリアプロテアーゼ遺伝子は、呼吸鎖遺伝子とともに主に12時間時点で応答を示した。24時間時点では応答する遺伝子が減少し、サイクリンの発現に乖離が見られた。発現上昇した遺伝子は、いずれの時点においてもグルタチオン代謝に富んでおり、複数のGSTおよびAKR遺伝子が誘導されていた。24時間までに、カタラーゼおよびグルタチオンペルオキシダーゼ活性は対照レベルに近づいたが、マロンジアルデヒドは対照レベルを上回り、脂質過酸化の亢進が示唆された。これらの知見は、構造的な更新を、膜輸送、プロテオスタシス、および酸化還元調節に関わる転写応答に結びつけるものであり、曝露後も持続する生理学的コストを明らかにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag636",
+    "title": "Rethinking machine learning in clinical transcriptomics: a comprehensive benchmarking study.",
+    "abstract": "Clinical transcriptomic datasets are increasingly used to train machine learning models, yet they are often treated uniformly despite substantial biological differences. Focusing on cancer subtype stratification, we introduce the concept of the complexity spiral: the tendency to prioritize increasingly sophisticated architectures over data-centric rigor. Using seven bulk transcriptomic cohorts, we benchmarked preprocessing and modeling strategies across the full pipeline, including normalization, batch correction, dimensionality reduction, and synthetic patient generation. We found that inadequate preprocessing and evaluation choices can artificially inflate performance, while greater model complexity rarely compensates for poor data quality. Our results highlight that it is essential to attend to the nature and limitations of the data, focusing on patient heterogeneity, label type, and high feature-to-sample ratios. In particular, we introduce a novel classification of biological label categories (molecular, histological, or clinical) that strongly influences task difficulty and achievable performance, with molecular labels consistently yielding higher accuracy than clinical outcomes. Further, deep learning models tend to overfit under low-sample regimes, while simpler tree-based methods, such as Random Forest and XGBoost, achieve more stable performance across repeated splits, often matching or outperforming more advanced approaches. Finally, we propose a decalogue of good practices and a ready-to-use code framework that, if adopted, will support researchers in developing reproducible and methodologically robust models for future translational evaluation.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag636",
+    "date": "2026-11-01",
+    "authors": "Veleiro U, Garrido-Ochoa D, Linkerhägner J, Vicent S, Hernaez M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132101",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13832650",
+    "pmid": "43132101",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5937,
+    "collected_at": "2026-12-19T12:16:55.128433+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag636"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1e24dfbbfcb325f20647f0e2a5fcfefdc85f60f36fbaf600b8f76c7cf5a674b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "112f2c4adf903669ecfb54da89f3340a25b61f5f3c67fa1f4a1a67e2836f27ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床トランスクリプトミクスにおける機械学習の再考：包括的なベンチマーク研究",
+    "abstract_ja": "臨床トランスクリプトームデータセットは、機械学習モデルの学習にますます活用されるようになっている。しかし、生物学的な差異が著しいにもかかわらず、しばしば一律に扱われる傾向がある。がんサブタイプの層別化に着目し、我々は「複雑性スパイラル」という概念を提示する。これは、データ中心の厳密さよりも、次第に高度なアーキテクチャを優先する傾向を指す。7つのバルクトランスクリプトームコホートを用い、正規化、バッチ補正、次元削減、および合成患者生成を含むパイプライン全体にわたる前処理およびモデリング戦略のベンチマーク評価を行った。その結果、不適切な前処理や評価手法の選択が性能を人為的に押し上げる可能性がある一方で、モデルの複雑性を高めてもデータ品質の低さを補うことは稀であることが分かった。本研究の結果は、患者の異質性、ラベルの種類、および高い特徴量対サンプル比に着目し、データの性質と限界に留意することが不可欠であることを浮き彫りにしている。特に、タスクの難易度と達成可能な性能に強く影響する生物学的ラベルカテゴリ（分子、組織、または臨床）の新たな分類を導入し、分子ラベルが臨床アウトカムよりも一貫して高い精度を示すことを明らかにした。さらに、深層学習モデルはサンプル数が少ない条件下で過学習する傾向がある一方、ランダムフォレストやXGBoostのようなより単純なツリーベースの手法は、繰り返しの分割においてもより安定した性能を示し、多くの場合、より高度な手法と同等か、あるいはそれを上回る性能を発揮する。最後に、我々は10項目のベストプラクティスと、すぐに利用可能なコードフレームワークを提案する。これらを採用することで、研究者が将来のトランスレーショナル評価に向けて、再現性と方法論的堅牢性を備えたモデルを開発することが支援されるだろう。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag677",
+    "title": "Evaluating batch correction methods for cross-platform integration of microarray and bulk RNA-seq data.",
+    "abstract": "For complex human diseases, integrated analysis of gene expression across studies is needed to improve statistical power and develop robust risk-prediction models. However, harmonizing microarray and RNA-seq data remains challenging due to platform-related technical differences and other batch effects. We evaluated 13 batch-effect correction methods for integrating microarray and bulk RNA-seq data, classified from least to most data processing as unsupervised subject-wise, unsupervised gene-wise, and supervised methods. Performance was assessed in terms of distribution alignment, clustering, outcome prediction, and differential expression (DE) analysis using four paired real microarray-RNA-seq datasets and simulation studies. Supervised methods achieved strong alignment and clustering but introduced information leakage and inflated Type I error, making them unsuitable for unbiased discovery. For DE analysis, the performance of unsupervised methods varied with case-control sample-size imbalance. Unsupervised gene-wise methods generally maintained appropriate Type I error control and achieved higher power than subject-wise methods, which were conservative under balanced designs and lost Type I error control under severe imbalance. Meta-analysis combining study-specific $P$-values also controlled Type I error well and provided competitive power. For outcome prediction, gene-wise and subject-wise methods performed comparably, with ComBat performing best overall. Quantile normalization (QN) offers a practical advantage for prospective prediction because new samples can be normalized without re-normalizing existing samples or refitting the model. Overall, our results support unsupervised gene-wise methods, particularly XPN, limma, and RNABC, for DE and clustering, and ComBat and limma for prediction, with QN as a practical option for prospective prediction.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag677",
+    "date": "2026-11-01",
+    "authors": "Sun X, Zhang Y, Liu C, Zheng X, Zou F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43165568",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13854525",
+    "pmid": "43165568",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "batch correction",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "batch correction",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5969,
+    "collected_at": "2026-12-19T12:16:55.128433+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag677"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9f9aa843679db60f7025c3e4064160cab19525c5835175697381e79b148b1ea7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4c3a5f17abbdee73ecd2162cd7825596476c4fab03b315a729e358574f26bf5c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロアレイおよびバルクRNA-seqデータのクロスプラットフォーム統合に向けたバッチ補正手法の評価",
+    "abstract_ja": "複雑なヒト疾患においては、統計的検出力の向上と頑健なリスク予測モデルの開発のため、研究間にわたる遺伝子発現の統合解析が必要となる。しかし、プラットフォーム固有の技術的差異やその他のバッチ効果により、マイクロアレイデータとRNA-seqデータの整合化は依然として困難な課題である。本研究では、マイクロアレイデータとバルクRNA-seqデータを統合するための13種類のバッチ効果補正手法を評価し、データ処理の容易さに応じて、教師なしの被験者単位手法、教師なしの遺伝子単位手法、および教師あり手法に分類した。性能評価は、4組の実マイクロアレイ-RNA-seqデータセットおよびシミュレーション研究を用い、分布アライメント、クラスタリング、アウトカム予測、および発現変動（DE）解析の観点から行った。教師あり手法は良好なアライメントとクラスタリングを実現したが、情報漏洩が生じ、第一種過誤が増大したため、バイアスのない疾患発見には適さなかった。DE解析においては、教師なし手法の性能は症例対照サンプルサイズの不均衡によって変動した。教師なしの遺伝子単位手法は一般に適切な第一種過誤制御を維持し、被験者単位手法よりも高い検出力を示した。一方、被験者単位手法はバランスの取れた設計下では保守的であったが、深刻な不均衡下では第一種過誤制御が損なわれた。研究固有の$P$値を組み合わせたメタ解析においても、第一種過誤は良好に制御され、競争力のある検出力が得られた。アウトカム予測においては、遺伝子単位手法と被験者単位手法は同等の性能を示し、全体としてComBatが最も優れた結果となった。分位点正規化（QN）は、既存サンプルの再正規化やモデルの再学習を行うことなく新規サンプルを正規化できるため、前向き予測において実用的な利点がある。総じて、本研究の結果は、DEおよびクラスタリングには教師なしの遺伝子単位手法（特にXPN、limma、RNABC）を、予測にはComBatおよびlimmaを支持するものであり、前向き予測においてはQNが実用的な選択肢となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1093/bioinformatics/btag878",
+    "title": "PSSKB: a database of annotated protein structural motifs from AI-based recognition.",
+    "abstract": "SummaryStructural motifs, or supersecondary structures, are compact, spatially conserved protein fragments that serve as folding nuclei and scaffolds for designing artificial antibodies (affibodies, DARPins). Despite their importance, no specialized database has systematically combined geometric, physicochemical, and biological annotations for these motifs. Here, we present PSSKB (Protein Supersecondary Structure Knowledge Base), a publicly accessible resource comprising over 5.15 million structural entries for the 50 most prevalent motif types extracted from the PDB. Each entry is annotated with 37 unique features, including the radius of gyration, solvent-accessible surface area, hydrogen bonds, hydrophobic interactions, and binding sites. The database enables flexible searching, sorting, and statistical analysis of large datasets and integrates structural analysis tools for identifying spatially similar structures and in silico modeling of amino acid substitutions and post-translational modifications. The database is populated using a neural network algorithm based on a structural alphabet.Availability and implementationThe PSSKB structural motifs database is freely available at https://psskb.org/structural-elements under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. The web interface offers both basic and advanced search options, 3D visualization through NGL Viewer, and individual motif pages featuring four functional tabs (3D View, Substitutions, Modifications, Similar Motifs). Programmatic access is provided via a REST API (https://api.psskb.org/docs/swagger_ui/#/). The source codes of SAFoldNet and SCPacker are hosted on GitHub at https://github.com/protdb/ABBNet and https://github.com/protdb/SCPacker under the MIT license.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag878",
+    "date": "2026-11-01",
+    "authors": "Nikolsky K, Rudnev V, Petrovskiy D, Kulikova L, Butkova T, Malsagova K, Kopylov A, Nakhod V, Kaysheva A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43192999",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13873379",
+    "pmid": "43192999",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "knowledge base",
+        "protein",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5958,
+    "collected_at": "2026-12-19T12:16:55.128433+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bioinformatics/btag878"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d65eac25ba5ae27da2db098ddfa41fd0ec563e8c43f07b817d391b7185a2dd94",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5482a333facd9b1fbca814f88b9e1284667d3acac4b2cc97e9b2ca97b89bf154",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PSSKB: AIベースの認識によるアノテーション済みタンパク質構造モチーフのデータベース。",
+    "abstract_ja": "概要構造モチーフ（または超二次構造）とは、コンパクトに空間的に保存されたタンパク質断片であり、人工抗体（アフィボディ、DARPin）を設計するためのフォールディング核および足場として機能する。その重要性にもかかわらず、これらのモチーフに関する幾何学的、物理化学的、および生物学的なアノテーションを体系的に統合した専用データベースは存在しなかった。本研究では、PDBから抽出した最も頻出する50種類のモチーフタイプに関する515万件以上の構造エントリを収録した、一般公開リソースであるPSSKB（Protein Supersecondary Structure Knowledge Base）を提案する。各エントリには、回転半径、溶媒アクセス可能表面積、水素結合、疎水性相互作用、および結合部位を含む37種類の固有特徴量がアノテーションされている。本データベースは、大規模データセットの柔軟な検索、ソート、および統計解析を可能にし、空間的に類似した構造の同定や、アミノ酸置換および翻訳後修飾のin silicoモデリングのための構造解析ツールを統合している。本データベースは、構造アルファベットに基づくニューラルネットワークアルゴリズムを用いて構築されている。利用可能性と実装PSSKB構造モチーフデータベースは、クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）ライセンスの下で、https://psskb.org/structural-elements にて無料で利用可能である。ウェブインターフェースでは、基本および高度な検索オプション、NGL Viewerによる3D可視化、および4つの機能タブ（3D View、Substitutions、Modifications、Similar Motifs）を備えた個別のモチーフページが提供されている。プログラムによるアクセスはREST API（https://api.psskb.org/docs/swagger_ui/#/）を介して提供される。SAFoldNetおよびSCPackerのソースコードは、MITライセンスの下でGitHubの https://github.com/protdb/ABBNet および https://github.com/protdb/SCPacker でホストされている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/f1000research.181695.1",
+    "title": "Chloroplast genome assembly of Archidendron pauciflorum and Parkia speciosa (Fabaceae)",
+    "abstract": "Background Poor survival of  Archidendron pauciflorum and  Parkia speciosa in off-site plantings is often attributed to genetic factors that affect adaptability. The Chloroplast genome encodes important proteins involved in environmental responses, yet information on these genomes remains unstudied for both species. Therefore, this study aims to assemble the chloroplast genomes of  A. pauciflorum and  P. speciosa a nd analyze their phylogenetic relationship with other Fabaceae species. Methods DNA of  Archidendron pauciflorum and  Parkia speciosa leaf samples were extracted using CTAB method. Short-read sequencing was performed on Illumina NovaSeq 6000. Chloroplast genome assembled using GetOrganelle and annotated using GeSeq. Phylogenetic analysis was conducted using the complete chloroplast genome sequence reconstructed with IQ-Tree3 under the maximum-likelihood method. Results Sequencing generated 6.61 GB of raw data for  A. pauciflorum and 6.34 GB for  P. speciosa. The assembled chloroplast genome of  A. pauciflorum was 176,954 bp with a Large Single-Copy (LSC) region of 91.926 bp, a Small Single-Copy (SSC) region of 4.536 bp, and a pair of Inverted Repeats (IR) region of 40.232 bp (IRA) and 40.233 bp (IRB). The genome contained 113 genes, including 79 protein-coding genes, 30 tRNA genes, and 4  rrn A genes. The chloroplast genome of  P. speciosa was 162,115 bp with an LSC region of 91.286 bp, SSC region of 18.791 bp, and IR region of 26.019 bp each. The genome contained 112 genes, including 78 protein-coding genes, 30 tRNA genes, and 4  rrn A genes. Phylogenetic analysis based on the complete chloroplast genome clustered  A. pauciflorum with other  Archidendron species and  P. speciosa with other  Parkia species. Conclusions Both assembled genomes are consistent with typical angiosperm chloroplast genomes and provide additional genomic resources for Fabaceae. Phylogenetic analysis of the complete chloroplast gene sequences clearly separated  A. pauciflorum and  P. speciosa into distinct evolutionary lineages, supporting current taxonomy classifications and providing insights into chloroplast genome evolution.",
+    "journal": "",
+    "doi": "10.12688/f1000research.181695.1",
+    "date": "2026-11-04",
+    "authors": "Siregar UJ, Anita VPD, Nurianti E, Dwiyanti FG, Saidina H, Carneiro de Melo Moura C, Majiidu M, Siregar IZ, Pratama R, Gailing O.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1384235",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5952,
+    "collected_at": "2026-12-19T12:16:55.128433+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.12688/f1000research.181695.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9912f674ad2684a8465a0f9a136a760254f0171677a125dec52f4a7bac6439d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d07187ec225289ef3a29a372ffc1e71dbc70aec2fedc1185ca07c2db6c21362",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Archidendron pauciflorum および Parkia speciosa（マメ科）の葉緑体ゲノムアセンブリ",
+    "abstract_ja": "背景 場外植栽におけるArchidendron pauciflorumおよびParkia speciosaの生存率の低さは、適応性に影響を及ぼす遺伝的要因に起因することが多い。葉緑体ゲノムは環境応答に関与する重要なタンパク質をコードしているが、両種のゲノムに関する情報は依然として未解明である。したがって、本研究ではA. pauciflorumおよびP. speciosaの葉緑体ゲノムをアセンブルし、他のマメ科（Fabaceae）種との系統的関係を解析することを目的とする。方法 Archidendron pauciflorumおよびParkia speciosaの葉サンプルからCTAB法を用いてDNAを抽出した。Illumina NovaSeq 6000を用いてショートリードシーケンシングを行った。GetOrganelleを用いて葉緑体ゲノムをアセンブルし、GeSeqを用いてアノテーションを行った。系統解析は、最尤法に基づきIQ-Tree3で再構築した完全な葉緑体ゲノム配列を用いて実施した。結果 シーケンシングにより、A. pauciflorumで6.61 GB、P. speciosaで6.34 GBの生データが得られた。アセンブルされたA. pauciflorumの葉緑体ゲノムは176,954 bpであり、Large Single-Copy (LSC) 領域が91.926 bp、Small Single-Copy (SSC) 領域が4.536 bp、および一対の逆反復領域 (IR) が40.232 bp (IRA) と40.233 bp (IRB) であった。ゲノムには、タンパク質コード遺伝子79個、tRNA遺伝子30個、およびrrn A遺伝子4個を含む計113個の遺伝子が含まれていた。P. speciosaの葉緑体ゲノムは162,115 bpであり、LSC領域が91.286 bp、SSC領域が18.791 bp、IR領域が26.019 bpであった。ゲノムには、タンパク質コード遺伝子78個、tRNA遺伝子30個、およびrrn A遺伝子4個を含む計112個の遺伝子が含まれていた。完全な葉緑体ゲノムに基づく系統解析の結果、A. pauciflorumは他のArchidendron属種と、P. speciosaは他のParkia属種とそれぞれクラスターを形成した。結論 アセンブルされた両ゲノムは、典型的な被子植物の葉緑体ゲノムと一致しており、マメ科（Fabaceae）にとって新たなゲノムリソースを提供するものである。完全な葉緑体遺伝子配列の系統解析により、A. pauciflorumとP. speciosaは明確に異なる進化系統へと分離され、現在の分類学的分類を支持するとともに、葉緑体ゲノムの進化に関する知見が得られた。"
+  },
+  {
+    "id": "10.1111/1462-2920.70527",
+    "title": "Host Senescence and Urbanized Conditions Drive Bacterial Communities of the Freshwater Sponge Spongilla lacustris",
+    "abstract": "Spatio‐temporal changes in the bacterial microbiome of the freshwater sponge Spongilla lacustris were investigated across contrasted urban canals. Microbiome structure was mainly driven by host senescence over time, while spatial differences were linked to differences in nutrient concentrations. Bleached sponges were characterized by an increased β‐diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle.\n\nABSTRACT\nFreshwater sponge holobionts remain poorly characterized despite their ecological importance and exposure to strong anthropogenic pressures. Here, we investigated spatio‐temporal dynamics of the bacterial microbiome within the freshwater sponge Spongilla lacustris across three sites with contrasting nutrient levels in the urban and peri‐urban canal systems of Leiden (the Netherlands). Sponge and freshwater samples were collected every 2 weeks from October to December 2021, covering major stages of the adult sponge life cycle (gemmulation, bleaching and senescence). Using 16S rRNA gene metabarcoding, major differences in the sponge microbiome diversity were observed through temporal dynamics, being associated with host physiological changes. Senescent and bleached sponges were characterized by an increased β‐diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle. A wide range of biomarker taxa were associated with this bleached stage and may correspond to opportunistic microbial scavengers degrading organic matter released during host decomposition. Spatial patterns were also observed: ammonium‐ and phosphate‐enriched sites harboured a limited number of discriminant taxa, characterized primarily as denitrifiers and methanotrophs. Within the limited Spatio‐Temporal Scale of this study, these results indicate that S. lacustris microbiomes are primarily shaped by host senescence, while environmental eutrophication influences specific taxa, though other factors may become more relevant at broader scales. These findings provide new insights into freshwater sponge holobiont ecology under urbanized conditions.\n\nSpatio-temporal changes in the bacterial microbiome of the freshwater sponge Spongilla lacustris were investigated across contrasted urban canals. Microbiome structure was mainly driven by host senescence over time, while spatial differences were linked to differences in nutrient concentrations. Bleached sponges were characterized by an increased β-diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle.\n\nABSTRACT\nFreshwater sponge holobionts remain poorly characterized despite their ecological importance and exposure to strong anthropogenic pressures. Here, we investigated spatio-temporal dynamics of the bacterial microbiome within the freshwater sponge Spongilla lacustris across three sites with contrasting nutrient levels in the urban and peri-urban canal systems of Leiden (the Netherlands). Sponge and freshwater samples were collected every 2 weeks from October to December 2021, covering major stages of the adult sponge life cycle (gemmulation, bleaching and senescence). Using 16S rRNA gene metabarcoding, major differences in the sponge microbiome diversity were observed through temporal dynamics, being associated with host physiological changes. Senescent and bleached sponges were characterized by an increased β-diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle. A wide range of biomarker taxa were associated with this bleached stage and may correspond to opportunistic microbial scavengers degrading organic matter released during host decomposition. Spatial patterns were also observed: ammonium- and phosphate-enriched sites harboured a limited number of discriminant taxa, characterized primarily as denitrifiers and methanotrophs. Within the limited Spatio-Temporal Scale of this study, these results indicate that S. lacustris microbiomes are primarily shaped by host senescence, while environmental eutrophication influences specific taxa, though other factors may become more relevant at broader scales. These findings provide new insights into freshwater sponge holobiont ecology under urbanized conditions.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70527",
+    "date": "2026-12-18",
+    "authors": "Chloën Lhomme, \nBenoit Paix, \nNicole J. de Voogd",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70527?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "methanotroph",
+        "methanotrophs",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7219,
+    "collected_at": "2026-12-19T12:27:27.340242+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1462-2920.70527"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b1c9b02db9a249178340bfd8efd39d42d73ed308959a5d009c9fa2e360e0f3a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a22278ae377ddec0e1f3fc420c0256368f2af7665eaa7b5084a9b1a92506cff1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:49:04.120341+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "宿主の老化と都市化条件が淡水海綿 Spongilla lacustris の細菌群集を駆動する",
+    "abstract_ja": "淡水海綿 Spongilla lacustris の細菌マイクロバイオームにおける時空間的変化を、対照的な都市運河において調査した。マイクロバイオーム構造は主に時間経過に伴う宿主の老化によって規定されていた一方、空間的な差異は栄養濃度の差に関連していた。白化した海綿はβ多様性の分散の増大を特徴としており、これはアンナ・カレニナ原理に従った潜在的な老化プロセスと整合していた。\n\n要旨\n淡水海綿のホロビオントは、その生態学的重要性や強い人為的圧力にさらされているにもかかわらず、十分に解明されていない。本研究では、オランダ・ライデンの都市および都市周辺の運河系において、栄養レベルが対照的な3つの地点を対象に、淡水海綿 Spongilla lacustris の細菌マイクロバイオームの時空間的動態を調査した。海綿および淡水の試料は、2021年10月から12月にかけて2週間ごとに採取され、成体海綿のライフサイクルの主要な段階（形成期、白化期、老化期）をカバーした。16S rRNA遺伝子メタバーコーディングを用いた解析により、時間動態を通じて海綿マイクロバイオームの多様性に顕著な差異が認められ、これらは宿主の生理的変化に関連していた。老化期および白化期の海綿は、β多様性の分散の増大を特徴としており、これはアンナ・カレニナ原理に従った潜在的な老化プロセスと整合していた。広範なバイオマーカー分類群がこの白化段階に関連しており、これらは宿主の分解過程で放出される有機物を分解する日和見的な微生物スカベンジャーに対応している可能性がある。また、空間的なパターンも観察された。アンモニウムおよびリン酸が富化した地点では、主に脱窒菌およびメタン酸化菌として特徴づけられる識別的な分類群が限定的に認められた。本研究の限定的な時空間スケールにおいて、これらの結果は、S. lacustris のマイクロバイオームが主に宿主の老化によって形成される一方で、環境の富栄養化が特定の分類群に影響を与えるが、より広範なスケールでは他の要因がより重要になる可能性があることを示している。これらの知見は、都市化条件下における淡水海綿ホロビオントの生態学に新たな知見を与えるものである。\n\n淡水海綿 Spongilla lacustris の細菌マイクロバイオームにおける時空間的変化を、対照的な都市運河において調査した。マイクロバイオーム構造は主に時間経過に伴う宿主の老化によって規定されていた一方、空間的な差異は栄養濃度の差に関連していた。白化した海綿は、β多様性の分散の増大を特徴としており、これはアンナ・カレニナ原理に従った潜在的な老化プロセスと整合していた。\n\n要旨\n淡水海綿のホロビオントは、その生態学的重要性や強い人為的圧力にさらされているにもかかわらず、十分に解明されていない。本研究では、オランダ・ライデンの都市および都市周辺の運河系において、栄養レベルが対照的な3つの地点を対象に、淡水海綿 Spongilla lacustris の細菌マイクロバイオームの時空間的動態を調査した。海綿および淡水の試料は、2021年10月から12月にかけて2週間ごとに採取され、成体海綿のライフサイクルの主要な段階（形成期、白化期、老化期）をカバーした。16S rRNA遺伝子メタバーコーディングを用いた解析により、時間動態を通じて海綿マイクロバイオームの多様性に顕著な差異が認められ、これらは宿主の生理的変化に関連していた。老化期および白化期の海綿は、β多様性の分散の増大を特徴としており、これはアンナ・カレニナ原理に従った潜在的な老化プロセスと整合していた。広範なバイオマーカー分類群がこの白化段階に関連しており、これらは宿主の分解過程で放出される有機物を分解する日和見的な微生物スカベンジャーに対応している可能性がある。また、空間的なパターンも観察された。アンモニウムおよびリン酸が富化した地点では、主に脱窒菌およびメタン酸化菌として特徴づけられる識別的な分類群が限定的に認められた。本研究の限定的な時空間スケールにおいて、これらの結果は、S. lacustris のマイクロバイオームが主に宿主の老化によって形成される一方で、環境の富栄養化が特定の分類群に影響を与えるが、より広範なスケールでは他の要因がより重要になる可能性があることを示している。これらの知見は、都市化条件下における淡水海綿ホロビオントの生態学に新たな知見を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774975",
+    "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+    "abstract": "A detailed understanding of how genetic variation at the DNA level translates into phenotypic variations at complex traits may help identifying novel genes that are targets for drug development in human medicine, or are targets for selection decisions in animals and plants. Network inference methods arise naturally to reveal complex relationships among the genes gene regulatory networks, as well as between genes and DNA segments. In this study, using simulations and real data, we propose a Bayesian graphical method based on structural equation models, and introduce the associated software tool, GRN.jl, for simultaneous gene regulatory network inference and eQTL mapping at scale. We compared the accuracy and time use with those for the state-of-the-art alternative, ssemQr, and found that GRN.jl was better at reconstructing the gene regulatory network for gene-gene effects, and competitive for finding eQTL. Meanwhile, the median computation times of GRN.jl relative to those of ssemQr was approximately 14-fold. We also showed using real data that GRN.jl finds eQTL similar to the classical genome-wide association approach for gene expressions, while being more conservative, which may mean more reliable results.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774975",
+    "date": "2026-12-19",
+    "authors": "Poulsen, B., Lopez-Carbonell, D., Karaman, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference",
+        "method",
+        "simulation",
+        "software",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7220,
+    "collected_at": "2026-12-19T12:27:27.340242+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774975"
+    ],
+    "translation": {
+      "title": {
+        "hash": "39f7d66142c07c32c85891ea5c816eafc8673ea151811386ee33107976638d96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7af893e512bf84be9139b3696ff34226f0b557e285939acca53a1aeb3cd726c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝子調節ネットワークの統合的再構築とeQTLマッピングのためのスケーラブルなベイズ構造方程式モデリングフレームワーク",
+    "abstract_ja": "DNAレベルの遺伝的変異が複雑な形質の表現型変異にどのように反映されるかを詳細に理解することは、ヒト医学における創薬標的、あるいは動物や植物における選抜判断の標的となる新規遺伝子の同定に役立つ可能性がある。遺伝子調節ネットワーク内の遺伝子間、および遺伝子とDNAセグメント間の複雑な関係性を明らかにするために、ネットワーク推論手法が自然に導き出される。本研究では、シミュレーションと実データを用い、構造方程式モデルに基づくベイズグラフィカル手法を提案するとともに、大規模な遺伝子調節ネットワーク推論とeQTLマッピングを同時に行うための関連ソフトウェアツールGRN.jlを紹介する。最先端の代替手法であるssemQrと精度および所要時間を比較した結果、GRN.jlは遺伝子間効果の遺伝子調節ネットワークの再構築においてより優れており、eQTLの検出においても遜色ないことが分かった。一方、ssemQrと比較したGRN.jlの計算時間の中央値は約14倍であった。また、実データを用いて、GRN.jlが遺伝子発現に関して従来のゲノムワイド関連解析法と同様にeQTLを検出しつつ、より保守的な手法であるため、より信頼性の高い結果が得られる可能性があることを示した。"
   }
 ];
