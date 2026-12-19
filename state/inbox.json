@@ -648395,5 +648395,120 @@
     "related_dois": [
       "10.1093/bib/bbag677"
     ]
+  },
+  {
+    "id": "10.1111/1462-2920.70527",
+    "title": "Host Senescence and Urbanized Conditions Drive Bacterial Communities of the Freshwater Sponge Spongilla lacustris",
+    "abstract": "Spatio‐temporal changes in the bacterial microbiome of the freshwater sponge Spongilla lacustris were investigated across contrasted urban canals. Microbiome structure was mainly driven by host senescence over time, while spatial differences were linked to differences in nutrient concentrations. Bleached sponges were characterized by an increased β‐diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle.\n\nABSTRACT\nFreshwater sponge holobionts remain poorly characterized despite their ecological importance and exposure to strong anthropogenic pressures. Here, we investigated spatio‐temporal dynamics of the bacterial microbiome within the freshwater sponge Spongilla lacustris across three sites with contrasting nutrient levels in the urban and peri‐urban canal systems of Leiden (the Netherlands). Sponge and freshwater samples were collected every 2 weeks from October to December 2021, covering major stages of the adult sponge life cycle (gemmulation, bleaching and senescence). Using 16S rRNA gene metabarcoding, major differences in the sponge microbiome diversity were observed through temporal dynamics, being associated with host physiological changes. Senescent and bleached sponges were characterized by an increased β‐diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle. A wide range of biomarker taxa were associated with this bleached stage and may correspond to opportunistic microbial scavengers degrading organic matter released during host decomposition. Spatial patterns were also observed: ammonium‐ and phosphate‐enriched sites harboured a limited number of discriminant taxa, characterized primarily as denitrifiers and methanotrophs. Within the limited Spatio‐Temporal Scale of this study, these results indicate that S. lacustris microbiomes are primarily shaped by host senescence, while environmental eutrophication influences specific taxa, though other factors may become more relevant at broader scales. These findings provide new insights into freshwater sponge holobiont ecology under urbanized conditions.\n\nSpatio-temporal changes in the bacterial microbiome of the freshwater sponge Spongilla lacustris were investigated across contrasted urban canals. Microbiome structure was mainly driven by host senescence over time, while spatial differences were linked to differences in nutrient concentrations. Bleached sponges were characterized by an increased β-diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle.\n\nABSTRACT\nFreshwater sponge holobionts remain poorly characterized despite their ecological importance and exposure to strong anthropogenic pressures. Here, we investigated spatio-temporal dynamics of the bacterial microbiome within the freshwater sponge Spongilla lacustris across three sites with contrasting nutrient levels in the urban and peri-urban canal systems of Leiden (the Netherlands). Sponge and freshwater samples were collected every 2 weeks from October to December 2021, covering major stages of the adult sponge life cycle (gemmulation, bleaching and senescence). Using 16S rRNA gene metabarcoding, major differences in the sponge microbiome diversity were observed through temporal dynamics, being associated with host physiological changes. Senescent and bleached sponges were characterized by an increased β-diversity dispersion, consistent with a potential senescence process following the Anna Karenina principle. A wide range of biomarker taxa were associated with this bleached stage and may correspond to opportunistic microbial scavengers degrading organic matter released during host decomposition. Spatial patterns were also observed: ammonium- and phosphate-enriched sites harboured a limited number of discriminant taxa, characterized primarily as denitrifiers and methanotrophs. Within the limited Spatio-Temporal Scale of this study, these results indicate that S. lacustris microbiomes are primarily shaped by host senescence, while environmental eutrophication influences specific taxa, though other factors may become more relevant at broader scales. These findings provide new insights into freshwater sponge holobiont ecology under urbanized conditions.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70527",
+    "date": "2026-12-18",
+    "authors": "Chloën Lhomme, \nBenoit Paix, \nNicole J. de Voogd",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70527?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "methanotroph",
+        "methanotrophs",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7219,
+    "collected_at": "2026-12-19T12:27:27.340242+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1462-2920.70527"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.17.774975",
+    "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+    "abstract": "A detailed understanding of how genetic variation at the DNA level translates into phenotypic variations at complex traits may help identifying novel genes that are targets for drug development in human medicine, or are targets for selection decisions in animals and plants. Network inference methods arise naturally to reveal complex relationships among the genes gene regulatory networks, as well as between genes and DNA segments. In this study, using simulations and real data, we propose a Bayesian graphical method based on structural equation models, and introduce the associated software tool, GRN.jl, for simultaneous gene regulatory network inference and eQTL mapping at scale. We compared the accuracy and time use with those for the state-of-the-art alternative, ssemQr, and found that GRN.jl was better at reconstructing the gene regulatory network for gene-gene effects, and competitive for finding eQTL. Meanwhile, the median computation times of GRN.jl relative to those of ssemQr was approximately 14-fold. We also showed using real data that GRN.jl finds eQTL similar to the classical genome-wide association approach for gene expressions, while being more conservative, which may mean more reliable results.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774975",
+    "date": "2026-12-19",
+    "authors": "Poulsen, B., Lopez-Carbonell, D., Karaman, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference",
+        "method",
+        "simulation",
+        "software",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7220,
+    "collected_at": "2026-12-19T12:27:27.340242+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774975"
+    ]
   }
 ]
