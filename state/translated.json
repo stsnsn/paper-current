@@ -435523,5 +435523,274 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "コンゴシジン生合成クラスターを中央染色体区画へ移行させると、天然宿主であるStreptomyces ambofaciensにおいて遺伝子発現と抗生物質産生が亢進する。",
     "abstract_ja": "要旨Streptomyces属細菌は、複雑なライフサイクルと、抗生物質を含む特化した代謝物の旺盛な産生で知られている。その線状染色体は空間的に区画化されており、中央領域に高度に保存され発現している遺伝子が含まれる一方、末端領域には保存性が低く発現量の少ない配列が存在し、多くの場合、特化した代謝物生合成遺伝子クラスターが豊富に含まれている。ゲノム構造と遺伝子発現の関係を調べるため、Streptomyces ambofaciensにおいて、コンゴシジン抗生物質生合成遺伝子クラスター（CGC）を本来の末端位置から中央区画へと再配置した。この再配置により、対数増殖期および代謝分化後のいずれにおいても、元の末端位置と比較してCGCの転写が促進され、コンゴシジンの産生量が50%増加した。3次元レベルでは、再配置後のCGC部位と本来のCGC部位の両方に転写誘導ドメインが形成され、より大きなスケールで明確な境界が構築された。特筆すべきは、定常期への移行期に中央区画でこのような境界が形成されても、アーム間の接触が妨げられたり、隣接する遺伝子の発現に影響を与えたりしなかったことである。これらの結果は、末端クラスターを中央染色体区画に再配置することで、代謝分化の開始時に染色体の凝縮度を変化させることなく、転写にとってより好適な環境が提供されることを示しており、本来の宿主における抗生物質産生を向上させる有望な戦略となる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1350",
+    "title": "MAT1 actively regulates RNA polymerase II phosphorylation during transcription initiation",
+    "abstract": "AbstractThe cyclin-dependent kinase (CDK)-activating kinase (CAK) complex, comprising CDK7, Cyclin H, and MAT1, is vital for the regulation of the cell cycle and transcription. Targeting the C-terminal domain (CTD) of RNA polymerase II (RNAP II) by the CAK is an essential process in transcription initiation. Within CAK, CDK7 activation by Cyclin H follows a canonical CDK–Cyclin mechanism, whereas MAT1 was shown to further stabilize the complex, thereby contributing to CAK activation. Here, using a combination of functional mutagenesis, biochemical analysis, and cryo-EM, we delineate an effect of MAT1 residues on the catalytic efficiency of CAK in processing heptad repeats of RNAP II suggesting a direct effect on transcription. Curiously, the A292E variant also affects phosphorylation of the cell-cycle substrate CDK2 although to a lesser extent. We further show that both T-loop phosphorylation and MAT1 stabilization contribute toward adopting an active T-loop conformation. Our data thus demonstrate MAT1’s involvement in CAK complex and T-loop stabilization but additionally indicate an unanticipated more direct function of MAT1 in CTD phosphorylation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1350",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1350/9252888?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7178,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1350"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5f9adbd89d7dbbe55ccedba7ebe2f235a1d8cfc6959b2530e0ab18142c701147",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5ff11e107db3049767580e8f150140c74ae3af7d8bebb5cc028ea0d0ea631826",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MAT1は転写開始時にRNAポリメラーゼIIのリン酸化を能動的に調節する。",
+    "abstract_ja": "要旨CDK7、Cyclin H、およびMAT1からなるサイクリン依存性キナーゼ（CDK）活性化キナーゼ（CAK）複合体は、細胞周期および転写の調節において不可欠である。CAKによるRNAポリメラーゼII（RNAP II）のC末端ドメイン（CTD）への標的化は、転写開始における必須の過程である。CAK内において、Cyclin HによるCDK7の活性化は典型的なCDK–サイクリン機構に従うが、一方でMAT1は複合体をさらに安定化させ、それによってCAKの活性化に寄与することが示されている。本研究では、機能的変異導入、生化学的解析、およびクライオ電子顕微鏡法を組み合わせて、RNAP IIのヘプタッドリピートをプロセシングする際のCAKの触媒効率に対するMAT1残基の影響を明らかにし、これが転写に直接的な影響を及ぼすことを示唆した。興味深いことに、A292E変異体は、程度は低いものの、細胞周期基質であるCDK2のリン酸化にも影響を及ぼす。さらに、Tループのリン酸化とMAT1による安定化の双方が、活性型Tループコンフォメーションの採用に寄与していることを示す。以上のデータは、CAK複合体およびTループの安定化におけるMAT1の関与を実証するとともに、CTDのリン酸化におけるMAT1の予期せぬより直接的な機能を示唆するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1322",
+    "title": "Split-and-invert: a novel strategy for leak-proof inducible gene expression",
+    "abstract": "AbstractInducible expression systems are essential tools in molecular biology; however, basal leakiness remains an inherent limitation. We demonstrated that any inducible system inevitably exhibits background expression if an intact coding sequence (CDS) is present. To eliminate this leak, we developed a novel system, Induction by Inversion (IBI), in which a single CDS is split into two exons arranged in opposite orientations. This design prevents full-length protein expression in the uninduced state, whereas Cre recombinase–mediated inversion restores the correct promoter–exon1–intron–exon2 structure to activate expression. Unexpectedly, CreERT2 displayed substantial basal recombination in stable cell lines, causing inversion even without 4-hydroxytamoxifen treatment. Here, we engineered ER50CreERT2, a variant that retains inducible activity but exhibits reduced basal activity. Polyclonal HEK293T, HeLa, and B16F10 cells transduced with IBI3-EGFP and ER50CreERT2 lentiviruses showed EGFP(+) populations of 0.5%–1.7% uninduced and 76–96% induced, and clonal lines with 0.03% leak and 100% induction were readily obtained. The IBI system maintained an extremely low leak over long periods and enabled successful applications in inducible suicidal gene expression and CRISPR/Cas9 genome editing. Compared with Tet3G, lox-stop-lox, and flip-excision systems, IBI-Luc achieved 5–800-fold higher induction ratios, establishing IBI as a superior platform for precise, leak-free gene control.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1322",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1322/9252877?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7179,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1322"
+    ],
+    "translation": {
+      "title": {
+        "hash": "770d0c7a9952a1a4cabce40e8f7167716161deee0a845bf3ee1f90318d7bde24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2eab62fd6713f9dabb950fdedae983297d846f3aab49434b2c05fd7e1645f3f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スプリット・アンド・インバート：漏出のない誘導性遺伝子発現のための新規戦略",
+    "abstract_ja": "要旨誘導性発現系は分子生物学において不可欠なツールであるが、基底的なリーキーネスが固有の制限となっている。我々は、完全なコーディング配列（CDS）が存在する場合、いかなる誘導性系においても必然的にバックグラウンド発現が生じることを実証した。このリーキーネスを排除するため、我々は単一のCDSを逆向きに配置された2つのエキソンに分割する新規システム、Induction by Inversion（IBI）を開発した。この設計により、非誘導状態での全長タンパク質発現が防止される一方、Creリコンビナーゼ介在性のインバージョンは、正しいプロモーター–エキソン1–イントロン–エキソン2構造を復元して発現を活性化させる。予想外にも、CreERT2は安定細胞株において顕著な基底的組換えを示し、4-ヒドロキシタモキシフェン処理を行わなくてもインバージョンを引き起こした。ここで我々は、誘導活性を保持しつつ基底活性を低下させた変異体であるER50CreERT2を作製した。IBI3-EGFPおよびER50CreERT2レンチウイルスをトランスデュースしたポリクローナルHEK293T、HeLa、およびB16F10細胞では、EGFP(+)集団の0.5%～1.7%が非誘導、76%～96%が誘導となり、0.03%のリーキーネスと100%の誘導を示すクローナル株を容易に得ることができた。IBIシステムは長期間にわたって極めて低いリーキーネスを維持し、誘導性自殺遺伝子発現およびCRISPR/Cas9ゲノム編集への応用に成功した。Tet3G、lox-stop-lox、およびflip-excisionシステムと比較して、IBI-Lucは5～800倍高い誘導比を達成し、IBIを精密でリーキーネスのない遺伝子制御のための優れたプラットフォームとして確立した。"
+  },
+  {
+    "id": "10.1093/nar/gkag1255",
+    "title": "mRNAfold: co-optimization of global stability, local structure, and codon choice via suboptimal folding",
+    "abstract": "AbstractmRNA medicines hold great promise, but designing sequences with high translation efficiency, robust stability, and manufacturability remains challenging due to the vast combinatorial space of synonymous coding sequences. Computational approaches like mRNA folding algorithms have emerged as powerful tools for co-optimizing stability and translation efficiency, yet current methods face limitations. Here, we present “mRNAfold”, an improved mRNA folding algorithm and software package that addresses these gaps by enabling efficient exploration of diverse near-optimal solutions, incorporating untranslated regions, parallel execution, and control over local structural features. Thermodynamically optimized mRNAs from mRNAfold demonstrated 30%–40% lower degradation rates in-solution than those generated by simple GC maximization for the same encoded protein. Additionally, mRNAs designed to vary local structure near the start codon while maintaining consistent structure and codon optimality elsewhere revealed a complex relationship between local structure near the start codon and protein production in cells. We observed no impact of start codon region structure for mRNAs with high codon optimality, but it did impact protein production for mRNAs with lower codon optimality. Together, these results underscore the potential of structure-aware, multiobjective design to improve mRNA medicines and offer a framework for exploring how sequence, structure, and expression are interrelated.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1255",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1255/9252875?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7180,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1255"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4f4254b44f165c1301e16251060000c66f471884af7f40113492d327253c8148",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c59ac9c0da3fc870dc60cd2505945984809c5fc0c68d4dbfeeac3c2226044336",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNAfold: サブオプティマルフォールディングによる大域的安定性、局所構造、およびコドン選択の共最適化",
+    "abstract_ja": "抄録mRNA医薬品は大きな可能性を秘めているが、同義コーディング配列の組み合わせ空間が膨大であるため、翻訳効率が高く、堅牢な安定性と製造性を備えた配列を設計することは依然として困難な課題である。mRNAフォールディングアルゴリズムなどの計算手法は、安定性と翻訳効率を共最適化するための強力なツールとして登場したが、現行の手法には限界がある。本報では、未翻訳領域の組み込み、並列実行、および局所的な構造的特徴の制御により、多様な準最適解を効率的に探索することを可能にし、これらの課題を解消する改良型mRNAフォールディングアルゴリズムおよびソフトウェアパッケージ「mRNAfold」を提案する。mRNAfoldを用いて熱力学的に最適化したmRNAは、同一のタンパク質をコードする場合、単純なGC最大化によって生成されたmRNAと比較して、溶液中での分解率が30%～40%低下した。さらに、他の部位では一貫した構造とコドン最適性を維持しつつ、開始コドン近傍の局所構造を変化させるように設計されたmRNAは、開始コドン近傍の局所構造と細胞内でのタンパク質産生との間に複雑な関係があることを明らかにした。コドン最適性の高いmRNAにおいては、開始コドン領域の構造による影響は認められなかったが、コドン最適性の低いmRNAではタンパク質産生に影響を及ぼした。以上の結果は、構造認識型の多目的設計がmRNA医薬品を改善する可能性を裏付けるとともに、配列、構造、および発現がどのように相互に関連しているかを探索するための枠組みを提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1387",
+    "title": "KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction",
+    "abstract": "AbstractMotif discovery and binding-site prediction in DNA and RNA are central to regulatory genomics, yet methods are split between interpretable but rigid position weight matrices and high-performing but opaque machine-learning models. We present KDM, a unifying framework representing both motifs and sequences as probability distributions over a shared k-mer dictionary, embedded via the Hellinger transformation. This common geometry enables motif-sequence scoring, motif–motif comparison, de novo discovery, and binding prediction with a single primitive, the Bhattacharyya coefficient. On this representation, we build KDMMap for positional enrichment, KDMMatch for information-content-aware motif matching, KDMFind for unsupervised motif discovery via projective non-negative matrix factorization, and KDM-LRLM for binding prediction with Lasso-regularized logistic regression. Across 1324 transcription-factor ChIP-seq and 161 RBP eCLIP experiments, KDMMap matches CentriMo’s rankings in 84% of TF and 79% of RBP experiments, and KDMMatch agrees with Tomtom’s annotation in 74.9% of TFs. On four binding-prediction datasets covering 2475 experiments, KDM-LRLM performs comparably to or better than most of ten deep-learning and three k-mer–based competitors. AI methods overtake k-mer methods only in the top quartile of training-set size, suggesting that data scale, rather than architecture, largely drives their recent dominance. KDM provides a single interpretable representation across the full motif-analysis workflow.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1387",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1387/9252871?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "RNA",
+        "framework",
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7181,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1387"
+    ],
+    "translation": {
+      "title": {
+        "hash": "39c17051cee26a8450af804a7e38c22eee922d7a0c2b8b3372a9bf7d0202942e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a6b4ba0b0c46b1b76bc3bf565c714afd65d16864802a39f14049e2b71abd2280",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:28:55.691649+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KDM: 統一的な探索・解析・結合予測に向けた、共有k-mer空間へのDNA/RNAモチーフおよび配列の埋め込み",
+    "abstract_ja": "要旨DNAおよびRNAにおけるモチーフ探索と結合部位予測は調節ゲノミクスの中核をなすが、既存の手法は、解釈可能ながらも硬直的な位置重み行列と、高性能ながらも不透明な機械学習モデルに分かれている。本研究では、ヘリンガー変換を介して組み込まれた共通のk-mer辞書上の確率分布として、モチーフと配列の双方を表現する統一的なフレームワークKDMを提案する。この共通の幾何学的構造により、Bhattacharyya係数という単一のプリミティブを用いて、モチーフ・配列スコアリング、モチーフ間比較、de novo探索、および結合予測が可能となる。この表現体系に基づき、位置エンリッチメントのためのKDMMap、情報内容を考慮したモチーフマッチングのためのKDMMatch、射影非負行列因子分解による教師なしモチーフ探索のためのKDMFind、およびLasso正則化ロジスティック回帰による結合予測のためのKDM-LRLMを構築した。1,324件の転写因子ChIP-seqおよび161件のRBP eCLIP実験において、KDMMapはTF実験の84%、RBP実験の79%でCentriMoのランキングと一致し、KDMMatchはTF実験の74.9%でTomtomのアノテーションと一致した。2,475件の実験を網羅する4つの結合予測データセットにおいて、KDM-LRLMは、10種類の深層学習手法および3種類のk-merベースの競合手法の大部分と同等か、あるいはそれ以上の性能を示した。AI手法がk-mer手法を上回ったのは訓練セットサイズの上位4分の1のケースのみであり、これはアーキテクチャよりもデータ規模が近年の優位性を主導していることを示唆している。KDMは、モチーフ解析ワークフロー全体を通じて、単一の解釈可能な表現を提供する。"
   }
 ]
