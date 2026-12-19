@@ -437365,5 +437365,85 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "CaliciTyper: ノロウイルスおよびサポウイルスのデュアルジェノタイピングとゲノムサーベイランスのためのコマンドラインツール",
     "abstract_ja": "ノロウイルスは世界的に急性胃腸炎の約18%の原因となっており、一方でサポウイルスは、特に幼児において症例の4～7%を占めている。両ウイルスは、エラーを起こしやすいポリメラーゼと、ポリメラーゼおよびカプシド遺伝子間の頻繁な組換えにより、急速に進化する。新興変異株は時間的集団免疫を回避するため、サーベイランスおよびアウトブレイク時には、両領域のデュアルタイピングが必要となる。多くの研究室がノロウイルスに限定されたウェブポータルやパイプラインに依存しており、日常的なサーベイランスにおけるスループットと再現性が制限されている。したがって、両属を大規模かつ再現性高くタイピングするためのソフトウェアが求められている。本報では、現行の命名法に基づくノロウイルスおよびサポウイルスのデュアルタイピングのための、初のオープンソース・コンテナ型コマンドラインツールであるCaliciTyperを提案する。個別の解析モジュールにより、ノロウイルスの免疫型の割り当て、新規遺伝子型または組換えのスクリーニング、およびオプションで抗原部位のアノテーションを、厳密にノロウイルスGII.4カプシドに対して行う。性能評価は、5,986件のGenBank Caliciviridae配列（うち5,658件は非リファレンス）、ホールドアウトしたリファレンスウイルス、in silicoまたはシミュレーションによるアンプリコン、および2024年以降のゲノムと全長組換えコントロールの独立パネルを用いて実施した。NoroNetとの一致率は、ノロウイルスカプシドで99.5%、ノロウイルスポリメラーゼで99.8%、サポウイルスカプシドで95.7%であった。Leave-one-out解析では、ヒトノロウイルスの99.3%およびデュアル領域サポウイルスリファレンスの94.7%を誤割り当てなしで回収し、合成コンセンサス摂動を用いた3,283件の評価においても誤割り当ては認められなかった。サポウイルスポリメラーゼの検出率は、カプシドのみのGenBankエントリーおよび不完全なリファレンスカバレッジを反映し、低く（44.9%）なった。2024年以降のすべてのゲノムで正しい遺伝子型が得られ、分岐したノロウイルスGII.4変異株はホールドアウトまたはフラグ付けされた。合計で、44件の増幅アッセイのうち38件が98.8～100.0%の精度に達し、シミュレーションによるカプシドアンプリコンは99.9%の精度に達した。組換えスクリーニングでは、全長コントロールにおいて感度87.5%、特異度77.8%を達成した。5,986件の配列の全セットは、426メガバイトのメモリを用いて20.8分でタイピングされた。総じて、CaliciTyperは日常的なデュアルタイピングのための信頼性と再現性の高いオフラインワークフローを提供し、その組換えスクリーニングは、候補事象の系統学的確認のための扱いやすいエントリーポイントとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.17.775036",
+    "title": "Haplotype-resolved genome assembly of the Australian mulloway (Argyrosomus japonicus)",
+    "abstract": "Mulloway (Argyrosomus japonicus) is a saltwater fish species found in Australia and distributed across the Pacific and Indian Oceans. It is an important target species for recreational, commercial and cultural fisheries in Australian estuaries and coastal regions... Whole-genome data provide an ideal resource for understanding fine-scale genetic structure among populations and is useful for fisheries management approaches such as stocking, where the translocation of genes and outbreeding depression is a risk. As a complete nuclear genome sequence for Australian mulloway is currently unavailable, the primary aim of this study was to generate a high-quality reference genome. Using Hi-C and HiFi sequencing technologies, the genome sequence data reads were generated, which were used to reconstruct the whole genome through de novo assembly at the chromosomal level. The resulting high-quality haplotype-resolved genome assembly has a total size of 696 Mb, with scaffold and contig N50 values of 30.46 Mb and 19.59 Mb, respectively. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis showed completeness scores of 99.7% for the genome and 99.6% for the proteome. Compleasm benchmarking produced similarly high completeness scores of 99.9% and 99.7% for the genome and proteome, respectively. Genome annotation identified 23,295 protein-coding genes. This study will provide a foundation for resequencing mulloway from various locations, which will help to understand the genetic structure, evolution of those populations and sustainable management of the species.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.775036",
+    "date": "2026-12-18",
+    "authors": "Subramanian, S., Freeman, M., Hughes, J., Becker, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775036v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7168,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.775036"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5f6f856811fdbf30add4f02fc175c653316939bd4284109c506d0bd74e1e6ae3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:44:17.671690+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "96f0759abf62529451b690a42e148433b6a5c31f3ed9f795246145ca4e928c89",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:44:17.671690+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オーストラリアンマルロウェイ（Argyrosomus japonicus）のハプロタイプ解析によるゲノムアセンブリ",
+    "abstract_ja": "ムロウェイ（Argyrosomus japonicus）は、オーストラリアに生息し、太平洋およびインド洋に分布する海水魚の一種である。オーストラリアの河口域や沿岸地域における遊漁、商業漁業、および文化漁業において重要な対象種となっている... 全ゲノムデータは、個体群間の微細な遺伝的構造を理解するための理想的なリソースであり、遺伝子の転座やアウトブリーディング抑制がリスクとなる放流などの漁業管理手法においても有用である。現在、オーストラリア産ムロウェイの完全な核ゲノム配列は得られていないため、本研究の主目的は高品質なリファレンスゲノムを構築することであった。Hi-CおよびHiFiシーケンシング技術を用いてゲノム配列データのリードを生成し、それらを用いて染色体レベルでのde novoアセンブリにより全ゲノムを再構築した。得られた高品質なハプロタイプ解析済みゲノムアセンブリの総サイズは696 Mbであり、スキャフォールドおよびコンティグのN50値はそれぞれ30.46 Mbおよび19.59 Mbであった。Benchmarking Universal Single-Copy Orthologs (BUSCO) 解析の結果、ゲノムの完全性スコアは99.7%、プロテオームは99.6%であった。Compleasmによるベンチマーク解析においても、ゲノムおよびプロテオームでそれぞれ99.9%および99.7%という同様に高い完全性スコアが得られた。ゲノムアノテーションにより、23,295個のタンパク質符号化遺伝子が同定された。本研究は、さまざまな地点から得られたムロウェイの再シーケンシングの基盤となり、それらの個体群の遺伝的構造や進化、および本種の持続可能な管理の理解に寄与するものである。"
   }
 ]
