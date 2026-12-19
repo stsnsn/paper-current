@@ -648694,5 +648694,118 @@
     "related_dois": [
       "10.1093/bioinformatics/btag877"
     ]
+  },
+  {
+    "id": "10.1186/s40168-026-02603-6",
+    "title": "Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life",
+    "abstract": "Background\n                     Microbial colonisation of the human body begins immediately after birth, with each body site forming a distinct ecological niche. While early gut microbial dynamics and their links to paediatric health have been extensively studied, the bacterial colonisation of the nasopharynx in early infancy remains poorly sampled and understood, particularly at the species and strain level.\n                  \n                     Results\n                     Here, we generated and analysed genomes for 925 isolates from six dominant genera in archival nasopharyngeal samples collected during periods of health from 58 infants enrolled in the Childhood Asthma Study (CAS) in Western Australia at 2, 6, and 12 months of age. Our results expanded genomic reference catalogues and resolved multiple strain clusters in dominant infant nasopharyngeal taxa. Plate-sweep metagenomics recovered four microbiome profile groups (MPGs) with age-dependent membership, consistent with prior observations while enabling high-resolution species and strain analyses. Within the recovered fraction, the dominant taxon shifted from early Staphylococcus aureus dominance to increased Moraxella catarrhalis dominance by 12 months of age. Taxa known to be sensitive to long-term frozen storage (e.g. Haemophilus) were poorly retrieved from archival samples.\n                  \n                     Conclusions\n                     Our study substantially expands the publicly available reference genome collection for cultured paediatric nasopharyngeal bacteria, revealing taxon-specific colonisation patterns within retrieved organisms. This work also provides a foundation for functional follow-up studies of the early-life nasopharyngeal microbiota and respiratory outcomes.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02603-6",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02603-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7221,
+    "collected_at": "2026-12-19T17:48:16.722941+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1186/s40168-026-02603-6"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02587-3",
+    "title": "A cascade of localized transitions drives system-wide microbial collapse",
+    "abstract": "Background\n                     Loss of resilience often precedes abrupt, catastrophic failure in complex natural systems, yet the mechanisms underlying resilience loss remain poorly understood. Here, we experimentally induce a critical transition in a model methanogenic microbial ecosystem (anaerobic bioreactor) by gradually increasing organic loading while tracking daily changes in microbial communities, metabolites, and microbial-chemical interactions inferred using empirical dynamic modeling (EDM). This approach enabled us to identify the molecular and network-level drivers of methane production collapse.\n                  \n                     Results\n                     We show that collapse does not arise from simultaneous failure across the microbial community near the tipping point. Instead, it emerges through a cascade of localized transitions involving dynamic shifts across 234 microbial populations, 154 metabolites, 85 network properties, and 48 core biochemical processes that occur sequentially and interactively as the system progresses toward collapse. This cascade progressively displaces methane-critical microbes and metabolites from network hubs, propagating disruptions that dismantle critical network architecture and impair core metabolic pathways. The cumulative effects of these localized transitions destabilize the network dynamics and are further amplified by strengthening positive feedback within the microbial–chemical interaction network, ultimately terminating methane production. Using an EDM framework, we developed a novel method to reconstruct high-resolution molecular maps of cascading transitions, enabling direct visualization of resilience loss driven by impaired key biochemical processes that ultimately lead to system collapse.\n                  \n                     Conclusion\n                     High-resolution daily monitoring of the microbiome, metabolome, and interactome, integrated with EDM-based molecular mapping, offers detailed molecular records of the collapse trajectory and reveals how localized transitions form a cascading sequence across chemical-microbial interaction networks. This approach provides a system-level perspective on the reorganization of these networks and biochemical functions associated with resilience loss and methane production collapse.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02587-3",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02587-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanogen",
+        "methanogenic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7222,
+    "collected_at": "2026-12-19T17:48:16.722941+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1186/s40168-026-02587-3"
+    ]
   }
 ]
