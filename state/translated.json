@@ -437738,5 +437738,74 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "巨大単細胞濾過摂食者Stentor roeseliiにおけるマイクロプラスチックの恒常性調節と生理学的コスト",
     "abstract_ja": "動的な子宮内膜リモデリングは、細胞の区画化と恒常性を維持している。濾過摂食を行う繊毛虫は、単一細胞内で摂取、消化、排出を協調させ、水生微生物の食物網を通じて物質とエネルギーを輸送する。マイクロプラスチックの反復的な摂取および排出が、膜のターンオーバーや細胞の恒常性にどのような影響を及ぼすかは依然として不明である。我々は、巨大繊毛虫Stentor roeseliiのクローン培養系を確立し、生細胞イメージング、摂食アッセイ、トランスクリプトミクス、および生化学的測定を組み合わせて、1 mのポリスチレン製マイクロプラスチックに対する応答を評価した。Chlamydomonas reinhardtiiと共に摂取された粒子は食物液胞に凝集し、主に細胞突起を通じて排出された。曝露された細胞は、通常の培養系では稀にしか見られない透明な接着性鞘を形成した。皮質顆粒は疎らになり、配列の規則性が低下した。外部粒子を除去した後、個体群の純増は減少し、摂食回復は遅延した。我々は377個の発現変動遺伝子を同定した。12時間時点では、Syntaxin-likeおよびAcyl_transf_3が発現低下していた一方、Patatin-likeおよびTubulin-likeは発現上昇していた。Actin-likeおよびミトコンドリアキャリア候補であるMito_carrは、12時間および24時間の双方で発現低下していた。シャペロン、ユビキチン系、およびミトコンドリアプロテアーゼ遺伝子は、呼吸鎖遺伝子とともに主に12時間時点で応答を示した。24時間時点では応答する遺伝子が減少し、サイクリンの発現に乖離が見られた。発現上昇した遺伝子は、いずれの時点においてもグルタチオン代謝に富んでおり、複数のGSTおよびAKR遺伝子が誘導されていた。24時間までに、カタラーゼおよびグルタチオンペルオキシダーゼ活性は対照レベルに近づいたが、マロンジアルデヒドは対照レベルを上回り、脂質過酸化の亢進が示唆された。これらの知見は、構造的な更新を、膜輸送、プロテオスタシス、および酸化還元調節に関わる転写応答に結びつけるものであり、曝露後も持続する生理学的コストを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774708",
+    "title": "Disruption of Streptococcus pneumoniae gtfA is associated with increased nasopharyngeal bacterial burden in murine models",
+    "abstract": "The broad metabolic capacity of Streptococcus pneumoniae can contribute to colonisation and infection, but the precise molecular factors responsible are not fully understood. Previous studies have described defects in transporter components of the raffinose-family oligosaccharide (RFO) utilisation system that were associated with differences in bacterial distribution during murine infection. Here, we investigated the role of the intracellular sucrose phosphorylase of this catabolic pathway, gtfA, during murine models of infection. Loss of gtfA in both the S. pneumoniae D39 and EF3030 strains was associated with an increased number of pneumococci in the nose of mice, suggesting that this defect may promote survival during colonisation. We further show in vitro that disruption of gtfA is associated altered capsule abundance and increased adherence to nasopharyngeal cells under raffinose-supplemented conditions in EF3030. To assess prevalence of putative loss-of-function mutations we analysed >20,000 pneumococcal genomes from the Global Pneumococcal Sequencing database. gtfA contained nonsense mutations in 248 isolates, compared with 0-56 isolates with nonsense mutations for other members of the raffinose-family oligosaccharide (RFO) utilisation pathway. Although the predicted loss-of-function gtfA variants were predominantly in serotype 3 ST180 sequences, they were not exclusive to this lineage, appearing over many years and in isolates distributed globally. Taken together, these findings identify a potential association between gtfA and increased nasopharyngeal bacterial burden using murine models.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774708",
+    "date": "2026-12-18",
+    "authors": "Whyte, K. P., McLean, K. T., Paton, J. C., Sheppard, A., Brazel, E. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774708v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7218,
+    "collected_at": "2026-12-19T06:21:40.611949+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774708"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6542d9a0a9e9159159def3ed7a607eda2393815a5cfb6562dc4eddc87c0d13ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T06:47:05.174556+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "713c9c2488b3abb6fb099b86fe005fa3d7201391a3a790a297d80433d3fb56f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T06:47:05.174556+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マウスモデルにおけるStreptococcus pneumoniae gtfAの破壊は、鼻咽頭の細菌負荷の増加と関連している。",
+    "abstract_ja": "肺炎球菌（Streptococcus pneumoniae）の広範な代謝能は、定着や感染に寄与し得るが、その具体的な分子因子は完全には解明されていない。先行研究では、ラフィノース系オリゴ糖（RFO）利用系のトランスポーター成分の欠損が、マウス感染時の細菌分布の差異に関連していることが報告されている。本研究では、マウス感染モデルにおいて、この異化経路の細胞内スクロースホスホリラーゼであるgtfAの役割を検討した。S. pneumoniaeのD39株およびEF3030株の双方においてgtfAの欠損が認められると、マウスの鼻腔内における肺炎球菌数の増加に関連しており、この欠損が定着時の生存を促進する可能性が示唆された。さらにin vitroにおいて、EF3030株のラフィノース添加条件下で、gtfAの機能喪失が莢膜量の変化および鼻咽頭細胞への接着性の亢進に関連することを示した。推定される機能喪失変異の頻度を評価するため、Global Pneumococcal Sequencingデータベースから20,000件以上の肺炎球菌ゲノムを解析した。その結果、gtfAには248株の分離株にナンセンス変異が認められたのに対し、ラフィノース系オリゴ糖（RFO）利用経路の他の構成員におけるナンセンス変異の検出数は0～56株であった。予測された機能喪失型gtfA変異は主に血清型3 ST180配列に認められたが、本系統に限定されるものではなく、長年にわたり、また世界的に分布する分離株において認められた。以上の知見を総合すると、マウスモデルを用いて、gtfAと鼻咽頭における細菌負荷の増加との間に潜在的な関連があることが明らかになった。"
   }
 ]
