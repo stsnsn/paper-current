@@ -416876,6 +416876,11 @@
         "source": "Europe PMC journals 2",
         "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "candidate"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
@@ -416883,16 +416888,16 @@
       "journal article"
     ],
     "id": "10.1093/nar/gkag1369",
-    "title": "Excision of the disease-causing C9ORF72 repeat expansion with fully chemically protected Cas12a CRISPR RNAs.",
+    "title": "Excision of the disease-causing C9ORF72 repeat expansion with fully chemically protected Cas12a CRISPR RNAs",
     "abstract": "CRISPR-Cas systems offer great potential for therapeutic correction of genetic mutations. However, persistent expression of CRISPR (clustered regularly interspaced short palindromic repeats) components delivered via viral vectors can trigger immune responses and elevate off-target risks. While transient, non-viral delivery methods, such as lipid nanoparticles, provide a safer alternative, their clinical utility is hindered by limited stability of the CRISPR RNA (crRNA) component and effective extrahepatic delivery, particularly to the brain. Chemical modification of crRNA can enhance both metabolic stability and delivery options. Here, we demonstrate that the Cas12a crRNA tolerates 2'-fluoro modifications and phosphorothioate linkage chemistry, thereby protecting all positions while maintaining robust editing. When applied to targeted removal of the GGGGCC repeat expansion that causes C9ORF72-mediated frontotemporal dementia and amyotrophic lateral sclerosis, fully chemically protected crRNA matched the performance of unmodified crRNA at repeat excision and reduction of toxic RNA foci. Our in vitro findings establish highly functional, chemically stabilized crRNA designs to help advance therapeutic gene editing using the CRISPR-Cas12a system.",
     "journal": "Nucleic Acids Research",
     "doi": "10.1093/nar/gkag1369",
-    "date": "2026-11-01",
+    "date": "2026-12-15",
     "authors": "Barber HM, Sasu EK, Eddington SB, Pater AA, Dhakal A, Bosmeny MS, Chilamkurthy R, Azzouzi FE, Garavís M, González C, Gagnon KT, Damha MJ.",
     "tags": [
       "微生物学"
     ],
-    "source_url": "https://europepmc.org/article/MED/43190383",
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1369/9242067?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "PMC13870695",
@@ -416919,29 +416924,30 @@
     "collected_at": "2026-12-16T17:57:31.332713+00:00",
     "collected_date": "2026-12-17",
     "sources": [
-      "Europe PMC journals 2"
+      "Europe PMC journals 2",
+      "https://academic.oup.com/rss/site_5127/3091.xml"
     ],
     "first_seen": "2026-12-16",
     "related_dois": [
       "10.1093/nar/gkag1369"
     ],
     "translation": {
-      "title": {
-        "hash": "29053625f1cb1db913a0f4cfe03ded6370d5f48ac743af1ddd3500e91375317c",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-16T18:42:47.548517+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "1f048ca0a5adf835f00c11127f68c0141a4f5825ff18fe305ba2a594505aa095",
         "model": "plamo-3-translate-2b",
         "date": "2026-12-16T18:42:47.548517+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "07543999e4d1e662e30ea71cd54b8a1977dc4f7a2d87c32e833ef1f113c84aa9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "CRISPR-Casシステムは、遺伝子変異の治療的矯正において大きな可能性を秘めている。しかし、ウイルスベクターを介して送達されるCRISPR（clustered regularly interspaced short palindromic repeats）構成要素の持続的な発現は、免疫応答を誘発し、オフターゲットリスクを高める可能性がある。脂質ナノ粒子などの一過性の非ウイルス性送達法はより安全な代替手段となるが、その臨床的有用性は、CRISPR RNA（crRNA）構成要素の安定性の限界や、特に脳への効果的な肝外送達によって妨げられている。crRNAの化学修飾は、代謝安定性と送達オプションの双方を向上させることができる。本研究では、Cas12a crRNAが2'-フルオロ修飾およびホスホロチオエート結合化学に耐性を示し、これにより強固な編集能を維持しつつすべての部位を保護できることを実証する。C9ORF72介在性前頭側頭型認知症および筋萎縮性側索硬化症の原因となるGGGGCCリピート伸長の標的除去に適用したところ、完全に化学的に保護されたcrRNAは、リピート切除および毒性RNAフォーカスの減少において、未修飾のcrRNAと同等の性能を示した。我々のin vitroでの知見は、CRISPR-Cas12aシステムを用いた治療的遺伝子編集の進展に寄与する、高度に機能的で化学的に安定化されたcrRNA設計を確立するものである。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "完全に化学的に保護されたCas12a CRISPR RNAを用いた、疾患の原因となるC9ORF72リピート伸長領域の切除。",
-    "abstract_ja": "CRISPR-Casシステムは、遺伝子変異の治療的矯正において大きな可能性を秘めている。しかし、ウイルスベクターを介して送達されるCRISPR（clustered regularly interspaced short palindromic repeats）構成要素の持続的な発現は、免疫応答を誘発し、オフターゲットリスクを高める可能性がある。脂質ナノ粒子などの一過性の非ウイルス性送達法はより安全な代替手段となるが、その臨床的有用性は、CRISPR RNA（crRNA）構成要素の安定性の限界や、特に脳への効果的な肝外送達によって妨げられている。crRNAの化学修飾は、代謝安定性と送達オプションの双方を向上させることができる。本研究では、Cas12a crRNAが2'-フルオロ修飾およびホスホロチオエート結合化学に耐性を示し、これにより強固な編集能を維持しつつすべての部位を保護できることを実証する。C9ORF72介在性前頭側頭型認知症および筋萎縮性側索硬化症の原因となるGGGGCCリピート伸長の標的除去に適用したところ、完全に化学的に保護されたcrRNAは、リピート切除および毒性RNAフォーカスの減少において、未修飾のcrRNAと同等の性能を示した。我々のin vitroでの知見は、CRISPR-Cas12aシステムを用いた治療的遺伝子編集の進展に寄与する、高度に機能的で化学的に安定化されたcrRNA設計を確立するものである。"
+    "title_ja": "化学的に完全に保護されたCas12a CRISPR RNAを用いた疾患原因C9ORF72リピート伸長領域の切除"
   },
   {
     "id": "10.1093/ismejo/wrag318",
@@ -432484,6 +432490,11 @@
         "source": "Europe PMC topics",
         "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "target"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
@@ -432491,17 +432502,17 @@
       "journal article"
     ],
     "id": "10.1093/nar/gkag1372",
-    "title": "Functional diversification of Z-binding domains: beyond the classical Z-nucleic acid paradigm.",
+    "title": "Functional diversification of Z-binding domains: beyond the classical Z-nucleic acid paradigm",
     "abstract": "Z-binding domains (ZBDs) have long been viewed as specialized modules that recognize left-handed Z-conformation nucleic acids (Z-NAs), a paradigm established largely from studies of the Zα domain of ADAR1 and later extended to ZBP1 and other ZBD-containing proteins. Recent findings challenge this traditional view. First, ZBDs differ substantially in their ability to recognize, stabilize, and actively induce Z-conformations. In particular, ZBP1 and several viral Zα domains efficiently recognize Z-RNA but, unlike ADAR1 Zα, exhibit little capacity to induce A-to-Z-RNA conversion despite sharing highly similar structural folds. Second, biochemical studies show that both the Zα and the enigmatic Zβ domains bind G-quadruplexes (GQs) with high affinity in vitro, suggesting that ZBDs may recognize a broader repertoire of nucleic acid topologies than previously appreciated. Together, these discoveries indicate that ZBDs differ in their Z-NA recognition and remodeling activities, and may not solely sense Z-NA. Here, we discuss these recent advances that reshape our understanding of ZBD function and propose a framework in which evolution has generated ZBDs with distinct nucleic acid recognition and remodeling properties, with implications for RNA editing, innate immunity, and antiviral defense.",
     "journal": "Nucleic Acids Research",
     "doi": "10.1093/nar/gkag1372",
-    "date": "2026-11-01",
+    "date": "2026-12-15",
     "authors": "Vögeli B, Krall JB, Kroft CW, Vicens Q, Henen MA.",
     "tags": [
       "微生物ゲノミクス",
       "微生物進化"
     ],
-    "source_url": "https://europepmc.org/article/MED/43190379",
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1372/9242063?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "PMC13870705",
@@ -432533,29 +432544,30 @@
     "collected_at": "2026-12-18T16:14:10.514044+00:00",
     "collected_date": "2026-12-19",
     "sources": [
-      "Europe PMC topics"
+      "Europe PMC topics",
+      "https://academic.oup.com/rss/site_5127/3091.xml"
     ],
     "first_seen": "2026-12-18",
     "related_dois": [
       "10.1093/nar/gkag1372"
     ],
     "translation": {
-      "title": {
-        "hash": "4261853ab8126176753cfd75602d393e80e7c0749b5f17dd5ba06ac7a0b2e5ce",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-18T16:55:30.559507+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "1b0f8f30486f2c675e601e4dac29d4f79ff3ab4105e37bed6d77db40cbff7643",
         "model": "plamo-3-translate-2b",
         "date": "2026-12-18T16:55:30.559507+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "29dc8239e0506ecc389baedbda05104685d4bf5d2f6f51decabcf7cc8256f1de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "Z結合ドメイン（ZBD）は、左巻きZコンフォメーション核酸（Z-NA）を認識する特化したモジュールとして長らく捉えられてきた。このパラダイムは、主にADAR1のZαドメインに関する研究から確立され、後にZBP1やその他のZBD含有タンパク質へと拡張された。近年の知見は、この従来の見解に疑問を投げかけている。第一に、ZBDはZコンフォメーションの認識、安定化、および能動的な誘導能力において大きく異なる。特に、ZBP1およびいくつかのウイルスZαドメインはZ-RNAを効率的に認識するが、ADAR1 Zαとは異なり、極めて類似した構造フォールドを共有しているにもかかわらず、AからZ-RNAへの変換を誘導する能力はほとんど示さない。第二に、生化学的研究により、Zαドメインと謎に包まれたZβドメインの双方がin vitroでG四重鎖（GQ）を高親和性で結合することが示されており、ZBDが従来考えられていたよりも広範な核酸トポロジーのレパートリーを認識している可能性が示唆される。これらの発見を総合すると、ZBDはZ-NAの認識およびリモデリング活性において異なっており、Z-NAのみを感知しているわけではない可能性が示される。本稿では、ZBDの機能に関する理解を塗り替えるこれらの最新の進展について論じ、進化によって異なる核酸認識およびリモデリング特性を持つZBDが生成されたという枠組みを提案する。これは、RNA編集、自然免疫、および抗ウイルス防御に影響を及ぼすものである。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "Z結合ドメインの機能的多様化：古典的なZ-核酸パラダイムを超えて。",
-    "abstract_ja": "Z結合ドメイン（ZBD）は、左巻きZコンフォメーション核酸（Z-NA）を認識する特化したモジュールとして長らく捉えられてきた。このパラダイムは、主にADAR1のZαドメインに関する研究から確立され、後にZBP1やその他のZBD含有タンパク質へと拡張された。近年の知見は、この従来の見解に疑問を投げかけている。第一に、ZBDはZコンフォメーションの認識、安定化、および能動的な誘導能力において大きく異なる。特に、ZBP1およびいくつかのウイルスZαドメインはZ-RNAを効率的に認識するが、ADAR1 Zαとは異なり、極めて類似した構造フォールドを共有しているにもかかわらず、AからZ-RNAへの変換を誘導する能力はほとんど示さない。第二に、生化学的研究により、Zαドメインと謎に包まれたZβドメインの双方がin vitroでG四重鎖（GQ）を高親和性で結合することが示されており、ZBDが従来考えられていたよりも広範な核酸トポロジーのレパートリーを認識している可能性が示唆される。これらの発見を総合すると、ZBDはZ-NAの認識およびリモデリング活性において異なっており、Z-NAのみを感知しているわけではない可能性が示される。本稿では、ZBDの機能に関する理解を塗り替えるこれらの最新の進展について論じ、進化によって異なる核酸認識およびリモデリング特性を持つZBDが生成されたという枠組みを提案する。これは、RNA編集、自然免疫、および抗ウイルス防御に影響を及ぼすものである。"
+    "title_ja": "Z結合ドメインの機能的多様化：古典的なZ-核酸パラダイムを超えて"
   },
   {
     "id": "10.1093/bioinformatics/btag944",
@@ -435792,5 +435804,133 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KDM: 統一的な探索・解析・結合予測に向けた、共有k-mer空間へのDNA/RNAモチーフおよび配列の埋め込み",
     "abstract_ja": "要旨DNAおよびRNAにおけるモチーフ探索と結合部位予測は調節ゲノミクスの中核をなすが、既存の手法は、解釈可能ながらも硬直的な位置重み行列と、高性能ながらも不透明な機械学習モデルに分かれている。本研究では、ヘリンガー変換を介して組み込まれた共通のk-mer辞書上の確率分布として、モチーフと配列の双方を表現する統一的なフレームワークKDMを提案する。この共通の幾何学的構造により、Bhattacharyya係数という単一のプリミティブを用いて、モチーフ・配列スコアリング、モチーフ間比較、de novo探索、および結合予測が可能となる。この表現体系に基づき、位置エンリッチメントのためのKDMMap、情報内容を考慮したモチーフマッチングのためのKDMMatch、射影非負行列因子分解による教師なしモチーフ探索のためのKDMFind、およびLasso正則化ロジスティック回帰による結合予測のためのKDM-LRLMを構築した。1,324件の転写因子ChIP-seqおよび161件のRBP eCLIP実験において、KDMMapはTF実験の84%、RBP実験の79%でCentriMoのランキングと一致し、KDMMatchはTF実験の74.9%でTomtomのアノテーションと一致した。2,475件の実験を網羅する4つの結合予測データセットにおいて、KDM-LRLMは、10種類の深層学習手法および3種類のk-merベースの競合手法の大部分と同等か、あるいはそれ以上の性能を示した。AI手法がk-mer手法を上回ったのは訓練セットサイズの上位4分の1のケースのみであり、これはアーキテクチャよりもデータ規模が近年の優位性を主導していることを示唆している。KDMは、モチーフ解析ワークフロー全体を通じて、単一の解釈可能な表現を提供する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1367",
+    "title": "Structural elements required for the efficient loading and activation of HELB on RPA-coated single-stranded DNA",
+    "abstract": "AbstractHELB is a human helicase involved in DNA repair and replication that interacts physically with the single-stranded DNA binding protein RPA. ATP-dependent translocation of HELB along ssDNA results in the active displacement of RPA molecules and the formation of ssDNA loops, suggesting that HELB contains at least two DNA binding sites. In this work, we investigated the role of HELB-specific structural elements in facilitating interactions between HELB and RPA-coated DNA. We show that a predicted OB-fold in the N-terminal region of the protein is important both for loop extrusion and RPA displacement. We confirm that a HELB-specific motif within the RecA-like helicase/translocase domains is critical for binding RPA in solution but that, once HELB is bound to ssDNA, is dispensable for RPA displacement. We propose a model for RPA displacement in which both structural elements play important roles in the recruitment and activation of HELB at RPA-ssDNA filaments.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1367",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1367/9252870?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7182,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1367"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c0891ab3761c815511840e982a81edfc3ff16cedbae8c8b6f72252bc28fb164",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bb20527f2e92f065797f5eec56b409f80a583faf9e40a16bf686d9ee82417970",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RPAコーティング一本鎖DNAにおけるHELBの効率的なローディングおよび活性化に必要な構造要素",
+    "abstract_ja": "要旨HELBは、DNA修復および複製に関与し、一本鎖DNA結合タンパク質RPAと物理的に相互作用するヒトヘリカーゼである。ssDNAに沿ったHELBのATP依存的な転位は、RPA分子の能動的な置換とssDNAループの形成をもたらし、HELBが少なくとも2つのDNA結合部位を有することを示唆している。本研究では、HELBとRPA被覆DNAとの相互作用を促進するHELB特異的な構造要素の役割について検討した。我々は、タンパク質のN末端領域に予測されるOBフォールドが、ループの押し出しとRPAの置換の両方において重要であることを示す。また、RecA様ヘリカーゼ/トランスロカーゼドメイン内のHELB特異的モチーフが、溶液中でのRPA結合には不可欠である一方、HELBがssDNAに結合した後はRPAの置換には不要であることを確認した。我々は、両構造要素がRPA-ssDNAフィラメントにおけるHELBの動員と活性化において重要な役割を果たすという、RPA置換モデルを提案する。"
+  },
+  {
+    "id": "10.1093/nar/gkag1374",
+    "title": "Investigators, editors, and especially reviewers: thank you from Nucleic Acids Research for a banner year",
+    "abstract": "Oxford University Press10.13039/501100007723",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1374",
+    "date": "2026-12-16",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1374/9252857?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7183,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1374"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7157ff47c51bb216a5142d0b16121385fc0e8c6da8c3aee60bc1f6d0f212dad6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f70af87505fa7225d343b6f14925f284fa76616b835b819ce92dbcaa55df6f5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:31:10.190500+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "研究者、編集者、そしてとりわけ査読者の皆様へ。素晴らしい一年を過ごしたNucleic Acids Researchより、感謝申し上げます。",
+    "abstract_ja": "オックスフォード大学出版局10.13039/501100007723"
   }
 ]
