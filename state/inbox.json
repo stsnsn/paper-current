@@ -648510,5 +648510,189 @@
     "related_dois": [
       "10.64898/2026.12.17.774975"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "im",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag688",
+    "title": "Characterization of synthetic data generators for omics sequencing data: a systematic review.",
+    "abstract": "The analysis of omics data has revolutionized biology, leading to a better understanding of complex diseases and enabling the implementation of personalized medicine. Nevertheless, data scarcity driven by limited patient availability and high experimental costs, combined with the privacy-sensitive nature of omics data, continues to represent a significant bottleneck for computational research. Synthetic data generation has emerged as a promising strategy to address both challenges simultaneously, with potential for privacy-compliant data sharing, benchmarking of computational methods, and augmentation of limited datasets. Here we systematically survey 74 methods for generating synthetic omics data derived from sequencing, covering four major modalities: DNA methylation, bulk RNA sequencing, single-cell RNA sequencing, and metagenomics. We categorize methods by algorithmic framework, including parametric statistical models, machine learning approaches, and non-parametric methods, and characterize which biological and technical features each address, including count distributions, differential signals, spatial structure, feature correlations, and technical confounders. We assign each method a use case (benchmarking, experimental design, replication or augmentation) from recorded properties of the tool, classify the validation each paper reports, and identify no privacy evaluation of the output of any included generator. This survey provides a structured reference for computational researchers seeking to identify synthetic data generation tools appropriate for their specific biological context and experimental goals.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag688",
+    "date": "2026-11-01",
+    "authors": "Derus NR, Tarozzi M, Dall'Olio D, Giampieri E, Castellani G, Sala C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43210923",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43210923",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6028,
+    "collected_at": "2026-12-19T17:37:32.446314+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bib/bbag688"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.omta.2026.201894",
+    "title": "An integrated enzymatic and computational pipeline for quantifying off-target base-editing.",
+    "abstract": "DNA base editing is increasingly used for human genetic modification, but methods for monitoring off-target edits are nascent. Here, we present a model-independent workflow for identifying sites of off-target base editing in relevant cell types, together with a workflow for integrating multiple forms of data on off-target activities for efficient monitoring. We report that sites of off-target editing can be identified using editor derivatives with restored double-stranded cleavage activity. This allows marking of enzyme-generated double-stranded DNA breaks by incorporation of dsDNA oligonucleotides that are transfected into target cells. DNA sequencing at sites of oligonucleotide incorporation reported the genomic location of off-target cleavage and the extent of base editing nearby, all within the chromatin environment of authentic target cells, termed BEiGUIDE-seq. We present a platform combining BEiGUIDE-seq and additional off-target identification methods, together with a computational workflow (CRISPRito), to generate optimized amplicon panels for monitoring of off-target editing over large sample collections. This work, combined with additional published methods, provides a generalizable strategy to evaluate off-target edits in patient-derived cells, allowing safety monitoring of clinical base editing. The BEiGUIDE-seq/CRISPRito pipeline has now been used in two investigational new drug (IND) applications, resulting in approvals and the initiation of clinical trials.",
+    "journal": "Molecular therapy. Advances",
+    "doi": "10.1016/j.omta.2026.201894",
+    "date": "2026-11-10",
+    "authors": "McFarland AG, Ooi SK, Tafuri D, Kamali E, Cooper N, Cook EJ, Reddy S, Stanton K, Xu C, Jarocha D, Wellhausen N, Carreno BM, Gill SI, Roche AM, Fraietta JA, Bushman FD, Herbst F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43143668",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13838614",
+    "pmid": "43143668",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6055,
+    "collected_at": "2026-12-19T17:37:32.446314+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1016/j.omta.2026.201894"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bioinformatics/btag877",
+    "title": "NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences.",
+    "abstract": "MotivationRandom oligomers (randomers) contain stretches of randomized nucleotides that complicate conventional reference-based alignment of sequencing reads. We present NANdomer, an open-source Python package that generates basecall-consistent, read-specific references and alignments from an unaligned BAM file and a FASTA template defining randomized regions. NANdomer combines IUPAC-aware alignment with user-selectable identity thresholds and randomer-length filtering to produce an aligned BAM file for reference-dependent downstream analyses, including RNA modification analysis. The generated references reflect the basecalled sequences and may therefore retain basecalling errors.ResultsNANdomer provides an automated workflow for reference generation and alignment of randomer-containing reads. In an experimental direct RNA sequencing benchmark of reads containing four N8 regions, NANdomer retained between 3% and 10% of the input reads, depending on the moderate, high, and super filtering of the software. Benchmarking against Betta demonstrated its ability to process highly degenerate randomer datasets, while providing an openly available and straightforward workflow for downstream analysis.AvailabilityNANdomer is an open-source Python package available at https://github.com/Luxen13/NANdOmer under MIT licence. Version v1.0.0 is permanently archived on Zenodo (https://doi.org/10.5281/zenodo.22800255).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag877",
+    "date": "2026-11-01",
+    "authors": "Alagna N, Drescher L, Gerber S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43207188",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43207188",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "gene",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "alignment",
+          "gene",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6075,
+    "collected_at": "2026-12-19T17:37:32.446314+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bioinformatics/btag877"
+    ]
   }
 ]
