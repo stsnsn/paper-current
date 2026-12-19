@@ -437065,5 +437065,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "オランダにおけるウマティラウイルス流行の初の証拠",
     "abstract_ja": "Orbivirus属のウイルスは、エンベロープを持たない分節型二本鎖RNAウイルスであり、ユスリカ、蚊、マダニなどの吸血性節足動物を介して、広範な脊椎動物間で伝播する。中でも、ブルータングウイルスやアフリカ馬疫ウイルスは、家畜に疾患や死亡を引き起こすため、広範に研究されてきた。ウマティラウイルス（UMAV）は、1969年に米国でアカイエカ（Culex pipiens）の検体から初めて分離され、その後、世界中の様々な鳥類および蚊の種から分離されている。しかし、これらの地域においてUMAVがどこでどの程度循環しているのか、またどの種がその伝播に関与しているのかは依然として不明である。本報では、オランダにおけるUMAVの初の検出および分離について報告する。UMAVは、2020年夏に採取された2つのアカイエカプールから分離され、1つの分離株について全10個のウイルスゲノムセグメントの全長コーディング配列が得られた。系統解析の結果、1つのセグメントを除き、すべてのセグメントが2019年にドイツで検出されたUMAV配列と最も近縁であることが示された。管状タンパク質NS1をコードするセグメント5のみが、日本およびオーストラリアの配列とより近縁であり、これは再集合事象と一致していた。同夏、オランダ各地の複数の地点で採取されたさらに18のアカイエカプール、およびレリスタッド市のイエスズメ（Passer domesticus）において、RT-PCRによりUMAVが検出された。UMAV感染と鳥類の死亡との潜在的な関連性を調べるため、2020年の夏から秋にかけて死亡が確認された鳥類についても検査を行ったが、UMAV陽性となった個体は認められなかった。蚊におけるUMAVの広範な存在と、留鳥種におけるその検出は、オランダにおけるUMAVの循環を示す証拠となる。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774856",
+    "title": "Fermented foods modulate gut microbiota composition and metabolism in the fecal fermentation MicroColon model: potential implications for gastrointestinal health and the gut-brain axis",
+    "abstract": "Fermented foods are increasingly associated with health benefits, potentially through modulation of the gut microbiota and gut-microbiota-brain axis. Given their diversity, biologically relevant high-throughput methods are needed to screen their effects on the gut microbiome. In this study, an adapted INFOGEST upper gastrointestinal digestion protocol was combined with an ex vivo colonic fermentation model (MicroColon), using fecal microbiota from 10 healthy adult donors. Microbial responses were assessed by shotgun metagenomics and targeted metabolomics, including short-chain fatty acids (SCFAs), tryptophan metabolites, biogenic amines, indoles, and neurotransmitters. Fermented foods modulated microbial composition and metabolism in a product-specific and donor-dependent manner. Production of SCFAs, {gamma}-aminobutyric acid (GABA), and tryptophan-derived metabolites increased. Product-associated taxa were detected after fermentation, while butyrate-producing species were enriched. Collectively, these findings demonstrate that the integrated digestion-MicroColon platform provides a biologically relevant approach for screening fermented foods, generating mechanistic hypotheses, and informing future human intervention studies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774856",
+    "date": "2026-12-18",
+    "authors": "Kortman, G. A. M., Hester, E. R., Vecchini-Santaella, N., Nugroho, A. D. W., Jung, H., Price, C., Dashko, S., Pot, B., Larsen, O. F. A., Kemperman, R., Bosco, N., Lambert, J. M., Venema, K., Gross, G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774856v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7164,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774856"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9b3e51ac21dfc6abf891626d45cf7aad0ad07e794336f34d755038e4f6cd8edb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d48225916310eca54243d6d2c6274398dbac08bc73de092f16ad4aeebfb7678",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "発酵食品は糞便発酵マイクロコロンモデルにおいて腸内細菌叢の組成と代謝を調節する：消化器系の健康および腸脳相関への潜在的な影響",
+    "abstract_ja": "発酵食品は、腸内細菌叢および腸内細菌叢-脳軸の調節を介して、健康上の利点をもたらす可能性がますます高まっている。その多様性に鑑み、腸内マイクロバイオームへの影響をスクリーニングするための、生物学的に意義のあるハイスループット手法が求められている。本研究では、改変したINFOGEST上部消化管消化プロトコルを、10名の健常成人ドナー由来の糞便微生物叢を用いたex vivo結腸発酵モデル（MicroColon）と組み合わせて用いた。微生物応答は、ショットガンメタゲノミクスおよび、短鎖脂肪酸（SCFAs）、トリプトファン代謝物、生体アミン、インドール類、神経伝達物質を含む標的メタボロミクスによって評価した。発酵食品は、製品特異的かつドナー依存的な様式で微生物組成および代謝を調節した。SCFAs、{γ}-アミノ酪酸（GABA）、およびトリプトファン由来代謝物の産生が増加した。発酵後には製品関連の分類群が検出された一方、酪酸産生菌種が増加した。総じて、これらの知見は、統合的な消化-MicroColonプラットフォームが、発酵食品のスクリーニング、機序仮説の構築、および今後のヒト介入研究への知見提供のための、生物学的に意義のあるアプローチとなることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774911",
+    "title": "Viral metabolic reprogramming impacts global ocean biogeochemistry",
+    "abstract": "The Ocean plays a significant role in the global carbon cycle where marine microbes fuel a biological pump that modulates climate. Viruses infect a substantial fraction of them at any moment and are increasingly recognized as key carbon modulators, yet ocean models treat infection as a simple mortality term. This overlooks that infection turns host cells into virocells and their biogeochemical footprint. Here we propagate cellular-scale biology to the Earth-system scale by coupling genome-scale metabolic models of the cyanobacterium Prochlorococcus marinus MED4, infected by the cyanophage P-HM2, with an ocean biogeochemical model. We show that viral metabolic reprogramming rewires 6.0{+/-}2.4 GtCyr-1, 8.2{+/-}2.8 GtCyr-1 and 0.7{+/-}0.4 GtCyr-1 at 5 m, 55 m and 105 m depth of dissolved organic carbon (DOC), respectively. Moreover, virocells alter the quality of the chemical pool, broadening uptake toward semi-labile DOC and, in deeper waters, shifting release away from labile DOC toward more recalcitrant fractions. Infection therefore does not merely recycle carbon; it sets its lability and, hence, its fate--a feedback that reshapes the conditions selecting on host and virus alike. This mechanistic link between infection and carbon quality offers a route to resolving the uncertainty around viral contributions to global carbon budgets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774911",
+    "date": "2026-12-18",
+    "authors": "Andreani-Gerard, C. M., Regimbeau, A., Sullivan, M. B. M., Eveillard, D., Guidi, L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774911v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Prochlorococcus",
+        "microbe",
+        "microbes",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7165,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774911"
+    ],
+    "translation": {
+      "title": {
+        "hash": "24439f6141d9ac1105f0efae7628728d389ad7797f7f496d301aa5f61861f628",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f618b2aac70f394b079af36e4ea8ee1f0673aae5a5dcc81ed4af6890d218113c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルスによる代謝リプログラミングが海洋の生物地球化学に及ぼす影響",
+    "abstract_ja": "海洋は地球規模の炭素循環において重要な役割を果たしており、海洋微生物は気候を調節する生物学的ポンプの原動力となっている。ウイルスは常にその相当数に感染しており、主要な炭素調節因子として認識されつつあるが、海洋モデルでは感染が単純な死亡項として扱われている。これは、感染によって宿主細胞がウイルス細胞へと転換され、それらの生物地球化学的フットプリントが変化するという点を見落としている。本研究では、シアノファージP-HM2に感染したシアノバクテリアProchlorococcus marinus MED4のゲノムスケール代謝モデルを海洋生物地球化学モデルと結合させることで、細胞スケールの生物学を地球システムスケールへと拡張する。我々は、ウイルスによる代謝リプログラミングが、溶存有機炭素（DOC）の水深5 m、55 m、および105 mにおいて、それぞれ6.0{+/-}2.4 GtCyr-1、8.2{+/-}2.8 GtCyr-1、および0.7{+/-}0.4 GtCyr-1を再編することを示す。さらに、ウイルス細胞は化学プールの質を変化させ、半不安定なDOCへの取り込みを拡大させるとともに、より深い海域では、不安定なDOCからより難分解性の画分へと放出をシフトさせる。したがって、感染は単に炭素をリサイクルするだけでなく、その不安定性、ひいてはその運命を決定づける――このフィードバックが、宿主とウイルスの双方を選択する条件を再構築するのである。感染と炭素質の間のこの機構的な連関は、地球規模の炭素収支に対するウイルスの寄与をめぐる不確実性を解消するための道筋を提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775128",
+    "title": "Conductive particles do not favour electric syntrophy in sediment slurries from a restored coastal lagoon",
+    "abstract": "Coastal wetland restoration is expanding, yet methanogenic pathways in newly flooded sediments are poorly known. Conductive interspecies electron transfer (CIET), an alternative to H2/formate syntrophy, has been demonstrated in iron-rich sediment incubations where conductive minerals and electroactive microorganisms were abundant. Whether this mineral and microbial legacy is required remains unknown. Here we test this in Gyldensteen Coastal Lagoon, Denmark, former farmland re-flooded with seawater in 2014, lacking terrigenous conductive particle sources. We expected a young and plastic methanogenic community to adopt CIET readily when provided with conductive particles. Amplicon sequencing showed that H2/formate syntrophs of Syntrophobotulaceae/Gracilibacter (~6% of bacteria) were well represented with depth in the methanogenic zone alongside H2-utilizing Methanobacterium and type II acetoclastic Methanosarcina, while CIET-associated Geobacterales were rare (<0.2% of bacteria). Neither magnetite nor granular activated carbon changed the methane production rate or enriched electrogenic bacteria capable of CIET. Instead, in all incubations with or without conductive particles, Syntrophotalea became the dominant putative syntrophic partner of Methanobacterium, alongside enriched Methanosarcina. Conductive particles thus did not redirect electron flow towards CIET, and their input alone cannot be assumed to induce CIET in restored wetlands, suggesting that CIET depends on a pre-existing microbial or mineral legacy.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775128",
+    "date": "2026-12-18",
+    "authors": "Hernandez Garcia, A. K., Kawaichi, S., Organo Quintana, C., Rotaru, A.-E.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775128v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "methanogen",
+        "methanogenic",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7166,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.18.775128"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d48afad0ab033b8eb5057d12ea0b8899e4750791b84219cb5c5b54cc9a286a17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4c42813ffb9ab57e1ba6a1d27ff44d02f8d013fb7307db53bb4f2154744442b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "復元された沿岸ラグーンの堆積物スラリーにおいて、導電性粒子は電気シントロフィーを促進しない。",
+    "abstract_ja": "沿岸湿地の復元が進んでいるが、新たに浸水した堆積物におけるメタン生成経路については十分に解明されていない。H2/ギ酸共生に代わる経路として、導電性鉱物と電気活性微生物が豊富に存在する鉄富化堆積物のインキュベーションにおいて、導電性種間電子伝達（CIET）が実証されている。この鉱物および微生物の遺産が必要であるかどうかは依然として不明である。本研究では、陸源性の導電性粒子源を欠き、2014年に海水で再浸水した元農地であるデンマークのギルデンスティーン沿岸ラグーンにおいて、この検証を行った。我々は、若く可塑性の高いメタン生成群集が、導電性粒子を供給されれば容易にCIETを採用すると予想していた。アンプリコンシーケンシングの結果、メタン生成帯の深部では、Syntrophobotulaceae/Gracilibacter（細菌の約6%）のH2/ギ酸共生菌が、H2利用菌であるMethanobacteriumおよびタイプIIアセトクラスト性のMethanosarcinaとともに豊富に認められた一方、CIETに関連するGeobacteralesは稀であった（細菌の0.2%未満）。磁鉄鉱および粒状活性炭のいずれも、メタン生成速度を変化させず、CIET能を持つ電気原性細菌を濃縮させることはなかった。むしろ、導電性粒子の有無にかかわらず、すべてのインキュベーションにおいて、Syntrophotaleaが濃縮されたMethanosarcinaとともに、Methanobacteriumの支配的な推定共生パートナーとなった。したがって、導電性粒子は電子流をCIETへと誘導せず、その投入のみでは復元湿地においてCIETを誘発するとは想定できず、CIETが既存の微生物または鉱物の遺産に依存していることが示唆される。"
+  },
+  {
+    "id": "10.64898/2026.12.16.774617",
+    "title": "CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses",
+    "abstract": "Norovirus causes approximately 18% of acute gastroenteritis worldwide, while sapovirus causes 4 to 7% of cases, particularly in young children. Both viruses evolve rapidly due to an error prone polymerase and frequent recombination between the polymerase and capsid genes. Emerging variants evade temporal population immunity, necessitating dual typing of both regions during surveillance and outbreaks. Many laboratories rely on web portals or pipelines restricted to norovirus, limiting throughput and reproducibility in routine surveillance. Therefore, there is a need for software to type both genera reproducibly at scale. Here we present CaliciTyper, the first open source containerised command line tool for dual typing of norovirus and sapovirus under current nomenclature. Separate analysis modules assign norovirus immunotypes, screen for novel genotypes or recombination and optionally annotate antigenic sites strictly on norovirus GII.4 capsids. Performance was evaluated on 5,986 GenBank Caliciviridae sequences (5,658 non reference), held out reference viruses, in silico or simulated amplicons and independent panels of post 2024 genomes and full length recombination controls. Concordance with NoroNet was 99.5% for norovirus capsid, 99.8% for norovirus polymerase and 95.7% for sapovirus capsid. Leave one out analysis recovered 99.3% of human norovirus and 94.7% of dual region sapovirus references with zero misassignments, and synthetic consensus perturbations yielded zero misassignments across 3,283 evaluations. Sapovirus polymerase yield was lower (44.9%), reflecting capsid only GenBank entries and incomplete reference coverage. All post 2024 genomes received the correct genotype, with divergent norovirus GII.4 variants withheld or flagged. In total, 38 of 44 amplified assays reached 98.8 to 100.0% precision and simulated capsid amplicons reached 99.9% precision. Recombination screening achieved 87.5% sensitivity and 77.8% specificity on the full length controls. The full set of 5,986 sequences was typed in 20.8 minutes using 426 megabytes of memory. Overall, CaliciTyper provides a reliable and reproducible offline workflow for routine dual typing, and its recombination screening offers a tractable entry point for phylogenetic confirmation of candidate events.",
+    "journal": "",
+    "doi": "10.64898/2026.12.16.774617",
+    "date": "2026-12-18",
+    "authors": "Fitzpatrick, A. H., Rupnik, A., Crispie, F., Keaveney, S., Cotter, P. D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "tool",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7167,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.16.774617"
+    ],
+    "translation": {
+      "title": {
+        "hash": "376c02eb11598a3f5eaf31122c63dbb1766a3ee7cbac62fc9f4ee9c69f119fac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "085426352b344f5e1e01e799c9add63ca6318e6dea4c042067a74d23d1970d95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:41:50.089272+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CaliciTyper: ノロウイルスおよびサポウイルスのデュアルジェノタイピングとゲノムサーベイランスのためのコマンドラインツール",
+    "abstract_ja": "ノロウイルスは世界的に急性胃腸炎の約18%の原因となっており、一方でサポウイルスは、特に幼児において症例の4～7%を占めている。両ウイルスは、エラーを起こしやすいポリメラーゼと、ポリメラーゼおよびカプシド遺伝子間の頻繁な組換えにより、急速に進化する。新興変異株は時間的集団免疫を回避するため、サーベイランスおよびアウトブレイク時には、両領域のデュアルタイピングが必要となる。多くの研究室がノロウイルスに限定されたウェブポータルやパイプラインに依存しており、日常的なサーベイランスにおけるスループットと再現性が制限されている。したがって、両属を大規模かつ再現性高くタイピングするためのソフトウェアが求められている。本報では、現行の命名法に基づくノロウイルスおよびサポウイルスのデュアルタイピングのための、初のオープンソース・コンテナ型コマンドラインツールであるCaliciTyperを提案する。個別の解析モジュールにより、ノロウイルスの免疫型の割り当て、新規遺伝子型または組換えのスクリーニング、およびオプションで抗原部位のアノテーションを、厳密にノロウイルスGII.4カプシドに対して行う。性能評価は、5,986件のGenBank Caliciviridae配列（うち5,658件は非リファレンス）、ホールドアウトしたリファレンスウイルス、in silicoまたはシミュレーションによるアンプリコン、および2024年以降のゲノムと全長組換えコントロールの独立パネルを用いて実施した。NoroNetとの一致率は、ノロウイルスカプシドで99.5%、ノロウイルスポリメラーゼで99.8%、サポウイルスカプシドで95.7%であった。Leave-one-out解析では、ヒトノロウイルスの99.3%およびデュアル領域サポウイルスリファレンスの94.7%を誤割り当てなしで回収し、合成コンセンサス摂動を用いた3,283件の評価においても誤割り当ては認められなかった。サポウイルスポリメラーゼの検出率は、カプシドのみのGenBankエントリーおよび不完全なリファレンスカバレッジを反映し、低く（44.9%）なった。2024年以降のすべてのゲノムで正しい遺伝子型が得られ、分岐したノロウイルスGII.4変異株はホールドアウトまたはフラグ付けされた。合計で、44件の増幅アッセイのうち38件が98.8～100.0%の精度に達し、シミュレーションによるカプシドアンプリコンは99.9%の精度に達した。組換えスクリーニングでは、全長コントロールにおいて感度87.5%、特異度77.8%を達成した。5,986件の配列の全セットは、426メガバイトのメモリを用いて20.8分でタイピングされた。総じて、CaliciTyperは日常的なデュアルタイピングのための信頼性と再現性の高いオフラインワークフローを提供し、その組換えスクリーニングは、候補事象の系統学的確認のための扱いやすいエントリーポイントとなる。"
   }
 ]
