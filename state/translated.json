@@ -436195,5 +436195,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "RTEL1 ATPase欠損細胞におけるテロメア鎖双方の合成障害と適応的TERT短縮",
     "abstract_ja": "要旨テロメア伸長ヘリカーゼ調節因子1（RTEL1）は、G四重鎖やテロメアループ（Tループ）などのDNA二次構造を解離させることで、テロメア複製において重要な役割を果たす。しかし、その正確な機序は依然として不明である。我々は以前、ATPase欠損型RTEL1のホモ接合体であるHeLa細胞を作製した。本研究において、これらの細胞では両テロメア鎖の合成が50%～77%減少していることが判明し、RTEL1のATPase活性がリーディング鎖とラギング鎖の双方の合成に重要であることが示された。驚くべきことに、これらの細胞ではテロメラーゼ逆転写酵素（TERT）mRNAレベルの著しい低下とテロメラーゼ活性の約80%の低下も認められたが、テロメアの代替的伸長（ALT）は活性化されなかった。TERTの強制過剰発現は増殖を抑制し、後期S/G2蓄積を引き起こしたことから、自然に起こるTERTの減少が細胞生存のための適応機構となっていることが示唆された。最長のRTEL1アイソフォームを生理的レベルに近い濃度で発現させても増殖障害を救済できず、他のアイソフォームが細胞生存に重要であることが示唆された。これらの結果は、RTEL1とテロメラーゼの予期せぬ相互作用を明らかにするとともに、がん細胞がTERT発現を低下させることでRTEL1の機能不全を代償する機構を示している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1365",
+    "title": "Modular split-trigger synergistic activation enables a programmable Cas13-12 system",
+    "abstract": "AbstractAchieving precise control of CRISPR–Cas trans-cleavage depends on understanding how nucleic acid activators engage Cas effectors, yet the fundamental principles of split-trigger activation of Cas12a remain unclear. Here, we uncover the mechanistic determinants that enable fragmented nucleic acids to collectively initiate Cas12a activity. We show that split triggers bearing external extensions fully support the R-loop formation, whereas internal extensions that disrupt the spacer complementarity abolish Csa12a activation. We further demonstrate that covalent linkage of split-trigger fragments prevents R-loop propagation, revealing that Cas12a’s activation strictly requires two physically independent split fragments. Together, these findings establish a synergistic split-trigger activation mechanism in which synergistic hybridization of two individual fragments nucleates and extends the Cas12a R-loop with high efficiency. Conceptually, this mechanism enables a Cas13–Cas12 architecture that transforms CRISPR diagnostics from a one-target one-Cas ribonucleoprotein (RNP) paradigm into a highly amplifying process in which a single target molecule activates numerous downstream Cas RNPs. Building on this principle, we show that the cleavage of a rationally designed linear DNA–RNA–DNA mediator by LbuCas13a generates optimally configured split triggers for Cas12a activation, thereby coupling RNA recognition to large-scale Cas12a activation without enzymatic preamplification. The resulting split trigger activated Cas13–Cas12 system achieves amplification-free detection down to 1 copy/µl in approximately 15 min and maintains robust performance in complex biological (serum, saliva) and environmental (mud) matrices. This work establishes a generalizable strategy for engineering programmable CRISPR networks with high Cas RNP activation multiplicity for ultrasensitive molecular diagnostics.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1365",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1365/9242064?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7188,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1365"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ef958ff6b0c579a54b05faaa8f88ef62929db6e397e9fe5291b511d4064b6ecd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4f040efaae13cf992c575c1135feb069cce626b68664debdb61fb61d0d25c721",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "モジュール式スプリットトリガー相乗的活性化により、プログラム可能なCas13-12システムが実現する。",
+    "abstract_ja": "要旨CRISPR–Cas切断の精密な制御を実現するには、核酸活性化因子がCasエフェクターにどのように関与するかを理解する必要があるが、Cas12aのスプリットトリガー活性化の基本原理は依然として不明である。本研究では、断片化した核酸が集団的にCas12a活性を開始させることを可能にする機構的決定因子を明らかにする。外部伸長部を有するスプリットトリガーはRループ形成を完全に支持する一方、スペーサーの相補性を阻害する内部伸長部はCsa12aの活性化を消失させることを示す。さらに、スプリットトリガー断片の共有結合がRループの伝播を阻止することを実証し、Cas12aの活性化には物理的に独立した2つのスプリット断片が厳密に必要であることを明らかにした。これらの知見を総合すると、個々の2つの断片の相乗的なハイブリッド化がCas12a Rループを高効率に核形成・伸長させるという、相乗的なスプリットトリガー活性化機構が確立される。概念的には、この機構により、CRISPR診断法を単一標的・単一Casリボ核タンパク質（RNP）パラダイムから、単一の標的分子が多数の下流Cas RNPを活性化する高度に増幅的なプロセスへと転換するCas13–Cas12アーキテクチャが可能となる。この原理に基づき、合理的に設計された線状DNA–RNA–DNAメディエーターがLbuCas13aによって切断されることで、Cas12a活性化に最適な構成のスプリットトリガーが生成され、これにより酵素による事前増幅を必要とせずに、RNA認識を大規模なCas12a活性化へと結合させることができることを示す。得られたスプリットトリガー活性化型Cas13–Cas12システムは、約15分で1 copy/µlまでの増幅不要な検出を実現し、複雑な生物学的（血清、唾液）および環境（泥）マトリックスにおいても堅牢な性能を維持する。本研究は、超高感度分子診断法に向けて、高いCas RNP活性化多重性を有するプログラム可能なCRISPRネットワークを設計するための汎用的な戦略を確立するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1390",
+    "title": "Correction to ‘Distal enhancers regulate mammalian early embryonic lineage differentiation through long-range interactions’",
+    "abstract": "This is a correction to: Qianshu Zhu, Shimeng Guo, Juan Xie, Jiadan Qu, Xiaoyu Wan, Sicong Liang, Xiaoyu Liu, Ling Zhu, Jie Wang, Sheng Yang, Qiang Dong, Guoning Huang, Shaorong Gao, Mo Chen, Jingyu Li, Distal enhancers regulate mammalian early embryonic lineage differentiation through long-range interactions, Nucleic Acids Research, Volume 54, Issue 2, 27 January 2026, gkag026, https://doi.org/10.1093/nar/gkag026",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1390",
+    "date": "2026-12-15",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1390/9242061?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7189,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1390"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b6171c8007d69d917f0bab12bf90b313a3ab1122513bf8f86ba157c91ca69ccc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "792978a92c41dc705695243e6b21ae318f394962a7ef0cf7976de0dca8b13381",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "「遠位エンハンサーは長距離相互作用を介して哺乳類の初期胚系譜分化を制御する」の訂正",
+    "abstract_ja": "本論文は、Qianshu Zhu, Shimeng Guo, Juan Xie, Jiadan Qu, Xiaoyu Wan, Sicong Liang, Xiaoyu Liu, Ling Zhu, Jie Wang, Sheng Yang, Qiang Dong, Guoning Huang, Shaorong Gao, Mo Chen, Jingyu Li, Distal enhancers regulate mammalian early embryonic lineage differentiation through long-range interactions, Nucleic Acids Research, Volume 54, Issue 2, 27 January 2026, gkag026, https://doi.org/10.1093/nar/gkag026 の訂正である。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774661",
+    "title": "An essential RNA polymerase-binding protein mimics DNA to suppress promoter independent transcription in Actinobacteria",
+    "abstract": "All transcription in cellular organisms is catalyzed by multisubunit DNA-dependent RNA polymerases (RNAP). In bacteria, promoter specificity of core RNAP (2{beta}{beta}'{omega}) transcription is governed by {sigma} factors, but the core enzyme can also bind DNA non-specifically and is catalytically competent for RNA synthesis. Such {sigma}-independent core-initiated transcription could generate anti-sense RNA and R-loops, but outside of {gamma}-proteobacteria such as E. coli, factors that prevent this nonspecific initiation are unknown. Here, we identify AstA (Actinobacterial suppressor of transcription), an RNAP-associated protein essential for mycobacterial viability that suppresses genome-wide nonspecific transcription initiation by core enzyme in vivo, including at genomic sites of topological stress. In vitro, AstA selectively blocks core-dependent transcription while having no effect on {sigma}A-holoenzyme promoter-specific transcription. Structural analysis reveals that AstA engages Mycobacterium tuberculosis RNAP through a bipartite interaction: binding at a cleft between the shelf and jaw domains and inserting a long acidic loop into the active site cleft, mimicking and competing with DNA. Our data identify a new mechanism governing the specificity of gene expression in which a DNA mimic protein dampens the non-specific transcription of core RNAP in vitro and in vivo, thereby guarding transcriptional fidelity, acting in parallel to promoter-specificity factors.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774661",
+    "date": "2026-12-18",
+    "authors": "Fay, A., Bosch, B., Lilic, M., Talaie, A., Tucci, F., Barnard, E., Patel, R., Allard, K., Li, Z., Monetti, M., Mohibullah, N., Olinares, P. D. B., Dhingra, Y., Kandpal, M., Darst, S. A., Campbell, E. A., Glickman, M. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774661v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7154,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774661"
+    ],
+    "translation": {
+      "title": {
+        "hash": "77c40d230706b4ee88c04845b9ecaa5cd5216ea6c0a24888ffa0ffa95974e583",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4d75baab8e591d3865e86325cf25bff2ef61bd64ae2c7946222f03d0310a447d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "必須のRNAポリメラーゼ結合タンパク質がDNAを模倣することで、放線菌におけるプロモーター非依存的転写を抑制する。",
+    "abstract_ja": "細胞生物におけるすべての転写は、多サブユニットDNA依存性RNAポリメラーゼ（RNAP）によって触媒される。細菌において、コアRNAP（2{beta}{beta}'{omega}）転写のプロモーター特異性は{sigma}因子によって制御されているが、コア酵素はDNAに非特異的に結合することもでき、RNA合成の触媒能も有している。このような{sigma}非依存的なコア開始転写は、アンチセンスRNAやRループを生成し得るが、大腸菌などの{gamma}プロテオバクテリア以外では、この非特異的開始を阻止する因子は知られていない。本研究では、マイコバクテリアの生存に必須であり、トポロジカルストレスのゲノム部位を含む生体内のコア酵素によるゲノム全域の非特異的転写開始を抑制するRNAP関連タンパク質AstA（Actinobacterial suppressor of transcription）を同定した。in vitroにおいて、AstAはコア依存性転写を選択的に阻害する一方で、{sigma}Aホロ酵素のプロモーター特異的転写には影響を及ぼさない。構造解析により、AstAは二部構造相互作用を介して結核菌RNAPに関与することが明らかになった。すなわち、シェルフドメインとジョードメインの間の裂隙に結合し、活性部位の裂隙に長い酸性ループを挿入することで、DNAを模倣し競合する。我々のデータは、DNA模倣タンパク質がin vitroおよびin vivoにおいてコアRNAPの非特異的転写を抑制することで転写忠実度を維持し、プロモーター特異性因子と並行して作用するという、遺伝子発現の特異性を制御する新たなメカニズムを同定したものである。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774956",
+    "title": "Novel Small Molecule Inhibitors of a Fungal Lipid Transfer ProteinBlock Nakaseomyces glabratus Growth and Persistence In Vitro",
+    "abstract": "Invasive fungal infections present a public health threat due to rising levels of multi-drug resistance with high mortality rates. Novel antimycotic drug development has been an area of active investigation with a recent emphasis on agents that target cellular trafficking processes. Targeting the lipid transfer protein Sec14 that participates in phosphoinositide signaling and Golgi trafficking offers a novel antimycotic strategy. Small molecule inhibitors (SMIs) of Sec14 were developed in Saccharomyces cerevisiae models and found to induce potent growth defects as competitive inhibitors of the native Sec14 ligand. Among pathogenic fungi, Nakaseomyces glabratus (formerly Candida glabrata) is the closest in phylogenetic homology to S. cervisiae and served as a suitable pathogenic yeast model to assess inhibitors of Sec14. In this study, novel SMIs were evaluated for antimycotic activity and confirmed to be fungistatic agents against N. glabratus CBS138 at a clinically relevant potency by CLSI M27 guidelines. N. glabratus retained MIC potency under 30 serial passages for SMIs C2 and C8, indicating no immediate concern for adaptive resistance in vitro. In addition, SMIs were found to inhibit virulence processes of N. glabratus including biofilm formation and extracellular protease activity. The phenotype of Sec14 blockade induced by SMIs was confirmed by transmission electron microscopy and vacuolar trafficking assays, which showed derangements of secretory and endocytic cargo. Furthermore, in silico molecular docking supported the mechanism of SMIs C2 and C8 as competitive inhibitors of the N. glabratus Sec14 lipid binding pocket. In sum, we demonstrate that novel SMIs of fungal Sec14 formulate a promising candidate antimycotic strategy with fungistatic, anti-biofilm, and anti-virulence properties.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774956",
+    "date": "2026-12-18",
+    "authors": "Kidwell, A. N., Espitia, A. M., Lanke, S., Popejoy, K. E., Cannon, C.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774956v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "Saccharomyces",
+        "fungal",
+        "fungi",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7155,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774956"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36dbe35efaf4aed366ef17e8a45cb1a5dcd0c4231a5d81c26aba65a80bb4fdf9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0495ea512c28343c879d418c7427fa000757ace8f1d0fc5789834ce96ac447c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:34:46.043124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "真菌脂質輸送タンパク質の新規低分子阻害剤：Nakaseomyces glabratusのin vitroにおける増殖および生存の阻害",
+    "abstract_ja": "侵襲性真菌感染症は、多剤耐性の増加と高い致死率により公衆衛生上の脅威となっている。新規抗真菌薬の開発は活発な研究分野となっており、近年では細胞輸送プロセスを標的とする薬剤に重点が置かれている。ホスホイノシチドシグナル伝達およびゴルジ体輸送に関与する脂質輸送タンパク質Sec14を標的とすることは、新たな抗真菌戦略となる。Saccharomyces cerevisiaeモデルにおいてSec14の低分子阻害剤（SMIs）が開発され、天然型Sec14リガンドの競合的阻害剤として強力な増殖障害を誘発することが明らかになった。病原性真菌の中でも、Nakaseomyces glabratus（旧称Candida glabrata）はS. cerevisiaeと系統学的に最も近縁であり、Sec14阻害剤を評価するための適切な病原性酵母モデルとなった。本研究では、新規SMIsの抗真菌活性を評価し、CLSI M27ガイドラインに基づき、N. glabratus CBS138に対して臨床的に意義のある力価を持つ真菌静菌剤であることを確認した。N. glabratusは、SMIs C2およびC8に対して30回の連続継代においてもMIC力価を維持しており、in vitroにおいて適応耐性の即時的な懸念はないことが示された。さらに、SMIsはバイオフィルム形成や細胞外プロテアーゼ活性を含むN. glabratusの病原性プロセスを阻害することが判明した。SMIsによって誘導されたSec14遮断の表現型は、透過型電子顕微鏡観察および液胞輸送アッセイによって確認され、分泌およびエンドサイトーシスのカーゴの乱れが認められた。さらに、in silico分子ドッキングにより、SMIs C2およびC8がN. glabratusのSec14脂質結合ポケットの競合的阻害剤として作用する機序が支持された。以上のことから、我々は、真菌Sec14の新規SMIsが、真菌静菌、抗バイオフィルム、および抗病原性特性を備えた有望な抗真菌戦略の候補となることを示す。"
   }
 ]
