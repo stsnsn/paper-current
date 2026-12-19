@@ -438114,5 +438114,168 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マイクロアレイおよびバルクRNA-seqデータのクロスプラットフォーム統合に向けたバッチ補正手法の評価",
     "abstract_ja": "複雑なヒト疾患においては、統計的検出力の向上と頑健なリスク予測モデルの開発のため、研究間にわたる遺伝子発現の統合解析が必要となる。しかし、プラットフォーム固有の技術的差異やその他のバッチ効果により、マイクロアレイデータとRNA-seqデータの整合化は依然として困難な課題である。本研究では、マイクロアレイデータとバルクRNA-seqデータを統合するための13種類のバッチ効果補正手法を評価し、データ処理の容易さに応じて、教師なしの被験者単位手法、教師なしの遺伝子単位手法、および教師あり手法に分類した。性能評価は、4組の実マイクロアレイ-RNA-seqデータセットおよびシミュレーション研究を用い、分布アライメント、クラスタリング、アウトカム予測、および発現変動（DE）解析の観点から行った。教師あり手法は良好なアライメントとクラスタリングを実現したが、情報漏洩が生じ、第一種過誤が増大したため、バイアスのない疾患発見には適さなかった。DE解析においては、教師なし手法の性能は症例対照サンプルサイズの不均衡によって変動した。教師なしの遺伝子単位手法は一般に適切な第一種過誤制御を維持し、被験者単位手法よりも高い検出力を示した。一方、被験者単位手法はバランスの取れた設計下では保守的であったが、深刻な不均衡下では第一種過誤制御が損なわれた。研究固有の$P$値を組み合わせたメタ解析においても、第一種過誤は良好に制御され、競争力のある検出力が得られた。アウトカム予測においては、遺伝子単位手法と被験者単位手法は同等の性能を示し、全体としてComBatが最も優れた結果となった。分位点正規化（QN）は、既存サンプルの再正規化やモデルの再学習を行うことなく新規サンプルを正規化できるため、前向き予測において実用的な利点がある。総じて、本研究の結果は、DEおよびクラスタリングには教師なしの遺伝子単位手法（特にXPN、limma、RNABC）を、予測にはComBatおよびlimmaを支持するものであり、前向き予測においてはQNが実用的な選択肢となる。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774975",
+    "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+    "abstract": "A detailed understanding of how genetic variation at the DNA level translates into phenotypic variations at complex traits may help identifying novel genes that are targets for drug development in human medicine, or are targets for selection decisions in animals and plants. Network inference methods arise naturally to reveal complex relationships among the genes gene regulatory networks, as well as between genes and DNA segments. In this study, using simulations and real data, we propose a Bayesian graphical method based on structural equation models, and introduce the associated software tool, GRN.jl, for simultaneous gene regulatory network inference and eQTL mapping at scale. We compared the accuracy and time use with those for the state-of-the-art alternative, ssemQr, and found that GRN.jl was better at reconstructing the gene regulatory network for gene-gene effects, and competitive for finding eQTL. Meanwhile, the median computation times of GRN.jl relative to those of ssemQr was approximately 14-fold. We also showed using real data that GRN.jl finds eQTL similar to the classical genome-wide association approach for gene expressions, while being more conservative, which may mean more reliable results.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774975",
+    "date": "2026-12-19",
+    "authors": "Poulsen, B., Lopez-Carbonell, D., Karaman, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference",
+        "method",
+        "simulation",
+        "software",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7220,
+    "collected_at": "2026-12-19T12:27:27.340242+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.64898/2026.12.17.774975"
+    ],
+    "translation": {
+      "title": {
+        "hash": "39f7d66142c07c32c85891ea5c816eafc8673ea151811386ee33107976638d96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7af893e512bf84be9139b3696ff34226f0b557e285939acca53a1aeb3cd726c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝子調節ネットワークの統合的再構築とeQTLマッピングのためのスケーラブルなベイズ構造方程式モデリングフレームワーク",
+    "abstract_ja": "DNAレベルの遺伝的変異が複雑な形質の表現型変異にどのように反映されるかを詳細に理解することは、ヒト医学における創薬標的、あるいは動物や植物における選抜判断の標的となる新規遺伝子の同定に役立つ可能性がある。遺伝子調節ネットワーク内の遺伝子間、および遺伝子とDNAセグメント間の複雑な関係性を明らかにするために、ネットワーク推論手法が自然に導き出される。本研究では、シミュレーションと実データを用い、構造方程式モデルに基づくベイズグラフィカル手法を提案するとともに、大規模な遺伝子調節ネットワーク推論とeQTLマッピングを同時に行うための関連ソフトウェアツールGRN.jlを紹介する。最先端の代替手法であるssemQrと精度および所要時間を比較した結果、GRN.jlは遺伝子間効果の遺伝子調節ネットワークの再構築においてより優れており、eQTLの検出においても遜色ないことが分かった。一方、ssemQrと比較したGRN.jlの計算時間の中央値は約14倍であった。また、実データを用いて、GRN.jlが遺伝子発現に関して従来のゲノムワイド関連解析法と同様にeQTLを検出しつつ、より保守的な手法であるため、より信頼性の高い結果が得られる可能性があることを示した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/f1000research.181695.1",
+    "title": "Chloroplast genome assembly of Archidendron pauciflorum and Parkia speciosa (Fabaceae)",
+    "abstract": "Background Poor survival of  Archidendron pauciflorum and  Parkia speciosa in off-site plantings is often attributed to genetic factors that affect adaptability. The Chloroplast genome encodes important proteins involved in environmental responses, yet information on these genomes remains unstudied for both species. Therefore, this study aims to assemble the chloroplast genomes of  A. pauciflorum and  P. speciosa a nd analyze their phylogenetic relationship with other Fabaceae species. Methods DNA of  Archidendron pauciflorum and  Parkia speciosa leaf samples were extracted using CTAB method. Short-read sequencing was performed on Illumina NovaSeq 6000. Chloroplast genome assembled using GetOrganelle and annotated using GeSeq. Phylogenetic analysis was conducted using the complete chloroplast genome sequence reconstructed with IQ-Tree3 under the maximum-likelihood method. Results Sequencing generated 6.61 GB of raw data for  A. pauciflorum and 6.34 GB for  P. speciosa. The assembled chloroplast genome of  A. pauciflorum was 176,954 bp with a Large Single-Copy (LSC) region of 91.926 bp, a Small Single-Copy (SSC) region of 4.536 bp, and a pair of Inverted Repeats (IR) region of 40.232 bp (IRA) and 40.233 bp (IRB). The genome contained 113 genes, including 79 protein-coding genes, 30 tRNA genes, and 4  rrn A genes. The chloroplast genome of  P. speciosa was 162,115 bp with an LSC region of 91.286 bp, SSC region of 18.791 bp, and IR region of 26.019 bp each. The genome contained 112 genes, including 78 protein-coding genes, 30 tRNA genes, and 4  rrn A genes. Phylogenetic analysis based on the complete chloroplast genome clustered  A. pauciflorum with other  Archidendron species and  P. speciosa with other  Parkia species. Conclusions Both assembled genomes are consistent with typical angiosperm chloroplast genomes and provide additional genomic resources for Fabaceae. Phylogenetic analysis of the complete chloroplast gene sequences clearly separated  A. pauciflorum and  P. speciosa into distinct evolutionary lineages, supporting current taxonomy classifications and providing insights into chloroplast genome evolution.",
+    "journal": "",
+    "doi": "10.12688/f1000research.181695.1",
+    "date": "2026-11-04",
+    "authors": "Siregar UJ, Anita VPD, Nurianti E, Dwiyanti FG, Saidina H, Carneiro de Melo Moura C, Majiidu M, Siregar IZ, Pratama R, Gailing O.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1384235",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5952,
+    "collected_at": "2026-12-19T12:16:55.128433+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.12688/f1000research.181695.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9912f674ad2684a8465a0f9a136a760254f0171677a125dec52f4a7bac6439d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d07187ec225289ef3a29a372ffc1e71dbc70aec2fedc1185ca07c2db6c21362",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T12:52:08.886018+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Archidendron pauciflorum および Parkia speciosa（マメ科）の葉緑体ゲノムアセンブリ",
+    "abstract_ja": "背景 場外植栽におけるArchidendron pauciflorumおよびParkia speciosaの生存率の低さは、適応性に影響を及ぼす遺伝的要因に起因することが多い。葉緑体ゲノムは環境応答に関与する重要なタンパク質をコードしているが、両種のゲノムに関する情報は依然として未解明である。したがって、本研究ではA. pauciflorumおよびP. speciosaの葉緑体ゲノムをアセンブルし、他のマメ科（Fabaceae）種との系統的関係を解析することを目的とする。方法 Archidendron pauciflorumおよびParkia speciosaの葉サンプルからCTAB法を用いてDNAを抽出した。Illumina NovaSeq 6000を用いてショートリードシーケンシングを行った。GetOrganelleを用いて葉緑体ゲノムをアセンブルし、GeSeqを用いてアノテーションを行った。系統解析は、最尤法に基づきIQ-Tree3で再構築した完全な葉緑体ゲノム配列を用いて実施した。結果 シーケンシングにより、A. pauciflorumで6.61 GB、P. speciosaで6.34 GBの生データが得られた。アセンブルされたA. pauciflorumの葉緑体ゲノムは176,954 bpであり、Large Single-Copy (LSC) 領域が91.926 bp、Small Single-Copy (SSC) 領域が4.536 bp、および一対の逆反復領域 (IR) が40.232 bp (IRA) と40.233 bp (IRB) であった。ゲノムには、タンパク質コード遺伝子79個、tRNA遺伝子30個、およびrrn A遺伝子4個を含む計113個の遺伝子が含まれていた。P. speciosaの葉緑体ゲノムは162,115 bpであり、LSC領域が91.286 bp、SSC領域が18.791 bp、IR領域が26.019 bpであった。ゲノムには、タンパク質コード遺伝子78個、tRNA遺伝子30個、およびrrn A遺伝子4個を含む計112個の遺伝子が含まれていた。完全な葉緑体ゲノムに基づく系統解析の結果、A. pauciflorumは他のArchidendron属種と、P. speciosaは他のParkia属種とそれぞれクラスターを形成した。結論 アセンブルされた両ゲノムは、典型的な被子植物の葉緑体ゲノムと一致しており、マメ科（Fabaceae）にとって新たなゲノムリソースを提供するものである。完全な葉緑体遺伝子配列の系統解析により、A. pauciflorumとP. speciosaは明確に異なる進化系統へと分離され、現在の分類学的分類を支持するとともに、葉緑体ゲノムの進化に関する知見が得られた。"
   }
 ]
