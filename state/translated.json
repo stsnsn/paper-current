@@ -435041,5 +435041,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬理学的に意義のある化学的候補化合物による耐性Candida aurisのフルコナゾール反応の調節：統合的GC–MSプロファイリングと計算科学的予測",
     "abstract_ja": "フルコナゾール耐性Candida aurisの乾燥感受性化学プロファイルに対する応答の統合的な実験的・計算的評価、および選定化合物とCdr1およびErg11との潜在的な相互作用の解明\n\n要旨\nCandida aurisは、フルコナゾール耐性を頻繁に示す新興の多剤耐性酵母である。本研究では、煮沸処理した生茶葉と空気乾燥させた緑茶葉を比較し、耐性C. aurisに対する抗真菌活性、フルコナゾールとの相互作用、および処理に伴う化学的差異を検討した。マトリックス支援レーザー脱離イオン化飛行時間型質量分析（MALDI-TOF）により同定された分離株は、フルコナゾール耐性を示した（最小発育阻止濃度［MIC］：256 μg/mL）。同一の30分間煮沸後に調製した酢酸エチル画分について、ディスク拡散法、ブロスマイクロ希釈法、および固定比組み合わせ試験により評価を行った。生葉画分は、乾燥葉画分（MIC > 434.05 mg/mL）よりも活性が高かった（MIC：4 mg/mL）。フルコナゾールとの併用により相加的な相互作用が認められ（分画発育阻止濃度指数［FICI］：0.5078）、相乗効果の閾値（≤ 0.5）に近づいた。比較GC–MSプロファイリングにより、検出可能な成分に処理に伴う差異があることが示唆され、これは生物学的対比に対する多成分説と整合していた。耐性関連のCdr1およびErg11に対するドッキング予測では、暫定的に同定された6-メトキシ-1,2-ジメチル-β-カルボリン（それぞれ−5.194および−7.371 kcal/mol）が優先された。Harvard Macromolecular Mechanics–Graphical User Interface (CHARMM-GUI)/Visual Molecular Dynamicsによる静的評価では、動的安定性ではなく、ドッキング座標の保持が示された。これらの計算結果は仮説生成段階にあり、化合物の同定および活性については実験的な確認が必要である。本単一分離株から得られた知見は、さらなるC. auris株における検証も必要である。\n\nフルコナゾール耐性Candida aurisの乾燥感受性化学プロファイルに対する応答の統合的な実験的・計算的評価、および選定化合物とCdr1およびErg11との潜在的な相互作用の解明\n\n要旨\nCandida aurisは、フルコナゾール耐性を頻繁に示す新興の多剤耐性酵母である。本研究では、煮沸処理した生茶葉と空気乾燥させた緑茶葉を比較し、耐性C. aurisに対する抗真菌活性、フルコナゾールとの相互作用、および処理に伴う化学的差異を検討した。マトリックス支援レーザー脱離イオン化飛行時間型質量分析（MALDI-TOF）により同定された分離株は、フルコナゾール耐性を示した（最小発育阻止濃度［MIC］：256 μg/mL）。同一の30分間煮沸後に調製した酢酸エチル画分について、ディスク拡散法、ブロスマイクロ希釈法、および固定比組み合わせ試験により評価を行った。生葉画分は、乾燥葉画分（MIC > 434.05 mg/mL）よりも活性が高かった（MIC：4 mg/mL）。フルコナゾールとの併用により相加的な相互作用が認められ（分画発育阻止濃度指数［FICI］：0.5078）、相乗効果の閾値（≤ 0.5）に近づいた。比較GC–MSプロファイリングにより、検出可能な成分に処理に伴う差異があることが示唆され、これは生物学的対比に対する多成分説と整合していた。耐性関連のCdr1およびErg11に対するドッキング予測では、暫定的に同定された6-メトキシ-1,2-ジメチル-β-カルボリン（それぞれ−5.194および−7.371 kcal/mol）が優先された。Harvard Macromolecular Mechanics–Graphical User Interface (CHARMM-GUI)/Visual Molecular Dynamicsによる静的評価では、動的安定性ではなく、ドッキング座標の保持が示された。これらの計算結果は仮説生成段階にあり、化合物の同定および活性については実験的な確認が必要である。本単一分離株から得られた知見は、さらなるC. auris株における検証も必要である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70489",
+    "title": "Antimicrobial Peptides in One Health: Environmental Exposure, Resistance and Stewardship",
+    "abstract": "Antimicrobial peptides show strong potential for controlling infections and supporting applications in medicine, animal production, aquaculture, crop protection, and food preservation. However, their benefits cannot be judged by antimicrobial activity alone: safe use requires evidence on toxicity, stability, environmental release and breakdown, effects on beneficial microbial communities, and the potential to promote resistance.\n\nABSTRACT\nAntimicrobial peptides offer diverse routes to control resistant bacteria and fungi, but laboratory potency alone does not establish effective treatment or acceptable exposure after use. This critical review connects peptide discovery and engineering with applications in medicine, animal production, agriculture and food preservation, and with their environmental consequences. It compares antibacterial and antifungal activity across biological sources while distinguishing growth inhibition from killing and interpreting both alongside host‐cell responses. Recent advances in selective target binding, molecular modification, production and delivery broaden candidate development, yet complex matrices, toxicity and resistance remain substantial barriers to translation. Wastewater studies further show why parent‐peptide disappearance, transformation‐product formation and loss of biological activity require separate measurements. The review integrates these findings into a practical assessment framework linking product identity, intended‐use performance, phase‐resolved exposure and direct or collateral resistance. Priorities include matched efficacy and toxicity experiments, validated measurements of parent peptides and their transformation products, and microbial studies linking measured exposure to function and resistance. Connecting these measurements across disciplines would provide a firmer basis for developing useful peptides and managing the active material that remains after use.\n\nAntimicrobial peptides show strong potential for controlling infections and supporting applications in medicine, animal production, aquaculture, crop protection, and food preservation. However, their benefits cannot be judged by antimicrobial activity alone: safe use requires evidence on toxicity, stability, environmental release and breakdown, effects on beneficial microbial communities, and the potential to promote resistance.\n\nABSTRACT\nAntimicrobial peptides offer diverse routes to control resistant bacteria and fungi, but laboratory potency alone does not establish effective treatment or acceptable exposure after use. This critical review connects peptide discovery and engineering with applications in medicine, animal production, agriculture and food preservation, and with their environmental consequences. It compares antibacterial and antifungal activity across biological sources while distinguishing growth inhibition from killing and interpreting both alongside host-cell responses. Recent advances in selective target binding, molecular modification, production and delivery broaden candidate development, yet complex matrices, toxicity and resistance remain substantial barriers to translation. Wastewater studies further show why parent-peptide disappearance, transformation-product formation and loss of biological activity require separate measurements. The review integrates these findings into a practical assessment framework linking product identity, intended-use performance, phase-resolved exposure and direct or collateral resistance. Priorities include matched efficacy and toxicity experiments, validated measurements of parent peptides and their transformation products, and microbial studies linking measured exposure to function and resistance. Connecting these measurements across disciplines would provide a firmer basis for developing useful peptides and managing the active material that remains after use.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70489",
+    "date": "2026-12-06",
+    "authors": "Timoth Mkilima",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70489?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7204,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70489"
+    ],
+    "translation": {
+      "title": {
+        "hash": "98dde9de33f9c7de14b29c9f7e1b05f3ad41e1536a4eadfd12e9722812bd7179",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1eb1e2d83ac12a495aeddf6599b30f22244e50ca245dda3587aa492a866d8a6b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ワンヘルスにおける抗菌ペプチド：環境曝露、耐性、およびスチュワードシップ",
+    "abstract_ja": "抗菌ペプチドは、感染症の制御や、医学、畜産、水産養殖、作物保護、および食品保存における応用を支援する上で高い潜在能力を示している。しかし、その有用性は抗菌活性のみから判断できるものではなく、安全な使用には、毒性、安定性、環境中への放出および分解、有益な微生物群集への影響、ならびに耐性を誘発する可能性に関するエビデンスが必要である。\n\n要旨\n抗菌ペプチドは、耐性菌や真菌を制御するための多様な経路を提供するが、研究室での力価だけでは、効果的な治療法や使用後の許容可能な曝露量を確定することはできない。本批判的レビューでは、ペプチドの発見と工学的設計を、医学、畜産、農業、食品保存への応用、およびそれらが環境に及ぼす影響と結びつけて考察する。また、生物学的供給源間での抗菌活性と抗真菌活性を比較し、増殖抑制と殺菌を区別した上で、両者を宿主細胞の応答とともに解釈する。選択的標的結合、分子修飾、製造、およびデリバリーにおける最近の進展は、候補物質の開発範囲を広げているが、複雑なマトリックス、毒性、および耐性は、依然として実用化への大きな障壁となっている。廃水研究からは、親ペプチドの消失、変換産物の形成、および生物学的活性の喪失に、なぜ個別の測定が必要なのかがさらに明らかになっている。本レビューでは、これらの知見を統合し、製品の同一性、意図された用途における性能、相分解された曝露量、および直接的または付随的な耐性を結びつける実用的な評価フレームワークを構築する。優先事項としては、有効性と毒性の一致した実験、親ペプチドおよびその変換産物の検証済み測定、ならびに測定された曝露量を機能および耐性に結びつける微生物学的研究が挙げられる。これらの測定値を分野横断的に結びつけることで、有用なペプチドの開発および使用後に残る活性物質の管理のための、より強固な基盤が提供されるだろう。\n\n抗菌ペプチドは、感染症の制御や、医学、畜産、水産養殖、作物保護、および食品保存における応用を支援する上で高い潜在能力を示している。しかし、その有用性は抗菌活性のみから判断できるものではなく、安全な使用には、毒性、安定性、環境中への放出および分解、有益な微生物群集への影響、ならびに耐性を誘発する可能性に関するエビデンスが必要である。\n\n要旨\n抗菌ペプチドは、耐性菌や真菌を制御するための多様な経路を提供するが、研究室での力価だけでは、効果的な治療法や使用後の許容可能な曝露量を確定することはできない。本批判的レビューでは、ペプチドの発見と工学的設計を、医学、畜産、農業、食品保存への応用、およびそれらが環境に及ぼす影響と結びつけて考察する。また、生物学的供給源間での抗菌活性と抗真菌活性を比較し、増殖抑制と殺菌を区別した上で、両者を宿主細胞の応答とともに解釈する。選択的標的結合、分子修飾、製造、およびデリバリーにおける最近の進展は、候補物質の開発範囲を広げているが、複雑なマトリックス、毒性、および耐性は、依然として実用化への大きな障壁となっている。廃水研究からは、親ペプチドの消失、変換産物の形成、および生物学的活性の喪失に、なぜ個別の測定が必要なのかがさらに明らかになっている。本レビューでは、これらの知見を統合し、製品の同一性、意図された用途における性能、相分解された曝露量、および直接的または付随的な耐性を結びつける実用的な評価フレームワークを構築する。優先事項としては、有効性と毒性の一致した実験、親ペプチドおよびその変換産物の検証済み測定、ならびに測定された曝露量を機能および耐性に結びつける微生物学的研究が挙げられる。これらの測定値を分野横断的に結びつけることで、有用なペプチドの開発および使用後に残る活性物質の管理のための、より強固な基盤が提供されるだろう。"
+  },
+  {
+    "id": "10.1038/s41522-026-01217-y",
+    "title": "Diet-Shaped Broiler Gut Virome Modulates Host Nutrient Metabolism Through Phage-Bacterial Interactions",
+    "abstract": "Diet-Shaped Broiler Gut Virome Modulates Host Nutrient Metabolism Through Phage-Bacterial Interactions",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01217-y",
+    "date": "2026-12-13",
+    "authors": "Aikun Fu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01217-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage",
+        "virome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7213,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41522-026-01217-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7338bfba62eb85beda7ea8acd9b4eba3035437916812b6b45aeb5bd0e7713e37",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7338bfba62eb85beda7ea8acd9b4eba3035437916812b6b45aeb5bd0e7713e37",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "飼料配合ブロイラーの腸管バイロームは、ファージと細菌の相互作用を介して宿主の栄養代謝を調節する",
+    "abstract_ja": "飼料配合ブロイラーの腸管バイロームは、ファージと細菌の相互作用を介して宿主の栄養代謝を調節する"
+  },
+  {
+    "id": "10.1093/nar/gkag1312",
+    "title": "AND-1 senses cruciform DNA to maintain the stability of common fragile sites and suppress colorectal carcinogenesis",
+    "abstract": "AbstractCommon fragile sites (CFSs) are chromosomal regions that exhibit breaks or gaps on metaphase chromosomes under DNA replication stress. Instability at CFSs is frequently associated with cancer-specific chromosomal aberrations and carcinogenesis, including colorectal carcinogenesis. CFSs are evolutionarily conserved regions composed of tandem repeat sequences that are prone to form non-B DNA secondary structures, which can trigger replication–transcription conflicts and lead to genome instability. However, how cells recognize these secondary structures remains largely unknown. In this study, we identified a DNA-binding protein, AND-1, which is essential for maintaining CFS stability by directly interacting with cruciform DNA secondary structures formed at CFSs. AND-1 interacts with WRN, a member of the RecQ DNA helicase family that stabilizes CFSs by resolving these secondary structures through its helicase activity. AND-1 enhances the helicase activity of WRN, as well as WRN recruitment to CFSs. Moreover, AND-1 mutations (R802H or R804W) identified in colorectal cancer patients, along with a phosphorylation mutation (T826A), compromise its function at CFSs and drive malignant transformation. Furthermore, we provide in vivo evidence showing that AND-1 deficiency results in unstable CFSs, genomic instability, and colorectal carcinogenesis in mice. Together, our study uncovers an AND-1-mediated pathway regulating the stability of CFSs and carcinogenesis.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1312",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1312/9260214?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7174,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1312"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5542c015b61645e0f33a84f7867def52c06cfcc1e589ed3804dcd151bd9f4095",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4dd85f028be414d0b2c70d2185db7a93697f720dceed38135a02b56ef1dbf1ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AND-1は十字状DNAを感知することで、共通脆弱部位の安定性を維持し、大腸発がんを抑制する。",
+    "abstract_ja": "要旨共通脆弱部位（CFS）は、DNA複製ストレス下で中期染色体に断裂やギャップが生じる染色体領域である。CFSにおける不安定性は、大腸癌の発生を含む、癌特異的な染色体異常や発癌としばしば関連している。CFSは進化的に保存された領域であり、非B型DNA二次構造を形成しやすいタンデムリピート配列で構成されており、これが複製・転写競合を引き起こしてゲノム不安定性を招く可能性がある。しかし、細胞がこれらの二次構造をどのように認識しているかについては、大部分が未解明である。本研究では、CFSに形成される十字状DNA二次構造と直接相互作用することでCFSの安定性維持に必須となるDNA結合タンパク質AND-1を同定した。AND-1は、ヘリカーゼ活性によってこれらの二次構造を解消しCFSを安定化させるRecQ DNAヘリカーゼファミリーの一員であるWRNと相互作用する。AND-1はWRNのヘリカーゼ活性およびCFSへのWRNの動員を増強する。さらに、大腸癌患者で同定されたAND-1変異（R802HまたはR804W）およびリン酸化変異（T826A）は、CFSにおけるその機能を損ない、悪性形質転換を誘導する。加えて、マウスにおいてAND-1欠損がCFSの不安定化、ゲノム不安定性、および大腸癌の発生をもたらすことを示すin vivoの証拠を提示する。以上の知見を総合すると、本研究はCFSの安定性と発癌を制御するAND-1介在性経路を明らかにするものである。"
+  },
+  {
+    "id": "10.1111/1758-2229.70481",
+    "title": "Hypersensitive Haploid Armillaria ostoyae Cells Reveal Asymmetric Volatile‐Mediated Reprogramming During Airborne Interaction With Trichoderma atroviride",
+    "abstract": "Airborne interaction between Armillaria ostoyae and Trichoderma atroviride was associated with asymmetric transcriptional responses and changes in volatile organic compound profiles. Integrating RNA‐seq and SPME–GC–MS revealed complementary molecular and chemical responses during fungal interaction before direct physical contact.\n\nABSTRACT\nVolatile organic compound (VOC)‐mediated communication between distinct fungal colonies is a crucial yet poorly understood aspect of interspecies interactions. Using transcriptomics and GC–MS, we investigated the in vitro airborne interactions between Trichoderma atroviride and haploid Armillaria ostoyae. T. atroviride exhibited an early accumulation of 6‐pentyl‐α‐pyrone and the later appearance of 2‐heptanone, whereas a cadinane‐type sesquiterpene from A. ostoyae was detected at lower levels in co‐culture than in A. ostoyae monoculture. Multi‐omics integration revealed concordant changes in transcriptional regulation and volatile profiles, including marked reductions in C8 oxygenated compounds such as 1‐octen‐3‐ol and relative changes in non‐ribosomal peptide synthetase‐associated functions in T. atroviride under volatile exposure compared with metabolite‐mediated interaction. In contrast, A. ostoyae exhibited transcriptional reprogramming characterized by oxidative stress responses, detoxification pathways, and differential regulation of terpene biosynthetic gene clusters. These findings indicate that T. atroviride produces 6‐pentyl‐α‐pyrone during the early stages of interaction and modulates its secondary metabolism in a context‐dependent manner, while A. ostoyae responds to airborne interaction through stress‐associated and defensive mechanisms. Overall, this study demonstrates that airborne interaction is associated with distinct metabolic and transcriptional responses before physical contact and highlights the potential relevance of volatile‐mediated interactions for Trichoderma‐based biocontrol strategies against Armillaria.\n\nAirborne interaction between Armillaria ostoyae and Trichoderma atroviride was associated with asymmetric transcriptional responses and changes in volatile organic compound profiles. Integrating RNA-seq and SPME–GC–MS revealed complementary molecular and chemical responses during fungal interaction before direct physical contact.\n\nABSTRACT\nVolatile organic compound (VOC)-mediated communication between distinct fungal colonies is a crucial yet poorly understood aspect of interspecies interactions. Using transcriptomics and GC–MS, we investigated the in vitro airborne interactions between Trichoderma atroviride and haploid Armillaria ostoyae. T. atroviride exhibited an early accumulation of 6-pentyl-α-pyrone and the later appearance of 2-heptanone, whereas a cadinane-type sesquiterpene from A. ostoyae was detected at lower levels in co-culture than in A. ostoyae monoculture. Multi-omics integration revealed concordant changes in transcriptional regulation and volatile profiles, including marked reductions in C8 oxygenated compounds such as 1-octen-3-ol and relative changes in non-ribosomal peptide synthetase-associated functions in T. atroviride under volatile exposure compared with metabolite-mediated interaction. In contrast, A. ostoyae exhibited transcriptional reprogramming characterized by oxidative stress responses, detoxification pathways, and differential regulation of terpene biosynthetic gene clusters. These findings indicate that T. atroviride produces 6-pentyl-α-pyrone during the early stages of interaction and modulates its secondary metabolism in a context-dependent manner, while A. ostoyae responds to airborne interaction through stress-associated and defensive mechanisms. Overall, this study demonstrates that airborne interaction is associated with distinct metabolic and transcriptional responses before physical contact and highlights the potential relevance of volatile-mediated interactions for Trichoderma-based biocontrol strategies against Armillaria.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70481",
+    "date": "2026-12-04",
+    "authors": "Omar Languar, \nSimang Champramary, \nOrsolya Kedves, \nAndrás Szekeres, \nAttila Szűcs, \nNóra Tünde Lange‐Enyedi, \nBoris Indic, \nSándor Kiss‐Vetráb, \nGábor Nagy, \nÁrpád Brányi, \nCsaba Vágvölgyi, \nYounes Rezaee Danesh, \nLászló Kredics, \nGyörgy Sipos",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70481?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7205,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70481"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a2640df481d4f9a0050dbc91b56acfa0135e6a3d57f43312dfc1dff12c78ceea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a79c2f7189fd27fed380f20c9e1a531c0ac81ec3ef023f6c7cbca916b7f43c47",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:23:57.315157+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "超感受性半数体Armillaria ostoyae細胞におけるTrichoderma atrovirideとの空気中での相互作用に伴う非対称な揮発性介在性リプログラミングの解明",
+    "abstract_ja": "Armillaria ostoyaeとTrichoderma atrovirideの空気中相互作用は、非対称的な転写応答および揮発性有機化合物プロファイルの変化に関連していた。RNA-seqとSPME–GC–MSを統合的に解析した結果、直接的な物理的接触に先立つ菌類間相互作用において、相補的な分子的・化学的応答が認められた。\n\n要旨\n異なる菌類コロニー間における揮発性有機化合物（VOC）を介したコミュニケーションは、種間相互作用において極めて重要でありながら、十分に解明されていない側面である。本研究では、トランスクリプトミクスとGC–MSを用いて、Trichoderma atrovirideと半数体Armillaria ostoyaeのin vitroにおける空気中相互作用を調査した。T. atrovirideでは、6-ペンチル-α-ピロンの早期蓄積と2-ヘプタノンの後期出現が認められた一方、A. ostoyae由来のカディナン型セスキテルペンは、A. ostoyae単培養よりも共培養において低レベルで検出された。マルチオミクス統合解析により、転写調節および揮発性プロファイルに一貫した変化が認められ、代謝物介在性相互作用と比較して、揮発性曝露下におけるT. atrovirideでは1-オクテン-3-オールなどのC8酸素化化合物の顕著な減少と、非リボソームペプチド合成酵素関連機能の相対的な変化が観察された。対照的に、A. ostoyaeでは、酸化ストレス応答、解毒経路、およびテルペン生合成遺伝子クラスターの差異的な調節を特徴とする転写リプログラミングが認められた。これらの知見は、T. atrovirideが相互作用の初期段階で6-ペンチル-α-ピロンを産生し、状況依存的に二次代謝を調節する一方で、A. ostoyaeはストレス関連および防御機構を通じて空気中相互作用に応答することを示している。総じて、本研究は、空気中相互作用が物理的接触に先立つ明確な代謝的・転写的応答に関連していることを実証し、Armillariaに対するTrichodermaベースの生物的防除戦略における揮発性介在性相互作用の潜在的な重要性を浮き彫りにした。\n\nArmillaria ostoyaeとTrichoderma atrovirideの空気中相互作用は、非対称的な転写応答および揮発性有機化合物プロファイルの変化に関連していた。RNA-seqとSPME–GC–MSを統合的に解析した結果、直接的な物理的接触に先立つ菌類間相互作用において、相補的な分子的・化学的応答が認められた。\n\n要旨\n異なる菌類コロニー間における揮発性有機化合物（VOC）を介したコミュニケーションは、種間相互作用において極めて重要でありながら、十分に解明されていない側面である。本研究では、トランスクリプトミクスとGC–MSを用いて、Trichoderma atrovirideと半数体Armillaria ostoyaeのin vitroにおける空気中相互作用を調査した。T. atrovirideでは、6-ペンチル-α-ピロンの早期蓄積と2-ヘプタノンの後期出現が認められた一方、A. ostoyae由来のカディナン型セスキテルペンは、A. ostoyae単培養よりも共培養において低レベルで検出された。マルチオミクス統合解析により、転写調節および揮発性プロファイルに一貫した変化が認められ、代謝物介在性相互作用と比較して、揮発性曝露下におけるT. atrovirideでは1-オクテン-3-オールなどのC8酸素化化合物の顕著な減少と、非リボソームペプチド合成酵素関連機能の相対的な変化が観察された。対照的に、A. ostoyaeでは、酸化ストレス応答、解毒経路、およびテルペン生合成遺伝子クラスターの差異的な調節を特徴とする転写リプログラミングが認められた。これらの知見は、T. atrovirideが相互作用の初期段階で6-ペンチル-α-ピロンを産生し、状況依存的に二次代謝を調節する一方で、A. ostoyaeはストレス関連および防御機構を通じて空気中相互作用に応答することを示している。総じて、本研究は、空気中相互作用が物理的接触に先立つ明確な代謝的・転写的応答に関連していることを実証し、Armillariaに対するTrichodermaベースの生物的防除戦略における揮発性介在性相互作用の潜在的な重要性を浮き彫りにした。"
   }
 ]
