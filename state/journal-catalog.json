@@ -395,6 +395,13 @@
     ]
   },
   {
+    "name": "American journal of stem cells",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "The American journal of the medical sciences",
     "scope": [
       "genomics",
@@ -1164,6 +1171,13 @@
   },
   {
     "name": "Biomacromolecules",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biomarker insights",
     "scope": [
       "genomics",
       "microbiology"
@@ -2675,6 +2689,10 @@
       "genomics",
       "microbiology"
     ]
+  },
+  {
+    "name": "Current opinion in pharmacology",
+    "scope": []
   },
   {
     "name": "Current opinion in psychology",
@@ -4277,6 +4295,7 @@
   {
     "name": "IJID regions",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -4688,6 +4707,10 @@
       "genomics",
       "microbiology"
     ]
+  },
+  {
+    "name": "International journal of neonatal screening",
+    "scope": []
   },
   {
     "name": "International journal of oral science",
@@ -5963,6 +5986,13 @@
     ]
   },
   {
+    "name": "Journal of molecular and cellular cardiology plus",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of molecular biology",
     "scope": [
       "genomics",
@@ -6174,6 +6204,13 @@
   },
   {
     "name": "Journal of pharmacokinetics and pharmacodynamics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The Journal of pharmacology and experimental therapeutics",
     "scope": [
       "genomics",
       "microbiology"
@@ -6515,6 +6552,13 @@
   },
   {
     "name": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "JVS-vascular science",
     "scope": [
       "genomics",
       "microbiology"
@@ -8805,6 +8849,13 @@
     "scope": []
   },
   {
+    "name": "Quantitative imaging in medicine and surgery",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Quarterly reviews of biophysics",
     "scope": [
       "genomics",
@@ -8813,6 +8864,13 @@
   },
   {
     "name": "Radiation oncology (London, England)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Radiation research",
     "scope": [
       "genomics",
       "microbiology"
