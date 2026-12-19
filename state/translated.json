@@ -433660,5 +433660,283 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "デュシェンヌ型筋ジストロフィーにおける腸内細菌叢の乱れが全身性炎症と筋病理を惹起する",
     "abstract_ja": "デュシェンヌ型筋ジストロフィーにおける腸内細菌叢の乱れが全身性炎症と筋病理を惹起する"
+  },
+  {
+    "id": "10.1111/1758-2229.70490",
+    "title": "Gut Microbial Communities of Velvet Worm Euperipatoides rowelli (Onychophora) Across Deadwood Microhabitats in Southeastern Australia",
+    "abstract": "The gut microbiome of Euperipatoides rowelli exhibited limited geographic structuring across historical refugia in southeastern Australia. Broadly similar microbial communities, alongside taxon‐specific variation, suggest a potential role for shared deadwood microhabitats in shaping gut microbiome composition.\n\nABSTRACT\nThis study investigated the gut microbial community of the velvet worm, Euperipatoides rowelli, a saproxylic invertebrate inhabiting deadwood microhabitats within historical refugia of the Tallaganda region, southeastern Australia. These eucalyptus‐dominated temperate forests are characterized by complex topography and a Pleistocene climatic history. Using 16S rRNA gene amplicon sequencing (V4–V5), we described gut microbial community composition across eight sites. To reduce the influence of transient prey‐associated microorganisms, velvet worms were unfed for 2 weeks prior to dissection, and both positive and negative controls were included to assess contamination and data quality. Alpha and beta diversity analyses revealed minimal overall variation among sites, suggesting broadly similar community structure across the region. However, taxon‐specific patterns differed. Proteobacteria dominated the gut microbiome, with genus Ac37b (Rickettsia) forming part of the core microbiome in approximately 50% of individuals, with variable spatial occurrence. In contrast, Spiroplasma showed site‐specific variation in relative abundance. Collectively, these findings suggest that gut microbial diversity in E. rowelli is relatively conserved across historical refugia and may reflect consistent environmental acquisition within deadwood microhabitats rather than strong geographic structuring. This study provides an ecological baseline for gut microbiome composition in understudied saproxylic invertebrates in deadwood microhabitats.\n\nThe gut microbiome of Euperipatoides rowelli exhibited limited geographic structuring across historical refugia in southeastern Australia. Broadly similar microbial communities, alongside taxon-specific variation, suggest a potential role for shared deadwood microhabitats in shaping gut microbiome composition.\n\nABSTRACT\nThis study investigated the gut microbial community of the velvet worm, Euperipatoides rowelli, a saproxylic invertebrate inhabiting deadwood microhabitats within historical refugia of the Tallaganda region, southeastern Australia. These eucalyptus-dominated temperate forests are characterized by complex topography and a Pleistocene climatic history. Using 16S rRNA gene amplicon sequencing (V4–V5), we described gut microbial community composition across eight sites. To reduce the influence of transient prey-associated microorganisms, velvet worms were unfed for 2 weeks prior to dissection, and both positive and negative controls were included to assess contamination and data quality. Alpha and beta diversity analyses revealed minimal overall variation among sites, suggesting broadly similar community structure across the region. However, taxon-specific patterns differed. Proteobacteria dominated the gut microbiome, with genus Ac37b (Rickettsia) forming part of the core microbiome in approximately 50% of individuals, with variable spatial occurrence. In contrast, Spiroplasma showed site-specific variation in relative abundance. Collectively, these findings suggest that gut microbial diversity in E. rowelli is relatively conserved across historical refugia and may reflect consistent environmental acquisition within deadwood microhabitats rather than strong geographic structuring. This study provides an ecological baseline for gut microbiome composition in understudied saproxylic invertebrates in deadwood microhabitats.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70490",
+    "date": "2026-12-11",
+    "authors": "Imelda L. Forteza, \nThomas Wong, \nDavid Rowell, \nTeng Li, \nFrancis Tablizo, \nUlrike Mathesius, \nAllen Rodrigo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70490?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7195,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70490"
+    ],
+    "translation": {
+      "title": {
+        "hash": "11040092b56ba598d32424de62670c052e63ec7b5a4d7e36183f308933be32b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "78053eb8bb1c18db2906845da55b5a6440b1ed9088606effef2e82ffcbd61522",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オーストラリア南東部の枯死木微小生息環境におけるビロードムシ Euperipatoides rowelli (Onychophora) の腸内微生物群集",
+    "abstract_ja": "Euperipatoides rowelliの腸内微生物叢は、オーストラリア南東部の歴史的なリフュジアにおいて、限定的な地理的構造を示した。分類群固有の変異を伴う概ね類似した微生物群集は、腸内微生物叢の組成形成において、共有されたデッドウッド微小生息地が潜在的な役割を果たしている可能性を示唆している。\n\n要旨\n本研究では、オーストラリア南東部タラガンダ地域の歴史的なリフュジア内のデッドウッド微小生息地に生息する腐生性無脊椎動物、ビロードムシ（Euperipatoides rowelli）の腸内微生物群集を調査した。ユーカリが優占するこれらの温帯林は、複雑な地形と更新世の気候史を特徴とする。16S rRNA遺伝子アンプリコンシーケンシング（V4–V5）を用い、8つの地点における腸内微生物群集の組成を記述した。一過性の餌生物関連微生物の影響を軽減するため、ビロードムシは解剖前に2週間絶食させ、汚染およびデータ品質を評価するために陽性対照群と陰性対照群の両方を組み入れた。アルファ多様性およびベータ多様性解析の結果、地点間の全体的な変異は最小限であり、地域全体で概ね類似した群集構造であることが示唆された。しかし、分類群固有のパターンには差異が認められた。腸内微生物叢ではプロテオバクテリアが優占し、Ac37b属（リケッチア）は約50%の個体においてコア微生物叢の一部を構成していたが、その空間的出現頻度にはばらつきがあった。対照的に、スピロプラズマは相対存在量において地点固有の変異を示した。総じて、これらの知見は、E. rowelliの腸内微生物多様性が歴史的なリフュジア間で比較的保存されており、強い地理的構造ではなく、デッドウッド微小生息地内での一貫した環境獲得を反映している可能性を示唆している。本研究は、デッドウッド微小生息地に生息する研究不十分な腐生性無脊椎動物の腸内微生物叢組成に関する生態学的ベースラインを提供するものである。\n\nEuperipatoides rowelliの腸内微生物叢は、オーストラリア南東部の歴史的なリフュジアにおいて、限定的な地理的構造を示した。分類群固有の変異を伴う概ね類似した微生物群集は、腸内微生物叢の組成形成において、共有されたデッドウッド微小生息地が潜在的な役割を果たしている可能性を示唆している。\n\n要旨\n本研究では、オーストラリア南東部タラガンダ地域の歴史的なリフュジア内のデッドウッド微小生息地に生息する腐生性無脊椎動物、ビロードムシ（Euperipatoides rowelli）の腸内微生物群集を調査した。ユーカリが優占するこれらの温帯林は、複雑な地形と更新世の気候史を特徴とする。16S rRNA遺伝子アンプリコンシーケンシング（V4–V5）を用い、8つの地点における腸内微生物群集の組成を記述した。一過性の餌生物関連微生物の影響を軽減するため、ビロードムシは解剖前に2週間絶食させ、汚染およびデータ品質を評価するために陽性対照群と陰性対照群の両方を組み入れた。アルファ多様性およびベータ多様性解析の結果、地点間の全体的な変異は最小限であり、地域全体で概ね類似した群集構造であることが示唆された。しかし、分類群固有のパターンには差異が認められた。腸内微生物叢ではプロテオバクテリアが優占し、Ac37b属（リケッチア）は約50%の個体においてコア微生物叢の一部を構成していたが、その空間的出現頻度にはばらつきがあった。対照的に、スピロプラズマは相対存在量において地点固有の変異を示した。総じて、これらの知見は、E. rowelliの腸内微生物多様性が歴史的なリフュジア間で比較的保存されており、強い地理的構造ではなく、デッドウッド微小生息地内での一貫した環境獲得を反映している可能性を示唆している。本研究は、デッドウッド微小生息地に生息する研究不十分な腐生性無脊椎動物の腸内微生物叢組成に関する生態学的ベースラインを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78835-9",
+    "title": "A SARS-CoV-2 entry inhibitor trimerizes to lock the spike protein in a closed conformation.",
+    "abstract": "The SARS-CoV-2 spike protein binds its receptor ACE2 to initiate target-cell infection. To engage ACE2, at least one of the three receptor-binding domains (RBDs) of the spike must adopt the up orientation. Here, we describe S22, a potent, bioavailable, and non-toxic inhibitor of BA.2 and all subsequent Omicron variants. Cryo-EM analyses showed that S22 assembled as a trimer in the central cavity of the spike apex, stabilizing all three RBDs in the down orientation, thereby preventing ACE2 association. Binding studies, especially those using mixed S22-sensitive and -resistant spikes, imply a cooperative assembly of three S22 molecules with three RBDs, resulting in an unusually slow S22 off-rate. Consistent with its slow dissociation and favorable pharmacokinetics, S22 suppressed viral replication and inflammation in the lungs of XBB.1.5-infected female mice. Thus, S22 potently inhibits Omicron entry through a distinct mechanism whereby a small compound assembles cooperatively as a trimer to stabilize spike in an inactive conformation.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78835-9",
+    "date": "2026-10-27",
+    "authors": "Mou H, Gao B, Ye G, Saxena D, Zhang L, Bu F, Vishwakarma J, Getmanenko Y, Zhou S, Ruiz Bayona C, Lin L, Bhandari J, Bailey CC, Crynen GC, Kitzmiller CE, Li H, Otsuka Y, Batra L, Weston S, Frieman MB, Meyerholz DK, Scampavia L, Spicer TP, Harris RS, Cameron MD, Bannister TD, Zheng J, Farzan M, Li F, Choe H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43078811",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13796282",
+    "pmid": "43078811",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5512,
+    "collected_at": "2026-12-19T00:29:38.920951+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41467-026-78835-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "397f4a8f03bd70d0bc14319ca12872cbeed7229f4bec48bdfcdb4f803bb693cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc8ae50a5ebfc3b5ee93602f6ad3705ba13f5ec2c96b6868b7f700b4e985d725",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SARS-CoV-2の侵入阻害因子は三量体化することで、スパイクタンパク質を閉じた立体構造に固定する。",
+    "abstract_ja": "SARS-CoV-2のスパイクタンパク質は、受容体ACE2に結合することで標的細胞への感染を開始する。ACE2と結合するためには、スパイクの3つの受容体結合ドメイン（RBD）のうち少なくとも1つが上向きの配向をとる必要がある。本報では、BA.2およびその後のすべてのオミクロン変異株に対する、強力かつ生体利用性が高く、非毒性の阻害剤であるS22について述べる。クライオ電子顕微鏡解析により、S22はスパイク頂点の中央空洞において三量体として集合し、3つのRBDすべてを下向きの配向で安定化させることで、ACE2との結合を阻止することが示された。結合研究、特にS22感受性株と耐性株の混合スパイクを用いた研究は、3つのS22分子が3つのRBDと協同的に集合し、その結果、S22の脱離速度が異常に遅くなることを示唆している。この緩やかな解離と良好な薬物動態と一致して、S22はXBB.1.5感染雌マウスの肺において、ウイルス複製と炎症を抑制した。したがって、S22は、低分子化合物が三量体として協同的に集合してスパイクを不活性な立体構造に安定化させるという独自の機序を通じて、オミクロン株の侵入を強力に阻害する。"
+  },
+  {
+    "id": "10.1038/s41522-026-01220-3",
+    "title": "Validation of microbiome associated variance of the plasma metabolome after microbiome depletion in MASLD patients",
+    "abstract": "The effect of the microbiome on the human plasma metabolome was assessed by transiently depleting the intestinal microbiota in nine MASLD patients. Depletion altered 192 of 1271 circulating metabolites and explained 17.7% of total metabolite variance. Few metabolites showed altered prandial dynamics. Findings were compared with three large cross-sectional correlative datasets and provide a resource for assessing whether metabolites of interest may be microbial in origin.",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01220-3",
+    "date": "2026-12-16",
+    "authors": "Max Nieuwdorp",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01220-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7208,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41522-026-01220-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f2f3b7795698c4d2d6ec8bf1eb6cffb0179aca4bdfe1cc6b3e5cecc7963b38a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8507bdfada12d9818eaa7af5c735ed830f57aafea67ff8c986426e27d37c3969",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MASLD患者におけるマイクロバイオーム枯渇後の血漿メタボロームのマイクロバイオーム関連変動の検証",
+    "abstract_ja": "MASLD患者9例において腸内細菌叢を一過性に枯渇させ、マイクロバイオームがヒト血漿メタボロームに及ぼす影響を評価した。この枯渇により、循環代謝物1,271種のうち192種に変化が認められ、全代謝物変動の17.7%を説明した。前腸動態に変化を示した代謝物はわずかであった。これらの知見を3つの大規模な横断的相関データセットと比較した結果、関心対象の代謝物が微生物由来であるか否かを評価するための有用な指標が得られた。"
+  },
+  {
+    "id": "10.1093/nar/gkag1314",
+    "title": "Alternatively spliced 3′UTR drives FUS-dependent mRNA condensates that reprogram β-catenin localization, uncoupling adhesion from transcription",
+    "abstract": "AbstractThe protein-coding sequence has long been considered the primary determinant of protein function. Alternative splicing within 3′ untranslated regions (AS-3′UTRs) generates multiple transcript isoforms from a single gene without altering coding sequence, yet their roles in protein function and disease remain largely unexplored. Here, through computational and transcriptome-wide analysis, we identify AS-3′UTRs altered in cancer and find that many genes, including CTNNB1 (β-catenin), harbor such isoforms. The AS-3′UTRs of CTNNB1 mRNA drive distinct subcellular localization of transcript isoforms. Specifically, 3′UTR-2 promotes cytoplasmic mRNA condensate through fused in sarcoma (FUS) binding to the alternative exon 16A. This AS-3′UTR-directed localization reprograms β-catenin fate: β-catenin derived from 3′UTR-2 is trapped in the cytoplasm, reducing its incorporation into E-cadherin-based adherens junction while preserving its nuclear transcriptional activity. This uncouples the adhesion and transcriptional function of β-catenin, promoting epithelial–mesenchymal transition and cell invasion in FUS-dependent manner. Furthermore, 3′UTR-2 confers gain-of-function effects on MMP7 and MMP9 activity. Notably, the 3′UTR-2 expression signature robustly correlates with poor clinical outcomes in colorectal cancer patients. Together, our findings reveal that structural changes within a non-coding region of mRNA can reprogram the spatial fate and function of the encoded protein without altering its amino acid sequence, establishing AS-3′UTRs as a hidden layer of oncogenic gene regulation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1314",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1314/9260224?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7169,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1314"
+    ],
+    "translation": {
+      "title": {
+        "hash": "75ebc10d45f23322de7dcf7baac253de4f9045b6bcd0d7c6c14e69e85e0fce6d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a8a7cd40807a4b871b0ab430657f714c31c9aba8945e0661e3fcd54ed19b222c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:08:56.158822+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "選択的スプライシングを受けた3′UTRは、β-カテニンの局在を再編成するFUS依存性mRNA凝縮体を駆動し、接着を転写から切り離す。",
+    "abstract_ja": "要旨タンパク質コーディング配列は、長らくタンパク質機能の主要な決定因子と考えられてきた。3′非翻訳領域（AS-3′UTR）における選択的スプライシングは、コーディング配列を変更することなく単一遺伝子から複数の転写産物アイソフォームを生成するが、タンパク質機能や疾患におけるそれらの役割は依然としてほとんど解明されていない。本研究では、計算科学的解析およびトランスクリプトームワイド解析を通じて、がんにおいて改変されるAS-3′UTRを同定し、CTNNB1（β-カテニン）を含む多くの遺伝子がこのようなアイソフォームを有することを見出した。CTNNB1 mRNAのAS-3′UTRは、転写産物アイソフォームの特異的な細胞内局在を制御する。具体的には、3′UTR-2は、選択的エクソン16Aへの融合型肉腫（FUS）結合を介して、細胞質mRNA凝縮体を促進する。このAS-3′UTR誘導性の局在化は、β-カテニンの運命をリプログラミングする。すなわち、3′UTR-2由来のβ-カテニンは細胞質に捕捉され、核内での転写活性を維持したまま、E-カドヘリンベースの接着接合への取り込みが減少する。これにより、β-カテニンの接着機能と転写機能が切り離され、FUS依存的な様式で上皮間葉転換および細胞浸潤が促進される。さらに、3′UTR-2はMMP7およびMMP9活性に対して機能獲得効果をもたらす。特筆すべきは、3′UTR-2の発現シグネチャーが、大腸がん患者における不良な臨床転帰と強固に相関することである。以上の知見を総合すると、mRNAの非コーディング領域における構造変化が、アミノ酸配列を変更することなく、コードされるタンパク質の空間的な運命と機能をリプログラミングし得ることが明らかとなり、AS-3′UTRががん原性遺伝子調節の隠れた層であることが示された。"
   }
 ]
