@@ -248,6 +248,13 @@
     ]
   },
   {
+    "name": "Advances in physiology education",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Advances in wound care",
     "scope": [
       "ecology",
@@ -5588,6 +5595,13 @@
     ]
   },
   {
+    "name": "Journal of family & community medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of feline medicine and surgery",
     "scope": [
       "genomics",
@@ -7794,6 +7808,13 @@
     ]
   },
   {
+    "name": "Neurology international",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Neuro-oncology",
     "scope": [
       "genomics",
@@ -9323,6 +9344,13 @@
   },
   {
     "name": "Stem cell reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Stem cell research & therapy",
     "scope": [
       "genomics",
       "microbiology"
