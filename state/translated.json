@@ -372594,8 +372594,8 @@
   },
   {
     "id": "10.1093/bioinformatics/btag833",
-    "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing",
-    "abstract": "AbstractMotivationRNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability.ResultsWe present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff.AvailabilityThe complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics",
+    "title": "Kinetic model comparison identifies RNA trajectories consistent with postexport processing",
+    "abstract": "AbstractMotivationRNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical nonidentifiability.ResultsWe present a compartment-resolved kinetic framework that jointly models nuclear processing, export, postexport conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional postexport component rather than a specific molecular mechanism. Inference combines nonnegative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional postexport conversion component under pharmacological transcriptional shutoff.Availability and implementationThe complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics",
     "journal": "Bioinformatics",
     "doi": "10.1093/bioinformatics/btag833",
     "date": "2026-12-03",
@@ -372603,7 +372603,7 @@
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag833/9186187?rss=1",
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag833/9186187?rss=1",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -372627,12 +372627,18 @@
         "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
         "query": "RSS feed",
         "scope": "journal"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "collection_order": 6269,
     "collected_at": "2026-12-04T19:12:52.464796+00:00",
     "collected_date": "2026-12-05",
     "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml",
       "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
     ],
     "first_seen": "2026-12-04",
@@ -372641,21 +372647,21 @@
     ],
     "translation": {
       "title": {
-        "hash": "1939805c9a981c417f0d1cca408a25eb4eb18fe8816e079de66e8a3957c7a4c0",
+        "hash": "0a747f80936a54973a28277024fcec249711178aaaac45df4a81c0523f4355e9",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-04T19:36:54.490058+00:00",
+        "date": "2026-12-19T01:06:35.145472+00:00",
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "9a9f8a99c31499a44f6410c5fcb2cfaeaf09d264b9bcbf6795917c83feeca687",
+        "hash": "f6d1826eb84c149b1abb71e4302e642e6698fe47ad8529daf09f33b8ab1155c6",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-04T19:36:54.490058+00:00",
+        "date": "2026-12-19T01:06:35.145472+00:00",
         "format": "pfml3-ja-v1"
       }
     },
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "速度論的モデル比較により、輸出後処理と整合するRNA軌跡が同定された",
-    "abstract_ja": "要旨動機RNAプロセシングは一般に核外輸送前に起こるものとしてモデル化されているが、コンパートメント分解トランスクリプトーム測定では、核内プロセシングだけでは十分に説明できない時間的パターンが現れることがある。時間分解RNAシーケンシングと細胞内分画を組み合わせることで、こうしたパターンを検証する機会が得られるが、速度論的パラメータが制約されており、測定にノイズが伴い、さらに疎なタイムコースでは実用的な識別不能性が生じ得るため、統計的推論は困難である。結果我々は、核内プロセシング、核外輸送、輸送後変換、およびRNA分解を統合的にモデル化するコンパートメント分解速度論的フレームワークを提案する。パラメータσcは、細胞質の未処理RNAから処理済みRNAへの現象論的な変換を表しており、σc > 0という証拠は、特定の分子メカニズムではなく、追加の輸送後成分と整合する速度論的パターンであることを示す。推論には、非負最小二乗法と、測定不確かさおよび境界制約σc ≥ 0を考慮したレプリカレベルの生成的ブートストラップ法を組み合わせて用いる。広範なシミュレーションにより、キャリブレーション、検出力、実用的な識別可能性、および実験的な誤指定に対する頑健性を特性評価した。公開されている4つのコンパートメント分解RNA-seqタイムコースにおいて、16件の保持イントロンイベントが名目上のq < 0.05に達し、薬理学的転写シャットオフ下における追加の輸送後変換成分の優先候補として報告された。利用可能性結果を再現するために使用した完全な解析コードおよびワークフローは、Zenodoの https://doi.org/10.5281/zenodo.22944109 に恒久的にアーカイブされており、R実装は https://github.com/bioinformatics-sannio/postexportKinetics で入手可能である。"
+    "abstract_ja": "要旨動機RNAプロセシングは一般に核外輸送前に起こるものとしてモデル化されているが、コンパートメント分解トランスクリプトーム測定では、核内プロセシングだけでは十分に説明できない時間的パターンが現れることがある。時間分解RNAシーケンシングと細胞内分画を組み合わせることで、こうしたパターンを検証する機会が得られるが、速度論的パラメータが制約されており、測定にノイズが伴い、さらに疎なタイムコースでは実用的な識別不能性が生じ得るため、統計的推論は困難である。結果我々は、核内プロセシング、輸送、輸送後変換、およびRNA分解を統合的にモデル化するコンパートメント分解速度論的フレームワークを提案する。パラメータσcは、細胞質の未処理RNAから処理済みRNAへの現象論的な変換を表しており、σc > 0という証拠は、特定の分子メカニズムではなく、追加的な輸送後成分と整合する速度論的パターンであることを示す。推論には、非負最小二乗法と、測定の不確実性および境界制約σc ≥ 0を考慮したレプリカレベルの生成的ブートストラップ法を組み合わせて用いる。広範なシミュレーションにより、キャリブレーション、検出力、実用的な識別可能性、および実験的な誤指定に対する頑健性を特性評価した。公開されている4つのコンパートメント分解RNA-seqタイムコースにおいて、16件の保持イントロンイベントが名目上のq < 0.05に達し、薬理学的転写シャットオフ下における追加的な輸送後変換成分の優先候補として報告された。利用可能性と実装結果を再現するために使用した完全な解析コードおよびワークフローは、Zenodoの https://doi.org/10.5281/zenodo.22944109 に恒久的にアーカイブされており、R実装は https://github.com/bioinformatics-sannio/postexportKinetics で入手可能である。"
   },
   {
     "id": "10.1111/1758-2229.70485",
@@ -433443,5 +433449,216 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "崇明島の鳥類レジストームは不均一であり、局所的なコンパートメントとの連関性は限定的である。",
     "abstract_ja": "崇明島の鳥類レジストームは不均一であり、局所的なコンパートメントとの連関性は限定的である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70497",
+    "title": "Acid‐Soluble Sulfides Are Associated With Delayed Sediment Reoxygenation and Aerobic Microbial Recovery",
+    "abstract": "Microbial succession in the microcosm reoxygenation experiment. (A) Illustration of oxygen and acid soluble sulfides, showing a first‐order decay after the first oxygenation, and an exponential decay of oxygen after the second oxygenation. (B) The absolute DNA amount for each MAG showed three clusters, where Clusters 1 and 3 are anoxic and increase after the first oxygenation, while Cluster 2, which is oxic, increases after sulfide depletion.\n\nABSTRACT\nArtificial oxygenation is increasingly used to restore oxygen‐depleted coastal basins, yet key mechanisms controlling recovery remain poorly understood. We therefore investigated biogeochemical and microbial processes before and after 4 months of reoxygenation in a shallow anoxic basin in the Oslofjord (Norway). The oxygenation, however, was not sufficient to oxygenate sulfidic water. After reoxygenation, sediment geochemistry indicated acid‐soluble sulfide oxidation near the oxygenation site, while the microbial metabolism remained anoxic. In microcosm incubations, sediment oxygenation was associated with first‐order oxygen loss that coincided with depletion of acid‐soluble sulfides. Unexpectedly, the initial oxygen demand was accompanied by an increase in microbes with strict anaerobic metabolism, whereas taxa capable of aerobic respiration increased only after repeated oxygenation and sulfide depletion. We hypothesize that sulfide oxidation generates oxidized electron acceptors that could sustain anoxic metabolisms and delay establishment of oxic respiration, representing a potential resilience mechanism during reoxygenation, but these mechanisms need to be verified in the field.\n\nMicrobial succession in the microcosm reoxygenation experiment. (A) Illustration of oxygen and acid soluble sulfides, showing a first-order decay after the first oxygenation, and an exponential decay of oxygen after the second oxygenation. (B) The absolute DNA amount for each MAG showed three clusters, where Clusters 1 and 3 are anoxic and increase after the first oxygenation, while Cluster 2, which is oxic, increases after sulfide depletion.\n\nABSTRACT\nArtificial oxygenation is increasingly used to restore oxygen-depleted coastal basins, yet key mechanisms controlling recovery remain poorly understood. We therefore investigated biogeochemical and microbial processes before and after 4 months of reoxygenation in a shallow anoxic basin in the Oslofjord (Norway). The oxygenation, however, was not sufficient to oxygenate sulfidic water. After reoxygenation, sediment geochemistry indicated acid-soluble sulfide oxidation near the oxygenation site, while the microbial metabolism remained anoxic. In microcosm incubations, sediment oxygenation was associated with first-order oxygen loss that coincided with depletion of acid-soluble sulfides. Unexpectedly, the initial oxygen demand was accompanied by an increase in microbes with strict anaerobic metabolism, whereas taxa capable of aerobic respiration increased only after repeated oxygenation and sulfide depletion. We hypothesize that sulfide oxidation generates oxidized electron acceptors that could sustain anoxic metabolisms and delay establishment of oxic respiration, representing a potential resilience mechanism during reoxygenation, but these mechanisms need to be verified in the field.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70497",
+    "date": "2026-12-16",
+    "authors": "Kaja Sundquist Wilhelmson, \nJulie Martin, \nMatilde Kolstad Sterling, \nEvgeniy Yakushev, \nAndré Staalstrøm, \nBjørnar Andre Beylich, \nKnut Rudi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70497?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7194,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70497"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d6e0b985dce896b09aae8efa5db422de1a30f42db5b7a7eb9d1ed1e350ed25b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fe754e0fc6c37b6e34cc4a71d20caf4f8889a8b71ff1b33af973394cd640f7d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酸可溶性硫化物は沈殿の再酸素化遅延および好気性微生物回収に関連している",
+    "abstract_ja": "マイクロコスム再酸素化実験における微生物遷移。(A) 酸素および酸可溶性硫化物の模式図。初回酸素化後の一次減衰と、2回目酸素化後の酸素の指数関数的減衰を示す。(B) 各MAGの絶対DNA量は3つのクラスターを示し、クラスター1および3は無酸素状態で初回酸素化後に増加し、一方で好気状態であるクラスター2は硫化物枯渇後に増加する。\n\n要旨\n酸素枯渇した沿岸盆地の回復に人工酸素化がますます用いられているが、回復を制御する主要なメカニズムは依然として十分に解明されていない。そこで我々は、オスロフィヨルド（ノルウェー）の浅層無酸素盆地において、4か月間の再酸素化前後の生物地球化学的および微生物学的プロセスを調査した。しかし、酸素化は硫化物含有水を酸素化するには不十分であった。再酸素化後、堆積物地球化学的解析により、酸素化部位付近で酸可溶性硫化物の酸化が認められた一方、微生物代謝は無酸素状態のままであった。マイクロコスム培養において、堆積物の酸素化は、酸可溶性硫化物の枯渇と一致する一次酸素喪失に関連していた。予想外なことに、初期の酸素需要には厳格な嫌気性代謝を持つ微生物の増加が伴ったが、好気呼吸能を持つ分類群は、繰り返しの酸素化と硫化物枯渇の後にのみ増加した。我々は、硫化物酸化が酸化型電子受容体を生成し、それが無酸素代謝を維持して好気呼吸の確立を遅らせるという、再酸素化時の潜在的な回復メカニズムを仮説として立てているが、これらのメカニズムは野外で検証される必要がある。\n\nマイクロコスム再酸素化実験における微生物遷移。(A) 酸素および酸可溶性硫化物の模式図。初回酸素化後の一次減衰と、2回目酸素化後の酸素の指数関数的減衰を示す。(B) 各MAGの絶対DNA量は3つのクラスターを示し、クラスター1および3は無酸素状態で初回酸素化後に増加し、一方で好気状態であるクラスター2は硫化物枯渇後に増加する。\n\n要旨\n酸素枯渇した沿岸盆地の回復に人工酸素化がますます用いられているが、回復を制御する主要なメカニズムは依然として十分に解明されていない。そこで我々は、オスロフィヨルド（ノルウェー）の浅層無酸素盆地において、4か月間の再酸素化前後の生物地球化学的および微生物学的プロセスを調査した。しかし、酸素化は硫化物含有水を酸素化するには不十分であった。再酸素化後、堆積物地球化学的解析により、酸素化部位付近で酸可溶性硫化物の酸化が認められた一方、微生物代謝は無酸素状態のままであった。マイクロコスム培養において、堆積物の酸素化は、酸可溶性硫化物の枯渇と一致する一次酸素喪失に関連していた。予想外なことに、初期の酸素需要には厳格な嫌気性代謝を持つ微生物の増加が伴ったが、好気呼吸能を持つ分類群は、繰り返しの酸素化と硫化物枯渇の後にのみ増加した。我々は、硫化物酸化が酸化型電子受容体を生成し、それが無酸素代謝を維持して好気呼吸の確立を遅らせるという、再酸素化時の潜在的な回復メカニズムを仮説として立てているが、これらのメカニズムは野外で検証される必要がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-79036-0",
+    "title": "NK cells engineered with a chimeric antigen receptor delay HIV rebound and reshape HIV reservoir composition.",
+    "abstract": "Durable HIV remission requires strategies that eliminate or permanently silence the latent reservoir that persists despite antiretroviral therapy (ART). We engineer allogeneic human primary natural killer (NK) cells expressing a truncated CD4-based chimeric antigen receptor (D1D2 CAR) targeting the conserved CD4 binding site on HIV Env. D1D2 CAR NK cells selectively kill HIV-infected primary CD4 T cells in vitro and significantly delay viral rebound following ART interruption in humanized mice infected with barcoded CCR5-tropic HIV. Barcoded HIV tracking shows reductions in the number and diversity of rebounding viral RNA lineages, together with decreased inter-organ sharing of rebound-associated proviral barcodes and integration sites. Integration site and chromatin analyses suggest that rebound-associated proviruses remaining after D1D2 CAR-NK treatment are less frequently located in genic and transcriptionally active chromatin contexts. Thus, CAR-NK cells may target reactivating HIV-infected cells during early ART interruption and shape the composition of the reservoir contributing to rebound.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79036-0",
+    "date": "2026-10-27",
+    "authors": "Shi Y, Abbaali I, Harvey W, Kostelny M, Chen H, Gonzalez A, Dimapasoc M, Li S, Montel-Hagen A, Seet CS, Blish CA, Zack JA, Kim JT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43078882",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13796927",
+    "pmid": "43078882",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5511,
+    "collected_at": "2026-12-19T00:29:38.920951+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41467-026-79036-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bdd84e39f6fee9265c3ff9acaba27f8f48d71759a89e583a5dd0b8f3fcae7dde",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b9a54956e226db0a600f5bb5a2b0c857de314cbbe5d5afebf69eedcb7562dc1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キメラ抗原受容体で改変したNK細胞は、HIVの再活性化を遅延させ、HIVリザーバーの組成を変化させる。",
+    "abstract_ja": "持続的なHIV寛解には、抗レトロウイルス療法（ART）にもかかわらず残存する潜伏リザーバーを排除、あるいは恒久的に不活性化させる戦略が必要である。我々は、HIV Env上の保存されたCD4結合部位を標的とする、短縮型CD4ベースのキメラ抗原受容体（D1D2 CAR）を発現する同種ヒト初代ナチュラルキラー（NK）細胞を作製した。D1D2 CAR NK細胞は、バーコード付きCCR5トロピックHIVに感染させたヒト化マウスにおいて、in vitroでHIV感染初代CD4 T細胞を選択的に殺傷し、ART中断後のウイルスリバウンドを有意に遅延させた。バーコード付きHIVの追跡解析により、リバウンドするウイルスRNA系統の数と多様性の減少とともに、リバウンドに関連するプロウイルスバーコードおよび組み込み部位の臓器間共有の減少が認められた。組み込み部位およびクロマチン解析の結果、D1D2 CAR-NK処理後に残存するリバウンド関連プロウイルスは、遺伝子座および転写活性を有するクロマチンコンテキストに位置する頻度が低いことが示唆された。したがって、CAR-NK細胞は、ART中断初期に再活性化するHIV感染細胞を標的とし、リバウンドに寄与するリザーバーの構成を形成している可能性がある。"
+  },
+  {
+    "id": "10.1038/s41522-026-01250-x",
+    "title": "Gut microbiota dysbiosis drives systemic inflammation and muscle pathology in Duchenne muscular dystrophy",
+    "abstract": "Gut microbiota dysbiosis drives systemic inflammation and muscle pathology in Duchenne muscular dystrophy",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01250-x",
+    "date": "2026-12-18",
+    "authors": "Yvan Torrente",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01250-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7207,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41522-026-01250-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "66b2204c96d81f41f5f20c9057371673e9142860f295ddf5628b20c43f1b1a5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "66b2204c96d81f41f5f20c9057371673e9142860f295ddf5628b20c43f1b1a5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:06:35.145472+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "デュシェンヌ型筋ジストロフィーにおける腸内細菌叢の乱れが全身性炎症と筋病理を惹起する",
+    "abstract_ja": "デュシェンヌ型筋ジストロフィーにおける腸内細菌叢の乱れが全身性炎症と筋病理を惹起する"
   }
 ]
