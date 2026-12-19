@@ -433159,5 +433159,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "地中海の野生状態のマッコウクジラから検出されたヒト関連ウイルスおよび寄生虫",
     "abstract_ja": "地中海マッコウクジラの糞便検体におけるSARS-CoV-2 BA.5.1およびXBB.1.5亜系統の初の証拠\n\n人獣共通寄生虫であるGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaは、人間および環境の健康の指標として、人間と野生動物の間で共通して認められる。\n\n環境および人間の健康へのリスクを軽減するための、海洋環境における微生物因子の系統的モニタリングに向けたオミクスアプローチ。\n\n\n\n\n\n\n\n\n\n\n要旨\n環境劣化や、農業・動物・人間由来の廃棄物の海洋生態系への放出は、感染性因子の拡散に寄与する潜在的な要因として指摘されており、海洋野生生物および人間の健康に影響を及ぼす可能性がある。海洋哺乳類におけるコロナウイルス感受性の証拠はあるものの、野生の鯨類におけるSARS-CoV-2の出現に関するデータは極めて限られている。本研究では、テティス研究所がペラゴス保護区で実施している長期生態学研究プログラムの一環として、絶滅危惧種である野生のマッコウクジラ（Physeter macrocephalus）から採取した糞便検体から本ウイルスを検出したことを報告する。PCRベースのアッセイを用いた分子スクリーニングにより、2検体からSARS-CoV-2 RNAが同定され、その後、Illumina全ゲノムシーケンシングによって特性解析が行われ、オミクロン株のBA.5.1およびXBB.1.5亜系統に割り当てられた。陽性検体の両方において、人獣共通のGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaも検出された。サンプルサイズおよび陽性検出数が限られているものの、これらの知見は、海洋環境中にSARS-CoV-2の遺伝物質が存在し、マッコウクジラの糞便中で検出可能であることを示している。本研究は、海洋大型動物群におけるヒト関連病原体の出現および生態学的関連性に関する既存の知見の空白を浮き彫りにし、潜在的な環境および公衆衛生上の影響をより適切に評価するための系統的なサーベイランスの必要性を強調するものである。\n\n\n\n地中海マッコウクジラの糞便検体におけるSARS-CoV-2 BA.5.1およびXBB.1.5亜系統の初の証拠。\n\n人獣共通寄生虫であるGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaは、人間および環境の健康の指標として、人間と野生動物の間で共通して認められる。\n\n環境および人間の健康へのリスクを軽減するための、海洋環境における微生物因子の系統的モニタリングに向けたオミクスアプローチ。\n\n\n要旨\n環境劣化や、農業・動物・人間由来の廃棄物の海洋生態系への放出は、感染性因子の拡散に寄与する潜在的な要因として指摘されており、海洋野生生物および人間の健康に影響を及ぼす可能性がある。海洋哺乳類におけるコロナウイルス感受性の証拠はあるものの、野生の鯨類におけるSARS-CoV-2の出現に関するデータは極めて限られている。本研究では、テティス研究所がペラゴス保護区で実施している長期生態学研究プログラムの一環として、絶滅危惧種である野生のマッコウクジラ（Physeter macrocephalus）から採取した糞便検体から本ウイルスを検出したことを報告する。PCRベースのアッセイを用いた分子スクリーニングにより、2検体からSARS-CoV-2 RNAが同定され、その後、Illumina全ゲノムシーケンシングによって特性解析が行われ、オミクロン株のBA.5.1およびXBB.1.5亜系統に割り当てられた。陽性検体の両方において、人獣共通のGiardia duodenalis Assemblage AおよびCryptosporidium parvum亜型IIaも検出された。サンプルサイズおよび陽性検出数が限られているものの、これらの知見は、海洋環境中にSARS-CoV-2の遺伝物質が存在し、マッコウクジラの糞便中で検出可能であることを示している。本研究は、海洋大型動物群におけるヒト関連病原体の出現および生態学的関連性に関する既存の知見の空白を浮き彫りにし、潜在的な環境および公衆衛生上の影響をより適切に評価するための系統的なサーベイランスの必要性を強調するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag912",
+    "title": "Correction to: ExoShorkie: predicting RNA-seq coverage of exogenous genomes in yeast by transfer learning",
+    "abstract": "This is a correction to: Jonathan Mandl, Yaron Orenstein, ExoShorkie: predicting RNA-seq coverage of exogenous genomes in yeast by transfer learning, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag369, https://doi.org/10.1093/bioinformatics/btag369.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag912",
+    "date": "2026-12-09",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag912/9204702?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7191,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/bioinformatics/btag912"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b700818aac7e8a54715933ed0ca23db7fb3a279eff77af68643a195f54d9bfbc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c53af9545af13b5df71997c870655658a3e3b1c61d31374b56b72024781fcbf3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ExoShorkie: 転移学習による酵母における外来ゲノムのRNA-seqカバレッジ予測 の訂正",
+    "abstract_ja": "本稿は、Jonathan Mandl, Yaron Orenstein, ExoShorkie: predicting RNA-seq coverage of exogenous genomes in yeast by transfer learning, Bioinformatics, Volume 42, Issue Supplement_2, August 2026, btag369, https://doi.org/10.1093/bioinformatics/btag369 の訂正である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70486",
+    "title": "From Growth Factors to Antibiotics: Exploiting Bidirectional Microbial Dependencies for Discovery From Uncultivated Microorganisms",
+    "abstract": "This review presents an integrated framework linking microbial growth dependencies, targeted cultivation, and antibiotic discovery from previously uncultivated microorganisms. By combining ecological insights, advanced cultivation technologies, biosynthetic analysis, and artificial intelligence‐assisted prioritisation, it highlights opportunities for antimicrobial discovery while emphasising rigorous experimental validation of biological activity and therapeutic potential.\n\nABSTRACT\nAntimicrobial resistance (AMR) intensifies the demand for novel antibacterial agents, yet discovery remains constrained by rediscovery of known compounds, limited access to microbial diversity, silent biosynthetic pathways, and translational barriers. Ecological cultivation offers opportunities to recover previously uncultivated microorganisms by restoring essential growth conditions. This review critically evaluated nutritional cross‐feeding, helper‐organism interactions, chemical signalling, and resuscitation alongside emerging cultivation and analytical technologies, including diffusion‐based cultivation, droplet microfluidics, single‐cell genomics, genome mining, and metabolomics. We distinguish microbial recovery, detection of bioactive metabolites, and validation of developable antibacterial leads as separate evidence requirements. A six‐stage framework integrates reproducible growth rescue, ecological specificity, antimicrobial activity, mechanism of action, chemical identity and novelty, and development feasibility. The Sphingopyxis–Leucobacter interaction illustrates species‐dependent growth promotion and inhibition without establishing antibiotic efficacy. Teixobactin and clovibactin exemplify cultivation‐enabled antibiotic discovery through distinct recovery strategies, whereas recent microfluidic advances demonstrate improved microbial diversity recovery without confirmed increases in antibiotic yield. By integrating ecological hypotheses, cultivation technologies, and rigorous experimental validation, this review establishes an evidence‐based framework for prioritising microbial resources and advancing antimicrobial discovery while avoiding premature therapeutic claims.\n\nThis review presents an integrated framework linking microbial growth dependencies, targeted cultivation, and antibiotic discovery from previously uncultivated microorganisms. By combining ecological insights, advanced cultivation technologies, biosynthetic analysis, and artificial intelligence-assisted prioritisation, it highlights opportunities for antimicrobial discovery while emphasising rigorous experimental validation of biological activity and therapeutic potential.\n\nABSTRACT\nAntimicrobial resistance (AMR) intensifies the demand for novel antibacterial agents, yet discovery remains constrained by rediscovery of known compounds, limited access to microbial diversity, silent biosynthetic pathways, and translational barriers. Ecological cultivation offers opportunities to recover previously uncultivated microorganisms by restoring essential growth conditions. This review critically evaluated nutritional cross-feeding, helper-organism interactions, chemical signalling, and resuscitation alongside emerging cultivation and analytical technologies, including diffusion-based cultivation, droplet microfluidics, single-cell genomics, genome mining, and metabolomics. We distinguish microbial recovery, detection of bioactive metabolites, and validation of developable antibacterial leads as separate evidence requirements. A six-stage framework integrates reproducible growth rescue, ecological specificity, antimicrobial activity, mechanism of action, chemical identity and novelty, and development feasibility. The Sphingopyxis–Leucobacter interaction illustrates species-dependent growth promotion and inhibition without establishing antibiotic efficacy. Teixobactin and clovibactin exemplify cultivation-enabled antibiotic discovery through distinct recovery strategies, whereas recent microfluidic advances demonstrate improved microbial diversity recovery without confirmed increases in antibiotic yield. By integrating ecological hypotheses, cultivation technologies, and rigorous experimental validation, this review establishes an evidence-based framework for prioritising microbial resources and advancing antimicrobial discovery while avoiding premature therapeutic claims.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70486",
+    "date": "2026-12-16",
+    "authors": "Mohammad Nazrul Islam Bhuiyan",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70486?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7193,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70486"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4eb7d0b9a5844e3121e6478bbe2fbe753b9f73dc1c42281d1ece1417698f231b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d32dd49b91ba2abe5a9c7f9ee3eededfb4fce701f061198938623278f84ecbc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "成長因子から抗生物質へ：未培養微生物からの創薬に向けた微生物の双方向的依存性の活用",
+    "abstract_ja": "本総説では、未培養微生物からの微生物増殖依存性、標的培養、および抗生物質探索を統合的に結びつけるフレームワークを提示する。生態学的知見、高度な培養技術、生合成解析、および人工知能支援による優先順位付けを組み合わせることで、生物活性と治療ポテンシャルの厳格な実験的検証を重視しつつ、抗微生物薬探索の機会を明らかにする。\n\n要旨\n薬剤耐性（AMR）の増大により、新規抗菌薬への需要が高まっているが、探索は既知化合物の再発見、微生物多様性へのアクセスの制限、潜在的な生合成経路、およびトランスレーショナル・バリアによって制約を受けている。生態学的培養は、必須の増殖条件を復元することで、未培養微生物を回収する機会を提供する。本総説では、栄養クロスフィーディング、ヘルパー微生物との相互作用、化学シグナル伝達、および蘇生を、拡散ベース培養、液滴マイクロ流体工学、単一細胞ゲノミクス、ゲノムマイニング、メタボロミクスを含む新興の培養・解析技術とともに批判的に評価した。我々は、微生物の回収、生物活性代謝物の検出、および開発可能な抗菌薬リードの検証を、それぞれ個別のエビデンス要件として区別する。6段階のフレームワークは、再現性のある増殖救済、生態学的特異性、抗微生物活性、作用機序、化学的同一性と新規性、および開発の実現可能性を統合したものである。Sphingopyxis–Leucobacter間の相互作用は、抗生物質の有効性を立証することなく、種依存的な増殖促進および抑制を例証している。Teixobactinおよびclovibactinは、異なる回収戦略を通じて培養による抗生物質探索を例証しており、一方で近年のマイクロ流体工学の進展は、抗生物質収量の増加が確認されないまま、微生物多様性の回収向上を示している。生態学的仮説、培養技術、および厳格な実験的検証を統合することで、本総説は、時期尚早な治療上の主張を避けつつ、微生物資源の優先順位付けと抗微生物薬探索の推進のためのエビデンスに基づくフレームワークを確立する。\n\n本総説では、未培養微生物からの微生物増殖依存性、標的培養、および抗生物質探索を統合的に結びつけるフレームワークを提示する。生態学的知見、高度な培養技術、生合成解析、および人工知能支援による優先順位付けを組み合わせることで、生物活性と治療ポテンシャルの厳格な実験的検証を重視しつつ、抗微生物薬探索の機会を明らかにする。\n\n要旨\n薬剤耐性（AMR）の増大により、新規抗菌薬への需要が高まっているが、探索は既知化合物の再発見、微生物多様性へのアクセスの制限、潜在的な生合成経路、およびトランスレーショナル・バリアによって制約を受けている。生態学的培養は、必須の増殖条件を復元することで、未培養微生物を回収する機会を提供する。本総説では、栄養クロスフィーディング、ヘルパー微生物との相互作用、化学シグナル伝達、および蘇生を、拡散ベース培養、液滴マイクロ流体工学、単一細胞ゲノミクス、ゲノムマイニング、メタボロミクスを含む新興の培養・解析技術とともに批判的に評価した。我々は、微生物の回収、生物活性代謝物の検出、および開発可能な抗菌薬リードの検証を、それぞれ個別のエビデンス要件として区別する。6段階のフレームワークは、再現性のある増殖救済、生態学的特異性、抗微生物活性、作用機序、化学的同一性と新規性、および開発の実現可能性を統合したものである。Sphingopyxis–Leucobacter間の相互作用は、抗生物質の有効性を立証することなく、種依存的な増殖促進および抑制を例証している。Teixobactinおよびclovibactinは、異なる回収戦略を通じて培養による抗生物質探索を例証しており、一方で近年のマイクロ流体工学の進展は、抗生物質収量の増加が確認されないまま、微生物多様性の回収向上を示している。生態学的仮説、培養技術、および厳格な実験的検証を統合することで、本総説は、時期尚早な治療上の主張を避けつつ、微生物資源の優先順位付けと抗微生物薬探索の推進のためのエビデンスに基づくフレームワークを確立する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-78902-1",
+    "title": "Coevolutionary constraints of Zika virus nonstructural protein 5 replication and interferon antagonism activities.",
+    "abstract": "The flavivirus nonstructural protein 5 performs multiple functions during infection, including RNA replication and type I interferon signaling antagonism. Although flavivirus NS5 proteins inhibit IFN signaling through distinct mechanisms, which suggests evolutionary flexibility, the evolutionary constraints for these activities to coexist within a single protein remain to be determined. Here, we map the Zika virus NS5 STAT2 antagonism determinants and compare them with replication constraints defined by deep mutational scanning. Antagonism and replication determinants extensively overlap, and no single amino acid substitution eliminates antagonism without impairing replication. Resolving these fitness landscapes in parallel identifies specific combinations of partially functional substitutions that retain replication capacity while markedly reducing antagonism. These viruses are profoundly attenuated in human STAT2 knock-in mice. Our results uncover a fundamental evolutionary constraint linking replication and immune evasion activities in NS5, highlight that STAT2 antagonism is essential for ZIKV pathogenesis and provide new avenues for attenuated ZIKV vaccines.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78902-1",
+    "date": "2026-10-28",
+    "authors": "Richardson RB, Kikawa C, Garg A, Bednarski E, Salim M, Bacsik DJ, Veit EC, Hermacinski A, Hamilton R, García-Sastre A, Bloom JD, Lim JK, Evans MJ.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43086222",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13809229",
+    "pmid": "43086222",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 5442,
+    "collected_at": "2026-12-19T00:29:38.920951+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41467-026-78902-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ab0d5324d0bc09176ed985955db1c2afb52028fd5bd14d3ffacf987f1e79e101",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "37a9414db94bfbeac78c6a145e20cfcdc9a59f108c451e211ecf1c9a7cad1c38",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジカウイルス非構造タンパク質5の複製およびインターフェロン拮抗活性における共進化的制約",
+    "abstract_ja": "フラビウイルス非構造タンパク質5は、感染時にRNA複製やI型インターフェロンシグナル伝達拮抗を含む複数の機能を果たす。フラビウイルスNS5タンパク質はそれぞれ異なる機序でIFNシグナル伝達を阻害しており、これは進化上の柔軟性を示唆しているが、単一のタンパク質内でこれらの活性が共存するための進化的制約は依然として解明されていない。本研究では、ジカウイルスNS5のSTAT2拮抗決定因子をマッピングし、深層変異スキャンによって定義された複製制約と比較した。拮抗決定因子と複製決定因子は広範囲にわたって重複しており、複製能を損なうことなく拮抗作用を排除できる単一のアミノ酸置換は存在しない。これらの適応度ランドスケープを並行して解析することで、複製能を維持しつつ拮抗作用を著しく低減させる、部分的に機能的な置換の特定の組み合わせを同定した。これらのウイルスは、ヒトSTAT2ノックインマウスにおいて著しく弱毒化している。本研究の結果は、NS5における複製活性と免疫回避活性を結びつける根本的な進化的制約を明らかにし、STAT2拮抗作用がZIKVの病態形成に不可欠であることを強調するとともに、弱毒化ZIKVワクチンの新たな道を切り拓くものである。"
+  },
+  {
+    "id": "10.1038/s41522-026-01252-9",
+    "title": "Avian resistomes on Chongming Island are heterogeneous and show limited connectivity to local compartments",
+    "abstract": "Avian resistomes on Chongming Island are heterogeneous and show limited connectivity to local compartments",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01252-9",
+    "date": "2026-12-18",
+    "authors": "Yongzhang Zhu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01252-9",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7206,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41522-026-01252-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5428d20284e372024a5f5607296a83303608d48182722b2def06532ba48fcee2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5428d20284e372024a5f5607296a83303608d48182722b2def06532ba48fcee2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:04:18.208219+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "崇明島の鳥類レジストームは不均一であり、局所的なコンパートメントとの連関性は限定的である。",
+    "abstract_ja": "崇明島の鳥類レジストームは不均一であり、局所的なコンパートメントとの連関性は限定的である。"
   }
 ]
