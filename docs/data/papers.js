@@ -6,59 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-17T15:25:46.940609+09:00",
-        "papers": [
-          {
-            "id": "10.3389/fmicb.2026.1959700",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.04.07.717093",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag902",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag942",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.06.12.731890",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.03.10.710786",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag703",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag939",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2025514",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.08.06.743174",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.29.762851",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag949",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-17T22:59:12.346878+09:00",
         "papers": [
           {
@@ -844,77 +791,44 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-19T15:49:01.472989+09:00",
+        "papers": [
+          {
+            "id": "10.64898/2026.12.18.772792",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.17.774924",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.17.774945",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.17.775011",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.17.774708",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-14",
     "publication_mode": "daily",
-    "updated_at": "2026-12-19T10:45:45.238593+09:00",
-    "daily_updated_at": "2026-12-19T10:45:45.238593+09:00",
+    "updated_at": "2026-12-19T15:49:01.472989+09:00",
+    "daily_updated_at": "2026-12-19T15:49:01.472989+09:00",
     "week_ends_at": "2026-12-21T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.12.17.774911",
-      "10.1038/s41522-026-01252-9",
-      "10.64898/2026.12.17.775036",
-      "10.1038/s41467-026-78835-9",
-      "10.1111/1758-2229.70480",
-      "10.1093/nar/gkag1377",
-      "10.1111/1758-2229.70442",
-      "10.1111/1758-2229.70489",
-      "10.64898/2026.12.18.775128",
-      "10.1111/1758-2229.70490",
-      "10.1111/1758-2229.70483",
-      "10.1093/nar/gkag1322",
-      "10.64898/2026.12.17.774734",
-      "10.64898/2026.12.18.775118",
-      "10.1093/nar/gkag1314",
-      "10.1038/s41467-026-78902-1",
-      "10.1038/s41522-026-01215-0",
-      "10.1093/nar/gkag1378",
-      "10.64898/2026.12.18.775077",
-      "10.1093/nar/gkag1390",
-      "10.1111/1758-2229.70475",
-      "10.1038/s41522-026-01217-y",
-      "10.1038/s41467-026-79036-0",
-      "10.1038/s41522-026-01249-4",
-      "10.1093/nar/gkag1388",
-      "10.1093/nar/gkag1375",
-      "10.64898/2026.12.17.774629",
-      "10.1093/nar/gkag1381",
-      "10.1038/s41522-026-01250-x",
-      "10.1093/bioinformatics/btag912",
-      "10.1111/1758-2229.70495",
-      "10.64898/2026.12.17.774661",
-      "10.64898/2026.12.17.774874",
-      "10.1111/1758-2229.70491",
-      "10.1093/nar/gkag1366",
-      "10.1093/nar/gkag1387",
-      "10.1093/nar/gkag1255",
-      "10.1093/nar/gkag1374",
-      "10.1093/nar/gkag1384",
-      "10.1038/s41522-026-01220-3",
-      "10.1093/nar/gkag1365",
-      "10.1038/s41522-026-01208-z",
-      "10.64898/2026.12.17.774856",
-      "10.64898/2026.12.17.774956",
-      "10.1111/1758-2229.70482",
-      "10.1093/nar/gkag1367",
-      "10.1111/1758-2229.70486",
-      "10.1111/1758-2229.70497",
-      "10.1111/1758-2229.70481",
-      "10.1093/nar/gkag1338",
-      "10.64898/2026.12.16.774617",
-      "10.1093/bioinformatics/btag913",
-      "10.1111/1758-2229.70493",
-      "10.1093/nar/gkag1353",
-      "10.1093/nar/gkag1350",
-      "10.1111/1758-2229.70492",
-      "10.64898/2026.12.16.774642",
-      "10.1093/nar/gkag1306",
-      "10.1093/nar/gkag1312",
-      "10.1038/s41522-026-01248-5",
-      "10.64898/2026.12.17.775027",
-      "10.1093/nar/gkag1361",
-      "10.64898/2026.12.18.775099"
+      "10.64898/2026.12.18.772792",
+      "10.64898/2026.12.17.774924",
+      "10.64898/2026.12.17.774945",
+      "10.64898/2026.12.17.775011",
+      "10.64898/2026.12.17.774708"
     ],
     "added_date": "2026-12-19"
   },
@@ -39921,6 +39835,408 @@ window.PAPER_DATA = {
         "Cancer reports (Hoboken, N.J.)",
         "Medical oncology (Northwood, London, England)"
       ]
+    },
+    {
+      "id": "10.64898/2026.12.18.772792",
+      "title": "Homeostatic regulation and physiological costs of microplastics in the giant unicellular filter feeder Stentor roeselii",
+      "abstract": "Dynamic endomembrane remodelling sustains cellular compartmentalisation and homeostasis. Filter-feeding ciliates coordinate ingestion, digestion and egestion within a single cell, transferring matter and energy through aquatic microbial food webs. How repeated ingestion and egestion of microplastics affect membrane turnover and cellular homeostasis remains unclear. We established clonal cultures of the giant ciliate Stentor roeselii and combined live-cell imaging, feeding assays, transcriptomics and biochemical measurements to assess responses to 1 m polystyrene microplastics. Particles ingested with Chlamydomonas reinhardtii aggregated in food vacuoles and were egested primarily through the cytoproct. Exposed cells formed a transparent adhesive sheath rarely seen in routine cultures. Cortical granules became sparser and less regularly arranged. Net population growth declined and feeding recovery lagged after external particles were removed. We identified 377 differentially expressed genes. At 12 h, Syntaxin-like and Acyl_transf_3 were downregulated, whereas Patatin-like and Tubulin-like were upregulated. Actin-like and the mitochondrial carrier candidate Mito_carr were downregulated at both 12 and 24 h. Chaperone, ubiquitin system and mitochondrial protease genes responded predominantly at 12 h, alongside respiratory chain genes. At 24 h, fewer genes responded and cyclin expression diverged. Upregulated genes were enriched for glutathione metabolism at both times, with multiple GST and AKR genes induced. By 24 h, catalase and glutathione peroxidase activities approached control levels, yet malondialdehyde exceeded control levels, suggesting increased lipid peroxidation. These findings link structural renewal to transcriptional responses involving membrane trafficking, proteostasis and redox regulation and reveal physiological costs that outlast exposure.",
+      "journal": "",
+      "doi": "10.64898/2026.12.18.772792",
+      "date": "2026-12-18",
+      "authors": "Zhao, Y.",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.772792v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "aquatic"
+          ],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7217,
+      "collected_at": "2026-12-19T06:21:40.611949+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-19",
+      "related_dois": [
+        "10.64898/2026.12.18.772792"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d94532517045ac707fd3d7ca392191dc5f36df50cc8154f2de07fdef1118684f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "6e543f69742b836e834e95af60c59f594d367d020fb0a03dab9de32142b08548",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "巨大単細胞濾過摂食者Stentor roeseliiにおけるマイクロプラスチックの恒常性調節と生理学的コスト",
+      "abstract_ja": "動的な子宮内膜リモデリングは、細胞の区画化と恒常性を維持している。濾過摂食を行う繊毛虫は、単一細胞内で摂取、消化、排出を協調させ、水生微生物の食物網を通じて物質とエネルギーを輸送する。マイクロプラスチックの反復的な摂取および排出が、膜のターンオーバーや細胞の恒常性にどのような影響を及ぼすかは依然として不明である。我々は、巨大繊毛虫Stentor roeseliiのクローン培養系を確立し、生細胞イメージング、摂食アッセイ、トランスクリプトミクス、および生化学的測定を組み合わせて、1 mのポリスチレン製マイクロプラスチックに対する応答を評価した。Chlamydomonas reinhardtiiと共に摂取された粒子は食物液胞に凝集し、主に細胞突起を通じて排出された。曝露された細胞は、通常の培養系では稀にしか見られない透明な接着性鞘を形成した。皮質顆粒は疎らになり、配列の規則性が低下した。外部粒子を除去した後、個体群の純増は減少し、摂食回復は遅延した。我々は377個の発現変動遺伝子を同定した。12時間時点では、Syntaxin-likeおよびAcyl_transf_3が発現低下していた一方、Patatin-likeおよびTubulin-likeは発現上昇していた。Actin-likeおよびミトコンドリアキャリア候補であるMito_carrは、12時間および24時間の双方で発現低下していた。シャペロン、ユビキチン系、およびミトコンドリアプロテアーゼ遺伝子は、呼吸鎖遺伝子とともに主に12時間時点で応答を示した。24時間時点では応答する遺伝子が減少し、サイクリンの発現に乖離が見られた。発現上昇した遺伝子は、いずれの時点においてもグルタチオン代謝に富んでおり、複数のGSTおよびAKR遺伝子が誘導されていた。24時間までに、カタラーゼおよびグルタチオンペルオキシダーゼ活性は対照レベルに近づいたが、マロンジアルデヒドは対照レベルを上回り、脂質過酸化の亢進が示唆された。これらの知見は、構造的な更新を、膜輸送、プロテオスタシス、および酸化還元調節に関わる転写応答に結びつけるものであり、曝露後も持続する生理学的コストを明らかにしている。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "International journal of biometeorology",
+        "Veterinary medicine and science",
+        "Current neurology and neuroscience reports",
+        "Biochimica et biophysica acta. Proteins and proteomics"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774924",
+      "title": "PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life",
+      "abstract": "Horizontal gene transfer (HGT) is a key driver of the rising rates of antibiotic resistance, a significant threat to human health. One of the main modes of HGT is plasmid conjugation. To initiate conjugation, the relaxase protein binds to the origin of transfer (oriT), the only DNA element required in cis by the plasmid. Immediately downstream of the oriT lies the leading region, which has recently been shown to harbor diverse anti-defense islands, vital in the plasmid evasion of bacterial immunity during conjugation. Despite its crucial role and location, the majority of plasmids, including those with well-annotated conjugation systems, lack any oriT annotations. Here, we introduce PRIoriT (PRedictive Identification of oriT), a framework combining classical machine learning with methods adapted from object detection that integrates genomic context, secondary structure, and local physicochemical attributes to accurately detect oriT sites across the prokaryotic tree of life. We evaluated the model on external validation sets and in out-of- distribution settings, testing its ability to detect oriTs that vary from the training set in the sequence, host taxonomic order, and even mobility group, achieving high predictive accuracy. Characterization of plasmid mobility in the IMG/PR database using PRIoriT resulted in a ten-fold increase in annotated oriTs, spanning diverse ecosystems, mobility groups, and host phylogenies, including hosts from 23 distinct phyla lacking any prior oriT annotations in this database. This expansion uncovers the mobilization strategy for numerous plasmids, vastly increasing the set of known hijacker plasmids, and reveals multiple putative novel relaxases. By mapping horizontal gene transfer within the mobilome, our findings could improve the prediction and surveillance of antibiotic resistance spread, while the extended dataset of oriTs enables the discovery of novel anti-defense genes in the leading region, providing avenues for microbiome intervention.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.774924",
+      "date": "2026-12-18",
+      "authors": "Ben-Shir, O., Burstein, D.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774924v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "framework",
+          "genomic",
+          "method",
+          "microbiome",
+          "prokaryotic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "annotation",
+            "genom",
+            "genomic",
+            "phylogen"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7214,
+      "collected_at": "2026-12-19T06:21:40.611949+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-19",
+      "related_dois": [
+        "10.64898/2026.12.17.774924"
+      ],
+      "translation": {
+        "title": {
+          "hash": "4b25c48fdeb59911d5dbcbb672a21a110d79d34157f6122a751521035541e9f0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "9f3876913d737d64f5904f33bfe9f9ba5df74569a8d55df11844653f47a6b649",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "PRIoriT: 原核生物の生命の系統樹における転移の起源の解明",
+      "abstract_ja": "水平遺伝子伝達（HGT）は、ヒトの健康に対する重大な脅威である抗生物質耐性の増加の主要な要因である。HGTの主要な様式の一つにプラスミド接合がある。接合を開始するために、リラクサータンパク質は、プラスミドがシス状態で必要とする唯一のDNA要素である伝達起点（oriT）に結合する。oriTの直下流にはリーディング領域が位置しており、この領域には、接合時に細菌の免疫を回避する上で不可欠な多様な防御回避アイランドが存在することが近年示されている。その極めて重要な役割と位置にもかかわらず、接合システムが十分にアノテーションされているプラスミドを含め、大多数のプラスミドにはoriTのアノテーションが存在しない。本研究では、古典的な機械学習と物体検出から応用した手法を組み合わせ、ゲノムコンテキスト、二次構造、および局所的な物理化学的属性を統合することで、原核生物の生命系統樹全体にわたってoriT部位を正確に検出するフレームワークであるPRIoriT（PRedictive Identification of oriT）を提案する。我々は、外部検証セットおよび分布外設定において本モデルを評価し、配列、宿主の分類群、さらには可動性グループにおいて訓練セットとは異なるoriTを検出する能力を検証した結果、高い予測精度を達成した。PRIoriTを用いてIMG/PRデータベースにおけるプラスミドの可動性を特性評価したところ、本データベースに事前のoriTアノテーションが存在しない23の異なる門の宿主を含む、多様な生態系、可動性グループ、および宿主系統にわたるアノテーション済みoriTが10倍に増加した。この拡充により、数多くのプラスミドの動員戦略が明らかになり、既知のハイジャッカープラスミドのセットが大幅に増加するとともに、複数の新規候補リラクサーが発見された。モリュボム内における水平遺伝子伝達をマッピングすることで、我々の知見は抗生物質耐性の拡散の予測と監視を改善できる可能性があり、また、拡張されたoriTデータセットはリーディング領域における新規防御回避遺伝子の発見を可能にし、マイクロバイオーム介入への道を開くものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of the Formosan Medical Association = Taiwan yi zhi",
+        "Neurology international",
+        "Journal of fungi (Basel, Switzerland)",
+        "Emerging infectious diseases"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774945",
+      "title": "Computational investigation of seaweed metabolites as potential dual-target antiviral candidates against West Nile and Zika viruses: An integrated study involving molecular docking, ADMET, molecular dynamics simulation, and DFT analyses",
+      "abstract": "West Nile virus (WNV) and Zika virus (ZIKV) are closely related flaviviruses, which are responsible for severe neurological problems, such as encephalitis, meningitis, microcephaly, long-term cognitive impairment, and even death in serious conditions. Despite their clinical significance, no antiviral agents have been approved for either pathogen, underscoring an urgent demand for novel therapeutic strategies. In this study, we employed an integrative computational approach to investigate seaweed-derived metabolites as putative dual inhibitors targeting the envelope glycoprotein of WNV and the NS2B-NS3 protease of ZIKV. Molecular docking identified three promising candidates: RR015 (CID 163185184), BS008 (CID 163189345), and RR032 (CID 11711857) with binding affinities of -6.52, -5.70, and -5.87 kcal/mol for WNV, and -11.06, -10.31, and -8.22 kcal/mol for ZIKV, respectively, substantially surpassing the docking scores of the control drug Favipiravir. Pharmacokinetic (PK) and toxicological profiling were then implemented to predict favorable ADMET (absorption, distribution, metabolism, excretion, and toxicity) characteristics, where BS008 (CID 163189345) and RR032 (CID 11711857) demonstrated better drug-likeness and fewer toxicological concerns. These two marine metabolites were then subjected to molecular dynamics (MD) simulations, which clearly supported their structural stability through consistent RMSD, RMSF, Rg, H-bonding, and P-L contact analyses. Post-simulation MM/GBSA analysis additionally supported stronger binding free energies for both leads compared to the control. Complementary DFT calculations further revealed favorable electronic distributions and reactivity patterns. Collectively, these results identify BS008 and RR032 as prospective antiviral candidates, warranting experimental validation for therapeutic development against both WNV and ZIKV.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.774945",
+      "date": "2026-12-18",
+      "authors": "Hossain, R., Rijvy, M., Jalal, S., islam, T., Hassan, T., Yeahyea, S.",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774945v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7215,
+      "collected_at": "2026-12-19T06:21:40.611949+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-19",
+      "related_dois": [
+        "10.64898/2026.12.17.774945"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d4c22af20f29b2fd37377ff208b58ddcb2178648ea7a89c580280f22f5dbb335",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b3e36bd98840361c3be4549f0109d38cc23e54210910db1820d55e4eaf11f8fd",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ウエストナイルウイルスおよびジカウイルスに対するデュアルターゲット抗ウイルス候補としての海藻代謝物の計算科学的検討：分子ドッキング、ADMET、分子動力学シミュレーション、およびDFT解析を用いた統合的研究",
+      "abstract_ja": "ウエストナイルウイルス（WNV）およびジカウイルス（ZIKV）は近縁なフラビウイルスであり、脳炎、髄膜炎、小頭症、長期的な認知機能障害、さらには重症時の死亡といった重篤な神経学的問題を引き起こす。臨床的な重要性にもかかわらず、いずれの病原体に対しても抗ウイルス剤は承認されておらず、新たな治療戦略への喫緊の需要が浮き彫りとなっている。本研究では、WNVのエンベロープ糖タンパク質およびZIKVのNS2B-NS3プロテアーゼを標的とする二重阻害剤候補として、海藻由来の代謝物を調査するため、統合的な計算科学的アプローチを採用した。分子ドッキングにより、RR015（CID 163185184）、BS008（CID 163189345）、およびRR032（CID 11711857）の3つの有望な候補が同定され、結合親和性はそれぞれWNVに対して-6.52、-5.70、-5.87 kcal/mol、ZIKVに対して-11.06、-10.31、-8.22 kcal/molであり、対照薬であるファビピラビルのドッキングスコアを大幅に上回った。次いで、良好なADMET（吸収、分布、代謝、排泄、および毒性）特性を予測するため、薬物動態（PK）および毒性プロファイル解析を実施した結果、BS008（CID 163189345）およびRR032（CID 11711857）がより優れた薬物様性を示し、毒性上の懸念も少ないことが明らかになった。これら2つの海洋由来代謝物について分子動力学（MD）シミュレーションを行ったところ、一貫したRMSD、RMSF、Rg、H結合、およびP-L接触解析を通じて、その構造安定性が明確に裏付けられた。シミュレーション後のMM/GBSA解析においても、対照薬と比較して両リード化合物の結合自由エネルギーがより強いことが支持された。さらに、相補的なDFT計算により、良好な電子分布および反応性パターンが明らかになった。総じて、これらの結果は、BS008およびRR032を有望な抗ウイルス候補として特定するものであり、WNVおよびZIKV双方に対する治療開発に向けた実験的検証の必要性を示唆している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Applied and Environmental Microbiology",
+        "Regenerative therapy",
+        "Journal of the science of food and agriculture",
+        "The journal of physical chemistry. B"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.775011",
+      "title": "An advanced genetic-based microbial isolation strategy enables the construction of a synthetic anaerobic microbial consortium",
+      "abstract": "Understanding the intricate dynamics of anaerobic microbial communities is crucial for advancing applications in bioeconomy-related environmental biotechnology. This study presents a novel high-throughput method for isolating and cultivating anaerobic microorganisms, either as single cells or as co-cultures of two syntrophic species. The method was demonstrated on enriched archaeal methanogenic microbial communities. The strategy combines fluorescence in-situ hybridization of molecular beacons with a single-cell dispensing technology. By targeting methanogenic marker genes, the method enabled isolation of viable methanogens, such as Methanosarcina barkeri DTU3, and other mutualistic partners. Tailored media are critical for fostering cooperation among community members. For this reason, minimal media supporting methane production and syntrophic interactions were selected for the cultivation of isolated cells. To demonstrate the effectiveness of the method, a co-culture exposed to different conditions was analyzed through metagenomic sequencing. This analysis revealed the presence of three species characterized by complementary metabolic functions, with acetate metabolism and amino acid dependencies playing a central role in community stability. This method provides a robust platform to select and isolate microorganisms for the design of tailored microbial communities, and has applications in bioenergy production, bioremediation, and discovery of novel microorganisms for the production of value-added molecules.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.775011",
+      "date": "2026-12-18",
+      "authors": "Giangeri, G., Hong Lin, M. K. T., Campanaro, S., Angelidaki, I.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775011v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "metagenom",
+          "metagenomic",
+          "methanogen",
+          "methanogenic",
+          "methanogens",
+          "microbial",
+          "microorganism",
+          "microorganisms"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7216,
+      "collected_at": "2026-12-19T06:21:40.611949+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-19",
+      "related_dois": [
+        "10.64898/2026.12.17.775011"
+      ],
+      "translation": {
+        "title": {
+          "hash": "279cc0c4a9463ea96e2d19f07577d76e17429bc3735671375834af1e950e5212",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7c43de88b05acaa4d22424aaa0872592578177fa1c59cf2a51243bec3e43c44d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:43:39.524598+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "高度な遺伝子ベースの微生物分離戦略により、合成嫌気性微生物コンソーシアムの構築が可能となる。",
+      "abstract_ja": "嫌気性微生物群集の複雑な動態を理解することは、バイオエコノミー関連の環境バイオテクノロジーにおける応用を推進する上で極めて重要である。本研究では、嫌気性微生物を単細胞、あるいは2種の共生種の共培養として単離・培養するための新規ハイスループット手法を提案する。本手法を、富化した古細菌メタン生成微生物群集を用いて実証した。この戦略は、分子ビーコンの蛍光in-situハイブリダイゼーションと単細胞ディスペンシング技術を組み合わせたものである。メタン生成マーカー遺伝子を標的とすることで、Methanosarcina barkeri DTU3などの生存可能なメタン生成菌や、その他の相利共生パートナーの単離が可能となった。群集メンバー間の協調を促進するためには、最適化された培地が不可欠である。このため、単離細胞の培養には、メタン生成と共生相互作用を支える最小限の培地を選択した。本手法の有効性を実証するため、異なる条件下に曝露した共培養物をメタゲノムシーケンシングにより解析した。この解析により、相補的な代謝機能を特徴とする3種の存在が明らかとなり、酢酸代謝とアミノ酸依存性が群集の安定性において中心的な役割を果たしていることが示された。本手法は、最適化された微生物群集の設計に向けた微生物の選択および単離のための堅牢なプラットフォームを提供するものであり、バイオエネルギー生産、バイオレメディエーション、および付加価値分子生産のための新規微生物の探索に応用可能である。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "The Laryngoscope",
+        "FEMS Microbes",
+        "Pathology international",
+        "Revista espanola de cirugia ortopedica y traumatologia"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774708",
+      "title": "Disruption of Streptococcus pneumoniae gtfA is associated with increased nasopharyngeal bacterial burden in murine models",
+      "abstract": "The broad metabolic capacity of Streptococcus pneumoniae can contribute to colonisation and infection, but the precise molecular factors responsible are not fully understood. Previous studies have described defects in transporter components of the raffinose-family oligosaccharide (RFO) utilisation system that were associated with differences in bacterial distribution during murine infection. Here, we investigated the role of the intracellular sucrose phosphorylase of this catabolic pathway, gtfA, during murine models of infection. Loss of gtfA in both the S. pneumoniae D39 and EF3030 strains was associated with an increased number of pneumococci in the nose of mice, suggesting that this defect may promote survival during colonisation. We further show in vitro that disruption of gtfA is associated altered capsule abundance and increased adherence to nasopharyngeal cells under raffinose-supplemented conditions in EF3030. To assess prevalence of putative loss-of-function mutations we analysed >20,000 pneumococcal genomes from the Global Pneumococcal Sequencing database. gtfA contained nonsense mutations in 248 isolates, compared with 0-56 isolates with nonsense mutations for other members of the raffinose-family oligosaccharide (RFO) utilisation pathway. Although the predicted loss-of-function gtfA variants were predominantly in serotype 3 ST180 sequences, they were not exclusive to this lineage, appearing over many years and in isolates distributed globally. Taken together, these findings identify a potential association between gtfA and increased nasopharyngeal bacterial burden using murine models.",
+      "journal": "",
+      "doi": "10.64898/2026.12.17.774708",
+      "date": "2026-12-18",
+      "authors": "Whyte, K. P., McLean, K. T., Paton, J. C., Sheppard, A., Brazel, E. B.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774708v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7218,
+      "collected_at": "2026-12-19T06:21:40.611949+00:00",
+      "collected_date": "2026-12-19",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-19",
+      "related_dois": [
+        "10.64898/2026.12.17.774708"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6542d9a0a9e9159159def3ed7a607eda2393815a5cfb6562dc4eddc87c0d13ff",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:47:05.174556+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "713c9c2488b3abb6fb099b86fe005fa3d7201391a3a790a297d80433d3fb56f4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-19T06:47:05.174556+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "マウスモデルにおけるStreptococcus pneumoniae gtfAの破壊は、鼻咽頭の細菌負荷の増加と関連している。",
+      "abstract_ja": "肺炎球菌（Streptococcus pneumoniae）の広範な代謝能は、定着や感染に寄与し得るが、その具体的な分子因子は完全には解明されていない。先行研究では、ラフィノース系オリゴ糖（RFO）利用系のトランスポーター成分の欠損が、マウス感染時の細菌分布の差異に関連していることが報告されている。本研究では、マウス感染モデルにおいて、この異化経路の細胞内スクロースホスホリラーゼであるgtfAの役割を検討した。S. pneumoniaeのD39株およびEF3030株の双方においてgtfAの欠損が認められると、マウスの鼻腔内における肺炎球菌数の増加に関連しており、この欠損が定着時の生存を促進する可能性が示唆された。さらにin vitroにおいて、EF3030株のラフィノース添加条件下で、gtfAの機能喪失が莢膜量の変化および鼻咽頭細胞への接着性の亢進に関連することを示した。推定される機能喪失変異の頻度を評価するため、Global Pneumococcal Sequencingデータベースから20,000件以上の肺炎球菌ゲノムを解析した。その結果、gtfAには248株の分離株にナンセンス変異が認められたのに対し、ラフィノース系オリゴ糖（RFO）利用経路の他の構成員におけるナンセンス変異の検出数は0～56株であった。予測された機能喪失型gtfA変異は主に血清型3 ST180配列に認められたが、本系統に限定されるものではなく、長年にわたり、また世界的に分布する分離株において認められた。以上の知見を総合すると、マウスモデルを用いて、gtfAと鼻咽頭における細菌負荷の増加との間に潜在的な関連があることが明らかになった。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Acta haematologica",
+        "ACS applied materials & interfaces",
+        "The New phytologist",
+        "American journal of clinical and experimental urology"
+      ]
     }
   ],
   "journal_catalog": [
@@ -40167,6 +40483,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Advances in nutrition (Bethesda, Md.)",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Advances in physiology education",
       "scope": [
         "genomics",
         "microbiology"
@@ -45513,6 +45836,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Journal of family & community medicine",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of feline medicine and surgery",
       "scope": [
         "genomics",
@@ -47719,6 +48049,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Neurology international",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Neuro-oncology",
       "scope": [
         "genomics",
@@ -49248,6 +49585,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Stem cell reports",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Stem cell research & therapy",
       "scope": [
         "genomics",
         "microbiology"
