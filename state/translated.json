@@ -433938,5 +433938,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "選択的スプライシングを受けた3′UTRは、β-カテニンの局在を再編成するFUS依存性mRNA凝縮体を駆動し、接着を転写から切り離す。",
     "abstract_ja": "要旨タンパク質コーディング配列は、長らくタンパク質機能の主要な決定因子と考えられてきた。3′非翻訳領域（AS-3′UTR）における選択的スプライシングは、コーディング配列を変更することなく単一遺伝子から複数の転写産物アイソフォームを生成するが、タンパク質機能や疾患におけるそれらの役割は依然としてほとんど解明されていない。本研究では、計算科学的解析およびトランスクリプトームワイド解析を通じて、がんにおいて改変されるAS-3′UTRを同定し、CTNNB1（β-カテニン）を含む多くの遺伝子がこのようなアイソフォームを有することを見出した。CTNNB1 mRNAのAS-3′UTRは、転写産物アイソフォームの特異的な細胞内局在を制御する。具体的には、3′UTR-2は、選択的エクソン16Aへの融合型肉腫（FUS）結合を介して、細胞質mRNA凝縮体を促進する。このAS-3′UTR誘導性の局在化は、β-カテニンの運命をリプログラミングする。すなわち、3′UTR-2由来のβ-カテニンは細胞質に捕捉され、核内での転写活性を維持したまま、E-カドヘリンベースの接着接合への取り込みが減少する。これにより、β-カテニンの接着機能と転写機能が切り離され、FUS依存的な様式で上皮間葉転換および細胞浸潤が促進される。さらに、3′UTR-2はMMP7およびMMP9活性に対して機能獲得効果をもたらす。特筆すべきは、3′UTR-2の発現シグネチャーが、大腸がん患者における不良な臨床転帰と強固に相関することである。以上の知見を総合すると、mRNAの非コーディング領域における構造変化が、アミノ酸配列を変更することなく、コードされるタンパク質の空間的な運命と機能をリプログラミングし得ることが明らかとなり、AS-3′UTRががん原性遺伝子調節の隠れた層であることが示された。"
+  },
+  {
+    "id": "10.1111/1758-2229.70492",
+    "title": "Seasonal Dynamics of the Gut and Gallery Microbiomes of Conophthorus coniperda in Relation to Environmental Conditions",
+    "abstract": "Gallery and gut microbiomes of Conophthorus coniperda are distinct. Field data showed marked seasonal turnover in galleries, associated with temperature and humidity, whereas two bacterial taxa dominate beetle guts all season. A laboratory experiment in which temperature was manipulated showed differences in community composition between 5°C and 25°C.\n\nABSTRACT\nBiotic and abiotic factors shaping the composition of the microbiome associated with cryptic insects and their habitat have received little attention. We addressed this with the white pine cone beetle (WPCB), Conophthorus coniperda, a seed‐orchard pest that completes its life cycle within developing cones. Seasonal turnover of microbial communities was examined in beetle guts and galleries in a seed orchard, along with environmental variables (temperature, humidity, litter and snow depth, and cone dimensions). Galleries and guts displayed contrasting bacterial communities, with rising diversity in galleries from July to February and a steady state in the gut. Fungal communities exhibited higher temporal variability and greater similarity between matrices. Temperature was the environmental variable most strongly associated with bacterial and fungal assemblages in galleries (collinear with collection date), whereas the gut microbiome showed no association for bacteria and only a weak one for fungi. Differences in microbiome composition between two temperatures were further explored in a lab‐scale experiment contrasting gallery and gut microbiomes of groups maintained at 5°C or 25°C in separate chambers. Seasonal turnover in the cone may reflect saprophytic degradation of tissues by fungi and bacteria, whereas microorganisms associated with the WPCB's feed and symbionts may primarily shape the gut microbiome.\n\nGallery and gut microbiomes of Conophthorus coniperda are distinct. Field data showed marked seasonal turnover in galleries, associated with temperature and humidity, whereas two bacterial taxa dominate beetle guts all season. A laboratory experiment in which temperature was manipulated showed differences in community composition between 5°C and 25°C.\n\nABSTRACT\nBiotic and abiotic factors shaping the composition of the microbiome associated with cryptic insects and their habitat have received little attention. We addressed this with the white pine cone beetle (WPCB), Conophthorus coniperda, a seed-orchard pest that completes its life cycle within developing cones. Seasonal turnover of microbial communities was examined in beetle guts and galleries in a seed orchard, along with environmental variables (temperature, humidity, litter and snow depth, and cone dimensions). Galleries and guts displayed contrasting bacterial communities, with rising diversity in galleries from July to February and a steady state in the gut. Fungal communities exhibited higher temporal variability and greater similarity between matrices. Temperature was the environmental variable most strongly associated with bacterial and fungal assemblages in galleries (collinear with collection date), whereas the gut microbiome showed no association for bacteria and only a weak one for fungi. Differences in microbiome composition between two temperatures were further explored in a lab-scale experiment contrasting gallery and gut microbiomes of groups maintained at 5°C or 25°C in separate chambers. Seasonal turnover in the cone may reflect saprophytic degradation of tissues by fungi and bacteria, whereas microorganisms associated with the WPCB's feed and symbionts may primarily shape the gut microbiome.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70492",
+    "date": "2026-12-11",
+    "authors": "Apolline Maurin, \nAudrey‐Anne Durand, \nClaude Guertin, \nPhilippe Constant",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70492?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7196,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70492"
+    ],
+    "translation": {
+      "title": {
+        "hash": "564861c156fbc0a926a732c2848f1113a50c24f11eb21a33a1c84e23803ec146",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "47095a9f20f8d1367f25fd6a7617e62a995ec11218935ad4d305d631273965b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境条件に関連したConophthorus coniperdaの腸管および胆管微生物叢の季節的動態",
+    "abstract_ja": "Conophthorus coniperdaの樹洞および腸内マイクロバイオームは互いに異なる。野外データでは、温度および湿度に関連した樹洞の顕著な季節的入れ替わりが認められた一方、甲虫の腸内では2つの細菌分類群がシーズンを通じて優占していた。温度を操作した室内実験では、5°Cと25°Cの間で群集組成に差異が認められた。\n\n要旨\n隠蔽性昆虫およびその生息地に関連するマイクロバイオームの組成を規定する生物的・非生物的要因については、これまでほとんど注目されてこなかった。本研究では、発達中の球果内で生活環を完結させる種子園の害虫であるシロマツ球果甲虫（WPCB, Conophthorus coniperda）を用いてこの課題に取り組んだ。種子園の甲虫の腸内および樹洞において、微生物群集の季節的入れ替わりを、環境変数（温度、湿度、落葉層および積雪深度、球果の寸法）とともに検討した。樹洞と腸内では対照的な細菌群集が認められ、樹洞では7月から2月にかけて多様性が増加したのに対し、腸内では定常状態であった。真菌群集は時間的変動性がより高く、マトリックス間の類似性も高かった。樹洞における細菌および真菌の集合体と最も強く関連していた環境変数は温度であり（採集日と一致）、一方で腸内マイクロバイオームでは、細菌に関連は認められず、真菌については弱い関連のみが認められた。2つの温度間におけるマイクロバイオーム組成の差異については、別々のチャンバー内で5°Cまたは25°Cに維持した群の樹洞および腸内マイクロバイオームを対比させた室内スケールの実験でさらに検討した。球果における季節的入れ替わりは、真菌や細菌による組織の腐生分解を反映している可能性がある一方、WPCBの餌や共生菌に関連する微生物が主に腸内マイクロバイオームを形成している可能性がある。\n\nConophthorus coniperdaの樹洞および腸内マイクロバイオームは互いに異なる。野外データでは、温度および湿度に関連した樹洞の顕著な季節的入れ替わりが認められた一方、甲虫の腸内では2つの細菌分類群がシーズンを通じて優占していた。温度を操作した室内実験では、5°Cと25°Cの間で群集組成に差異が認められた。\n\n要旨\n隠蔽性昆虫およびその生息地に関連するマイクロバイオームの組成を規定する生物的・非生物的要因については、これまでほとんど注目されてこなかった。本研究では、発達中の球果内で生活環を完結させる種子園の害虫であるシロマツ球果甲虫（WPCB, Conophthorus coniperda）を用いてこの課題に取り組んだ。種子園の甲虫の腸内および樹洞において、微生物群集の季節的入れ替わりを、環境変数（温度、湿度、落葉層および積雪深度、球果の寸法）とともに検討した。樹洞と腸内では対照的な細菌群集が認められ、樹洞では7月から2月にかけて多様性が増加したのに対し、腸内では定常状態であった。真菌群集は時間的変動性がより高く、マトリックス間の類似性も高かった。樹洞における細菌および真菌の集合体と最も強く関連していた環境変数は温度であり（採集日と一致）、一方で腸内マイクロバイオームでは、細菌に関連は認められず、真菌については弱い関連のみが認められた。2つの温度間におけるマイクロバイオーム組成の差異については、別々のチャンバー内で5°Cまたは25°Cに維持した群の樹洞および腸内マイクロバイオームを対比させた室内スケールの実験でさらに検討した。球果における季節的入れ替わりは、真菌や細菌による組織の腐生分解を反映している可能性がある一方、WPCBの餌や共生菌に関連する微生物が主に腸内マイクロバイオームを形成している可能性がある。"
+  },
+  {
+    "id": "10.1038/s41522-026-01248-5",
+    "title": "Computational design of a defined microbial consortium with potential benefit for ulcerative colitis",
+    "abstract": "Computational design of a defined microbial consortium with potential benefit for ulcerative colitis",
+    "journal": "npj Biofilms and Microbiomes",
+    "doi": "10.1038/s41522-026-01248-5",
+    "date": "2026-12-16",
+    "authors": "Nadeem O. Kaakoush",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41522-026-01248-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/npjbiofilms.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7209,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://www.nature.com/npjbiofilms.rss"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1038/s41522-026-01248-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "388d1029b9daa99f3ff059d7b1e366f1ef769d5d26ba3892bfd1886178590f18",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "388d1029b9daa99f3ff059d7b1e366f1ef769d5d26ba3892bfd1886178590f18",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "潰瘍性大腸炎に有益となる可能性のある、定義された微生物コンソーシアムの計算科学的設計",
+    "abstract_ja": "潰瘍性大腸炎に有益となる可能性のある、定義された微生物コンソーシアムの計算科学的設計"
+  },
+  {
+    "id": "10.1093/nar/gkag1338",
+    "title": "Structural and functional characterization of the Salmonella Typhimurium SehAB toxin–antitoxin system: insights into noncanonical toxin regulation",
+    "abstract": "AbstractSalmonella enterica serovar Typhimurium uses toxin–antitoxin (TA) systems to support growth control and pathogenic fitness. SehAB is a type II TA module implicated in Salmonella survival during infection, but the structural basis of SehA regulation by SehB remains unclear. Here, we determined the crystal structures of the S. Typhimurium SehAB complex and a C-terminally truncated SehA–SehB complex. SehAB displays higher-order organization, with SehB forming a central scaffold and presenting a positively charged C-terminal surface that may contribute to DNA recognition. SehA adopts a RelE/HigB-like fold, whereas SehB binds primarily on the side opposite the putative catalytic region rather than directly occluding it. C-terminal truncation and α3–β1-loop substitutions increased fluorogenic RNA-cleavage signals in SehB-containing preparations. Together with the structural comparisons, these results support a role for a toxin-intrinsic α4/α3–β1-loop network in the inhibited SehB-bound state. In contrast, C-terminal α4 truncation alleviated the growth defect associated with loss of SehB in cells. These findings support a context-dependent contribution of the C-terminal region to SehA regulation.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1338",
+    "date": "2026-12-18",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1338/9260223?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7170,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1093/nar/gkag1338"
+    ],
+    "translation": {
+      "title": {
+        "hash": "899477f3e0a29f84e530e00630e9983c45b62e5477f761558641d69e7cdfa047",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c92ecf9e6cebd98c87ec31a9303d5c45f5ae14049371327885b6db00dd332128",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Salmonella Typhimurium SehAB毒素－抗毒素系の構造的・機能的特性解析：非定型毒素調節に関する知見",
+    "abstract_ja": "要旨Salmonella enterica serovar Typhimuriumは、増殖制御と病原性適応度の維持に毒素-抗毒素（TA）系を利用している。SehABは、感染過程におけるSalmonellaの生存に関与するタイプII TAモジュールであるが、SehBによるSehA調節の構造的基盤は依然として不明である。本研究では、S. TyphimuriumのSehAB複合体およびC末端切断型SehA–SehB複合体の結晶構造を決定した。SehABは高次構造を示し、SehBが中心的な足場を形成するとともに、DNA認識に寄与する可能性のある正電荷のC末端表面を有している。SehAはRelE/HigB様のフォールドを形成する一方、SehBは推定される触媒領域を直接遮蔽するのではなく、主にその反対側に結合する。C末端切断およびα3–β1ループ置換により、SehB含有調製物において蛍光生成型RNA切断シグナルが増強された。構造比較と併せて、これらの結果は、阻害されたSehB結合状態における毒素固有のα4/α3–β1ループネットワークの役割を支持するものである。対照的に、C末端α4切断は、細胞におけるSehB喪失に伴う増殖不全を軽減した。これらの知見は、SehA調節におけるC末端領域のコンテキスト依存的な寄与を支持するものである。"
+  },
+  {
+    "id": "10.1111/1758-2229.70475",
+    "title": "Tree Seeds Accumulate Diverse Microbial Communities, but Only a Minor Part of the Seed Microbiome Is Transmitted From Parents to Seedlings",
+    "abstract": "Using metabarcoding, microbial diversity was assessed in flower buds, seeds, and seedlings of 30 individual Metrosideros excelsa trees in Auckland. Each tree accumulated markedly different microbial compositions. Seeds contained the most diverse microbial communities, but only few taxa passed to seedlings. Seedlings from individual trees retained different species compositions.\n\nABSTRACT\nThe seed‐borne microbiome is often investigated in bulked seed samples; however, the exact assembly of bacteria and fungi in seeds from individuals may play a pivotal role in seedling development and pathogen resistance. Metrosideros excelsa, a New Zealand tree, demonstrates variable susceptibility to Austropuccinia psidii, a fungal pathogen causing myrtle rust disease, with the highest mortality among juvenile trees in urban areas, although asymptomatic individuals occur close to infected. We hypothesised that individual M. excelsa trees may contain different microbial assemblies that are vertically transmitted to seedlings and may potentially be linked to differential survival. Using metabarcoding, bacterial and fungal diversity was assessed in flower buds, seeds, and seedlings of 30 individual M. excelsa trees from six spatially distributed locations. We identified the microbiome associated with mature seeds comparing it with microbial communities present in ovaries before flowering and the seedling microbiome. Our results demonstrate that individual trees in each location accumulate substantially different bacterial and fungal communities. Seedlings retain different microbial species compositions after being grown in identically sterile conditions. The variation in seedling microbial assemblies likely contributes to different survival rates on nutrient‐poor substrates in natural populations and may be responsible for the observed variation in pathogen resistance.\n\nUsing metabarcoding, microbial diversity was assessed in flower buds, seeds, and seedlings of 30 individual Metrosideros excelsa trees in Auckland. Each tree accumulated markedly different microbial compositions. Seeds contained the most diverse microbial communities, but only few taxa passed to seedlings. Seedlings from individual trees retained different species compositions.\n\nABSTRACT\nThe seed-borne microbiome is often investigated in bulked seed samples; however, the exact assembly of bacteria and fungi in seeds from individuals may play a pivotal role in seedling development and pathogen resistance. Metrosideros excelsa, a New Zealand tree, demonstrates variable susceptibility to Austropuccinia psidii, a fungal pathogen causing myrtle rust disease, with the highest mortality among juvenile trees in urban areas, although asymptomatic individuals occur close to infected. We hypothesised that individual M. excelsa trees may contain different microbial assemblies that are vertically transmitted to seedlings and may potentially be linked to differential survival. Using metabarcoding, bacterial and fungal diversity was assessed in flower buds, seeds, and seedlings of 30 individual M. excelsa trees from six spatially distributed locations. We identified the microbiome associated with mature seeds comparing it with microbial communities present in ovaries before flowering and the seedling microbiome. Our results demonstrate that individual trees in each location accumulate substantially different bacterial and fungal communities. Seedlings retain different microbial species compositions after being grown in identically sterile conditions. The variation in seedling microbial assemblies likely contributes to different survival rates on nutrient-poor substrates in natural populations and may be responsible for the observed variation in pathogen resistance.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70475",
+    "date": "2026-12-11",
+    "authors": "Vladislav Kholostiakov, \nBruce Burns, \nAndrew Dopheide, \nHayley Ridgway, \nMahajabeen Padamsee",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70475?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7197,
+    "collected_at": "2026-12-19T00:40:08.343906+00:00",
+    "collected_date": "2026-12-19",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-19",
+    "related_dois": [
+      "10.1111/1758-2229.70475"
+    ],
+    "translation": {
+      "title": {
+        "hash": "08702003999e0f63d319c7bb8f52ae1f2d6bde65d270afbc2b46c941a6dea19e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "570350934a67cb6fcfa74581c1547f3a127636bedc01162ee10211ceca49f72a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-19T01:11:34.477581+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "樹木の種子には多様な微生物群集が蓄積しているが、親から実生へと伝播するのは種子微生物叢のごく一部に過ぎない。",
+    "abstract_ja": "メタバーコーディングを用いて、オークランドのMetrosideros excelsa 30個体の花芽、種子、および実生における微生物多様性を評価した。個々の樹木は、著しく異なる微生物組成を有していた。種子には最も多様な微生物群集が含まれていたが、実生に移行した分類群はわずかであった。個々の樹木の実生は、それぞれ異なる種組成を保持していた。\n\n要旨\n種子由来のマイクロバイオームは、多くの場合、バルク採取された種子サンプルを用いて調査されるが、個体の種子における細菌および真菌の正確な構成は、実生の発達や病原体抵抗性において極めて重要な役割を果たす可能性がある。ニュージーランドの樹木であるMetrosideros excelsaは、マートルさび病を引き起こす真菌性病原体Austropuccinia psidiiに対する感受性に個体差を示し、都市部の若木において最も高い死亡率を示すが、感染個体の近傍には無症状個体も存在する。我々は、個々のM. excelsaが実生へと垂直伝播する異なる微生物構成を保持しており、それが生存率の差に関連している可能性があるという仮説を立てた。メタバーコーディングを用いて、空間的に分散した6地点のM. excelsa 30個体の花芽、種子、および実生における細菌および真菌の多様性を評価した。成熟種子に関連するマイクロバイオームを同定し、開花前の子房に存在する微生物群集および実生のマイクロバイオームと比較した。その結果、各地点の個々の樹木が、著しく異なる細菌および真菌群集を蓄積していることが示された。実生は、同一の無菌条件下で育成された後も、異なる微生物種組成を保持していた。実生の微生物構成の変動は、自然集団における栄養貧弱な基質での生存率の差に寄与している可能性が高く、観察された病原体抵抗性の変動の原因となっている可能性がある。\n\nメタバーコーディングを用いて、オークランドのMetrosideros excelsa 30個体の花芽、種子、および実生における微生物多様性を評価した。個々の樹木は、著しく異なる微生物組成を有していた。種子には最も多様な微生物群集が含まれていたが、実生に移行した分類群はわずかであった。個々の樹木の実生は、それぞれ異なる種組成を保持していた。\n\n要旨\n種子由来のマイクロバイオームは、多くの場合、バルク採取された種子サンプルを用いて調査されるが、個体の種子における細菌および真菌の正確な構成は、実生の発達や病原体抵抗性において極めて重要な役割を果たす可能性がある。ニュージーランドの樹木であるMetrosideros excelsaは、マートルさび病を引き起こす真菌性病原体Austropuccinia psidiiに対する感受性に個体差を示し、都市部の若木において最も高い死亡率を示すが、感染個体の近傍には無症状個体も存在する。我々は、個々のM. excelsaが実生へと垂直伝播する異なる微生物構成を保持しており、それが生存率の差に関連している可能性があるという仮説を立てた。メタバーコーディングを用いて、空間的に分散した6地点のM. excelsa 30個体の花芽、種子、および実生における細菌および真菌の多様性を評価した。成熟種子に関連するマイクロバイオームを同定し、開花前の子房に存在する微生物群集および実生のマイクロバイオームと比較した。その結果、各地点の個々の樹木が、著しく異なる細菌および真菌群集を蓄積していることが示された。実生は、同一の無菌条件下で育成された後も、異なる微生物種組成を保持していた。実生の微生物構成の変動は、自然集団における栄養貧弱な基質での生存率の差に寄与している可能性が高く、観察された病原体抵抗性の変動の原因となっている可能性がある。"
   }
 ]
