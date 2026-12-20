@@ -650793,5 +650793,121 @@
     "related_dois": [
       "10.3390/genes17111333"
     ]
+  },
+  {
+    "id": "10.1186/s13059-026-04390-7",
+    "title": "A modality gap in personal-genome prediction by sequence-to-function models",
+    "abstract": "Sequence-to-function models predict regulatory activity accurately, but their performance on personal genomes varies across modalities. We benchmark AlphaGenome and Flashzoi against cis-genotype baselines for gene expression and chromatin accessibility. AlphaGenome approaches the baseline for accessibility but remains substantially weaker for expression, including in a matched analysis of 94 lymphoblastoid cell lines. Regulatory distance is associated with prediction difficulty, while repeat-associated estimates remain imprecise. These findings reveal a persistent modality gap and motivate further investigation of distal regulatory integration and RNA-specific processes.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04390-7",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04390-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7223,
+    "collected_at": "2026-12-20T01:06:09.246919+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1186/s13059-026-04390-7"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775384",
+    "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+    "abstract": "Defense-associated reverse transcriptase 2 (DRT2) uses rolling-circle reverse transcription to synthesize protein-coding genes from a non-coding RNA template, revealing a new layer of genome coding capacity. While this mechanism explains how genomes generate protein-coding genes that are absent from chromosomal DNA, how the resulting Nearly Endless ORFs (NEOs) protect cells from phage remained unknown. Here, we develop a clade-aware discovery strategy that identifies nearly 2,000 NEOs spanning 22 bacterial phyla and defines the architectural principles governing RNA-templated gene synthesis. Despite extraordinary sequence diversity, 29 representative NEOs from across the phylogeny uniformly arrest growth and rapidly kill E. coli, suggesting that they target a conserved physiological vulnerability. Analysis of the Klebsiella pneumoniae NEO reveals a transmembrane-dependent mechanism that couples membrane localization and depolarization to nucleotide triphosphate depletion and cell death, and is required for phage defense. Together, these findings reveal that RNA-templated gene synthesis generates phylogenetically diverse membrane-active effectors that converge on a conserved mechanism of antiviral defense.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775384",
+    "date": "2026-12-19",
+    "authors": "Buyukyoruk, M., Wilkinson, R. A., Scott, T., Pandey, S., Jones, G., Nygaard, T. K., Deluca, S., Wiedenheft, B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7224,
+    "collected_at": "2026-12-20T01:06:09.246919+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.18.775384"
+    ]
   }
 ]

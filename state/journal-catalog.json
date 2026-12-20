@@ -1083,6 +1083,13 @@
     ]
   },
   {
+    "name": "Bioengineering (Basel, Switzerland)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "BioFactors (Oxford, England)",
     "scope": [
       "genomics",
@@ -1743,6 +1750,13 @@
   },
   {
     "name": "Cancer immunology research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Cancer informatics",
     "scope": [
       "genomics",
       "microbiology"
@@ -4140,6 +4154,13 @@
   },
   {
     "name": "Head and neck pathology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Healthcare informatics research",
     "scope": [
       "genomics",
       "microbiology"
