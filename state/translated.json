@@ -439909,5 +439909,319 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Candida albicansの中枢神経系感染を制御する転写因子ネットワークは、古典的な病原性調節因子の標的臓器特異的な機能を明らかにしている。",
     "abstract_ja": "Candida albicansはヒト真菌症の最も一般的な原因の一つであり、播種感染時には肝臓、脾臓、腎臓、眼、脳を含む広範な臓器系に影響を及ぼし得る。C. albicansの播種を制御するメカニズムに関する知見の大部分は、マウスモデルを用いた腎臓への感染能に関する研究から得られたものである。この知見基盤を拡充するため、我々は、インターロイキン1受容体を欠いているため脳からC. albicansを除去する能力が低下したマウス系統を用い、C. albicansの脳播種の研究を可能にするマウスモデルを開発した。このモデルを用いて、C. albicansの転写因子欠損変異体の膨大なライブラリをプール競争適応度アッセイでスクリーニングし、脳（10例）、腎臓（5例）、あるいはその両方（29例）において適応度が低下した44種類の転写因子変異体を同定した。脳においてのみ適応度が低下した転写因子変異体のセットから、解糖系代謝の調節は脳ではTye7のみに依存しているのに対し、腎臓ではGal4と冗長的であることが判明した。バイオフィルム調節因子Bcr1は、第2の転写因子であるAhr1を調節することで、初期の脳感染を制御している。菌糸形態形成の2つの古典的調節因子であるEfg1およびFlo8の役割を解析した結果、これらは脳では異なる役割を果たすが、腎臓では同様の役割を果たすことが明らかになった。最後に、Efg1/Flo8の標的遺伝子ECE1（カンディダラジン）が、腎臓および脳へのC. albicansの播種において非必須であることを示し、菌糸関連損傷以外のメカニズムが、C. albicansのこれらの標的臓器への播種能に大きく寄与しているはずであることを明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bioinformatics/btag879",
+    "title": "DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction.",
+    "abstract": "MotivationProteolysis-targeting chimeras (PROTACs) induce targeted protein degradation by bridging a protein of interest (POI) and an E3 ubiquitin ligase. Accurate degradation prediction remains challenging due to the dependence of PROTACs on cooperative ternary-complex formation, where linker conformational flexibility and protein contextual semantics are often insufficiently captured by existing static or single-scale computational representations.ResultsWe present DCAP-PROTAC, a multimodal framework centered on Linker Conformational Landscape Profiling (LCLP) for PROTAC-induced degradation prediction. LCLP converts optimized linker conformer ensembles into compact statistics describing spatial span, energy distribution, compactness, and torsional flexibility. In addition, we present a multi-resolution protein sequence encoder, termed PRISM, which combines convolutional, recurrent, and Transformer-based branches to capture local motifs, sequential dependencies, and long-range POI/E3 contextual semantics, thereby enabling complementary multi-scale protein context modeling. Fragment-level EGNN encodings, whole-molecule ChemBERTa semantics, LCLP descriptors, and PRISM protein representations are integrated via a dual-stream bidirectional cross-attention module to predict degradation state. On both the ET-PROTACs and the larger PROTAC-STAN benchmarks, DCAP-PROTAC outperforms traditional machine-learning and deep-learning baselines, ranking first on all six evaluation metrics on PROTAC-STAN and on five of six on ET-PROTACs; on ET-PROTACs it achieves an AUROC of 0.9094, an AUPR of 0.9507, and an F1 score of 0.9147. Matched-pair case studies further show that LCLP reduces linker-induced false-positive predictions and captures activity boundaries consistent with experimental changes in degradation. DCAP-PROTAC therefore provides a conformationally informed bioinformatics framework for more reliable prediction of PROTACs activity.Availability and implementationThe source code and datasets are available at https://codeocean.com/capsule/6887573/tree and https://github.com/tony-soochow/DCAP-PROTAC.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag879",
+    "date": "2026-11-01",
+    "authors": "Liu Z, Ju F, Hu G, Zhu F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43205910",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13881379",
+    "pmid": "43205910",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6482,
+    "collected_at": "2026-12-20T13:17:00.140270+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bioinformatics/btag879"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b7fe8f25f7c67dc2e11c15bf44811a29e03fdeab63e2e4908a3880917b7e0798",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5826a992f9848234df71cb98c77e3576494f5ab90b43e524dc8186335c55943e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DCAP-PROTAC: PROTAC誘導性分解予測のためのコンフォメーションランドスケープを考慮したマルチ解像度タンパク質セマンティックモデリング",
+    "abstract_ja": "MotivationProteolysis-targeting chimeras (PROTACs) は、標的タンパク質 (POI) とE3ユビキチンリガーゼを架橋させることで、標的タンパク質の分解を誘導する。PROTACsは協同的な三元複合体形成に依存しているため、正確な分解予測は依然として困難な課題である。この過程において、リンカーのコンフォメーション柔軟性やタンパク質のコンテキスト上のセマンティクスは、既存の静的あるいは単一スケールの計算表現では十分に捉えられないことが多い。結果本研究では、PROTAC誘導性分解予測のための、リンカーコンフォメーションランドスケーププロファイリング (LCLP) を中心としたマルチモーダルフレームワークであるDCAP-PROTACを提案する。LCLPは、最適化されたリンカーコンフォーマーアンサンブルを、空間的広がり、エネルギー分布、コンパクト性、およびねじれ柔軟性を記述するコンパクトな統計量に変換する。さらに、畳み込み、リカレント、およびTransformerベースのブランチを組み合わせて、局所的なモチーフ、逐次的依存性、および長距離のPOI/E3コンテキストセマンティクスを捉える、PRISMと呼ばれるマルチレゾリューションタンパク質配列エンコーダを提示する。これにより、相補的なマルチスケールタンパク質コンテキストモデリングが可能となる。フラグメントレベルのEGNNエンコーディング、分子全体のChemBERTaセマンティクス、LCLP記述子、およびPRISMタンパク質表現は、デュアルストリーム双方向クロスアテンションモジュールを介して統合され、分解状態を予測する。ET-PROTACsおよびより大規模なPROTAC-STANベンチマークの双方において、DCAP-PROTACは従来の機械学習および深層学習ベースラインを上回り、PROTAC-STANでは6つの評価指標すべてで1位、ET-PROTACsでは6つ中5つの指標で1位となった。ET-PROTACsでは、AUROC 0.9094、AUPR 0.9507、F1スコア 0.9147を達成した。マッチドペアのケーススタディにより、LCLPがリンカーに起因する偽陽性予測を低減し、分解における実験的な変化と整合する活性境界を捉えることがさらに示された。したがって、DCAP-PROTACは、PROTACsの活性をより信頼性高く予測するための、コンフォメーション情報に基づいたバイオインフォマティクスフレームワークを提供する。利用可能性と実装ソースコードおよびデータセットは、https://codeocean.com/capsule/6887573/tree および https://github.com/tony-soochow/DCAP-PROTAC で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag683",
+    "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles.",
+    "abstract": "The traditional \"one drug, one target\" paradigm assumes that drugs interact with a single specific binding site. Modern pharmacology recognizes instead that proteins are dynamic entities capable of accommodating ligands at multiple regions, including transient and cryptic pockets. Pocket detection tools, however, were designed to operate on single static conformations, and the choice of which tool to apply to a conformational ensemble remains largely empirical. Here we review and repurpose six representative pocket detection tools spanning geometry-based, energy-based, and machine/deep learning approaches, and quantify their agreement on MD-derived conformational ensembles of two structurally distinct systems: GLUT1, a glucose transporter with established relevance to brain energy metabolism and neurological disease, analysed along an imposed conformational transition, and aldose reductase (AR), used as a cryptic-pocket reference case. We combine inter-tool concordance, HDBSCAN-based spatial clustering, volumetric IoU analysis, and temporal persistence scoring, and we assess the robustness of the resulting consensus regions through sensitivity analyses of empirically defined parameters. For the tool configurations evaluated here, different algorithmic classes capture complementary aspects of pocket dynamics; concordance between tools does not follow algorithmic family, and output-retention rules are a first-order determinant of apparent disagreement. The principal consensus regions are stable under moderate variation of the analysis parameters, whereas coarser clustering settings merge neighboring sites. We propose this consensus-oriented workflow as a decision-support step for prioritizing recurrent and transient candidate pockets in dynamic protein systems, upstream of dedicated pocket-dynamics tools.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag683",
+    "date": "2026-11-01",
+    "authors": "Marigliani G, Petrizzelli F, Mangoni M, Bianco SD, Orzella I, Guzzi PH, Caputo V, Gasbarrini A, Biagini T, Mazza T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43171169",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13858785",
+    "pmid": "43171169",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein",
+        "tool",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein",
+          "tool",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6485,
+    "collected_at": "2026-12-20T13:17:00.140270+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bib/bbag683"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cfb58dae5387b45c15b34ee4a660322048c2d4fd09865b781e779a8e6fb3d744",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc08ffb9947ec23b76c5fc8c7ce1eec4d0baf569894a821ace908c2e6100192d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "静的予測から動的コンセンサスへ：タンパク質分子動力学アンサンブルにおける結合ポケット検出",
+    "abstract_ja": "従来の「単一薬剤・単一標的」パラダイムでは、薬剤が単一の特定の結合部位と相互作用すると想定されてきた。一方、現代の薬理学では、タンパク質は一過性ポケットやクリプティックポケットを含む複数の領域でリガンドを取り込むことができる動的な実体であると認識されている。しかし、ポケット検出ツールは単一の静的なコンフォメーションを対象に動作するように設計されており、コンフォメーションアンサンブルのいずれにどのツールを適用するかという選択は、依然として大部分が経験的なものに留まっている。本研究では、幾何学的手法、エネルギーベース手法、および機械学習／深層学習アプローチにわたる6つの代表的なポケット検出ツールをレビューし、再活用するとともに、構造的に異なる2つの系――脳のエネルギー代謝や神経疾患との関連性が確立されており、強制的なコンフォメーション遷移に沿って解析されたグルコース輸送体GLUT1と、クリプティックポケットの参照例として用いられたアルドース還元酵素（AR）――のMD由来コンフォメーションアンサンブルにおける一致度を定量化する。我々は、ツール間の一致度、HDBSCANに基づく空間クラスタリング、体積IoU解析、および時間的持続性スコアリングを組み合わせ、経験的に定義されたパラメータの感度解析を通じて、得られたコンセンサス領域の頑健性を評価する。ここで評価したツール構成において、異なるアルゴリズムクラスがポケットダイナミクスの相補的な側面を捉えており、ツール間の一致度はアルゴリズムファミリーに従わず、出力保持則が見かけ上の不一致の一次決定要因となっている。主要なコンセンサス領域は、解析パラメータの適度な変動に対して安定している一方、より粗いクラスタリング設定では隣接する部位が統合される。我々は、動的なタンパク質系において、専用のポケットダイナミクスツールに先立つ、反復的および一過性の候補ポケットを優先順位付けするための意思決定支援ステップとして、このコンセンサス指向のワークフローを提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79323-w",
+    "title": "Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow.",
+    "abstract": "Spatial transcriptomics maps gene expression within tissue sections, but dominant short-read approaches have limited ability to resolve full-length transcript structures such as alternative splicing. Long-read sequencing provides transcript-structure information, although its higher sequencing error rates can complicate spatial-barcode identification on high-density arrays. Here, we show a lab-made, high-density spatial transcriptomics system that uses a tri-part combinatorial barcode design to expand barcode capacity and facilitate spatial assignment of long reads. By splitting full-length complementary DNA generated from a single capture chip, the workflow combines high-depth short-read quantification with single-molecule long-read profiling within the same spatial coordinate system. In incompatible tomato-pepper grafts and mouse embryos, the approach identifies spatially localized unannotated isoforms and intron-retention events, and reveals regional differences in isoform usage that are not apparent from gene-level expression alone. Together, this system provides a framework for combining spatial gene-expression quantification with full-length transcript-structure analysis in the same tissue.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79323-w",
+    "date": "2026-11-01",
+    "authors": "Yue Z, Liu M, Liu Y, Lu D, Ji W, Zhang M, Wang Y, Shi Y, Miao Y, Wang S, Jiang Y, Ma Z, Wang Y, Zhao J, Liu N, Lv C, Zhai J, Li B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43126849",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13830298",
+    "pmid": "43126849",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6489,
+    "collected_at": "2026-12-20T13:17:00.140270+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1038/s41467-026-79323-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ef089bc8fa79510b6356685aa1fec710092612cfd7e8405f7b2ac5f245fe967e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3bbb6853d4fc85daa721280ad9df1de9077f915abd42ad69bf15c3eb1bc0d8b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シングルチップNGS-TGSワークフローを用いた、自作高密度アレイによるアイソフォーム分解空間トランスクリプトミクス。",
+    "abstract_ja": "空間トランスクリプトミクスは組織切片内の遺伝子発現をマッピングするが、主流のショートリード手法では、選択的スプライシングなどの全長転写産物構造を解析する能力に限界がある。ロングリードシーケンシングは転写産物構造情報を提供するが、シーケンシングエラー率が高いため、高密度アレイにおける空間バーコードの同定を困難にすることがある。本研究では、トリパート型コンビナトリアルバーコード設計を用いてバーコード容量を拡大し、ロングリードの空間的割り当てを容易にする、研究室で作製した高密度空間トランスクリプトミクスシステムを提示する。単一のキャプチャチップから生成された全長相補的DNAを分割することで、本ワークフローは、同一の空間座標系内で、高深度のショートリード定量と単一分子ロングリードプロファイリングを組み合わせる。不適合なトマト・ピーマン接ぎ木体およびマウス胚において、本手法は空間的に局在化した未アノテーションのアイソフォームおよびイントロン保持事象を同定し、遺伝子レベルの発現だけでは明らかにならないアイソフォーム利用の領域差を明らかにする。総じて、本システムは、同一組織内で空間的な遺伝子発現定量と全長転写産物構造解析を組み合わせるためのフレームワークを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag652",
+    "title": "Survival-SPOT: survival-guided causal structure learning via maximum-entropy strategy.",
+    "abstract": "Causal structure learning provides a powerful approach for reconstructing regulatory relationships, but existing methods mainly rely on molecular measurements and rarely incorporate survival information during network inference. A major challenge is that survival associations are obtained at the gene level, whereas network structures are defined by pairwise relationships, making it difficult to directly integrate prognostic signals into graph learning. To overcome this information-scale mismatch, we propose Survival-SPOT, a survival-guided acyclic directed mixed graph (ADMG) structure learning framework that converts gene-level survival information into pairwise structural guidance. Specifically, we derive a maximum-entropy endpoint lifting strategy to generate survival-guided structural preferences and integrate them into ADMG optimization through weighted sparsity regularization. This formulation provides a theoretically justified mechanism for incorporating survival information into network learning while preserving the original ADMG learning objective and avoiding unsupported causal interpretation of survival associations. Across ten synthetic ADMG benchmarks, Survival-SPOT showed improved graph recovery performance and lower skeleton-level false discovery rates under survival-guided learning. Across eight cancer cohorts, Survival-SPOT showed improved held-out survival alignment compared with expression-only network learning under matched network complexity. Additional stability and pathway analyses revealed differences in retained network structures and their associations with survival-related biological processes. Overall, Survival-SPOT demonstrated improved performance compared with several existing causal discovery and network learning methods. Our code and dataset can be found at https://github.com/lilili561/survival-SPOT.git.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag652",
+    "date": "2026-11-01",
+    "authors": "Li L, Li D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43077407",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13795345",
+    "pmid": "43077407",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6495,
+    "collected_at": "2026-12-20T13:17:00.140270+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bib/bbag652"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c12c8024e5bb7a06964ed4375553d5e0ef6aca257242ddfc63f4139fca423104",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1fd865c8af545f4a5d1a236fced459712a241e2a8434e137fe248c6afd63fde2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:49:02.299007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Survival-SPOT: 最大エントロピー戦略による生存誘導型因果構造学習",
+    "abstract_ja": "因果構造学習は、調節関係を再構築するための強力な手法であるが、既存の手法は主に分子レベルの測定に依存しており、ネットワーク推論において生存情報を組み込むことは稀である。大きな課題は、生存関連が遺伝子レベルで取得されるのに対し、ネットワーク構造はペアワイズ関係によって定義されるため、予後シグナルをグラフ学習に直接組み込むことが困難である点にある。このような情報スケールの不一致を克服するため、我々は生存情報に基づく非巡回有向混合グラフ（ADMG）構造学習フレームワークであるSurvival-SPOTを提案する。本手法は、遺伝子レベルの生存情報をペアワイズ構造ガイダンスに変換する。具体的には、最大エントロピー端点リフティング戦略を導出して生存情報に基づく構造選好を生成し、重み付きスパース性正則化を通じてこれをADMG最適化に統合する。この定式化により、元のADMG学習目的を保持しつつ、生存情報をネットワーク学習に組み込むための理論的に妥当なメカニズムが提供され、生存関連の根拠のない因果的解釈を回避できる。10種類の合成ADMGベンチマークにおいて、Survival-SPOTは生存情報に基づく学習の下で、グラフ復元性能の向上とスケルトンレベルの偽発見率の低下を示した。8つのがんコホートにおいて、Survival-SPOTは、ネットワーク複雑度を一致させた条件下で、発現のみに基づくネットワーク学習と比較して、ホールドアウト生存アライメントの改善を示した。さらなる安定性解析およびパスウェイ解析により、保持されたネットワーク構造と、それらと生存関連の生物学的プロセスとの関連性に差異があることが明らかとなった。総じて、Survival-SPOTは、既存のいくつかの因果発見およびネットワーク学習手法と比較して、性能の向上を示した。我々のコードおよびデータセットは https://github.com/lilili561/survival-SPOT.git で公開されている。"
   }
 ]
