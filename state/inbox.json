@@ -651810,5 +651810,68 @@
     "related_dois": [
       "10.64898/2026.12.18.775137"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.24976/discov.med.202638213.236",
+    "title": "Human Metapneumovirus Diagnosis, Pathogenesis, and Therapeutics.",
+    "abstract": "Human metapneumovirus (hMPV) is a globally prevalent respiratory pathogen that causes acute respiratory infections across all age groups, with the greatest disease burden in young children, older adults, and immunocompromised individuals. Clinical manifestations range from mild upper respiratory tract symptoms, including cough, wheezing, and sore throat, to severe lower respiratory tract disease such as bronchiolitis, pneumonia, acute respiratory distress syndrome (ARDS), and secondary bacterial infections that may require intensive care and mechanical ventilation. Despite its widespread circulation and substantial healthcare impact, important aspects of hMPV transmission, pathogenesis, and host immune responses remain incompletely understood, hindering the development of effective therapeutics and vaccines. This review summarizes the current knowledge of hMPV epidemiology, clinical presentation, diagnostics, pathogenesis, and prevention strategies, with emphasis on recent outbreaks that highlight its seasonal and geographic variability. We discuss the viral life cycle and the contributions of the major surface glycoproteins-fusion (F), attachment (G), and small hydrophobic (SH) proteins-to viral infectivity, immune evasion, and disease progression. Advances in molecular diagnostics, including reverse-transcription polymerase chain reaction (RT-PCR), next-generation sequencing, metagenomic approaches, and nanopore sequencing, are also examined. While supportive care remains the cornerstone of clinical management, existing antiviral therapies demonstrate limited and inconsistent efficacy. Emerging preventive and therapeutic strategies, including mRNA-based vaccines and neutralizing monoclonal antibodies, offer promising avenues for disease control. Improved understanding of hMPV biology and host-pathogen interactions will be critical for developing effective interventions to reduce the global burden of this increasingly recognized respiratory pathogen.",
+    "journal": "Discovery medicine",
+    "doi": "10.24976/discov.med.202638213.236",
+    "date": "2026-10-23",
+    "authors": "Rikhi R, Sadikot RT, Poluektova LY, Dash PK.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43202236",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43202236",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 833,
+    "collected_at": "2026-12-20T22:21:07.730837+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.24976/discov.med.202638213.236"
+    ]
   }
 ]
