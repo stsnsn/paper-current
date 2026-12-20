@@ -439221,5 +439221,326 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "SimPoly: 第一原理から導出された機械学習力場による高分子のシミュレーション。",
     "abstract_ja": "高分子は汎用性の高い材料群であり、産業分野で幅広く応用されている。高度な計算ツールはその設計に革命をもたらし得るが、高分子の複雑かつマルチスケールな性質は、モデリングにおいて重大な課題となる。従来の力場は、高分子に求められる精度や転移性に欠けることが多く、一方で量子化学的手法は、対象となる系が大規模で時間スケールが長いため、コストが極めて高い。本研究では、高速かつスケーラブルな機械学習力場を開発し、実験データを一切用いず量子化学計算のみで学習させた場合でも、広範な高分子にわたって測定されたバルク特性を予測できることを示す。本力場は、確立された従来の力場と同等かそれ以上の精度で高分子密度を再現し、密度-温度曲線におけるガラス転移のシグネチャーを捉えることで、ガラス転移温度の予測を可能にする。この分野の進展を加速させるため、130種類の高分子に関する実験バルク特性のベンチマークと、それに伴う量子化学データセットを公開し、次世代高分子材料のための完全なin silico設計パイプラインの基盤を構築する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag686",
+    "title": "NHGBLUP: a nonlinear genomic relationship framework for accurate prediction of complex traits across species.",
+    "abstract": "Genomic best linear unbiased prediction (GBLUP) is one of the most widely used methods for genomic prediction because of its simplicity and robust prediction performance. However, its reliance on a linear genomic relationship matrix may limit its ability to capture complex genomic relationships, thereby limiting prediction accuracy. In this study, we propose nonlinear hybrid genomic best linear unbiased prediction (NHGBLUP) as an extension of GBLUP that introduces a nonlinear hybrid genomic relationship matrix through a nonlinear transformation of genomic relationships. The performance of NHGBLUP and its dominance counterpart (NHGDBLUP) is evaluated using simulated populations with different heritabilities and dominance levels, together with 12 real datasets from livestock, crops, mice, and aquaculture species. In simulated populations, NHGBLUP significantly improved prediction accuracy over GBLUP, with increases of 11.82%-18.34%, whereas NHGDBLUP improved prediction accuracy over GDBLUP by 2.75%-3.61% across different genetic scenarios. Compared with the nonlinear kernel-based method reproducing kernel Hilbert space (RKHS), NHGBLUP outperformed RKHS at higher nonlinear weighting coefficients (α ≥ 0.7), while NHGDBLUP consistently achieved higher prediction accuracies across different genetic scenarios. Across real datasets, NHGBLUP improved prediction accuracy by 4.94%, 3.37%, 3.69%, and 5.32% in pigs, mice, maize, and fish, respectively. NHGDBLUP showed more stable performance across different nonlinear weighting coefficients and maintained prediction unbiasedness comparable to GDBLUP. Overall, NHGBLUP provides a readily implementable extension of GBLUP that enhances genomic prediction across diverse species and genetic architectures, offering a practical tool for genomic selection in animal and plant breeding.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag686",
+    "date": "2026-11-01",
+    "authors": "Song H, Zhang J, Tang H, Zhang Q, Hu H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43183204",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13865981",
+    "pmid": "43183204",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6277,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bib/bbag686"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1f8d814ed72e5f5c448a11af77c785a77f5769cffda25c1eb5f6582a4c08c2de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c64346598c96dfc619d99a44624448c3302cdbb72b50a5bfb01d38335f7a6dbf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NHGBLUP：種間における複雑な形質の高精度な予測のための非線形ゲノム関係フレームワーク。",
+    "abstract_ja": "ゲノム最良線形不偏予測（GBLUP）は、その簡便さと頑健な予測性能により、ゲノム予測において最も広く用いられている手法の一つである。しかし、線形ゲノム関係行列に依存しているため、複雑なゲノム関係を捉える能力が制限され、結果として予測精度が低下する可能性がある。本研究では、ゲノム関係の非線形変換を通じて非線形ハイブリッドゲノム関係行列を導入する、GBLUPの拡張手法として非線形ハイブリッドゲノム最良線形不偏予測（NHGBLUP）を提案する。NHGBLUPおよびその優性対応手法（NHGDBLUP）の性能を、異なる遺伝率および優性レベルを持つシミュレーション集団と、家畜、作物、マウス、および水産養殖種からなる12の実データセットを用いて評価した。シミュレーション集団において、NHGBLUPはGBLUPと比較して予測精度を有意に向上させ、11.82%～18.34%の向上を示した。一方、NHGDBLUPは異なる遺伝的シナリオにおいて、GDBLUPよりも予測精度を2.75%～3.61%向上させた。非線形カーネルベースの手法である再現カーネルヒルベルト空間（RKHS）と比較して、NHGBLUPは非線形重み係数が高い場合（α ≥ 0.7）にRKHSを上回り、NHGDBLUPは異なる遺伝的シナリオにわたって一貫してより高い予測精度を達成した。実データセットにおいては、NHGBLUPはブタ、マウス、トウモロコシ、および魚類において、それぞれ4.94%、3.37%、3.69%、および5.32%の予測精度向上を示した。NHGDBLUPは異なる非線形重み係数においてより安定した性能を示し、GDBLUPに匹敵する予測の不偏性を維持した。総じて、NHGBLUPはGBLUPの容易に実装可能な拡張手法であり、多様な種や遺伝的構造にわたるゲノム予測を強化するものであり、動物および植物の育種におけるゲノム選抜のための実用的なツールを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78947-2",
+    "title": "Genome-anchored foundation model embeddings improve molecular prediction from histology images.",
+    "abstract": "Precision oncology requires accurate molecular insights, yet obtaining these directly from genomics is costly and time-consuming for broad clinical use. Predicting complex molecular features and patient prognosis directly from routine whole-slide images (WSIs) remains a major challenge for current deep learning methods. Here we introduce PathLUPI, which uses transcriptomic privileged information during training to extract genome-anchored histological embeddings, enabling effective molecular prediction using only WSIs at inference. Through extensive evaluation across 49 molecular oncology tasks using 11,361 cases from 20 cohorts, PathLUPI demonstrates superior performance compared to conventional methods trained solely on WSIs. Crucially, it achieves an area under the receiver operating characteristic curve of at least 0.80 across 18 biomarker prediction and molecular subtyping tasks, and a concordance index of at least 0.70 across survival cohorts spanning five major cancer types. Moreover, PathLUPI embeddings reveal distinct cellular morphological signatures associated with specific genotypes, whose spatial fidelity is substantiated in representative high-resolution spatial transcriptomics samples. By effectively encoding molecular context to refine WSI representations, PathLUPI offers a strategy to bridge molecular insights with routine pathology workflows for wider clinical application.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78947-2",
+    "date": "2026-11-02",
+    "authors": "Jin C, Zhou F, Yu Y, Ma J, Wang Y, Xu Y, Zhou H, Jiang H, Luo L, Mao L, He Z, Zhang X, Zhang J, Chan RCK, Yao H, Chen H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43145068",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13841979",
+    "pmid": "43145068",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "inference",
+        "prediction",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6270,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1038/s41467-026-78947-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ae29977c3f18c7dde73669c862f9e7bd376dda2cf956b3f653874e171f7f79e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "19868a62015d37df355a0a2909d8be3855152df6c6bc1ee37634b5f95cc02f3e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムアンカー型基盤モデル埋め込みは、組織画像からの分子予測を向上させる。",
+    "abstract_ja": "精密腫瘍学には正確な分子知見が求められるが、ゲノミクスからこれらを直接得ることは、広範な臨床応用においてコストと時間を要する。ルーチンの全スライド画像（WSI）から複雑な分子特徴や患者の予後を直接予測することは、現在の深層学習手法にとって依然として大きな課題である。本研究では、学習時にトランスクリプトームの特権情報を利用してゲノムアンカー型の組織学的埋め込みを抽出し、推論時にはWSIのみを用いて効果的な分子予測を可能にするPathLUPIを提案する。20のコホートから得られた11,361例を用いた49の分子腫瘍学タスクにわたる広範な評価により、PathLUPIはWSIのみで学習させた従来手法よりも優れた性能を示すことが明らかとなった。特筆すべきは、18のバイオマーカー予測および分子サブタイピングタスクにおいて少なくとも0.80の受信者動作特性曲線下面積を達成し、5つの主要ながん種にわたる生存コホートにおいて少なくとも0.70の一致指数を達成した点である。さらに、PathLUPIの埋め込みは、特定の遺伝子型に関連する明確な細胞形態学的シグネチャーを明らかにしており、その空間的忠実性は代表的な高解像度空間トランスクリプトミクスサンプルによって実証されている。分子コンテキストを効果的にエンコードしてWSI表現を精緻化することで、PathLUPIは分子知見とルーチンの病理ワークフローを橋渡しし、より広範な臨床応用を可能にする戦略を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag637",
+    "title": "G4SAINT enables interpretable prediction of RNA G-quadruplex binding proteins across the human proteome via domain-guided learning.",
+    "abstract": "RNA G-quadruplexes (RG4s) are noncanonical four-stranded RNA structures that regulate post-transcriptional processes and are linked to multiple diseases, yet identifying their binding proteins remains experimentally challenging and computationally limited. Here, we present G4SAINT, a deep learning framework that predicts RG4-binding potential directly from protein sequence, structural, and domain-guided features. G4SAINT integrates residue-level embeddings from protein language models with graph neural networks and domain-guided attention to capture complementary signals across modalities. Across multiple benchmarks, G4SAINT outperforms existing approaches and accurately highlights regions associated with RG4 recognition. By leveraging multi-task learning across related binding prediction tasks, it enables scalable application to large, uncharacterized human proteomes. Overall, G4SAINT provides a robust and extensible approach for systematic discovery of RG4-binding proteins, offering new opportunities for understanding RNA-protein interactions and identifying potential therapeutic targets. Our code and datasets are available at: https://github.com/o-nwn-o/G4SAINT.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag637",
+    "date": "2026-11-01",
+    "authors": "Weng N, Xiong D, Shu H, Tao T, Sun X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43055515",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13783198",
+    "pmid": "43055515",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "prediction",
+        "protein",
+        "proteome",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6294,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bib/bbag637"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3313146287e732424cafc66af0268b723aa4a3063ce692f7f2691b5c385efd1f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b85a3c1f27583f6ad5013ebd84fc0cd40487a7911a6f44bc22e08097ccfceb33",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "G4SAINTは、ドメイン誘導型学習により、ヒトプロテオーム全域におけるRNA G-四重鎖結合タンパク質の解釈可能な予測を可能にする。",
+    "abstract_ja": "RNA G-四重鎖（RG4）は、転写後プロセスを調節し、複数の疾患に関連する非正準的な4本鎖RNA構造であるが、その結合タンパク質の同定は依然として実験的に困難であり、計算資源にも限りがある。本研究では、タンパク質配列、構造、およびドメイン誘導型特徴量からRG4結合能を直接予測する深層学習フレームワークG4SAINTを提案する。G4SAINTは、タンパク質言語モデルによる残基レベルの埋め込み表現を、グラフニューラルネットワークおよびドメイン誘導型アテンションと統合することで、モダリティを横断した相補的なシグナルを捉える。複数のベンチマークにおいて、G4SAINTは既存の手法を凌駕し、RG4認識に関連する領域を正確に抽出する。関連する結合予測タスクにわたるマルチタスク学習を活用することで、未解析の大規模なヒトプロテオームへのスケーラブルな適用を可能にする。総じて、G4SAINTはRG4結合タンパク質の系統的な発見のための堅牢かつ拡張可能なアプローチを提供し、RNA-タンパク質相互作用の理解と潜在的な治療標的の同定に新たな機会をもたらす。本研究のコードおよびデータセットは、https://github.com/o-nwn-o/G4SAINT で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-79191-4",
+    "title": "IDPForge: deep learning of proteins with global and local regions of disorder.",
+    "abstract": "Although machine learning has transformed protein structure prediction of folded protein ground states with remarkable accuracy, intrinsically disordered proteins and regions (IDPs/IDRs) are defined by diverse and dynamical structural ensembles that are predicted with low confidence by algorithms such as AlphaFold and RoseTTAFold. We present a machine learning method, IDPForge (Intrinsically Disordered Protein, FOlded and disordered Region GEnerator), that exploits a transformer protein language diffusion model to create all-atom IDP ensembles and IDR ensembles that maintains the folded domains. IDPForge does not require sequence-specific training, back transformations from coarse-grained representations, nor ensemble reweighting. The created IDP/IDR conformational ensembles show good agreement with both NMR and SAXS solution experimental data, and options for biasing with experimental restraints are available if desired. IDPForge with these diverse capabilities facilitates integrative and structural studies for proteins that contain intrinsic disorder, and is available as an open source resource for general use.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79191-4",
+    "date": "2026-10-30",
+    "authors": "De Castro S, Zhang O, Liu ZH, Forman-Kay JD, Head-Gordon T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43113686",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13820681",
+    "pmid": "43113686",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6322,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1038/s41467-026-79191-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d5d62ef11d4b0773fb53ae082a9d876a0d228765b21075d52b16a97370507b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "954c84d135db4411489e58c79f8ac823dcb5355ca53c2eb7aae6fde463ec7288",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:30:33.310712+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "IDPForge: 大域的および局所的な無秩序領域を有するタンパク質の深層学習。",
+    "abstract_ja": "機械学習は、折り畳まれたタンパク質の基底状態の構造予測を驚異的な精度で実現したが、本来的に無秩序なタンパク質や領域（IDP/IDR）は、多様かつ動的な構造アンサンブルによって定義されており、AlphaFoldやRoseTTAFoldといったアルゴリズムでは信頼度が低く予測される。本研究では、Transformer型タンパク質言語拡散モデルを活用して、全原子レベルのIDPアンサンブルおよび折り畳みドメインを保持するIDRアンサンブルを構築する機械学習手法IDPForge（Intrinsically Disordered Protein, FOlded and disordered Region GEnerator）を提案する。IDPForgeは、配列特異的な学習や、粗視化表現からの逆変換、あるいはアンサンブルの再重み付けを必要としない。構築されたIDP/IDRコンフォメーションアンサンブルは、NMRおよびSAXS溶液の実験データの双方と良好な一致を示し、必要に応じて実験的な制約によるバイアス付与のオプションも利用可能である。こうした多様な機能を備えたIDPForgeは、本来的に無秩序な構造を持つタンパク質の統合的・構造的研究を容易にし、汎用的なオープンソースリソースとして提供されている。"
   }
 ]
