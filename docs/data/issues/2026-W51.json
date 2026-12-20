@@ -43232,6 +43232,41 @@
         "International journal of biometeorology",
         "Cardiovascular research"
       ]
+    },
+    {
+      "id": "10.1016/j.syapm.2026.126802",
+      "doi": "10.1016/j.syapm.2026.126802",
+      "title": "Erebogranum evestigatum gen. nov., sp. nov., the first cultivated representative of the “Candidatus Sumerlaeota” (lineage BRC1) and a proposal of Erebogranaceae fam. nov., Erebogranales ord. nov., Erebogrania class. nov. within the Erebogranota phyl. nov.",
+      "title_ja": "「Candidatus Sumerlaeota」初の培養代表：Erebogranum evestigatum と新門 Erebogranota の提案",
+      "abstract": "The authors report the first cultivated representative of the BRC1 lineage and propose a new genus, species, family, order, class, and phylum.",
+      "abstract_ja": "「Candidatus Sumerlaeota」（BRC1系統）で初めて培養された細菌を、新属新種 Erebogranum evestigatum として記載し、新科・新目・新綱・新門を提案した。",
+      "authors": "Podosokorskaya OA, Elcheninov AG, Pikhtereva VA, Klyukina AA, Novikov AA, Zavarzina DG, Frolov EN, Merkel AY.",
+      "journal": "Systematic and Applied Microbiology",
+      "date": "",
+      "collected_date": "2026-12-20",
+      "collected_at": "2026-12-20T06:28:16.601224+00:00",
+      "source_url": "https://doi.org/10.1016/j.syapm.2026.126802",
+      "metadata_source_url": "https://api.crossref.org/works/10.1016/j.syapm.2026.126802",
+      "abstract_source": "Editorial summary",
+      "translation_label": "編集要約（原著アブストラクトの翻訳ではありません）",
+      "preprint": false,
+      "review": false,
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "related_dois": [
+        "10.1016/j.syapm.2026.126802"
+      ],
+      "discovery": [],
+      "sources": [],
+      "answer_journal": "Systematic and Applied Microbiology",
+      "question_type": "published",
+      "options": [
+        "Systematic and Applied Microbiology",
+        "npj Biofilms and Microbiomes",
+        "Cell Reports",
+        "Genome Biology"
+      ]
     }
   ],
   "journal_catalog": [
