@@ -6,95 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-18T12:11:07.977684+09:00",
-        "papers": [
-          {
-            "id": "10.1371/journal.pgen.1012376",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79302-1",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag936",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag937",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78868-0",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78640-4",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/nar/gkag1347",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78923-w",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79280-4",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag931",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.16.774539",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41467-026-81115-1",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag943",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79327-6",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.16.774511",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41467-026-79107-2",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag941",
-            "preprint": false
-          },
-          {
-            "id": "10.1371/journal.pgen.1012113",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.16.774444",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag925",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag948",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-18T19:36:08.282851+09:00",
         "papers": [
           {
@@ -709,24 +620,34 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-20T15:52:18.687819+09:00",
+        "papers": [
+          {
+            "id": "10.64898/2026.12.18.775138",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.18.775109",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.18.775171",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-14",
     "publication_mode": "daily",
-    "updated_at": "2026-12-20T10:36:34.071719+09:00",
-    "daily_updated_at": "2026-12-20T10:36:34.071719+09:00",
+    "updated_at": "2026-12-20T15:52:18.687819+09:00",
+    "daily_updated_at": "2026-12-20T15:52:18.687819+09:00",
     "week_ends_at": "2026-12-21T00:00:00+09:00",
     "added_ids": [
-      "10.1093/bib/bbag665",
-      "10.1093/bib/bbag637",
-      "10.1038/s41467-026-79191-4",
-      "10.1038/s41467-026-78736-x",
-      "10.64898/2026.12.18.775384",
-      "10.1186/s13059-026-04390-7",
-      "10.64898/2026.11.03.763968",
-      "10.1093/bioinformatics/btag868",
-      "10.1038/s41467-026-78947-2",
-      "10.1093/bib/bbag686"
+      "10.64898/2026.12.18.775138",
+      "10.64898/2026.12.18.775109",
+      "10.64898/2026.12.18.775171"
     ],
     "added_date": "2026-12-20"
   },
@@ -42220,6 +42141,238 @@
         "Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques",
         "Briefings in Bioinformatics",
         "Journal of photochemistry and photobiology. B, Biology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.18.775138",
+      "title": "Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger",
+      "abstract": "The filamentous fungus Aspergillus niger is a cornerstone of protein production, yet the mechanistic basis of its exceptional protein secretion capacity remains incompletely understood, hindering rational strain improvement. Here, we systematically dissect the COPII vesicle trafficking machinery, focusing on both the nine cargo receptors and the core regulatory components SarA and Sec24. Using multiple approaches, including gene deletion, CRISPRi transcriptional repression and TurboID-based proximity labeling proteomics (newly established in A. niger), we systematically uncover the functional landscape of the machinery. Phenotypic screening reveals that five cargo receptors, Erp1, Erp2, Erv14, Svp26 and Emp47, are critical for growth, stress tolerance, and secretion, with Erv14 and Svp26 specifically required for efficient glucoamylase export. Meanwhile, CRISPRi-mediated repression of SarA and Sec24 severely impairs growth and extracellular enzyme production. Integrative transcriptomic and proximity proteomics analyses assign distinct receptor functions: Erp1 links to mitochondrial proteins, Erv14 to membrane protein trafficking, and Svp26 to carbon-source transport. Strikingly, we find that Erp1 and Svp26 preferentially interact with Sec23 over Sec24, revealing an unexpected cargo-receptor interface that diverges from the canonical Sec24-centric adaptor model. Moreover, the secreted protein glucoamylase trafficking depends on ER quality control factors (PdiA, KarA) and Ssp120. Collectively, these findings establish mechanistic nodes for engineering high-efficiency protein secretion in filamentous fungi.",
+      "journal": "",
+      "doi": "10.64898/2026.12.18.775138",
+      "date": "2026-12-19",
+      "authors": "Bi, F., Zheng, J., Ye, Y., Wang, B., PAN, L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Aspergillus",
+          "fungi"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7225,
+      "collected_at": "2026-12-20T06:27:33.429381+00:00",
+      "collected_date": "2026-12-20",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-20",
+      "related_dois": [
+        "10.64898/2026.12.18.775138"
+      ],
+      "translation": {
+        "title": {
+          "hash": "05fc1fd24c495a4e9d1d9b1567dadb42abd8cd70432fb64ad5bf018d07ef280e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7f06a6af0fcd27fcb17e244079451a3fb2e2dd602d15e5db85f62b95e0bc68e2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Erv14およびSvp26は、Aspergillus nigerにおける近接標識により細胞外分泌タンパク質およびCOPIIネットワークを調節する。",
+      "abstract_ja": "糸状菌Aspergillus nigerはタンパク質産生の要であるが、その卓越したタンパク質分泌能の機構的基盤は依然として十分に解明されておらず、合理的な株の改良を妨げている。本研究では、9種類のカーゴ受容体と、中核的な調節因子であるSarAおよびSec24の双方に着目し、COPII小胞輸送機構を系統的に解析した。遺伝子欠失、CRISPRiによる転写抑制、およびTurboIDベースの近接標識プロテオミクス（A. nigerにおいて新たに確立）を含む複数の手法を用い、本機構の機能的ランドスケープを系統的に明らかにした。表現型スクリーニングにより、5種類のカーゴ受容体（Erp1、Erp2、Erv14、Svp26、Emp47）が増殖、ストレス耐性、および分泌に不可欠であり、特にErv14とSvp26は効率的なグルコアミラーゼの輸送に必要であることが明らかになった。一方、CRISPRiによるSarAおよびSec24の抑制は、増殖および細胞外酵素産生を著しく阻害する。統合的なトランスクリプトーム解析および近接プロテオミクス解析により、それぞれ異なる受容体機能が割り当てられた。すなわち、Erp1はミトコンドリアタンパク質に、Erv14は膜タンパク質輸送に、Svp26は炭素源輸送にそれぞれ関与している。特筆すべきは、Erp1とSvp26がSec24よりもSec23と優先的に相互作用することであり、これは従来のSec24中心のアダプターモデルとは異なる、予想外のカーゴ-受容体界面を明らかにしている。さらに、分泌タンパク質であるグルコアミラーゼの輸送は、ER品質管理因子（PdiA、KarA）およびSsp120に依存している。総じて、これらの知見は、糸状菌における高効率なタンパク質分泌を工学的に制御するための機構的ノードを確立するものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Physical chemistry chemical physics : PCCP",
+        "The Journal of general virology",
+        "Waste management (New York, N.Y.)",
+        "Pathology, research and practice"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.18.775109",
+      "title": "The bacterial small protein ZinP is required for efficient ribosome assembly during zinc limitation",
+      "abstract": "Zinc is a metal essential for bacterial physiology. Several ribosomal proteins bind zinc and can serve as intracellular zinc reservoirs. Under zinc-limiting conditions, bacteria remodel their ribosomes by replacing zinc-binding ribosomal proteins with alternative, zinc-independent paralogs. During infection, pathogenic bacteria face host-imposed zinc restriction and have evolved strategies to cope with this deficiency. The small protein ZinP is present in genomes of several pathogenic bacteria, and was shown to be induced in a variety of infection models. In this study, we show that zinP expression is controlled by the transcriptional regulators Zur and AdcR, and is strongly induced under zinc-deficient conditions. Using cryo-electron microscopy, we demonstrate that in Streptococcus pyogenes, ZinP incorporates into the 50S ribosomal subunit and replaces the zinc-binding ribosomal protein bL36. ZinP exhibits a divergent structure from that of bL36, suggesting that these proteins are not paralogs; rather, under zinc limitation, ZinP acts as a functional analog of bL36 to enable the assembly of the 50S subunit. Deletion of zinP in S. pyogenes results in only a moderate phenotype under zinc-limited conditions in vitro and does not significantly affect virulence in mouse infection models. In contrast, deletion of zinP in S. agalactiae results in significant colonization deficiencies in a murine vaginal colonization model and attenuates virulence in a systemic infection model. Together, these findings establish ZinP as a structurally distinct analog of bL36 and reveal the contributions of ZinP to bacterial adaptation during colonization and infection.",
+      "journal": "",
+      "doi": "10.64898/2026.12.18.775109",
+      "date": "2026-12-19",
+      "authors": "Ignatov, D., Faiola, N. A., Lauer, S. M., Nikolov, A., Behler, A., Jimenez, G., Pushlar, N., Wilkening, R., Hahnke, K., Alagesan, K., Kondrot, F., Ahmed-Begrich, R., Shanmuganathan, V., Buerger, J., Hilal, T., Burcham, L., Cook, L., Charpentier, E.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775109v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "bacteria",
+          "bacterial",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly",
+            "genom",
+            "genome",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7226,
+      "collected_at": "2026-12-20T06:27:33.429381+00:00",
+      "collected_date": "2026-12-20",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-20",
+      "related_dois": [
+        "10.64898/2026.12.18.775109"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6a0599bb1e7d158147171c3e3cbd181e4c19abcaed955925ce9bbc9339750769",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "64b5bca4fc505de9ee39aaf41b36559b577950ec8f8d686bfcb17506452c45f7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "細菌の低分子タンパク質ZinPは、亜鉛制限下における効率的なリボソーム構築に必要である。",
+      "abstract_ja": "亜鉛は細菌の生理機能に必須の金属である。いくつかのリボソームタンパク質は亜鉛と結合し、細胞内の亜鉛貯蔵庫として機能し得る。亜鉛制限条件下では、細菌は亜鉛結合性リボソームタンパク質を、代替となる亜鉛非依存性パラログに置き換えることでリボソームを再構築する。感染時、病原性細菌は宿主による亜鉛制限に直面し、この欠乏に対処するための戦略を進化させてきた。低分子タンパク質ZinPはいくつかの病原性細菌のゲノムに存在し、さまざまな感染モデルにおいて誘導されることが示されている。本研究では、ZinPの発現が転写調節因子ZurおよびAdcRによって制御されており、亜鉛欠乏条件下で強く誘導されることを示す。クライオ電子顕微鏡法を用いて、Streptococcus pyogenesにおいて、ZinPが50Sリボソームサブユニットに組み込まれ、亜鉛結合性リボソームタンパク質bL36を置換することを実証する。ZinPはbL36とは異なる構造を示し、これらのタンパク質がパラログではないことが示唆される。むしろ、亜鉛制限下では、ZinPはbL36の機能的アナログとして作用し、50Sサブユニットの組み立てを可能にする。S. pyogenesにおけるZinPの欠失は、in vitroの亜鉛制限条件下で中程度の表現型をもたらすのみであり、マウス感染モデルにおける病原性に有意な影響を及ぼさない。対照的に、S. agalactiaeにおけるZinPの欠失は、マウス腟内定着モデルにおいて有意な定着不全を引き起こし、全身感染モデルにおいて病原性を減弱させる。以上の知見を総合すると、ZinPはbL36とは構造的に異なるアナログであることが確立され、定着および感染時の細菌の適応に対するZinPの寄与が明らかになる。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of photochemistry and photobiology. B, Biology",
+        "Cellular immunology",
+        "Biologia futura",
+        "Journal of Bacteriology"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.18.775171",
+      "title": "The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.",
+      "abstract": "Candida albicans is one of the most common causes of human mycosis and can affect a wide range of organ systems including liver, spleen, kidney, eye, and brain during disseminated infection. The majority of our knowledge of the mechanisms governing C. albicans dissemination has come from studies of its ability to infect the kidney in mouse models. To expand this knowledge base, we developed a mouse model that improves our ability to study C. albicans brain dissemination through the use of a mouse strain with a reduced ability to clear C. albicans from the brain because it lacks the interleukin 1 receptor. Using this model, we screened a large library of C. albicans transcription factor deletion mutants with a pooled competitive fitness assay to identify 44 transcription factor mutants with reduced fitness in either the brain (10), kidney (5), or both (29). From the set of transcription factor mutants with reduced fitness only in the brain, we found that the regulation of glycolytic metabolism was dependent only on Tye7 in the brain whereas in the kidney it is redundant with Gal4. The biofilm regulator Bcr1 governs initial brain infection through its regulation of a second transcription factor, Ahr1. Our characterization of the role of two canonical regulators of hyphal morphogenesis, Efg1 and Flo8, revealed that they play distinct roles in the brain but similar roles in the kidney. Finally, we show that the Efg1/Flo8 target gene ECE1 (candidalysin), is dispensable for C. albicans dissemination to the kidney and brain, indicating that mechanisms other than hyphae-associated damage must make significant contributions to the ability of C. albicans to disseminate to these target organs.",
+      "journal": "",
+      "doi": "10.64898/2026.12.18.775171",
+      "date": "2026-12-19",
+      "authors": "Wakade, R. S., Ollinger, T., Solis, N., Rakowski, D., Ristow, L. J., Kramara, J., Beattie, S., wellington, m., Filler, S., Krysan, D. J.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Candida"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7227,
+      "collected_at": "2026-12-20T06:27:33.429381+00:00",
+      "collected_date": "2026-12-20",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-20",
+      "related_dois": [
+        "10.64898/2026.12.18.775171"
+      ],
+      "translation": {
+        "title": {
+          "hash": "cb6580a862611c489b4e86a0f36ff1a377af2c6e87a397f4eb9f887072273922",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "aed52ff3e3343b8e3e7a56ce2d4de6ff3c8c410c9b1cb0d1aa9c930d30d97157",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-20T06:49:24.051306+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Candida albicansの中枢神経系感染を制御する転写因子ネットワークは、古典的な病原性調節因子の標的臓器特異的な機能を明らかにしている。",
+      "abstract_ja": "Candida albicansはヒト真菌症の最も一般的な原因の一つであり、播種感染時には肝臓、脾臓、腎臓、眼、脳を含む広範な臓器系に影響を及ぼし得る。C. albicansの播種を制御するメカニズムに関する知見の大部分は、マウスモデルを用いた腎臓への感染能に関する研究から得られたものである。この知見基盤を拡充するため、我々は、インターロイキン1受容体を欠いているため脳からC. albicansを除去する能力が低下したマウス系統を用い、C. albicansの脳播種の研究を可能にするマウスモデルを開発した。このモデルを用いて、C. albicansの転写因子欠損変異体の膨大なライブラリをプール競争適応度アッセイでスクリーニングし、脳（10例）、腎臓（5例）、あるいはその両方（29例）において適応度が低下した44種類の転写因子変異体を同定した。脳においてのみ適応度が低下した転写因子変異体のセットから、解糖系代謝の調節は脳ではTye7のみに依存しているのに対し、腎臓ではGal4と冗長的であることが判明した。バイオフィルム調節因子Bcr1は、第2の転写因子であるAhr1を調節することで、初期の脳感染を制御している。菌糸形態形成の2つの古典的調節因子であるEfg1およびFlo8の役割を解析した結果、これらは脳では異なる役割を果たすが、腎臓では同様の役割を果たすことが明らかになった。最後に、Efg1/Flo8の標的遺伝子ECE1（カンディダラジン）が、腎臓および脳へのC. albicansの播種において非必須であることを示し、菌糸関連損傷以外のメカニズムが、C. albicansのこれらの標的臓器への播種能に大きく寄与しているはずであることを明らかにした。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Integrative zoology",
+        "Proteomes",
+        "Obesity surgery",
+        "Computers in biology and medicine"
       ]
     }
   ],
