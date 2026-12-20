@@ -2934,6 +2934,13 @@
     ]
   },
   {
+    "name": "Discovery medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Diseases (Basel, Switzerland)",
     "scope": [
       "genomics",
