@@ -440543,5 +440543,229 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "サンダイヤルルピナス（Lupinus perennis）の染色体レベルのリファレンスゲノムおよびアノテーション",
     "abstract_ja": "サンダイアルルピナス（Lupinus perennis）は、北米東部原産の多年生マメ科植物であり、複数の管轄区域で絶滅危惧種に指定されているほか、絶滅危惧種に指定されている数種のチョウの餌となっている。本種のゲノム解析は、連続的かつアノテーション済みのリファレンスゲノムが存在しないことが制約となってきた。本報では、PacBio HiFiおよびOmni-Cシーケンシングから構築した、段階的な染色体レベルのリファレンスゲノムを提示する。主要なアノテーション済みハプロタイプ（ハプロタイプ2）は、684個のスキャフォールドにわたって805.55 Mbに及び、コンティグN50値は3.19、スキャフォールドN50値は29.27 Mbである。代替ハプロタイプ（ハプロタイプ1）は、1,657個のスキャフォールドにわたって785.72 Mbに及び、対応するコンティグおよびスキャフォールドN50値はそれぞれ2.90および27.97 Mbである。各ハプロタイプにおいて、10 Mbを超える24個のスキャフォールドにそれぞれのアセンブリスパンの84.79%および86.32%が含まれており、これは予想される染色体数2n = 48と一致している。eukaryota_odb10マーカーセットを用いたところ、BUSCOにより主要ハプロタイプおよび代替ハプロタイプにおいて、それぞれ98.43%および98.04%の完全マーカー群が検出された。fabales_odb12を用いた対応する完全性推定値は90.9%および90.7%であった。ゲノムアノテーションでは、ab initio遺伝子予測を用いて36,220個のタンパク質コード遺伝子が同定され、これは6種類の組織型からのRNA-seqおよびタンパク質相同性によって裏付けられた。反復配列は主要アセンブリの70.50%を占める。葉緑体およびミトコンドリアの一致配列は、主要ハプロタイプおよび代替ハプロタイプにわたってそれぞれ10.84 Mbおよび34.78 Mbに及び、主に最大規模の24個のスキャフォールドの外側に分布していた。本リファレンスゲノムは、ルピナス属における保全ゲノミクス、適応、およびゲノム進化の研究を支援するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.15.770732",
+    "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
+    "abstract": "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe. We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a contig N50 of 71.7 Mb. The assembly contains 94.8% of the expected single-copy orthologs and has a consensus quality value of 69.4. We also assembled the plastid genome (122,539 bp) and part of the mitochondrial genome (4.9 Mb in five contigs). Repeats were annotated and masked (74.5% of the genome). Gene prediction combined RNA-seq data from L. decidua and related Larix species with protein homology evidence and produced 41,713 protein-coding genes (50,404 transcripts), 88% of whose transcripts carry a functional annotation. Reads, assemblies, annotations and quality-control tables are available in public repositories and can be reused for population genomics, comparative genomics and studies of conservation and breeding in larch.",
+    "journal": "",
+    "doi": "10.64898/2026.12.15.770732",
+    "date": "2026-12-20",
+    "authors": "Hinsinger, D. D., Berard, A., Le Clainche, I., Echarafi, Y., Canaguier, A., Benoit, V., Paques, L., Istace, B., Gavory, F., Aury, J.-M., Faivre Rampant, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.770732v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7231,
+    "collected_at": "2026-12-20T13:27:32.153166+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.15.770732"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1014fca9d84f00f6fd3e1058d2cade621a63cdd68cb30e5cbc140ce4d8a3e88a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a31ee47cba26d014b03511610d8e18de395f8db5b332955c77638195b5c178e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヨーロッパカラマツ Larix decidua のロングリードゲノムアセンブリとアノテーション",
+    "abstract_ja": "ヨーロッパカラマツ（Larix decidua Mill.）は、中・東ヨーロッパの山岳地帯に広く分布する針葉樹である。本研究では、PacBio HiFiロングリード（3つのSMRT細胞から314 Gb）を用いて個体1株のシーケンシングを行い、その核ゲノムを11.0 Gbに及ぶ1,044個のコンティグにアセンブルした。コンティグN50は71.7 Mbである。このアセンブルには、期待されるシングルコピーオーソログの94.8%が含まれており、コンセンサス品質値は69.4である。また、プラスチドゲノム（122,539 bp）およびミトコンドリアゲノムの一部（5つのコンティグにわたる4.9 Mb）もアセンブルした。リピート配列にはアノテーションを施し、マスク処理を行った（ゲノムの74.5%）。遺伝子予測では、L. deciduaおよび近縁のカラマツ属種のRNA-seqデータとタンパク質相同性の根拠を組み合わせ、41,713個のタンパク質符号化遺伝子（50,404個の転写産物）を同定した。これらの転写産物の88%に機能アノテーションが付与されている。リード、アセンブル、アノテーション、および品質管理表は公開リポジトリで利用可能であり、カラマツの集団ゲノミクス、比較ゲノミクス、ならびに保全および育種に関する研究に再利用できる。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775137",
+    "title": "Widespread transversion DNA damage and its implications for ancient and historical genomics",
+    "abstract": "Studies of ancient and historical DNA routinely account for cytosine deamination, yet other forms of DNA damage receive considerably less attention. Oxidative DNA damage can generate G>T and C>A misincorporations that are retained when analyses are restricted to transversions, potentially biasing downstream analyses. Here, we developed ODam, a tool that quantifies excess G>T and C>A mismatches relative to background transversions directly from mapped sequencing reads, and applied it to 575 modern, historical, and ancient genomic datasets representing 14 taxa. We found widespread evidence of elevated oxidative-style mismatch rates in historical and ancient samples relative to modern samples, although rates varied considerably among datasets. To investigate their downstream consequences, we extended SCAR, a tool for simulating mutations and DNA degradation in sequencing reads, to simulate oxidative-style misincorporations using empirical damage profiles. Simulations using black robin and Drosophila genomic data demonstrated that oxidative-style misincorporations can substantially inflate heterozygosity estimates obtained using ANGSD. However, explicit sequencing-error modelling with ATLAS largely mitigated these biases in both species. In contrast, broad patterns of population structure remained robust to simulated damage in our test datasets. Our findings highlight a widespread but underappreciated source of potential bias that may exaggerate estimates of genetic diversity loss through time, while demonstrating that its consequences depend on the dataset and analytical approach. Together, ODam and SCAR provide complementary tools for identifying potentially damage-derived mismatches and evaluating their consequences for genomic inference.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775137",
+    "date": "2026-12-19",
+    "authors": "Jain, J., Hartmann, M., Hofreiter, M., Westbury, M. V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775137v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "sequencing",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7232,
+    "collected_at": "2026-12-20T13:27:32.153166+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.18.775137"
+    ],
+    "translation": {
+      "title": {
+        "hash": "116e1acd5680967b3e518a9b0c3cc884fa3dbb8d87218d1dea4e074f71378f8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2643e6a81e1d8183bf698278cac77390478023dda1a0da9c37606ea4abd87e52",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "広範なトランスバージョンDNA損傷と古代・歴史ゲノミクスへの示唆",
+    "abstract_ja": "古代および歴史的なDNAに関する研究では、通常、シトシン脱アミノ化が考慮されるが、その他の形態のDNA損傷への注目は著しく低い。酸化的DNA損傷はG>TおよびC>Aのミスマッチを生じさせ、解析をトランスバージョンに限定するとこれらが保持されるため、後続の解析にバイアスが生じる可能性がある。本研究では、マッピング済みのシーケンシングリードから、背景トランスバージョンに対する過剰なG>TおよびC>Aミスマッチを定量化するツールであるODamを開発し、14の分類群を代表する575の現代、歴史的、および古代のゲノムデータセットに適用した。その結果、現代のサンプルと比較して、歴史的および古代のサンプルにおいて酸化的様式のミスマッチ率の上昇を示す広範な証拠が認められたが、その率はデータセット間で大きく異なっていた。これらの後続的な影響を調査するため、シーケンシングリードにおける変異とDNA分解をシミュレートするツールであるSCARを拡張し、経験的な損傷プロファイルを用いて酸化的様式のミスインコーポレーションをシミュレートした。ブラックロビンおよびショウジョウバエのゲノムデータを用いたシミュレーションにより、酸化的様式のミスインコーポレーションが、ANGSDを用いて得られたヘテロ接合性推定値を大幅に増大させ得ることが示された。しかし、ATLASを用いた明示的なシーケンシングエラーモデリングにより、両種においてこれらのバイアスは概ね軽減された。対照的に、我々のテストデータセットにおける集団構造の広範なパターンは、シミュレートされた損傷に対しても頑健であった。本研究の知見は、時間経過に伴う遺伝的多様性の喪失の推定値を過大評価させる可能性のある、広範ながら十分に認識されていない潜在的なバイアスの要因を浮き彫りにすると同時に、その影響がデータセットや解析手法に依存することを示している。総じて、ODamとSCARは、損傷に起因する可能性のあるミスマッチを特定し、ゲノム推論におけるその影響を評価するための相補的なツールとなる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28035.1",
+    "title": "The genome sequence of a fibrecap mushroom, Inocybe grammopodia Malençon, 1970 (Agaricales: Inocybaceae)",
+    "abstract": "We present a genome assembly of  Inocybe grammopodia (Basidiomycota; Agaricomycetes; Agaricales; Inocybaceae). The genome sequence has a total length of 49.42 megabases. Most of the assembly (95.1%) is scaffolded into 13 chromosomal pseudomolecules. The mitochondrial genome has been assembled, with a length of 61.51 kilobases. Gene annotation of this assembly on Ensembl identified 14,120 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28035.1",
+    "date": "2026-11-09",
+    "authors": "Cullington P, Woof K, Douglas B, Gaya E, Royal Botanic Gardens Kew Genome Acquisition Lab, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1381717",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6438,
+    "collected_at": "2026-12-20T13:17:00.140270+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28035.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "426bd966679dc85ef9230e3590871c2f6214e10b3294bfbb45147409d472b79f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0974c63d333bb4b685e8c64f96a451618da675e2bd5e7099663f2f0e73a9cb62",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T13:53:58.962809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "繊維帽菌 Inocybe grammopodia Malençon, 1970 (Agaricales: Inocybaceae) のゲノム配列",
+    "abstract_ja": "Inocybe grammopodia（担子菌門；ハラタケ綱；ハラタケ目；イノシベ科）のゲノムアセンブリを提示する。ゲノム配列の全長は49.42メガベースである。アセンブリの大部分（95.1%）は、13本の染色体擬似分子にスキャフォールディングされている。ミトコンドリアゲノムもアセンブルされており、その全長は61.51キロベースである。Ensemblを用いた本アセンブリの遺伝子アノテーションにより、14,120個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
   }
 ]
