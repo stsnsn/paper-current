@@ -1,13 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T13:57:03.695073+00:00",
-  "count": 6187,
+  "generated_at": "2026-12-20T18:56:41.467395+00:00",
+  "count": 6192,
   "years": [
     {
+      "year": "unknown",
+      "count": 1,
+      "path": "data/explorer/unknown-d69ae3f0c18c.json",
+      "bytes": 1338
+    },
+    {
       "year": "2026",
-      "count": 6187,
-      "path": "data/explorer/2026-2c788f7f9fb8.json",
-      "bytes": 31359181
+      "count": 6191,
+      "path": "data/explorer/2026-559b9a6ed15b.json",
+      "bytes": 31379643
     }
   ],
   "journals": [
@@ -329,6 +335,7 @@
     "Science Advances",
     "Scientific Data",
     "Scientific Reports",
+    "Systematic and Applied Microbiology",
     "The ISME Journal",
     "The Journal of nutritional biochemistry",
     "Trends in Microbiology",
