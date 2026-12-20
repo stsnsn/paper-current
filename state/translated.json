@@ -438914,5 +438914,312 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ゲノムアセンブリにおけるHi-Cベースのスキャフォールディング手法の系統的ベンチマーク解析",
     "abstract_ja": "ハイスループット染色体コンフォメーションキャプチャ（Hi-C）技術は、染色体レベルの高品質なゲノムアセンブリを生成するための重要なステップであるスキャフォールディングにおいて不可欠である。しかし、Hi-Cベースのスキャフォールディングツールがいくつか開発されてきたものの、ゲノムアセンブリにおける有用性は性能のばらつきによって依然として制限されており、体系的なベンチマーク評価が急務となっている。本研究では、コンティグ長、キメラコンティグの割合、Hi-Cカバレッジ深度、および倍数性レベルを含む様々な要因を考慮したシミュレーション上のコンティグアセンブリを用い、主要なHi-Cスキャフォールディングツール5種の包括的なベンチマーク評価を行う。解析の結果、キメラコンティグと種の倍数性がスキャフォールディング性能に最も大きな影響を与える2つの要因であり、コンティグのクラスタリングが主要なボトルネックとなっていることが明らかになった。さらに、スキャフォールディングの精度とゲノムアセンブリの品質の両方を評価するため、「Hi-Cスキャフォールディング指数」と呼ばれる新たな指標を開発した。また、この指標がアセンブリエラーの検出に有用であることを実証し、アセンブリ品質の向上に寄与した。最後に、6つの実データセットを用いた評価により、現行のツールは二倍体ゲノムでは均一な信頼性を示す一方で、多倍体ゲノムでは顕著な性能差があることが明らかになった。総じて、本研究は現行のHi-Cスキャフォールディング手法に関する厳格なベンチマークを提供し、アルゴリズムの最適化およびツール選定に向けた実践的な指針を提示するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bioinformatics/btag868",
+    "title": "t2pmhc: a structure-informed graph neural network to predict TCR-pMHC binding.",
+    "abstract": "MotivationMapping of T cell receptors (TCRs) to their cognate MHC-presented peptides (pMHC) is central for the development of precision immunotherapies and vaccine design. However, accurate prediction of TCR affinity to peptide antigens remains an open challenge. Most approaches rely solely on sequence information, although increasing evidence suggests that TCR-pMHC binding is primarily determined by three-dimensional structural interactions within the TCR-pMHC complex. Consequently, sequence-based methods often fail to generalize to peptides not included in the training data (unseen peptides).ResultsHere we introduce t2pmhc, a structure-based graph neural network framework for predicting TCR-pMHC binding using predicted TCR-pMHC complex structures. We evaluated a Graph Convolutional Network (GCN) and a Graph Attention Network, both performing competitively with existing methods on seen peptides while demonstrating improved generalization to unseen peptides across a variety of public datasets. Evaluation with crystallographic structures yields high-confidence predictions, indicating that structure-prediction accuracy currently is the principal limitation of structure-based models. Analysis of node attention patterns in t2pmhc-GCN reveals biologically consistent patterns, assigning high attention to the peptide and the CDR3 regions. Within the peptide sequence, canonical MHC anchor residues are consistently downweighted, whereas potential TCR-binding residues are upweighted. These findings establish t2pmhc as a structure-informed framework for TCR-pMHC binding prediction, improving generalization to unseen antigens, a step toward integrating TCR repertoire sequencing into vaccine design and immunotherapy.Availability and implementationt2pmhc is available on GitHub (https://github.com/qbic-pipelines/t2pmhc). It is distributed via the Python Package Index (https://pypi.org/project/t2pmhc).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag868",
+    "date": "2026-11-01",
+    "authors": "Polster M, Stadelmaier J, De Gottardi R, Ball E, Scheid J, Bauer J, Nelde A, Claassen M, Dubbelaar ML, Walz JS, Nahnsen S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43159472",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43159472",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "method",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "method",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6278,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bioinformatics/btag868"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dbe9426518672cf50f5e4ad2eb13c95dbbb7808410f92c79f115bd82650427f2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a632ffbb7144370779369ccf024efdde2678834bacf0f6e7d3fd512605cb1598",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "t2pmhc: TCR-pMHC結合を予測する構造情報に基づくグラフニューラルネットワーク。",
+    "abstract_ja": "T細胞受容体（TCR）とそのコグネイトであるMHC提示ペプチド（pMHC）のモチベーションマッピングは、精密免疫療法の開発およびワクチン設計において中核的な役割を担う。しかし、ペプチド抗原に対するTCR親和性の正確な予測は、依然として未解決の課題である。ほとんどの手法は配列情報のみに依存しているが、TCR-pMHC結合は主にTCR-pMHC複合体内の三次元構造相互作用によって決定されることを示唆する証拠が増えている。その結果、配列ベースの手法は、学習データに含まれていないペプチド（未知ペプチド）への汎化に失敗することが多い。結果本稿では、予測されたTCR-pMHC複合体構造を用いてTCR-pMHC結合を予測する構造ベースのグラフニューラルネットワークフレームワーク「t2pmhc」を提案する。グラフ畳み込みネットワーク（GCN）とグラフアテンションネットワークを評価したところ、いずれも既知ペプチドにおいては既存手法と同等の性能を示し、一方で多様な公開データセットにおいて未知ペプチドへの汎化性能が向上することが確認された。結晶構造を用いた評価では高い信頼度の予測が得られ、構造予測の精度が現状における構造ベースモデルの主要な限界であることが示された。t2pmhc-GCNにおけるノードアテンションパターンの解析により、ペプチドおよびCDR3領域に高いアテンションを割り当てるという、生物学的に一貫したパターンが明らかになった。ペプチド配列内では、正準なMHCアンカー残基が一貫して重み付けされる一方、潜在的なTCR結合残基は重み付けされる。これらの知見により、t2pmhcはTCR-pMHC結合予測のための構造情報に基づくフレームワークとして確立され、未知抗原への汎化性能が向上した。これは、TCRレパトアシーケンシングをワクチン設計および免疫療法に統合するための一歩となる。利用可能性と実装t2pmhcはGitHub（https://github.com/qbic-pipelines/t2pmhc）で公開されている。また、Python Package Index（https://pypi.org/project/t2pmhc）を通じて配布されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag665",
+    "title": "PathoGenCVFM: integrating multi-source biological data via a cross-view-aware feature fusion model for pathogenic gene prediction.",
+    "abstract": "Integrating multi-source biological data for pathogenic gene prediction is of significance for disease treatment and drug discovery. However, possible noise accumulation and information mismatch in \"direct data integration\" will directly affect the prediction performance, while most feature fusion-based methods integrate multi-source data by simple feature fusion like feature concatenation or neural network, which lack the in-depth exploration of potential interaction patterns that different data sources at the level of disease-gene association (DGA). To overcome the above limitations, we propose an end-to-end cross-view-aware feature fusion model (PathoGenCVFM) for pathogenic gene prediction from multi-source biological data. In this model, to avoid the possible negative impact like \"direct data integration\", independent feature learners are designed for different data sources. Meanwhile, a view-aware mechanism-based diffusion model (VAM-based DM) is designed to uniformly manage these feature learners and accurately align the deep interaction between every data source. Unlike simply using feature concatenation or neural networks, VAM-based DM can fuse multi-source feature during the restoration of DGA where DGA always serves as the anchor for feature fusion, ensuring the underlying consistency at the level of pathogenic gene prediction. Moreover, a cross-view contrastive augmentation is designed to enhance the fusion features. Finally, the inner product between gene and disease's fusion features is calculated as the score of pathogenic gene prediction. A series of experiments, including ablation experiment, visualization, and case study, demonstrate the effectiveness of PathoGenCVFM.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag665",
+    "date": "2026-11-01",
+    "authors": "Sun XG, Yu ZG, Lin X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43131129",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13832480",
+    "pmid": "43131129",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "biological data",
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "biological data",
+          "gene",
+          "prediction"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6223,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1093/bib/bbag665"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e16eabe99e2bc42360b6715c959ae92ed4f6534eca74de91000449d90dd99314",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "27da89dee3385e381955402c657a9f11b828bdf5dc2e52be414055f8d690c997",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PathoGenCVFM: 病原性遺伝子予測に向けた、クロスビュー認識型特徴量融合モデルによるマルチソース生物学的データの統合。",
+    "abstract_ja": "多ソース生物学的データの統合による病原性遺伝子予測は、疾患治療や創薬において重要な意義を持つ。しかし、「直接的なデータ統合」において生じ得るノイズの蓄積や情報の不整合は、予測性能に直接的な影響を及ぼす。また、特徴量融合に基づく手法の多くは、特徴量の連結やニューラルネットワークといった単純な特徴量融合によって多ソースデータを統合しており、疾患-遺伝子関連（DGA）レベルにおける異なるデータソース間の潜在的な相互作用パターンの深い探索が不足している。上述の限界を克服するため、我々は多ソース生物学的データからの病原性遺伝子予測に向けたエンドツーエンドのクロスビュー認識型特徴量融合モデル（PathoGenCVFM）を提案する。本モデルでは、「直接的なデータ統合」のような潜在的な悪影響を回避するため、異なるデータソースごとに独立した特徴量学習器を設計している。同時に、ビュー認識メカニズムに基づく拡散モデル（VAM-based DM）を設計し、これらの特徴量学習器を統一的に管理することで、各データソース間の深い相互作用を正確に整合させる。単に特徴量の連結やニューラルネットワークを用いるのとは異なり、VAM-based DMはDGAの復元過程において多ソース特徴量を融合させることができ、DGAが常に特徴量融合のアンカーとして機能することで、病原性遺伝子予測レベルにおける根本的な一貫性を確保する。さらに、融合特徴量を強化するためにクロスビュー対照拡張（cross-view contrastive augmentation）を設計した。最後に、遺伝子と疾患の融合特徴量の内積を病原性遺伝子予測のスコアとして算出する。アブレーション実験、可視化、およびケーススタディを含む一連の実験により、PathoGenCVFMの有効性を実証する。"
+  },
+  {
+    "id": "10.1186/s13059-026-04390-7",
+    "title": "A modality gap in personal-genome prediction by sequence-to-function models",
+    "abstract": "Sequence-to-function models predict regulatory activity accurately, but their performance on personal genomes varies across modalities. We benchmark AlphaGenome and Flashzoi against cis-genotype baselines for gene expression and chromatin accessibility. AlphaGenome approaches the baseline for accessibility but remains substantially weaker for expression, including in a matched analysis of 94 lymphoblastoid cell lines. Regulatory distance is associated with prediction difficulty, while repeat-associated estimates remain imprecise. These findings reveal a persistent modality gap and motivate further investigation of distal regulatory integration and RNA-specific processes.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04390-7",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04390-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7223,
+    "collected_at": "2026-12-20T01:06:09.246919+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1186/s13059-026-04390-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e7838887783aaea7c22ac692caf8bc118108a09d60ae68075ae6d1fd9fbbfa63",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "990fe089149947fc9b67ab6cab9a653d45c5493ffad460842422424e6e2295cb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "配列から機能へのモデルによるパーソナルゲノム予測におけるモダリティギャップ",
+    "abstract_ja": "シーケンス・トゥ・ファンクションモデルは調節活性を正確に予測するが、その性能は個人ゲノムにおいてモダリティごとに異なる。本研究では、遺伝子発現およびクロマチンアクセシビリティについて、AlphaGenomeおよびFlashzoiをシス遺伝子型のベースラインと比較評価した。AlphaGenomeはアクセシビリティに関してはベースラインに迫るものの、94種類のリンパ芽球様細胞株を用いたマッチング解析を含め、発現に関しては依然として著しく劣る。調節距離は予測の困難度と関連しており、反復関連の推定値は依然として不正確である。これらの知見は、根強いモダリティ間の格差を明らかにしており、遠位調節統合およびRNA特異的なプロセスに関するさらなる調査を促すものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78736-x",
+    "title": "SimPoly: Simulation of polymers with machine learning force fields derived from first principles.",
+    "abstract": "Polymers are a versatile class of materials with widespread industrial applications. Advanced computational tools could revolutionize their design, but the complex, multi-scale nature of polymers poses significant modeling challenges. Classical force fields often lack the accuracy and transferability that polymers demand, while quantum-chemical methods are prohibitively expensive for the large systems and long timescales involved. Here we develop a fast, scalable machine learning force field and show that, trained on quantum-chemical calculations alone, without any experimental data, it predicts measured bulk properties across a broad range of polymers. It reproduces polymer densities as accurately as, or better than, established classical force fields and captures the glass transition signature in the density-temperature curve, enabling the prediction of glass transition temperatures. To accelerate progress in this domain, we release a benchmark of experimental bulk properties for 130 polymers and an accompanying quantum-chemical dataset, laying the foundation for a fully in silico design pipeline for next-generation polymeric materials.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78736-x",
+    "date": "2026-11-09",
+    "authors": "Simm GNC, Hélie J, Schulz H, Chen Y, Simeon G, Kuzina A, Martinez-Baez E, Gasparotto P, Tocci G, Chen C, Li Y, Cheng L, Wang Z, Nguyen BH, Smith JA, Sun L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43206396",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43206396",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6234,
+    "collected_at": "2026-12-20T00:55:33.536097+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.1038/s41467-026-78736-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3cc64072654a549d26a2664d35810dc18ff7810024322c4bdb5dd2fe85039c38",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a61884d8e75069fe5d6b802bdd60dc19d8ff622ab95dc1017b49e06598b5c7c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T01:27:47.769828+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SimPoly: 第一原理から導出された機械学習力場による高分子のシミュレーション。",
+    "abstract_ja": "高分子は汎用性の高い材料群であり、産業分野で幅広く応用されている。高度な計算ツールはその設計に革命をもたらし得るが、高分子の複雑かつマルチスケールな性質は、モデリングにおいて重大な課題となる。従来の力場は、高分子に求められる精度や転移性に欠けることが多く、一方で量子化学的手法は、対象となる系が大規模で時間スケールが長いため、コストが極めて高い。本研究では、高速かつスケーラブルな機械学習力場を開発し、実験データを一切用いず量子化学計算のみで学習させた場合でも、広範な高分子にわたって測定されたバルク特性を予測できることを示す。本力場は、確立された従来の力場と同等かそれ以上の精度で高分子密度を再現し、密度-温度曲線におけるガラス転移のシグネチャーを捉えることで、ガラス転移温度の予測を可能にする。この分野の進展を加速させるため、130種類の高分子に関する実験バルク特性のベンチマークと、それに伴う量子化学データセットを公開し、次世代高分子材料のための完全なin silico設計パイプラインの基盤を構築する。"
   }
 ]
