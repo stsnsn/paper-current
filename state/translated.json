@@ -439710,5 +439710,369 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "繊維帽菌 Inocybe grammopodia Malençon, 1970 (Agaricales: Inocybaceae) のゲノム配列",
     "abstract_ja": "Inocybe grammopodia（担子菌門；ハラタケ綱；ハラタケ目；イノシベ科）のゲノムアセンブリを提示する。ゲノム配列の全長は49.42メガベースである。アセンブリの大部分（95.1%）は、13本の染色体擬似分子にスキャフォールディングされている。ミトコンドリアゲノムもアセンブルされており、その全長は61.51キロベースである。Ensemblを用いた本アセンブリの遺伝子アノテーションにより、14,120個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.syapm.2026.126783",
+    "title": "Solikamskibacter subterraneus gen. nov., sp. nov. isolated from a potash salt mine, and reclassification of Salinisphaera hydrothermalis as Solikamskibacter hydrothermalis comb. nov.",
+    "abstract": "Moderately halophilic, aerobic and rod-shaped bacteria, strains SWV1T and RV14, were isolated from salt mine of the Verkhnekamsk potash deposit, Perm region, Russia. Strains grew at 10-40 °C (optimum 28 °C) and at 1-30% NaCl (optimum 7%). Chemotaxonomic analysis revealed the predominant fatty acids C19:1ω10 and C18:1ω9, the main respiratory quinone Q8, and the major polar lipids phosphatidylglycerol, diphosphatidylglycerol, phosphatidylcholine, phosphatidylethanolamine and unidentified phosphoglycolipid. The genome sizes of strains SWV1ᵀ and RV14 were 4.30 and 4.04 Mbp, with the G + C content of 64.1 and 64.6%, respectively. The 16S rRNA gene sequence similarity comparisons showed that strain SWV1T was most closely related to Salinisphaera hydrothermalis EPR70ᵀ (95.9%, below the species thereshold) and exhibited 94.6% identity to S. shabanensis E1L3Aᵀ, the type strain of the type species of Salinisphaera. The pairwise ANI and dDDH values between SWV1ᵀ and all species of the genus Salinisphaera confirmed the separate species affiliation of SWV1ᵀ, while the computed AAI values indicated that SWV1ᵀ and S. hydrothermalis represent two species within a potentially new genus of the family Salinisphaeraceae. Phylogenies inferred from 16S rRNA genes, whole genomes and concatenated single-copy genes were consistent with the values of genome relatedness indices. Based on the obtained data, a new genus and species, Solikamskibacter subterraneus gen. nov., sp. nov., is proposed with type strain SWV1T (=VKM В-3713T). It is also proposed to transfer Salinisphaera hydrothermalis to this new genus as a new combination.",
+    "journal": "Systematic and Applied Microbiology",
+    "doi": "10.1016/j.syapm.2026.126783",
+    "date": "2026-11-10",
+    "authors": "Plotnikova EG, Ariskina EV, Pyankova AA, Nechaeva YI, Avtukh AN, Evtushenko LI.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43025259",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43025259",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 280,
+    "collected_at": "2026-11-28T12:58:14.797353+00:00",
+    "collected_date": "2026-11-28",
+    "sources": [
+      "Europe PMC genome methods"
+    ],
+    "first_seen": "2026-11-28",
+    "related_dois": [
+      "10.1016/j.syapm.2026.126783"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d28fa732483b4427c2608ece0d80c13fecdc04e624a0eeb97f853d4350f855c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "099c121daeb22f7acc2aedd8c4eac9d29533c3d91faaee80b76e8bc447d8e48e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カリ塩鉱山から分離されたSolikamskibacter subterraneus gen. nov., sp. nov.、およびSalinisphaera hydrothermalisのSolikamskibacter hydrothermalis comb. nov.への再分類",
+    "abstract_ja": "ロシア・ペルミ地方のヴェルフネカムスクカリ鉱床の岩塩鉱から、中程度の好塩性、好気性、かつ桿菌状の細菌であるSWV1T株およびRV14株が分離された。これらの菌株は、10～40°C（至適温度28°C）および1～30% NaCl（至適濃度7%）の条件下で増殖した。化学分類学的解析により、主要な脂肪酸としてC19:1ω10およびC18:1ω9、主要な呼吸キノンとしてQ8、ならびに主要な極性脂質としてホスファチジルグリセロール、ジホスファチジルグリセロール、ホスファチジルコリン、ホスファチジルエタノールアミン、および未同定のホスホグリコリピッドが認められた。SWV1ᵀ株およびRV14株のゲノムサイズはそれぞれ4.30および4.04 Mbpであり、G+C含量はそれぞれ64.1%および64.6%であった。16S rRNA遺伝子配列の類似性比較の結果、SWV1T株はSalinisphaera hydrothermalis EPR70ᵀ（95.9%、種閾値未満）と最も近縁であり、Salinisphaera属のタイプ種のタイプ株であるS. shabanensis E1L3Aᵀとは94.6%の同一性を示した。SWV1ᵀ株とSalinisphaera属の全種との間のペアワイズANIおよびdDDH値は、SWV1ᵀ株が別種であることを裏付けた。一方、算出されたAAI値は、SWV1ᵀ株とS. hydrothermalisが、Salinisphaeraceae科の潜在的に新属に属する2種であることを示した。16S rRNA遺伝子、全ゲノム、および連結したシングルコピー遺伝子から推定された系統樹は、ゲノム関連性指数の値と一致していた。得られたデータに基づき、タイプ株SWV1T（=VKM В-3713T）を有する新属および新種、Solikamskibacter subterraneus gen. nov., sp. nov.を提案する。また、Salinisphaera hydrothermalisを新組み合わせとしてこの新属に移行させることを提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      },
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_IDATE:[2026-11-02 TO 2026-11-10] AND FIRST_PDATE:[2026-10-20 TO 3000-12-31]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.syapm.2026.126784",
+    "title": "Description of 10 novel species within genus Janthinobacterium isolated from alpine lakes.",
+    "abstract": "Strains of genus Janthinobacterium are cosmopolitan and widely found in glaciers. As glaciers retreated, numerous lakes developed in alpine regions. It remains unknown whether Janthinobacterium strains inhabit these lakes. Numerous small freshwater lakes, formed following Quaternary glaciation, occur in the mountainous regions of Southwest China. Metagenomic approaches combined with isolation and cultivation methods are applied to investigate Janthinobacterium strains from seven alpine lakes in this region. The annotated reads using Kraken 2 reveal that the mean relative abundance of genus Janthinobacterium is 0.27%, but no metagenome-assembled genomes are recovered for this genus. Though 11 Janthinobacterium strains are isolated from these alpine lakes, none of the metagenomic reads could be mapped to these isolates. Nevertheless, the ANI, AAI, digital DDH and phylogenomic analyses support that these 11 isolated strains should represent 10 novel species of genus Janthinobacterium, for which the names Janthinobacterium altilacustre sp. nov., Janthinobacterium alpinum sp. nov., Janthinobacterium cryophilum sp. nov., Janthinobacterium lacus sp. nov., Janthinobacterium limneticum sp. nov., Janthinobacterium limnophilum sp. nov., Janthinobacterium montanilacus sp. nov., Janthinobacterium montanum sp. nov., Janthinobacterium oligotrophicum sp. nov. and Janthinobacterium yunnanense sp. nov. are proposed. Comparative genomic analyses further reveal that Janthinobacterium strains possess strong phosphorus metabolic potential but exhibit distinct capacities for nitrogen metabolism. Strains isolated from alpine lakes also harbor unique genetic traits, such as hydrogen metabolism. Taken together, this study expands our understanding of the ecological function potential of Janthinobacterium strains.",
+    "journal": "Systematic and Applied Microbiology",
+    "doi": "10.1016/j.syapm.2026.126784",
+    "date": "2026-11-02",
+    "authors": "Lu HB.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42976543",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42976543",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 61,
+    "collected_at": "2026-11-10T21:20:07.294673+00:00",
+    "collected_date": "2026-11-11",
+    "sources": [
+      "Europe PMC bioinformatics",
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-10",
+    "related_dois": [
+      "10.1016/j.syapm.2026.126784"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c0dd615c85ea6240d0bfba2aa65dc9501140316e85aee89d989c12546fe248a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "965d32dc8d675d78dcdfa8dd552d3b5e55320e24b8c4837d36a1238e56650763",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高山湖から分離されたJanthinobacterium属の10新種の記載",
+    "abstract_ja": "Janthinobacterium属の菌株は世界的に分布しており、氷河に広く見られる。氷河の後退に伴い、高山地帯に数多くの湖が形成された。これらの湖にJanthinobacterium属の菌株が生息しているかどうかは依然として不明である。中国南西部の山岳地帯には、第四紀の氷河作用後に形成された小規模な淡水湖が数多く存在する。メタゲノム解析手法と分離・培養法を組み合わせ、同地域の7つの高山湖から得られたJanthinobacterium属の菌株を調査した。Kraken 2を用いたアノテーション済みリード解析の結果、Janthinobacterium属の平均相対存在量は0.27%であったが、本属のメタゲノムアセンブル済みゲノムは回収されなかった。これらの高山湖から11株のJanthinobacterium属菌株が分離されたが、メタゲノムリードのいずれもこれらの分離株にマッピングすることはできなかった。それにもかかわらず、ANI、AAI、デジタルDDHおよび系統ゲノム解析の結果、これらの分離株11株はJanthinobacterium属の10の新種であると考えられ、それぞれJanthinobacterium altilacustre sp. nov.、Janthinobacterium alpinum sp. nov.、Janthinobacterium cryophilum sp. nov.、Janthinobacterium lacus sp. nov.、Janthinobacterium limneticum sp. nov.、Janthinobacterium limnophilum sp. nov.、Janthinobacterium montanilacus sp. nov.、Janthinobacterium montanum sp. nov.、Janthinobacterium oligotrophicum sp. nov.、およびJanthinobacterium yunnanense sp. nov.という名称が提案された。比較ゲノム解析により、Janthinobacterium属の菌株は強いリン代謝能を有する一方で、窒素代謝能には明確な差異があることがさらに明らかになった。高山湖から分離された菌株は、水素代謝などの特有の遺伝的形質も有している。以上の知見を総合すると、本研究はJanthinobacterium属菌株の生態学的機能の可能性に関する理解を深めるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      },
+      {
+        "source": "Europe PMC genome methods",
+        "query": "(TITLE_ABS:\"average nucleotide identity\" OR TITLE_ABS:\"average amino acid identity\" OR TITLE_ABS:\"metagenome assembly\" OR TITLE_ABS:\"metagenomic assembly\" OR TITLE_ABS:\"metagenome binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome assembled genome\" OR TITLE_ABS:\"metagenome-assembled genome\" OR TITLE_ABS:\"16S rRNA\" OR TITLE_ABS:\"18S rRNA\") AND FIRST_IDATE:[2026-11-02 TO 2026-11-10] AND FIRST_PDATE:[2026-10-20 TO 3000-12-31]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.syapm.2026.126785",
+    "title": "Expanding the range of habitats colonized by the Verrucomicrobiota: Description of three novel Oleiharenicola species thriving in a co-culture with methanotrophic bacteria.",
+    "abstract": "In this study, we characterize five strains of ultra-small verrucomicrobia, which affiliate with the genus Oleiharenicola, the family Opitutaceae, and develop in trophic associations with methanotrophic bacteria due to the ability to utilize organic acids excreted by methanotrophs and their exopolysaccharides. First representative of these bacteria, strain Vm1ᵀ, was isolated from a laboratory bioreactor with a Methylococcus-dominated methane-oxidizing consortium. Four additional isolates, strains 1P4, E5ᵀ, A3, and T2ᵀ, were further retrieved from Methylocystis, Methylosinus, and Methylomonas-dominated methanotrophic enrichment cultures obtained from freshwater habitats. Cells of these strains were Gram-negative cocci, 0.35-1.6 μm in size, which reproduced by binary fission and formed micro-colonies on media prepared with semi-solid gellan gum. These aerobic bacteria utilized a variety of mono- and disaccharides, organic acids, yeast extract, peptone, and grew at 15-42 °C and pH 5.0-9.0. Their closest phylogenetic relative was Oleiharenicola alkalitolerans NVTT (97.4-98.3% 16S rRNA gene sequence similarity). The genomes determined for strains Vm1ᵀ, E5ᵀ and T2ᵀ were 4.5-5.0 Mb in size and contained gene clusters involved in the degradation of recalcitrant sugars, such as L-rhamnose and L-fucose, including an array of genes encoding planctomycetal-type bacterial microcompartments. The latter were expressed in L-fucose-grown cells. Phylogenomic analysis revealed that these isolates constitute three novel Oleiharenicola species, for which the names Oleiharenicola thermotolerans sp. nov. (type strain Vm1ᵀ = VKM B-3854ᵀ = BIM B-2222ᵀ), O. aggregatus sp. nov. (type strain E5ᵀ = VKM B-4035ᵀ = BIM B-2221ᵀ), and O. mucosus sp. nov. (type strain T2ᵀ = VKM B-4036ᵀ = BIM B-2220ᵀ) are proposed.",
+    "journal": "Systematic and Applied Microbiology",
+    "doi": "10.1016/j.syapm.2026.126785",
+    "date": "2026-11-02",
+    "authors": "Salova VD, Danilova OV, Gorbunov AM, Dedysh SN.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42981880",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42981880",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "methanotroph",
+        "methanotrophic",
+        "methanotrophs",
+        "yeast"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 100,
+    "collected_at": "2026-11-10T21:20:07.294673+00:00",
+    "collected_date": "2026-11-11",
+    "sources": [
+      "Europe PMC genome methods",
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-10",
+    "related_dois": [
+      "10.1016/j.syapm.2026.126785"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8367d6aaf95919d500c400f8e1b43a88043fe1bd75d9e09edde8e2f3fdde33f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "765384b9670c64b44b4e0963bf4bd8c0a78fd9f9942b23ee1d4e2e8c9ee84e3b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Verrucomicrobiotaの定着生息域の拡大：メタン酸化細菌との共培養で繁茂するOleiharenicola属の3新種の記載",
+    "abstract_ja": "本研究では、Oleiharenicola属Opitutaceae科に属する超小型疣状微生物の5株の特性を明らかにするとともに、メタン酸化細菌およびそのエキソ多糖類が分泌する有機酸を利用する能力により、メタン酸化細菌との栄養共生関係を形成することを明らかにした。これらの細菌の最初の代表株であるVm1ᵀ株は、Methylococcusが優占するメタン酸化コンソーシアムを有する実験室用バイオリアクターから単離された。さらに、淡水生息地から得られたMethylocystis、Methylosinus、およびMethylomonasが優占するメタン酸化菌濃縮培養物から、1P4、E5ᵀ、A3、およびT2ᵀの4株が分離された。これらの株の細胞はグラム陰性球菌で、大きさは0.35-1.6 μmであり、二分裂によって増殖し、半固形状のゲランガムで調製した培地上に微小コロニーを形成した。これらの好気性細菌は、多様な単糖類および二糖類、有機酸、酵母エキス、ペプトンを利用し、15-42 °CおよびpH 5.0-9.0で増殖した。最も近縁な系統的近縁種はOleiharenicola alkalitolerans NVTT（16S rRNA遺伝子配列類似性 97.4-98.3%）であった。Vm1ᵀ、E5ᵀ、およびT2ᵀ株について決定されたゲノムサイズは4.5-5.0 Mbであり、L-ラムノースやL-フコースなどの難分解性糖類の分解に関与する遺伝子クラスターに加え、プランクトミセス型細菌微小コンパートメントをコードする一連の遺伝子を含んでいた。後者は、L-フコースで増殖させた細胞において発現していた。系統ゲノム解析の結果、これらの分離株は3つの新規Oleiharenicola属種を構成していることが明らかとなり、Oleiharenicola thermotolerans sp. nov.（タイプ株 Vm1ᵀ = VKM B-3854ᵀ = BIM B-2222ᵀ）、O. aggregatus sp. nov.（タイプ株 E5ᵀ = VKM B-4035ᵀ = BIM B-2221ᵀ）、およびO. mucosus sp. nov.（タイプ株 T2ᵀ = VKM B-4036ᵀ = BIM B-2220ᵀ）という名称が提案された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.syapm.2026.126780",
+    "title": "Metagenome-assembled genomes reveal Labilithrix thermalis sp. nov., an uncultured microorganism in hot springs.",
+    "abstract": "Geothermal environments harbor diverse microbial communities, including numerous phylogenetically novel lineages that remain largely unexplored. This study characterized two high quality metagenome assembled genomes (MAGs) from hot spring sediments in Yunnan Province, China. Phylogenetic analysis based on 16S rRNA gene sequences and genome sequences indicated that the two MAGs (JZ-3_bin_45TS and QQ_bin_234) should be assigned to the genus Labilithrix. Average nucleotide identity (ANI) and digital DNA-DNA hybridization (dDDH) values between the two MAGs and other genomes of the genus Labilithrix were below the recommended species thresholds (95% and 70%, respectively), indicating that the two MAGs represent a novel species within the genus Labilithrix. Genome annotation suggested an aerobic, chemoheterotrophic, and motile lifestyle, with the genetic potential for oxidative phosphorylation, tricarboxylic acid (TCA) cycle, starch degradation, assimilatory sulfate reduction, arsenic detoxification, geothermal adaptation, and diverse biosynthetic gene clusters (BGCs). Based on genomic and phylogenetic analysis, these MAGs should be classified as a novel species within this genus, for which the name Labilithrix thermalis sp. nov. is proposed following the rules of the published Code of Nomenclature of Prokaryotes Described from Sequence Data (SeqCode). This study expands the known diversity of the genus Labilithrix and highlights the value of metagenomics for uncovering previously uncultivated microbial taxa and function.",
+    "journal": "Systematic and Applied Microbiology",
+    "doi": "10.1016/j.syapm.2026.126780",
+    "date": "2026-10-25",
+    "authors": "Li MM, Liu MC, Lv AP, Ortúzar M, OuYang YT, Chen LB, Chen Y, Bian BR, Yuan Y, Gao L, Liu L, Jiao JY, Li WJ.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42950786",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42950786",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomics",
+        "microbial",
+        "microorganism",
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 20,
+    "collected_at": "2026-11-10T21:20:07.294673+00:00",
+    "collected_date": "2026-11-11",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-11-10",
+    "related_dois": [
+      "10.1016/j.syapm.2026.126780"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bb245d81e06dbcae7c828cccc593f70c91406efb95ee5f1eabcbe627e9b4850e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4f5811e095cb8af5dd5ead584abb8b5a7fa0712935a96e3b9dfecf2342c7bcc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-20T18:52:31.098189+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メタゲノムアセンブルドゲノムにより、温泉中の未培養微生物 Labilithrix thermalis sp. nov. が明らかになった。",
+    "abstract_ja": "地熱環境には多様な微生物群集が存在し、その中には大部分が未探索のままとなっている系統学的に新規な系統が数多く含まれている。本研究では、中国雲南省の温泉堆積物から得られた2つの高品質なメタゲノムアセンブルゲノム（MAG）を特性解析した。16S rRNA遺伝子配列およびゲノム配列に基づく系統解析の結果、これら2つのMAG（JZ-3_bin_45TSおよびQQ_bin_234）はLabilithrix属に分類されるべきであることが示された。これら2つのMAGとLabilithrix属の他のゲノムとの間の平均塩基同一性（ANI）およびデジタルDNA-DNAハイブリダイゼーション（dDDH）値は、推奨される種判定閾値（それぞれ95%および70%）を下回っており、これら2つのMAGがLabilithrix属内の新種であることを示している。ゲノムアノテーションからは、好気性、化学従属栄養性、かつ運動性の生活様式が示唆され、酸化的リン酸化、トリカルボン酸（TCA）サイクル、デンプン分解、同化硫酸還元、ヒ素解毒、地熱適応、および多様な生合成遺伝子クラスター（BGCs）の遺伝的ポテンシャルが認められた。ゲノム解析および系統解析に基づき、これらのMAGは本属内の新種として分類されるべきであり、公表されている「配列データに基づく原核生物命名法コード（SeqCode）」の規則に従い、Labilithrix thermalis sp. nov.という名称を提案する。本研究は、Labilithrix属の既知の多様性を拡大するとともに、これまで培養されていなかった微生物分類群とその機能を明らかにする上でのメタゲノミクスの有用性を強調するものである。"
   }
 ]
