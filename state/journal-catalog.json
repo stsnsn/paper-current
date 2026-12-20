@@ -4265,6 +4265,13 @@
     ]
   },
   {
+    "name": "Ideggyogyaszati szemle",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "IEEE journal of biomedical and health informatics",
     "scope": [
       "genomics",
@@ -4779,6 +4786,13 @@
     "name": "International Journal of Systematic and Evolutionary Microbiology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The international journal of tuberculosis and lung disease : the official journal of the International Union against Tuberculosis and Lung Disease",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -7162,6 +7176,13 @@
   },
   {
     "name": "microLife",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Micromachines",
     "scope": [
       "genomics",
       "microbiology"
@@ -9710,6 +9731,13 @@
   },
   {
     "name": "Vaccines",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Vavilovskii zhurnal genetiki i selektsii",
     "scope": [
       "genomics",
       "microbiology"
