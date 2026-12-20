@@ -36,6 +36,19 @@ class TopicFilterTests(unittest.TestCase):
   self.assertTrue(automatic_journal_eligible(row,CFG))
   self.assertEqual(annotate(row,CFG)['journal'],'Nature Computational Science')
 
+ def test_selective_systematics_accepts_first_cultivation_without_marine_context(self):
+  row={'journal':'Syst. Appl. Microbiol.', 'title':'Erebogranum evestigatum gen. nov., sp. nov., the first cultivated representative of Candidatus Sumerlaeota and a proposal of Erebogranota phyl. nov.', 'abstract':'Isolated from terrestrial well water.'}
+  self.assertTrue(automatic_journal_eligible(row,CFG))
+  actual=annotate(row,CFG)
+  self.assertEqual(actual['journal'],'Systematic and Applied Microbiology')
+  self.assertEqual(actual['topic_filter']['reason'],'systematics_priority')
+  routine={'journal':actual['journal'],'title':'Bacterium terrestris sp. nov., isolated from soil','abstract':'A bacterium was characterized using whole genome sequencing and genome comparison.','discovery':[{'scope':'target','query':'broad search'}]}
+  self.assertFalse(classify(routine,CFG)['accepted'])
+  self.assertTrue(classify({**routine,'title':'Classification of an undescribed lineage: Neworderales ord. nov.'},CFG)['accepted'])
+  self.assertFalse(classify({**row,'title':'Correction: '+row['title']},CFG)['accepted'])
+  ijsem={**routine,'journal':'International Journal of Systematic and Evolutionary Microbiology'}
+  self.assertEqual(classify(ijsem,CFG)['reason'],'unfiltered_journal')
+
  def test_excluded_journal_overrides_microbiology_relevance(self):
   for journal in ['Frontiers in endocrinology','FRONTIERS IN ENDOCRINOLOGY','Frontiers in Endocrinology (Lausanne)','Front Endocrinol (Lausanne)']:
    decision=classify({'journal':journal,'title':'Marine bacterial microbiome evolution'},CFG)

@@ -196,6 +196,7 @@
     "Microbial Ecology",
     "Environmental Microbiology Reports",
     "International Journal of Systematic and Evolutionary Microbiology",
+    "Systematic and Applied Microbiology",
     "npj Biofilms and Microbiomes",
     "Nature Reviews Microbiology",
     "Trends in Microbiology",
@@ -807,6 +808,15 @@
       "filter": "none",
       "group": "extension-43"
     },
+    "Systematic and Applied Microbiology": {
+      "homepage": "https://www.sciencedirect.com/journal/systematic-and-applied-microbiology",
+      "scope": [
+        "microbiology",
+        "evolution",
+        "genomics"
+      ],
+      "filter": "selective_systematics"
+    },
     "International Journal of Systematic and Evolutionary Microbiology": {
       "feed": "https://www.microbiologyresearch.org/rss/content/journal/ijsem/latestarticles?fmt=rss",
       "homepage": "https://www.microbiologyresearch.org/content/journal/ijsem",
@@ -1304,7 +1314,8 @@
     "Front Mar Sci": "Frontiers in Marine Science",
     "Frontiers in Microbiology (Lausanne)": "Frontiers in Microbiology",
     "Frontiers in Marine Science (Lausanne)": "Frontiers in Marine Science",
-    "Nat Comput Sci": "Nature Computational Science"
+    "Nat Comput Sci": "Nature Computational Science",
+    "Syst Appl Microbiol": "Systematic and Applied Microbiology"
   },
   "excluded_journals": [
     "Frontiers in Endocrinology"

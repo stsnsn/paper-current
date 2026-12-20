@@ -34,6 +34,14 @@ def journal_excluded(name,cfg):
         return key not in {normalized(canonical_journal(j,cfg)).removeprefix('the') for j in allowed}
     return bool(key) and any(normalized(canonical_journal(j,cfg)).removeprefix('the')==key for j in cfg.get('excluded_journals',[]))
 
+SYSTEMATICS_PRIORITY = re.compile(
+    r"\b(?:first\s+(?:(?:successfully\s+)?cultivated|cultured|isolated)\s+"
+    r"(?:representative|member)|(?:first|initial)\s+(?:successful\s+)?"
+    r"(?:cultivation|isolation)\s+of\s+(?:an?\s+)?(?:previously\s+)?"
+    r"(?:uncultivated|uncultured)|(?:novel|new)\s+(?:bacterial\s+|archaeal\s+)?"
+    r"(?:phylum|class|order)|(?:phyl|class|ord)\.?\s+nov\.?)\b", re.I
+)
+
 def classify(row,cfg):
     rules=cfg.get('filtering',{});body=row.get('title','')+' '+row.get('abstract','')
     journal=canonical_journal(row.get('journal',''),cfg);sources=cfg.get('source_journals',{})
@@ -65,13 +73,20 @@ def classify(row,cfg):
     bioinformatics=bioinformatics_hits(row.get('title',''),row.get('abstract',''))
     scoped=not row.get('preprint') and any(e.get('scope')=='target' and e.get('query') for e in row.get('discovery',[]))
     accepted=unfiltered or scoped or bool(matches and (marine or genome)) or bool(methods) or bool(bioinformatics)
+    priority=None
+    if not row.get('preprint') and profile.get('filter')=='selective_systematics':
+        priority=SYSTEMATICS_PRIORITY.search(body)
+        # Routine species/genus descriptions should not pass on ordinary genome characterization alone.
+        accepted=bool(priority or (matches and marine) or methods or bioinformatics)
+        if priority:
+            evolution=sorted(set(evolution+['high-rank taxonomy or first cultivation']))
     if (methods or bioinformatics) and not genome:genome=methods+bioinformatics
     tags=[]
     if marine:tags.append('海洋微生物')
     if genome:tags.append('微生物ゲノミクス')
     if evolution:tags.append('微生物進化')
     if not tags:tags=['微生物学']
-    return {'accepted':accepted,'reason':'unfiltered_journal' if unfiltered else 'microbial_evidence' if matches and (marine or genome) else 'microbial_genome_method' if methods else 'bioinformatics_method_or_resource' if bioinformatics else 'scoped_query' if scoped else 'metadata_pending' if not row.get('abstract') else 'no_microbial_evidence',
+    return {'accepted':accepted,'reason':'unfiltered_journal' if unfiltered else 'systematics_priority' if priority else 'systematics_out_of_scope' if profile.get('filter')=='selective_systematics' and not accepted and row.get('abstract') else 'microbial_evidence' if matches and (marine or genome) else 'microbial_genome_method' if methods else 'bioinformatics_method_or_resource' if bioinformatics else 'scoped_query' if scoped else 'metadata_pending' if not row.get('abstract') else 'no_microbial_evidence',
             'version':rules.get('version','legacy'),'matched':sorted(set(matches+methods+bioinformatics)),
             'context':{'marine':marine,'genomics':genome,'evolution':evolution},'tags':tags}
 
