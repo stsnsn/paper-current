@@ -650909,5 +650909,162 @@
     "related_dois": [
       "10.64898/2026.12.18.775384"
     ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775138",
+    "title": "Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger",
+    "abstract": "The filamentous fungus Aspergillus niger is a cornerstone of protein production, yet the mechanistic basis of its exceptional protein secretion capacity remains incompletely understood, hindering rational strain improvement. Here, we systematically dissect the COPII vesicle trafficking machinery, focusing on both the nine cargo receptors and the core regulatory components SarA and Sec24. Using multiple approaches, including gene deletion, CRISPRi transcriptional repression and TurboID-based proximity labeling proteomics (newly established in A. niger), we systematically uncover the functional landscape of the machinery. Phenotypic screening reveals that five cargo receptors, Erp1, Erp2, Erv14, Svp26 and Emp47, are critical for growth, stress tolerance, and secretion, with Erv14 and Svp26 specifically required for efficient glucoamylase export. Meanwhile, CRISPRi-mediated repression of SarA and Sec24 severely impairs growth and extracellular enzyme production. Integrative transcriptomic and proximity proteomics analyses assign distinct receptor functions: Erp1 links to mitochondrial proteins, Erv14 to membrane protein trafficking, and Svp26 to carbon-source transport. Strikingly, we find that Erp1 and Svp26 preferentially interact with Sec23 over Sec24, revealing an unexpected cargo-receptor interface that diverges from the canonical Sec24-centric adaptor model. Moreover, the secreted protein glucoamylase trafficking depends on ER quality control factors (PdiA, KarA) and Ssp120. Collectively, these findings establish mechanistic nodes for engineering high-efficiency protein secretion in filamentous fungi.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775138",
+    "date": "2026-12-19",
+    "authors": "Bi, F., Zheng, J., Ye, Y., Wang, B., PAN, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7225,
+    "collected_at": "2026-12-20T06:27:33.429381+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.18.775138"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775109",
+    "title": "The bacterial small protein ZinP is required for efficient ribosome assembly during zinc limitation",
+    "abstract": "Zinc is a metal essential for bacterial physiology. Several ribosomal proteins bind zinc and can serve as intracellular zinc reservoirs. Under zinc-limiting conditions, bacteria remodel their ribosomes by replacing zinc-binding ribosomal proteins with alternative, zinc-independent paralogs. During infection, pathogenic bacteria face host-imposed zinc restriction and have evolved strategies to cope with this deficiency. The small protein ZinP is present in genomes of several pathogenic bacteria, and was shown to be induced in a variety of infection models. In this study, we show that zinP expression is controlled by the transcriptional regulators Zur and AdcR, and is strongly induced under zinc-deficient conditions. Using cryo-electron microscopy, we demonstrate that in Streptococcus pyogenes, ZinP incorporates into the 50S ribosomal subunit and replaces the zinc-binding ribosomal protein bL36. ZinP exhibits a divergent structure from that of bL36, suggesting that these proteins are not paralogs; rather, under zinc limitation, ZinP acts as a functional analog of bL36 to enable the assembly of the 50S subunit. Deletion of zinP in S. pyogenes results in only a moderate phenotype under zinc-limited conditions in vitro and does not significantly affect virulence in mouse infection models. In contrast, deletion of zinP in S. agalactiae results in significant colonization deficiencies in a murine vaginal colonization model and attenuates virulence in a systemic infection model. Together, these findings establish ZinP as a structurally distinct analog of bL36 and reveal the contributions of ZinP to bacterial adaptation during colonization and infection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775109",
+    "date": "2026-12-19",
+    "authors": "Ignatov, D., Faiola, N. A., Lauer, S. M., Nikolov, A., Behler, A., Jimenez, G., Pushlar, N., Wilkening, R., Hahnke, K., Alagesan, K., Kondrot, F., Ahmed-Begrich, R., Shanmuganathan, V., Buerger, J., Hilal, T., Burcham, L., Cook, L., Charpentier, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775109v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "bacteria",
+        "bacterial",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7226,
+    "collected_at": "2026-12-20T06:27:33.429381+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.18.775109"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775171",
+    "title": "The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.",
+    "abstract": "Candida albicans is one of the most common causes of human mycosis and can affect a wide range of organ systems including liver, spleen, kidney, eye, and brain during disseminated infection. The majority of our knowledge of the mechanisms governing C. albicans dissemination has come from studies of its ability to infect the kidney in mouse models. To expand this knowledge base, we developed a mouse model that improves our ability to study C. albicans brain dissemination through the use of a mouse strain with a reduced ability to clear C. albicans from the brain because it lacks the interleukin 1 receptor. Using this model, we screened a large library of C. albicans transcription factor deletion mutants with a pooled competitive fitness assay to identify 44 transcription factor mutants with reduced fitness in either the brain (10), kidney (5), or both (29). From the set of transcription factor mutants with reduced fitness only in the brain, we found that the regulation of glycolytic metabolism was dependent only on Tye7 in the brain whereas in the kidney it is redundant with Gal4. The biofilm regulator Bcr1 governs initial brain infection through its regulation of a second transcription factor, Ahr1. Our characterization of the role of two canonical regulators of hyphal morphogenesis, Efg1 and Flo8, revealed that they play distinct roles in the brain but similar roles in the kidney. Finally, we show that the Efg1/Flo8 target gene ECE1 (candidalysin), is dispensable for C. albicans dissemination to the kidney and brain, indicating that mechanisms other than hyphae-associated damage must make significant contributions to the ability of C. albicans to disseminate to these target organs.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775171",
+    "date": "2026-12-19",
+    "authors": "Wakade, R. S., Ollinger, T., Solis, N., Rakowski, D., Ristow, L. J., Kramara, J., Beattie, S., wellington, m., Filler, S., Krysan, D. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7227,
+    "collected_at": "2026-12-20T06:27:33.429381+00:00",
+    "collected_date": "2026-12-20",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-20",
+    "related_dois": [
+      "10.64898/2026.12.18.775171"
+    ]
   }
 ]
