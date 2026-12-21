@@ -440644,5 +440644,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "乳製品由来細菌Lactobacillus helveticusの27株における表面特性および免疫調節能の相違",
     "abstract_ja": "はじめに発酵食品は、生きた活性菌の主要な供給源である。発酵乳製品や植物性食品の製造に関与する多様な細菌は、潜在的なプロバイオティクスの重要な供給源となる。これらは、先進国や工業化諸国において増加傾向にある免疫介在性炎症性疾患（IMIDs）への対抗に寄与する可能性がある。一般に安全と認められている（GRAS）菌株や、安全推定（QPS）ステータスを有する生きたバイオセラピューティック製品（LBPs）は、例えば腸管レベルにおいて、免疫応答や炎症を調節する能力について検討されている。各種チーズ（例：エメンタールなどのスイスタイプチーズ）の製造に用いられる著名なスターターである乳酸菌Lactobacillus helveticusは、その表面層が細菌と宿主の相互作用に関与していると考えられている免疫調節候補菌の一つである。方法我々は、L. helveticusの27株について表面特性を調査し、プロテオミクスを用いて表面層の組成を解析するとともに、ヒト免疫細胞を用いてその免疫調節特性を評価した。結果L. helveticus種内において、表面特性は菌株に強く依存していた。自己凝集性とゼータ電位は菌株間で異なり、免疫調節作用も同様であった。表面層タンパク質の性質、サイズ、および量も異なっていた。表面層を除去すると、表面特性および免疫調節特性が劇的に変化した。プロテオミクスにより同定された各種表面層タンパク質のうち、3つの特定の分子種の存在量が、ヒト免疫細胞における調節性IL-10の誘導に関連していることが示された。考察これらのタンパク質と免疫細胞との相互作用を解明することで、こうした免疫調節効果に関するさらなる知見が得られるだろう。本研究は、IMIDsの予防手段、あるいは治療的処置におけるアジュバントとして、L. helveticusおよびそのポストバイオティクス画分（表面層タンパク質など）を利用するための新たな展望を切り拓くものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1937463",
+    "title": "Herbicides, the soil microbiome and antibiotic resistance",
+    "abstract": "Herbicides account for the largest share of global pesticide use, and their residues are now common in agricultural soils. Several herbicides act on metabolic targets shared with microorganisms or alter root exudation and can therefore influence the soil and rhizosphere microbiomes that underpin nutrient cycling and plant health. This mini-review evaluates the evidence for four widely used herbicides: glyphosate, atrazine, 2,4-dichlorophenoxyacetic acid (2,4-D), and paraquat. Single applications at label rates generally cause small or transient changes in community composition and enzyme activity, whereas repeated applications, supra-field doses, and sensitive functional groups show larger responses. The most consistent findings are suppression of arbuscular mycorrhizal fungi by glyphosate and functional shifts under repeated atrazine use, including enrichment of degrader populations and changes in nitrogen-cycling genes. A smaller body of work indicates that sublethal herbicide exposure can raise antibiotic tolerance through efflux pump induction, promote conjugative plasmid transfer in laboratory assays, and enrich antibiotic resistance genes and mobile genetic elements in soil microcosms. Tolerance, gene abundance, and dissemination are distinct outcomes; however, this evidence rests on few primary studies, often at concentrations above those expected in arable topsoil. The soil virome is a possible but untested route for the spread of degradation and resistance genes. We argue that microbial risk assessment for pesticides should include resistome endpoints, test commercial formulations under repeated, field-realistic exposure, and extend long-term field trials to tropical and paddy soils.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1937463",
+    "date": "2026-12-21",
+    "authors": "Arshia Rana",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1937463",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms",
+        "virome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7239,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1937463"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3cf76591bbac1f945b7aaa46ed0355ad0d1930e55632c8bb17f146eb93cadcbd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3806ceff9af8f01b9f5cc142fa4515036fe08fafd790c8b733941fb59dc1cae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "除草剤、土壌微生物叢、および薬剤耐性",
+    "abstract_ja": "除草剤は世界的な農薬使用量の最大の割合を占めており、その残留物は現在、農業土壌において一般的に見られる。いくつかの除草剤は、微生物と共通の代謝標的に作用したり、根の滲出を変化させたりするため、養分循環と植物の健全性の基盤となる土壌および根圏微生物叢に影響を及ぼし得る。本ミニレビューでは、広く使用されている4種類の除草剤――グリホサート、アトラジン、2,4-ジクロロフェノキシ酢酸（2,4-D）、およびパラコート――に関するエビデンスを評価する。ラベル記載の用量での単回散布では、一般に群集組成や酵素活性にわずかな、あるいは一過性の変化しか生じないが、反復散布、圃場外用量、および感受性官能基では、より大きな反応が認められる。最も一貫した知見は、グリホサートによるアーバスキュラー菌根菌の抑制と、アトラジンの反復使用に伴う官能基のシフト（分解菌集団の濃縮や窒素循環遺伝子の変化を含む）である。より小規模な研究では、亜致死量の除草剤曝露が、排出ポンプの誘導を通じて抗生物質耐性を高め、実験室アッセイにおいて接合性プラスミド転移を促進し、土壌マイクロコスムにおいて抗生物質耐性遺伝子や可動性遺伝要素を濃縮させることが示されている。耐性、遺伝子量、および拡散はそれぞれ異なる結果であるが、これらのエビデンスは少数の一次研究に基づいており、その多くは耕作可能な表土で想定される濃度を超える用量で実施されている。土壌バイロームは、分解遺伝子や耐性遺伝子が拡散する可能性のある、未検証の経路である。我々は、農薬の微生物リスク評価にレジストームのエンドポイントを含め、市販製剤を圃場の実態に即した反復曝露下で試験し、長期圃場試験を熱帯土壌や水田土壌にまで拡大すべきであると主張する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2045038",
+    "title": "Parallel differentiation of rhizome microbiomes and saponins across Paris taxa",
+    "abstract": "Steroidal saponins are major bioactive constituents of Paris rhizomes, yet their relationships with rhizome endophytic communities across different Paris materials remain poorly understood. We profiled bacterial and fungal communities in 58 surface-sterilized rhizome samples from five Paris materials grown at the same simulated-wild cultivation site and measured Saponin I, Saponin VI and Saponin VII in 30 paired samples. Both bacterial and fungal community composition and saponin profiles differed among materials. Across the paired samples, the ten microbial features identified through differential-abundance analyses showed significant overall correspondence with the saponin profiles. This correspondence was no longer significant after material identity was taken into account. The broader community-level analyses further showed that, after accounting for material differences, neither bacterial nor fungal community composition was significantly associated with saponin profiles. These findings suggest that differences among Paris materials are reflected in both their rhizome microbiomes and saponin profiles and that material identity is important when interpreting relationships between the two.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2045038",
+    "date": "2026-12-21",
+    "authors": "Shiqiang Cheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2045038",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7240,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2045038"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b56d804c8697de0b669811a6af2358265c8569885e30ab58e807d38930ebcc8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd0a273fa41d45f818a6dc23f272e6b29856c290fd3bfada4a52a0596aeccf12",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パリス分類群における根茎微生物叢とサポニンの平行的な分化",
+    "abstract_ja": "ステロイドサポニンはパリス根茎の主要な生理活性成分であるが、異なるパリス素材間における根茎内生菌群集との関連性については十分に解明されていない。本研究では、同一の模擬野生栽培サイトで育成した5種類のパリス素材から得られた表面滅菌済み根茎試料58点について細菌および真菌群集の特性解析を行い、30組の試料においてサポニンI、サポニンVI、およびサポニンVIIを測定した。細菌および真菌群集の組成ならびにサポニンプロファイルは、素材間で異なっていた。組分け試料全体において、差次存在量解析により同定された10項目の微生物特性は、サポニンプロファイルと有意な全体的な対応を示した。この対応は、素材の同一性を考慮した後では有意ではなくなった。より広範な群集レベルの解析により、素材間の差異を考慮した後では、細菌および真菌群集の組成のいずれもサポニンプロファイルと有意な関連を示さないことがさらに明らかになった。これらの知見は、パリス素材間の差異が根茎マイクロバイオームとサポニンプロファイルの双方に反映されており、両者の関連性を解釈する際には素材の同一性が重要であることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2044847",
+    "title": "Antimicrobial resistance, transmission adaptation, and One Health control of Yersinia pestis: mechanisms, detection, and interventions",
+    "abstract": "Plague, caused by Yersinia pestis, remains a re-emerging zoonosis and a biodefense priority. Taking antimicrobial resistance (AMR) as the central theme, this narrative review addresses four interconnected questions: (i) the current standard of antimicrobial therapy and stewardship baseline; (ii) the epidemiology, genetic mechanisms, and clinical impact of AMR relative to standard treatments; (iii) how resistance and virulence traits intersect with flea-borne transmission and host adaptation; and (iv) how detection, surveillance, and tiered One Health interventions can be integrated to mitigate AMR risk. We synthesized evidence from natural-focus surveillance, whole-genome sequencing (WGS) and plasmid studies, experimental infection models, rapid diagnostics, and preclinical and clinical intervention studies. The central conclusion is that most historical and globally surveyed Y. pestis strains remain susceptible to first-line agents, but mobile resistance elements such as IncC (historically IncA/C) plasmids, chromosomal rpsL mutations, efflux and regulatory changes, and tolerance phenotypes leave a narrow but genuine window in which surveillance, rapid susceptibility testing, and stewardship can still pre-empt treatment failure. We present an integrated One Health framework that unifies pathogen monitoring, vector and host surveillance, rapid susceptibility testing, antibiotic stewardship, vaccine development, and cross-sectoral coordination, and propose a two-tier, resource-adapted minimum surveillance package for Y. pestis AMR. Priority knowledge gaps requiring prospective empirical validation are explicitly identified.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2044847",
+    "date": "2026-12-21",
+    "authors": "Yiquan Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2044847",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7241,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2044847"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f9d0609f04cffa831a0eb811ee36e61e53f50d309014fb9af3ad8cecdc689df5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "80ec593d6670161c79c7615e9dfc9d295210c9abec4d23928c258b091de51e69",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エルシニア・ペスティスの薬剤耐性、伝播適応、およびワンヘルス制御：メカニズム、検出、および介入",
+    "abstract_ja": "ペスト菌（Yersinia pestis）によるペストは、依然として再興する人獣共通感染症であり、生物防御上の優先課題である。薬剤耐性（AMR）を中心的なテーマとした本ナラティブレビューでは、相互に関連する以下の4つの問いを検討する：(i) 薬剤治療およびスチュワードシップの現在の標準的基盤、(ii) 標準治療に対するAMRの疫学、遺伝的機序、および臨床的影響、(iii) 耐性および病原性形質が、ノミ媒介伝播および宿主適応とどのように交差するか、(iv) AMRリスクを軽減するために、検出、サーベイランス、および段階的なワンヘルス介入をどのように統合できるか。我々は、自然発生源サーベイランス、全ゲノムシーケンシング（WGS）およびプラスミド研究、実験的感染モデル、迅速診断、ならびに前臨床および臨床介入研究から得られたエビデンスを統合した。中心的な結論は、歴史的および世界的に調査されたY. pestis株の大部分が依然として第一選択薬に感受性を示す一方で、IncC（歴史的にはIncA/C）プラスミド、染色体rpsL変異、排出および調節の変化、ならびに耐性表現型といった可動性耐性因子により、サーベイランス、迅速感受性試験、およびスチュワードシップによって治療失敗を未然に防げる、限定的ではあるが確実な機会期間が残されているということである。我々は、病原体モニタリング、媒介生物および宿主のサーベイランス、迅速感受性試験、抗菌薬スチュワードシップ、ワクチン開発、および分野横断的な連携を統合したワンヘルス・フレームワークを提示し、Y. pestis AMRに対する、リソースに適応した2段階の最小限のサーベイランスパッケージを提案する。前向き実証的検証を必要とする優先的な知識ギャップを明確に特定する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2031118",
+    "title": "Identification of antibodies with non-overlapping neutralization sites that target foot-and-mouth disease virus serotype A",
+    "abstract": "IntroductionFoot-and-mouth disease virus (FMDV) serotype A exhibits extensive antigenic variation that frequently causes vaccine mismatches and failures, highlighting the need for vaccines capable of eliciting broadly neutralizing antibodies. We previously reported two bovine-derived monoclonal antibodies, W151 and W153, with intraserotype A cross-neutralizing activity; however, their target epitopes and molecular neutralization mechanisms remained undefined.MethodsCryo-electron microscopy structures of FMDV A/WH/CHA/09 in complex with single-chain variable fragments of W151 and W153 were determined. Enzyme-linked immunosorbent assay, microneutralization assays, selection of neutralization escape mutants, sequence alignment, structural footprint analysis, and integrin-binding clash analyses were also performed.ResultsW151 recognized a novel conformational epitope spanning the BC/HI-loops of VP2 (antigenic site 2; VP2 D68, D72, K73, and Q196) and the GH-loop of VP1 (antigenic site 1; VP1 G147). W151 escape mutants carried substitutions in VP2 D72E/K73R and VP1 G147. W153 bound around the icosahedral five-fold axis and contacted the CD-loop and C-terminus of VP1 from two adjacent protomers. The key residues responsible for broad intraserotype neutralization by W153 were identified as VP1 H57, Q58, H59, K209, and Q210, and escape mutants Q58R and K209Q confirmed this site. The W151 and W153 epitopes were non-overlapping, and W153 efficiently neutralized the W151-escape mutant. Both antibodies likely neutralize FMDV by competitively inhibiting virus–integrin αvβ6 interaction.DiscussionThese findings identify two novel, non-overlapping neutralization sites that can induce potent cross-neutralizing antibodies within serotype A in bovine. The key residues are highly conserved among representative FMDV serotype A strains, providing critical structural insights for the structure-based design of next-generation FMDV vaccines with enhanced cross-protective potential and for antibody combination strategies to reduce viral escape.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2031118",
+    "date": "2026-12-21",
+    "authors": "Kun Li",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2031118",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7242,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2031118"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9e27f9372ae76170f3ca85a77b18af4c10e5576f2e57542a690971b51a13744f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "74bd91e4eef6ad7160cdb4c0405936c4e463408ca3e2b2051619d4e1e41ef9e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:31:39.223013+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口蹄疫ウイルスA血清型を標的とする非重複中和部位を有する抗体の同定",
+    "abstract_ja": "はじめに口蹄疫ウイルス（FMDV）血清型Aは広範な抗原変異を示し、ワクチンのミスマッチや不成功を頻繁に引き起こすため、広範な中和抗体を誘導できるワクチンの必要性が浮き彫りになっている。我々は以前、血清型A内で交差中和活性を有するウシ由来のモノクローナル抗体W151およびW153の2種類を報告したが、それらの標的エピトープおよび分子中和機構は未解明のままであった。方法FMDV A/WH/CHA/09とW151およびW153の単鎖可変フラグメントとの複合体のクライオ電子顕微鏡構造を決定した。また、酵素結合免疫吸着法、マイクロ中和アッセイ、中和逃避変異体の選定、配列アライメント、構造フットプリント解析、およびインテグリン結合衝突解析も実施した。結果W151は、VP2のBC/HIループ（抗原部位2；VP2 D68、D72、K73、およびQ196）とVP1のGHループ（抗原部位1；VP1 G147）にまたがる新規のコンフォメーションエピトープを認識した。W151の逃避変異体は、VP2 D72E/K73RおよびVP1 G147に置換変異を有していた。W153は正二十面体の5回折り畳み軸の周囲に結合し、隣接する2つのプロトマーからVP1のCDループおよびC末端に接触した。W153による広範な血清型内中和を担う主要残基はVP1 H57、Q58、H59、K209、およびQ210と同定され、逃避変異体Q58RおよびK209Qによってこの部位が確認された。W151とW153のエピトープは重複せず、W153はW151逃避変異体を効率的に中和した。両抗体は、ウイルス－インテグリンαvβ6相互作用を競合的に阻害することでFMDVを中和すると考えられる。考察これらの知見は、ウシの血清型Aにおいて強力な交差中和抗体を誘導できる、2つの新規かつ非重複の中和部位を同定したものである。主要残基は代表的なFMDV血清型A株間で高度に保存されており、交差防御能を高めた次世代FMDVワクチンの構造ベース設計や、ウイルス逃避を低減するための抗体併用戦略にとって極めて重要な構造的知見を提供する。"
   }
 ]
