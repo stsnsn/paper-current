@@ -440350,5 +440350,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "農業微生物コンソーシアムの設計原則",
     "abstract_ja": "要旨微生物コンソーシアムは、植物のバイオスティミュレーションやバイオコントロールなどの応用において、有益な微生物を活用する機会を提供する。地球規模の変化により、植物が変動する環境や、新興および再興する植物病原体、無脊椎動物の害虫にさらされている現状において、この取り組みは特に重要である。微生物コンソーシアムの設計には、微生物の有益な特性を検証することを目的としたボトムアップのin vitroスクリーニングから、植物形質に関連する特定の表現型との関連におけるマイクロバイオームデータ解析の活用といったトップダウンのアプローチまで、多岐にわたる手法が用いられてきた。有益な微生物群集は、既知の生物学的脅威が存在する条件下でのアッセイや小規模な植物試験を通じて検証されてきたが、圃場で有効な微生物コンソーシアムの実装は限定的である。多様な環境条件下において、界間コンソーシアムがより高い植物のレジリエンスや接種剤の持続性をもたらし得るという証拠があるにもかかわらず、ほとんどの研究は界内コンソーシアムに焦点を当ててきた。本総説では、表現型、ゲノム、計算、および機械学習ツールを統合したアプローチを含む、微生物コンソーシアム設計における現在および新たな戦略を検討する。また、機能的な微生物コンソーシアムの予測における進展を強調するとともに、さまざまな環境条件下で作物に利益をもたらす広域的な応用や精密農業に向けて、微生物多様性を理解し組み込む必要性について考察する。生産、製剤化、登録など、微生物コンソーシアムの広範な実装における主要な障壁について論じる。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag930",
+    "title": "GraphQLBeacon: Extending Beacon v2 functionality with GraphQL",
+    "abstract": "AbstractMotivationBeacon concept currently relies on REST API implementations, which places constraints on the definition and implementation of filtering rules. The aim of the paper is to propose an alternative to REST interface based on GraphQL in order to mitigate some of Beacon v2 constraints.ResultsAn implementation of Beacon v2 over GraphQL, providing more flexible queries.Availabilityhttps://doi.org/10.5281/zenodo.21551428, https://github.com/DMAG-UPC/GraphQLBeaconSupplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag930",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag930/9262565?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7263,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/bioinformatics/btag930"
+    ],
+    "translation": {
+      "title": {
+        "hash": "38615f2de9a1977b486fbff46923281a5767e9101c63f7e4dbc9143c5ca8e053",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "27a513db67665f077859c46374b390c87e872269e4214b138e87c49920471693",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GraphQLBeacon: GraphQLによるBeacon v2機能の拡張",
+    "abstract_ja": "要旨動機Beaconのコンセプトは現在REST API実装に依存しており、これがフィルタリングルールの定義および実装に制約をもたらしている。本論文の目的は、Beacon v2の制約の一部を緩和するため、GraphQLに基づくRESTインターフェースに代わる手法を提案することである。結果GraphQLを用いたBeacon v2の実装により、より柔軟なクエリが可能となった。利用可能性https://doi.org/10.5281/zenodo.21551428, https://github.com/DMAG-UPC/GraphQLBeacon補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1093/femsec/fiag138",
+    "title": "Limited short-term effects of single-dose exposure to tetracycline and ciprofloxacin on soil bacterial communities",
+    "abstract": "AbstractAntibiotic resistance is a major public health threat of highest concern. Partially, resistance is driven by selective pressures caused by antibiotic use in agricultural systems. In this regard, manure-amended soils may be particularly relevant, as they often contain residual antibiotics, and heavy metals together with nutrient loads favoring bacterial growth. Despite this, the selective role of antibiotics alone in soil microbial communities is poorly understood. In this study we assessed the short-term impacts of two commonly used and environmentally persistent antibiotics: tetracycline and ciprofloxacin, on soil microbial communities in a microcosm setup. After either one or eight days of exposure the samples were evaluated for changes in antibiotic resistance genes, mobile genetic elements as well as taxonomy, using shotgun metagenomics. Abundance of resistance genes relevant to the exposure remained unchanged, even at antibiotic concentrations 50–100 times above what is typically found in antibiotic-contaminated soil, whereas a limited number of mobile genetic elements and microbial taxa showed significant change in abundance. This suggests that the short-term exposure to antibiotics alone, with no added bacteria, nutrients or heavy metals otherwise present in manure or sewage, had minimal effects on the actively growing members of the soil microbial community.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag138",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag138/9263739?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7254,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsec/fiag138"
+    ],
+    "translation": {
+      "title": {
+        "hash": "12b7a4e4b2c0ddbb97f0ba93c1ff4ec8b90a78f7dcf083ac06988adc28fa062a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b5667a864d9ad5e581b617fc6e24235b4aa3215e12aebae0f57ef0f978255d37",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "テトラサイクリンおよびシプロフロキサシンの単回投与が土壌細菌群集に及ぼす短期的な影響の限定性",
+    "abstract_ja": "要旨 抗生物質耐性は、公衆衛生上の極めて重大な脅威である。耐性の一因として、農業システムにおける抗生物質の使用に起因する選択圧が挙げられる。この点において、堆肥で改良された土壌は、残留抗生物質が含まれていることが多く、また重金属や細菌の増殖を促進する栄養塩負荷を伴うため、特に重要である可能性がある。それにもかかわらず、土壌微生物群集における抗生物質単独の選択的役割については、十分に解明されていない。本研究では、一般的に使用され、かつ環境中で残留性を有する2種類の抗生物質（テトラサイクリンおよびシプロフロキサシン）が、マイクロコスム系において土壌微生物群集に及ぼす短期的影響を評価した。1日または8日間の曝露後、ショットガンメタゲノミクスを用いて、抗生物質耐性遺伝子、可動性遺伝因子、および分類学的特性の変化を評価した。曝露に関連する耐性遺伝子の存在量は、抗生物質汚染土壌で通常見られる濃度の50～100倍という濃度においても変化しなかったが、限られた数の可動性遺伝因子および微生物分類群において存在量の有意な変化が認められた。この結果は、堆肥や下水に他に細菌、栄養塩、または重金属が存在しない条件下で、抗生物質のみに短期的に曝露しても、活発に増殖している土壌微生物群集の構成員への影響は最小限であったことを示唆している。"
+  },
+  {
+    "id": "10.1093/femsyr/foag071",
+    "title": "Don’t Mess in God’s Backyard - DNA Cloning Comes to Two Cities",
+    "abstract": "AbstractThis article traces a half-century of Saccharomyces cerevisiae molecular biology, beginning with classical yeast genetics — mutagenesis, mapping, and biochemical characterization — describing the emergence of recombinant DNA technology and the political turmoil it triggered including: moratoriums, city-level bans, the Asilomar, and NIH guidelines, and “son, you shouldn’t be messing in God’s backyard”. It follows my exciting journey through cloning, sequencing, PCR, and genome-scale transcriptomics, highlighting key discoveries such as nitrogen-regulated gene networks, TORC1–Gln3 signaling, and the surprising complexity revealed by systematic mutagenesis; “What we found was amazing!”. I also recount the strategic public-facing efforts that allowed cloning research to proceed without incident in Pittsburgh, Pennsylvania and Memphis, Tennessee, the building of the UTHSC Molecular Resource Center, and the collaborative work of the Cooper Yeast Group. I close drawing parallels between past fears of recombinant DNA and present anxieties about AI, suggesting perhaps the wisest course may be celebration, collaboration, and fences with gates rather than confrontation walls without them.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag071",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag071/9263762?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7258,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsyr/foag071"
+    ],
+    "translation": {
+      "title": {
+        "hash": "37b11ab47880671afb77644335466a7eb734c9ee057b50c944d17a34ccbd54c0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "edc98c94ff7bb365d40314625c7f89146819737c1c4f6324922587ec59983692",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "神の庭に手を出すな ― DNAクローニングが2つの都市へ",
+    "abstract_ja": "要旨 本稿では、古典的な酵母遺伝学――突然変異誘発、マッピング、および生化学的特性解析――に始まり、組換えDNA技術の登場と、それが引き起こした政治的混乱（モラトリアム、市レベルの禁止措置、アシロマ事件、NIHのガイドライン、そして「いいか、神の庭に首を突っ込むな」という言葉など）に至るまで、半世紀にわたるSaccharomyces cerevisiaeの分子生物学の歩みを辿る。続いて、クローニング、シーケンシング、PCR、そしてゲノムスケールのトランスクリプトミクスに至る私の刺激的な道のりを辿り、窒素調節遺伝子ネットワーク、TORC1–Gln3シグナル伝達、そして系統的な突然変異誘発によって明らかになった驚くべき複雑性といった主要な発見――「我々が発見したことは驚くべきものだった！」――を強調する。また、ペンシルベニア州ピッツバーグとテネシー州メンフィスにおいてクローニング研究を支障なく進めることを可能にした戦略的な対外的取り組み、UTHSC分子リソースセンターの設立、そしてクーパー酵母グループによる共同研究についても述べる。最後に、組換えDNAに対する過去の恐怖と、AIに対する現在の不安との類似性を指摘し、おそらく最も賢明な道は、対立の壁を築くことではなく、祝祭と協働、そして門付きの柵を設けることにあるのではないかと示唆する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2032290",
+    "title": "Genomic epidemiology and transmission risks of carbapenem resistant bacteria in the context of the 2024 WHO bacterial priority pathogens list",
+    "abstract": "Carbapenem-resistant Acinetobacter baumannii and carbapenem-resistant Enterobacterales remain critical priorities in the 2024 WHO bacterial priority pathogens list, whereas carbapenem-resistant Pseudomonas aeruginosa moved from critical to high priority. Their transmission reflects the interaction of bacterial lineages, mobile resistance elements and healthcare or ecological conditions. This narrative review examines genomic epidemiology, resistance–virulence convergence and transmission risks across clinical, animal, food and environmental settings. A focused literature update through 16 October 2026 combined Europe PMC searches, bibliographic verification and targeted examination of primary studies. The evidence distinguishes several processes: expansion of successful clones, movement of carbapenemase-bearing plasmids across unrelated hosts, hospital persistence and repeated introductions from wider reservoirs. Multinational and national studies establish geographically heterogeneous dissemination, while cross-sector studies demonstrate potential connections without consistently resolving transmission direction. Whole-genome sequencing improves detection of hidden transmission, but genetic proximity alone does not identify a direct donor–recipient event, and evidence for improved patient outcomes from sequencing-informed control remains limited. Effective surveillance therefore requires phenotypic testing, appropriate genomic resolution, longitudinal sampling and linked epidemiological metadata. Priorities include surveillance of both clones and plasmids, evaluation of infection-control actions, and prospective assessment of One Health pathways. Global patterns should be interpreted within the sampling period, geography and organism represented by each study.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2032290",
+    "date": "2026-12-21",
+    "authors": "Mei Cheng",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2032290",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7264,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2032290"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d50ddc983d269e91a4b97fcf761fe3861a933d22e28b9a6c473c94b719b66dcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22ceaf1319a4920073df684257c12f73288b24d007764410447e7bc250129e22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:35:23.912967+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2024年WHO細菌優先病原体リストを踏まえたカルバペネム耐性菌のゲノム疫学および伝播リスク",
+    "abstract_ja": "2024年のWHO細菌優先病原体リストにおいて、カルバペネム耐性Acinetobacter baumanniiおよびカルバペネム耐性Enterobacteralesは引き続き最優先事項である一方、カルバペネム耐性Pseudomonas aeruginosaは最優先から高優先へと移行した。これらの伝播は、細菌系統、可動性耐性因子、および医療環境や生態学的条件の相互作用を反映している。本ナラティブレビューでは、臨床、動物、食品、および環境の各領域におけるゲノム疫学、耐性と病原性の収束、および伝播リスクについて検討する。2026年10月16日までの重点的な文献更新では、Europe PMC検索、書誌学的検証、および一次研究の重点的な精査を組み合わせた。得られたエビデンスは、成功したクローンの拡大、非血縁宿主間でのカルバペネマーゼ保有プラスミドの移動、院内での持続、およびより広範なリザーバーからの繰り返しの流入という、複数のプロセスを区別している。多国間および国内研究は地理的に不均一な拡散を裏付けており、一方で分野横断的な研究は潜在的な関連性を示しているものの、伝播方向を一貫して解明するには至っていない。全ゲノムシーケンシングは潜在的な伝播の検出を向上させるが、遺伝的近接性だけでは直接的なドナー・レシピエント事象を特定することはできず、シーケンシングに基づく対照群による患者転帰の改善を示すエビデンスは依然として限られている。したがって、効果的なサーベイランスには、表現型検査、適切なゲノム解像度、縦断的なサンプリング、および紐付けられた疫学的メタデータが必要である。優先事項には、クローンとプラスミド双方のサーベイランス、感染管理措置の評価、およびワンヘルス（One Health）経路の前向き評価が含まれる。世界的なパターンは、各研究が代表するサンプリング期間、地域、および生物種の範囲内で解釈されるべきである。"
   }
 ]
