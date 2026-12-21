@@ -440074,5 +440074,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "メタゲノムアセンブルドゲノムにより、温泉中の未培養微生物 Labilithrix thermalis sp. nov. が明らかになった。",
     "abstract_ja": "地熱環境には多様な微生物群集が存在し、その中には大部分が未探索のままとなっている系統学的に新規な系統が数多く含まれている。本研究では、中国雲南省の温泉堆積物から得られた2つの高品質なメタゲノムアセンブルゲノム（MAG）を特性解析した。16S rRNA遺伝子配列およびゲノム配列に基づく系統解析の結果、これら2つのMAG（JZ-3_bin_45TSおよびQQ_bin_234）はLabilithrix属に分類されるべきであることが示された。これら2つのMAGとLabilithrix属の他のゲノムとの間の平均塩基同一性（ANI）およびデジタルDNA-DNAハイブリダイゼーション（dDDH）値は、推奨される種判定閾値（それぞれ95%および70%）を下回っており、これら2つのMAGがLabilithrix属内の新種であることを示している。ゲノムアノテーションからは、好気性、化学従属栄養性、かつ運動性の生活様式が示唆され、酸化的リン酸化、トリカルボン酸（TCA）サイクル、デンプン分解、同化硫酸還元、ヒ素解毒、地熱適応、および多様な生合成遺伝子クラスター（BGCs）の遺伝的ポテンシャルが認められた。ゲノム解析および系統解析に基づき、これらのMAGは本属内の新種として分類されるべきであり、公表されている「配列データに基づく原核生物命名法コード（SeqCode）」の規則に従い、Labilithrix thermalis sp. nov.という名称を提案する。本研究は、Labilithrix属の既知の多様性を拡大するとともに、これまで培養されていなかった微生物分類群とその機能を明らかにする上でのメタゲノミクスの有用性を強調するものである。"
+  },
+  {
+    "id": "10.1186/s40793-026-00997-2",
+    "title": "Ecological factors structure bacteria-virus cooccurrence in plants",
+    "abstract": "Background\n                     The interactions among microorganisms that share a host have important consequences for pathogen epidemiology and evolution. However, little is known about non-random and random associations among microorganisms and the structuring of these communities across ecosystems.\n                  \n                     Results\n                     We use a meta-transcriptomic approach to analyse bacteria-virus associations in 119 plant species from plant communities of four habitats that characterise an ecosystem subject to different levels of disturbance. Non-random associations (i.e., cooccurrences) between bacteria and viruses were detected in 23% of 323 libraries analysed. Cooccurrence prevalence differed among habitats, indicating that habitat heterogeneity is a factor in shaping bacteria-virus cooccurrence. When extrinsic factors associated with habitat, site and host were accounted for, it was found that about 50% of cooccurrences were explained. However, bacteria and virus community structures responded differently to variation in plant community composition, that was a negligible factor in cooccurrence.\n                  \n                     Conclusions\n                     These findings suggest that bacteria-virus cooccurrence depends on multiple factors, including specificities of bacteria and viruses for host plants and each other, and underlie facilitative or antagonistic interactions. This large-scale study of bacteria-virus cooccurrence in plants significantly contributes to understanding mechanisms that determine their community ecology in nature.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00997-2",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00997-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microorganism",
+        "microorganisms",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7249,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s40793-026-00997-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c3a2bd521a173796b9905c025b2e27f7f94ededc41777b95d6a6e895d11e4e3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a7672d234f5a72b14da71e792ec8bce7ae4ac22615b0e097c49d407b53e9f466",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生態学的要因が植物における細菌とウイルスの共存構造を規定する",
+    "abstract_ja": "背景\n                     宿主を共有する微生物間の相互作用は、病原体の疫学および進化に重要な影響を及ぼす。しかし、微生物間の非ランダムおよびランダムな関連性や、生態系全体におけるこれらの群集の構造については、ほとんど解明されていない。\n                  \n                     結果\n                     本研究では、メタトランスクリプトーム解析手法を用い、異なるレベルの攪乱を受けた生態系を特徴づける4つの生息地の植物群集から、119種の植物における細菌とウイルスの関連性を解析した。解析した323のライブラリのうち、23%において細菌とウイルス間の非ランダムな関連性（すなわち共出現）が検出された。共出現の頻度は生息地間で異なり、生息地の不均一性が細菌とウイルスの共出現を形成する要因であることが示された。生息地、地点、および宿主に関連付けられた外因的要因を考慮したところ、共出現の約50%が説明可能であることが判明した。しかし、細菌およびウイルスの群集構造は、植物群集組成の変動に対して異なる反応を示し、組成の変動は共出現における無視できる要因であった。\n                  \n                     結論\n                     これらの知見は、細菌とウイルスの共出現が、宿主植物および互いに対する細菌とウイルスの特異性を含む複数の要因に依存しており、促進的または拮抗的な相互作用の基盤となっていることを示唆している。植物における細菌とウイルスの共出現に関するこの大規模研究は、自然界における群集生態を決定づけるメカニズムの理解に大きく寄与するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995911",
+    "title": "Machine learning-supported ATR-FTIR spectroscopy for identification of clinically relevant Escherichia coli lineages and sublineages",
+    "abstract": "IntroductionAttenuated Total Reflectance Fourier-Transform Infrared (ATR-FTIR) spectroscopy combined with machine-learning (ML) offers a powerful approach for high-resolution typing of bacterial pathogens. In this study, we evaluated this approach across 20 distinct Escherichia coli lineages and sublineages belonging to 16 globally disseminated sequence types, using core genome MLST from whole genome sequencing (WGS) as a reference.MethodsA representative collection of globally relevant E. coli clinical isolates from Danish, Norwegian and Dutch national surveillance programs was analyzed using ML-supported ATR-FTIR to develop a classification pipeline. We compared different linear and non-linear supervised ML algorithms [Partial Least Squares Discriminant Analysis (PLS-DA), Random Forest (RF), and Support Vector Machines (SVM)] to assess their classification performance based on sensitivity and specificity parameters across various spectral regions and probability thresholds.ResultsWe demonstrate that an SVM model combining the carbohydrate and fingerprint spectral regions can successfully classify the 20 distinct E. coli sublineages with a 95.1% sensitivity rate. The model can successfully distinguish between related sublineages sharing identical O-types and/or serotypes, including epidemiological relevant subgroups such as the ST131 clades. External validation showed that the model struggles to classify negative control isolates that share antigenic profiles with the training set, emphasizing the need for diverse training data.ConclusionsUltimately, ML-supported ATR-FTIR spectroscopy bridges the gap between traditional typing and high-resolution genomics, providing a rapid, reagent-free, and low-cost-effective tool for proactive, realtime surveillance of globally dominant E. coli lineages and sublineages.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995911",
+    "date": "2026-12-21",
+    "authors": "Ângela Novais",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995911",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7233,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995911"
+    ],
+    "translation": {
+      "title": {
+        "hash": "af544d20d24ba718222ae2cff4767ee018f022cd260dfaa75d61450665b7b375",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "141ca84ef46ab1c7c9d7e6c8cd9e8a97415c81d3767e6c987bdbf2daa3be0239",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床的に意義のある大腸菌系統および亜系統の同定に向けた機械学習支援型ATR-FTIR分光法",
+    "abstract_ja": "はじめに機械学習（ML）を組み合わせた減衰全反射フーリエ変換赤外分光法（ATR-FTIR）は、細菌病原体の高解像度タイピングにおける強力な手法である。本研究では、全ゲノムシーケンシング（WGS）によるコアゲノムMLSTをリファレンスとして用い、世界的に分布する16の配列型に属する20種類の異なる大腸菌（Escherichia coli）系統および亜系統を対象に、本手法の評価を行った。方法デンマーク、ノルウェー、およびオランダの国家サーベイランスプログラムから得られた、世界的に重要な大腸菌臨床分離株の代表的なコレクションを、ML支援型ATR-FTIRを用いて解析し、分類パイプラインを開発した。異なる線形および非線形の教師ありMLアルゴリズム［部分最小二乗判別分析（PLS-DA）、ランダムフォレスト（RF）、およびサポートベクターマシン（SVM）］を比較し、各種スペクトル領域および確率閾値における感度および特異度のパラメータに基づき、その分類性能を評価した。結果糖鎖およびフィンガープリントのスペクトル領域を組み合わせたSVMモデルが、感度95.1%で20種類の異なる大腸菌亜系統を正常に分類できることを実証した。本モデルは、同一のO型および／または血清型を共有する近縁な亜系統を、ST131クレードなどの疫学的に重要なサブグループを含めて正常に判別できる。外部検証の結果、本モデルは訓練セットと抗原プロファイルを共有する陰性対照分離株の分類に苦慮することが示され、多様な訓練データの必要性が強調された。結論最終的に、ML支援型ATR-FTIR分光法は、従来のタイピングと高解像度ゲノミクスの隔たりを埋めるものであり、世界的に優勢な大腸菌系統および亜系統のプロアクティブかつリアルタイムなサーベイランスのための、迅速で試薬不要、かつ低コストで効果的なツールを提供する。"
+  },
+  {
+    "id": "10.1186/s40168-026-02571-x",
+    "title": "Mapping thermal adaptation landscapes of core Daqu microbiota to temperature-centric successional assembly",
+    "abstract": "Background\n                     The assembly mechanisms of microbial communities in extreme environments have always been a central topic in microbial ecology research. Although humans have utilized Daqu for millennia, the mechanisms governing bioheat-driven assembly of core microbiota in Daqu starter remain elusive. To bridge this knowledge gap, this study focuses on: (i) Whether core taxa persistently exist in Daqu from distinct geographic origins and fermentation processes; (ii) How temperature regulates the hierarchical assembly of Daqu’s core microbial communities; (iii) The intrinsic mechanisms underlying temperature-driven microbial succession during Daqu fermentation. Through integrating biogeographic analysis of 367 Daqu samples stratified by peak fermentation temperature (45–65 °C) and combining cultivation-based validation experiments, temperature-centric assembly principles were deciphered.\n                  \n                     Results\n                     Our findings indicate that temperature exerted the strongest selection on community structure (P  1%), occurrence frequency (> 50%), and niche width (> 4), with 61 bacterial and 13 fungal dominant Amplicon Sequence Variants (ASVs) partitioned into four thermal zones (45–50 °C, 50–55 °C, 55–60 °C, 60–65 °C). Experimental quantification of cardinal temperatures (Tmin/opt/max) for 23 isolates representing all core genera, combined with literature data from 311 type strains, resolved a thermal trait continuum delineating four thermal guilds: Eurythermal mesophiles (psychrotolerant) (Saccharomycopsis, Aspergillus, Pantoea, Weissella) colonizing 4–37 °C niches; Moderately eurythermal mesophiles (Pediococcus, Lactobacillus, Saccharopolyspora) growing within 15–40 °C; Eurythermal mesophiles (thermotolerant) (Bacillus, Staphylococcus, Lentibacillus, Scopulibacillus, Streptomyces) mediating metabolic transitions (15–50 °C); Moderately eurythermal thermophiles (Kroppenstedtia, Thermoactinomyces, Thermoascus, Thermomyces) requiring sustained high temperatures (30–60 °C) for key enzymatic steps. Succession tracking confirmed dynamic guild alignment with thermal shifts, demonstrating that thermal niches hierarchically filter microbiota assembly.\n                  \n                     Conclusions\n                     Our study reveals how temperature orchestrates the hierarchical assembly of the core microbiota, ultimately steering community succession. This discovery demonstrates the potential to optimize fermentation microbiome structure through predictive manipulation of abiotic parameters. Collectively, these insights lay the groundwork for improving between-batch reproducibility and enhancing flavor complexity in fermented food production.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02571-x",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02571-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Bacillus",
+        "Streptomyces",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7248,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s40168-026-02571-x"
+    ],
+    "translation": {
+      "title": {
+        "hash": "89b0ed4be91de5b1f619ea46a28f537371b59567923404411c55cb774e049505",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9e5caba66ada023a82c496b5f2ea38bf872e8faf99f9ac15de9085a7e4316a91",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ダクコア微生物叢の熱適応ランドスケープの温度中心型遷移アセンブリへのマッピング",
+    "abstract_ja": "背景\n                     極限環境における微生物群集の集合機構は、微生物生態学研究において常に中心的なテーマとなってきた。人類は数千年にわたり大曲（Daqu）を利用してきたが、大曲スターターにおけるコア微生物叢の生物熱駆動型集合を支配するメカニズムは依然として解明されていない。この知見の空白を埋めるため、本研究では以下の点に焦点を当てた：(i) 異なる地理的起源および発酵プロセスに由来するコア分類群が、大曲において持続的に存在するか否か、(ii) 温度が大曲のコア微生物群集の階層的集合をどのように調節するか、(iii) 大曲発酵における温度駆動型微生物遷移の根底にある本質的なメカニズム。最高発酵温度（45–65 °C）で層別化した367個の大曲サンプルの生物地理学的解析を統合し、培養ベースの検証実験を組み合わせることで、温度中心の集合原理を解明した。\n                  \n                     結果\n                     本研究の知見によれば、温度は群集構造（P  1%）、出現頻度（> 50%）、およびニッチ幅（> 4）に対して最も強い選択圧を及ぼしており、61個の細菌および13個の真菌の主要なアンプリコン配列変異体（ASVs）が、4つの温度帯（45–50 °C、50–55 °C、55–60 °C、60–65 °C）に区分されていた。すべてのコア属を代表する23個の分離株について主要な温度（Tmin/opt/max）を実験的に定量化し、311個のタイプ株の文献データと組み合わせることで、4つの温度ギルドを画定する温度形質連続体を導き出した。すなわち、4–37 °Cのニッチに定着する常温中温菌（耐冷性）（Saccharomycopsis, Aspergillus, Pantoea, Weissella）、15–40 °C内で増殖する中温常温中温菌（Pediococcus, Lactobacillus, Saccharopolyspora）、代謝遷移を媒介する常温中温菌（耐熱性）（Bacillus, Staphylococcus, Lentibacillus, Scopulibacillus, Streptomyces）（15–50 °C）、および主要な酵素反応ステップに持続的な高温（30–60 °C）を必要とする中温好熱菌（Kroppenstedtia, Thermoactinomyces, Thermoascus, Thermomyces）である。遷移追跡により、温度シフトに伴う動的なギルドアライメントが確認され、温度ニッチが微生物叢の集合を階層的にフィルタリングしていることが実証された。\n                  \n                     結論\n                     本研究は、温度がコア微生物叢の階層的集合をどのように調整し、最終的に群集遷移を制御しているかを明らかにした。この発見は、非生物的パラメータの予測的操作を通じて、発酵微生物叢の構造を最適化できる可能性を示している。総じて、これらの知見は、発酵食品生産におけるバッチ間再現性の向上と風味の複雑性の強化に向けた基盤となるものである。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2033145",
+    "title": "Chikungunya virus and the host epigenetic landscape: from infection persistence to emerging therapeutic perspectives",
+    "abstract": "Chikungunya virus (CHIKV), a mosquito-borne positive-stranded RNA virus, has become widespread globally in recent years and poses a serious threat to public health, particularly characterized by persistent symptoms such as chronic arthritis. This narrative review synthesizes current evidence on how Chikungunya virus (CHIKV) interacts with host transcriptional, chromatin, and epitranscriptomic regulatory networks during acute infection and chronic joint disease. While CHIKV replicates exclusively within cytoplasmic membrane-associated compartments and is not itself a nuclear chromatin template, viral proteins such as nsP2 and host regulatory factors (e.g., the chromatin remodeler SMARCA4 and antiviral non-coding RNAs) reshape host gene expression and immune responses. We distinguish directly demonstrated CHIKV mechanisms from cross-system hypotheses regarding post-infectious immunopathology and epigenetic memory, and critically evaluate candidate host-targeted and direct-acting antiviral strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2033145",
+    "date": "2026-12-21",
+    "authors": "Keda Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2033145",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7234,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2033145"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64c8354f8dffab2015d35b2b13ed7369743cf566061c4156350766a35bd72e86",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b3265eceb1d54ff7f01e8916e7e4912300ff5974dd29bfeb7db49192259ff1ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:23:45.844779+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "チクングニアウイルスと宿主エピジェネティックランドスケープ：感染持続から新たな治療展望まで",
+    "abstract_ja": "蚊媒介性のプラス鎖RNAウイルスであるチクングニアウイルス（CHIKV）は、近年世界的に蔓延しており、特に慢性関節炎などの持続性症状を特徴として、公衆衛生に深刻な脅威をもたらしている。本ナラティブレビューでは、急性感染および慢性関節疾患において、チクングニアウイルス（CHIKV）が宿主の転写、クロマチン、およびエピトランスクリプトーム調節ネットワークとどのように相互作用するかについて、現在のエビデンスを統合的に提示する。CHIKVは細胞質の膜関連区画内でのみ複製され、それ自体は核クロマチン鋳型ではないが、nsP2などのウイルスタンパク質や宿主調節因子（例：クロマチンリモデル化因子SMARCA4や抗ウイルス非コードRNA）が、宿主の遺伝子発現や免疫応答を再構築する。我々は、感染後の免疫病理およびエピジェネティック記憶に関する、直接的に実証されたCHIKVのメカニズムを、系横断的な仮説と区別し、宿主標的型および直接作用型の抗ウイルス戦略候補を批判的に評価する。"
   }
 ]
