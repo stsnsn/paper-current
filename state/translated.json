@@ -441202,5 +441202,71 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ミトコンドリア抗酸化物質から抗菌薬へ：SkQ1（ヴィソミチン）の歴史的展望と、抗菌活性および耐性を隠蔽するMDR排出ポンプの役割",
     "abstract_ja": "ミトコンドリア標的型抗酸化剤SkQ1（ヴィソミチン）は、従来、超低用量のジェロプロテクターとして最適化されてきたが、近年、in vitroにおいて抗菌活性、および最近の研究ではクオラムセンシング阻害活性を有することが示されている。本総説では、この親油性カチオンが原核生物の保存された生体エネルギー機構を標的としている可能性を示す根拠をまとめ、その機序としては、膜貫通電位を消失させる脂質介在性のプロトン指向性脱共役サイクルによるものである可能性が最も高い。10年以上にわたり、この抗菌活性はグラム陰性菌において見過ごされてきた。同菌では、耐性結節分裂（RND）ファミリーの排出ポンプAcrAB-TolCによってその活性が遮蔽されているためである。このポンプを不活化すると、大腸菌の最小発育阻止濃度（MIC）は低マイクロモル範囲まで低下し、外膜の不透過性ではなく、能動的な排出が大腸菌のSkQ1に対するベースライン耐性の主決定要因であることが示唆される。この経緯は、薬剤スクリーニングにおいて排出を考慮に入れるならば、一部の非抗生物質系化学骨格を再評価する価値があることを示唆している。in vitroおよび限られた数のin vivoモデルにおいて、SkQ1はシプロフロキサシン強化パーシステル細胞およびバイオフィルムの生存率を低下させ、亜阻害濃度でオートインデューサー-2（AI-2）クオラムセンシングを抑制することが報告されている（パーシステルおよびクオラムセンシングに関するデータは単一の研究によるものである）。一方、高密度の哺乳類細胞単層膜は、in vitroにおいて抗菌濃度に耐えた。しかし、ヒトに関するデータは外用眼科用製剤に限定されており、抗菌薬としての使用に関連する薬物動態および全身安全性のデータは不足している。また、機能的なAcrAB-TolCポンプを有する野生型グラム陰性菌（臨床分離株を含む）に対する活性は、依然として実証されていない。したがって、SkQ1および関連カチオンは、細菌の生体エネルギー機構および排出を研究するための骨格およびツールであり、薬剤耐性の観点からさらなる研究を行う価値がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2063332",
+    "title": "Pyrvinium pamoate exerts anti-Nocardia activity by targeting ABC transporter permease and perturbing intracellular amino acid metabolism",
+    "abstract": "IntroductionNocardia species are opportunistic human pathogens that cause refractory nocardiosis, and the limited therapeutic options together with emerging drug resistance urgently demand new antibacterial agents. Pyrvinium pamoate (PP), a known antiparasitic drug, has previously shown potent activity against Mycobacterium tuberculosis (M.tb). Because Nocardia and M.tb share highly homologous biological features, this study aimed to investigate the anti-Nocardia effect of PP and its underlying molecular mechanism.MethodsThe in vitro antibacterial activity of PP was determined against multiple clinical isolates and reference Nocardia strains, and its inhibitory potency was compared with that of clavulanic acid (CLA) and amikacin (AMK). Morphological damage to PP-treated Nocardia was characterized. Proteomics and untargeted metabolomics were combined to screen the perturbed biological pathways, followed by targeted mass spectrometry validation. Molecular docking and surface plasmon resonance (SPR) were performed to verify the direct interaction between PP and the ABC transporter.ResultsPP significantly suppressed the growth of diverse Nocardia species in vitro, with much stronger inhibitory activity than CLA and AMK within the range of concentrations tested. PP induced obvious morphological destruction of Nocardia hyphae, including shrinkage and cell wall fracture. Multi-omics analysis indicated that PP disrupted bacterial amino acid metabolism; β-alanine was the most significantly accumulated metabolite and was negatively correlated with the expression of the ABC transporter subunits Q5YMH8 (permease) and Q5YMH9 (nucleotide-binding domain). Further assays confirmed that PP directly binds the permease subunit Q5YMH8 of this transporter with high affinity.Discussion and conclusionPP exhibits prominent anti-Nocardia activity by targeting the ABC transporter, which disturbs intracellular amino acid homeostasis and causes β-alanine accumulation. This work identifies PP as a promising candidate agent for anti-nocardiosis therapy.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2063332",
+    "date": "2026-12-21",
+    "authors": "Rui Zheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2063332",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7247,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2063332"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1d9e2f99a7e68bdf1ebcb3165b4a0974e2b844c868ada929ce4a36d0461e0219",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:38:23.759163+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1f35e327e397bddb8edd220469ba8e8b8c5d42d9f102e8ce8262af85bf81b8e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T09:38:23.759163+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Pyrvinium pamoateは、ABCトランスポーターパーミアーゼを標的とし、細胞内アミノ酸代謝を撹乱することで抗ノカルジア活性を発揮する。",
+    "abstract_ja": "はじめにノカルジア属菌は、難治性ノカルジア症を引き起こす日和見性ヒト病原体であり、治療選択肢が限られていることに加え、薬剤耐性の出現により、新たな抗菌薬が急務となっている。既知の抗寄生虫薬であるパルモ酸ピルビニウム（PP）は、これまでに結核菌（M.tb）に対して強力な活性を示してきた。ノカルジア属菌と結核菌は高度に相同な生物学的特徴を有するため、本研究ではPPの抗ノカルジア効果とその根底にある分子機構を解明することを目的とした。方法PPのin vitroにおける抗菌活性を複数の臨床分離株および参照ノカルジア株に対して評価し、その阻害能をクラブラン酸（CLA）およびアミカシン（AMK）と比較した。PP処理を施したノカルジア属菌の形態学的損傷を特性評価した。プロテオミクスと非標的メタボロミクスを組み合わせて撹乱された生物学的経路をスクリーニングし、続いて標的質量分析による検証を行った。分子ドッキングおよび表面プラズモン共鳴（SPR）を行い、PPとABCトランスポーターとの直接的な相互作用を検証した。結果PPはin vitroにおいて多様なノカルジア属菌の増殖を有意に抑制し、試験した濃度範囲においてCLAおよびAMKよりもはるかに強力な阻害活性を示した。PPは、収縮や細胞壁の断裂を含む、ノカルジア菌糸の顕著な形態学的破壊を誘発した。マルチオミクス解析により、PPが細菌のアミノ酸代謝を阻害することが示された。β-アラニンが最も有意に蓄積した代謝物であり、ABCトランスポーターサブユニットQ5YMH8（パーミアーゼ）およびQ5YMH9（ヌクレオチド結合ドメイン）の発現と負の相関を示した。さらなるアッセイにより、PPがこのトランスポーターのパーミアーゼサブユニットQ5YMH8に高親和性で直接結合することが確認された。考察および結論PPはABCトランスポーターを標的とすることで顕著な抗ノカルジア活性を示し、細胞内アミノ酸恒常性を乱してβ-アラニンの蓄積を引き起こす。本研究により、PPが抗ノカルジア症治療の有望な候補薬として同定された。"
   }
 ]
