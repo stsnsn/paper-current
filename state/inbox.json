@@ -651873,5 +651873,910 @@
     "related_dois": [
       "10.24976/discov.med.202638213.236"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1995911",
+    "title": "Machine learning-supported ATR-FTIR spectroscopy for identification of clinically relevant Escherichia coli lineages and sublineages",
+    "abstract": "IntroductionAttenuated Total Reflectance Fourier-Transform Infrared (ATR-FTIR) spectroscopy combined with machine-learning (ML) offers a powerful approach for high-resolution typing of bacterial pathogens. In this study, we evaluated this approach across 20 distinct Escherichia coli lineages and sublineages belonging to 16 globally disseminated sequence types, using core genome MLST from whole genome sequencing (WGS) as a reference.MethodsA representative collection of globally relevant E. coli clinical isolates from Danish, Norwegian and Dutch national surveillance programs was analyzed using ML-supported ATR-FTIR to develop a classification pipeline. We compared different linear and non-linear supervised ML algorithms [Partial Least Squares Discriminant Analysis (PLS-DA), Random Forest (RF), and Support Vector Machines (SVM)] to assess their classification performance based on sensitivity and specificity parameters across various spectral regions and probability thresholds.ResultsWe demonstrate that an SVM model combining the carbohydrate and fingerprint spectral regions can successfully classify the 20 distinct E. coli sublineages with a 95.1% sensitivity rate. The model can successfully distinguish between related sublineages sharing identical O-types and/or serotypes, including epidemiological relevant subgroups such as the ST131 clades. External validation showed that the model struggles to classify negative control isolates that share antigenic profiles with the training set, emphasizing the need for diverse training data.ConclusionsUltimately, ML-supported ATR-FTIR spectroscopy bridges the gap between traditional typing and high-resolution genomics, providing a rapid, reagent-free, and low-cost-effective tool for proactive, realtime surveillance of globally dominant E. coli lineages and sublineages.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1995911",
+    "date": "2026-12-21",
+    "authors": "Ângela Novais",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1995911",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7233,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1995911"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2033145",
+    "title": "Chikungunya virus and the host epigenetic landscape: from infection persistence to emerging therapeutic perspectives",
+    "abstract": "Chikungunya virus (CHIKV), a mosquito-borne positive-stranded RNA virus, has become widespread globally in recent years and poses a serious threat to public health, particularly characterized by persistent symptoms such as chronic arthritis. This narrative review synthesizes current evidence on how Chikungunya virus (CHIKV) interacts with host transcriptional, chromatin, and epitranscriptomic regulatory networks during acute infection and chronic joint disease. While CHIKV replicates exclusively within cytoplasmic membrane-associated compartments and is not itself a nuclear chromatin template, viral proteins such as nsP2 and host regulatory factors (e.g., the chromatin remodeler SMARCA4 and antiviral non-coding RNAs) reshape host gene expression and immune responses. We distinguish directly demonstrated CHIKV mechanisms from cross-system hypotheses regarding post-infectious immunopathology and epigenetic memory, and critically evaluate candidate host-targeted and direct-acting antiviral strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2033145",
+    "date": "2026-12-21",
+    "authors": "Keda Chen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2033145",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7234,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2033145"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1983332",
+    "title": "Effects of nickel on growth, urease activity, and microbially induced calcium carbonate precipitation in Sporosarcina pasteurii: experimental and computational insights",
+    "abstract": "Urease-mediated microbial induced calcium carbonate precipitation (MICP) is widely used in environmental biotechnology and cementation applications. Because unease is a nickel-dependent metalloid, nickel availability can influence both enzyme function and microbial growth; however, the balance between these effects remains poorly understood. This study investigated the impact of increasing Ni2+ concentration (0–1,300 μM) on the growth, unease-associated ammonium production, and calcium carbonate precipitation of Sporosarcina pasteurii. Bacterial growth declined progressively with increasing Ni2+ concentration, with an estimated Ni2+ IC50 of 637.7 μM. In contrast, total ammonium production decreased only modestly across the tested nickel range. Consequently, biomass-normalized ammonium production increased as biomass declined; this increase primarily reflects the greater reduction in biomass relative to ammonium production and should not be interpreted as direct evidence of enhanced urease activation or production at elevated Ni2+ concentrations. Microscopic observations, supported by energy-dispersive X-ray spectroscopy (EDS) and X-ray diffracton (XRD), confirmed calcium carbonate formation, with calcite and vaterite detected in the recovered precipitates. Mineral formation was most evident at intermediate Ni2+ concentrations, whereas higher concentrations were associated with substantially reduced bacterial growth and less extensive bimeneralization. Computational analyses of UreC, UrecE, and UreG identified conserved regions and potential nickel-interaction sites; however, docking results should be regarded as exploratory predictions because conventional docking approaches have limitations in modeling transitoin-metal coordination. Overall, the findings indicate the nickel availability influences bacterial growth, urease-associated ammonium production, and biomineralization, and that effective MICP requires a balance between nickel availability and microbial viability.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1983332",
+    "date": "2026-12-21",
+    "authors": "Salwa Al-Thawadi",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1983332",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7235,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1983332"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1998260",
+    "title": "ResLit: a large-scale automated literature mining database for antimicrobial resistance",
+    "abstract": "Antimicrobial resistance (AMR) is a global health crisis that produces an enormous and rapidly expanding body of primary research literature. Efficiently navigating and synthesising this literature is critical for researchers, clinicians, and database curators; however, no resource currently provides a comprehensive, up-to-date, evidence-linked repository of AMR-relevant findings at scale. In this study, we present ResLit, an automated pipeline and publicly accessible database that mines the AMR literature to extract structured information on resistance genes, mutations, organisms, and mechanisms. From a corpus of 2 million candidate PubMed records collected using MeSH and keyword queries, a BioMistral-7B language model screened abstracts for AMR relevance, identifying 356,262 candidate papers. Full-text articles were retrieved through a multi-tier downloading pipeline yielding 117,110 full-text papers. Structured extraction was performed with Qwen3-30B in two passes: an extraction pass followed by an atomic auditor verifying every extracted entity field-by-field against the source text, with deterministic post-processing applied throughout. ResLit contains 3,008 resistance gene families and 13,437 mutations, of which 2,545 genes and 10,887 mutations were extracted from the literature by ResLit. Each entry is cross-linked to CARD, ResFinder, and the NCBI Reference Gene Catalog and assigned to four evidence tiers reflecting whether it is supported by expert curation in reference databases, by literature recovery, or by both. Cross-referencing surfaces curated entries whose supporting literature may need re-review, including allele misattributions and coordinate-system ambiguities. In a blind manual audit of 50 papers, pooled precision amongst the audited entries was 73.8% for genes and 64.6% for mutations, ranging for mutations from 94.3% in the Confirmed tier to 26.5% in the Candidate tier. ResLit supports community-driven curation by allowing researchers to review and curate the outputs of the automated pipelines, as well as contribute new findings. It is freely accessible at www.reslit.info, supporting both literature triage for microbiologists and evidence-based curation of reference databases.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998260",
+    "date": "2026-12-21",
+    "authors": "Ilias Georgakopoulos-Soares",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1998260",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "database",
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "database",
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7236,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998260"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2000630",
+    "title": "Clinical and genomic characteristics of neonatal Escherichia coli bloodstream isolates from six hospitals in Hebei, China",
+    "abstract": "Escherichia coli (E. coli) causes neonatal bloodstream infections; however, regional data on genomic characteristics remain limited. In this retrospective multicenter study, E. coli isolates (n = 23) were retrospectively collected from neonatal intensive care units (NICUs) of six hospitals in Hebei Province (November 2021–November 2022). Whole-genome sequencing (WGS) was performed to determine phylogroups, multilocus sequence types (STs), antimicrobial resistance genes, and virulence–associated genes, alongside exploratory comparisons of clinical characteristics and outcomes between B2 and non–B2 groups. We found that phylogroup B2 accounted for 69.6% of the included isolates (predominantly ST95, ST1193, and ST131). Single–nucleotide polymorphism–based phylogenetic analysis showed that the ST131 and ST1193 study isolates grouped with selected international reference genomes of the same sequence types, while four ST95 study isolates formed a separate subclade. Four infants died, including three in the B2 group (3/16, 18.8%) and one in the non–B2 group (1/7, 14.3%). Among the 22 isolates with phenotypic susceptibility results, genotype–phenotype concordance was 95.5% (95% CI, 77.2–99.9%; κ = 0.909) for gentamicin, 95.5% (77.2–99.9%; κ = 0.899) for ceftriaxone, 86.4% (65.1–97.1%; κ = 0.697) for cefepime, and 77.3% (54.6–92.2%; κ = 0.353) for ceftazidime. In a supplementary exploratory analysis using EUCAST v16.1 categories, ceftazidime concordance was 95.5% (95% CI, 77.2–99.9%; κ = 0.899). The virulence–associated genes yfcV, usp, and vat were detected more frequently in B2 isolates, whereas lpfA, air, hlyE, and eilA were detected more frequently in non–B2 isolates after FDR correction. In conclusion, this study characterizes the molecular features of 23 neonatal E. coli bloodstream isolates, with a predominance of phylogroup B2 and lineage–associated variation in virulence–associated gene carriage. Genotype–phenotype concordance varied by antimicrobial agent, and WGS–based resistance prediction cannot replace phenotypic susceptibility testing in clinical practice.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2000630",
+    "date": "2026-12-21",
+    "authors": "Li Ma",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2000630",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7237,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2000630"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2036363",
+    "title": "Surface properties and immunomodulatory abilities vary among 27 strains of the dairy bacterium Lactobacillus helveticus",
+    "abstract": "IntroductionFermented foods constitute our main source of live and active bacteria. The variety of bacteria involved in the production of fermented dairy or plant-based products constitutes a considerable source of potential probiotics. These may help counteracting the increasing incidence of immune-mediated inflammatory disease (IMIDs), in developed and industrialized countries. Live biotherapeutic products (LBPs), including beneficial bacterial strains, generally recognized as safe (GRAS), and with the qualified presumption of safety (QPS) status, are investigated for their ability to modulate the immune response and inflammation, at the intestinal level, for example. The lactic acid bacterium Lactobacillus helveticus, a well-known starter used in the manufacture of various cheeses (e.g. Swiss-type cheeses such as Emmental), is among the immunomodulatory candidates whose surface layer is believed to be involved in bacteria-host interactions.MethodsWe have investigated the surface properties in 27 strains of L. helveticus, analysed the composition of their surface layer using proteomics and evaluated their immunomodulatory properties using human immune cells.ResultsSurface properties are highly strain-dependent, within the species L. helveticus. Self-aggregation and zeta potential varied between strains, and so did immunomodulation. The nature, size and quantity of surface layer proteins also varied. Removal of the surface layer dramatically altered surface and immunomodulatory properties. Among the various surface layer proteins identified by proteomics, the abundance of three specific molecular species was shown to be linked to the induction of the modulatory IL-10 in human immune cells.DiscussionElucidating interactions of these proteins with immune cells will give further insight into such immunomodulatory effects. This work opens new perspectives for the use of L. helveticus and of its postbiotic fractions such as surface layer proteins as a means of preventing IMIDs, or as an adjuvant in their therapeutic treatment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2036363",
+    "date": "2026-12-21",
+    "authors": "Gwénaël Jan",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2036363",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7238,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2036363"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1937463",
+    "title": "Herbicides, the soil microbiome and antibiotic resistance",
+    "abstract": "Herbicides account for the largest share of global pesticide use, and their residues are now common in agricultural soils. Several herbicides act on metabolic targets shared with microorganisms or alter root exudation and can therefore influence the soil and rhizosphere microbiomes that underpin nutrient cycling and plant health. This mini-review evaluates the evidence for four widely used herbicides: glyphosate, atrazine, 2,4-dichlorophenoxyacetic acid (2,4-D), and paraquat. Single applications at label rates generally cause small or transient changes in community composition and enzyme activity, whereas repeated applications, supra-field doses, and sensitive functional groups show larger responses. The most consistent findings are suppression of arbuscular mycorrhizal fungi by glyphosate and functional shifts under repeated atrazine use, including enrichment of degrader populations and changes in nitrogen-cycling genes. A smaller body of work indicates that sublethal herbicide exposure can raise antibiotic tolerance through efflux pump induction, promote conjugative plasmid transfer in laboratory assays, and enrich antibiotic resistance genes and mobile genetic elements in soil microcosms. Tolerance, gene abundance, and dissemination are distinct outcomes; however, this evidence rests on few primary studies, often at concentrations above those expected in arable topsoil. The soil virome is a possible but untested route for the spread of degradation and resistance genes. We argue that microbial risk assessment for pesticides should include resistome endpoints, test commercial formulations under repeated, field-realistic exposure, and extend long-term field trials to tropical and paddy soils.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1937463",
+    "date": "2026-12-21",
+    "authors": "Arshia Rana",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1937463",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microorganism",
+        "microorganisms",
+        "virome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7239,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1937463"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2045038",
+    "title": "Parallel differentiation of rhizome microbiomes and saponins across Paris taxa",
+    "abstract": "Steroidal saponins are major bioactive constituents of Paris rhizomes, yet their relationships with rhizome endophytic communities across different Paris materials remain poorly understood. We profiled bacterial and fungal communities in 58 surface-sterilized rhizome samples from five Paris materials grown at the same simulated-wild cultivation site and measured Saponin I, Saponin VI and Saponin VII in 30 paired samples. Both bacterial and fungal community composition and saponin profiles differed among materials. Across the paired samples, the ten microbial features identified through differential-abundance analyses showed significant overall correspondence with the saponin profiles. This correspondence was no longer significant after material identity was taken into account. The broader community-level analyses further showed that, after accounting for material differences, neither bacterial nor fungal community composition was significantly associated with saponin profiles. These findings suggest that differences among Paris materials are reflected in both their rhizome microbiomes and saponin profiles and that material identity is important when interpreting relationships between the two.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2045038",
+    "date": "2026-12-21",
+    "authors": "Shiqiang Cheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2045038",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7240,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2045038"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2044847",
+    "title": "Antimicrobial resistance, transmission adaptation, and One Health control of Yersinia pestis: mechanisms, detection, and interventions",
+    "abstract": "Plague, caused by Yersinia pestis, remains a re-emerging zoonosis and a biodefense priority. Taking antimicrobial resistance (AMR) as the central theme, this narrative review addresses four interconnected questions: (i) the current standard of antimicrobial therapy and stewardship baseline; (ii) the epidemiology, genetic mechanisms, and clinical impact of AMR relative to standard treatments; (iii) how resistance and virulence traits intersect with flea-borne transmission and host adaptation; and (iv) how detection, surveillance, and tiered One Health interventions can be integrated to mitigate AMR risk. We synthesized evidence from natural-focus surveillance, whole-genome sequencing (WGS) and plasmid studies, experimental infection models, rapid diagnostics, and preclinical and clinical intervention studies. The central conclusion is that most historical and globally surveyed Y. pestis strains remain susceptible to first-line agents, but mobile resistance elements such as IncC (historically IncA/C) plasmids, chromosomal rpsL mutations, efflux and regulatory changes, and tolerance phenotypes leave a narrow but genuine window in which surveillance, rapid susceptibility testing, and stewardship can still pre-empt treatment failure. We present an integrated One Health framework that unifies pathogen monitoring, vector and host surveillance, rapid susceptibility testing, antibiotic stewardship, vaccine development, and cross-sectoral coordination, and propose a two-tier, resource-adapted minimum surveillance package for Y. pestis AMR. Priority knowledge gaps requiring prospective empirical validation are explicitly identified.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2044847",
+    "date": "2026-12-21",
+    "authors": "Yiquan Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2044847",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7241,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2044847"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2031118",
+    "title": "Identification of antibodies with non-overlapping neutralization sites that target foot-and-mouth disease virus serotype A",
+    "abstract": "IntroductionFoot-and-mouth disease virus (FMDV) serotype A exhibits extensive antigenic variation that frequently causes vaccine mismatches and failures, highlighting the need for vaccines capable of eliciting broadly neutralizing antibodies. We previously reported two bovine-derived monoclonal antibodies, W151 and W153, with intraserotype A cross-neutralizing activity; however, their target epitopes and molecular neutralization mechanisms remained undefined.MethodsCryo-electron microscopy structures of FMDV A/WH/CHA/09 in complex with single-chain variable fragments of W151 and W153 were determined. Enzyme-linked immunosorbent assay, microneutralization assays, selection of neutralization escape mutants, sequence alignment, structural footprint analysis, and integrin-binding clash analyses were also performed.ResultsW151 recognized a novel conformational epitope spanning the BC/HI-loops of VP2 (antigenic site 2; VP2 D68, D72, K73, and Q196) and the GH-loop of VP1 (antigenic site 1; VP1 G147). W151 escape mutants carried substitutions in VP2 D72E/K73R and VP1 G147. W153 bound around the icosahedral five-fold axis and contacted the CD-loop and C-terminus of VP1 from two adjacent protomers. The key residues responsible for broad intraserotype neutralization by W153 were identified as VP1 H57, Q58, H59, K209, and Q210, and escape mutants Q58R and K209Q confirmed this site. The W151 and W153 epitopes were non-overlapping, and W153 efficiently neutralized the W151-escape mutant. Both antibodies likely neutralize FMDV by competitively inhibiting virus–integrin αvβ6 interaction.DiscussionThese findings identify two novel, non-overlapping neutralization sites that can induce potent cross-neutralizing antibodies within serotype A in bovine. The key residues are highly conserved among representative FMDV serotype A strains, providing critical structural insights for the structure-based design of next-generation FMDV vaccines with enhanced cross-protective potential and for antibody combination strategies to reduce viral escape.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2031118",
+    "date": "2026-12-21",
+    "authors": "Kun Li",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2031118",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7242,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2031118"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2014496",
+    "title": "Dynamics of microbial community on winery floors in three Portuguese wineries",
+    "abstract": "Winery environments harbor diverse microbial communities that contribute to ecosystem functioning and microbial community dynamics within wine-production environments. This study investigated the temporal and spatial dynamics of bacterial and fungal communities associated with winery floor surfaces in three Portuguese wine regions (Douro, Vinhos Verdes and Alentejo) over two consecutive vintages. A total of 108 floor samples were collected before and after harvest and characterized using high-throughput sequencing of bacterial 16S rRNA gene and fungal ITS amplicons. Community composition, diversity, predicted functional profiles and co-occurrence patterns were evaluated. Harvest period emerged as the primary factor shaping both bacterial and fungal communities, driving consistent changes in community composition and diversity across wineries. Winery identity also contributed to microbial differentiation, supporting the existence of winery-specific microbial signatures, whereas sector-related effects were more evident for fungal than bacterial communities. Despite substantial taxonomic turnover, predicted functional profiles remained comparatively stable, suggesting a considerable degree of functional redundancy. Co-occurrence network analyses further suggested differences of microbial associations between pre- and post-harvest periods, indicating that seasonal winery activities influence not only community composition but also community structure. This study demonstrates that winery floor microbiomes are dynamic yet functionally conserved ecosystems shaped by the interaction between resident microbial populations and harvest-associated inputs, among others. The results identify harvest-related processes as key drivers of microbial community assembly and support the existence of winery-specific microbial signatures and highlight the influence of harvest-associated activities on microbial community assembly.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2014496",
+    "date": "2026-12-21",
+    "authors": "Ana Sampaio",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2014496",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7243,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2014496"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1978435",
+    "title": "Allele dosage tuning of aroma metabolism in polyploid Saccharomyces cerevisiae",
+    "abstract": "Polyploid industrial yeasts are attractive production hosts but remain difficult to engineer because allele redundancy and limited fertility hinder systematic pathway modulation. We combined analogue selection, breeding, and adaptive laboratory evolution in a sporulation-competent tetraploid kveik strain. Analogue selection yielded spontaneous resistant variants without induced mutagenesis. This approach generated strains with defined mutant allele dosages for feedback-insensitive LEU4, ARO4, and TYR1 alleles, enabling evaluation of their associations with aroma metabolism individually and in combination. Selection with trifluoroleucine (TFL) and p-fluorophenylalanine (PFP) enabled pathway-specific modulation. TFL targeted branched-chain amino acid metabolism via feedback-insensitive LEU4 variants, while PFP targeted the aromatic pathway through mutations in ARO4 and TYR1. Increased mutant allele dosage was associated with stepwise increases in higher alcohol production, supporting allele dosage as a tunable parameter for aroma metabolism. However, acetate ester formation did not consistently scale with precursor levels, particularly in strains carrying two copies of LEU4 mutant alleles, indicating downstream limitations. Within the aromatic pathway, increasing mutant allele abundance (25%–50%) revealed differences between individual steps of the pathway: ARO4 enhanced both 2-phenylethanol and 2-phenylethyl acetate, whereas TYR1 primarily increased 2-phenylethanol. The highest 2-phenylethyl acetate production among the strains generated by single-analogue selection and breeding was achieved by combining ARO4 and TYR1 deregulation, with one mutant copy at each locus. Sequential selection enabled simultaneous deregulation of aromatic and branched-chain pathways. Segregant analysis yielded a positive estimate for the association between the FAS1 V1120L variant and caprylic acid concentration, but the evidence remained inconclusive after multiple comparisons. These results support combining analogue selection, breeding and adaptive laboratory evolution to generate polyploid industrial yeast with different mutant allele dosages and aroma metabolite profiles.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1978435",
+    "date": "2026-12-21",
+    "authors": "Rosa Garcia Sanchez",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1978435",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7244,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1978435"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2025080",
+    "title": "Evaluation of chemical storage additives for human virome characterization reveals subject-specific profile drivers",
+    "abstract": "The human virome is a vast and largely uncharted feature of the human microbiome. A major goal of the National Institutes of Health (NIH) Human Virome Program (HVP) is to catalog commensal viruses in healthy human tissues across diverse groups and the lifespan. Chemical storage additives are commonly used in molecular biology for preserving cellular, nucleic acid and protein integrity of human and mammalian tissues. However, the use of additives, such as glycerol, RNAlater, protease inhibitor cocktails (PIC), viral transport media (VTM), and others, for preserving virome signatures embedded in human tissues/body fluids has not been comprehensively explored. Here, we characterized human viromes using eukaryotic viral enrichment-sequencing of nucleic acids isolated from tissues spanning the human oral-gut-brain axis to determine the effects of commonly used, commercial storage additives on viral signatures. Our findings indicate that, while most additives did not negatively affect the ability to generate virome data, there were some potentially challenging combinations of specimen and additive type that may inhibit DNA/RNA yields, and their subsequent virome profiles, after extraction. Importantly, virome profiles remained highly individualized regardless of the storage additive used, suggesting that biological variation and not storage additive is the primary driver of viral community composition.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2025080",
+    "date": "2026-12-21",
+    "authors": "Yvonne L. Hernandez-Kapila",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2025080",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "viral",
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7245,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2025080"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1984557",
+    "title": "From mitochondrial antioxidant to antimicrobial agent: a historical perspective of SkQ1 (Visomitin) and the role of MDR efflux pumps in masking antibacterial activity and resistance",
+    "abstract": "The mitochondria-targeted antioxidant SkQ1 (Visomitin), historically optimized as an ultra-low dose geroprotector, has recently been shown to possess antibacterial and, in a recent study, anti-quorum-sensing activity in vitro. This review summarizes the evidence that this lipophilic cation may target the conserved bioenergetic machinery of prokaryotes, most likely by a lipid-mediated protonophoric uncoupling cycle that dissipates the transmembrane electric potential. For more than a decade, this antibacterial activity remained unnoticed in Gram-negative bacteria, where it is masked by the resistance-nodulation-division (RND)-family efflux pump AcrAB-TolC. Inactivation of the pump lowers the minimum inhibitory concentration (MIC) for E. coli to the low micromolar range, indicating that active efflux, rather than outer membrane impermeability, is the main determinant of the baseline resistance of E. coli to SkQ1. This history suggests that some non-antibiotic chemical scaffolds may deserve re-evaluation if efflux is taken into account in drug screening. In vitro, and in a limited number of in vivo models, SkQ1 has been reported to reduce the viability of ciprofloxacin-enriched persister cells and biofilms and to suppress autoinducer-2 (AI-2) quorum sensing at sub-inhibitory concentrations (the persister and quorum-sensing data come from a single study), while dense mammalian cell monolayers tolerated antibacterial concentrations in vitro. However, human data are limited to a topical ophthalmic formulation, pharmacokinetic and systemic safety data relevant to antibacterial use are lacking, and activity against wild-type Gram-negative bacteria (including clinical isolates) with a functional AcrAB-TolC pump remains to be demonstrated. SkQ1 and related cations are therefore scaffolds and tools for studying bacterial bioenergetics and efflux, whose further study is warranted in the context of antimicrobial resistance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1984557",
+    "date": "2026-12-21",
+    "authors": "Marina V. Karakozova",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1984557",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7246,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1984557"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2063332",
+    "title": "Pyrvinium pamoate exerts anti-Nocardia activity by targeting ABC transporter permease and perturbing intracellular amino acid metabolism",
+    "abstract": "IntroductionNocardia species are opportunistic human pathogens that cause refractory nocardiosis, and the limited therapeutic options together with emerging drug resistance urgently demand new antibacterial agents. Pyrvinium pamoate (PP), a known antiparasitic drug, has previously shown potent activity against Mycobacterium tuberculosis (M.tb). Because Nocardia and M.tb share highly homologous biological features, this study aimed to investigate the anti-Nocardia effect of PP and its underlying molecular mechanism.MethodsThe in vitro antibacterial activity of PP was determined against multiple clinical isolates and reference Nocardia strains, and its inhibitory potency was compared with that of clavulanic acid (CLA) and amikacin (AMK). Morphological damage to PP-treated Nocardia was characterized. Proteomics and untargeted metabolomics were combined to screen the perturbed biological pathways, followed by targeted mass spectrometry validation. Molecular docking and surface plasmon resonance (SPR) were performed to verify the direct interaction between PP and the ABC transporter.ResultsPP significantly suppressed the growth of diverse Nocardia species in vitro, with much stronger inhibitory activity than CLA and AMK within the range of concentrations tested. PP induced obvious morphological destruction of Nocardia hyphae, including shrinkage and cell wall fracture. Multi-omics analysis indicated that PP disrupted bacterial amino acid metabolism; β-alanine was the most significantly accumulated metabolite and was negatively correlated with the expression of the ABC transporter subunits Q5YMH8 (permease) and Q5YMH9 (nucleotide-binding domain). Further assays confirmed that PP directly binds the permease subunit Q5YMH8 of this transporter with high affinity.Discussion and conclusionPP exhibits prominent anti-Nocardia activity by targeting the ABC transporter, which disturbs intracellular amino acid homeostasis and causes β-alanine accumulation. This work identifies PP as a promising candidate agent for anti-nocardiosis therapy.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2063332",
+    "date": "2026-12-21",
+    "authors": "Rui Zheng",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2063332",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7247,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2063332"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02571-x",
+    "title": "Mapping thermal adaptation landscapes of core Daqu microbiota to temperature-centric successional assembly",
+    "abstract": "Background\n                     The assembly mechanisms of microbial communities in extreme environments have always been a central topic in microbial ecology research. Although humans have utilized Daqu for millennia, the mechanisms governing bioheat-driven assembly of core microbiota in Daqu starter remain elusive. To bridge this knowledge gap, this study focuses on: (i) Whether core taxa persistently exist in Daqu from distinct geographic origins and fermentation processes; (ii) How temperature regulates the hierarchical assembly of Daqu’s core microbial communities; (iii) The intrinsic mechanisms underlying temperature-driven microbial succession during Daqu fermentation. Through integrating biogeographic analysis of 367 Daqu samples stratified by peak fermentation temperature (45–65 °C) and combining cultivation-based validation experiments, temperature-centric assembly principles were deciphered.\n                  \n                     Results\n                     Our findings indicate that temperature exerted the strongest selection on community structure (P  1%), occurrence frequency (> 50%), and niche width (> 4), with 61 bacterial and 13 fungal dominant Amplicon Sequence Variants (ASVs) partitioned into four thermal zones (45–50 °C, 50–55 °C, 55–60 °C, 60–65 °C). Experimental quantification of cardinal temperatures (Tmin/opt/max) for 23 isolates representing all core genera, combined with literature data from 311 type strains, resolved a thermal trait continuum delineating four thermal guilds: Eurythermal mesophiles (psychrotolerant) (Saccharomycopsis, Aspergillus, Pantoea, Weissella) colonizing 4–37 °C niches; Moderately eurythermal mesophiles (Pediococcus, Lactobacillus, Saccharopolyspora) growing within 15–40 °C; Eurythermal mesophiles (thermotolerant) (Bacillus, Staphylococcus, Lentibacillus, Scopulibacillus, Streptomyces) mediating metabolic transitions (15–50 °C); Moderately eurythermal thermophiles (Kroppenstedtia, Thermoactinomyces, Thermoascus, Thermomyces) requiring sustained high temperatures (30–60 °C) for key enzymatic steps. Succession tracking confirmed dynamic guild alignment with thermal shifts, demonstrating that thermal niches hierarchically filter microbiota assembly.\n                  \n                     Conclusions\n                     Our study reveals how temperature orchestrates the hierarchical assembly of the core microbiota, ultimately steering community succession. This discovery demonstrates the potential to optimize fermentation microbiome structure through predictive manipulation of abiotic parameters. Collectively, these insights lay the groundwork for improving between-batch reproducibility and enhancing flavor complexity in fermented food production.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02571-x",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02571-x",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Bacillus",
+        "Streptomyces",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7248,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s40168-026-02571-x"
+    ]
+  },
+  {
+    "id": "10.1186/s40793-026-00997-2",
+    "title": "Ecological factors structure bacteria-virus cooccurrence in plants",
+    "abstract": "Background\n                     The interactions among microorganisms that share a host have important consequences for pathogen epidemiology and evolution. However, little is known about non-random and random associations among microorganisms and the structuring of these communities across ecosystems.\n                  \n                     Results\n                     We use a meta-transcriptomic approach to analyse bacteria-virus associations in 119 plant species from plant communities of four habitats that characterise an ecosystem subject to different levels of disturbance. Non-random associations (i.e., cooccurrences) between bacteria and viruses were detected in 23% of 323 libraries analysed. Cooccurrence prevalence differed among habitats, indicating that habitat heterogeneity is a factor in shaping bacteria-virus cooccurrence. When extrinsic factors associated with habitat, site and host were accounted for, it was found that about 50% of cooccurrences were explained. However, bacteria and virus community structures responded differently to variation in plant community composition, that was a negligible factor in cooccurrence.\n                  \n                     Conclusions\n                     These findings suggest that bacteria-virus cooccurrence depends on multiple factors, including specificities of bacteria and viruses for host plants and each other, and underlie facilitative or antagonistic interactions. This large-scale study of bacteria-virus cooccurrence in plants significantly contributes to understanding mechanisms that determine their community ecology in nature.",
+    "journal": "Environmental Microbiome",
+    "doi": "10.1186/s40793-026-00997-2",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40793-026-00997-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microorganism",
+        "microorganisms",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40793",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7249,
+    "collected_at": "2026-12-21T09:01:46.172178+00:00",
+    "collected_date": "2026-12-21",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40793"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s40793-026-00997-2"
+    ]
   }
 ]
