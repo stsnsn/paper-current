@@ -440904,5 +440904,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "家畜における遺伝子型から表現型への研究のためのin vitroシステム：機能的ゲノムスクリーニングから機構的知見まで",
     "abstract_ja": "家畜における遺伝子型－表現型（G2P）研究は、深層ゲノムアノテーション、マルチオミクス、およびAIを活用した予測により、変異体、調節機構、および細胞経路を大規模に同定できる段階に移行したが、因果関係の検証が依然として大きなボトルネックとなっている。培養細胞からオルガノイド、高度なモデルに至るin vitro細胞系は、レポーターアッセイやCRISPRベースの摂動を用いて、変異体の影響や表現型を検証するための制御された環境を提供する。本稿では、宿主－病原体相互作用、環境に応じた遺伝子型応答、栄養および宿主－微生物叢相互作用、ならびに適応とレジリエンスの比較研究への応用を検討し、in vivo–in vitro–in silicoデータを機構的なG2Pワークフローに統合するための優先事項を概説する。"
+  },
+  {
+    "id": "10.1093/femsyr/foag070",
+    "title": "Tandem-array shortening in short-read yeast assemblies: a per-locus reliability atlas",
+    "abstract": "AbstractTandem repeats are common in yeast genes encoding cell-surface proteins and can be difficult to resolve in short-read assemblies. We compared gene spans in paired short-read and long-read assemblies of 79 Saccharomyces cerevisiae isolates. We projected reference gene boundaries through flanking anchor alignments at 4714 loci. In the 29 reference-defined array genes, the short-read span was shorter in 460/1376 measurable comparisons (33.4%), compared with 6479/345,903 (1.9%) in 4678 control genes. Shortening occurred in 335/476 array comparisons whose short-read span contained an assembly gap (70.4%) and in 125/900 with a gap-free span (13.9%). Among comparisons measurable on the long-read side, the short-read span could not be measured in 452/1828 array comparisons and 11,434/357,337 controls. In 21 long-read assembly pairs, 19/524 measurable array comparisons had a shorter span in the designated comparison direction. In 276 additional isolates, the ranking of 22 array loci by shortening frequency was preserved (Spearman ρ = 0.96). The atlas reports shortening and measurement failure separately for each locus to guide sequence validation.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag070",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag070/9263743?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7260,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsyr/foag070"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3239fe023290db20a4f55e4a8a0fb188b69cb1c2cf178aa33abd7c5512099767",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99b48d0450db32e7e0536894b94333f8ff08712e4d7314c2e61b0343650c29b5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ショートリード酵母アセンブリにおけるタンデムアレイ短縮：遺伝子座ごとの信頼性アトラス",
+    "abstract_ja": "要旨タンデムリピートは、細胞表面タンパク質をコードする酵母遺伝子に多く見られ、ショートリードアセンブリでは解析が困難な場合がある。我々は、79株のSaccharomyces cerevisiae分離株のペアとなったショートリードおよびロングリードアセンブリにおける遺伝子スパンを比較した。4,714箇所の遺伝子座において、隣接アンカーアライメントを用いてリファレンス遺伝子境界を投影した。リファレンス定義済みのアレイ遺伝子29件のうち、測定可能な比較においてショートリードスパンが短かったのは460/1,376件（33.4%）であり、対照遺伝子4,678件では6,479/345,903件（1.9%）であった。短縮は、ショートリードスパンにアセンブリギャップを含むアレイ比較476件中335件（70.4%）、およびギャップのないスパンを持つ比較900件中125件（13.9%）で認められた。ロングリード側で測定可能な比較のうち、4,528件のアレイ比較および11,434件の対照遺伝子357,337件において、ショートリードスパンを測定できなかった。21組のロングリードアセンブリペアでは、測定可能なアレイ比較524件中19件において、指定された比較方向のスパンが短かった。さらに276株の分離株では、短縮頻度による22箇所のアレイ遺伝子座の順位が維持されていた（Spearman ρ = 0.96）。本アトラスでは、配列バリデーションの指針とするため、各遺伝子座について短縮と測定失敗を個別に報告している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1961801",
+    "title": "Groundwater environmental microbiome response to biostimulation and bioaugmentation as remedies for chlorinated solvent contamination",
+    "abstract": "The North Railroad Avenue Plume (NRAP) Superfund Site is the result of tetrachloroethene (PCE) leakage from a dry-cleaning facility contaminating the sole-source aquifer for Española, and the Santa Clara Pueblo, New Mexico, United States. First discovered in 1989, the plume extended 1.2 km from the source and reached a depth of 80 m below ground surface. NRAP was declared a Superfund Site in 1999. Quantitative polymerase chain reaction (qPCR) data from 2006 indicated that the indigenous microbiome contained the chlorinated solvent-degrading microbes necessary for successful enhanced reductive dechlorination (ERD). Biostimulation efforts began in 2007. We previously reported on the use of short-read whole-metagenome sequencing (WMS) and 16S amplicon data to characterize microbiome changes prior to and up to 3.5 years after biostimulation. By 2020, 90% of the PCE at the source area was eliminated, but pockets of contamination remained. In 2024, zero-valent iron (ZVI), electron donors, and the dechlorinating consortium SDC-9 were injected, marking the first use of bioaugmentation. The environmental microbiome (e-biome) was sampled in 2023 before treatment, in 2024, 5 months after, and in 2025. WMS of all samples was subjected to read quality control and phylogenetic classification. Dehalococcoides is the most abundant taxon in SDC-9, and this dechlorinating genus increased in abundance on-site after bioaugmentation. However, it is circumstantial that this was the result of bioaugmentation with dechlorinating consortia, as biostimulation with electron donors and ZVI, the redistribution of chlorinated substrates, or the abundance of other microbes could also be responsible. Geobacter also increased in abundance but is not well-represented in SDC-9. Geobacter is capable of direct interspecies electron transfer (DIET) and is also a source of cobalamins for Dehalococcoides. The relationship of these microbes in the groundwater is consistent with those established in microcosm experiments. The microbial dark matter in the aquifer, as represented by Candidatus genera, is also capable of DIET and fills other niches. The last sample pumped from the well in 2025 had a unique phylogenetic profile that suggests that it may originate from a zone of different geological material in the aquifer. This will be tested in future e-biome sampling events.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1961801",
+    "date": "2026-12-21",
+    "authors": "Arun K. Wahi",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1961801",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7266,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.1961801"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8bf8ceac7a06637199b682a93db4322c9744ca2afb5c8f9df17bd40206c33c2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d1f5ba48b18d7863c3e6209ce0776556b52855a9e33df6eabbf87b2923ce2136",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "塩素系溶媒汚染の対策としてのバイオスティミュレーションおよびバイオオーグメンテーションに対する地下水環境マイクロバイオームの応答",
+    "abstract_ja": "ノース・レイルロード・アベニュー・プルーム（NRAP）スーパーファンドサイトは、ドライクリーニング施設からのテトラクロロエチレン（PCE）漏出により、エスパニョーラおよび米国ニューメキシコ州サンタクララ・プエブロの単一水源帯水層が汚染された結果生じたものである。1989年に初めて発見されたこのプルームは、水源から1.2 kmにわたって広がり、地表下80 mの深さまで達していた。NRAPは1999年にスーパーファンドサイトに指定された。2006年の定量的ポリメラーゼ連鎖反応（qPCR）データにより、在来の微生物叢に、強化還元脱塩素化（ERD）を成功させるために必要な塩素化溶媒分解微生物が含まれていることが示された。バイオスティミュレーションの取り組みは2007年に開始された。我々は以前、ショートリード全メタゲノムシーケンシング（WMS）および16Sアンプリコンデータを用いて、バイオスティミュレーション前および後最大3.5年までの微生物叢の変化を特性評価したことを報告している。2020年までに水源域のPCEの90%が除去されたが、汚染箇所が一部残っていた。2024年には、零価鉄（ZVI）、電子供与体、および脱塩素化コンソーシアムであるSDC-9が注入され、バイオオーグメンテーションが初めて実施された。環境微生物叢（e-biome）のサンプリングは、処理前の2023年、処理5か月後の2024年、および2025年に行われた。すべてのサンプルのWMSデータに対してリード品質管理および系統分類が行われた。DehalococcoidesはSDC-9において最も豊富な分類群であり、この脱塩素化属はバイオオーグメンテーション後に現地内で増加した。しかし、これが脱塩素化コンソーシアムによるバイオオーグメンテーションの結果であるとは状況証拠的であり、電子供与体やZVIによるバイオスティミュレーション、塩素化基質の再分配、あるいは他の微生物の存在も要因となり得る。Geobacterも増加したが、SDC-9において十分に代表されていない。Geobacterは直接的な種間電子伝達（DIET）が可能であり、Dehalococcoidesにとってのコバラミン源でもある。地下水におけるこれらの微生物の関係は、マイクロコスム実験で確立されたものと一致している。Candidatus属に代表される帯水層内の微生物ダークマターもDIETが可能であり、他のニッチを埋めている。2025年に井戸から汲み出された最後のサンプルは固有の系統プロファイルを示しており、これは帯水層内の異なる地質物質のゾーンに由来する可能性を示唆している。この点については、今後のe-biomeサンプリング調査で検証される予定である。"
+  },
+  {
+    "id": "10.1186/s13059-026-04391-6",
+    "title": "ZipStrain enables rapid and precise strain-resolved metagenomics",
+    "abstract": "Strain-resolved metagenomics characterizes microbial communities at nucleotide-level resolution, enabling researchers to differentiate identical organisms from closely related ones and characterize population structure and gene-content variation. Here, we introduce ZipStrain, a program that performs highly accurate strain-resolved metagenomics up to three orders of magnitude faster than available methods while offering superior RAM management. Applied to a dataset of 2,754 samples spanning human populations, ZipStrain identifies a strain-sharing gradient across social relationships, reveals striking variation in clonal structure across bacteria and bacteriophages, and pinpoints genes whose nucleotide identity deviates from genome-wide expectations. ZipStrain is distributed as an open-source Python package and accompanying Nextflow pipeline.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04391-6",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04391-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacteriophage",
+        "bacteriophages",
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "method",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7275,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s13059-026-04391-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d40bc116e48f09ce14cc62d9873aac4f14020cd37913300939fb617af0534b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae88f75be8c3013befc7c6a23760c56362dbb9f86de54d3d8babbbafa130c216",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ZipStrainは、迅速かつ高精度なひずみ分解メタゲノミクスを可能にする。",
+    "abstract_ja": "菌株分解メタゲノミクスは、ヌクレオチドレベルの分解能で微生物群集を特性評価し、研究者が同一の生物と近縁な生物を区別し、集団構造や遺伝子内容の変動を特性評価することを可能にする。本稿では、既存の手法よりも最大3桁高速かつ優れたRAM管理機能を備えた、高精度な菌株分解メタゲノミクスを実行するプログラムZipStrainを紹介する。ヒト集団にわたる2,754サンプルのデータセットに適用したところ、ZipStrainは社会的関係にわたる菌株共有勾配を特定し、細菌とバクテリオファージ間で顕著なクローン構造の変動を明らかにするとともに、ヌクレオチド同一性がゲノム全体の予測から逸脱する遺伝子をピンポイントで特定した。ZipStrainは、オープンソースのPythonパッケージおよび付随するNextflowパイプラインとして配布されている。"
+  },
+  {
+    "id": "10.1101/gr.282431.126",
+    "title": "Activator-binding domains are required but insufficient for Med15 recruitment to UAS, revealing a critical role for its disordered C-terminus in directing genome targeting",
+    "abstract": "The Mediator complex is a conserved transcriptional coactivator that bridges transcription factors (TFs) with the core transcriptional machinery. In budding yeast, TFs recruit the Mediator to upstream activation sequences (UASs) by interacting with three activator-binding domains (ABDs) within the Med15 tail subunit. However, these ABD-TF interactions exhibit relatively low affinity, raising the question of whether they fully account for Med15 recruitment in vivo. Here, we address this question by combining genome-wide profiling with systematic mutational analysis. We demonstrate that while the three ABDs are collectively required for Med15 recruitment, they are not individually required and are not sufficient to specify the genomic binding pattern of Med15. Instead, removal of an intrinsically disordered C-terminal redistributes Med15 occupancy across UASs. Notably, C-terminal truncation alters Med15 binding even at TF-depleted regions, and these effects are recapitulated by deleting Med2 or Med3, which further stabilize TF-dependent recruitment. Together, these findings support a dual mechanism of Med15 UAS recruitment, whereby TF-ABD recruitment is directed and stabilized by C-terminal mediated interactions.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282431.126",
+    "date": "2026-12-18",
+    "authors": "Aileen Cohen",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/18/gr282431126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7272,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1101/gr.282431.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a47448be4e8e5b66cf7a36db6e20eb94cbfa6df200b94001a4ced91797ab436b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "92c5fc0519bc68d3b4b4fdbe4a0d97ffcddd0f3e20d22f48706c164116d6a7c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:40:56.380000+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アクチベーター結合ドメインはMed15のUASへの動員に必須ではあるものの、それだけでは不十分である。このことは、ゲノムターゲティングを制御する上で、その構造異常を呈するC末端が極めて重要な役割を担っていることを明らかにしている。",
+    "abstract_ja": "メディエーター複合体は、転写因子（TF）と中核的な転写機構とを橋渡しする保存された転写共活性化因子である。出芽酵母では、TFはMed15テールサブユニット内の3つの活性化因子結合ドメイン（ABD）と相互作用することで、メディエーターを上流活性化配列（UAS）へと動員する。しかし、これらのABD-TF相互作用は比較的低い親和性を示しており、生体内でのMed15動員を完全に説明できているかという疑問が生じる。本研究では、ゲノムワイドプロファイリングと系統的な変異解析を組み合わせることで、この疑問に取り組む。我々は、3つのABDが総合的にMed15動員に必要である一方で、個別には必要ではなく、Med15のゲノム結合パターンを規定するには不十分であることを示す。むしろ、天然変性のC末端を除去すると、Med15の占有がUAS間で再分配される。特筆すべきことに、C末端切断はTF枯渇領域においてもMed15結合を変化させ、これらの効果はMed2またはMed3を欠失させることで再現され、これによりTF依存的な動員がさらに安定化する。以上の知見を総合すると、Med15のUAS動員には二重の機構が存在し、TF-ABD動員がC末端介在性相互作用によって方向付けられ、安定化されていることが支持される。"
   }
 ]
