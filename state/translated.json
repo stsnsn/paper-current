@@ -441199,5 +441199,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アクチベーター結合ドメインはMed15のUASへの動員に必須ではあるものの、それだけでは不十分である。このことは、ゲノムターゲティングを制御する上で、その構造異常を呈するC末端が極めて重要な役割を担っていることを明らかにしている。",
     "abstract_ja": "メディエーター複合体は、転写因子（TF）と中核的な転写機構とを橋渡しする保存された転写共活性化因子である。出芽酵母では、TFはMed15テールサブユニット内の3つの活性化因子結合ドメイン（ABD）と相互作用することで、メディエーターを上流活性化配列（UAS）へと動員する。しかし、これらのABD-TF相互作用は比較的低い親和性を示しており、生体内でのMed15動員を完全に説明できているかという疑問が生じる。本研究では、ゲノムワイドプロファイリングと系統的な変異解析を組み合わせることで、この疑問に取り組む。我々は、3つのABDが総合的にMed15動員に必要である一方で、個別には必要ではなく、Med15のゲノム結合パターンを規定するには不十分であることを示す。むしろ、天然変性のC末端を除去すると、Med15の占有がUAS間で再分配される。特筆すべきことに、C末端切断はTF枯渇領域においてもMed15結合を変化させ、これらの効果はMed2またはMed3を欠失させることで再現され、これによりTF依存的な動員がさらに安定化する。以上の知見を総合すると、Med15のUAS動員には二重の機構が存在し、TF-ABD動員がC末端介在性相互作用によって方向付けられ、安定化されていることが支持される。"
+  },
+  {
+    "id": "10.1101/gr.282221.126",
+    "title": "Canavanine-based assay for gross chromosomal rearrangements reveals genome instability hotspots and modulating genes in fission yeast",
+    "abstract": "Gross chromosomal rearrangements are a hallmark of many diseases and cancers. The study of their biogenesis and the mechanisms underlying their formation is greatly facilitated by the availability of genetic reporter assays in model organisms. We present here a novel GCR assay developed in fission yeast, a highly relevant model for understanding genome instability related to human biology. The reporter employs canavanine counter-selection to detect GCRs within a chromosomal context. Using this assay, we identify natural hotspots for GCRs, including inverted long terminal repeats (IR-LTRs). Structural analysis of GCR events show that IR-LTR-induced GCRs mainly result in either terminal deletions with adjacent inverted duplications or repair via long-range break-induced replication (BIR). Deleting IR-LTRs reduces the GCR rate and reveals another hotspot driven by BIR between homeologous aldo/keto reductase genes on opposite arms of Chromosome I. This is the first evidence that BIR can occur in S. pombe on long tracks reaching up to 600 kb. Besides highlighting genome rearrangement hotspots, the assay also identifies regulators of genome instability in fission yeast. Loss of Nup132, a component of the nuclear pore complex, increases IR-LTRs-induced GCRs, while the budding yeast homolog Nup133 has no effect on the stability of a structurally similar IR. In contrast, disrupting djc9, which encodes a conserved histone H3-H4 binding protein, decreases GCR rates. Overall, this sensitive GCR assay enables the identification of factors that control spontaneous and fragile motif-induced chromosomal instability, including those conserved in humans but lost through evolution in other organisms.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.282221.126",
+    "date": "2026-12-18",
+    "authors": "Anissia Ait Saada1",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/18/gr282221126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7273,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1101/gr.282221.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "62f9d6bb2f125d99a0b9d2a9130291d48949e1db7bb8bca4849dc5e4c83b8cd6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c407cea05dccda9b1ea2319d34788fc27a1af3242379927320a3688be5a3a9a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カナバニンを用いた粗大染色体再編成アッセイによる分裂酵母のゲノム不安定性ホットスポットおよび調節遺伝子の同定",
+    "abstract_ja": "広範な染色体再編成は、多くの疾患やがんの特徴的な所見である。その生合成および形成の根底にあるメカニズムの研究は、モデル生物における遺伝子レポーターアッセイの利用可能性によって大きく促進されている。本稿では、ヒト生物学に関連するゲノム不安定性の理解において極めて重要なモデルである分裂酵母を用いて開発した、新規のGCRアッセイについて報告する。本レポーターは、カナバニン逆選択を用いて、染色体コンテキスト内でGCRを検出する。このアッセイを用いて、逆位長末端反復配列（IR-LTR）を含むGCRの天然ホットスポットを同定した。GCR事象の構造解析により、IR-LTR誘導性GCRは主に、隣接する逆位重複を伴う末端欠失、あるいは長距離切断誘導複製（BIR）による修復のいずれかをもたらすことが示された。IR-LTRを欠失させるとGCR率が低下し、第I染色体の対向する腕にある相同なアルド／ケト還元酵素遺伝子間に、BIRによって駆動される別のホットスポットが存在することが明らかになった。これは、S. pombeにおいて最大600 kbに及ぶ長いトラックでBIRが起こり得ることを示す初の証拠である。ゲノム再編成ホットスポットを明らかにするだけでなく、本アッセイは分裂酵母におけるゲノム不安定性の調節因子も同定する。核膜孔複合体の構成成分であるNup132の欠損はIR-LTR誘導性GCRを増加させる一方、出芽酵母のホモログであるNup133は、構造的に類似したIRの安定性に影響を与えない。対照的に、保存されたヒストンH3-H4結合タンパク質をコードするdjc9を破壊すると、GCR率は低下する。総じて、この高感度なGCRアッセイは、ヒトでは保存されているが他の生物では進化の過程で失われたものを含め、自発的かつ脆弱なモチーフ誘導性染色体不安定性を制御する因子の同定を可能にする。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag377",
+    "title": "Iron Sulfides Shape Microbial Communities and Drive Lithotrophy under Early Earth Conditions",
+    "abstract": "AbstractIron sulfides are central to understanding the origin and early evolution of life on Earth, as they may have supported life’s earliest metabolic processes. Here, we explore how complex microbial communities respond to iron sulfides under putative early Earth conditions, with the aim of identifying microbial strategies compatible with the exploitation of FeS as an energy source. We incubated microbial inocula from a marine microbial mat under anoxic, saline, and sulfide-rich conditions with three Fe(II) sources. Experimental setups were designed to promote heterotrophic, lithotrophic, and phototrophic growth, and were monitored over an 8-month period. Under heterotrophic conditions, sulfate-reducing communities rapidly precipitated FeS in the presence of dissolved Fe2+, leading to sharp declines in viability and metabolic activity within the first months. In contrast, cultures exposed to light were dominated by metabolically versatile cyanobacteria, resulting in the oxygenation of the system and the emergence of secondary communities of scavengers. The three Fe(II) sources (FeS, FeCl2 & FeCO3) had limited effect on microbial community composition. Under conditions conducive to lithotrophy, a potential Fe/S-cycling consortium was established in cultures supplemented with a methanogenic enrichment from an oilfield basin. This consortium comprised: Desulfovibrio indonesiensis, a sulfate reducer; Clostridium formicaceticum, an acetogen; Citrobacter sp., a facultative anaerobe and nitrate reducer; and three metabolically distinct fermenters (Acetomicrobium sp., Proteiniphilum sp. and Sphaerochaeta sp.). Such consortia may have sustained iron- and sulfur-cycling metabolisms in ferruginous, sulfide-rich environments on the early Earth.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag377",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag377/9263728?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "methanogen",
+        "methanogenic",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7251,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/ismeco/ycag377"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4b931d4ab27c2e0bf41bec41ffab9c2c32bb84fdfb2232559a305dad9f7d411e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c300009b35f44866688f2a37acef4ecaeb065defee2bc946bfedf9bcd713d92b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "硫化鉄は初期地球条件下で微生物群集を形成し、岩石栄養作用を促進する",
+    "abstract_ja": "要旨 硫化鉄は、生命の最初期の代謝プロセスを支えた可能性があるため、地球上における生命の起源と初期進化を理解する上で極めて重要である。本研究では、想定される初期地球の条件下において、複雑な微生物群集が硫化鉄にどのように応答するかを調査し、エネルギー源としてのFeS利用に適合する微生物戦略を特定することを目的とする。海洋微生物マット由来の微生物接種体を、無酸素、塩水、かつ硫化物に富む条件下で、3種類のFe(II)源とともにインキュベートした。実験系は、従属栄養、岩石栄養、および光栄養増殖を促進するように設計され、8か月間にわたってモニタリングされた。従属栄養条件下では、硫酸還元菌群集が溶存Fe2+の存在下でFeSを急速に沈殿させ、その結果、最初の数か月以内に生存率と代謝活性が急激に低下した。対照的に、光に曝露された培養物では代謝的に多様なシアノバクテリアが優占し、その結果、系の酸素化とスカベンジャーからなる二次群集の出現が認められた。3種類のFe(II)源（FeS、FeCl2、FeCO3）が微生物群集組成に及ぼす影響は限定的であった。岩石栄養に好適な条件下では、油田盆地由来のメタン生成濃縮物を添加した培養物において、潜在的なFe/S循環コンソーシアムが形成された。このコンソーシアムは、硫酸還元菌であるDesulfovibrio indonesiensis、酢酸生成菌であるClostridium formicaceticum、通性嫌気性かつ硝酸還元菌であるCitrobacter sp.、および代謝的に異なる3種の発酵菌（Acetomicrobium sp.、Proteiniphilum sp.、Sphaerochaeta sp.）で構成されていた。このようなコンソーシアムは、初期地球の鉄過剰かつ硫化物に富む環境において、鉄および硫黄の循環代謝を維持していた可能性がある。"
+  },
+  {
+    "id": "10.1038/s41467-026-80578-6",
+    "title": "Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants",
+    "abstract": "This study identifies committed (+)-copaborneol synthases for dendrobine biosynthesis in Dendrobium and elucidates the catalytic mechanism and evolution. Microbial production enables evaluation of lifespan-extending and lipid-reducing effects of (+)-copaborneol.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80578-6",
+    "date": "2026-12-21",
+    "authors": "Yan Liu",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80578-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7269,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1038/s41467-026-80578-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "985eae1993bfa80df488dc9893d2915eeb1eec950c5898fc95bd188758f5b119",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9efca5030753c92b9a8ffcbe8385d9507c7ea496066420d87fb346ec07eb13e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "分化的に進化したセスキテルペン合成酵素が、デンドロビウム植物におけるデンドロビン蓄積の自然変異に寄与している",
+    "abstract_ja": "本研究では、デンドロビウムにおけるデンドロビネ生合成を担う(+)-コパボルネオール合成酵素を同定し、その触媒機構と進化を解明した。微生物による生産により、(+)-コパボルネオールの寿命延長効果および脂質還元効果の評価が可能となる。"
+  },
+  {
+    "id": "10.1038/s41564-026-02556-4",
+    "title": "A fungal lipase contributes to antifungal drug tolerance via lipid remodelling in a plant pathogen",
+    "abstract": "This study identifies a stress-responsive lipase in Verticillium dahliae that remodels membrane lipids to promote antifungal tolerance and shows that targeting this mechanism through RNA interference can improve fungicide efficacy.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02556-4",
+    "date": "2026-12-21",
+    "authors": "Hui-Shan Guo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02556-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7267,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1038/s41564-026-02556-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3eb5207065ec1bc3168865ded244fc4a9c7fa697088bc305ecb9e9ff17de73f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fb9bb35039a588ab266eed1b0be5707d3667cb667f45bff699f7cde2e3060c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:44:05.301317+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "真菌リパーゼは、植物病原体における脂質リモデリングを介して抗真菌薬耐性に寄与する。",
+    "abstract_ja": "本研究では、Verticillium dahliaeにおいて膜脂質をリモデリングして抗真菌耐性を促進するストレス応答性リパーゼを同定し、この機構をRNA干渉によって標的化することで殺菌剤の有効性が向上することを示した。"
   }
 ]
