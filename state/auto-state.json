@@ -54,7 +54,7 @@
   },
   "last_local_collect": "2026-11-10T01:46:09.703825+00:00",
   "cloud_bootstrapped_at": "2026-11-06T15:23:20.121772+00:00",
-  "last_cloud_publication_check": "2026-12-20T18:56:46.306452+00:00",
+  "last_cloud_publication_check": "2026-12-21T02:34:30.670439+00:00",
   "source_collection_baseline": "2026-11-05T21:29:53.482621+00:00",
   "last_collection_attempt": "2026-12-21T02:11:53.556072+00:00",
   "collection_exit_code": "timeout",
@@ -193,6 +193,5 @@
     "budget_exhausted": true,
     "updated_at": "2026-12-21T02:11:45.891117+00:00"
   },
-  "last_publication_slot": "2026-12-21T03:12:00+09:00",
-  "pending_publication_slot": "2026-12-21T09:12:00+09:00"
+  "last_publication_slot": "2026-12-21T09:12:00+09:00"
 }

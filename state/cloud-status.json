@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T02:11:53.556072+00:00",
-  "phase": "prepared",
+  "updated_at": "2026-12-21T02:32:56.504632+00:00",
+  "phase": "built",
   "pending": 0,
   "collection_attempted": false,
   "collection_exit_code": "timeout",
@@ -27,5 +27,6 @@
     "collection_exit_code": -9,
     "budget_exhausted": true,
     "updated_at": "2026-12-21T02:11:45.891117+00:00"
-  }
+  },
+  "publication": "waiting"
 }
