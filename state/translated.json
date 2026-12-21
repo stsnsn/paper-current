@@ -440627,5 +440627,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "2024年WHO細菌優先病原体リストを踏まえたカルバペネム耐性菌のゲノム疫学および伝播リスク",
     "abstract_ja": "2024年のWHO細菌優先病原体リストにおいて、カルバペネム耐性Acinetobacter baumanniiおよびカルバペネム耐性Enterobacteralesは引き続き最優先事項である一方、カルバペネム耐性Pseudomonas aeruginosaは最優先から高優先へと移行した。これらの伝播は、細菌系統、可動性耐性因子、および医療環境や生態学的条件の相互作用を反映している。本ナラティブレビューでは、臨床、動物、食品、および環境の各領域におけるゲノム疫学、耐性と病原性の収束、および伝播リスクについて検討する。2026年10月16日までの重点的な文献更新では、Europe PMC検索、書誌学的検証、および一次研究の重点的な精査を組み合わせた。得られたエビデンスは、成功したクローンの拡大、非血縁宿主間でのカルバペネマーゼ保有プラスミドの移動、院内での持続、およびより広範なリザーバーからの繰り返しの流入という、複数のプロセスを区別している。多国間および国内研究は地理的に不均一な拡散を裏付けており、一方で分野横断的な研究は潜在的な関連性を示しているものの、伝播方向を一貫して解明するには至っていない。全ゲノムシーケンシングは潜在的な伝播の検出を向上させるが、遺伝的近接性だけでは直接的なドナー・レシピエント事象を特定することはできず、シーケンシングに基づく対照群による患者転帰の改善を示すエビデンスは依然として限られている。したがって、効果的なサーベイランスには、表現型検査、適切なゲノム解像度、縦断的なサンプリング、および紐付けられた疫学的メタデータが必要である。優先事項には、クローンとプラスミド双方のサーベイランス、感染管理措置の評価、およびワンヘルス（One Health）経路の前向き評価が含まれる。世界的なパターンは、各研究が代表するサンプリング期間、地域、および生物種の範囲内で解釈されるべきである。"
+  },
+  {
+    "id": "10.1093/femsec/fiag140",
+    "title": "Dynamics and potential origins of bacterial and fungal microbiota in apple (Malus domestica) leaf scar tissues",
+    "abstract": "AbstractUnderstanding the origins and temporal dynamics of plant-associated microbiota is critical for developing successful microbe-based interventions against biotic and abiotic stress. European apple canker (Neonectria ditissima) primarily infects through leaf scars, making these sites important targets for microbiome manipulation. In this study, 16S rRNA gene and ITS sequencing were used to investigate apple leaf scar microbiota across the growing season, different environments, and different tissue ages.Seasonal progression was the dominant factor shaping community composition, outweighing smaller effects of tissue age and host genotype. During the active growing season, bacterial biomass declined and fungal biomass increased, while bacterial and fungal alpha diversity both increased, indicating progressive community enrichment. Rootstock exposure to different environments showed that the most recent local environment strongly determined microbiome composition: leaf scars sharing a location at sampling harboured similar communities regardless of exposure history or tissue age. This indicates that airborne inoculum is a continuous and dominant source of leaf scar microbes.These findings challenge the assumption that all woody-tissue microbiomes are stable and internally derived, demonstrating instead that leaf scar microbial assembly is strongly shaped by environmental factors. Our results support the feasibility of timed microbial applications manipulating leaf scar microbiota.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag140",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag140/9263738?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7255,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsec/fiag140"
+    ],
+    "translation": {
+      "title": {
+        "hash": "172968bc15dc16943f5abedc1c962ac67e2f400ea8d803cdec7705ff76368fb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5c106afa23d87bbd42ed1023044083da46a2d327889933559a18b85e0f9ccf56",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "リンゴ（Malus domestica）の葉痕組織における細菌および真菌微生物叢の動態と潜在的な起源",
+    "abstract_ja": "要旨植物関連微生物叢の起源と時間的動態を理解することは、生物的および非生物的ストレスに対する微生物ベースの介入策を成功させる上で極めて重要である。欧州リンゴかいよう病（Neonectria ditissima）は主に葉痕を介して感染するため、これらの部位はマイクロバイオーム操作の重要な標的となる。本研究では、16S rRNA遺伝子およびITSシーケンシングを用いて、生育期間、異なる環境、および異なる組織齢にわたるリンゴ葉痕微生物叢を調査した。季節的な推移が群集組成を形成する支配的な要因であり、組織齢や宿主遺伝子型による影響よりも大きかった。活発な生育期間中、細菌バイオマスは減少し、真菌バイオマスは増加したが、細菌および真菌のα多様性はともに増加しており、群集の漸進的な富化が示された。台木を異なる環境にさらした結果、直近の局所環境がマイクロバイオーム組成を強く決定していることが示された。すなわち、サンプリング地点で同一の位置にある葉痕は、曝露履歴や組織齢に関わらず、類似した群集を有していた。このことは、空気中の接種源が葉痕微生物の継続的かつ支配的な供給源であることを示している。これらの知見は、すべての木質組織マイクロバイオームが安定しており内部的に由来するという仮定に疑問を投げかけるものであり、むしろ葉痕微生物の集合が環境要因によって強く形成されることを示している。本研究の結果は、葉痕微生物叢を操作するタイミングを制御した微生物適用の実現可能性を支持するものである。"
+  },
+  {
+    "id": "10.1093/femsyr/foag069",
+    "title": "In vitro and in vivo characterization of a new-to-nature pathway for formaldehyde assimilation in the methylotrophic yeast Komagataella phaffii",
+    "abstract": "AbstractFormolase (FLS) is a synthetic enzyme that catalyses the condensation of formaldehyde to dihydroxyacetone (DHA), enabling a linear methanol assimilation pathway. The pathway consists of methanol oxidation to formaldehyde, FLS-catalyzed conversion of formaldehyde to DHA, and ATP-dependent phosphorylation of DHA to dihydroxyacetone phosphate (DHAP). Compared to the native xylulose monophosphate (XuMP) cycle in methylotrophic yeasts, this route requires fewer enzymatic steps, eliminates xylulose 5-phosphate regeneration, and consumes only 1 mol ATP per mol DHAP.We engineered Komagataella phaffii to implement FLS-based formaldehyde assimilation by expressing peroxisome-targeted FLS-M3 variant from a methanol-inducible promoter in a XuMP-deficient background. High-copy transformants produced DHA in cell-free extracts at rates of up to 53.65 ± 2.15 µM·min−¹. In small-scale bioreactor cultivations containing methanol, the FLS-expressing strain pool showed sustained growth, whereas the XuMP⁻ parental control progressively lost biomass. The FLS pool grew at a specific growth rate of 6.9 × 10⁻⁴ h⁻¹ under methanol-based cultivation conditions.In fed-batch cultivation, strain FLSCN11 achieved a biomass yield on methanol of 0.27 ± 0.09 g·g⁻¹. Although this yield remained below that of the native XuMP pathway, these results demonstrate that a synthetic FLS-based pathway can support methanol assimilation and biomass formation in K. phaffii.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag069",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag069/9263754?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7259,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsyr/foag069"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5d6dbb5b998ddf98dafdae5e6540184a36eebbee72ec122c3f69a68ef1f9c49",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39c089d016ebc21d6de7b1714ac74980924769113ef3b8510acc4e2ce121b116",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メチル栄養酵母Komagataella phaffiiにおけるホルムアルデヒド同化の新規経路のin vitroおよびin vivoでの特性解析",
+    "abstract_ja": "要旨Formolase (FLS) は、ホルムアルデヒドからジヒドロキシアセトン (DHA) への縮合反応を触媒する合成酵素であり、直線的なメタノール資化経路を可能にする。この経路は、メタノールからホルムアルデヒドへの酸化、FLS触媒によるホルムアルデヒドからDHAへの変換、およびATP依存的なDHAからジヒドロキシアセトンリン酸 (DHAP) へのリン酸化から構成される。メチル栄養酵母における天然のキシロース一リン酸 (XuMP) 回路と比較して、この経路は酵素反応段階が少なく、キシロース-5-リン酸の再生を不要とし、DHAP 1 molあたりわずか1 molのATPしか消費しない。我々は、XuMP欠損系においてメタノール誘導性プロモーターからペルオキシソーム標的型FLS-M3変異体を発現させることで、Komagataella phaffiiにFLSベースのホルムアルデヒド資化能を付与するように改変した。高コピー形質転換体は、無細胞抽出液において最大53.65 ± 2.15 µM·min⁻¹の速度でDHAを産生した。メタノールを含む小規模バイオリアクター培養において、FLS発現株プールは持続的な増殖を示した一方、XuMP⁻親株コントロールは次第にバイオマスを喪失した。FLSプールは、メタノールベースの培養条件下で6.9 × 10⁻⁴ h⁻¹という特定の増殖速度で増殖した。流加培養において、FLSCN11株はメタノール上で0.27 ± 0.09 g·g⁻¹のバイオマス収量を達成した。この収量は天然のXuMP経路を下回るものであったが、これらの結果は、合成FLSベースの経路がK. phaffiiにおけるメタノール資化およびバイオマス形成を支え得ることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2061178",
+    "title": "Beyond PCR: MIRA-based isothermal amplification from biochemical mechanisms to emerging molecular diagnostic applications",
+    "abstract": "Isothermal nucleic acid amplification technologies have revolutionized molecular diagnostics by eliminating the requirement for complex thermal cycling equipment. Among these approaches, Multienzyme Isothermal Rapid Amplification (MIRA) has emerged as a particularly promising platform, combining rapid reaction kinetics, high sensitivity, and low operating temperatures (37–42 °C). The coordinated action of engineered recombinases, single-stranded DNA-binding proteins (SSB), and strand-displacing DNA polymerases enables exponential amplification of target sequences within 5 to 15 min. This review provides a comprehensive overview of MIRA technology, detailing its underlying biochemical mechanisms, reaction dynamics, and operational advantages over conventional PCR and other isothermal platforms, such as LAMP, RCA, and NASBA. We discuss key factors influencing amplification efficiency, including primer design, enzyme cooperation, and sample inhibitor tolerance. Furthermore, we examine current signal readout formats, ranging from real-time fluorescence and lateral flow strips to CRISPR-Cas biosensors, and highlight applications in pathogen detection, food safety, environmental surveillance, and forensic science. Finally, we address current technical challenges and explore future directions, such as microfluidic integration, digital MIRA, AI-assisted primer design, and multiplex syndromic panels, underscoring MIRA's potential to transform decentralized point-of-care diagnostics.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2061178",
+    "date": "2026-12-21",
+    "authors": "Mariarita De Felice",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2061178",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7265,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.3389/fmicb.2026.2061178"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c3c7ef0f162732faca45e30d430e5a412bb4cefb85b5ec9f128d9639527bdf72",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ca49811a0c5b8bda7fb179140d7bea4f56fd2328dd033efaa956d2bf54e832b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PCRを超えて：生化学的機構から新たな分子診断応用に至るMIRAベースの等温増幅",
+    "abstract_ja": "等温核酸増幅技術は、複雑な熱サイクル装置を不要にすることで、分子診断に革命をもたらした。こうした手法の中でも、マルチ酵素等温迅速増幅（MIRA）は、迅速な反応速度、高感度、および低動作温度（37～42 °C）を兼ね備えた、特に有望なプラットフォームとして台頭している。設計された組換え酵素、一本鎖DNA結合タンパク質（SSB）、および鎖置換型DNAポリメラーゼの協調的な作用により、標的配列を5～15分以内に指数関数的に増幅することが可能となる。本総説では、MIRA技術の包括的な概要を提示し、その根底にある生化学的メカニズム、反応ダイナミクス、および従来のPCRやLAMP、RCA、NASBAといった他の等温プラットフォームに対する運用上の優位性について詳述する。プライマー設計、酵素間の協調作用、ならびに検体阻害剤耐性など、増幅効率に影響を与える主要な要因について考察する。さらに、リアルタイム蛍光法やラテラルフローストリップからCRISPR-Casバイオセンサーに至るまで、現在のシグナル読み出しフォーマットを検討し、病原体検出、食品安全、環境監視、および法科学における応用例を紹介する。最後に、現在の技術的課題に取り組み、マイクロ流体統合、デジタルMIRA、AI支援型プライマー設計、およびマルチプレックス症候群パネルといった将来の方向性を模索し、分散型ポイントオブケア診断を変革するMIRAの可能性を強調する。"
+  },
+  {
+    "id": "10.1186/s13059-026-04392-5",
+    "title": "In vitro systems for genotype-to-phenotype research in farmed animals: from functional genomic screens to mechanistic insights",
+    "abstract": "Genotype-to-phenotype (G2P) research in farmed animals has entered a phase in which deep genome annotation, multi-omics and AI-enabled prediction can nominate variants, regulatory mechanisms and cellular pathways at scale, but causal validation remains a major bottleneck. In vitro cellular systems, from cultured cells to organoids and advanced models, provide controlled contexts for testing variant effects and phenotypes using reporter assays and CRISPR-based perturbations. Here, we examine applications to host–pathogen interactions, genotype-by-environment responses, nutrition and host–microbiota interactions, and comparative studies of adaptation and resilience, outlining priorities for integrating in vivo–in vitro–in silico data into mechanistic G2P workflows.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04392-5",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04392-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7274,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1186/s13059-026-04392-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3a356ef3f52d36b37a995e570f7b94c3e6a0aba371b4c76266d052b483d496e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9bf0967d2cd55070580c1a82501e290c37492c885f03cc5259d8bbb3afb30b05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:38:09.415351+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "家畜における遺伝子型から表現型への研究のためのin vitroシステム：機能的ゲノムスクリーニングから機構的知見まで",
+    "abstract_ja": "家畜における遺伝子型－表現型（G2P）研究は、深層ゲノムアノテーション、マルチオミクス、およびAIを活用した予測により、変異体、調節機構、および細胞経路を大規模に同定できる段階に移行したが、因果関係の検証が依然として大きなボトルネックとなっている。培養細胞からオルガノイド、高度なモデルに至るin vitro細胞系は、レポーターアッセイやCRISPRベースの摂動を用いて、変異体の影響や表現型を検証するための制御された環境を提供する。本稿では、宿主－病原体相互作用、環境に応じた遺伝子型応答、栄養および宿主－微生物叢相互作用、ならびに適応とレジリエンスの比較研究への応用を検討し、in vivo–in vitro–in silicoデータを機構的なG2Pワークフローに統合するための優先事項を概説する。"
   }
 ]
