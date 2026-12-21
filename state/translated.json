@@ -439781,5 +439781,304 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Pyrvinium pamoateは、ABCトランスポーターパーミアーゼを標的とし、細胞内アミノ酸代謝を撹乱することで抗ノカルジア活性を発揮する。",
     "abstract_ja": "はじめにノカルジア属菌は、難治性ノカルジア症を引き起こす日和見性ヒト病原体であり、治療選択肢が限られていることに加え、薬剤耐性の出現により、新たな抗菌薬が急務となっている。既知の抗寄生虫薬であるパルモ酸ピルビニウム（PP）は、これまでに結核菌（M.tb）に対して強力な活性を示してきた。ノカルジア属菌と結核菌は高度に相同な生物学的特徴を有するため、本研究ではPPの抗ノカルジア効果とその根底にある分子機構を解明することを目的とした。方法PPのin vitroにおける抗菌活性を複数の臨床分離株および参照ノカルジア株に対して評価し、その阻害能をクラブラン酸（CLA）およびアミカシン（AMK）と比較した。PP処理を施したノカルジア属菌の形態学的損傷を特性評価した。プロテオミクスと非標的メタボロミクスを組み合わせて撹乱された生物学的経路をスクリーニングし、続いて標的質量分析による検証を行った。分子ドッキングおよび表面プラズモン共鳴（SPR）を行い、PPとABCトランスポーターとの直接的な相互作用を検証した。結果PPはin vitroにおいて多様なノカルジア属菌の増殖を有意に抑制し、試験した濃度範囲においてCLAおよびAMKよりもはるかに強力な阻害活性を示した。PPは、収縮や細胞壁の断裂を含む、ノカルジア菌糸の顕著な形態学的破壊を誘発した。マルチオミクス解析により、PPが細菌のアミノ酸代謝を阻害することが示された。β-アラニンが最も有意に蓄積した代謝物であり、ABCトランスポーターサブユニットQ5YMH8（パーミアーゼ）およびQ5YMH9（ヌクレオチド結合ドメイン）の発現と負の相関を示した。さらなるアッセイにより、PPがこのトランスポーターのパーミアーゼサブユニットQ5YMH8に高親和性で直接結合することが確認された。考察および結論PPはABCトランスポーターを標的とすることで顕著な抗ノカルジア活性を示し、細胞内アミノ酸恒常性を乱してβ-アラニンの蓄積を引き起こす。本研究により、PPが抗ノカルジア症治療の有望な候補薬として同定された。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag951",
+    "title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference",
+    "abstract": "AbstractMotivationInferring gene regulatory networks (GRNs) is fundamental for elucidating cellular regulatory mechanisms and functional states. Existing approaches often overlook the directional nature of regulatory interactions and have limited ability to capture local structural motifs, constraining their performance in complex cellular contexts.ResultsTo overcome these limitations, we present MechaGRN, a mechanism-guided, directional graph neural network for GRN inference. It integrates three complementary components. First, a self-attention module captures global dependencies in high-dimensional gene expression data. Second, a direction-aware propagation mechanism explicitly models forward and reverse regulatory flows via learnable directional weights, enabling a more accurate representation of asymmetric transcription factor (TF)-target interactions. Third, a higher-order structure enhancement strategy augments the modelling of cascade and cooperative regulatory patterns. Additionally, direction-sensitive edge representations are constructed to improve the prediction of regulatory relationships. Benchmarking on multiple real-world datasets shows that MechaGRN achieves superior area under the receiver operating characteristic curve (AUROC) and competitive area under the precision-recall curve (AUPRC) compared with state-of-the-art methods, particularly under severe class imbalance. The inferred networks also display biologically plausible topological properties, underscoring both the effectiveness and interpretability of our approach.Availability and ImplementationThe source code and data are freely available at https://github.com/HaoWuLab-Bioinformatics/MechaGRN.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag951",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag951/9262567?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7261,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/bioinformatics/btag951"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b0e9b88850690b46e7b92a23ce21e887d786ab7479c2a605a5eab71cdb19951",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "327487fecf0441566fa6acb7c1e06f200d978683e614b45ee18415051405ab3f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MechaGRN: 遺伝子調節ネットワーク推論のためのメカニズム誘導型方向性グラフネットワーク",
+    "abstract_ja": "要旨動機遺伝子調節ネットワーク（GRN）の推論は、細胞の調節機構および機能状態を解明する上で不可欠である。既存の手法では、調節相互作用の方向性が軽視されがちであり、局所的な構造モチーフを捉える能力も限定的であるため、複雑な細胞コンテキストにおける性能が制約されている。結果これらの限界を克服するため、我々はGRN推論のためのメカニズム誘導型・方向性グラフニューラルネットワークであるMechaGRNを提案する。本ネットワークは、相互補完的な3つのコンポーネントを統合している。第一に、セルフアテンションモジュールが高次元の遺伝子発現データにおける大域的な依存関係を捉える。第二に、方向認識型伝播メカニズムが、学習可能な方向重みを介して正向および逆向の調節フローを明示的にモデル化し、非対称な転写因子（TF）-標的相互作用のより正確な表現を可能にする。第三に、高次構造強化戦略が、カスケード型および協調的な調節パターンのモデリングを拡張する。さらに、調節関係の予測を向上させるため、方向感受性エッジ表現を構築する。複数の実世界データセットを用いたベンチマーク評価により、MechaGRNは、特に深刻なクラス不均衡条件下において、最先端の手法と比較して優れた受信者動作特性曲線下面積（AUROC）および競争力のある適合率-再現率曲線下面積（AUPRC）を達成することが示された。また、推論されたネットワークは生物学的に妥当なトポロジカル特性を示しており、本アプローチの有効性と解釈可能性の双方を裏付けている。利用可能性と実装ソースコードおよびデータは、https://github.com/HaoWuLab-Bioinformatics/MechaGRN で無料で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1111/1462-2920.70518",
+    "title": "Genomic Signatures of Bacteria–Virus Interactions in Southern Ocean Sponge Holobionts",
+    "abstract": "Genome‐resolved metagenomics of Antarctic and Subantarctic sponges revealed shared bacterial and viral eukaryotic‐like proteins (ELPs), widespread genes associated with cold adaptation, and putative prophages encoding protein folding and nutrient utilization functions. These genomic links generate testable hypotheses for virus–bacteria interactions in polar sponge holobionts.\n\nABSTRACT\nAntarctic sponges harbour diverse microbial symbionts adapted to extreme polar conditions, yet bacteria‐virus interactions within Southern Ocean sponge holobionts remain poorly characterized. Here, shotgun metagenomics of six specimens representing Antarctic Hymeniacidon torquata and Mycale acerata and Subantarctic Mycale magellanica recovered 48 bacterial metagenome‐assembled genomes (bMAGs). Read mapping identified 17 core bMAGs (35.4%) shared across all six metagenomes. The bMAGs encoded 1802 eukaryotic‐like protein (ELP) domains, with tetratricopeptide repeats (TPR) as the most frequent eukaryotic‐like repeat (ELR) clan (37.2%) and cell wall/membrane biogenesis as the most widespread predicted functional category. Among 2174 viral contigs, Caudoviricetes predominated in H. torquata (55%–85%) and Revtraviricetes in Mycale (60.0%–64.9%). Three ELP‐associated annotations (TPR‐related, Laminin_G_3, and SET‐domain‐associated) were shared between Caudoviricetes and bMAGs. All 48 bMAGs encoded cold stress genes, including 386 predicted chaperones, while viral contigs contained 110 such genes, including GroES in three putative integrated prophages. Other putative integrated prophages also encoded the acid phosphatase PhoN and chitinase, functions possibly related to phosphorus mobilization and chitin degradation. These findings provide an exploratory genome‐resolved inventory of bacterial and viral traits potentially relevant to microbial interactions and persistence within polar sponge holobionts and generate hypotheses on the role of temperate phages in ELP‐associated genes.\n\nGenome-resolved metagenomics of Antarctic and Subantarctic sponges revealed shared bacterial and viral eukaryotic-like proteins (ELPs), widespread genes associated with cold adaptation, and putative prophages encoding protein folding and nutrient utilization functions. These genomic links generate testable hypotheses for virus–bacteria interactions in polar sponge holobionts.\n\nABSTRACT\nAntarctic sponges harbour diverse microbial symbionts adapted to extreme polar conditions, yet bacteria-virus interactions within Southern Ocean sponge holobionts remain poorly characterized. Here, shotgun metagenomics of six specimens representing Antarctic Hymeniacidon torquata and Mycale acerata and Subantarctic Mycale magellanica recovered 48 bacterial metagenome-assembled genomes (bMAGs). Read mapping identified 17 core bMAGs (35.4%) shared across all six metagenomes. The bMAGs encoded 1802 eukaryotic-like protein (ELP) domains, with tetratricopeptide repeats (TPR) as the most frequent eukaryotic-like repeat (ELR) clan (37.2%) and cell wall/membrane biogenesis as the most widespread predicted functional category. Among 2174 viral contigs, Caudoviricetes predominated in H. torquata (55%–85%) and Revtraviricetes in Mycale (60.0%–64.9%). Three ELP-associated annotations (TPR-related, Laminin_G_3, and SET-domain-associated) were shared between Caudoviricetes and bMAGs. All 48 bMAGs encoded cold stress genes, including 386 predicted chaperones, while viral contigs contained 110 such genes, including GroES in three putative integrated prophages. Other putative integrated prophages also encoded the acid phosphatase PhoN and chitinase, functions possibly related to phosphorus mobilization and chitin degradation. These findings provide an exploratory genome-resolved inventory of bacterial and viral traits potentially relevant to microbial interactions and persistence within polar sponge holobionts and generate hypotheses on the role of temperate phages in ELP-associated genes.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70518",
+    "date": "2026-12-21",
+    "authors": "Mayanne A. M. Freitas, \nIsabel C. Cunha‐Ferreira, \nEduardo Hajdu, \nRicardo H. Krüger, \nCristiane C. Thompson, \nFabiano Thompson, \nCynthia Silveira",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70518?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomes",
+        "metagenomics",
+        "microbial",
+        "phage",
+        "phages",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7270,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1111/1462-2920.70518"
+    ],
+    "translation": {
+      "title": {
+        "hash": "620b7fa017f7c379ec9d794f994012b7cebec12775dd554bac54bf9ec116a0d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "78c6c1f01988608177191dbfd92740eaa9b0ea68fe2e8c9322c8449f34dabbf3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "南極海海綿ホロビオントにおける細菌・ウイルス相互作用のゲノムシグネチャー",
+    "abstract_ja": "南極および亜南極海綿のゲノム解像度メタゲノミクスにより、共通の細菌・ウイルス由来真核生物様タンパク質（ELP）、寒冷適応に関連する広範な遺伝子、およびタンパク質フォールディングや栄養利用機能をコードする推定プロファージが明らかになった。これらのゲノム的関連性は、極域海綿ホロビオントにおけるウイルス・細菌相互作用に関する検証可能な仮説を提示するものである。\n\n要旨\n南極海綿は、極限的な極地環境に適応した多様な微生物共生生物を宿しているが、南氷洋の海綿ホロビオントにおける細菌・ウイルス相互作用については依然として十分に解明されていない。本研究では、Antarctic Hymeniacidon torquataおよびMycale acerata、ならびに亜南極のMycale magellanicaを代表する6個体のショットガンメタゲノミクスにより、48個の細菌メタゲノムアセンブルゲノム（bMAGs）を取得した。リードマッピングにより、6つのメタゲノムすべてに共通する17個のコアbMAGs（35.4%）が同定された。bMAGsは1,802個の真核生物様タンパク質（ELP）ドメインをコードしており、テトラトリコペプチドリピート（TPR）が最も頻度の高い真核生物様リピート（ELR）クラスター（37.2%）であり、細胞壁／膜生合成が最も広範な予測機能カテゴリーであった。2,174個のウイルスコンティグのうち、H. torquataではCaudoviricetes（55%–85%）が、MycaleではRevtraviricetes（60.0%–64.9%）が優勢であった。3つのELP関連アノテーション（TPR関連、Laminin_G_3、およびSETドメイン関連）が、CaudoviricetesとbMAGsの間で共通していた。48個すべてのbMAGsが、386個の予測シャペロンを含む寒冷ストレス遺伝子をコードしており、一方でウイルスコンティグには、3つの推定統合プロファージに含まれるGroESを含む110個のそのような遺伝子が含まれていた。その他の推定統合プロファージは、酸性ホスファターゼPhoNおよびキチナーゼをコードしており、これらの機能はリンの動員やキチン分解に関連している可能性がある。これらの知見は、極域海綿ホロビオントにおける微生物相互作用や生存に関連し得る細菌・ウイルス形質の探索的なゲノム解像度インベントリを提供するとともに、ELP関連遺伝子における温帯ファージの役割に関する仮説を提示するものである。\n\n南極および亜南極海綿のゲノム解像度メタゲノミクスにより、共通の細菌・ウイルス由来真核生物様タンパク質（ELP）、寒冷適応に関連する広範な遺伝子、およびタンパク質フォールディングや栄養利用機能をコードする推定プロファージが明らかになった。これらのゲノム的関連性は、極域海綿ホロビオントにおけるウイルス・細菌相互作用に関する検証可能な仮説を提示するものである。\n\n要旨\n南極海綿は、極限的な極地環境に適応した多様な微生物共生生物を宿しているが、南氷洋の海綿ホロビオントにおける細菌・ウイルス相互作用については依然として十分に解明されていない。本研究では、Antarctic Hymeniacidon torquataおよびMycale acerata、ならびに亜南極のMycale magellanicaを代表する6個体のショットガンメタゲノミクスにより、48個の細菌メタゲノムアセンブルゲノム（bMAGs）を取得した。リードマッピングにより、6つのメタゲノムすべてに共通する17個のコアbMAGs（35.4%）が同定された。bMAGsは1,802個の真核生物様タンパク質（ELP）ドメインをコードしており、テトラトリコペプチドリピート（TPR）が最も頻度の高い真核生物様リピート（ELR）クラスター（37.2%）であり、細胞壁／膜生合成が最も広範な予測機能カテゴリーであった。2,174個のウイルスコンティグのうち、H. torquataではCaudoviricetes（55%–85%）が、MycaleではRevtraviricetes（60.0%–64.9%）が優勢であった。3つのELP関連アノテーション（TPR関連、Laminin_G_3、およびSETドメイン関連）が、CaudoviricetesとbMAGsの間で共通していた。48個すべてのbMAGsが、386個の予測シャペロンを含む寒冷ストレス遺伝子をコードしており、一方でウイルスコンティグには、3つの推定統合プロファージに含まれるGroESを含む110個のそのような遺伝子が含まれていた。その他の推定統合プロファージは、酸性ホスファターゼPhoNおよびキチナーゼをコードしており、これらの機能はリンの動員やキチン分解に関連している可能性がある。これらの知見は、極域海綿ホロビオントにおける微生物相互作用や生存に関連し得る細菌・ウイルス形質の探索的なゲノム解像度インベントリを提供するとともに、ELP関連遺伝子における温帯ファージの役割に関する仮説を提示するものである。"
+  },
+  {
+    "id": "10.1093/femsec/fiag139",
+    "title": "Warming Modifies the Assembly and Succession of the Kelp Microbiome",
+    "abstract": "AbstractKelp forests are productive coastal ecosystems that are susceptible to decline due to changing environmental conditions and increasingly frequent heatwaves. Microbial communities inhabiting kelp blade surfaces mediate nutrient cycling and support host physiological health. The assembly of initial microbial communities on younger kelp tissue can influence the composition of succeeding microbial communities as the tissue ages. Yet, it remains unclear how warming alters both the colonization of new tissue and the ongoing succession of kelp microbiomes. In a 34-day mesocosm experiment with sugar kelp, we investigated how warming impacts microbial assembly on newly formed tissues and the succession of established microbial communities on older tissue. Warming imposed strong selection on microbes colonizing newly formed tissues, independent of taxonomic shifts in the surrounding seawater. This suggests that warming acts primarily through selection on the kelp surface rather than through changes in the available pool of seawater microbes. Warmer temperatures also altered the trajectory of microbial succession, but only for a subset of families, and these effects emerged during the later stages of succession when temperatures were highest. Our findings show that sublethal heatwaves can impart potentially lasting changes to kelp microbiomes with potential long-term consequences for kelp populations.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag139",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag139/9263760?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7252,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsec/fiag139"
+    ],
+    "translation": {
+      "title": {
+        "hash": "172571e23d039ee9977511b98ae237b0016c5fdda7140104e8b2d4e5f645edd1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "909d4a5d81ecdb7f99b2038bdef22d6611969c3e156ed28be1ad5619d222efa3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "加温はケルプ微生物叢の集合と遷移を変化させる",
+    "abstract_ja": "要旨 ケルプ林は生産性の高い沿岸生態系であるが、環境条件の変化や頻発する熱波によって衰退しやすい。ケルプの葉面に生息する微生物群集は、栄養循環を媒介し、宿主の生理的健全性を支えている。若いケルプ組織における初期微生物群集の形成は、組織の老化に伴い、後続する微生物群集の組成に影響を及ぼし得る。しかし、温暖化が新たな組織への定着とケルプ微生物叢の継続的な遷移の双方をどのように変化させるのかについては、依然として明らかになっていない。本研究では、サトウケルプを用いた34日間のメソコスム実験により、温暖化が新生組織における微生物群集の形成、および成熟組織における既存微生物群集の遷移にどのような影響を与えるかを調査した。温暖化は、周囲の海水における分類学的な変動とは独立して、新生組織に定着する微生物に強い選択圧を及ぼした。このことは、温暖化が利用可能な海水微生物プールの変化ではなく、主にケルプ表面における選択を通じて作用することを示唆している。また、温度上昇は微生物遷移の軌跡を変化させたが、それは一部の科に限られており、これらの影響は温度が最高となる遷移の後期段階で現れた。本研究の結果は、亜致死的な熱波がケルプ微生物叢に潜在的に永続的な変化をもたらし、ケルプ個体群に長期的な影響を及ぼす可能性があることを示している。"
+  },
+  {
+    "id": "10.1093/femsle/fnag151",
+    "title": "A Non-Canonical Sok sRNA (SokX) Modulates Acid Stress Response in Escherichia coli",
+    "abstract": "AbstractSmall regulatory RNAs (sRNAs) are key modulators of bacterial stress adaptation, yet many remain functionally uncharacterized. In this study, we investigated the regulation and role of SokX, a 59-nucleotide non-canonical member of the Sok family, in Escherichia coli. Expression analysis revealed that SokX is growth phase-dependent and is strongly induced under acidic conditions. Regulatory studies demonstrated that SokX is negatively controlled by the PhoP response regulator, while its stability is dependent on the RNA chaperone Hfq and is modulated by RNase E-mediated turnover. Functional characterization using an overexpression system showed that elevated SokX levels do not affect bacterial growth but significantly alter the expression of genes associated with the glutamate-dependent acid resistance (GDAR) system. Notably, gadA, gadB, and gadC transcripts were upregulated, whereas the central regulator gadE remained unchanged, suggesting a GadE-independent mode of regulation. These findings indicate that SokX functions as a post-transcriptional regulator that fine-tunes acid stress-responsive gene expression. Overall, this study expands the functional repertoire of Sok-family sRNAs and identifies SokX as a novel contributor to acid stress adaptation in E. coli.",
+    "journal": "FEMS Microbiology Letters",
+    "doi": "10.1093/femsle/fnag151",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag151/9263731?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7256,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/femsle/fnag151"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6f8e4a6e099bd1aeddb8471de2927b951a914006a62c0ed3be651c888281f801",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f71255b9e52a423f55d1c6b7887332241d66c7a1ab366f6df0bae86bdd81f19d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:27:50.330326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "非正準Sok sRNA (SokX) は大腸菌の酸ストレス応答を調節する",
+    "abstract_ja": "要旨小型調節RNA（sRNA）は細菌のストレス適応における重要な調節因子であるが、その多くは機能的に未解明のままである。本研究では、大腸菌におけるSokファミリーの59ヌクレオチド非正準メンバーであるSokXの調節と役割について検討した。発現解析の結果、SokXは増殖相依存的であり、酸性条件下で強く誘導されることが明らかになった。調節研究により、SokXはPhoP応答調節因子によって負に制御される一方、その安定性はRNAシャペロンHfqに依存し、RNase Eを介したターンオーバーによって調節されることが示された。過剰発現系を用いた機能解析により、SokXレベルの上昇は細菌の増殖に影響を与えないものの、グルタミン酸依存性酸耐性（GDAR）系に関連する遺伝子の発現を有意に変化させることが示された。特に、gadA、gadB、およびgadCの転写産物が上昇した一方で、中心的調節因子であるgadEは変化せず、GadE非依存的な調節様式が示唆された。これらの知見は、SokXが酸ストレス応答性遺伝子発現を微調整する転写後調節因子として機能することを示している。総じて、本研究はSokファミリーsRNAの機能的レパートリーを拡充し、SokXを大腸菌における酸ストレス適応の新たな寄与因子として同定したものである。"
   }
 ]
