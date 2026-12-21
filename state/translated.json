@@ -441487,5 +441487,216 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "真菌リパーゼは、植物病原体における脂質リモデリングを介して抗真菌薬耐性に寄与する。",
     "abstract_ja": "本研究では、Verticillium dahliaeにおいて膜脂質をリモデリングして抗真菌耐性を促進するストレス応答性リパーゼを同定し、この機構をRNA干渉によって標的化することで殺菌剤の有効性が向上することを示した。"
+  },
+  {
+    "id": "10.1038/s41564-026-02554-6",
+    "title": "A eukaryotic-like phospholipid transfer protein conserved in Asgard archaea",
+    "abstract": "A link between archaeal and eukaryotic phospholipid transporters suggests that inter-membrane lipid transport may have predated eukaryogenesis and subsequently facilitated organelle proliferation.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02554-6",
+    "date": "2026-12-21",
+    "authors": "Itay Budin",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02554-6",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7268,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1038/s41564-026-02554-6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f08e29038982230cb234d8b4cb24130e17e64f817b140e2f824a5b9ca253dae1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "958d5ae219569b2843569293f272d1ef7bc805425a23e2ce9c6e709f69ad8a5d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アスガルド古細菌に保存された真核生物様リン脂質転移タンパク質",
+    "abstract_ja": "古細菌と真核生物のリン脂質輸送体の共通性は、膜間脂質輸送が真核生物の誕生に先立って存在し、その後オルガネラの増殖を促進した可能性を示唆している。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag321",
+    "title": "Cyanobacterial carbon excretion is a crucial driver of community assembly and bioplastic production in hybrid photosynthetic microbiomes",
+    "abstract": "AbstractCyanobacteria play a central role in environmental microbial communities by fixing carbon dioxide and releasing organic compounds that support the surrounding consortium. The extent to which their metabolic state determines the composition and function of the associated microbiome remains poorly understood, despite being essential for rational microbiome engineering. We have previously shown that a Synechocystis sp. PCC 6803 strain engineered for high polyhydroxybutyrate (PHB) accumulation can replace the indigenous cyanobacterium in a native consortium to form what we defined a “hybrid microbiome”. This engineered consortium acquired the PHB-producing phenotype, whereas the composition and function of its heterotrophic fraction were reshaped. Here, we assembled five hybrid microbiomes led by Synechocystis mutants with distinct impairments in carbon metabolism and monitored community dynamics and function. In axenic culture, the mutants exhibited divergent excretion profiles, releasing either high or low combined levels of pyruvate, 2-oxoglutarate, and succinate. Within the consortia, these differences drove distinct heterotrophic community structures and varying levels of PHB accumulation at community level. Supplementation of these same organic acids to low-PHB microbiomes restored the PHB phenotype in heterotrophs, but failed to recapitulate the community composition of the high-excreting strains. Our work provides a platform for dissecting cyanobacterial contributions to microbiome assembly and identifies the metabolic state of the leading cyanobacterium as a key target for engineering bioplastic production in multi-species photosynthetic systems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag321",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag321/9263715?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7250,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.1093/ismejo/wrag321"
+    ],
+    "translation": {
+      "title": {
+        "hash": "633c9fb9b14508e563a3095f88e556ea92bd6f7315d1d12d4fb5d6384a4da87a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "19cf0fa207f91ffa3107f4f1a37e2f95c7a83d3f7aedc33691f28232af671ddd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シアノバクテリアによる炭素排泄は、ハイブリッド光合成微生物叢における群集形成とバイオプラスチック生産の極めて重要な駆動要因である。",
+    "abstract_ja": "要旨シアノバクテリアは、二酸化炭素を固定し、周囲のコンソーシアムを支える有機化合物を放出することで、環境微生物群集において中心的な役割を果たしている。その代謝状態が、関連するマイクロバイオームの組成や機能をどの程度決定しているかは、合理的なマイクロバイオーム工学に不可欠であるにもかかわらず、十分に解明されていない。我々はこれまで、ポリヒドロキシ酪酸（PHB）の高蓄積用に改変したSynechocystis sp. PCC 6803株が、在来のコンソーシアムにおける在来シアノバクテリアに取って代わり、我々が「ハイブリッド・マイクロバイオーム」と定義するものを形成し得ることを示した。この改変コンソーシアムはPHB産生表現型を獲得した一方で、その従属栄養画分の組成と機能は変容した。本研究では、炭素代謝に異なる障害を持つSynechocystis変異株を筆頭とする5つのハイブリッド・マイクロバイオームを構築し、群集の動態と機能をモニタリングした。無菌培養において、変異株は異なる排泄プロファイルを示し、ピルビン酸、2-オキソグルタル酸、およびコハク酸の合計排泄量が高いか、あるいは低いかのいずれかであった。コンソーシアム内において、これらの差異は明確な従属栄養群集構造と、群集レベルでのPHB蓄積量のばらつきをもたらした。低PHBマイクロバイオームにこれらの同一有機酸を補充したところ、従属栄養菌においてPHB表現型が回復したが、高排泄株の群集組成を再現することはできなかった。本研究は、マイクロバイオーム構築に対するシアノバクテリアの寄与を解析するためのプラットフォームを提供するとともに、主要なシアノバクテリアの代謝状態が、多種光合成系におけるバイオプラスチック生産工学の重要な標的であることを明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.19.774783",
+    "title": "C1orf54 is a binding receptor for human coronavirus OC43 and other embecoviruses",
+    "abstract": "Embecoviruses are a subgenus of betacoronaviruses that infect a range of mammals and include the human seasonal coronaviruses OC43 and HKU1. In humans, these viruses are associated with respiratory tract infections and rare neurological complications, whereas animal embecoviruses also cause enteric, hepatic, and neurologic diseases. The spikes of OC43 and HKU1 bind host cells through 9-O-acetylated sialic acids before engaging distinct proteins for fusion: HKU1 uses TMPRSS2, whereas the entry receptor for OC43 remains unknown. Here, we identify C1orf54, a poorly characterized protein, as a critical entry factor for OC43 and other embecoviruses. C1orf54 directly binds OC43 spike glycoprotein in a sialic acid-dependent manner, promotes viral fusion, and increases the infectivity of pseudoviruses and clinical viral isolates by 800-fold. C1orf54 knockout or blocking by antibodies inhibits OC43 infection of cells naturally expressing this protein, including human iPSC-derived astrocytes. C1orf54 also mediates binding and fusion of spikes from 7 animal embecoviruses. Our findings reveal a conserved evolutionary strategy among embecoviruses, which share a specific sialylated protein to dock onto target cells. C1orf54 may therefore be considered a broad binding receptor for embecoviruses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.774783",
+    "date": "2026-12-20",
+    "authors": "Wileveau, A., Carrascosa-Saez, M., Prelli Bozzo, C., Planas, D., Verhaeghe, L., Staropoli, I., Planchais, C., Marechal, I., Thuillier, E., Guivel-Benhassine, F., De Cruz, A., Valente, D., Mousseau, G., Le Berre, M., Perrone, F., Misguich, I., Cathala, J., Cottignies-Calamarte, A., Blanc, C., Porrot, F., Trüeb, B., Schönert, A., Chrysanthou, C., Andreu-Moreno, I., Prot, M., Deijs, M., Amara, A., Pepe, A., Bruel, T., Casartelli, N., Buchrieser, J., van der Hoek, L., Simon-Loriere, E., Mouquet, H., Thiel, V., Heidmann, T., Fernandez, I., Postal, J., Dufloo, J., Sanjuan, R., Schwartz, O.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774783v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7276,
+    "collected_at": "2026-12-21T19:06:11.215481+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-21",
+    "related_dois": [
+      "10.64898/2026.12.19.774783"
+    ],
+    "translation": {
+      "title": {
+        "hash": "44ddc6d644ee5fd7e9564a7fdae63323aaed3c08c27f3cf290d58434f59748a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b908f3aecb1920188f236c333a53efeaa140e18ceb39f96761076e46f8793b87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-21T19:46:43.258771+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "C1orf54は、ヒトコロナウイルスOC43およびその他のエンベコウイルスの結合受容体である。",
+    "abstract_ja": "エンベコウイルスはベータコロナウイルスの亜属であり、さまざまな哺乳類に感染し、ヒトの季節性コロナウイルスであるOC43およびHKU1を含む。ヒトにおいて、これらのウイルスは呼吸器感染症や稀な神経学的合併症に関連しているが、動物エンベコウイルスは腸管、肝、および神経疾患も引き起こす。OC43およびHKU1のスパイクは、9-O-アセチル化シアル酸を介して宿主細胞に結合した後、異なるタンパク質を介して融合する。HKU1はTMPRSS2を利用する一方、OC43の侵入受容体は依然として不明である。本研究において、我々は、十分に特性解析されていないタンパク質であるC1orf54を、OC43および他のエンベコウイルスの重要な侵入因子として同定した。C1orf54は、シアル酸依存的にOC43スパイク糖タンパク質に直接結合し、ウイルス融合を促進し、擬似ウイルスおよび臨床ウイルス分離株の感染性を800倍に高める。C1orf54のノックアウトまたは抗体による遮断は、ヒトiPSC由来アストロサイトを含む、本タンパク質を天然に発現する細胞へのOC43の感染を阻害する。また、C1orf54は7種類の動物エンベコウイルスのスパイクの結合および融合を媒介する。我々の知見は、標的細胞にドッキングするための特定のシアル化タンパク質を共有する、エンベコウイルス間の保存された進化戦略を明らかにするものである。したがって、C1orf54はエンベコウイルスの広範な結合受容体であると考えられる。"
   }
 ]
