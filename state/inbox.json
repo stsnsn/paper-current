@@ -652129,7 +652129,7 @@
     "abstract": "Genome‐resolved metagenomics of Antarctic and Subantarctic sponges revealed shared bacterial and viral eukaryotic‐like proteins (ELPs), widespread genes associated with cold adaptation, and putative prophages encoding protein folding and nutrient utilization functions. These genomic links generate testable hypotheses for virus–bacteria interactions in polar sponge holobionts.\n\nABSTRACT\nAntarctic sponges harbour diverse microbial symbionts adapted to extreme polar conditions, yet bacteria‐virus interactions within Southern Ocean sponge holobionts remain poorly characterized. Here, shotgun metagenomics of six specimens representing Antarctic Hymeniacidon torquata and Mycale acerata and Subantarctic Mycale magellanica recovered 48 bacterial metagenome‐assembled genomes (bMAGs). Read mapping identified 17 core bMAGs (35.4%) shared across all six metagenomes. The bMAGs encoded 1802 eukaryotic‐like protein (ELP) domains, with tetratricopeptide repeats (TPR) as the most frequent eukaryotic‐like repeat (ELR) clan (37.2%) and cell wall/membrane biogenesis as the most widespread predicted functional category. Among 2174 viral contigs, Caudoviricetes predominated in H. torquata (55%–85%) and Revtraviricetes in Mycale (60.0%–64.9%). Three ELP‐associated annotations (TPR‐related, Laminin_G_3, and SET‐domain‐associated) were shared between Caudoviricetes and bMAGs. All 48 bMAGs encoded cold stress genes, including 386 predicted chaperones, while viral contigs contained 110 such genes, including GroES in three putative integrated prophages. Other putative integrated prophages also encoded the acid phosphatase PhoN and chitinase, functions possibly related to phosphorus mobilization and chitin degradation. These findings provide an exploratory genome‐resolved inventory of bacterial and viral traits potentially relevant to microbial interactions and persistence within polar sponge holobionts and generate hypotheses on the role of temperate phages in ELP‐associated genes.\n\nGenome-resolved metagenomics of Antarctic and Subantarctic sponges revealed shared bacterial and viral eukaryotic-like proteins (ELPs), widespread genes associated with cold adaptation, and putative prophages encoding protein folding and nutrient utilization functions. These genomic links generate testable hypotheses for virus–bacteria interactions in polar sponge holobionts.\n\nABSTRACT\nAntarctic sponges harbour diverse microbial symbionts adapted to extreme polar conditions, yet bacteria-virus interactions within Southern Ocean sponge holobionts remain poorly characterized. Here, shotgun metagenomics of six specimens representing Antarctic Hymeniacidon torquata and Mycale acerata and Subantarctic Mycale magellanica recovered 48 bacterial metagenome-assembled genomes (bMAGs). Read mapping identified 17 core bMAGs (35.4%) shared across all six metagenomes. The bMAGs encoded 1802 eukaryotic-like protein (ELP) domains, with tetratricopeptide repeats (TPR) as the most frequent eukaryotic-like repeat (ELR) clan (37.2%) and cell wall/membrane biogenesis as the most widespread predicted functional category. Among 2174 viral contigs, Caudoviricetes predominated in H. torquata (55%–85%) and Revtraviricetes in Mycale (60.0%–64.9%). Three ELP-associated annotations (TPR-related, Laminin_G_3, and SET-domain-associated) were shared between Caudoviricetes and bMAGs. All 48 bMAGs encoded cold stress genes, including 386 predicted chaperones, while viral contigs contained 110 such genes, including GroES in three putative integrated prophages. Other putative integrated prophages also encoded the acid phosphatase PhoN and chitinase, functions possibly related to phosphorus mobilization and chitin degradation. These findings provide an exploratory genome-resolved inventory of bacterial and viral traits potentially relevant to microbial interactions and persistence within polar sponge holobionts and generate hypotheses on the role of temperate phages in ELP-associated genes.",
     "journal": "Environmental Microbiology",
     "doi": "10.1111/1462-2920.70518",
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "authors": "Mayanne A. M. Freitas, \nIsabel C. Cunha‐Ferreira, \nEduardo Hajdu, \nRicardo H. Krüger, \nCristiane C. Thompson, \nFabiano Thompson, \nCynthia Silveira",
     "tags": [
       "微生物ゲノミクス",
@@ -652199,7 +652199,7 @@
     "abstract": "The reef‐building coral Acropora tenuis underwent physiological disruption and community restructuring of associated bacteria and symbiotic algae under heat stress. We show that physiological disruption precedes microbial community restructuring, and that variation in thermal tolerance among colonies is not explained by microbial community composition, highlighting host factors as a possible contributor to coral thermal tolerance.\n\nABSTRACT\nReef‐building corals form complex symbioses with bacteria and symbiotic algae, and respond to heat stress as integrated holobionts. However, how individual symbionts respond within this integrated unit during stress and recovery remains poorly understood. We performed a 24‐day heat‐stress experiment followed by a 95‐day recovery phase on 10 colonies of the coral, Acropora tenuis, simultaneously tracking holobiont physiological traits, bacterial communities and algal communities. Physiological disruption, including reduced photosynthetic efficiency and algal cell density, preceded detectable restructuring of both bacterial and algal components, which became apparent only from the late heat‐exposure phase onward, indicating that microbial restructuring was a delayed response to heat stress or holobiont physiological deterioration, and therefore unlikely to have driven the initial holobiont stress response. During the recovery phase, bacterial communities of surviving colonies partially returned to control composition, whereas algal community differences persisted through recovery. Beyond these temporal patterns, substantial inter‐colony variation in thermal tolerance was observed, but did not appear to be related to specific bacterial taxa, algal types or overall community composition. Together, these findings suggest that microbial community composition alone does not account for inter‐colony differences in thermal tolerance, and that host factors may be more important.\n\nThe reef-building coral Acropora tenuis underwent physiological disruption and community restructuring of associated bacteria and symbiotic algae under heat stress. We show that physiological disruption precedes microbial community restructuring, and that variation in thermal tolerance among colonies is not explained by microbial community composition, highlighting host factors as a possible contributor to coral thermal tolerance.\n\nABSTRACT\nReef-building corals form complex symbioses with bacteria and symbiotic algae, and respond to heat stress as integrated holobionts. However, how individual symbionts respond within this integrated unit during stress and recovery remains poorly understood. We performed a 24-day heat-stress experiment followed by a 95-day recovery phase on 10 colonies of the coral, Acropora tenuis, simultaneously tracking holobiont physiological traits, bacterial communities and algal communities. Physiological disruption, including reduced photosynthetic efficiency and algal cell density, preceded detectable restructuring of both bacterial and algal components, which became apparent only from the late heat-exposure phase onward, indicating that microbial restructuring was a delayed response to heat stress or holobiont physiological deterioration, and therefore unlikely to have driven the initial holobiont stress response. During the recovery phase, bacterial communities of surviving colonies partially returned to control composition, whereas algal community differences persisted through recovery. Beyond these temporal patterns, substantial inter-colony variation in thermal tolerance was observed, but did not appear to be related to specific bacterial taxa, algal types or overall community composition. Together, these findings suggest that microbial community composition alone does not account for inter-colony differences in thermal tolerance, and that host factors may be more important.",
     "journal": "Environmental Microbiology",
     "doi": "10.1111/1462-2920.70530",
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "authors": "Yanxiu Li, \nHsuan‐Tung Lin, \nTaiga Uchida, \nPeizi Tian, \nAyami Kanda‐Hojo, \nNaohisa Wada, \nRyota Nakamura, \nChuya Shinzato",
     "tags": [
       "微生物学"
@@ -653426,6 +653426,1275 @@
     "first_seen": "2026-12-22",
     "related_dois": [
       "10.1038/s41467-026-80597-3"
+    ]
+  },
+  {
+    "id": "10.1093/femsec/fiag141",
+    "title": "Rapid efficacy assessment and initial mechanistic insights on nitrification inhibitors using microrespirometry",
+    "abstract": "AbstractNitrification inhibitors mitigate nitrogen losses and greenhouse gas emissions from fertilized soils, but their characterization commonly relies on time-intensive growth or substrate conversion assays with limited mechanistic insight. Here, we present a microrespirometry (MR)-based workflow that uses oxygen consumption as a real-time readout for metabolic activity to rapidly characterize nitrification inhibitors. Sequential substrate and inhibitor additions within a single assay allow simultaneous assessment of inhibitor efficacy, along with initial mechanistic indications of ammonia monooxygenase-specificity. As a proof of concept, we tested inhibition by phenylacetylene, nitrapyrin, and dicyandiamide with the ammonia oxidizers Nitrosomonas europaea, Nitrosospira multiformis, and Nitrospira inopinata, as well as the nitrite oxidizer Nitrospira moscoviensis. MR provides a rapid and versatile platform for an initial mechanistic screening of nitrification inhibitors, reproducing known inhibitory responses while reducing experimental time and improving mechanistic resolution. Yet, comparison with conventional growth-based assays revealed poor agreement between inhibitor potency results obtained from different assay types. Notably, we also provide the first pure-culture characterization of phenylacetylene, nitrapyrin, and dicyandiamide efficacy, and initial indications for their inhibition mechanisms in the complete ammonia oxidizer N. inopinata.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag141",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag141/9271422?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7289,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/femsec/fiag141"
+    ]
+  },
+  {
+    "id": "10.1093/femsmc/xtag067",
+    "title": "Detection and identification of epidemic and non-epidemic Vibrio cholerae strains via hemagglutinin/protease (HA/P) exoprotein immunosensing",
+    "abstract": "AbstractSince 2021, cholera cases and their geographic spread have increased, marking a resurgence of the seventh pandemic and posing a global health threat. Strains from serogroups O1 and O139 are associated with epidemic cholera, whereas non-O1/non-O139 Vibrio cholerae strains (NOVC) can cause gastroenteritis, extra-intestinal infections and bacteremia, particularly in vulnerable individuals. However, most rapid diagnostic tests for cholera focus on O1/O139 serogroups or cholera toxin detection, and many cholera-oriented molecular approaches target strains carrying the cholera toxin subunit A gene (ctxA), leaving a diagnostic and surveillance gap for NOVC strains, which are increasingly recognized as clinically and epidemiologically relevant. To address this limitation, we developed an immunocapture approach for the detection of epidemic and non-epidemic V. cholerae strains. The assay targets hemagglutinin/protease (HA/P; EC 3.4.24.25), a secreted exoprotein produced by both groups. Using sandwich ELISA, we detected HA/P in all tested V. cholerae isolates, including reference strains, clinical isolates and environmental strains. HA/P first became detectable between 16 and 18 h of growth, consistent with density-dependent secretion, and peak concentrations ranged from 5 to 18 ng mL−1. The assay provides a methodological proof of concept for HA/P-based immunodetection of V. cholerae. Its main value lies in detecting both epidemic and non-epidemic strains within the tested panel using a single immunological assay, providing a screening strategy encompassing both groups that could be complemented by molecular, serogroup-specific or virulence-marker-based assays when further strain characterization is required. This work provides a basis for HA/P-based immunosensing platforms for surveillance and environmental monitoring.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag067",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag067/9271328?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7290,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/femsmc/xtag067"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1382",
+    "title": "The 2027 Nucleic Acids Research database issue and the online molecular biology database collection",
+    "abstract": "AbstractThe 2027 Nucleic Acids Research Database Issue has 201 papers spanning biology and adjacent fields. There are 84 papers describing new databases and 107 updates from resources that have previously appeared here. A further 10 cover databases were most recently published elsewhere. New nucleic acid databases include IsoAPA, IsoAtlas, and scSpAS for transcript isoforms. Protein domain and family sequences are covered by InterPro and CDD, and their structures by CATH, ECOD, and SCOPe. KEGG and VMH are among updated resources for signalling and metabolism. The Biodiversity Cell Atlas is the first of the Issue’s two Breakthrough Articles, shedding light on dark areas of the eukaryotic lineage; and STRAND, for subcellular transcript localization, is the second. PubChem, DrugCentral, and SureChEMBL support small molecule therapeutic development. The BioImage Archive is another important new arrival. The Database Issue is freely available on the Nucleic Acids Research website (https://academic.oup.com/nar). At the NAR online Molecular Biology Database Collection (http://www.oxfordjournals.org/nar/database/c/), over the past year, 615 entries were reviewed, 113 new resources added, and 336 discontinued URLs removed, bringing the total number of databases to 2036. A few trends at the Collection over the past 15 years are noted.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1382",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1382/9269585?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7291,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nar/gkag1382"
+    ]
+  },
+  {
+    "id": "10.1093/nar/gkag1113",
+    "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research",
+    "abstract": "AbstractExisting general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption <48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1113",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1113/9269583?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7292,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nar/gkag1113"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag151",
+    "title": "KozakExplorer: an interactive framework for genome-wide Kozak sequence analysis",
+    "abstract": "AbstractTranslation initiation signals shape gene expression across all domains of life. In eukaryotes, start-codon constraints are described by the Kozak consensus sequence (KCS). Although characterized in model organisms, its large-scale diversity and evolutionary distribution remain poorly explored. We present KozakExplorer, a reproducible framework for quantitative, comparative analysis of translation initiation contexts. It performs strand-aware extraction of start-codon environments from FASTA and GFF3 files and applies information-theoretic metrics—Kullback–Leibler (KL) divergence and information content (IC)—against a background model. Summary statistics (Kozak strength index [KSI], maximum IC, peak position) convert motifs into interpretable per-genome signatures for cross-species comparison. Our primary analysis covers 2282 eukaryotic reference genomes. A t-SNE embedding of per-position KL, IC, and motif frequencies reveals a structured KCS landscape with kingdom-level clustering and continuous variation in signal strength. A case study of 216 Apicomplexa genomes shows genus-level structure consistent with host range and phylogeny. Implemented within the Sequana ecosystem, KozakExplorer is distributed as a Python module and an interactive web application accepting local assemblies, GenBank records, or NCBI RefSeq accessions. Availability: Implemented in Python within the Sequana framework. Source code is available at https://github.com/sequana/sequana and https://github.com/sequana/webapp_kozak. A live instance of the KozakExplorer web application is hosted at https://kozak-explorer.streamlit.app.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag151",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag151/9269580?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7293,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nargab/lqag151"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2047981",
+    "title": "A review on systems biology and bioinformatics perspectives on probiotic therapy in pediatric diseases: from gut microbiome networks to precision medicine",
+    "abstract": "The gut microbiota also undergoes major changes during childhood and influences metabolic homeostasis, barrier protection, immune development and host-microbiota interactions. Disruptions to this flora have been associated with several pediatric diseases. This has led to the popularity of probiotics and their potential use as a means of microbiota modulation. Nonetheless, as outlined further in this review, probiotic action has a wide range of effects, depending on factors such as strain, dose, treatment duration, pediatric disease, children’s age, and the existing composition of the gut microbiota. So, it can be concluded that the use of probiotics at a generalized level is limited and that their mechanisms of action need to be further studied at the ecological and molecular levels of the infant gut. This review examines the development of the pediatric gut microbiome, its association with childhood diseases and the proposed mechanisms underlying probiotic activity. Particular attention is given to system biology approaches that integrate microbial ecology, metabolic pathways, epithelial signaling and immune responses. The contribution of bioinformatics and multi-omics technologies, including metagenomics, meta transcriptomics, proteomics and metabolomics, is discussed in relation to the functional characterisation of microbial communities and probiotic-host interactions. We further examine role of computational network analysis, genome-scale metabolic modeling and artificial intelligence in identifying microbial biomarkers and investigating variability in probiotic responses. By integrating mechanistic findings, computational approaches and available clinical evidence, this review highlights the potential of systems-level analysis to improve the understanding of probiotic activity in pediatric populations. It also identifies important limitations including methodological heterogeneity, insufficient longitudinal evidence, difficulties in establishing causality, limited external validation of predictive models and gaps in long-term safety data. A more integrated research framework combining age-specific microbiome profiling, multi-omics analysis and rigorously designed clinical trials may support the development of evidence-based and potentially personalized probiotic interventions for children.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2047981",
+    "date": "2026-12-22",
+    "authors": "Syama H P",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2047981",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7294,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2047981"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2042710",
+    "title": "Beyond asteroid mining: microbial recovery of platinum group metals from spacecraft life-support catalysts",
+    "abstract": "Long-duration human spaceflight requires life-support systems that reduce dependence on resupply. Microbial mobilisation of platinum group metals has been proposed as a low-energy contribution, but space biomining has been framed almost entirely around external resources such as asteroids and planetary regolith. The single flight test, on a chondrite aboard the International Space Station, showed no significant enhancement over abiotic controls in the flight arm, and the substrate carried 0.001 μg g–1 ruthenium, so yield was never the limit. A richer resource is already in orbit. Platinum electrocatalysts support oxygen generation, and ruthenium on alumina reduces carbon dioxide. The station’s Sabatier Assembly operated from 2011 to 2017 and was returned with roughly 70% of its catalyst inactive, principally from sulfur and silicon contamination. Routine carbon dioxide reduction has not resumed, but becomes mandatory on missions that cannot vent, bringing a recurring catalyst inventory. A habitat thus generates its own metal-bearing waste at about seven orders of magnitude above the chondrite’s ruthenium grade, though the absolute charge is grams rather than kilograms. Drawing on microbial metal recovery, spaceflight microbiology and life-support engineering, we separate liberation, selectivity and product form, and distinguish recovering a metal from regenerating a catalyst. Biological acid attacks oxide supports selectively, and bioreduced palladium has matched or exceeded commercial catalysts in particular hydrogenation and coupling reactions, but no biogenic particle has been transferred to γ-alumina or tested for methanation. We set out the experiments that would test whether a degraded life-support catalyst can be regenerated.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2042710",
+    "date": "2026-12-22",
+    "authors": "Helena I. Gomes",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2042710",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7295,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2042710"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2065671",
+    "title": "Salivary host traits as candidate drivers of bacterial strain selection in the oral microbiome",
+    "abstract": "Salivary glycans and proteins can change bacterial binding, signaling and resource use. Whether differences in these host traits select particular strains in human oral communities is less clear. This review integrates host-genetic associations, molecular perturbations, experimental competition and longitudinal oral metagenomics. It distinguishes the inferences supported by their different outcomes. Genome-wide studies link host variants to bacterial abundance and gene representation, but rarely measure the proposed salivary mediator. Purified-ligand and isogenic-mutant experiments identify specific recognition responses. Animal competition studies show that their ecological consequences can depend on diet and bacterial background. Longitudinal studies reveal strain turnover that can remain hidden at the species level, without identifying a salivary cause. We therefore treat salivary traits as candidate drivers of selection within a broader framework of dispersal, drift and diversification. The proposed model predicts that a bacterial trait changes local performance under a particular host molecular phenotype and presentation condition. Its strongest test would connect this conditional response to absolute, site-specific strain trajectories. It would also account for repeated arrival, resident biofilms and disease-related changes in saliva. Evidence is strongest for molecular discrimination and several experimental ecological effects. Support for a complete pathway from natural host variation to persistent human strain sorting is weaker, and support for disease mediation is weaker still. This comparison distinguishes experimentally supported components of salivary filtering from those that require linked molecular and longitudinal measurements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2065671",
+    "date": "2026-12-22",
+    "authors": "Yan Cai",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2065671",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7296,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2065671"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2005894",
+    "title": "Gut microbiota-derived sphingolipid–innate immune crosstalk in inflammatory bowel disease: lipid sensing, immune reprogramming, and therapeutic potential",
+    "abstract": "Inflammatory bowel disease (IBD) is closely associated with gut microbial dysbiosis, altered lipid metabolism, and disrupted mucosal immune homeostasis. Gut microbiota-derived sphingolipids represent important lipid signals linking microbial metabolism to host immunity, with biological effects dependent on bacterial strain, molecular structure, and the local microenvironment. These lipids can modulate mucosal immunity through cluster of differentiation 1d (CD1d)-mediated lipid antigen recognition by invariant natural killer T (iNKT) cells, the epithelial–group 3 innate lymphoid cell (ILC3)–interleukin-22 (IL-22) barrier axis, and ceramide phosphoethanolamine (CerPE)-associated immunometabolism. They can also reshape the intestinal ecosystem by influencing commensal colonization. Conversely, host antimicrobial defenses, the mucus barrier, and the local metabolic environment may indirectly influence microbial sphingolipid profiles by altering bacterial ecological fitness. This bidirectional crosstalk may contribute to inflammatory susceptibility, amplification of inflammation, chronic tissue injury, and mucosal repair in IBD. This review summarizes the biosynthesis, structural classification, and host recognition of microbiota-derived sphingolipids, their bidirectional crosstalk with innate immunity, and their potential roles across the course of IBD and in related interventions. Most mechanistic evidence is derived from in vitro studies and animal models. Direct evidence in human IBD remains limited, and the clinical value of these lipids as biomarkers for patient stratification or therapeutic targets requires further validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2005894",
+    "date": "2026-12-22",
+    "authors": "Yongduo Yu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2005894",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7297,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2005894"
+    ]
+  },
+  {
+    "id": "10.3389/fmars.2026.2042256",
+    "title": "Unlocking the potential of marine microbial-induced carbonate precipitation for carbon sequestration: mechanisms, challenges, and prospects",
+    "abstract": "The escalating impact of global warming has underscored the urgent need for effective strategies to mitigate atmospheric carbon dioxide (CO2) levels. As a major component of the global carbon cycle and the largest active carbon reservoir on Earth, the ocean plays a vital role in regulating anthropogenic CO2 concentrations, having absorbed approximately 25-40% of cumulative anthropogenic CO2 emissions since the Industrial Revolution. Beyond natural carbon sequestration processes, marine microbial-induced carbonate precipitation (MICP) has attracted increasing attention for its potential contribution to marine carbon storage. This review explores the mechanisms, challenges, and future prospects of microbially mediated carbonate precipitation in marine environments. We examine microbial diversity, metabolic pathways, and mineralization mechanisms underlying carbonate formation in marine sediments, with particular emphasis on their potential contributions to marine carbon storage and the geochemical conditions required for net atmospheric CO2 removal. Furthermore, we discuss the critical knowledge gaps that hinder the practical application of marine MICP, including microbial metabolic regulation, environmental constraints on carbonate precipitation. Future research directions are highlighted, including the integration of microbial functional gene, gene expression, and metabolite analyses to identify the processes regulating carbonate precipitation and preservation, and the development of novel “blue carbon” strategies based on microbial mineralization. Despite its potential, the extent to which marine MICP can achieve durable net atmospheric CO2 removal remains uncertain and requires further quantitative validation under natural marine conditions. Addressing these knowledge gaps will be essential for evaluating its feasibility as a complementary strategy for marine carbon management and climate change mitigation.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2042256",
+    "date": "2026-12-22",
+    "authors": "Shiping Wei",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2042256",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7298,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmars.2026.2042256"
+    ]
+  },
+  {
+    "id": "10.1186/s42523-026-00668-0",
+    "title": "Metagenomic characterisation of the porcine enteric virome identifies divergent bocaparvoviruses and a reassorted mammalian orthoreovirus",
+    "abstract": "Background\n                     Pigs are recognised as potential reservoirs of zoonotic viruses acting as an intermediate and amplifying host with the ability to create spillover events permitting virus transmission through the animal-human interface. The porcine virome is important to study for the surveillance of emerging, re-emerging viruses and cross species transmission of viruses. This exploratory pilot study outlines an in-depth application of viral metagenomics used as a precision surveillance tool for investigating pig livestock intestinal virome from several cohorts of pig production age groups and clinically diseased pigs. Virome profiling was studied in individual pigs and viruses of pathogenic interest were molecularly characterised.\n                  \n                     Results\n                     The highest relative abundance of eukaryotic virus family found was Picobirnaviridae, Sedoreoviridae, Parvoviridae, Circoviridae and Smacoviridae. The Picobirnaviridae contributed the greatest proportion of normalised viral reads in the 12 and 20-week-old pig cohorts whereas, the Parvoviridae, Sedoreoviridae, and Adenoviridae was the highest relative abundance in the clinically diseased cohort. Alpha diversity estimates showed variation across PM and production age groups, with patterns differing between the total virome, phageome and eukaryotic virome. An emerging mammalian orthoreovirus type 3 (MRV-3) was detected in clinically healthy 12-week-old pigs and independently confirmed by RT-PCR and Sanger sequencing. Phylogenetic incongruence among individual segments was consistent with reassortment and indicated relationships with viruses previously detected in pigs, bats and humans, although the host in which reassortment occurred could not be determined. Porcine parvovirus 5 was detected for the first time in the UK and Ireland in a 20-week-old pig. Viruses within the genus Bocaparvovirus had the highest relative abundance in the clinically diseased group, with two divergent viruses detected, including a PBoV-2 variant and a highly divergent virus belonging to a lineage that may represent a candidate novel species.\n                  \n                     Conclusion\n                     Viral metagenomics is a powerful surveillance tool for detecting and characterising emerging viruses within the porcine virome. The identification of genetically distinct porcine bocaparvoviruses, including a putative novel bocaparvovirus lineage, together with a reassorted mammalian orthoreovirus, expands current knowledge of porcine viral diversity and evolution. These findings highlight the value of virome surveillance for understanding viral emergence, cross-species transmission and One Health risks. The detection of pathogenic viruses in both clinically healthy and diseased pigs further demonstrating the complexity of the porcine virome, although their relative abundance and contribution to disease require further investigation.\n                  \n                     Clinical trial number\n                     Not applicable. This study did not involve a clinical trial, and no clinical trial registration was required.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00668-0",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00668-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "phage",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7299,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1186/s42523-026-00668-0"
+    ]
+  },
+  {
+    "id": "10.1186/s42523-026-00672-4",
+    "title": "The gut-brain axis in canine separation anxiety: neuroendocrine-microbiota interactions and intervention strategies",
+    "abstract": "Separation anxiety poses a serious threat to canine welfare, and its pathogenesis involves interactions between the neuroendocrine system and the gut microbiome. In dogs with separation anxiety, acute hypothalamic-pituitary-adrenal (HPA) axis has been documented, whereas sympathetic-adrenal medulla axis activation and chronic HPA axis dysregulation are inferred largely from rodent and human models. The gut-brain axis provides a framework through which neural, chemical, and immune signals bidirectionally link the central nervous system and gut microbiota, with the vagus nerve acting as a key mediator. However, direct evidence for these mechanism in canine separation anxiety remains limited. This review synthesizes mechanistic evidence from canine, rodent, and human studies and evaluates the therapeutic potential of dietary supplements, probiotics, and prebiotics for separation anxiety in dogs, with the aim of informing the development of targeted functional foods and improving companion animal welfare.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00672-4",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00672-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7300,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1186/s42523-026-00672-4"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70528",
+    "title": "Fis, Iron Availability and GacSA Signalling Coordinate Differential Expression of gacS and PP_1651 in Pseudomonas putida",
+    "abstract": "The expression of gacS and PP_1651 genes is regulated by Fis, iron availability, and GacSA‐dependent feedback. Fis directly regulates both genes, promoting gacS expression and repressing PP_1651 expression, whereas iron availability affects both genes, exerting a stronger influence on PP_1651. Their differential response to iron persists in spatially structured biofilms.\n\nABSTRACT\nThe GacS/GacA two‐component system is one of the most important regulators of lifestyle changes in Pseudomonas putida, yet the regulation of gacS expression itself remains largely unexplored. Here, we show that gacS forms a divergently transcribed locus with the neighbouring gene PP_1651 and identify promoters for both genes. PP_1651, which encodes a putative response regulator, showed strongly iron‐dependent expression, whereas gacS was moderately iron‐dependent. Fis bound the gacS‐PP_1651 intergenic region and regulated these genes in an opposite manner, increasing gacS expression while repressing PP_1651. Mutation of the Fis binding site abolished Fis‐dependent repression of PP_1651‐directed expression, indicating the functional importance of this interaction. The GacSA system modulated regulation of gacS in an iron‐dependent manner, suggesting an interplay between global regulation, iron availability, and GacSA signalling. These regulatory differences were also maintained in biofilms: both genes responded to increasing iron deficiency, with PP_1651 showing a stronger response, and the two reporter genes transcribed from gacS and PP_1651 promoters had different spatial expression profiles. Thus, the regulation of gacS and PP_1651 genes, depending on iron availability, Fis, and GacSA signalling, provides a regulatory node by which P. putida can coordinate environmental nutrient signals with lifestyle changes.\n\nThe expression of gacS and PP_1651 genes is regulated by Fis, iron availability, and GacSA-dependent feedback. Fis directly regulates both genes, promoting gacS expression and repressing PP_1651 expression, whereas iron availability affects both genes, exerting a stronger influence on PP_1651. Their differential response to iron persists in spatially structured biofilms.\n\nABSTRACT\nThe GacS/GacA two-component system is one of the most important regulators of lifestyle changes in Pseudomonas putida, yet the regulation of gacS expression itself remains largely unexplored. Here, we show that gacS forms a divergently transcribed locus with the neighbouring gene PP_1651 and identify promoters for both genes. PP_1651, which encodes a putative response regulator, showed strongly iron-dependent expression, whereas gacS was moderately iron-dependent. Fis bound the gacS-PP_1651 intergenic region and regulated these genes in an opposite manner, increasing gacS expression while repressing PP_1651. Mutation of the Fis binding site abolished Fis-dependent repression of PP_1651-directed expression, indicating the functional importance of this interaction. The GacSA system modulated regulation of gacS in an iron-dependent manner, suggesting an interplay between global regulation, iron availability, and GacSA signalling. These regulatory differences were also maintained in biofilms: both genes responded to increasing iron deficiency, with PP_1651 showing a stronger response, and the two reporter genes transcribed from gacS and PP_1651 promoters had different spatial expression profiles. Thus, the regulation of gacS and PP_1651 genes, depending on iron availability, Fis, and GacSA signalling, provides a regulatory node by which P. putida can coordinate environmental nutrient signals with lifestyle changes.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70528",
+    "date": "2026-12-21",
+    "authors": "Johanna Hendrikson, \nGea Maris Räis, \nMia‐Lota Keskküla, \nAndrio Lahesaare, \nHeili Ilves, \nMaia Kivisaar, \nRiho Teras",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70528?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7301,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1111/1462-2920.70528"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.21.775718",
+    "title": "Proteolytic control of replication initiation is essential in the absence of UvrD helicase activity",
+    "abstract": "Regulated proteolysis is essential for maintaining genomic integrity in bacteria and the Lon protease has long been implicated in DNA damage tolerance in gamma-proteobacteria.  In Caulobacter crescentus, an alpha-proteobacteria, cells lacking Lon are sensitive to multiple DNA-damaging agents and a synthetic lethal interaction exists between lon and the helicase uvrD, suggesting that Lon also plays a major role in DNA damage tolerance in Caulobacter as well. Here, we test that hypothesis and find that Caulobacter lacking Lon are not sensitive to nonchemical DNA damage.  We further show that the synthetic lethality between lon and uvrD arises from the stabilization of the replication initiator DnaA in ?lon cells rather than reflecting a general sensitivity to DNA damage. We find suppressor mutations of synthetic lethality in the RecA-loading complex components RecO and RecR, which supports a need for loading/unloading of factors for proper replication restart and repair. Finally, we directly test the model wherein replication overinitiation drives lethality by stabilizing the replication inhibitor CtrA and find that it suppresses the ?lon?uvrD phenotype. Together, our work supports a model in which Lon controls replication fidelity by degrading DnaA, while UvrD manages the downstream consequences of fork stress, making their combined loss lethal in Caulobacter. In addition to this mechanistic insight, our work also shows that Lon is not a universal determinant of DNA damage tolerance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775718",
+    "date": "2026-12-22",
+    "authors": "Putun, H., Chien, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775718v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7302,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.21.775718"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.19.775508",
+    "title": "High Polyhyroxybutyrate Accumulation from Lignin-Containing Substrates by Engineered Bacteria Under Nitrate-Reducing Conditions",
+    "abstract": "Lignin is a major component of lignocellulosic biomass that is underutilized, particularly under anaerobic conditions. Conversion of lignin-containing waste streams into value-added products such as polyhydroxybutyrate (PHB) can improve the sustainability of lignocellulosic biorefineries. In this study, we investigated the ability of three genetically engineered lignin degrading strains (Enterobacter SCF1, Klebsiella BRL6-2, and Tolumonas BRL6-1) to couple the degradation of lignin-containing substrates with PHB production. These strains were engineered to express the phaCAB operon from Cupriavidus necator. Two expression plasmids were evaluated: pC1k, containing a constitutive promoter, and pS85, containing an arabinose-inducible promoter. Two ionic liquid-pretreated sorghum fractions, soluble IL hydrolysate and lignin-enriched Lignol lignin (LL), were provided as substrates for growth and cultures were examined for PHB production under aerobic, nitrate-reducing, and fermentative conditions. All strains grew best under aerobic conditions, followed by nitrate-reducing and then fermentative conditions. Greater growth and PHB accumulation was observed with IL hydrolysate compared to LL and strains containing pS85 accumulated more PHB than those containing pC1k. During nitrate-reducing growth with IL hydrolysate, pS85-containing Enterobacter, Tolumonas, and Klebsiella accumulated PHB corresponding to 64.6%, 55.2%, nd 46.3% of cell dry weight, levels approaching those obtained under aerobic conditions. Nitrite and ammonium accumulated during nitrate reducing growth by all three strains. Genome-based metabolic models were constructed, and predictions of maximum PHB content were in close agreement with experimental results, with 77.8% of predictions falling within one standard deviation of the experimental means. The models predicted that increasing oxygen uptake capacity substantially improved PHB accumulation in the absence of nitrate but had relatively little effect when nitrate was present, suggesting that the availability of an external electron acceptor is important for PHB production. The high PHB contents obtained during nitrate-reducing growth suggest that these strains could be used to convert lignin-containing waste streams into bioplastics without the need for aeration.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775508",
+    "date": "2026-12-21",
+    "authors": "Holmes, D., Dorchak, C., Tse, P., Chan, L. H. A., DeAngelis, K. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7303,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.19.775508"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.20.775658",
+    "title": "Tail-dependent superinfection exclusion between phage satellites",
+    "abstract": "Mobile genetic elements encode diverse defense systems that protect bacterial hosts from phage predation and shape microbial evolution. In Vibrio cholerae, a family of phage satellites known as phage-inducible chromosomal island-like elements (PLEs) defends the bacterial population by restricting the dominant lytic phage ICP1. While distinct PLE variants circulate among clinical V. cholerae isolates, sequenced natural isolates to date harbor only a single PLE variant. Here, we investigated the molecular barriers that prevent multiple PLEs from co-existing within the same genome and identified SepA, the first superinfection exclusion protein encoded by a phage satellite. We demonstrate that SepA is a membrane-localized protein that selectively inhibits the transduction of specific PLE variants based on the composition of their tail modules. PLEs are the first satellite family shown to assemble chimeric transducing virions. To achieve this, they selectively incorporate satellite-encoded structural components, including the tape measure protein, into the phage tail scaffold. Our results show that chimeric tail assembly is a conserved feature across PLE variants and dictates susceptibility to SepA downstream of initial adsorption. Although ectopic SepA expression provides robust exclusion, native SepA expression is limited under standard laboratory conditions. Consequently, distinct PLE variants can still efficiently transduce into PLE(+) V. cholerae and co-occupy a single host cell. Collectively, our work reveals satellite superinfection exclusion mediated by SepA and shows that chimeric tail substitution serves as a structural mechanism for satellites to discriminate between invading phages and competing satellites.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775658",
+    "date": "2026-12-21",
+    "authors": "Rizkalla, M., Mathur, Y., Seed, K. D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775658v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7304,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775658"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775178",
+    "title": "A fertility inhibition protein targets the pilus-tip protein VirB5 to restrict the spread of competing plasmids",
+    "abstract": "Conjugative plasmids are genetic elements that drive the horizontal dissemination of antibiotic resistance genes. One of the strategies they use to ensure their spread within bacterial populations relies on a fertility inhibition (FI) mechanism that outcompetes co-resident plasmids by restricting their transfer. Although numerous FI systems have been identified, the molecular mechanisms underlying their activity remain poorly understood. Here, we characterize the mechanism of fertility inhibition mediated by Tir, an FI factor initially identified in the R100 plasmid and whose gene is disrupted in the carbapenemase-encoding pOXA-48 plasmid, a loss proposed to account for its dissemination success. Our data indicate that tir interruption does not enhance pOXA-48 transfer, arguing against a role for Tir as an autoinhibitor of its host plasmid. Instead, we show that the intact pOXA-48 Tir acts in trans, through a mechanism that depends on VirB5, the pilus-tip protein characteristic of one class of conjugative machineries (MPFT). The conjugative system of pOXA-48 belongs to a different class and lacks a canonical VirB5, consistent with the insensitivity of this plasmid to its own Tir protein. By linking a plasmid-encoded FI factor to a distinctive component of the MPFT conjugation machinery, our findings reveal how conjugative plasmids can exploit the diversification of Type IV secretion system architectures to restrict the dissemination of co-resident plasmids. Comparative genomic analyses reveal that Tir homologues are widely distributed among conjugative plasmids belonging to diverse incompatibility groups, indicating that Tir-mediated interference represents a broadly conserved strategy for plasmid competition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775178",
+    "date": "2026-12-21",
+    "authors": "Baffert, Y., Makhloufi, Y., Codemo, L., Rouger, Q., Coluzzi, C., Val, M.-E., Cascales, E., Mace, K., Lesterlin, C., Bigot, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775178v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7305,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775178"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775190",
+    "title": "A novel RNA polymerase-sequestering protein upholds stress adaptation in α-proteobacteria",
+    "abstract": "Bacteria respond to environmental stress by remodeling their global gene expression. Here, we report a previously uncharacterized RNAP-sequestering protein involved in stress adaptation (RspS), conserved in the Alphaproteobacteria and Spirochaetes phyla, which induces global repression of gene transcription under stressful conditions. RspS inactivation in C. crescentus cells results in slower growth and impaired stress tolerance. We further determined the cryo-EM structure of the RNAP-RspS complex at 3.75 [A]. The structures show that the N-terminal domain of RspS anchors on the RNAP-lobe domain, the C-terminal helix inserts into the RNA exit channel, and the middle disordered negatively charged linker loop likely occupies the DNA main cleft, suggesting that RspS competes with DNA and {sigma} factors to bind RNAP. We further revealed that RspS inhibits formation of the RNAP holoenzyme during transcription initiation and promotes release of DNA and RNA during transcription termination. Collectively, our findings uncover a novel RNAP-sequestering factor and its role in repressing global gene expression upon stress.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775190",
+    "date": "2026-12-21",
+    "authors": "Yu, C., Leger, L., Zhang, Y., Wu, X., Coppine, J., Andri, G., Guzzo, M., Hallez, R., Zhang, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775190v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7306,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775190"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.21.775241",
+    "title": "Electromagnetic field exposure accelerates the loss of Legionella pneumophila culturability and alters cellular physiology during hot-water recirculation",
+    "abstract": "The persistence of Legionella pneumophila in engineered water systems and its ability to withstand environmental stresses limit the effectiveness of conventional disinfection strategies. Electromagnetic water treatment has been proposed as a non-chemical approach to microbial control, yet its effects on L. pneumophila have never been experimentally investigated. Here, we examined the effects of repeated exposure to low-intensity electromagnetic fields (EMFs) on the culturability, physiology and intracellular fate of planktonic L. pneumophila using a laboratory-scale hot-water recirculation system. EMF exposure reduced culturability at 37, 50, and 55 degrees Celcius. At 50 degrees, culturable counts fell below the detection limit after 2,000 circulation cycles with EMF exposure, whereas heating alone only partially reduced culturability over the same period. Although flow cytometry indicated partial retention of membrane integrity, membrane potential, and esterase activity, EMF-exposed cells did not recover culturability in nutrient-rich medium or following interaction with amoebae. Amoebae internalized fewer EMF-exposed bacteria, and those that were internalized failed to establish a Legionella-containing vacuole (LCV) and replicate intracellularly. Fluorescence microscopy revealed substantial changes in nucleoid organization, and total RNA profiling showed extensive degradation of rRNA species, both of which may compromise bacterial recovery. Beyond accelerating the loss of culturability, EMF exposure thus compromises biological functions involved in L. pneumophila persistence and proliferation under the conditions tested. These findings support further evaluation of electromagnetic water treatment as a complement to thermal control of Legionella in building hot-water systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775241",
+    "date": "2026-12-21",
+    "authors": "Lisa-May, A., Goldlust, K., Ghanem-Debbache, M., Bailo, N., Baraquet, C., Davin-Regli, A.-V., Doublet, P., Bacchialoni, V., Molmeret, M., KAY, E.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775241v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7307,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.21.775241"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775336",
+    "title": "Physiological plasticity underlies ecological stability of a recurrent gut microbiome",
+    "abstract": "Recurrent microbial communities are assemblages of organisms that are found repeatedly across space and time and are important both for organismal health and industrial processes. However, the high species complexity of many recurrent communities and the stochastic variation in their assembly have precluded detailed studies of the mechanisms of their stability. Here we examined a recurrent gut microbiome composed of Lactiplantibacillus plantarum and Acetobacter pasteurianus, which co-persisted for over 20 years in a captive Drosophila melanogaster population. We examined the stability of the community both in ecological growth assays and physiological measurements of gene expression, comparing the performance of co-cultures to monocultures. Despite overlapping niches, the strains coexisted under nutrient limitation conditions where competition should be strongest, with co-culture producing up to {approx}4-fold greater biomass than the sum of the monocultures. Contrary to conventional assumptions in consumer-resource theory, in co-culture, each species shifted their growth response to nutrients, expanding their niche and increasing nutrient colimitation. Transcriptomic analysis indicated that co-culture induced a distinct physiological state not reproduced by varying supplied nutrient concentrations in monoculture, indicating that phyiological adaptation and not just cross feeding lead to stability. Together, these data show that the apparent ecological stability of members of recurrent communities is supported by active physiological adaptation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775336",
+    "date": "2026-12-21",
+    "authors": "Scheffler, R. J., Braeuer, J., Kotaka, K. M., Amor, D. R., Letten, A. D., Ludington, W. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775336v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7308,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775336"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.20.775680",
+    "title": "The plant virosphere: catalogue, determinants of discovery, and the scale of what remains",
+    "abstract": "How much of the plant virosphere is described, and what governs the rate at which it is being revealed, are unquantified. Combining every plant-infecting virus record in GenBank and ICTV species data with the complete record of plant sequencing in the public read archives, we estimate the size of the plant virosphere and identify what limits its discovery. Public archives contain 163,326 records describing 3,704 plant-infecting virus species across 2,800 hosts, on uneven evidence: two thirds of records are shorter than 1.5 kb, 16% of species have no near-complete genome, and 40% rest on a single isolate. Virus richness accumulates with exponents of 0.640 against years of sampling, 0.506 against sequencing effort and 0.159 against geographic range, making time four times stronger an axis than geography. Host viromes are close to disjoint, with a mean pairwise overlap of 0.053, so wild plant viromes are not a redundant sample of crop viromes. Applying these parameters across plant families gives a plant-infecting virosphere of approximately 519,000 virus species over a ten-year window (90% CI 395,000-682,000), of which 0.71% is described; the interval propagates parameter uncertainty only, not structural uncertainty in the model, and the central value should be read as order-of-magnitude; because richness per host does not saturate, the estimate ranges from 337,000 for a single snapshot to 1,047,000 over thirty years. Growth models validated by out-of-sample backcasting project 6,166 described species by 2036, or 1.4% of the census. Neither sequencing capacity nor taxonomic throughput limits discovery: yield has fallen from 410 to 19 species per thousand sequences, global sequencing output peaked in 2022, and formal taxonomy is keeping pace. The constraints are compositional. Of 831,399 plant transcriptomic runs, 854 used chemistry optimal of revealing viruses, covering 28 plant species; 1.69% of plant species have virus-informative data; and nine laboratory model species receive 2,336 times the sequencing of a wild species. DNA and RNA viruses are discovered through separate technological economies, and the post-2018 decline in DNA virus description is confined to Geminiviridae rather than reflecting saturation. The undescribed virosphere is concentrated in large tropical families, in weeds of cultivated land, and in material already held in herbaria.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775680",
+    "date": "2026-12-21",
+    "authors": "Debat, H., Bejerman, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775680v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7309,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775680"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.20.775683",
+    "title": "The whole-archive footprint of Arabidopsis latent virus 1",
+    "abstract": "Arabidopsis latent virus 1 (ArLV1), a bipartite comovirus described in 2023, was shown to be a common and largely symptomless inhabitant of Arabidopsis thaliana research collections. That first survey was necessarily limited to a curated set of transcriptomes. Here we ask how far the virus extends across all public sequence data by querying the assembled Sequence Read Archive with the k-mer search engine Logan, using the complete ArLV1 genome partitioned into overlapping blocks. Across the 2023 archive snapshot we detected the reference strain in 3,163 runs by a conservative both-segments criterion, recovering 32 of the 34 mapping-confirmed positives reported in the original study (94%), and all 34 when single-segment tiers are included. Detection corresponds to 2.60% of all public A. thaliana RNA-seq libraries (95% CI 2.50-2.70), and a single project supplies close to half of all positives, so every estimate is reported at the biosample and BioProject level. A second, ~25%-divergent lineage (~75% nucleotide identity) occupies an essentially disjoint set of libraries confined to bee-associated samples, illustrating that a single reference query saturates only the low-divergence clade structure. Detection shows no significant association with sequencing platform or read layout once BioProject clustering is accounted for; sequencing depth was not a term in that model, and differs only marginally between positives and negatives in unadjusted comparisons. Poly-A-selected libraries show a modestly lower detection rate than unspecified-cDNA or random-primed libraries, directionally consistent with viral genomic RNA competing poorly against host messenger RNA. The virus shows a coherent aerial-vegetative tropism, enriched in leaf, rosette and shoot-apex tissue during vegetative growth and effectively absent from flower, pollen and seed libraries, a distribution that may bear on its imperfect seed transmission. Its footprint tracks accession seed-stock lineages rather than host genotype, and by true collection origin infected accessions span the native Eurasian range, in contrast to a European bias introduced by submitter metadata. Finally, a confound-controlled differential-expression meta-analysis across nine independent studies finds no reproducible effect of ArLV1 on the host transcriptome under the conditions sampled. Transcriptomic quiescence is not biological inertness: the original description reported reduced chlorophyll content and improved drought tolerance, and a recent preprint reports that ArLV1 modulates the accumulation and disease severity of acute viruses in coinfection. ArLV1 is therefore common in Arabidopsis datasets, seed-borne, restricted to aerial vegetative tissue, and without a detectable effect on the host transcriptome. On this basis we suggest that viral status be screened once per seed stock and reported with deposited libraries, that archive-scale searches validate their call against confirmed material, collapse pseudoreplication, separate submitter from sample origin, and calibrate contamination against biologically impossible hosts before any host range is inferred.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775683",
+    "date": "2026-12-21",
+    "authors": "Debat, H., Bejerman, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775683v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7310,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775683"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.19.775423",
+    "title": "Subversion of UPR response facilitates hijacking of stress-related host factors and ER membranes by peroxisome-and mitochondria-associated RNA viruses",
+    "abstract": "Positive-sense RNA viruses cause diseases by exploiting numerous host resources. Several (+)RNA viruses usurp the ER network to form replication sites that lead to ER stress, triggering unfolded protein response (UPR). However, Tomato bushy stunt virus (TBSV) assembles viral replicase complexes in peroxisomal membranes, whereas the closely-related carnation Italian ringspot virus (CIRV) exploits the outer mitochondrial membrane. It is currently not fully explored how the ER network contributes to TBSV or CIRV replication. In this work, we provide evidence that TBSV and CIRV induce UPR via replication proteins, which sequester BiP luminal ER protein at replication sites leading to induction of both the IRE1/bZIP60 and bZIP28 branches of UPR. However, the activated bZIP28 transcription factor is captured by TBSV p33 in virus-induced replication condensates associated with membranous virus replication organelles (VROs), thus controlling bZIP28 nuclear translocation and facilitating fine-tuning UPR. Knockdown of BiP, bZIP60 and bZIP28 expression resulted in reduced ER membrane enrichment in VROs and inhibition of TBSV replication, suggesting that UPR plays pro-viral functions. Knocking down bZIP28 level reduced the recruitment of cytosolic stress factors, such as ATG2 bulk lipid transfer protein and CDC48 segregase, for viral replication. Inhibition of UPR blocked the enrichment of ER stress factors, such as FAD2 fatty acid desaturase and SEC13 coat protein of COPII vesicles, at viral replication sites. Altogether, regulated induction of UPR by TBSV facilitates hijacking of cytosolic stress factors, ER membranes and ER-resident proteins for pro-viral functions. Thus, non-ER replicating viruses could sophistically exploit UPR and the ER network to provide host factors and lipid and membrane resources for viral replication.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775423",
+    "date": "2026-12-21",
+    "authors": "Liu, Y., Lin, W., Nagy, P. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775423v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7311,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.19.775423"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775329",
+    "title": "Full-length transcript sequencing maps RNA isoform diversity in primary human hepatocytes",
+    "abstract": "Metabolic Dysfunction-Associated Steatotic Liver Disease is the most prevalent chronic liver disease worldwide that can progress to a more severe form of disease, Metabolic Dysfunction-Associated Steatohepatitis, characterized by lipid accumulation, inflammation, and fibrosis. The success of GalNAc-conjugated ASO for targeted delivery to hepatocytes, coupled with clinical demonstration of splicing modulation to upregulate specified transcripts, makes ASOs a promising modality for isoform-specific therapeutics in treating liver diseases. However, transcript-level understanding of human liver transcriptome is currently limited. Here, we deeply profiled the RNA isoform repertoire in primary human hepatocytes from healthy donors and MASLD/MASH patients using Nanopore long-read RNA sequencing. We captured over four hundred thousand transcripts from over seventy thousand genes in primary human hepatocytes and uncovered many novel genes and transcripts. Machine learning-based prediction categorized transcript biotypes and provides a basis for understanding novel transcript function. Differential transcript expression and usage analyses identified disease-specific and nonsense-mediated mRNA decay-sensitive RNA isoform changes. We generated a foundational dataset comprehensively profiling RNA isoform diversity in healthy and diseased primary human hepatocytes and provide a novel resource for developing isoform-specific therapeutics for liver diseases. This dataset supports ongoing efforts to identify new targets and informs targeting strategies for MASLD/MASH.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775329",
+    "date": "2026-12-21",
+    "authors": "Chen, X., Khandelwal, G., Zheng, Z., Qian, C., Traini, C., Methukupalli, A. R., Rensi, S., Lakdawala, A., Adams, J., Gulden, F., Laing, E., Lu, Q., Ifkovits, J. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775329v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "gene",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7312,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775329"
     ]
   }
 ]
