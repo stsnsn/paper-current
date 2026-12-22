@@ -442763,5 +442763,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KRAKEN：マルチオミクスおよびウェルネス研究のためのプロベナンス追跡型ナレッジグラフ",
     "abstract_ja": "概要既存の汎用的な生物医学ナレッジグラフは、疾患メカニズムや薬剤のリパーパシングに重点を置く傾向があり、マルチオミクスやウェルネスに関連するコンテンツの網羅性が不十分である。KRAKEN（Knowledge Research & Analysis Kit for Evidence Networks）は、既存のグラフ（Translator KG Open、RTX-KG2、ROBOKOPを含む）と、RefMet、LIPID MAPS、NIH Common Data Elements、Polygenic Score Catalog、および生物学的年齢や生物学的BMIを含む派生ウェルネス指標といった特化型ソースを統合することで、このギャップを解消する。構築されたグラフは、62種類のエンティティタイプにわたり、約2,600万個のノードと約1億2,100万本のエッジで構成されている。KRAKENはセマンティックレイヤーとしてBiolink Modelを採用しており、NIH NCATS Biomedical Data Translatorプログラムから提供される標準化リソースとの互換性を確保している。軽量かつモジュール式のビルドシステムが（エンティティ解決を含む）グラフ全体を再構築し、ピークメモリ消費量は48 GB未満である。また、ソースの柔軟な追加・除外をサポートしており、ユーザーは関心のあるドメインにグラフの範囲を絞り込むことができる。組み込みの分析ツールには、マルチホップ推論、サブグラフ抽出、テキスト・ベクトル・ハイブリッドエンティティ検索、およびエンリッチメント解析が含まれており、これらはすべてインタラクティブなウェブインターフェース、REST API、およびModel Context Protocolサーバーを通じて利用可能である。なお、後者はエージェント型システムやLLMベースのシステムによる直接的な利用を可能にする。KRAKENは https://app.krakenkg.com で無料で公開されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2005894",
+    "title": "Gut microbiota-derived sphingolipid–innate immune crosstalk in inflammatory bowel disease: lipid sensing, immune reprogramming, and therapeutic potential",
+    "abstract": "Inflammatory bowel disease (IBD) is closely associated with gut microbial dysbiosis, altered lipid metabolism, and disrupted mucosal immune homeostasis. Gut microbiota-derived sphingolipids represent important lipid signals linking microbial metabolism to host immunity, with biological effects dependent on bacterial strain, molecular structure, and the local microenvironment. These lipids can modulate mucosal immunity through cluster of differentiation 1d (CD1d)-mediated lipid antigen recognition by invariant natural killer T (iNKT) cells, the epithelial–group 3 innate lymphoid cell (ILC3)–interleukin-22 (IL-22) barrier axis, and ceramide phosphoethanolamine (CerPE)-associated immunometabolism. They can also reshape the intestinal ecosystem by influencing commensal colonization. Conversely, host antimicrobial defenses, the mucus barrier, and the local metabolic environment may indirectly influence microbial sphingolipid profiles by altering bacterial ecological fitness. This bidirectional crosstalk may contribute to inflammatory susceptibility, amplification of inflammation, chronic tissue injury, and mucosal repair in IBD. This review summarizes the biosynthesis, structural classification, and host recognition of microbiota-derived sphingolipids, their bidirectional crosstalk with innate immunity, and their potential roles across the course of IBD and in related interventions. Most mechanistic evidence is derived from in vitro studies and animal models. Direct evidence in human IBD remains limited, and the clinical value of these lipids as biomarkers for patient stratification or therapeutic targets requires further validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2005894",
+    "date": "2026-12-22",
+    "authors": "Yongduo Yu",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2005894",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7297,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2005894"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e60e07113e1ad76cce41687c1bd4e3f1f16fcd140c19a0d55f231e0506dceb06",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5b04b07c997d8f4f8e7ba48e99285524ebd618fbd4293a5e8ed872377c31874a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炎症性腸疾患における腸内細菌叢由来スフィンゴ脂質－自然免疫のクロストーク：脂質感知、免疫リプログラミング、および治療的可能性",
+    "abstract_ja": "炎症性腸疾患（IBD）は、腸内細菌叢のディスバイオーシス、脂質代謝の変化、および粘膜免疫恒常性の破綻と密接に関連している。腸内細菌叢由来のスフィンゴ脂質は、微生物代謝と宿主免疫を結びつける重要な脂質シグナルであり、その生物学的作用は菌株、分子構造、および局所微小環境に依存する。これらの脂質は、不変ナチュラルキラーT（iNKT）細胞による分化クラスター1d（CD1d）介在性の脂質抗原認識、上皮グループ3自然リンパ球（ILC3）－インターロイキン-22（IL-22）バリア軸、およびセラミドホスホエタノールアミン（CerPE）関連免疫代謝を通じて、粘膜免疫を調節することができる。また、常在菌の定着に影響を与えることで、腸管エコシステムを再構築することもある。逆に、宿主の抗菌防御機構、粘液バリア、および局所代謝環境は、細菌の生態学的適応度を変化させることで、微生物スフィンゴ脂質プロファイルに間接的な影響を及ぼす可能性がある。この双方向的なクロストークは、IBDにおける炎症感受性、炎症の増幅、慢性組織損傷、および粘膜修復に寄与している可能性がある。本総説では、微生物叢由来スフィンゴ脂質の生合成、構造分類、および宿主認識、ならびに自然免疫との双方向的なクロストーク、IBDの経過および関連介入における潜在的な役割について概説する。機序に関する証拠の大部分は、in vitro研究および動物モデルから得られている。ヒトIBDにおける直接的な証拠は依然として限られており、患者層別化や治療標的のバイオマーカーとしてのこれらの脂質の臨床的価値については、さらなる検証が必要である。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775718",
+    "title": "Proteolytic control of replication initiation is essential in the absence of UvrD helicase activity",
+    "abstract": "Regulated proteolysis is essential for maintaining genomic integrity in bacteria and the Lon protease has long been implicated in DNA damage tolerance in gamma-proteobacteria.  In Caulobacter crescentus, an alpha-proteobacteria, cells lacking Lon are sensitive to multiple DNA-damaging agents and a synthetic lethal interaction exists between lon and the helicase uvrD, suggesting that Lon also plays a major role in DNA damage tolerance in Caulobacter as well. Here, we test that hypothesis and find that Caulobacter lacking Lon are not sensitive to nonchemical DNA damage.  We further show that the synthetic lethality between lon and uvrD arises from the stabilization of the replication initiator DnaA in ?lon cells rather than reflecting a general sensitivity to DNA damage. We find suppressor mutations of synthetic lethality in the RecA-loading complex components RecO and RecR, which supports a need for loading/unloading of factors for proper replication restart and repair. Finally, we directly test the model wherein replication overinitiation drives lethality by stabilizing the replication inhibitor CtrA and find that it suppresses the ?lon?uvrD phenotype. Together, our work supports a model in which Lon controls replication fidelity by degrading DnaA, while UvrD manages the downstream consequences of fork stress, making their combined loss lethal in Caulobacter. In addition to this mechanistic insight, our work also shows that Lon is not a universal determinant of DNA damage tolerance.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775718",
+    "date": "2026-12-22",
+    "authors": "Putun, H., Chien, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775718v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7302,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.21.775718"
+    ],
+    "translation": {
+      "title": {
+        "hash": "24e998c69d574a6c37cd0db4722c2a5baee651cdd4cec4524f80919599e6d90a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94c23e1584c63e1edf78c8d2db4c83ff49ff4bbc6bb5d81db1ce201dff0d6eb4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "UvrDヘリカーゼ活性がない場合、複製開始のタンパク質分解制御は不可欠である。",
+    "abstract_ja": "調節されたタンパク質分解は、細菌におけるゲノム完全性の維持に不可欠であり、Lonプロテアーゼは長らくガンマプロテオバクテリアにおけるDNA損傷耐性に関与していると考えられてきた。アルファプロテオバクテリアであるCaulobacter crescentusにおいて、Lonを欠損した細胞は複数のDNA損傷因子に対して感受性を示し、LonとヘリカーゼuvrDとの間に合成致死相互作用が存在することから、CaulobacterにおいてもLonがDNA損傷耐性において主要な役割を果たしていることが示唆される。本研究では、この仮説を検証し、Lonを欠損したCaulobacterが非化学的なDNA損傷に対して感受性を示さないことを明らかにした。さらに、LonとuvrDの間の合成致死性は、DNA損傷に対する全般的な感受性を反映したものではなく、?lon細胞における複製開始因子DnaAの安定化に起因することを示した。また、RecAローディング複合体の構成要素であるRecOおよびRecRにおいて合成致死性の抑制変異を見出し、これは適切な複製の再始動および修復のために因子のローディング／アンローディングが必要であることを裏付けている。最後に、複製のオーバーイニシエーションが複製阻害因子CtrAを安定化させることで致死性を誘発するというモデルを直接検証し、それが?lon?uvrDフェノタイプを抑制することを見出した。以上の結果を総合すると、本研究は、LonがDnaAを分解することで複製の忠実度を制御し、一方でUvrDがフォークストレスの下流の影響を管理するというモデルを支持するものであり、これら双方の喪失がCaulobacterにおいて致死的となる。こうした機構的な知見に加え、本研究はLonがDNA損傷耐性の普遍的な決定因子ではないことも示している。"
+  },
+  {
+    "id": "10.64898/2026.12.19.775508",
+    "title": "High Polyhyroxybutyrate Accumulation from Lignin-Containing Substrates by Engineered Bacteria Under Nitrate-Reducing Conditions",
+    "abstract": "Lignin is a major component of lignocellulosic biomass that is underutilized, particularly under anaerobic conditions. Conversion of lignin-containing waste streams into value-added products such as polyhydroxybutyrate (PHB) can improve the sustainability of lignocellulosic biorefineries. In this study, we investigated the ability of three genetically engineered lignin degrading strains (Enterobacter SCF1, Klebsiella BRL6-2, and Tolumonas BRL6-1) to couple the degradation of lignin-containing substrates with PHB production. These strains were engineered to express the phaCAB operon from Cupriavidus necator. Two expression plasmids were evaluated: pC1k, containing a constitutive promoter, and pS85, containing an arabinose-inducible promoter. Two ionic liquid-pretreated sorghum fractions, soluble IL hydrolysate and lignin-enriched Lignol lignin (LL), were provided as substrates for growth and cultures were examined for PHB production under aerobic, nitrate-reducing, and fermentative conditions. All strains grew best under aerobic conditions, followed by nitrate-reducing and then fermentative conditions. Greater growth and PHB accumulation was observed with IL hydrolysate compared to LL and strains containing pS85 accumulated more PHB than those containing pC1k. During nitrate-reducing growth with IL hydrolysate, pS85-containing Enterobacter, Tolumonas, and Klebsiella accumulated PHB corresponding to 64.6%, 55.2%, nd 46.3% of cell dry weight, levels approaching those obtained under aerobic conditions. Nitrite and ammonium accumulated during nitrate reducing growth by all three strains. Genome-based metabolic models were constructed, and predictions of maximum PHB content were in close agreement with experimental results, with 77.8% of predictions falling within one standard deviation of the experimental means. The models predicted that increasing oxygen uptake capacity substantially improved PHB accumulation in the absence of nitrate but had relatively little effect when nitrate was present, suggesting that the availability of an external electron acceptor is important for PHB production. The high PHB contents obtained during nitrate-reducing growth suggest that these strains could be used to convert lignin-containing waste streams into bioplastics without the need for aeration.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775508",
+    "date": "2026-12-21",
+    "authors": "Holmes, D., Dorchak, C., Tse, P., Chan, L. H. A., DeAngelis, K. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7303,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.19.775508"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b651e793c6a6a1ab8632573bf2f849fea6d192df87ca003f649ac46825aeb5ca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9540889a2efa5def840ae050525cd22b3b4372c095fbbce43e60a704b9360085",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "硝酸還元条件下における人工細菌によるリグニン含有基質からの高ポリヒドロキシ酪酸蓄積",
+    "abstract_ja": "リグニンは、特に嫌気条件下において十分に利用されていないリグノセルロース系バイオマスの主要成分である。リグニン含有廃棄物ストリームをポリヒドロキシ酪酸（PHB）などの付加価値製品に変換することで、リグノセルロース系バイオリファイナリーの持続可能性を向上させることができる。本研究では、遺伝子工学的に改変した3種のリグニン分解菌株（Enterobacter SCF1、Klebsiella BRL6-2、およびTolumonas BRL6-1）が、リグニン含有基質の分解とPHB生産を共役させる能力について検討した。これらの菌株は、Cupriavidus necator由来のphaCABオペロンを発現するように改変した。構成的プロモーターを含むpC1kと、アラビノース誘導性プロモーターを含むpS85の2種類の発現プラスミドを評価した。イオン液体で前処理した2種類のソルガム画分、すなわち可溶性IL加水分解物とリグニン濃縮Lignolリグニン（LL）を基質として供し、好気条件、硝酸還元条件、および発酵条件下で増殖および培養を行い、PHB生産について検討した。すべての菌株は好気条件下で最もよく増殖し、次いで硝酸還元条件、発酵条件の順であった。LLと比較してIL加水分解物ではより大きな増殖とPHB蓄積が認められ、pS85含有菌株はpC1k含有菌株よりも多くのPHBを蓄積した。IL加水分解物を用いた硝酸還元増殖において、pS85含有Enterobacter、Tolumonas、およびKlebsiellaは、細胞乾燥重量のそれぞれ64.6%、55.2%、46.3%に相当するPHBを蓄積し、これは好気条件下で得られたレベルに近かった。硝酸還元増殖中には、3種すべての菌株で亜硝酸塩およびアンモニウムが蓄積した。ゲノムに基づく代謝モデルを構築したところ、最大PHB含有量の予測値は実験結果と密接に一致し、予測値の77.8%が実験平均値の1標準偏差以内に収まった。モデルの予測によれば、酸素取り込み能を高めることで、硝酸不在下ではPHB蓄積が大幅に向上したが、硝酸存在下では相対的に影響が小さく、外部からの電子受容体の利用可能性がPHB生産に重要であることが示唆された。硝酸還元増殖中に得られた高いPHB含有量は、これらの菌株を用いることで、曝気を必要とせずにリグニン含有廃棄物ストリームをバイオプラスチックに変換できる可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775658",
+    "title": "Tail-dependent superinfection exclusion between phage satellites",
+    "abstract": "Mobile genetic elements encode diverse defense systems that protect bacterial hosts from phage predation and shape microbial evolution. In Vibrio cholerae, a family of phage satellites known as phage-inducible chromosomal island-like elements (PLEs) defends the bacterial population by restricting the dominant lytic phage ICP1. While distinct PLE variants circulate among clinical V. cholerae isolates, sequenced natural isolates to date harbor only a single PLE variant. Here, we investigated the molecular barriers that prevent multiple PLEs from co-existing within the same genome and identified SepA, the first superinfection exclusion protein encoded by a phage satellite. We demonstrate that SepA is a membrane-localized protein that selectively inhibits the transduction of specific PLE variants based on the composition of their tail modules. PLEs are the first satellite family shown to assemble chimeric transducing virions. To achieve this, they selectively incorporate satellite-encoded structural components, including the tape measure protein, into the phage tail scaffold. Our results show that chimeric tail assembly is a conserved feature across PLE variants and dictates susceptibility to SepA downstream of initial adsorption. Although ectopic SepA expression provides robust exclusion, native SepA expression is limited under standard laboratory conditions. Consequently, distinct PLE variants can still efficiently transduce into PLE(+) V. cholerae and co-occupy a single host cell. Collectively, our work reveals satellite superinfection exclusion mediated by SepA and shows that chimeric tail substitution serves as a structural mechanism for satellites to discriminate between invading phages and competing satellites.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775658",
+    "date": "2026-12-21",
+    "authors": "Rizkalla, M., Mathur, Y., Seed, K. D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775658v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7304,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775658"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b2fb3b43e1fa9a5b355982880eec8bad0b70028a9182969a7ad82bf11e24dc10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0ae0f60f56b31de30b7050f6aa754c8df11a4502b1c052dfef844c70d8eeb171",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:24:50.439267+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファージ衛星間における尾部依存的なスーパーインフェクション排除",
+    "abstract_ja": "可動性遺伝要素は、細菌宿主をファージによる捕食から保護し、微生物の進化を形作る多様な防御システムをコードしている。コレラ菌（Vibrio cholerae）では、ファージ誘導性染色体島様要素（PLE）として知られるファージサテライトファミリーが、優占的な溶菌性ファージICP1を制限することで細菌集団を防御している。臨床分離株のコレラ菌の間では異なるPLEバリアントが循環しているが、これまでに配列決定された自然分離株には単一のPLEバリアントしか存在しない。本研究では、同一ゲノム内で複数のPLEが共存することを妨げる分子障壁を調査し、ファージサテライトによってコードされる初のスーパーインフェクション排除タンパク質であるSepAを同定した。我々は、SepAが膜局在性タンパク質であり、尾部モジュールの構成に基づいて特定のPLEバリアントの形質導入を選択的に阻害することを実証した。PLEは、キメラ形質導入ビリオンを組み立てることが示された初のサテライトファミリーである。これを実現するために、これらは巻尺タンパク質を含むサテライトがコードする構造成分を、ファージ尾部足場に選択的に組み込む。我々の結果は、キメラ尾部の組み立てがPLEバリアント間で保存された特徴であり、初期吸着後のSepAに対する感受性を決定づけることを示している。異所性SepA発現は強固な排除をもたらすが、標準的な実験室条件下では天然型SepAの発現は制限される。その結果、異なるPLEバリアントが依然としてPLE(+)コレラ菌に効率的に形質導入され、単一の宿主細胞に共存することができる。総じて、本研究はSepAを介したサテライトのスーパーインフェクション排除を明らかにし、キメラ尾部置換がサテライトが侵入ファージと競合するサテライトを識別するための構造的メカニズムとして機能することを示している。"
   }
 ]
