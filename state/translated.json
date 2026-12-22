@@ -442204,5 +442204,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微小呼吸計測法を用いた硝化阻害剤の迅速有効性評価と初期機序的知見",
     "abstract_ja": "要旨 硝化阻害剤は、施肥土壌からの窒素損失および温室効果ガス排出量を抑制するが、その特性評価は一般に、時間を要する増殖法や基質変換アッセイに依存しており、メカニズムに関する知見は限定的である。本報では、酸素消費量を代謝活性のリアルタイム指標として用いるマイクロレスピロメトリー（MR）ベースのワークフローを提示し、硝化阻害剤を迅速に特性評価する。単一のアッセイ内で基質と阻害剤を順次添加することで、阻害剤の有効性と、アンモニアモノオキシゲナーゼ特異性に関する初期のメカニズム上の示唆を同時に評価することが可能となる。概念実証として、フェニルアセチレン、ニトラピリン、およびジシアンジアミドによる阻害を、アンモニア酸化菌であるNitrosomonas europaea、Nitrosospira multiformis、およびNitrospira inopinata、ならびに亜硝酸酸化菌であるNitrospira moscoviensisを用いて検証した。MRは、硝化阻害剤の初期メカニズムスクリーニングのための迅速かつ汎用性の高いプラットフォームを提供し、既知の阻害反応を再現しつつ、実験時間を短縮し、メカニズムの解像度を向上させる。しかしながら、従来の増殖法に基づくアッセイとの比較により、異なるアッセイタイプから得られた阻害剤の効力結果の間には一致性が低いことが明らかとなった。特筆すべき点として、我々はフェニルアセチレン、ニトラピリン、およびジシアンジアミドの有効性に関する初の純粋培養特性評価を行うとともに、完全なアンモニア酸化菌であるN. inopinataにおけるそれらの阻害メカニズムに関する初期の示唆を提示する。"
+  },
+  {
+    "id": "10.1186/s42523-026-00672-4",
+    "title": "The gut-brain axis in canine separation anxiety: neuroendocrine-microbiota interactions and intervention strategies",
+    "abstract": "Separation anxiety poses a serious threat to canine welfare, and its pathogenesis involves interactions between the neuroendocrine system and the gut microbiome. In dogs with separation anxiety, acute hypothalamic-pituitary-adrenal (HPA) axis has been documented, whereas sympathetic-adrenal medulla axis activation and chronic HPA axis dysregulation are inferred largely from rodent and human models. The gut-brain axis provides a framework through which neural, chemical, and immune signals bidirectionally link the central nervous system and gut microbiota, with the vagus nerve acting as a key mediator. However, direct evidence for these mechanism in canine separation anxiety remains limited. This review synthesizes mechanistic evidence from canine, rodent, and human studies and evaluates the therapeutic potential of dietary supplements, probiotics, and prebiotics for separation anxiety in dogs, with the aim of informing the development of targeted functional foods and improving companion animal welfare.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00672-4",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00672-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7300,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1186/s42523-026-00672-4"
+    ],
+    "translation": {
+      "title": {
+        "hash": "50ce745b729a77407841dbf67f27da3c932b4b0b777f798fed95440d21fb3cb4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "81cdd9381d6c527dc5ab43589a1d40e92fe17240c21a06e3d21ee23caa79c1b3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "イヌの分離不安における腸脳相関：神経内分泌系と微生物叢の相互作用および介入戦略",
+    "abstract_ja": "分離不安は犬の福祉に深刻な脅威をもたらし、その病態形成には神経内分泌系と腸内細菌叢の相互作用が関与している。分離不安を有する犬では、急性の視床下部-下垂体-副腎（HPA）軸の機能低下が報告されている一方、交感神経-副腎髄質軸の活性化および慢性的なHPA軸の調節不全は、主に齧歯類およびヒトのモデルから推察されている。腸脳軸は、神経・化学・免疫シグナルが中枢神経系と腸内細菌叢を双方向に結びつける枠組みとなっており、迷走神経がその重要な媒介因子として機能している。しかし、犬の分離不安におけるこれらの機序に関する直接的な証拠は依然として限られている。本総説では、犬、齧歯類、およびヒトを対象とした研究から得られた機序的根拠を統合し、犬の分離不安に対する食事補助食品、プロバイオティクス、およびプレバイオティクスの治療的可能性を評価するとともに、標的を絞った機能性食品の開発への知見提供と伴侶動物の福祉向上を目指す。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2042256",
+    "title": "Unlocking the potential of marine microbial-induced carbonate precipitation for carbon sequestration: mechanisms, challenges, and prospects",
+    "abstract": "The escalating impact of global warming has underscored the urgent need for effective strategies to mitigate atmospheric carbon dioxide (CO2) levels. As a major component of the global carbon cycle and the largest active carbon reservoir on Earth, the ocean plays a vital role in regulating anthropogenic CO2 concentrations, having absorbed approximately 25-40% of cumulative anthropogenic CO2 emissions since the Industrial Revolution. Beyond natural carbon sequestration processes, marine microbial-induced carbonate precipitation (MICP) has attracted increasing attention for its potential contribution to marine carbon storage. This review explores the mechanisms, challenges, and future prospects of microbially mediated carbonate precipitation in marine environments. We examine microbial diversity, metabolic pathways, and mineralization mechanisms underlying carbonate formation in marine sediments, with particular emphasis on their potential contributions to marine carbon storage and the geochemical conditions required for net atmospheric CO2 removal. Furthermore, we discuss the critical knowledge gaps that hinder the practical application of marine MICP, including microbial metabolic regulation, environmental constraints on carbonate precipitation. Future research directions are highlighted, including the integration of microbial functional gene, gene expression, and metabolite analyses to identify the processes regulating carbonate precipitation and preservation, and the development of novel “blue carbon” strategies based on microbial mineralization. Despite its potential, the extent to which marine MICP can achieve durable net atmospheric CO2 removal remains uncertain and requires further quantitative validation under natural marine conditions. Addressing these knowledge gaps will be essential for evaluating its feasibility as a complementary strategy for marine carbon management and climate change mitigation.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2042256",
+    "date": "2026-12-22",
+    "authors": "Shiping Wei",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2042256",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "ocean"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7298,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmars.2026.2042256"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b2de4becd08940489b495519da8cf585d4b75de131688cf545e6bc11c57fd3ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8258afec676ac446a1711108a1c9a2d8ff5ff943c0318594864e7e4e87fa0824",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "炭素隔離に向けた海洋微生物誘起炭酸塩沈殿の可能性の開拓：メカニズム、課題、および展望",
+    "abstract_ja": "地球温暖化の影響が深刻化する中、大気中の二酸化炭素（CO2）濃度を低減するための効果的な戦略が急務となっている。地球規模の炭素循環の主要な構成要素であり、地球上で最大の活性炭素貯蔵庫である海洋は、産業革命以降の累積的な人為的CO2排出量の約25～40%を吸収しており、人為的なCO2濃度の調節において極めて重要な役割を果たしている。自然の炭素固定プロセスに加え、海洋微生物誘導性炭酸塩沈殿（MICP）は、海洋炭素貯蔵への寄与の可能性からますます注目を集めている。本総説では、海洋環境における微生物媒介性炭酸塩沈殿のメカニズム、課題、および今後の展望について考察する。海洋堆積物における炭酸塩形成の基盤となる微生物多様性、代謝経路、および鉱物化メカニズムを検討し、特に海洋炭素貯蔵への潜在的な寄与と、大気中のCO2正味除去に必要な地球化学的条件に焦点を当てる。さらに、微生物の代謝調節や炭酸塩沈殿に対する環境的制約など、海洋MICPの実用化を妨げている重大な知見の空白について論じる。炭酸塩沈殿および保存を調節するプロセスを特定するための微生物機能遺伝子、遺伝子発現、および代謝物解析の統合や、微生物による鉱物化に基づく新たな「ブルーカーボン」戦略の開発など、今後の研究方向性を提示する。その潜在能力にもかかわらず、海洋MICPがどの程度持続的な大気中CO2正味除去を実現できるかは依然として不確実であり、自然な海洋条件下でのさらなる定量的検証が必要である。これらの知見の空白を埋めることは、海洋炭素管理および気候変動緩和のための補完的戦略としての実現可能性を評価する上で不可欠である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2047981",
+    "title": "A review on systems biology and bioinformatics perspectives on probiotic therapy in pediatric diseases: from gut microbiome networks to precision medicine",
+    "abstract": "The gut microbiota also undergoes major changes during childhood and influences metabolic homeostasis, barrier protection, immune development and host-microbiota interactions. Disruptions to this flora have been associated with several pediatric diseases. This has led to the popularity of probiotics and their potential use as a means of microbiota modulation. Nonetheless, as outlined further in this review, probiotic action has a wide range of effects, depending on factors such as strain, dose, treatment duration, pediatric disease, children’s age, and the existing composition of the gut microbiota. So, it can be concluded that the use of probiotics at a generalized level is limited and that their mechanisms of action need to be further studied at the ecological and molecular levels of the infant gut. This review examines the development of the pediatric gut microbiome, its association with childhood diseases and the proposed mechanisms underlying probiotic activity. Particular attention is given to system biology approaches that integrate microbial ecology, metabolic pathways, epithelial signaling and immune responses. The contribution of bioinformatics and multi-omics technologies, including metagenomics, meta transcriptomics, proteomics and metabolomics, is discussed in relation to the functional characterisation of microbial communities and probiotic-host interactions. We further examine role of computational network analysis, genome-scale metabolic modeling and artificial intelligence in identifying microbial biomarkers and investigating variability in probiotic responses. By integrating mechanistic findings, computational approaches and available clinical evidence, this review highlights the potential of systems-level analysis to improve the understanding of probiotic activity in pediatric populations. It also identifies important limitations including methodological heterogeneity, insufficient longitudinal evidence, difficulties in establishing causality, limited external validation of predictive models and gaps in long-term safety data. A more integrated research framework combining age-specific microbiome profiling, multi-omics analysis and rigorously designed clinical trials may support the development of evidence-based and potentially personalized probiotic interventions for children.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2047981",
+    "date": "2026-12-22",
+    "authors": "Syama H P",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2047981",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7294,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2047981"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3da4839fb5a59776586dc54813c7202bf68a874b12f38d27db336544c81c9078",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "32a3cb75cb4fe3993aeb55fa2f4440282713590cb3c64a3190bfc94ebc1cc984",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小児疾患におけるプロバイオティクス療法のシステム生物学およびバイオインフォマティクス的視点からの総説：腸内マイクロバイオームネットワークから精密医療まで",
+    "abstract_ja": "腸内細菌叢は小児期に大きな変化を遂げ、代謝恒常性、バリア機能の保護、免疫系の発達、および宿主と細菌叢の相互作用に影響を及ぼす。この細菌叢の乱れは、いくつかの小児疾患との関連が指摘されている。こうした背景から、プロバイオティクスが普及し、細菌叢調節の手段として活用される可能性が高まっている。しかしながら、本総説でさらに詳述するように、プロバイオティクスの作用は、菌株、用量、投与期間、小児疾患、子どもの年齢、および既存の腸内細菌叢の組成といった要因に応じて、多岐にわたる。したがって、全般的なレベルでのプロバイオティクスの使用は限定的であり、その作用機序については、乳児の腸内における生態学的および分子レベルでのさらなる研究が必要であると結論付けられる。本総説では、小児の腸内細菌叢の発達、小児疾患との関連性、およびプロバイオティクス活性の根底にあるとされる機序について検討する。特に、微生物生態学、代謝経路、上皮シグナル伝達、および免疫応答を統合したシステム生物学的アプローチに焦点を当てる。バイオインフォマティクスおよび、メタゲノミクス、メタトランスクリプトミクス、プロテオミクス、メタボロミクスを含むマルチオミクス技術の寄与について、微生物群集の機能的特性解析およびプロバイオティクスと宿主の相互作用に関連して論じる。さらに、微生物バイオマーカーの同定およびプロバイオティクス反応の変動性の調査における、計算ネットワーク解析、ゲノムスケールの代謝モデリング、および人工知能の役割について検討する。機序に関する知見、計算科学的アプローチ、および利用可能な臨床的エビデンスを統合することで、本総説は、小児集団におけるプロバイオティクス活性の理解を深めるためのシステムレベル解析の可能性を強調する。また、方法論的な異質性、縦断的エビデンスの不足、因果関係の立証における困難、予測モデルの外部検証の限定、および長期的な安全性データの欠如といった重要な限界についても指摘する。年齢特異的な細菌叢プロファイリング、マルチオミクス解析、および厳格に設計された臨床試験を組み合わせた、より統合的な研究枠組みは、小児に対するエビデンスに基づいた、潜在的に個別化されたプロバイオティクス介入の開発を後押しする可能性がある。"
+  },
+  {
+    "id": "10.1093/nargab/lqag151",
+    "title": "KozakExplorer: an interactive framework for genome-wide Kozak sequence analysis",
+    "abstract": "AbstractTranslation initiation signals shape gene expression across all domains of life. In eukaryotes, start-codon constraints are described by the Kozak consensus sequence (KCS). Although characterized in model organisms, its large-scale diversity and evolutionary distribution remain poorly explored. We present KozakExplorer, a reproducible framework for quantitative, comparative analysis of translation initiation contexts. It performs strand-aware extraction of start-codon environments from FASTA and GFF3 files and applies information-theoretic metrics—Kullback–Leibler (KL) divergence and information content (IC)—against a background model. Summary statistics (Kozak strength index [KSI], maximum IC, peak position) convert motifs into interpretable per-genome signatures for cross-species comparison. Our primary analysis covers 2282 eukaryotic reference genomes. A t-SNE embedding of per-position KL, IC, and motif frequencies reveals a structured KCS landscape with kingdom-level clustering and continuous variation in signal strength. A case study of 216 Apicomplexa genomes shows genus-level structure consistent with host range and phylogeny. Implemented within the Sequana ecosystem, KozakExplorer is distributed as a Python module and an interactive web application accepting local assemblies, GenBank records, or NCBI RefSeq accessions. Availability: Implemented in Python within the Sequana framework. Source code is available at https://github.com/sequana/sequana and https://github.com/sequana/webapp_kozak. A live instance of the KozakExplorer web application is hosted at https://kozak-explorer.streamlit.app.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag151",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag151/9269580?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genome",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7293,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nargab/lqag151"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ccaffa30f5991672db08dd660c179f0d5396384e85bc3956ba52ae318121a4d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d95962ce4b57d1a87844abb549a249d8ab247db8647f410b872d4461f407e376",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:19:57.259165+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KozakExplorer: ゲノムワイドなKozak配列解析のためのインタラクティブなフレームワーク",
+    "abstract_ja": "要旨翻訳開始シグナルは、生命のあらゆるドメインにおいて遺伝子発現を制御している。真核生物では、開始コドンの制約はコザックコンセンサス配列（KCS）によって記述される。モデル生物において特性解析はなされているものの、その大規模な多様性と進化的分布については十分に解明されていない。本稿では、翻訳開始コンテキストの定量的・比較解析のための再現可能なフレームワークであるKozakExplorerを提案する。本フレームワークは、FASTAおよびGFF3ファイルから開始コドン環境をストランド認識的に抽出し、背景モデルに対して情報理論的指標であるカルバック・ライブラー（KL）ダイバージェンスおよび情報内容（IC）を適用する。要約統計量（コザック強度指数［KSI］、最大IC、ピーク位置）により、モチーフを種間比較が可能な解釈可能なゲノムワイドなシグネチャーへと変換する。主要な解析対象は2,282個の真核生物リファレンスゲノムである。位置ごとのKL、IC、およびモチーフ頻度をt-SNEで埋め込み解析した結果、界レベルのクラスタリングとシグナル強度の連続的な変動を伴う構造化されたKCSランドスケープが明らかになった。216個のアピコンプレックス門ゲノムを対象としたケーススタディでは、宿主範囲および系統発生と整合する属レベルの構造が確認された。Sequanaエコシステム内に実装されたKozakExplorerは、Pythonモジュールおよびインタラクティブなウェブアプリケーションとして配布されており、ローカルアセンブリ、GenBankレコード、またはNCBI RefSeqアクセッションを受け付ける。利用可能性：Sequanaフレームワーク内でPythonにより実装。ソースコードは https://github.com/sequana/sequana および https://github.com/sequana/webapp_kozak で公開されている。KozakExplorerウェブアプリケーションのライブインスタンスは https://kozak-explorer.streamlit.app でホストされている。"
   }
 ]
