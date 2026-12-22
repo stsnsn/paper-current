@@ -443322,5 +443322,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生理的可塑性は、反復性腸内マイクロバイオームの生態学的安定性の基盤となる",
     "abstract_ja": "反復性微生物群集とは、空間的・時間的に繰り返し出現する生物の集合体であり、生物の健全性と産業プロセスの双方にとって重要である。しかし、多くの反復性群集における種の複雑性の高さと、その構成における確率的な変動により、安定性のメカニズムに関する詳細な研究は妨げられてきた。本研究では、飼育下のキイロショウジョウバエ（Drosophila melanogaster）集団において20年以上にわたって共存した、Lactiplantibacillus plantarumとAcetobacter pasteurianusからなる反復性腸内マイクロバイオームを検討した。生態学的増殖アッセイおよび遺伝子発現の生理学的測定の双方を用いて群集の安定性を検証し、共培養の性能を単培養と比較した。ニッチが重複しているにもかかわらず、これらの菌株は、競争が最も激しくなるはずの栄養制限条件下で共存し、共培養では単培養の合計よりも最大{approx}4倍高いバイオマスが産生された。消費者-資源理論における従来の想定に反して、共培養では各菌種が栄養に対する増殖応答を変化させ、ニッチを拡大して栄養共制限を強めた。トランスクリプトーム解析の結果、共培養は単培養における供給栄養濃度の変化では再現されない特有の生理学的状態を誘導することが示され、単なる交差給餌ではなく生理学的適応が安定性をもたらしていることが明らかになった。以上のデータを総合すると、反復性群集の構成員に見られる見かけ上の生態学的安定性は、能動的な生理学的適応によって支えられていることが示される。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775680",
+    "title": "The plant virosphere: catalogue, determinants of discovery, and the scale of what remains",
+    "abstract": "How much of the plant virosphere is described, and what governs the rate at which it is being revealed, are unquantified. Combining every plant-infecting virus record in GenBank and ICTV species data with the complete record of plant sequencing in the public read archives, we estimate the size of the plant virosphere and identify what limits its discovery. Public archives contain 163,326 records describing 3,704 plant-infecting virus species across 2,800 hosts, on uneven evidence: two thirds of records are shorter than 1.5 kb, 16% of species have no near-complete genome, and 40% rest on a single isolate. Virus richness accumulates with exponents of 0.640 against years of sampling, 0.506 against sequencing effort and 0.159 against geographic range, making time four times stronger an axis than geography. Host viromes are close to disjoint, with a mean pairwise overlap of 0.053, so wild plant viromes are not a redundant sample of crop viromes. Applying these parameters across plant families gives a plant-infecting virosphere of approximately 519,000 virus species over a ten-year window (90% CI 395,000-682,000), of which 0.71% is described; the interval propagates parameter uncertainty only, not structural uncertainty in the model, and the central value should be read as order-of-magnitude; because richness per host does not saturate, the estimate ranges from 337,000 for a single snapshot to 1,047,000 over thirty years. Growth models validated by out-of-sample backcasting project 6,166 described species by 2036, or 1.4% of the census. Neither sequencing capacity nor taxonomic throughput limits discovery: yield has fallen from 410 to 19 species per thousand sequences, global sequencing output peaked in 2022, and formal taxonomy is keeping pace. The constraints are compositional. Of 831,399 plant transcriptomic runs, 854 used chemistry optimal of revealing viruses, covering 28 plant species; 1.69% of plant species have virus-informative data; and nine laboratory model species receive 2,336 times the sequencing of a wild species. DNA and RNA viruses are discovered through separate technological economies, and the post-2018 decline in DNA virus description is confined to Geminiviridae rather than reflecting saturation. The undescribed virosphere is concentrated in large tropical families, in weeds of cultivated land, and in material already held in herbaria.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775680",
+    "date": "2026-12-21",
+    "authors": "Debat, H., Bejerman, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775680v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virome",
+        "viromes",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7309,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775680"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cee2735504a4d351fd99e77bc0a8a07adf1eb0c67c1f44c27e016125d5384843",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b7f0d5831f5571e112e3a792c410644e19b1ed8634294ecb5859aae37b0f911a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "植物ウイルス圏：カタログ、発見の決定要因、および残存するものの規模",
+    "abstract_ja": "植物ウイルス圏のどの程度が記述されており、またその解明速度を決定づける要因は何かについては、定量化されていない。GenBankおよびICTVの種データに含まれるすべての植物感染ウイルス記録と、公開リードアーカイブにおける植物シーケンシングの全記録を組み合わせることで、我々は植物ウイルス圏の規模を推定し、その解明を制限している要因を特定した。公開アーカイブには、2,800種の宿主にわたる3,704種の植物感染ウイルスを記述する163,326件の記録が含まれているが、証拠の質にはばらつきがある。記録の3分の2は1.5 kb未満であり、16%の種はゲノムがほぼ完全ではなく、40%は単一の分離株に基づいている。ウイルスの豊富さは、サンプリング年数に対して0.640、シーケンシングの労力に対して0.506、地理的範囲に対して0.159という指数で蓄積しており、時間軸は地理軸よりも4倍強い軸となっている。宿主バイロームはほぼ互いに独立しており、平均ペアワイズ重複度は0.053であるため、野生植物バイロームは作物バイロームの冗長なサンプルではない。これらのパラメータを植物科全体に適用すると、10年間の期間において約519,000種の植物感染ウイルス圏（90%信頼区間 395,000～682,000種）が得られ、そのうち0.71%が記述されている。この区間はパラメータの不確実性のみを伝播させるものであり、モデルの構造的な不確実性を反映するものではないため、中心値はオーダーとして解釈されるべきである。宿主あたりの豊富さは飽和しないため、推定値は単一のスナップショットにおける337,000種から、30年間で1,047,000種まで幅がある。アウトオブサンプル・バックキャスティング・プロジェクト6,166によって検証された成長モデルでは、2036年までに全種の1.4%にあたる2,036種が記述された。シーケンシング能力も分類学的スループットも解明を制限してはいない。収量は1,000シーケンスあたり410種から19種へと減少し、世界的なシーケンシング出力は2022年にピークに達し、正式な分類体系もそれに追随している。制約は組成的なものである。831,399件の植物トランスクリプトーム解析のうち、854件がウイルス解明の化学的最適手法を用いており、28種の植物をカバーしている。植物種の1.69%がウイルス情報を含むデータを保持しており、9つの実験室モデル種は、野生種の2,336倍のシーケンシング回数を得ている。DNAウイルスとRNAウイルスはそれぞれ異なる技術経済を通じて発見されており、2018年以降のDNAウイルス記述の減少は、飽和を反映したものではなく、Geminiviridae科に限定されている。未記述のウイルス圏は、大規模な熱帯科、耕作地の雑草、およびすでに植物標本館に所蔵されている資料に集中している。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775683",
+    "title": "The whole-archive footprint of Arabidopsis latent virus 1",
+    "abstract": "Arabidopsis latent virus 1 (ArLV1), a bipartite comovirus described in 2023, was shown to be a common and largely symptomless inhabitant of Arabidopsis thaliana research collections. That first survey was necessarily limited to a curated set of transcriptomes. Here we ask how far the virus extends across all public sequence data by querying the assembled Sequence Read Archive with the k-mer search engine Logan, using the complete ArLV1 genome partitioned into overlapping blocks. Across the 2023 archive snapshot we detected the reference strain in 3,163 runs by a conservative both-segments criterion, recovering 32 of the 34 mapping-confirmed positives reported in the original study (94%), and all 34 when single-segment tiers are included. Detection corresponds to 2.60% of all public A. thaliana RNA-seq libraries (95% CI 2.50-2.70), and a single project supplies close to half of all positives, so every estimate is reported at the biosample and BioProject level. A second, ~25%-divergent lineage (~75% nucleotide identity) occupies an essentially disjoint set of libraries confined to bee-associated samples, illustrating that a single reference query saturates only the low-divergence clade structure. Detection shows no significant association with sequencing platform or read layout once BioProject clustering is accounted for; sequencing depth was not a term in that model, and differs only marginally between positives and negatives in unadjusted comparisons. Poly-A-selected libraries show a modestly lower detection rate than unspecified-cDNA or random-primed libraries, directionally consistent with viral genomic RNA competing poorly against host messenger RNA. The virus shows a coherent aerial-vegetative tropism, enriched in leaf, rosette and shoot-apex tissue during vegetative growth and effectively absent from flower, pollen and seed libraries, a distribution that may bear on its imperfect seed transmission. Its footprint tracks accession seed-stock lineages rather than host genotype, and by true collection origin infected accessions span the native Eurasian range, in contrast to a European bias introduced by submitter metadata. Finally, a confound-controlled differential-expression meta-analysis across nine independent studies finds no reproducible effect of ArLV1 on the host transcriptome under the conditions sampled. Transcriptomic quiescence is not biological inertness: the original description reported reduced chlorophyll content and improved drought tolerance, and a recent preprint reports that ArLV1 modulates the accumulation and disease severity of acute viruses in coinfection. ArLV1 is therefore common in Arabidopsis datasets, seed-borne, restricted to aerial vegetative tissue, and without a detectable effect on the host transcriptome. On this basis we suggest that viral status be screened once per seed stock and reported with deposited libraries, that archive-scale searches validate their call against confirmed material, collapse pseudoreplication, separate submitter from sample origin, and calibrate contamination against biologically impossible hosts before any host range is inferred.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775683",
+    "date": "2026-12-21",
+    "authors": "Debat, H., Bejerman, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775683v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7310,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.20.775683"
+    ],
+    "translation": {
+      "title": {
+        "hash": "58a06fd1eae56f246afc0597538f1b0770fac3de1716224aa96e5f48cb7cff23",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f91d59d461f44bf62110ed7a91963724d0d6413bf67130ab76df7d1ed2dbd5c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シロイヌナズナ潜伏ウイルス1の全アーカイブフットプリント",
+    "abstract_ja": "2023年に記載された二部構成のコモウイルスであるシロイヌナズナ潜在ウイルス1（ArLV1）は、シロイヌナズナの研究コレクションにおいて一般的であり、かつ大部分が無症状の常在ウイルスであることが示されている。最初の調査は、必然的に厳選されたトランスクリプトームのセットに限定されていた。本研究では、重複するブロックに分割されたArLV1の全ゲノムを用い、k-mer検索エンジンLoganでアセンブルされたSequence Read Archiveをクエリすることで、このウイルスが公開されているすべての配列データにどの程度分布しているかを検証する。2023年のアーカイブスナップショットにおいて、保守的な両セグメント基準により3,163回のランで参照株が検出され、元の研究で報告されたマッピング確認済み陽性例34例のうち32例（94%）が回収され、単一セグメントのティアを含めると34例すべてが回収された。この検出率は、公開されているすべてのA. thaliana RNA-seqライブラリの2.60%（95% CI 2.50-2.70）に相当し、単一のプロジェクトで全陽性例のほぼ半分を占めているため、すべての推定値はバイオサンプルおよびBioProjectレベルで報告されている。第2の系統（分岐率約25%、ヌクレオチド同一性約75%）は、主にミツバチ関連サンプルに限定された実質的に重複のないライブラリセットを占めており、単一の参照クエリでは低分岐のクレード構造のみが飽和することを示している。BioProjectのクラスタリングを考慮すると、検出率はシーケンシングプラットフォームやリードレイアウトと有意な関連を示さず、シーケンシング深度はそのモデルの項に含まれておらず、未調整の比較においても陽性例と陰性例の間でわずかな差しか認められない。ポリA選択済みライブラリは、未指定cDNAまたはランダムプライミングライブラリよりも検出率がわずかに低く、これはウイルスゲノムRNAが宿主メッセンジャーRNAに対して競合しにくいという方向性と一致している。このウイルスは一貫した地上部・栄養成長部指向性を示し、栄養成長期間中には葉、ロゼット、およびシュート頂端組織に濃縮される一方、花、花粉、および種子ライブラリからは実質的に消失しており、この分布は不完全な種子伝播に起因している可能性がある。その足跡は宿主の遺伝子型ではなくアクセッション種子ストックの系統を辿っており、真のコレクション由来の感染アクセッションは、提出者のメタデータによって導入された欧州偏向とは対照的に、本来のユーラシア分布域にわたっている。最後に、9つの独立した研究にわたる交絡因子制御済みの発現変動メタ解析では、サンプリング条件下においてArLV1が宿主トランスクリプトームに及ぼす再現性のある影響は認められなかった。トランスクリプトームの静止状態は生物学的な不活性を意味するものではない。当初の報告ではクロロフィル含有量の減少と耐乾性の向上が報告されており、最近のプレプリントでは、共感染における急性ウイルスの蓄積と病害重症度をArLV1が調節することが報告されている。したがって、ArLV1はシロイヌナズナのデータセットにおいて一般的であり、種子伝染し、地上部の栄養成長組織に限定されており、宿主トランスクリプトームに検出可能な影響を及ぼさない。以上の根拠に基づき、ウイルスステータスを種子ストックごとに一度スクリーニングし、寄託されたライブラリと共に報告すること、アーカイブ規模の検索において確認済み資料に対する判定を検証すること、擬似複製を排除すること、提出者とサンプル由来を分離すること、および宿主範囲を推論する前に生物学的に不可能な宿主に対してコンタミネーションを校正することを提案する。"
+  },
+  {
+    "id": "10.64898/2026.12.19.775423",
+    "title": "Subversion of UPR response facilitates hijacking of stress-related host factors and ER membranes by peroxisome-and mitochondria-associated RNA viruses",
+    "abstract": "Positive-sense RNA viruses cause diseases by exploiting numerous host resources. Several (+)RNA viruses usurp the ER network to form replication sites that lead to ER stress, triggering unfolded protein response (UPR). However, Tomato bushy stunt virus (TBSV) assembles viral replicase complexes in peroxisomal membranes, whereas the closely-related carnation Italian ringspot virus (CIRV) exploits the outer mitochondrial membrane. It is currently not fully explored how the ER network contributes to TBSV or CIRV replication. In this work, we provide evidence that TBSV and CIRV induce UPR via replication proteins, which sequester BiP luminal ER protein at replication sites leading to induction of both the IRE1/bZIP60 and bZIP28 branches of UPR. However, the activated bZIP28 transcription factor is captured by TBSV p33 in virus-induced replication condensates associated with membranous virus replication organelles (VROs), thus controlling bZIP28 nuclear translocation and facilitating fine-tuning UPR. Knockdown of BiP, bZIP60 and bZIP28 expression resulted in reduced ER membrane enrichment in VROs and inhibition of TBSV replication, suggesting that UPR plays pro-viral functions. Knocking down bZIP28 level reduced the recruitment of cytosolic stress factors, such as ATG2 bulk lipid transfer protein and CDC48 segregase, for viral replication. Inhibition of UPR blocked the enrichment of ER stress factors, such as FAD2 fatty acid desaturase and SEC13 coat protein of COPII vesicles, at viral replication sites. Altogether, regulated induction of UPR by TBSV facilitates hijacking of cytosolic stress factors, ER membranes and ER-resident proteins for pro-viral functions. Thus, non-ER replicating viruses could sophistically exploit UPR and the ER network to provide host factors and lipid and membrane resources for viral replication.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775423",
+    "date": "2026-12-21",
+    "authors": "Liu, Y., Lin, W., Nagy, P. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775423v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7311,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.19.775423"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3e0f1bdfb102d8599f75b8b33fed71bc5b42afe82f6d71c8bce703947b055d96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9728335c7ac3cc35902bd102ae7eba3821dc44400613b5eb157cc721d26621c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "UPR応答の転位は、ペルオキシソーム・ミトコンドリア関連RNAウイルスによるストレス関連宿主因子およびER膜のハイジャックを促進する。",
+    "abstract_ja": "プラス鎖RNAウイルスは、宿主の数多くのリソースを利用することで疾患を引き起こす。いくつかの(+)RNAウイルスは、小胞体（ER）ネットワークを乗っ取って複製部位を形成し、ERストレスを誘発することで未折畳みタンパク質応答（UPR）を惹起する。しかし、トマト茂み矮化ウイルス（TBSV）はペルオキシソーム膜にウイルス複製酵素複合体を組み立てるのに対し、近縁のカーネーションイタリア輪状斑ウイルス（CIRV）は外ミトコンドリア膜を利用する。ERネットワークがTBSVやCIRVの複製にどのように寄与しているかについては、現時点では十分に解明されていない。本研究では、TBSVおよびCIRVが複製タンパク質を介してUPRを誘導し、これらのタンパク質が複製部位においてBiP内腔ERタンパク質を隔離することで、UPRのIRE1/bZIP60およびbZIP28の両分岐を誘導するという証拠を提示する。しかし、活性化されたbZIP28転写因子は、膜性ウイルス複製オルガネラ（VRO）に関連するウイルス誘導性複製凝縮体においてTBSV p33によって捕捉され、これによりbZIP28の核移行が制御され、UPRの微調整が促進される。BiP、bZIP60、およびbZIP28の発現をノックダウンすると、VROにおけるER膜の濃縮が減少し、TBSVの複製が阻害されたことから、UPRがウイルス促進的な機能を果たすことが示唆された。bZIP28レベルのノックダウンは、ウイルス複製のためのATG2バルク脂質輸送タンパク質やCDC48セグレゲーゼなどの細胞質ストレス因子の動員を減少させた。UPRの阻害は、ウイルス複製部位におけるFAD2脂肪酸不飽和化酵素やCOPII小胞のSEC13コートタンパク質などのERストレス因子の濃縮を阻止した。総じて、TBSVによるUPRの調節された誘導は、細胞質ストレス因子、ER膜、およびER常駐タンパク質のウイルス促進的機能への乗っ取りを促進する。したがって、非ER複製ウイルスは、UPRとERネットワークを巧妙に利用することで、ウイルス複製のための宿主因子ならびに脂質および膜リソースを提供し得ると考えられる。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775329",
+    "title": "Full-length transcript sequencing maps RNA isoform diversity in primary human hepatocytes",
+    "abstract": "Metabolic Dysfunction-Associated Steatotic Liver Disease is the most prevalent chronic liver disease worldwide that can progress to a more severe form of disease, Metabolic Dysfunction-Associated Steatohepatitis, characterized by lipid accumulation, inflammation, and fibrosis. The success of GalNAc-conjugated ASO for targeted delivery to hepatocytes, coupled with clinical demonstration of splicing modulation to upregulate specified transcripts, makes ASOs a promising modality for isoform-specific therapeutics in treating liver diseases. However, transcript-level understanding of human liver transcriptome is currently limited. Here, we deeply profiled the RNA isoform repertoire in primary human hepatocytes from healthy donors and MASLD/MASH patients using Nanopore long-read RNA sequencing. We captured over four hundred thousand transcripts from over seventy thousand genes in primary human hepatocytes and uncovered many novel genes and transcripts. Machine learning-based prediction categorized transcript biotypes and provides a basis for understanding novel transcript function. Differential transcript expression and usage analyses identified disease-specific and nonsense-mediated mRNA decay-sensitive RNA isoform changes. We generated a foundational dataset comprehensively profiling RNA isoform diversity in healthy and diseased primary human hepatocytes and provide a novel resource for developing isoform-specific therapeutics for liver diseases. This dataset supports ongoing efforts to identify new targets and informs targeting strategies for MASLD/MASH.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775329",
+    "date": "2026-12-21",
+    "authors": "Chen, X., Khandelwal, G., Zheng, Z., Qian, C., Traini, C., Methukupalli, A. R., Rensi, S., Lakdawala, A., Adams, J., Gulden, F., Laing, E., Lu, Q., Ifkovits, J. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775329v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "gene",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7312,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775329"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6fe999b27ce2fe837d85f6def075339db4b238f88c0ab09fbaa9b9c8b0e9aa7d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "26acf2a1fb3e0a9a79a4a3c4f28b7405448c2889ed762ec937cc57619f79686a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:30:01.043590+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "全長トランスクリプトシーケンシングによるヒト初代肝細胞におけるRNAアイソフォーム多様性のマッピング",
+    "abstract_ja": "代謝機能障害関連脂肪性肝疾患は、世界的に最も頻度の高い慢性肝疾患であり、脂質蓄積、炎症、および線維化を特徴とするより重篤な病態である代謝機能障害関連脂肪性肝炎へと進行することがある。肝細胞への標的送達を可能にするGalNAc共役型ASOの成功と、特定の転写産物を上方制御するスプライシング調節の臨床的実証により、ASOは肝疾患治療におけるアイソフォーム特異的治療薬の有望な手法となっている。しかし、ヒト肝トランスクリプトームの転写産物レベルにおける理解は現時点では限られている。本研究では、NanoporeロングリードRNAシーケンシングを用いて、健常ドナーおよびMASLD/MASH患者由来の初代ヒト肝細胞におけるRNAアイソフォームレパトアを詳細にプロファイリングした。初代ヒト肝細胞の7万個以上の遺伝子から40万個以上の転写産物を捕捉し、多くの新規遺伝子および転写産物を明らかにした。機械学習に基づく予測により、転写産物のバイオタイプを分類し、新規転写産物機能の理解に向けた基盤を構築した。転写産物の発現および利用の差異解析により、疾患特異的かつナンセンス変異介在性のmRNA分解感受性RNAアイソフォーム変化を同定した。我々は、健常および疾患状態の初代ヒト肝細胞におけるRNAアイソフォームの多様性を包括的にプロファイリングした基盤データセットを構築し、肝疾患に対するアイソフォーム特異的治療薬開発のための新たなリソースを提供した。本データセットは、新規標的の同定に向けた継続的な取り組みを支援し、MASLD/MASHの標的化戦略に資するものである。"
   }
 ]
