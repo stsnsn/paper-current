@@ -654751,5 +654751,111 @@
     "related_dois": [
       "10.1186/s13321-026-01325-z"
     ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag956",
+    "title": "Neretva: Neural Variational Inference for Allele-level Genotyping of Highly Polymorphic Genes",
+    "abstract": "AbstractBackgroundAccurate genotyping and phasing of highly polymorphic gene families are essential for precision medicine. Yet, the genotyping problem remains computationally challenging due to extreme sequence similarity between related genes, copy number variation, and structural complexity. Current methods typically rely on integer linear programming or maximum likelihood-based approaches that often suffer from scalability and flexibility issues.MethodHere, we present Neretva, a new framework that models the genotyping problem as a probabilistic latent variable model and employs auto-encoding variational Bayes (AEVB) for inference.ResultsLeveraging neural inference networks, our approach scales e”ciently to complex gene families such asCYP (cytochrome P450) and KIR (killer-cell immunoglobulin-like receptors), and achieves competitive or improved accuracy over the current state of the art on both families on short-read sequencing data.AvailabilityNeretva is open source and is freely available at https://github.com/0xTCG/neretva.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag956",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag956/9273803?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "inference",
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "inference",
+          "method",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7313,
+    "collected_at": "2026-12-22T22:07:49.522969+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/bioinformatics/btag956"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag950",
+    "title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
+    "abstract": "AbstractMotivationRecent advances in single-cell RNA sequencing (scRNA-seq) and single-cell T-cell receptor (TCR) profiling have enabled joint characterization of T cell transcriptional states and clonal landscapes at single-cell resolution. This provides an opportunity to investigate associations between T cell gene programs and clonal expansion, particularly to identify clonotypes enriched in T cell subsets of high cytotoxicity, exhaustion, or proliferation signatures.ResultsIn this work, we introduce TCR-GACGen, a gated-attention-based generative model that generates TCR candidates conditioned on both gene expression (GEX) profiles and antigen specificity. The gated attention mechanism bridges the semantic gap between continuous expression profiles and discrete TCR sequences. A bidirectional decoder architecture is employed to initiate CDR3 generation from the conserved flanking regions and compensate for the cost of iterations. We adapt the syntactic smoothing method from natural language generation tasks to reduce biases in TCR distribution. TCR-GACGen shows effective computational performance in generating diverse TCR candidates associated with specified GEX profiles and antigen targets. This integration with scRNA-seq data not only bridges GEX and TCR sequence spaces but also directs the generated sequences to functional T cell phenotypes. Overall, this study can provide deeper insight into the intricate relationship between scRNA-seq and TCR sequencing data and facilitate a forward step toward rational, data-driven TCR design.Availability and implementationThe data and source codes for our experiments are available at: https://github.com/gaol00034/TCR-GACGen.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag950",
+    "date": "2026-12-21",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag950/9267142?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7314,
+    "collected_at": "2026-12-22T22:07:49.522969+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/bioinformatics/btag950"
+    ]
   }
 ]
