@@ -654696,5 +654696,60 @@
     "related_dois": [
       "10.64898/2026.12.18.775329"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1186/s13321-026-01325-z",
+    "title": "THP-NanoTarget: leakage-aware cheminformatics for tumor-homing peptide evaluation and conservative analog prioritization.",
+    "abstract": "Public tumor-homing peptide (THP) resources have enabled predictors such as THPep, SCMTHP, StackTHPred, StackTHP and LLM4THP. At the same time, broader peptide machine-learning resources, including the recent PepBenchmark/PepBenchData initiative, are moving the field toward standardized datasets, preprocessing, and leaderboards across peptide-property tasks. These developments have improved comparability but have not removed task-specific problems in THP modelling: available THP benchmarks are motif-rich, chemically redundant, and susceptible to optimistic evaluation under near-neighbor overlap and potential leakage. A cheminformatics evaluation of THP predictions therefore needs to ask not only whether a peptide receives a high score, but also whether that score is independent, motif-driven, chemically redundant, hard-negative-sensitive, or near-duplicate-dependent. We present THP-NanoTarget, a reproducible peptide-cheminformatics framework for leakage-aware THP benchmarking, motif-rule comparisons, Morgan/ECFP chemical-space auditing, hard-negative evaluations, strict external-recognition filtering, and conservative analog prioritization. The primary benchmark contained 4202 peptides: 1401 THP positives and 2801 primary negatives. Under standard stratified out-of-fold evaluations, a term frequency-inverse document frequency (TF-IDF) 2-4-mer logistic-regression model achieved an area under the receiver operating characteristic curve (AUROC) of 0.784 and an area under the precision recall curve (AUPRC) of 0.716, improving over a transparent motif-rule baseline (AUROC 0.644; AUPRC 0.488). Cluster-aware validation was more conservative, with an AUROC of 0.708 and an AUPRC of 0.597 for the reference k-mer model and an AUROC of 0.715 and AUPRC of 0.612 for the best rank-averaged ensemble. Chemical-neighbor exclusion revealed local-neighborhood dependence: the AUROC declined to 0.721 at a Tanimoto of < 0.80 and 0.623 at < 0.70, while the 0.60 threshold was not evaluable. A benchmark redundancy analysis showed a median nearest-neighbor Morgan/extended connectivity fingerprint (ECFP) Tanimoto similarity of 0.837, and 95.8% of peptides had at least one neighbor at ≥ 0.70. A strict external-recognition analysis retained only two of 29 literature-derived candidates after nearest-primary Tanimoto < 0.90 filtering. Conservative analog generation produced 9477 candidates, dominated by close analogs, near-duplicates, and duplicate-like variants of known positives. THP-NanoTarget supports transparent computational triage and benchmark auditing, not de novo biological discovery or claims of receptor binding, tumor delivery, therapeutic efficacy, safety, pharmacokinetics, or clinical actionability. Scientific contribution THP-NanoTarget advances tumor-homing peptide modelling by reframing THP prediction as a leakage-aware benchmark-reliability problem rather than a conventional sequence-classification task. Unlike prior THP predictors that mainly report classification performance, it integrates motif-family annotation, transparent motif-rule baselines, RDKit/Morgan fingerprint similarity auditing, chemical-neighbor exclusion, hard-negative testing, strict external-recognition filtering, and conservative analog-novelty classification into a reproducible peptide-cheminformatics workflow. This enables THP candidate scores to be interpreted in terms of learned sequence signal, motif recurrence, near-neighbor recovery, hard-negative ambiguity, and public-data overlap, supporting transparent computational triage without claiming experimental validation.",
+    "journal": "Journal of cheminformatics",
+    "doi": "10.1186/s13321-026-01325-z",
+    "date": "2026-10-30",
+    "authors": "Tiwari A, Krisnawati DI, Cheng TM, Hsu PJ, Kuo TR.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43224533",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43224533",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 5303,
+    "collected_at": "2026-12-22T21:57:00.224566+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1186/s13321-026-01325-z"
+    ]
   }
 ]
