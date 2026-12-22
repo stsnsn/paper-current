@@ -442602,5 +442602,71 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Alternaria triticinaによるコムギ葉枯病管理のための生物的防除剤および生育促進剤としてのBacillus mojavensis WRBS-38の三者間相互作用と防御応答",
     "abstract_ja": "はじめにバチルス属菌は、稲作において有効な生物剤および植物成長促進剤として広く認識されている。しかし、Alternaria triticinaによって引き起こされるコムギの葉枯病に対するバチルス属菌株の有効性に関する研究は依然として限られている。この病害は、インドのコムギ栽培地域にとって重大な脅威となっている。方法本研究は、コムギの葉枯病管理および生育促進における根圏細菌分離株の有効性を評価することを目的とした。65種の根圏細菌株について、A. triticinaに対するin vitroでの拮抗活性および生育促進能を評価した。結果および考察各株の中で、WRBS-38（16S rRNAが最も一致するBacillus mojavensis）は、病原菌に対して最も高い菌糸成長抑制能（83.33%）を示した。また、ペーパータオル試験において、WRBS-38は他の分離株と比較して、より高い種子発芽率および活力指数が認められた。WRBS-38を含む最終候補となった5株すべてが、シデロフォア産生、インドール-3-酢酸（IAA）産生、シアン化水素（HCN）産生、およびデンプン加水分解の定性試験において陽性であった。防御酵素アッセイにより考えられる生物防御機構が解明され、B. mojavensis（WRBS-38）を処理しA. triticinaを接種したコムギ植物において、健全対照と比較して72時間後の三成分相互作用でペルオキシダーゼ、ポリフェノールオキシダーゼ、およびフェニルアラニンアンモニアリアーゼの最高活性が観察された。これは、A. triticinaを接種したコムギ植物において、B. mojavensis（WRBS-38）によって誘導された防御酵素活性の亢進を示している。我々の知る限り、コムギの葉枯病を引き起こすA. triticinaに対するB. mojavensisに関する報告は少ないが、WRBS-38はin planta検証を必要とする有望な生物防除剤である。このような在来の根圏細菌種の利用は、化学殺菌剤に代わる実行可能で環境に優しい代替アプローチとなり、コムギの生産性向上と病害耐性の強化に寄与する。本研究は、宿主・生物防除・病原体の相互作用を明らかにするとともに、穀類における誘導性全身抵抗性（ISR）経路および商業用バイオ製剤に関する今後の研究の指針となるものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2014477",
+    "title": "Chromosome-level genome of peanut storage mold Xerochrysium xerophilum reveals biosynthesis of anticancer and anti-inflammatory compounds",
+    "abstract": "The recent discovery of the extremophile ascomycete Xerochrysium xerophilum colonizing long-term stored peanuts concerned the peanut industry of the potential production of toxic metabolites and their risk for food safety. Here we sequenced X. xerophilum NPRL 17000 using PacBio Revio®, generated a contiguous 21 Mb genome size that assembled into eight chromosomes, one short pseudo_chromosome and a mitochondrial genome of 30 kb, and total genome Benchmarking Universal Single-Copy Orthologs (BUSCO) equal 99.3%. Genome screening detected 17 secondary-metabolite biosynthesis gene clusters (BGC), some corresponding to pharmacologically active compounds with anticancer or anti-inflammatory properties including clavaric acid (CA), siderophores and hancockiamides; presence of these compounds was also detected by HPLC-mass Spectrometry. In the past, CA had only been reported in basidiomycetes. However, in X. xerophilum, we confirmed expression of oxidosqualene-clavarinone cyclase (OSCC) gene, and production of CA. Interestingly, in Xeromyces bisporus, a closely related extremophile with similar genome size (22 Mb), secondary metabolite BGCs were reported absent. In X. xerophilum, 208 effector proteins were predicted with higher than 0.8 probability, the vast majority being cytoplasmic (88%). A genome-wide screening of X. xerophilum showed it lacks the minimum essential genes for the biosynthesis of common mycotoxins.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2014477",
+    "date": "2026-12-22",
+    "authors": "Victor S. Sobolev",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2014477",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7287,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2014477"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ad890fa658070ec6a64eb594df1a9f58fac6993e1f321438dd25181f76a4bf01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:37:51.909525+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13ecf4b0777caf4c446b6fb867dbb20f55078085e46a0d99c5145f192e3ae374",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:37:51.909525+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "落花生貯蔵カビXerochrysium xerophilumの染色体レベルゲノムが抗がん・抗炎症化合物の生合成を明らかにする",
+    "abstract_ja": "長期保存された落花生に定着する極限環境性子嚢菌 Xerochrysium xerophilum が近年発見されたことで、落花生産業においては、毒性代謝物の生成の可能性と食品安全性へのリスクが懸念された。本研究では、PacBio Revio®を用いて X. xerophilum NPRL 17000 の配列を決定し、8本の染色体、1本の短擬似染色体、および30 kbのミトコンドリアゲノムからなる連続した21 Mbのゲノムサイズを構築した。また、全ゲノムBenchmarking Universal Single-Copy Orthologs (BUSCO) の一致率は99.3%であった。ゲノムスクリーニングにより、17個の二次代謝物生合成遺伝子クラスター（BGC）が検出され、その一部はクラバール酸（CA）、シデロフォア、およびハンコキアミドを含む、抗がん作用または抗炎症作用を有する薬理活性化合物に対応していた。これらの化合物の存在は、HPLC-質量分析法によっても検出された。従来、CAは担子菌類においてのみ報告されていた。しかし、X. xerophilum においては、オキシドスクアレン-クラバリンノン環化酵素（OSCC）遺伝子の発現およびCAの産生が確認された。興味深いことに、ゲノムサイズが同程度（22 Mb）の近縁な極限環境菌である Xeromyces bisporus では、二次代謝物BGCの欠如が報告されていた。X. xerophilum では、208個のエフェクタータンパク質が0.8を超える確率で予測され、その大部分は細胞質に局在していた（88%）。X. xerophilum のゲノムワイドスクリーニングの結果、一般的なマイコトキシンの生合成に必要な最小必須遺伝子を欠いていることが明らかとなった。"
   }
 ]
