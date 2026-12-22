@@ -6,88 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-20T06:56:06.154554+09:00",
-        "papers": [
-          {
-            "id": "10.1093/bib/bbag688",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s40168-026-02587-3",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag659",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/gbe/evag238",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag877",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag647",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s40168-026-02603-6",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag696",
-            "preprint": false
-          }
-        ]
-      },
-      {
-        "at": "2026-12-20T10:36:34.071719+09:00",
-        "papers": [
-          {
-            "id": "10.1093/bib/bbag665",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag637",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79191-4",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78736-x",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.18.775384",
-            "preprint": true
-          },
-          {
-            "id": "10.1186/s13059-026-04390-7",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.11.03.763968",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag868",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78947-2",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bib/bbag686",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-20T15:52:18.687819+09:00",
         "papers": [
           {
@@ -359,41 +277,24 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-22T10:57:05.310519+09:00",
+        "papers": [
+          {
+            "id": "10.1038/s41467-026-79309-8",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-22T04:49:04.521427+09:00",
-    "daily_updated_at": "2026-12-22T04:49:04.521427+09:00",
+    "updated_at": "2026-12-22T10:57:05.310519+09:00",
+    "daily_updated_at": "2026-12-22T10:57:05.310519+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.1111/1462-2920.70518",
-      "10.1038/s41564-026-02554-6",
-      "10.1093/femsec/fiag139",
-      "10.1093/femsyr/foag069",
-      "10.1093/ismeco/ycag377",
-      "10.1093/femsre/fuag070",
-      "10.3389/fmicb.2026.2061178",
-      "10.64898/2026.12.19.774783",
-      "10.1093/femsec/fiag125",
-      "10.1186/s13059-026-04391-6",
-      "10.1093/femsyr/foag071",
-      "10.3389/fmicb.2026.2032290",
-      "10.1093/femsec/fiag138",
-      "10.1093/ismejo/wrag321",
-      "10.1111/1462-2920.70530",
-      "10.1101/gr.282431.126",
-      "10.1093/femsle/fnag151",
-      "10.1101/gr.282221.126",
-      "10.3389/fmicb.2026.1961801",
-      "10.1038/s41564-026-02556-4",
-      "10.1093/bioinformatics/btag930",
-      "10.1093/femsyr/foag070",
-      "10.1186/s13059-026-04392-5",
-      "10.1093/femsec/fiag140",
-      "10.1093/bioinformatics/btag951",
-      "10.1093/bioinformatics/btag945",
-      "10.1038/s41467-026-80578-6"
+      "10.1038/s41467-026-79309-8"
     ],
     "added_date": "2026-12-22"
   },
@@ -4255,6 +4156,88 @@ window.PAPER_DATA = {
         "Virology",
         "Nature Communications",
         "Breast cancer (Tokyo, Japan)"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC topics",
+          "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "target"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s41467-026-79309-8",
+      "title": "Phosphorylation-driven targeted protein degradation of oncogenic β-catenin.",
+      "abstract": "Therapeutic strategies to inhibit the Wnt signaling pathway for cancer treatment have, so far, failed to advance to the clinic. Induced-proximity drugs are revolutionizing our ability to tackle targets previously considered undruggable. Here, we use an unbiased genome-scale approach to identify induced-proximity protein candidates that inhibit the central Wnt signaling effector β-catenin in colorectal cancer cells. While the identification of several E3 ubiquitin ligases validates our approach, we uncover that inducing proximity to members of the Casein kinase I (CSNK1) family leads to β-catenin degradation and inhibits the growth of colorectal cancer cells harboring Wnt pathway mutations. We show that β-catenin degradation induced by CSNK1 proximity is kinase activity- and proteasome-dependent. We propose that the formation of a neo-degron, through kinase recruitment, can expand induced-proximity drug targeting strategies.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79309-8",
+      "date": "2026-11-07",
+      "authors": "Wolf L, Poirson J, MacLeod G, Lin S, Kim YH, Sim BR, Almeida MP, Taipale M, Angers S.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43206425",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13882084",
+      "pmid": "43206425",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "scoped_query",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 3557,
+      "collected_at": "2026-12-22T01:22:58.869160+00:00",
+      "collected_date": "2026-12-22",
+      "sources": [
+        "Europe PMC topics"
+      ],
+      "first_seen": "2026-12-22",
+      "related_dois": [
+        "10.1038/s41467-026-79309-8"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0671e14329a9dff96d080d3d3e08774d9c683607e59bb14dbe80c41b3633f508",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T01:55:17.019938+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "6a1f638a515a350941e4bc4a677b0339f1155a7187152f9b55362a1c905a71ab",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T01:55:17.019938+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "リン酸化を介した発がん性β-カテニンの標的タンパク質分解",
+      "abstract_ja": "がん治療におけるWntシグナル伝達経路を阻害する治療戦略は、これまで臨床応用に至っていない。誘導近接薬は、これまで治療不能と考えられていた標的へのアプローチに革命をもたらしている。本研究では、バイアスのないゲノムスケールの手法を用いて、大腸がん細胞において中心的なWntシグナル伝達エフェクターであるβ-カテニンを阻害する誘導近接タンパク質候補を同定した。複数のE3ユビキチンリガーゼの同定により本手法の妥当性が裏付けられた一方で、カゼインキナーゼI（CSNK1）ファミリーのメンバーへの近接を誘導するとβ-カテニンの分解が引き起こされ、Wnt経路変異を有する大腸がん細胞の増殖が抑制されることを明らかにした。我々は、CSNK1近接によって誘導されるβ-カテニンの分解が、キナーゼ活性およびプロテアソームに依存することを示した。キナーゼの動員を介したネオ・デグロンの形成が、誘導近接薬の標的戦略を拡大し得ると提案する。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Nature Communications",
+        "Child's nervous system : ChNS : official journal of the International Society for Pediatric Neurosurgery",
+        "Evolutionary applications",
+        "International journal of nanomedicine"
       ]
     }
   ],
