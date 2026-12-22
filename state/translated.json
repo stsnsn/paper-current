@@ -442051,5 +442051,274 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "慢性脳トキソプラズマ症における保護性炎症と補体関連シナプス障害：ミクログリアの機序と統合失調症に関連する回路の脆弱性",
     "abstract_ja": "トキソプラズマ（Toxoplasma gondii）による持続性脳感染症では、寄生虫の再活性化を抑制すると同時に、脆弱な神経回路を変化させる可能性のある持続的な免疫監視が必要となる。本総説では、慢性トキソプラズマ症において、IFN-γ依存的な封じ込め、ニューロン・グリア間のコミュニケーション、骨髄系細胞の動員、および補体シグナル伝達が、シナプス病理とどのように相互作用するかを批判的に検討する。マウス新皮質を用いたある研究では、C3欠損により錐体ニューロンにおける抑制性ペリソマティック・ブートンの消失が阻止されたが、C1q欠損では阻止されなかった。別の海馬を用いた研究では、ミクログリアのPTP1B–NF-κBシグナル伝達、C1q関連のシナプスタギング、および改変可能なグリア細胞の取り込みが関与していることが示唆された。これらの知見は、補体の関与に差異があることを示唆しているが、感染モデルやシナプスエンドポイントの相違により、直接的な領域間比較は不可能である。我々は、防御的な免疫機能と潜在的に不適応な食作用を区別し、直接的な寄生虫感染実験を、発達期のプルーニング研究、精神疾患モデル系、およびヒトの血清疫学から区別する。抑制機構や補体生物学の変化は、統合失調症関連回路との機序的な比較点となり得るが、ヒト脳組織における感染誘発性の補体介在性シナプス消失や、T. gondii曝露が統合失調症に及ぼす因果的影響はいずれも実証されていない。この仮説を検証するには、同一の標準化された感染モデル内で、同等の摂動、寄生虫負荷を一致させた対照群、および比較可能なシナプスエンドポイントを用いた、皮質および海馬のマッチング解析が必要である。この感染中心の枠組みは、神経保護戦略を、回路救済と宿主抵抗性低下のリスクの両面から評価しなければならない理由を説明している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988603",
+    "title": "Restoration of gut microbiome of Pacific whiteleg shrimp, Penaeus vannamei following therapeutic exposure to aquaculture antibiotic, oxytetracycline",
+    "abstract": "Antibiotic therapy is an important component of bacterial disease management in shrimp aquaculture. Antimicrobial exposure risks the altering gut microbiota and selectively enhance the growth of resistant bacterial populations. The present study investigated the effects of therapeutic oxytetracycline (OTC) on the gut bacterial community and associated antimicrobial resistance during post exposure recovery in Pacific whiteleg shrimp (Penaeus vannamei). Culture-dependent and 16S rRNA gene amplicon sequencing approaches were used to assess levels of OTC-resistant isolates and gut microbial abundance, diversity and composition. Additionally, tetracycline resistance genes and predicted functional and AMR-associated profiles were evaluated. The OTC-exposure induced a transient reduction in total heterotrophic bacterial and an increase in presumptive Vibrio spp. counts up to 10th day post treatment (DPT). Further, compared to control a significantly higher levels (p < 0.05) of OTC resistant bacteria in treated group were detected only up to 10 DPT. Vibrio spp. were the dominant resistant isolates (73%), while tetB was the dominant resistance determinant (69%). However, the susceptibility screening of OTC-resistant isolates from both the treatment and control groups revealed 100% susceptibility to meropenem and florfenicol but remained resistant to ampicillin and erythromycin. The altered gut microbial diversity (Shannon and Simpson diversity indices (p < 0.05); Bray–Curtis analysis) and taxonomic composition (QIIME 2) observed during the early post exposure, showed subsequent improvement by 20 DPT. Predicted functional profiling revealed temporary reductions in KEGG gene, pathway and enzyme richness, with progressive recovery by 20 DPT, whereas functional evenness remained relatively stable during the study period. Overall, the results of the study showed the therapeutic exposure to OTC resulted in transient restructuring of the gut microbiota, microbial diversity and predicted functional potential. These findings highlight the resilience of the shrimp gut microbiota following therapeutic exposure of OTC and the transient nature of induced antimicrobial-resistance requiring consideration in therapeutic antibiotic use in shrimp aquaculture.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988603",
+    "date": "2026-12-22",
+    "authors": "Prasanna Kumar Patil",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988603",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Vibrio",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7279,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988603"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e7863d7885b74c29eb3a92f9442f0d59288581dcddf2158d71eaa89c22a7dc08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "541698ac0234c433edced164c098f5ec2b781a7ee4d48bfb68fb058aa3e94a68",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "養殖用抗生物質オキシテトラサイクリンへの治療的曝露後における太平洋シロエビ（Penaeus vannamei）の腸内細菌叢の回復",
+    "abstract_ja": "抗生物質療法は、エビ養殖における細菌性疾患管理の重要な構成要素である。抗菌薬への曝露は、腸内細菌叢の変化を招くリスクがあり、耐性菌集団の増殖を選択的に促進する。本研究では、太平洋シロエビ（Penaeus vannamei）における曝露後の回復期において、治療用オキシテトラサイクリン（OTC）が腸内細菌群集およびそれに伴う薬剤耐性に及ぼす影響を検討した。培養依存的手法および16S rRNA遺伝子アンプリコンシーケンシング法を用いて、OTC耐性分離株のレベル、ならびに腸内微生物の存在量、多様性および組成を評価した。さらに、テトラサイクリン耐性遺伝子ならびに予測される機能的プロファイルおよびAMR関連プロファイルを評価した。OTC曝露により、投与後10日目（DPT）まで、総従属栄養細菌の一過性の減少と、推定Vibrio属菌数の増加が認められた。さらに、対照群と比較して、処理群では有意に高いレベル（p < 0.05）のOTC耐性菌が、DPT 10日目までのみ検出された。Vibrio属菌が主要な耐性分離株（73%）であり、tetBが主要な耐性決定因子（69%）であった。しかし、処理群および対照群の両方のOTC耐性分離株を対象とした感受性スクリーニングの結果、メロペネムおよびフロルフェニコールに対しては100%の感受性を示したが、アンピシリンおよびエリスロマイシンに対しては耐性を維持していた。曝露初期に観察された腸内微生物多様性の変化（ShannonおよびSimpson多様性指数（p < 0.05）；Bray–Curtis解析）および分類学的組成（QIIME 2）は、DPT 20日目までに改善が認められた。予測機能プロファイリングの結果、KEGG遺伝子、パスウェイおよび酵素の豊富さが一時的に減少し、DPT 20日目までに漸次的に回復したが、機能的均一性は研究期間中、比較的安定していた。総じて、本研究の結果は、OTCの治療的曝露が腸内細菌叢、微生物多様性、および予測される機能的ポテンシャルの一過性の再構築をもたらしたことを示した。これらの知見は、OTCの治療的曝露後のエビ腸内細菌叢の回復力と、誘導された薬剤耐性の一過性の性質を浮き彫りにしており、エビ養殖における治療用抗生物質の使用において考慮する必要がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2043944",
+    "title": "First report of infant botulism in Fujian Province, China: molecular characterization of a BoNT/B2-producing Clostridium botulinum isolate",
+    "abstract": "Infant botulism is a rare, life-threatening neuroparalytic disease mainly caused by Clostridium botulinum spores germinating and producing botulinum neurotoxin (BoNT) in the infant intestinal tract. In China, laboratory-confirmed cases are exceptionally rare, and genomic data on the isolates remain scarce. In this study, we isolated and characterized a C. botulinum strain from the first reported infant botulism case in Fujian Province, China, in 2025. The patient was a 13-month-old child with clinical and mechanistic features of infant botulism. The BoNT/B gene was detected in the stool via real-time fluorescence PCR, and C. botulinum was isolated within 2 days. The isolate (RD2501) was confirmed to produce BoNT/B by mouse bioassay and further characterized by whole-genome sequencing (WGS). The patient recovered after type-specific botulinum antitoxin treatment. WGS revealed that RD2501 belonged to sequence type 32 (ST32), harbored the bont/B2 gene with a ha-cluster arrangement, and carried multiple virulence and antimicrobial resistance genes. Notably, core-genome SNP analysis showed that RD2501 was highly homologous to a 2015 Chinese isolate of the B2 subtype from an infant botulism case (14 core SNPs) but diverged substantially from another infant-associated Chinese isolate of the same subtype (14,541 core SNPs), suggesting the existence of genetically diverse sublineages in China. This represents the first molecular-level report of infant botulism caused by C. botulinum type B2 in Fujian Province. The combination of rapid PCR and culture screening enabled timely diagnosis, preventing clinical deterioration and highlighting the need for a comprehensive genomic surveillance network integrating clinical, food, and environmental isolates for infant botulism in China.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2043944",
+    "date": "2026-12-22",
+    "authors": "Zhifang Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2043944",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7280,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2043944"
+    ],
+    "translation": {
+      "title": {
+        "hash": "215136f544eaa890eee082b42f4dd594e0ff81f261dcf16a4bc59de18f8a9a1c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d6edda9042a658d3c24ff4865f0947bcef7b80f32b60144dbfba5eebe1bc14c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国福建省における乳児ボツリヌス症の初報告：BoNT/B2産生Clostridium botulinum分離株の分子特性解析",
+    "abstract_ja": "乳児ボツリヌス症は、主にClostridium botulinumの芽胞が乳児の腸管内で発芽し、ボツリヌス神経毒素（BoNT）を産生することによって引き起こされる、稀で生命を脅かす神経麻痺性疾患である。中国では、検査で確定診断された症例は極めて稀であり、分離株のゲノムデータも依然として乏しい。本研究では、2025年に中国福建省で報告された初の乳児ボツリヌス症症例から、C. botulinum株を分離し、その特性解析を行った。患者は生後13か月の小児で、乳児ボツリヌス症の臨床的および機序的特徴を呈していた。リアルタイム蛍光PCRにより便中からBoNT/B遺伝子が検出され、2日以内にC. botulinumが分離された。分離株（RD2501）は、マウスバイオアッセイによりBoNT/B産生が確認され、さらに全ゲノムシーケンシング（WGS）によって特性解析が行われた。患者は型特異的なボツリヌス抗毒素治療により回復した。WGSの結果、RD2501は配列型32（ST32）に属し、haクラスター配置のbont/B2遺伝子を保持し、複数の病原性および抗菌薬耐性遺伝子を有していることが明らかになった。特筆すべきは、コアゲノムSNP解析により、RD2501が乳児ボツリヌス症症例由来の2015年の中国のB2亜型分離株と高度に相同である一方（コアSNP 14個）、同亜型の別の乳児関連中国分離株とは著しく乖離している（コアSNP 14,541個）ことが示され、中国において遺伝的に多様な亜系統が存在することが示唆された。これは、福建省におけるC. botulinum B2型による乳児ボツリヌス症の初の分子レベルの報告である。迅速PCRと培養スクリーニングの組み合わせにより適時の診断が可能となり、臨床状態の悪化を防ぐとともに、中国における乳児ボツリヌス症に対する、臨床、食品、および環境分離株を統合した包括的なゲノムサーベイランスネットワークの必要性が浮き彫りとなった。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1987878",
+    "title": "Novel therapeutic targets and anti-infective strategies for resistant Acinetobacter baumannii",
+    "abstract": "Acinetobacter baumannii (A. baumannii, AB) is a clinically prevalent multidrug-resistant opportunistic pathogen. Its complex resistance mechanisms, robust environmental adaptability, and efficient horizontal transmission of resistance genes have made it a major challenge for nosocomial infection control worldwide. With the continuous emergence of pandrug-resistant strains and dwindling effective antibiotics, developing novel targeted antibacterial agents is urgent. This review systematically summarizes the core molecular mechanisms of multidrug-resistant Acinetobacter baumannii (MDR-AB), including β-lactamase production, efflux pump overexpression, biofilm-mediated tolerance and horizontal gene transfer mediated by mobile genetic elements. Recent progress in antimicrobial targets related to virulence factors, essential genes, regulatory pathways, and metabolic reprogramming is highlighted, along with diversified intervention strategies such as small-molecule inhibitors, nano-delivery systems, immunomodulatory adjuvants, and phage- and endolysin-based therapies. The potential of artificial intelligence (AI) in target mining and lead optimization is further discussed, and the translational bottlenecks of current pre-clinical regimens are analyzed. The review aims to provide a theoretical basis for the prevention and control of MDR-AB and for the foundational research and clinical translation of new antimicrobial agents.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1987878",
+    "date": "2026-12-22",
+    "authors": "Yanli Liang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1987878",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7281,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.1987878"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c9ecb5e31483077a500105c4aba993cb17eb16600a725bf2afa526a7b1d06cb3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "87af8c0263aff0032ceb7589f8bbbb7b142f9381e2d271a975a74b7268bcef3f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "耐性アシネトバクター・バウマニに対する新規治療標的および抗感染症戦略",
+    "abstract_ja": "Acinetobacter baumannii（A. baumannii, AB）は、臨床的に頻度の高い多剤耐性日和見病原体である。その複雑な耐性機構、強固な環境適応能、および耐性遺伝子の効率的な水平伝播により、世界中の院内感染制御における主要な課題となっている。汎薬剤耐性株の継続的な出現と有効な抗菌薬の減少に伴い、新規の標的抗菌薬の開発が急務となっている。本総説では、β-ラクタマーゼ産生、排出ポンプの過剰発現、バイオフィルムを介した耐性、および可動性遺伝因子による水平遺伝子伝播を含む、多剤耐性Acinetobacter baumannii（MDR-AB）の中核的な分子機構を体系的に概説する。病原性因子、必須遺伝子、調節経路、および代謝リプログラミングに関連する抗菌薬標的における最近の進展を強調するとともに、低分子阻害剤、ナノデリバリーシステム、免疫調節アジュバント、およびファージ・エンドリシンベースの治療法といった多様化した介入戦略についても取り上げる。標的探索およびリード最適化における人工知能（AI）の可能性についてさらに論じ、現在の前臨床レジメンにおけるトランスレーショナル・ボトルネックを分析する。本総説は、MDR-ABの予防および制御、ならびに新規抗菌薬の基礎研究および臨床応用のための理論的基盤を提供することを目的とする。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2039687",
+    "title": "Deciphering the molecular mechanism of deoxynivalenol biodegradation by Enterobacter hormaechei RSY19 through integrated multi-omics analysis",
+    "abstract": "IntroductionDeoxynivalenol (DON) contamination is a substantial threat to global food security, necessitating the development of efficient biological detoxification strategies.MethodsIn the present study, a newly isolated strain, Enterobacter hormaechei RSY19, was characterized as a robust metabolic model for DON biodegradation in both Nutrient Agar (NA) liquid culture (initial concentration 20 μg/mL for 4 days) and a simulated 12.5% moisture storage system, followed by integrated multi-omics analysis to decipher the underlying molecular mechanism.ResultsStrain RSY19 achieved a DON degradation efficiency of 69.24% ± 0.54% in NA liquid culture and 65% in the simulated storage system without detectable extracellular transformation products. Integrated multi-omics analysis established a “redox activation-metabolic redirection-assimilation” model, showing that RSY19 undergoes systemic metabolic reprogramming wherein DON-derived carbon skeletons are assimilated into the central metabolic network. This process is characterized by the substantial accumulation of citric acid and multiple indole-based derivatives, coupled with a rapid flux-driven depletion of downstream tricarboxylic acid (TCA) cycle intermediates and downregulation of phenylacetate degradation (paa) gene clusters.DiscussionOverall, these findings effectively resolve the paradox regarding the absence of extracellular products, elucidate the mechanism of toxin assimilation in Enterobacteriaceae, and provide a critical theoretical framework for developing enzymatic remediation systems for post-harvest food safety",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2039687",
+    "date": "2026-12-22",
+    "authors": "Min Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2039687",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7282,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2039687"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3ed3c0aeb12e78d22aa647aaea370e7871cbfe749b19204185acb1f2f2d7e7d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3072f1b5f2cd96a50950fcdbb6e726658c7b191a574a898d4292f377ac29cb95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:29:17.693409+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合マルチオミクス解析によるEnterobacter hormaechei RSY19のデオキシニバレノール生分解の分子機構の解明",
+    "abstract_ja": "はじめにデオキシニバレノール（DON）汚染は世界的な食料安全保障に対する重大な脅威であり、効率的な生物学的解毒戦略の開発が求められている。方法本研究では、新たに単離した菌株 Enterobacter hormaechei RSY19 を、栄養寒天（NA）液体培養（初期濃度 20 μg/mL、4日間）および模擬 12.5% 水分貯蔵系における DON 生分解の堅牢な代謝モデルとして特性評価し、続いて統合マルチオミクス解析を用いてその根底にある分子機構を解明した。結果菌株 RSY19 は、NA液体培養において 69.24% ± 0.54%、模擬貯蔵系において 65% の DON 分解効率を達成し、検出可能な細胞外形質転換産物は認められなかった。統合マルチオミクス解析により「酸化還元活性化－代謝リダイレクション－同化」モデルが確立され、RSY19 が全身的な代謝リプログラミングを経て、DON 由来の炭素骨格が中枢代謝ネットワークに同化されることが示された。このプロセスは、クエン酸および複数のインドール系誘導体の著しい蓄積と、それに伴い下流のトリカルボン酸（TCA）サイクル中間体の急速なフラックス駆動型枯渇、およびフェニル酢酸分解（paa）遺伝子クラスターの発現抑制を特徴とする。考察総じて、これらの知見は、細胞外産物が認められないというパラドックスを効果的に解消し、腸内細菌科における毒素同化機構を解明するとともに、収穫後の食品安全のための酵素的浄化システムを開発するための重要な理論的枠組みを提供するものである。"
   }
 ]
