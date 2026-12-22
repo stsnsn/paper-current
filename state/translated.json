@@ -441772,5 +441772,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "リン酸化を介した発がん性β-カテニンの標的タンパク質分解",
     "abstract_ja": "がん治療におけるWntシグナル伝達経路を阻害する治療戦略は、これまで臨床応用に至っていない。誘導近接薬は、これまで治療不能と考えられていた標的へのアプローチに革命をもたらしている。本研究では、バイアスのないゲノムスケールの手法を用いて、大腸がん細胞において中心的なWntシグナル伝達エフェクターであるβ-カテニンを阻害する誘導近接タンパク質候補を同定した。複数のE3ユビキチンリガーゼの同定により本手法の妥当性が裏付けられた一方で、カゼインキナーゼI（CSNK1）ファミリーのメンバーへの近接を誘導するとβ-カテニンの分解が引き起こされ、Wnt経路変異を有する大腸がん細胞の増殖が抑制されることを明らかにした。我々は、CSNK1近接によって誘導されるβ-カテニンの分解が、キナーゼ活性およびプロテアソームに依存することを示した。キナーゼの動員を介したネオ・デグロンの形成が、誘導近接薬の標的戦略を拡大し得ると提案する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag690",
+    "title": "BioPromptX: automated cell information extraction with large language models.",
+    "abstract": "Building a digital cell is a central goal at the interface of artificial intelligence (AI) and systems biology, but it critically depends on the continuous integration of diverse and rapidly expanding biological knowledge. Manual extraction and curation of such information are increasingly unsustainable. Here, we developed an automated large language model (LLM)-based framework for biological knowledge extraction, focusing on gene function annotation and enzyme kinetic parameter mining. We systematically benchmarked multiple open-source LLMs, including Large Language Model Meta AI (Llama), Generative Pre-trained Transformer (GPT), Qwen, and DeepSeek. The extracted results were validated against established databases such as Universal Protein Resource (UniProt) and Braunschweig Enzyme Database (BRENDA), demonstrating high information extraction accuracy and strong consistency with curated databases. To further enhance generalizability, we introduced a reinforcement learning-based strategy that automatically generates and optimizes prompts for user-defined tasks, enabling scalable and task-adaptive information automation. Across seven diverse extraction tasks, the framework shows stable performance in three tasks and improved performance in four. As a practical application, we constructed a knowledge database for Escherichia coli and Saccharomyces cerevisiae, integrating 8360 gene function annotations (1153 newly generated and 7207 refined), 26 493 new enzyme kinetic parameters, and key quantitative cellular measurements. This resource substantially expands existing organism-specific knowledge and provides a standardized foundation for data-driven digital cell modeling, accelerating the integration of AI and systems biology.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag690",
+    "date": "2026-11-01",
+    "authors": "Guo Z, Wu K, Li X, Luo J, Liu H, Yu S, Huang Y, Yuan H, Lu D, Yang Y, Chen Y, Li F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43217710",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43217710",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "Saccharomyces",
+        "annotation",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3829,
+    "collected_at": "2026-12-22T08:51:54.497447+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/bib/bbag690"
+    ],
+    "translation": {
+      "title": {
+        "hash": "990c677b21220df0a2b5fb571b53ec02fb06a6f89f11d0bc22c445d8c6999a06",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "86bed61d4b4ecfe2e61b3f450607f90f83f75fa34aac3898b62811b688e1bbc6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BioPromptX: 大規模言語モデルを用いた細胞情報の自動抽出。",
+    "abstract_ja": "デジタルセルの構築は、人工知能（AI）とシステム生物学の接点における中心的な目標であるが、多様かつ急速に拡大する生物学的知見の継続的な統合に決定的に依存している。こうした情報の手作業による抽出とキュレーションは、ますます持続困難になりつつある。本研究では、遺伝子機能アノテーションと酵素速度論的パラメータのマイニングに焦点を当て、生物学的知見抽出のための自動大規模言語モデル（LLM）ベースのフレームワークを開発した。Large Language Model Meta AI (Llama)、Generative Pre-trained Transformer (GPT)、Qwen、DeepSeekを含む複数のオープンソースLLMを体系的にベンチマーク評価した。抽出結果をUniversal Protein Resource (UniProt)やBraunschweig Enzyme Database (BRENDA)などの確立されたデータベースを用いて検証したところ、高い情報抽出精度と、キュレート済みデータベースとの強固な一貫性が示された。汎化性能をさらに向上させるため、ユーザー定義タスクに対するプロンプトを自動生成・最適化する強化学習ベースの戦略を導入し、スケーラブルでタスク適応型の情報自動化を実現した。7つの多様な抽出タスクにおいて、本フレームワークは3つのタスクで安定した性能を示し、4つのタスクで性能向上が確認された。実用的な応用として、Escherichia coliおよびSaccharomyces cerevisiaeの知識データベースを構築し、8,360件の遺伝子機能アノテーション（新規生成1,153件、精緻化7,207件）、26,493件の新規酵素速度論的パラメータ、および主要な定量的細胞測定値を統合した。このリソースは、既存の生物種固有の知見を大幅に拡充し、データ駆動型のデジタルセルモデリングのための標準化された基盤を提供することで、AIとシステム生物学の統合を加速させる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988793",
+    "title": "Sugemule-3 alleviates depression-like behaviors and is associated with gut microbiota modulation in rats",
+    "abstract": "ObjectiveSugemule-3 is a traditional Mongolian medicine commonly used to treat anxiety and insomnia. However, its therapeutic ability to treat major depressive disorder remains unclear. Therefore, this study aimed to investigate the antidepressant effects of Sugemule-3 by focusing on the metabolic interactions between the gut microbiota and the host.MethodsSprague-Dawley rats were randomly divided into six groups: normal control, model, positive control, and three Sugemule-3 treatment groups receiving low, medium, and high doses (Sugemule-3-L, Sugemule-3-M, and Sugemule-3-H, respectively). General physiological parameters, body weight, brain tissue levels of 5-hydroxytryptamine and dopamine, and histopathological changes in brain tissue were assessed. Metabolomic and metagenomic methods were used to analyze the effects on the gut microbiota and metabolites, followed by integrated pathway analysis. Quantitative real-time PCR and Western blot were used to detect the levels of Firmicutes, Bacteroidota, Proteobacteria, Bacteroides, Lachnospiraceae, and Prevotella, as well as the expression of inflammation-related proteins (IL-6, TNF-α, and IL-1β). Mass spectrometry was used to analyze the active components of Sugemule-3, and molecular docking was performed to demonstrate their binding affinities to inflammatory factors. Furthermore, a fecal microbiota transplantation (FMT) experiment was conducted, in which CUMS recipient rats were transplanted with feces from either model rats or Sugemule-3-treated rats, to evaluate the causal role of the gut microbiota.ResultsSugemule-3 improved behavioral and brain tissue pathological features in rats with major depressive disorder. Metabolomic analysis revealed extensive metabolic changes, with pathway enrichment indicating the involvement of glycerophospholipid metabolism, choline metabolism, and arachidonic acid metabolism. Major depressive disorder was associated with gut microbiota dysbiosis, and combined metagenomic analysis identified specific correlations between differential microbial communities and key metabolites. Sugemule-3 treatment effectively restored gut microbiota and normalized the metabolic profile, which was associated with the alleviation of inflammation and depressive-like behaviors. Importantly, FMT from Sugemule-3-treated donors significantly lowered serum IL-6, IL-1β, and TNF-α in CUMS recipients, preserved hippocampal neuronal morphology, enhanced colonic tight junction protein expression (E-cadherin, ZO-1, and Claudin-1), and downregulated hippocampal TLR4/NF-κB signaling compared with FMT from model donors.ConclusionSugemule-3 treatment alleviated depressive-like behaviors in CUMS rats, and this behavioral improvement was accompanied by the restoration of gut microbiota composition and the reduction of neuroinflammation. These findings provide a molecular basis for the further development of Sugemule-3 as a candidate antidepressant for major depressive disorder, while the causal role of the gut microbiota warrants further investigation. Due to the observational nature of this study, a causal relationship between the microbiota changes and the behavioral improvement cannot be established.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988793",
+    "date": "2026-12-22",
+    "authors": "Yingchun Xi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988793",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7277,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988793"
+    ],
+    "translation": {
+      "title": {
+        "hash": "841125a041caae58fb9987e21980d083fb83db4d2bab5a701725a31157cf1ccf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6a4d0d4b9313b118194a18be638b675abc3959db9819aaeae53fb584bbf47051",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Sugemule-3はラットにおいて抑うつ様行動を軽減し、腸内細菌叢の調節に関与する",
+    "abstract_ja": "目的Sugemule-3は、不安症や不眠症の治療に一般的に用いられるモンゴルの伝統薬である。しかし、大うつ病性障害に対する治療効果は依然として不明である。そこで本研究では、腸内細菌叢と宿主間の代謝相互作用に着目し、Sugemule-3の抗うつ効果を検討することを目的とした。方法Sprague-Dawleyラットを、正常対照群、モデル群、陽性対照群、および低・中・高用量のSugemule-3投与群（それぞれSugemule-3-L、Sugemule-3-M、Sugemule-3-H）の6群に無作為に割り付けた。全般的な生理学的パラメータ、体重、脳組織中の5-ヒドロキシトリプタミンおよびドーパミン濃度、ならびに脳組織の組織病理学的変化を評価した。メタボロミクスおよびメタゲノム解析手法を用いて腸内細菌叢および代謝物への影響を解析し、続いて統合的なパスウェイ解析を行った。定量的リアルタイムPCRおよびウェスタンブロット法を用いて、Firmicutes、Bacteroidota、Proteobacteria、Bacteroides、Lachnospiraceae、およびPrevotellaのレベル、ならびに炎症関連タンパク質（IL-6、TNF-α、IL-1β）の発現を検出した。質量分析法を用いてSugemule-3の活性成分を解析し、分子ドッキング法により炎症因子との結合親和性を示した。さらに、糞便微生物叢移植（FMT）実験を実施し、CUMSレシピエントラットにモデルラットまたはSugemule-3投与ラットの糞便を移植することで、腸内細菌叢の因果的役割を評価した。結果Sugemule-3は、大うつ病性障害ラットの行動特性および脳組織の病理学的特徴を改善した。メタボロミクス解析により広範な代謝変化が認められ、パスウェイの濃縮からグリセロリン脂質代謝、コリン代謝、およびアラキドン酸代謝の関与が示された。大うつ病性障害は腸内細菌叢のディスバイオーシスと関連しており、統合的なメタゲノム解析により、異なる微生物群集と主要代謝物との間の特異的な相関が同定された。Sugemule-3投与は腸内細菌叢を効果的に回復させ、代謝プロファイルを正常化させ、これが炎症およびうつ様行動の軽減に関連していた。重要な点として、Sugemule-3投与ドナーからのFMTは、モデルドナーからのFMTと比較して、CUMSレシピエントの血清中IL-6、IL-1β、およびTNF-αを有意に低下させ、海馬ニューロンの形態を維持し、結腸タイトジャンクションタンパク質（E-cadherin、ZO-1、Claudin-1）の発現を亢進させ、海馬TLR4/NF-κBシグナル伝達をダウンレギュレートした。結論Sugemule-3投与はCUMSラットのうつ様行動を緩和し、この行動改善は腸内細菌叢組成の回復および神経炎症の軽減を伴っていた。これらの知見は、大うつ病性障害の抗うつ薬候補としてのSugemule-3のさらなる開発に向けた分子生物学的根拠を提供する一方で、腸内細菌叢の因果的役割についてはさらなる調査が必要である。本研究は観察研究であるため、細菌叢の変化と行動改善との間の因果関係を立証することはできない。"
+  },
+  {
+    "id": "10.1038/s41467-026-80597-3",
+    "title": "Replication initiation by the origin-binding protein UL9 in herpes simplex",
+    "abstract": "DNA replication in herpes simplex virus initiates when the helicase UL9 and ICP8 bind to replication origins. Here, the authors reveal that the UL9 dimer is activated through origin specific sequences, leading to ejection of one protomer. The active, loaded UL9 monomer then cooperates with ICP8 to drive origin unwinding.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80597-3",
+    "date": "2026-12-22",
+    "authors": "Eva Kummer",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80597-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7288,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1038/s41467-026-80597-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "48cb248304810a8cf62014c0cd1ef05d2d8ce494edecfdd49cf13dc158fc6578",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91ea1b17916fd6060f43398416a06649b304bd97639ac5c07080eba8626c5b45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "単純ヘルペスにおける起源結合タンパク質UL9による複製開始",
+    "abstract_ja": "単純ヘルペスウイルスのDNA複製は、ヘリカーゼUL9とICP8が複製起点に結合することで開始される。本研究において著者らは、UL9二量体が起点特異的配列を介して活性化され、これにより1つのプロトマーが放出されることを明らかにした。その後、活性状態にあり負荷を受けたUL9単量体がICP8と協調して、起点の巻き戻しを促進する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2059247",
+    "title": "Protective inflammation and complement-linked synaptic injury in chronic cerebral toxoplasmosis: microglial mechanisms and schizophrenia-relevant circuit vulnerability",
+    "abstract": "Persistent cerebral infection with Toxoplasma gondii requires sustained immune surveillance that limits parasite reactivation but may also alter vulnerable neural circuits. This Review critically examines how IFN-γ-dependent containment, neuron–glia communication, myeloid-cell recruitment, and complement signaling intersect with synaptic pathology during chronic toxoplasmosis. In one murine neocortical study, C3 deficiency prevented loss of inhibitory perisomatic boutons on pyramidal neurons, whereas C1qa deletion did not. Separate hippocampal studies implicate microglial PTP1B–NF-κB signaling, C1q-associated synaptic tagging, and potentially modifiable glial engulfment. These findings suggest differential complement involvement; variation in infection models and synaptic endpoints precludes direct regional comparison. We distinguish protective immune functions from potentially maladaptive phagocytosis, and separate direct parasite-infection experiments from developmental pruning studies, psychiatric model systems, and human seroepidemiology. Although altered inhibition and complement biology offer a mechanistic point of comparison with schizophrenia-associated circuitry, neither infection-induced complement-mediated synapse elimination in human brain tissue nor a causal effect of T. gondii exposure on schizophrenia has been demonstrated. Testing this hypothesis requires matched cortical and hippocampal analyses within one standardized infection model, with equivalent perturbations, parasite burden-matched controls, and comparable synaptic endpoints. This infection-centered framework explains why neuroprotective strategies must be evaluated against both circuit rescue and the risk of impaired host resistance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2059247",
+    "date": "2026-12-22",
+    "authors": "Chunqi Ai",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2059247",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7278,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2059247"
+    ],
+    "translation": {
+      "title": {
+        "hash": "46bea31a5a548acebfe36f3c8e1e7f39c9225ad89a8b1614f980ad527601a3c1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1ff816143d31b2ca2abee661efd4c639e21d28fe552356d39a43d562b907c7b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:24:50.108098+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "慢性脳トキソプラズマ症における保護性炎症と補体関連シナプス障害：ミクログリアの機序と統合失調症に関連する回路の脆弱性",
+    "abstract_ja": "トキソプラズマ（Toxoplasma gondii）による持続性脳感染症では、寄生虫の再活性化を抑制すると同時に、脆弱な神経回路を変化させる可能性のある持続的な免疫監視が必要となる。本総説では、慢性トキソプラズマ症において、IFN-γ依存的な封じ込め、ニューロン・グリア間のコミュニケーション、骨髄系細胞の動員、および補体シグナル伝達が、シナプス病理とどのように相互作用するかを批判的に検討する。マウス新皮質を用いたある研究では、C3欠損により錐体ニューロンにおける抑制性ペリソマティック・ブートンの消失が阻止されたが、C1q欠損では阻止されなかった。別の海馬を用いた研究では、ミクログリアのPTP1B–NF-κBシグナル伝達、C1q関連のシナプスタギング、および改変可能なグリア細胞の取り込みが関与していることが示唆された。これらの知見は、補体の関与に差異があることを示唆しているが、感染モデルやシナプスエンドポイントの相違により、直接的な領域間比較は不可能である。我々は、防御的な免疫機能と潜在的に不適応な食作用を区別し、直接的な寄生虫感染実験を、発達期のプルーニング研究、精神疾患モデル系、およびヒトの血清疫学から区別する。抑制機構や補体生物学の変化は、統合失調症関連回路との機序的な比較点となり得るが、ヒト脳組織における感染誘発性の補体介在性シナプス消失や、T. gondii曝露が統合失調症に及ぼす因果的影響はいずれも実証されていない。この仮説を検証するには、同一の標準化された感染モデル内で、同等の摂動、寄生虫負荷を一致させた対照群、および比較可能なシナプスエンドポイントを用いた、皮質および海馬のマッチング解析が必要である。この感染中心の枠組みは、神経保護戦略を、回路救済と宿主抵抗性低下のリスクの両面から評価しなければならない理由を説明している。"
   }
 ]
