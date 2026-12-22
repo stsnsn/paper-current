@@ -653270,5 +653270,122 @@
     "related_dois": [
       "10.1038/s41467-026-79309-8"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag690",
+    "title": "BioPromptX: automated cell information extraction with large language models.",
+    "abstract": "Building a digital cell is a central goal at the interface of artificial intelligence (AI) and systems biology, but it critically depends on the continuous integration of diverse and rapidly expanding biological knowledge. Manual extraction and curation of such information are increasingly unsustainable. Here, we developed an automated large language model (LLM)-based framework for biological knowledge extraction, focusing on gene function annotation and enzyme kinetic parameter mining. We systematically benchmarked multiple open-source LLMs, including Large Language Model Meta AI (Llama), Generative Pre-trained Transformer (GPT), Qwen, and DeepSeek. The extracted results were validated against established databases such as Universal Protein Resource (UniProt) and Braunschweig Enzyme Database (BRENDA), demonstrating high information extraction accuracy and strong consistency with curated databases. To further enhance generalizability, we introduced a reinforcement learning-based strategy that automatically generates and optimizes prompts for user-defined tasks, enabling scalable and task-adaptive information automation. Across seven diverse extraction tasks, the framework shows stable performance in three tasks and improved performance in four. As a practical application, we constructed a knowledge database for Escherichia coli and Saccharomyces cerevisiae, integrating 8360 gene function annotations (1153 newly generated and 7207 refined), 26 493 new enzyme kinetic parameters, and key quantitative cellular measurements. This resource substantially expands existing organism-specific knowledge and provides a standardized foundation for data-driven digital cell modeling, accelerating the integration of AI and systems biology.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag690",
+    "date": "2026-11-01",
+    "authors": "Guo Z, Wu K, Li X, Luo J, Liu H, Yu S, Huang Y, Yuan H, Lu D, Yang Y, Chen Y, Li F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43217710",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43217710",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "Saccharomyces",
+        "annotation",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3829,
+    "collected_at": "2026-12-22T08:51:54.497447+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/bib/bbag690"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC topics",
+        "query": "(((TITLE_ABS:microbial* OR TITLE_ABS:microbe* OR TITLE_ABS:microorganism* OR TITLE_ABS:bacteria* OR TITLE_ABS:bacterial* OR TITLE_ABS:archaea* OR TITLE_ABS:archaeal* OR TITLE_ABS:prokaryotic* OR TITLE_ABS:prokaryote* OR TITLE_ABS:fungal* OR TITLE_ABS:fungi* OR TITLE_ABS:yeast* OR TITLE_ABS:protist* OR TITLE_ABS:microalgae* OR TITLE_ABS:microalgal* OR TITLE_ABS:virus* OR TITLE_ABS:viral* OR TITLE_ABS:virome* OR TITLE_ABS:microbiome* OR TITLE_ABS:microbiota* OR TITLE_ABS:microbiology* OR TITLE_ABS:microbiological* OR TITLE_ABS:bacterium* OR TITLE_ABS:archaeon* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:metagenom* OR TITLE_ABS:metatranscriptom* OR TITLE_ABS:methanotroph* OR TITLE_ABS:methanogen* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:cyanobacteria* OR TITLE_ABS:SAR11* OR TITLE_ABS:Pelagibacter* OR TITLE_ABS:Roseobacter* OR TITLE_ABS:Prochlorococcus* OR TITLE_ABS:Synechococcus* OR TITLE_ABS:Vibrio* OR TITLE_ABS:Pseudomonas* OR TITLE_ABS:Escherichia* OR TITLE_ABS:Bacillus* OR TITLE_ABS:Streptomyces* OR TITLE_ABS:Saccharomyces* OR TITLE_ABS:Candida* OR TITLE_ABS:Aspergillus* OR TITLE_ABS:Nitrosopumilus* OR TITLE_ABS:Nitrososphaera* OR TITLE_ABS:Trichodesmium* OR TITLE_ABS:Diatom* OR TITLE_ABS:Diatoms*) AND (TITLE_ABS:marine* OR TITLE_ABS:ocean* OR TITLE_ABS:aquatic* OR TITLE_ABS:freshwater* OR TITLE_ABS:seawater* OR TITLE_ABS:estuarine* OR TITLE_ABS:lake* OR TITLE_ABS:river* OR TITLE_ABS:plankton* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:phylogenomic* OR TITLE_ABS:assembly* OR TITLE_ABS:assemblies* OR TITLE_ABS:binning* OR TITLE_ABS:annotation* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:SAR11* OR TITLE_ABS:pelagibacter* OR TITLE_ABS:roseobacter* OR TITLE_ABS:bacterioplankton* OR TITLE_ABS:phytoplankton* OR TITLE_ABS:genom* OR TITLE_ABS:metagenom* OR TITLE_ABS:DNA* OR TITLE_ABS:evolution* OR TITLE_ABS:phylogen* OR TITLE_ABS:transcript* OR TITLE_ABS:pangenom*))) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "target"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.56434/j.arch.esp.urol.aeu060",
+    "title": "Plasma Metabolite Pathways Linking Immune Cell Phenotypes to Chronic Kidney Disease: A Mendelian Randomization Analysis.",
+    "abstract": "BackgroundChronic kidney disease (CKD) is linked to immune system alterations and plasma metabolites. Understanding these connections through Mendelian randomization (MR) analysis could provide insights into biological pathways potentially involved in CKD susceptibility.MethodsThis study utilized two-step MR analysis, utilizing peripheral blood immune cell phenotype genome-wide association study (GWAS) data from the SardiNIA cohort as exposures, CKD GWAS data from the CKDGen Consortium as the outcome, and plasma metabolite GWAS data from the Canadian Longitudinal Study on Aging as candidate mediators. Indirect effects were estimated using the product-of-coefficients approach with first-order Delta-method confidence intervals (CIs).ResultsNone of the immune phenotype-CKD associations remained significant after false discovery rate (FDR) correction; therefore, four immune-cell phenotypes showing nominal associations with CKD were prioritized as exploratory candidates: CD28+ CD45RA+ CD8dim %T cell, CD45RA- CD28- CD8br %CD8br, CD4 on terminally differentiated (TD) CD4+, and CD8 on CD28+ CD45RA+ CD8br. Subsequent two-step MR identified three exploratory immune phenotype-metabolite-CKD pathways, although neither the corresponding immune phenotype-metabolite associations nor the metabolite-CKD associations constituting these final pathways remained significant after their respective FDR corrections. The CD4 on TD CD4+-N-oleoyltaurine-CKD pathway showed a directionally concordant indirect effect of -0.006 (95% CI, -0.012 to 0.001; p value = 0.081). The CD4 on TD CD4+-N6,N6,N6-trimethyllysine-CKD pathway showed an indirect effect of 0.007 (95% CI, -0.001 to 0.016; p value = 0.101), whereas the CD8 on CD28+ CD45RA+ CD8br-creatine-CKD pathway showed an indirect effect of 0.011 (95% CI, 0.001 to 0.021; p value = 0.027). The latter two indirect effects were opposite in direction to their corresponding total effects and were therefore interpreted as directionally inconsistent rather than conventional mediation patterns.ConclusionsThis study identified exploratory immune phenotype-metabolite-CKD pathways. These findings should be considered hypothesis-generating and warrant further validation in independent datasets and experimental studies.",
+    "journal": "Archivos espanoles de urologia",
+    "doi": "10.56434/j.arch.esp.urol.aeu060",
+    "date": "2026-11-01",
+    "authors": "Zhou Y, Luo L, Zhang M, Li Z, Lv J, Wang Y, Zhang Y, Feng N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43207423",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43207423",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "scoped_query",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 3830,
+    "collected_at": "2026-12-22T08:51:54.497447+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "Europe PMC topics"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.56434/j.arch.esp.urol.aeu060"
+    ]
   }
 ]
