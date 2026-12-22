@@ -442320,5 +442320,287 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "統合マルチオミクス解析によるEnterobacter hormaechei RSY19のデオキシニバレノール生分解の分子機構の解明",
     "abstract_ja": "はじめにデオキシニバレノール（DON）汚染は世界的な食料安全保障に対する重大な脅威であり、効率的な生物学的解毒戦略の開発が求められている。方法本研究では、新たに単離した菌株 Enterobacter hormaechei RSY19 を、栄養寒天（NA）液体培養（初期濃度 20 μg/mL、4日間）および模擬 12.5% 水分貯蔵系における DON 生分解の堅牢な代謝モデルとして特性評価し、続いて統合マルチオミクス解析を用いてその根底にある分子機構を解明した。結果菌株 RSY19 は、NA液体培養において 69.24% ± 0.54%、模擬貯蔵系において 65% の DON 分解効率を達成し、検出可能な細胞外形質転換産物は認められなかった。統合マルチオミクス解析により「酸化還元活性化－代謝リダイレクション－同化」モデルが確立され、RSY19 が全身的な代謝リプログラミングを経て、DON 由来の炭素骨格が中枢代謝ネットワークに同化されることが示された。このプロセスは、クエン酸および複数のインドール系誘導体の著しい蓄積と、それに伴い下流のトリカルボン酸（TCA）サイクル中間体の急速なフラックス駆動型枯渇、およびフェニル酢酸分解（paa）遺伝子クラスターの発現抑制を特徴とする。考察総じて、これらの知見は、細胞外産物が認められないというパラドックスを効果的に解消し、腸内細菌科における毒素同化機構を解明するとともに、収穫後の食品安全のための酵素的浄化システムを開発するための重要な理論的枠組みを提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2013169",
+    "title": "AI biosecurity benchmarks and real-world risk",
+    "abstract": "Benchmark scores are increasingly used to inform AI biosecurity policy and governance decisions, but there is only limited evidence that higher scores translate into human uplift, i.e., better performance by humans carrying out biology research tasks. Frontier AI models exceed expert human baselines on many biosecurity-relevant evaluations, and several of these are already saturated. This review considers what these results tell us about the assistance AI provides in practice, drawing on human uplift experiments, laboratory studies, safeguards and refusal research, and synthesis screening, and their collective implications for governance. Most of the available evidence to date focuses on general-purpose AI, with far less understood about specialized biological design tools or what can be accomplished by combining the two. Access to frontier AI improves performance on some written and in silico tasks. Results from physical uplift studies are less consistent, with smaller or null effects on some outcomes and benefits on others. Interpretation is complicated by the sensitivity of benchmark scores to test format and the limited value of refusal rates as indicators of hazardous capability. Safeguards require similar care in evaluation. Limited fine-tuning can partly reverse post hoc unlearning, while more resistant training-time methods still need testing on downstream tasks. Current DNA synthesis screening methods can reliably detect known hazards, but performance varies on short or deliberately modified sequences, and distributed providers cannot recognize hazardous split orders without information sharing between them. The studies reviewed here have not yet established a reliable link between benchmark performance and human uplift for defined users and tasks. Better understanding this relationship will require adequately powered studies that measure both benchmark performance and physical outcomes with laboratory validation using safe proxy tasks chosen for their relevance to realistic threat models. This evidence will help close the benchmark-to-reality gap and will guide how much weight benchmark scores should carry in AI biosecurity governance.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2013169",
+    "date": "2026-12-22",
+    "authors": "Stephen D. Turner",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2013169",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7283,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2013169"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9cc3e4478cc1038db7914faaf13d78b856c0043c1dd523a34be75532edf7eaea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1152e4d8851440a2d330db4c1be17d4f65f54b0f8d972de385d060a4c149635e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AIバイオセキュリティのベンチマークと実世界のリスク",
+    "abstract_ja": "ベンチマークスコアは、AIのバイオセキュリティに関する政策やガバナンス上の意思決定に活用される機会が増えているが、スコアの向上がヒューマンアップリフト、すなわち生物学研究タスクを遂行する人間のパフォーマンス向上につながるという証拠は限られている。フロンティアAIモデルは、バイオセキュリティに関連する多くの評価において人間のエキスパートのベースラインを上回っており、そのいくつかはすでに飽和状態にある。本レビューでは、ヒューマンアップリフト実験、実験室研究、セーフガードおよび拒否研究、ならびに合成スクリーニングに基づき、これらの結果が実務上の支援AIについて何を示唆しているか、また、それらがガバナンスに及ぼす総合的な影響について考察する。これまでに得られている証拠の大部分は汎用AIに焦点を当てたものであり、特化型の生物学的設計ツールや、両者を組み合わせることで何が達成可能かについては、理解がはるかに不十分である。フロンティアAIへのアクセスは、一部の書面ベースおよびin silicoタスクにおけるパフォーマンスを向上させる。フィジカルアップリフト研究の結果は一貫性に欠け、成果によっては効果が小さかったり、あるいは有意でなかったりする一方で、他の成果では有益性が認められた。ベンチマークスコアがテスト形式に敏感であることや、危険な能力の指標としての拒否率の価値が限られていることが、解釈を複雑にしている。セーフガードの評価においても、同様の慎重な対応が求められる。限定的なファインチューニングによって事後的なアンラーニングを部分的に逆転させることは可能だが、より耐性の高いトレーニング時の手法については、依然としてダウンストリームタスクでの検証が必要である。現在のDNA合成スクリーニング手法は既知のハザードを確実に検出できるが、短い配列や意図的に改変された配列では性能にばらつきがあり、分散型プロバイダー間では情報共有がなければ危険な分割注文を認識できない。本稿でレビューした研究は、特定のユーザーやタスクにおいて、ベンチマーク性能とヒューマンアップリフトとの間に信頼できる関連性をまだ確立できていない。この関係をより深く理解するには、ベンチマーク性能と物理的成果の両方を測定し、現実的な脅威モデルとの関連性に基づいて選定された安全なプロキシタスクを用いた実験室での検証を伴う、十分な検出力を持つ研究が必要である。これらのエビデンスは、ベンチマークと現実の乖離を埋める一助となり、AIバイオセキュリティのガバナンスにおいてベンチマークスコアをどの程度重視すべきかの指針となるだろう。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2028007",
+    "title": "Comparative mitogenomics and phylogenomics reveal discordant phylogenetic signals in Ophiocordycipitaceae and Polycephalomycetaceae (Hypocreales)",
+    "abstract": "The fungal families Ophiocordycipitaceae and Polycephalomycetaceae exhibit a considerable species diversity and hold significant ecological and economic importance. Despite this, mitochondrial genome (mitogenome) data for these groups remain limited, particularly within Polycephalomycetaceae, where only a single mitogenome has been documented to date. Herein, we generated and analyzed complete mitogenomes from eight species of Ophiocordycipitaceae and five species of Polycephalomycetaceae, substantially expanding mitochondrial sampling in Harposporium, Polycephalomyces, Perennicordyceps, and Torrubiellomyces. Comparative analyses revealed pronounced variation in mitogenomic size among Ophiocordycipitaceae, largely associated with differences in intronic and intergenic regions, whereas mitogenomes of Polycephalomycetaceae were comparatively conserved in genome organization and size. Phylogenetic reconstruction derived from six nuclear loci supported the monophyly of both families and their sister-group relationship. In contrast, phylogenies based on mitochondrial and nuclear genomic datasets rejected the monophyly of Polycephalomycetaceae, positioning its type genus Polycephalomyces outside the clade comprising other Polycephalomycetaceae genera and Clavicipitaceae. This topological pattern was further substantiated by gene and site concordance factors (gCF/sCF), extended quadripartition internode certainty (EQP-IC), and Approximately Unbiased (AU) tests. Additionally, metrics indicative of incomplete lineage sorting and introgressive hybridization suggested that reticulate evolutionary processes underlie the observed phylogenetic incongruence. By integrating phylogenetic and taxonomic evidence, we further reassessed the taxonomic positions of Albophoma and Cordyceps shanxiensis, proposing corresponding nomenclatural revisions. Collectively, these findings expand the mitogenomic resources available for cordyceps-like fungi and offer novel insights into mitogenome evolution and phylogenetic relationships within Ophiocordycipitaceae and Polycephalomycetaceae.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2028007",
+    "date": "2026-12-22",
+    "authors": "Yong-Jie Zhang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2028007",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7284,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2028007"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d4f1643cedd2b09a1c51708f6487823e93bbd13d5ca9fa99aebe432679e5ca87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c0522844eff184ffbe1a9fe59e8e9a5a16edeab7996c6cf83ae9b022a2712052",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "比較ミトゲノム解析および系統ゲノム解析により、オピオコルディキピトゥス科とポリセファロミケス科（子実目）における系統シグナルの不一致が明らかになった。",
+    "abstract_ja": "菌類のオピオコルディキピトゥス科（Ophiocordycipitaceae）およびポリセファロマイセテス科（Polycephalomycetaceae）は相当な種多様性を示し、生態学的および経済的に重要な意義を有する。それにもかかわらず、これらのグループのミトコンドリアゲノム（ミトゲノム）データは依然として限られており、特にポリセファロマイセテス科においては、これまでに単一のミトゲノムしか報告されていない。本研究では、オピオコルディキピトゥス科8種およびポリセファロマイセテス科5種から完全なミトゲノムを作製・解析し、ハルポスポリウム属（Harposporium）、ポリセファロマイセス属（Polycephalomyces）、ペレニコルディセプス属（Perennicordyceps）、およびトルビエリマイセス属（Torrubiellomyces）におけるミトコンドリアサンプリングを大幅に拡充した。比較解析の結果、オピオコルディキピトゥス科ではミトゲノムサイズに顕著な変異が認められ、これは主にイントロン領域および遺伝子間領域の差異に関連していた。一方、ポリセファロマイセテス科のミトゲノムは、ゲノム構成およびサイズにおいて比較的保存されていた。6つの核遺伝子座から得られた系統再構築により、両科の単系統性および姉妹群関係が支持された。対照的に、ミトコンドリアおよび核ゲノムデータセットに基づく系統樹では、ポリセファロマイセテス科の単系統性は否定され、そのタイプ属であるポリセファロマイセス属は、他のポリセファロマイセテス科属およびクラビシピトゥス科（Clavicipitaceae）を含むクレードの外側に位置づけられた。このトポロジカルなパターンは、遺伝子・部位一致係数（gCF/sCF）、拡張四分界間節確実性（EQP-IC）、および近似的不偏（AU）検定によってさらに裏付けられた。加えて、不完全な系統分化および遺伝子浸透的交雑を示す指標は、観察された系統学的不一致の背景に網状の進化プロセスが存在することを示唆した。系統学的および分類学的証拠を統合することで、アルボフォマ属（Albophoma）およびシャンシエンシス冬虫夏草属（Cordyceps shanxiensis）の分類学的位置を再評価し、それに対応する命名法上の改訂を提案した。総じて、これらの知見は冬虫夏草様菌類で利用可能なミトゲノム資源を拡充するものであり、オピオコルディキピトゥス科およびポリセファロマイセテス科におけるミトゲノム進化と系統関係に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2044632",
+    "title": "Unlocking the potential of antimicrobial peptides: advancements in high-throughput screening technologies",
+    "abstract": "The antibiotic resistance crisis challenges researchers to reevaluate current methodologies in antimicrobial development and shift focus from conventional small-molecule antibiotics to alternative types of antimicrobial agents. Facing rapid evolution of pathogen resistance, common antibiotic development pipelines based on a limited chemical space of antibiotic analogs show declining efficacy. Antimicrobial peptides (AMPs) represent a promising class of molecules that may act both as novel antibiotics and adjuvants for combination therapy with current therapeutic agents. AMPs have several principal advantages, including: (i) structural plasticity, (ii) straightforward (bio)synthetic pipelines based on chemical synthesis or recombinant production, (iii) simple strategies for precise chemical modification, and (iv) DNA-encoded nature, making them ideal for the creation of vast combinatorial libraries. Hence, AMPs serve as versatile molecular templates for accelerated antimicrobial drug development. Moreover, recent technologies of high-throughput screening facilitated by deep AI-based analyses and predictions provide AMP-based candidates with an exceptional therapeutic potential. This review focuses on recent advances in how the synthetic biodiversity of AMPs could be created by different AMP libraries and how these libraries are screened to identify the most active therapeutic candidates. The strengths and limitations of various high-throughput screening (HTS) approaches are also discussed. These developments reflect trends in large-scale biological data analysis, while emphasizing the importance of selecting screening strategies according to research objectives and the properties of target peptides. We suggest that the integration of experimental screening, particularly microfluidic technologies, with machine learning and AI-based approaches could facilitate the generation of high-quality datasets, improve the identification of promising candidates, and advance AMP discovery and optimization. The further evolution of these technologies will accelerate the creation of more effective and targeted next-generation antimicrobials.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2044632",
+    "date": "2026-12-22",
+    "authors": "Stanislav Terekhov",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2044632",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7285,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2044632"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4ae3309094b856b98f83f4bb54e314acf6138ef9b74b5a4c5d77dd3eaac7939d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6cb49076659e790d84dc07b2603f01edfb95d2090a80474e04c05f190e64faef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗菌ペプチドの潜在能力の解明：ハイスループットスクリーニング技術の進展",
+    "abstract_ja": "抗生物質耐性の危機に直面し、研究者は抗菌薬開発における現行の手法を再評価し、従来の低分子抗生物質から代替的な種類の抗菌薬へと重点を移すことが求められている。病原体耐性の急速な進化に伴い、限定的な化学空間に基づく一般的な抗生物質開発パイプラインは、有効性の低下を示している。抗菌ペプチド（AMP）は、新規抗生物質として、また既存の治療薬との併用療法におけるアジュバントとしても機能し得る有望な分子群である。AMPには、(i) 構造的可塑性、(ii) 化学合成または組換え生産に基づく簡便な（生）合成パイプライン、(iii) 精密な化学修飾のための簡便な戦略、(iv) DNAコード性といったいくつかの主要な利点があり、膨大なコンビナトリアルライブラリの構築に最適である。したがって、AMPは抗菌薬開発を加速させるための汎用性の高い分子テンプレートとして機能する。さらに、深層AIベースの解析と予測によって促進された近年のハイスループットスクリーニング技術は、AMPベースの候補化合物に卓越した治療ポテンシャルをもたらしている。本総説では、異なるAMPライブラリを用いてAMPの合成生物多様性をいかに創出するか、また、最も活性の高い治療候補を同定するためにこれらのライブラリをどのようにスクリーニングするかという点における最近の進展に焦点を当てる。また、各種ハイスループットスクリーニング（HTS）アプローチの強みと限界についても論じる。これらの進展は、大規模な生物学的データ解析の動向を反映すると同時に、研究目的や標的ペプチドの特性に応じてスクリーニング戦略を選択することの重要性を強調している。我々は、実験的スクリーニング、特にマイクロ流体技術を機械学習およびAIベースのアプローチと統合することで、高品質なデータセットの生成が促進され、有望な候補の同定が改善され、AMPの発見と最適化が進展すると示唆する。これらの技術のさらなる進化は、より効果的で標的を絞った次世代抗菌薬の創出を加速させるであろう。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2042408",
+    "title": "Tripartite interaction and defense responses of Bacillus mojavensis WRBS-38 as a biocontrol agent and growth promoter for management of wheat leaf blight caused by Alternaria triticina",
+    "abstract": "IntroductionBacillus species have been widely recognized as effective bioagents and plant growth enhancers in rice cultivation. However, research on the efficacy of Bacillus strains in controlling leaf blight disease in wheat, caused by Alternaria triticina, remains limited. This disease poses a significant threat to wheat-growing regions in India.MethodsThis study aimed to assess the effectiveness of rhizobacterial isolates in managing leaf blight disease and enhancing growth in wheat plants. We evaluated the in vitro antagonistic activity and growth-promoting potential of 65 rhizobacterial spp. against A. triticina.Results and discussionAmong the strains, WRBS-38 (closest 16SrRNA match-Bacillus mojavensis) had the highest mycelial growth inhibition (83.33%) of the pathogen as well, higher seed germination and vigor index in a paper-towel assay was also observed with WRBS-38 campared to the other isolates. All five shortlisted isolates, including WRBS-38, were positive in qualitative tests for siderophore production, indole-3-acetic acid (IAA) production, hydrogen cyanide (HCN) production, and starch hydrolysis. Possible bio bio-protection mechanism was understood by the defense enzyme assay, and the highest activity of peroxidase, polyphenol oxidase, and phenylalanine ammonia-lyase was observed by the tripartite interaction at 72 h of wheat plant treated with B. mojavensis (WRBS-38) and inoculated with A. triticina as compared to the healthy control. This shows an enhanced defense-enzyme activity induced B. mojavensis (WRBS-38) in the wheat plant inoculated with A. triticina. To our knowledge, there are few reports on B. mojavensis against A. triticina causing leaf blight of wheat, WRBS-38 is a promising biocontrol agent that needs in planta validation. The use of such native rhizobacterial species offers a viable, eco-friendly, and alternative approach to chemical fungicides, contributing to enhanced wheat productivity and disease resilience. This study clarifies host-biocontrol-pathogen interactions while guiding future work on induced systemic resistance (ISR) pathways in cereals and commercial bio-formulations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2042408",
+    "date": "2026-12-22",
+    "authors": "Anil Kumar Singh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2042408",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16srrna",
+        "Bacillus",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7286,
+    "collected_at": "2026-12-22T09:02:30.544000+00:00",
+    "collected_date": "2026-12-22",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2042408"
+    ],
+    "translation": {
+      "title": {
+        "hash": "503e42c62b3b0d540eb23511a6a14eef10c00d8fb0212fa36a48bdfce133b9d8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7ebf3983eef1b405fff3dc2c3cc64f746c9bdbeae0e660412079e74eee3b2736",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T09:33:23.282842+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Alternaria triticinaによるコムギ葉枯病管理のための生物的防除剤および生育促進剤としてのBacillus mojavensis WRBS-38の三者間相互作用と防御応答",
+    "abstract_ja": "はじめにバチルス属菌は、稲作において有効な生物剤および植物成長促進剤として広く認識されている。しかし、Alternaria triticinaによって引き起こされるコムギの葉枯病に対するバチルス属菌株の有効性に関する研究は依然として限られている。この病害は、インドのコムギ栽培地域にとって重大な脅威となっている。方法本研究は、コムギの葉枯病管理および生育促進における根圏細菌分離株の有効性を評価することを目的とした。65種の根圏細菌株について、A. triticinaに対するin vitroでの拮抗活性および生育促進能を評価した。結果および考察各株の中で、WRBS-38（16S rRNAが最も一致するBacillus mojavensis）は、病原菌に対して最も高い菌糸成長抑制能（83.33%）を示した。また、ペーパータオル試験において、WRBS-38は他の分離株と比較して、より高い種子発芽率および活力指数が認められた。WRBS-38を含む最終候補となった5株すべてが、シデロフォア産生、インドール-3-酢酸（IAA）産生、シアン化水素（HCN）産生、およびデンプン加水分解の定性試験において陽性であった。防御酵素アッセイにより考えられる生物防御機構が解明され、B. mojavensis（WRBS-38）を処理しA. triticinaを接種したコムギ植物において、健全対照と比較して72時間後の三成分相互作用でペルオキシダーゼ、ポリフェノールオキシダーゼ、およびフェニルアラニンアンモニアリアーゼの最高活性が観察された。これは、A. triticinaを接種したコムギ植物において、B. mojavensis（WRBS-38）によって誘導された防御酵素活性の亢進を示している。我々の知る限り、コムギの葉枯病を引き起こすA. triticinaに対するB. mojavensisに関する報告は少ないが、WRBS-38はin planta検証を必要とする有望な生物防除剤である。このような在来の根圏細菌種の利用は、化学殺菌剤に代わる実行可能で環境に優しい代替アプローチとなり、コムギの生産性向上と病害耐性の強化に寄与する。本研究は、宿主・生物防除・病原体の相互作用を明らかにするとともに、穀類における誘導性全身抵抗性（ISR）経路および商業用バイオ製剤に関する今後の研究の指針となるものである。"
   }
 ]
