@@ -8673,9 +8673,9 @@
       "year": 2026,
       "month": 12,
       "path": "data/issues/2026-W52.json",
-      "count": 86,
+      "count": 88,
       "week_ends_at": "2026-12-28T00:00:00+09:00",
-      "updated_at": "2026-12-23T02:33:04.863587+09:00",
+      "updated_at": "2026-12-23T07:33:04.940532+09:00",
       "archive_available_at": "2026-12-30T00:00:00+09:00",
       "doi_keys": [
         "10.1016/j.syapm.2026.126780",
@@ -8690,7 +8690,9 @@
         "10.1093/bib/bbag690",
         "10.1093/bioinformatics/btag930",
         "10.1093/bioinformatics/btag945",
+        "10.1093/bioinformatics/btag950",
         "10.1093/bioinformatics/btag951",
+        "10.1093/bioinformatics/btag956",
         "10.1093/femsec/fiag125",
         "10.1093/femsec/fiag138",
         "10.1093/femsec/fiag139",
@@ -8772,7 +8774,7 @@
         "pmid:43206425",
         "pmid:43217710"
       ],
-      "sha256": "e91742d4b1d779720bf5d8e727edbacae705d5c4a8a0aaa80a207d788baaeec0"
+      "sha256": "8e61ba637c26c0598811bc3c674fb9232b66a4312ae75f89afb487a05994b368"
     }
   ]
 }

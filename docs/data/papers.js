@@ -6,27 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-21T03:55:31.090469+09:00",
-        "papers": [
-          {
-            "id": "10.1016/j.syapm.2026.126785",
-            "preprint": false
-          },
-          {
-            "id": "10.1016/j.syapm.2026.126783",
-            "preprint": false
-          },
-          {
-            "id": "10.1016/j.syapm.2026.126784",
-            "preprint": false
-          },
-          {
-            "id": "10.1016/j.syapm.2026.126780",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-21T18:40:26.443997+09:00",
         "papers": [
           {
@@ -378,38 +357,29 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-23T07:33:04.940532+09:00",
+        "papers": [
+          {
+            "id": "10.1093/bioinformatics/btag950",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag956",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-23T02:33:04.863587+09:00",
-    "daily_updated_at": "2026-12-23T02:33:04.863587+09:00",
+    "updated_at": "2026-12-23T07:33:04.940532+09:00",
+    "daily_updated_at": "2026-12-23T07:33:04.940532+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.12.21.775241",
-      "10.64898/2026.12.20.775680",
-      "10.3389/fmars.2026.2042256",
-      "10.3389/fmicb.2026.2065671",
-      "10.64898/2026.12.20.775658",
-      "10.64898/2026.12.18.775329",
-      "10.1093/nar/gkag1113",
-      "10.1093/nar/gkag1382",
-      "10.64898/2026.12.19.775423",
-      "10.1093/nargab/lqag151",
-      "10.1186/s42523-026-00668-0",
-      "10.64898/2026.12.20.775683",
-      "10.3389/fmicb.2026.2005894",
-      "10.64898/2026.12.18.775178",
-      "10.1093/femsec/fiag141",
-      "10.64898/2026.12.19.775508",
-      "10.3389/fmicb.2026.2042710",
-      "10.3389/fmicb.2026.2047981",
-      "10.64898/2026.12.18.775190",
-      "10.64898/2026.12.18.775336",
-      "10.1186/s42523-026-00672-4",
-      "10.1111/1462-2920.70528",
-      "10.64898/2026.12.21.775718",
-      "10.1093/femsmc/xtag067"
+      "10.1093/bioinformatics/btag950",
+      "10.1093/bioinformatics/btag956"
     ],
     "added_date": "2026-12-23"
   },
@@ -7223,6 +7193,162 @@ window.PAPER_DATA = {
         "Cancer genomics & proteomics",
         "Veterinary medicine international"
       ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag950",
+      "title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
+      "abstract": "AbstractMotivationRecent advances in single-cell RNA sequencing (scRNA-seq) and single-cell T-cell receptor (TCR) profiling have enabled joint characterization of T cell transcriptional states and clonal landscapes at single-cell resolution. This provides an opportunity to investigate associations between T cell gene programs and clonal expansion, particularly to identify clonotypes enriched in T cell subsets of high cytotoxicity, exhaustion, or proliferation signatures.ResultsIn this work, we introduce TCR-GACGen, a gated-attention-based generative model that generates TCR candidates conditioned on both gene expression (GEX) profiles and antigen specificity. The gated attention mechanism bridges the semantic gap between continuous expression profiles and discrete TCR sequences. A bidirectional decoder architecture is employed to initiate CDR3 generation from the conserved flanking regions and compensate for the cost of iterations. We adapt the syntactic smoothing method from natural language generation tasks to reduce biases in TCR distribution. TCR-GACGen shows effective computational performance in generating diverse TCR candidates associated with specified GEX profiles and antigen targets. This integration with scRNA-seq data not only bridges GEX and TCR sequence spaces but also directs the generated sequences to functional T cell phenotypes. Overall, this study can provide deeper insight into the intricate relationship between scRNA-seq and TCR sequencing data and facilitate a forward step toward rational, data-driven TCR design.Availability and implementationThe data and source codes for our experiments are available at: https://github.com/gaol00034/TCR-GACGen.Supplementary InformationSupplementary data are available at Bioinformatics online.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag950",
+      "date": "2026-12-21",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag950/9267142?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7314,
+      "collected_at": "2026-12-22T22:07:49.522969+00:00",
+      "collected_date": "2026-12-23",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-22",
+      "related_dois": [
+        "10.1093/bioinformatics/btag950"
+      ],
+      "translation": {
+        "title": {
+          "hash": "8ecf4044ad74f008c6c6c0d7203f020dcf1f8bfa0e03588807fef884612a43e7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T22:30:11.747801+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "71bac49799cd0805608a547fc560ef905ee664735feccd1885e6e611dfe87e22",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T22:30:11.747801+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "単一細胞トランスクリプトームを条件とした抗原特異的かつ機能的なT細胞受容体の作製",
+      "abstract_ja": "要旨動機シングルセルRNAシーケンシング（scRNA-seq）およびシングルセルT細胞受容体（TCR）プロファイリングの近年の進展により、T細胞の転写状態とクローンランドスケープをシングルセル解像度で同時に特性評価することが可能となった。これにより、T細胞の遺伝子プログラムとクローン増殖との関連性、特に高い細胞傷害性、疲弊、あるいは増殖シグネチャーを有するT細胞サブセットに富むクローンタイプを同定する機会が得られる。結果本研究では、遺伝子発現（GEX）プロファイルと抗原特異性の両方を条件としてTCR候補を生成する、ゲート付きアテンションに基づく生成モデル「TCR-GACGen」を提案する。ゲート付きアテンション機構は、連続的な発現プロファイルと離散的なTCR配列との間の意味的なギャップを埋めるものである。保存された隣接領域からCDR3の生成を開始し、反復コストを相殺するために、双方向デコーダアーキテクチャを採用している。また、TCR分布におけるバイアスを低減するため、自然言語生成タスクの構文平滑化手法を応用した。TCR-GACGenは、指定されたGEXプロファイルおよび抗原標的に関連する多様なTCR候補を生成する上で、優れた計算性能を示した。scRNA-seqデータとのこの統合は、GEXとTCR配列空間を橋渡しするだけでなく、生成された配列を機能的なT細胞表現型へと導くものである。総じて、本研究はscRNA-seqとTCRシーケンシングデータの複雑な関係についてより深い知見を提供し、合理的かつデータ駆動型のTCR設計に向けた前進を促進するものである。利用可能性および実装本実験のデータおよびソースコードは、https://github.com/gaol00034/TCR-GACGen で公開されている。補足情報補足データはBioinformatics onlineで公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Pharmacological reports : PR",
+        "Bioinformatics",
+        "Insects",
+        "American journal of veterinary research"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag956",
+      "title": "Neretva: Neural Variational Inference for Allele-level Genotyping of Highly Polymorphic Genes",
+      "abstract": "AbstractBackgroundAccurate genotyping and phasing of highly polymorphic gene families are essential for precision medicine. Yet, the genotyping problem remains computationally challenging due to extreme sequence similarity between related genes, copy number variation, and structural complexity. Current methods typically rely on integer linear programming or maximum likelihood-based approaches that often suffer from scalability and flexibility issues.MethodHere, we present Neretva, a new framework that models the genotyping problem as a probabilistic latent variable model and employs auto-encoding variational Bayes (AEVB) for inference.ResultsLeveraging neural inference networks, our approach scales e”ciently to complex gene families such asCYP (cytochrome P450) and KIR (killer-cell immunoglobulin-like receptors), and achieves competitive or improved accuracy over the current state of the art on both families on short-read sequencing data.AvailabilityNeretva is open source and is freely available at https://github.com/0xTCG/neretva.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag956",
+      "date": "2026-12-22",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag956/9273803?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene",
+          "inference",
+          "method",
+          "sequencing"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene",
+            "inference",
+            "method",
+            "sequencing"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7313,
+      "collected_at": "2026-12-22T22:07:49.522969+00:00",
+      "collected_date": "2026-12-23",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-22",
+      "related_dois": [
+        "10.1093/bioinformatics/btag956"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f441ba6fc72ab91b70f6ab7ce9f2934cfccc25a13acaf967ac0f9bb52af9ecd7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T22:30:11.747801+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "cf2d593e538967de4e9b24694cd7d69ffecf898d958c5892bf7682f681bb4fc0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-22T22:30:11.747801+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Neretva: 高度多型遺伝子のアレルレベル・ジェノタイピングのためのニューラル変分推論",
+      "abstract_ja": "要旨背景高度に多型性を有する遺伝子ファミリーの正確なジェノタイピングおよび相分けは、精密医療において不可欠である。しかし、近縁遺伝子間の極めて高い配列類似性、コピー数変異、および構造的複雑さにより、ジェノタイピングの問題は依然として計算量的に困難なままである。現行の手法は通常、整数線形計画法や最大尤度に基づくアプローチに依存しているが、これらはスケーラビリティや柔軟性の面で課題を抱えることが多い。方法本研究では、ジェノタイピング問題を確率的潜在変数モデルとして定式化し、推論にオートエンコーディング変分ベイズ（AEVB）を採用する新たなフレームワーク「Neretva」を提案する。結果ニューラル推論ネットワークを活用することで、本手法はCYP（シトクロムP450）やKIR（キラー細胞免疫グロブリン様受容体）などの複雑な遺伝子ファミリーに対しても効率的にスケールし、ショートリードシーケンシングデータにおいて、両ファミリーで現行の最先端手法と同等またはそれ以上の精度を達成した。利用可能性Neretvaはオープンソースであり、https://github.com/0xTCG/neretva にて無料で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "European journal of pharmacology",
+        "Bioinformatics",
+        "Infectious Disease Modelling",
+        "Discovery medicine"
+      ]
     }
   ],
   "journal_catalog": [
@@ -12598,6 +12724,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Journal of chemical theory and computation",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of cheminformatics",
       "scope": [
         "genomics",
         "microbiology"
