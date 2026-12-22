@@ -443047,5 +443047,280 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ファージ衛星間における尾部依存的なスーパーインフェクション排除",
     "abstract_ja": "可動性遺伝要素は、細菌宿主をファージによる捕食から保護し、微生物の進化を形作る多様な防御システムをコードしている。コレラ菌（Vibrio cholerae）では、ファージ誘導性染色体島様要素（PLE）として知られるファージサテライトファミリーが、優占的な溶菌性ファージICP1を制限することで細菌集団を防御している。臨床分離株のコレラ菌の間では異なるPLEバリアントが循環しているが、これまでに配列決定された自然分離株には単一のPLEバリアントしか存在しない。本研究では、同一ゲノム内で複数のPLEが共存することを妨げる分子障壁を調査し、ファージサテライトによってコードされる初のスーパーインフェクション排除タンパク質であるSepAを同定した。我々は、SepAが膜局在性タンパク質であり、尾部モジュールの構成に基づいて特定のPLEバリアントの形質導入を選択的に阻害することを実証した。PLEは、キメラ形質導入ビリオンを組み立てることが示された初のサテライトファミリーである。これを実現するために、これらは巻尺タンパク質を含むサテライトがコードする構造成分を、ファージ尾部足場に選択的に組み込む。我々の結果は、キメラ尾部の組み立てがPLEバリアント間で保存された特徴であり、初期吸着後のSepAに対する感受性を決定づけることを示している。異所性SepA発現は強固な排除をもたらすが、標準的な実験室条件下では天然型SepAの発現は制限される。その結果、異なるPLEバリアントが依然としてPLE(+)コレラ菌に効率的に形質導入され、単一の宿主細胞に共存することができる。総じて、本研究はSepAを介したサテライトのスーパーインフェクション排除を明らかにし、キメラ尾部置換がサテライトが侵入ファージと競合するサテライトを識別するための構造的メカニズムとして機能することを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775178",
+    "title": "A fertility inhibition protein targets the pilus-tip protein VirB5 to restrict the spread of competing plasmids",
+    "abstract": "Conjugative plasmids are genetic elements that drive the horizontal dissemination of antibiotic resistance genes. One of the strategies they use to ensure their spread within bacterial populations relies on a fertility inhibition (FI) mechanism that outcompetes co-resident plasmids by restricting their transfer. Although numerous FI systems have been identified, the molecular mechanisms underlying their activity remain poorly understood. Here, we characterize the mechanism of fertility inhibition mediated by Tir, an FI factor initially identified in the R100 plasmid and whose gene is disrupted in the carbapenemase-encoding pOXA-48 plasmid, a loss proposed to account for its dissemination success. Our data indicate that tir interruption does not enhance pOXA-48 transfer, arguing against a role for Tir as an autoinhibitor of its host plasmid. Instead, we show that the intact pOXA-48 Tir acts in trans, through a mechanism that depends on VirB5, the pilus-tip protein characteristic of one class of conjugative machineries (MPFT). The conjugative system of pOXA-48 belongs to a different class and lacks a canonical VirB5, consistent with the insensitivity of this plasmid to its own Tir protein. By linking a plasmid-encoded FI factor to a distinctive component of the MPFT conjugation machinery, our findings reveal how conjugative plasmids can exploit the diversification of Type IV secretion system architectures to restrict the dissemination of co-resident plasmids. Comparative genomic analyses reveal that Tir homologues are widely distributed among conjugative plasmids belonging to diverse incompatibility groups, indicating that Tir-mediated interference represents a broadly conserved strategy for plasmid competition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775178",
+    "date": "2026-12-21",
+    "authors": "Baffert, Y., Makhloufi, Y., Codemo, L., Rouger, Q., Coluzzi, C., Val, M.-E., Cascales, E., Mace, K., Lesterlin, C., Bigot, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775178v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7305,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775178"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ada7e5127a49d557fd9b00a62cb27b59d24c61a610dcdd0af71be3e65ff86c13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2a50da8ced6113b3813d46055baa87533f0190f3c17f53b611a6f86b9ba2772e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生殖抑制タンパク質は、ピルス先端タンパク質VirB5を標的として、競合するプラスミドの拡散を抑制する。",
+    "abstract_ja": "接合性プラスミドは、抗生物質耐性遺伝子の水平伝播を促進する遺伝的要素である。細菌集団内での伝播を確実にするために用いられる戦略の一つに、共在性プラスミドの転移を制限することでそれらを競争的に排除する生殖抑制（FI）機構がある。数多くのFIシステムが同定されてきたが、その活性の根底にある分子機構は依然として十分に解明されていない。本研究では、R100プラスミドで最初に同定され、カルバペネマーゼをコードするpOXA-48プラスミドではその遺伝子が破壊されているFI因子Tirを介した生殖抑制機構を特性解析する。この遺伝子欠損が、伝播の成功を説明する要因として提唱されている。我々のデータは、Tirの切断がpOXA-48の転移を亢進させないことを示しており、宿主プラスミドの自己阻害因子としてのTirの役割を否定するものである。代わりに、完全なpOXA-48 Tirが、あるクラスの接合機構（MPFT）に特徴的なピルス先端タンパク質であるVirB5に依存する機構を通じて、トランス的に作用することを示す。pOXA-48の接合システムは異なるクラスに属し、典型的なVirB5を欠いており、これは本プラスミドが自身のTirタンパク質に対して不感受性であることと一致している。プラスミドがコードするFI因子をMPFT接合機構の特徴的な構成要素に結びつけることで、我々の知見は、接合性プラスミドがタイプIV分泌系アーキテクチャの多様化を利用して、共在性プラスミドの伝播をいかに制限し得るかを明らかにしている。比較ゲノム解析により、Tirホモログが多様な不適合群に属する接合性プラスミドに広く分布していることが明らかになり、Tirを介した干渉がプラスミド競合における広範に保存された戦略であることが示された。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775190",
+    "title": "A novel RNA polymerase-sequestering protein upholds stress adaptation in α-proteobacteria",
+    "abstract": "Bacteria respond to environmental stress by remodeling their global gene expression. Here, we report a previously uncharacterized RNAP-sequestering protein involved in stress adaptation (RspS), conserved in the Alphaproteobacteria and Spirochaetes phyla, which induces global repression of gene transcription under stressful conditions. RspS inactivation in C. crescentus cells results in slower growth and impaired stress tolerance. We further determined the cryo-EM structure of the RNAP-RspS complex at 3.75 [A]. The structures show that the N-terminal domain of RspS anchors on the RNAP-lobe domain, the C-terminal helix inserts into the RNA exit channel, and the middle disordered negatively charged linker loop likely occupies the DNA main cleft, suggesting that RspS competes with DNA and {sigma} factors to bind RNAP. We further revealed that RspS inhibits formation of the RNAP holoenzyme during transcription initiation and promotes release of DNA and RNA during transcription termination. Collectively, our findings uncover a novel RNAP-sequestering factor and its role in repressing global gene expression upon stress.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775190",
+    "date": "2026-12-21",
+    "authors": "Yu, C., Leger, L., Zhang, Y., Wu, X., Coppine, J., Andri, G., Guzzo, M., Hallez, R., Zhang, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775190v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7306,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775190"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c15198dc87dd33a2e9c895b1266335c5800818ea9c032b0979a453f2c50f2f6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac9838d968331aef5060a752d3a9166c0dc6d8650154b4d001149bc1b7c3bcde",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新規RNAポリメラーゼ隔離タンパク質がαプロテオバクテリアのストレス適応を支える",
+    "abstract_ja": "細菌は環境ストレスに応答して、ゲノム全体の遺伝子発現をリモデリングする。本研究では、ストレス適応に関与する、これまで特性解析されていなかったRNAP隔離タンパク質（RspS）について報告する。このタンパク質はAlphaproteobacteria門およびSpirochaetes門に保存されており、ストレス条件下で遺伝子転写のゲノムワイドな抑制を誘導する。C. crescentus細胞においてRspSを不活化すると、増殖速度が低下し、ストレス耐性が損なわれる。さらに、3.75 [A]におけるRNAP-RspS複合体のクライオ電子顕微鏡構造を決定した。構造解析の結果、RspSのN末端ドメインがRNAPローブドメインに固定され、C末端ヘリックスがRNA排出チャネルに挿入され、中央の無秩序な負電荷リンカーループがDNA主裂隙を占有している可能性が高いことが示された。このことは、RspSがDNAおよび{σ}因子と競合してRNAPに結合することを示唆している。さらに、RspSが転写開始時のRNAPホロ酵素の形成を阻害し、転写終結時のDNAおよびRNAの放出を促進することを明らかにした。以上の知見を総合すると、本研究は新規のRNAP隔離因子と、ストレス下におけるゲノム全体の遺伝子発現抑制におけるその役割を明らかにしたものである。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775241",
+    "title": "Electromagnetic field exposure accelerates the loss of Legionella pneumophila culturability and alters cellular physiology during hot-water recirculation",
+    "abstract": "The persistence of Legionella pneumophila in engineered water systems and its ability to withstand environmental stresses limit the effectiveness of conventional disinfection strategies. Electromagnetic water treatment has been proposed as a non-chemical approach to microbial control, yet its effects on L. pneumophila have never been experimentally investigated. Here, we examined the effects of repeated exposure to low-intensity electromagnetic fields (EMFs) on the culturability, physiology and intracellular fate of planktonic L. pneumophila using a laboratory-scale hot-water recirculation system. EMF exposure reduced culturability at 37, 50, and 55 degrees Celcius. At 50 degrees, culturable counts fell below the detection limit after 2,000 circulation cycles with EMF exposure, whereas heating alone only partially reduced culturability over the same period. Although flow cytometry indicated partial retention of membrane integrity, membrane potential, and esterase activity, EMF-exposed cells did not recover culturability in nutrient-rich medium or following interaction with amoebae. Amoebae internalized fewer EMF-exposed bacteria, and those that were internalized failed to establish a Legionella-containing vacuole (LCV) and replicate intracellularly. Fluorescence microscopy revealed substantial changes in nucleoid organization, and total RNA profiling showed extensive degradation of rRNA species, both of which may compromise bacterial recovery. Beyond accelerating the loss of culturability, EMF exposure thus compromises biological functions involved in L. pneumophila persistence and proliferation under the conditions tested. These findings support further evaluation of electromagnetic water treatment as a complement to thermal control of Legionella in building hot-water systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775241",
+    "date": "2026-12-21",
+    "authors": "Lisa-May, A., Goldlust, K., Ghanem-Debbache, M., Bailo, N., Baraquet, C., Davin-Regli, A.-V., Doublet, P., Bacchialoni, V., Molmeret, M., KAY, E.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775241v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7307,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.21.775241"
+    ],
+    "translation": {
+      "title": {
+        "hash": "92caf64d0b62720ef9e845990c032206a982290e45e9df84aa9afcf184123b29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b1e349f7893a65ab7c4d2fc73d7924454d5af218d315598b63f7aa6dd7e93955",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "電磁界曝露はLegionella pneumophilaの培養性の喪失を加速させ、高温水再循環時の細胞生理を変化させる。",
+    "abstract_ja": "工学的に設計された水系におけるLegionella pneumophilaの持続性と、環境ストレスへの耐性は、従来の消毒戦略の有効性を制限する要因となっている。電磁波水処理は、微生物制御のための非化学的アプローチとして提案されてきたが、L. pneumophilaに対する影響についてはこれまで実験的に検討されてこなかった。本研究では、実験室規模の温水再循環システムを用い、低強度電磁界（EMF）への反復曝露が、プランクトン性L. pneumophilaの培養性、生理機能、および細胞内運命に及ぼす影響を検討した。EMF曝露により、37℃、50℃、および55℃において培養性が低下した。50℃では、EMF曝露による2,000回の循環サイクル後に培養可能数が検出限界を下回ったが、加熱のみでは、同期間において培養性の低下は部分的なものに留まった。フローサイトメトリーでは、膜の完全性、膜電位、およびエステラーゼ活性が部分的に保持されていることが示されたが、EMF曝露細胞は、栄養豊富な培地やアメーバとの相互作用後においても培養性を回復しなかった。アメーバはEMF曝露細菌をより少なく取り込んだが、取り込まれた細菌はLegionella含有空胞（LCV）を形成できず、細胞内での複製も行えなかった。蛍光顕微鏡観察では核様体の組織化に著しい変化が認められ、全RNAプロファイリングではrRNA種の広範な分解が示された。これらはいずれも細菌の回復を損なう可能性がある。したがって、EMF曝露は培養性の喪失を加速させるだけでなく、試験条件下においてL. pneumophilaの持続性と増殖に関わる生物学的機能を損なう。これらの知見は、建物の温水システムにおけるLegionellaの熱制御を補完するものとして、電磁波水処理をさらに評価することを支持するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775336",
+    "title": "Physiological plasticity underlies ecological stability of a recurrent gut microbiome",
+    "abstract": "Recurrent microbial communities are assemblages of organisms that are found repeatedly across space and time and are important both for organismal health and industrial processes. However, the high species complexity of many recurrent communities and the stochastic variation in their assembly have precluded detailed studies of the mechanisms of their stability. Here we examined a recurrent gut microbiome composed of Lactiplantibacillus plantarum and Acetobacter pasteurianus, which co-persisted for over 20 years in a captive Drosophila melanogaster population. We examined the stability of the community both in ecological growth assays and physiological measurements of gene expression, comparing the performance of co-cultures to monocultures. Despite overlapping niches, the strains coexisted under nutrient limitation conditions where competition should be strongest, with co-culture producing up to {approx}4-fold greater biomass than the sum of the monocultures. Contrary to conventional assumptions in consumer-resource theory, in co-culture, each species shifted their growth response to nutrients, expanding their niche and increasing nutrient colimitation. Transcriptomic analysis indicated that co-culture induced a distinct physiological state not reproduced by varying supplied nutrient concentrations in monoculture, indicating that phyiological adaptation and not just cross feeding lead to stability. Together, these data show that the apparent ecological stability of members of recurrent communities is supported by active physiological adaptation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775336",
+    "date": "2026-12-21",
+    "authors": "Scheffler, R. J., Braeuer, J., Kotaka, K. M., Amor, D. R., Letten, A. D., Ludington, W. B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775336v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7308,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.64898/2026.12.18.775336"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e986cc12c7aea4e8b7c5c0d24acb661881e19ecec6f2985c952a6668f1046ddf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "14a39266d1342569376980d90710801565b3bde9cfb15cb52c7da6bed3e658b9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:27:33.188762+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生理的可塑性は、反復性腸内マイクロバイオームの生態学的安定性の基盤となる",
+    "abstract_ja": "反復性微生物群集とは、空間的・時間的に繰り返し出現する生物の集合体であり、生物の健全性と産業プロセスの双方にとって重要である。しかし、多くの反復性群集における種の複雑性の高さと、その構成における確率的な変動により、安定性のメカニズムに関する詳細な研究は妨げられてきた。本研究では、飼育下のキイロショウジョウバエ（Drosophila melanogaster）集団において20年以上にわたって共存した、Lactiplantibacillus plantarumとAcetobacter pasteurianusからなる反復性腸内マイクロバイオームを検討した。生態学的増殖アッセイおよび遺伝子発現の生理学的測定の双方を用いて群集の安定性を検証し、共培養の性能を単培養と比較した。ニッチが重複しているにもかかわらず、これらの菌株は、競争が最も激しくなるはずの栄養制限条件下で共存し、共培養では単培養の合計よりも最大{approx}4倍高いバイオマスが産生された。消費者-資源理論における従来の想定に反して、共培養では各菌種が栄養に対する増殖応答を変化させ、ニッチを拡大して栄養共制限を強めた。トランスクリプトーム解析の結果、共培養は単培養における供給栄養濃度の変化では再現されない特有の生理学的状態を誘導することが示され、単なる交差給餌ではなく生理学的適応が安定性をもたらしていることが明らかになった。以上のデータを総合すると、反復性群集の構成員に見られる見かけ上の生態学的安定性は、能動的な生理学的適応によって支えられていることが示される。"
   }
 ]
