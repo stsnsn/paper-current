@@ -441928,5 +441928,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "落花生貯蔵カビXerochrysium xerophilumの染色体レベルゲノムが抗がん・抗炎症化合物の生合成を明らかにする",
     "abstract_ja": "長期保存された落花生に定着する極限環境性子嚢菌 Xerochrysium xerophilum が近年発見されたことで、落花生産業においては、毒性代謝物の生成の可能性と食品安全性へのリスクが懸念された。本研究では、PacBio Revio®を用いて X. xerophilum NPRL 17000 の配列を決定し、8本の染色体、1本の短擬似染色体、および30 kbのミトコンドリアゲノムからなる連続した21 Mbのゲノムサイズを構築した。また、全ゲノムBenchmarking Universal Single-Copy Orthologs (BUSCO) の一致率は99.3%であった。ゲノムスクリーニングにより、17個の二次代謝物生合成遺伝子クラスター（BGC）が検出され、その一部はクラバール酸（CA）、シデロフォア、およびハンコキアミドを含む、抗がん作用または抗炎症作用を有する薬理活性化合物に対応していた。これらの化合物の存在は、HPLC-質量分析法によっても検出された。従来、CAは担子菌類においてのみ報告されていた。しかし、X. xerophilum においては、オキシドスクアレン-クラバリンノン環化酵素（OSCC）遺伝子の発現およびCAの産生が確認された。興味深いことに、ゲノムサイズが同程度（22 Mb）の近縁な極限環境菌である Xeromyces bisporus では、二次代謝物BGCの欠如が報告されていた。X. xerophilum では、208個のエフェクタータンパク質が0.8を超える確率で予測され、その大部分は細胞質に局在していた（88%）。X. xerophilum のゲノムワイドスクリーニングの結果、一般的なマイコトキシンの生合成に必要な最小必須遺伝子を欠いていることが明らかとなった。"
+  },
+  {
+    "id": "10.1186/s42523-026-00668-0",
+    "title": "Metagenomic characterisation of the porcine enteric virome identifies divergent bocaparvoviruses and a reassorted mammalian orthoreovirus",
+    "abstract": "Background\n                     Pigs are recognised as potential reservoirs of zoonotic viruses acting as an intermediate and amplifying host with the ability to create spillover events permitting virus transmission through the animal-human interface. The porcine virome is important to study for the surveillance of emerging, re-emerging viruses and cross species transmission of viruses. This exploratory pilot study outlines an in-depth application of viral metagenomics used as a precision surveillance tool for investigating pig livestock intestinal virome from several cohorts of pig production age groups and clinically diseased pigs. Virome profiling was studied in individual pigs and viruses of pathogenic interest were molecularly characterised.\n                  \n                     Results\n                     The highest relative abundance of eukaryotic virus family found was Picobirnaviridae, Sedoreoviridae, Parvoviridae, Circoviridae and Smacoviridae. The Picobirnaviridae contributed the greatest proportion of normalised viral reads in the 12 and 20-week-old pig cohorts whereas, the Parvoviridae, Sedoreoviridae, and Adenoviridae was the highest relative abundance in the clinically diseased cohort. Alpha diversity estimates showed variation across PM and production age groups, with patterns differing between the total virome, phageome and eukaryotic virome. An emerging mammalian orthoreovirus type 3 (MRV-3) was detected in clinically healthy 12-week-old pigs and independently confirmed by RT-PCR and Sanger sequencing. Phylogenetic incongruence among individual segments was consistent with reassortment and indicated relationships with viruses previously detected in pigs, bats and humans, although the host in which reassortment occurred could not be determined. Porcine parvovirus 5 was detected for the first time in the UK and Ireland in a 20-week-old pig. Viruses within the genus Bocaparvovirus had the highest relative abundance in the clinically diseased group, with two divergent viruses detected, including a PBoV-2 variant and a highly divergent virus belonging to a lineage that may represent a candidate novel species.\n                  \n                     Conclusion\n                     Viral metagenomics is a powerful surveillance tool for detecting and characterising emerging viruses within the porcine virome. The identification of genetically distinct porcine bocaparvoviruses, including a putative novel bocaparvovirus lineage, together with a reassorted mammalian orthoreovirus, expands current knowledge of porcine viral diversity and evolution. These findings highlight the value of virome surveillance for understanding viral emergence, cross-species transmission and One Health risks. The detection of pathogenic viruses in both clinically healthy and diseased pigs further demonstrating the complexity of the porcine virome, although their relative abundance and contribution to disease require further investigation.\n                  \n                     Clinical trial number\n                     Not applicable. This study did not involve a clinical trial, and no clinical trial registration was required.",
+    "journal": "Animal Microbiome",
+    "doi": "10.1186/s42523-026-00668-0",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s42523-026-00668-0",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "metagenomics",
+        "phage",
+        "viral",
+        "virome",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=42523",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7299,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=42523"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1186/s42523-026-00668-0"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d0f0fb91554aae840121cc8875768605a8dd5789e39af2de0cd6dc77e694e105",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7440a6a7f179f4d3181450c8ad4c0f184f43dd81d378908ebd790f6da01d4922",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブタ腸管ウイルス叢のメタゲノム特性解析により、分岐したボカパルボウイルスおよび再組換え型哺乳類オルソレオウイルスが同定された。",
+    "abstract_ja": "背景\n                     豚は、動物・ヒト界面を通じてウイルス伝播を可能にするスピルオーバー事象を誘発し得る中間宿主および増幅宿主として機能する、人獣共通感染症ウイルスの潜在的なリザーバーとして認識されている。豚のビロームは、新興ウイルス、再興ウイルス、およびウイルスの種間伝播のサーベイランスにおいて研究することが重要である。本探索的パイロット研究では、複数の生産齢群および臨床的に罹患した豚の腸管ビロームを調査するための精密サーベイランスツールとして、ウイルスメタゲノミクスの詳細な適用について概説する。個々の豚においてビロームプロファイリングを行い、病原性が懸念されるウイルスの分子特性解析を実施した。\n                  \n                     結果\n                     検出された真核ウイルス科の中で相対存在量が最も高かったのは、Picobirnaviridae、Sedoreoviridae、Parvoviridae、Circoviridae、およびSmacoviridaeであった。12週齢および20週齢の豚群では、Picobirnaviridaeが正規化ウイルスリードの最大の割合を占めた一方、臨床的に罹患した群ではParvoviridae、Sedoreoviridae、およびAdenoviridaeの相対存在量が最も高かった。アルファ多様性の推定値は、PM群と生産齢群の間で変動を示し、総ビローム、ファージーム、および真核ビロームの間でパターンが異なっていた。臨床的に健康な12週齢の豚において、新興の哺乳類オルトレオウイルス3型（MRV-3）が検出され、RT-PCRおよびサンガーシーケンシングによって独立して確認された。個々のセグメント間の系統学的不一致は再集合と一致しており、豚、コウモリ、およびヒトで以前に検出されたウイルスとの関連性が示唆されたが、再集合が起こった宿主を特定することはできなかった。豚パルボウイルス5型が、英国およびアイルランドにおいて20週齢の豚で初めて検出された。Bocaparvovirus属のウイルスは臨床的に罹患した群で相対存在量が最も高く、PBoV-2変異株と、新規種の候補となり得る系統に属する高度に分岐したウイルスを含む、2つの分岐したウイルスが検出された。\n                  \n                     結論\n                     ウイルスメタゲノミクスは、豚ビローム内の新興ウイルスを検出および特性解析するための強力なサーベイランスツールである。推定される新規bocaparvovirus系統を含む遺伝的に異なる豚bocaparvovirusの同定、および再集合した哺乳類オルトレオウイルスの同定は、豚のウイルス多様性と進化に関する現在の知見を拡充するものである。これらの知見は、ウイルスの出現、種間伝播、およびワンヘルス（One Health）リスクを理解する上でのビロームサーベイランスの価値を強調するものである。臨床的に健康な豚と罹患した豚の両方で病原性ウイルスが検出されたことは、豚ビロームの複雑さをさらに実証するものであるが、その相対存在量および疾患への寄与についてはさらなる調査が必要である。\n                  \n                     臨床試験番号\n                     該当なし。本研究は臨床試験を伴わず、臨床試験の登録も必要なかった。"
+  },
+  {
+    "id": "10.1111/1462-2920.70528",
+    "title": "Fis, Iron Availability and GacSA Signalling Coordinate Differential Expression of gacS and PP_1651 in Pseudomonas putida",
+    "abstract": "The expression of gacS and PP_1651 genes is regulated by Fis, iron availability, and GacSA‐dependent feedback. Fis directly regulates both genes, promoting gacS expression and repressing PP_1651 expression, whereas iron availability affects both genes, exerting a stronger influence on PP_1651. Their differential response to iron persists in spatially structured biofilms.\n\nABSTRACT\nThe GacS/GacA two‐component system is one of the most important regulators of lifestyle changes in Pseudomonas putida, yet the regulation of gacS expression itself remains largely unexplored. Here, we show that gacS forms a divergently transcribed locus with the neighbouring gene PP_1651 and identify promoters for both genes. PP_1651, which encodes a putative response regulator, showed strongly iron‐dependent expression, whereas gacS was moderately iron‐dependent. Fis bound the gacS‐PP_1651 intergenic region and regulated these genes in an opposite manner, increasing gacS expression while repressing PP_1651. Mutation of the Fis binding site abolished Fis‐dependent repression of PP_1651‐directed expression, indicating the functional importance of this interaction. The GacSA system modulated regulation of gacS in an iron‐dependent manner, suggesting an interplay between global regulation, iron availability, and GacSA signalling. These regulatory differences were also maintained in biofilms: both genes responded to increasing iron deficiency, with PP_1651 showing a stronger response, and the two reporter genes transcribed from gacS and PP_1651 promoters had different spatial expression profiles. Thus, the regulation of gacS and PP_1651 genes, depending on iron availability, Fis, and GacSA signalling, provides a regulatory node by which P. putida can coordinate environmental nutrient signals with lifestyle changes.\n\nThe expression of gacS and PP_1651 genes is regulated by Fis, iron availability, and GacSA-dependent feedback. Fis directly regulates both genes, promoting gacS expression and repressing PP_1651 expression, whereas iron availability affects both genes, exerting a stronger influence on PP_1651. Their differential response to iron persists in spatially structured biofilms.\n\nABSTRACT\nThe GacS/GacA two-component system is one of the most important regulators of lifestyle changes in Pseudomonas putida, yet the regulation of gacS expression itself remains largely unexplored. Here, we show that gacS forms a divergently transcribed locus with the neighbouring gene PP_1651 and identify promoters for both genes. PP_1651, which encodes a putative response regulator, showed strongly iron-dependent expression, whereas gacS was moderately iron-dependent. Fis bound the gacS-PP_1651 intergenic region and regulated these genes in an opposite manner, increasing gacS expression while repressing PP_1651. Mutation of the Fis binding site abolished Fis-dependent repression of PP_1651-directed expression, indicating the functional importance of this interaction. The GacSA system modulated regulation of gacS in an iron-dependent manner, suggesting an interplay between global regulation, iron availability, and GacSA signalling. These regulatory differences were also maintained in biofilms: both genes responded to increasing iron deficiency, with PP_1651 showing a stronger response, and the two reporter genes transcribed from gacS and PP_1651 promoters had different spatial expression profiles. Thus, the regulation of gacS and PP_1651 genes, depending on iron availability, Fis, and GacSA signalling, provides a regulatory node by which P. putida can coordinate environmental nutrient signals with lifestyle changes.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70528",
+    "date": "2026-12-21",
+    "authors": "Johanna Hendrikson, \nGea Maris Räis, \nMia‐Lota Keskküla, \nAndrio Lahesaare, \nHeili Ilves, \nMaia Kivisaar, \nRiho Teras",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70528?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7301,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1111/1462-2920.70528"
+    ],
+    "translation": {
+      "title": {
+        "hash": "27be665f65d333dba44c4828249c81bd3575c49cb584776f6493d1d5b67b2c10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e47a90ccf4cb09493d27e01eefac4e358ac5fff83108c641be4294f0385b24ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Fis、鉄利用能、およびGacSAシグナル伝達は、Pseudomonas putidaにおけるgacSとPP_1651の発現差を調節する。",
+    "abstract_ja": "gacSおよびPP_1651遺伝子の発現は、Fis、鉄の利用可能性、およびGacSA依存性フィードバックによって調節されている。Fisは両遺伝子を直接的に調節し、gacSの発現を促進しPP_1651の発現を抑制する一方、鉄の利用可能性は両遺伝子に影響を及ぼし、特にPP_1651に対してより強い影響を与える。鉄に対するこれらの遺伝子の応答性の差異は、空間的に構造化されたバイオフィルムにおいても維持される。\n\n要旨\nGacS/GacA二成分系は、Pseudomonas putidaにおける生活様式変化の最も重要な調節因子の一つであるが、gacS発現自体の調節については依然としてほとんど解明されていない。本研究では、gacSが隣接遺伝子PP_1651と分枝転写遺伝子座を形成することを示し、両遺伝子のプロモーターを同定した。推定応答調節因子をコードするPP_1651は強い鉄依存性発現を示したが、gacSは中程度の鉄依存性を示した。FisはgacS-PP_1651遺伝子間領域に結合し、これらの遺伝子を相反する様式で調節して、gacSの発現を増加させる一方でPP_1651を抑制した。Fis結合部位の変異により、PP_1651誘導性発現に対するFis依存性の抑制が消失したことから、この相互作用の機能的重要性が示された。GacSA系は鉄依存的な様式でgacSの調節を調節しており、全体的な調節、鉄の利用可能性、およびGacSAシグナル伝達の相互作用が示唆される。これらの調節上の差異はバイオフィルムにおいても維持されており、両遺伝子とも鉄欠乏の増大に応答し、特にPP_1651がより強い応答を示したほか、gacSおよびPP_1651プロモーターから転写された2つのレポーター遺伝子は異なる空間的発現プロファイルを示した。したがって、鉄の利用可能性、Fis、およびGacSAシグナル伝達に依存したgacSおよびPP_1651遺伝子の調節は、P. putidaが環境中の栄養シグナルを生活様式変化と協調させるための調節ノードとなる。\n\ngacSおよびPP_1651遺伝子の発現は、Fis、鉄の利用可能性、およびGacSA依存性フィードバックによって調節されている。Fisは両遺伝子を直接的に調節し、gacSの発現を促進しPP_1651の発現を抑制する一方、鉄の利用可能性は両遺伝子に影響を及ぼし、特にPP_1651に対してより強い影響を与える。鉄に対するこれらの遺伝子の応答性の差異は、空間的に構造化されたバイオフィルムにおいても維持される。\n\n要旨\nGacS/GacA二成分系は、Pseudomonas putidaにおける生活様式変化の最も重要な調節因子の一つであるが、gacS発現自体の調節については依然としてほとんど解明されていない。本研究では、gacSが隣接遺伝子PP_1651と分枝転写遺伝子座を形成することを示し、両遺伝子のプロモーターを同定した。推定応答調節因子をコードするPP_1651は強い鉄依存性発現を示したが、gacSは中程度の鉄依存性を示した。FisはgacS-PP_1651遺伝子間領域に結合し、これらの遺伝子を相反する様式で調節して、gacSの発現を増加させる一方でPP_1651を抑制した。Fis結合部位の変異により、PP_1651誘導性発現に対するFis依存性の抑制が消失したことから、この相互作用の機能的重要性が示された。GacSA系は鉄依存的な様式でgacSの調節を調節しており、全体的な調節、鉄の利用可能性、およびGacSAシグナル伝達の相互作用が示唆される。これらの調節上の差異はバイオフィルムにおいても維持されており、両遺伝子とも鉄欠乏の増大に応答し、特にPP_1651がより強い応答を示したほか、gacSおよびPP_1651プロモーターから転写された2つのレポーター遺伝子は異なる空間的発現プロファイルを示した。したがって、鉄の利用可能性、Fis、およびGacSAシグナル伝達に依存したgacSおよびPP_1651遺伝子の調節は、P. putidaが環境中の栄養シグナルを生活様式変化と協調させるための調節ノードとなる。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag067",
+    "title": "Detection and identification of epidemic and non-epidemic Vibrio cholerae strains via hemagglutinin/protease (HA/P) exoprotein immunosensing",
+    "abstract": "AbstractSince 2021, cholera cases and their geographic spread have increased, marking a resurgence of the seventh pandemic and posing a global health threat. Strains from serogroups O1 and O139 are associated with epidemic cholera, whereas non-O1/non-O139 Vibrio cholerae strains (NOVC) can cause gastroenteritis, extra-intestinal infections and bacteremia, particularly in vulnerable individuals. However, most rapid diagnostic tests for cholera focus on O1/O139 serogroups or cholera toxin detection, and many cholera-oriented molecular approaches target strains carrying the cholera toxin subunit A gene (ctxA), leaving a diagnostic and surveillance gap for NOVC strains, which are increasingly recognized as clinically and epidemiologically relevant. To address this limitation, we developed an immunocapture approach for the detection of epidemic and non-epidemic V. cholerae strains. The assay targets hemagglutinin/protease (HA/P; EC 3.4.24.25), a secreted exoprotein produced by both groups. Using sandwich ELISA, we detected HA/P in all tested V. cholerae isolates, including reference strains, clinical isolates and environmental strains. HA/P first became detectable between 16 and 18 h of growth, consistent with density-dependent secretion, and peak concentrations ranged from 5 to 18 ng mL−1. The assay provides a methodological proof of concept for HA/P-based immunodetection of V. cholerae. Its main value lies in detecting both epidemic and non-epidemic strains within the tested panel using a single immunological assay, providing a screening strategy encompassing both groups that could be complemented by molecular, serogroup-specific or virulence-marker-based assays when further strain characterization is required. This work provides a basis for HA/P-based immunosensing platforms for surveillance and environmental monitoring.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag067",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag067/9271328?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7290,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/femsmc/xtag067"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c7fc919a93ff471c66b820da873806a59a51052aac3736052eae9230aba6c188",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a69661290d70cf85a5e9d126c745c8cc159f238d4b3931f169dfd39320210617",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘマグルチニン/プロテアーゼ（HA/P）エキソタンパク質免疫センシングによる流行性および非流行性コレラ菌株の検出・同定",
+    "abstract_ja": "要旨 2021年以降、コレラの症例数とその地理的拡大が増加しており、第7次パンデミックの再燃として世界的な健康脅威となっている。血清群O1およびO139の菌株は流行性コレラに関連しているが、非O1/非O139型V. cholerae菌株（NOVC）は、特に脆弱な人々において、胃腸炎、腸管外感染症、および菌血症を引き起こす可能性がある。しかし、コレラの迅速診断検査の多くはO1/O139血清群またはコレラ毒素の検出に焦点を当てており、コレラに特化した分子生物学的アプローチの多くは、コレラ毒素サブユニットA遺伝子（ctxA）を保有する菌株を標的としている。このため、臨床的および疫学的に重要であると認識されつつあるNOVC菌株に対する診断およびサーベイランス上の空白が生じている。この限界に対処するため、我々は流行性および非流行性V. cholerae菌株を検出するための免疫キャプチャ法を開発した。本アッセイは、両群によって産生される分泌型エキソタンパク質であるヘマグルチニン/プロテアーゼ（HA/P; EC 3.4.24.25）を標的とする。サンドイッチELISA法を用い、参照株、臨床分離株、および環境株を含む、試験したすべてのV. cholerae分離株においてHA/Pを検出した。HA/Pは増殖開始から16～18時間で検出可能となり、これは密度依存的な分泌と一致しており、ピーク濃度は5～18 ng mL−1の範囲であった。本アッセイは、HA/Pに基づくV. choleraeの免疫検出に関する方法論的な概念実証を提供する。その主な価値は、単一の免疫学的アッセイを用いて試験パネル内の流行性および非流行性菌株の両方を検出できる点にあり、両群を網羅するスクリーニング戦略を提供し、さらなる菌株特性解析が必要な場合には、分子生物学的、血清群特異的、または病原性マーカーに基づくアッセイによって補完することが可能である。本研究は、サーベイランスおよび環境モニタリングのためのHA/Pベースの免疫センシングプラットフォームの基礎となるものである。"
+  },
+  {
+    "id": "10.1093/femsec/fiag141",
+    "title": "Rapid efficacy assessment and initial mechanistic insights on nitrification inhibitors using microrespirometry",
+    "abstract": "AbstractNitrification inhibitors mitigate nitrogen losses and greenhouse gas emissions from fertilized soils, but their characterization commonly relies on time-intensive growth or substrate conversion assays with limited mechanistic insight. Here, we present a microrespirometry (MR)-based workflow that uses oxygen consumption as a real-time readout for metabolic activity to rapidly characterize nitrification inhibitors. Sequential substrate and inhibitor additions within a single assay allow simultaneous assessment of inhibitor efficacy, along with initial mechanistic indications of ammonia monooxygenase-specificity. As a proof of concept, we tested inhibition by phenylacetylene, nitrapyrin, and dicyandiamide with the ammonia oxidizers Nitrosomonas europaea, Nitrosospira multiformis, and Nitrospira inopinata, as well as the nitrite oxidizer Nitrospira moscoviensis. MR provides a rapid and versatile platform for an initial mechanistic screening of nitrification inhibitors, reproducing known inhibitory responses while reducing experimental time and improving mechanistic resolution. Yet, comparison with conventional growth-based assays revealed poor agreement between inhibitor potency results obtained from different assay types. Notably, we also provide the first pure-culture characterization of phenylacetylene, nitrapyrin, and dicyandiamide efficacy, and initial indications for their inhibition mechanisms in the complete ammonia oxidizer N. inopinata.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag141",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag141/9271422?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7289,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/femsec/fiag141"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ec176c7b13698ede4870c48358653d6a343d76a44acbb084371216cbfe4a4544",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "80d480de3d7539ba0dc6e80daee629d74fe1e61c7227d6535fa161e137ef8cf4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:16:37.415227+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微小呼吸計測法を用いた硝化阻害剤の迅速有効性評価と初期機序的知見",
+    "abstract_ja": "要旨 硝化阻害剤は、施肥土壌からの窒素損失および温室効果ガス排出量を抑制するが、その特性評価は一般に、時間を要する増殖法や基質変換アッセイに依存しており、メカニズムに関する知見は限定的である。本報では、酸素消費量を代謝活性のリアルタイム指標として用いるマイクロレスピロメトリー（MR）ベースのワークフローを提示し、硝化阻害剤を迅速に特性評価する。単一のアッセイ内で基質と阻害剤を順次添加することで、阻害剤の有効性と、アンモニアモノオキシゲナーゼ特異性に関する初期のメカニズム上の示唆を同時に評価することが可能となる。概念実証として、フェニルアセチレン、ニトラピリン、およびジシアンジアミドによる阻害を、アンモニア酸化菌であるNitrosomonas europaea、Nitrosospira multiformis、およびNitrospira inopinata、ならびに亜硝酸酸化菌であるNitrospira moscoviensisを用いて検証した。MRは、硝化阻害剤の初期メカニズムスクリーニングのための迅速かつ汎用性の高いプラットフォームを提供し、既知の阻害反応を再現しつつ、実験時間を短縮し、メカニズムの解像度を向上させる。しかしながら、従来の増殖法に基づくアッセイとの比較により、異なるアッセイタイプから得られた阻害剤の効力結果の間には一致性が低いことが明らかとなった。特筆すべき点として、我々はフェニルアセチレン、ニトラピリン、およびジシアンジアミドの有効性に関する初の純粋培養特性評価を行うとともに、完全なアンモニア酸化菌であるN. inopinataにおけるそれらの阻害メカニズムに関する初期の示唆を提示する。"
   }
 ]
