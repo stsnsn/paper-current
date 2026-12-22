@@ -442493,5 +442493,275 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "KozakExplorer: ゲノムワイドなKozak配列解析のためのインタラクティブなフレームワーク",
     "abstract_ja": "要旨翻訳開始シグナルは、生命のあらゆるドメインにおいて遺伝子発現を制御している。真核生物では、開始コドンの制約はコザックコンセンサス配列（KCS）によって記述される。モデル生物において特性解析はなされているものの、その大規模な多様性と進化的分布については十分に解明されていない。本稿では、翻訳開始コンテキストの定量的・比較解析のための再現可能なフレームワークであるKozakExplorerを提案する。本フレームワークは、FASTAおよびGFF3ファイルから開始コドン環境をストランド認識的に抽出し、背景モデルに対して情報理論的指標であるカルバック・ライブラー（KL）ダイバージェンスおよび情報内容（IC）を適用する。要約統計量（コザック強度指数［KSI］、最大IC、ピーク位置）により、モチーフを種間比較が可能な解釈可能なゲノムワイドなシグネチャーへと変換する。主要な解析対象は2,282個の真核生物リファレンスゲノムである。位置ごとのKL、IC、およびモチーフ頻度をt-SNEで埋め込み解析した結果、界レベルのクラスタリングとシグナル強度の連続的な変動を伴う構造化されたKCSランドスケープが明らかになった。216個のアピコンプレックス門ゲノムを対象としたケーススタディでは、宿主範囲および系統発生と整合する属レベルの構造が確認された。Sequanaエコシステム内に実装されたKozakExplorerは、Pythonモジュールおよびインタラクティブなウェブアプリケーションとして配布されており、ローカルアセンブリ、GenBankレコード、またはNCBI RefSeqアクセッションを受け付ける。利用可能性：Sequanaフレームワーク内でPythonにより実装。ソースコードは https://github.com/sequana/sequana および https://github.com/sequana/webapp_kozak で公開されている。KozakExplorerウェブアプリケーションのライブインスタンスは https://kozak-explorer.streamlit.app でホストされている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2042710",
+    "title": "Beyond asteroid mining: microbial recovery of platinum group metals from spacecraft life-support catalysts",
+    "abstract": "Long-duration human spaceflight requires life-support systems that reduce dependence on resupply. Microbial mobilisation of platinum group metals has been proposed as a low-energy contribution, but space biomining has been framed almost entirely around external resources such as asteroids and planetary regolith. The single flight test, on a chondrite aboard the International Space Station, showed no significant enhancement over abiotic controls in the flight arm, and the substrate carried 0.001 μg g–1 ruthenium, so yield was never the limit. A richer resource is already in orbit. Platinum electrocatalysts support oxygen generation, and ruthenium on alumina reduces carbon dioxide. The station’s Sabatier Assembly operated from 2011 to 2017 and was returned with roughly 70% of its catalyst inactive, principally from sulfur and silicon contamination. Routine carbon dioxide reduction has not resumed, but becomes mandatory on missions that cannot vent, bringing a recurring catalyst inventory. A habitat thus generates its own metal-bearing waste at about seven orders of magnitude above the chondrite’s ruthenium grade, though the absolute charge is grams rather than kilograms. Drawing on microbial metal recovery, spaceflight microbiology and life-support engineering, we separate liberation, selectivity and product form, and distinguish recovering a metal from regenerating a catalyst. Biological acid attacks oxide supports selectively, and bioreduced palladium has matched or exceeded commercial catalysts in particular hydrogenation and coupling reactions, but no biogenic particle has been transferred to γ-alumina or tested for methanation. We set out the experiments that would test whether a degraded life-support catalyst can be regenerated.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2042710",
+    "date": "2026-12-22",
+    "authors": "Helena I. Gomes",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2042710",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7295,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2042710"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d41c2bfcc348a2c177aca34914fb42c62e23913d2b0157d313470997ee40da6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5cb95ab923149053ea1eb4598d5c83bbef427f5ef5de19f717f1993ec67e585b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小惑星採掘を超えて：宇宙機生命維持触媒からの白金族金属の微生物回収",
+    "abstract_ja": "長期の有人宇宙飛行には、補給への依存度を低減させる生命維持システムが不可欠である。白金族金属の微生物による動員は、低エネルギーでの寄与策として提案されてきたが、宇宙バイオマイニングの枠組みは、ほぼ全面的に小惑星や惑星レゴリスといった外部資源を中心に構築されてきた。国際宇宙ステーションに搭載されたコンドライトを用いた単一の飛行試験では、フライトアームにおいて非生物的制御を上回る有意な向上は見られず、基質に含まれるルテニウム量は0.001 μg g⁻¹であったため、収量が限界となることはなかった。より豊富な資源はすでに軌道上に存在している。白金電極触媒は酸素生成を支え、アルミナ上のルテニウムは二酸化炭素を還元する。同ステーションのサバティエ・アセンブリは2011年から2017年まで運用されたが、主に硫黄とケイ素の汚染により、触媒の約70%が不活性な状態で回収された。日常的な二酸化炭素還元は再開されていないが、ベント不可能なミッションでは必須となり、触媒在庫の定期的な補充が必要となる。したがって、居住区ではコンドライトのルテニウム品位を約7桁上回る金属含有廃棄物が生成されるが、絶対量はキログラムではなくグラム単位である。微生物による金属回収、宇宙飛行微生物学、および生命維持工学の知見を活用し、我々は遊離、選択性、および生成物形態を分離し、金属の回収と触媒の再生を区別する。生物学的酸は酸化物担体を選択的に攻撃し、生物還元されたパラジウムは、特に水素化反応やカップリング反応において市販の触媒と同等またはそれ以上の性能を示したが、生物由来の粒子がγ-アルミナに転移されたり、メタン化反応で試験されたりした例はない。我々は、劣化した生命維持触媒が再生可能かどうかを検証するための実験計画を策定した。"
+  },
+  {
+    "id": "10.1093/nar/gkag1382",
+    "title": "The 2027 Nucleic Acids Research database issue and the online molecular biology database collection",
+    "abstract": "AbstractThe 2027 Nucleic Acids Research Database Issue has 201 papers spanning biology and adjacent fields. There are 84 papers describing new databases and 107 updates from resources that have previously appeared here. A further 10 cover databases were most recently published elsewhere. New nucleic acid databases include IsoAPA, IsoAtlas, and scSpAS for transcript isoforms. Protein domain and family sequences are covered by InterPro and CDD, and their structures by CATH, ECOD, and SCOPe. KEGG and VMH are among updated resources for signalling and metabolism. The Biodiversity Cell Atlas is the first of the Issue’s two Breakthrough Articles, shedding light on dark areas of the eukaryotic lineage; and STRAND, for subcellular transcript localization, is the second. PubChem, DrugCentral, and SureChEMBL support small molecule therapeutic development. The BioImage Archive is another important new arrival. The Database Issue is freely available on the Nucleic Acids Research website (https://academic.oup.com/nar). At the NAR online Molecular Biology Database Collection (http://www.oxfordjournals.org/nar/database/c/), over the past year, 615 entries were reviewed, 113 new resources added, and 336 discontinued URLs removed, bringing the total number of databases to 2036. A few trends at the Collection over the past 15 years are noted.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1382",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1382/9269585?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7291,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nar/gkag1382"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cc58f5bf826d54c7a1b43105c36681555fa373def6e70b46e773e9ed9fbfe6d6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4dd152d55f21f761399f2f960b31c58980b81311efcbfb24cad57511848e4768",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2027年核酸研究データベース号およびオンライン分子生物学データベースコレクション",
+    "abstract_ja": "要旨 2027年Nucleic Acids Research Database Issueでは、生物学および関連分野にわたる201報の論文が掲載されている。新規データベースを報告する論文が84報、既報のリソースの更新が107報ある。さらに、最近他所で公開されたデータベースが10件含まれている。新規の核酸データベースには、転写産物アイソフォームに関するIsoAPA、IsoAtlas、scSpASがある。タンパク質ドメインおよびファミリー配列はInterProおよびCDDで、それらの構造はCATH、ECOD、SCOPeで網羅されている。シグナル伝達および代謝に関する更新リソースには、KEGGおよびVMHがある。Biodiversity Cell Atlasは、真核生物系統の未解明領域に光を当てる本号の2つのBreakthrough Articlesの1つ目であり、細胞内転写産物局在に関するSTRANDが2つ目である。PubChem、DrugCentral、SureChEMBLは、低分子治療薬の開発を支援している。BioImage Archiveもまた、重要な新規追加リソースである。Database Issueは、Nucleic Acids Researchのウェブサイト（https://academic.oup.com/nar）で無料で利用可能である。NARオンライン分子生物学データベースコレクション（http://www.oxfordjournals.org/nar/database/c/）では、過去1年間で615件のエントリがレビューされ、113件の新規リソースが追加され、336件の廃止URLが削除されたことで、データベースの総数は2,036件となった。過去15年間における本コレクションのいくつかの傾向が指摘されている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2065671",
+    "title": "Salivary host traits as candidate drivers of bacterial strain selection in the oral microbiome",
+    "abstract": "Salivary glycans and proteins can change bacterial binding, signaling and resource use. Whether differences in these host traits select particular strains in human oral communities is less clear. This review integrates host-genetic associations, molecular perturbations, experimental competition and longitudinal oral metagenomics. It distinguishes the inferences supported by their different outcomes. Genome-wide studies link host variants to bacterial abundance and gene representation, but rarely measure the proposed salivary mediator. Purified-ligand and isogenic-mutant experiments identify specific recognition responses. Animal competition studies show that their ecological consequences can depend on diet and bacterial background. Longitudinal studies reveal strain turnover that can remain hidden at the species level, without identifying a salivary cause. We therefore treat salivary traits as candidate drivers of selection within a broader framework of dispersal, drift and diversification. The proposed model predicts that a bacterial trait changes local performance under a particular host molecular phenotype and presentation condition. Its strongest test would connect this conditional response to absolute, site-specific strain trajectories. It would also account for repeated arrival, resident biofilms and disease-related changes in saliva. Evidence is strongest for molecular discrimination and several experimental ecological effects. Support for a complete pathway from natural host variation to persistent human strain sorting is weaker, and support for disease mediation is weaker still. This comparison distinguishes experimentally supported components of salivary filtering from those that require linked molecular and longitudinal measurements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2065671",
+    "date": "2026-12-22",
+    "authors": "Yan Cai",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2065671",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7296,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.3389/fmicb.2026.2065671"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6edd019c6958adccc97126b41e5d6d6689d696bc8290a1760cebb45f0b0a7a9d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "96f3c739feba55d24a87be99bcfdc541323cf4d2e322fa5391162c6ac72c1e36",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "口腔マイクロバイオームにおける細菌株選択の候補因子としての唾液宿主形質",
+    "abstract_ja": "唾液中の糖鎖やタンパク質は、細菌の結合、シグナル伝達、および資源利用を変化させ得る。こうした宿主形質の差異が、ヒトの口腔コミュニティにおいて特定の菌株を選抜しているのかどうかは、それほど明確ではない。本総説では、宿主と遺伝的関連性、分子摂動、実験的競争、および縦断的な口腔メタゲノミクスを統合的に検討する。そして、それぞれの異なる結果によって裏付けられた推論を区別する。ゲノムワイドな研究では、宿主変異と細菌量および遺伝子発現との関連が示されているが、提案されている唾液媒介因子を測定することは稀である。精製リガンドおよびアイソジェニック変異体を用いた実験により、特異的な認識応答が同定されている。動物の競争研究では、その生態学的帰結が食餌や細菌背景に依存し得ることが示されている。縦断的研究では、唾液中の原因を特定することなく、種レベルでは隠れている可能性のある菌株の入れ替わりが明らかになっている。したがって、我々は唾液形質を、分散、ドリフト、および多様化というより広範な枠組みにおける選抜の候補因子として扱う。提案モデルでは、特定の宿主分子表現型および提示条件下において、細菌形質が局所的なパフォーマンスを変化させると予測される。このモデルの最も強力な検証は、この条件応答を、絶対的かつ部位特異的な菌株の軌跡に結びつけることである。また、繰り返しの到来、常在性バイオフィルム、および疾患に関連する唾液の変化についても説明可能となる。分子レベルの識別およびいくつかの実験的生態学的効果については、最も強力な証拠が得られている。自然宿主変異から持続的なヒト菌株選別に至る完全な経路を支持する根拠はより弱く、疾患媒介を支持する根拠はさらに弱い。この比較により、実験的に支持されている唾液濾過の構成要素と、分子レベルおよび縦断的な測定の連関を必要とする構成要素とを区別することができる。"
+  },
+  {
+    "id": "10.1093/nar/gkag1113",
+    "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research",
+    "abstract": "AbstractExisting general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption <48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1113",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1113/9269583?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7292,
+    "collected_at": "2026-12-22T16:54:52.829039+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/advanceAccess_3091.xml"
+    ],
+    "first_seen": "2026-12-22",
+    "related_dois": [
+      "10.1093/nar/gkag1113"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f564baa19c90e017e552d618d82a590ae5b17c4499897b5ee0139ec538e98679",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bfb84487ca73aafe7fda85dbe30710c0f587ab8ea8efb738afd18801d265f33f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-22T17:22:25.990021+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "KRAKEN：マルチオミクスおよびウェルネス研究のためのプロベナンス追跡型ナレッジグラフ",
+    "abstract_ja": "概要既存の汎用的な生物医学ナレッジグラフは、疾患メカニズムや薬剤のリパーパシングに重点を置く傾向があり、マルチオミクスやウェルネスに関連するコンテンツの網羅性が不十分である。KRAKEN（Knowledge Research & Analysis Kit for Evidence Networks）は、既存のグラフ（Translator KG Open、RTX-KG2、ROBOKOPを含む）と、RefMet、LIPID MAPS、NIH Common Data Elements、Polygenic Score Catalog、および生物学的年齢や生物学的BMIを含む派生ウェルネス指標といった特化型ソースを統合することで、このギャップを解消する。構築されたグラフは、62種類のエンティティタイプにわたり、約2,600万個のノードと約1億2,100万本のエッジで構成されている。KRAKENはセマンティックレイヤーとしてBiolink Modelを採用しており、NIH NCATS Biomedical Data Translatorプログラムから提供される標準化リソースとの互換性を確保している。軽量かつモジュール式のビルドシステムが（エンティティ解決を含む）グラフ全体を再構築し、ピークメモリ消費量は48 GB未満である。また、ソースの柔軟な追加・除外をサポートしており、ユーザーは関心のあるドメインにグラフの範囲を絞り込むことができる。組み込みの分析ツールには、マルチホップ推論、サブグラフ抽出、テキスト・ベクトル・ハイブリッドエンティティ検索、およびエンリッチメント解析が含まれており、これらはすべてインタラクティブなウェブインターフェース、REST API、およびModel Context Protocolサーバーを通じて利用可能である。なお、後者はエージェント型システムやLLMベースのシステムによる直接的な利用を可能にする。KRAKENは https://app.krakenkg.com で無料で公開されている。"
   }
 ]
