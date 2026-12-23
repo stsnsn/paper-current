@@ -399,37 +399,96 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-24T03:02:27.738265+09:00",
+        "papers": [
+          {
+            "id": "10.3389/fmars.2026.1989559",
+            "preprint": false
+          },
+          {
+            "id": "10.1186/s40168-026-02559-7",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag382",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41564-026-02566-2",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag376",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag380",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2007186",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.2022912",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismeco/ycag384",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/femsle/fnag155",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41564-026-02561-7",
+            "preprint": false
+          },
+          {
+            "id": "10.1186/s40168-026-02607-2",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismejo/wrag323",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41467-026-80527-3",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/ismehm/aazag035",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-23T19:49:07.593779+09:00",
-    "daily_updated_at": "2026-12-23T19:49:07.593779+09:00",
+    "updated_at": "2026-12-24T03:02:27.738265+09:00",
+    "daily_updated_at": "2026-12-24T03:02:27.738265+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.3389/fmicb.2026.2015597",
-      "10.3389/fmicb.2026.1987553",
-      "10.3389/fmicb.2026.1998988",
-      "10.3389/fmicb.2026.2036903",
-      "10.3389/fmicb.2026.2029637",
-      "10.3389/fmicb.2026.2015096",
-      "10.3389/fmicb.2026.2005757",
-      "10.3389/fmicb.2026.2020129",
-      "10.3389/fmicb.2026.2026983",
-      "10.3389/fmicb.2026.2034247",
-      "10.1186/s40168-026-02620-5",
-      "10.3389/fmicb.2026.1975995",
-      "10.3389/fmicb.2026.2001732",
-      "10.3389/fmicb.2026.1992805",
-      "10.3389/fmicb.2026.2016160",
-      "10.3389/fmicb.2026.1931084",
-      "10.3389/fmicb.2026.1988755",
-      "10.3389/fmicb.2026.2058823",
-      "10.3389/fmicb.2026.2038717",
-      "10.3389/fmicb.2026.2029055",
-      "10.3389/fmicb.2026.1926871"
+      "10.3389/fmars.2026.1989559",
+      "10.1186/s40168-026-02559-7",
+      "10.1093/ismeco/ycag382",
+      "10.1038/s41564-026-02566-2",
+      "10.1093/ismeco/ycag376",
+      "10.1093/ismeco/ycag380",
+      "10.3389/fmicb.2026.2007186",
+      "10.3389/fmicb.2026.2022912",
+      "10.1093/ismeco/ycag384",
+      "10.1093/femsle/fnag155",
+      "10.1038/s41564-026-02561-7",
+      "10.1186/s40168-026-02607-2",
+      "10.1093/ismejo/wrag323",
+      "10.1038/s41467-026-80527-3",
+      "10.1093/ismehm/aazag035"
     ],
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   "papers": [
     {
@@ -9232,6 +9291,1206 @@
         "Frontiers in Microbiology",
         "Journal of Bacteriology",
         "Nutrients"
+      ]
+    },
+    {
+      "id": "10.3389/fmars.2026.1989559",
+      "title": "When environmental baseline samples qualify as marine genetic resources: lifecycle coordination under the BBNJ Agreement and the International Seabed Authority",
+      "abstract": "IntroductionEnvironmental baseline campaigns for deep-seabed mining collect biological material from the Area and its superjacent waters. This article examines how the Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement) applies to these samples. It asks when they qualify as marine genetic resources and how implementation of the BBNJ Agreement relates to the functions of the International Seabed Authority (ISA).MethodsThe study combines doctrinal treaty interpretation, a descriptive census of recorded declarations concerning the temporal exception under Articles 10(1) and 70, and actor-based lifecycle mapping.ResultsAt the 3 September 2026 cut-off, the depositary record listed 93 Parties, including the European Union, and showed such declarations for 21 depositing entities. Recording a declaration does not establish its legal effect. An environmental purpose does not exclude material that meets the treaty definition. Collection notifications, subsequent utilization and repository access connect traceability to monetary and non-monetary benefit sharing, subject to Party-specific temporal scope. The ISA’s research, training and technology-transfer functions overlap with non-monetary benefits under the BBNJ Agreement but remain bounded by its mandate.DiscussionCoordination should follow jurisdiction over the collecting actor, repository or user at each event. A shared BBNJ batch reference, interoperable with DeepData and repository records, can support that coordination. Common workflows require institutional decisions. Specimen access and scientific capacity development should be central to their design.",
+      "journal": "Frontiers in Marine Science",
+      "doi": "10.3389/fmars.2026.1989559",
+      "date": "2026-12-23",
+      "authors": "Wanping Zeng",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1989559",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "gene",
+          "genetic",
+          "resource"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [
+            "gene",
+            "genetic",
+            "resource"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/marine-science/rss",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7346,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.frontiersin.org/journals/marine-science/rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.3389/fmars.2026.1989559"
+      ],
+      "translation": {
+        "title": {
+          "hash": "88b3186d231c1036914a14798480ec0d4c7c0e6a9946c8cf64764be4f9122242",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "82a9c6ff7b0557ec2410cd2928be33a5c727dfe57fb78fa697cc85c403c19f8a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "環境基準試料が海洋遺伝資源に該当する場合：BBNJ協定および国際海底機構によるライフサイクルの調整",
+      "abstract_ja": "はじめに深海底採掘に関する環境ベースライン・キャンペーンでは、当該海域およびその上層水域から生物試料を採取している。本稿では、「国家管轄権外海域の海洋生物多様性の保全及び持続可能な利用に関する国際連合条約に基づく協定」（BBNJ協定）が、これらの試料にどのように適用されるかを検討する。また、これらの試料がいつ海洋遺伝資源として認定されるのか、およびBBNJ協定の履行が国際海底機構（ISA）の機能とどのように関連するのかについて考察する。方法本研究では、条約の法理的解釈、第10条第1項および第70条に基づく時間的例外に関する記録済み宣言の記述的調査、および主体ベースのライフサイクルマッピングを組み合わせて実施した。結果2026年9月3日のカットオフ時点において、寄託記録には欧州連合を含む93の締約国が記載されており、21の寄託主体による当該宣言が示されていた。宣言を記録したとしても、その法的効力が確定するわけではない。環境目的であっても、条約の定義を満たす物質が除外されることはない。採取通知、その後の利用、およびリポジトリへのアクセスは、締約国固有の時間的範囲に従い、金銭的および非金銭的な利益配分へのトレーサビリティを担保する。ISAの研究、研修、および技術移転機能は、BBNJ協定に基づく非金銭的利益と重複するが、依然としてその権限の範囲内に限定される。考察調整は、各事象における採取主体、リポジトリ、または利用者の管轄権に基づいて行われるべきである。DeepDataおよびリポジトリ記録と相互運用可能な共通のBBNJバッチ参照情報が、こうした調整を支援し得る。共通のワークフローには組織的な意思決定が必要である。試料へのアクセスおよび科学的能力の開発が、その設計の中核となるべきである。",
+      "answer_journal": "Frontiers in Marine Science",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Marine Science",
+        "Urologiia (Moscow, Russia : 1999)",
+        "Proteomics",
+        "Neuroscience letters"
+      ]
+    },
+    {
+      "id": "10.1186/s40168-026-02559-7",
+      "title": "Multi-omic analysis reveals that polyamines alter G. vaginalis-induced cervicovaginal epithelial cell dysfunction",
+      "abstract": "Background\n                     An anaerobe-dominant, Lactobacillus-deplete cervicovaginal microbiome is associated with adverse reproductive outcomes. Gardnerella vaginalis, a cervicovaginal anaerobe, alters cervicovaginal epithelial cell function, resulting in immune activation and barrier breakdown. Host-microbial mechanisms inducing this epithelial dysfunction remain unknown.\n                  \n                     Results\n                     We show microbe-specific alterations in cervicovaginal epithelial cell metabolite profiles where G. vaginalis, but not Lactobacillus crispatus, increases polyamine biosynthesis. Pretreatment with polyamines (putrescine, spermidine and spermine) globally shifts G. vaginalis-induced transcriptomic profiles. Alterations in enzyme transcripts responsible for polyamine synthesis and catabolism provide evidence that G. vaginalis modifies polyamine biosynthesis. Polyamine-mediated transcriptomic changes include genes related to bacterial defense, inflammation, and epigenetic processes. Polyamines mitigate G. vaginalis-induced inflammatory responses through reduction of cytokines/chemokines and matrix metalloproteinases. In vitro transcriptional signatures positively correlated to existing human datasets.\n                  \n                     Conclusions\n                     The ability of cervicovaginal metabolites to alter microbe-mediated changes in epithelial cell function suggests that metabolite-microbe interactions are critical mediators of epithelial defense against a Lactobacillus-deplete microbiota.\n                     \nVideo Abstract",
+      "journal": "Microbiome",
+      "doi": "10.1186/s40168-026-02559-7",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s40168-026-02559-7",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbe",
+          "microbial",
+          "microbiome",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7351,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=40168"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1186/s40168-026-02559-7"
+      ],
+      "translation": {
+        "title": {
+          "hash": "487f9b68c3f10c9f0ee75e6eacdc7437952dd43c2982492f03f2ad9013d1aec5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "326eba5141cd2b49146b6db424f5e03e0f04b176d4b91eec4ec93ecc752b72c7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "マルチオミクス解析により、ポリアミンがG. vaginalis誘発性の子宮頸管・腟上皮細胞機能障害を変化させることが明らかになった。",
+      "abstract_ja": "背景\n                     嫌気性菌が優位でLactobacillusが枯渇した子宮頸管・腟内マイクロバイオームは、生殖機能への悪影響と関連している。子宮頸管・腟内の嫌気性菌であるGardnerella vaginalisは、子宮頸管・腟上皮細胞の機能を変化させ、その結果、免疫活性化とバリア機能の破綻を引き起こす。この上皮機能障害を誘発する宿主・微生物間のメカニズムは未だ解明されていない。\n                  \n                     結果\n                     本研究では、子宮頸管・腟上皮細胞の代謝物プロファイルにおいて、微生物特異的な変化が認められ、Lactobacillus crispatusとは異なりG. vaginalisがポリアミン生合成を亢進させることを示した。ポリアミン（プトレシン、スペルミジン、スペルミン）による前処理は、G. vaginalis誘導性のトランスクリプトームプロファイルを全体的にシフトさせた。ポリアミン合成および異化作用を担う酵素転写物の変化は、G. vaginalisがポリアミン生合成を修飾していることの証拠となる。ポリアミン介在性のトランスクリプトーム変化には、細菌防御、炎症、およびエピジェネティック過程に関連する遺伝子が含まれる。ポリアミンは、サイトカイン／ケモカインおよびマトリックスメタロプロテアーゼの減少を通じて、G. vaginalis誘導性の炎症反応を軽減する。in vitroにおける転写シグネチャーは、既存のヒトデータセットと正の相関を示した。\n                  \n                     結論\n                     子宮頸管・腟内代謝物が微生物介在性の上皮細胞機能変化を変化させる能力は、代謝物と微生物の相互作用が、Lactobacillus枯渇マイクロバイオータに対する上皮防御の重要な媒介因子であることを示唆している。\n                     \nビデオ抄録",
+      "answer_journal": "Microbiome",
+      "question_type": "published",
+      "options": [
+        "Journal of oral pathology & medicine : official publication of the International Association of Oral Pathologists and the American Academy of Oral Pathology",
+        "Microbiome",
+        "Journal of food science",
+        "Medicine and pharmacy reports"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag382",
+      "title": "Transformation of plasmid DNA into Prochlorococcus via electroporation",
+      "abstract": "AbstractProchlorococcus is the most numerically abundant photosynthetic organism in the oceans and plays a role in global carbon cycling. Despite its ecological significance and the availability of over a thousand assembled genomes, progress in understanding gene function has been limited by the lack of genetic tools. Here, we report a reproducible electroporation-based protocol to introduce replicative plasmids into two strains of Prochlorococcus representing different ecotypes: MED4 (high-light adapted) and MIT9313 (low-light adapted). Using plasmids carrying a spectinomycin resistance cassette, we achieved transformation in ~33% of MED4 and ~10% of MIT9313 attempts, with greatest success when electroporating cells in late exponential phase. Transformed cells retained plasmids and expressed resistance genes, demonstrating functional uptake and gene expression. We also delivered a modified 13 kb plasmid carrying a CRISPR-Cpf1 system into MED4. While no targeted edits were observed, cpf1 and specR were expressed, indicating successful delivery of large constructs and active transcription. These findings represent a key step toward genetic manipulation of Prochlorococcus, enabling future optimization of gene editing approaches and deeper functional analysis of its vast and largely uncharacterized pangenome.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag382",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス",
+        "海洋微生物"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag382/9280262?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Prochlorococcus"
+        ],
+        "context": {
+          "marine": [
+            "ocean"
+          ],
+          "genomics": [
+            "DNA",
+            "genom",
+            "genome",
+            "pangenom",
+            "pangenome",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7341,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismeco/ycag382"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0ba5fdd6e434a6f12ede91ccb854e4eb0d067b2e1fed7989f3f26b9549d7d11b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d97fd03104eda926660c8ddd72d0cbf1996099ce7a52ca2421c09eaa432cd600",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "エレクトロポレーションによるプラスミドDNAのプロクロロコッカスへの変換",
+      "abstract_ja": "要旨プロクロロコッカスは、海洋において個体数が最多の光合成生物であり、地球規模の炭素循環において役割を果たしている。その生態学的重要性や、1,000を超えるアセンブル済みゲノムが利用可能であるにもかかわらず、遺伝子機能の解明における進展は、遺伝学的ツールの不足によって制限されてきた。本報では、異なる生態型を代表する2つのプロクロロコッカス株（MED4：高光適応株およびMIT9313：低光適応株）に、複製能を有するプラスミドを導入するための、再現性のあるエレクトロポレーションベースのプロトコルを報告する。スペクチノマイシン耐性カセットを搭載したプラスミドを用い、MED4では約33％、MIT9313では約10％の試行で形質転換を達成し、対数増殖期後期の細胞にエレクトロポレーションを行った際に最も高い成功率が得られた。形質転換細胞はプラスミドを保持し、耐性遺伝子を発現しており、機能的な取り込みと遺伝子発現が実証された。また、CRISPR-Cpf1システムを搭載した改変13 kbプラスミドをMED4に導入した。標的編集は認められなかったが、cpf1およびspecRが発現しており、大型コンストラクトの導入と活性な転写が成功したことが示された。これらの知見は、プロクロロコッカスの遺伝的操作に向けた重要な一歩であり、今後の遺伝子編集手法の最適化や、膨大かつ大部分が未解明であるそのパンゲノムのより詳細な機能解析を可能にするものである。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "ISME Communications",
+        "Animal cells and systems",
+        "Journal of breath research",
+        "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics"
+      ]
+    },
+    {
+      "id": "10.1038/s41564-026-02566-2",
+      "title": "Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations",
+      "abstract": "Malaria parasites evolve to overcome the protection provided by sickle cell trait, with this adaptation varying across Africa.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02566-2",
+      "date": "2026-12-23",
+      "authors": "Gavin Band",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02566-2",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7347,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1038/s41564-026-02566-2"
+      ],
+      "translation": {
+        "title": {
+          "hash": "bb0c4ec2e349065c90cc7ea97a17269bbd0d933bcbf63279d03f3f5b9788c700",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "10f0b38774d27e26cda9389d14145613fd3411f68d0be35c0390af10b4f16943",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "地理的変異がPlasmodium falciparumの鎌状赤血球症関連変異のバランス選択を駆動する",
+      "abstract_ja": "マラリア原虫は、鎌状赤血球形質による防御を克服するように進化しており、この適応様式はアフリカ各地で異なっている。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "Expert opinion on drug discovery",
+        "International journal of hygiene and environmental health",
+        "Diabetes research and clinical practice",
+        "Nature Microbiology"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag376",
+      "title": "Potential impact of land use on porewater microbiota and submarine groundwater discharge effects in a coastal lagoon",
+      "abstract": "AbstractGroundwater from coastal aquifers flows into marine waters as submarine groundwater discharge (SGD), constituting a significant source of nutrients and other solutes for marine environments. Human-driven changes in coastal groundwater may alter the structure and function of groundwater microbiota, thus shaping the chemical composition of SGD and its impact on coastal ecosystems, but this remains largely unexplored. Here, we characterized the composition and activity of 27 porewater prokaryotic communities along four subterranean estuaries (STEs) around the Mar Menor coastal lagoon (SE Spain) subjected to contrasting catchment land uses, and evaluated the responses of lagoon microbial communities to SGD through in situ experiments. Although poorly known ultra-small groups like Minisyncoccota, Candidatus Omnitrophia and Nanobdellota dominated all STEs, porewater communities displayed site-specific signatures shaped by differences in groundwater physicochemistry, with 60-73% of taxa unique to each site. Land use influenced porewater microbial composition to some extent, with metal-associated bacteria being enriched at the mining-influenced site, and wastewater-related bacteria at the urban-impacted site. Responses of lagoon microbial communities to SGD also varied largely among sites, likely reflecting differences in local discharge rates, groundwater chemistry and transport of porewater microorganisms into the lagoon. Overall, our results point to heterogeneous responses of groundwater ecosystems to anthropogenic stressors, highlighting the need for spatially resolved studies to understand the impact of SGD on coastal marine environments.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag376",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag376/9280265?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "microbial",
+          "microbiota",
+          "microorganism",
+          "microorganisms",
+          "prokaryotic"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7338,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismeco/ycag376"
+      ],
+      "translation": {
+        "title": {
+          "hash": "101ee33d5c206b69d93afc5775e4757a27e1ec8b09a4c0b09a0026232095954b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e8941463b316021946f188da0cd0307c06e4cf90698a153c8434e20eaea4c241",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "沿岸ラグーンにおける土地利用が間隙水微生物叢および海底地下水湧出に及ぼし得る影響",
+      "abstract_ja": "要旨 沿岸帯水層の地下水は、海底地下水流出（SGD）として海洋へと流入し、海洋環境における栄養塩やその他の溶質の重要な供給源となっている。人間活動による沿岸地下水の変化は、地下水微生物叢の構造と機能を変化させ、それによってSGDの化学組成や沿岸生態系への影響を形作る可能性があるが、この点については依然としてほとんど解明されていない。本研究では、対照的な集水域の土地利用がなされているマル・メノール沿岸ラグーン（スペイン南東部）周辺の4つの地下河口域（STE）において、27種の間隙水原核生物群集の組成と活性を特性評価し、in situ実験を通じてSGDに対するラグーン微生物群集の応答を評価した。Minisyncoccota、Candidatus Omnitrophia、Nanobdellotaといった知見の少ない超小型グループがすべてのSTEで優占していたが、間隙水群集は地下水の物理化学的特性の違いによって形成されるサイト固有のシグネチャーを示し、分類群の60～73%が各サイトに固有であった。土地利用は間隙水微生物の組成にある程度の影響を及ぼしており、鉱業の影響を受けたサイトでは金属関連細菌が、都市の影響を受けたサイトでは廃水関連細菌が濃縮されていた。SGDに対するラグーン微生物群集の応答もサイト間で大きく異なっており、これは局所的な流出量、地下水の化学組成、および間隙水微生物のラグーンへの輸送の差異を反映していると考えられる。総じて、本研究の結果は、人為的ストレス要因に対する地下水生態系の応答が不均一であることを示しており、沿岸海洋環境に対するSGDの影響を理解するためには、空間的に解像度の高い研究が必要であることを浮き彫りにしている。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "JAC-antimicrobial resistance",
+        "Clinical cancer research : an official journal of the American Association for Cancer Research",
+        "ISME Communications",
+        "Journal of hepatocellular carcinoma"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag380",
+      "title": "Assembly and ecological succession of bacterial communities on sand grains",
+      "abstract": "AbstractMarine microbial communities in coastal sediments are some of the richest and densest communities known and play a major role in global elemental cycles. The composition of these benthic communities, which mostly live sheltered within the cracks of grains, depends on the physicochemical characteristics of the sediment, a pattern that suggests strong environmental selection. Yet, individual sand grains also host a substantial number of rare taxa, which suggests local stochasticity. To test whether environmental selection dominates over stochasticity during the first stages of community assembly, we followed the succession of bacteria on individual sand grains in a microcosm experiment. Bacterial community composition on sand grains followed strikingly similar trajectories and converged over time: Vibrionaceae dominated within six hours, followed by Rhodobacteraceae and Alteromonadaceae after one day and, later, by Flavobacteriaceae and Saprospiraceae. We propose that reproducible community assembly emerges from the physical structure of grains, from high dispersal of the species pool, and from averaging communities across cracks. Sand grains may therefore function as a collection of smaller, semi-independent communities whose overall composition is more predictable than that of any individual crack. Our results also suggest that strong selection shapes the most abundant taxa while stochasticity rules the rare ones, and that microbial communities in coastal sediments might be more predictable than previously thought.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag380",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag380/9280263?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7340,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismeco/ycag380"
+      ],
+      "translation": {
+        "title": {
+          "hash": "dc8a56df97fb6380063a091d9a62ae29200f8652e883232000b7dd5cc487a983",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0b171d41a99493b8d1a6806f124e5ff5306a87dfad054d07c4738f86c6cff9aa",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "砂粒上の細菌群集の集合と生態遷移",
+      "abstract_ja": "要旨 沿岸堆積物における海洋微生物群集は、既知の群集の中でも最も豊かで高密度なものの一つであり、地球規模の元素循環において主要な役割を果たしている。主に粒間隙という遮蔽された環境に生息するこれらの底生群集の組成は、堆積物の物理化学的特性に依存しており、このパターンは強い環境選択を示唆している。しかし、個々の砂粒にも相当数の希少分類群が存在しており、これは局所的な確率性を示唆している。群集形成の初期段階において、環境選択が確率性よりも支配的であるかどうかを検証するため、我々はマイクロコスム実験を用いて、個々の砂粒上の細菌の遷移を追跡した。砂粒上の細菌群集組成は、驚くほど類似した軌跡を辿り、時間の経過とともに収束した。すなわち、6時間以内にビブリオ科が優占し、1日後にはロドバクター科とアルテロモナダ科が、それに続き、さらに後にはフラボバクテリウム科とサプロスピラ科が優占した。我々は、再現可能な群集形成が、粒の物理的構造、種プールの高い分散、および粒間隙にわたる群集の平均化から生じることを提案する。したがって、砂粒は、個々の粒間隙よりも全体の組成が予測しやすい、より小規模で半独立した群集の集合体として機能している可能性がある。また、我々の結果は、強い選択が最も豊富な分類群を形成する一方で、確率性が希少な分類群を支配しており、沿岸堆積物における微生物群集は従来考えられていたよりも予測可能である可能性を示唆している。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "Applied and Environmental Microbiology",
+        "ISME Communications",
+        "BMC Biology",
+        "Cancers"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2007186",
+      "title": "Dual roles of the gut–immune axis in colorectal cancer: remodeling of immune surveillance in the tumor microenvironment by dysbiosis",
+      "abstract": "The gut-immune axis critically bridges intestinal microecology and tumor immune surveillance, playing a decisive dual role in colorectal cancer (CRC) initiation, progression, and therapeutic response. Gut microbiota dysbiosis, characterized by the depletion of beneficial strains and overgrowth of oncogenic pathogens, reshapes the CRC tumor immune microenvironment through intricate metabolite and immune signaling crosstalk. Microbe-derived beneficial metabolites, dominated by short-chain fatty acids, strengthen anti-tumor immune surveillance by activating antigen-presenting cells and CD8+ T cell-mediated cytotoxicity. Conversely, pathogenic bacteria and their metabolites induce persistent inflammation and oncogenic pathway activation, recruit immunosuppressive cells, and drive tumor immune escape. Distinct spatial heterogeneity of fecal, mucosal and intratumoral microbiota further shapes variable CRC immune phenotypes and treatment sensitivity. Multi-omics microbial signatures have shown promising diagnostic and prognostic performance, although most of the reported accuracies come from case–control cohorts rather than from screening-eligible populations, and microbiota-directed interventions—probiotics, prebiotics, postbiotics, fecal microbiota transplantation (FMT), phages, and engineered bacteria—have produced encouraging signals in preclinical models and early-phase trials. However, most mechanistic evidence remains preclinical, most clinical evidence remains observational, and few interventions have been validated in adequately powered, externally validated, prospective trials. Inter-individual heterogeneity, uncertain causality, low-biomass contamination in tissue studies, and the absence of standardized assays and regimens continue to limit translation. This review elaborates the dual immune regulatory mechanisms of the gut-immune axis in CRC, summarizes recent advances in microbial biomarker exploration and microbiota-targeted therapeutic strategies, and highlights current research limitations and controversies. Future combination of high-resolution spatial multi-omics and artificial intelligence modeling will clarify microbe-immune regulatory networks, facilitate personalized microbial intervention strategies, and promote the precision prevention and immunotherapy of CRC.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2007186",
+      "date": "2026-12-23",
+      "authors": "Changbing Wu",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2007186",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "microbe",
+          "microbial",
+          "microbiota",
+          "phage",
+          "phages"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7344,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.3389/fmicb.2026.2007186"
+      ],
+      "translation": {
+        "title": {
+          "hash": "28569e8c1fbf3b1f9d1a4e849c9d9e513b14009432e9df2db20177667bb5d00d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "23293556176a1f5fd91cc3be6ddc782cedace2586b0b0c0e074358ed46ac636a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大腸癌における腸管－免疫軸の二重役割：ディスバイオーシスによる腫瘍微小環境における免疫監視のリモデリング",
+      "abstract_ja": "腸管免疫軸は、腸内微小生態学と腫瘍免疫監視を極めて重要な形で橋渡ししており、大腸癌（CRC）の発症、進展、および治療反応において決定的な二重の役割を果たしている。有益な菌株の減少と発癌性病原体の過剰増殖を特徴とする腸内細菌叢のディスバイオーシスは、複雑な代謝物および免疫シグナル伝達の相互作用を通じて、CRC腫瘍の免疫微小環境を変容させる。短鎖脂肪酸を主体とする微生物由来の有益な代謝物は、抗原提示細胞およびCD8+ T細胞介在性細胞傷害活性を活性化することで、抗腫瘍免疫監視を強化する。対照的に、病原性細菌とその代謝物は、持続的な炎症と発癌経路の活性化を誘導し、免疫抑制細胞を動員して腫瘍の免疫逃避を促進する。糞便、粘膜、および腫瘍内細菌叢の顕著な空間的不均一性は、CRCの多様な免疫表現型と治療感受性をさらに形作っている。マルチオミクスによる微生物シグネチャーは、有望な診断および予後予測性能を示しているが、報告されている精度の大部分はスクリーニング適格集団ではなく症例対照コホートによるものであり、微生物叢を標的とした介入――プロバイオティクス、プレバイオティクス、ポストバイオティクス、糞便微生物移植（FMT）、ファージ、および遺伝子組換え細菌――は、前臨床モデルや初期段階の試験において有望な結果を示している。しかし、機序に関するエビデンスの大部分は前臨床段階にあり、臨床的エビデンスの大部分は観察研究に留まっており、十分な検出力を持ち外部検証された前向き試験で検証された介入はほとんどない。個体間の不均一性、因果関係の不確実性、組織研究における低バイオマス汚染、および標準化されたアッセイやレジメンの欠如が、トランスレーショナルリサーチの妨げとなり続けている。本総説では、CRCにおける腸管免疫軸の二重の免疫調節機構について詳述し、微生物バイオマーカー探索および微生物叢標的治療戦略における最近の進展をまとめ、現在の研究上の限界と論争点を明らかにする。今後、高解像度の空間的マルチオミクスと人工知能モデリングを組み合わせることで、微生物-免疫調節ネットワークが解明され、個別化微生物介入戦略が促進され、CRCの精密な予防および免疫療法が推進されるであろう。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Current gene therapy",
+        "Veterinary parasitology",
+        "Frontiers in Microbiology",
+        "Current protocols"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2022912",
+      "title": "Aspirin eugenol ester attenuates high-fat diet-induced intestinal barrier injury and alters gut microbiota composition",
+      "abstract": "Prolonged high-fat diet (HFD) consumption triggers systemic dyslipidemia and chronic low-grade inflammation. The resulting local oxidative stress and inflammatory cascades directly compromise epithelial tight junction integrity and gut barrier function. Aspirin eugenol ester (AEE) was a novel candidate drug with antioxidant, anti-inflammatory, and hypolipidemic properties, suggesting its potential to protect against HFD-induced intestinal injury. However, whether AEE can effectively alleviate HFD-induced intestinal barrier damage and the mechanisms underlying its protective effects remain unclear. This study evaluated the protective effects of AEE against intestinal barrier injury using cell and mouse models. Palmitate (PA) exposure induced injury in IEC-18 and Caco-2 cell models. CCK-8 colorimetric assays identified non-toxic doses for AEE. Following AEE treatment, this study quantified ROS levels, inflammatory cytokine profiles, and the expression of tight junction-related genes. HFD induced intestinal barrier injury in C57BL/6J mice. Following AEE administration, this study quantified colon length, markers of oxidative stress, expression of the TLR4/NF-κB pathway, and tight junction proteins (TJPs). Additionally, gut microbiota profiles were generated via 16S sequencing. AEE administration markedly reversed HFD-induced colon shortening in mice. Furthermore, AEE restored SOD, CAT, and GSH activities, reduced MDA accumulation, and upregulated ZO-1 and Occludin. Mechanistically, AEE suppressed TLR4/NF-κB activation and inhibited pro-inflammatory cytokine transcription. 16S sequencing revealed AEE-associated alterations in gut microbiota composition, accompanied by an increase in fecal short-chain fatty acids (SCFAs) concentration. In summary, AEE attenuated HFD-induced intestinal barrier injury, accompanied by improvements in oxidative stress and inflammatory signaling and alterations in gut microbiota composition.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2022912",
+      "date": "2026-12-23",
+      "authors": "Ya-jun Yang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022912",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7345,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.3389/fmicb.2026.2022912"
+      ],
+      "translation": {
+        "title": {
+          "hash": "e5f43cefec00cf7119fe09c55b5c48be85fb409b7e88e3b0ea31ae04cb954e6c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "fb0498ded8b5d04dd307dafe13d305846fb080b7b4e9c4e6e4f3339aa1660eff",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "アスピリン・オイゲノールエステルは高脂肪食誘発性の腸管バリア障害を軽減し、腸内細菌叢の組成を変化させる",
+      "abstract_ja": "高脂肪食（HFD）の長期摂取は、全身性脂質異常症と慢性低グレード炎症を誘発する。その結果生じる局所的な酸化ストレスと炎症カスケードは、上皮タイトジャンクションの完全性と腸管バリア機能を直接的に損なう。アスピリンオイゲノールエステル（AEE）は、抗酸化、抗炎症、および低脂血症作用を有する新規候補薬であり、HFD誘発性の腸管損傷に対する保護作用を持つ可能性が示唆された。しかし、AEEがHFD誘発性の腸管バリア損傷を効果的に軽減できるか、またその保護効果の根底にある機序は依然として不明である。本研究では、細胞およびマウスモデルを用いて、腸管バリア損傷に対するAEEの保護効果を評価した。パルミチン酸（PA）曝露は、IEC-18およびCaco-2細胞モデルにおいて損傷を誘発した。CCK-8比色測定法により、AEEの非毒性用量を同定した。AEE投与後、本研究ではROSレベル、炎症性サイトカインプロファイル、およびタイトジャンクション関連遺伝子の発現を定量した。HFDはC57BL/6Jマウスにおいて腸管バリア損傷を誘発した。AEE投与後、本研究では結腸長、酸化ストレスマーカー、TLR4/NF-κB経路の発現、およびタイトジャンクションタンパク質（TJPs）を定量した。さらに、16Sシーケンシングにより腸内細菌叢プロファイルを作成した。AEE投与は、マウスにおけるHFD誘発性の結腸短縮を顕著に回復させた。さらに、AEEはSOD、CAT、およびGSH活性を回復させ、MDA蓄積を減少させ、ZO-1およびOccludinを上方制御した。機序として、AEEはTLR4/NF-κBの活性化を抑制し、炎症性サイトカインの転写を阻害した。16Sシーケンシングにより、AEEに関連した腸内細菌叢組成の変化が認められ、それに伴い糞便中短鎖脂肪酸（SCFAs）濃度の上昇が認められた。要約すると、AEEはHFD誘発性の腸管バリア損傷を軽減し、それに伴い酸化ストレスおよび炎症性シグナル伝達の改善、ならびに腸内細菌叢組成の変化が認められた。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Molecular Ecology Resources",
+        "International journal of paleopathology",
+        "Frontiers in Microbiology",
+        "Current opinion in organ transplantation"
+      ]
+    },
+    {
+      "id": "10.1093/ismeco/ycag384",
+      "title": "Microbial Gatekeepers of the Terrestrial Carbon Cycle and Climate Change",
+      "abstract": "AbstractSoil microorganisms govern the fate of ~2,500 Pg of terrestrial organic carbon, yet explicit microbial-process representation in most operational Earth system models remains limited. This Review synthesises recent advances (2023–2026) across three interconnected domains: microbial carbon use efficiency (CUE), the microbial carbon pump (MCP)–necromass–mineral-associated organic carbon (MAOC) stabilisation pipeline, and climate feedbacks through permafrost thaw, priming and thermal adaptation. Emerging evidence reveals CUE as a depth-dependent, nonlinear and productivity-governed variable that decouples from both heterotrophic respiration and MAOC formation under specific conditions, challenging foundational assumptions of the Microbial Efficiency-Matrix Stabilisation framework. Model-dependent projections that couple these microbial mechanisms to shared socioeconomic pathways suggest that microbial-derived carbon stocks could decline by an estimated 6–37 Pg C by 2100, a scenario-based range whose width reflects both the choice of emissions pathway and the sparse observational constraint in tropical and subsoil systems. Taken together, the evidence indicates that soil microorganisms act as active regulators, rather than passive conduits, of the terrestrial carbon cycle. Whether their net effect this century is stabilising or destabilising remains a central open question, the answer to which will depend on how the competing feedbacks reviewed here resolve across biomes.",
+      "journal": "ISME Communications",
+      "doi": "10.1093/ismeco/ycag384",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag384/9280264?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial",
+          "microorganism",
+          "microorganisms"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7339,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismeco/ycag384"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ab3a43846c7d75d731050de7fcda95e889afd66c6090cc59ae31db61797514c5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "757694f5c5beab7cc22e05647c5bbe8eace55cc503b1168b413023931923d7c5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "陸上炭素循環と気候変動の微生物ゲートキーパー",
+      "abstract_ja": "要旨 土壌微生物は約2,500 Pgの陸域有機炭素の運命を支配しているが、ほとんどの運用中の地球システムモデルにおいて、微生物プロセスの明示的な表現は依然として限定的である。本総説では、微生物による炭素利用効率（CUE）、微生物炭素ポンプ（MCP）―ネクロマス―鉱物随伴有機炭素（MAOC）安定化パイプライン、および永久凍土の融解、プライミング、熱適応を通じた気候フィードバックという、相互に関連する3つの領域における最近の進展（2023–2026年）を総括する。新たな知見により、CUEは深度依存的かつ非線形で、生産性に支配される変数であり、特定の条件下では従属栄養呼吸とMAOC形成の双方から脱結合することが明らかになり、微生物効率－マトリックス安定化フレームワークの基礎的な仮定に疑問を投げかけている。これらの微生物メカニズムを共有の社会経済的経路に結びつけたモデル依存的な予測は、微生物由来の炭素蓄積量が2100年までに推定6–37 Pg C減少する可能性があることを示唆している。このシナリオに基づく範囲の幅は、排出経路の選択と、熱帯および亜土壌系における観測制約の乏しさの両方を反映している。総合的に見ると、これらの知見は、土壌微生物が陸域炭素循環の受動的な媒介者ではなく、能動的な調節因子として機能していることを示している。今世紀におけるそれらの正味の影響が安定化をもたらすのか、あるいは不安定化を招くのかは依然として中心的な未解決課題であり、その答えは、本稿で検討した競合するフィードバックがバイオーム間でどのように解消されるかに依存することになる。",
+      "answer_journal": "ISME Communications",
+      "question_type": "published",
+      "options": [
+        "American journal of botany",
+        "Journal of colloid and interface science",
+        "ISME Communications",
+        "BMB reports"
+      ]
+    },
+    {
+      "id": "10.1093/femsle/fnag155",
+      "title": "Uncovering phage diversity and functional potential in Yungas rainforest through metagenomics",
+      "abstract": "AbstractThe Yungas rainforest is an ecosystem that includes hot spring environments, whose microbial and viral communities have been poorly studied. In this study, following the hypothesis that this ecosystem harbors distinct viral communities, bioinformatics tools were used to identify and characterize viral sequences from metagenomes of three microbial mats collected from a hot spring in Laguna La Quinta (Jujuy, Argentina). The assembled metagenomes were analyzed to predict viral contigs and evaluate their taxonomic and functional profiles. The detectable viral community was dominated by Caudoviricetes bacteriophages, showing variations in richness and assembly profiles among the samples, though total viral richness was likely constrained by the lack of prior viral particle enrichment. Functional annotation revealed a limited repertoire, with few genes for auxiliary metabolic enzymes and carbohydrate-active genes, and no detectable antibiotic resistance genes. Host prediction suggested associations with several bacterial and archaeal taxa. These results expand our understanding of viromes in thermal environments and lay the foundation for future studies on virus-host interactions and the dynamics of these ecosystems.",
+      "journal": "FEMS Microbiology Letters",
+      "doi": "10.1093/femsle/fnag155",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag155/9280095?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "bacteria",
+          "bacterial",
+          "bacteriophage",
+          "bacteriophages",
+          "metagenom",
+          "metagenomes",
+          "metagenomics",
+          "microbial",
+          "phage",
+          "viral",
+          "virome",
+          "viromes",
+          "virus"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "metagenom",
+            "metagenome",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7343,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_5385/advanceAccess_3246.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/femsle/fnag155"
+      ],
+      "translation": {
+        "title": {
+          "hash": "27ce49274dffd001a6bc24c1a3e08e1a11abb77c404d6c0df3b3e8c2c3d58a9f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b25b063224a4611fe65624801f51e442ca39d76a124fd5239a85c84d26e60fd6",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:48:22.860777+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "メタゲノミクスによるユンガス熱帯雨林におけるファージの多様性と機能的ポテンシャルの解明",
+      "abstract_ja": "要旨ユンガス熱帯雨林は温泉環境を含む生態系であり、その微生物およびウイルス群集に関する研究はこれまで十分に行われてこなかった。本研究では、この生態系に特有のウイルス群集が存在するという仮説に基づき、バイオインフォマティクスツールを用いて、ラグナ・ラ・キンタ（アルゼンチン、フフイ州）の温泉から採取した3つの微生物マットのメタゲノムからウイルス配列を同定し、その特性解析を行った。アセンブルしたメタゲノムを解析し、ウイルスコンティグの予測ならびに分類学的・機能的プロファイルの評価を行った。検出されたウイルス群集はカウドウイルス目のバクテリオファージが支配的であり、サンプル間でリッチネスやアセンブリプロファイルにばらつきが認められたが、総ウイルスリッチネスは、事前のウイルス粒子濃縮が行われていなかったことに起因する可能性が高い。機能的アノテーションの結果、補助代謝酵素や糖質活性遺伝子の数が少なく、抗生物質耐性遺伝子も検出されないなど、レパートリーが限定的であることが明らかになった。宿主予測では、複数の細菌および古細菌の分類群との関連性が示唆された。これらの結果は、熱環境におけるバイロームに関する理解を深めるとともに、ウイルスと宿主の相互作用およびこれらの生態系の動態に関する今後の研究の基盤となるものである。",
+      "answer_journal": "FEMS Microbiology Letters",
+      "question_type": "published",
+      "options": [
+        "Systematic biology",
+        "FEMS Microbiology Letters",
+        "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+        "Animal cells and systems"
+      ]
+    },
+    {
+      "id": "10.1038/s41564-026-02561-7",
+      "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis",
+      "abstract": "Analysis of the gut microbiome of patients with amyotrophic lateral sclerosis reveals a strain of Phocaeicola vulgatus associated with slow progression of disease, a phenotype replicated in mouse models of disease.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02561-7",
+      "date": "2026-12-23",
+      "authors": "Raphael H. Valdivia",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02561-7",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7348,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1038/s41564-026-02561-7"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ac6b795aa5336378fe11fa0aa6642fd36fa2a6a5552b4ed5144a9557b5c74348",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "14a9f234660c1b978827d6e3870a02b5554d30674add269a4a6261052cb1ca0a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "腸内細菌叢は筋萎縮性側索硬化症の進行を調節する",
+      "abstract_ja": "筋萎縮性側索硬化症患者の腸内細菌叢の解析により、疾患の緩徐な進行に関連するPhocaeicola vulgatus株が同定された。この表現型は、疾患モデルマウスにおいても再現された。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "Nature Microbiology",
+        "European journal of radiology",
+        "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+        "Genome medicine"
+      ]
+    },
+    {
+      "id": "10.1186/s40168-026-02607-2",
+      "title": "Microbial rewilding shapes gut microbiota function, antibiotic resistance, and pathogen virulence in an endangered carnivore",
+      "abstract": "Microbial rewilding—an extension of the rewilding concept for macro-ecosystems—posits that exposures to natural microbial ecosystems and the recuperation of native microorganisms can rewild disturbed host-associated microbiomes, promoting symbiosis and microbiome function. Although rarely studied outside of humans and model systems, this theory can be tested in wildlife using existing conservation practices, such as preconditioning programs, that act as “natural” experiments. Preconditioning exposes ex situ wildlife to natural environments often with the primary purpose of behavioral preparation for release into the wild. These practices provide a tractable, yet non-clinical system in which to test the influence of novel microbial exposures on the function of host-associated microbiomes, with particular relevance to conservation and One Health frameworks. We hypothesized that exposures to preconditioning microbial landscapes—e.g., “wild” diets and environments—would alter the structure and function of ex situ wildlife microbiomes to more so reflect those of wild counterparts. To test for microbial rewilding in wildlife, we used functional metagenomics to quantify the influence of preconditioning on gut microbiome structure and function—including metabolic function, antimicrobial resistance, and pathogen virulence factors—in an endangered carnivore, the black-footed ferret (Mustela nigripes). We compared the microbiomes of ex-situ ferrets, before and after preconditioning, to those of wild ferrets from one of the few self-sustaining wild populations, representing a cross-sectional benchmark for wild ferrets. We found that preconditioning shifted microbial structure, reflecting environmental exposures and recapitulating wild-like components of community composition and function. This included a loss of microbes typically associated with humans and an increase in microbes found in soils and wild whole prey. Gut microbiome function similarly shifted, reflecting metabolic functions related to whole-prey diets. Following preconditioning, ferrets harbored less diverse antimicrobial resistance genes and decreased virulence factors associated with Clostridium perfringens, a pathogen of clinical concern. Preliminarily, we found microbial signatures that predicted mortality during preconditioning, including antibiotic-resistant Streptococcus spp. This study lends support to the theory of microbial rewilding, highlights previously unconsidered microbial influences of wildlife conservation practices, and reemphasizes the importance of wildlife microbial ecology in One Health.\nVideo Abstract",
+      "journal": "Microbiome",
+      "doi": "10.1186/s40168-026-02607-2",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s40168-026-02607-2",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomics",
+          "microbe",
+          "microbes",
+          "microbial",
+          "microbiome",
+          "microbiomes",
+          "microbiota",
+          "microorganism",
+          "microorganisms"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "metagenom",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7350,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=40168"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1186/s40168-026-02607-2"
+      ],
+      "translation": {
+        "title": {
+          "hash": "80652c05967294cf68632ddb12bb6c2ef392d92826a269a91fac8fee3283f600",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "15bab235a068b80b3dbe83714ef7e2ba86ff2c1d9588ef32574a71d2e361cec0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "微生物の再野生化が、絶滅危惧種の食肉目動物における腸内細菌叢の機能、抗生物質耐性、および病原体の病原性を規定する",
+      "abstract_ja": "微生物リワイルディング――マクロ生態系におけるリワイルディング概念の拡張――は、自然の微生物生態系への曝露と在来微生物の回復によって、攪乱された宿主関連マイクロバイオームをリワイルディングし、共生とマイクロバイオーム機能を促進できるとするものである。ヒトやモデル系以外で研究されることは稀であるが、この理論は、「自然」な実験として機能するプレコンディショニング・プログラムなどの既存の保全手法を用いることで、野生動物において検証することが可能である。プレコンディショニングは、多くの場合、野生への放流に向けた行動的準備を主目的として、ex situの野生動物を自然環境に曝露させるものである。これらの手法は、新規の微生物曝露が宿主関連マイクロバイオームの機能に及ぼす影響を検証するための、扱いやすく非臨床的なシステムを提供しており、特に保全およびワンヘルス（One Health）の枠組みにおいて重要な意義を持つ。我々は、プレコンディショニングによる微生物ランドスケープ（例：「野生」の食餌や環境）への曝露が、ex situの野生動物マイクロバイオームの構造と機能を変化させ、野生個体のそれらをより反映させるという仮説を立てた。野生動物における微生物リワイルディングを検証するため、我々は機能的メタゲノミクスを用いて、絶滅危惧種の食肉目動物であるクロアシイタチ（Mustela nigripes）における、プレコンディショニングが腸内マイクロバイオームの構造と機能（代謝機能、抗菌薬耐性、病原体の病原性因子を含む）に及ぼす影響を定量化した。我々は、プレコンディショニング前後のex situのイタチのマイクロバイオームを、野生イタチの横断的ベンチマークとなる、数少ない自立的な野生個体群の一つに属する野生イタチのマイクロバイオームと比較した。その結果、プレコンディショニングによって微生物構造が変化し、環境曝露が反映されるとともに、群集組成と機能において野生に近い構成要素が再現されることが分かった。これには、通常ヒトに関連する微生物の減少と、土壌および野生の獲物個体全体に見られる微生物の増加が含まれていた。腸内マイクロバイオームの機能も同様に変化し、獲物個体全体の食餌に関連する代謝機能が反映されていた。プレコンディショニング後、イタチは臨床的に懸念される病原体であるClostridium perfringensに関連する抗菌薬耐性遺伝子の多様性が低下し、病原性因子も減少していた。予備的な検討として、抗生物質耐性を持つStreptococcus属菌を含む、プレコンディショニング中の死亡率を予測する微生物シグネチャーが認められた。本研究は微生物リワイルディング理論を支持し、これまで考慮されてこなかった野生動物保全手法による微生物への影響を浮き彫りにするとともに、ワンヘルスにおける野生動物微生物生態学の重要性を改めて強調するものである。\nビデオ抄録",
+      "answer_journal": "Microbiome",
+      "question_type": "published",
+      "options": [
+        "Journal of food science",
+        "Biochemical pharmacology",
+        "Microbiome",
+        "The Journal of antibiotics"
+      ]
+    },
+    {
+      "id": "10.1093/ismejo/wrag323",
+      "title": "The Soil–Plant–Human Continuum: Plants as a Control Point for Microbial Network Stewardship",
+      "abstract": "Microbial network stewardshipOne HealthAntimicrobial resistancePlant microbiomeSoil–plant–human continuumFood safetyBiocontrolMicrobiome governanceAgricultural policyEcosystem resilience",
+      "journal": "The ISME Journal",
+      "doi": "10.1093/ismejo/wrag323",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag323/9280237?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7337,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismejo/wrag323"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7fc5f7b091ed98b1ca552332712465fbcfc4a146df94fa759f82028aa823f5de",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "5a191302a233ea7ed7e5e206ebb401636960064ceea3aa17e25b9080fa126c10",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:59:50.828851+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "土壌－植物－ヒトの連続体：微生物ネットワーク管理の制御点としての植物",
+      "abstract_ja": "微生物ネットワーク・スチュワードシップワンヘルス薬剤耐性植物マイクロバイオーム土壌－植物－ヒトの連続体食品安全バイオコントロールマイクロバイオーム・ガバナンス農業政策生態系レジリエンス",
+      "answer_journal": "The ISME Journal",
+      "question_type": "published",
+      "options": [
+        "Journal of fish diseases",
+        "Epidemiology and infection",
+        "The ISME Journal",
+        "Biochemistry and biophysics reports"
+      ]
+    },
+    {
+      "id": "10.1038/s41467-026-80527-3",
+      "title": "Convergent evolution on RBA1 regulates Candidozyma auris host adaptation",
+      "abstract": "Candida auris is an emerging healthcare-associated fungal pathogen with a high propensity to colonize patients and the medical environment. Here, Doorley et al. show that clinical isolates from several C. auris lineages carry mutations in a transcription factor gene that enhance adhesion, biofilm production, and virulence.",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-80527-3",
+      "date": "2026-12-23",
+      "authors": "Jeffrey M. Rybak",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.nature.com/articles/s41467-026-80527-3",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Candida",
+          "fungal"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "transcript"
+          ],
+          "evolution": [
+            "evolution"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/ncomms.rss",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7349,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://www.nature.com/ncomms.rss"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1038/s41467-026-80527-3"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ba701ae5f9fa927a8a1ab770c30b56333376866fd9a38358177dc0adab5fa334",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "45beb2506004156972642997809676f7974112fb0160d84e602df4fd561210b7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:56:39.942749+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "RBA1における収斂進化がCandidozyma aurisの宿主適応を制御する",
+      "abstract_ja": "Candida aurisは、患者や医療環境に定着しやすい、新興の医療関連真菌病原体である。本研究において、Doorleyらは、複数のC. auris系統由来の臨床分離株が、接着性、バイオフィルム形成、および病原性を増強する転写因子遺伝子の変異を有していることを示した。",
+      "answer_journal": "Nature Communications",
+      "question_type": "published",
+      "options": [
+        "Brazilian journal of microbiology : [publication of the Brazilian Society for Microbiology]",
+        "Journal of Cancer",
+        "Genes & development",
+        "Nature Communications"
+      ]
+    },
+    {
+      "id": "10.1093/ismehm/aazag035",
+      "title": "Beyond Bacteria: Unveiling the Multi-Kingdom Nature of the Axolotl Skin Microbiome",
+      "abstract": "AbstractThe bacterial members of the amphibian skin microbiome have been extensively studied due to their protective role against the emerging disease known as chytridiomycosis. However, the diversity and function of micro-eukaryotic and viral components of the amphibian skin microbiome have received far less attention. Evidence from environmental and host-associated systems suggests that these biological entities can contribute to the microbial community dynamics and nutrient recycling. Here, using shotgun metagenomics and microscopy, we explored the multi-kingdom diversity of the skin microbiome across four paedomorphic axolotl species that are endemic to Mexico. We hypothesized that axolotl skin harbours a diverse community with complex interactions and functional capabilities associated with the skin mucous environment. Our findings revealed that: (i) the axolotl skin microbiome comprises not only bacteria, but also fungi, protozoa, algae, archaea and viruses; (ii) taxa from distinct microbial groups (i.e. bacteria, fungi, protozoa) occupy central positions in co-occurrence networks, suggesting possible important roles within the microbiome; (iii) bacterial metagenome-assembled genomes contain potential functions associated with the degradation of potentially abundant compounds in the skin such as glycan and chitin; and (iv) viral assembled genomes showed a temperate lifestyle and a diverse repertoire of encoded functions. Collectively, these findings suggest that micro-eukaryotes and viruses are playing important roles in structuring amphibian skin microbiomes, emphasizing the need to incorporate a multi-kingdom perspective in future studies.",
+      "journal": "ISME Host Microbe",
+      "doi": "10.1093/ismehm/aazag035",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag035/9280205?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "bacteria",
+          "bacterial",
+          "fungi",
+          "metagenom",
+          "metagenome",
+          "metagenomics",
+          "microbial",
+          "microbiome",
+          "microbiomes",
+          "viral",
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7342,
+      "collected_at": "2026-12-23T17:25:48.095017+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/ismehm/aazag035"
+      ],
+      "translation": {
+        "title": {
+          "hash": "2474692a91cf435ad70d3104f7360568cb77833b56673ee1adedc389867824c2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a5ba03f0217fc2f8049a20c761c5852cf186e90ef74cfd8efdb3017dc39b63ea",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T17:52:17.175127+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "細菌を超えて：アホロートル皮膚微生物叢のマルチキングダムな性質の解明",
+      "abstract_ja": "要旨両生類の皮膚微生物叢に属する細菌は、新興疾患であるツボカビ症に対する防御的役割を担っていることから、広範に研究されてきた。しかし、両生類の皮膚微生物叢における微小真核生物およびウイルス成分の多様性と機能については、これまでほとんど注目されてこなかった。環境および宿主関連システムからの知見は、これらの生物体が微生物群集の動態や栄養循環に寄与し得ることを示唆している。本研究では、ショットガンメタゲノミクスと顕微鏡法を用い、メキシコ固有の4種の幼形成熟型アホロートルにおける皮膚微生物叢のマルチキングダム多様性を調査した。我々は、アホロートルの皮膚が、皮膚粘膜環境に関連した複雑な相互作用と機能的能力を備えた多様な群集を宿しているという仮説を立てた。その結果、以下のことが明らかになった：(i) アホロートルの皮膚微生物叢は、細菌だけでなく、真菌、原生動物、藻類、古細菌、およびウイルスからも構成されていること、(ii) 異なる微生物群（すなわち細菌、真菌、原生動物）の分類群が共起ネットワークにおいて中心的な位置を占めており、微生物叢内で重要な役割を果たしている可能性が示唆されること、(iii) 細菌のメタゲノムアセンブルゲノムに、糖鎖やキチンといった皮膚内に豊富に存在する可能性のある化合物の分解に関連する潜在的な機能が含まれていること、および(iv) ウイルスのアセンブルゲノムが、温帯的な生活様式と多様な符号化機能のレパートリーを示すこと。総じて、これらの知見は、微小真核生物とウイルスが両生類の皮膚微生物叢の構造形成において重要な役割を果たしていることを示唆しており、今後の研究においてマルチキングダムの視点を取り入れる必要性を強調するものである。",
+      "answer_journal": "ISME Host Microbe",
+      "question_type": "published",
+      "options": [
+        "Journal of inflammation research",
+        "ISME Host Microbe",
+        "Chinese medicine",
+        "Journal of proteome research"
       ]
     }
   ],
@@ -19206,6 +20465,13 @@
       "scope": [
         "ecology",
         "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Water research X",
+      "scope": [
+        "ecology",
         "microbiology"
       ]
     },
