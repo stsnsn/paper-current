@@ -9973,6 +9973,13 @@
     ]
   },
   {
+    "name": "Water research X",
+    "scope": [
+      "ecology",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Water science and technology : a journal of the International Association on Water Pollution Research",
     "scope": [
       "ecology",
