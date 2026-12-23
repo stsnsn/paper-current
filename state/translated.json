@@ -444409,5 +444409,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "沿岸ラグーンにおける土地利用が間隙水微生物叢および海底地下水湧出に及ぼし得る影響",
     "abstract_ja": "要旨 沿岸帯水層の地下水は、海底地下水流出（SGD）として海洋へと流入し、海洋環境における栄養塩やその他の溶質の重要な供給源となっている。人間活動による沿岸地下水の変化は、地下水微生物叢の構造と機能を変化させ、それによってSGDの化学組成や沿岸生態系への影響を形作る可能性があるが、この点については依然としてほとんど解明されていない。本研究では、対照的な集水域の土地利用がなされているマル・メノール沿岸ラグーン（スペイン南東部）周辺の4つの地下河口域（STE）において、27種の間隙水原核生物群集の組成と活性を特性評価し、in situ実験を通じてSGDに対するラグーン微生物群集の応答を評価した。Minisyncoccota、Candidatus Omnitrophia、Nanobdellotaといった知見の少ない超小型グループがすべてのSTEで優占していたが、間隙水群集は地下水の物理化学的特性の違いによって形成されるサイト固有のシグネチャーを示し、分類群の60～73%が各サイトに固有であった。土地利用は間隙水微生物の組成にある程度の影響を及ぼしており、鉱業の影響を受けたサイトでは金属関連細菌が、都市の影響を受けたサイトでは廃水関連細菌が濃縮されていた。SGDに対するラグーン微生物群集の応答もサイト間で大きく異なっており、これは局所的な流出量、地下水の化学組成、および間隙水微生物のラグーンへの輸送の差異を反映していると考えられる。総じて、本研究の結果は、人為的ストレス要因に対する地下水生態系の応答が不均一であることを示しており、沿岸海洋環境に対するSGDの影響を理解するためには、空間的に解像度の高い研究が必要であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022912",
+    "title": "Aspirin eugenol ester attenuates high-fat diet-induced intestinal barrier injury and alters gut microbiota composition",
+    "abstract": "Prolonged high-fat diet (HFD) consumption triggers systemic dyslipidemia and chronic low-grade inflammation. The resulting local oxidative stress and inflammatory cascades directly compromise epithelial tight junction integrity and gut barrier function. Aspirin eugenol ester (AEE) was a novel candidate drug with antioxidant, anti-inflammatory, and hypolipidemic properties, suggesting its potential to protect against HFD-induced intestinal injury. However, whether AEE can effectively alleviate HFD-induced intestinal barrier damage and the mechanisms underlying its protective effects remain unclear. This study evaluated the protective effects of AEE against intestinal barrier injury using cell and mouse models. Palmitate (PA) exposure induced injury in IEC-18 and Caco-2 cell models. CCK-8 colorimetric assays identified non-toxic doses for AEE. Following AEE treatment, this study quantified ROS levels, inflammatory cytokine profiles, and the expression of tight junction-related genes. HFD induced intestinal barrier injury in C57BL/6J mice. Following AEE administration, this study quantified colon length, markers of oxidative stress, expression of the TLR4/NF-κB pathway, and tight junction proteins (TJPs). Additionally, gut microbiota profiles were generated via 16S sequencing. AEE administration markedly reversed HFD-induced colon shortening in mice. Furthermore, AEE restored SOD, CAT, and GSH activities, reduced MDA accumulation, and upregulated ZO-1 and Occludin. Mechanistically, AEE suppressed TLR4/NF-κB activation and inhibited pro-inflammatory cytokine transcription. 16S sequencing revealed AEE-associated alterations in gut microbiota composition, accompanied by an increase in fecal short-chain fatty acids (SCFAs) concentration. In summary, AEE attenuated HFD-induced intestinal barrier injury, accompanied by improvements in oxidative stress and inflammatory signaling and alterations in gut microbiota composition.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022912",
+    "date": "2026-12-23",
+    "authors": "Ya-jun Yang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022912",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7345,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022912"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e5f43cefec00cf7119fe09c55b5c48be85fb409b7e88e3b0ea31ae04cb954e6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb0498ded8b5d04dd307dafe13d305846fb080b7b4e9c4e6e4f3339aa1660eff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アスピリン・オイゲノールエステルは高脂肪食誘発性の腸管バリア障害を軽減し、腸内細菌叢の組成を変化させる",
+    "abstract_ja": "高脂肪食（HFD）の長期摂取は、全身性脂質異常症と慢性低グレード炎症を誘発する。その結果生じる局所的な酸化ストレスと炎症カスケードは、上皮タイトジャンクションの完全性と腸管バリア機能を直接的に損なう。アスピリンオイゲノールエステル（AEE）は、抗酸化、抗炎症、および低脂血症作用を有する新規候補薬であり、HFD誘発性の腸管損傷に対する保護作用を持つ可能性が示唆された。しかし、AEEがHFD誘発性の腸管バリア損傷を効果的に軽減できるか、またその保護効果の根底にある機序は依然として不明である。本研究では、細胞およびマウスモデルを用いて、腸管バリア損傷に対するAEEの保護効果を評価した。パルミチン酸（PA）曝露は、IEC-18およびCaco-2細胞モデルにおいて損傷を誘発した。CCK-8比色測定法により、AEEの非毒性用量を同定した。AEE投与後、本研究ではROSレベル、炎症性サイトカインプロファイル、およびタイトジャンクション関連遺伝子の発現を定量した。HFDはC57BL/6Jマウスにおいて腸管バリア損傷を誘発した。AEE投与後、本研究では結腸長、酸化ストレスマーカー、TLR4/NF-κB経路の発現、およびタイトジャンクションタンパク質（TJPs）を定量した。さらに、16Sシーケンシングにより腸内細菌叢プロファイルを作成した。AEE投与は、マウスにおけるHFD誘発性の結腸短縮を顕著に回復させた。さらに、AEEはSOD、CAT、およびGSH活性を回復させ、MDA蓄積を減少させ、ZO-1およびOccludinを上方制御した。機序として、AEEはTLR4/NF-κBの活性化を抑制し、炎症性サイトカインの転写を阻害した。16Sシーケンシングにより、AEEに関連した腸内細菌叢組成の変化が認められ、それに伴い糞便中短鎖脂肪酸（SCFAs）濃度の上昇が認められた。要約すると、AEEはHFD誘発性の腸管バリア損傷を軽減し、それに伴い酸化ストレスおよび炎症性シグナル伝達の改善、ならびに腸内細菌叢組成の変化が認められた。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag384",
+    "title": "Microbial Gatekeepers of the Terrestrial Carbon Cycle and Climate Change",
+    "abstract": "AbstractSoil microorganisms govern the fate of ~2,500 Pg of terrestrial organic carbon, yet explicit microbial-process representation in most operational Earth system models remains limited. This Review synthesises recent advances (2023–2026) across three interconnected domains: microbial carbon use efficiency (CUE), the microbial carbon pump (MCP)–necromass–mineral-associated organic carbon (MAOC) stabilisation pipeline, and climate feedbacks through permafrost thaw, priming and thermal adaptation. Emerging evidence reveals CUE as a depth-dependent, nonlinear and productivity-governed variable that decouples from both heterotrophic respiration and MAOC formation under specific conditions, challenging foundational assumptions of the Microbial Efficiency-Matrix Stabilisation framework. Model-dependent projections that couple these microbial mechanisms to shared socioeconomic pathways suggest that microbial-derived carbon stocks could decline by an estimated 6–37 Pg C by 2100, a scenario-based range whose width reflects both the choice of emissions pathway and the sparse observational constraint in tropical and subsoil systems. Taken together, the evidence indicates that soil microorganisms act as active regulators, rather than passive conduits, of the terrestrial carbon cycle. Whether their net effect this century is stabilising or destabilising remains a central open question, the answer to which will depend on how the competing feedbacks reviewed here resolve across biomes.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag384",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag384/9280264?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7339,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/ismeco/ycag384"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ab3a43846c7d75d731050de7fcda95e889afd66c6090cc59ae31db61797514c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "757694f5c5beab7cc22e05647c5bbe8eace55cc503b1168b413023931923d7c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "陸上炭素循環と気候変動の微生物ゲートキーパー",
+    "abstract_ja": "要旨 土壌微生物は約2,500 Pgの陸域有機炭素の運命を支配しているが、ほとんどの運用中の地球システムモデルにおいて、微生物プロセスの明示的な表現は依然として限定的である。本総説では、微生物による炭素利用効率（CUE）、微生物炭素ポンプ（MCP）―ネクロマス―鉱物随伴有機炭素（MAOC）安定化パイプライン、および永久凍土の融解、プライミング、熱適応を通じた気候フィードバックという、相互に関連する3つの領域における最近の進展（2023–2026年）を総括する。新たな知見により、CUEは深度依存的かつ非線形で、生産性に支配される変数であり、特定の条件下では従属栄養呼吸とMAOC形成の双方から脱結合することが明らかになり、微生物効率－マトリックス安定化フレームワークの基礎的な仮定に疑問を投げかけている。これらの微生物メカニズムを共有の社会経済的経路に結びつけたモデル依存的な予測は、微生物由来の炭素蓄積量が2100年までに推定6–37 Pg C減少する可能性があることを示唆している。このシナリオに基づく範囲の幅は、排出経路の選択と、熱帯および亜土壌系における観測制約の乏しさの両方を反映している。総合的に見ると、これらの知見は、土壌微生物が陸域炭素循環の受動的な媒介者ではなく、能動的な調節因子として機能していることを示している。今世紀におけるそれらの正味の影響が安定化をもたらすのか、あるいは不安定化を招くのかは依然として中心的な未解決課題であり、その答えは、本稿で検討した競合するフィードバックがバイオーム間でどのように解消されるかに依存することになる。"
+  },
+  {
+    "id": "10.1093/ismehm/aazag035",
+    "title": "Beyond Bacteria: Unveiling the Multi-Kingdom Nature of the Axolotl Skin Microbiome",
+    "abstract": "AbstractThe bacterial members of the amphibian skin microbiome have been extensively studied due to their protective role against the emerging disease known as chytridiomycosis. However, the diversity and function of micro-eukaryotic and viral components of the amphibian skin microbiome have received far less attention. Evidence from environmental and host-associated systems suggests that these biological entities can contribute to the microbial community dynamics and nutrient recycling. Here, using shotgun metagenomics and microscopy, we explored the multi-kingdom diversity of the skin microbiome across four paedomorphic axolotl species that are endemic to Mexico. We hypothesized that axolotl skin harbours a diverse community with complex interactions and functional capabilities associated with the skin mucous environment. Our findings revealed that: (i) the axolotl skin microbiome comprises not only bacteria, but also fungi, protozoa, algae, archaea and viruses; (ii) taxa from distinct microbial groups (i.e. bacteria, fungi, protozoa) occupy central positions in co-occurrence networks, suggesting possible important roles within the microbiome; (iii) bacterial metagenome-assembled genomes contain potential functions associated with the degradation of potentially abundant compounds in the skin such as glycan and chitin; and (iv) viral assembled genomes showed a temperate lifestyle and a diverse repertoire of encoded functions. Collectively, these findings suggest that micro-eukaryotes and viruses are playing important roles in structuring amphibian skin microbiomes, emphasizing the need to incorporate a multi-kingdom perspective in future studies.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag035",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag035/9280205?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "bacteria",
+        "bacterial",
+        "fungi",
+        "metagenom",
+        "metagenome",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7342,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/ismehm/aazag035"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2474692a91cf435ad70d3104f7360568cb77833b56673ee1adedc389867824c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a5ba03f0217fc2f8049a20c761c5852cf186e90ef74cfd8efdb3017dc39b63ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌を超えて：アホロートル皮膚微生物叢のマルチキングダムな性質の解明",
+    "abstract_ja": "要旨両生類の皮膚微生物叢に属する細菌は、新興疾患であるツボカビ症に対する防御的役割を担っていることから、広範に研究されてきた。しかし、両生類の皮膚微生物叢における微小真核生物およびウイルス成分の多様性と機能については、これまでほとんど注目されてこなかった。環境および宿主関連システムからの知見は、これらの生物体が微生物群集の動態や栄養循環に寄与し得ることを示唆している。本研究では、ショットガンメタゲノミクスと顕微鏡法を用い、メキシコ固有の4種の幼形成熟型アホロートルにおける皮膚微生物叢のマルチキングダム多様性を調査した。我々は、アホロートルの皮膚が、皮膚粘膜環境に関連した複雑な相互作用と機能的能力を備えた多様な群集を宿しているという仮説を立てた。その結果、以下のことが明らかになった：(i) アホロートルの皮膚微生物叢は、細菌だけでなく、真菌、原生動物、藻類、古細菌、およびウイルスからも構成されていること、(ii) 異なる微生物群（すなわち細菌、真菌、原生動物）の分類群が共起ネットワークにおいて中心的な位置を占めており、微生物叢内で重要な役割を果たしている可能性が示唆されること、(iii) 細菌のメタゲノムアセンブルゲノムに、糖鎖やキチンといった皮膚内に豊富に存在する可能性のある化合物の分解に関連する潜在的な機能が含まれていること、および(iv) ウイルスのアセンブルゲノムが、温帯的な生活様式と多様な符号化機能のレパートリーを示すこと。総じて、これらの知見は、微小真核生物とウイルスが両生類の皮膚微生物叢の構造形成において重要な役割を果たしていることを示唆しており、今後の研究においてマルチキングダムの視点を取り入れる必要性を強調するものである。"
+  },
+  {
+    "id": "10.1186/s40168-026-02607-2",
+    "title": "Microbial rewilding shapes gut microbiota function, antibiotic resistance, and pathogen virulence in an endangered carnivore",
+    "abstract": "Microbial rewilding—an extension of the rewilding concept for macro-ecosystems—posits that exposures to natural microbial ecosystems and the recuperation of native microorganisms can rewild disturbed host-associated microbiomes, promoting symbiosis and microbiome function. Although rarely studied outside of humans and model systems, this theory can be tested in wildlife using existing conservation practices, such as preconditioning programs, that act as “natural” experiments. Preconditioning exposes ex situ wildlife to natural environments often with the primary purpose of behavioral preparation for release into the wild. These practices provide a tractable, yet non-clinical system in which to test the influence of novel microbial exposures on the function of host-associated microbiomes, with particular relevance to conservation and One Health frameworks. We hypothesized that exposures to preconditioning microbial landscapes—e.g., “wild” diets and environments—would alter the structure and function of ex situ wildlife microbiomes to more so reflect those of wild counterparts. To test for microbial rewilding in wildlife, we used functional metagenomics to quantify the influence of preconditioning on gut microbiome structure and function—including metabolic function, antimicrobial resistance, and pathogen virulence factors—in an endangered carnivore, the black-footed ferret (Mustela nigripes). We compared the microbiomes of ex-situ ferrets, before and after preconditioning, to those of wild ferrets from one of the few self-sustaining wild populations, representing a cross-sectional benchmark for wild ferrets. We found that preconditioning shifted microbial structure, reflecting environmental exposures and recapitulating wild-like components of community composition and function. This included a loss of microbes typically associated with humans and an increase in microbes found in soils and wild whole prey. Gut microbiome function similarly shifted, reflecting metabolic functions related to whole-prey diets. Following preconditioning, ferrets harbored less diverse antimicrobial resistance genes and decreased virulence factors associated with Clostridium perfringens, a pathogen of clinical concern. Preliminarily, we found microbial signatures that predicted mortality during preconditioning, including antibiotic-resistant Streptococcus spp. This study lends support to the theory of microbial rewilding, highlights previously unconsidered microbial influences of wildlife conservation practices, and reemphasizes the importance of wildlife microbial ecology in One Health.\nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02607-2",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02607-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7350,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1186/s40168-026-02607-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "80652c05967294cf68632ddb12bb6c2ef392d92826a269a91fac8fee3283f600",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "15bab235a068b80b3dbe83714ef7e2ba86ff2c1d9588ef32574a71d2e361cec0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:52:17.175127+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物の再野生化が、絶滅危惧種の食肉目動物における腸内細菌叢の機能、抗生物質耐性、および病原体の病原性を規定する",
+    "abstract_ja": "微生物リワイルディング――マクロ生態系におけるリワイルディング概念の拡張――は、自然の微生物生態系への曝露と在来微生物の回復によって、攪乱された宿主関連マイクロバイオームをリワイルディングし、共生とマイクロバイオーム機能を促進できるとするものである。ヒトやモデル系以外で研究されることは稀であるが、この理論は、「自然」な実験として機能するプレコンディショニング・プログラムなどの既存の保全手法を用いることで、野生動物において検証することが可能である。プレコンディショニングは、多くの場合、野生への放流に向けた行動的準備を主目的として、ex situの野生動物を自然環境に曝露させるものである。これらの手法は、新規の微生物曝露が宿主関連マイクロバイオームの機能に及ぼす影響を検証するための、扱いやすく非臨床的なシステムを提供しており、特に保全およびワンヘルス（One Health）の枠組みにおいて重要な意義を持つ。我々は、プレコンディショニングによる微生物ランドスケープ（例：「野生」の食餌や環境）への曝露が、ex situの野生動物マイクロバイオームの構造と機能を変化させ、野生個体のそれらをより反映させるという仮説を立てた。野生動物における微生物リワイルディングを検証するため、我々は機能的メタゲノミクスを用いて、絶滅危惧種の食肉目動物であるクロアシイタチ（Mustela nigripes）における、プレコンディショニングが腸内マイクロバイオームの構造と機能（代謝機能、抗菌薬耐性、病原体の病原性因子を含む）に及ぼす影響を定量化した。我々は、プレコンディショニング前後のex situのイタチのマイクロバイオームを、野生イタチの横断的ベンチマークとなる、数少ない自立的な野生個体群の一つに属する野生イタチのマイクロバイオームと比較した。その結果、プレコンディショニングによって微生物構造が変化し、環境曝露が反映されるとともに、群集組成と機能において野生に近い構成要素が再現されることが分かった。これには、通常ヒトに関連する微生物の減少と、土壌および野生の獲物個体全体に見られる微生物の増加が含まれていた。腸内マイクロバイオームの機能も同様に変化し、獲物個体全体の食餌に関連する代謝機能が反映されていた。プレコンディショニング後、イタチは臨床的に懸念される病原体であるClostridium perfringensに関連する抗菌薬耐性遺伝子の多様性が低下し、病原性因子も減少していた。予備的な検討として、抗生物質耐性を持つStreptococcus属菌を含む、プレコンディショニング中の死亡率を予測する微生物シグネチャーが認められた。本研究は微生物リワイルディング理論を支持し、これまで考慮されてこなかった野生動物保全手法による微生物への影響を浮き彫りにするとともに、ワンヘルスにおける野生動物微生物生態学の重要性を改めて強調するものである。\nビデオ抄録"
   }
 ]
