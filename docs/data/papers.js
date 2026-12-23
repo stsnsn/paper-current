@@ -6,119 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-22T04:49:04.521427+09:00",
-        "papers": [
-          {
-            "id": "10.1111/1462-2920.70518",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41564-026-02554-6",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsec/fiag139",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsyr/foag069",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismeco/ycag377",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsre/fuag070",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2061178",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.19.774783",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/femsec/fiag125",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s13059-026-04391-6",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsyr/foag071",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2032290",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsec/fiag138",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag321",
-            "preprint": false
-          },
-          {
-            "id": "10.1111/1462-2920.70530",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/gr.282431.126",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsle/fnag151",
-            "preprint": false
-          },
-          {
-            "id": "10.1101/gr.282221.126",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1961801",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41564-026-02556-4",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag930",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsyr/foag070",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s13059-026-04392-5",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/femsec/fiag140",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag951",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag945",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-80578-6",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-22T10:57:05.310519+09:00",
         "papers": [
           {
@@ -464,29 +351,64 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-24T08:34:48.231494+09:00",
+        "papers": [
+          {
+            "id": "10.12688/wellcomeopenres.28234.1",
+            "preprint": true
+          },
+          {
+            "id": "10.12688/wellcomeopenres.28269.1",
+            "preprint": true
+          },
+          {
+            "id": "10.1093/bioinformatics/btag938",
+            "preprint": false
+          },
+          {
+            "id": "10.1186/s13059-026-04396-1",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag656",
+            "preprint": false
+          },
+          {
+            "id": "10.12688/wellcomeopenres.28233.1",
+            "preprint": true
+          },
+          {
+            "id": "10.12688/wellcomeopenres.28280.1",
+            "preprint": true
+          },
+          {
+            "id": "10.12688/wellcomeopenres.28276.1",
+            "preprint": true
+          },
+          {
+            "id": "10.12688/wellcomeopenres.28227.1",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-24T03:02:27.738265+09:00",
-    "daily_updated_at": "2026-12-24T03:02:27.738265+09:00",
+    "updated_at": "2026-12-24T08:34:48.231494+09:00",
+    "daily_updated_at": "2026-12-24T08:34:48.231494+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.3389/fmars.2026.1989559",
-      "10.1186/s40168-026-02559-7",
-      "10.1093/ismeco/ycag382",
-      "10.1038/s41564-026-02566-2",
-      "10.1093/ismeco/ycag376",
-      "10.1093/ismeco/ycag380",
-      "10.3389/fmicb.2026.2007186",
-      "10.3389/fmicb.2026.2022912",
-      "10.1093/ismeco/ycag384",
-      "10.1093/femsle/fnag155",
-      "10.1038/s41564-026-02561-7",
-      "10.1186/s40168-026-02607-2",
-      "10.1093/ismejo/wrag323",
-      "10.1038/s41467-026-80527-3",
-      "10.1093/ismehm/aazag035"
+      "10.12688/wellcomeopenres.28234.1",
+      "10.12688/wellcomeopenres.28269.1",
+      "10.1093/bioinformatics/btag938",
+      "10.1186/s13059-026-04396-1",
+      "10.1093/bioinformatics/btag656",
+      "10.12688/wellcomeopenres.28233.1",
+      "10.12688/wellcomeopenres.28280.1",
+      "10.12688/wellcomeopenres.28276.1",
+      "10.12688/wellcomeopenres.28227.1"
     ],
     "added_date": "2026-12-24"
   },
@@ -10492,6 +10414,762 @@ window.PAPER_DATA = {
         "Chinese medicine",
         "Journal of proteome research"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28234.1",
+      "title": "The genome sequence of ploughman’s-spikenard, Inula conyza DC. (Asterales: Asteraceae)",
+      "abstract": "We present a genome assembly of  Inula conyza (ploughman’s-spikenard; Streptophyta; Magnoliopsida; Asterales; Asteraceae). The assembly consists of two haplotypes with total lengths of 3,354.09 megabases and 3,313.70 megabases. Most of the haplotype 1 assembly (95.97%) was scaffolded into 16 chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome assembly has a length of 337.01 kilobases and the plastid genome assembly has a length of 150.89 kilobases. Gene annotation of the haplotype 1 assembly by Ensembl identified 50,583 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28234.1",
+      "date": "2026-10-28",
+      "authors": "Christenhusz MJM, Royal Botanic Gardens Kew Genome Acquisition Lab, Plant Genome Sizing Collective, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394713",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6611,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28234.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "feca32e51138353d2c86b3e40dcd2ec124b9429479b62fa15bff31dfe6af97b0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ab83d48b44243d7341f77e7c05447187041400b2c2b4289234ac70725c100759",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "オオイヌノフグリ（Inula conyza DC.、キク目：キク科）のゲノム配列",
+      "abstract_ja": "Inula conyza（プラウマンズ・スパイクナード；ストレプトフィタ門；マグノリオプシダ綱；キク目；キク科）のゲノムアセンブリを提示する。本アセンブリは、総長3,354.09メガベースおよび3,313.70メガベースの2つのハプロタイプから構成される。ハプロタイプ1アセンブリの大部分（95.97%）は、16個の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムアセンブリの全長は337.01キロベース、プラスチドゲノムアセンブリの全長は150.89キロベースである。Ensemblによるハプロタイプ1アセンブリの遺伝子アノテーションにより、50,583個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Drug design, development and therapy",
+        "Nature protocols",
+        "Journal of animal breeding and genetics = Zeitschrift fur Tierzuchtung und Zuchtungsbiologie",
+        "Vaccine"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28269.1",
+      "title": "The genome sequence of Fallopia convolvulus (L.) Á.Löve (Caryophyllales: Polygonaceae)",
+      "abstract": "We present a genome assembly of  Fallopia convolvulus (black-bindweed; Streptophyta; Magnoliopsida; Caryophyllales; Polygonaceae). The primary assembly has a total length of 1,241.75 megabases.  Fallopia convolvulus is allotetraploid (2  n = 4  x = 40), and the submitted primary assembly represents one copy of each of the two subgenomes (1  n = 2  x = 20). Most of the assembly (99.6%) is scaffolded into 20 chromosomal pseudomolecules. The mitochondrial genome assembly has a length of 353.28 kilobases and the plastid genome assembly has a length of 162.64 kilobases. Gene annotation of this assembly by Ensembl identified 49,816 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28269.1",
+      "date": "2026-10-30",
+      "authors": "Christenhusz MJM, Royal Botanic Gardens Kew Genome Acquisition Lab, Plant Genome Sizing Collective, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394721",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6602,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28269.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ce64990b667a992e88a03457e32a01b8859282c39ad53e09cb086beef486fc17",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "527296892cc8984a3328a6308cafefeeffa9871f6238150601431a631ab9e5bd",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Fallopia convolvulus (L.) Á.Löve (Caryophyllales: Polygonaceae) のゲノム配列",
+      "abstract_ja": "Fallopia convolvulus（クロヒルガオ；ストレプトフィタ門；マグノリオプシダ綱；ナデシコ目；タデ科）のゲノムアセンブリを提示する。プライマリアセンブリの総長は1,241.75メガベースである。Fallopia convolvulusはアロテロ四倍体（2 n = 4 x = 40）であり、提出したプライマリアセンブリは2つのサブゲノム（1 n = 2 x = 20）のそれぞれ1コピーを表している。アセンブリの大部分（99.6%）は、20本の染色体擬似分子へとスキャフォールディングされている。ミトコンドリアゲノムアセンブリの長は353.28キロベース、プラスチドゲノムアセンブリの長は162.64キロベースである。Ensemblによる本アセンブリの遺伝子アノテーションにより、49,816個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "The Analyst",
+        "Environmental monitoring and assessment",
+        "Non-coding RNA",
+        "BMC microbiology"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag938",
+      "title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression",
+      "abstract": "AbstractMotivationLossless compression is essential for genomic repositories and clinical workflows, where any information loss may compromise downstream analyses. JARVIS3 is among the best-performing reference-free genomic compressors, but its many context and repeat-model parameters make fixed presets suboptimal across genomes with different length, entropy and repeat structure. Manual or exhaustive tuning is therefore impractical.ResultsWe present OptimJV3, an open-source framework using metameric genetic algorithms to optimize JARVIS3 configurations combining finite-context and repeat models, targeting compression efficiency and optionally runtime. Across eight genomic datasets, OptimJV3 improved compression in seven cases relative to the best successfully JARVIS3 presets, achieving an average gain of 0.795% and a maximum of 2.469%. Excluding optimization overhead, compression time and peak memory usage decreased by averages of 48.8% and 58.1%, respectively. Configurations optimized on representative samples also transferred to complete genomes. Overall, OptimJV3 identified reusable configurations approximately matching or occasionally surpassing expert-tuned settings refined over more than 15 years.Availability and implementationsThe main implementation of OptimJV3 is written in Bash for Linux systems and is freely available under the GNU GPLv3 at https://github.com/cobilab/OptimJV3. An alternative C implementation is available at https://github.com/cobilab/OptJV3 with DOI https://doi.org/10.5281/zenodo.22827214. Both repositories include source code, installation scripts, documentation and reproducibility material.Supplementary informationSupplementary data are available at Bioinformatics online.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag938",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag938/9280413?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7352,
+      "collected_at": "2026-12-23T23:05:26.494823+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/bioinformatics/btag938"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ac3d2c72f13398fb948b3b38b32d0a1eeaa66fef23a91d2ca9c351d56b549880",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "5324b73ccf23d68b483c7d484a22683cd53ba63e7e8a0e681259bcb16bdbbe7a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "OptimJV3: ロスレスゲノム配列圧縮のためのJARVIS3パラメータの遺伝的最適化",
+      "abstract_ja": "要旨ロスレス圧縮は、いかなる情報の損失も後続解析に支障をきたし得るゲノムリポジトリや臨床ワークフローにおいて不可欠である。JARVIS3はリファレンスフリーのゲノム圧縮器として最高水準の性能を誇るが、コンテキストおよびリピートモデルのパラメータ数が多いため、長さ、エントロピー、リピート構造が異なるゲノムにおいて、固定されたプリセットは最適とは言えない。したがって、手動または網羅的なチューニングは現実的ではない。結果我々は、メタメリック遺伝的アルゴリズムを用いて、有限コンテキストモデルとリピートモデルを組み合わせたJARVIS3の設定を最適化するオープンソースフレームワーク「OptimJV3」を提案する。本フレームワークは、圧縮効率および（オプションで）実行時間を最適化することを目的としている。8つのゲノムデータセットにおいて、OptimJV3はJARVIS3の最良のプリセットと比較して7つのケースで圧縮効率を向上させ、平均0.795%、最大2.469%の向上を達成した。最適化オーバーヘッドを除いた場合、圧縮時間とピークメモリ使用量はそれぞれ平均48.8%および58.1%減少した。代表的なサンプルで最適化された設定は、完全なゲノムにも適用可能であった。全体として、OptimJV3は、15年以上にわたって精緻化されてきた専門家によるチューニング設定にほぼ匹敵し、あるいは時折それを上回る再利用可能な設定を特定した。利用可能性と実装OptimJV3の主要な実装はLinuxシステム向けのBashで記述されており、GNU GPLv3に基づき https://github.com/cobilab/OptimJV3 で無償で公開されている。代替のC言語実装は https://github.com/cobilab/OptJV3（DOI https://doi.org/10.5281/zenodo.22827214）で入手可能である。両リポジトリには、ソースコード、インストールスクリプト、ドキュメント、および再現性に関する資料が含まれている。補足情報補足データはBioinformatics onlineで入手可能である。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Bioinformatics",
+        "Pediatric research",
+        "Journal of physics. Condensed matter : an Institute of Physics journal",
+        "Advances in wound care"
+      ]
+    },
+    {
+      "id": "10.1186/s13059-026-04396-1",
+      "title": "Host-shift adaptation shapes genome architecture in Saccharomyces eubayanus",
+      "abstract": "Background\n                     The host environment can profoundly shape microbial genome architecture, and Saccharomyces eubayanus, the wild progenitor of lager yeast, provides a natural system in which to study this process. Most populations of S. eubayanus are associated with Nothofagus trees across Patagonia, whereas related Holarctic strains occur in the Northern Hemisphere on non-Nothofagus hosts. The evolutionary events leading to the emergence of these northern populations on novel hosts remain unclear.\n                  \n                     Results\n                     We analyse 472 genomes from different countries and hosts, including Nothofagus in the Southern Hemisphere and non-Nothofagus tree species in the Northern Hemisphere. Population structure analyses identify five non-admixed lineages, while complementary analyses support recent admixture among Patagonian ancestors in Holarctic strains, generating the genomic background of the ancestral lineage of lager yeast. Long-read assemblies show that non-Nothofagus-associated strains harbour more structural variants, particularly in subtelomeric MAL and IMA regions involved in sugar metabolism. Phenotypic tests show substantially reduced maltose utilisation among the tested non-Nothofagus-associated strains compared with Nothofagus-associated isolates, a pattern linked to recurrent structural variants and loss-of-function mutations in MAL33. Consistently, bark-sugar profiling reveals that maltose is present at higher levels in the sampled Nothofagus bark than in the sampled non-Nothofagus bark, providing ecological context for these genomic and phenotypic differences.\n                  \n                     Conclusions\n                     Our results support a model in which northward dispersal of Patagonian lineages into non-Nothofagus forests enriches admixed genotypes, generating genomic mosaics that accumulate structural changes and losses in maltose utilisation. These associations illustrate how ecological transitions may accompany genome reorganisation and microbial diversification.",
+      "journal": "Genome Biology",
+      "doi": "10.1186/s13059-026-04396-1",
+      "date": "2026-12-23",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s13059-026-04396-1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Saccharomyces",
+          "microbial",
+          "yeast"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assemblies",
+            "evolution",
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7353,
+      "collected_at": "2026-12-23T23:05:26.494823+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=13059"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1186/s13059-026-04396-1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6c2949ddc5a66a2ebdb8e0a87825df617feae575dd7e2b03f7d83824eb9b0d5f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b7015027b7eeaa94691d0b5175fb84f72ef9fc81d4756905abbe78e51400ee7d",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "宿主シフト適応がSaccharomyces eubayanusのゲノム構造を規定する",
+      "abstract_ja": "背景\n                     宿主環境は微生物のゲノム構造に多大な影響を及ぼし得るが、ラガー酵母の野生祖先であるSaccharomyces eubayanusは、このプロセスを研究するための天然の系となる。S. eubayanusの個体群の大部分はパタゴニア全域のナンキョクブナ属の樹木に関連しているが、近縁の全北区系統は北半球の非ナンキョクブナ属宿主において見られる。新たな宿主においてこれらの北方個体群が出現した進化的事象については、依然として不明である。\n                  \n                     結果\n                     我々は、南半球のナンキョクブナ属および北半球の非ナンキョクブナ属樹木種を含む、異なる国や宿主由来の472個のゲノムを解析した。個体群構造解析により5つの非混合系統が同定され、補完的な解析によって、全北区系統のパタゴニア祖先間で最近の混合が起こったことが支持され、これがラガー酵母の祖先系統のゲノム的背景を形成していることが示された。ロングリードアセンブリにより、非ナンキョクブナ属関連系統は、特に糖代謝に関与するサブテロメア領域のMALおよびIMA領域において、より多くの構造変異を保持していることが示された。表現型試験では、試験した非ナンキョクブナ属関連系統において、ナンキョクブナ属関連分離株と比較してマルトース利用能が著しく低下しており、このパターンはMAL33における反復的な構造変異および機能喪失変異に関連している。同様に、樹皮糖プロファイリングにより、サンプリングしたナンキョクブナ属の樹皮では非ナンキョクブナ属の樹皮よりも高いレベルでマルトースが存在することが明らかになり、これらのゲノム的・表現型的な差異の生態学的背景が示された。\n                  \n                     結論\n                     我々の結果は、パタゴニア系統が非ナンキョクブナ属の森林へと北上して分散することで混合遺伝子型が濃縮され、構造変化とマルトース利用能の喪失が蓄積したゲノムモザイクが形成されるというモデルを支持するものである。これらの関連性は、生態学的遷移がゲノムの再編成や微生物の多様化を伴う可能性があることを示している。",
+      "answer_journal": "Genome Biology",
+      "question_type": "published",
+      "options": [
+        "Letters in applied microbiology",
+        "Trends in immunology",
+        "Genome Biology",
+        "Reviews in medical virology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1093/bioinformatics/btag656",
+      "title": "Knowledge-driven multimodal mutual learning for cell line-targeted anticancer peptide prediction.",
+      "abstract": "MotivationAs unique drugs positioned between small and macro molecules, anticancer peptides (ACPs) hold great potential in oncotherapy owing to their high selectivity and low toxicity. Nowadays, computational ACP prediction has emerged as a cost-effective alternative to bioassay screening, but most methods are limited to identifying bioactivity and fail to resolve tumor cell-specific targeting, primarily because of the sparse annotated data.ResultsTo fill this gap, we integrate a hybrid dataset compiled from five well-established peptide databases and propose TargetPC, a deep learning method tailored for cell line-targeted ACP prediction. TargetPC encodes multimodal representations of ACPs and cell lines via pretrained protein and omics models and combines them via hierarchical intra- and inter-modal fusion for targeting prediction. This combination is further augmented by a mutual learning paradigm that distills domain knowledge from both ACP and cell line, enabling improved generalization under sparse supervision. Experimental results on the hybrid dataset demonstrate the effectiveness of TargetPC, which outperforms the state-of-the-art baselines in terms of prediction accuracy, and maintains strong generalization to unseen ACPs and cell lines. When extended to out-of-distribution samples, TargetPC has successfully screened dozens of novel ACPs targeted to breast cancer cells and uncovered biological motifs underlying its predictions. As a result, our TargetPC is expected to serve as a versatile tool for lead ACP discovery at a lower burden.Availability and implementationThe source code and data are available at GitHub (https://github.com/liuxuan666/TargetPC).",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag656",
+      "date": "2026-11-01",
+      "authors": "Liu X, Zhang J, Chen C, Liu S, Zhang W.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42675614",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13817542",
+      "pmid": "42675614",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 6583,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.1093/bioinformatics/btag656"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f5054960fafd7de239e728bf705c917e862377a1b111c44a26e47040e2d01247",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f0a80a1f97c216ae53451a31cadb30a4e869bce2bc468b17bc453b6e8b5c264a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "細胞株標的抗がんペプチド予測のための知識駆動型マルチモーダル相互学習",
+      "abstract_ja": "動機小分子と高分子の中間に位置するユニークな薬剤である抗がんペプチド（ACP）は、高い選択性と低毒性を有しており、腫瘍治療において大きな可能性を秘めている。現在、計算機によるACP予測は、バイオアッセイスクリーニングに代わる費用対効果の高い手法として台頭しているが、ほとんどの手法は生物活性の同定に留まっており、主にアノテーション済みデータの不足により、腫瘍細胞特異的な標的化を解明できていない。結果このギャップを埋めるため、我々は確立された5つのペプチドデータベースから構築したハイブリッドデータセットを統合し、細胞株標的型ACP予測に特化した深層学習手法「TargetPC」を提案する。TargetPCは、事前学習済みのタンパク質およびオミクスモデルを介してACPと細胞株のマルチモーダル表現をエンコードし、階層的なイントラモーダルおよびインターモーダル融合によってこれらを組み合わせて標的予測を行う。この組み合わせは、ACPと細胞株の双方からドメイン知識を蒸留する相互学習パラダイムによってさらに強化されており、スパースな教師信号下での汎化性能の向上を実現している。ハイブリッドデータセットを用いた実験結果は、TargetPCの有効性を実証しており、予測精度において最先端のベースラインを上回り、未知のACPや細胞株に対しても強力な汎化性能を維持している。分布外サンプルに拡張した場合、TargetPCは乳がん細胞を標的とする数十種類の新規ACPのスクリーニングに成功し、その予測の根底にある生物学的モチーフを明らかにした。その結果、我々のTargetPCは、より少ない負担でリードACPを発見するための汎用的なツールとして活用されることが期待される。利用可能性と実装ソースコードおよびデータはGitHub (https://github.com/liuxuan666/TargetPC) で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Periodontology 2000",
+        "Bioinformatics",
+        "Theriogenology",
+        "Brain : a journal of neurology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28233.1",
+      "title": "The genome sequence of the Small Dusty Wave, Idaea seriata (Schrank, 1802) (Lepidoptera: Geometridae)",
+      "abstract": "We present a genome assembly from an individual male  Idaea seriata (Small Dusty Wave; Arthropoda; Insecta; Lepidoptera; Geometridae). The primary assembly has a total length of 391.20 megabases. Most of the primary assembly (99.55%) is scaffolded into 25 chromosomal pseudomolecules, including the Z sex chromosome. The mitochondrial genome has also been assembled, with a length of 15.82 kilobases. Gene annotation of the primary assembly by Ensembl identified 11,213 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28233.1",
+      "date": "2026-10-28",
+      "authors": "Barclay MV, Martin G, Fletcher C, Broad GR, Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394712",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6612,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28233.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "deac3e2c6356f842a121f348b5bae3b5d2408c5138d1826a51efbfa9a1eff718",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7eedf29cc7f79fac254200e92b1af0249c7ec55d9d613b5b8df963138fc6bbed",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "コガ科の一種、イダエア・セリアタ (Idaea seriata (Schrank, 1802)) のゲノム配列",
+      "abstract_ja": "Idaea seriata（コガタホコリムシ；節足動物門；昆虫綱；鱗翅目；シャクガ科）の雄個体のゲノムアセンブリを提示する。一次アセンブリの全長は391.20メガベースである。一次アセンブリの大部分（99.55%）は、Z性染色体を含む25個の染色体擬似分子へとスキャフォールディングされている。ミトコンドリアゲノムもアセンブルされており、その全長は15.82キロベースである。Ensemblによる一次アセンブリの遺伝子アノテーションにより、11,213個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "JHEP reports : innovation in hepatology",
+        "International journal of molecular medicine",
+        "Animals : an open access journal from MDPI",
+        "Journal of computational biology : a journal of computational molecular cell biology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28280.1",
+      "title": "The genome sequence of the kidneybean Thracia, Thracia phaseolina (Lamarck, 1818) (Thraciidae)",
+      "abstract": "We present a genome assembly from an individual  Thracia phaseolina (kidneybean Thracia; Mollusca; Bivalvia; Thraciidae). The assembly contains two haplotypes with total lengths of 793.71 megabases and 783.22 megabases. Most of the haplotype 1 assembly (99.93%) was scaffolded into 19 chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 33.56 kilobases. Gene annotation of the haplotype 1 assembly by Ensembl identified 11,601 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28280.1",
+      "date": "2026-10-30",
+      "authors": "Holmes A, Darbyshire T, Bishop J, Marine Biological Association Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394732",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6600,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28280.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "db869589d022bf6af7bc061f48490b8969d1e973d41fa63265dca53bff545e06",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "cbe07ebb0d4108350e6048fae352384c79a0ca29df3c066f4b47ef6740b9a245",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:27:27.258056+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "インゲンマメ科の一種 Thracia phaseolina (Lamarck, 1818) のゲノム配列",
+      "abstract_ja": "本研究では、個体のThracia phaseolina（キドニービーン、Thracia; Mollusca; Bivalvia; Thraciidae）のゲノムアセンブリを提示する。このアセンブリには、総長793.71メガベースおよび783.22メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.93%）は、19本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは33.56キロベースである。Ensemblによるハプロタイプ1アセンブリの遺伝子アノテーションにより、11,601個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of acquired immune deficiency syndromes (1999)",
+        "Infectious Disease Modelling",
+        "eNeuro",
+        "Experimental neurobiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28276.1",
+      "title": "The genome sequence of the red porgy, Pagrus pagrus (Linnaeus, 1758) (Spariformes: Sparidae)",
+      "abstract": "We present a genome assembly from an individual  Pagrus pagrus (red porgy; Chordata; Actinopteri; Spariformes; Sparidae). The assembly contains two haplotypes with total lengths of 825.68 megabases and 786.79 megabases. Most of the haplotype 1 assembly (92.79%) was scaffolded into 24 chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 16.68 kilobases. Gene annotation of the haplotype 1 assembly by Ensembl identified 23,121 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28276.1",
+      "date": "2026-10-30",
+      "authors": "Marine Biological Association Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394728",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6601,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28276.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "81e6199b70ed7032bb13fffef719c2dac96dcfb4ef1d26f90397f8dca5bb7db4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2adf0db4afa269b7aa688631e1c1c5e2af15bfd51d29c6dcb7a35b68c9a3fb88",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:30:30.715489+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "アカモンガラ Pagrus pagrus (Linnaeus, 1758) (Spariformes: Sparidae) のゲノム配列",
+      "abstract_ja": "本研究では、個体Pagrus pagrus（アカエイ；脊索動物門；条鰭綱；エイ目；エイ科）のゲノムアセンブリを提示する。このアセンブリには、総長825.68メガベースおよび786.79メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（92.79%）は、24個の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.68キロベースである。Ensemblによるハプロタイプ1アセンブリの遺伝子アノテーションにより、23,121個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Diseases (Basel, Switzerland)",
+        "Journal of materials chemistry. B",
+        "Science & justice : journal of the Forensic Science Society",
+        "Advanced biomedical research"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.12688/wellcomeopenres.28227.1",
+      "title": "The genome sequence of the Wood Sage Pearl moth, Anania verbascalis (Denis & Schiffermüller, 1775) (Lepidoptera: Crambidae)",
+      "abstract": "We present a genome assembly from an individual male  Anania verbascalis (Wood Sage Pearl; Arthropoda; Insecta; Lepidoptera; Crambidae). The assembly contains two haplotypes with total lengths of 495.57 megabases and 498.86 megabases. Most of the haplotype 1 assembly (99.81%) was scaffolded into 31 chromosomal pseudomolecules, including the Z sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 15.26 kilobases. Gene annotation of the haplotype 1 assembly by Ensembl identified 10,853 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+      "journal": "",
+      "doi": "10.12688/wellcomeopenres.28227.1",
+      "date": "2026-10-28",
+      "authors": "Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1394706",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 6613,
+      "collected_at": "2026-12-23T22:54:44.631911+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-23",
+      "related_dois": [
+        "10.12688/wellcomeopenres.28227.1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1e9a6c09299a5eb6fa35b83d73128dcce08fc6ba24279f53355c4c8c28e948be",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:33:01.189355+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "92f864f65f86efa690698491574b5d84e1f84ce605ee8f62ad6a7adbc4b7cc87",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-23T23:33:01.189355+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ウッドセージパールガ Anania verbascalis (Denis & Schiffermüller, 1775) (鱗翅目: ハマキガ科) のゲノム配列",
+      "abstract_ja": "本研究では、Anania verbascalis（ウッドセージパール；節足動物門；昆虫綱；鱗翅目；ハマキガ科）の雄個体から得られたゲノムアセンブリを提示する。このアセンブリには、総長495.57メガベースおよび498.86メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.81%）は、Z性染色体を含む31本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは15.26キロベースである。Ensemblによるハプロタイプ1アセンブリの遺伝子アノテーションにより、10,853個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成されたものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Annales de chirurgie plastique et esthetique",
+        "Emerging infectious diseases",
+        "Brazilian journal of otorhinolaryngology",
+        "Lupus science & medicine"
+      ]
     }
   ],
   "journal_catalog": [
@@ -18332,6 +19010,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Network neuroscience (Cambridge, Mass.)",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Neural networks : the official journal of the International Neural Network Society",
       "scope": [
         "genomics",
@@ -19336,6 +20021,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Progress in nuclear magnetic resonance spectroscopy",
       "scope": [
         "genomics",
         "microbiology"
