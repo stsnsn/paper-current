@@ -445059,5 +445059,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Talaromyces allahabadensis Hi-4のコロイド状キチンブロスに対する転写応答および2種のキチナーゼ候補の予備的特性解析",
     "abstract_ja": "はじめに不溶性キチンの真菌による利用は、協調的な細胞外酵素系に依存していると考えられているが、これらのキトイン分解系の機能的多様性と構成については未だ十分に解明されていない。本研究では、Talaromyces allahabadensis Hi-4がコロイド状キチンブロスにどのように応答するかを調査した。方法コロイド状キチンブロスおよびジャガイモデキストロースブロスで培養したHi-4のトランスクリプトームを比較し、予測される細胞外糖質活性酵素（CAZymes）をコードする遺伝子の発現プロファイルを作成した。代表的な遺伝子の発現応答は、逆転写定量PCR（RT-qPCR）を用いて検証した。強く誘導されたGH18候補の触媒ドメインおよび系統的関係を解析した。2つの代表的なタンパク質を再構成して酵素特性解析を行い、分子ドッキングを用いてキトペントースとの相互作用を予測した。結果ジャガイモデキストロースブロスと比較して、コロイド状キチンブロスでの培養では主に正の転写応答が認められ、1,725個の遺伝子が発現上昇し、キチン結合および加水分解活性、アミノ糖代謝、膜貫通輸送、および酸化還元恒常性において濃縮されていた。予測された204種類の細胞外CAZymesを評価した結果、基質応答性酵素の選択的な動員と機能的な特化が示唆された。応答性酵素レパートリーにはGH18、GH20、GH2、CE18、GH75、および複数のAAファミリーが含まれており、これらが一体となって推定される多酵素系を構成していた。RT-qPCRにより、代表的な遺伝子の発現応答が確認された。強く誘導された10種類のGH18候補は保存された触媒ドメインの特徴を共有しており、3つの系統群にクラスターを形成していた。2つの代表的なタンパク質（TaChi1およびTaChi2）はいずれもエンドキチナーゼ活性とキトビアーゼ活性を有しており、TaChi1はコロイド状キチンに対しても活性を示した。分子ドッキングにより、TaChi1およびTaChi2は異なる残基群を介してキトペントースと接触し、保存された触媒グルタミン酸が各酵素において推定される水素結合を形成していることが予測された。考察これらの知見は、Hi-4が機能的に多様な細胞外酵素群を動員することでキチンに応答するというモデルを支持するものであり、キチン生変換の候補キチナーゼを同定するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029637",
+    "title": "Foodborne pathogens and bacterial communities across processing stages in a small-scale poultry processing plant",
+    "abstract": "IntroductionIdentifying contamination points for foodborne pathogens during poultry processing remains a food safety priority. This longitudinal microbial mapping study evaluated Salmonella, Campylobacter, and other bacterial communities across processing steps in a small-scale poultry processing plant handling pasture-raised poultry.MethodsThe plant was visited twice monthly from September 2023 to March 2025, with each visit representing a different flock (n = 22). Carcass rinses were collected at four key processing steps: slaughter, hot rehang, bird washer, and post-chill. Processing water was collected at four other steps: scalder, evisceration, inside-outside bird wash (IOBW), and chiller. Two additional rinse samples were collected: one from feathers at the defeathering tank and the other from cecal contents at evisceration (N = 220). Samples were evaluated for Salmonella, Campylobacter, aerobic bacteria (AC), and Enterobacteriaceae (EB). Furthermore, the bacterial communities at slaughter and post-chill were characterized using full-length 16S rRNA gene sequencing. Pathogen prevalence data were analyzed in JMP Pro 19, and sequencing data were analyzed and visualized in RStudio v.4.5.0.ResultsSalmonella and Campylobacter prevalence in the samples were 38.2% and 49.5%, respectively. In carcass rinses, Salmonella was highest at slaughter, hot rehang, and bird washer, with a 22.7% reduction from slaughter to post-chill. In contrast, Campylobacter persisted across processing steps. Generally, both pathogens were low in processing water samples. Salmonella-positive samples had cycle threshold (Ct) values ranging from 29.9 to 49.3, with loads of 0 to 4.4 log10 CFU/mL, while Campylobacter-positive samples had Ct values ranging from 25.4 to 40.0 (1.0–6.3 log CFU/mL). Overall, AC and EB decreased by 3.3 log CFU/mL each, from slaughter to post-chill. Six Salmonella serotypes were identified, and S. Kentucky (90.7%) was the most abundant across processing steps, while multiple serotypes were identified at hot rehang and post-chill. C. jejuni isolates accounted for 27.5%, while mixed coli/jejuni populations dominated (50.5%). Alpha diversity decreased after chilling, with significant changes in evenness (p < 0.05) and dominance (p < 0.01). A diverse bacterial community was observed, with Firmicutes predominating at slaughter and Proteobacteria becoming dominant at post-chill.DiscussionIdentifying key contamination points during processing can help further reduce pathogen contamination and enhance food safety.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029637",
+    "date": "2026-12-23",
+    "authors": "Tomi Obe",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029637",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7330,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029637"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1925071a94f9ee0c59ddaa2fa3fe2c4145ec53031b82854ca6e7ffa757d6e135",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "032fa2eb8cea82c900cc4ec86e74ecbcb91aa545a7f9481c1455978d36c4368c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "小規模家禽処理場における処理工程別の食品由来病原体および細菌群集",
+    "abstract_ja": "はじめに家禽処理工程における食中毒菌の汚染箇所の特定は、依然として食品安全上の優先課題である。本縦断的微生物マッピング研究では、放牧飼育の家禽を扱う小規模な家禽処理施設において、処理工程ごとのサルモネラ属菌、カンピロバクター属菌、およびその他の細菌群集を評価した。方法2023年9月から2025年3月まで、同施設を月2回訪問し、各訪問で異なる群れ（n = 22）を対象とした。枝肉洗浄液は、屠殺、ホットリハング、バードウォッシャー、および冷却後の4つの主要な処理工程で採取した。処理水は、スチーマー、内臓摘出、内外鳥洗浄（IOBW）、およびチラーの4つの工程で採取した。さらに、洗浄サンプルを2種類追加して採取した（1つは脱羽槽の羽毛から、もう1つは内臓摘出時の盲腸内容物から）。サンプルについて、サルモネラ属菌、カンピロバクター属菌、好気性細菌（AC）、および腸内細菌科（EB）の評価を行った。さらに、屠殺および冷却後の細菌群集を、全長16S rRNA遺伝子シーケンシングを用いて特性評価した。病原菌の保有データはJMP Pro 19で解析し、シーケンシングデータはRStudio v.4.5.0で解析および可視化した。結果サンプルにおけるサルモネラ属菌およびカンピロバクター属菌の保有率は、それぞれ38.2%および49.5%であった。枝肉洗浄液では、サルモネラ属菌は屠殺、ホットリハング、およびバードウォッシャーで最も高く、屠殺から冷却後にかけて22.7%減少した。対照的に、カンピロバクター属菌は処理工程を通じて持続していた。一般に、処理水サンプルでは両病原菌とも低値であった。サルモネラ属菌陽性サンプルのサイクル閾値（Ct）値は29.9～49.3の範囲で、負荷量は0～4.4 log10 CFU/mLであった。一方、カンピロバクター属菌陽性サンプルのCt値は25.4～40.0（1.0～6.3 log CFU/mL）の範囲であった。全体として、ACおよびEBは屠殺から冷却後にかけてそれぞれ3.3 log CFU/mL減少した。6種類のサルモネラ属菌血清型が同定され、処理工程を通じてS. Kentucky（90.7%）が最も多く検出された一方、ホットリハングおよび冷却後では複数の血清型が同定された。C. jejuni分離株が27.5%を占め、混合coli/jejuni集団が優勢であった（50.5%）。アルファ多様性は冷却後に減少し、均一性（p < 0.05）および優占性（p < 0.01）に有意な変化が認められた。多様な細菌群集が観察され、屠殺ではFirmicutesが優勢であり、冷却後ではProteobacteriaが優勢となった。考察処理工程における主要な汚染箇所を特定することは、病原菌汚染のさらなる低減と食品安全性の向上に寄与する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1931084",
+    "title": "MicroFISH-Phage: an integrated microfluidic platform for detection of Pseudomonas aeruginosa from blood using fluorescence in situ hybridization (FISH)-labelled phages",
+    "abstract": "Bacterial infections, especially those caused by antimicrobial-resistant pathogens from ESKAPEE group, such as, Pseudomonas aeruginosa, pose significant clinical challenges. Conventional diagnostic methods are often time-consuming and rely on centralized laboratory facilities, delaying appropriate treatment. Therefore, innovative, rapid and streamlined diagnostic technologies are urgently needed. Here we present MicroFISH-Phage, a lab-on-a-chip (LoC) platform that integrates on-chip separation and detection of P. aeruginosa, using fluorescently labelled phages. This device encompasses a microchannel with packed agarose beads to trap and concentrate bacteria. For specific recognition, a P. aeruginosa bacterio(phage) named JEC-P was labelled with locked nucleic acid (LNA)/2′-O-methyl (2′OMe) probes through fluorescence in situ hybridization (FISH) and optically detected upon adsorption to bacterial cells. Assays performed in the microfluidic device showed that P. aeruginosa could be detected directly from diluted blood using a single channel, with a sample-to-answer time of approximately 50 min, a limit of detection (LoD) of ~105 CFU/mL, and a quantification range from 105 to 108 CFU/mL. Unlike microfluidic platforms that rely on off-chip bacterial identification or processed blood samples, MicroFISH-Phage unites on-chip target separation with phage-guided FISH readout. The platform can be further adapted to other bacterial species and sample types, highlighting its potential as a versatile point-of-care (PoC) tool for rapid diagnosis of bacterial infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1931084",
+    "date": "2026-12-23",
+    "authors": "Carla M. Carvalho",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1931084",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7331,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1931084"
+    ],
+    "translation": {
+      "title": {
+        "hash": "997b624e6eb32747afaf9596963790ad5d3f326dbd8fb0215aa027a76c61aaeb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf01bd600ccf5da76733c53887083ea11c3c5abb46fd368dc901f53644f6ca31",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MicroFISH-Phage：蛍光in situハイブリダイゼーション（FISH）標識ファージを用いた血液中Pseudomonas aeruginosa検出のための統合型マイクロ流体プラットフォーム",
+    "abstract_ja": "細菌感染症、特にPseudomonas aeruginosaなどのESKAPEE群の薬剤耐性病原体によるものは、臨床上重大な課題となっている。従来の診断法は時間を要することが多く、中央集約型の検査施設に依存しているため、適切な治療が遅れる傾向にある。したがって、革新的かつ迅速で効率的な診断技術が急務となっている。本報では、蛍光標識ファージを用いてP. aeruginosaのオンチップ分離および検出を統合したラボ・オン・チップ（LoC）プラットフォーム「MicroFISH-Phage」を提案する。本デバイスは、細菌を捕捉・濃縮するためのアガロースビーズ充填マイクロチャネルを備えている。特異的な認識のため、JEC-Pと名付けられたP. aeruginosa菌体（ファージ）にロックド核酸（LNA）/2′-O-メチル（2′OMe）プローブを蛍光in situハイブリダイゼーション（FISH）により標識し、細菌細胞への吸着時に光学的に検出した。マイクロ流体デバイスを用いて実施したアッセイでは、単一チャネルを用いて希釈血からP. aeruginosaを直接検出できることが示され、サンプルから検出結果を得るまでの時間は約50分、検出限界（LoD）は約10⁵ CFU/mL、定量範囲は10⁵～10⁸ CFU/mLであった。オフチップでの細菌同定や処理済み血液サンプルに依存するマイクロ流体プラットフォームとは異なり、MicroFISH-Phageはオンチップでの標的分離とファージ誘導型FISHリードアウトを統合している。本プラットフォームは他の細菌種やサンプルタイプにもさらに適応可能であり、細菌感染症の迅速診断のための汎用性の高いポイントオブケア（PoC）ツールとしての可能性を秘めている。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2001732",
+    "title": "Lactobacillus reuteri-associated D-lactate promotes intestinal epithelial regeneration during sepsis through the GPR81–Wnt/β-catenin axis",
+    "abstract": "BackgroundSepsis disrupts intestinal barrier integrity, yet the microbial signals that control epithelial repair remain poorly defined.MethodsUsing microbiome profiling, metabolomic analysis, in vivo supplementation, pharmacological inhibition, and mechanistic validation in murine sepsis models, we investigated the role of Lactobacillus reuteri-associated D-lactate in intestinal regeneration.ResultsSepsis was associated with depletion of Lactobacillus reuteri and a concomitant reduction in intestinal D-lactate. Restoration of L. reuteri or D-lactate attenuated mucosal injury, improved survival, and enhanced epithelial regeneration. Mechanistically, D-lactate activated GPR81 and re-engaged Wnt/β-catenin signaling, thereby promoting intestinal stem cell activity and Paneth cell-associated niche support. Inhibition of GPR81 or Wnt signaling abolished these protective effects, indicating that this axis is required for microbiota-mediated repair.ConclusionOur findings identify a Lactobacillus reuteri–D-lactate–GPR81 signaling pathway that links commensal metabolism to intestinal stem cell function during sepsis. This work highlights microbial metabolites as key regulators of epithelial regeneration and suggests a potential therapeutic strategy for preserving gut homeostasis in sepsis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2001732",
+    "date": "2026-12-23",
+    "authors": "Siyuan Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2001732",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7332,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2001732"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d826433cc7a61df23980f9180ba46304eecb6d90aa172537ab5ff9501c9ce314",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "796847a43c2ea3f4e7a58b34ac6c21c9946666af74e2c5ae2f7dbd3bc4d3c8bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ラクトバチルス・ロイテリ関連D-乳酸は、GPR81–Wnt/β-カテニン軸を介して敗血症時の腸管上皮再生を促進する。",
+    "abstract_ja": "背景敗血症は腸管バリアの完全性を損なうが、上皮修復を制御する微生物シグナルについては依然として十分に解明されていない。方法マイクロバイオームプロファイリング、メタボローム解析、in vivo補充、薬理学的阻害、およびマウス敗血症モデルにおける機序的検証を用いて、腸管再生におけるLactobacillus reuteri関連D-乳酸の役割を検討した。結果敗血症はLactobacillus reuteriの枯渇およびそれに伴う腸管D-乳酸の減少と関連していた。L. reuteriまたはD-乳酸の補充は、粘膜損傷を軽減し、生存率を向上させ、上皮再生を促進した。機序的には、D-乳酸がGPR81を活性化し、Wnt/β-カテニンシグナル伝達を再活性化することで、腸管幹細胞活性およびパネート細胞関連ニッチの支持を促進した。GPR81またはWntシグナル伝達の阻害はこれらの保護効果を消失させ、この軸が微生物叢を介した修復に必要であることを示した。結論本研究の知見は、敗血症時に常在菌の代謝と腸管幹細胞機能を結びつけるLactobacillus reuteri–D-乳酸–GPR81シグナル伝達経路を同定したものである。本研究は、微生物代謝物を上皮再生の主要な調節因子として浮き彫りにし、敗血症における腸管恒常性維持のための潜在的な治療戦略を示唆するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1987553",
+    "title": "Antimicrobial resistance (AMR): a rising barrier to effective cancer treatment",
+    "abstract": "Antimicrobial resistance (AMR) is an escalating global health challenge that significantly complicates cancer treatment. Cancer patients are highly susceptible to infections due to disease-related or treatment-induced immunosuppression, making antimicrobial agents indispensable for infection prevention and management. However, prolonged or inappropriate antimicrobial use promotes emergence of resistant pathogens, increasing the risk of severe and recurrent infections. Treatment-induced immunosuppression can reactivate latent viral infection and antiviral therapy for these infections may in turn select for drug-resistant variants. In cancer care, bacterial infections are the most frequently reported, followed by fungal and viral infections and resistant Gram-negative bacteria are the most predominant among AMR pathogens. AMR compromises cancer care by limiting effective therapeutic options. Therefore, advocating effective infection-control measures and antimicrobial stewardship programs are critical in oncology settings to curb the spread of resistant pathogens and improve clinical outcomes. Although the reduction of AMR burden in cancer patients is achievable through prioritized surveillance programs, optimized antimicrobial stewardship and effective treatment policies, but further research is needed to advance alternative therapeutic strategies, such as antimicrobial peptides and phage therapy. Moreover, the development of rapid diagnostic tools for timely pathogen detection to mitigate AMR is still under way. To provide a comprehensive perspective, this review discusses the major causes, risk factors, and molecular mechanisms underlying AMR in cancer patients. It further highlights the predominant resistant pathogens and their impact on treatment outcomes, and concludes by summarizing emerging and future strategies for the prevention and management of AMR to improve clinical outcomes in cancer patients.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1987553",
+    "date": "2026-12-23",
+    "authors": "Sampa Ghose",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1987553",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7333,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1987553"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0b3f94a29d951074fef9bc010c7de698e29e0e54b02a4e9da8cc40ec2d36c6b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef6c53a811db5e6d471f29f18ba1ef6251480d41798865cddebb5f590c0da4d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:43:33.404778+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "薬剤耐性（AMR）：効果的ながん治療における増大する障壁",
+    "abstract_ja": "薬剤耐性（AMR）は、がん治療を著しく困難にする、世界的に深刻化している保健上の課題である。がん患者は、疾患関連または治療誘発性の免疫抑制により感染症に極めて罹患しやすく、感染予防および管理において抗菌薬が不可欠となっている。しかし、抗菌薬の長期投与や不適切な使用は耐性病原体の出現を促し、重篤な感染症や再発性感染症のリスクを高める。治療誘発性の免疫抑制は潜伏していたウイルス感染を再活性化させることがあり、これらの感染症に対する抗ウイルス療法が、ひいては薬剤耐性変異株を選別することがある。がん診療においては、細菌感染症が最も多く報告されており、次いで真菌感染症およびウイルス感染症が続き、AMR病原体の中では耐性グラム陰性菌が最も優勢である。AMRは有効な治療選択肢を制限することで、がん診療に支障をきたす。したがって、耐性病原体の拡散を抑制し臨床転帰を改善するためには、腫瘍学の現場において効果的な感染管理策および抗菌薬適正使用プログラムを推進することが極めて重要である。優先的なサーベイランスプログラム、最適化された抗菌薬適正使用、および効果的な治療方針によって、がん患者におけるAMR負荷の軽減は達成可能であるが、抗菌ペプチドやファージ療法などの代替治療戦略を推進するためには、さらなる研究が必要である。さらに、AMRを軽減するための適時な病原体検出を可能にする迅速診断ツールの開発も依然として進行中である。包括的な視点を提供するため、本総説では、がん患者におけるAMRの主要な原因、リスク因子、および根底にある分子メカニズムについて論じる。さらに、主要な耐性病原体とそれらが治療転帰に及ぼす影響を明らかにし、がん患者の臨床転帰を改善するためのAMRの予防および管理に関する新たな戦略と今後の戦略を総括して締めくくる。"
   }
 ]
