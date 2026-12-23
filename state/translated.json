@@ -443908,5 +443908,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "シングルセル・マッチドマルチオミクスデータからのエンハンサー駆動型遺伝子調節ネットワーク推論を活性化するための離散力学モデル。",
     "abstract_ja": "エンハンサー駆動型遺伝子調節ネットワーク（eGRN）は、細胞状態の遷移を支える秩序ある転写因子（TF）-エンハンサー-標的遺伝子（TG）カスケードを符号化する。細胞マッチング型シングルセルRNAシーケンシング（scRNA-seq）およびトランスポザーゼアクセス可能クロマチンシーケンシングのシングルセルアッセイ（scATAC-seq）は、モダリティを横断してこれらのカスケードを制約するが、ドロップアウトが発生しやすい疎な測定値、時間に依存しない静的なエッジ、および速度論的に制約のないクロスモーダル統合により、推論が妨げられている。scDERI（discrete Dynamical Enhancer-driven gene Regulatory network Inference）は、連鎖的な相補的エビデンスを通じて、マッチングされたマルチオミクスから活性化eGRNを再構成する。擬似時間順の細胞は、保持された要素がTF発現、エンハンサー由来のTG活性、およびTG発現にわたって共通の非ゼロ観測フロアに達するまで、適応的にメタセルへと集約される。これにより、分岐解像度を維持しつつ疎性が軽減され、根拠のない要素は補完されるのではなく除外される。JASPAR2024のモチーフスキャンとChIP-Atlasの事前知識により、細胞型特異的な初期ネットワークが定義される。ヒル型活性化と恒常性負帰還に基づく3つのラグ付き離散時間発展方程式が各レイヤーを結合し、ハイブリッド遺伝的アルゴリズムと勾配上昇法によって分岐ごとにフィッティングされた後、分岐統合が行われる。最終的なTF-エンハンサー-TGのトリプルは、コネクティビティレスキューを伴うマルチフィーチャー調整済み逆分位点フィルタを通過する。競合する7つの手法のうち、3つが評価可能なエッジレベルの出力を得た（全データセットでSTREAMおよびscGLUE、骨髄でPando）。scDERIは、すべてのデータセットにおいてeGRNの両エッジレイヤー（TF-エンハンサー精度、エンハンサー-TG F1）で1位となり、競争力のあるTFカバレッジと、閾値緩和のみで調整可能な再現率を備えた、コンパクトで高特異性のネットワークを実現した。The Cancer Genome Atlas（TCGA）の膵管腺癌（PDAC）-膵腺癌（PAAD）の予後不良関連にアンカーされた候補を用いた膵管腺癌細胞株において、scDERIは疾患関連性レベル別のレギュロンと共有エンハンサーハブCCND1、MYC、STAT1を画定し、エンリッチメントをランク順の実験的に検証可能なシス調節仮説へと変換した。scDERIは、マッチングされたマルチオミクスから、指向性のあるエンハンサー分解ネットワークへと至る、解釈可能で転移可能な手法を提供する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1992805",
+    "title": "Rhizosphere bacterial community structure and plant growth-promoting potential of culturable bacteria across Ligularia virgaurea patch expansion gradients in an alpine meadow",
+    "abstract": "IntroductionLigularia virgaurea expansion can reshape soil microbial community composition and diversity. Culturable plant growth-promoting rhizobacteria (PGPR) provide living microbial resources for ecological restoration, but their functional traits remain insufficiently explored. This study combined 16S rRNA gene sequencing with culture-dependent isolation to compare rhizosphere bacterial communities among L. virgaurea cover classes and to assess the plant growth-promoting traits of cultured isolates.MethodsNine L. virgaurea patches were sampled across three cover classes, with three patches per class: low cover (LE, 5% ≤ cover  50%). We employed 16S rRNA gene high-throughput sequencing to analyze bacterial community diversity and composition. Culture-dependent methods were used to isolate, identify, and to evaluate the plant growth-promoting traits (nitrogen fixation, IAA production, and phosphate solubilization) of culturable rhizobacteria.ResultsChao1 and Shannon index were significantly higher in HE than in LE and ME. The Simpson index was significantly higher in HE than in ME, but HE and LE did not differ significantly. β-diversity analysis revealed complete separation of HE from ME and only slightly overlapped with LE at the margin with high intra-group consistency. There is partial overlap between ME and LE, showing transitional characteristics. The dominant phyla across all patches were Acidobacteriota with decreasing progressively with increasing cover of L. virgaurea. RB41 (Acidobacteriota) and Candidatus_Udaeobacter (Verrucomicrobiota) were predominant genus. Pseudomonas dominated the culturable community and increasing from LE to ME and then decreasing in HE. Functional screening identified that ME yielded the highest rates of organic phosphorus solubilization and IAA production, whereas HE had the lowest proportions of both activities. Eight strains with combined nitrogen-fixing, phosphate-solubilizing, and IAA-producing activities were obtained, predominantly Pseudomonas.DiscussionL. virgaurea expansion is associated with progressive differentiation of rhizosphere bacterial communities and a stable core microbiota, and influences the distribution of culturable plant growth-promoting rhizobacteria. The rhizosphere appears to harbor abundant culturable plant growth promoting rhizobacteria strains, which may provide valuable microbial resources for ecological restoration of degraded alpine meadows.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1992805",
+    "date": "2026-12-23",
+    "authors": "Hongsheng Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1992805",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7315,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1992805"
+    ],
+    "translation": {
+      "title": {
+        "hash": "969902d49d150b3b8a4671544e186d59d3ed9c43dfe015935b33661f8700ff78",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0a92dc18003343b3478ed17fee3602995f2920ec1d6a8f45e055276cd568a1df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高山草原におけるリグラリア・ヴィルガウレアのパッチ拡大勾配にわたる根圏細菌群集構造と培養可能細菌の植物成長促進能",
+    "abstract_ja": "はじめにL. virgaureaの拡大は、土壌微生物群集の組成と多様性を変容させ得る。培養可能な植物成長促進根圏細菌（PGPR）は、生態系復元のための生きた微生物資源となるが、その機能的特性については十分に解明されていない。本研究では、16S rRNA遺伝子シーケンシングと培養依存的分離法を組み合わせ、L. virgaureaの被覆クラス間における根圏細菌群集を比較するとともに、培養分離株の植物成長促進特性を評価した。方法L. virgaureaの9つのパッチを3つの被覆クラスにわたってサンプリングし、各クラスにつき3つのパッチ（低被覆：LE、被覆率50%以下）を用いた。細菌群集の多様性と組成を解析するため、16S rRNA遺伝子のハイスループットシーケンシングを実施した。培養依存的手法を用いて、培養可能な根圏細菌の分離、同定、および植物成長促進特性（窒素固定、IAA産生、およびリン酸可溶化）の評価を行った。結果Chao1指数およびShannon指数は、LEおよびMEと比較してHEで有意に高かった。Simpson指数はMEと比較してHEで有意に高かったが、HEとLEの間には有意な差は認められなかった。β多様性解析の結果、HEはMEから完全に分離しており、LEとは境界部でわずかに重複するのみで、グループ内一貫性は高かった。MEとLEの間には部分的な重複が認められ、移行的な特性を示した。全パッチにおいて優占的な門はAcidobacteriotaであり、L. virgaureaの被覆率の増加に伴い漸次的に減少した。RB41（Acidobacteriota）およびCandidatus_Udaeobacter（Verrucomicrobiota）が主要な属であった。培養可能な群集ではPseudomonasが優占し、LEからMEにかけて増加し、HEで減少した。機能スクリーニングの結果、MEでは有機リンの可溶化およびIAA産生の割合が最も高く、一方でHEでは両活性の割合が最も低いことが明らかになった。窒素固定、リン酸可溶化、およびIAA産生活性を併せ持つ8株が得られ、その大部分はPseudomonasであった。考察L. virgaureaの拡大は、根圏細菌群集の漸進的な分化と安定したコア微生物叢に関連しており、培養可能な植物成長促進根圏細菌の分布に影響を及ぼす。根圏には豊富な培養可能な植物成長促進根圏細菌株が存在していると考えられ、これらは劣化した高山草原の生態系復元にとって貴重な微生物資源となり得る。"
+  },
+  {
+    "id": "10.1186/s40168-026-02620-5",
+    "title": "LOCOM2: robust differential abundance analysis for microbiome data",
+    "abstract": "Background\n                     Numerous methods have been developed for differential abundance analysis of microbiome data; however, many fail to adequately control error rates, contributing to the reproducibility crisis in microbiome research. Moreover, new challenges have emerged, including large-scale studies, differential library size distributions, unbalanced case–control designs, and the increasing availability of only relative-abundance data rather than read counts.\n                  \n                     Methods\n                     We propose LOCOM2 to address these challenges. LOCOM2 refines the weighting scheme in LOCOM to eliminate confounding by library size while accommodating relative-abundance data. It incorporates bias-reduction adjustments into the estimating equations, enabling stable and reliable inference even under challenging scenarios involving very rare taxa or highly unbalanced case–control designs. In addition, LOCOM2 replaces the computationally intensive permutation procedure in LOCOM with a Wald-type test, substantially improving computational efficiency. To evaluate performance, we conducted extensive simulation studies using the MIDASim simulator and three data templates representing diverse body sites. We benchmarked LOCOM2 and its permutation-based version, LOCOM2-P, against state-of-the-art methods, including LOCOM, LinDA, ANCOM-BC2, MaAsLin2, and MaAsLin3. This benchmarking study also lays a solid foundation for the future development and application of statistical methods in microbiome research.\n                  \n                     Results\n                     LOCOM2 achieved accurate control of the false discovery rate across all simulation scenarios, whereas none of the other methods did so consistently. LOCOM2 also demonstrated the highest sensitivity for detecting true signals among the methods that adequately controlled the FDR. LOCOM2-P outperformed LOCOM2 at small sample sizes below 100. Applications of these methods to three real microbiome datasets revealed similar patterns of results to those seen in the simulation studies.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02620-5",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02620-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7335,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1186/s40168-026-02620-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3c6e253c07cef74bc529af6d05f303b2c025c5a3651f62765346b33fc9d80b6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb7090ca486634cf62889e785d784336401fca47fc8aae879c9697a290132e01",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LOCOM2: マイクロバイオームデータに対する頑健な差次存在量解析",
+    "abstract_ja": "背景\n                     マイクロバイオームデータの差次存在量解析のために数多くの手法が開発されてきたが、その多くは誤差率を適切に制御できておらず、マイクロバイオーム研究における再現性の危機の一因となっている。さらに、大規模研究、差分ライブラリサイズ分布、不均衡な症例対照デザイン、およびリードカウントではなく相対存在量データのみの利用可能性の高まりなど、新たな課題が生じている。\n                  \n                     手法\n                     我々は、これらの課題に対処するためにLOCOM2を提案する。LOCOM2は、ライブラリサイズによる交絡を排除しつつ、相対存在量データに対応できるよう、LOCOMの重み付けスキームを改良したものである。推定方程式にバイアス低減調整を組み込むことで、極めて稀な分類群や高度に不均衡な症例対照デザインを含む困難なシナリオにおいても、安定的かつ信頼性の高い推論を可能にした。加えて、LOCOM2はLOCOMにおける計算負荷の高い置換手順をWald型検定に置き換え、計算効率を大幅に向上させた。性能評価のため、MIDASimシミュレータと、多様な身体部位を代表する3つのデータテンプレートを用いて広範なシミュレーション研究を実施した。LOCOM2およびその置換ベース版であるLOCOM2-Pを、LOCOM、LinDA、ANCOM-BC2、MaAsLin2、MaAsLin3を含む最先端の手法とベンチマーク評価した。このベンチマーク研究は、マイクロバイオーム研究における統計的手法の今後の開発と応用に向けた強固な基盤を築くものである。\n                  \n                     結果\n                     LOCOM2は、すべてのシミュレーションシナリオにおいて偽発見率を正確に制御できたが、他の手法では一貫して制御できなかった。また、FDRを適切に制御した手法の中で、LOCOM2は真のシグナルを検出する感度が最も高いことが示された。LOCOM2-Pは、サンプルサイズが100未満の条件においてLOCOM2を上回る性能を示した。これら手法を3つの実際のマイクロバイオームデータセットに適用したところ、シミュレーション研究で見られたものと同様の結果パターンが認められた。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1926871",
+    "title": "Evolution and ecological associations of bacterial ApeC-containing proteins in environmental and host-associated microbiomes",
+    "abstract": "IntroductionThe Apextrin C-terminal (ApeC) domain was originally identified in invertebrates as a carbohydrate-binding lectin involved in adhesion, development, immunity, and host-microbe interactions. Recently, ApeC-like sequences have also been discovered in bacteria, but their evolution, ecological significance, and biological functions remain largely unexplored.MethodsHere, we established a bacteria-specific ApeC domain model (ApeC_Bac; PF31057) to systematically identify bacterial ApeC-containing proteins (ACPs). Phylogenetic and structural analyses were performed to investigate their evolutionary relationships and structural conservation. We further analyzed 16S rRNA and metagenomic datasets to explore their ecological distribution across environmental and host-associated microbiomes. Recombinant ACPs from Fibrobacter, Bacteroides, and Lysobacter were functionally characterized to assess their microbial-binding activities, reactivity toward microbial cell-wall components, and antimicrobial activities.ResultsWe identified 319 non-redundant ACPs across 11 bacterial phyla, predominantly in Bacteroidota, Fibrobacterota, Myxococcota, and Pseudomonadota. Most bacterial ACPs contain a signal peptide and a single ApeC domain, suggesting a class of secreted proteins built around the ApeC domain. Phylogenetic analyses revealed that ApeC sequence evolution largely follows the bacterial species tree, with expansion and diversification in several bacterial lineages. Despite substantial sequence divergence and reduced cysteine content relative to animal ApeCs, bacterial ApeCs retained a conserved three-β-sheet fold and highly conserved DXED motifs, indicating preservation of an ancient structural core. Analyses of 16S rRNA and metagenomic datasets revealed distinct distribution patterns of ACP-associated bacterial taxa and ACP homologs across environmental and host-associated microbiomes. Notably, Bacteroidota ACPs were detected in gut microbiomes, whereas Fibrobacter ACPs were detected in rumen-associated datasets, where Fibrobacter is a major fiber-degrading bacterial lineage. Furthermore, we observed strain-specific variation in ACP gene presence and absence, together with phylogenetic evidence suggestive of horizontal gene transfer. Functional analyses of recombinant ACPs revealed microbial-binding activities and limited reactivity toward microbial cell-wall components, but no detectable antimicrobial activity against Staphylococcus aureus or Escherichia coli under the tested conditions.DiscussionThese findings suggest a role for bacterial ACPs in extracellular recognition and microbial interactions, as well as potential contributions to ecological adaptation and niche specialization. Taken together, our findings identify ACPs as a previously overlooked family of putatively secreted bacterial proteins, provide insights into the diversity and evolution of ApeC domains, and establish a foundation for understanding the roles of ACPs in microbiome functions and ecological adaptation across different microbiota.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1926871",
+    "date": "2026-12-23",
+    "authors": "Shengfeng Huang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1926871",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7316,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1926871"
+    ],
+    "translation": {
+      "title": {
+        "hash": "587792082146de90b30a879669f1bd90ef1c5f9280e71fc64bd0b18e1d19b2e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef0cca92461122658b2196b5ed61ca58312b8682d7281a3ea9454591a62b288b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境および宿主関連マイクロバイオームにおける細菌性ApeC含有タンパク質の進化と生態学的関連性",
+    "abstract_ja": "はじめにApextrin C末端（ApeC）ドメインは、もともと無脊椎動物において、接着、発生、免疫、および宿主-微生物間相互作用に関与する糖結合レクチンとして同定された。近年、細菌においてもApeC様配列が発見されているが、その進化、生態学的意義、および生物学的機能については依然としてほとんど解明されていない。方法本研究では、細菌特異的なApeCドメインモデル（ApeC_Bac; PF31057）を構築し、細菌のApeC含有タンパク質（ACP）を系統的に同定した。系統解析および構造解析を行い、それらの進化的関係と構造的保存性を検討した。さらに、16S rRNAおよびメタゲノムデータセットを解析し、環境および宿主関連マイクロバイオームにおける生態学的分布を調査した。Fibrobacter、Bacteroides、およびLysobacter由来の組換えACPについて機能特性解析を行い、微生物結合活性、微生物細胞壁成分に対する反応性、および抗菌活性を評価した。結果11の細菌門にわたって319種類の非冗長なACPを同定し、その大部分はBacteroidota、Fibrobacterota、Myxococcota、およびPseudomonadotaに属していた。ほとんどの細菌ACPはシグナルペプチドと単一のApeCドメインを含んでおり、ApeCドメインを中心に構築された分泌タンパク質の一群であることが示唆された。系統解析の結果、ApeC配列の進化は概ね細菌の種系統樹に従っており、いくつかの細菌系統で拡大と多様化が見られた。動物由来のApeCと比較して配列の分岐が大きくシステイン含有量が減少しているものの、細菌ApeCは保存された3-βシートフォールドと高度に保存されたDXEDモチーフを保持しており、古代の構造コアが維持されていることが示された。16S rRNAおよびメタゲノムデータセットの解析により、環境および宿主関連マイクロバイオームにおけるACP関連細菌分類群およびACPホモログの明確な分布パターンが明らかになった。特筆すべきは、BacteroidotaのACPが腸内マイクロバイオームで検出されたのに対し、FibrobacterのACPはルーメン関連データセットで検出されたことであり、Fibrobacterは主要な繊維分解細菌系統である。さらに、ACP遺伝子の存在・不在に菌株特異的な変動が認められ、水平遺伝子伝達を示唆する系統学的証拠も得られた。組換えACPの機能解析では、微生物結合活性と微生物細胞壁成分に対する限定的な反応性が認められたが、試験条件下ではStaphylococcus aureusまたはEscherichia coliに対する検出可能な抗菌活性は認められなかった。考察これらの知見は、細胞外認識および微生物相互作用における細菌ACPの役割、ならびに生態学的適応とニッチ特化への潜在的な寄与を示唆している。総合的に見ると、本研究の結果は、ACPをこれまで見落とされていた分泌性細菌タンパク質の一群として同定し、ApeCドメインの多様性と進化に関する知見を提供するとともに、異なる微生物叢におけるマイクロバイオーム機能および生態学的適応におけるACPの役割を理解するための基盤を確立するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2005757",
+    "title": "Comparison of in-situ and ex-situ gut microbiomes and antibiotic resistance genes in mountain tapirs",
+    "abstract": "Mountain tapirs (Tapirus pinchaque) are an endangered keystone species of the Andes Mountains with fewer than 2,500 individuals estimated to remain. Dietary differences between in-situ (wild) and ex-situ (zoo-housed) mountain tapirs may influence gut microbiome composition that in turn impact digestion, metabolism, health, and immunity of the remaining animals. This study used fecal samples to compare gut microbial composition and antibiotic resistance gene (ARGs) presence in in-situ and ex-situ mountain tapirs. We also assess temporal changes in alpha diversity of ex-situ mountain tapirs in relation to timing of antibiotic treatments. Forty-three mountain tapir fecal samples from six in-situ (6 samples) and seven ex-situ (37 samples) animals were sequenced using shotgun metagenomics. Most alpha diversity comparisons were not significant, although archaeal Simpson diversity was significantly higher in in-situ mountain tapirs (p = 0.022). We identified significant differences in bacterial and archaeal community composition and structure between in-situ and ex-situ mountain tapir samples (PERMANOVA Bacteria: Jaccard p = 0.0006999; Bray-Curtis p = 0.0006999; Archaea: Jaccard p = 0.009699; Bray-Curtis p = 0.0011). Differential abundance analysis identified greater relative abundances of several fermentative and methanogenic taxa also reported in ruminant-associated microbial communities in ex-situ samples. Meanwhile, in-situ mountain tapirs had increased abundances of taxa with reported capacities for the metabolism of toxic plant-derived compounds. In-situ and ex-situ tapirs also differed in the relative abundance of potentially pathogenic taxa, including Vibrio parahaemolyticus, Shigella flexneri, and Clostridioides difficile. ARG richness was not significantly different between the two groups, though samples clustered by management setting in both Jaccard (PERMANOVA p-value = 0.0006999) and Bray-Curtis PCoAs (PERMANOVA p-value = 0.0006999; Beta-dispersion p-value = 0.0196). Total ARG abundance was significantly different between the groups as well (Exact Wilcoxon-Mann–Whitney test p-value = 0.001165501). Furthermore, many ARGs detected were unique to either in-situ or ex-situ groups, suggesting some ARGs may be naturally occurring in mountain tapirs. Our results demonstrate gut microbiome differences associated with management setting and potentially influenced by diet, antibiotic exposure, and environment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2005757",
+    "date": "2026-12-23",
+    "authors": "Budhan S. Pukazhenthi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2005757",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "methanogen",
+        "methanogenic",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7317,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2005757"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49a2b553b13e25e5ddb498efc18b968c33d6cffc7d587919e1b6b0b6527de2bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2cf912c05e95db6e3b37325447f156055f48d8fca2e6fdc3fb7196d937a33dbf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:28:31.576740+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヤマバクにおける体内および体外の腸内細菌叢と抗生物質耐性遺伝子の比較",
+    "abstract_ja": "マウンテンタピール（Tapirus pinchaque）は、アンデス山脈に生息する絶滅危惧種のキーストーン種であり、残存個体数は2,500頭未満と推定されている。現地（野生）個体と飼育下（ex-situ）個体における食性の違いは、腸内微生物叢の組成に影響を及ぼし、それがひいては残存個体の消化、代謝、健康、および免疫に影響を与える可能性がある。本研究では、糞便試料を用いて、現地個体と飼育下個体における腸内微生物組成および抗生物質耐性遺伝子（ARG）の存在を比較した。また、抗生物質投与の時期に関連した、飼育下マウンテンタピールのアルファ多様性の経時的変化を評価した。現地個体6頭（6検体）および飼育下個体7頭（37検体）から得られた計43検体のマウンテンタピール糞便試料を、ショットガンメタゲノミクスを用いてシーケンシングした。ほとんどのアルファ多様性の比較において有意差は認められなかったが、古細菌のシンプソン多様性は現地個体において有意に高かった（p = 0.022）。現地個体と飼育下個体の試料間で、細菌および古細菌の群集組成と構造に有意な差が認められた（PERMANOVA Bacteria: Jaccard p = 0.0006999; Bray-Curtis p = 0.0006999; Archaea: Jaccard p = 0.009699; Bray-Curtis p = 0.0011）。存在量差解析により、飼育下試料において、反芻動物関連微生物群集でも報告されているいくつかの発酵性およびメタン生成性分類群の相対存在量が高いことが明らかになった。一方、現地個体では、毒性植物由来化合物の代謝能が報告されている分類群の存在量が増加していた。また、現地個体と飼育下個体では、Vibrio parahaemolyticus、Shigella flexneri、およびClostridioides difficileを含む、潜在的に病原性を有する分類群の相対存在量にも差が認められた。ARGの豊富さは両群間で有意な差は認められなかったが、試料は管理環境によってクラスターを形成しており、Jaccard（PERMANOVA p値 = 0.0006999）およびBray-Curtis PCoAs（PERMANOVA p値 = 0.0006999; Beta-dispersion p値 = 0.0196）の双方で同様の結果となった。総ARG存在量についても、群間で有意な差が認められた（Exact Wilcoxon-Mann–Whitney検定 p値 = 0.001165501）。さらに、検出された多くのARGは現地個体群または飼育下個体群のいずれか一方にのみ特有であり、一部のARGはマウンテンタピールに自然に存在する可能性が示唆された。本研究の結果は、管理環境に関連した腸内微生物叢の差異が、食性、抗生物質への曝露、および環境によって影響を受ける可能性があることを示している。"
   }
 ]
