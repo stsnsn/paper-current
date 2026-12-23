@@ -655045,5 +655045,1183 @@
     "related_dois": [
       "10.1186/s13321-026-01320-4"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1992805",
+    "title": "Rhizosphere bacterial community structure and plant growth-promoting potential of culturable bacteria across Ligularia virgaurea patch expansion gradients in an alpine meadow",
+    "abstract": "IntroductionLigularia virgaurea expansion can reshape soil microbial community composition and diversity. Culturable plant growth-promoting rhizobacteria (PGPR) provide living microbial resources for ecological restoration, but their functional traits remain insufficiently explored. This study combined 16S rRNA gene sequencing with culture-dependent isolation to compare rhizosphere bacterial communities among L. virgaurea cover classes and to assess the plant growth-promoting traits of cultured isolates.MethodsNine L. virgaurea patches were sampled across three cover classes, with three patches per class: low cover (LE, 5% ≤ cover  50%). We employed 16S rRNA gene high-throughput sequencing to analyze bacterial community diversity and composition. Culture-dependent methods were used to isolate, identify, and to evaluate the plant growth-promoting traits (nitrogen fixation, IAA production, and phosphate solubilization) of culturable rhizobacteria.ResultsChao1 and Shannon index were significantly higher in HE than in LE and ME. The Simpson index was significantly higher in HE than in ME, but HE and LE did not differ significantly. β-diversity analysis revealed complete separation of HE from ME and only slightly overlapped with LE at the margin with high intra-group consistency. There is partial overlap between ME and LE, showing transitional characteristics. The dominant phyla across all patches were Acidobacteriota with decreasing progressively with increasing cover of L. virgaurea. RB41 (Acidobacteriota) and Candidatus_Udaeobacter (Verrucomicrobiota) were predominant genus. Pseudomonas dominated the culturable community and increasing from LE to ME and then decreasing in HE. Functional screening identified that ME yielded the highest rates of organic phosphorus solubilization and IAA production, whereas HE had the lowest proportions of both activities. Eight strains with combined nitrogen-fixing, phosphate-solubilizing, and IAA-producing activities were obtained, predominantly Pseudomonas.DiscussionL. virgaurea expansion is associated with progressive differentiation of rhizosphere bacterial communities and a stable core microbiota, and influences the distribution of culturable plant growth-promoting rhizobacteria. The rhizosphere appears to harbor abundant culturable plant growth promoting rhizobacteria strains, which may provide valuable microbial resources for ecological restoration of degraded alpine meadows.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1992805",
+    "date": "2026-12-23",
+    "authors": "Hongsheng Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1992805",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7315,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1992805"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1926871",
+    "title": "Evolution and ecological associations of bacterial ApeC-containing proteins in environmental and host-associated microbiomes",
+    "abstract": "IntroductionThe Apextrin C-terminal (ApeC) domain was originally identified in invertebrates as a carbohydrate-binding lectin involved in adhesion, development, immunity, and host-microbe interactions. Recently, ApeC-like sequences have also been discovered in bacteria, but their evolution, ecological significance, and biological functions remain largely unexplored.MethodsHere, we established a bacteria-specific ApeC domain model (ApeC_Bac; PF31057) to systematically identify bacterial ApeC-containing proteins (ACPs). Phylogenetic and structural analyses were performed to investigate their evolutionary relationships and structural conservation. We further analyzed 16S rRNA and metagenomic datasets to explore their ecological distribution across environmental and host-associated microbiomes. Recombinant ACPs from Fibrobacter, Bacteroides, and Lysobacter were functionally characterized to assess their microbial-binding activities, reactivity toward microbial cell-wall components, and antimicrobial activities.ResultsWe identified 319 non-redundant ACPs across 11 bacterial phyla, predominantly in Bacteroidota, Fibrobacterota, Myxococcota, and Pseudomonadota. Most bacterial ACPs contain a signal peptide and a single ApeC domain, suggesting a class of secreted proteins built around the ApeC domain. Phylogenetic analyses revealed that ApeC sequence evolution largely follows the bacterial species tree, with expansion and diversification in several bacterial lineages. Despite substantial sequence divergence and reduced cysteine content relative to animal ApeCs, bacterial ApeCs retained a conserved three-β-sheet fold and highly conserved DXED motifs, indicating preservation of an ancient structural core. Analyses of 16S rRNA and metagenomic datasets revealed distinct distribution patterns of ACP-associated bacterial taxa and ACP homologs across environmental and host-associated microbiomes. Notably, Bacteroidota ACPs were detected in gut microbiomes, whereas Fibrobacter ACPs were detected in rumen-associated datasets, where Fibrobacter is a major fiber-degrading bacterial lineage. Furthermore, we observed strain-specific variation in ACP gene presence and absence, together with phylogenetic evidence suggestive of horizontal gene transfer. Functional analyses of recombinant ACPs revealed microbial-binding activities and limited reactivity toward microbial cell-wall components, but no detectable antimicrobial activity against Staphylococcus aureus or Escherichia coli under the tested conditions.DiscussionThese findings suggest a role for bacterial ACPs in extracellular recognition and microbial interactions, as well as potential contributions to ecological adaptation and niche specialization. Taken together, our findings identify ACPs as a previously overlooked family of putatively secreted bacterial proteins, provide insights into the diversity and evolution of ApeC domains, and establish a foundation for understanding the roles of ACPs in microbiome functions and ecological adaptation across different microbiota.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1926871",
+    "date": "2026-12-23",
+    "authors": "Shengfeng Huang",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1926871",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "metagenom",
+          "metagenomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7316,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1926871"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2005757",
+    "title": "Comparison of in-situ and ex-situ gut microbiomes and antibiotic resistance genes in mountain tapirs",
+    "abstract": "Mountain tapirs (Tapirus pinchaque) are an endangered keystone species of the Andes Mountains with fewer than 2,500 individuals estimated to remain. Dietary differences between in-situ (wild) and ex-situ (zoo-housed) mountain tapirs may influence gut microbiome composition that in turn impact digestion, metabolism, health, and immunity of the remaining animals. This study used fecal samples to compare gut microbial composition and antibiotic resistance gene (ARGs) presence in in-situ and ex-situ mountain tapirs. We also assess temporal changes in alpha diversity of ex-situ mountain tapirs in relation to timing of antibiotic treatments. Forty-three mountain tapir fecal samples from six in-situ (6 samples) and seven ex-situ (37 samples) animals were sequenced using shotgun metagenomics. Most alpha diversity comparisons were not significant, although archaeal Simpson diversity was significantly higher in in-situ mountain tapirs (p = 0.022). We identified significant differences in bacterial and archaeal community composition and structure between in-situ and ex-situ mountain tapir samples (PERMANOVA Bacteria: Jaccard p = 0.0006999; Bray-Curtis p = 0.0006999; Archaea: Jaccard p = 0.009699; Bray-Curtis p = 0.0011). Differential abundance analysis identified greater relative abundances of several fermentative and methanogenic taxa also reported in ruminant-associated microbial communities in ex-situ samples. Meanwhile, in-situ mountain tapirs had increased abundances of taxa with reported capacities for the metabolism of toxic plant-derived compounds. In-situ and ex-situ tapirs also differed in the relative abundance of potentially pathogenic taxa, including Vibrio parahaemolyticus, Shigella flexneri, and Clostridioides difficile. ARG richness was not significantly different between the two groups, though samples clustered by management setting in both Jaccard (PERMANOVA p-value = 0.0006999) and Bray-Curtis PCoAs (PERMANOVA p-value = 0.0006999; Beta-dispersion p-value = 0.0196). Total ARG abundance was significantly different between the groups as well (Exact Wilcoxon-Mann–Whitney test p-value = 0.001165501). Furthermore, many ARGs detected were unique to either in-situ or ex-situ groups, suggesting some ARGs may be naturally occurring in mountain tapirs. Our results demonstrate gut microbiome differences associated with management setting and potentially influenced by diet, antibiotic exposure, and environment.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2005757",
+    "date": "2026-12-23",
+    "authors": "Budhan S. Pukazhenthi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2005757",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomics",
+        "methanogen",
+        "methanogenic",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7317,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2005757"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2015096",
+    "title": "Grassland saline-alkaline degradation-induced excessive trace element intake increased the abundance of potential pathogens in sheep feces",
+    "abstract": "IntroductionGrassland degradation is a major environmental problem, yet its effects on forage selection, mineral exposure, and fecal microbial profiles in grazing livestock remain poorly understood.MethodsWe conducted a 4-month field experiment to compare sheep grazing on undegraded grassland (UG) and severely saline-alkaline degraded grassland (SG). Twenty weight-matched sheep were randomly allocated to six plots across the two grassland types. Forage selection and nutrient and mineral intake were estimated using video-based foraging observations and monthly plant sampling, while endpoint fecal bacterial and fungal communities were characterized using 16S rRNA and ITS amplicon sequencing, respectively.ResultsCompared with UG, SG reshaped dietary plant composition and increased mineral intake, particularly Fe and Zn. SG was also associated with the enrichment of several potential pathogen-associated bacterial taxa and Aspergillus, together with a depletion of the potentially beneficial genus Parabacteroides. Fe and Zn intake were positively associated with the abundance of selected potential pathogen-associated taxa, whereas Fe and Na intake were associated with lower Parabacteroides abundance.DiscussionThese findings suggest that saline-alkaline grassland degradation may alter livestock forage utilization and mineral exposure, thereby contributing to changes in fecal microbial profiles. Incorporating livestock dietary exposure and fecal microbiota into degraded grassland management may improve the assessment of microbial risks in grazing ecosystems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2015096",
+    "date": "2026-12-23",
+    "authors": "Ling Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2015096",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Aspergillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7318,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2015096"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2020129",
+    "title": "Biodegradation of residual hydrocarbons in model produced water by a bacterial consortium immobilized on carriers",
+    "abstract": "IntroductionProduced water generated during oil production contains free, emulsified and dissolved hydrocarbons that are difficult to remove using single-stage treatment approaches. In this study, we developed a system of an immobilized hydrocarbon-oxidizing bacterial consortium for hydrocarbon removal from model produced water through carrier-assisted hydrocarbon retention and biodegradation.MethodsSixteen carrier materials were screened for sorption capacity, surface structure, and ability to support microbial biofilm formation. Based on these criteria, birch activated carbon, zeolite, and polyurethane foam were selected as complementary carriers for immobilization. Nine aerobic hydrocarbon-oxidizing bacterial strains were evaluated for growth characteristics, environmental tolerance, surface-active properties, and diesel fuel degradation. The final consortium, consisting of Ectopseudomonas guguanensis G3, Pseudomonas kielensis TG21, Rhodococcus erythropolis HO-KS22, and Rhodococcus fascians TG39, was used for hydrocarbon removal experiments.ResultsThis consortium showed a reduction in surface tension and interfacial tension, indicating pronounced production of surface-active metabolites. In a static model simulating hydrocarbon-contaminated produced water using diesel fuel as a hydrocarbon source, the immobilized consortium reduced carrier-associated hydrocarbon concentrations by approximately 50% over 31 days of cultivation, while maintaining hydrocarbon levels in the liquid phase below the detection limit. Changes in the alkane profiles further supported the occurrence of biodegradation of retained hydrocarbons.DiscussionThe developed immobilized system represents a promising basis for further scale-up toward filtration flow prototypes and validation using real produced water.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2020129",
+    "date": "2026-12-23",
+    "authors": "Tamara Nazina",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2020129",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7319,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2020129"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988755",
+    "title": "Evolution of Staphylococcus aureus resistance to a Rountreeviridae phage associated with disruption of tarS and a novel regulatory mutation in arlR",
+    "abstract": "IntroductionBacteriophage resistance remains a major obstacle to phage therapy. While resistance mechanisms in Staphylococcus aureus have been widely investigated, those associated with virulent Rountreeviridae phages are less understood. This study examined the genetic and phenotypic changes associated with S. aureus resistance to a Rountreeviridae phage.MethodsBacteriophage-insensitive mutants (BIMs) were obtained through co-cultivation of S. aureus SA436rcpcm with phage vB_SauP-436A1 in nine independent experiments. Whole-genome sequencing was performed on the parental strain, BIMs, and time-course samples; RNA-seq was performed for the arlR mutant. Phenotypic characterization included adsorption assay, growth rates, biofilm formation, and antibiotic susceptibility profiling.ResultsResistance emerged rapidly and was associated with two recurrent mutations: a tarS frameshift (c.1285delA, p.Ile429fs) and an arlR missense mutation (c.110G > A, p.Gly37Asp). Both mutants showed markedly reduced phage adsorption. The tarS mutation is consistent with impaired TarS-mediated β-GlcNAc modification of wall teichoic acid (WTA), whereas the arlR mutation was accompanied by increased tarM expression. These findings suggest that both mutations may alter WTA glycosylation, although changes in WTA glycoform composition were not directly measured. The mutants differed in growth: the tarS mutant showed only a slight reduction, whereas the arlR mutant exhibited a more pronounced growth defect. No significant differences in biofilm formation or antibiotic susceptibility were detected.DiscussionThe rapid selection of resistant variants through distinct genetic changes, with limited effects on the phenotypic traits examined, highlights potential limitations of Rountreeviridae phages as standalone therapeutic agents. These findings improve our understanding of genetic and regulatory factors underlying phage resistance and may inform rational phage therapy design.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988755",
+    "date": "2026-12-23",
+    "authors": "E. Shitikov",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988755",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7320,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988755"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2058823",
+    "title": "Efficacy and safety of 7-day vonoprazan-based regimens for Helicobacter pylori eradication: a meta-analysis of randomized controlled trials",
+    "abstract": "BackgroundSeven-day vonoprazan-based regimens may reduce treatment burden, but their eradication efficacy relative to 14-day regimens is uncertain.MethodsWe searched six databases through October 15, 2026, for randomized trials comparing these regimens for Helicobacter pylori eradication. We pooled risk ratios (RRs) and eradication risk differences (RDs) with 95% confidence intervals (CIs) using random-effects models.ResultsSeventeen trials included 4,249 participants. Overall eradication did not differ significantly in intention-to-treat (ITT) analysis (RR 1.03, 95% CI 0.98–1.07; RD +2.31 percentage points, 95% CI −1.37 to +6.00) or per-protocol (PP) analysis (RR 1.00, 95% CI 0.96–1.03; RD −0.12 points, 95% CI −3.28 to +3.04). In exploratory analyses, ITT eradication favored 7-day therapy when all 14-day arms used a proton pump inhibitor or a lower daily vonoprazan dose (RR 1.06, 95% CI 1.02–1.10), with an inconclusive PP estimate. When at least one 14-day arm used the same daily vonoprazan dose, both analyses favored 14 days (ITT RR 0.94, 95% CI 0.90–0.98; PP RR 0.94, 95% CI 0.90–0.97). In three trials with identical drugs, doses and dosing frequencies, 7-day therapy yielded lower eradication (ITT RD −8.35 points; PP RD −9.37 points). Seven-day regimens had fewer adverse events (RR 0.66, 95% CI 0.52–0.84) and higher adherence in the trials (RR 1.05, 95% CI 1.01–1.08).ConclusionsWhen the drugs, doses and dosing schedules are identical, the available trials favor 14 days for eradication. If tolerability threatens completion, discuss a specifically evaluated shorter regimen, explain the potential loss of efficacy and confirm eradication after treatment.Systematic Review Registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261551927, identifier: CRD420261551927.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2058823",
+    "date": "2026-12-23",
+    "authors": "Changqing Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2058823",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7321,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2058823"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2036903",
+    "title": "Characterization of experimental pneumonic plague in domesticated ferrets",
+    "abstract": "IntroductionThe development of a ferret model for pneumonic plague provides a robust translational platform to investigate the pathogenesis of and medical countermeasures against Yersinia pestis. While non-human primate (NHP) models have been the historical higher-order benchmark for human disease due to their close phylogenetic relationship and immune system similarity, the ferret model offers a complementary approach. It balances physiological relevance with improved accessibility, reduced cost, and decreased logistical constraints.MethodsIn this study, we exposed domesticated ferrets to aerosolized Y. pestis CO92 and determined the LD50. We observed the ferrets for 21 days, obtained serial blood collections, weights, temperature, radiographs, and clinical signs. We analyzed tissue samples to determine bacterial burden, dissemination, pathology, and histology. Finally, to study inflammation and immune responses, we measured select cytokines/chemokines in tissue homogenates.ResultsDomesticated ferrets are susceptible to inhalation of aerosolized Y. pestis CO92 and recapitulate key clinical and pathological features of human plague, including acute febrile illness, lymphadenopathy, systemic dissemination, and pulmonary involvement. Disease progression is characterized by rapid bacterial replication, dysregulated host immune responses, and multi-organ pathology.DiscussionWhile NHP models will remain valuable for confirmatory and/or pivotal translational studies, the ferret plague model could be an important alternative tool for elucidating mechanisms of plague pathogenesis and for the preclinical evaluation of vaccines and antimicrobial agents. When considered alongside NHP models, ferrets are a species that bridges critical gaps between small animal studies (i.e., mice and rats) and human clinical outcomes, strengthening the overall translational pipeline.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2036903",
+    "date": "2026-12-23",
+    "authors": "S. I. Ruiz",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2036903",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7322,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2036903"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1975995",
+    "title": "Gut microbiota-derived phenylacetylglutamine aggravates renal fibrosis through sterol carrier protein 2-associated cholesterol imbalance and hedgehog signaling",
+    "abstract": "BackgroundPhenylacetylglutamine (PAGln), a gut microbial–host co-metabolite that accumulates in chronic kidney disease (CKD), has been associated with adverse clinical outcomes. Its renal cellular targets and contribution to tubulointerstitial fibrosis remain incompletely defined. We investigated whether PAGln aggravates renal injury through sterol carrier protein 2 (SCP2)-associated cholesterol dysregulation.Materials and methodsUntargeted serum metabolomics was performed in 15 CKD patients and 15 clinical comparison participants. PAGln was administered to sham-operated or unilateral ureteral obstruction (UUO) mice at 50 mg/kg intraperitoneally once daily for 14 days. Transforming growth factor-β1 (TGF-β1)-stimulated HK-2 cells and a separate basal-condition experiment were used to assess tubular responses. Limited proteolysis–small molecule mapping (LiP-SMap), docking with the experimentally determined human SCP2 structure 1QND, surface plasmon resonance (SPR), and SCP2 overexpression were combined with measurements of inflammation, fibrosis-related markers, lipid accumulation and cholesterol content.ResultsSerum PAGln relative abundance was higher in CKD. PAGln aggravated fibrotic injury and inflammation in UUO mice. In sham-operated mice, PAGln elicited inflammatory and selected transcriptional responses, while protein analyses found no significant changes in collagen I, α-smooth muscle actin (α-SMA) or E-cadherin protein. In TGF-β1-stimulated HK-2 cells, PAGln reduced SCP2 expression and increased cholesterol accumulation, Hedgehog pathway protein expression and fibrotic responses. SPR detected a concentration-dependent PAGln–SCP2 interaction with an apparent dissociation constant (KD) of 21.4 μM. Restoring SCP2 expression attenuated the cellular cholesterol and fibrotic phenotypes. PAGln alone did not significantly alter basal SCP2 protein expression.ConclusionPAGln aggravates injury-associated renal fibrosis and interacts with SCP2 in vitro. The accompanying cholesterol dysregulation and attenuation of cellular responses by SCP2 restoration identify SCP2 as a functional component of the renal response to PAGln.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1975995",
+    "date": "2026-12-23",
+    "authors": "Mingjia Gu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1975995",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7323,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1975995"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1998988",
+    "title": "Fungal community dynamics during the fermentation of Coffea arabica cv. Catuaí across three harvest seasons",
+    "abstract": "IntroductionCoffee fermentation is a dynamic microbial process influencing mucilage degradation and the development of flavor precursors. Although yeasts have been recognized as key fermentative microorganisms, little is known about their role in long-term stability of fungal community assembly across harvest seasons. This study evaluated the dynamics of fungal communities during the fermentation of Coffea arabica L. cv. Catuaí across three harvest seasons (2022–2023, 2024–2025, 2025–2026) in the Panamanian highlands.MethodsA total of 279 samples were characterized by ITS2 metabarcoding. Fungal community composition, temporal succession, turnover, yeast prevalence, and physicochemical variables were assessed using Bray-Curtis dissimilarities, principal coordinates analysis (PCoA), non-metric multidimensional scaling (NMDS), distance-based redundancy analysis (db-RDA), and permutation-based statistical tests.ResultsFungal communities shifted from heterogeneous fruit-associated assemblages toward yeast-dominated communities during fermentation. Despite interannual variation, Hanseniaspora dominated Seasons-II and -III, whereas Season-I showed greater contributions from Cystofilobasidium and Pichia. The prevalences of Torulaspora, Scheffersomyces and Kurtzmaniella also varied among seasons. Community composition showed descriptive separation among harvest seasons, while independent temporal analyses revealed significant changes in fungal community composition within each season. Temporal turnover showed descriptively higher community shift during the early fermentation stages. Environmental associations varied among seasons: internal temperature was associated with community composition in Season-I, whereas pH and external temperature were significant explanatory variables in Season-III.DiscussionSpontaneous fermentation during the artisanal coffee processing studied in the present work exhibited recurrent pattern of ecological succession despite substantial interannual variation in fungal community composition. These findings highlight the importance of considering seasonal variability and physicochemical conditions when investigating fungal community assembly and provide an ecological basis for future studies aimed at improving fermentation management and selecting candidate yeast strain for specialty coffee production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998988",
+    "date": "2026-12-23",
+    "authors": "Catherina Caballero-George",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1998988",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbial",
+        "microorganism",
+        "microorganisms",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7324,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998988"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034247",
+    "title": "Compositional and functional characterization of the fecal, oral, and vaginal microbiomes in a cohort of reproductive-aged parous women residing in northwest China",
+    "abstract": "BackgroundThe human microbiome is strongly structured by anatomical niche, yet most studies examine body sites in isolation or across separate cohorts, leaving the degree of within-host coupling among cohabiting microbial communities incompletely characterized. Here, we systematically compared the fecal, oral, and vaginal microbiota sampled simultaneously from the same individuals.MethodsTri-site samples were collected from 109 reproductive-aged women. Taxonomic and functional profiles were generated using shotgun metagenomics (MetaPhlAn 4 and HUMAnN 4). Alpha and beta diversity, unsupervised clustering, and EnvFit analysis were used to characterize community structure; niche-enriched taxa and pathways were identified by the Wilcoxon signed-rank test and confirmed with MaAsLin2. Cross-niche correlations were evaluated using multiple-testing correction and sensitivity analyses restricted to co-detected non-zero taxa.ResultsA total of 14 phyla, 231 genera, and 796 species were identified. Communities were strongly segregated by niche at both the taxonomic (genus-level R2 = 0.53; species-level, R2 = 0.38) and functional (R2 = 0.68) levels (all P  0.05). Notably, despite anatomical continuity, virtually no cross-niche taxonomic correlations survived multiple corrections, and the two surviving associations were nullified when analyses were restricted to non-zero co-detected subsets, indicating independent community assembly among the three niches.ConclusionOur study revealed that the fecal, oral, and vaginal microbiomes are governed primarily by local niche conditions rather than by shared host factors or measurable inter-site microbial exchange in healthy parous women with reproductive-age. These within-subject data provide a reference framework for future studies of multi-site microbiome research and mucosal microbial transmission, as well as underscore the need to account for structural zeros when testing cross-niche associations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034247",
+    "date": "2026-12-23",
+    "authors": "Fang Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034247",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7325,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034247"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2015597",
+    "title": "Molecular and pathogenic characterisation of Alternaria species causing cotton leaf spot in the Lake Zone of Tanzania",
+    "abstract": "Cotton (Gossypium hirsutum L.) is a major fiber crop. Alternaria leaf spot, caused by Alternaria species, causes significant yield losses in Tanzania, yet the causal species have not been characterized beyond morphology, leaving disease surveillance without a molecular baseline. This study characterized Alternaria isolates associated with cotton leaf spot in the Lake Zone of Tanzania using morphological, molecular, and pathogenicity approaches. Forty isolates were recovered from symptomatic leaves in 20 fields across four districts and characterized morphologically. Twenty representative isolates (five from each surveyed district) were characterized molecularly by internal transcribed spacer (ITS) and glyceraldehyde-3-phosphate dehydrogenase (GAPDH) gene sequencing, and maximum likelihood phylogenetic trees were constructed. Pathogenicity of 17 molecularly confirmed isolates was assessed under screenhouse conditions on the susceptible cotton genotype UKM 08. Disease severity and Area Under the Disease Progress Curve (AUDPC) were analyzed by one-way ANOVA, Dunnett’s test against the positive control, and Tukey’s honestly significant difference (HSD). Colonies ranged from grayish-white to dark grayish-brown, and conidia were mostly obclavate, with mean lengths of 19.5–41.2 μm and widths of 8.2–15.8 μm. Alternaria alternata predominated, accounting for 15 of the 17 GAPDH-identified isolates (88.2%); the remaining two isolates were tentatively identified as Alternaria tenuissima (BND-15) and Alternaria arborescens (CHT-26), pending confirmation with additional loci. GAPDH resolved relationships among isolates more clearly than ITS, which grouped all isolates within a single Alternaria clade. All 17 isolates were pathogenic on UKM 08, with 100% plant incidence and disease severity index (DSI) values of 30.0%–70.0%. Aggressiveness varied significantly, with A. alternata isolates ranging from highly to weakly aggressive. The study provides a baseline for surveillance and supports GAPDH as a complementary marker to ITS, and can guide resistance screening and disease management to reduce recurring yield losses. This is the first molecular characterization of Alternaria species causing cotton leaf spot in the Lake Zone.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2015597",
+    "date": "2026-12-23",
+    "authors": "Alfonce Leonard",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2015597",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7326,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2015597"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2038717",
+    "title": "From genes to toxins: a genomic and proteomic study of Staphylococcus aureus in dairy production",
+    "abstract": "The study aimed to characterize the genetic diversity and enterotoxigenic potential of Staphylococcus aureus isolates recovered from milk and dairy products in Slovenia between 2012 and 2023. Twenty isolates were characterized by whole-genome sequencing (WGS) to determine their genetic relatedness and to identify genes encoding staphylococcal enterotoxins (SEs) and toxic shock syndrome toxin-1 (TSST-1). Toxin production in bacterial culture was further assessed by liquid chromatography–tandem mass spectrometry (LC–MS/MS). Eight sequence types (STs) and nine spa types were identified. ST352 was the predominant lineage (8/20), primarily of bovine origin and comprising three spa types t267, t521 and t2297. ST504 (3/20; spa type t529) were exclusively bovine. ST20, ST101, ST130 and ST10840 were each represented by a single strain, whereas ST133 (3/20) and ST10877 (2/20) were mainly of small ruminant origin. Core genome multilocus sequence typing (cgMLST) identified three clusters of closely related isolates, suggesting potential persistence of several lineages within the dairy production chain. While sex and sew enterotoxin genes were detected in all isolates, small ruminant isolates (6/8) carried sec and sel along with tst, whereas bovine isolates (4/12) harbored the enterotoxin gene cluster (egc) together with sew, sex, sey and sez. Predicted SE proteins generally corresponded to the detected genes, although sew did not consistently encode a complete SElW protein. LC–MS/MS confirmed expression of multiple SEs and TSST-1, showing strong concordance with WGS. By combining WGS with direct toxin detection, this study provides an integrated assessment of the genetic diversity and toxin-producing potential of dairy-associated S. aureus. The findings highlight the value of WGS in detecting a broader repertoire of enterotoxin genes than routine commercial assays supporting its use in molecular surveillance, food safety risk assessment, and the prevention of staphylococcal food poisoning.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2038717",
+    "date": "2026-12-23",
+    "authors": "Majda Biasizzo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2038717",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7327,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2038717"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2016160",
+    "title": "Metabolic studies for multidrug-resistant Acinetobacter baumannii: a stratified framework for reconciling mechanistic differences and barriers to clinical translation",
+    "abstract": "Acinetobacter baumannii is a prevalent multidrug-resistant (MDR) opportunistic pathogen that causes life-threatening hospital-acquired pneumonia, bloodstream infections, and urinary tract infections. Broad-spectrum antimicrobial resistance and robust virulence constitute two major clinical therapeutic bottlenecks. Emerging multi-omics evidence has shown that bacterial metabolic networks act as central signaling hubs that coordinate strain survival, antibiotic tolerance, and virulence. In this review, we summarize how core metabolic cascades (lipid, central carbon, amino acid, and metal metabolism) modulate the resistance and pathogenicity of A. baumannii. We dissect the multilayered causes of divergent experimental observations for identical metabolic pathways and propose a four-axis stratification scheme to classify, screen, and reconcile different findings which we apply to a worked example of the tricarboxylic acid cycle differences and operationalize as a reporting checklist for cross-study comparability. We also examine the biological, technical, and clinical obstacles that restrict the translation of metabolic-targeted therapies. Finally, we propose standardized research paradigms and future research directions to support the development of novel adjuvants, targeted antimicrobials, and hospital infection-control strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2016160",
+    "date": "2026-12-23",
+    "authors": "Tiantuo Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2016160",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7328,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2016160"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2026983",
+    "title": "Transcriptional response of Talaromyces allahabadensis Hi-4 to colloidal chitin broth and preliminary characterization of two chitinase candidates",
+    "abstract": "IntroductionFungal utilization of insoluble chitin is thought to rely on coordinated extracellular enzyme systems, but the functional diversity and organization of these chitinolytic systems remain incompletely understood. This study investigated how Talaromyces allahabadensis Hi-4 responds to colloidal chitin broth.MethodsWe compared the transcriptomes of Hi-4 grown in colloidal chitin broth and potato dextrose broth and profiled the expression of genes encoding predicted extracellular carbohydrate-active enzymes (CAZymes). The expression responses of representative genes were validated using reverse transcription quantitative PCR (RT-qPCR). The catalytic domains and phylogenetic relationships of strongly induced GH18 candidates were analyzed. Two representative proteins were recombined for enzymatic characterization and molecular docking was used to predict their interactions with chitopentaose.ResultsCompared with potato dextrose broth, cultivation in colloidal chitin broth produced a predominantly positive transcriptional response: 1,725 genes were upregulated and were enriched in chitin-binding and hydrolytic activities, amino sugar metabolism, transmembrane transport, and redox homeostasis. Evaluation of 204 predicted extracellular CAZymes suggested selective recruitment of substrate-responsive enzymes together with functional specialization. The responsive enzyme repertoire included GH18, GH20, GH2, CE18, GH75, and multiple AA families, collectively supporting a putative multienzyme system. RT-qPCR confirmed the expression responses of representative genes. Ten strongly induced GH18 candidates shared conserved catalytic-domain features and clustered into three phylogenetic groups. Two representative proteins (TaChi1 and TaChi2) both possessed endochitinase and chitobiase activities, and TaChi1 also exhibited activity toward colloidal chitin. Molecular docking predicted that TaChi1 and TaChi2 contact chitopentaose through distinct sets of residues, with the conserved catalytic glutamate forming a putative hydrogen bond in each enzyme.DiscussionThese findings support a model in which Hi-4 responds to chitin by recruiting a functionally diverse set of extracellular enzymes and identify candidate chitinases for chitin bioconversion.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2026983",
+    "date": "2026-12-23",
+    "authors": "Hongxia Hou",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2026983",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7329,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2026983"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029637",
+    "title": "Foodborne pathogens and bacterial communities across processing stages in a small-scale poultry processing plant",
+    "abstract": "IntroductionIdentifying contamination points for foodborne pathogens during poultry processing remains a food safety priority. This longitudinal microbial mapping study evaluated Salmonella, Campylobacter, and other bacterial communities across processing steps in a small-scale poultry processing plant handling pasture-raised poultry.MethodsThe plant was visited twice monthly from September 2023 to March 2025, with each visit representing a different flock (n = 22). Carcass rinses were collected at four key processing steps: slaughter, hot rehang, bird washer, and post-chill. Processing water was collected at four other steps: scalder, evisceration, inside-outside bird wash (IOBW), and chiller. Two additional rinse samples were collected: one from feathers at the defeathering tank and the other from cecal contents at evisceration (N = 220). Samples were evaluated for Salmonella, Campylobacter, aerobic bacteria (AC), and Enterobacteriaceae (EB). Furthermore, the bacterial communities at slaughter and post-chill were characterized using full-length 16S rRNA gene sequencing. Pathogen prevalence data were analyzed in JMP Pro 19, and sequencing data were analyzed and visualized in RStudio v.4.5.0.ResultsSalmonella and Campylobacter prevalence in the samples were 38.2% and 49.5%, respectively. In carcass rinses, Salmonella was highest at slaughter, hot rehang, and bird washer, with a 22.7% reduction from slaughter to post-chill. In contrast, Campylobacter persisted across processing steps. Generally, both pathogens were low in processing water samples. Salmonella-positive samples had cycle threshold (Ct) values ranging from 29.9 to 49.3, with loads of 0 to 4.4 log10 CFU/mL, while Campylobacter-positive samples had Ct values ranging from 25.4 to 40.0 (1.0–6.3 log CFU/mL). Overall, AC and EB decreased by 3.3 log CFU/mL each, from slaughter to post-chill. Six Salmonella serotypes were identified, and S. Kentucky (90.7%) was the most abundant across processing steps, while multiple serotypes were identified at hot rehang and post-chill. C. jejuni isolates accounted for 27.5%, while mixed coli/jejuni populations dominated (50.5%). Alpha diversity decreased after chilling, with significant changes in evenness (p < 0.05) and dominance (p < 0.01). A diverse bacterial community was observed, with Firmicutes predominating at slaughter and Proteobacteria becoming dominant at post-chill.DiscussionIdentifying key contamination points during processing can help further reduce pathogen contamination and enhance food safety.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029637",
+    "date": "2026-12-23",
+    "authors": "Tomi Obe",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029637",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7330,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029637"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1931084",
+    "title": "MicroFISH-Phage: an integrated microfluidic platform for detection of Pseudomonas aeruginosa from blood using fluorescence in situ hybridization (FISH)-labelled phages",
+    "abstract": "Bacterial infections, especially those caused by antimicrobial-resistant pathogens from ESKAPEE group, such as, Pseudomonas aeruginosa, pose significant clinical challenges. Conventional diagnostic methods are often time-consuming and rely on centralized laboratory facilities, delaying appropriate treatment. Therefore, innovative, rapid and streamlined diagnostic technologies are urgently needed. Here we present MicroFISH-Phage, a lab-on-a-chip (LoC) platform that integrates on-chip separation and detection of P. aeruginosa, using fluorescently labelled phages. This device encompasses a microchannel with packed agarose beads to trap and concentrate bacteria. For specific recognition, a P. aeruginosa bacterio(phage) named JEC-P was labelled with locked nucleic acid (LNA)/2′-O-methyl (2′OMe) probes through fluorescence in situ hybridization (FISH) and optically detected upon adsorption to bacterial cells. Assays performed in the microfluidic device showed that P. aeruginosa could be detected directly from diluted blood using a single channel, with a sample-to-answer time of approximately 50 min, a limit of detection (LoD) of ~105 CFU/mL, and a quantification range from 105 to 108 CFU/mL. Unlike microfluidic platforms that rely on off-chip bacterial identification or processed blood samples, MicroFISH-Phage unites on-chip target separation with phage-guided FISH readout. The platform can be further adapted to other bacterial species and sample types, highlighting its potential as a versatile point-of-care (PoC) tool for rapid diagnosis of bacterial infections.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1931084",
+    "date": "2026-12-23",
+    "authors": "Carla M. Carvalho",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1931084",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7331,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1931084"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2001732",
+    "title": "Lactobacillus reuteri-associated D-lactate promotes intestinal epithelial regeneration during sepsis through the GPR81–Wnt/β-catenin axis",
+    "abstract": "BackgroundSepsis disrupts intestinal barrier integrity, yet the microbial signals that control epithelial repair remain poorly defined.MethodsUsing microbiome profiling, metabolomic analysis, in vivo supplementation, pharmacological inhibition, and mechanistic validation in murine sepsis models, we investigated the role of Lactobacillus reuteri-associated D-lactate in intestinal regeneration.ResultsSepsis was associated with depletion of Lactobacillus reuteri and a concomitant reduction in intestinal D-lactate. Restoration of L. reuteri or D-lactate attenuated mucosal injury, improved survival, and enhanced epithelial regeneration. Mechanistically, D-lactate activated GPR81 and re-engaged Wnt/β-catenin signaling, thereby promoting intestinal stem cell activity and Paneth cell-associated niche support. Inhibition of GPR81 or Wnt signaling abolished these protective effects, indicating that this axis is required for microbiota-mediated repair.ConclusionOur findings identify a Lactobacillus reuteri–D-lactate–GPR81 signaling pathway that links commensal metabolism to intestinal stem cell function during sepsis. This work highlights microbial metabolites as key regulators of epithelial regeneration and suggests a potential therapeutic strategy for preserving gut homeostasis in sepsis.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2001732",
+    "date": "2026-12-23",
+    "authors": "Siyuan Chen",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2001732",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7332,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2001732"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1987553",
+    "title": "Antimicrobial resistance (AMR): a rising barrier to effective cancer treatment",
+    "abstract": "Antimicrobial resistance (AMR) is an escalating global health challenge that significantly complicates cancer treatment. Cancer patients are highly susceptible to infections due to disease-related or treatment-induced immunosuppression, making antimicrobial agents indispensable for infection prevention and management. However, prolonged or inappropriate antimicrobial use promotes emergence of resistant pathogens, increasing the risk of severe and recurrent infections. Treatment-induced immunosuppression can reactivate latent viral infection and antiviral therapy for these infections may in turn select for drug-resistant variants. In cancer care, bacterial infections are the most frequently reported, followed by fungal and viral infections and resistant Gram-negative bacteria are the most predominant among AMR pathogens. AMR compromises cancer care by limiting effective therapeutic options. Therefore, advocating effective infection-control measures and antimicrobial stewardship programs are critical in oncology settings to curb the spread of resistant pathogens and improve clinical outcomes. Although the reduction of AMR burden in cancer patients is achievable through prioritized surveillance programs, optimized antimicrobial stewardship and effective treatment policies, but further research is needed to advance alternative therapeutic strategies, such as antimicrobial peptides and phage therapy. Moreover, the development of rapid diagnostic tools for timely pathogen detection to mitigate AMR is still under way. To provide a comprehensive perspective, this review discusses the major causes, risk factors, and molecular mechanisms underlying AMR in cancer patients. It further highlights the predominant resistant pathogens and their impact on treatment outcomes, and concludes by summarizing emerging and future strategies for the prevention and management of AMR to improve clinical outcomes in cancer patients.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1987553",
+    "date": "2026-12-23",
+    "authors": "Sampa Ghose",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1987553",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "phage",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7333,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1987553"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029055",
+    "title": "Early-life gut microbiota composition and later development of pediatric gastrointestinal disorders: a systematic review",
+    "abstract": "The early-life gut microbiota has been implicated in the pathophysiology of multiple disorders. However, it remains unclear whether alterations in the early-life gut microbiota precede the onset of paediatric gastrointestinal (GI) disorders. This systematic review aimed to synthesize the available evidence and identify gaps in the literature. A comprehensive search was performed from inception to January 12, 2026, in PubMed, Embase, and the Cochrane Library. Studies comparing pre-diagnostic early-life gut microbiota profiles (≤4 y) between children who later developed GI disorders and controls were included. Data on microbiota diversity and taxonomic composition were extracted and analysed. Out of 2,479 articles, 15 met the inclusion criteria. Seven studies investigated celiac disease (CeD) and six investigated infantile colic, whereas few investigated food-protein-induced proctocolitis or enterocolitis syndrome (n = 2), constipation (n = 2), diarrhoea (n = 1), and gastroesophageal reflux (n = 1). Some studies investigated more than one disorder. No studies were identified for other GI disorders, including inflammatory bowel disease. Findings for α- or β-diversity were inconsistent across GI disorders. Taxonomic differences were mostly reported for CeD and infantile colic, with findings involving Bifidobacterium in five out of six colic studies (83%). Substantial methodological heterogeneity, the limited number of studies, and small case groups for some outcomes precluded definitive conclusions. Until now, evidence supporting the association between the early-life gut microbiota and later development of GI disorders is scarce. Findings involving Bifidobacterium recurred across infantile colic studies, but overall the evidence remains inconsistent and is limited by few studies, small sample sizes, and methodological heterogeneity. Well-powered, longitudinal, and methodologically harmonized studies are needed to clarify causal pathways and evaluate potential for early risk stratification or prevention.Systematic review registration:https://www.crd.york.ac.uk/PROSPERO/view/CRD420251006847, CRD420251006847.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029055",
+    "date": "2026-12-23",
+    "authors": "Tim G. J. de Meij",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029055",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7334,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029055"
+    ]
+  },
+  {
+    "id": "10.1186/s40168-026-02620-5",
+    "title": "LOCOM2: robust differential abundance analysis for microbiome data",
+    "abstract": "Background\n                     Numerous methods have been developed for differential abundance analysis of microbiome data; however, many fail to adequately control error rates, contributing to the reproducibility crisis in microbiome research. Moreover, new challenges have emerged, including large-scale studies, differential library size distributions, unbalanced case–control designs, and the increasing availability of only relative-abundance data rather than read counts.\n                  \n                     Methods\n                     We propose LOCOM2 to address these challenges. LOCOM2 refines the weighting scheme in LOCOM to eliminate confounding by library size while accommodating relative-abundance data. It incorporates bias-reduction adjustments into the estimating equations, enabling stable and reliable inference even under challenging scenarios involving very rare taxa or highly unbalanced case–control designs. In addition, LOCOM2 replaces the computationally intensive permutation procedure in LOCOM with a Wald-type test, substantially improving computational efficiency. To evaluate performance, we conducted extensive simulation studies using the MIDASim simulator and three data templates representing diverse body sites. We benchmarked LOCOM2 and its permutation-based version, LOCOM2-P, against state-of-the-art methods, including LOCOM, LinDA, ANCOM-BC2, MaAsLin2, and MaAsLin3. This benchmarking study also lays a solid foundation for the future development and application of statistical methods in microbiome research.\n                  \n                     Results\n                     LOCOM2 achieved accurate control of the false discovery rate across all simulation scenarios, whereas none of the other methods did so consistently. LOCOM2 also demonstrated the highest sensitivity for detecting true signals among the methods that adequately controlled the FDR. LOCOM2-P outperformed LOCOM2 at small sample sizes below 100. Applications of these methods to three real microbiome datasets revealed similar patterns of results to those seen in the simulation studies.",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02620-5",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02620-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7335,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1186/s40168-026-02620-5"
+    ]
+  },
+  {
+    "id": "10.1073/iti5126123",
+    "title": "In This Issue",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/iti5126123",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.pnas.org/doi/abs/10.1073/iti5126123?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7336,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1073/iti5126123"
+    ]
   }
 ]
