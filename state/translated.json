@@ -444703,5 +444703,282 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物の再野生化が、絶滅危惧種の食肉目動物における腸内細菌叢の機能、抗生物質耐性、および病原体の病原性を規定する",
     "abstract_ja": "微生物リワイルディング――マクロ生態系におけるリワイルディング概念の拡張――は、自然の微生物生態系への曝露と在来微生物の回復によって、攪乱された宿主関連マイクロバイオームをリワイルディングし、共生とマイクロバイオーム機能を促進できるとするものである。ヒトやモデル系以外で研究されることは稀であるが、この理論は、「自然」な実験として機能するプレコンディショニング・プログラムなどの既存の保全手法を用いることで、野生動物において検証することが可能である。プレコンディショニングは、多くの場合、野生への放流に向けた行動的準備を主目的として、ex situの野生動物を自然環境に曝露させるものである。これらの手法は、新規の微生物曝露が宿主関連マイクロバイオームの機能に及ぼす影響を検証するための、扱いやすく非臨床的なシステムを提供しており、特に保全およびワンヘルス（One Health）の枠組みにおいて重要な意義を持つ。我々は、プレコンディショニングによる微生物ランドスケープ（例：「野生」の食餌や環境）への曝露が、ex situの野生動物マイクロバイオームの構造と機能を変化させ、野生個体のそれらをより反映させるという仮説を立てた。野生動物における微生物リワイルディングを検証するため、我々は機能的メタゲノミクスを用いて、絶滅危惧種の食肉目動物であるクロアシイタチ（Mustela nigripes）における、プレコンディショニングが腸内マイクロバイオームの構造と機能（代謝機能、抗菌薬耐性、病原体の病原性因子を含む）に及ぼす影響を定量化した。我々は、プレコンディショニング前後のex situのイタチのマイクロバイオームを、野生イタチの横断的ベンチマークとなる、数少ない自立的な野生個体群の一つに属する野生イタチのマイクロバイオームと比較した。その結果、プレコンディショニングによって微生物構造が変化し、環境曝露が反映されるとともに、群集組成と機能において野生に近い構成要素が再現されることが分かった。これには、通常ヒトに関連する微生物の減少と、土壌および野生の獲物個体全体に見られる微生物の増加が含まれていた。腸内マイクロバイオームの機能も同様に変化し、獲物個体全体の食餌に関連する代謝機能が反映されていた。プレコンディショニング後、イタチは臨床的に懸念される病原体であるClostridium perfringensに関連する抗菌薬耐性遺伝子の多様性が低下し、病原性因子も減少していた。予備的な検討として、抗生物質耐性を持つStreptococcus属菌を含む、プレコンディショニング中の死亡率を予測する微生物シグネチャーが認められた。本研究は微生物リワイルディング理論を支持し、これまで考慮されてこなかった野生動物保全手法による微生物への影響を浮き彫りにするとともに、ワンヘルスにおける野生動物微生物生態学の重要性を改めて強調するものである。\nビデオ抄録"
+  },
+  {
+    "id": "10.1093/ismeco/ycag380",
+    "title": "Assembly and ecological succession of bacterial communities on sand grains",
+    "abstract": "AbstractMarine microbial communities in coastal sediments are some of the richest and densest communities known and play a major role in global elemental cycles. The composition of these benthic communities, which mostly live sheltered within the cracks of grains, depends on the physicochemical characteristics of the sediment, a pattern that suggests strong environmental selection. Yet, individual sand grains also host a substantial number of rare taxa, which suggests local stochasticity. To test whether environmental selection dominates over stochasticity during the first stages of community assembly, we followed the succession of bacteria on individual sand grains in a microcosm experiment. Bacterial community composition on sand grains followed strikingly similar trajectories and converged over time: Vibrionaceae dominated within six hours, followed by Rhodobacteraceae and Alteromonadaceae after one day and, later, by Flavobacteriaceae and Saprospiraceae. We propose that reproducible community assembly emerges from the physical structure of grains, from high dispersal of the species pool, and from averaging communities across cracks. Sand grains may therefore function as a collection of smaller, semi-independent communities whose overall composition is more predictable than that of any individual crack. Our results also suggest that strong selection shapes the most abundant taxa while stochasticity rules the rare ones, and that microbial communities in coastal sediments might be more predictable than previously thought.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag380",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag380/9280263?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7340,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/ismeco/ycag380"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dc8a56df97fb6380063a091d9a62ae29200f8652e883232000b7dd5cc487a983",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b171d41a99493b8d1a6806f124e5ff5306a87dfad054d07c4738f86c6cff9aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "砂粒上の細菌群集の集合と生態遷移",
+    "abstract_ja": "要旨 沿岸堆積物における海洋微生物群集は、既知の群集の中でも最も豊かで高密度なものの一つであり、地球規模の元素循環において主要な役割を果たしている。主に粒間隙という遮蔽された環境に生息するこれらの底生群集の組成は、堆積物の物理化学的特性に依存しており、このパターンは強い環境選択を示唆している。しかし、個々の砂粒にも相当数の希少分類群が存在しており、これは局所的な確率性を示唆している。群集形成の初期段階において、環境選択が確率性よりも支配的であるかどうかを検証するため、我々はマイクロコスム実験を用いて、個々の砂粒上の細菌の遷移を追跡した。砂粒上の細菌群集組成は、驚くほど類似した軌跡を辿り、時間の経過とともに収束した。すなわち、6時間以内にビブリオ科が優占し、1日後にはロドバクター科とアルテロモナダ科が、それに続き、さらに後にはフラボバクテリウム科とサプロスピラ科が優占した。我々は、再現可能な群集形成が、粒の物理的構造、種プールの高い分散、および粒間隙にわたる群集の平均化から生じることを提案する。したがって、砂粒は、個々の粒間隙よりも全体の組成が予測しやすい、より小規模で半独立した群集の集合体として機能している可能性がある。また、我々の結果は、強い選択が最も豊富な分類群を形成する一方で、確率性が希少な分類群を支配しており、沿岸堆積物における微生物群集は従来考えられていたよりも予測可能である可能性を示唆している。"
+  },
+  {
+    "id": "10.1186/s40168-026-02559-7",
+    "title": "Multi-omic analysis reveals that polyamines alter G. vaginalis-induced cervicovaginal epithelial cell dysfunction",
+    "abstract": "Background\n                     An anaerobe-dominant, Lactobacillus-deplete cervicovaginal microbiome is associated with adverse reproductive outcomes. Gardnerella vaginalis, a cervicovaginal anaerobe, alters cervicovaginal epithelial cell function, resulting in immune activation and barrier breakdown. Host-microbial mechanisms inducing this epithelial dysfunction remain unknown.\n                  \n                     Results\n                     We show microbe-specific alterations in cervicovaginal epithelial cell metabolite profiles where G. vaginalis, but not Lactobacillus crispatus, increases polyamine biosynthesis. Pretreatment with polyamines (putrescine, spermidine and spermine) globally shifts G. vaginalis-induced transcriptomic profiles. Alterations in enzyme transcripts responsible for polyamine synthesis and catabolism provide evidence that G. vaginalis modifies polyamine biosynthesis. Polyamine-mediated transcriptomic changes include genes related to bacterial defense, inflammation, and epigenetic processes. Polyamines mitigate G. vaginalis-induced inflammatory responses through reduction of cytokines/chemokines and matrix metalloproteinases. In vitro transcriptional signatures positively correlated to existing human datasets.\n                  \n                     Conclusions\n                     The ability of cervicovaginal metabolites to alter microbe-mediated changes in epithelial cell function suggests that metabolite-microbe interactions are critical mediators of epithelial defense against a Lactobacillus-deplete microbiota.\n                     \nVideo Abstract",
+    "journal": "Microbiome",
+    "doi": "10.1186/s40168-026-02559-7",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02559-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7351,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=40168"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1186/s40168-026-02559-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "487f9b68c3f10c9f0ee75e6eacdc7437952dd43c2982492f03f2ad9013d1aec5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "326eba5141cd2b49146b6db424f5e03e0f04b176d4b91eec4ec93ecc752b72c7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチオミクス解析により、ポリアミンがG. vaginalis誘発性の子宮頸管・腟上皮細胞機能障害を変化させることが明らかになった。",
+    "abstract_ja": "背景\n                     嫌気性菌が優位でLactobacillusが枯渇した子宮頸管・腟内マイクロバイオームは、生殖機能への悪影響と関連している。子宮頸管・腟内の嫌気性菌であるGardnerella vaginalisは、子宮頸管・腟上皮細胞の機能を変化させ、その結果、免疫活性化とバリア機能の破綻を引き起こす。この上皮機能障害を誘発する宿主・微生物間のメカニズムは未だ解明されていない。\n                  \n                     結果\n                     本研究では、子宮頸管・腟上皮細胞の代謝物プロファイルにおいて、微生物特異的な変化が認められ、Lactobacillus crispatusとは異なりG. vaginalisがポリアミン生合成を亢進させることを示した。ポリアミン（プトレシン、スペルミジン、スペルミン）による前処理は、G. vaginalis誘導性のトランスクリプトームプロファイルを全体的にシフトさせた。ポリアミン合成および異化作用を担う酵素転写物の変化は、G. vaginalisがポリアミン生合成を修飾していることの証拠となる。ポリアミン介在性のトランスクリプトーム変化には、細菌防御、炎症、およびエピジェネティック過程に関連する遺伝子が含まれる。ポリアミンは、サイトカイン／ケモカインおよびマトリックスメタロプロテアーゼの減少を通じて、G. vaginalis誘導性の炎症反応を軽減する。in vitroにおける転写シグネチャーは、既存のヒトデータセットと正の相関を示した。\n                  \n                     結論\n                     子宮頸管・腟内代謝物が微生物介在性の上皮細胞機能変化を変化させる能力は、代謝物と微生物の相互作用が、Lactobacillus枯渇マイクロバイオータに対する上皮防御の重要な媒介因子であることを示唆している。\n                     \nビデオ抄録"
+  },
+  {
+    "id": "10.1038/s41467-026-80527-3",
+    "title": "Convergent evolution on RBA1 regulates Candidozyma auris host adaptation",
+    "abstract": "Candida auris is an emerging healthcare-associated fungal pathogen with a high propensity to colonize patients and the medical environment. Here, Doorley et al. show that clinical isolates from several C. auris lineages carry mutations in a transcription factor gene that enhance adhesion, biofilm production, and virulence.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80527-3",
+    "date": "2026-12-23",
+    "authors": "Jeffrey M. Rybak",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.nature.com/articles/s41467-026-80527-3",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/ncomms.rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7349,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.nature.com/ncomms.rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1038/s41467-026-80527-3"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ba701ae5f9fa927a8a1ab770c30b56333376866fd9a38358177dc0adab5fa334",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "45beb2506004156972642997809676f7974112fb0160d84e602df4fd561210b7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RBA1における収斂進化がCandidozyma aurisの宿主適応を制御する",
+    "abstract_ja": "Candida aurisは、患者や医療環境に定着しやすい、新興の医療関連真菌病原体である。本研究において、Doorleyらは、複数のC. auris系統由来の臨床分離株が、接着性、バイオフィルム形成、および病原性を増強する転写因子遺伝子の変異を有していることを示した。"
+  },
+  {
+    "id": "10.1038/s41564-026-02566-2",
+    "title": "Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations",
+    "abstract": "Malaria parasites evolve to overcome the protection provided by sickle cell trait, with this adaptation varying across Africa.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02566-2",
+    "date": "2026-12-23",
+    "authors": "Gavin Band",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02566-2",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7347,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1038/s41564-026-02566-2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bb0c4ec2e349065c90cc7ea97a17269bbd0d933bcbf63279d03f3f5b9788c700",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "10f0b38774d27e26cda9389d14145613fd3411f68d0be35c0390af10b4f16943",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:56:39.942749+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地理的変異がPlasmodium falciparumの鎌状赤血球症関連変異のバランス選択を駆動する",
+    "abstract_ja": "マラリア原虫は、鎌状赤血球形質による防御を克服するように進化しており、この適応様式はアフリカ各地で異なっている。"
   }
 ]
