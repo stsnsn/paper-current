@@ -444212,5 +444212,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヤマバクにおける体内および体外の腸内細菌叢と抗生物質耐性遺伝子の比較",
     "abstract_ja": "マウンテンタピール（Tapirus pinchaque）は、アンデス山脈に生息する絶滅危惧種のキーストーン種であり、残存個体数は2,500頭未満と推定されている。現地（野生）個体と飼育下（ex-situ）個体における食性の違いは、腸内微生物叢の組成に影響を及ぼし、それがひいては残存個体の消化、代謝、健康、および免疫に影響を与える可能性がある。本研究では、糞便試料を用いて、現地個体と飼育下個体における腸内微生物組成および抗生物質耐性遺伝子（ARG）の存在を比較した。また、抗生物質投与の時期に関連した、飼育下マウンテンタピールのアルファ多様性の経時的変化を評価した。現地個体6頭（6検体）および飼育下個体7頭（37検体）から得られた計43検体のマウンテンタピール糞便試料を、ショットガンメタゲノミクスを用いてシーケンシングした。ほとんどのアルファ多様性の比較において有意差は認められなかったが、古細菌のシンプソン多様性は現地個体において有意に高かった（p = 0.022）。現地個体と飼育下個体の試料間で、細菌および古細菌の群集組成と構造に有意な差が認められた（PERMANOVA Bacteria: Jaccard p = 0.0006999; Bray-Curtis p = 0.0006999; Archaea: Jaccard p = 0.009699; Bray-Curtis p = 0.0011）。存在量差解析により、飼育下試料において、反芻動物関連微生物群集でも報告されているいくつかの発酵性およびメタン生成性分類群の相対存在量が高いことが明らかになった。一方、現地個体では、毒性植物由来化合物の代謝能が報告されている分類群の存在量が増加していた。また、現地個体と飼育下個体では、Vibrio parahaemolyticus、Shigella flexneri、およびClostridioides difficileを含む、潜在的に病原性を有する分類群の相対存在量にも差が認められた。ARGの豊富さは両群間で有意な差は認められなかったが、試料は管理環境によってクラスターを形成しており、Jaccard（PERMANOVA p値 = 0.0006999）およびBray-Curtis PCoAs（PERMANOVA p値 = 0.0006999; Beta-dispersion p値 = 0.0196）の双方で同様の結果となった。総ARG存在量についても、群間で有意な差が認められた（Exact Wilcoxon-Mann–Whitney検定 p値 = 0.001165501）。さらに、検出された多くのARGは現地個体群または飼育下個体群のいずれか一方にのみ特有であり、一部のARGはマウンテンタピールに自然に存在する可能性が示唆された。本研究の結果は、管理環境に関連した腸内微生物叢の差異が、食性、抗生物質への曝露、および環境によって影響を受ける可能性があることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2015096",
+    "title": "Grassland saline-alkaline degradation-induced excessive trace element intake increased the abundance of potential pathogens in sheep feces",
+    "abstract": "IntroductionGrassland degradation is a major environmental problem, yet its effects on forage selection, mineral exposure, and fecal microbial profiles in grazing livestock remain poorly understood.MethodsWe conducted a 4-month field experiment to compare sheep grazing on undegraded grassland (UG) and severely saline-alkaline degraded grassland (SG). Twenty weight-matched sheep were randomly allocated to six plots across the two grassland types. Forage selection and nutrient and mineral intake were estimated using video-based foraging observations and monthly plant sampling, while endpoint fecal bacterial and fungal communities were characterized using 16S rRNA and ITS amplicon sequencing, respectively.ResultsCompared with UG, SG reshaped dietary plant composition and increased mineral intake, particularly Fe and Zn. SG was also associated with the enrichment of several potential pathogen-associated bacterial taxa and Aspergillus, together with a depletion of the potentially beneficial genus Parabacteroides. Fe and Zn intake were positively associated with the abundance of selected potential pathogen-associated taxa, whereas Fe and Na intake were associated with lower Parabacteroides abundance.DiscussionThese findings suggest that saline-alkaline grassland degradation may alter livestock forage utilization and mineral exposure, thereby contributing to changes in fecal microbial profiles. Incorporating livestock dietary exposure and fecal microbiota into degraded grassland management may improve the assessment of microbial risks in grazing ecosystems.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2015096",
+    "date": "2026-12-23",
+    "authors": "Ling Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2015096",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "Aspergillus",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7318,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2015096"
+    ],
+    "translation": {
+      "title": {
+        "hash": "69aca518580aa1aaf5311148c6eb03f6207dd82e286abca8f35d5958c5d2f853",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b38f0ac60f07ee4ccf586d11c40a5123d294981e1947772f3520c36e6aedc1a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "草原の塩基性・アルカリ性分解により誘発された微量元素の過剰摂取は、ヒツジの糞便中における潜在的病原体の存在量を増加させた。",
+    "abstract_ja": "はじめに草原の劣化は重大な環境問題であるが、放牧家畜における飼料選択、ミネラル曝露、および糞便微生物プロファイルへの影響については、依然として十分に解明されていない。方法未劣化の草原（UG）および重度の塩類・アルカリ性劣化草原（SG）で放牧する羊を対象に、4か月間の野外実験を実施した。体重を一致させた20頭の羊を、2種類の草原タイプにわたる6つの区画に無作為に割り当てた。飼料選択ならびに栄養素およびミネラルの摂取量は、ビデオによる採食観察と月次の植物サンプリングを用いて推定し、エンドポイントである糞便中の細菌および真菌群集は、それぞれ16S rRNAおよびITSアンプリコンシーケンシングを用いて特性評価した。結果UGと比較して、SGでは飼料植物の組成が変化し、ミネラル摂取量、特にFeおよびZnの摂取量が増加した。また、SGではいくつかの潜在的な病原体関連細菌分類群およびAspergillusの増加が認められ、一方で潜在的に有益なParabacteroides属の減少が認められた。FeおよびZnの摂取量は、特定の潜在的な病原体関連分類群の存在量と正の相関を示したが、FeおよびNaの摂取量はParabacteroides属の存在量の低下と関連していた。考察これらの知見は、塩類・アルカリ性草原の劣化が家畜の飼料利用およびミネラル曝露を変化させ、それによって糞便微生物プロファイルの変化に寄与する可能性を示唆している。劣化草原の管理に家畜の飼料曝露および糞便微生物叢を組み込むことで、放牧生態系における微生物リスクの評価を改善できる可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2020129",
+    "title": "Biodegradation of residual hydrocarbons in model produced water by a bacterial consortium immobilized on carriers",
+    "abstract": "IntroductionProduced water generated during oil production contains free, emulsified and dissolved hydrocarbons that are difficult to remove using single-stage treatment approaches. In this study, we developed a system of an immobilized hydrocarbon-oxidizing bacterial consortium for hydrocarbon removal from model produced water through carrier-assisted hydrocarbon retention and biodegradation.MethodsSixteen carrier materials were screened for sorption capacity, surface structure, and ability to support microbial biofilm formation. Based on these criteria, birch activated carbon, zeolite, and polyurethane foam were selected as complementary carriers for immobilization. Nine aerobic hydrocarbon-oxidizing bacterial strains were evaluated for growth characteristics, environmental tolerance, surface-active properties, and diesel fuel degradation. The final consortium, consisting of Ectopseudomonas guguanensis G3, Pseudomonas kielensis TG21, Rhodococcus erythropolis HO-KS22, and Rhodococcus fascians TG39, was used for hydrocarbon removal experiments.ResultsThis consortium showed a reduction in surface tension and interfacial tension, indicating pronounced production of surface-active metabolites. In a static model simulating hydrocarbon-contaminated produced water using diesel fuel as a hydrocarbon source, the immobilized consortium reduced carrier-associated hydrocarbon concentrations by approximately 50% over 31 days of cultivation, while maintaining hydrocarbon levels in the liquid phase below the detection limit. Changes in the alkane profiles further supported the occurrence of biodegradation of retained hydrocarbons.DiscussionThe developed immobilized system represents a promising basis for further scale-up toward filtration flow prototypes and validation using real produced water.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2020129",
+    "date": "2026-12-23",
+    "authors": "Tamara Nazina",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2020129",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7319,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2020129"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7847f9966cf56fce0352a8692b92113d75c92cf54f53a9a4cabcbe97589484a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fabd5d9fcd83a88b4ff2e2ab30d753cacc3718b21492b122671ff6b075a2d350",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "担体に固定化した細菌コンソーシアムによるモデル生成水中の残留炭化水素の生分解",
+    "abstract_ja": "はじめに石油生産過程で生成される生産水には、単段処理法では除去が困難な遊離、乳化、および溶解炭化水素が含まれている。本研究では、担体補助型の炭化水素保持および生分解を通じて、モデル生産水から炭化水素を除去するための、固定化炭化水素酸化細菌コンソーシアムシステムを開発した。方法16種類の担体材料について、吸着容量、表面構造、および微生物バイオフィルム形成能を評価した。これらの基準に基づき、白樺活性炭、ゼオライト、およびポリウレタンフォームを固定化用の相補的担体として選定した。9種類の好気性炭化水素酸化細菌株について、増殖特性、環境耐性、界面活性特性、およびディーゼル燃料分解能を評価した。最終的に、Ectopseudomonas guguanensis G3、Pseudomonas kielensis TG21、Rhodoococcus erythropolis HO-KS22、およびRhodoococcus fascians TG39からなるコンソーシアムを炭化水素除去実験に用いた。結果このコンソーシアムは表面張力および界面張力の低下を示し、顕著な界面活性代謝物の生成が認められた。ディーゼル燃料を炭化水素源として用い、炭化水素で汚染された生産水を模擬した静的モデルにおいて、固定化コンソーシアムは31日間の培養で担体由来の炭化水素濃度を約50%低減させるとともに、液相中の炭化水素濃度を検出限界以下に維持した。アルカンプロファイルの変化は、保持された炭化水素の生分解の発生をさらに裏付けるものであった。考察開発した固定化システムは、ろ過フローのプロトタイプ化や、実際の生産水を用いた検証に向けたさらなるスケールアップのための有望な基盤となる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1988755",
+    "title": "Evolution of Staphylococcus aureus resistance to a Rountreeviridae phage associated with disruption of tarS and a novel regulatory mutation in arlR",
+    "abstract": "IntroductionBacteriophage resistance remains a major obstacle to phage therapy. While resistance mechanisms in Staphylococcus aureus have been widely investigated, those associated with virulent Rountreeviridae phages are less understood. This study examined the genetic and phenotypic changes associated with S. aureus resistance to a Rountreeviridae phage.MethodsBacteriophage-insensitive mutants (BIMs) were obtained through co-cultivation of S. aureus SA436rcpcm with phage vB_SauP-436A1 in nine independent experiments. Whole-genome sequencing was performed on the parental strain, BIMs, and time-course samples; RNA-seq was performed for the arlR mutant. Phenotypic characterization included adsorption assay, growth rates, biofilm formation, and antibiotic susceptibility profiling.ResultsResistance emerged rapidly and was associated with two recurrent mutations: a tarS frameshift (c.1285delA, p.Ile429fs) and an arlR missense mutation (c.110G > A, p.Gly37Asp). Both mutants showed markedly reduced phage adsorption. The tarS mutation is consistent with impaired TarS-mediated β-GlcNAc modification of wall teichoic acid (WTA), whereas the arlR mutation was accompanied by increased tarM expression. These findings suggest that both mutations may alter WTA glycosylation, although changes in WTA glycoform composition were not directly measured. The mutants differed in growth: the tarS mutant showed only a slight reduction, whereas the arlR mutant exhibited a more pronounced growth defect. No significant differences in biofilm formation or antibiotic susceptibility were detected.DiscussionThe rapid selection of resistant variants through distinct genetic changes, with limited effects on the phenotypic traits examined, highlights potential limitations of Rountreeviridae phages as standalone therapeutic agents. These findings improve our understanding of genetic and regulatory factors underlying phage resistance and may inform rational phage therapy design.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1988755",
+    "date": "2026-12-23",
+    "authors": "E. Shitikov",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1988755",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7320,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1988755"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0ab44b824b1493c7c21f21806532ea980012dd64bce1006772fb5dc2e21e0dec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "70e34c280446f7c2d12e079aa76fd10d69783666613bb8efec2226b19a071639",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "tarSの破壊およびarlRの新規調節変異に関連するRountreeviridaeファージに対する黄色ブドウ球菌の耐性の進化",
+    "abstract_ja": "はじめにバクテリオファージ耐性は、ファージ療法における主要な障壁であり続けている。黄色ブドウ球菌（Staphylococcus aureus）における耐性機構は広く研究されてきたが、強毒性のRountreeviridaeファージに関連する耐性機構についてはあまり解明されていない。本研究では、Rountreeviridaeファージに対するS. aureusの耐性に伴う遺伝的および表現型的な変化を検討した。方法バクテリオファージ非感受性変異株（BIM）を、S. aureus SA436rcpcmとファージvB_SauP-436A1の共培養により、9回の独立した実験を通じて作製した。親株、BIM、および経時的サンプルに対して全ゲノムシーケンシングを行い、arlR変異株に対してはRNA-seqを実施した。表現型特性解析には、吸着アッセイ、増殖速度、バイオフィルム形成、および抗生物質感受性プロファイリングを含めた。結果耐性は急速に出現し、tarSフレームシフト（c.1285delA, p.Ile429fs）とarlRミスセンス変異（c.110G > A, p.Gly37Asp）という2つの反復変異に関連していた。両変異株ともに、ファージ吸着が著しく低下していた。tarS変異は、TarS介在性の壁テイコ酸（WTA）のβ-GlcNAc修飾の障害と一致していたが、arlR変異にはtarM発現の増加が伴っていた。これらの知見は、WTAグリコフォーム組成の変化は直接測定されていないものの、両変異がWTAの糖鎖付加を変化させる可能性を示唆している。変異株間では増殖性に差が認められ、tarS変異株ではわずかな低下にとどまったのに対し、arlR変異株ではより顕著な増殖障害が認められた。バイオフィルム形成や抗生物質感受性に有意な差は検出されなかった。考察異なる遺伝的変化を通じて耐性変異が急速に選択され、かつ検討した表現型形質への影響が限定的であったことは、単独の治療剤としてのRountreeviridaeファージの潜在的な限界を浮き彫りにしている。これらの知見は、ファージ耐性の根底にある遺伝的および調節的因子に関する理解を深めるものであり、合理的なファージ療法の設計に寄与する可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2058823",
+    "title": "Efficacy and safety of 7-day vonoprazan-based regimens for Helicobacter pylori eradication: a meta-analysis of randomized controlled trials",
+    "abstract": "BackgroundSeven-day vonoprazan-based regimens may reduce treatment burden, but their eradication efficacy relative to 14-day regimens is uncertain.MethodsWe searched six databases through October 15, 2026, for randomized trials comparing these regimens for Helicobacter pylori eradication. We pooled risk ratios (RRs) and eradication risk differences (RDs) with 95% confidence intervals (CIs) using random-effects models.ResultsSeventeen trials included 4,249 participants. Overall eradication did not differ significantly in intention-to-treat (ITT) analysis (RR 1.03, 95% CI 0.98–1.07; RD +2.31 percentage points, 95% CI −1.37 to +6.00) or per-protocol (PP) analysis (RR 1.00, 95% CI 0.96–1.03; RD −0.12 points, 95% CI −3.28 to +3.04). In exploratory analyses, ITT eradication favored 7-day therapy when all 14-day arms used a proton pump inhibitor or a lower daily vonoprazan dose (RR 1.06, 95% CI 1.02–1.10), with an inconclusive PP estimate. When at least one 14-day arm used the same daily vonoprazan dose, both analyses favored 14 days (ITT RR 0.94, 95% CI 0.90–0.98; PP RR 0.94, 95% CI 0.90–0.97). In three trials with identical drugs, doses and dosing frequencies, 7-day therapy yielded lower eradication (ITT RD −8.35 points; PP RD −9.37 points). Seven-day regimens had fewer adverse events (RR 0.66, 95% CI 0.52–0.84) and higher adherence in the trials (RR 1.05, 95% CI 1.01–1.08).ConclusionsWhen the drugs, doses and dosing schedules are identical, the available trials favor 14 days for eradication. If tolerability threatens completion, discuss a specifically evaluated shorter regimen, explain the potential loss of efficacy and confirm eradication after treatment.Systematic Review Registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261551927, identifier: CRD420261551927.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2058823",
+    "date": "2026-12-23",
+    "authors": "Changqing Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2058823",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7321,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2058823"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6f440298cadeb6a8fb62d57fefe41f0144b9776fc38895eee09b1c96f715e760",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3239049e143dace69c38a9f2527df1faff5b100c4d7c070cb8c1c7e3e71bd45f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:32:44.679601+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘリコバクター・ピロリ除菌におけるボノプラザン系7日間投与レジメンの有効性と安全性：ランダム化比較試験のメタ解析",
+    "abstract_ja": "背景7日間のボノプラザンベースのレジメンは治療負担を軽減し得るが、14日間レジメンに対する除菌効果は不確実である。方法2026年10月15日までの6つのデータベースを対象に、ヘリコバクター・ピロリの除菌におけるこれらのレジメンを比較したランダム化試験を検索した。ランダム効果モデルを用いて、リスク比（RR）および95%信頼区間（CI）を伴う除菌リスク差（RD）を統合した。結果17件の試験に4,249名の参加者が組み入れられた。全体の除菌率は、意図的治療（ITT）解析（RR 1.03, 95% CI 0.98–1.07; RD +2.31パーセントポイント, 95% CI −1.37～+6.00）およびプロトコル別（PP）解析（RR 1.00, 95% CI 0.96–1.03; RD −0.12ポイント, 95% CI −3.28～+3.04）において有意な差は認められなかった。探索的解析では、すべての14日間群でプロトンポンプ阻害薬またはより低用量のボノプラザンを使用していた場合、ITT除菌率は7日間療法でより高く（RR 1.06, 95% CI 1.02–1.10）、PP解析の結果は判定不能であった。少なくとも1つの14日間群で同一のボノプラザン用量が使用されていた場合、両解析ともに14日間療法が支持された（ITT RR 0.94, 95% CI 0.90–0.98; PP RR 0.94, 95% CI 0.90–0.97）。薬剤、用量および投与回数が同一であった3件の試験では、7日間療法による除菌率がより低かった（ITT RD −8.35ポイント; PP RD −9.37ポイント）。試験において、7日間レジメンは有害事象が少なく（RR 0.66, 95% CI 0.52–0.84）、アドヒアランスが高かった（RR 1.05, 95% CI 1.01–1.08）。結論薬剤、用量および投与スケジュールが同一である場合、利用可能な試験では14日間療法が除菌に有利である。忍容性が治療完了の妨げとなる場合は、具体的に評価されたより短期間のレジメンについて検討し、有効性低下の可能性について説明した上で、治療後の除菌を確認すること。システマティックレビュー登録https://www.crd.york.ac.uk/PROSPERO/view/CRD420261551927, 識別子: CRD420261551927."
   }
 ]
