@@ -444491,5 +444491,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヘリコバクター・ピロリ除菌におけるボノプラザン系7日間投与レジメンの有効性と安全性：ランダム化比較試験のメタ解析",
     "abstract_ja": "背景7日間のボノプラザンベースのレジメンは治療負担を軽減し得るが、14日間レジメンに対する除菌効果は不確実である。方法2026年10月15日までの6つのデータベースを対象に、ヘリコバクター・ピロリの除菌におけるこれらのレジメンを比較したランダム化試験を検索した。ランダム効果モデルを用いて、リスク比（RR）および95%信頼区間（CI）を伴う除菌リスク差（RD）を統合した。結果17件の試験に4,249名の参加者が組み入れられた。全体の除菌率は、意図的治療（ITT）解析（RR 1.03, 95% CI 0.98–1.07; RD +2.31パーセントポイント, 95% CI −1.37～+6.00）およびプロトコル別（PP）解析（RR 1.00, 95% CI 0.96–1.03; RD −0.12ポイント, 95% CI −3.28～+3.04）において有意な差は認められなかった。探索的解析では、すべての14日間群でプロトンポンプ阻害薬またはより低用量のボノプラザンを使用していた場合、ITT除菌率は7日間療法でより高く（RR 1.06, 95% CI 1.02–1.10）、PP解析の結果は判定不能であった。少なくとも1つの14日間群で同一のボノプラザン用量が使用されていた場合、両解析ともに14日間療法が支持された（ITT RR 0.94, 95% CI 0.90–0.98; PP RR 0.94, 95% CI 0.90–0.97）。薬剤、用量および投与回数が同一であった3件の試験では、7日間療法による除菌率がより低かった（ITT RD −8.35ポイント; PP RD −9.37ポイント）。試験において、7日間レジメンは有害事象が少なく（RR 0.66, 95% CI 0.52–0.84）、アドヒアランスが高かった（RR 1.05, 95% CI 1.01–1.08）。結論薬剤、用量および投与スケジュールが同一である場合、利用可能な試験では14日間療法が除菌に有利である。忍容性が治療完了の妨げとなる場合は、具体的に評価されたより短期間のレジメンについて検討し、有効性低下の可能性について説明した上で、治療後の除菌を確認すること。システマティックレビュー登録https://www.crd.york.ac.uk/PROSPERO/view/CRD420261551927, 識別子: CRD420261551927."
+  },
+  {
+    "id": "10.3389/fmicb.2026.2036903",
+    "title": "Characterization of experimental pneumonic plague in domesticated ferrets",
+    "abstract": "IntroductionThe development of a ferret model for pneumonic plague provides a robust translational platform to investigate the pathogenesis of and medical countermeasures against Yersinia pestis. While non-human primate (NHP) models have been the historical higher-order benchmark for human disease due to their close phylogenetic relationship and immune system similarity, the ferret model offers a complementary approach. It balances physiological relevance with improved accessibility, reduced cost, and decreased logistical constraints.MethodsIn this study, we exposed domesticated ferrets to aerosolized Y. pestis CO92 and determined the LD50. We observed the ferrets for 21 days, obtained serial blood collections, weights, temperature, radiographs, and clinical signs. We analyzed tissue samples to determine bacterial burden, dissemination, pathology, and histology. Finally, to study inflammation and immune responses, we measured select cytokines/chemokines in tissue homogenates.ResultsDomesticated ferrets are susceptible to inhalation of aerosolized Y. pestis CO92 and recapitulate key clinical and pathological features of human plague, including acute febrile illness, lymphadenopathy, systemic dissemination, and pulmonary involvement. Disease progression is characterized by rapid bacterial replication, dysregulated host immune responses, and multi-organ pathology.DiscussionWhile NHP models will remain valuable for confirmatory and/or pivotal translational studies, the ferret plague model could be an important alternative tool for elucidating mechanisms of plague pathogenesis and for the preclinical evaluation of vaccines and antimicrobial agents. When considered alongside NHP models, ferrets are a species that bridges critical gaps between small animal studies (i.e., mice and rats) and human clinical outcomes, strengthening the overall translational pipeline.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2036903",
+    "date": "2026-12-23",
+    "authors": "S. I. Ruiz",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2036903",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7322,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2036903"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eba9e95522131deec7444a284bd25b35dbbe51d7435693a6af62ef37c8c7d71f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c59a7f0e011323445af2e31ed446b45bfe491884a8fb6c4ab8d93552a6559867",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "家畜フェレットにおける実験的肺ペストの特性解析",
+    "abstract_ja": "はじめに肺ペストのフェレットモデルの開発は、Yersinia pestisの病態形成および医学的対抗策を研究するための強固なトランスレーショナルプラットフォームを提供する。非ヒト霊長類（NHP）モデルは、その密接な系統的関係と免疫系の類似性から、従来、ヒト疾患の高次ベンチマークとされてきたが、フェレットモデルは補完的なアプローチを提供する。本モデルは、生理学的関連性と、アクセシビリティの向上、コストの削減、およびロジスティクス上の制約の軽減を両立させている。方法本研究では、飼育下のフェレットにエアロゾル化したY. pestis CO92を曝露させ、LD50を決定した。フェレットを21日間観察し、経時的な採血、体重、体温、X線写真、および臨床徴候を記録した。組織検体を分析し、細菌量、播種、病理学的所見、および組織学的所見を評価した。最後に、炎症および免疫応答を調べるため、組織ホモジネート中の特定のサイトカイン／ケモカインを測定した。結果飼育下のフェレットはエアロゾル化したY. pestis CO92の吸入に対して感受性を示し、急性発熱性疾患、リンパ節腫大、全身性播種、および肺病変を含む、ヒトペストの主要な臨床的・病理学的特徴を再現した。疾患の進行は、急速な細菌複製、宿主免疫応答の調節不全、および多臓器病変を特徴とする。考察NHPモデルは確定診断および／または極めて重要なトランスレーショナル研究において引き続き有用であるが、フェレットペストモデルは、ペストの病態形成機序の解明や、ワクチンおよび抗菌薬の前臨床評価における重要な代替ツールとなり得る。NHPモデルと併せて検討すると、フェレットは小動物研究（すなわちマウスおよびラット）とヒトの臨床転帰との間の決定的なギャップを埋める種であり、トランスレーショナルパイプライン全体を強化するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1975995",
+    "title": "Gut microbiota-derived phenylacetylglutamine aggravates renal fibrosis through sterol carrier protein 2-associated cholesterol imbalance and hedgehog signaling",
+    "abstract": "BackgroundPhenylacetylglutamine (PAGln), a gut microbial–host co-metabolite that accumulates in chronic kidney disease (CKD), has been associated with adverse clinical outcomes. Its renal cellular targets and contribution to tubulointerstitial fibrosis remain incompletely defined. We investigated whether PAGln aggravates renal injury through sterol carrier protein 2 (SCP2)-associated cholesterol dysregulation.Materials and methodsUntargeted serum metabolomics was performed in 15 CKD patients and 15 clinical comparison participants. PAGln was administered to sham-operated or unilateral ureteral obstruction (UUO) mice at 50 mg/kg intraperitoneally once daily for 14 days. Transforming growth factor-β1 (TGF-β1)-stimulated HK-2 cells and a separate basal-condition experiment were used to assess tubular responses. Limited proteolysis–small molecule mapping (LiP-SMap), docking with the experimentally determined human SCP2 structure 1QND, surface plasmon resonance (SPR), and SCP2 overexpression were combined with measurements of inflammation, fibrosis-related markers, lipid accumulation and cholesterol content.ResultsSerum PAGln relative abundance was higher in CKD. PAGln aggravated fibrotic injury and inflammation in UUO mice. In sham-operated mice, PAGln elicited inflammatory and selected transcriptional responses, while protein analyses found no significant changes in collagen I, α-smooth muscle actin (α-SMA) or E-cadherin protein. In TGF-β1-stimulated HK-2 cells, PAGln reduced SCP2 expression and increased cholesterol accumulation, Hedgehog pathway protein expression and fibrotic responses. SPR detected a concentration-dependent PAGln–SCP2 interaction with an apparent dissociation constant (KD) of 21.4 μM. Restoring SCP2 expression attenuated the cellular cholesterol and fibrotic phenotypes. PAGln alone did not significantly alter basal SCP2 protein expression.ConclusionPAGln aggravates injury-associated renal fibrosis and interacts with SCP2 in vitro. The accompanying cholesterol dysregulation and attenuation of cellular responses by SCP2 restoration identify SCP2 as a functional component of the renal response to PAGln.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1975995",
+    "date": "2026-12-23",
+    "authors": "Mingjia Gu",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1975995",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7323,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1975995"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c6d72c113cf77f149aadf4cf8f8200060f56264e4aa8102c8b100af3182ae92d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a7f41e3651e50f317e12b9554b18cc22fc38d07866be79af1d527a690be65139",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌叢由来のフェニルアセチルグルタミンは、ステロール輸送体タンパク質2関連コレステロールの不均衡およびヘッジホッグシグナル伝達を介して腎線維化を増悪させる。",
+    "abstract_ja": "背景慢性腎臓病（CKD）において蓄積する腸内細菌－宿主共代謝産物であるフェニルアセチルグルタミン（PAGln）は、臨床的な不良転帰との関連が指摘されている。その腎細胞標的および尿細管間質線維化への寄与については、いまだ十分に解明されていない。本研究では、PAGlnがステロール輸送体タンパク質2（SCP2）関連のコレステロール調節異常を介して腎障害を増悪させるか否かを検討した。材料および方法CKD患者15例および臨床比較被験者15例を対象に、非標的型血清メタボロミクス解析を実施した。偽手術群または片側性尿管閉塞（UUO）マウスに対し、PAGlnを50 mg/kgで1日1回、腹腔内投与し14日間継続した。尿細管反応の評価には、トランスフォーミング増殖因子-β1（TGF-β1）刺激HK-2細胞および別の基礎条件下実験を用いた。限定プロテアーゼ分解－低分子化合物マッピング（LiP-SMap）、実験的に決定されたヒトSCP2構造1QNDとのドッキング、表面プラズモン共鳴（SPR）、およびSCP2過剰発現を、炎症、線維化関連マーカー、脂質蓄積およびコレステロール含有量の測定と組み合わせて解析した。結果血清中PAGlnの相対存在量は、CKD患者において高かった。PAGlnはUUOマウスにおいて線維化障害および炎症を増悪させた。偽手術マウスでは、PAGlnが炎症性および選択的な転写応答を惹起したが、タンパク質解析ではコラーゲンI、α-平滑筋アクチン（α-SMA）、またはE-カドヘリンタンパク質に有意な変化は認められなかった。TGF-β1刺激HK-2細胞において、PAGlnはSCP2発現を低下させ、コレステロール蓄積、ヘッジホッグ経路タンパク質発現、および線維化反応を増加させた。SPRにより、見かけの解離定数（KD）21.4 μMの濃度依存的なPAGln–SCP2相互作用が検出された。SCP2発現の回復は、細胞のコレステロールおよび線維化表現型を軽減させた。PAGln単独では、基礎的なSCP2タンパク質発現に有意な変化は認められなかった。結論PAGlnは障害に伴う腎線維化を増悪させ、in vitroにおいてSCP2と相互作用する。それに伴うコレステロール調節異常およびSCP2回復による細胞応答の減弱は、SCP2がPAGlnに対する腎応答の機能的構成要素であることを示している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1998988",
+    "title": "Fungal community dynamics during the fermentation of Coffea arabica cv. Catuaí across three harvest seasons",
+    "abstract": "IntroductionCoffee fermentation is a dynamic microbial process influencing mucilage degradation and the development of flavor precursors. Although yeasts have been recognized as key fermentative microorganisms, little is known about their role in long-term stability of fungal community assembly across harvest seasons. This study evaluated the dynamics of fungal communities during the fermentation of Coffea arabica L. cv. Catuaí across three harvest seasons (2022–2023, 2024–2025, 2025–2026) in the Panamanian highlands.MethodsA total of 279 samples were characterized by ITS2 metabarcoding. Fungal community composition, temporal succession, turnover, yeast prevalence, and physicochemical variables were assessed using Bray-Curtis dissimilarities, principal coordinates analysis (PCoA), non-metric multidimensional scaling (NMDS), distance-based redundancy analysis (db-RDA), and permutation-based statistical tests.ResultsFungal communities shifted from heterogeneous fruit-associated assemblages toward yeast-dominated communities during fermentation. Despite interannual variation, Hanseniaspora dominated Seasons-II and -III, whereas Season-I showed greater contributions from Cystofilobasidium and Pichia. The prevalences of Torulaspora, Scheffersomyces and Kurtzmaniella also varied among seasons. Community composition showed descriptive separation among harvest seasons, while independent temporal analyses revealed significant changes in fungal community composition within each season. Temporal turnover showed descriptively higher community shift during the early fermentation stages. Environmental associations varied among seasons: internal temperature was associated with community composition in Season-I, whereas pH and external temperature were significant explanatory variables in Season-III.DiscussionSpontaneous fermentation during the artisanal coffee processing studied in the present work exhibited recurrent pattern of ecological succession despite substantial interannual variation in fungal community composition. These findings highlight the importance of considering seasonal variability and physicochemical conditions when investigating fungal community assembly and provide an ecological basis for future studies aimed at improving fermentation management and selecting candidate yeast strain for specialty coffee production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1998988",
+    "date": "2026-12-23",
+    "authors": "Catherina Caballero-George",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1998988",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "microbial",
+        "microorganism",
+        "microorganisms",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7324,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.1998988"
+    ],
+    "translation": {
+      "title": {
+        "hash": "062415f6a1baf4822c4eda1ee8aa8ad4e56050651170cc18507879cc237e9ad2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "82173f6ca96f8a2381f28690ee0f9b497847a02af59918e502752d9ffc48769d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "3つの収穫期におけるCoffea arabica cv. Catuaíの発酵過程における菌群動態",
+    "abstract_ja": "はじめにコーヒーの発酵は、粘液質の分解や風味前駆体の生成に影響を及ぼす動的な微生物プロセスである。酵母は主要な発酵微生物として認識されてきたが、収穫期をまたぐ真菌群集形成の長期安定性におけるその役割については、ほとんど解明されていない。本研究では、パナマ高地におけるCoffea arabica L. cv. Catuaíの発酵過程において、3つの収穫期（2022–2023年、2024–2025年、2025–2026年）にわたる真菌群集の動態を評価した。方法計279検体をITS2メタバーコーディングにより特性評価した。真菌群集組成、時間的遷移、ターンオーバー、酵母の優占度、および物理化学的変数を、Bray-Curtis非類似度、主成分分析（PCoA）、非計量多次元尺度構成法（NMDS）、距離ベース冗長性分析（db-RDA）、および置換法に基づく統計検定を用いて評価した。結果発酵過程において、真菌群集は不均一な果実関連群集から酵母優位の群集へと移行した。年変動はあるものの、シーズンIIおよびIIIではHanseniasporaが優占した一方、シーズンIではCystofilobasidiumおよびPichiaの寄与がより大きかった。Torulaspora、Scheffersomyces、およびKurtzmaniellaの優占度もシーズン間で変動した。群集組成は収穫期間で記述的な分離を示したが、独立した時間的解析では、各シーズン内で真菌群集組成に有意な変化が認められた。時間的ターンオーバーでは、発酵初期段階において記述的に高い群集シフトが認められた。環境との関連性はシーズン間で異なり、シーズンIでは内部温度が群集組成に関連していたのに対し、シーズンIIIではpHおよび外部温度が有意な説明変数となった。考察本研究で検討した小規模コーヒー加工における自然発酵では、真菌群集組成に著しい年変動があるにもかかわらず、生態学的遷移の反復的なパターンが認められた。これらの知見は、真菌群集形成を調査する際に季節変動や物理化学的条件を考慮することの重要性を強調するものであり、発酵管理の改善やスペシャルティコーヒー生産に向けた酵母候補株の選定を目的とした今後の研究に生態学的根拠を提供するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034247",
+    "title": "Compositional and functional characterization of the fecal, oral, and vaginal microbiomes in a cohort of reproductive-aged parous women residing in northwest China",
+    "abstract": "BackgroundThe human microbiome is strongly structured by anatomical niche, yet most studies examine body sites in isolation or across separate cohorts, leaving the degree of within-host coupling among cohabiting microbial communities incompletely characterized. Here, we systematically compared the fecal, oral, and vaginal microbiota sampled simultaneously from the same individuals.MethodsTri-site samples were collected from 109 reproductive-aged women. Taxonomic and functional profiles were generated using shotgun metagenomics (MetaPhlAn 4 and HUMAnN 4). Alpha and beta diversity, unsupervised clustering, and EnvFit analysis were used to characterize community structure; niche-enriched taxa and pathways were identified by the Wilcoxon signed-rank test and confirmed with MaAsLin2. Cross-niche correlations were evaluated using multiple-testing correction and sensitivity analyses restricted to co-detected non-zero taxa.ResultsA total of 14 phyla, 231 genera, and 796 species were identified. Communities were strongly segregated by niche at both the taxonomic (genus-level R2 = 0.53; species-level, R2 = 0.38) and functional (R2 = 0.68) levels (all P  0.05). Notably, despite anatomical continuity, virtually no cross-niche taxonomic correlations survived multiple corrections, and the two surviving associations were nullified when analyses were restricted to non-zero co-detected subsets, indicating independent community assembly among the three niches.ConclusionOur study revealed that the fecal, oral, and vaginal microbiomes are governed primarily by local niche conditions rather than by shared host factors or measurable inter-site microbial exchange in healthy parous women with reproductive-age. These within-subject data provide a reference framework for future studies of multi-site microbiome research and mucosal microbial transmission, as well as underscore the need to account for structural zeros when testing cross-niche associations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034247",
+    "date": "2026-12-23",
+    "authors": "Fang Wang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034247",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7325,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034247"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49dda3edb2eb92b6de11cab25106253459394438e28369faef4ec46cdd24a0a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "17f053ddfd48b6015b47d550ea72a363fb98f1db9973a22c33725ecffc2b36ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:36:18.467218+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国北西部在住の生殖可能年齢の経産婦コホートにおける糞便、口腔、および腟内マイクロバイオームの組成的・機能的特性解析",
+    "abstract_ja": "背景ヒトマイクロバイオームは解剖学的ニッチによって強く構造化されているが、ほとんどの研究では身体部位を単独で、あるいは個別のコホートにわたって調査しており、共存する微生物コミュニティ間の宿主内カップリングの程度は十分に解明されていない。本研究では、同一個人から同時に採取した糞便、口腔、および腟の微生物叢を系統的に比較した。方法生殖可能年齢の女性109名から3部位のサンプルを採取した。分類学的および機能的プロファイルは、ショットガンメタゲノミクス（MetaPhlAn 4およびHUMAnN 4）を用いて作成した。コミュニティ構造の特性評価には、アルファ多様性およびベータ多様性、教師なしクラスタリング、およびEnvFit解析を用いた。ニッチ濃縮された分類群およびパスウェイはウィルコクソン符号付き順位検定により同定し、MaAsLin2で確認した。ニッチ間相関は、多重検定補正および、共検出された非ゼロ分類群に限定した感度解析を用いて評価した。結果計14門、231属、796種が同定された。コミュニティは、分類学的レベル（属レベル R2 = 0.53、種レベル R2 = 0.38）および機能的レベル（R2 = 0.68）の双方において、ニッチによって強く分離されていた（すべて P < 0.05）。特筆すべきは、解剖学的連続性があるにもかかわらず、複数の補正を経てもニッチ間の分類学的相関はほとんど認められず、非ゼロの共検出サブセットに限定して解析を行ったところ、残った2つの関連性は消失したことから、3つのニッチ間で独立したコミュニティ形成が行われていることが示された。結論本研究により、生殖可能年齢の健康な経産婦において、糞便、口腔、および腟のマイクロバイオームは、共通の宿主因子や測定可能な部位間微生物交換ではなく、主に局所的なニッチ条件によって制御されていることが明らかになった。これらの被験者内データは、多部位マイクロバイオーム研究および粘膜微生物伝播に関する今後の研究の参照枠組みを提供するとともに、ニッチ間関連性の検定において構造的ゼロを考慮する必要性を強調するものである。"
   }
 ]
