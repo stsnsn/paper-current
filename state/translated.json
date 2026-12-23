@@ -444980,5 +444980,212 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "地理的変異がPlasmodium falciparumの鎌状赤血球症関連変異のバランス選択を駆動する",
     "abstract_ja": "マラリア原虫は、鎌状赤血球形質による防御を克服するように進化しており、この適応様式はアフリカ各地で異なっている。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag382",
+    "title": "Transformation of plasmid DNA into Prochlorococcus via electroporation",
+    "abstract": "AbstractProchlorococcus is the most numerically abundant photosynthetic organism in the oceans and plays a role in global carbon cycling. Despite its ecological significance and the availability of over a thousand assembled genomes, progress in understanding gene function has been limited by the lack of genetic tools. Here, we report a reproducible electroporation-based protocol to introduce replicative plasmids into two strains of Prochlorococcus representing different ecotypes: MED4 (high-light adapted) and MIT9313 (low-light adapted). Using plasmids carrying a spectinomycin resistance cassette, we achieved transformation in ~33% of MED4 and ~10% of MIT9313 attempts, with greatest success when electroporating cells in late exponential phase. Transformed cells retained plasmids and expressed resistance genes, demonstrating functional uptake and gene expression. We also delivered a modified 13 kb plasmid carrying a CRISPR-Cpf1 system into MED4. While no targeted edits were observed, cpf1 and specR were expressed, indicating successful delivery of large constructs and active transcription. These findings represent a key step toward genetic manipulation of Prochlorococcus, enabling future optimization of gene editing approaches and deeper functional analysis of its vast and largely uncharacterized pangenome.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag382",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag382/9280262?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Prochlorococcus"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "pangenom",
+          "pangenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7341,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/ismeco/ycag382"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0ba5fdd6e434a6f12ede91ccb854e4eb0d067b2e1fed7989f3f26b9549d7d11b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d97fd03104eda926660c8ddd72d0cbf1996099ce7a52ca2421c09eaa432cd600",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エレクトロポレーションによるプラスミドDNAのプロクロロコッカスへの変換",
+    "abstract_ja": "要旨プロクロロコッカスは、海洋において個体数が最多の光合成生物であり、地球規模の炭素循環において役割を果たしている。その生態学的重要性や、1,000を超えるアセンブル済みゲノムが利用可能であるにもかかわらず、遺伝子機能の解明における進展は、遺伝学的ツールの不足によって制限されてきた。本報では、異なる生態型を代表する2つのプロクロロコッカス株（MED4：高光適応株およびMIT9313：低光適応株）に、複製能を有するプラスミドを導入するための、再現性のあるエレクトロポレーションベースのプロトコルを報告する。スペクチノマイシン耐性カセットを搭載したプラスミドを用い、MED4では約33％、MIT9313では約10％の試行で形質転換を達成し、対数増殖期後期の細胞にエレクトロポレーションを行った際に最も高い成功率が得られた。形質転換細胞はプラスミドを保持し、耐性遺伝子を発現しており、機能的な取り込みと遺伝子発現が実証された。また、CRISPR-Cpf1システムを搭載した改変13 kbプラスミドをMED4に導入した。標的編集は認められなかったが、cpf1およびspecRが発現しており、大型コンストラクトの導入と活性な転写が成功したことが示された。これらの知見は、プロクロロコッカスの遺伝的操作に向けた重要な一歩であり、今後の遺伝子編集手法の最適化や、膨大かつ大部分が未解明であるそのパンゲノムのより詳細な機能解析を可能にするものである。"
+  },
+  {
+    "id": "10.1038/s41564-026-02561-7",
+    "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis",
+    "abstract": "Analysis of the gut microbiome of patients with amyotrophic lateral sclerosis reveals a strain of Phocaeicola vulgatus associated with slow progression of disease, a phenotype replicated in mouse models of disease.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02561-7",
+    "date": "2026-12-23",
+    "authors": "Raphael H. Valdivia",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02561-7",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7348,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1038/s41564-026-02561-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ac6b795aa5336378fe11fa0aa6642fd36fa2a6a5552b4ed5144a9557b5c74348",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "14a9f234660c1b978827d6e3870a02b5554d30674add269a4a6261052cb1ca0a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内細菌叢は筋萎縮性側索硬化症の進行を調節する",
+    "abstract_ja": "筋萎縮性側索硬化症患者の腸内細菌叢の解析により、疾患の緩徐な進行に関連するPhocaeicola vulgatus株が同定された。この表現型は、疾患モデルマウスにおいても再現された。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag323",
+    "title": "The Soil–Plant–Human Continuum: Plants as a Control Point for Microbial Network Stewardship",
+    "abstract": "Microbial network stewardshipOne HealthAntimicrobial resistancePlant microbiomeSoil–plant–human continuumFood safetyBiocontrolMicrobiome governanceAgricultural policyEcosystem resilience",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag323",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag323/9280237?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7337,
+    "collected_at": "2026-12-23T17:25:48.095017+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/ismejo/wrag323"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fc5f7b091ed98b1ca552332712465fbcfc4a146df94fa759f82028aa823f5de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5a191302a233ea7ed7e5e206ebb401636960064ceea3aa17e25b9080fa126c10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T17:59:50.828851+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "土壌－植物－ヒトの連続体：微生物ネットワーク管理の制御点としての植物",
+    "abstract_ja": "微生物ネットワーク・スチュワードシップワンヘルス薬剤耐性植物マイクロバイオーム土壌－植物－ヒトの連続体食品安全バイオコントロールマイクロバイオーム・ガバナンス農業政策生態系レジリエンス"
   }
 ]
