@@ -445332,5 +445332,70 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "薬剤耐性（AMR）：効果的ながん治療における増大する障壁",
     "abstract_ja": "薬剤耐性（AMR）は、がん治療を著しく困難にする、世界的に深刻化している保健上の課題である。がん患者は、疾患関連または治療誘発性の免疫抑制により感染症に極めて罹患しやすく、感染予防および管理において抗菌薬が不可欠となっている。しかし、抗菌薬の長期投与や不適切な使用は耐性病原体の出現を促し、重篤な感染症や再発性感染症のリスクを高める。治療誘発性の免疫抑制は潜伏していたウイルス感染を再活性化させることがあり、これらの感染症に対する抗ウイルス療法が、ひいては薬剤耐性変異株を選別することがある。がん診療においては、細菌感染症が最も多く報告されており、次いで真菌感染症およびウイルス感染症が続き、AMR病原体の中では耐性グラム陰性菌が最も優勢である。AMRは有効な治療選択肢を制限することで、がん診療に支障をきたす。したがって、耐性病原体の拡散を抑制し臨床転帰を改善するためには、腫瘍学の現場において効果的な感染管理策および抗菌薬適正使用プログラムを推進することが極めて重要である。優先的なサーベイランスプログラム、最適化された抗菌薬適正使用、および効果的な治療方針によって、がん患者におけるAMR負荷の軽減は達成可能であるが、抗菌ペプチドやファージ療法などの代替治療戦略を推進するためには、さらなる研究が必要である。さらに、AMRを軽減するための適時な病原体検出を可能にする迅速診断ツールの開発も依然として進行中である。包括的な視点を提供するため、本総説では、がん患者におけるAMRの主要な原因、リスク因子、および根底にある分子メカニズムについて論じる。さらに、主要な耐性病原体とそれらが治療転帰に及ぼす影響を明らかにし、がん患者の臨床転帰を改善するためのAMRの予防および管理に関する新たな戦略と今後の戦略を総括して締めくくる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2029055",
+    "title": "Early-life gut microbiota composition and later development of pediatric gastrointestinal disorders: a systematic review",
+    "abstract": "The early-life gut microbiota has been implicated in the pathophysiology of multiple disorders. However, it remains unclear whether alterations in the early-life gut microbiota precede the onset of paediatric gastrointestinal (GI) disorders. This systematic review aimed to synthesize the available evidence and identify gaps in the literature. A comprehensive search was performed from inception to January 12, 2026, in PubMed, Embase, and the Cochrane Library. Studies comparing pre-diagnostic early-life gut microbiota profiles (≤4 y) between children who later developed GI disorders and controls were included. Data on microbiota diversity and taxonomic composition were extracted and analysed. Out of 2,479 articles, 15 met the inclusion criteria. Seven studies investigated celiac disease (CeD) and six investigated infantile colic, whereas few investigated food-protein-induced proctocolitis or enterocolitis syndrome (n = 2), constipation (n = 2), diarrhoea (n = 1), and gastroesophageal reflux (n = 1). Some studies investigated more than one disorder. No studies were identified for other GI disorders, including inflammatory bowel disease. Findings for α- or β-diversity were inconsistent across GI disorders. Taxonomic differences were mostly reported for CeD and infantile colic, with findings involving Bifidobacterium in five out of six colic studies (83%). Substantial methodological heterogeneity, the limited number of studies, and small case groups for some outcomes precluded definitive conclusions. Until now, evidence supporting the association between the early-life gut microbiota and later development of GI disorders is scarce. Findings involving Bifidobacterium recurred across infantile colic studies, but overall the evidence remains inconsistent and is limited by few studies, small sample sizes, and methodological heterogeneity. Well-powered, longitudinal, and methodologically harmonized studies are needed to clarify causal pathways and evaluate potential for early risk stratification or prevention.Systematic review registration:https://www.crd.york.ac.uk/PROSPERO/view/CRD420251006847, CRD420251006847.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2029055",
+    "date": "2026-12-23",
+    "authors": "Tim G. J. de Meij",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2029055",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7334,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2029055"
+    ],
+    "translation": {
+      "title": {
+        "hash": "baead0a5d51709f8ed5bdef685943429154eab156fe676914b9d67a2293d69a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:47:00.812073+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c722e0f699e47d1b8fd167d8982cecb6c9d05298c5b16306110a74e73878dd4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:47:00.812073+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "乳幼児期の腸内細菌叢組成と小児消化器疾患のその後の発症：システマティックレビュー",
+    "abstract_ja": "乳幼児期の腸内細菌叢は、複数の疾患の病態生理に関与していることが示唆されている。しかし、乳幼児期の腸内細菌叢の変化が小児期の消化器（GI）疾患の発症に先行するかどうかは依然として不明である。本システマティックレビューは、利用可能なエビデンスを統合し、文献上の空白を特定することを目的とした。2026年1月12日まで、PubMed、Embase、およびCochrane Libraryを用いて包括的な検索を実施した。後に消化器疾患を発症した小児と対照群との間で、診断前の乳幼児期腸内細菌叢プロファイル（≤4歳）を比較した研究を対象とした。微生物叢の多様性および分類学的組成に関するデータを抽出し、解析した。2,479報の論文のうち、15報が組み入れ基準を満たした。7件の研究がセリアック病（CeD）を、6件が乳児疝痛を調査していたが、食物タンパク質誘発性直腸結腸炎または腸結腸炎症候群（n=2）、便秘（n=2）、下痢（n=1）、および胃食道逆流症（n=1）を調査した研究は少なかった。複数の疾患を調査した研究もあった。炎症性腸疾患を含むその他の消化器疾患に関する研究は認められなかった。α-またはβ-多様性に関する知見は、消化器疾患間で一貫していなかった。分類学的な差異は主にCeDと乳児疝痛で報告されており、疝痛に関する6件の研究のうち5件（83%）でBifidobacteriumに関する知見が得られた。方法論的な異質性が著しく、研究数が限られていること、および一部のアウトカムにおける症例群の規模が小さいことから、確定的な結論を導き出すことはできなかった。これまで、乳幼児期の腸内細菌叢とその後の消化器疾患の発症との関連を支持するエビデンスは乏しい。Bifidobacteriumに関する知見は乳児疝痛の研究において繰り返し認められたが、全体としてエビデンスは一貫しておらず、研究数の少なさ、サンプルサイズの小ささ、および方法論的な異質性によって制限されている。因果経路を解明し、早期のリスク層別化や予防の可能性を評価するためには、十分な検出力を持ち、縦断的かつ方法論的に調和された研究が必要である。システマティックレビュー登録：https://www.crd.york.ac.uk/PROSPERO/view/CRD420251006847, CRD420251006847."
   }
 ]
