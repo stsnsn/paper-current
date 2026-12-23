@@ -657333,5 +657333,116 @@
     "related_dois": [
       "10.1007/s12195-026-00932-y"
     ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag938",
+    "title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression",
+    "abstract": "AbstractMotivationLossless compression is essential for genomic repositories and clinical workflows, where any information loss may compromise downstream analyses. JARVIS3 is among the best-performing reference-free genomic compressors, but its many context and repeat-model parameters make fixed presets suboptimal across genomes with different length, entropy and repeat structure. Manual or exhaustive tuning is therefore impractical.ResultsWe present OptimJV3, an open-source framework using metameric genetic algorithms to optimize JARVIS3 configurations combining finite-context and repeat models, targeting compression efficiency and optionally runtime. Across eight genomic datasets, OptimJV3 improved compression in seven cases relative to the best successfully JARVIS3 presets, achieving an average gain of 0.795% and a maximum of 2.469%. Excluding optimization overhead, compression time and peak memory usage decreased by averages of 48.8% and 58.1%, respectively. Configurations optimized on representative samples also transferred to complete genomes. Overall, OptimJV3 identified reusable configurations approximately matching or occasionally surpassing expert-tuned settings refined over more than 15 years.Availability and implementationsThe main implementation of OptimJV3 is written in Bash for Linux systems and is freely available under the GNU GPLv3 at https://github.com/cobilab/OptimJV3. An alternative C implementation is available at https://github.com/cobilab/OptJV3 with DOI https://doi.org/10.5281/zenodo.22827214. Both repositories include source code, installation scripts, documentation and reproducibility material.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag938",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag938/9280413?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7352,
+    "collected_at": "2026-12-23T23:05:26.494823+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/bioinformatics/btag938"
+    ]
+  },
+  {
+    "id": "10.1186/s13059-026-04396-1",
+    "title": "Host-shift adaptation shapes genome architecture in Saccharomyces eubayanus",
+    "abstract": "Background\n                     The host environment can profoundly shape microbial genome architecture, and Saccharomyces eubayanus, the wild progenitor of lager yeast, provides a natural system in which to study this process. Most populations of S. eubayanus are associated with Nothofagus trees across Patagonia, whereas related Holarctic strains occur in the Northern Hemisphere on non-Nothofagus hosts. The evolutionary events leading to the emergence of these northern populations on novel hosts remain unclear.\n                  \n                     Results\n                     We analyse 472 genomes from different countries and hosts, including Nothofagus in the Southern Hemisphere and non-Nothofagus tree species in the Northern Hemisphere. Population structure analyses identify five non-admixed lineages, while complementary analyses support recent admixture among Patagonian ancestors in Holarctic strains, generating the genomic background of the ancestral lineage of lager yeast. Long-read assemblies show that non-Nothofagus-associated strains harbour more structural variants, particularly in subtelomeric MAL and IMA regions involved in sugar metabolism. Phenotypic tests show substantially reduced maltose utilisation among the tested non-Nothofagus-associated strains compared with Nothofagus-associated isolates, a pattern linked to recurrent structural variants and loss-of-function mutations in MAL33. Consistently, bark-sugar profiling reveals that maltose is present at higher levels in the sampled Nothofagus bark than in the sampled non-Nothofagus bark, providing ecological context for these genomic and phenotypic differences.\n                  \n                     Conclusions\n                     Our results support a model in which northward dispersal of Patagonian lineages into non-Nothofagus forests enriches admixed genotypes, generating genomic mosaics that accumulate structural changes and losses in maltose utilisation. These associations illustrate how ecological transitions may accompany genome reorganisation and microbial diversification.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04396-1",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04396-1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "microbial",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7353,
+    "collected_at": "2026-12-23T23:05:26.494823+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1186/s13059-026-04396-1"
+    ]
   }
 ]

@@ -7836,6 +7836,13 @@
     ]
   },
   {
+    "name": "Network neuroscience (Cambridge, Mass.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Neural networks : the official journal of the International Neural Network Society",
     "scope": [
       "genomics",
@@ -8840,6 +8847,13 @@
   },
   {
     "name": "Progress in neuro-psychopharmacology & biological psychiatry",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Progress in nuclear magnetic resonance spectroscopy",
     "scope": [
       "genomics",
       "microbiology"
