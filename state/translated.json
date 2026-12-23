@@ -443745,5 +443745,168 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "単一細胞トランスクリプトームを条件とした抗原特異的かつ機能的なT細胞受容体の作製",
     "abstract_ja": "要旨動機シングルセルRNAシーケンシング（scRNA-seq）およびシングルセルT細胞受容体（TCR）プロファイリングの近年の進展により、T細胞の転写状態とクローンランドスケープをシングルセル解像度で同時に特性評価することが可能となった。これにより、T細胞の遺伝子プログラムとクローン増殖との関連性、特に高い細胞傷害性、疲弊、あるいは増殖シグネチャーを有するT細胞サブセットに富むクローンタイプを同定する機会が得られる。結果本研究では、遺伝子発現（GEX）プロファイルと抗原特異性の両方を条件としてTCR候補を生成する、ゲート付きアテンションに基づく生成モデル「TCR-GACGen」を提案する。ゲート付きアテンション機構は、連続的な発現プロファイルと離散的なTCR配列との間の意味的なギャップを埋めるものである。保存された隣接領域からCDR3の生成を開始し、反復コストを相殺するために、双方向デコーダアーキテクチャを採用している。また、TCR分布におけるバイアスを低減するため、自然言語生成タスクの構文平滑化手法を応用した。TCR-GACGenは、指定されたGEXプロファイルおよび抗原標的に関連する多様なTCR候補を生成する上で、優れた計算性能を示した。scRNA-seqデータとのこの統合は、GEXとTCR配列空間を橋渡しするだけでなく、生成された配列を機能的なT細胞表現型へと導くものである。総じて、本研究はscRNA-seqとTCRシーケンシングデータの複雑な関係についてより深い知見を提供し、合理的かつデータ駆動型のTCR設計に向けた前進を促進するものである。利用可能性および実装本実験のデータおよびソースコードは、https://github.com/gaol00034/TCR-GACGen で公開されている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag695",
+    "title": "GAP-MS: automated validation of gene predictions using integrated mass spectrometry evidence.",
+    "abstract": "Accurate genome annotation is fundamental to modern biology, yet distinguishing authentic protein-coding sequences from prediction artifacts remains challenging, particularly in complex plant genomes where automated methods are error-prone and manual curation is rarely feasible due to prohibitive time and costs. Here, we present Gene model Assessment using Peptides from Mass Spectrometry (GAP-MS), an automated proteogenomic pipeline that leverages mass spectrometry evidence to assess the protein-level support of predicted gene models. Applied across nine major crop species, GAP-MS consistently improved the prediction precision for four widely used gene prediction tools. In addition to prioritizing peptide-supported models, the pipeline identified hundreds of candidate protein-coding loci in each species that are absent from current standard reference annotations. These peptide-supported loci were further assessed using transcriptional evidence, well-supported functional annotations, and high coding-potential scores. Together, these results demonstrate that direct proteomic evidence can help resolve annotation ambiguities, define high-confidence peptide-supported reference proteomes, and uncover candidate overlooked protein-coding genes, while facilitating the identification of sequences that may require further investigation.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag695",
+    "date": "2026-11-01",
+    "authors": "Abbas Q, Wilhelm M, Kuster B, Poppenberger B, Frishman D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43217787",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13889020",
+    "pmid": "43217787",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6084,
+    "collected_at": "2026-12-23T02:17:31.435267+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/bib/bbag695"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5ab349305c3cd5148c221a6aac8ccc0caa9f9adc7ab579a35f4f1f539def2ae9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T02:50:38.233702+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "268eb7b8cc706676c47c3c5d36965579926e67d88b1dcd204732143602200710",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T02:50:38.233702+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GAP-MS：統合質量分析データを用いた遺伝子予測の自動検証",
+    "abstract_ja": "正確なゲノムアノテーションは現代生物学の根幹をなすが、真正なタンパク質コード配列と予測アーティファクトを区別することは、特に自動手法に誤りが生じやすく、また膨大な時間とコストのため手動によるキュレーションが現実的に困難な複雑な植物ゲノムにおいて依然として課題となっている。本研究では、質量分析のエビデンスを活用して予測遺伝子モデルのタンパク質レベルの支持性を評価する自動プロテオゲノミクスパイプライン「Gene model Assessment using Peptides from Mass Spectrometry（GAP-MS）」を提案する。9つの主要な作物種に適用した結果、GAP-MSは広く用いられている4つの遺伝子予測ツールの予測精度を一貫して向上させた。本パイプラインは、ペプチド支持モデルを優先するだけでなく、各種において現在の標準的なリファレンスアノテーションに存在しない数百箇所のタンパク質コード候補遺伝子座を同定した。これらのペプチド支持遺伝子座は、さらに転写エビデンス、十分に支持された機能アノテーション、および高いコーディングポテンシャルスコアを用いて評価された。以上の結果を総合すると、直接的なプロテオームエビデンスがアノテーションの曖昧さの解消、高信頼度のペプチド支持リファレンスプロテオームの定義、および見落とされていたタンパク質コード候補遺伝子の発見に寄与し、同時にさらなる調査を要する可能性のある配列の同定を促進することが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag701",
+    "title": "A discrete dynamical model for activating enhancer-driven gene regulatory network inference from single-cell matched multi-omics data.",
+    "abstract": "Enhancer-driven gene regulatory networks (eGRNs) encode ordered transcription factor (TF)-enhancer-target gene (TG) cascades underlying cell state transitions. Cell-matched single-cell RNA sequencing (scRNA-seq) and single-cell assay for transposase-accessible chromatin sequencing (scATAC-seq) constrain these cascades across modalities, yet inference is hampered by sparse dropout-prone measurements, static time-agnostic edges, and kinetically unconstrained cross-modal integration. scDERI (discrete Dynamical Enhancer-driven gene Regulatory network Inference) reconstructs activating eGRNs from matched multi-omics through chained complementary evidence. Pseudotime-ordered cells are adaptively aggregated into metacells until retained elements meet a joint nonzero-observation floor across TF-expression, enhancer-derived TG-activity, and TG-expression, mitigating sparsity while preserving branch resolution and excluding, not imputing, unsupported elements. JASPAR2024 motif scanning and ChIP-Atlas priors define cell-type-specific initial networks. Three lagged discrete time-evolution equations grounded in Hill-type activation and homeostatic negative feedback couple the layers, fitted per branch by a hybrid genetic algorithm and gradient ascent before branch integration. Final TF-enhancer-TG triples pass a multifeature-adjusted inverse-quantile filter with connectivity rescue. Of seven competing methods, three yielded evaluable edge-level output (STREAM, scGLUE on all datasets; Pando on bone marrow). scDERI ranked first at both eGRN edge layers (TF-enhancer precision, enhancer-TG F1) on every dataset, yielding compact high-specificity networks with competitive TF coverage and recall tunable by threshold relaxation alone. In a pancreatic ductal adenocarcinoma (PDAC) cell line, with candidates anchored to The Cancer Genome Atlas (TCGA)-pancreatic adenocarcinoma (PAAD) adverse-prognosis associations, scDERI delineated disease-relevance-tiered regulons and shared-enhancer hubs CCND1, MYC, STAT1, converting enrichment into rank-ordered experimentally testable cis-regulatory hypotheses. scDERI offers an interpretable, transferable route to directed enhancer-resolved networks from matched multi-omics.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag701",
+    "date": "2026-11-01",
+    "authors": "Huang T, Mi Z, Yin Z, He Q, Wei H, Guo B, Zheng Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43222541",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43222541",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 6172,
+    "collected_at": "2026-12-23T02:17:31.435267+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/bib/bbag701"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3acf1ea508d3c38b7bdf4793ef7207e347f0d5c6941c278d6c34b25673eaee0e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T02:50:38.233702+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8ffe42d82b4b9425d00ea87350c5e92438064692345c8f5ce27fa6f531d22730",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T02:50:38.233702+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シングルセル・マッチドマルチオミクスデータからのエンハンサー駆動型遺伝子調節ネットワーク推論を活性化するための離散力学モデル。",
+    "abstract_ja": "エンハンサー駆動型遺伝子調節ネットワーク（eGRN）は、細胞状態の遷移を支える秩序ある転写因子（TF）-エンハンサー-標的遺伝子（TG）カスケードを符号化する。細胞マッチング型シングルセルRNAシーケンシング（scRNA-seq）およびトランスポザーゼアクセス可能クロマチンシーケンシングのシングルセルアッセイ（scATAC-seq）は、モダリティを横断してこれらのカスケードを制約するが、ドロップアウトが発生しやすい疎な測定値、時間に依存しない静的なエッジ、および速度論的に制約のないクロスモーダル統合により、推論が妨げられている。scDERI（discrete Dynamical Enhancer-driven gene Regulatory network Inference）は、連鎖的な相補的エビデンスを通じて、マッチングされたマルチオミクスから活性化eGRNを再構成する。擬似時間順の細胞は、保持された要素がTF発現、エンハンサー由来のTG活性、およびTG発現にわたって共通の非ゼロ観測フロアに達するまで、適応的にメタセルへと集約される。これにより、分岐解像度を維持しつつ疎性が軽減され、根拠のない要素は補完されるのではなく除外される。JASPAR2024のモチーフスキャンとChIP-Atlasの事前知識により、細胞型特異的な初期ネットワークが定義される。ヒル型活性化と恒常性負帰還に基づく3つのラグ付き離散時間発展方程式が各レイヤーを結合し、ハイブリッド遺伝的アルゴリズムと勾配上昇法によって分岐ごとにフィッティングされた後、分岐統合が行われる。最終的なTF-エンハンサー-TGのトリプルは、コネクティビティレスキューを伴うマルチフィーチャー調整済み逆分位点フィルタを通過する。競合する7つの手法のうち、3つが評価可能なエッジレベルの出力を得た（全データセットでSTREAMおよびscGLUE、骨髄でPando）。scDERIは、すべてのデータセットにおいてeGRNの両エッジレイヤー（TF-エンハンサー精度、エンハンサー-TG F1）で1位となり、競争力のあるTFカバレッジと、閾値緩和のみで調整可能な再現率を備えた、コンパクトで高特異性のネットワークを実現した。The Cancer Genome Atlas（TCGA）の膵管腺癌（PDAC）-膵腺癌（PAAD）の予後不良関連にアンカーされた候補を用いた膵管腺癌細胞株において、scDERIは疾患関連性レベル別のレギュロンと共有エンハンサーハブCCND1、MYC、STAT1を画定し、エンリッチメントをランク順の実験的に検証可能なシス調節仮説へと変換した。scDERIは、マッチングされたマルチオミクスから、指向性のあるエンハンサー分解ネットワークへと至る、解釈可能で転移可能な手法を提供する。"
   }
 ]
