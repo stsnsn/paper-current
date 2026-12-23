@@ -23129,52 +23129,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1866353",
-    "title": "Application and evaluation of nanopore targeted sequencing in the detection of bacterial and fungal pathogens in leukemia bloodstream infections.",
-    "abstract": "ObjectiveTo evaluate the diagnostic performance and clinical impact of microbial nanopore-targeted sequencing (NTS) technology on pathogenic microorganisms in leukemia patients.MethodsIn this retrospective observational study, we recruited 206 patients to study the effectiveness of NTS in the identification of infectious pathogens. The detection performance of NTS was compared with that of blood culture (BC).ResultsThe positive rate of NTS was significantly higher than that of BC [62.62% (129/206 cases) vs. 3.88% (8/206 cases)]. Compared with BC, the positive and negative percentage agreement of NTS were 87.50% (95%CI: 47.35-99.68%), (7 of 8 cases) and 38.38% (95%CI: 31.52-45.60%), (76 of 198 cases), respectively. The sensitivity of NTS for diagnosing bloodstream infections was 65.32% (95%CI: 56.21-73.69%), (81/124), which was significantly higher than BC [6.45% (95%CI: 2.84-12.13%), (8/124)], P ConclusionNTS increases pathogen-detection yield but has low specificity and can be used as an adjunctive diagnostic method for leukemia BSI.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1866353",
-    "date": "2026-09-24",
-    "authors": "Yao Q, Tang L, Jiang D, Wang M.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42903871",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "fungal",
-        "microbial",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1866353"
-    ],
-    "collection_order": 507,
-    "discovery": []
-  },
-  {
     "id": "10.1128/mbio.01645-26",
     "title": "Diversity of dirammox microorganisms.",
     "abstract": "Our knowledge of the nitrogen cycle has been advanced by the discovery of anammox bacteria, ammonia-oxidizing archaea, and comammox bacteria, along with their high diversity. Direct ammonia oxidation (dirammox), a recently discovered heterotrophic nitrification pathway, converts ammonium and organic nitrogen directly to N2 through the DnfABC multienzyme system, further expanding our understanding of the nitrogen cycle. However, the taxonomic distribution, prevalence, and nitrogen metabolic potential of microorganisms encoding dirammox genes remain poorly understood. Here, large-scale genome mining identified complete dnfABC gene clusters in 690 genomes representing 3 phyla and 26 genera. The dnfABC cluster showed a striking bimodal prevalence: it was nearly ubiquitous in Alcaligenes, Delftia, and Microvirgula but occurred sporadically in most other genera. These microorganisms were recovered from diverse environments, particularly organic nitrogen-rich habitats. Comparative analyses of DnfABC phylogeny, gene cluster organization, GC content, and flanking mobile genetic elements indicate that the dnfABC cluster is conserved within several core genera, whereas its sporadic distribution in other lineages suggests that horizontal gene transfer may have contributed to its dissemination. The dnfABC cluster co-occurs with genes associated with assimilatory nitrate/nitrite reduction to ammonium, dissimilatory nitrate/nitrite reduction to ammonium, denitrification, and/or nitrogen fixation, but not with marker genes for nitrification or anammox, indicating diverse nitrogen metabolic potential among potential dirammox microorganisms. Functional assays further showed that diverse dnfABC clusters consistently conferred ammonium- and glutamine-oxidizing activities in Escherichia coli, despite exhibiting low activities in their native hosts. These results suggest that dirammox is a broadly distributed, metabolically flexible, and tightly regulated pathway and may represent an overlooked route of nitrogen transformation in organic-rich habitats.ImportanceNitrogen is essential for all life, and our understanding of the nitrogen cycle has advanced substantially with the discovery of anammox bacteria, ammonia-oxidizing archaea, and comammox bacteria, which exhibit remarkable taxonomic and metabolic diversity. This study suggests that the recently discovered dirammox pathway may be more widespread in nature than previously recognized. Potential dirammox microorganisms exhibit broad phylogenetic and ecological distributions, high genomic diversity, and notable metabolic versatility. Functional assays indicate that dirammox activity is tightly regulated in native hosts, suggesting that its ecological role depends on specific environmental conditions. Unlike canonical nitrification and anammox, dirammox operates under conditions where other nitrogen transformations are limited, highlighting an important route of nitrogen loss in organic-rich habitats. These findings highlight the previously overlooked potential role of dirammox in nitrogen cycling, expand our understanding of microbial contributions to the global nitrogen cycle, and provide a foundation for future ecological and environmental research.",
@@ -30698,53 +30652,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1831365",
-    "title": "Comprehensive genomic characterization of multidrug-resistant <i>Klebsiella pneumoniae</i> from North India.",
-    "abstract": "BackgroundKlebsiella pneumoniae is a major cause of healthcare-associated infections and an important contributor to the global burden of antimicrobial resistance. However, comprehensive genomic epidemiological data on multidrug-resistant (MDR) K. pneumoniae from North India remain limited.MethodsNinety-six non-duplicate clinical K. pneumoniae isolates collected from a tertiary-care hospital in North India during 2022-2024 underwent antimicrobial susceptibility testing and de novo whole-genome sequencing (WGS). Following genomic quality assessment and targeted re-evaluation, 90 genomes were retained for genome-based analyses. MLST and pangenome analyses included 72 and 69 genomes, respectively, according to their respective inclusion criteria. Genome-based analyses included capsular typing, resistome and virulome profiling, plasmid replicon prediction, pangenome analysis, identification of resistance-associated chromosomal mutations, and phylogenomic reconstruction.ResultsPhenotypic analysis showed carbapenem resistance in 93/96 (96.9%) isolates. Genomic analysis identified 32 sequence types, with ST515 (37.5%; 27/72) as the predominant lineage, while KL62 (60.0%; 54/90) was the most common capsular locus. The predominant carbapenemase gene was bla OXA-232 (75.6%; 68/90), followed by bla NDM-1 (14.4%; 13/90) and bla NDM-5 (8.9%; 8/90). A total of 82 antimicrobial resistance genes spanning 16 antibiotic classes were identified, with fosA (86/90, 95.6%), oqxA (85/90, 94.4%), qnrS1 (75/90, 83.3%), and bla CTX-M-15 (69/90, 76.7%) being the most prevalent. Pangenome analysis of 69 genomes identified 13,720 gene families, indicating extensive accessory genome diversity. Resistance-associated mutations involving ompK35, ompK36, gyrA, parC, ramR, and cirA were identified. Virulence profiling revealed conserved genes for adherence, biofilm formation, secretion systems, and iron acquisition, whereas rmpA and rmpA2 were absent. Phylogenomic analysis demonstrated clustering according to sequence type and capsular locus.ConclusionThis study provides a comprehensive genomic characterization of MDR K. pneumoniae circulating in a North Indian tertiary care hospital. The predominance of the ST515 and KL62 lineage, together with high prevalence of bla OXA-232, with an extensive accessory genome and diverse resistance determinants, highlights the value of WGS for genomic surveillance of carbapenem-resistant K. pneumoniae and for informing infection prevention and antimicrobial stewardship.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1831365",
-    "date": "2026-09-24",
-    "authors": "Bali NK, Siddique AI, Majid U, Mathew D, Ramakrishnan S, Borkakoty B.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851676",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "genomic",
-          "pangenom",
-          "pangenome",
-          "phylogen",
-          "phylogenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1831365"
-    ],
-    "collection_order": 678,
-    "discovery": []
-  },
-  {
     "id": "10.3389/fmicb.2026.1944327",
     "title": "Genetic characterization of gut-associated <i>Clostridium perfringens</i> isolates from Austrian animals using a combination of established and novel methods.",
     "abstract": "IntroductionClostridium perfringens (C. perfringens) is a pathobiont of the intestinal microbiota that can cause severe systemic and enteric diseases. C. perfringens colonizes a variety of hosts and environmental niches, which is the theorized reason for its large genome, low guanine-cytosine content, and small stable core genome. Over 20 putative virulence factors have been described, but only six are included in the used typing scheme. Epidemiological analysis is limited, and to the authors' knowledge, this is the first study for Austria. Furthermore, C. perfringens frequently harbors different and/or multiple genes associated with antibiotic resistance (AMR genes) targeting various antibiotic classes.MethodsA novel DNA microarray - targeting 15 C. perfringens-associated genes - was evaluated against a published multiplex PCR (n = 143) and in silico analysis of Whole Genome Sequences (WGS) (n = 20). Multi Locus Sequence Typing (MLST) was performed (n = 124), the results were analyzed using the goeBURST algorithm, and a maximum likelihood tree was constructed. Genomes of this study and publicly available (n = 44) were analyzed in silico for AMR genes.ResultsThe DNA microarray detected all target genes except becA and becB, which were absent across all tested strains and methods. The most frequent virulence factors were cpa (n = 143), tpi (n = 132), and cpb2 (n = 104). MLST revealed 77 Sequence Types (STs) - including 42 novel STs - clustered into six Clonal Complexes (CCs). CC39 was the most abundant and exclusively associated with pork/swine. At least one AMR gene was present in 58.7% of genomes and multiple AMR genes in 34.8%. AMR genes associated with resistance to tetracycline, aminoglycosides, pleuromutilin, lincosamides, macrolides, and streptogramins but non to beta-lactams were detected. Notably, one isolate carried lsa(E), which was not previously described for C. perfringens.ConclusionThe DNA microarray showed detection rates comparable to those of multiplex PCR and WGS analysis while being less labor-intensive and more cost-effective. This is the first epidemiological study on C. perfringens for Austria. We described 42 novel STs and six CCs of which CC39 appears to be porcine-associated. The lsa(E) gene was detected in a C. perfringens isolate.",
@@ -30790,236 +30697,6 @@
       "10.3389/fmicb.2026.1944327"
     ],
     "collection_order": 679,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1977429",
-    "title": "Antimicrobial resistance and zinc resistance gene <i>czrC</i> prevalence differs among methicillin resistant <i>Staphylococcus aureus</i> clonal complex 5 isolates from health care and agricultural sources.",
-    "abstract": "Since the discovery of livestock-associated methicillin-resistant Staphylococcus aureus (MRSA), public health concerns have grown surrounding the potential of livestock-associated MRSA (LA-MRSA) isolates to serve as a reservoir to disseminate antimicrobial resistance beyond agricultural settings. To further address concerns, this study evaluated human clinical MRSA CC5 isolates obtained from swine-dense regions for czrC gene prevalence as well as antimicrobial resistance prevalence and diversity. These findings were compared with those from human clinical MRSA CC5 isolates obtained from individuals with no swine contact and swine-associated LA-MRSA CC5 isolates. Across all three isolate subgroups, the czrC gene was detected at a low frequency, further supporting the notion that zinc resistance in MRSA is largely influenced by lineage-specific factors. Swine-associated LA-MRSA CC5 isolates exhibited resistance to fewer antimicrobial agents than the human-associated isolate subgroups. Moreover, human-associated and swine-associated CC5 isolates harbored distinct antimicrobial resistance genetic determinants, including differences in plasmid-borne resistance elements. Collectively, these findings demonstrate that, among the CC5 isolates examined, human and swine-associated CC5 MRSA represent distinct antimicrobial resistance reservoirs, suggesting that the swine reservoir is unlikely to serve as a significant source of antimicrobial resistance dissemination beyond the agricultural sector.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1977429",
-    "date": "2026-09-24",
-    "authors": "Nicholson TL, Shore SM.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42857062",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1977429"
-    ],
-    "collection_order": 680,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1950209",
-    "title": "Regulatory time-kill sequencing maps antibiotic-specific transcriptional control of <i>Escherichia coli</i> persistence at genome scale.",
-    "abstract": "Bacterial persistence enables a phenotypically tolerant subpopulation to survive lethal antibiotic exposure, contributing to the recalcitrance of chronic infections and facilitating the evolution of heritable resistance. Despite its importance, a systems-level, quantitative understanding of how transcriptional regulation shapes persistence kinetics has remained limited, largely because conventional time-kill assays are inherently low-throughput. Here, we develop Regulatory Time-Kill Sequencing (RTK-seq), a high-throughput functional genomics strategy that combines a pooled CRISPR interference (CRISPRi) library targeting transcription factors with time-resolved antibiotic selection and deep barcode sequencing. RTK-seq simultaneously resolves multiphasic killing trajectories for 174 Escherichia coli transcriptional regulators over five orders of magnitude in survival. The resulting profiles recapture known persistence pathways and identify previously unrecognized regulators, including rcsA, narP, and csgD, that modulate distinct phases of antibiotic killing. Additionally, applying RTK-seq across multiple antibiotic classes reveals a highly condition-dependent regulatory landscape, demonstrating that persistence is governed not by a single universal program but by drug-specific metabolic and stress responses. Overall, RTK-seq offers a scalable, versatile strategy for quantitatively mapping microbial survival networks and identifies targets for anti-persister therapies.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1950209",
-    "date": "2026-09-24",
-    "authors": "Filko A, Han Y, Zhang F.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851763",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Escherichia",
-        "bacteria",
-        "bacterial",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "evolution",
-          "genom",
-          "genome",
-          "genomic",
-          "transcript"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1950209"
-    ],
-    "collection_order": 681,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1954013",
-    "title": "From an emerging pathogen to therapeutic challenges: advances in <i>Achromobacter</i> species, with a focus on <i>A. xylosoxidans</i> and cystic fibrosis.",
-    "abstract": "Achromobacter spp. are aerobic, non-fermentative, Gram-negative opportunistic pathogens belonging to the family Alcaligenaceae, order Burkholderiales, and are widely distributed in natural environments such as soil and water. In patients with cystic fibrosis (CF), Achromobacter spp. have emerged as increasingly prevalent opportunistic pathogens, with detection rates in respiratory samples rising from approximately 2-3% in the 1990s and early 2000s to 7-10% by the early 2020s in European and North American registries, although reported rates vary considerably by center, age group, and identification method. These bacteria also affect immunocompromised individuals outside the CF population. However, precise diagnosis and treatment of Achromobacter infections remain particularly challenging because of progressive difficulties: inaccurate species-level identification, limited clinical breakpoints for most species, and synergistic multidrug resistance mechanisms. This review synthesizes recent epidemiological data, outbreak investigations, and tentative epidemiological cutoff values (ECOFFs) for A. xylosoxidans established by EUCAST. We also present an integrated framework that links motility loss, biofilm formation, and resistance development to describe within-host adaptive evolution in the CF airway, and we highlight the role of biofilm-mediated tolerance and persister cells in chronic infection. By synthesizing multidimensional evidence, this review aims to provide a comprehensive reference framework for basic research and clinical management of Achromobacter, and to identify priority research directions, including the establishment of standardized identification procedures and the advancement of standardized clinical development of phage therapy.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1954013",
-    "date": "2026-09-24",
-    "authors": "Xiang Y, Xiong D, Liu X.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851702",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "phage"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "evolution"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1954013"
-    ],
-    "collection_order": 682,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1943949",
-    "title": "Enhancing yogurt quality with a high-EPS-producing space mutant <i>Lactiplantibacillus plantarum</i> LP-Wang25: integrated assessment of yogurt rheological behavior, flavoromics, and functional activities.",
-    "abstract": "IntroductionExopolysaccharides (EPS) can serve as thickeners, emulsifiers, and gelling agents, and have been widely applied in the food industry. In situ production of EPS by lactic acid bacteria has emerged as a promising alternative to the addition of exogenous EPS, aligning with the growing demand for clean-label foods.MethodsThe application potential of a space mutant of Lactiplantibacillus plantarum, designated LP-Wang25, as the adjunct starter culture was comprehensively examined via EPS quantification, carbon source utilization assays, whole-genome sequencing, antioxidant and anti-inflammatory activity assays, yogurt fermentation trials, sensory evaluation, and volatile flavor analysis.ResultsLP-Wang25 exhibited a shortened lag phase, 39.7% higher EPS production (161.95 mg/L), and enhanced antioxidant and anti-inflammatory activities compared with the parental strain. Whole-genome sequencing showed that EPS biosynthesis mainly proceeds through a conserved Wzx/Wzy-dependent pathway, indicating the increased EPS production is likely associated with transcriptional regulation and metabolic flux redistribution. When used as an adjunct starter, LP-Wang25 significantly improved yogurt quality by increasing EPS content and viscosity, reducing whey separation, enhancing milky aroma, acetoin concentration and sensory acceptability.ConclusionLP-Wang25 represents a promising adjunct culture for producing clean-label yogurt with improved rheological and sensory attributes as well as enhanced antioxidant and anti-inflammatory activities. This study bridges space-induced microbial breeding with tangible dairy industry applications, paving the way for next-generation functional fermented products.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1943949",
-    "date": "2026-09-24",
-    "authors": "Wen L, Tan Y, Qiu S, Yang Z, Zeng H, Wang Y.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851662",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1943949"
-    ],
-    "collection_order": 683,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1897956",
-    "title": "Non-thermal plasma efficiently decontaminates sensitive materials from respiratory viruses.",
-    "abstract": "IntroductionHeat- and moisture-sensitive porous materials such as plush toys, paper products, and foam are widely used in pediatric and healthcare environments but cannot be decontaminated by conventional liquid disinfectants, heat, or UV-based methods. This creates a need for alternative dry, non-thermal technologies. Non-thermal plasma (NTP) offers a promising approach for disinfecting such materials without compromising their integrity.MethodsIn this study, we assessed the virucidal efficacy of a prototyped NTP device on four clinically relevant respiratory viruses-Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), Influenza A virus (IAV), human Adenovirus (HAdV), and human Rhinovirus (HRV)-applied to paper, plush fabric, and foam rubber.ResultsMaterial characterization by SEM and XPS demonstrated only mild surface oxidation and no structural damage following NTP exposure. Across all substrates, NTP treatment produced time-dependent reductions in viral infectivity. Maximum reductions ranged from 5.5-6.3 log10 for SARS-CoV-2, 6.3-7.1 log10 for IAV, 4.0-5.9 log10 for HAdV, and 2.7-5.0 log10 for HRV, depending on the virus-material combination. Enveloped viruses (SARS-CoV-2 and IAV) were inactivated more rapidly than the non-enveloped viruses HAdV and HRV, although all viruses were reduced to nearly or completely undetectable levels after 30-60 min of treatment. Several virus-material combinations exhibited biphasic inactivation kinetics characterized by an initial rapid decline followed by a slower phase of inactivation.DiscussionThese findings support that NTP could be an effective, residue-free, and material-preserving method for inactivating a broad spectrum of respiratory viruses on porous substrates incompatible with conventional disinfection. NTP thus might represent a valuable tool for safely reusing sensitive items in pediatric and clinical settings and reducing contamination risks where existing methods are impractical.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1897956",
-    "date": "2026-09-24",
-    "authors": "Lucini C, Obrová K, Vaňková E, Khun J, Hodek J, Ulrychová L, Weber J, Přikryl R, Kalina L, Krobot Š, Scholtz V, Lion T.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851656",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus",
-        "viruses"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1897956"
-    ],
-    "collection_order": 684,
     "discovery": []
   },
   {
@@ -31395,339 +31072,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1949447",
-    "title": "Influenza virus research in an era of emerging respiratory threats: host-virus interactions, surveillance technologies, antiviral management and resistance, and vaccine preparedness.",
-    "abstract": "Seasonal epidemics, zoonotic spillover, antiviral resistance, and pandemic risk continue to make influenza a major challenge for respiratory preparedness. The recent spread of highly pathogenic avian influenza A(H5N1) in mammalian hosts has made it increasingly important to consider molecular adaptation, surveillance, treatment, and vaccination as connected parts of preparedness rather than as separate issues. This review focuses on four interconnected areas: host-virus interactions, surveillance technologies, antiviral management and resistance, and vaccine preparedness. Evidence on mammalian adaptation includes receptor specificity, viral polymerase-host factor compatibility, innate immune antagonism, ANP32 proteins, and aberrant viral RNA generation, while surveillance has expanded to multiplex and CRISPR-based assays, point-of-care platforms, genomic sequencing, artificial intelligence-assisted risk assessment, and environmental monitoring. These approaches differ in intended use and stage of validation. Antiviral benefit depends strongly on host risk and treatment timing. Resistance-associated substitutions, however, cannot be interpreted from sequence data alone and require phenotypic and epidemiological context. Vaccine development spans nanoparticle, mRNA, and intranasal platforms designed to broaden antigenic coverage, strengthen mucosal immunity, or improve protection in specific populations. Better analytical performance and stronger immune responses do not by themselves demonstrate reductions in severe disease, hospitalization, or mortality. Influenza preparedness ultimately depends on how effectively these four domains inform one another and how consistently emerging approaches are evaluated against clinically meaningful outcomes.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1949447",
-    "date": "2026-09-24",
-    "authors": "Hu M, Liu L, Yan G, Yang L, Zhang G, Kong L, Guan Y, Sun H, Guan Y, Liu C, Sun Y, Han Y, Wang X.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852125",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1949447"
-    ],
-    "collection_order": 693,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1867487",
-    "title": "Bacterial endophytes suppress collar rot of chickpea caused by <i>Sclerotium rolfsii</i> through antagonism and defense enzyme induction.",
-    "abstract": "IntroductionCollar rot of chickpea, caused by the soil-borne pathogen Sclerotium rolfsii, is commonly managed with chemical fungicides, which may pose environmental and health risks. Bacterial endophytes offer a sustainable alternative through pathogen antagonism and induction of host defense responses.MethodsSeventy-three bacterial endophytes isolated from diverse plant sources were screened against S. rolfsii under laboratory conditions. Promising isolates were further evaluated in pot culture through seed priming and soil drenching. Their biocontrol efficacy, plant growth promotion, defense enzyme activities, and biochemical and molecular characteristics were assessed.ResultsThree isolates, RLB E-30, RLB E-25 and RLB E-64, showed strong antagonistic activity. RLB E-30 recorded the highest mycelial inhibition (82.60%). Seed priming and soil drenching with RLB E-30 resulted in 92.58% seed germination and reduced total disease mortality to 19.43% compared with the untreated control. The isolates were identified as Alcaligenes faecalis RLB E-30, Bacillus velezensis RLB E-25 and Acinetobacter schindleri RLB E-64. Endophyte application enhanced defense-related and antioxidant enzyme activities and promoted plant growth and root development.ConclusionAlcaligenes faecalis RLB E-30 showed the greatest potential for managing chickpea collar rot through direct antagonism and induction of host defense responses. Its combined biocontrol and plant growth-promoting effects highlight its potential as an environmentally sustainable alternative to chemical disease management.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1867487",
-    "date": "2026-09-24",
-    "authors": "Kumari M, Arya M, Likhita J, Singh Y, Garg P, Malik A, Singh A, Tomar M, Khan RM, Jambhulkar P, Sohrab SS, Chaturvedi SK, Behera BK.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852105",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Bacillus",
-        "bacteria",
-        "bacterial",
-        "fungi"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1867487"
-    ],
-    "collection_order": 694,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1988804",
-    "title": "Correction: Melittin alcalase-hydrolysate: a novel chemically characterized multifunctional bioagent; antibacterial, anti-biofilm and anticancer.",
-    "abstract": "[This corrects the article DOI: 10.3389/fmicb.2024.1419917.].",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1988804",
-    "date": "2026-09-24",
-    "authors": "El-Didamony SE, Kalaba MH, Sharaf MH, El-Fakharany EM, Osman A, Sitohy M, Sitohy B.",
-    "tags": [],
-    "source_url": "https://europepmc.org/article/MED/42852067",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "excluded_article_type",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {},
-      "tags": []
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1988804"
-    ],
-    "collection_order": 695,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1913023",
-    "title": "HCMV-encoded miRNAs in an EV-enriched plasma particle fraction as candidate biomarkers of HCMV DNAemia.",
-    "abstract": "BackgroundExtracellular vesicle-enriched plasma particle fractions may contain viral and host RNA species that reflect infection-associated changes. However, whether HCMV-encoded miRNAs detected in circulating particle fractions are associated with HCMV DNAemia remains incompletely understood. This study analyzed selected HCMV-encoded miRNAs in an ExoQuick-derived EV-enriched plasma precipitate from patients with HCMV DNAemia and DNA-low, IgG-positive controls.MethodsPlasma samples were collected from 41 patients with HCMV DNAemia, defined as HCMV DNA > 500 IU/mL, and 43 DNA-low, IgG-positive controls, defined as HCMV DNA ResultsTEM and NTA showed that the ExoQuick-derived preparations contained vesicle-like nanoparticles with round or cup-shaped morphology and particle-size distributions compatible with small EV-enriched preparations. Among the eight candidate HCMV miRNAs, hcmv-miR-US4-5p and hcmv-miR-US25-2-5p remained significantly increased in the HCMV DNAemia group after false-discovery-rate correction. Hcmv-miR-US25-1-3p and hcmv-miR-UL36 showed nominal increases but did not remain significant after correction. Exploratory ROC analyses showed modest AUC values of approximately 0.64-0.73, with sensitivities below 45%. Longitudinal patterns were heterogeneous among the seven treated patients.ConclusionSelected HCMV-encoded miRNAs, particularly hcmv-miR-US4-5p and hcmv-miR-US25-2-5p were increased in an ExoQuick-derived EV-enriched plasma particle fraction from patients with HCMV DNAemia. These findings suggest potential exploratory auxiliary biomarker value, but definitive assignment to EV-encapsulated cargo and their utility for disease monitoring require further validation using EV-marker analysis, nuclease/protease protection assays, broader miRNA profiling, and independent validation cohorts are required.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1913023",
-    "date": "2026-09-24",
-    "authors": "Zhou W, Niu D, Xie H, Gao S, Zhang C, Shen H, Wang C.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851686",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1913023"
-    ],
-    "collection_order": 696,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1934847",
-    "title": "Antimicrobial resistance in uropathogens in Nigeria: pathogen profiles, resistance burden, surveillance and stewardship considerations.",
-    "abstract": "PurposeWe analyzed aggregated national surveillance data to describe uropathogen resistance patterns and assess limitations in the available laboratory and surveillance information from Nigeria.MethodsIn a secondary data study, we retrospectively analyzed a total of 84,548 valid culture results from 26,630 patients across 25 public laboratories who participated in the national AMR report. The World Health Organization (WHO) bacterial priority uropathogens and their AMR profiles for the key urinary tract infections (UTIs) antibiotic classes were assessed.ResultsMore than 6,000 urine specimens were submitted for culture. The source report included both genus-level and species-level bacterial identifications. Escherichia coli was the most frequently reported species in each year, while Klebsiella, Proteus, Pseudomonas, Enterococcus, and Staphylococcus taxa were also recorded. Among Gram-negative bacteria, Klebsiella species and Escherichia coli showed alarming resistance to cephalosporins (80% each). Staphylococcus aureus showed the highest reported resistance burden, with methicillin and folate pathway inhibitor resistance reaching 82% and 89%, respectively. The descriptive assessment identified incomplete antimicrobial susceptibility testing for some pathogen-antimicrobial combinations and limitations in species-level and molecular resistance reporting. We created conceptual figures that summarize potential surveillance and stewardship considerations for clinical effectiveness.ConclusionHigh reported resistance to several antimicrobial classes was observed among bacterial taxa included in the surveillance report. Our findings provide a historical descriptive summary and suggest priorities for future surveillance; to address existing national antimicrobial resistance patterns and demonstrating the effectiveness of specific clinical or policy interventions.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1934847",
-    "date": "2026-09-24",
-    "authors": "Alshamaa N, Ammoura J, Elamin A, Chambuso R.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851514",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Escherichia",
-        "Pseudomonas",
-        "bacteria",
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1934847"
-    ],
-    "collection_order": 697,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1970221",
-    "title": "Engineered bacteria and engineered probiotics for intestinal disease therapy: a bibliometric and knowledge mapping analysis.",
-    "abstract": "ObjectiveEngineered bacteria and engineered probiotics are emerging living therapeutic platforms for intestinal diseases, supported by advances in synthetic biology, genetic engineering, and microbiome technologies. This study aimed to characterize the research landscape, knowledge structure, research hotspots, and emerging trends of engineered bacteria and engineered probiotics for intestinal disease therapy using bibliometric and knowledge mapping approaches.MethodsPublications were retrieved from the Web of Science Core Collection and Scopus databases. After publication type restriction, thematic relevance screening, database merging, and duplicate removal, 499 publications published between 2015 and 2026 were included. The search was completed on July 3, 2026; therefore, records from 2026 represent a partial-year dataset. R, Python, VOSviewer, and CiteSpace were used to analyze annual publication trends, country/region, institution, author and journal distributions, keyword co-occurrence and bursts, co-cited references, and research frontiers.ResultsPublication output increased markedly over the study period, reaching 109 publications in 2025; 64 records were retrieved for 2026 by the cutoff date. China had the highest publication output, whereas the United States had the highest total link strength, and Asia contributed 361 publications. Keyword analysis identified inflammatory bowel disease, gut microbiota, probiotics, engineered bacteria, engineered probiotics, synthetic biology, intestinal barrier, drug delivery, colorectal cancer, and immunotherapy as major research hotspots. Co-cited reference and timeline analyses indicated a shift in research attention from conventional probiotic-mediated anti-inflammatory effects, mucosal immune regulation, and intestinal barrier protection toward bacterial chassis selection, enhanced colonization, self-regulated genetic circuits, probiotic-based biomaterials, sustained-release delivery systems, and engineered bacteria-mediated antitumor therapy.ConclusionThe bibliometric evidence indicates that recent research attention is increasingly focused on programmable living therapeutic strategies. Environmental sensing, local therapeutic delivery, sustained activity, and multifunctional design features are capabilities reported in the underlying literature and represented among the emerging themes identified in this analysis, rather than therapeutic performance directly established by the bibliometric data. Future research should further address biosafety, genetic stability, spatiotemporal controllability, intestinal colonization, delivery efficiency, and clinical translation.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1970221",
-    "date": "2026-09-24",
-    "authors": "Sun W, Liu H, Shao A, Li R, Ma W, Zheng M, Yan S, Liu S, Wu M, Sun D.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851468",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "microbiome",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1970221"
-    ],
-    "collection_order": 698,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1955829",
-    "title": "Microbiota-derived metabolites in hematopoietic regulation and disease: mechanisms, context, and therapeutic perspectives.",
-    "abstract": "Recent studies have shown that the gut microbiota plays a crucial role in the regulation of hematopoiesis due to the generation of a variety of metabolites. Metabolites generated by the gut microbiota, including Short-chain fatty acids (SCFAs), tryptophan derivatives, Trimethylamine N-oxide (TMAO), and bile acids, significantly affect the differentiation and function of hematopoietic stem and progenitor cells, as well as immune cell differentiation and activity. The effects of these metabolites are achieved through several signaling pathways, including Histone deacetylase (HDAC) inhibition by SCFAs, aryl hydrocarbon receptor (AHR)-dependent regulation of hematopoietic stem cell fate and myeloid commitment, and inflammasome signaling control by bile acids, among others. Of note, dysregulation of metabolite-mediated pathways has been shown to play a role in the development of several disorders such as anemia, hematologic or solid malignancies, Graft-vs.-host disease (GvHD), and cardiovascular diseases. In this review, we describe current findings on the mechanisms by which microbiota-derived metabolites influence hematopoietic processes and contribute to the development of hematological disorders, while also highlighting novel therapeutic approaches targeting microbiota-metabolite interactions.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1955829",
-    "date": "2026-09-24",
-    "authors": "Farah H, Kubaev A, Hanumanthayya M, Abdul Al-Hussein M, Mutee AF, Axmedova F, Bekzod B, Shefali.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852060",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1955829"
-    ],
-    "collection_order": 701,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1962495",
-    "title": "Editorial: Rodent model organisms: therapeutic treatments and drugs interaction with the gut microbiome, volume II.",
-    "abstract": "",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1962495",
-    "date": "2026-09-24",
-    "authors": "Plaza-Diaz J, Voidarou CC, Bezirtzoglou E, Stavropoulou E.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851677",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbiome"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1962495"
-    ],
-    "collection_order": 702,
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag1017",
     "title": "scTraitReg: a single-cell multi-omic database of trait-relevant transcription factor eRegulons.",
     "abstract": "Genome-wide association studies (GWAS) identify loci associated with human diseases and disease-related traits, but the regulators and cellular contexts linked to these signals remain difficult to resolve. We present scTraitReg, a database of trait-relevant transcription factor (TF) eRegulons-TFs with their target genes and linked cis-regulatory regions-at single-cell resolution. scTraitReg integrates 655 sets of curated GWAS summary statistics covering 122 Medical Subject Headings (MeSH) disease terms with 111 human single-cell multi-omic datasets profiling RNA and chromatin accessibility in the same cells. The resource spans 34 tissues, 252 cell types, 2 081 538 cells, and 2208 curated GWAS-single-cell analysis pairs. Across these analyses, it contains 2 840 939 TF-cell-type records for 886 regulators; 67 666 records met all three criteria-cell-type specificity, genetic relevance, and the trait-associated regulon score-and were included as candidate trait-relevant eRegulon records. Each record links to the TF-target regulatory network with its cis-regulatory regions, cell-type-resolved evidence, per-cell regulon module scores, and target-gene enrichment, all available as downloadable tables. Users can search by disease, tissue, cell type, or regulator and examine these associations through interactive visualizations. scTraitReg thus provides a searchable and reusable resource linking genetic associations to cell-type-specific regulatory programs, and is freely available at https://www.sctraitreg.bio/.",
@@ -31857,175 +31201,6 @@
       "10.3389/fmicb.2026.1973341"
     ],
     "collection_order": 705,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1941726",
-    "title": "Host miRNA orchestration of mitophagy pathways during bacterial infection: current advances and future directions.",
-    "abstract": "Pathogenic bacterial infections continue to impose a substantial global health burden. MicroRNAs (miRNAs), a class of small non-coding RNAs, have emerged as critical post-transcriptional regulators of host innate immunity and inflammatory responses during bacterial pathogenesis. Accumulating evidence indicates that miRNAs dictate the outcomes of infection by orchestrating fundamental cellular processes, notably mitophagy-a selective autophagic pathway essential for mitochondrial quality control and cytosolic surveillance. While recent studies have begun to elucidate the molecular interplay between miRNA biogenesis and mitophagy regulation, the mechanistic crosstalk between miRNAs and mitophagy during bacterial infection remains fragmentary, and many reported miRNA-mitophagy regulatory relationships are derived from non-infectious disease models rather than bacterial infection settings. In this review, we synthesize current advances regarding miRNA-mediated modulation of core mitophagy machinery and associated signaling cascades in the context of bacterial infection. We further explore the pathophysiological implications of these regulatory networks and evaluate the therapeutic potential of targeting specific miRNA-mitophagy axes. This study provides mechanistic insights into how host miRNAs reprogram mitophagy to combat infection and the miRNA-mitophagy axis maybe as a promising dual-targeted therapeutic strategy for the development of host-directed therapies against bacterial diseases.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1941726",
-    "date": "2026-09-24",
-    "authors": "Hu X, Jiang W, Yuan X, Pu Q, Zhao K, Huang T.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42852083",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1941726"
-    ],
-    "collection_order": 711,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1929714",
-    "title": "Synthetic microbial community to enhance the fermentation and feed valorization of pineapple waste.",
-    "abstract": "Global livestock industry is confronted with severe feed-supply pressure, and valorizing agro-industrial by-products has become a promising way to alleviate feed resource shortages. Large quantities of pineapple waste are produced annually during pineapple processing, but antinutritional factors greatly limit its direct application in pig diets. Pineapple waste (PW) is a promising agro-industrial by-product for feed production; however, its high levels of antinutritional factors and structural carbohydrates limit its utilization in monogastric animals. This study aimed to develop a synthetic microbial community (SysComs) for upgrading PW into a functional feed ingredient. Four functional strains were separately screened according to their dominant single degrading or metabolite-synthesizing traits, and further combined into a synthetic community owing to their complementary metabolic capacities, including tannin-degrading Lactiplantibacillus plantarum, xylan-degrading Pediococcus pentosaceus, phytase-producing Lactobacillus fermentum, and butyrate-producing Clostridium butyricum. Fermentation with SysComs markedly improved the nutritional and functional properties of PW. Compared with raw PW, fermented pineapple waste (FPW) showed substantial reductions in tannin and phytate contents, with removal rates reaching 80.65 and 89.62%, respectively. Total dietary fiber and insoluble dietary fiber were significantly decreased, whereas soluble dietary fiber increased from 5.60 to 8.18%. Meanwhile, butyrate concentration increased from 1.65 to 6.63%, accompanied by a decrease in pH from 6.10 to 4.87. Microbial community analysis showed that SysComs fermentation shifted PW from a contaminant-rich microbial community toward a lactic acid bacteria-dominated structure, with enrichment of Lactobacillus, Levilactobacillus, Enterococcus, Bacillus, and Weissella. Untargeted metabolomics further revealed that fermentation extensively remodeled the metabolite profile of PW, with 258 metabolites upregulated and 437 downregulated. Pathways related to flavonoid biosynthesis, flavone and flavonol biosynthesis, and secondary metabolite biosynthesis were significantly enriched. Luteolin, taxifolin, phlorizin, and gallocatechin were markedly increased. In pig experiment, dietary FPW supplementation significantly increased average daily gain by 13.10% and improved gross energy digestibility from 85.36 to 87.46% compared with the control group (p Christensenellaceae R-7 group, Lachnospiraceae NK4A136 group, and Monoglobus. These findings demonstrate that SysComs fermentation effectively reduced antinutritional factors, enhanced nutrient accessibility, enriched functional metabolites, and improved growth performance and gut microbial ecology in pigs. Targeted microbial fermentation is an effective strategy for converting pineapple waste into a high-value functional feed ingredient.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1929714",
-    "date": "2026-09-24",
-    "authors": "Yang K, Qin J, Xue X, Lin G, Huang K, Gu D, Su J, Wang J, Cui Y, Ma X, Tian Z, Yu M, Liu Z, Rong T, Lu Y, Zhong R, Liu X, Yang P, Deng D.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851669",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Bacillus",
-        "bacteria",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1929714"
-    ],
-    "collection_order": 712,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1982352",
-    "title": "Editorial: Herpesviruses: pathogenesis and host interactions.",
-    "abstract": "",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1982352",
-    "date": "2026-09-24",
-    "authors": "Rahal EA, Lee HR, Luganini A.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851670",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1982352"
-    ],
-    "collection_order": 713,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1917079",
-    "title": "A PEG-mediated protoplast transformation system for EGFP labeling of the shot-hole pathogen Wilsonomyces carpophilus.",
-    "abstract": "Wilsonomyces carpophilus is a fungal pathogen causing shot-hole disease in stone fruit trees, including wild apricot populations in the Tianshan wild fruit forests. The absence of an effective genetic transformation system has limited molecular studies of this pathogen. In this study, we established a PEG-mediated protoplast transformation system for W. carpophilus strain G052 5 m2. Key factors affecting protoplast preparation, including mycelial culture duration, enzyme combination, digestion time, and osmotic stabilizer, were evaluated. The optimal conditions consisted of 24-h-old mycelia, enzymatic digestion with 20 g/L Driselase and 25 g/L Snailase for 5 h, and 1.2 mol/L NaCl as the osmotic stabilizer, yielding up to 4.13 × 106 protoplasts/mL. The PEG-mediated transformation efficiency was calculated as 1.75 transformants per microgram of plasmid DNA under the optimized conditions. Both PCR detection and EGFP fluorescence observation successfully validated the exogenous gene expression in fungal transformants. No obvious differences in colony morphology, vegetative growth, and pathogenicity were observed between transformants and the wild-type strain. This study provides the first PEG-mediated protoplast transformation system for W. carpophilus and establishes a practical molecular tool for future studies on gene function, pathogenicity mechanisms, and host-pathogen interactions in this important stone fruit pathogen.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1917079",
-    "date": "2026-09-24",
-    "authors": "Zhou X, Liu C, Ouyang J, Zhang Y, Xiong D, Tian C, Gafforov Y, Ma R.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42851508",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "fungal"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1917079"
-    ],
-    "collection_order": 714,
     "discovery": []
   },
   {
@@ -52765,153 +51940,6 @@
       "10.1016/j.isci.2026.117639"
     ],
     "collection_order": 1243,
-    "discovery": []
-  },
-  {
-    "id": "10.1016/j.isci.2026.117657",
-    "title": "Structures of multiple states of the nicotinamide nucleotide transhydrogenase from <i>Escherichia coli</i>.",
-    "abstract": "Nicotinamide nucleotide transhydrogenase couples hydride transfer between NAD(H) and NADP(H) to proton translocation, supporting cellular NADPH production. Here we present cryo-EM structures of full-length Escherichia coli transhydrogenase in apo, substrate-bound, and inhibitor-bound states. In the apo state, both copies of the NADP(H)-binding domain (dIII) adopt a face-down configuration, with the binding pocket partially embedded in transmembrane domain dII, plugging the cytoplasmic side of the proton channel. NADP+ or NADPH binding to dIII is accompanied by detachment of one or both dIII copies from dII and increased orientational dynamics. Detachment of dIII from dII allows a conformation compatible with hydride transfer between NADP(H) in dIII and NAD(H) in dI, and is accompanied by conformational changes in the dII proton channel that close periplasmic access and open cytoplasmic access. Palmitoyl-CoA stabilizes an apo-like conformation, trapping dIII in a face-down configuration. These results define the structural basis for transhydrogenase regulation through interdomain conformational coupling.",
-    "journal": "iScience",
-    "doi": "10.1016/j.isci.2026.117657",
-    "date": "2026-09-24",
-    "authors": "Li J, Hong S, Hao R, Zhang K, Gennis RB, Zhu J.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42835520",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Escherichia"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1016/j.isci.2026.117657"
-    ],
-    "collection_order": 1244,
-    "discovery": []
-  },
-  {
-    "id": "10.1016/j.isci.2026.117624",
-    "title": "Research on the spillover risk of antibiotic resistance gene from the gut microbiome of wild animal: A case study of the golden snub-nosed monkey.",
-    "abstract": "Wild animals are \"reservoirs\" of antibiotic resistance genes (ARGs), and the interface of rivers between wild animals and humans is an ideal environment for spreading ARGs. In order to explore the risk of ARGs from wild animals to the human ecosystem through rivers, metagenomic sequencing was used to obtain the microbiome in the gut of golden snub-nosed monkeys (Rhinopithecus roxellana) and in the rivers. We performed collinearity analysis between the high-risk ARGs (Rank I ARGs) from golden snub-nosed monkeys and the metagenome-assembled genomes (MAGs) from river samples to assess the potential of river microorganisms to acquire Rank I ARGs. The number of collinear events between Rank I ARGs and MAGs in the WHD group (rivers within the disturbed monkey habitat) was five times higher than that in the WCK (rivers within the undisturbed monkey habitat) group. This implies a significant spillover risk of ARGs from wild animals to the human ecosystem via river interfaces, a risk that is further intensified by human disturbances. This research complemented the content that evaluated the spillover risk of ARGs from wild animals to humans.",
-    "journal": "iScience",
-    "doi": "10.1016/j.isci.2026.117624",
-    "date": "2026-09-24",
-    "authors": "Liang S, Ma J, Zhang H, Li H, Zou S, Li D.",
-    "tags": [
-      "微生物ゲノミクス",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42835196",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "metagenom",
-        "metagenome",
-        "metagenome-assembled genome",
-        "metagenomic",
-        "microbiome",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [
-          "river"
-        ],
-        "genomics": [
-          "genom",
-          "genome",
-          "metagenom",
-          "metagenome",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1016/j.isci.2026.117624"
-    ],
-    "collection_order": 1245,
-    "discovery": []
-  },
-  {
-    "id": "10.1016/j.isci.2026.117588",
-    "title": "Interplay between SFTSV and host innate immunity: Viral evasion mechanisms, pathogenesis, and therapeutic perspectives.",
-    "abstract": "Severe fever with thrombocytopenia syndrome (SFTS), caused by SFTSV, is an emerging tick-borne disease with substantial mortality in East Asia and increasing geographic reach. Here, we provide an updated conceptual framework that integrates classic host recognition via DNA and RNA sensors accompanied with the multifaceted immune evasion strategies orchestrated by the viral components. A central focus is that SFTSV utilizes host receptors for attachment and internalization while hijacking autophagy-related membranes to promote assembly and egress. Its NSs protein forms autophagic inclusion bodies that sequester and degrade innate immune factors, whereas NP and Gn interfere with RIG-I-MAVS and cGAS-STING signaling through autophagy-associated mechanisms. We also examine NS-driven inflammatory regulation and evidence that the microbiota shapes virus transmission and antiviral responses. Collectively, unraveling these intricate host-virus interactions will be pivotal for advancing targeted therapeutic strategies against SFTS.",
-    "journal": "iScience",
-    "doi": "10.1016/j.isci.2026.117588",
-    "date": "2026-09-24",
-    "authors": "Ma X, Yang S, Wu ZM, Pang B, Kang L, Shi L, Jiang X, Zhou CM.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42835117",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "DNA",
-        "RNA",
-        "framework",
-        "microbiota",
-        "viral",
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "assembly"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1016/j.isci.2026.117588"
-    ],
-    "collection_order": 1246,
     "discovery": []
   },
   {
@@ -656222,6 +655250,133 @@
     "first_seen": "2026-12-23",
     "related_dois": [
       "10.1073/iti5126123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.wroa.2026.100631",
+    "title": "Performance of an endotoxin-based method for near real-time recreational water quality monitoring: First report from the United States.",
+    "abstract": "This study presents the first United States evaluation of a rapid endotoxin-based method for near-real-time microbial monitoring of recreational waters. Conventional culture-based fecal indicator bacteria (FIB) methods require 18-48 h for reporting, limiting timely public health responses to contamination events. To address this limitation, a rapid field-deployable method capable of detecting endotoxin risk in <15 min was evaluated against standard microbial water quality methods across nine freshwater sites in coastal Georgia, USA. The rapid method demonstrated promising diagnostic performance relative to standard methods, particularly with Colilert-18®, achieving a sensitivity of 87.0%, a positive predictive value of 88.9%, and an area under the receiver operating characteristic curve (AUC) of 0.764 (95% CI: 0.589-0.912; p < 0.0066). Similar performance was observed relative to Enterolert® (sensitivity = 88.6%; AUC = 0.745; p = 0.0065). In contrast, associations with plate-based methods were weaker and not statistically significant. The assay also demonstrated relatively low replicate variability (mean CV = 18.1%), comparable to Colilert-18® (22.7%; p = 0.081) and significantly lower than the plate-based methods evaluated (ColiBlue-24®: 43.4% of sets exceeding CV 30%, p = 0.019; Petrifilm®: 64.5%; p ≤ 0.0002), indicating good analytical reproducibility. Correlations between continuous endotoxin response values and culture-based microbial concentrations were generally weak, likely reflecting the broader detection of endotoxins from multiple Gram-negative bacteria rather than specifically targeting FIB. Overall, these findings suggest this rapid approach may serve as a practical screening tool when used alongside confirmatory laboratory-based methods for recreational water quality assessment, emergency response during spills, and resource prioritization.",
+    "journal": "Water research X",
+    "doi": "10.1016/j.wroa.2026.100631",
+    "date": "2026-10-31",
+    "authors": "Aslan A, Obi V, Stewart W, Allen J, Murphy N, Brandão J.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43230141",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13894986",
+    "pmid": "43230141",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "freshwater"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 6475,
+    "collected_at": "2026-12-23T17:14:52.404404+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1016/j.wroa.2026.100631"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.18699/vjgb-26-103",
+    "title": "Identification and genomic editing of S-genes determining plant susceptibility to pathogens.",
+    "abstract": "Plants are exposed to numerous pathogens and pests throughout their development cycle, leading, if not to death, then to growth inhibition, organ degeneration, reduced productivity, and deterioration in product quality. Plant responses depend on the pathogen type by nutritional status (biotroph, necrotroph, or hemibiotroph), growing conditions, and the genotype that controls plant immunity. The latter is divided into basal immunity, induced by conserved chemical structures of the pathogen, and race-specific immunity, dependent on pathogen effectors, polymorphic proteins that interact with the products of plant resistance genes (R-genes). Pathogen evolution is aimed at overcoming both levels of immunity by remodelling the plant's genetic defense system to favor the pathogen. This process is based on the activation of plant susceptibility genes, or S-genes, by pathogen effectors. These genes perform various roles during the infection process: they facilitate pathogen adhesion and penetration into tissues, provide it with nutrients, negatively regulate various components of immune system, and create a plant cell and tissue structure optimal for pathogen development and reproduction. Accordingly, alongside the introduction of dominant R-genes, an alternative method for creating plants tolerant to biotic factors arises, namely, inactivation of S-genes or reduction of their expression. This approach is relevant because it provides durable resistance to a broad range of pathogens. It is most successfully implemented using the CRISPR/Cas genome editing methodology, which allows for the knockout of S-genes or the reduction of their expression. This review is devoted to the analysis of works aimed at identifying and studying S-genes, which are important in the susceptibility of crop plants to various groups of pathogens, including bacteria, fungi, and viruses. A separate chapter is devoted to the negative pleiotropic effects of these genes. The possibilities and challenges of their genome editing for the creation of resistant plants without negative effects on important agronomic traits are discussed.",
+    "journal": "Vavilovskii zhurnal genetiki i selektsii",
+    "doi": "10.18699/vjgb-26-103",
+    "date": "2026-11-01",
+    "authors": "Shcherban AB, Salina EA.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43213725",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13881478",
+    "pmid": "43213725",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "fungi",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 6529,
+    "collected_at": "2026-12-23T17:14:52.404404+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.18699/vjgb-26-103"
     ]
   }
 ]
