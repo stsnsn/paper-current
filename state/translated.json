@@ -444778,5 +444778,286 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "中国北西部在住の生殖可能年齢の経産婦コホートにおける糞便、口腔、および腟内マイクロバイオームの組成的・機能的特性解析",
     "abstract_ja": "背景ヒトマイクロバイオームは解剖学的ニッチによって強く構造化されているが、ほとんどの研究では身体部位を単独で、あるいは個別のコホートにわたって調査しており、共存する微生物コミュニティ間の宿主内カップリングの程度は十分に解明されていない。本研究では、同一個人から同時に採取した糞便、口腔、および腟の微生物叢を系統的に比較した。方法生殖可能年齢の女性109名から3部位のサンプルを採取した。分類学的および機能的プロファイルは、ショットガンメタゲノミクス（MetaPhlAn 4およびHUMAnN 4）を用いて作成した。コミュニティ構造の特性評価には、アルファ多様性およびベータ多様性、教師なしクラスタリング、およびEnvFit解析を用いた。ニッチ濃縮された分類群およびパスウェイはウィルコクソン符号付き順位検定により同定し、MaAsLin2で確認した。ニッチ間相関は、多重検定補正および、共検出された非ゼロ分類群に限定した感度解析を用いて評価した。結果計14門、231属、796種が同定された。コミュニティは、分類学的レベル（属レベル R2 = 0.53、種レベル R2 = 0.38）および機能的レベル（R2 = 0.68）の双方において、ニッチによって強く分離されていた（すべて P < 0.05）。特筆すべきは、解剖学的連続性があるにもかかわらず、複数の補正を経てもニッチ間の分類学的相関はほとんど認められず、非ゼロの共検出サブセットに限定して解析を行ったところ、残った2つの関連性は消失したことから、3つのニッチ間で独立したコミュニティ形成が行われていることが示された。結論本研究により、生殖可能年齢の健康な経産婦において、糞便、口腔、および腟のマイクロバイオームは、共通の宿主因子や測定可能な部位間微生物交換ではなく、主に局所的なニッチ条件によって制御されていることが明らかになった。これらの被験者内データは、多部位マイクロバイオーム研究および粘膜微生物伝播に関する今後の研究の参照枠組みを提供するとともに、ニッチ間関連性の検定において構造的ゼロを考慮する必要性を強調するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2015597",
+    "title": "Molecular and pathogenic characterisation of Alternaria species causing cotton leaf spot in the Lake Zone of Tanzania",
+    "abstract": "Cotton (Gossypium hirsutum L.) is a major fiber crop. Alternaria leaf spot, caused by Alternaria species, causes significant yield losses in Tanzania, yet the causal species have not been characterized beyond morphology, leaving disease surveillance without a molecular baseline. This study characterized Alternaria isolates associated with cotton leaf spot in the Lake Zone of Tanzania using morphological, molecular, and pathogenicity approaches. Forty isolates were recovered from symptomatic leaves in 20 fields across four districts and characterized morphologically. Twenty representative isolates (five from each surveyed district) were characterized molecularly by internal transcribed spacer (ITS) and glyceraldehyde-3-phosphate dehydrogenase (GAPDH) gene sequencing, and maximum likelihood phylogenetic trees were constructed. Pathogenicity of 17 molecularly confirmed isolates was assessed under screenhouse conditions on the susceptible cotton genotype UKM 08. Disease severity and Area Under the Disease Progress Curve (AUDPC) were analyzed by one-way ANOVA, Dunnett’s test against the positive control, and Tukey’s honestly significant difference (HSD). Colonies ranged from grayish-white to dark grayish-brown, and conidia were mostly obclavate, with mean lengths of 19.5–41.2 μm and widths of 8.2–15.8 μm. Alternaria alternata predominated, accounting for 15 of the 17 GAPDH-identified isolates (88.2%); the remaining two isolates were tentatively identified as Alternaria tenuissima (BND-15) and Alternaria arborescens (CHT-26), pending confirmation with additional loci. GAPDH resolved relationships among isolates more clearly than ITS, which grouped all isolates within a single Alternaria clade. All 17 isolates were pathogenic on UKM 08, with 100% plant incidence and disease severity index (DSI) values of 30.0%–70.0%. Aggressiveness varied significantly, with A. alternata isolates ranging from highly to weakly aggressive. The study provides a baseline for surveillance and supports GAPDH as a complementary marker to ITS, and can guide resistance screening and disease management to reduce recurring yield losses. This is the first molecular characterization of Alternaria species causing cotton leaf spot in the Lake Zone.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2015597",
+    "date": "2026-12-23",
+    "authors": "Alfonce Leonard",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2015597",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7326,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2015597"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fca9fa632bd339550416e57f29cabfb9951e28c33039b7d16537d06ff9037c10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4264c60aa747ae8f8d1850d000208fd808c1a094e955ba8f5c75a1807c6446f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タンザニア湖水地方におけるワタ葉斑病原因Alternaria属菌の分子・病原学的特性解析",
+    "abstract_ja": "綿花（Gossypium hirsutum L.）は主要な繊維作物である。Alternaria属菌によるアルテルナリア葉斑病は、タンザニアにおいて著しい収量損失をもたらしているが、原因菌種は形態学的特性以外では同定されておらず、病害監視における分子生物学的な基盤が欠如している。本研究では、形態学的、分子生物学的、および病原性評価の手法を用いて、タンザニアのレイクゾーンにおける綿花葉斑病に関連するAlternaria分離株の特性解析を行った。4つの地区にわたる20圃場の症状のある葉から40株の分離株を回収し、形態学的に特性解析した。代表的な20株（調査した各地区から5株ずつ）について、内部転写スペーサー（ITS）およびグリセルアルデヒド-3-リン酸脱水素酵素（GAPDH）遺伝子のシーケンシングにより分子生物学的な特性解析を行い、最大尤度系統樹を構築した。分子生物学的に確認された17株の病原性を、感受性綿花遺伝子型UKM 08を用いた試験ハウス条件下で評価した。病害重症度および病害進行曲線下面積（AUDPC）は、一元配置分散分析（one-way ANOVA）、陽性対照に対するDunnett検定、およびTukeyの正直有意差（HSD）を用いて解析した。コロニーは灰白色から暗灰褐色の範囲にあり、分生子は主に棍棒状で、平均長は19.5–41.2 μm、幅は8.2–15.8 μmであった。Alternaria alternataが優勢であり、GAPDHにより同定された17株のうち15株（88.2%）を占めていた。残りの2株は、追加の遺伝子座による確認待ちとして、暫定的にAlternaria tenuissima (BND-15) およびAlternaria arborescens (CHT-26) と同定された。GAPDHはITSよりも分離株間の関係性をより明確に解明し、すべての分離株を単一のAlternariaクレードにグループ化した。17株すべてがUKM 08に対して病原性を示し、植物感染率は100%、病害重症度指数（DSI）値は30.0%–70.0%であった。攻撃性には顕著な差があり、A. alternata分離株は攻撃性が極めて高いものから弱いものまで多岐にわたった。本研究は監視のための基盤を提供するとともに、ITSを補完するマーカーとしてのGAPDHを支持するものであり、反復的な収量損失を低減するための抵抗性スクリーニングおよび病害管理の指針となり得る。これは、レイクゾーンにおける綿花葉斑病の原因となるAlternaria属菌の初の分子生物学的特性解析である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2038717",
+    "title": "From genes to toxins: a genomic and proteomic study of Staphylococcus aureus in dairy production",
+    "abstract": "The study aimed to characterize the genetic diversity and enterotoxigenic potential of Staphylococcus aureus isolates recovered from milk and dairy products in Slovenia between 2012 and 2023. Twenty isolates were characterized by whole-genome sequencing (WGS) to determine their genetic relatedness and to identify genes encoding staphylococcal enterotoxins (SEs) and toxic shock syndrome toxin-1 (TSST-1). Toxin production in bacterial culture was further assessed by liquid chromatography–tandem mass spectrometry (LC–MS/MS). Eight sequence types (STs) and nine spa types were identified. ST352 was the predominant lineage (8/20), primarily of bovine origin and comprising three spa types t267, t521 and t2297. ST504 (3/20; spa type t529) were exclusively bovine. ST20, ST101, ST130 and ST10840 were each represented by a single strain, whereas ST133 (3/20) and ST10877 (2/20) were mainly of small ruminant origin. Core genome multilocus sequence typing (cgMLST) identified three clusters of closely related isolates, suggesting potential persistence of several lineages within the dairy production chain. While sex and sew enterotoxin genes were detected in all isolates, small ruminant isolates (6/8) carried sec and sel along with tst, whereas bovine isolates (4/12) harbored the enterotoxin gene cluster (egc) together with sew, sex, sey and sez. Predicted SE proteins generally corresponded to the detected genes, although sew did not consistently encode a complete SElW protein. LC–MS/MS confirmed expression of multiple SEs and TSST-1, showing strong concordance with WGS. By combining WGS with direct toxin detection, this study provides an integrated assessment of the genetic diversity and toxin-producing potential of dairy-associated S. aureus. The findings highlight the value of WGS in detecting a broader repertoire of enterotoxin genes than routine commercial assays supporting its use in molecular surveillance, food safety risk assessment, and the prevention of staphylococcal food poisoning.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2038717",
+    "date": "2026-12-23",
+    "authors": "Majda Biasizzo",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2038717",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7327,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2038717"
+    ],
+    "translation": {
+      "title": {
+        "hash": "10c5fa764d9034ac1d26f6d0e673125ade1fba8e9cf37b403c25a6192faf587e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "810fdea7c7bb0d6cb2c74b75309c382126fa5509bcdda9f210f08b25ebd70c93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝子から毒素まで：酪農における黄色ブドウ球菌のゲノムおよびプロテオーム解析",
+    "abstract_ja": "本研究は、2012年から2023年にかけてスロベニアの牛乳および乳製品から回収された黄色ブドウ球菌（Staphylococcus aureus）分離株の遺伝的多様性と腸管毒素産生能を明らかにすることを目的とした。20株の分離株を対象に、全ゲノムシーケンシング（WGS）を実施し、遺伝的関連性の判定ならびにブドウ球菌性腸管毒素（SE）および毒性ショック症候群毒素-1（TSST-1）をコードする遺伝子の同定を行った。細菌培養における毒素産生量は、液体クロマトグラフィー－タンデム質量分析法（LC–MS/MS）を用いてさらに評価した。その結果、8種類の配列型（ST）と9種類のスパ型が同定された。ST352が主要な系統（8/20）であり、主にウシ由来で、3種類のスパ型（t267、t521、t2297）を含んでいた。ST504（3/20；スパ型t529）はウシ由来のみであった。ST20、ST101、ST130、およびST10840はそれぞれ単一株で構成されていた一方、ST133（3/20）およびST10877（2/20）は主に小型反芻動物由来であった。コアゲノム多遺伝子座シーケンスタイピング（cgMLST）により、近縁な分離株の3つのクラスターが同定され、乳製品生産チェーン内で複数の系統が存続している可能性が示唆された。すべての分離株からsexおよびsewの腸管毒素遺伝子が検出されたが、小型反芻動物由来の分離株（6/8）はtstとともにsecおよびselを保有していたのに対し、ウシ由来の分離株（4/12）は腸管毒素遺伝子クラスター（egc）とともに、sew、sex、sey、およびsezを保有していた。予測されたSEタンパク質は概ね検出された遺伝子と一致したが、sewは一貫して完全なSElWタンパク質をコードしていたわけではなかった。LC–MS/MSにより、複数のSEおよびTSST-1の発現が確認され、WGSと強い一致を示した。WGSと直接毒素検出を組み合わせることで、本研究は乳製品関連S. aureusの遺伝的多様性と毒素産生能に関する統合的な評価を提供する。これらの知見は、ルーチンの市販アッセイよりも広範な腸管毒素遺伝子レパートリーを検出する上でのWGSの有用性を強調するものであり、分子サーベイランス、食品安全リスク評価、およびブドウ球菌性食中毒の予防への活用を支持するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2016160",
+    "title": "Metabolic studies for multidrug-resistant Acinetobacter baumannii: a stratified framework for reconciling mechanistic differences and barriers to clinical translation",
+    "abstract": "Acinetobacter baumannii is a prevalent multidrug-resistant (MDR) opportunistic pathogen that causes life-threatening hospital-acquired pneumonia, bloodstream infections, and urinary tract infections. Broad-spectrum antimicrobial resistance and robust virulence constitute two major clinical therapeutic bottlenecks. Emerging multi-omics evidence has shown that bacterial metabolic networks act as central signaling hubs that coordinate strain survival, antibiotic tolerance, and virulence. In this review, we summarize how core metabolic cascades (lipid, central carbon, amino acid, and metal metabolism) modulate the resistance and pathogenicity of A. baumannii. We dissect the multilayered causes of divergent experimental observations for identical metabolic pathways and propose a four-axis stratification scheme to classify, screen, and reconcile different findings which we apply to a worked example of the tricarboxylic acid cycle differences and operationalize as a reporting checklist for cross-study comparability. We also examine the biological, technical, and clinical obstacles that restrict the translation of metabolic-targeted therapies. Finally, we propose standardized research paradigms and future research directions to support the development of novel adjuvants, targeted antimicrobials, and hospital infection-control strategies.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2016160",
+    "date": "2026-12-23",
+    "authors": "Tiantuo Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2016160",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7328,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2016160"
+    ],
+    "translation": {
+      "title": {
+        "hash": "961bb3726d608b11cf560a5f4ca7e288685f8472a34d1c2a4a2162518b8135ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f0e59b2762cea3df01ae599c6f7460cc58d3e2773dcbe99335be888bf7bd8451",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多剤耐性Acinetobacter baumanniiの代謝研究：機序上の相違と臨床応用への障壁を整合させるための層別化フレームワーク",
+    "abstract_ja": "Acinetobacter baumanniiは、生命を脅かす院内肺炎、血流感染症、および尿路感染症を引き起こす、広く分布する多剤耐性（MDR）の日和見病原体である。広域抗菌薬耐性と強力な病原性は、臨床における2つの主要な治療上のボトルネックとなっている。近年のマルチオミクスによる知見から、細菌の代謝ネットワークが、菌株の生存、抗生物質耐性、および病原性を調整する中心的なシグナル伝達ハブとして機能していることが明らかになっている。本総説では、中核となる代謝カスケード（脂質、中心炭素、アミノ酸、および金属代謝）がA. baumanniiの耐性と病原性をどのように調節しているかについて概説する。同一の代謝経路において観察される異なる実験結果の多層的な原因を解析し、異なる知見を分類・スクリーニング・整合させるための4軸層別化スキームを提案する。我々はこのスキームをトリカルボン酸回路の差異に関する実例に適用し、研究間の比較可能性を確保するための報告チェックリストとして具体化した。また、代謝標的療法のトランスレーショナルリサーチを制限する生物学的、技術的、および臨床的な障壁についても検討する。最後に、新規アジュバント、標的抗菌薬、および院内感染制御戦略の開発を支援するための、標準化された研究パラダイムと今後の研究方向性を提案する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2026983",
+    "title": "Transcriptional response of Talaromyces allahabadensis Hi-4 to colloidal chitin broth and preliminary characterization of two chitinase candidates",
+    "abstract": "IntroductionFungal utilization of insoluble chitin is thought to rely on coordinated extracellular enzyme systems, but the functional diversity and organization of these chitinolytic systems remain incompletely understood. This study investigated how Talaromyces allahabadensis Hi-4 responds to colloidal chitin broth.MethodsWe compared the transcriptomes of Hi-4 grown in colloidal chitin broth and potato dextrose broth and profiled the expression of genes encoding predicted extracellular carbohydrate-active enzymes (CAZymes). The expression responses of representative genes were validated using reverse transcription quantitative PCR (RT-qPCR). The catalytic domains and phylogenetic relationships of strongly induced GH18 candidates were analyzed. Two representative proteins were recombined for enzymatic characterization and molecular docking was used to predict their interactions with chitopentaose.ResultsCompared with potato dextrose broth, cultivation in colloidal chitin broth produced a predominantly positive transcriptional response: 1,725 genes were upregulated and were enriched in chitin-binding and hydrolytic activities, amino sugar metabolism, transmembrane transport, and redox homeostasis. Evaluation of 204 predicted extracellular CAZymes suggested selective recruitment of substrate-responsive enzymes together with functional specialization. The responsive enzyme repertoire included GH18, GH20, GH2, CE18, GH75, and multiple AA families, collectively supporting a putative multienzyme system. RT-qPCR confirmed the expression responses of representative genes. Ten strongly induced GH18 candidates shared conserved catalytic-domain features and clustered into three phylogenetic groups. Two representative proteins (TaChi1 and TaChi2) both possessed endochitinase and chitobiase activities, and TaChi1 also exhibited activity toward colloidal chitin. Molecular docking predicted that TaChi1 and TaChi2 contact chitopentaose through distinct sets of residues, with the conserved catalytic glutamate forming a putative hydrogen bond in each enzyme.DiscussionThese findings support a model in which Hi-4 responds to chitin by recruiting a functionally diverse set of extracellular enzymes and identify candidate chitinases for chitin bioconversion.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2026983",
+    "date": "2026-12-23",
+    "authors": "Hongxia Hou",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2026983",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7329,
+    "collected_at": "2026-12-23T10:06:36.984363+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.3389/fmicb.2026.2026983"
+    ],
+    "translation": {
+      "title": {
+        "hash": "99e9f96f3e625c80e072199aeed29370500f1ddb590fc835c9e598264d175baf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "055f9a800399ee89fc8d8d0e469b9d87321ad5e51f6c510c7f34016f7507f51f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-23T10:39:51.800900+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Talaromyces allahabadensis Hi-4のコロイド状キチンブロスに対する転写応答および2種のキチナーゼ候補の予備的特性解析",
+    "abstract_ja": "はじめに不溶性キチンの真菌による利用は、協調的な細胞外酵素系に依存していると考えられているが、これらのキトイン分解系の機能的多様性と構成については未だ十分に解明されていない。本研究では、Talaromyces allahabadensis Hi-4がコロイド状キチンブロスにどのように応答するかを調査した。方法コロイド状キチンブロスおよびジャガイモデキストロースブロスで培養したHi-4のトランスクリプトームを比較し、予測される細胞外糖質活性酵素（CAZymes）をコードする遺伝子の発現プロファイルを作成した。代表的な遺伝子の発現応答は、逆転写定量PCR（RT-qPCR）を用いて検証した。強く誘導されたGH18候補の触媒ドメインおよび系統的関係を解析した。2つの代表的なタンパク質を再構成して酵素特性解析を行い、分子ドッキングを用いてキトペントースとの相互作用を予測した。結果ジャガイモデキストロースブロスと比較して、コロイド状キチンブロスでの培養では主に正の転写応答が認められ、1,725個の遺伝子が発現上昇し、キチン結合および加水分解活性、アミノ糖代謝、膜貫通輸送、および酸化還元恒常性において濃縮されていた。予測された204種類の細胞外CAZymesを評価した結果、基質応答性酵素の選択的な動員と機能的な特化が示唆された。応答性酵素レパートリーにはGH18、GH20、GH2、CE18、GH75、および複数のAAファミリーが含まれており、これらが一体となって推定される多酵素系を構成していた。RT-qPCRにより、代表的な遺伝子の発現応答が確認された。強く誘導された10種類のGH18候補は保存された触媒ドメインの特徴を共有しており、3つの系統群にクラスターを形成していた。2つの代表的なタンパク質（TaChi1およびTaChi2）はいずれもエンドキチナーゼ活性とキトビアーゼ活性を有しており、TaChi1はコロイド状キチンに対しても活性を示した。分子ドッキングにより、TaChi1およびTaChi2は異なる残基群を介してキトペントースと接触し、保存された触媒グルタミン酸が各酵素において推定される水素結合を形成していることが予測された。考察これらの知見は、Hi-4が機能的に多様な細胞外酵素群を動員することでキチンに応答するというモデルを支持するものであり、キチン生変換の候補キチナーゼを同定するものである。"
   }
 ]
