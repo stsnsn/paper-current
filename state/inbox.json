@@ -654857,5 +654857,134 @@
     "related_dois": [
       "10.1093/bioinformatics/btag950"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag695",
+    "title": "GAP-MS: automated validation of gene predictions using integrated mass spectrometry evidence.",
+    "abstract": "Accurate genome annotation is fundamental to modern biology, yet distinguishing authentic protein-coding sequences from prediction artifacts remains challenging, particularly in complex plant genomes where automated methods are error-prone and manual curation is rarely feasible due to prohibitive time and costs. Here, we present Gene model Assessment using Peptides from Mass Spectrometry (GAP-MS), an automated proteogenomic pipeline that leverages mass spectrometry evidence to assess the protein-level support of predicted gene models. Applied across nine major crop species, GAP-MS consistently improved the prediction precision for four widely used gene prediction tools. In addition to prioritizing peptide-supported models, the pipeline identified hundreds of candidate protein-coding loci in each species that are absent from current standard reference annotations. These peptide-supported loci were further assessed using transcriptional evidence, well-supported functional annotations, and high coding-potential scores. Together, these results demonstrate that direct proteomic evidence can help resolve annotation ambiguities, define high-confidence peptide-supported reference proteomes, and uncover candidate overlooked protein-coding genes, while facilitating the identification of sequences that may require further investigation.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag695",
+    "date": "2026-11-01",
+    "authors": "Abbas Q, Wilhelm M, Kuster B, Poppenberger B, Frishman D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43217787",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13889020",
+    "pmid": "43217787",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline",
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6084,
+    "collected_at": "2026-12-23T02:17:31.435267+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/bib/bbag695"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag701",
+    "title": "A discrete dynamical model for activating enhancer-driven gene regulatory network inference from single-cell matched multi-omics data.",
+    "abstract": "Enhancer-driven gene regulatory networks (eGRNs) encode ordered transcription factor (TF)-enhancer-target gene (TG) cascades underlying cell state transitions. Cell-matched single-cell RNA sequencing (scRNA-seq) and single-cell assay for transposase-accessible chromatin sequencing (scATAC-seq) constrain these cascades across modalities, yet inference is hampered by sparse dropout-prone measurements, static time-agnostic edges, and kinetically unconstrained cross-modal integration. scDERI (discrete Dynamical Enhancer-driven gene Regulatory network Inference) reconstructs activating eGRNs from matched multi-omics through chained complementary evidence. Pseudotime-ordered cells are adaptively aggregated into metacells until retained elements meet a joint nonzero-observation floor across TF-expression, enhancer-derived TG-activity, and TG-expression, mitigating sparsity while preserving branch resolution and excluding, not imputing, unsupported elements. JASPAR2024 motif scanning and ChIP-Atlas priors define cell-type-specific initial networks. Three lagged discrete time-evolution equations grounded in Hill-type activation and homeostatic negative feedback couple the layers, fitted per branch by a hybrid genetic algorithm and gradient ascent before branch integration. Final TF-enhancer-TG triples pass a multifeature-adjusted inverse-quantile filter with connectivity rescue. Of seven competing methods, three yielded evaluable edge-level output (STREAM, scGLUE on all datasets; Pando on bone marrow). scDERI ranked first at both eGRN edge layers (TF-enhancer precision, enhancer-TG F1) on every dataset, yielding compact high-specificity networks with competitive TF coverage and recall tunable by threshold relaxation alone. In a pancreatic ductal adenocarcinoma (PDAC) cell line, with candidates anchored to The Cancer Genome Atlas (TCGA)-pancreatic adenocarcinoma (PAAD) adverse-prognosis associations, scDERI delineated disease-relevance-tiered regulons and shared-enhancer hubs CCND1, MYC, STAT1, converting enrichment into rank-ordered experimentally testable cis-regulatory hypotheses. scDERI offers an interpretable, transferable route to directed enhancer-resolved networks from matched multi-omics.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag701",
+    "date": "2026-11-01",
+    "authors": "Huang T, Mi Z, Yin Z, He Q, Wei H, Guo B, Zheng Z.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43222541",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43222541",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 6172,
+    "collected_at": "2026-12-23T02:17:31.435267+00:00",
+    "collected_date": "2026-12-23",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-23",
+    "related_dois": [
+      "10.1093/bib/bbag701"
+    ]
   }
 ]
