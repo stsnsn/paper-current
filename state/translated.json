@@ -448555,5 +448555,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "堆肥の生物ろ過における水分とpHがメタン酸化および亜酸化窒素排出を制御する",
     "abstract_ja": "メタンバイオフィルターは、希薄な発生源からのメタン排出量を削減するための生物学的手法を提供するが、メタン酸化を促進する運転条件は、窒素循環を変化させ、亜酸化窒素の生成に影響を及ぼす可能性がある。本研究では、堆肥の含水率とpHが、メタン酸化、亜酸化窒素の蓄積、メタン酸化細菌群集、および機能性遺伝子の存在量にどのように影響するかを評価した。堆肥を3種類の含水率と3種類の初期pH条件、および非緩衝対照条件下でインキュベートし、ガス濃度をモニタリングしながら6回連続的にメタンを注入するとともに、ショットガンメタゲノミクスを用いて微生物応答を解析した。メタン酸化は、含水率55%、65%と比較して46%でより緩やかであり、55%を超えるとさらなる促進は見られなかったが、亜酸化窒素の蓄積は65%においてのみ急激に増加した。CO2換算で表した場合、亜酸化窒素はメタン酸化量の8%を相殺し、含水率46%では8%、55%では6%、65%では18%を相殺した。酸性条件下ではメタン酸化が抑制され、亜酸化窒素の蓄積が最大となったが、pH 5.2において他のpH処理群との明確な分離が認められた。メタン酸化細菌の相対存在量は、含水率処理間で2.1%から3.9%の範囲にあり、有意な差は認められなかったが、群集全体の組成は処理間で有意に異なっていた。対照的に、pHはメタン酸化細菌群集の組成に有意な影響を及ぼした。メタン酸化遺伝子pmoAおよびアンモニア酸化遺伝子amoAの正規化存在量は含水率の増加に伴い上昇し、いずれの実験においても最も存在量の多い15属の中でメティロカルダム（Methylocaldum）のみがメタン酸化細菌であった。これらの知見は、含水率とpHが、気相および微生物応答という異なる経路を通じてメタン生物ろ過を規定すること、また、中間的な含水率が効率的なメタン酸化を支える一方で、亜酸化窒素の増加を抑制することを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775317",
+    "title": "SutR is a ROS-responsive repressor of the sulfate assimilatory pathway in Leptospira",
+    "abstract": "Reactive oxygen species (ROS) pose a universal challenge to living organisms, yet bacteria have diversified strategies to withstand them. Leptospira, a genus that includes both saprophytes and pathogens, offers a model to explore how adaptation to oxidative stress follows the evolution of pathogenicity. Here, we reveal divergent antioxidant strategies between the saprophytic model Leptospira biflexa and the pathogenic model Leptospira interrogans. We show that L. biflexa induces the superoxide dismutase SodB, the catalase KatG and the alkyl hydroperoxide reductase AhpC2 to confer ROS tolerance. This contrasts with the oxidative stress response of L. interrogans that relies mainly on the periplasmic catalase KatE to efficiently eliminate exogenous hydrogen peroxide. Despite these differences, both species upregulate the assimilatory sulfate reduction pathway upon oxidative stress, indicating a conserved mechanism that likely helps restoring the cysteine pool required for redox balance. We identify SutR as the key ROS-responsive repressor controlling the ROS-triggered upregulation of this pathway. Phylogenetic analyses indicate that SutR is ancestral to Leptospira and highly conserved among Leptospira species. Deletion of sutR in L. biflexa impairs tolerance to the superoxide-generating compound paraquat and to the thiol-specific oxidant diamide. In E. coli, loss of sutR increases sensitivity to hydrogen peroxide, indicating a broadly conserved role of SutR in tolerance to ROS. Together, these findings reveal that while pathogenic and saprophytic Leptospira deploy different ROS-scavenging strategies, they share SutR as a central and conserved regulator for fine tuning redox homeostasis, thereby linking sulfur metabolism and oxidative stress in this genus.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775317",
+    "date": "2026-12-22",
+    "authors": "Coullin, K., Roux, A.-E., G. Huete, S., Khan, N., Ouazahrou, R., Monot, M., Veyrier, F. J., Picardeau, M., BENAROUDJ, N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775317v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "evolution",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7386,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775317"
+    ],
+    "translation": {
+      "title": {
+        "hash": "69c14b0d99bf4a5a95f0b055fbf1e4946169a2b8601126e84c6d55974f5c01df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b6f4e6225c245cf76856b08e952d3d63919b27d83b7737fc1fd2a37910a5116",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SutRは、レプトスピラにおける硫酸同化経路のROS応答性リプレッサーである。",
+    "abstract_ja": "活性酸素種（ROS）は生物にとって普遍的な課題であるが、細菌はこれに耐えるための多様な戦略を進化させてきた。腐生菌と病原菌の両方を含む属であるレプトスピラ属は、酸化ストレスへの適応が病原性の進化にどのように追随するかを探究するためのモデルとなる。本研究では、腐生モデルであるLeptospira biflexaと、病原モデルであるLeptospira interrogansとの間で、異なる抗酸化戦略が存在することを明らかにする。我々は、L. biflexaがスーパーオキシドジスムターゼSodB、カタラーゼKatG、およびアルキルヒドロペルオキシドレダクターゼAhpC2を誘導することで、ROS耐性を付与することを示す。これは、主にペリプラズム型カタラーゼKatEに依存して外因性過酸化水素を効率的に除去するL. interrogansの酸化ストレス応答とは対照的である。こうした相違にもかかわらず、両種とも酸化ストレス時に同化型硫酸還元経路を亢進させており、これは酸化還元バランスに必要なシステインプールの回復を助けると考えられる保存された機構を示唆している。我々は、本経路のROS誘発性亢進を制御する主要なROS応答性リプレッサーとしてSutRを同定した。系統解析の結果、SutRはレプトスピラ属の祖先的な遺伝子であり、レプトスピラ属の種間で高度に保存されていることが示された。L. biflexaにおいてsutRを欠損させると、スーパーオキシド生成化合物であるパラコートおよびチオール特異的酸化剤であるジアミドに対する耐性が損なわれる。大腸菌（E. coli）では、sutRの欠損により過酸化水素に対する感受性が増大し、ROS耐性におけるSutRの広範に保存された役割が示された。以上の知見を総合すると、病原性レプトスピラ属と腐生レプトスピラ属は異なるROS消去戦略を展開する一方で、酸化還元恒常性の微調整を担う中心的かつ保存された調節因子としてSutRを共有しており、それによって本属における硫黄代謝と酸化ストレスが結びついていることが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.12.22.775969",
+    "title": "Genome-wide transposon mutagenesis identifies Mycobacterium abscessus genes required for persistent infection of immunocompetent zebrafish",
+    "abstract": "Mycobacterium abscessus is the cause of important chronic nontuberculous mycobacterial infections however little is known about the molecular effectors utilised by this bacterium to survive in the host during persistent infection. Here we use transposon mutagenesis to identify M. abscessus genes necessary for 4 weeks of persistence in the immunocompetent adult zebrafish model. We identified 43 in vivo essential genes including two genes in the ESX-3 secretion system. We validate the functions of two independent bacterial resilience pathways in surviving the transition to host colonisation. We find MAB_2172, the ortholog of the Mycobacterium tuberculosis 20S proteasome component prcB, is required for degradation of pup-tagged substrates, and MAB_3060, the ortholog of the M. tuberculosis recA DNA repair gene, by are required for adaptation to long term colonisation of the host. We confirm the conserved function of these two genes in M. abscessus through in vitro functional assays and panels of stressors. Additionally, we find loss of MAB_3060c sensitises M. abscessus to the DNA-targeting fluoroquinolone antibiotics ciprofloxacin and moxifloxacin. In this work we identify factors necessary for the success of the opportunistic pathogen M. abscessus that are conserved with and potentially unique from Mycobacterium tuberculosis pathogenesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.775969",
+    "date": "2026-12-22",
+    "authors": "Pandey, M., Wee, D., Costa, D. M., Tran, Q.-D., Foreman, M., Barkan, D., Oehlers, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775969v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7387,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.775969"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b8ff3ad2dba04aa121dc17ef50ca934925d88585a3ba7fe28c0d11eeb5452dca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b8e79e93934df4d78743928299ab41c7368e7fbd385f0755cb95614743b8fe9b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムワイドなトランスポゾン変異導入法による、免疫能を有するゼブラフィッシュの持続感染に必要なMycobacterium abscessus遺伝子の同定",
+    "abstract_ja": "Mycobacterium abscessusは、重要な慢性非結核性抗酸菌感染症の原因菌であるが、持続感染時に宿主内で生存するために本菌が利用する分子エフェクターについては、ほとんど解明されていない。本研究では、トランスポゾン変異導入法を用いて、免疫能を有するゼブラフィッシュ成魚モデルにおいて4週間の持続感染に必須となるM. abscessusの遺伝子を同定した。ESX-3分泌系の2つの遺伝子を含む、43個のin vivo必須遺伝子を同定した。また、宿主定着への移行期を生き抜くための、2つの独立した細菌レジリエンス経路の機能を検証した。その結果、Mycobacterium tuberculosisの20Sプロテアソーム構成因子prcBのオルソログであるMAB_2172がpupタグ付き基質の分解に必要であり、M. tuberculosisのrecA DNA修復遺伝子のオルソログであるMAB_3060が宿主への長期定着への適応に必要であることを見出した。in vitro機能アッセイおよびストレス因子パネルを通じて、M. abscessusにおけるこれら2つの遺伝子の保存された機能を確認した。さらに、MAB_3060cの欠損により、M. abscessusがDNA標的型フルオロキノロン系抗菌薬であるシプロフロキサシンおよびモキシフロキサシンに対して感受性化することを見出した。本研究では、日和見病原体であるM. abscessusの生存に必要であり、かつMycobacterium tuberculosisの病原性において保存され、かつ潜在的に固有である因子を同定した。"
+  },
+  {
+    "id": "10.64898/2026.12.21.772756",
+    "title": "Multi-omic profiling of divergent serotype 3 Streptococcus pneumoniae CC180 strains in a murine infection model reveals distinct invasive-associated phenotypes",
+    "abstract": "Streptococcus pneumoniae serotype 3 remains a major cause of pneumonia and invasive pneumococcal disease (IPD) despite inclusion in pneumococcal conjugate vaccines. Most serotype 3 disease is caused by clonal complex 180 (CC180) within Global Pneumococcal Sequence Cluster 12 (GPSC12), a lineage that has undergone substantial clade level shifts in the post 13 valent pneumococcal conjugate vaccine (PCV13) era. However, the functional mechanisms underlying these epidemiological changes remain incompletely understood. Here, we used an integrative multi-omics approach combining pangenome analysis, in vitro bacterial transcriptomics, dual host-pathogen RNASeq, and an intranasal murine infection model to compare representative serotype 3 CC180 clade I and clade II strains. Pangenome informed transcriptomic analysis showed that the representative clade II strain ND6401 carried and expressed accessory loci associated with antimicrobial resistance, mobile genetic elements, and toxin antitoxin systems, including AbiE and PezAT, suggesting mechanisms that may support persistence, stress tolerance, and ecological fitness. In contrast, the representative clade I strain PT8465 produced a near threshold infection phenotype in mice; while some animals controlled infection, others progressed to high pulmonary burden, bacteremia, splenic dissemination, and robust pulmonary inflammation. Dual RNASeq from systemically infected animals identified highly expressed pneumococcal genes associated with host interaction, metal acquisition, metabolism, and proteolysis, including bgaA, pavB, phtD, eno, psaA, adcA, spxB, and pepO. Host transcriptomes revealed coordinated activation of cytokine signaling, neutrophil recruitment, IL17, NOD like receptor, Toll like receptor, JAK STAT, TNF, and NF {kappa}B pathways during systemic PT8465 infection. Together, these findings support a model in which acute invasive potential and longer-term ecological fitness are separable traits within serotype 3 CC180/GPSC12, providing functional insight into clade-associated differences in pathogenesis and post-vaccine population dynamics.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.772756",
+    "date": "2026-12-22",
+    "authors": "Trivedi, J., Paez, V. U., Finn, C. M., McKinstry, K. K., Azarian, T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.772756v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "pangenom",
+          "pangenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7388,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.772756"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f5ce9060f2b1758ca094f1199d4b5b165e01f3e246a4a9937f8f66f13da148b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "73c6a0c3c3123bd894744f315c1a47fda69f45cf11c91306935d50a5da1a8258",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マウス感染モデルにおける分岐型血清型3肺炎球菌CC180株のマルチオミクスプロファイリングにより、侵襲に関連する異なる表現型が明らかとなった",
+    "abstract_ja": "肺炎球菌血清型3は、肺炎球菌結合型ワクチンに組み込まれているにもかかわらず、依然として肺炎および侵襲性肺炎球菌感染症（IPD）の主要な原因となっている。血清型3による疾患の大部分は、グローバル肺炎球菌配列クラスター12（GPSC12）内のクローン複合体180（CC180）によって引き起こされており、この系統は13価肺炎球菌結合型ワクチン（PCV13）の時代以降、クレードレベルで大幅なシフトを遂げている。しかし、これらの疫学的変化の根底にある機能的メカニズムは依然として十分に解明されていない。本研究では、パンゲノム解析、in vitro細菌トランスクリプトミクス、宿主・病原体デュアルRNASeq、および経鼻マウス感染モデルを組み合わせた統合的マルチオミクスアプローチを用い、代表的な血清型3 CC180のクレードI株およびクレードII株を比較した。パンゲノム情報に基づくトランスクリプトミクス解析により、代表的なクレードII株ND6401が、薬剤耐性、可動性遺伝要素、およびAbiEやPezATを含む毒素・抗毒素系に関連する補助遺伝子座を保持・発現していることが示され、持続性、ストレス耐性、および生態学的適応度を支える可能性のあるメカニズムが示唆された。対照的に、代表的なクレードI株PT8465は、マウスにおいて閾値に近い感染表現型を示した。一部の動物では感染が抑制されたが、他の動物では高度な肺負荷、菌血症、脾臓への播種、および顕著な肺炎症へと進行した。全身感染動物を用いたデュアルRNASeqにより、宿主との相互作用、金属獲得、代謝、およびタンパク質分解に関連する、bgaA、pavB、phtD、eno、psaA、adcA、spxB、およびpepOを含む高発現の肺炎球菌遺伝子が同定された。宿主トランスクリプトームからは、全身性PT8465感染時に、サイトカインシグナル伝達、好中球動員、IL17、NOD様受容体、Toll様受容体、JAK STAT、TNF、およびNF{kappa}B経路の協調的な活性化が明らかになった。これらの知見を総合すると、急性侵襲能と長期的な生態学的適応度が、血清型3 CC180/GPSC12において分離可能な形質であるというモデルが支持され、病態形成におけるクレード関連の差異およびワクチン導入後の集団動態に関する機能的な知見が得られる。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775908",
+    "title": "-hydrogenases prime oxidative stress tolerance in the anaerobic pathogen Clostridium perfringens",
+    "abstract": "Hydrogenases enable diverse microorganisms to consume or produce H2 to meet their energy needs. Most species within the anaerobic bacterial genus Clostridium encode multiple [FeFe]-hydrogenases. Yet to date, the only described physiological role of these enzymes is to produce H2 as a fermentative end-product, and it remains unexplained why they require multiple apparently similar enzymes. Here, we investigated the function of the four seemingly redundant [FeFe]-hydrogenases encoded by Clostridium perfringens, an aerotolerant facultative pathogen found in humans, animals and the environment, and the fastest growing fermentative organism. We show that all four [FeFe]-hydrogenases are widespread and highly conserved across 573 C. perfringens genomes, indicating that they are part of the core genome. They comprise a canonical group A1 hydrogenase implicated in fermentative H2 production, a unconventional [FeFe]-hydrogenase-rubrerythrin fusion protein, and two group B hydrogenases of unknown function, each of which was active when recombinantly expressed. Transcriptomics and shotgun proteomics of a representative C. perfringens gut commensal isolate showed differential expression and production of each hydrogenase across growth stages and stress conditions. Biochemical characterisation showed Hyd1 as the predominant active hydrogenase during fermentative growth, consistent with its role in H2 production, and demonstrated its ability to retain activity following oxygen exposure. Targeted deletion of the gene encoding the [FeFe]-hydrogenase-rubrerythrin chimera significantly increased sensitivity of C. perfringens to hydrogen peroxide. Competitive co-culture assays with wild-type, mutant and complemented derivatives, confirmed that both the hydrogenase and rubrerythrin domains were important for oxidative stress resistance, suggesting that the enzyme likely utilizes H2-derived electrons to drive the reduction of reactive oxygen species. Collectively, our results reveal that [FeFe]-hydrogenases are functionally divergent rather than redundant, and highlight a previously unrecognised link between hydrogen metabolism, oxygen-tolerance and oxidative stress resistance in bacteria within the gut.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775908",
+    "date": "2026-12-22",
+    "authors": "Solari, J., Welsh, C., Jespersen, M., Land, H., Karunasiri, W., Barbieri, L., Lingford, J. P., Stubbusch, A. K. M., Steele, J. R., Schittenhelm, R., Valetti, F., Lyras, D., Forster, S. C., Berggren, G., Greening, C., Watts, T. D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775908v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7389,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775908"
+    ],
+    "translation": {
+      "title": {
+        "hash": "87c29033d079f4e017e57f322296a0f8f413a8ae37c21eee9553e995c9eef153",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a803c8ae4d04ff46d2ab4a54d637b7d2d8fece38ff3965f4c136df2697950e30",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:39:05.041014+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "-ヒドロゲナーゼは、嫌気性病原体Clostridium perfringensにおける酸化ストレス耐性をプライミングする。",
+    "abstract_ja": "ヒドロゲナーゼは、多様な微生物がエネルギー需要を満たすためにH2を消費または産生することを可能にする。嫌気性細菌であるClostridium属のほとんどの種は、複数の[FeFe]-ヒドロゲナーゼをコードしている。しかし、これまでこれらの酵素について報告されている生理学的役割は、発酵の最終産物としてH2を産生することのみであり、なぜ一見類似した複数の酵素を必要とするのかは解明されていない。本研究では、ヒト、動物、および環境中に存在し、最も増殖速度の速い発酵生物である好気性耐性通性病原体Clostridium perfringensがコードする、一見冗長な4種類の[FeFe]-ヒドロゲナーゼの機能を調査した。その結果、4種類すべての[FeFe]-ヒドロゲナーゼが573株のC. perfringensゲノムにわたって広く分布し、高度に保存されており、コアゲノムの一部であることが示された。これらは、発酵によるH2産生に関与する典型的なグループA1ヒドロゲナーゼ、非定型的な[FeFe]-ヒドロゲナーゼ-ルブレリトリン融合タンパク質、および機能未知の2種類のグループBヒドロゲナーゼから構成されており、それぞれが組換え発現時に活性を示した。代表的なC. perfringens腸内共生菌分離株を用いたトランスクリプトミクスおよびショットガンプロテオミクス解析により、増殖段階やストレス条件に応じて各ヒドロゲナーゼの発現と産生に差異があることが示された。生化学的特性解析により、発酵増殖期においてHyd1が主要な活性型ヒドロゲナーゼであることが示され、これはH2産生における同酵素の役割と一致しており、また酸素曝露後も活性を保持する能力があることが実証された。[FeFe]-ヒドロゲナーゼ-ルブレリトリンキメラをコードする遺伝子を標的として欠損させたところ、C. perfringensの過酸化水素に対する感受性が著しく向上した。野生型、変異体、および相補体誘導体を用いた競合共培養アッセイにより、ヒドロゲナーゼドメインとルブレリトリンドメインの両方が酸化ストレス耐性に重要であることが確認され、この酵素がH2由来の電子を利用して活性酸素種の還元を駆動している可能性が高いことが示唆された。総じて、本研究の結果は、[FeFe]-ヒドロゲナーゼが冗長ではなく機能的に分化していることを明らかにするとともに、腸内細菌における水素代謝、酸素耐性、および酸化ストレス耐性の間に、これまで認識されていなかった関連性があることを浮き彫りにした。"
   }
 ]
